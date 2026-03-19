@@ -18,7 +18,9 @@ const post = Astro.props;
 const { Content } = await render(post);
 
 // 直接讀取 markdown 檔案取得 embeds
-const mdPath = join(process.cwd(), 'src/content/blog', post.id + '.md');
+import { readFileSync, readdirSync } from 'fs';
+console.log('POST ID:', post.id);
+console.log('MD PATH:', mdPath);
 let rawEmbeds: any[] = [];
 try {
   const raw = readFileSync(mdPath, 'utf-8');
