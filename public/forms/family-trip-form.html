@@ -349,7 +349,7 @@ function buildPills(containerId, options, multiSelect) {
         container.querySelectorAll('.pill').forEach(p => p.classList.remove('sel'));
         this.classList.add('sel');
       }
-      updateSubmitBtn();
+      setTimeout(updateSubmitBtn, 0);
     });
     container.appendChild(label);
   });
