@@ -4,15 +4,67 @@ import BaseHead from '../../components/BaseHead.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import TripPlannerContent from '../../components/TripPlannerContent.astro';
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首页",
+      "item": "https://gobaligo.id/zh-cn/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "行程规划",
+      "item": "https://gobaligo.id/zh-cn/trip-planner/"
+    }
+  ]
+};
+
+const webAppSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "巴厘岛行程规划工具",
+  "url": "https://gobaligo.id/zh-cn/trip-planner/",
+  "description": "根据旅行风格、天数与地区偏好，为你推荐最适合的巴厘岛攻略",
+  "applicationCategory": "TravelApplication",
+  "operatingSystem": "Web",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CNY"
+  },
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Gobaligo",
+    "url": "https://gobaligo.id"
+  }
+};
 ---
 
 <!doctype html>
 <html lang="zh-CN">
 <head>
   <BaseHead
-    title="巴厘岛行程规划工具｜个性化攻略景点推荐 2026"
-    description="输入你的旅行风格，立即获得个性化巴厘岛攻略推荐。分区景点、美食、活动按区域整理清楚，适合第一次去巴厘岛或想补齐空缺天的旅行者。"
+    title="巴厘岛行程规划工具2026｜免费旅行攻略推荐 - Gobaligo"
+    description="免费巴厘岛行程规划工具，根据旅行风格、天数、地区偏好，为你推荐最适合的景点攻略。"
+    noSuffix={true}
   />
+  <!-- og:locale -->
+  <meta property="og:locale" content="zh_CN" />
+  <!-- hreflang -->
+  <link rel="alternate" hreflang="zh-TW" href="https://gobaligo.id/trip-planner/" />
+  <link rel="alternate" hreflang="zh-CN" href="https://gobaligo.id/zh-cn/trip-planner/" />
+  <link rel="alternate" hreflang="zh-HK" href="https://gobaligo.id/zh-hk/trip-planner/" />
+  <link rel="alternate" hreflang="en" href="https://gobaligo.id/en/trip-planner/" />
+  <link rel="alternate" hreflang="x-default" href="https://gobaligo.id/trip-planner/" />
+  <!-- JSON-LD -->
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(webAppSchema)} />
 </head>
 <body>
   <Header lang="zh-cn" />

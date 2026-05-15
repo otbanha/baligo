@@ -42,6 +42,18 @@ export default defineConfig({
           ];
         }
 
+        // hreflang for trip-planner pages
+        const tripPlannerMatch = path.match(/^(?:\/(en|zh-cn|zh-hk))?\/trip-planner\/?$/);
+        if (tripPlannerMatch) {
+          item.links = [
+            { lang: 'x-default', url: 'https://gobaligo.id/trip-planner/' },
+            { lang: 'zh-TW',     url: 'https://gobaligo.id/trip-planner/' },
+            { lang: 'zh-HK',     url: 'https://gobaligo.id/zh-hk/trip-planner/' },
+            { lang: 'zh-CN',     url: 'https://gobaligo.id/zh-cn/trip-planner/' },
+            { lang: 'en',        url: 'https://gobaligo.id/en/trip-planner/' },
+          ];
+        }
+
         return item;
       },
     }),

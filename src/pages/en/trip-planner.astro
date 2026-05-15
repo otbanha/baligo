@@ -4,15 +4,67 @@ import BaseHead from '../../components/BaseHead.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import TripPlannerContent from '../../components/TripPlannerContent.astro';
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://gobaligo.id/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Trip Planner",
+      "item": "https://gobaligo.id/en/trip-planner/"
+    }
+  ]
+};
+
+const webAppSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Bali Trip Planner",
+  "url": "https://gobaligo.id/en/trip-planner/",
+  "description": "Tell us your travel style, trip length, and preferred regions — we'll recommend the best Bali itinerary and attractions for you.",
+  "applicationCategory": "TravelApplication",
+  "operatingSystem": "Web",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "inLanguage": "en",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Gobaligo",
+    "url": "https://gobaligo.id"
+  }
+};
 ---
 
 <!doctype html>
 <html lang="en">
 <head>
   <BaseHead
-    title="Bali Trip Planner | Personalised Area Guides & Activity Picks 2026"
-    description="Tell us your travel style and get personalised Bali itinerary recommendations instantly. Areas, food, activities and more — organised by region."
+    title="Bali Trip Planner 2026 | Free Itinerary Builder by Travel Style - Gobaligo"
+    description="Free Bali trip planner. Tell us your travel style, trip length, and preferred regions — we'll recommend the best itinerary and attractions for you."
+    noSuffix={true}
   />
+  <!-- og:locale -->
+  <meta property="og:locale" content="en_US" />
+  <!-- hreflang -->
+  <link rel="alternate" hreflang="zh-TW" href="https://gobaligo.id/trip-planner/" />
+  <link rel="alternate" hreflang="zh-CN" href="https://gobaligo.id/zh-cn/trip-planner/" />
+  <link rel="alternate" hreflang="zh-HK" href="https://gobaligo.id/zh-hk/trip-planner/" />
+  <link rel="alternate" hreflang="en" href="https://gobaligo.id/en/trip-planner/" />
+  <link rel="alternate" hreflang="x-default" href="https://gobaligo.id/trip-planner/" />
+  <!-- JSON-LD -->
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(webAppSchema)} />
 </head>
 <body>
   <Header lang="en" />

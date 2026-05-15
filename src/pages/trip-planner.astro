@@ -3,15 +3,67 @@ import BaseHead from '../components/BaseHead.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import TripPlannerContent from '../components/TripPlannerContent.astro';
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://gobaligo.id/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "行程規劃",
+      "item": "https://gobaligo.id/trip-planner/"
+    }
+  ]
+};
+
+const webAppSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "峇里島行程規劃工具",
+  "url": "https://gobaligo.id/trip-planner/",
+  "description": "根據旅行風格、天數與地區偏好，推薦最適合的峇里島攻略",
+  "applicationCategory": "TravelApplication",
+  "operatingSystem": "Web",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "TWD"
+  },
+  "inLanguage": "zh-TW",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Gobaligo",
+    "url": "https://gobaligo.id"
+  }
+};
 ---
 
 <!doctype html>
 <html lang="zh-TW">
 <head>
   <BaseHead
-    title="峇里島行程規劃工具｜個人化攻略景點推薦 2026"
-    description="輸入你的旅行風格，立即獲得個人化峇里島攻略推薦。分區景點、美食、活動以區域整理清楚，適合第一次去峇里島或想補足空缺天的旅人。"
+    title="峇里島行程規劃工具2026｜免費依旅行風格推薦攻略 - Gobaligo"
+    description="免費峇里島行程規劃工具，根據旅行風格、天數、地區偏好，為你推薦最適合的景點攻略。支援個人獨遊、情侶蜜月、家庭親子、朋友同行等多種旅行模式。"
+    noSuffix={true}
   />
+  <!-- og:locale -->
+  <meta property="og:locale" content="zh_TW" />
+  <!-- hreflang -->
+  <link rel="alternate" hreflang="zh-TW" href="https://gobaligo.id/trip-planner/" />
+  <link rel="alternate" hreflang="zh-CN" href="https://gobaligo.id/zh-cn/trip-planner/" />
+  <link rel="alternate" hreflang="zh-HK" href="https://gobaligo.id/zh-hk/trip-planner/" />
+  <link rel="alternate" hreflang="en" href="https://gobaligo.id/en/trip-planner/" />
+  <link rel="alternate" hreflang="x-default" href="https://gobaligo.id/trip-planner/" />
+  <!-- JSON-LD -->
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(webAppSchema)} />
 </head>
 <body>
   <Header />
