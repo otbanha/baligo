@@ -4,7 +4,8 @@ slug: bali-name-meaning-origin-myth
 description: >-
   很多人说 Bali 就是「回来」的意思，是真的吗？从爪哇语、古印度梵语、Bali Dwipa 到 Sanur
   千年古碑，带你了解巴厘岛名称的真正历史与「奉献之岛」的文化故事。
-pubDate: 2026-11-29T00:00:00.000Z
+pubDate: 2026-12-02T00:00:00.000Z
+updatedDate: 2026-11-28T00:00:00.000Z
 pubHour: 20
 category:
   - 旅遊專題
@@ -27,7 +28,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: 6473720b853bc60e37ff41e73c7804fd
+_srcHash: 44d9cdd1abf8bbd2e30a36676357e8b2
 ---
 
 # Bali 是「回来」的意思吗？破解巴厘岛名称由来：「奉献之岛」的文化故事
@@ -170,7 +171,7 @@ Yadnya 是巴厘岛印度教文化中重要的祭祀与奉献概念。
 
 事实上，Bali 的确切语源并没有完全一致的学术定论。
 
-除了梵语 bali-dvīpa（供奉之岛）的解释，还有另一种说法认为，Bali 可能与梵语 Vali（वली）有关。
+除了梵语 bali-dvīpa（供奉之岛）的解释，还有一种说法认为，Bali 可能与梵语 Vali（वली）有关。
 
 这个解释将 Bali Dwipa 理解为与波浪有关的名称，也就是「波浪之岛」。
 
@@ -202,9 +203,6 @@ Bali 的名称有悠久的历史，其中一种受到学术研究支持的解释
 **Bali 不一定代表「回来」，却是一个让许多人离开之后，依然想念、想再次回来的地方。**
 
 这句话，或许才是最适合巴厘岛的浪漫解释。
-
-
-
 
 ### 参考资料
 
