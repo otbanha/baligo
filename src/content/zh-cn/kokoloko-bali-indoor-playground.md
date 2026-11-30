@@ -4,8 +4,9 @@ slug: kokoloko-bali-indoor-playground
 description: >-
   库塔室内亲子乐园 KOKOLOKO，Traveloka 平日优惠票 150,000 印尼盾，含 1 童 2 大玩 3 小时与儿童餐。整理 6
   大主题区、入场规定与评价。
-pubDate: 2026-11-30T00:00:00.000Z
-pubHour: 6
+pubDate: 2026-12-03T00:00:00.000Z
+updatedDate: 2026-11-29T00:00:00.000Z
+pubHour: 20
 category:
   - 家庭親子
   - 美食景點活動
@@ -26,8 +27,8 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: PENDING_RETRY_e6a8fbd01f76fbc7604558d93623d6e3
-_translateAttempts: 2
+_srcHash: e6a8fbd01f76fbc7604558d93623d6e3
+_translateIncomplete: true
 ---
 
 # 带小孩在库塔，多了一个吹冷气放电的地方
@@ -105,7 +106,7 @@ Traveloka 上的 KOKOLOKO 门票目前有 3 小时平日优惠票（3-Hour Play 
 
 以下整理自官方 常见问题 与入场条款。
 
-- **袜子**：全程要穿袜子，儿童需穿防滑袜，大人也不能打赤脚。可以自备或现场购买。
+- **袜子**：全程要穿袜子，儿童需穿防滑袜，大人也不能打赤脚。可以自带或现场购买。
 - **大人陪同**：未满 6 岁一定要有大人全程陪同。入场条款允许 6 岁以上孩子在家长办理报到后自行游玩，常见问题则写园内需要大人看顾，建议现场问清楚。
 - **同意书**：入场前需由家长或监护人签署。
 - **饮食**：禁带外食。婴儿食品可以带，入场条款另列出婴儿奶和瓶装水。
