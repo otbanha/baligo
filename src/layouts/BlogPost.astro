@@ -4,6 +4,7 @@ import BaseHead from '../components/BaseHead.astro';
 import SEO from '../components/SEO.astro';
 import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
+import { getPublishTime } from '../lib/pubTime';
 import Header from '../components/Header.astro';
 import TopStrip from '../components/TopStrip.astro';
 import ChatBot from '../components/ChatBot.astro';
@@ -31,7 +32,7 @@ type Driver = {
 };
 
 type Props = CollectionEntry<'blog'>['data'] & { body?: string; headings?: { depth: number; slug: string; text: string }[]; lang?: string; slug?: string; isDriverGuide?: boolean; drivers?: Driver[]; isSpaGuide?: boolean; line_qr_guide?: boolean };
-const { title, description, pubDate, updatedDate, heroImage, category, embeds, embedMap = {}, body = '', headings = [], lang, slug, private: isPrivate, shuffle_h2: shuffleH2, isDriverGuide = false, drivers = [], isSpaGuide = false, line_qr_guide: lineQrGuide = false, newsCategory, source, sourceUrl, tags, author, untranslated = false } = Astro.props;
+const { title, description, pubDate, updatedDate, heroImage, category, embeds, embedMap = {}, body = '', headings = [], lang, slug, private: isPrivate, shuffle_h2: shuffleH2, isDriverGuide = false, drivers = [], isSpaGuide = false, line_qr_guide: lineQrGuide = false, newsCategory, source, sourceUrl, tags, author, untranslated = false, pubHour } = Astro.props;
 
 const authorPersona = getAuthorPersona(author);
 
@@ -479,8 +480,8 @@ const spaFaqSchema = isSpaGuide ? {
     noSuffix={titleIsFinal}
     image={ogImage || undefined}
     type="article"
-    publishedTime={pubDate ? new Date(pubDate).toISOString() : undefined}
-    modifiedTime={updatedDate ? new Date(updatedDate).toISOString() : (pubDate ? new Date(pubDate).toISOString() : undefined)}
+    publishedTime={pubDate ? getPublishTime(pubDate, pubHour).toISOString() : undefined}
+    modifiedTime={updatedDate ? new Date(updatedDate).toISOString() : (pubDate ? getPublishTime(pubDate, pubHour).toISOString() : undefined)}
   />
 
   {isPrivate && <meta name="robots" content="noindex,nofollow" />}
@@ -514,6 +515,7 @@ const spaFaqSchema = isSpaGuide ? {
     lang={lang}
     slug={slug}
     pubDate={pubDate}
+    pubHour={pubHour}
     updatedDate={updatedDate}
     heroImage={ogImage}
     newsCategory={newsCategory}
