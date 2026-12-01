@@ -31,6 +31,7 @@ export type BlogIndexCopy = {
   featuredBadge: string;
   latestHeading: string;
   latestListName: string;
+  carousel: { heading: string; prev: string; next: string; newLabel: string; updatedLabel: string };
   hubHeading: (year: number) => string;
   hubIntro: (blogBase: string, langBase: string) => string;
   readMore: string;
@@ -101,6 +102,7 @@ export const BLOG_INDEX_COPY: Record<IndexLang, BlogIndexCopy> = {
     featuredBadge: 'Featured',
     latestHeading: '🆕 Latest Bali Travel Guides',
     latestListName: 'Latest Bali travel guides',
+    carousel: { heading: 'Latest articles', prev: 'Previous', next: 'Next', newLabel: 'New', updatedLabel: 'Updated' },
     hubHeading: (y) => `Bali Travel Essentials: Quick Answers for ${y}`,
     hubIntro: (b, l) => `First trip to Bali? Start with our <a href="${b}/category/beginners-guide/">Bali beginner's guide</a> and the <a href="${b}/2026-bali-trip-planning-guide/">7-step Bali trip planning checklist</a>, then use the free <a href="${l}/trip-planner/">Bali trip planner</a> and <a href="${l}/bali-budget-calculator/">Bali budget calculator</a>. Here are the questions travellers ask us most often.`,
     readMore: 'Read more:',
@@ -197,6 +199,7 @@ export const BLOG_INDEX_COPY: Record<IndexLang, BlogIndexCopy> = {
     featuredBadge: 'Pilihan',
     latestHeading: '🆕 Panduan Wisata Bali Terbaru',
     latestListName: 'Panduan wisata Bali terbaru',
+    carousel: { heading: 'Artikel terbaru', prev: 'Sebelumnya', next: 'Berikutnya', newLabel: 'Baru', updatedLabel: 'Diperbarui' },
     hubHeading: (y) => `Info Penting Liburan ke Bali: Tanya Jawab ${y}`,
     hubIntro: (b, l) => `Pertama kali ke Bali? Mulai dari <a href="${b}/category/panduan-pemula/">panduan pemula wisata Bali</a> dan <a href="${b}/2026-bali-trip-planning-guide/">7 langkah merencanakan liburan ke Bali</a>, lalu pakai <a href="${l}/trip-planner/">trip planner Bali</a> dan <a href="${l}/bali-budget-calculator/">kalkulator budget Bali</a> gratis kami. Berikut pertanyaan yang paling sering ditanyakan traveler.`,
     readMore: 'Baca juga:',
