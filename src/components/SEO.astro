@@ -22,6 +22,7 @@ import { readFileSync, existsSync } from 'fs';
 import { enhancedTitle, enhancedDescription, applyHkSubs } from '../utils/seo-keywords';
 import { getMapSlugByBlogUrl } from '../data/mapBlogMapping';
 import { authorOrgFor } from '../data/author';
+import { getPublishTime } from '../lib/pubTime';
 
 interface Props {
   title: string;
@@ -32,6 +33,7 @@ interface Props {
   lang?: string;
   slug?: string;
   pubDate?: Date | string;
+  pubHour?: number;
   updatedDate?: Date | string;
   heroImage?: string;
   newsCategory?: string;
@@ -46,6 +48,7 @@ const {
   lang,
   slug,
   pubDate,
+  pubHour,
   updatedDate,
   heroImage,
   newsCategory,
@@ -68,7 +71,7 @@ const ogImage = (typeof heroImage === 'string' && heroImage.startsWith('http'))
   ? heroImage
   : 'https://gobaligo.id/og-default.jpg';
 
-const pubIso  = pubDate     ? new Date(pubDate).toISOString()     : undefined;
+const pubIso  = pubDate     ? getPublishTime(pubDate, pubHour).toISOString() : undefined;
 const modIso  = updatedDate ? new Date(updatedDate).toISOString() : pubIso;
 
 // H2 headings for step-based schemas。
@@ -194,7 +197,7 @@ const schemaArticle = {
     "@type": "Organization",
     "name": "Go Bali Go 峇里島旅遊攻略",
     "url": "https://gobaligo.id",
-    "logo": { "@type": "ImageObject", "url": "https://gobaligo.id/favicon-32x32.png" }
+    "logo": { "@type": "ImageObject", "url": "https://gobaligo.id/android-chrome-512x512.png", "width": 512, "height": 512 }
   },
   "mainEntityOfPage": { "@type": "WebPage", "@id": articleUrl },
   ...(isNews && newsCategory ? { "articleSection": newsCategory } : cats.length > 0 ? { "articleSection": cats[0] } : {}),
