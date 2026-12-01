@@ -6,6 +6,8 @@ import Header from './Header.astro';
 import TopStrip from './TopStrip.astro';
 import Footer from './Footer.astro';
 import ChatBot from './ChatBot.astro';
+import LatestPostsCarousel from './LatestPostsCarousel.astro';
+import { pickCarouselPosts } from '../lib/carouselPosts';
 import ExchangeRateWidget from './ExchangeRateWidget.astro';
 import ForumLatestTopics from './ForumLatestTopics.astro';
 import BaliWeather from './BaliWeather.astro';
@@ -34,6 +36,9 @@ const promosJson = JSON.stringify(activePromos.map(p => ({
 })));
 
 const { allPosts, allPostsData } = await getLangBlogPosts(lang, now);
+
+// 首頁輪播燈箱：前 3 則最新上線、後 7 則最新更新（不含新聞存檔），與中文版共用 src/lib/carouselPosts.ts
+const carouselPosts = pickCarouselPosts(allPosts, { mapCategory: c => T.catLabels[c] ?? c });
 
 const countFloor = Math.floor(allPosts.length / 100) * 100;
 
@@ -273,6 +278,9 @@ const socialLinks = [
           </ul>
         </div>
 
+        <!-- 最新文章輪播燈箱（不含新聞存檔） -->
+        <LatestPostsCarousel posts={carouselPosts} blogBase={blogBase} heading={T.carousel.heading} prevLabel={T.carousel.prev} nextLabel={T.carousel.next} newLabel={T.carousel.newLabel} updatedLabel={T.carousel.updatedLabel} />
+
         <!-- Accommodations 2×2 -->
         <div class="widget-box accom-feature">
           <h2 class="widget-title fade-in">{T.accommodations}</h2>
@@ -393,9 +401,6 @@ const socialLinks = [
       <div id="featured-section" style="display:none">
         <h2 class="section-title fade-in">{T.editorsPicks}</h2>
         <div class="featured-grid" id="featured-grid" data-badge={T.featuredBadge}></div>
-            </a>
-          ))}
-        </div>
       </div>
 
       <h2 id="latest-heading" class="section-title">{T.latestHeading}</h2>
