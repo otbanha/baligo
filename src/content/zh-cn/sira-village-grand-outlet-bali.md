@@ -1,14 +1,14 @@
 ---
-title: 巴厘岛首座Premium Outlet开业！海龟岛Sira Village Grand Outlet Bali必逛品牌、购物亮点一次看
+title: 巴厘岛首座Premium Outlet开幕！海龟岛Sira Village Grand Outlet Bali必逛品牌、购物亮点一次看
 slug: sira-village-grand-outlet-bali
 description: >-
-  巴厘岛第一座Premium Outlet正式开业！Sira Village Grand Outlet Bali位于Kura Kura
-  Bali海龟岛经济特区，汇集超过100个国际品牌、全年Outlet折扣、美食、夕阳海景及实时航班信息，是巴厘岛最新必访购物景点。
+  巴厘岛第一座Premium Outlet正式开幕！Sira Village Grand Outlet Bali位于Kura Kura
+  Bali海龟岛经济特区，集结超过100个国际品牌、全年Outlet折扣、美食、夕阳海景及即时航班资讯，是巴厘岛最新必访购物景点。
 pubDate: 2026-07-31T00:00:00.000Z
-updatedDate: 2026-08-01T00:00:00.000Z
 pubHour: 22
 category:
   - 美食景點活動
+  - 購物指南
 tags:
   - Sira Village Grand Outlet Bali
   - Grand Outlet Bali
@@ -27,15 +27,16 @@ tags:
   - Bali Outlet
 heroImage: 'https://images.gobaligo.id/images/2026-07/1785508711141-sira_index.jpg'
 imageAlt: ''
-originalUrl: ''
-newsCategory: ''
-source: ''
-sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
+originalUrl: ''
+source: ''
+sourceUrl: ''
+updatedDate: 2026-11-30T00:00:00.000Z
+contentUpdatedAt: '2026-11-30T14:08:27+08:00'
 lang: zh-cn
-_srcHash: 588e8b1c03fe87ec8728689bdd5934ea
+_srcHash: 495d7a31f39f9352faa6012d1a02d6cd
 ---
 
 到巴厘岛除了海滩、Villa、咖啡厅之外，现在又多了一个全新的购物地标！
@@ -46,7 +47,7 @@ _srcHash: 588e8b1c03fe87ec8728689bdd5934ea
 
 ## 超过100个国际品牌，全年享有Outlet折扣
 
-Sira Village汇集了**超过100个国际知名品牌**，主打全年Outlet价格，不需要等到特殊折扣季，也能买到优惠商品。
+Sira Village集结了**超过100个国际知名品牌**，主打全年Outlet价格，不需要等到特殊折扣季，也能买到优惠商品。
 
 根据官方表示，这里贩售的商品价格**平均比一般购物中心便宜约30%**，无论是服饰、鞋款、运动用品或生活精品，都能享受到更具吸引力的价格。
 
@@ -70,18 +71,31 @@ Sira Village 并非传统封闭式 Outlet，而是采用**开放式购物村（S
 
 https://www.instagram.com/reel/DbdYw-oxVp2/?utm_source=ig_web_button_share_sheet
 
-***
+## 免费海滨步道 Sunset Promenade 开放
+
+https://www.instagram.com/reels/DgRrLknwZIN/
+
+Sira Village 的海滨户外空间 Sunset Promenade，已在 2026 年 11 月 21 日对外开放。免费入场，随时都能前往，可以沿着海边散步、慢跑，和家人、朋友或另一半一起看夕阳，远方还看得到 GWK 神鹰像。
+
+步道附近有咖啡厅和餐厅，运动完可以顺便用餐。园区内的 Sunset Mandala 舞台也会举办文化表演和社区活动。
+
+**小提醒：**
+
+- 想边运动边看夕阳，建议下午抵达，平日人比较少。
+- 记得带水和帽子，穿舒适的运动服。
+- 带宠物前往，请先确认入场规定。
+- Serangan 部分道路每天 16:00～23:00（巴厘岛时间）实施交通管制，下午和晚上前往请多预留车程。
 
 ## 还能即时查看班机信息
 
-Sira Village 最大的特色之一，就是提供 **Live Flight Information（即时航班信息）** 服务。
+Sira Village 最大的特色之一，就是提供 **Live Flight Information（实时航班信息）** 服务。
 
 旅客可以一边逛街、一边查看伍拉赖国际机场的航班状态，不必一直打开手机查询班机时间。
 
 这项设计特别适合：
 
-- 回程航班较晚的旅客
-- 已退房但还有空闲时间
+- 回程班机较晚的旅客
+- 已退房但还有空档时间
 - 想利用最后几个小时采购伴手礼的人
 
 可以更安心地安排最后一天的行程。
@@ -92,11 +106,11 @@ Sira Village 最大的特色之一，就是提供 **Live Flight Information（�
 
 Sira Village 所在的 **Kura Kura Bali**，位于**登巴萨南方的 Serangan Island（海龟岛）**，距离登巴萨市中心约 **20 分钟车程**，距离**伍拉赖国际机场约 30 分钟**，交通相当便利。
 
-Kura Kura Bali 并不是一般的观光区，而是一座占地约 **498 公顷**的**经济特区（Special Economic Zone, SEZ）**，以**生态旅游、健康养生（Wellness）及创意产业**为核心发展方向，同时结合巴厘岛传统文化与可持续发展理念，希望打造兼具国际观光与在地特色的新世代度假园区。
+Kura Kura Bali 并非一般的观光区，而是一座占地约 **498 公顷**的**经济特区（Special Economic Zone, SEZ）**，以**生态旅游、健康养生（Wellness）及创意产业**为核心发展方向，同时结合巴厘岛传统文化与永续发展理念，希望打造兼具国际观光与在地特色的新世代度假园区。
 
 园区内除了 Sira Village 外，未来还将持续发展：
 
-- 绿色可持续建筑与低碳城市规划
+- 绿色永续建筑与低碳城市规划
 - 游艇码头（Marina）及海滨休闲设施
 - 国际会展与创意产业空间
 - 不定期举办 Island Bazaar 市集、文化活动及艺术展览
@@ -123,10 +137,10 @@ Kura Kura Bali 并不是一般的观光区，而是一座占地约 **498 公顷*
 
 其他的购物商场介绍：
 
-[巴厘岛努沙杜瓦购物中心 Bali Collection：晚餐与采购一站式完成、SPA 体验与现场音乐表演推荐](https://gobaligo.id/zh-cn/blog/bali-collection-nusa-dua-shopping/)
+> [巴厘岛努沙杜瓦购物中心 Bali Collection：晚餐与采购一站式完成、SPA 体验与现场音乐表演推荐](https://gobaligo.id/zh-cn/blog/bali-collection-nusa-dua-shopping/)
 
-[【巴厘岛新地标】Icon Bali 购物中心全攻略：沙努尔必访蝴蝶园、室内市场与全岛唯一海滨影城](https://gobaligo.id/zh-cn/blog/icon-bali-shopping-mall-sanur/)
+> [【巴厘岛新地标】Icon Bali 购物中心全攻略：沙努尔必访蝴蝶园、室内市场与全台唯一海滨影城](https://gobaligo.id/zh-cn/blog/icon-bali-shopping-mall-sanur/)
 
-[【Living World Denpasar】巴厘岛最新购物中心攻略｜品牌、美食、超市、交通一次看](https://gobaligo.id/zh-cn/blog/Living-World-Denpasar/)
+> [【Living World Denpasar】巴厘岛最新购物中心攻略｜品牌、美食、超市、交通一次看](https://gobaligo.id/zh-cn/blog/Living-World-Denpasar/)
 
 https://youtu.be/IReL1ztxL7c
