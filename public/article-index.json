@@ -11,48 +11,1317 @@
     "snippet": "Here is a sample of some basic Markdown syntax that can be used when writing Markdown content in Astro. Headings The following HTML <h1—<h6 elements represent six levels of section headings. <h1 is the highest section level while <h6 is the lowest. H1 H2 H3 H4 H5 H6 Paragraph Xerum, quo qui aut unt "
   },
   {
-    "id": "using-mdx",
-    "title": "Using MDX",
-    "url": "/blog/using-mdx/",
-    "description": "Lorem ipsum dolor sit amet",
-    "heroImage": "../../assets/blog-placeholder-5.jpg",
-    "category": [],
-    "tags": [],
-    "pubDate": "Jun 01 2024",
-    "snippet": "This theme comes with the @astrojs/mdx integration installed and configured in your astro.config.mjs config file. If you prefer not to use MDX, you can disable support by removing the integration from your config file. Why MDX? MDX is a special flavor of Markdown that supports embedded JavaScript & "
+    "id": "casper-ubud-solo-travel-bali",
+    "title": "峇里島烏布獨旅攻略｜住 Alaya Resort、聖泉寺與秘境稻田步道",
+    "url": "/blog/casper-ubud-solo-travel-bali/",
+    "description": "YouTuber Casper 第二次峇里島旅行，這次獨自到烏布放空三天，入住 Alaya Resort Ubud，探索聖猴森林、烏布皇宮、Sweet Orange Walk Trail 稻田步道、聖泉寺淨身儀式及峇里島超市伴手禮。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1795358239252-15828.jpg",
+    "category": [
+      "遊記分享"
+    ],
+    "tags": [
+      "峇里島烏布自由行",
+      "烏布獨旅",
+      "峇里島一個人旅行",
+      "Alaya Resort Ubud",
+      "烏布住宿推薦",
+      "烏布聖猴森林",
+      "烏布皇宮",
+      "Sweet Orange Walk Trail",
+      "烏布稻田步道",
+      "峇里島聖泉寺",
+      "Tirta Empul",
+      "峇里島淨身儀式",
+      "峇里島超市必買",
+      "峇里島伴手禮推薦",
+      "Casper峇里島"
+    ],
+    "pubDate": "2026-12-24",
+    "snippet": "峇里島烏布獨旅推薦！YouTuber Casper 入住五星飯店、探索秘境稻田步道與聖泉寺 第二次來峇里島，除了水明漾、庫塔的海灘度假風情，還有另一種截然不同的旅行方式：到烏布（Ubud）放慢腳步，好好享受幾天悠閒時光。 YouTuber Casper 這次再次來到峇里島，選擇把旅行重心放在中部的烏布，展開一趟三天兩夜的獨旅。這次不趕景點，也不刻意安排緊湊行程，而是入住市中心的五星級度假飯店，散步探索烏布市區，再走訪附近的文化景點。 從聖猴森林、烏布皇宮，到意外發現的稻田步道，以及充滿當地文化特色的聖泉寺淨身儀式，這趟旅程呈現了烏布與峇里島南部海灘截然不同的魅力。影片連結在這裡。 Alaya "
   },
   {
-    "id": "third-post",
-    "title": "Third post",
-    "url": "/blog/third-post/",
-    "description": "Lorem ipsum dolor sit amet",
-    "heroImage": "../../assets/blog-placeholder-2.jpg",
-    "category": [],
-    "tags": [],
-    "pubDate": "Jul 22 2022",
-    "snippet": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Vitae ultricies leo integer malesuada nunc vel risus commodo viverra. Adipiscing enim eu turpis egestas pretium. Euismod elementum nisi quis eleifend quam adipiscing. In hac ha"
+    "id": "bali-9-day-family-trip-driver-villa-seminyak",
+    "title": "峇里島9天自由行｜9人家族包車、烏布烏魯瓦圖Villa、水明漾飯店實測",
+    "url": "/blog/bali-9-day-family-trip-driver-villa-seminyak/",
+    "description": "9人家族峇里島9天自由行實錄：中文包車司機阿鍾的貼心服務、烏布與烏魯瓦圖雙Villa住宿心得，加碼水明漾兩間飯店實測與南北區選擇建議。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794148758151-15539.jpg",
+    "category": [
+      "遊記分享"
+    ],
+    "tags": [
+      "峇里島自由行",
+      "峇里島9天行程",
+      "峇里島包車",
+      "峇里島中文司機",
+      "峇里島家族旅遊",
+      "烏布Villa",
+      "烏魯瓦圖Villa",
+      "水明漾住宿",
+      "峇里島包棟Villa"
+    ],
+    "pubDate": "2026-12-17",
+    "snippet": "9 個人、9 個大行李、整整 9 天，這是我們這趟峇里島家族旅行一開始就得面對的數字。後面 5 天我還多了一段個人放風時間。整趟玩下來，只有一個感想：太完美了。這篇把包車、Villa 和水明漾飯店的實際體驗一次寫給你，並附上本站相關攻略，方便你照著排自己的行程。 這趟怎麼排：前半段家族 Villa，後半段一個人放風 整趟行程分成兩段。前半段是 9 人家族同行，搭配包車與兩間 Villa：烏布住 2 晚，烏魯瓦圖住 2 晚。後半段是我 5 天的個人放風，全部住在水明漾，還順便換了兩間價位相近的飯店來比較。 這個「前半段 Villa、後半段飯店」的安排，剛好呼應本站整理的住宿思路：峇里島私人 Vi"
   },
   {
-    "id": "second-post",
-    "title": "Second post",
-    "url": "/blog/second-post/",
-    "description": "Lorem ipsum dolor sit amet",
-    "heroImage": "../../assets/blog-placeholder-4.jpg",
-    "category": [],
-    "tags": [],
-    "pubDate": "Jul 15 2022",
-    "snippet": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Vitae ultricies leo integer malesuada nunc vel risus commodo viverra. Adipiscing enim eu turpis egestas pretium. Euismod elementum nisi quis eleifend quam adipiscing. In hac ha"
+    "id": "bali-travel-observations-tourists-culture",
+    "title": "我看見的峇里島｜雞蛋花香、各國旅人與當地人的笑容",
+    "url": "/blog/bali-travel-observations-tourists-culture/",
+    "description": "分享我在峇里島遇見的各國旅人，以及基礎建設、塞車、換錢的實際觀察，還有當地人的笑容與小費心意。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794103693266-15536.jpg",
+    "category": [
+      "遊記分享"
+    ],
+    "tags": [
+      "峇里島旅遊心得",
+      "峇里島遊記",
+      "峇里島各國遊客",
+      "峇里島塞車",
+      "峇里島換錢",
+      "峇里島小費",
+      "峇里島觀光稅",
+      "峇里島基礎建設"
+    ],
+    "pubDate": "2026-12-10",
+    "snippet": "改編自團友 楊金迪貼文 我看見的峇里島：從雞蛋花香到世界各地的旅人 每次踏上峇里島的那一刻，最先迎接我的，是撲鼻而來的雞蛋花香。這股香氣不只在機場附近，而是整座島都聞得到，也是我特別喜歡這裡的原因之一。 這篇文章想記錄的，是我眼中的峇里島：在這座島上遇見的各國旅人、它多樣的面貌，以及我對這裡的一點觀察與心意。這些都是我個人的見聞與感受，沒有以偏概全的意思，只是把看到的如實寫下來。 峇里島自由行終極指南｜第一次去峇里島必看懶人包 我在峇里島遇見的世界各國旅人 https://youtube.com/shorts/MY7NyzVvEo?si=OXKs8DZj3El5OCui 峇里島最有趣的地方之一"
   },
   {
-    "id": "first-post",
-    "title": "First post",
-    "url": "/blog/first-post/",
-    "description": "Lorem ipsum dolor sit amet",
-    "heroImage": "../../assets/blog-placeholder-3.jpg",
-    "category": [],
-    "tags": [],
-    "pubDate": "Jul 08 2022",
-    "snippet": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Vitae ultricies leo integer malesuada nunc vel risus commodo viverra. Adipiscing enim eu turpis egestas pretium. Euismod elementum nisi quis eleifend quam adipiscing. In hac ha"
+    "id": "kokoloko-bali-indoor-playground",
+    "title": "峇里島親子景點 KOKOLOKO：庫塔 Mal Bali Galeria 室內遊樂園攻略",
+    "url": "/blog/kokoloko-bali-indoor-playground/",
+    "description": "庫塔室內親子樂園 KOKOLOKO，Traveloka 平日優惠票 150,000 印尼盾，含 1 童 2 大玩 3 小時與兒童餐。整理 6 大主題區、入場規定與評價。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1795751943415-15908.jpg",
+    "category": [
+      "家庭親子",
+      "美食景點活動"
+    ],
+    "tags": [
+      "KOKOLOKO",
+      "KOKOLOKO Bali",
+      "峇里島親子景點",
+      "峇里島室內遊樂場",
+      "峇里島親子遊",
+      "庫塔親子景點",
+      "Mal Bali Galeria",
+      "峇里島雨天景點",
+      "Timezone 峇里島"
+    ],
+    "pubDate": "2026-12-04",
+    "snippet": "帶小孩在庫塔，多了一個吹冷氣放電的地方 峇里島庫塔的 Mal Bali Galeria 開了一間室內兒童冒險樂園 KOKOLOKO，由大型家庭娛樂品牌 Timezone 的團隊打造。樂園在 2026 年 6 月試營運，8 月正式開幕，主打 超過 25 項遊樂設施，最適合 2 到 12 歲的孩子。 故事主角是袋鼠 Koko、負鼠 Pip 和無尾熊 Ozzy。三個好朋友從伯斯出發，開著露營車環遊世界，孩子在園內就跟著他們一站一站玩下去。 6 大城市主題區玩什麼 園內分成 6 個城市主題區，各區玩法整理如下： | 主題區 | 玩法 | | --- | --- | | 東京 Tokyo | 在霓虹城市"
+  },
+  {
+    "id": "bali-10-day-trip-food-shopping-guide",
+    "title": "峇里島十日遊｜連四年重返，美食、購物與包車推薦",
+    "url": "/blog/bali-10-day-trip-food-shopping-guide/",
+    "description": "連續第四年造訪峇里島，颱風讓五天變十天。分享烤豬飯、豬肋排、景觀餐廳、購物中心、傳統市集，以及可靠的司機導遊推薦。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794133980174-15538.jpg",
+    "category": [
+      "遊記分享"
+    ],
+    "tags": [
+      "峇里島自由行",
+      "峇里島美食推薦",
+      "峇里島購物",
+      "峇里島包車司機",
+      "Pande Egi 烤豬飯",
+      "Wahaha 豬肋排",
+      "Taman Dedari",
+      "Icon Bali",
+      "Pasar Seni Kumbasari",
+      "Made's Warung"
+    ],
+    "pubDate": "2026-12-03",
+    "snippet": "改編自團友 楊金迪遊記 峇里島十日遊：第四年重返，颱風讓五天變十天 10 月 19 日到 28 日，我們再次回到峇里島，這已經是連續第四年。這趟旅程多了一個意外的插曲：一場颱風讓原本五天的行程延長成十天，我們因此多享受了好幾天的峇里島時光。 ✈️出國遇到颱風季？颱風班機取消怎麼辦？旅遊不便險會賠嗎？5 大情境一次看懂，別急著買新機票！ 這篇遊記想記錄的，不只是去了哪些地方，更是我們為什麼年復一年地回到這座島。從天氣、人情到每一口讓人念念不忘的美食，答案其實很簡單：每一次來，都讓人更喜歡一點。 峇里島自由行終極指南｜第一次去峇里島必看懶人包 為什麼我們這麼愛峇里島 乾爽宜人的氣候 峇里島很熱，陽"
+  },
+  {
+    "id": "bali-name-meaning-origin-myth",
+    "title": "Bali 是回來的意思嗎？峇里島名稱由來、梵語「奉獻之島」解析",
+    "url": "/blog/bali-name-meaning-origin-myth/",
+    "description": "很多人說 Bali 就是「回來」的意思，是真的嗎？從爪哇語、古印度梵語、Bali Dwipa 到 Sanur 千年古碑，帶你了解峇里島名稱的真正歷史與「奉獻之島」的文化故事。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1795703202147-15899.jpg",
+    "category": [
+      "旅遊專題"
+    ],
+    "tags": [
+      "峇里島名稱由來",
+      "Bali 意思",
+      "Bali 是什麼意思",
+      "Bali 回來",
+      "Bali Dwipa",
+      "峇里島歷史",
+      "梵語 Bali",
+      "奉獻之島",
+      "Blanjong 碑銘",
+      "峇里島文化",
+      "Meaning of Bali"
+    ],
+    "pubDate": "2026-12-02",
+    "snippet": "Bali 是「回來」的意思嗎？破解峇里島名稱由來：「奉獻之島」的文化故事 「Bali 就是回來的意思，去過峇里島的人，最後都會再回來！」 相信不少人都聽過這句話。 每當有人問起峇里島（Bali）名稱的由來，總有人會告訴你，Bali 在印尼語中就是「回來」的意思，因此去過峇里島的人，總會想念這個地方，忍不住再次造訪。 這個說法聽起來很浪漫，也很符合峇里島給人的美好印象。 但問題來了：Bali 真的是印尼語「回來」的意思嗎？ 其實，這是一個經常被混淆的語言與地名問題。如果從語言學、古代碑銘及峇里島的文化背景來看，Bali 還有一個值得了解的解釋：它可能源自古印度梵語（Sanskrit），具有「供奉"
+  },
+  {
+    "id": "bali-news-2026-12-02",
+    "title": "峇里島最新新聞12月2日｜雨季高峰將至、年末機場旅客增25%、Labuan Bajo每日直飛恢復",
+    "url": "/blog/bali-news-2026-12-02/",
+    "description": "峇里島12月2日最新新聞：BMKG預測峇里島部分地區2027年1至2月進入雨季高峰，南部海域浪高最高2.5公尺；Ngurah Rai機場預估聖誕跨年國際旅客量增加約25%，海關加派人力及K-9犬隊；BPS公布2026年1至10月外國旅客累計584萬人次；NAM Air恢復峇里島直飛Labuan Bajo每日航班；Jembrana Jegog Spirit Festival將於12月3日至6日舉行。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島12月2日天氣",
+      "峇里島2027雨季預測",
+      "峇里島海浪警報",
+      "峇里島聖誕跨年旅遊",
+      "Ngurah Rai機場旅客人數",
+      "峇里島2026觀光人數",
+      "峇里島飯店住房率",
+      "NAM Air Labuan Bajo",
+      "峇里島直飛科摩多",
+      "Jegog Spirit Festival 2026",
+      "Jembrana文化節"
+    ],
+    "pubDate": "2026-12-02",
+    "snippet": "峇里島最新新聞｜12月2日：雨季高峰將至、年末機場旅客增25%、新增Labuan Bajo每日航班 12月開始，峇里島逐漸進入年末旅遊旺季，同時也是雨季風險增加的時期。 BMKG最新預測指出，峇里島部分地區的雨季高峰可能落在2027年1至2月，意味著接下來幾個月仍需要留意豪雨、強風及海象變化。 旅遊市場方面，Ngurah Rai國際機場預估聖誕及跨年期間的國際旅客流量將增加約25%，海關已開始增加人力及加強行李檢查。 另外，BPS公布最新觀光統計，2026年前10個月峇里島外國旅客累計約584萬人次；航空方面，NAM Air恢復峇里島直飛Labuan Bajo每日航班。西峇里島則將迎來為期四天"
+  },
+  {
+    "id": "westin-nusa-dua-family-kids-club",
+    "title": "峇里島親子飯店 The Westin Resort Nusa Dua：全新親子兒童俱樂部",
+    "url": "/blog/westin-nusa-dua-family-kids-club/",
+    "description": "The Westin Resort Nusa Dua 全新改裝 Westin Family Kids Club，設有學習區、遊戲區與幼兒區，住宿兒童免費使用。整理位置、設施、客房與旅客評價。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1795842914657-15937.jpg",
+    "category": [
+      "住宿推薦",
+      "家庭親子"
+    ],
+    "tags": [
+      "The Westin Resort Nusa Dua",
+      "峇里島威斯汀",
+      "努沙杜瓦威斯汀",
+      "Westin Family Kids Club",
+      "峇里島親子飯店",
+      "峇里島 kids club 飯店",
+      "Nusa Dua 親子度假村",
+      "努沙杜瓦住宿推薦",
+      "峇里島家庭房",
+      "New kids club"
+    ],
+    "pubDate": "2026-12-01",
+    "snippet": "帶孩子住 Nusa Dua，威斯汀的兒童俱樂部換新了 he Westin Resort Nusa Dua 長久以來一直是峇里島親子飯店的標竿。飯店面向 Nusa Dua 海灘，有兒童俱樂部、兒童池和滑水道可以讓孩子盡情玩，爸媽也能上健身房運動、到 Spa 放鬆，全家人的假期在度假村裡就能安排得很充實。 這次，在 2026 年 10 月 27 日發布消息，Westin Family Kids Club 重新設計後亮相。室內外空間都更大，多了幼兒區，住宿的孩子可以免費使用。 這次更新不只俱樂部。度假村的親子安排還包括大廳兒童角落、戶外的 Kids Courtyard、兒童迎賓禮、家庭套房和兒童身心"
+  },
+  {
+    "id": "bali-news-2026-12-01",
+    "title": "峇里島最新新聞12月1日｜七縣市豪雨警戒、TransNusa新增吉隆坡航線、年末機票優惠",
+    "url": "/blog/bali-news-2026-12-01/",
+    "description": "峇里島12月1日最新新聞：BMKG針對七個縣市發布豪雨警戒，Badung及Tabanan另有強風警告，南部海域浪高最高2.5公尺；TransNusa宣布12月10日起新增峇里島直飛吉隆坡航班，每週四班；印尼政府推出聖誕及新年國內機票優惠，預計票價降低11%至12%；印尼移民總局表示外籍人士申請居留許可不必透過代辦，峇里島同步加強外國人違規查緝。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島12月1日天氣",
+      "峇里島雨季豪雨警報",
+      "峇里島海浪預報",
+      "TransNusa峇里島吉隆坡航線",
+      "峇里島直飛吉隆坡",
+      "印尼聖誕新年機票優惠",
+      "印尼國內機票折扣2026",
+      "峇里島簽證申請",
+      "印尼居留許可申請",
+      "峇里島移民局查緝"
+    ],
+    "pubDate": "2026-12-01",
+    "snippet": "峇里島最新新聞｜12月1日：七縣市豪雨警戒、新增吉隆坡航線、年末機票優惠 進入12月，峇里島雨季正式進入需要特別留意的階段。BMKG最新警報指出，七個縣市仍有豪雨風險，Badung及Tabanan另外受到強風警告，南部海域浪高最高可能達到2.5公尺。 航空方面，TransNusa宣布12月10日起新增峇里島直飛吉隆坡航線，每週四班，對台灣、香港及馬來西亞旅客安排多國旅行提供更多選擇。 另外，印尼政府推出2026聖誕及2027新年國內交通優惠，國內經濟艙機票預計可降低11%至12%。移民政策方面，官方也再次說明外籍人士申請簽證及居留許可不需要依賴代辦公司。 🌧️ BMKG七縣市發布豪雨警戒！B"
+  },
+  {
+    "id": "bali-events-december-2026",
+    "title": "2026年12月峇里島活動總整理｜節慶日期、聖誕跨年、雨季攻略",
+    "url": "/blog/bali-events-december-2026/",
+    "description": "2026年12月去峇里島必看！整理峇里曆祭儀、聖誕節與跨年假期、Pandawa Beach Festival、學校假期、塞車與雨季提醒，幫你排好年末行程。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1795944086628-15959.jpg",
+    "category": [
+      "旅遊專題"
+    ],
+    "tags": [
+      "• 峇里島12月",
+      "• 2026峇里島活動",
+      "• 峇里島節慶",
+      "• 峇里島聖誕節",
+      "• 峇里島跨年",
+      "• 峇里島雨季",
+      "• Pandawa Beach Festival",
+      "• 峇里島包車"
+    ],
+    "pubDate": "2026-11-30",
+    "snippet": "12月的峇里島，從月初的安靜淡季，一路熱鬧到聖誕和跨年！海灘節、寺廟祭儀、印尼連假大多集中在下半月。想玩得順，先把日期、人潮和天氣看清楚。 2026 年 12 月重要日期一次看 安排行程前，先把下面這些日子記下來。 | 日期 | 重點 | | --- | --- | | 12/9 | Tilem Kenam（黑月），峇里家庭到寺廟祈福 | | 12/11–12/19 | 澳洲各州學校暑假陸續開始 | | 12/19 | Tumpek Wariga（又稱 Tumpek Uduh），向植物致敬的日子，在 2027/1/13 的加隆安節（Galungan）前 25 天 | | 12/21–1/2 |"
+  },
+  {
+    "id": "bali-news-2026-11-30",
+    "title": "峇里島最新新聞11月30日｜雨季災情更新、Jember直飛航線恢復、Sanur新增文化地標",
+    "url": "/blog/bali-news-2026-11-30/",
+    "description": "峇里島11月30日最新新聞：BMKG預測Tabanan有中雨、其他地區局部降雨，南部海域浪高最高2.5公尺；週末豪雨已造成全島11處災害事故，1人死亡、2人受傷；Wings Air恢復峇里島直飛Jember航線，每週兩班；峇里島2027年最低工資上調42.15%，觀光業者開始評估成本；Sanur海灘新增Legong舞者Ni Pollok紀念雕像。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島11月30日天氣",
+      "峇里島雨季災情",
+      "峇里島海浪預報",
+      "峇里島Jember直飛航班",
+      "Wings Air峇里島航線",
+      "峇里島2027最低工資",
+      "峇里島飯店業薪資",
+      "Sanur Ni Pollok雕像",
+      "Le Mayeur Museum",
+      "峇里島旅遊攻略"
+    ],
+    "pubDate": "2026-11-30",
+    "snippet": "峇里島最新新聞｜11月30日：雨季災情更新、Jember直飛航線恢復、Sanur新增文化地標 峇里島11月底的雨季已經出現實際災情。根據峇里島災害管理局（BPBD）11月29日上午公布的統計，前一晚的豪雨在全島造成11處災害事故，包括淹水、山崩、路樹倒塌及圍牆坍塌，造成1人死亡、2人受傷。 交通方面，峇里島與東爪哇Jember之間恢復直飛航班，對想探索印尼其他地區的旅客多了一個選擇。另外，2027年峇里島最低工資調漲，觀光業者也開始評估新的人事成本。 Sanur則有新的文化地標，一座紀念傳奇Legong舞者Ni Pollok的雕像已經設置在Le Mayeur Museum前方。 🌧️ 峇里島"
+  },
+  {
+    "id": "bali-news-2026-11-29",
+    "title": "峇里島最新新聞11月29日｜雨季豪雨警報、Canggu全新夕陽市集、Klungkung山區道路坍方",
+    "url": "/blog/bali-news-2026-11-29/",
+    "description": "峇里島11月29日最新新聞：BMKG極端天氣警報持續至11月30日，部分海域浪高達2.5公尺；Canggu Berawa Sunset Market正式開幕，每天下午開放購物及欣賞夕陽；Klungkung Bukit Abah山路坍方，約50戶居民受困；Nuanu冰上表演及Sanur海灘音樂嘉年華將於週日舉行。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島11月29日天氣",
+      "峇里島雨季豪雨警報",
+      "峇里島海浪預報",
+      "Canggu Berawa Sunset Market",
+      "長谷夕陽市集",
+      "峇里島Klungkung山崩",
+      "Nuanu Alice in Wonderland on Ice",
+      "峇里島親子活動",
+      "Pekan Gembira Ria Bali 2026"
+    ],
+    "pubDate": "2026-11-29",
+    "snippet": "峇里島最新新聞｜11月29日：雨季豪雨警報、長谷全新夕陽市集與週末親子活動 峇里島11月底的雨季持續帶來交通及戶外活動方面的挑戰，BMKG發布的極端天氣警告將持續至11月30日，部分海域浪高可能達到2.5公尺。 不過，旅遊市場也有新消息。長谷（Canggu）Berawa Beach附近出現一個新的海邊購物及餐飲空間，旅客不必入住度假村，也能進入海邊逛市集、看夕陽。 另外，Klungkung山區道路因坍方持續封閉，週日則有兩場適合不同族群的活動，包括Nuanu冰上表演及Sanur海灘音樂嘉年華。 🌧️ BMKG極端天氣警告持續至11月30日！全島留意豪雨、強風及土石流 印尼氣象、氣候及地球物理"
+  },
+  {
+    "id": "berawa-sunset-market-canggu",
+    "title": "Berawa Sunset Market 與長谷 Berawa 海灘周邊攻略",
+    "url": "/blog/berawa-sunset-market-canggu/",
+    "description": "峇里島長谷新景點 Berawa Sunset Market 開幕，每天下午 3 點起營業，逛藝術品、服飾與美食攤位，再走去 Berawa 海灘看夕陽。附海灘俱樂部、餐廳、交通與住宿整理。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1795878464017-15950.jpg",
+    "category": [
+      "美食景點活動"
+    ],
+    "tags": [
+      "Berawa Sunset Market",
+      "Berawa 海灘",
+      "長谷市集",
+      "峇里島夕陽市集",
+      "峇里島長谷景點",
+      "Canggu 攻略",
+      "Berawa 美食",
+      "峇里島海灘俱樂部",
+      "長谷看夕陽",
+      "Berawa 住宿"
+    ],
+    "pubDate": "2026-11-29",
+    "snippet": "Berawa Sunset Market：長谷傍晚多了一個好去處 長谷的 Berawa 一帶在 2026 年 11 月 28 日開了一個新市集：Berawa Sunset Market。下午先逛攤位、吃點東西，太陽快下山時直接走去海灘，一個傍晚就排好了。 這篇整理市集的營業資訊，也介紹 Berawa 海灘和附近有哪些地方可以玩。第一次到長谷的人，可以先看站上的長谷導覽指南，搞懂幾條通往海灘的主要道路。 Berawa Sunset Market 是什麼樣的市集？ Berawa Sunset Market 位在 Badung 縣的 Tibubeneng 村，由 LV8 Resort 和當地居民合作"
+  },
+  {
+    "id": "silver-queen-chocolate-bali-souvenir",
+    "title": "印尼/峇里島伴手禮推薦：Silver Queen 巧克力，高貴不貴、送禮超有面子",
+    "url": "/blog/silver-queen-chocolate-bali-souvenir/",
+    "description": "Silver Queen 名字像進口貨，其實是印尼國民巧克力，還賣到東南亞多國。主打腰果款，加碼杏仁款，料好實在、價格親民，在峇里島超市就買得到，送禮自用都適合。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1795408812706-15831.jpg",
+    "category": [
+      "購物指南"
+    ],
+    "tags": [
+      "峇里島伴手禮",
+      "Silver Queen",
+      "Silver Queen 腰果巧克力",
+      "Silver Queen 杏仁巧克力",
+      "印尼巧克力",
+      "峇里島必買",
+      "峇里島超市必買",
+      "印尼伴手禮推薦"
+    ],
+    "pubDate": "2026-11-28",
+    "snippet": "峇里島伴手禮推薦：Silver Queen 腰果＋杏仁巧克力，高貴不貴 要帶什麼伴手禮回台灣，是每次出國都會想破頭的問題。送太貴心疼，送太隨便又怕沒誠意。 如果你要去峇里島，答案其實就放在超市貨架上：Silver Queen 巧克力。主推腰果款，再加碼推薦杏仁款，兩款一起帶，送禮有選擇，自己吃也過癮。 名字像進口貨，其實是印尼自己的巧克力 Silver Queen 的名字很西式，不少人誤以為它是國外品牌。但它是從西爪哇 Garut 出發的印尼本土品牌，1950 年代起就是印尼人從小吃到大的國民點心。 它的身世也很有故事。這間巧克力廠最早是荷蘭人開的，後來輾轉賣出，最後由一位從緬甸來的華人青年接"
+  },
+  {
+    "id": "bali-news-2026-11-28",
+    "title": "峇里島最新新聞11月28日｜雨季雷雨與海浪警報、觀光新法規研議、Nuanu大型音樂節登場",
+    "url": "/blog/bali-news-2026-11-28/",
+    "description": "峇里島11月28日最新新聞：BMKG預測多地有雷雨，南部海域浪高可能達2.5公尺；峇里島政府加速研議優質觀光管理法規，可能涉及住宿服務標準及價格管理；Denpasar Gajah Mada歷史街區調整停車設施；Nuanu Creative City舉辦Healix The Fest，Tulus、JKT48等歌手登場。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島11月28日天氣",
+      "峇里島雨季天氣預報",
+      "峇里島海浪警報",
+      "峇里島優質觀光法規",
+      "峇里島住宿價格管理",
+      "Denpasar Gajah Mada歷史街區",
+      "Pasar Badung傳統市場",
+      "Healix The Fest 2026",
+      "Nuanu Creative City活動"
+    ],
+    "pubDate": "2026-11-28",
+    "snippet": "峇里島最新新聞｜11月28日：雨季雷雨、觀光新法規研議與Nuanu音樂節 峇里島11月底的雨季天氣持續受到關注，BMKG提醒11月27日至30日全島可能出現中雨至極大雨，部分海域浪高也可能達到2.5公尺。 旅遊政策方面，峇里島省政府正在研議新的優質觀光管理法規，未來可能影響飯店、Villa及其他旅遊業者的服務標準與價格管理。 另外，Denpasar的Gajah Mada歷史街區正在進行環境及停車設施改善，而Tabanan的Nuanu Creative City今天則有大型音樂藝術節登場。 🌧️ BMKG警告11月27日至30日峇里島可能出現極端天氣！南部海浪最高2.5公尺 峇里島雨季進入較明"
+  },
+  {
+    "id": "bambu-indah-ubud",
+    "title": "Bambu Indah Day Pass 烏布泉水池一日遊｜竹電梯下到阿勇河邊，泡一整天",
+    "url": "/blog/bambu-indah-ubud/",
+    "description": "不住宿也能去 Bambu Indah。搭竹電梯下到阿勇河邊，在叢林樹蔭下泡泉水池、吃河畔餐廳。整理景致、票價和行前須知。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1795324636932-15804.jpg",
+    "category": [
+      "美食景點活動"
+    ],
+    "tags": [
+      "Bambu Indah Day Pass",
+      "Bambu Indah 一日通行證",
+      "烏布泉水池",
+      "烏布 Day Pass 推薦",
+      "Bambu Indah 竹電梯",
+      "River Warung",
+      "Bambu Indah Klook",
+      "烏布河邊景點"
+    ],
+    "pubDate": "2026-11-27",
+    "snippet": "搭竹電梯下到河邊，Bambu Indah 烏布泉水池一日遊 烏布的 Day Pass 不少，Bambu Indah 讓人想去的原因，在於路線本身。你要先搭一座竹子做的電梯，才到得了河邊的泳池。 搭竹電梯下到河邊，Bambu Indah 烏布泉水池一日遊 烏布的 Day Pass 不少，我這次想推 Bambu Indah。原因很簡單：要去泳池，得先搭一座竹子做的電梯。 先搭竹電梯 Bambu Indah 在烏布郊外的 Sayan 山谷，園區貼著一道長滿叢林的岩石峽谷，一路往下通到阿勇河。阿勇河是峇里島最長的河。 下去的方式很特別。這座竹電梯沿著一條 20 公尺深的泥土井道往下降，門一開，就是河谷"
+  },
+  {
+    "id": "bali-news-2026-11-27",
+    "title": "峇里島最新新聞11月27日｜雨季極端天氣警報、網約車新規、北峇里島生態文化節登場",
+    "url": "/blog/bali-news-2026-11-27/",
+    "description": "|-",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島11月27日最新新聞：BMKG警告11月27日至30日全島可能出現強降雨及強風，部分海域浪高達2.5公尺；峇里島網約租車新法規正式生效，車齡及車輛規格受到限制；北峇里島Pemuteran Bay Festival將於11月27日至29日舉行，免費入場；Kuta國際刺青藝術展也將於本週末登場。"
+    ],
+    "pubDate": "2026-11-27",
+    "snippet": "峇里島最新新聞｜11月27日：極端天氣警報、網約車新規與北峇里島生態文化節 峇里島即將迎來11月底一波較明顯的雨季天氣變化。BMKG最新警告，11月27日至30日全島可能出現中雨至極大雨，部分海域浪高也可能達到2.5公尺。 交通方面，峇里島已正式實施新的網約租車管理法規，涉及車輛年限、司機資格及平台營運規定。另外，北峇里島本週末有生態文化節，Kuta也將舉辦國際刺青藝術展。 🌧️ BMKG警告11月27日至30日極端天氣！全島留意豪雨、強風及土石流 印尼氣象、氣候及地球物理局（BMKG）第三區氣象中心於11月26日發布最新警告，提醒峇里島居民及旅客，11月27日至30日可能出現較強的降雨及強"
+  },
+  {
+    "id": "bali-solo-travel-tanah-lot-uluwatu-one-day",
+    "title": "獨旅一個人玩峇里島｜海神廟＋烏魯瓦圖一日雙廟，Grab 還是包車？",
+    "url": "/blog/bali-solo-travel-tanah-lot-uluwatu-one-day/",
+    "description": "一個人到峇里島旅行，交通怎麼安排最划算？實測水明漾出發前往海神廟、烏魯瓦圖一日雙廟，分享 Grab 車資、Klook 接機、6 小時包車費用，以及火舞秀、猴子注意事項與行程心得。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1795348206572-15820.jpg",
+    "category": [
+      "遊記分享"
+    ],
+    "tags": [
+      "峇里島自由行",
+      "峇里島一個人旅行",
+      "峇里島獨旅",
+      "峇里島交通",
+      "峇里島包車",
+      "峇里島Grab",
+      "峇里島一日遊",
+      "海神廟",
+      "Tanah Lot",
+      "烏魯瓦圖神廟",
+      "Uluwatu Temple",
+      "烏魯瓦圖火舞",
+      "Kecak Fire Dance",
+      "峇里島一日雙廟",
+      "峇里島機場接送",
+      "水明漾住宿",
+      "峇里島自由行攻略",
+      "峇里島交通費用"
+    ],
+    "pubDate": "2026-11-26",
+    "snippet": "一個人玩峇里島，交通怎麼安排？YouTuber Casper 實測海神廟＋烏魯瓦圖一日雙廟 第一次到峇里島自由行，如果只有一個人，交通到底該怎麼安排？ 峇里島景點分散，從北邊的海神廟（Tanah Lot）到南端的烏魯瓦圖神廟（Uluwatu Temple），看起來都在南部，但實際移動距離並不短。如果想在一天之內走訪這兩個經典景點，究竟該全程包車，還是使用 Grab 叫車比較划算？ 這次 YouTuber Casper 就帶來了一支峇里島獨旅影片，親自挑戰「海神廟＋烏魯瓦圖一日雙廟」，透過實際旅行，測試不同交通方式的便利性與費用，也分享第一次來峇里島值得注意的小細節。 第一次峇里島旅行，從入境開"
+  },
+  {
+    "id": "bali-news-2026-11-26",
+    "title": "峇里島最新新聞11月26日｜雨季天氣、TransNusa直飛吉隆坡、年底物價警戒",
+    "url": "/blog/bali-news-2026-11-26/",
+    "description": "峇里島11月26日最新新聞：BMKG預測Tabanan、Gianyar及Bangli有中雨，南部海域浪高約2.1公尺；TransNusa宣布12月10日開通峇里島直飛吉隆坡航線，每週4班；印尼央行警告聖誕新年假期及2027年Galungan、Kuningan節慶可能帶來物價上漲壓力；移民局公布20名外國人涉嫌參與針對外國人的跨國假投資網絡。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島11月26日天氣",
+      "峇里島雨季天氣預報",
+      "峇里島海浪預報",
+      "TransNusa峇里島吉隆坡",
+      "峇里島直飛吉隆坡",
+      "峇里島2026聖誕新年旅遊",
+      "峇里島物價上漲",
+      "峇里島外國人執法",
+      "峇里島假投資詐騙"
+    ],
+    "pubDate": "2026-11-26",
+    "snippet": "峇里島最新新聞｜11月26日：雨季天氣、吉隆坡新航線與年底物價警戒 峇里島11月25日的旅遊消息，除了雨季天氣及海況提醒，航空交通也有新發展。TransNusa宣布12月起開通峇里島直飛吉隆坡航線，讓旅客有更多東南亞轉機及多國旅遊選擇。 另一方面，印尼央行開始警告年底假期可能帶來物價上漲壓力，峇里島移民局也公布一起涉及外國人的跨國假投資案件。 🌦️ 11月26日峇里島天氣：中部及東部部分地區有雨，南部海域浪高約2.1公尺 印尼氣象、氣候及地球物理局（BMKG）11月25日更新峇里島各縣市天氣預報，11月26日全島仍以多雲及局部降雨為主。 11月26日各地天氣預測： | 地區 | 天氣 | 氣"
+  },
+  {
+    "id": "komodo-labuan-bajo-budget-4-spots",
+    "title": "科摩多島 Labuan Bajo 預算玩法：4 個 Rp 1,000,000 內就能安排的秘境景點",
+    "url": "/blog/komodo-labuan-bajo-budget-4-spots/",
+    "description": "想去 科摩多島／Labuan Bajo 又不想花太多？Padar 島、Kanawa 島、粉紅沙灘、Wae Rebo 傳統村落，門票、船費、住宿一次整理。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794817896759-15672.jpg",
+    "category": [
+      "峇里島分區攻略"
+    ],
+    "tags": [
+      "科摩多島",
+      "Labuan Bajo",
+      "Labuan Bajo 預算",
+      "Labuan Bajo 景點",
+      "Padar 島",
+      "Kanawa 島",
+      "粉紅沙灘",
+      "Wae Rebo",
+      "科莫多國家公園",
+      "弗洛勒斯旅遊",
+      "印尼自由行"
+    ],
+    "pubDate": "2026-11-25",
+    "snippet": "科摩多島/Labuan Bajo 預算玩法：4 個 Rp 1,000,000 內就能安排的秘境景點 一聽到科摩多島/ Labuan Bajo，很多人第一個反應是「貴」。船要包、住宿要訂、行程還要排。 但我覺得，這個地方玩法其實很有彈性。印尼當地媒體整理過一份預算玩法，把預算抓在 Rp 500,000 到 Rp 1,000,000 之間，挑出四個值得去的點。我重新整理成適合台灣旅客閱讀的版本。如果你想看完整的科莫多龍、船宿與交通攻略，可以搭配這篇 Labuan Bajo 自由行：看科莫多龍、粉紅沙灘船宿體驗全解析一起讀。 1. Padar 島：登上山頭，一次看三色沙灘 https://www.i"
+  },
+  {
+    "id": "bali-news-2026-11-25",
+    "title": "峇里島最新新聞11月25日｜雨季豪雨警報、海上交通加強巡邏、5名外國人遭遣返",
+    "url": "/blog/bali-news-2026-11-25/",
+    "description": "峇里島11月25日最新新聞：BMKG預測部分地區有中至大雨及雷電，Bedugul、金塔馬尼及Besakih需留意天氣；峇里島警方部署4艘巡邏船加強離島快艇安全檢查；移民局遣返5名違反居留規定的外國人；印度Odisha Parab文化節於The Meru Sanur舉行，免費開放至11月25日。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島11月25日天氣",
+      "峇里島雨季豪雨警報",
+      "峇里島海上交通安全",
+      "努沙佩尼達快艇安全",
+      "峇里島外國人遣返",
+      "峇里島簽證違規",
+      "Odisha Parab Bali 2026",
+      "The Meru Sanur活動",
+      "峇里島旅遊攻略"
+    ],
+    "pubDate": "2026-11-25",
+    "snippet": "峇里島最新新聞｜11月25日：雨季豪雨警報、離島快艇加強檢查與外國人遣返 峇里島雨季持續帶來天氣及交通方面的挑戰。BMKG最新預報指出，11月25日部分地區仍有中至大雨及雷電可能，Bedugul、金塔馬尼及Besakih等景點都需要留意天氣變化。 另外，隨著聖誕節及新年旅遊旺季接近，峇里島警方開始加強海上交通安全檢查，特別是往返努沙佩尼達的快艇。移民局也公布最新外國人遣返案件，而Sanur則有一場印度文化節正在舉行。 🌧️ BMKG預警11月25日部分地區大雨！金塔馬尼、Bedugul及Besakih留意雷雨 印尼氣象、氣候及地球物理局（BMKG）峇里島第三區氣象中心於11月24日發布最新預"
+  },
+  {
+    "id": "bali-rainy-season-five-star-afternoon-tea",
+    "title": "峇里島雨季不怕下雨！五星飯店下午茶推薦，午後陣雨就來場優雅的室內時光",
+    "url": "/blog/bali-rainy-season-five-star-afternoon-tea/",
+    "description": "2026 年峇里島雨季比往年晚到，南部預計 12 月中才正式開始，但雨季一來雨勢可能更集中。整理努沙杜瓦、烏魯瓦圖、水明漾、金巴蘭、烏布的五星飯店下午茶與雨天備案。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1795237504646-15779.jpg",
+    "category": [
+      "美食景點活動"
+    ],
+    "tags": [
+      "峇里島雨季",
+      "峇里島下雨怎麼辦",
+      "峇里島下雨備案",
+      "峇里島下午茶",
+      "峇里島五星飯店下午茶",
+      "峇里島雨天行程",
+      "峇里島室內景點",
+      "努沙杜瓦下午茶",
+      "烏布下午茶",
+      "水明漾下午茶"
+    ],
+    "pubDate": "2026-11-24",
+    "snippet": "峇里島雨季不怕下雨！五星飯店下午茶推薦，午後陣雨就來場優雅的室內時光 我們在另一篇文章整理過：峇里島雨季延後！南部12月中才來，11月初強降雨別誤會! 南部（登巴薩、庫塔、長谷、烏魯瓦圖）預計 12 月 11 日到 20 日之間才正式進入雨季，如果你現在在峇里島遇到幾場又急又猛的大雨，比較像是季節轉換期的局部對流，不代表雨季已經到了。 延後的主因是很強的聖嬰現象，整個印尼的雨季都比常年晚了大約 20 到 30 天。 雨季一來，雨會下得比較集中 氣象單位預估，全島 20 個區域裡有 18 個，今年雨季會比平常短，降雨可能更集中、單次雨勢也可能更強。2027 年 2 月預計是全島降雨最多的月份。 "
+  },
+  {
+    "id": "bali-news-2026-11-24",
+    "title": "峇里島最新新聞11月24日｜暴雨造成20處災情、沿海高潮警報、Jember直飛峇里島航班恢復",
+    "url": "/blog/bali-news-2026-11-24/",
+    "description": "峇里島11月24日最新新聞：BMKG預測多地仍有中至大雨及雷電風險，南部海域浪高可能達2公尺，六個縣市沿海發布高潮淹水警報；11月22日至23日豪雨造成20處災情，Kuta、Legian及登巴薩部分道路淹水；Wings Air 11月27日起恢復Jember直飛峇里島航線；Badung Mangucita創意經濟節將於11月27日至29日舉行。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島11月24日天氣",
+      "峇里島雨季豪雨警報",
+      "峇里島沿海高潮淹水",
+      "峇里島暴雨淹水",
+      "Kuta Legian淹水",
+      "Jember峇里島直飛航班",
+      "Wings Air Jember Denpasar",
+      "Mangucita Festival 2026",
+      "峇里島11月活動"
+    ],
+    "pubDate": "2026-11-24",
+    "snippet": "峇里島最新新聞｜11月24日：暴雨造成20處災情、沿海高潮警報與新航線恢復 峇里島雨季正式進入需要提高警覺的時期。11月22日晚間至23日凌晨的強降雨，已在全島造成20處災害事件，Kuta、Legian及登巴薩部分道路出現淹水，另外還發生土石流及人員死亡事故。 除了天氣，年底旅遊交通也有新消息。Wings Air將於11月27日恢復Jember與峇里島之間的直飛航班，Badung則將在本週末舉辦大型創意經濟節。 🌦️ 11月24日峇里島天氣：多地仍有豪雨可能，南部海域浪高達2公尺 印尼氣象、氣候及地球物理局（BMKG）峇里島第三區氣象中心公布11月24日最新天氣預報，整體以小雨為主，但仍須留"
+  },
+  {
+    "id": "bali-milky-verse-denpasar",
+    "title": "峇里島親子景點｜登巴薩 Milky Verse 太空遊樂場，Ramayana Bali Mall 雨天也能放電",
+    "url": "/blog/bali-milky-verse-denpasar/",
+    "description": "Milky Verse 於 2025 年 11 月在登巴薩 Ramayana Bali Mall 開幕，太空主題、約 30 項設施，有 Flying Fox 與 Ninja Warrior，在冷氣商場裡就能讓全家玩得盡興",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794988150304-15695.jpg",
+    "category": [
+      "家庭親子"
+    ],
+    "tags": [
+      "峇里島親子景點",
+      "峇里島室內遊樂場",
+      "Milky Verse",
+      "Milky Verse 峇里島",
+      "登巴薩親子",
+      "Ramayana Bali Mall",
+      "峇里島雨天行程",
+      "峇里島親子旅遊"
+    ],
+    "pubDate": "2026-11-23",
+    "snippet": "峇里島親子景點｜Milky Verse 太空遊樂場，在登巴薩的冷氣商場裡放電 帶小孩來峇里島，最怕兩件事：太陽太大，或是突然下大雨。這時候有個冷氣開得涼涼的室內遊樂場，行程就有了備案。登巴薩新開的 Milky Verse 就是這種好去處。 Milky Verse 是什麼？ https://www.instagram.com/reel/DfvT6XpyZWQ/?utmsource=igwebbuttonsharesheet Milky Verse 是印尼的連鎖室內親子遊樂場，登巴薩的場子佔地約 1,400 平方公尺，主打太空主題。位在登巴薩的 Ramayana Bali Mall，於 2025 "
+  },
+  {
+    "id": "bali-news-2026-11-23",
+    "title": "峇里島最新新聞11月23日｜雨季天氣、3名外國遊客水上摩托車故障獲救、北峇里島郵輪旅遊增加",
+    "url": "/blog/bali-news-2026-11-23/",
+    "description": "峇里島旅遊攻略峇里島11月23日最新新聞：BMKG預測部分地區有雨，南部海域浪高達1.25至2.5公尺；3名印度及荷蘭遊客從爪哇搭乘水上摩托車前往峇里島途中故障，由海巡救援；Buleleng今年累計旅客達177萬人次，12月預計迎接約5艘國際郵輪。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島11月23日天氣",
+      "峇里島雨季天氣預報",
+      "峇里島海浪警報",
+      "Uluwatu水上摩托車救援",
+      "峇里島外國遊客事故",
+      "Buleleng旅遊",
+      "Celukan Bawang郵輪",
+      "峇里島國際郵輪旅遊",
+      "峇里島旅遊攻略"
+    ],
+    "pubDate": "2026-11-23",
+    "snippet": "峇里島最新新聞｜11月23日：雨季天氣、外國遊客海上救援與北峇里島郵輪旅遊 峇里島11月22日的最新旅遊消息，除了雨季天氣及海況提醒，還有一起涉及3名外國遊客的海上救援事件。另外，北峇里島Buleleng的旅遊人次持續增加，當地預計12月將迎接約5艘郵輪，為年底旅遊旺季帶來新的客源。 🌦️ 11月23日峇里島天氣：部分地區有雨，南部海域浪高達2.5公尺 BMKG峇里島省最新縣市預報顯示，11月23日峇里島各地以多雲及局部小雨為主，Tabanan、Klungkung、Bangli及Buleleng預測有小雨，其餘地區大致多雲。 各地天氣預報： | 地區 | 天氣 | 氣溫 | | --- | "
+  },
+  {
+    "id": "bali-souvenir-kopiko-coffee-candy",
+    "title": "峇里島伴手禮推薦:Kopiko 咖啡糖,行銷超過 80 國的印尼國民咖啡味",
+    "url": "/blog/bali-souvenir-kopiko-coffee-candy/",
+    "description": "Kopiko 咖啡糖行銷超過 80 個國家,是印尼最具代表性的伴手禮。真咖啡萃取、獨立包裝、輕巧好帶,內附口味挑選與一天吃幾顆的建議。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794966374306-15689.jpg",
+    "category": [
+      "購物指南"
+    ],
+    "tags": [
+      "峇里島伴手禮",
+      "kopiko",
+      "Coffee candy",
+      "印尼伴手禮推薦",
+      "Kopiko咖啡糖",
+      "Kopiko 咖啡糖",
+      "Kopiko 一天幾顆",
+      "峇里島必買零食",
+      "印尼咖啡糖",
+      "峇里島超市必買",
+      "峇里島送禮"
+    ],
+    "pubDate": "2026-11-22",
+    "snippet": "峇里島伴手禮推薦:Kopiko 咖啡糖,行銷超過 80 國的印尼國民咖啡味 行李箱快塞不下了,辦公室那一排同事的伴手禮還沒著落? 這時候,超市貨架上那包 Kopiko 咖啡糖就是最好解決的答案。輕、小、價格親民到可以大方發,而且每個人都吃得出「啊,這就是咖啡」。 Kopiko 是什麼?印尼人從小吃到大的咖啡糖 Kopiko 是印尼食品公司 Mayora Indah 旗下的品牌,咖啡糖在 1982 年推出,如今已是印尼最具代表性的咖啡糖。品牌標語「Gantinya Ngopi」,意思就是「代替喝咖啡」,一顆糖,就能補上一杯咖啡的香氣。 從印尼走向全世界:全球知名的咖啡糖 Kopiko 可不只是印"
+  },
+  {
+    "id": "bali-news-2026-11-22",
+    "title": "峇里島最新新聞11月22日｜雨季降雨警報、Kintamani道路坍塌、外國遊客人數管理研究",
+    "url": "/blog/bali-news-2026-11-22/",
+    "description": "峇里島11月22日最新新聞：BMKG預測東部、中部及西部地區有中至大雨，南部海域浪高可能達2公尺；前往金塔馬尼的一條替代道路因豪雨坍塌仍未修復；峇里島政府將研究國際遊客承載量，並持續清查未取得合法執照的Villa；Benoa郵輪碼頭加強年底旅遊旺季安全管理，南部海灘也持續加強巡邏。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島11月22日天氣",
+      "峇里島雨季天氣預報",
+      "峇里島海浪警報",
+      "Kintamani道路坍塌",
+      "峇里島國際遊客人數管理",
+      "峇里島Villa合法執照",
+      "Benoa郵輪碼頭",
+      "峇里島海灘安全",
+      "峇里島旅遊攻略"
+    ],
+    "pubDate": "2026-11-22",
+    "snippet": "峇里島最新新聞｜11月22日：雨季天氣、金塔馬尼道路坍塌與旅遊管理新政策 峇里島11月21日的最新消息，主要集中在雨季交通安全、旅遊承載量管理及海上觀光安全。BMKG預測11月22日部分地區仍有中至大雨及雷電風險，金塔馬尼一條替代道路也因先前豪雨坍塌，至今尚未修復。此外，峇里島政府開始研究未來國際遊客的合理承載量，住宿業者的合法執照問題也持續受到關注。 🌦️ BMKG預測11月22日局部降雨！南部海域浪高可能達2公尺 印尼氣象、氣候及地球物理局（BMKG）峇里島第三區氣象中心公布11月22日天氣預報，整體預測以小雨為主，但東部、中部及西部部分地區仍須留意中至大雨及雷電。 11月22日天氣概況"
+  },
+  {
+    "id": "ubud-kuber-bali-adventure-atv-guide",
+    "title": "烏布 Kuber ATV 完整攻略｜Trip.com 訂票方案、真實評價、一日遊怎麼選",
+    "url": "/blog/ubud-kuber-bali-adventure-atv-guide/",
+    "description": "Kuber Bali Adventure 是烏布人氣 ATV。整理 Trip.com 上的單人、雙人、含接送與一日遊方案、旅客真實評價與穿著建議，幫你選到最適合的玩法。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794927200310-15687.jpg",
+    "category": [
+      "美食景點活動"
+    ],
+    "tags": [
+      "Kuber ATV",
+      "Kuber Bali Adventure",
+      "Kuber ATV評價",
+      "Kuber ATV Trip.com",
+      "峇里島ATV",
+      "烏布ATV",
+      "峇里島四輪越野車",
+      "烏布ATV一日遊",
+      "峇里島隧道ATV",
+      "烏布景點",
+      "峇里島戶外活動"
+    ],
+    "pubDate": "2026-11-21",
+    "snippet": "烏布 Kuber ATV 完整攻略：穿越殖民時期隧道、衝進瀑布的峇里島人氣冒險 來峇里島如果只躺在海灘上，就少玩了一半。想換個玩法，Kuber Bali Adventure 是烏布最常被提起的 ATV 之一。四輪越野車一路從稻田騎進叢林，穿過隧道，最後直接開進瀑布水花裡。Trip.com 上的 Kuber 園區票券已有 3K+ 人預訂，整體評價 4.5/5，評等為 Outstanding。 Kuber Bali Adventure 是什麼？ Kuber 的基地在烏布北邊的 Payangan，從烏布市區開車約 20 分鐘就到，離庫塔、雷根、水明漾約一小時車程。這個位置遠離人潮，整條路線保有鄉間原"
+  },
+  {
+    "id": "bali-news-2026-11-21",
+    "title": "峇里島最新新聞11月21日｜雨季天氣、Kuta海灘垃圾暴增、卡達航空擬增加直飛航班",
+    "url": "/blog/bali-news-2026-11-21/",
+    "description": "峇里島11月21日最新新聞：BMKG預測中南部及東部可能出現中至大雨，南部海域浪高可能達2公尺以上；Kuta等Badung海岸自11月5日累計清除200噸海漂垃圾；卡達駐印尼大使提議每日增加2至3班Qatar Airways直飛峇里島航班；Ubud Running Festival將於11月21日至22日舉行。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島11月21日天氣",
+      "峇里島雨季天氣預報",
+      "Kuta海灘垃圾",
+      "峇里島海漂垃圾",
+      "Qatar Airways峇里島航班",
+      "卡達直飛峇里島",
+      "Ubud Running Festival 2026",
+      "峇里島週末活動",
+      "峇里島旅遊攻略"
+    ],
+    "pubDate": "2026-11-21",
+    "snippet": "峇里島最新新聞｜11月21日：雨季天氣、Kuta海灘垃圾、卡達航空增班提案 峇里島11月20日的旅遊消息，主要集中在雨季帶來的海岸環境變化、國際航空連結及週末活動。Kuta海岸近期出現大量海漂垃圾，Badung縣已累計清除約200噸；另一方面，卡達駐印尼大使提出增加Qatar Airways直飛峇里島班次的構想，未來有望進一步改善中東旅客的交通便利性。 🌦️ BMKG預測11月21日多雲！中南部及東部留意雷雨，南部海域浪高可能達2公尺 印尼氣象、氣候及地球物理局（BMKG）峇里島第三區氣象中心公布11月21日最新預報，峇里島整體以多雲為主，但中部、南部及東部地區仍須留意中至大雨及雷電。 全島"
+  },
+  {
+    "id": "bali-jet-car-water-sports-tanjung-benoa",
+    "title": "峇里島水上超跑 Jet Car 體驗｜丹戎貝諾瓦自己握方向盤，水上摩托車、香蕉船任你選",
+    "url": "/blog/bali-jet-car-water-sports-tanjung-benoa/",
+    "description": "想在峇里島玩點不一樣的水上活動？丹戎貝諾瓦的水上超跑 Jet Car，讓你自己握方向盤在海面巡航。還有水上摩托車與香蕉船可選，含安全裝備與基本保險，Klook 線上預訂。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794832418751-15674.jpg",
+    "category": [
+      "美食景點活動"
+    ],
+    "tags": [
+      "峇里島水上超跑",
+      "Jet Car 峇里島",
+      "丹戎貝諾瓦水上活動",
+      "南灣水上活動",
+      "峇里島水上活動",
+      "峇里島水上摩托車",
+      "峇里島香蕉船",
+      "峇里島 Klook 推薦",
+      "峇里島情侶活動",
+      "峇里島刺激體驗"
+    ],
+    "pubDate": "2026-11-20",
+    "snippet": "峇里島水上超跑 Jet Car 體驗｜丹戎貝諾瓦自己握方向盤，水上摩托車、香蕉船任你選 在峇里島，水上活動大概是最讓人興奮的選擇之一。如果你已經玩過香蕉船和水上摩托車，想找點不一樣的，\\\\水上超跑（Jet Car）\\\\值得排進行程。 這不是坐在後面被拖著跑。你自己握方向盤，在海面上開著「超跑」沿海岸線巡航，想轉彎就轉彎，高速轉彎也行。 水上超跑 Jet Car 是什麼？ https://www.instagram.com/reel/Db7QM2yz4N4/?utmsource=igwebcopylink&obrf=NTc4MTIwNjQ2YQ== Jet Car 是 Klook 上的水上活動體"
+  },
+  {
+    "id": "bali-news-2026-11-20",
+    "title": "峇里島最新新聞11月20日｜豪雨警報、機場停電影響國際航班、文化園區暫停開放",
+    "url": "/blog/bali-news-2026-11-20/",
+    "description": "峇里島11月20日最新新聞：BMKG對Badung、Bangli、Buleleng及Tabanan發布豪雨警戒，南部海域浪高可能達2公尺以上；峇里島機場國際航廈停電造成4班國際航班延誤；Klungkung峇里島文化中心自11月15日起暫停對外開放，旅客安排行程前請留意。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島11月20日天氣",
+      "峇里島雨季豪雨警報",
+      "峇里島機場停電",
+      "Ngurah Rai國際機場航班延誤",
+      "峇里島南部海域浪高",
+      "Klungkung峇里島文化中心",
+      "峇里島旅遊提醒"
+    ],
+    "pubDate": "2026-11-20",
+    "snippet": "峇里島最新新聞｜11月20日：雨季豪雨警戒、機場航班異動與景點開放資訊 11月19日值得國際旅客注意的消息，主要集中在雨季天氣、航空交通及景點開放狀況。BMKG最新預警指出，峇里島部分地區可能出現豪雨；Ngurah Rai國際機場前一天下午也發生停電，影響4班國際航班。 🌧️ BMKG發布豪雨警報！4個縣可能出現強降雨，南部海域浪高達2公尺以上 印尼氣象、氣候及地球物理局（BMKG）峇里島第三區氣象中心於11月18日發布最新天氣警報，提醒11月19日至20日期間，峇里島部分地區可能出現中至強降雨，部分地區達到豪雨警戒等級。 根據氣象預報，11月19日至20日的警戒區域包括： 豪雨警戒 - B"
+  },
+  {
+    "id": "bali-news-2026-11-19",
+    "title": "峇里島最新新聞11月19日｜雨季天氣、6項國際旅遊大獎與2027過度觀光警訊",
+    "url": "/blog/bali-news-2026-11-19/",
+    "description": "峇里島11月19日最新新聞：BMKG預測多地降雨及南部海域浪高約1.2至1.4公尺、峇里島獲6項World Travel Awards亞洲大獎、Fodor's將峇里島列入2027 No List、Tabanan規劃8公頃跳傘運動設施，以及峇里島推動地理標誌特色產品結合觀光。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島11月19日天氣",
+      "峇里島雨季天氣預報",
+      "峇里島World Travel Awards 2026",
+      "峇里島2027 No List",
+      "峇里島過度觀光",
+      "Tabanan跳傘",
+      "峇里島地理標誌旅遊",
+      "峇里島旅遊攻略"
+    ],
+    "pubDate": "2026-11-19",
+    "snippet": "峇里島最新新聞｜11月19日：雨季天氣、國際旅遊大獎與新觀光發展 峇里島11月18日公布多項與旅遊相關的新消息。峇里島在2026年World Travel Awards亞洲區獲得6項大獎，國際旅遊出版物Fodor's則再次將峇里島列入2027年需要重新思考旅遊壓力的目的地名單。此外，Tabanan正在規劃新的跳傘運動設施，峇里島也希望將地方特色產品進一步結合觀光體驗。 以下整理今日值得旅客關注的5則消息。 🌦️ 峇里島11月19日天氣展望：多地降雨，Tabanan及Bangli留意雷雨 印尼氣象、氣候及地球物理局（BMKG）最新預報顯示，11月19日峇里島多個地區可能出現降雨，部分山區及中部"
+  },
+  {
+    "id": "wta-2026-bali",
+    "title": "World Travel Awards 峇里島拿下 6 項 2026 世界旅遊獎，精品度假村、水上樂園到婚禮目的地都上榜",
+    "url": "/blog/wta-2026-bali/",
+    "description": "2026 世界旅遊獎（World Travel Award, 簡稱WTA）亞洲區，印尼拿下 8 項大獎，峇里島佔 6 項，包含精品度假村、家庭別墅、綠色度假村、水上樂園與婚禮目的地。附得獎名單與住宿玩樂連結。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1795054920168-15703.jpg",
+    "category": [
+      "住宿推薦"
+    ],
+    "tags": [
+      "峇里島",
+      "世界旅遊獎",
+      "World Travel Awards 2026",
+      "峇里島住宿推薦",
+      "Mandapa",
+      "Waterbom Bali",
+      "Sofitel Bali Nusa Dua",
+      "Anantara Uluwatu",
+      "Ulaman Eco Luxury Resort",
+      "峇里島婚禮"
+    ],
+    "pubDate": "2026-11-19",
+    "snippet": "峇里島拿下 6 項 2026 世界旅遊獎，精品度假村、水上樂園到婚禮目的地都上榜 2026 年世界旅遊獎（World Travel Awards，簡稱 WTA）亞洲區的結果公布，印尼共拿下 8 個獎項，其中 6 個屬於峇里島。峇里島省長 Wayan Koster 在官方聲明中表示，這 6 個獎是提升旅遊服務品質與國際競爭力的好時機，同時也會持續守護自然環境與峇里島的文化特色。 得獎名單 6 個獎項都在亞洲區，涵蓋的旅行類型相當完整： - Mandapa, a Ritz-Carlton Reserve（烏布）：亞洲最佳精品度假村 - Anantara Uluwatu Bali Resort：亞洲"
+  },
+  {
+    "id": "ubud-superman-zipline-rice-terrace-tour",
+    "title": "烏布超人滑索＋梯田文化之旅｜峇里島最長稻田高空滑索，飛越私人梯田超過癮",
+    "url": "/blog/ubud-superman-zipline-rice-terrace-tour/",
+    "description": "想在峇里島體驗不一樣的烏布？超人滑索俯臥飛越私人稻田，加上 6 個拍照點與在地農家文化導覽，一次玩到刺激、美照與文化。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794751970875-15658.jpg",
+    "category": [
+      "美食景點活動"
+    ],
+    "tags": [
+      "烏布滑索",
+      "峇里島超人滑索",
+      "峇里島高空滑索",
+      "烏布梯田",
+      "峇里島之翼",
+      "烏布一日遊",
+      "峇里島親子行程",
+      "峇里島 Klook"
+    ],
+    "pubDate": "2026-11-18",
+    "snippet": "烏布超人滑索＋梯田文化之旅：像超級英雄一樣飛過峇里島稻田 來烏布，大多數人的行程是看梯田、拍鞦韆、逛市集。這次要介紹的玩法不太一樣：趴著、張開雙臂，從稻田上方飛過去。 這是 Klook 上的「烏布：峇里島第一長超人滑索＋梯田文化之旅」，由當地業者 U Fun Field 提供。它把高空滑索、拍照打卡和稻田文化導覽放在同一個行程裡，刺激和人文都玩得到。 為什麼值得排進行程 https://www.instagram.com/reel/DcKoE-jJnB/?utmsource=igwebcopylink&psln=NTc4MTIwNjQ2YQ== 1. 峇里島第一長的超人滑索 超人滑索是俯臥式的"
+  },
+  {
+    "id": "bali-news-2026-11-18",
+    "title": "峇里島最新新聞11月18日｜雨季天氣、兩名德國遊客車禍身亡、18名外國人遭遣返",
+    "url": "/blog/bali-news-2026-11-18/",
+    "description": "峇里島11月18日最新新聞：BMKG發布雨季天氣及海浪預報、兩名德國遊客在北峇里島下坡路段發生機車事故身亡、峇里島移民局一週遣返18名外國人、亞美尼亞籍人士持訪問簽證在長谷工作遭遣返，以及警方提醒遊客注意飛車搶奪與財物安全。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島11月18日天氣",
+      "峇里島雨季天氣預報",
+      "峇里島外國遊客車禍",
+      "峇里島外國人遣返",
+      "峇里島移民局執法",
+      "長谷簽證違規",
+      "峇里島飛車搶劫",
+      "峇里島旅遊安全",
+      "峇里島旅遊攻略"
+    ],
+    "pubDate": "2026-11-18",
+    "snippet": "🌦️ 峇里島11月18日天氣展望：多雲為主，局部地區留意雷雨及海浪 印尼氣象、氣候及地球物理局（BMKG）發布11月18日峇里島天氣預報，整體以多雲為主，但部分地區仍可能出現降雨及雷雨。 根據BMKG資料： - 全島概略氣溫：20–34°C - 相對濕度：65–95% - 風向：東至南風 - 風速：約4–30公里／小時 - 峇里島北部海域浪高：約0.5–1公尺 - 峇里島南部海域浪高：約0.5–2公尺 各地預報： | 地區 | 天氣 | 氣溫 | | --- | --- | --- | | 登巴薩 | 多雲 | 24–30°C | | 巴東縣 | 多雲 | 23–31°C | | 吉安雅縣 "
+  },
+  {
+    "id": "bali-christmas-new-year-2026-2027-guide",
+    "title": "2026–2027 峇里島聖誕跨年攻略：派對卡司、住宿分區、避雷與交通，一篇看完",
+    "url": "/blog/bali-christmas-new-year-2026-2027-guide/",
+    "description": "2026–2027 峇里島聖誕跨年怎麼玩？整理 FINNS、Atlas、Savaya 最新卡司、跨年晚餐、免費煙火點，搭配本站分區與交通攻略，一次規劃好。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794566863234-15634.jpg",
+    "category": [
+      "旅遊專題",
+      "美食景點活動"
+    ],
+    "tags": [
+      "峇里島跨年",
+      "峇里島跨年2026",
+      "峇里島聖誕節",
+      "峇里島跨年派對",
+      "FINNS Beach Club 跨年",
+      "Savaya 跨年",
+      "峇里島跨年住宿",
+      "峇里島跨年煙火",
+      "峇里島跨年晚餐",
+      "峇里島跨年包車"
+    ],
+    "pubDate": "2026-11-17",
+    "snippet": "2026–2027 峇里島聖誕跨年攻略：派對卡司、住宿分區、避雷與交通 2026 年的跨年夜是 12 月 31 日（週四）。峇里島這一晚可以是長谷的海灘音樂祭，也可以是金巴蘭的海邊晚餐，或是 Amed 的安靜夜晚。這篇先幫你挑出今年的派對與晚餐，再依「你想怎麼過」配上住宿區域和交通安排，並串連本站已有的分區與交通攻略。 一、先選區域：你想怎麼跨年？ 跨年夜整晚最好待在同一區，所以先決定玩法，再訂住宿。 | 你想要 | 建議區域 | 本站延伸閱讀 | | --- | --- | --- | | 大型派對、夜生活 | 長谷、水明漾 | 水明漾攻略 / 長谷攻略 | | 懸崖海景、目的地派對 | 烏"
+  },
+  {
+    "id": "bali-news-2026-11-17",
+    "title": "峇里島最新新聞｜2026年11月17日：雨季天氣展望、Sanur醫療觀光投資與登巴薩歷史街區改造暫停",
+    "url": "/blog/bali-news-2026-11-17/",
+    "description": "峇里島11月17日最新新聞：BMKG預測峇里島多地降雨及南部海域浪高達2.5公尺、Sanur醫療觀光特區累計投資5.76兆印尼盾、峇里島警方啟動交通安全執法、登巴薩Gajah Mada歷史街區暫停部分立面施工，以及Gianyar公布2027年度預算方向。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島11月17日天氣",
+      "峇里島雨季天氣預報",
+      "Sanur醫療觀光特區",
+      "峇里島醫療觀光投資",
+      "Operasi Zebra Agung 2026",
+      "登巴薩Gajah Mada歷史街區",
+      "Gianyar 2027年度預算",
+      "峇里島旅遊攻略"
+    ],
+    "pubDate": "2026-11-17",
+    "snippet": "🌦️ 峇里島11月17日天氣展望：多地有雨，南部海域浪高可能達2.5公尺 印尼氣象、氣候及地球物理局（BMKG）峇里島第三區氣象中心最新預報顯示，2026年11月17日峇里島整體以多雲天氣為主，但部分地區仍有降雨及雷雨可能。 根據BMKG公布的天氣資訊： | 項目 | 11月17日預報 | | --- | --- | | 全島概略氣溫 | 19–34°C | | 相對濕度 | 65–90% | | 風向 | 東至南風 | | 風速 | 約3–30公里／小時 | | 峇里島北部海域浪高 | 0.5–1.25公尺 | | 峇里島南部海域浪高 | 0.5–2.5公尺 | 各地降雨情況也有所不同： "
+  },
+  {
+    "id": "bali-diy-bikini-workshop",
+    "title": "峇里島手作比基尼推薦|Canggu、Uluwatu 三間 DIY 比基尼工作坊",
+    "url": "/blog/bali-diy-bikini-workshop/",
+    "description": "想在峇里島親手做一件比基尼?整理 Mer.Made、Salome、Bonjour Bali Atelier 三間 DIY 工作坊,含特色、費用與預約提醒。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794556235165-15633.jpg",
+    "category": [
+      "購物指南",
+      "美食景點活動"
+    ],
+    "tags": [
+      "峇里島手作比基尼",
+      "峇里島 DIY 比基尼",
+      "峇里島比基尼工作坊",
+      "Canggu 手作體驗",
+      "長谷 比基尼",
+      "Uluwatu 手作體驗",
+      "Mer.Made Bikini Atelier",
+      "Salome Bikini Studio",
+      "Bonjour Bali Atelier",
+      "峇里島客製化比基尼",
+      "峇里島親子閨蜜體驗",
+      "峇里島特色體驗"
+    ],
+    "pubDate": "2026-11-16",
+    "snippet": "來峇里島別只買比基尼! 我想親手做一件,三間 DIY 比基尼工作坊推薦 👙 姊妹們,住在峇里島這麼多年,每次有朋友來玩,我最常被問的就是:「有沒有什麼不一樣的體驗?」 以前我會推 SPA、推下午茶。但這兩年,我最想帶姊妹去的是這個:自己做一件比基尼。 不是去店裡挑一件,是從選顏色、配珠珠,到最後穿在身上,全部自己決定。穿著自己做的泳裝去海邊拍照,那種開心真的不太一樣。這篇我把峇里島目前找得到的三間整理給你,從 Canggu 到 Uluwatu 都有。 💛 Mer.Made Bikini Atelier(Pererenan) Mer.Made 是峇里島第一間比基尼工作坊。名字取自法文的「海」"
+  },
+  {
+    "id": "bali-news-2026-11-16",
+    "title": "峇里島最新新聞｜2026年11月16日：雨季天氣展望、Sanur電動接駁QRIS支付與電力備轉率",
+    "url": "/blog/bali-news-2026-11-16/",
+    "description": "峇里島11月16日最新新聞：BMKG預測峇里島多地有降雨、Sanur Intaran電動接駁巴士導入QRIS Tap並推出68印尼盾優惠、峇里島與日本深化觀光及就業合作、峇里島電力備轉率僅16.18%，以及Bangli舉行I Gusti Ngurah Rai英雄紀念旗幟巡行，掌握峇里島最新動態。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島11月16日天氣",
+      "峇里島雨季",
+      "Sanur電動接駁巴士",
+      "QRIS Tap峇里島",
+      "峇里島日本合作",
+      "峇里島電力備轉率",
+      "Bangli英雄巡行",
+      "峇里島旅遊攻略"
+    ],
+    "pubDate": "2026-11-16",
+    "snippet": "峇里島11月16日天氣展望：多地預測降雨，Tabanan及Bangli留意雨勢 印尼氣象、氣候及地球物理局（BMKG）最新預報顯示，2026年11月16日峇里島多個縣市可能出現降雨，整體仍處於雨季天氣型態。 根據BMKG目前的縣市預報： | 地區 | 11月16日預測 | | --- | --- | | 登巴薩（Denpasar） | 多雲 | | 巴東縣（Badung） | 小雨 | | 吉安雅縣（Gianyar） | 小雨 | | 克隆孔縣（Klungkung） | 多雲 | | Tabanan | 小雨至中等降雨 | | Bangli | 小雨 | | 卡朗阿森（Karangasem） "
+  },
+  {
+    "id": "indonesia-unesco-world-heritage-sites",
+    "title": "【東南亞世界遺產地圖】印尼以 10 處 UNESCO 遺產冠絕東南亞！峇里島與印尼文化之旅全攻略",
+    "url": "/blog/indonesia-unesco-world-heritage-sites/",
+    "description": "探索印尼 10 大 UNESCO 世界遺產！印尼榮登東南亞世界遺產數量冠軍。輕鬆規劃婆羅浮屠、普蘭班南、科莫多國家公園與峇里島蘇巴克水利系統的深度文化之旅。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794548057688-15628.jpg",
+    "category": [
+      "旅遊專題"
+    ],
+    "tags": [
+      "印尼世界遺產",
+      "東南亞 UNESCO 景點",
+      "婆羅浮屠",
+      "普蘭班南",
+      "科莫多國家公園",
+      "峇里島文化景觀",
+      "蘇巴克系統",
+      "印尼深度遊",
+      "Indonesia UNESCO World Heritage",
+      "UNESCO sites in ASEAN",
+      "Borobudur Temple",
+      "Prambanan Temple",
+      "Komodo National Park",
+      "Bali Subak system,",
+      "Indonesia heritage travel"
+    ],
+    "pubDate": "2026-11-15",
+    "snippet": "東南亞擁有極其豐厚的文化底蘊與壯麗的自然景觀。根據聯合國教科文組織（UNESCO）世界遺產名錄最新統計，印尼以高達 10 處世界遺產強勢奪下東南亞第一的寶座！ 不論你是深度文化愛好者，還是準備規劃一趟東南亞之旅，印尼都絕對是你不可錯過的首選目的國。 📊 東南亞 UNESCO 世界遺產國家排行榜 在東南亞區域（ASEAN）中，各國擁有的世界遺產數量如下： 1. 印尼：10 處（東南亞冠軍） 2. 泰國：9 處 3. 越南：9 處 4. 馬來西亞：6 處 5. 菲律賓：6 處 6. 柬埔寨：5 處 7. 老撾（寮國）：4 處 8. 緬甸：2 處 9. 新加坡：1 處 這份名單完整展現了東南亞多元"
+  },
+  {
+    "id": "bali-digital-nomad-visa-e33g",
+    "title": "峇里島數位遊牧簽證 E33G 完整解析：年收入門檻、費用、申請步驟一次看",
+    "url": "/blog/bali-digital-nomad-visa-e33g/",
+    "description": "想在峇里島邊住邊遠端工作？E33G 遠端工作者簽證可停留最長一年，但門檻不低。整理申請資格、費用、步驟與稅務重點，也比較其他長住選擇。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794531658143-15623.jpg",
+    "category": [
+      "簽證通關"
+    ],
+    "tags": [
+      "峇里島數位遊牧簽證",
+      "E33G",
+      "遠端工作者簽證",
+      "峇里島長住",
+      "KITAS",
+      "印尼簽證",
+      "峇里島遠端工作",
+      "Remote working visa"
+    ],
+    "pubDate": "2026-11-14",
+    "snippet": "峇里島數位遊牧簽證 E33G 完整解析 很多人一聽到「峇里島數位遊牧」，腦中浮現的畫面都差不多：筆電、咖啡、稻田景。但真要長住，第一關就是簽證。 先講結論：目前最接近數位遊牧簽證的，是 E33G 遠端工作者簽證（KITAS）。門檻不低，不是人人都適合。 E33G 是什麼 E33G 可以讓你連續停留最長 1 年，期間能多次進出印尼。 它不能直接續期。到期後得先離開印尼，再重新申請。照文章的說法，最多可以再拿一次，合計 2 年。 持有期間可以做的事： - 在印尼各地旅遊、生活，不限峇里島 - 替國外的公司遠端工作 - 不能替印尼登記的公司工作 另外有幾項生活便利，不過移民局網站沒有明確寫出，建議申"
+  },
+  {
+    "id": "bali-news-2026-11-14",
+    "title": "峇里島最新新聞11月14日｜機場旅客流量增加、Denfest商家招募與QRIS支付擴展",
+    "url": "/blog/bali-news-2026-11-14/",
+    "description": "峇里島11月14日最新新聞：伍拉·賴國際機場10月旅客流量達210萬人次、Denpasar Festival 2026開放84個商家攤位申請、印尼銀行擴大QRIS數位支付至峇里島北部及東部，以及峇里島啟用ARISE防災財政風險分析系統，掌握峇里島最新發展。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島旅遊新聞",
+      "峇里島機場旅客流量,",
+      "Denpasar Festival 2026",
+      "Denfest 2026",
+      "峇里島QRIS",
+      "峇里島數位支付",
+      "峇里島防災系統",
+      "峇里島旅遊攻略"
+    ],
+    "pubDate": "2026-11-14",
+    "snippet": "峇里島機場10月旅客流量達210萬人次！年底旺季準備啟動 伍拉·賴國際機場（I Gusti Ngurah Rai International Airport）公布2026年10月營運數據，當月旅客流量達210萬人次，較9月成長2.5%。 根據機場管理單位Angkasa Pura Indonesia於11月13日公布的資料，10月機場共服務： - 旅客流量：210萬人次 - 航班起降：12,900架次 - 國際線旅客：130萬人次 - 國內線旅客：75.6萬人次 10月航班起降量較9月增加8.5%。 2026年1月至10月，峇里島機場累計旅客流量達1,970萬人次，其中國際線旅客約1,270萬人"
+  },
+  {
+    "id": "solo-travel-canggu",
+    "title": "峇里島長谷獨旅好玩嗎？住哪裡、玩什麼、安全要點一次整理",
+    "url": "/blog/solo-travel-canggu/",
+    "description": "一個人獨旅去峇里島長谷會無聊或不安全嗎？整理住宿選擇、衝浪瑜珈與一日遊路線、雨季旱季差異和獨旅安全守則，給第一次獨旅的你。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794458677740-15614.jpg",
+    "category": [
+      "旅遊專題"
+    ],
+    "tags": [
+      "長谷一個人旅行",
+      "Canggu 獨旅",
+      "峇里島獨旅",
+      "長谷住宿推薦",
+      "峇里島一個人安全嗎",
+      "長谷衝浪",
+      "長谷一日遊",
+      "峇里島雨季旱季"
+    ],
+    "pubDate": "2026-11-13",
+    "snippet": "一個人獨旅去峇里島長谷，會無聊嗎？ 住在峇里島這些年，常有人私訊問我：「我想一個人去長谷，會不會很孤單？安全嗎？」 長谷為什麼適合獨旅 先說結論：想認識人、想遠端工作、想自己安靜待著，長谷都行。 這裡的社交入口很多。衝浪學校、瑜珈課、海灘俱樂部、團體行程、共享辦公空間，隨便參加一個，就有機會跟人聊上幾句。想一個人發呆也沒人管，沒有人會在意你單獨坐在咖啡廳。 停留天數：如果長谷只是整趟峇里島的其中一站，建議待 3 到 5 天；如果整趟只玩長谷，最多可以待到兩週或以上。 住哪裡，看你想要多社交 青年旅館：預算友善，常有活動，容易交朋友，很多也有獨立房。 民宿或 guesthouse：有自己的房間，"
+  },
+  {
+    "id": "bali-news-2026-11-13",
+    "title": "峇里島最新新聞11月13日｜Bali Digifest登場、峇里島創意經濟與灌溉工程新進展",
+    "url": "/blog/bali-news-2026-11-13/",
+    "description": "峇里島11月13日最新新聞：Bali Digifest 2026免費登場至14日、峇里島省長入圍Wonderful Indonesia Awards、北峇里島推動農漁產品加工、登巴薩整修1571公尺灌溉水道，以及TikTok東南亞年度頒獎典禮將於峇里島舉行。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島旅遊新聞",
+      "Bali Digifest 2026",
+      "峇里島創意經濟",
+      "Wonderful Indonesia Awards 2026",
+      "北峇里島產業發展",
+      "登巴薩灌溉工程",
+      "TikTok Awards Southeast Asia 2026",
+      "峇里島旅遊攻略"
+    ],
+    "pubDate": "2026-11-13",
+    "snippet": "Bali Digifest 2026在沙努爾登場！免費入場至11月14日 <badge color=\"success\"活動進行中</badge 峇里島第五屆 Bali Digital Festival（Bali Digifest 2026）於11月12日在沙努爾 Prime Plaza Hotel 正式登場，活動將持續至11月14日。 本屆活動以「透過合作與創新強化峇里島數位創意生態系」為主題，集結政府、學術界、企業及創意產業人士。 活動主要內容包括： - 數位經濟及創意產業論壇 - 科技與創新展覽 - 商業創業競賽 - AI創新及數位內容競賽 - 電影與動畫節 - 創意工作坊 - 音樂演出 "
+  },
+  {
+    "id": "best-hotels-berawa-canggu",
+    "title": "Canggu Berawa 住宿推薦 10 間：海景、泳池別墅、情侶家庭與工作者怎麼選",
+    "url": "/blog/best-hotels-berawa-canggu/",
+    "description": "整理 Canggu Berawa 10 間住宿，從海灘旁的度假村、泳池別墅到適合工作者的公寓式套房，依需求分類，並附上交通與訂房的實用提醒。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794399927972-15571.jpg",
+    "category": [
+      "住宿推薦"
+    ],
+    "tags": [
+      "Canggu Berawa 住宿",
+      "Berawa 飯店推薦",
+      "Canggu 飯店推薦",
+      "峇里島 別墅 推薦",
+      "Canggu 親子飯店",
+      "峇里島 數位遊牧 住宿"
+    ],
+    "pubDate": "2026-11-12",
+    "snippet": "Canggu Berawa 住宿推薦：10 間依需求分類，選對區域更省心 如果你問我 Canggu 哪一區最適合住，我通常會推薦 Berawa。這裡在 Canggu 的西南海岸，有衝浪點、咖啡廳、瑜伽和精品店，傍晚還能看到夕陽落在印度洋上。以前這一帶比較安靜，現在情侶、家庭、獨旅者和數位遊牧的朋友都很多，但整體氣氛依然很放鬆。 我自己住過 Citadines Berawa Beach Bali Resort、LV8，印象最深的是房型很適合長住：有小廚房、陽台和書桌，早餐品質也不錯，泳池旁的休閒設施讓人想待在這裡不想出門。下面這 10 間，我依照需求分類整理。 想要海邊度假感 LV8 Resor"
+  },
+  {
+    "id": "bali-news-2026-11-12",
+    "title": "峇里島最新新聞11月12日｜Ngaben Tikus傳統儀式、泰國旅遊交流與雨季防災",
+    "url": "/blog/bali-news-2026-11-12/",
+    "description": "峇里島11月12日最新新聞：Seseh Beach舉行傳統Ngaben Tikus儀式、峇里島加強雨季防災準備、泰國與峇里島探討直航及觀光合作、努沙佩尼達電力監測升級，以及ICC國際理事會會議於峇里島登場。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島旅遊新聞",
+      "Ngaben Tikus",
+      "峇里島傳統文化",
+      "峇里島雨季防災",
+      "峇里島泰國旅遊交流",
+      "努沙佩尼達電力,",
+      "ICC峇里島會議",
+      "峇里島旅遊攻略"
+    ],
+    "pubDate": "2026-11-12",
+    "snippet": "峇里島舉行特殊傳統儀式！Ngaben Tikus「鼠類火葬」在 Seseh Beach 登場 峇里島的傳統文化中，除了大家熟悉的人類火葬儀式 Ngaben，還有一種與農業及自然和諧相關的特殊儀式——Ngaben Tikus，也稱為 Ngaben Bikul。 2026年11月9日，巴東縣政府在 Seseh Beach 舉行 Ngaben Tikus 儀式，農民、宗教人士及地方官員共同參與，並同步進行 Pemahayu Jagat 淨化祈福儀式。 這項傳統主要與稻田鼠害有關。老鼠會破壞農作物，影響農民收成，因此當地農業社群會先透過稱為 ngropyok 的集體捕鼠活動收集鼠類，再依傳統儀式進行火"
+  },
+  {
+    "id": "bali-news-2026-11-11",
+    "title": "峇里島旅遊新聞｜villa保險箱遭竊、滑坡搜救結束、遣返五名外籍人士、機上竊盜",
+    "url": "/blog/bali-news-2026-11-11/",
+    "description": "11/11 峇里島旅遊新聞：北庫塔villa保險箱失竊、Pelaga露營度假村滑坡搜救結束，以及近期遣返五名外籍人士與航班機上竊盜案，出發前先看這篇。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島新聞",
+      "峇里島治安",
+      "峇里島villa",
+      "峇里島遣返",
+      "峇里島機上竊盜",
+      "峇里島滑坡"
+    ],
+    "pubDate": "2026-11-11",
+    "snippet": "北庫塔villa保險箱遭竊，警方調查中 🔐 一名俄羅斯籍遊客（32歲）表示，他11月6日把1,500美元放進villa保險箱，11月9日準備退房時發現只剩700美元，少了800美元。保險箱沒有遭強行破壞的痕跡，門窗也沒有闖入跡象。保險箱內的護照和手錶都還在。遊客發現後已通知櫃檯，villa工作人員查看監視器並詢問房務人員，仍無法釐清原因，之後經由110報案。截至11月10日，警方尚未宣布逮捕任何人，也未確認錢是遭竊或其他原因消失。住宿期間，貴重物品請盡量放在隨身包或飯店保險箱，並定期確認金額。 Pelaga露營度假村滑坡，搜救宣告結束 ⛰️ 11月1日，Pelaga 生態公園（Eco Par"
+  },
+  {
+    "id": "bali-news-2026-11-10",
+    "title": "峇里島最新新聞11月10日｜免費電動巴士上路、金銀道路改善",
+    "url": "/blog/bali-news-2026-11-10/",
+    "description": "峇里島11月10日最新新聞：Trans Sarbagita免費電動巴士正式試營運、金銀島環島道路改善工程進行中、珍布拉娜設置河川洪水預警系統，以及登巴薩體育館2027年投入280億印尼盾翻新，掌握峇里島最新交通與建設動態。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島旅遊新聞",
+      "峇里島免費電動巴士",
+      "Trans Sarbagita",
+      "GWK交通",
+      "金銀島道路",
+      "峇里島雨季防洪",
+      "登巴薩體育館翻新",
+      "峇里島旅遊攻略"
+    ],
+    "pubDate": "2026-11-10",
+    "snippet": "峇里島免費電動巴士正式上路！GWK至登巴薩路線免費搭乘一年 峇里島公共交通迎來新進展。 峇里島省長 Wayan Koster 於2026年11月9日正式宣布，Trans Sarbagita 電動巴士開始試營運，並提供至少一年免費搭乘服務。 這批電動巴士是韓國政府提供的援助，連同充電設施總投資約500億印尼盾。 目前第一號路線（Koridor I）連接： - GOR Ngurah Rai（登巴薩） - Renon（雷農） - Denpasar 市區 - Garuda Wisnu Kencana（GWK，神鷹廣場） 共投入11輛電動巴士，其中10輛每日營運，另1輛作為備用車。 服務由印尼國營 DA"
+  },
+  {
+    "id": "bali-sociolla-shopping-guide",
+    "title": "峇里島買保養品去哪? 峇里島必逛美妝店 Sociolla 逛街指南與必買清單 | 韓系/印尼本土品牌一次購足",
+    "url": "/blog/bali-sociolla-shopping-guide/",
+    "description": "峇里島買保養品去哪?Sociolla 韓系、印尼在地品牌一次買齊,整理 Laneige、Beauty of Joseon、Azarine、Somethinc 等必買清單,並附上全島據點與逛街小撇步。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794042747939-15523.jpg",
+    "category": [
+      "購物指南"
+    ],
+    "tags": [
+      "峇里島 Sociolla",
+      "峇里島購物",
+      "峇里島保養品",
+      "峇里島美妝",
+      "印尼保養品推薦"
+    ],
+    "pubDate": "2026-11-09",
+    "snippet": "住在印尼,朋友來玩最常問我:「保養品要去哪裡買?」我的答案一直都是 Sociolla。這是印尼很有代表性的美妝零售通路,從平價在地品牌到熱門韓系都有。回國前想一次補貨,我一定推薦先來逛一圈。 我喜歡在 Sociolla 買的原因 官方標示商品為正品,並通過印尼 BPOM 認證。 提供 Click & Collect 取貨服務。 店內有電子價籤,可以當場看價格、優惠和評價,不用邊逛邊查手機。 🇰🇷 韓系人氣款 💗 Laneige Lip Sleeping Mask (Berry) 我會把它當成曬完太陽的晚間必備,睡前厚敷一層,隔天嘴唇比較柔軟滋潤。 🤍 Beauty of Joseon "
+  },
+  {
+    "id": "bali-news-2026-11-09",
+    "title": "峇里島旅遊新聞｜高潮警報、搶奪案提醒、villa房價與雨季預報",
+    "url": "/blog/bali-news-2026-11-09/",
+    "description": "11/8–11/11 峇里島南部海岸高潮警報、庫塔與沙努爾搶奪案提醒、10月villa入住率上升，加上 Seraya 文化節與今年雨季預報，出發前先看這篇。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島新聞",
+      "峇里島高潮警報",
+      "峇里島治安",
+      "峇里島villa",
+      "峇里島雨季",
+      "Seraya 文化節"
+    ],
+    "pubDate": "2026-11-09",
+    "snippet": "1. 11/8–11/11 南部海岸高潮警報，新月前後水位偏高 🌊 印尼氣象局（BMKG）登巴薩辦公室提醒，11月8日至11日峇里島部分海岸潮位偏高，可能出現海水倒灌。受影響的六個區域包括：賈姆布拉納南部、塔巴南南部、峇渡（Badung）沿海、登巴薩沿岸、基安雅（Gianyar）沿海與克隆孔南部。11月9日新月，可能讓漲潮更高。官方目前沒有宣布封閉海灘，也沒有禁止游泳。靠海的遊客建議留意當地狀況，低窪處可能暫時積水。 2. 庫塔、沙努爾接連發生搶奪案，警方提醒遊客別戴醒目珠寶 🚨 警方在庫塔逮捕兩名分別為15歲與17歲的少年，他們涉嫌多次搶奪外國遊客項鍊，並已承認涉案。另有一名波蘭遊客被搶"
+  },
+  {
+    "id": "2027-leave-plan-bali",
+    "title": "2027怎麼請假最划算？春節、教師節、跨年一次排好，盡情享受峇里島假期！",
+    "url": "/blog/2027-leave-plan-bali/",
+    "description": "2027年想出國，先別急著買機票。春節、教師節、年底跨年的請假日期與可休時段全整理好，連跨到2026年的元旦方案也收錄，排好假再飛峇里島。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794017586140-15515.jpg",
+    "category": [
+      "旅遊專題"
+    ],
+    "tags": [
+      "2027連假",
+      "2027春節請假",
+      "2027跨年請假",
+      "峇里島自由行",
+      "峇里島長假",
+      "峇里島旅遊",
+      "請假攻略",
+      "2027連假",
+      "旅遊規劃"
+    ],
+    "pubDate": "2026-11-08",
+    "snippet": "我住在印尼，常聽到台灣朋友說：「好想去，可是請不到假。」 後來我發現，問題多半不在「去不去得成」，而是假沒排對。機票看了一堆，結果最後卡在公司那一關，白白心痛。 所以這篇先不聊景點，只聊日期。把2027年值得卡位的三個時段排給你，先存起來，再決定要不要飛來峇里島。 先看結論，三個時段 我把全年的請假方案做成3張圖，每張圖回答一件事： - 要請哪幾天 - 可以從哪天休到哪天 - 哪些方案會跨到前一年或下一年 🧧 春節：請2天，休11天 - 請假： 2/11～2/12 - 可休： 2/4～2/14 這是全年最長的一段。難得有這麼長的空檔，我會建議別塞滿行程，找間有泳池的 villa 住下來，早上"
+  },
+  {
+    "id": "bali-news-2026-11-08",
+    "title": "峇里島最新新聞｜11月8日：雨季高風險景點暫停、機場至長谷電車計畫與登巴薩防洪工程",
+    "url": "/blog/bali-news-2026-11-08/",
+    "description": "峇里島11月8日最新新聞：政府要求雨季高風險旅遊活動暫停、機場至長谷電車計畫投入2兆印尼盾、登巴薩河道整治加速，以及巴東文化藝術節登場，掌握峇里島旅遊最新動態。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島旅遊新聞",
+      "峇里島雨季",
+      "峇里島電車",
+      "峇里島機場交通",
+      "登巴薩防洪",
+      "峇里島文化藝術節",
+      "峇里島旅遊攻略"
+    ],
+    "pubDate": "2026-11-08",
+    "snippet": "1. 雨季安全警戒升級！峇里島要求高風險旅遊活動暫停 隨著峇里島逐漸進入雨季，峇里島省政府開始加強觀光活動的安全管理。 峇里島省政府秘書長 Dewa Made Indra 於11月6日要求觀光主管機關與旅遊業者重新盤點各類旅遊活動地點，特別是利用自然地形進行的戶外活動。 如果活動所在地具有較高的災害風險，例如容易發生山崩、洪水或受到極端天氣影響，政府要求相關活動應暫時停止，以保障旅客與工作人員的安全。 優先重新評估的區域包括： - Singaraja－Denpasar（北部至登巴薩）道路 - Singaraja－Gobleg 路線 - Kintamani（金塔馬尼） - Karangasem（"
+  },
+  {
+    "id": "bali-news-2026-11-07",
+    "title": "峇里島最新新聞｜11月7日：海水倒灌警戒、南峇里島缺水問題、旅客人數變化與文化節慶",
+    "url": "/blog/bali-news-2026-11-07/",
+    "description": "2026年11月7日峇里島新聞整理：峇里島氣象單位提醒11月8日至11日沿海地區留意海水倒灌；南峇里島面臨供水不足，巴東縣政府準備投入1500億印尼盾改善供水管線；最新國際旅客統計顯示今年1月至9月入境人數略有下降；此外，塔曼阿雲寺也將舉辦傳統文化節慶。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島新聞",
+      "峇里島最新新聞",
+      "峇里島旅遊消息",
+      "峇里島海水倒灌",
+      "峇里島天氣",
+      "峇里島旅遊資訊",
+      "峇里島文化節慶",
+      "峇里島旅遊攻略"
+    ],
+    "pubDate": "2026-11-07",
+    "snippet": "🌊 峇里島沿海地區注意海水倒灌！11月8日至11日可能出現高潮位 峇里島氣象、氣候及地球物理局（BBMKG）於11月6日發布提醒，11月8日至11日期間，峇里島部分沿海地區可能受到海水高潮位及海水倒灌（Rob）影響。 此次現象與新月期間的天文潮汐有關，預計11月9日新月當天，南部海域的潮位可能進一步升高。 可能受到影響的區域包括： - Jembrana（珍布拉娜）南部沿海 - Tabanan（塔巴南）南部沿海 - Badung（巴東縣）沿海 - Denpasar（登巴薩）沿海 - Gianyar（吉安雅）沿海 - Klungkung（克隆孔）南部沿海 氣象單位提醒，高潮位可能影響沿海居民生活"
+  },
+  {
+    "id": "bali-villa-recommendations",
+    "title": "【峇里島住 villa？就看這一篇】峇里島好評不踩雷villas精選",
+    "url": "/blog/bali-villa-recommendations/",
+    "description": "想住進自己的私人泳池？從水明漾、長谷、烏布到樹屋竹屋與全家包棟，一次看懂各區Villa的特色與魅力，找到最適合你的峇里島度假住宿。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1793976802975-15507.jpg",
+    "category": [
+      "住宿推薦"
+    ],
+    "tags": [
+      "峇里島villa推薦",
+      "峇里島villa",
+      "峇里島包棟",
+      "水明漾villa",
+      "長谷villa",
+      "烏布villa",
+      "峇里島泳池別墅",
+      "峇里島樹屋",
+      "Bali villa guide"
+    ],
+    "pubDate": "2026-11-07",
+    "snippet": "峇里島Villa推薦：住進自己的泳池，才叫真正的度假 去峇里島，你是想在飯店走廊遇見陌生人，還是推開房門就跳進自己的泳池？選對住宿，一趟旅行的幸福感會直接翻倍，而Villa就是最能把度假感拉滿的答案。住Villa有這些好處： - 專屬泳池與花園：一推開落地門就能下水，不必跟人搶躺椅，想游就游、想發呆就發呆。 - 空間寬敞：比一般飯店客房大得多，小孩有地方玩，大人也有自己的角落。 - 私密又安靜：自己的院子、自己的節奏，蜜月與情侶旅行特別有氣氛。 - 附廚房與用餐區：想自己煮、想在泳池邊吃早餐，都隨你；很多Villa還把早餐含在房價裡。 - 服務貼心：接駁、管家、在Villa裡做按摩，甚至請私人"
+  },
+  {
+    "id": "the-arc-house-canggu-bali",
+    "title": "Canggu 新住宿｜The Arc House 私人泳池別墅：位置、設施、房型、評價",
+    "url": "/blog/the-arc-house-canggu-bali/",
+    "description": "香港Portier Hotels 旗下 The Arc House 首間據點落腳峇里島 Canggu，19 間私人泳池別墅、屋頂泳池、MYKAZA 餐廳與 Mello Spa，一篇看懂位置、設施、住房與開幕初期評價。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1793799842590-15488.jpg",
+    "category": [
+      "住宿推薦"
+    ],
+    "tags": [
+      "The Arc House Canggu",
+      "峇里島新飯店",
+      "Canggu 住宿推薦",
+      "Canggu 私人泳池別墅",
+      "Portier Hotels",
+      "Batu Bolong 住宿",
+      "峇里島新開幕",
+      "MYKAZA"
+    ],
+    "pubDate": "2026-11-06",
+    "snippet": "🆕 2026/11 品牌正式發表｜Canggu 拱門設計私人泳池別墅 - The Arc House Canggu 香港酒店集團 Portier Hotels 於 2026 年 11 月 4 日推出全新精品生活旅宿系列 The Arc House，首間據點就落在峇里島 Canggu，Hong Kong 與 Melbourne 將陸續登場。極簡室內搭配拱門作為建築標誌，再加上在地藝術品，讓每間酒店都有自己的個性。Canggu 這間主打私人泳池別墅，是今年想住進設計感新住宿的人，值得先放進口袋名單的一間。 📍 位置｜酒店位於 Batu Bolong Beach 附近，周邊聚集了現代餐飲、獨立選"
+  },
+  {
+    "id": "bali-news-2026-11-06",
+    "title": "峇里島最新新聞｜GWK Penjor Festival免費、電車計畫2兆印尼盾、WhatsApp天氣警報及海浪預警",
+    "url": "/blog/bali-news-2026-11-06/",
+    "description": "2026年11月6日峇里島新聞整理：GWK Penjor Festival於11月5日至8日舉行，Lotus Pond活動區免費入場；峇里島電車計畫編列約2兆印尼盾，規劃機場至長谷；BMKG研議WhatsApp天氣警報，南部海域海浪最高2.5公尺。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "GWK Penjor Festival 2026",
+      "峇里島電車",
+      "峇里島交通建設",
+      "峇里島WhatsApp天氣警報",
+      "峇里島雨季",
+      "峇里島海浪預警",
+      "峇里島旅遊資訊"
+    ],
+    "pubDate": "2026-11-06",
+    "snippet": "🎪 GWK Penjor Festival登場！Lotus Pond活動免費入場，持續至11月8日 峇里島南部的GWK Cultural Park於11月5日正式迎來第四屆Penjor Festival 2026。今年活動在Lotus Pond舉行，結合峇里島傳統文化、藝術、音樂及當地美食，配合即將到來的Galungan節慶氛圍。 今年活動最大的亮點是：Lotus Pond festival活動區免費開放，不需要購買GWK Cultural Park全園門票。 不過，免費範圍僅限Lotus Pond的節慶活動區。若想參觀GWK巨型神像、Festival Park或其他園區景點，仍須依照正常票"
   },
   {
     "id": "bali-ubud-nusa-dua-uluwatu-travelogue",
@@ -83,6 +1352,464 @@
     "snippet": "以下改編自團友 陳晨曦 獨旅遊記 先看精華版： https://youtu.be/T-4sinPmSV8 凌晨三點，沒睡也要追火山日出 （照片：陳晨曦提供） 現在是凌晨 3 點，我起了個超早，說實話根本沒睡。一個人坐上吉普車，準備去看火山日出。 這條路的狀況只能用「超級無敵爛」來形容，晃得跟雲霄飛車一樣，真的超扯。 天還黑漆漆的，我先被載到一間休息室等日出，現在什麼都看不到，就點了杯熱巧克力，一杯 20,000 IDR。 這趟最讓我意外的，是吉普車司機大哥的攝影功力。眼前一片烏漆麻黑，我本來覺得什麼都拍不到，結果他拿著手機在我面前手動繞圈打光，我到現在還是不知道他怎麼辦到的，但成品看起來意外的"
   },
   {
+    "id": "bali-news-2026-11-05",
+    "title": "峇里島最新新聞｜Seraya Culture Fest登場、長谷新開私人泳池Villa、TMD站點調整與雨季災情",
+    "url": "/blog/bali-news-2026-11-05/",
+    "description": "2026年11月5日峇里島新聞整理：東峇里島Seraya Culture Fest於11月5日至7日舉行，長谷The Arc House Canggu正式推出19間私人泳池Villa，Trans Metro Dewata調整Kediri Terminal上下車位置，邦利Kehen寺附近土石流造成商店受損。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [],
+    "pubDate": "2026-11-05",
+    "snippet": "🎭 東峇里島Seraya Culture Fest明天登場！Gebug Ende傳統表演連續三天 峇里島東部卡朗阿森（Karangasem）的Seraya Culture Festival將於11月5日至7日舉行，今年已經是第五屆。 活動以「Harmony of Art, Tradition, Nature & Culture」為主題，主要場地包括Ki Kopang廣場及Bias Lantang海灘，結合傳統文化、藝術表演、自然體驗與社區活動。 今年最受關注的依然是Gebug Ende傳統表演。這是一種結合藤盾與棍棒的傳統競技，具有當地文化及祈求降雨的歷史意義。 活動期間，Gebug End"
+  },
+  {
+    "id": "Penjor-Festival-2026",
+    "title": "峇里島 Penjor Festival 2026｜GWK免費文化節、活動日期與表演時間",
+    "url": "/blog/Penjor-Festival-2026/",
+    "description": "峇里島 GWK Penjor Festival 2026 將於11月5日至8日在 Lotus Pond 免費登場！欣賞傳統 Penjor 竹飾、峇里島音樂表演、文化工作坊及在地美食市集，完整活動資訊一次看。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1793864089186-15490.jpg",
+    "category": [
+      "美食景點活動"
+    ],
+    "tags": [
+      "峇里島 Penjor Festival 2026",
+      "GWK Cultural Park",
+      "峇里島免費活動",
+      "峇里島文化節",
+      "峇里島11月活動",
+      "峇里島文化體驗",
+      "峇里島旅遊攻略"
+    ],
+    "pubDate": "2026-11-05",
+    "snippet": "峇里島 GWK Penjor Festival 2026 免費登場！11月5日至8日欣賞傳統竹飾、文化表演與在地市集 如果你11月初剛好在峇里島，不妨安排一趟 GWK Cultural Park（Garuda Wisnu Kencana）文化公園！一年一度的 Penjor Festival 2026 將於 11月5日至8日 舉行，今年最吸引人的亮點是：Lotus Pond 活動區免費開放，不需要購買 GWK 文化公園門票，就能參與這場結合峇里島傳統文化、音樂、美食與手作體驗的節慶活動。 這項活動已經邁入第四屆，適合想深入認識峇里島文化、體驗在地節慶，或是安排一趟不同於一般海灘與咖啡廳的旅遊行程"
+  },
+  {
+    "id": "bali-forest-garden-restaurants",
+    "title": "峇里島森林系餐廳推薦｜烏布、長谷、水明漾 5 家療癒花園餐廳",
+    "url": "/blog/bali-forest-garden-restaurants/",
+    "description": "厭倦海灘俱樂部與市區車陣？精選烏布、長谷、水明漾共 5 家被綠意包圍的森林與花園餐廳，附營業時間，從稻田景觀咖啡館到室內有機農場一次看。",
+    "heroImage": "https://images.gobaligo.id/images/2026-10/1791211329582-index.jpg",
+    "category": [
+      "美食景點活動"
+    ],
+    "tags": [
+      "峇里島餐廳",
+      "烏布餐廳",
+      "長谷餐廳",
+      "水明漾餐廳",
+      "花園餐廳",
+      "早午餐",
+      "咖啡廳"
+    ],
+    "pubDate": "2026-11-04",
+    "snippet": "厭倦了千篇一律的峇里島海灘俱樂部，與市區擁擠的車陣嗎？如果你想找一個能讓身心靈慢下來、被綠意與大自然溫柔包圍的用餐空間，這份名單很適合收藏。 本篇精選 5 家分佈在不同區域的森林系與花園餐廳，從白天生氣盎然的綠洲，到夜幕低垂後依然迷人的特色餐館，每一處都藏著驚喜。 5 家餐廳一覽 | 餐廳 | 區域 | 營業時間 | 特色 | 適合 | | --- | --- | --- | --- | --- | | FERRO Grill Restaurant & Bar | 烏布 | 12:00–00:00 | 燒烤與酒吧，熱帶綠意環繞 | 午餐、晚餐小酌 | | The Hidden Space Ub"
+  },
+  {
+    "id": "bali-news-2026-11-04",
+    "title": "峇里島最新新聞｜雨季豪雨災情、Pelaga Glamping土石流、13家換錢店遭查及Bangli景點收費",
+    "url": "/blog/bali-news-2026-11-04/",
+    "description": "2026年11月4日峇里島新聞整理：峇里島雨季豪雨造成多地災害，Pelaga Eco Park Glamping Retreat土石流事件仍有兩名旅客待搜救，不合法換匯店被撤銷，Bangli五大景點全面導入電子售票。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島雨季",
+      "峇里島豪雨",
+      "Pelaga Eco Park Glamping",
+      "峇里島住宿安全",
+      "峇里島換匯",
+      "Klungkung旅遊",
+      "Penglipuran Village",
+      "Bangli景點門票",
+      "峇里島旅遊資訊"
+    ],
+    "pubDate": "2026-11-04",
+    "snippet": "🌧️ 峇里島雨季災情持續！豪雨引發土石流、道路坍塌，北部與山區須提高警覺 峇里島11月初受到極端天氣影響，多個地區出現水災、土石流及道路損壞。峇里島災害管理單位（BPBD）於11月3日持續進行災情統計及現場查核，確保各地災害處理工作順利進行。 近期受到強降雨影響的區域包括： - 巴東縣（Badung）： 北部山區發生土石流，部分住宿設施受到嚴重破壞。 - 邦利（Bangli）： 部分道路因豪雨造成地面坍塌。 - 吉安雅（Gianyar）： 部分道路及低窪地區受到降雨影響。 - 塔巴南（Tabanan）、珍布拉娜（Jembrana）： 持續受到強降雨及局部災害風險影響。 BMKG也持續發布天氣"
+  },
+  {
+    "id": "seminyak-perfect-vacation-guide",
+    "title": "峇里島新景點一直開，為什麼我還是回水明漾？",
+    "url": "/blog/seminyak-perfect-vacation-guide/",
+    "description": "水明漾（Seminyak）是峇里島最適合度假的區域之一。從海灘飯店與私人別墅、Eat Street 餐廳、海灘俱樂部日落，到 SPA、交通與季節重點，出發前一篇看懂。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1793616688060-15464.jpg",
+    "category": [
+      "峇里島分區攻略"
+    ],
+    "tags": [
+      "水明漾",
+      "Seminyak",
+      "水明漾住宿",
+      "水明漾美食",
+      "水明漾日落",
+      "水明漾夜店",
+      "水明漾spa"
+    ],
+    "pubDate": "2026-11-03",
+    "snippet": "水明漾，為什麼總是峇里島度假的「安全牌」？ 峇里島每隔一陣子就冒出新的熱門地點，大家一窩蜂追過去。繞了一圈回頭看，水明漾（Seminyak）還在原地，安靜地接待一批又一批旅客。它跟著潮流更新餐廳、酒吧和住宿，骨子裡卻始終是那種「對，我來峇里島就是要這種感覺」的經典度假氛圍。 不管你是第一次來，還是想換個新區域住住看，水明漾都很難讓人失望。完整的景點與地圖，我們整理在這篇 水明漾攻略，這篇先帶你抓整體感覺。 住宿：從海灘大飯店到私人別墅都有 https://youtube.com/shorts/duJnciipawE?si=Y8GITb07h9aX4CA 水明漾的住宿設計很有看頭，常把俐落的現代"
+  },
+  {
+    "id": "bali-news-2026-11-03",
+    "title": "峇里島最新新聞｜11月大雨警戒、9月旅客人數、Jatiluwih違規餐廳停工及Villa安全檢查",
+    "url": "/blog/bali-news-2026-11-03/",
+    "description": "2026年11月3日峇里島新聞整理：BBMKG發布11月2日至4日強降雨警戒，峇里島9月外國旅客達65萬人次，Jatiluwih綠地違規餐廳工程遭勒令停工，巴東縣政府將全面評估旅遊住宿安全。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島雨季",
+      "峇里島大雨警戒",
+      "峇里島旅客人數2026",
+      "Jatiluwih梯田",
+      "峇里島Villa安全",
+      "峇里島住宿管理",
+      "峇里島旅遊資訊"
+    ],
+    "pubDate": "2026-11-03",
+    "snippet": "🌧️ 峇里島發布大雨警戒至11月4日！北部、西部及塔巴南須特別留意 峇里島氣象、氣候及地球物理局（BBMKG）於11月2日發布最新天氣預警，提醒島上多個地區在11月2日至4日期間，可能出現中至強降雨，部分地區達到強降雨至非常強降雨的警戒等級。 根據氣象單位預報，11月2日至3日上午，以下地區可能受到較強降雨影響： - 布勒冷（Buleleng）： 強降雨至非常強降雨警戒 - 珍布拉娜（Jembrana）： 強降雨至非常強降雨警戒 - 塔巴南（Tabanan）： 強降雨至非常強降雨警戒 - 巴東（Badung）、邦利（Bangli）、吉安雅（Gianyar）、卡朗阿森（Karangasem）："
+  },
+  {
+    "id": "bali-news-2026-11-02",
+    "title": "峇里島最新新聞｜連日大雨造成淹水、懸崖跳水熱門、Banyu Pinaruh與VW復古車之旅",
+    "url": "/blog/bali-news-2026-11-02/",
+    "description": "2026年11月2日峇里島新聞整理：近期強降雨造成登巴薩及南部旅遊區淹水，Blue Lagoon與Mahana Point懸崖跳水受到關注，Jasri海灘舉行Banyu Pinaruh傳統儀式，以及塔巴南推出VW復古車串聯Tanah Lot與Jatiluwih的旅遊產品。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島淹水",
+      "峇里島雨季",
+      "Blue Lagoon cliff jumping",
+      "Mahana Point",
+      "Banyu Pinaruh",
+      "Jasri Beach",
+      "Tanah Lot",
+      "Jatiluwih",
+      "峇里島VW Tour"
+    ],
+    "pubDate": "2026-11-02",
+    "snippet": "🌧️ 峇里島連日大雨造成多地淹水！部分遊客需要搭乘橡皮艇撤離 峇里島近期受到強降雨影響，登巴薩及周邊多個地區出現淹水情況，部分遊客甚至需要透過橡皮艇協助撤離。 根據11月1日公布的災情報導，強降雨從10月26日晚間開始，影響峇里島多個行政區。當地災害管理單位證實，部分受困遊客已經獲得協助撤離。 受到關注的淹水風險區域包括： - 登巴薩： Sanur、Padangsambian、Renon - 巴東縣： 水明漾（Seminyak）、庫塔（Kuta） 峇里島政府目前已在部分容易發生洪水的河川周邊設置12個洪水警報器，其中6個位於登巴薩，希望能在水位達到危險程度時及早通知居民。 此前BMKG也曾發"
+  },
+  {
+    "id": "bali-rainy-season-2026-delayed",
+    "title": "峇里島雨季延後！南部12月中才來，11月初強降雨別誤會!",
+    "url": "/blog/bali-rainy-season-2026-delayed/",
+    "description": "11月初峇里島下起強降雨，但南部雨季預計12月11日到20日才開始。聖嬰現象讓雨季延後，附近期旅遊與防淹水提醒。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1793594886842-15462.jpg",
+    "category": [
+      "旅遊專題"
+    ],
+    "tags": [
+      "峇里島雨季",
+      "峇里島天氣",
+      "峇里島11月",
+      "峇里島12月",
+      "峇里島雨季2026",
+      "聖嬰現象",
+      "峇里島強降雨",
+      "峇里島旅遊提醒"
+    ],
+    "pubDate": "2026-11-02",
+    "snippet": "11月初下了場大雨，但峇里島南部的雨季其實還沒開始？ 這幾天只要人在峇里島，大概都感覺到了：天色說變就變，11月初突然來一場強降雨，雨勢又急又猛。氣象單位在10月底就針對全島發布了中到大雨的預警，沿海海浪也不低。 https://www.instagram.com/reel/DfHxuRPKtrr/?utmsource=igwebcopylink&obrf=NTc4MTIwNjQ2YQ== 很多人會以為「下這麼大，雨季來了吧？」老實講，還沒有。 南部的雨季，要等到12月中 預報把峇里島分成20個區域。包含登巴薩、庫塔、長谷、烏魯瓦圖所在的南部，雨季預計落在12月11日到20日之間才會正式開始。"
+  },
+  {
+    "id": "bali-news-2026-11-01",
+    "title": "峇里島最新新聞｜Jatiluwih梯田收費澄清、北部新地標Turyapada、交通改革與船舶安全檢查",
+    "url": "/blog/bali-news-2026-11-01/",
+    "description": "2026年11月1日峇里島新聞：Jatiluwih梯田管理單位澄清單純經過不必付門票，北峇里島Turyapada Tower預計12月底完工，峇里島研議改善大眾運輸，印尼11月起檢查2,140艘船隻，包括821艘觀光船。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "Jatiluwih梯田門票",
+      "Turyapada Tower",
+      "北峇里島新景點",
+      "峇里島交通",
+      "Metro Dewata",
+      "峇里島快艇安全",
+      "峇里島離島旅遊"
+    ],
+    "pubDate": "2026-11-01",
+    "snippet": "🎫 Jatiluwih梯田收費引發爭議！管理單位澄清：單純經過不必買門票 峇里島世界文化遺產景點Jatiluwih梯田，近日因為入口收費問題引發當地居民討論。 事件起因是一名峇里島居民開車經過Jatiluwih景區時，被入口工作人員要求確認是否購買門票，相關影片在社群媒體流傳後，引起不少爭議。 對此，Jatiluwih景區管理單位於10月31日出面澄清，表示並不會向單純經過當地的居民收取入場費，入口人員檢查車輛，主要是為了確認駕駛人究竟只是通過，還是準備進入景區觀光。 管理單位也向受到影響的居民表達歉意。 不過，如果旅客進入景區並停留參觀，即使只是到餐廳吃飯或喝飲料，仍須依照相關規定支付觀光"
+  },
+  {
+    "id": "ayana-bali-restaurants-guide",
+    "title": "峇里島 AYANA 餐廳推薦：從懸崖夕陽酒吧、日式鐵板燒、義大利料理，一篇搞懂怎麼吃！",
+    "url": "/blog/ayana-bali-restaurants-guide/",
+    "description": "峇里島 AYANA Bali 餐廳怎麼選？介紹 Padi、To’Ge、HONZEN 日式鐵板燒、Sami Sami、Damar Terrace、Rock Bar、Kampoeng Bali 與 KISIK，整理餐飲特色、旅客評價、預算及訂位建議。",
+    "heroImage": "https://images.gobaligo.id/images/2026-10/1793285605427-15427.jpg",
+    "category": [
+      "美食景點活動"
+    ],
+    "tags": [
+      "峇里島 AYANA 餐廳",
+      "AYANA Bali 餐廳推薦",
+      "AYANA HONZEN 鐵板燒",
+      "AYANA Rock Bar 評價",
+      "AYANA Sami Sami",
+      "AYANA Kampoeng Bali",
+      "AYANA 早餐推薦"
+    ],
+    "pubDate": "2026-10-31",
+    "snippet": "入住峇里島 AYANA Bali，除了享受泳池、海景和度假村設施，餐飲也是值得提前規劃的一部分。 AYANA 園區涵蓋 AYANA Resort、RIMBA、AYANA Segara 等住宿區域，餐廳選擇相當多，從國際自助早餐、義大利料理、日式鐵板燒，到海灘海鮮晚餐、結合傳統舞蹈的峇里島文化晚宴都有。 但餐廳多不代表每一間都值得安排。住兩三晚，如何挑選才不會浪費預算？哪些餐廳適合好好吃一頓飯，哪些主要是為了景觀和氣氛？ 這篇整理 AYANA 園區內值得認識的餐廳，結合公開旅客評論、餐廳官方資訊與用餐情境，幫你找出最符合自己需求的選擇。 AYANA 餐廳快速比較 | 餐廳 | 主要特色 | 適合"
+  },
+  {
+    "id": "bali-news-2026-10-31",
+    "title": "峇里島最新新聞｜8地大雨預警、觀光費擬漲至100萬、紐西蘭新增直飛航班",
+    "url": "/blog/bali-news-2026-10-31/",
+    "description": "2026年10月31日峇里島新聞整理：BMKG對8個縣市發布中至強降雨預警，南部海域浪高可能達2.5公尺；地方議員提議將外國旅客觀光費整合至100萬印尼盾；紐西蘭航空新增基督城直飛峇里島航線，以及印尼積極拓展中國旅遊市場。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島天氣預報",
+      "峇里島大雨預警",
+      "峇里島觀光費",
+      "峇里島旅遊稅",
+      "紐西蘭航空峇里島航班",
+      "基督城直飛峇里島",
+      "中國旅客峇里島旅遊",
+      "峇里島旅遊資訊"
+    ],
+    "pubDate": "2026-10-31",
+    "snippet": "🌧️ 峇里島8個縣市發布大雨預警！南部海域浪高可能達2.5公尺 峇里島氣象、氣候及地球物理局（BMKG）10月30日發布最新天氣預警，提醒峇里島多個地區可能出現中度至強降雨。 預警期間為 10月30日上午8時至10月31日上午8時，涵蓋以下8個縣市： - 巴東（Badung） - 邦利（Bangli） - 布勒冷（Buleleng） - 吉安雅（Gianyar） - 克隆孔（Klungkung） - 卡朗阿森（Karangasem） - 珍布拉娜（Jembrana） - 塔巴南（Tabanan） BMKG預測，10月30日峇里島整體以小雨為主，但部分地區可能出現較強降雨，最高氣溫約32°C。"
+  },
+  {
+    "id": "bali-news-2026-10-30",
+    "title": "峇里島最新新聞｜降雨警報、上海直飛航班增加、旅客人數穩定、永續時尚創世界紀錄",
+    "url": "/blog/bali-news-2026-10-30/",
+    "description": "2026年10月30日峇里島新聞整理：峇里島每天接待1.9萬至2.4萬名外國旅客，中國東方航空12月增加上海直飛航班，Labdanation Fashion Week以67套永續服裝創下世界紀錄，三位峇里島調酒師將代表當地參加波蘭國際賽事。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島雨季",
+      "峇里島旅客人數2026",
+      "上海直飛峇里島",
+      "中國東方航空峇里島航班",
+      "峇里島永續時尚",
+      "Labdanation Fashion Week",
+      "Arak Bali",
+      "峇里島在地文化"
+    ],
+    "pubDate": "2026-10-30",
+    "snippet": "🌧️ 峇里島連日大雨！BMKG警告多地可能出現淹水，南部海域浪高達3公尺 峇里島進入雨季前的天氣轉變期，近期多地出現降雨。印尼氣象、氣候及地球物理局（BMKG）峇里島第三區氣象單位於10月28日發布最新預警，提醒10月28日至31日期間，峇里島部分地區可能出現中度至強降雨。 根據氣象分析，10月28日至29日，可能受到降雨影響的地區包括巴東（Badung）、邦利（Bangli）、吉安雅（Gianyar）、卡朗阿森（Karangasem）及塔巴南（Tabanan）。 10月30日至31日，降雨風險區域則包括巴東、布勒冷（Buleleng）、珍布拉娜（Jembrana）、卡朗阿森及塔巴南。 除了"
+  },
+  {
+    "id": "bali-news-2026-10-29",
+    "title": "峇里島最新新聞｜強降雨預警、換錢注意事項、國內機票優惠與Villa土地管理",
+    "url": "/blog/bali-news-2026-10-29/",
+    "description": "2026年10月29日峇里島新聞整理：峇里島部分地區強降雨預警延續至10月31日、央行提醒外幣兌換業者維護旅客信任、印尼國內機票優惠預計2027年1月10日結束，以及綠地違規住宿與土地使用管理議題。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島天氣預報",
+      "峇里島換錢注意事項",
+      "印尼國內機票優惠",
+      "峇里島Villa住宿",
+      "峇里島土地使用管理",
+      "峇里島旅遊資訊"
+    ],
+    "pubDate": "2026-10-29",
+    "snippet": "🌧️ 峇里島發布強降雨預警！部分地區雨勢持續至10月31日 峇里島氣象單位發布最新天氣預警，預計10月28日至31日，島上部分地區可能出現中至強降雨。雨勢分布不均，旅客前往不同區域時，應留意當地天氣變化。 10月28日至29日，預警涵蓋巴東、邦利、吉安雅、卡朗阿森及塔巴南等地；10月30日至31日，則包括巴東、布勒冷、珍布拉娜、卡朗阿森及塔巴南。 此外，南峇里島部分海域浪高可能達3公尺，巴東海峽及龍目海峽等海域也需要留意海象變化。 對旅客有什麼影響？ 如果你最近準備前往烏布、金塔馬蘭或峇里島東部景點，建議預留交通時間，並準備雨具。山區道路在降雨時可能較濕滑，戶外景點也可能因天候調整開放安排。"
+  },
+  {
+    "id": "bali-news-2026-10-28",
+    "title": "峇里島最新新聞｜韓國計畫在登巴薩設立領事館、Amankila停業、精靈海灘階梯工程",
+    "url": "/blog/bali-news-2026-10-28/",
+    "description": "026年10月28日峇里島新聞：韓國計畫在登巴薩設立領事館，Amankila暫停營業至2027年1月19日，精靈海灘規劃興建永久階梯，登巴薩垃圾發電廠工程進度達20%。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "韓國峇里島領事館",
+      "Amankila暫停營業",
+      "精靈海灘永久階梯",
+      "努沙佩尼達旅遊安全",
+      "登巴薩垃圾發電廠",
+      "峇里島永續旅遊"
+    ],
+    "pubDate": "2026-10-28",
+    "snippet": "🇰🇷 韓國計畫在峇里島設立領事館！將加強旅客服務與安全保障 韓國政府計畫在峇里島登巴薩設立領事館，以改善在峇里島居住及旅遊的韓國公民所能獲得的領事服務。 韓國駐印尼大使 Yoon Soon-gu 於10月23日會見峇里島省長 Wayan Koster 時，透露了這項計畫。雙方也討論了旅遊安全、清潔能源、公共交通、數位科技、人工智慧及垃圾管理等合作方向。 韓國是峇里島重要的國際旅遊客源市場之一。若領事館計畫落實，未來韓國旅客在當地遇到護照遺失、緊急事故或其他需要領事協助的情況時，有望獲得更便利的服務。 台灣、香港及其他地區的旅客也會受益嗎？ 目前公布的是韓國設立領事館的計畫，尚不能視為已經正"
+  },
+  {
+    "id": "bali-news-2026-10-27",
+    "title": "峇里島最新新聞｜南部海域巨浪、14天交通執法、六大低排放區與健康旅遊",
+    "url": "/blog/bali-news-2026-10-27/",
+    "description": "2026年10月26日峇里島新聞整理：南部海域10月27日至30日浪高可能達4公尺、峇里島交通執法行動持續至11月8日、六大低排放區分階段推動，以及峇里島探索澳洲健康旅遊合作、Penglipuran傳統村落再獲國際關注。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島巨浪預警",
+      "努沙佩尼達船班",
+      "峇里島交通執法",
+      "峇里島低排放區",
+      "峇里島健康旅遊",
+      "Penglipuran傳統村落",
+      "峇里島旅遊資訊"
+    ],
+    "pubDate": "2026-10-27",
+    "snippet": "🌊 峇里島南部海域浪高上看4公尺！10月27日至30日離島交通要留意 峇里島氣象單位最新預報指出，10月27日至30日，峇里島南部海域及龍目海峽南部部分海域的浪高可能達到 4公尺。海象變化與風勢有關，可能增加船舶航行風險。 對計畫前往努沙佩尼達、藍夢島，或安排海上活動的旅客而言，這是近期值得優先留意的消息。 巴東海峽是往返沙努爾與努沙佩尼達的重要航道。即使峇里島陸地天氣晴朗，海面也不一定平靜，因此不能單憑出發地的天氣判斷是否適合搭船。 旅客應該注意什麼？ - 出發前向船公司確認船班是否正常。 - 如果船公司因海況調整或取消航班，應配合安排，不要冒險出海。 - 預訂離島一日遊時，先確認取消、改"
+  },
+  {
+    "id": "bali-news-2026-10-25",
+    "title": "峇里島最新新聞｜南部海域巨浪、落地簽商業活動限制、Mas木雕藝術村",
+    "url": "/blog/bali-news-2026-10-25/",
+    "description": "2026年10月26日峇里島新聞整理：南部海域浪高可能達3公尺、捷克籍男子因涉嫌違反落地簽規定遭遣返、烏布附近Mas藝術村的木雕文化、沙努爾國際能源會議，以及峇里島旅遊經濟展望。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島海浪預報",
+      "峇里島落地簽證",
+      "Mas木雕藝術村",
+      "沙努爾國際會議",
+      "峇里島旅遊經濟",
+      "峇里島旅遊注意事項"
+    ],
+    "pubDate": "2026-10-26",
+    "snippet": "🌊 南峇里島海域浪高上看3公尺！前往離島與海上活動請留意海況 峇里島氣象單位最新預報指出，10月25日南峇里島海域的浪高可能達到3公尺，北部海域則相對平穩，預測浪高約0.5至1.5公尺。 南部海域的海浪與風勢變化，可能影響部分渡輪、快艇及海上活動。對計畫前往努沙佩尼達、藍夢島，或參加南部海岸水上活動的旅客而言，出發前確認海況仍然重要。 氣象預報也顯示，峇里島當日氣溫約20至34°C，部分地區可能出現多雲或空氣朦朧的情況。 旅客需要注意什麼？ - 前往努沙佩尼達或藍夢島前，先向船公司確認船班是否正常。 - 計畫衝浪、浮潛或其他海上活動時，遵守現場安全指示。 - 如果當天需要搭乘國際航班，離島行"
+  },
+  {
+    "id": "indosole",
+    "title": "把廢輪胎變成涼鞋：Indosole 的峇里島環保設計故事",
+    "url": "/blog/indosole/",
+    "description": "認識來自峇里島的 Indosole！將回收廢輪胎製成涼鞋與拖鞋，結合環保設計、日常穿搭與印尼在地工藝，並整理台灣、香港、新加坡、馬來西亞及峇里島的購買資訊。",
+    "heroImage": "https://images.gobaligo.id/images/2026-10/1792763466054-1423.jpg",
+    "category": [
+      "購物指南"
+    ],
+    "tags": [
+      "Indosole",
+      "峇里島環保品牌",
+      "峇里島在地品牌",
+      "峇里島購物",
+      "峇里島伴手禮",
+      "回收輪胎涼鞋",
+      "環保拖鞋",
+      "印尼設計品牌",
+      "Indosole 涼鞋",
+      "峇里島特色商品"
+    ],
+    "pubDate": "2026-10-25",
+    "snippet": "去峇里島旅行，很多人會買藤編包、特色服飾或手工藝品當伴手禮。但你有沒有想過，一雙看起來很普通的拖鞋，竟然可能是用廢棄輪胎製作的？ 來自峇里島的 Indosole，就把這個想法變成了真正的生意。 品牌將回收輪胎運用在鞋底設計，再搭配不同材質與簡約款式，做出適合日常穿著的拖鞋和涼鞋。它不靠鮮豔的峇里島圖騰吸引目光，而是從一個很實際的問題出發：原本被丟棄的輪胎，還能不能有新的用途？ 如果你喜歡環保設計、戶外風格，或想認識不一樣的峇里島在地品牌，Indosole 是值得放進購物清單的一個名字。 品牌故事｜一雙壞掉的拖鞋，開啟一個新想法 Indosole 的故事始於 2004 年。 創辦人 Kyle P"
+  },
+  {
+    "id": "bali-news-2026-10-25",
+    "title": "峇里島最新新聞｜2026年10月25日：努沙佩尼達海浪警報、精靈海灘啟用自動售票設施",
+    "url": "/blog/bali-news-2026-10-25/",
+    "description": "2026年10月25日峇里島新聞整理：峇里島周邊海域至10月27日可能出現最高4公尺巨浪、精靈海灘啟用多語言自動售票機、政府加強飯店與餐廳使用在地產品的管理，以及峇里島與瑞士深化永續旅遊合作、印尼穆斯林旅遊排名上升。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島海浪警報",
+      "努沙佩尼達船班",
+      "精靈海灘門票",
+      "峇里島飯店政策",
+      "峇里島永續旅遊",
+      "印尼穆斯林旅遊指數",
+      "峇里島旅遊資訊"
+    ],
+    "pubDate": "2026-10-25",
+    "snippet": "🌊 峇里島海域發布巨浪警報！最高浪高達4公尺，前往努沙佩尼達請留意船班 印尼氣象、氣候與地球物理局（BMKG）於10月24日發布海象警報，預測 10月24日至27日，峇里島周邊部分海域浪高可能達2.5至4公尺。 警報涵蓋巴東海峽（Selat Badung）、峇里島南部海域、峇里海峽南部及龍目海峽南部。其中，巴東海峽是往返沙努爾與努沙佩尼達的重要航線，海象變化可能影響快艇及其他海上交通。 氣象單位提醒，強風與巨浪可能增加船舶航行風險，船公司應在出航前確認風速、浪高及最新海象資訊。 旅客應該怎麼做？ 如果你已預訂前往努沙佩尼達、藍夢島或其他離島的船票，建議在出發前再次確認船班是否正常。 - 不要"
+  },
+  {
+    "id": "bali-news-2026-10-24",
+    "title": "峇里島最新新聞｜11輛電動公車、墨爾本直飛航線、2026旅客人數有望達720萬人次",
+    "url": "/blog/bali-news-2026-10-24/",
+    "description": "2026年10月24日峇里島新聞整理：11輛電動公車預計12月投入營運、墨爾本直飛峇里島航線增加班次、全年外國旅客有望達720萬人次，以及住宿合法性、旅遊區文化訓練與基礎建設發展。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島最新新聞",
+      "峇里島電動公車",
+      "Trans Sarbagita",
+      "墨爾本直飛峇里島",
+      "峇里島旅客人數2026",
+      "峇里島住宿合法性",
+      "峇里島旅遊政策",
+      "峇里島交通建設"
+    ],
+    "pubDate": "2026-10-24",
+    "snippet": "🚌 峇里島迎來首批11輛電動公車！Trans Sarbagita預計12月投入營運 峇里島公共交通迎來新進展！峇里島政府於10月22日正式啟動電動公車合作計畫，取得11輛由韓國支持提供的電動公車，以及6座充電設施，未來將投入Trans Sarbagita公共交通系統。 這批電動公車每輛約有20個座位，單次充電續航力超過200公里。根據目前規劃，車隊預計於2026年12月正式投入服務，正式營運前將安排免費試乘。 首階段計畫使用Trans Sarbagita第一號路線，連接登巴薩的GOR Ngurah Rai與金巴蘭的GWK（Garuda Wisnu Kencana），沿途經過烏達雅納大學一帶。"
+  },
+  {
+    "id": "snake-fruit",
+    "title": "峇里島蛇皮果怎麼吃？營養、功效與最好吃的砂糖蛇皮果",
+    "url": "/blog/snake-fruit/",
+    "description": "峇里島蛇皮果怎麼吃、營養價值有哪些？一次看懂蛇皮果的熱量、膳食纖維、「記憶之果」由來與美容說法，並推薦甜度高、澀味少的砂糖蛇皮果（Salak Gula Pasir）與產地 Sibetan 村。",
+    "heroImage": "https://images.gobaligo.id/images/2026-10/1792596291291-193.jpg",
+    "category": [
+      "購物指南",
+      "旅遊專題"
+    ],
+    "tags": [
+      "峇里島蛇皮果",
+      "砂糖蛇皮果",
+      "Salak Gula Pasir",
+      "蛇皮果怎麼吃",
+      "蛇皮果怎麼剝",
+      "蛇皮果營養",
+      "蛇皮果熱量",
+      "蛇皮果功效",
+      "蛇皮果記憶之果",
+      "蛇皮果美容",
+      "蛇皮果抗氧化",
+      "Snake fruit"
+    ],
+    "pubDate": "2026-10-23",
+    "snippet": "峇里島蛇皮果怎麼吃？最好吃的就是「砂糖蛇皮果」 到峇里島旅遊，一定要嚐嚐蛇皮果（Salak, 英文稱為 snake fruit）。 這種外皮像蛇鱗的熱帶水果酸甜清脆，是印尼人日常愛吃的水果，其中最值得推薦的，就是砂糖蛇皮果（Salak Gula Pasir）。這篇整理蛇皮果的特色、吃法、種類與購買方式，讓你下次來峇里島一次吃對。 什麼是蛇皮果？ 蛇皮果是東南亞特有的棕櫚科水果，印尼文稱為 Salak。外皮褐色、布滿鱗片紋路，因此得名。果肉一瓣一瓣像蒜瓣，口感介於蘋果的脆與荔枝的軟之間，帶點酸甜與淡淡果香。 在印尼，蛇皮果是傳統市場和路邊水果攤的常見水果，也是峇里島必吃水果之一。 蛇皮果怎麼剝、"
+  },
+  {
+    "id": "bali-news-2026-10-23",
+    "title": "峇里島最新新聞｜燃油管制最新進展、Tulamben海洋文化節、機場便利商店與烏布文化活動",
+    "url": "/blog/bali-news-2026-10-23/",
+    "description": "2026年10月23日峇里島新聞整理：追蹤燃油短缺與車牌奇偶號措施、Tulamben Ocean Harmony Festival持續至10月24日、峇里島機場國內線抵達區新增M Mart、烏布作家與讀者節持續至10月25日，以及10月23日滿月活動資訊。",
+    "heroImage": "",
+    "category": [
+      "新聞存檔"
+    ],
+    "tags": [
+      "峇里島新聞",
+      "峇里島燃油短缺",
+      "Tulamben Ocean Harmony Festival 2026",
+      "峇里島機場便利商店",
+      "烏布作家與讀者節2026",
+      "峇里島滿月活動",
+      "峇里島旅遊最新消息"
+    ],
+    "pubDate": "2026-10-23",
+    "snippet": "⛽ 峇里島燃油供應持續追蹤：奇偶號加油措施原定今天到期，是否取消仍待確認 峇里島近期的燃油配送問題逐步進入恢復階段。政府先前宣布增加7艘運油船，並將燃油儲備目標從約11至12天提高至15天，希望改善加油站補貨效率，避免再次出現大規模排隊。 省政府此前將補貼燃油Pertalite的車牌末碼奇偶號加油措施延長至 10月23日星期五。不過，截至10月22日，尚未找到足夠可靠的最新公告，能確認這項措施已正式取消或再次延長。 峇里島旅遊部門先前表示，10月中旬外國旅客每日到訪量仍約為2.2萬至2.4萬人，沒有出現明顯下滑。但旅遊業者也曾反映，部分司機因排隊加油而延誤接送，甚至需要調整或取消個別預訂。 對"
+  },
+  {
     "id": "maar-resort-ubud",
     "title": "2025新開幕｜Maar Resort Ubud 烏布叢林Villa推薦，稻田私人泳池渡假村",
     "url": "/blog/maar-resort-ubud/",
@@ -102,48 +1829,26 @@
     "snippet": "🌿 在稻田裡甦醒的早晨——Maar Resort & Spa Ubud 深度介紹 如果你在峇里島待久了，會漸漸發現，真正讓人念念不忘的住宿，往往不是最大間的、不是設施最多的，而是那種讓你不想退房的地方。 Maar Resort & Spa Ubud 就是這樣的存在。 2025 年 8 月正式開幕，由 Ini Vie Hospitality 集團打造，整個渡假村只有十間 Villa，小而精緻。這不是那種一進大廳就要排隊 Check-in、跟幾百個陌生人共用泳池的大型渡假村——它更像是有人把自己在烏布最美的一塊地，精心改建成只接待少數人的私人庭院。 📍 位置｜藏在農村小路裡，反而是優點 Maa"
   },
   {
-    "id": "bali-sim-card-esim-guide",
-    "title": "峇里島 SIM 卡 / eSIM 完整指南（2026 最新）｜機場買法、品牌比較、訊號實測",
-    "url": "/blog/bali-sim-card-esim-guide/",
-    "description": "峇里島網路怎麼辦？本文比較 Telkomsel、Airalo、Klook eSIM 等主流方案，含機場購買步驟、詐騙警告、各區訊號實測與 APN 設定教學，30 秒找到最適合你的選擇。",
-    "heroImage": "https://images.gobaligo.id/images/2026-05/1779239656304-sim.jpg",
+    "id": "bali-news-2026-10-22",
+    "title": "峇里島最新新聞｜燃油供應追蹤、乾季火災風險、烏布作家節與Bali Tech Week",
+    "url": "/blog/bali-news-2026-10-22/",
+    "description": "2026年10月22日峇里島新聞整理：持續追蹤加油站燃油供應及車牌奇偶號措施、峇里島一週發生16起災害、烏布作家與讀者節正式登場、Bali Tech Week持續舉行，以及2027年最低工資調整討論。",
+    "heroImage": "",
     "category": [
-      "新手指南"
+      "新聞存檔"
     ],
     "tags": [
-      "峇里島",
-      "SIM卡",
-      "eSIM",
-      "印尼網路",
-      "峇里島網路",
-      "Telkomsel",
-      "旅遊必備",
-      "峇里島5G",
-      "峇里島4G",
-      "峇里島上網方案",
-      "峇里島 SIM 卡",
-      "峇里島 eSIM",
-      "峇里島網路",
-      "峇里島上網",
-      "印尼 SIM 卡",
-      "印尼 eSIM",
-      "Telkomsel 峇里島",
-      "Klook 峇里島 eSIM",
-      "Airalo 印尼",
-      "Holafly 印尼吃到飽",
-      "峇里島機場 SIM 卡",
-      "峇里島 SIM 卡哪裡買",
-      "峇里島 SIM 卡推薦",
-      "峇里島 eSIM 推薦",
-      "峇里島網路 2026",
-      "峇里島 eSIM 安裝教學",
-      "峇里島 APN 設定",
-      "峇里島訊號實測",
-      "Indosat IM3 峇里島",
-      "峇里島自由行網路"
+      "峇里島新聞",
+      "峇里島最新消息",
+      "峇里島燃油短缺",
+      "峇里島乾季火災",
+      "烏布作家與讀者節2026",
+      "Bali Tech Week 2026",
+      "峇里島最低工資2027",
+      "峇里島旅遊注意事項"
     ],
-    "pubDate": "2026-10-21",
-    "snippet": "30 秒找到你的方案 先講結論：5 天以內短期旅遊選 eSIM（Klook 或 Airalo，落地即用免換卡）；7-14 天或需要本地號碼選機場買 Telkomsel 實體 SIM（覆蓋最廣）；長住 30 天以上直接去 Grapari 門市辦正式方案最划算。不廢話，先看你是哪種旅客： | 情境 | 推薦方案 | 理由 | | --- | --- | --- | | 5 天以內、不想換卡 | eSIM（Klook 或 Airalo） | 台灣在家安裝，落地即用 | | 7–14 天、需要本地號碼 | 機場買 Telkomsel 實體 SIM | 覆蓋最廣、偏遠也能用 | | 3 人以上同行、一台"
+    "pubDate": "2026-10-22",
+    "snippet": "⛽ 峇里島燃油供應危機持續追蹤：加油站排隊改善，政府稱不影響遊客人數 峇里島近期的燃油供應與配送問題，仍是當地居民及旅客關注的焦點。省長Wayan Koster於10月19日表示，燃油問題尚未對10月的旅客到訪情況造成明顯影響，並指出國際及國內航班與外國旅客到訪仍有增長。 根據當時公布的數據，峇里島燃油庫存約有3,000萬公升Pertalite，以及1,000萬公升Pertamax。政府強調，這次危機主要涉及燃油運輸、配送延誤及加油站需求集中，而不是島上完全沒有燃油。 為了讓配送與加油站服務恢復穩定，省政府已將車牌末碼奇偶號加油措施延長至 10月23日星期五。不過，部分地區是否已完全恢復正常，"
   },
   {
     "id": "bali-news-2026-10-21",
@@ -917,6 +2622,50 @@
     ],
     "pubDate": "2026-10-02",
     "snippet": "峇里島遊客關心話題＋新聞總整理｜2026年10月2日 🚧 Seminyak－Denpasar重要道路夜間封閉一個月，22:00～06:00實施 如果近期住在水明漾（Seminyak），這則交通消息要注意。 連接Denpasar與Seminyak、Kuta一帶的 Jalan Kunti II，因排水工程需要進行開挖，從 10月1日至11月1日實施夜間封路及交通改道。 目前規劃的管制時間為： 每天22:00～翌日06:00 白天則維持通行。 Jalan Kunti II是連接Denpasar與水明漾的重要道路，因此如果晚上從： Denpasar → 水明漾 或 水明漾 → Denpasar 移動"
+  },
+  {
+    "id": "bali-sim-card-esim-guide",
+    "title": "峇里島 SIM 卡 / eSIM 完整指南（2026 最新）｜機場買法、品牌比較、訊號實測",
+    "url": "/blog/bali-sim-card-esim-guide/",
+    "description": "峇里島網路怎麼辦？本文比較 Telkomsel、Airalo、Klook eSIM 等主流方案，含機場購買步驟、詐騙警告、各區訊號實測與 APN 設定教學，30 秒找到最適合你的選擇。",
+    "heroImage": "https://images.gobaligo.id/images/2026-05/1779239656304-sim.jpg",
+    "category": [
+      "新手指南"
+    ],
+    "tags": [
+      "峇里島",
+      "SIM卡",
+      "eSIM",
+      "印尼網路",
+      "峇里島網路",
+      "Telkomsel",
+      "旅遊必備",
+      "峇里島5G",
+      "峇里島4G",
+      "峇里島上網方案",
+      "峇里島 SIM 卡",
+      "峇里島 eSIM",
+      "峇里島網路",
+      "峇里島上網",
+      "印尼 SIM 卡",
+      "印尼 eSIM",
+      "Telkomsel 峇里島",
+      "Klook 峇里島 eSIM",
+      "Airalo 印尼",
+      "Holafly 印尼吃到飽",
+      "峇里島機場 SIM 卡",
+      "峇里島 SIM 卡哪裡買",
+      "峇里島 SIM 卡推薦",
+      "峇里島 eSIM 推薦",
+      "峇里島網路 2026",
+      "峇里島 eSIM 安裝教學",
+      "峇里島 APN 設定",
+      "峇里島訊號實測",
+      "Indosat IM3 峇里島",
+      "峇里島自由行網路"
+    ],
+    "pubDate": "2026-10-01",
+    "snippet": "30 秒找到你的方案 先講結論：5 天以內短期旅遊選 eSIM（Klook 或 Airalo，落地即用免換卡）；7-14 天或需要本地號碼選機場買 Telkomsel 實體 SIM（覆蓋最廣）；長住 30 天以上直接去 Grapari 門市辦正式方案最划算。不廢話，先看你是哪種旅客： | 情境 | 推薦方案 | 理由 | | --- | --- | --- | | 5 天以內、不想換卡 | eSIM（Klook 或 Airalo） | 台灣在家安裝，落地即用 | | 7–14 天、需要本地號碼 | 機場買 Telkomsel 實體 SIM | 覆蓋最廣、偏遠也能用 | | 3 人以上同行、一台"
   },
   {
     "id": "bali-travel-review-not-cheap",
@@ -3528,7 +5277,7 @@
       "峇里島防曬用品"
     ],
     "pubDate": "2026-08-13",
-    "snippet": "峇里島自由行行李清單：出發前必看的21項準備秘訣 第一次去峇里島自由行嗎？行李要帶什麼總是讓人傷腦筋——帶太多會很累，漏帶什麼又怕到了當地才懊悔。說實話，這種焦慮感是每個旅人都經歷過的。今天我想分享的，就是那些容易被忽略、但真的會影響旅程品質的行李準備小秘訣。 出發前必須確認的文件 在講具體物品之前，護照和簽證一定要放在第一位。這不只是形式上的檢查，我見過有人因為護照效期問題被擋在登機口，真的得不償失。除此之外，旅行保險也值得認真考慮——畢竟一趟旅行難免會遇到突發狀況。 - 【2026版】1分鐘搞懂最新流程：下飛機→過海關→領行李全攻略 - 【峇里島旅遊保險】台港馬新旅客必看！投保指南、海外醫"
+    "snippet": "峇里島自由行行李清單：出發前必看的21項準備秘訣 第一次去峇里島自由行嗎？行李要帶什麼總是讓人傷腦筋——帶太多會很累，漏帶什麼又怕到了當地才懊悔。說實話，這種焦慮感是每個旅人都經歷過的。今天我想分享的，就是那些容易被忽略、但真的會影響旅程品質的行李準備小秘訣。 出發前必須確認的文件 在講具體物品之前，護照和簽證一定要放在第一位。這不只是形式上的檢查，我見過有人因為護照效期問題被擋在登機口，真的得不償失。除此之外，旅行保險也值得認真考慮——畢竟一趟旅行難免會遇到突發狀況。 1分鐘搞懂最新流程：下飛機→過海關→領行李全攻略 【峇里島旅遊保險】台港馬新旅客必看！投保指南、海外醫療與不便險理賠避雷重點"
   },
   {
     "id": "bali-news-2026-08-12",
@@ -4193,7 +5942,8 @@
     "description": "峇里島第一座 Premium Outlet 正式開幕！Sira Village Grand Outlet Bali 位於 Kura Kura Bali 海龜島經濟特區，集結超過 100 個國際品牌、全年 Outlet 折扣、美食、夕陽海景及即時航班資訊，是峇里島最新必訪購物景點。",
     "heroImage": "https://images.gobaligo.id/images/2026-07/1785508711141-sira_index.jpg",
     "category": [
-      "美食景點活動"
+      "美食景點活動",
+      "購物指南"
     ],
     "tags": [
       "Sira Village Grand Outlet Bali",
@@ -9292,7 +11042,7 @@
     "title": "AYANA Resort Bali｜一次看懂阿雅娜完整攻略：4 個區域比較、16個必知亮點、Rock Bar 日落預約 2026 - Go Bali Go",
     "url": "/blog/ayana-resort-bali-guide/",
     "description": "峇里島最知名度假村！AYANA Resort Bali 阿雅娜擁有 Segara、RIMBA、Villas、Rock Bar等。完整比較各區優缺點，教你預約世界最美 Rock Bar 岩石🍷吧，金巴蘭度假不踩雷、玩得盡興！",
-    "heroImage": "https://images.gobaligo.id/vocus/vocus_291e383b3042a6188cafc720cc574d50.png",
+    "heroImage": "https://images.gobaligo.id/images/2026-10/1793375461545-15438.jpg",
     "category": [
       "住宿推薦"
     ],
@@ -9380,10 +11130,10 @@
   },
   {
     "id": "uluwatu-bali-villas-resorts-guide",
-    "title": "烏魯瓦圖住宿推薦 2026｜15 間無敵海景 Villa 與渡假村完整攻略 - Go Bali Go",
+    "title": "烏魯瓦圖住宿推薦 2026｜10+ 無敵海景 Villa 與渡假村完整攻略",
     "url": "/blog/uluwatu-bali-villas-resorts-guide/",
-    "description": "計畫去峇里島烏魯瓦圖（Uluwatu）？精選 15 間懸崖海景 Villa 與頂奢度假村，涵蓋 Bvlgari、Alila、Le Cliff、Radisson Blu、Jumeirah 等 各價位推薦，讓你一次搞定烏魯瓦圖住宿選擇，不踩雷！",
-    "heroImage": "https://images.gobaligo.id/vocus/vocus_066cc3116059f1ef4abd123f1f4a3d25.jpg",
+    "description": "計畫去峇里島烏魯瓦圖（Uluwatu）？精選 10+ 懸崖海景 Villa 與頂奢度假村，涵蓋 Bvlgari、Alila、Le Cliff、Radisson Blu、Jumeirah 等 各價位推薦，讓你一次搞定烏魯瓦圖住宿選擇，不踩雷！",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1795152587076-15732.jpg",
     "category": [
       "住宿推薦"
     ],
@@ -9983,7 +11733,7 @@
     "title": "【2026 峇里島水上活動指南】15 種必玩體驗：從初階衝浪、沉船潛水到激流泛舟",
     "url": "/blog/2026-bali-water-activities/",
     "description": "計畫去峇里島玩水？本篇詳細整理 15 種必玩水上活動，包含衝浪教學、藍夢島浮潛、圖蘭奔沉船潛水與阿勇河泛舟。無論你是尋求刺激的冒險家，還是帶小孩的親子家庭，這份完整指南助你找到最適合的峇里島玩水行程！",
-    "heroImage": "https://images.gobaligo.id/vocus/vocus_879f4fdb8dbb83fac3a613828dec0a3f.png",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794882513561-15676.jpg",
     "category": [
       "峇里島分區攻略",
       "美食景點活動"
@@ -10263,7 +12013,7 @@
       "峇里島包車評價實測"
     ],
     "pubDate": "2026-01-01",
-    "snippet": "本頁是什麼：峇里島包車司機推薦名單的第二頁，收錄20位司機、258 則團友在臉書社團自己發文的搭乘分享。每位司機底下那排數字都是原始貼文連結，可以自己點開查證。 包車行情約 Rp 600,000–800,000／10 小時／五人座（算車不算人頭，烏布以南），2026 年 7 月 1 日起另加油費補貼（半天 Rp 50,000、整天 Rp 100,000）。跨區加價、超時費算法與預約流程，都整理在第一頁。 聯繫司機時請一次講清楚：日期、天數、人數與行李、上下車地點、想去哪些景點，並問清楚含跨區加價的總金額。⚠️ Line 跨區沒辦法用 ID 加好友，要掃 QR Code。 👉 第一頁還有另外 "
+    "snippet": "本頁是什麼：峇里島包車司機推薦名單的第二頁，收錄20+位司機、258 則團友在臉書社團自己發文的搭乘分享。每位司機底下那排數字都是原始貼文連結，可以自己點開查證。 包車行情約 Rp 600,000–800,000／10 小時／五人座（算車不算人頭，烏布以南），2026 年 7 月 1 日起另加油費補貼（半天 Rp 50,000、整天 Rp 100,000）。跨區加價、超時費算法與預約流程，都整理在第一頁。 聯繫司機時請一次講清楚：日期、天數、人數與行李、上下車地點、想去哪些景點，並問清楚含跨區加價的總金額。⚠️ Line 跨區沒辦法用 ID 加好友，要掃 QR Code。 👉 第一頁還有另外"
   },
   {
     "id": "bali-child-visa-guide",
@@ -10616,7 +12366,7 @@
       "Riding a scooter in Bali safety tips"
     ],
     "pubDate": "2025-11-06",
-    "snippet": "先講結論：沒有機車駕駛經驗、只是短期度假的旅客不建議租機車；有經驗且有信心的騎士則可以一試。租金依車款約 Rp 70,000–200,000／天，出發前務必準備好國際駕照（IDP），並留意警察路邊攔檢與事故理賠陷阱，詳細清單如下。 在峇里島，摩托車是當地人常見的交通工具，尤其是在烏布等地，當地人常常騎著摩托車穿梭於田野間。許多觀光客看見後，也可能會心動覺得摩托車既經濟又方便，可以自由探索峇里島。 峇里島的機車騎行是否安全？ 簡短回答：取決於情況。若你從未駕駛過機車，並且只是短期假期，我們並不推薦嘗試；但若你是有經驗的駕駛者，且信心十足，不妨試一試！ 在峇里島騎機車有種別具一格的享受，穿行在稻田"
+    "snippet": "先講結論：沒有機車駕駛經驗、只是短期度假的旅客不建議租機車；有經驗且有信心的騎士則可以一試。租金依車款約 Rp 70,000–200,000／天，出發前務必準備好國際駕照（IDP），並留意警察路邊攔檢與事故理賠陷阱，詳細清單如下。 在峇里島，摩托車是當地人常見的交通工具，尤其是在烏布等地，當地人常常騎著摩托車穿梭於田野間。許多觀光客看見後，也可能會心動覺得摩托車既經濟又方便，可以自由探索峇里島。 https://youtu.be/lIV-T2jYhVk?si=t18tOh6N5g0OhLsk 峇里島的機車騎行是否安全？ 簡短回答：取決於情況。若你從未駕駛過機車，並且只是短期假期，我們並不推薦嘗"
   },
   {
     "id": "zone-out-bali-vr-adventure",
@@ -11272,7 +13022,7 @@
     "title": "【2026 峇里島景點】別再搜必去清單！解鎖你的專屬行程公式與隱藏版祕境",
     "url": "/blog/bali-hidden-gems-travel-formula/",
     "description": "峇里島真的有「必去」景點嗎？其實最完美的旅行是沒有必去清單！本篇打破旅遊迷思，教你如何根據個人喜好（如：叢林冒險、海灘放鬆、文化體驗）打造專屬行程。加碼分享在地人才知道的私房景點，拒絕大眾打卡，玩出不一樣的峇里島！",
-    "heroImage": "https://images.gobaligo.id/vocus/vocus_4c28d02843bee1e1ce0445f4d73c4936.jpg",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794807653881-15670.jpg",
     "category": [
       "旅遊專題",
       "新手指南"
@@ -12780,7 +14530,12 @@
     "category": [
       "峇里島分區攻略"
     ],
-    "tags": [],
+    "tags": [
+      "Komodo guide",
+      "科摩多攻略",
+      "科莫多攻略",
+      "Labuan bajo"
+    ],
     "pubDate": "2025-05-04",
     "snippet": "前言：為什麼Labuan Bajo值得你專程造訪？ 先講結論：Labuan Bajo 從峇里島登巴薩機場搭國內線約 1 小時 15 分鐘（每日 6-8 班），也有吉隆坡、新加坡的國際直飛新航線。抵達後可安排 3 天 2 夜船宿（Liveaboard）行程看科摩多龍、粉紅沙灘與帕達爾山健行，是《國家地理》評選 2025 最值得造訪的目的地之一，適合想避開峇里島過度開發、追求原始秘境的旅人。 當峇里島逐漸成為過度開發的觀光勝地，精明的旅行者開始尋找印尼群島中更原始純淨的秘境。Labuan Bajo（拉布安巴佐/或譯作「納閩巴霍」）這個曾經默默無聞的漁村，如今正以驚人速度蛻變為印尼最令人興奮的旅遊目"
   },
@@ -16049,7 +17804,7 @@
     "title": "【不塞車的峇里島自由行攻略】如何避開峇里島的混亂交通，享有悠閒的假期？",
     "url": "/blog/bali-traffic-free-travel-tips/",
     "description": "峇里島是全球知名的旅遊勝地，每年吸引無數遊客前來。然而，隨著旅遊業的發展，交通問題也隨之而來。尤其是在熱門地區，交通擁堵已成為遊客們的一大困擾。這一篇峇里島攻略將介紹自由行如何避開峇里島的交通混亂，選擇最佳的度假地點，讓您的假期更加悠閒愉快。",
-    "heroImage": "https://images.gobaligo.id/vocus/vocus_7ee47637f0a65d3bbded87ebe0c9621c.png",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794453335945-15612.jpg",
     "category": [
       "峇里島分區攻略",
       "旅遊專題"
@@ -16892,7 +18647,7 @@
     "title": "努沙杜瓦住宿推薦 2026｜16 間 Nusa Dua 五星渡假村完整攻略 - Go Bali Go",
     "url": "/blog/nusa-dua-resorts-guide/",
     "description": "峇里島最頂級的五星飯店集中地！Nusa Dua 努沙杜瓦精選 16 間奢華度假村，涵蓋 Apurva Kempinski、Grand Hyatt、Conrad 等國際品牌，帶你選對努沙杜瓦的完美住宿。",
-    "heroImage": "https://images.gobaligo.id/vocus/vocus_f38352e72943b9cdf16ee7eeccc16a12.jpg",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1795854276410-15948.jpg",
     "category": [
       "住宿推薦"
     ],
@@ -17181,22 +18936,25 @@
   },
   {
     "id": "mookiland-park-bali-family",
-    "title": "峇里島最大的兒童遊戲園：Mookiland Park Bali 峇里島親子遊樂天堂",
+    "title": "Mookiland Park｜峇里島親子遊樂園，全新水上遊樂區 Water Zone 完整介紹",
     "url": "/blog/mookiland-park-bali-family/",
-    "description": "Mookiland Park 為峇里島親子提供了一個安全、舒適且充滿趣味的環境",
-    "heroImage": "https://images.gobaligo.id/vocus/vocus_09c749583a2a6ad84442825909d18a58.jpg",
+    "description": "Mookiland Park 位於峇里島 Kerobokan，是峇里島最大的兒童遊樂場之一。2026 年新增 Water Zone 水上遊樂區，依年齡分三種玩法，一張門票全包。",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1795525386629-15839.jpg",
     "category": [
       "家庭親子"
     ],
     "tags": [
-      "峇里島",
-      "峇里島親子",
-      "峇里島帶小孩",
-      "水明漾",
-      "峇里島親子遊"
+      "Mookiland Park",
+      "峇里島親子景點",
+      "峇里島兒童樂園",
+      "峇里島水上樂園",
+      "Mookiland Park Water Zone",
+      "Kerobokan 親子",
+      "峇里島親子遊",
+      "峇里島雨天備案"
     ],
     "pubDate": "2024-07-18",
-    "snippet": "先講結論：Mookiland Park 位於水明漾旁的 Kerobokan，佔地 5,000 平方公尺，設有 2-4 歲幼兒專區與攀岩/障礙賽道等活躍區、500 平方公尺半遮蓋區（雨天/大熱天也能玩），充氣設施符合歐洲 EN14960 安全標準，也提供生日派對場地租借，適合帶小孩安排一整天的親子放鬆行程。 在繁忙的工作生活中，家長們經常難以顧及孩子的娛樂需求。無論是遊覽各大景點、遊樂場，還是聘請保姆，這些選擇常常無法滿足孩子們渴望探索和玩樂的心。Mookiland Park 位於峇里島的 Kerobokan，為孩子們提供了一個安全、舒適且充滿趣味的環境，讓家長們可以在公園或餐廳內放鬆。這個家庭"
+    "snippet": "在繁忙的工作生活中，家長們經常難以顧及孩子的娛樂需求。無論是遊覽各大景點、遊樂場，還是聘請保姆，這些選擇常常無法滿足孩子們渴望探索和玩樂的心。 Mookiland Park 位於峇里島的 Kerobokan，為孩子們提供了一個安全、舒適且充滿趣味的環境，讓家長們可以在公園或餐廳內放鬆。這個家庭公園設計精巧，活動和設施豐富，孩子可以玩上一整天。2026 年又新增了水上遊樂區，玩法更完整。 什麼是 Mookiland Park？ Mookiland Park 是一個專為家庭設計的遊樂場，佔地 5,000 平方公尺。2023 年在峇里島開幕，品牌前身是 2016 年起在雅加達經營的室內遊樂場。他們曾"
   },
   {
     "id": "bali-canang-sari-explained",
@@ -17930,7 +19688,7 @@
     "title": "峇里島18家 kids club 親子度假村｜庫塔、水明漾、長谷、金巴蘭、烏魯瓦圖、烏布適合家庭度假的最佳選擇",
     "url": "/blog/bali-family-resorts-kids-club/",
     "description": "峇里島親子度假住宿推薦，讓您和家人度過難忘的假期。在這裡，您可以盡情沉浸在湛藍海水中或者泳池中嬉戲。兒童俱樂部提供專業管家團隊，為小朋友安排專屬活動，讓您放心享受假期。還有各種家庭活動和主題日，讓每位家庭成員都能找到喜愛的娛樂方式。",
-    "heroImage": "https://images.gobaligo.id/vocus/vocus_01d41c15bdf5138beb0b256db4eba4ae.jpg",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794748153400-15656.jpg",
     "category": [
       "住宿推薦",
       "家庭親子"
@@ -17962,7 +19720,7 @@
       "Best Bali villas for families"
     ],
     "pubDate": "2024-05-14",
-    "snippet": "先講結論：本文精選峇里島 18 家附兒童俱樂部（Kids Club）的親子度假村，分佈於庫塔、水明漾、長谷、金巴蘭、烏魯瓦圖、烏布六大區域，附專業管家團隊安排孩童專屬活動，讓家長也能安心放鬆，適合按住宿區域偏好挑選最適合的親子飯店。 峇里島對於家庭旅行者來說，有美麗的自然風光、豪華設施和專為家庭打造的活動，讓您和家人度過難忘的假期。在這裡，您可以盡情沉浸在湛藍海水中或者泳池中嬉戲。兒童俱樂部提供專業管家團隊，為小朋友安排專屬活動，讓您放心享受假期。還有各種家庭活動和主題日，讓每位家庭成員都能找到喜愛的娛樂方式。 然而對於父母來說，計劃與孩子一起度假有時可能是一個壓力山大的經歷和掙扎，因為要找到"
+    "snippet": "本文精選峇里島 18 家附兒童俱樂部（Kids Club）的親子度假村，分佈於庫塔、水明漾、長谷、金巴蘭、烏魯瓦圖、烏布六大區域，附專業安排孩童專屬活動，讓家長也能安心放鬆，適合按住宿區域偏好挑選最適合的親子飯店。 峇里島對於家庭旅行者來說，有美麗的自然風光、豪華設施和專為家庭打造的活動，讓您和家人度過難忘的假期。在這裡，您可以盡情沉浸在湛藍海水中或者泳池中嬉戲。兒童俱樂部提供專業管家團隊，為小朋友安排專屬活動，讓您放心享受假期。還有各種家庭活動和主題日，讓每位家庭成員都能找到喜愛的娛樂方式。 然而對於父母來說，計劃與孩子一起度假有時可能是一個壓力山大的經歷和掙扎，因為要找到度假村裡有適合孩子"
   },
   {
     "id": "bali-credit-card-travel-tips",
@@ -18243,7 +20001,7 @@
     "title": "峇里島團體自由行旅遊：包棟villa 三房/四房/五房/六房以上的家庭別墅住宿推薦",
     "url": "/blog/bali-group-villa-stay/",
     "description": "近年來，峇里島也成為家庭旅遊的熱門目的地，越來越多家庭選擇到峇里島度假。要如何包棟選擇三房以上的家庭villa住宿呢？",
-    "heroImage": "https://images.gobaligo.id/vocus/vocus_72df3918142bccfea8b19414e6ee33a4.jpg",
+    "heroImage": "https://images.gobaligo.id/images/2026-12/1796088321890-15965.jpg",
     "category": [
       "住宿推薦",
       "家庭親子"
@@ -18469,13 +20227,13 @@
     "title": "【峇里島親子遊攻略】帶小朋友去巴里島家庭旅遊的20個注意要點",
     "url": "/blog/bali-family-travel-tips/",
     "description": "峇里島是許多人喜愛的度假勝地，也是親子旅遊的熱門目的地。這裡有豐富的自然景觀、多元的文化體驗和好玩的水上活動，非常適合帶小朋友一起出遊。以下整理了20個峇里島親子遊的注意要點，包含行前準備、行程安排、旅遊安全等方面，提供給爸爸媽媽們參考：",
-    "heroImage": "https://images.gobaligo.id/vocus/vocus_f146b1deb032a6c0101748710105a9e9.jpg",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794613001429-15638.jpg",
     "category": [
       "家庭親子"
     ],
     "tags": [],
     "pubDate": "2024-04-15",
-    "snippet": "峇里島是許多人喜愛的度假勝地，也是親子旅遊的熱門目的地。這裡有豐富的自然景觀、多元的文化體驗和好玩的水上活動，非常適合帶小朋友一起出遊。 以下整理了20個峇里島親子遊的注意要點，包含行前準備、行程安排、旅遊安全等方面，提供給爸爸媽媽們參考： 行前準備 簽證/電子申報單/繳交觀光稅: 目前入境印尼需要簽證喔! 台灣旅客前往印尼可辦理電子簽證或落地簽，停留時間最長30天，費用為印尼盾500,000, 約美金31.25, 新台幣1,000 元。 而每個人都必須填寫/繳交的電子申報單/觀光稅, 請參閱底下連結: 延伸閱讀: 印尼/峇里島入境流程 - 下飛機/過海關/到領行李的流程 事先辦理電子簽證的好"
+    "snippet": "峇里島是許多人喜愛的度假勝地，也是親子旅遊的熱門目的地。這裡有豐富的自然景觀、多元的文化體驗和好玩的水上活動，非常適合帶小朋友一起出遊。 以下整理了20個峇里島親子遊的注意要點，包含行前準備、行程安排、旅遊安全等方面，提供給爸爸媽媽們參考： 行前準備 簽證/電子申報單/繳交觀光稅: 目前入境印尼需要簽證喔! 台灣旅客前往印尼可辦理電子簽證或落地簽，停留時間最長30天，費用為印尼盾500,000。 而每個人都必須填寫/繳交的電子申報單/觀光稅, 請參閱底下連結: 延伸閱讀: 印尼/峇里島入境流程 - 下飛機/過海關/到領行李的流程 事先辦理電子簽證的好處是下飛機後完全免排隊, 還可以使用自動通關"
   },
   {
     "id": "bali-mangosteen-season",
@@ -18595,7 +20353,7 @@
       "Emana Bambooscape Ubud"
     ],
     "pubDate": "2024-04-04",
-    "snippet": "先講結論：烏布竹屋/樹屋別墅首選是 Ulaman Eco Luxury Resort（全峇里島最頂級竹子度假村，5 星級，100% 可再生竹材建造、太陽能發電，位於 Kaba Kaba 鄉村，距海神廟 7 公里、距長谷車程約 30 分鐘），本文精選 9 家類似特色住宿供比較參考。 烏布作為峇里島最受歡迎的藝術文化重鎮,除了傳統的藝品、舞蹈表演等,最近幾年興起了一股新的旅遊熱潮 - 樹屋/竹屋別墅。這些利用當地富饒的竹子資源打造的villa,將大自然的原始質樸之美與現代設計藝術巧妙融合,為旅人帶來與眾不同的居住體驗。讓我們一同來欣賞這10+烏布最獨特的樹屋/竹子villa! <!-- shuff"
+    "snippet": "先講結論：烏布竹屋/樹屋別墅首選是 Ulaman Eco Luxury Resort（全峇里島最頂級竹子度假村，5 星級，100% 可再生竹材建造、太陽能發電，位於 Kaba Kaba 鄉村，距海神廟 7 公里、距長谷車程約 30 分鐘），本文精選 10+ 家類似特色住宿供比較參考。 烏布作為峇里島最受歡迎的藝術文化重鎮,除了傳統的藝品、舞蹈表演等,最近幾年興起了一股新的旅遊熱潮 - 樹屋/竹屋別墅。這些利用當地富饒的竹子資源打造的villa,將大自然的原始質樸之美與現代設計藝術巧妙融合,為旅人帶來與眾不同的居住體驗。讓我們一同來欣賞這10+烏布最獨特的樹屋/竹子villa! <!-- shu"
   },
   {
     "id": "bali-bamboo-villa-experience",
@@ -19260,7 +21018,7 @@
   },
   {
     "id": "nusa-penida-hotels-guide",
-    "title": "【Nusa Penida攻略五】佩尼達島的住宿推薦: 14間從奢華到平價的 Nusa Penida 好評住宿",
+    "title": "【Nusa Penida攻略五】佩尼達島的住宿推薦: 15間從奢華到平價的 Nusa Penida 好評住宿",
     "url": "/blog/nusa-penida-hotels-guide/",
     "description": "佩尼達島 Nusa Penida 的住宿指南",
     "heroImage": "https://images.gobaligo.id/images/2026-08/1786156063935-nusapenida_.jpg",
@@ -19466,10 +21224,10 @@
   },
   {
     "id": "bali-atv-adventure-guide",
-    "title": "峇里島 ATV 四輪越野車探險：感受熱帶天堂的刺激與自由（提醒事項+FAQ+業者推薦）",
+    "title": "峇里島 ATV 攻略：四輪越野車探險  感受熱帶天堂的刺激與自由（提醒事項+FAQ+業者推薦）",
     "url": "/blog/bali-atv-adventure-guide/",
     "description": "探索峇里島最刺激的活動：ATV四輪越野車探險。從輕鬆到刺激，適合各種技能水平。即使在雨季，更多樂趣等你發現。記得找合格業者以確保安全喔！",
-    "heroImage": "https://images.gobaligo.id/vocus/vocus_039bb6ec789bf69b006e73bb591203f8.jpg",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1795065572534-15720.jpg",
     "category": [
       "美食景點活動"
     ],
@@ -19807,10 +21565,10 @@
   },
   {
     "id": "2026-bali-indoor-activities",
-    "title": "【2026 峇里島下雨/躲太陽行程備案】下雨躲太陽必看！60 個超強室內行程：從新開幕購物中心、五星級下午茶到頂級手作體驗",
+    "title": "【2026 峇里島下雨/躲太陽行程備案】下雨躲太陽必看！60 +個超強室內行程：從新開幕購物中心、五星級下午茶到頂級手作體驗",
     "url": "/blog/2026-bali-indoor-activities/",
-    "description": "計畫去峇里島卻遇上雨季？或是想找地方躲避烈日酷暑？深度整理 60 個全島最強室內行程備案：包含 2026 全新開幕的 Icon Bali 購物中心、適合家庭的室內遊樂場、各區頂級 SPA 與五星級飯店下午茶推薦。本篇涵蓋烏布、蒼古、沙努爾與努沙杜瓦，教您如何不讓天氣影響度假心情，把室內行程玩得比戶外更精彩！",
-    "heroImage": "https://images.gobaligo.id/images/2026-08/1786792191505-planb.jpg",
+    "description": "計畫去峇里島卻遇上雨季？或是想找地方躲避烈日酷暑？深度整理 60 +個全島最強室內行程備案：包含 2026 全新開幕的 Icon Bali 購物中心、適合家庭的室內遊樂場、各區頂級 SPA 與五星級飯店下午茶推薦。本篇涵蓋烏布、蒼古、沙努爾、努沙杜瓦，教您如何不讓天氣影響度假心情，把室內行程玩得比戶外更精彩！",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1795013099037-15701.jpg",
     "category": [
       "峇里島分區攻略",
       "新手指南"
@@ -19972,7 +21730,7 @@
     "title": "【2026 峇里島自由行】7 步驟輕鬆規劃完美旅程：機票、簽證、區域選擇與包車全攻略",
     "url": "/blog/2026-bali-trip-planning-guide/",
     "description": "第一次去峇里島？這份 7 步驟規劃攻略讓您從新手變專家！從挑選最佳旅遊季節、辦理電子簽證 (eVisa)、選擇適合自己的住宿區域，到預約神隊友包車司機。本篇整理 2026 最新入關流程、換錢避坑指南與必去景點排法。帶您用最科學、最輕鬆的方式，打造專屬您的夢幻海島假期。",
-    "heroImage": "",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1795093500377-15722.jpg",
     "category": [
       "旅遊專題",
       "遊記分享",
@@ -20160,10 +21918,10 @@
   },
   {
     "id": "nusa-penida-snorkeling-guide",
-    "title": "努沙佩尼達島 (Nusa Penida) 如何參加浮潛？一日遊船票預約、潛點分布與新手必讀指南",
+    "title": "努沙佩尼達島 (Nusa Penida) 如浮潛與水上活動攻略",
     "url": "/blog/nusa-penida-snorkeling-guide/",
     "description": "計畫去佩尼達島浮潛卻不知從何下手？整理最完整的浮潛參加方式：包含從沙努爾碼頭出發的船票預約、套裝行程挑選與在地專業潛店推薦。詳解四個必去潛點的難易度與特色，提供防曬防暈船撇步與攝影技巧建議。由在地專家帶路，讓您的 峇里島 跳島之旅既輕鬆又充實。",
-    "heroImage": "https://images.gobaligo.id/vocus/vocus_d4e931135ea55fd309372f2872e96160.jpg",
+    "heroImage": "https://images.gobaligo.id/images/2026-11/1794980360107-15692.jpg",
     "category": [
       "峇里島分區攻略"
     ],
@@ -20180,7 +21938,7 @@
       "Manta Ray snorkeling Bali guide"
     ],
     "pubDate": "2023-11-02",
-    "snippet": "先講結論：峇里島本島適合浮潛的地點（Blue Lagoon、Amed、Tulamben）多在東部偏遠地區，車程需 2-3 小時；若想更快抵達優質浮潛點，建議先到 Sanur 住 1-2 晚，再搭約 30 分鐘快艇前往努沙佩尼達島，島上共有四大知名潛點可安排浮潛或水肺潛水行程。 這是我們介紹Nusa Penida（中文翻譯：努沙佩尼達島、佩尼達島）這個神奇的島嶼的第三集，我們來跟大家介紹一下在這裡的四個知名潛點，不管是浮潛還是帶著水肺潛水都可以找到許多樂趣的地點。 ➡️更多峇里島超值優惠請點我⬅️ 針對佩尼達島我們共有五集介紹，一起來更深入認識這個海島天堂！其他四集這裡有傳送門： 1. 【峇里島"
+    "snippet": "先講結論：峇里島本島適合浮潛的地點（Blue Lagoon、Amed、Tulamben）多在東部偏遠地區，車程需 2-3 小時；若想更快抵達優質浮潛點，建議先到 Sanur 住 1-2 晚，再搭約 30 分鐘快艇前往努沙佩尼達島，島上共有四大知名潛點可安排浮潛或水肺潛水行程。 這是我們介紹Nusa Penida（中文翻譯：努沙佩尼達島、佩尼達島）這個神奇的島嶼的第三集，我們來跟大家介紹一下在這裡的四個知名潛點，不管是浮潛還是帶著水肺潛水都可以找到許多樂趣的地點。 針對佩尼達島我們共有五集介紹，一起來更深入認識這個海島天堂！其他四集這裡有傳送門： 1. 【峇里島 - Nusa Penida 佩尼"
   },
   {
     "id": "ubud-campuhan-ridge-walk",
@@ -20233,7 +21991,7 @@
       "遠端工作"
     ],
     "pubDate": "2023-09-05",
-    "snippet": "先講結論：印尼沒有真正的數位遊牧簽證。目前可行的選項是：短期用觀光簽（VoA/e-VOA，30 天可延一次）為海外雇主遠端工作（不得受僱於印尼公司）；長期則只有門檻極高的「第二個家園」簽證（需 20 億印尼盾、約台幣 400 萬的凍結存款）或投資 250 萬美元起的「黃金簽證」。數位遊牧最愛的落腳區域依序是 Canggu、Ubud、Seminyak、Sanur，共享辦公空間選擇多。 峇里島，這個擁有美麗海灘、濃厚文化和寧靜氛圍的熱門旅遊勝地，吸引著無數的遊客。然而，隨著遠程工作的興起，越來越多人希望能夠在這片天堂般的地方同時度假和工作。幸運的是，峇里島提供了一些選項，讓您可以在此度過美好時光，"
+    "snippet": "先講結論：印尼現在有一張接近數位遊牧簽證的選擇，就是 E33G 遠端工作者簽證，最長可停留一年。不過門檻偏高，不是每個遠端工作者都符合。不符合的人，短期可用觀光簽證，長期則看第二居所簽證或黃金簽證。 峇里島，這個擁有美麗海灘、濃厚文化和寧靜氛圍的熱門旅遊勝地，吸引著無數的遊客。然而，隨著遠程工作的興起，越來越多人希望能夠在這片天堂般的地方同時度假和工作。幸運的是，峇里島提供了一些選項，讓您可以在此度過美好時光，同時保持工作效率。 確認簽證和法律要求 如果您計劃在峇里島工作，您需要確保您的簽證和法律要求是合法的。印尼有不同種類的簽證，如果您計劃在峇里島工作，最好獲得合適的簽證。您還應該了解印尼有"
   },
   {
     "id": "penglipuran-village-bali-experience",
