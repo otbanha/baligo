@@ -1,7 +1,7 @@
 ---
-title: 巴厘岛团体自由行旅游：包栋villa 三房/四房/五房/六房以上的家庭别墅住宿推荐
+title: 巴厘岛团体自由行旅游：包栋别墅 三房/四房/五房/六房以上的家庭别墅住宿推荐
 slug: bali-group-villa-stay
-description: 近年来，巴厘岛也成为家庭旅游的热门目的地，越来越多家庭选择到巴厘岛度假。要如何包栋选择三房以上的家庭villa住宿呢？
+description: 近年来，巴厘岛也成为家庭旅游的热门目的地，越来越多家庭选择到巴厘岛度假。要如何包栋选择三房以上的家庭别墅住宿呢？
 pubDate: 2024-04-30T00:00:00.000Z
 pubHour: null
 category:
@@ -32,20 +32,20 @@ tags:
   - 金巴兰海景包栋别墅
   - 峇里岛适合求婚/办婚礼的 Villa
   - 巴厘岛高性价比团体住宿
-heroImage: 'https://images.gobaligo.id/vocus/vocus_72df3918142bccfea8b19414e6ee33a4.jpg'
+heroImage: 'https://images.gobaligo.id/images/2026-12/1796088321890-15965.jpg'
 imageAlt: ''
-contentUpdatedAt: '2026-11-09T17:38:27+08:00'
+contentUpdatedAt: '2026-12-01T11:12:31+08:00'
 originalUrl: 'https://vocus.cc/article/662e156bfd8978000130c73c'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-11-09T00:00:00.000Z
+updatedDate: 2026-12-01T00:00:00.000Z
 update: 2026/05/24
 lang: zh-cn
-_srcHash: fdf08146205e8d7d586092d993f81531
+_srcHash: f2ca6a6d2083d7e8ea417feed013e0a1
 ---
 
 Update: 2026/08/09
-**先讲结论**：6 人以上团体/大家庭旅游，选**包栋三房以上的私人泳池 Villa** 比订多间饭店房划算又方便——空间宽敞让孩子有地方玩、大人有隐私，水明漾、坎古、金巴兰、乌鲁瓦图都有 4-6 房以上的包栋选择，详细各区推荐如下。
+**先讲结论**：6 人以上团体/大家庭旅游，选**包栋三房以上的私人泳池别墅**比订多间酒店房划算又方便——空间宽敞让孩子有地方玩、大人有隐私，水明漾、坎古、金巴兰、乌鲁瓦图都有 4-6 房以上的包栋选择，详细各区推荐如下。
 
 巴厘岛是著名的度假胜地，以其美丽的海滩、热情好客的人民和丰富的文化而闻名。近年来，巴厘岛也成为家庭旅游的热门目的地，越来越多家庭选择到巴厘岛度假。
 
@@ -64,7 +64,7 @@ Update: 2026/08/09
 
 - **家庭人数**：选择合适大小的别墅，以容纳您的整个家庭。
 - **位置**：选择靠近您感兴趣的景点和活动的别墅。
-- **设施**：选择配备您需要的设施的别墅，例如厨房、洗衣机和游泳池。
+- **设施**：选择配备您所需设施的别墅，例如厨房、洗衣机和游泳池。
 - **预算**：选择符合您预算的别墅。
 
 ### **巴厘岛家庭别墅推荐**
@@ -93,9 +93,9 @@ Update: 2026/08/09
 
 ![S18 Villas：CP值超高的家庭別墅（最多6人）](https://images.gobaligo.id/images/2026-03/1774534535449-137873126.jpeg)
 
-位于热闹的库塔区，步行 30 分钟即可抵达市中心，距离库塔海滩约 1.5 公里。别墅采用现代化设计，空间宽敞明亮，提供完善的设施，非常适合家庭或团体入住。
+位于热闹的库塔区，步行30分钟即可抵达市中心，距离库塔海滩约1.5公里。别墅采用现代化设计，空间宽敞明亮，提供完善的设施，非常适合家庭或团体入住。
 
-地理位置方便：别墅邻近雷吉安区，距离巴厘岛最大夜场Sky Garden仅15分钟步行路程，周围100米内有三家餐厅。
+地理位置方便：别墅邻近 Legian 区，距离巴厘岛最大夜场Sky Garden仅15分钟步行路程，周围100米内有三家餐厅。
 
 设施齐全：S18 Bali Villas 提供接驳服务前往邻近城镇、每日客房清洁、客房送餐以及租车服务。您还可以额外付费使用机场接驳服务和洗衣房服务。
 
@@ -109,7 +109,7 @@ Update: 2026/08/09
 
 最大的三卧房别墅可容纳最多六人入住，非常适合朋友团体出行。
 
-> ▶[S8 Villas 房价及空房查询](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2163078)
+> [S8 Villas 房价及空房查询](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2163078)
 
 ### **Villa SANKET - KUTA (最多16人)**
 
@@ -131,9 +131,9 @@ Update: 2026/08/09
 
 Villa SANKET - KUTA 是一间位于库塔市中心的宽敞别墅，坐落在Waterbom后方，距离库塔海滩仅需步行12分钟，地理位置十分便利。别墅内共有6间卧室与6间浴室，最多可容纳16人，非常适合大家庭或团体旅游。每间卧室均设有空调，并提供床单、毛巾和每日客房清洁服务。别墅内设有一个设备齐全的厨房，配备微波炉、烤面包机和冰箱，还有一个附有花园景观的阳台和可欣赏泳池景色的露台，让旅客在悠闲的环境中放松身心。此外，住客可享免费Wi-Fi与现场停车服务，并提供机场接送与自行车租赁服务，让旅程更加便捷。
 
-在餐饮方面，Villa SANKET 每天提供丰富的自助式和单点早餐，包括热食、当地特色菜和松饼。温暖季节时，住客还可以使用烧烤设施，并在私人露台上享用户外餐饮。别墅设有户外游泳池与美容服务，让旅客在旅途中也能放松身心。附近有多个著名景点，如Jerman海滩、Discovery购物中心和Waterbom Bali水上乐园，步行即可到达。别墅还提供租车与观光行程服务，方便住客轻松探索巴厘岛的迷人风光。无论是家庭度假、朋友聚会或团体出游，Villa SANKET - KUTA 都是一个结合便利与奢华的理想住宿选择。
+在餐饮方面，Villa SANKET 每日提供丰富的自助式和单点早餐，包括热食、当地特色菜和松饼。温暖季节时，住客还可以使用烧烤设施，并在私人露台上享用户外餐饮。别墅设有户外游泳池与美容服务，让旅客在旅途中也能放松身心。附近有多个著名景点，如Jerman海滩、Discovery购物中心和Waterbom Bali水上乐园，步行即可到达。别墅还提供租车与观光行程服务，方便住客轻松探索巴厘岛的迷人风光。无论是家庭度假、朋友聚会或团体出游，Villa SANKET - KUTA 都是一个结合便利与奢华的理想住宿选择。
 
-> ▶ Villa SANKET - KUTA 房价及空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=28877275) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-129511825/villa-sanket-kuta-6-bedrooms-6-bathrooms-great-location/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/JJ4HvKi9)
+> \*\*Villa SANKET - KUTA 房价及空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=28877275) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-129511825/villa-sanket-kuta-6-bedrooms-6-bathrooms-great-location/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/JJ4HvKi9)
 
 {{block:villa}}
 
@@ -167,9 +167,9 @@ Villa SANKET - KUTA 是一间位于库塔市中心的宽敞别墅，坐落在Wat
 
 卧室设有超大双人床 (附蚊帐)，户外则设有宽敞日光浴露台、躺椅和尺寸适中的泳池。
 
-别墅以传统巴厘岛风格装潢，采用朴实家具、瓷砖地板和高耸的茅草屋顶。然而，如果您偏爱现代主义建筑，这里也提供混凝土结构的二、三或四卧房别墅，最多可容纳八人入住。
+别墅以传统巴厘岛风格装修，采用朴实家具、瓷砖地板和高耸的茅草屋顶。然而，如果您偏爱现代主义建筑，这里也提供混凝土结构的二、三或四卧房别墅，最多可容纳八人入住。
 
-> ▶ Mayaloka Villas 房价及空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=165380) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685521/mayaloka-villas-seminyak/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/htcYoxZf)
+> **Mayaloka Villas 房价及空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=165380) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685521/mayaloka-villas-seminyak/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/htcYoxZf)
 
 ### Amadea Resort & Villas Seminyak 水明漾中心的豪华住宿（最多10人）
 
@@ -189,15 +189,15 @@ Villa SANKET - KUTA 是一间位于库塔市中心的宽敞别墅，坐落在Wat
 
 ![Amadea Resort & Villas Seminyak 水明漾中心的豪華住宿（最多10人）](https://images.gobaligo.id/images/2026-03/1774535366543-497835078.jpeg)
 
-Amadea Resort & Villas Seminyak 是一间位于水明漾心脏地带的奢华度假村，为您提供优雅舒适的住宿体验，非常适合家庭度假。
+Amadea Resort & Villas Seminyak 是一家位于水明漾心脏地带的奢华度假村，为您提供优雅舒适的住宿体验，非常适合家庭度假。
 
-地理位置优越：度假村，步行即可抵达热闹的“饮食街”，周围环绕着众多设计师精品店、高级餐厅、日间spa、海滩酒吧和热闹的夜生活场所。
+地理位置优越：度假村步行即可抵达热闹的“饮食街”，周围环绕着众多设计师精品店、高级餐厅、日间spa、海滩酒吧和热闹的夜生活场所。
 
-设施齐全：Amadea Resort & Villas Seminyak 提供一系列便利设施，让您的入住更加舒适无忧。提供各式宽敞的villa房型,设有私人泳池和花园
+设施齐全：Amadea Resort & Villas Seminyak 提供一系列便利设施，让您的入住更加舒适无忧。提供各式宽敞的别墅房型，设有私人泳池和花园。
 
 客房宽敞舒适：度假村提供一般双人客房、双卧室、四卧室别墅，可满足不同家庭的需求。客房均配备现代化设施。别墅更加私密奢华，别墅空间宽敞，配备私人泳池、花园、厨房等设施，让您享受更加私密和奢华的度假体验。
 
-> ▶ Amadea Resort & Villas Seminyak 房价及空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=263687) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-981554/amadea-resort-and-villas-seminyak-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/7BTCdKFz)
+> **Amadea Resort & Villas Seminyak 房价及空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=263687) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-981554/amadea-resort-and-villas-seminyak-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/7BTCdKFz)
 
 ### Eden The Residence at The Sea Seminyak 滨海别墅（最多10人）
 
@@ -219,11 +219,11 @@ Amadea Resort & Villas Seminyak 是一间位于水明漾心脏地带的奢华度
 
 ![Eden The Residence at The Sea Seminyak 濱海別墅（最多10人）](https://images.gobaligo.id/images/2026-03/1774535398997-517866359_medium.jpeg)
 
-这是一个位于水明漾的家庭度假胜地，提供46间优雅的别墅，让您和家人享受温暖的家庭时光。这里的每间别墅都配备了日常清洁服务，让您可以放心地享受您的度假时间。别墅的设计是以家庭为主题，提供了充足的空间让您和家人一起度假。您可以在户外泳池中与家人一起游泳、在露台上享受美景，或者在早餐时间一起享用早餐。
+这是一个位于水明漾的家庭度假胜地，提供46间优雅的别墅，让您和家人享受温暖的家庭时光。这里的每间别墅都配备了日常清洁服务，让您可以放心地享受您的度假时间。别墅的设计是以家庭为主题，提供了充足的空间让您和家人一起度假。您可以在户外泳池中与家人一起游泳、在露台上欣赏美景，或者在早餐时间一起享用早餐。
 
-Eden The Residence at The Sea Seminyak的位置非常便捷，靠近水明漾的海滩仅几步之遥，距离Mari Beach Club 120米，走出小巷子之后就有便利店和多家餐厅。您可以随时出发探索海滩的美景和活动。提供的房型有双卧室、三卧室、五卧室villa, 最多可以容纳10个人。
+Eden The Residence at The Sea Seminyak的位置非常便捷，靠近水明漾的海滩仅几步之遥，距离Mari Beach Club 120米，走出小巷子之后就有便利店和多家餐厅。您可以随时出发探索海滩的美景和活动。提供的房型有双卧室、三卧室、五卧室别墅，最多可以容纳10个人。
 
-> ▶ Eden The Residence at The Sea Seminyak 房价及空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=255207) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685551/eden-the-residence-at-the-sea-seminyak/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/ayUO1N1D)
+> **Eden The Residence at The Sea Seminyak 房价及空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=255207) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685551/eden-the-residence-at-the-sea-seminyak/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/ayUO1N1D)
 
 ### Impiana Private Villas Seminyak - 感受奢华与宁静（最多16成人）
 
@@ -253,7 +253,7 @@ Impiana Private Villas Seminyak旁边就是一家大型超市，离热闹的「J
 
 Impiana Private Villas Seminyak提供的房型有单卧室、双卧室、三卧室、六卧室、八卧室villa, 最多可以容纳16个成人，12岁以下小孩不占床免费。
 
-> ▶ Impiana Private Villas Seminyak 房价及空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=186001) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685514/impiana-private-villas-seminyak/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/S9gb0qbO)
+> **Impiana Private Villas Seminyak 房价及空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=186001) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685514/impiana-private-villas-seminyak/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/S9gb0qbO)
 
 ### **KoenoKoeni Villa - 高评价的水明漾别墅度假胜地（最多9人）**
 
@@ -277,9 +277,9 @@ KoenoKoeni 别墅位于巴厘岛水明漾区，环境优美且安静。虽然附
 
 别墅设有数量有限的超豪华独立别墅，室内装潢奢华大气，结合了现代与传统艺术。每间别墅均配有私人泳池和宽敞的花园庭院，提供完美的放松空间。
 
-KoenoKoeni Villa提供一到三房的别墅，别墅内有宽敞的卧室，拥有美丽的高金字塔形天花板，配有几个室外淋浴间，一个令人惊叹的游泳池和一个小但非常丰盛的花园。独立宽敞的用餐/白天区域，面对着游泳池。它既神秘又令人兴奋，又舒适又温馨。（[乔珂美学CiaoCalli提供](https://www.facebook.com/share/r/EV6HGe636Q6vs7Bt/)）
+KoenoKoeni Villa提供一到三房的别墅，别墅内有宽敞的卧室，拥有美丽的高金字塔形天花板，配有几个室外淋浴间，一个令人惊叹的游泳池和一个虽小但非常丰盛的花园。独立宽敞的用餐/白天区域，面对着游泳池。它既神秘又令人兴奋，又舒适又温馨。（[乔珂美学CiaoCalli提供](https://www.facebook.com/share/r/EV6HGe636Q6vs7Bt/)）
 
-> ▶ KoenoKoeni Villa 房价及空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=393972) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685495/koenokoeni-villa-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/adsyeHSw)
+> **KoenoKoeni Villa 房价及空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=393972) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685495/koenokoeni-villa-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/adsyeHSw)
 
 ### C151 Smart Villas at Seminyak：性价比首选（最多8人）
 
@@ -309,7 +309,7 @@ C151 Smart Villas at Seminyak 是一座奢华而现代的度假村，拥有20栋
 
 C151 Smart Villas 提供各种别墅选择，可满足不同家庭的需求。无论您是与小家庭同行还是大家庭出游，他们提供一房别墅、两房别墅、三房别墅，最多可以容纳六大两小，旅客都能找到完美的住宿选择。
 
-> ▶ C151 Smart Villas at Seminyak 房价及空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=97582) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-981761/c151-smart-villas-at-seminyak/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
+> **C151 Smart Villas at Seminyak 房价及空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=97582) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-981761/c151-smart-villas-at-seminyak/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
 
 ### Amarin Seminyak - 体验世界一流的服务 （最多8人）
 
@@ -337,7 +337,7 @@ Amarin Seminyak有三卧室和四卧室的泳池别墅，每个别墅均设有�
 
 Amarin Seminyak 的大门口就可以看到一家 Mini Mart 便利店，距离大型超市 Coco Supermarket 有5分钟路程。附近有很多小餐馆。
 
-> ▶ Amarin Seminyak 房价及空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2802663) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-11152669/amarin-seminyak/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/ioA64iQT)
+> **Amarin Seminyak 房价及空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2802663) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-11152669/amarin-seminyak/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/ioA64iQT)
 
 ### The Dusun Villa 水明漾区五星villa（最多6人）
 
@@ -365,7 +365,7 @@ Amarin Seminyak 的大门口就可以看到一家 Mini Mart 便利店，距离�
 
 Dusun提供设有大型私人游泳池的别墅。Dusun的私人别墅设有设备齐全的小厨房和用餐区。现代化设施包括卫星电视以及带淋浴和浴缸的附属浴室。
 
-> ▶[The Dusun Villa 房价及空房查询](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=64314)
+> [The Dusun Villa 房价及空房查询](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=64314)
 
 ### Nyaman Villas Bali（最多16人）
 
@@ -397,7 +397,7 @@ Dusun提供设有大型私人游泳池的别墅。Dusun的私人别墅设有设�
 
 ⭐ 评价｜整体评价以位置便利、Villa 空间宽敞、私人泳池及适合团体入住受到旅客肯定。如果是多人同行，包栋入住的性价比与隐私感尤其值得考虑。
 
-> ▶ Nyaman Villas Bali 房价及空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=85794963) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-687551/nyaman-villas-seminyak/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D19151155)
+> **Nyaman Villas Bali 房价及空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=85794963) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-687551/nyaman-villas-seminyak/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D19151155)
 
 {{block:smk}}
 
@@ -425,15 +425,15 @@ Dusun提供设有大型私人游泳池的别墅。Dusun的私人别墅设有设�
 
 ![Scallywags Anyar Estate 長谷鬧中取靜的天堂（最多10人）](https://images.gobaligo.id/images/2026-03/1774535679385-260066230.jpeg)
 
-想要在巴厘岛坎古享受难忘的家庭度假吗？Scallywags Anyar Estate 绝对是您的理想选择！
+想要在巴厘岛 Canggu 享受难忘的家庭度假吗？Scallywags Anyar Estate 绝对是您的理想选择！
 
-这座私人别墅群坐落于坎古稻田中，距离 Finn Beach Club 仅10分钟摩托车路程，让您和家人随时都能享受阳光、沙滩和海浪。别墅周围环绕着稻田、河流和热带森林，自然风光优美，是您逃离城市喧嚣、享受宁静田园生活的理想场所。
+这座私人别墅群坐落于 Canggu 稻田中，距离 Finn Beach Club 仅10分钟摩托车路程，让您和家人随时都能享受阳光、沙滩和海浪。别墅周围环绕着稻田、河流和热带森林，自然风光优美，是您逃离城市喧嚣、享受宁静田园生活的理想场所。
 
 Scallywags Anyar Estate 提供2卧房、3卧房和5卧房的别墅，可满足不同家庭的需求。别墅均采用现代化的设计，融合了巴厘岛的传统元素，为您营造出温馨舒适的氛围。
 
 宽敞的起居室和用餐区可让您和家人一起放松休息、享受美食。设备齐全的厨房让您随时都能烹饪美味佳肴。私人泳池让您和家人在炎炎夏日也能畅享清凉。
 
-> ▶ Scallywags Anyar Estate 房价及空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=339877)
+> **Scallywags Anyar Estate 房价及空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=339877)
 
 ### Secana Beachtown - 完美的家庭度假目的地（最多8人）
 
@@ -457,7 +457,7 @@ Scallywags Anyar Estate 提供2卧房、3卧房和5卧房的别墅，可满足�
 
 Secana Beachtown 这个海滩生活住宅是为家庭、情侣和单人旅客设计的，旨在提供难忘的体验。
 
-Secana Beachtown 提供了各种住宿选择，从带有私人泳池的豪华别墅到舒适的房间，每个住宿都是为客人设计的。他们有单卧室、2卧室、3卧室和4卧室的Signature Villa，这个住宅区拥有广泛的设施，满足家庭的需求。这些设施包括公共游泳池、健身中心、spa和餐厅，提供了多种国际菜式。客人也可以享受24小时前台服务、房间服务和洗衣设施。
+Secana Beachtown 提供了各种住宿选择，从带有私人泳池的豪华别墅到舒适的房间，每个住宿都是为客人设计的。他们有单卧室、2卧房、3卧房和4卧房的Signature Villa，这个住宅区拥有广泛的设施，满足家庭的需求。这些设施包括公共游泳池、健身中心、spa和餐厅，提供了多种国际菜式。客人也可以享受24小时前台服务、房间服务和洗衣设施。
 
 Secana Beachtown 离海滩300米，走路到Atlas Beach Fest 600米，周围拥有活泼的夜生活和悠闲的氛围。
 
@@ -465,7 +465,7 @@ Secana Beachtown 离海滩300米，走路到Atlas Beach Fest 600米，周围拥�
 
 Secana Beachtown 在坎古是一个适合家庭度假的理想选择。它的豪华住宿、多样的设施和优秀的位置提供了舒适、放松和探险的完美组合。无论您想放松、探索或与家人共度美好时间，Secana Beachtown 都是一个适合您的下一个家庭度假目的地。
 
-> ▶ Secana Beachtown 房价及空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=42004200) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-110442701/secana-beachtown-resort-villas/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/dGqHl6a2)
+> **Secana Beachtown 房价及空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=42004200) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-110442701/secana-beachtown-resort-villas/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/dGqHl6a2)
 
 ### **Avilla Paradise: 4BR Designer Villa** （最多8人）
 
@@ -487,9 +487,9 @@ Secana Beachtown 在坎古是一个适合家庭度假的理想选择。它的豪
 
 位于坎古Batu Bolong的心脏地带，Avilla Paradise 是一所新建的热带禅风四卧室别墅，提供了完美的家庭度假体验。多种奢华设施，包括能容纳20人的沉浸式沙发、顶层休闲区的舒适沙发、8人的意大利卡拉拉大理石餐桌、厨房配备有完整的厨房器具、客厅有55英寸4K电视机配备Netflix和Disney、7x3米的游泳池。Avilla Paradise拥有4间卧室，每间卧室都有其独特的特点。3间卧室中的43英寸4K电视机、主卧室的浴缸和2间卧室的室内花园。
 
-Avilla Paradise位于Batu Bolong，宁静的小巷里，距离Pantai Batu Bolong Street只有1分钟步行路程，附近有多家餐厅、酒吧和超市。距离Love Anchor 700米、步行到Batu Bolong Beach和Berawa Beach约15～20分钟。
+Avilla Paradise位于Batu Bolong, 宁静的小巷里，距离Pantai Batu Bolong Street 只有1分钟步行路程，附近有多家餐厅、酒吧和超市。距离Love Anchor 700米、步行到Batu Bolong Beach 和Berawa Beach 约15～20分钟。
 
-[> ▶ Eden The Residence at The Sea Seminyak 房价及空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=41581660) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685551/eden-the-residence-at-the-sea-seminyak/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/wlixS970)
+> **Eden The Residence at The Sea Seminyak 房价及空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=41581660) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685551/eden-the-residence-at-the-sea-seminyak/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/wlixS970)
 
 ### The Bija Villas by Nakula（最多18人）
 
@@ -521,9 +521,9 @@ The Bija Villas 提供多样化的设施，以满足客人的各种需求：
 - **娱乐设施**：每间卧室配有50寸智能电视，客厅则配有65寸智能电视。此外，还提供台球桌、桌上游戏和迷你高尔夫等娱乐选项。
 - **餐饮服务**：提供英式或印尼式早餐服务，时间为上午7点至11点。另有专业厨师可应要求在别墅内准备餐点（需额外收费）。
 
-[> ▶ The Bija Villas by Nakula 房价&空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=995749) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-2890949/the-bija-villas/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/V0lQaCtt)
+> **The Bija Villas by Nakula 房价&空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=995749) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-2890949/the-bija-villas/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/V0lQaCtt)
 
-### **Pantai Indah Villa（最多八成人）**
+### Pantai Indah Villa（最多八成人）
 
 ![Pantai Indah Villa（最多八成人）](https://images.gobaligo.id/images/2026-03/1774535850335-4be5311e1e85d498892f1ef10a43d9af.jpeg)
 
@@ -551,9 +551,9 @@ The Bija Villas 提供多样化的设施，以满足客人的各种需求：
 
 步出别墅，周边生活机能与景点应有尽有。漫步至 Echo Beach 看夕阳、在水明漾咖啡馆享受早午餐，或造访当地艺术小店与手作市集，都近在咫尺。别墅提供机场接送、私人管家与每日清洁服务，确保旅程无忧。Pantai Indah Villa 不仅是一处住宿，更是一种巴厘岛式生活的体验——在自然、奢华与自在之间，找到属于你的完美平衡。
 
-> ▶ Pantai Indah Villa 房价&空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=38110816) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-117634923/pantai-indah-villa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/wscvkVL6)
+> **Pantai Indah Villa 房价&空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=38110816) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-117634923/pantai-indah-villa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/wscvkVL6)
 
-### **（最多八成人）**
+### Villa FEH（最多八成人）
 
 ![raw-image](https://images.gobaligo.id/images/2026-10/1791993137756-129.jpg)
 
@@ -583,7 +583,7 @@ The Bija Villas 提供多样化的设施，以满足客人的各种需求：
 
 **评价｜** Villa FEH 在多个住宿平台获得不错的评价，住客普遍喜欢私人泳池、建筑设计和服务品质。不过，过往评论曾提及周末附近派对噪音及部分设备问题，对睡眠品质较敏感的旅客，建议订房前先确认最新状况。
 
-> Villa Feh 空房&房价查询：[Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=71124758) | [Trip](https://www.trip.com/hotels/bali-hotel-detail-110109045/award-winning-3br-villa-25m-pool-villa-feh/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D20233411) | [Booking](https://booking.tpm.li/fM3QU2FM)
+> **Villa Feh 空房&房价查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=71124758) | [Trip](https://www.trip.com/hotels/bali-hotel-detail-110109045/award-winning-3br-villa-25m-pool-villa-feh/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D20233411) | [Booking](https://booking.tpm.li/fM3QU2FM)
 
 {{block:canggu}}
 
@@ -607,13 +607,13 @@ The Bija Villas 提供多样化的设施，以满足客人的各种需求：
 
 ![Kayumanis Sanur Private Villa & Spa - 峇里島東岸的肉桂私人別墅（最多6人）](https://images.gobaligo.id/images/2026-03/1774535895624-63359256.jpeg)
 
-位于迷人的巴厘岛东岸沙努尔小镇，Kayumanis Sanur Private Villa & Spa（沙努尔肉桂私人别墅 & 水疗）提供了一个独家而豪华的家庭度假体验。这个充满现代舒适和无可比拟服务的避风港，坐落在一个绿意盎然的热带花园中，灵感来自传统的村庄布局。该物业仅有11栋别墅和一系列设施，通过树木间蜿蜒的石径相连，从您抵达的那一刻起就营造出一种隐秘和独特感。
+位于迷人的巴厘岛东岸沙努尔小镇，Kayumanis Sanur Private Villa & Spa（沙努尔肉桂私人别墅 & 水疗）提供了一个独家而豪华的家庭度假体验。这个充满现代舒适和无可比拟服务的避风港，坐落在一个绿意盎然的热带花园中，灵感来自传统的村庄布局。该物业仅有11栋别墅和一系列设施，通过树木间蜿蜒的石径相连，从您抵达的那一刻开始就营造出一种隐秘和独特感。
 
 Kayumanis Sanur Private Villa & Spa的位置虽然不在海滩，直线距离到海滩有900米远，但是走路五分钟的路程内有数十家餐厅、咖啡厅，往大马路走300米就有Alfamart便利店，生活机能还算不错。
 
-Kayumanis Sanur Private Villa & Spa 提供单卧室、2 卧房、3 卧房等三种私人别墅选项，最多可容纳六人。
+Kayumanis Sanur Private Villa & Spa 提供单卧室、2卧室、3卧室等三种私人别墅选项，最多可容纳六人。
 
-> ▶ Kayumanis Sanur Private Villa & Spa 房价及空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1569105) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-987923/kayumanis-sanur-private-villa-and-spa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/vn3PzNDk)
+> **Kayumanis Sanur Private Villa & Spa 房价及空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1569105) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-987923/kayumanis-sanur-private-villa-and-spa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/vn3PzNDk)
 
 ### Sanur Residence - 滨海平价住宿（最多12人）
 
@@ -641,11 +641,11 @@ Kayumanis Sanur Private Villa & Spa 提供单卧室、2 卧房、3 卧房等三�
 
 Sanur Residence是一个宽敞、现代化的海滨别墅，位于巴厘岛沙努尔的北部区域。毗邻热门的旅游胜地Sanur，可以俯瞰海洋和稻田，以及邻近的Lembongan和Penida岛。
 
-它由三座别墅组成，房型有三间卧室、和六间卧室的选项。每间别墅有独立的起居/餐厅区域和客用厨房。共用的餐饮/活动室、电视休息室、23米的无边泳池、大花园和休憩凉亭，使Sanur Residence成为朋友团体、大家庭和企业休闲的理想选择。他们也有私人厨师和别墅经理，是举办大型婚礼和特别活动的绝佳场所。
+它由三座别墅组成，房型有三间卧室、和六间卧室的选项。每间别墅有独立的起居/餐厅区域和客用厨房。共用的餐饮/活动室、电视休息室、23米的无边际泳池、大花园和休憩凉亭，使Sanur Residence成为朋友团体、大家庭和企业休闲的理想选择。他们也有私人厨师和别墅经理，是举办大型婚礼和特别活动的绝佳场所。
 
 Sanur Residence距离海滩约100米，可以远眺巴东海峡和远处的Nusa Penida。步行到搭船往巴厘岛离岛的码头（Sanur Harbour）23分钟；GrandLucky超市9分钟车程；Sindhu Night Market 10分钟车程；Icon Bali购物中心11分钟车程。缺点是附近较为僻静，没有什么餐厅、咖啡厅、便利店。但是却有Tripadvisor评分满分的超高性价比。
 
-> ▶ Sanur Residence 房价及空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=479030) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-687540/sanur-residence-an-elite-haven/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/yQHOD87g)
+> **Sanur Residence 房价及空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=479030) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-687540/sanur-residence-an-elite-haven/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/yQHOD87g)
 
 ### Avillion Villa Cinta @ Sanur（最多13人）
 
@@ -673,7 +673,7 @@ Avillion Villa Cinta @ Sanur，是一家结合宁静与奢华的度假别墅，�
 
 Avillion Villa Cinta @ Sanur 以其卓越的服务、整洁的环境和优越的地理位置获得高度评价，整体评分达9.1分。旅客特别赞赏友善的员工、宽敞的别墅和超值的住宿体验。度假村设有咖啡厅和餐厅，供应印尼及国际美食，并提供客房服务，让旅客在房内享受美味餐点。
 
-> ▶ Avillion Villa Cinta @ Sanur 房价及空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=412374) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-687510/xin-ta-ai-wei-li-ang-bie-shu-sha-nu-er/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/fenEVjjw)
+> **Avillion Villa Cinta @ Sanur 房价及空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=412374) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-687510/xin-ta-ai-wei-li-ang-bie-shu-sha-nu-er/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/fenEVjjw)
 
 ### **Villa Seriska Dua Sanur（最多八名成人）**
 
@@ -705,7 +705,7 @@ Avillion Villa Cinta @ Sanur 以其卓越的服务、整洁的环境和优越的
 
 距离巴厘岛国际机场仅约20分钟车程，Villa Seriska Dua Sanur 既便利又隐秘，是追求奢华、放松与在地文化体验旅客的绝佳选择。入住这里，您将真正感受到「回到天堂」的度假氛围。 🌴✨
 
-> ▶ Villa Seriska Dua Sanur 房价 & 空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=336019) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-992139/villa-seriska-dua-sanur-spacious-4br-private-pool-villa-with-private-cook-spa-tour/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/9PjGVppZ)
+> **Villa Seriska Dua Sanur 房价 & 空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=336019) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-992139/villa-seriska-dua-sanur-spacious-4br-private-pool-villa-with-private-cook-spa-tour/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/9PjGVppZ)
 
 {{block:klook}}
 
@@ -741,7 +741,7 @@ Avillion Villa Cinta @ Sanur 以其卓越的服务、整洁的环境和优越的
 
 贴心的服务团队能满足旅客的需求，从餐饮、按摩到活动安排，都能享受无忧假期。入住此别墅，不仅能感受金巴兰的迷人海滩与绝美夕阳，更能拥有专属于自己的奢华度假时光。
 
-> ▶5BR Luxury Jimbaran Villa - Private Pool & Wedding 房价 & 空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2672951) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-114984282/5br-luxury-jimbaran-villa-private-pool-wedding/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
+> **5BR Luxury Jimbaran Villa - Private Pool & Wedding** 房价 & 空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2672951) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-114984282/5br-luxury-jimbaran-villa-private-pool-wedding/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
 
 ### Arpana Luxury Private Pool Villas（最多6人）
 
@@ -763,7 +763,7 @@ Avillion Villa Cinta @ Sanur 以其卓越的服务、整洁的环境和优越的
 
 公共设施同样用心，设有氛围满分的酒吧与供应多元料理的餐厅，夜晚还可能遇上现场演出。Google与Agoda 评分更高达9.5以上，无论是整洁度、服务还是性价比，都获得旅客一致赞赏。🌴✨这里，是你在巴厘岛享受宁静与奢华的秘密基地。
 
-> ▶**Arpana Luxury Private Pool Villas 空房 & 房价查询**[Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=64961377)
+> **Arpana Luxury Private Pool Villas 空房 & 房价查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=64961377)
 
 {{block:親子}}
 
@@ -801,7 +801,7 @@ Villa Cantik Pandawa 提供专属管家服务，确保住宿体验无微不至�
 
 Villa Cantik Pandawa By Fays Hospitality 结合奢华、私密与自然美景，让您在巴厘岛的每一刻都充满难忘回忆。
 
-> ▶ Villa Cantik Pandawa By Fays Hospitality 房价及空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=45670099) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-11298587/villa-cantik-pandawa-an-elite-haven/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/9JlSmzzs)
+> **Villa Cantik Pandawa By Fays Hospitality 房价及空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=45670099) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-11298587/villa-cantik-pandawa-an-elite-haven/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/9JlSmzzs)
 
 ### **Family Nest Villas（最多八成人）**
 
@@ -827,11 +827,11 @@ Villa Cantik Pandawa By Fays Hospitality 结合奢华、私密与自然美景，
 
 想找一处能让爸妈放松、小孩尽情玩乐的住宿？位于乌鲁瓦图的 **Family Nest Villas** 绝对值得收藏！这座专为家庭打造的度假村拥有多栋私人泳池别墅、儿童俱乐部、树屋游戏区、咖啡厅与泳池餐厅，让假期既放松又充满乐趣。
 
-别墅提供一至四卧房选择，儿童房备有玩具并可申请婴儿床；每栋皆配私人泳池、阳台、冰箱与高级寝具，细节贴心。更棒的是，**0至17岁儿童可免费入住**，让亲子旅行更无负担。
+别墅提供一至四卧房选择，孩子房备有玩具并可申请婴儿床；每栋皆配私人泳池、阳台、冰箱与高级寝具，细节贴心。更棒的是，**0至17岁儿童可免费入住**，让亲子旅行更无负担。
 
 地理位置也相当便利，距离乌鲁瓦图与Bingin海滩约10分钟车程，周边聚集许多网红咖啡厅与当地餐厅。园区中央设有大型户外泳池，被热带花园围绕，是孩子玩水与大人放空的完美场所。全区提供免费Wi-Fi与免费停车场，也可预约机场接送。
 
-> ▶ **Family Nest Villa 房价&空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=53920016) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-119713064/family-nest-resort-villas/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/XXH9AY01)
+> **Family Nest Villa 房价&空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=53920016) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-119713064/family-nest-resort-villas/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/XXH9AY01)
 
 ### Villa Puri Balangan
 
@@ -857,17 +857,17 @@ Villa Cantik Pandawa By Fays Hospitality 结合奢华、私密与自然美景，
 
 位置｜Villa Puri Balangan 坐落在 Bukit 半岛的悬崖顶端，居高临下，能看到巴朗岸湾、印度洋与整片库塔海岸线，视野在岛上数一数二。这一带还保有难得的自然感，听到的多是海风与大自然的声音。车程不远就能到 Rock Bar、La Pasion、Like At Home 披萨餐厅，以及 El Kabron、Savaya、Karma Kandara、Ulu Cliffhouse 等海滩俱乐部，白天静、晚上嗨，切换自如。
 
-设施｜整栋采用传统 Joglo 风格建筑，搭配开放式生活空间，气氛优雅又通风。无边泳池面向大海，斜坡热带花园层次丰富，拍照怎么拍都好看，很适合办婚礼、纪念日或各种庆祝活动。别墅配有全职工作人员，入住期间照顾得很周到。
+设施｜整栋采传统 Joglo 风格建筑，搭配开放式生活空间，气氛优雅又通风。无边泳池面向大海，斜坡热带花园层次丰富，拍照怎么拍都好看，很适合办婚礼、纪念日或各种庆祝活动。别墅配有全职工作人员，入住期间照顾得很周到。
 
 客房｜别墅为 4 间卧室，每间都是拥有海景的套房，躺在床上就能迎接海天一色。基地面积约 2000 平方米，空间宽敞有余裕，很适合家庭或一群好友同游，大家各有舒适的小天地，聚在一起时又有足够的公共空间可以放松聊天。
 
 评价｜想把 Bukit 的海景、日落和夜生活一次收进行程，这间会是很好的选择。白天在泳池边看海发呆，傍晚到 Rock Bar 喝一杯看夕阳，晚上再去海滩俱乐部感受国际 DJ 的氛围，一趟度假就把南部最精彩的面向全部玩到。
 
-> Villa Puri Balangan 房价 ＆ 空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=489836) [Booking](https://booking.tpm.li/QJOACgdd) [Trip](https://www.trip.com/hotels/bali-hotel-detail-1531338/puri-balangan-villa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D21002739)
+> **Villa Puri Balangan 房价 & 空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=489836) [Booking](https://booking.tpm.li/QJOACgdd) [Trip](https://www.trip.com/hotels/bali-hotel-detail-1531338/puri-balangan-villa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D21002739)
 
 ## 乌布 Ubud
 
-### Villa Damai by BaliSuperHost
+### Villa Damai by BaliSuperHost（最多10人）
 
 ![raw-image](https://images.gobaligo.id/images/2026-08/1786018520086-1.jpg)
 
@@ -893,17 +893,17 @@ Villa Cantik Pandawa By Fays Hospitality 结合奢华、私密与自然美景，
 
 ![raw-image](https://images.gobaligo.id/images/2026-08/1786018524606-477727258.jpg)
 
-📍 位置｜坐落于乌布市区，距离乌布猴子森林仅2.1公里、乌布皇宫3.5公里，逛市集、找餐厅都相当方便。距巴厘岛国际机场约32公里，提供付费机场接驳服务，交通安排无后顾之忧。
+📍 位置｜坐落于乌布市区，距离乌布猴子森林仅2.1公里、乌布皇宫3.5公里，逛集市、找餐厅都相当方便。距巴厘岛国际机场约32公里，提供付费机场接驳服务，交通安排无忧。
 
-🏨 设施｜整栋 Villa 占地达 500平方米，空间之宽裕在乌布市区难得一见。私人泳池、共用室外泳池、花园与露台，让住客在500平等级的热带庭园中尽情放松。室内全程空调，提供免费 WiFi，厨房设备齐全并附冰箱，适合喜欢自炊的旅客。毛巾与寝具一应俱全。需注意，本 Villa 不接受群聚打牌、单身派对等类似聚会。
+🏨 设施｜整栋别墅占地达500平方米，空间之宽敞在乌布市区难得一见。私人泳池、共用室外泳池、花园与露台，让住客在500平米级的热带庭院中尽情放松。室内全空调，提供免费WiFi，厨房设备齐全并附冰箱，适合喜欢自炊的旅客。毛巾与寝具一应俱全。需注意，本别墅不接受聚众打牌、单身派对等类似聚会。
 
-🛏️ 房型｜500平方米的空间容纳5间卧室与5间卫浴，平均每间卧室都有充裕的回旋余地。每间卫浴均附淋浴设施与免费盥洗用品，公共空间设有宽敞起居室。整栋包栋最适合家庭旅游或亲友小团体，人均分摊下来性价比相当突出。
+🛏️ 房型｜500平方米的空间容纳5间卧室与5间浴室，平均每间卧室都有充裕的活动空间。每间浴室均附淋浴设施与免费洗漱用品，公共空间设有宽敞起居室。整栋包栋最适合家庭旅游或亲友小团体，人均分摊下来性价比相当突出。
 
-💬 评价｜作为 BaliSuperHost 旗下物业，整体住客评价稳定正面，服务质量与整洁度均获肯定。由专业管理团队统一运营，订房沟通效率与入住体验较一般私人屋主更为稳定可靠。
+💬 评价｜作为BaliSuperHost旗下物业，整体住客评价稳定正面，服务质量与整洁度均获肯定。由专业管理团队统一运营，订房沟通效率与入住体验较一般私人屋主更为稳定可靠。
 
-> ▶ **Villa Damai by BaliSuperHost 房价&空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=33966152) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-123330268/damai-luxury-5br-villa-escape-w-lush-jungle-view/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D19108490)
+> **Villa Damai by BaliSuperHost 房价&空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=33966152) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-123330268/damai-luxury-5br-villa-escape-w-lush-jungle-view/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D19108490)
 
-### Villa Angeleena by BaliSuperHost
+### Villa Angeleena by BaliSuperHost（最多10人）
 
 ![raw-image](https://images.gobaligo.id/images/2026-11/1794202958631-15540.jpg)
 
@@ -925,14 +925,78 @@ Villa Cantik Pandawa By Fays Hospitality 结合奢华、私密与自然美景，
 
 ![raw-image](https://images.gobaligo.id/images/2026-11/1794202963045-15549.jpg)
 
-位置｜Villa Angeleena 位于乌布文化心脏地带的 Peliatan，离猴子森林不到 1 公里，开车前往乌布皇宫、德格拉朗梯田也很方便。走出巷口就是乌布的画廊与咖啡馆，回到别墅又是安静的本地社区氛围，白天逛街、晚上清静，两种节奏都顾到。车辆可直接到别墅门口接送，行李上下车很轻松。
+位置｜Villa Angeleena 位于乌布文化心脏地带的Peliatan，离猴子森林不到1公里，开车前往乌布皇宫、德格拉朗梯田也很方便。走出巷口就是乌布的画廊与咖啡馆，回到别墅又是安静的本地社区氛围，白天逛街、晚上清静，两种节奏都兼顾。车辆可直接到别墅门口接送，行李上下车很轻松。
 
-设施｜整体是现代简约风格，户外甲板有无边际风格的泳池与六张躺椅，是全家下午放电的好地方。还有专属瑜伽空间，早晨在这里伸展特别舒服。室内客厅与餐厅为封闭式空间，有空调，可坐 8 人，热了就进来吹凉。厨房设备齐全，想自己开伙很方便。浴室备品采用巴厘岛本地品牌 Sensatia Botanicals，天然又友善环境。
+设施｜整体是现代简约风格，户外甲板有无边际风格的泳池与六张躺椅，是全家人下午放电的好地方。还有专属瑜伽空间，早晨在这里伸展特别舒服。室内客厅与餐厅为封闭式空间，有空调，可坐8人，热了就进来吹凉。厨房设备齐全，想自己开伙很方便。浴室备品采用巴厘岛本地品牌Sensatia Botanicals，天然又环保。
 
-客房｜共 4 间卧室，3 间为空调双人床房、1 间为双床房，每间都有智能电视和独立卫浴，适合三代同堂或两三个家庭一起入住。舒适入住人数为 8 位，经预约协助可加床容纳到 10 位。
+客房｜共4间卧室，3间为空调双人床房、1间为双床房，每间都有智能电视和独立浴室，适合三代同堂或两三个家庭一起入住。舒适入住人数为8位，经预约协助可加床容纳到10位。
 
-评价｜这栋别墅很适合想住得像在家、又要把乌布玩透的家庭或朋友团。加购服务很完整，可安排备餐采购、别墅主人或私人主厨准备早餐，还有漂浮早餐、米其林星级主厨到府用餐、庆生布置与花饰、私人船游与行程。入住前提早联系订房团队，就能把想要的体验一次排好。
+评价｜这栋别墅很适合想住得像在家、又要把乌布玩透的家庭或朋友团。加购服务很完整，可安排备餐采购、别墅主人或私人主厨准备早餐，还有漂浮早餐、米其林星级主厨到府用餐、庆生布置与花饰、私人船游与行程。入住前提前联系订房团队，就能把想要的体验一次排好。
 
-> ▶ **Villa Angeleena 房价 & 空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=21755084) [Booking](https://booking.tpm.li/riEoCYqk) [Trip](https://www.trip.com/hotels/bali-hotel-detail-123259889/angeleena-4br-with-yoga-shala-rice-field-view/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D21002739)
+>  **Villa Angeleena 房价 & 空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=21755084) [Booking](https://booking.tpm.li/riEoCYqk) [Trip](https://www.trip.com/hotels/bali-hotel-detail-123259889/angeleena-4br-with-yoga-shala-rice-field-view/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D21002739)
+
+### Villa Kaui Ubud（最多16人）
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1796090336865-15966.jpg)
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1796090337317-15967.jpg)
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1796090337700-15968.jpg)
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1796090338035-15969.jpg)
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1796090338404-15970.jpg)
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1796090338703-15971.jpg)
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1796090339015-15972.jpg)
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1796090339327-15973.jpg)
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1796090339635-15974.jpg)
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1796090339887-15975.jpg)
+
+位置｜位于乌布近郊 Tampaksiring 的 Pejeng 一带，四周是稻田与绿意，环境清幽。开车到乌布市区的商店和餐厅约 15 分钟，距离伍拉·赖国际机场车程约 39.4 公里。
+
+设施｜有 2 座泳池（最深 1.45 米），另有附滑水道的儿童池、健身房、按摩室和篮球场，大人小孩都有地方活动。厨房设备齐全，提供免费停车和 Wi-Fi，也能安排私人厨师、SPA 和保姆服务，各项费用请于订房前确认。
+
+客房｜共 7 间卧室、7 套卫浴，其中 6 间卧室在主屋，另 1 间在相连的公寓。主屋以双人床房型为主，其中一间是两张单人床；公寓有一张双人床和沙发床，并有自己的客厅与厨房。可住人数与床型请依订房页面为准。
+
+评价｜住客喜欢这里宽敞、设计用心，两座泳池都有漂亮景色，大泳池可以直接望向稻田，室内配备也很有质感。管家团队协助安排行程与日常照顾，同样受到好评。乡间夜晚会有蛙鸣、壁虎和鸡啼，浅眠的人可以使用别墅准备的耳塞。
+
+> **Villa Kaui 房价 & 空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=62088683) | [Trip](https://www.trip.com/hotels/bali-hotel-detail-124328522/villa-kaui-ubud-boutique-villa-with-concierge/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D21717831) | [Booking](https://booking.tpk.lv/e4abURuG)
+
+### Villa La Canopée by BaliSuperHost（最多14人）
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1796090676695-15976.jpg)
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1796090677379-15978.jpg)
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1796090677777-15979.jpg)
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1796090678142-15980.jpg)
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1796090678463-15981.jpg)
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1796090678756-15982.jpg)
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1796090679097-15984.jpg)
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1796090679608-15985.jpg)
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1796090679987-15986.jpg)
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1796090680314-15987.jpg)
+
+位置｜位于乌布 Petulu 村的 Jalan Raya Petulu，距离 Petulu 白鹭观赏点约 830 米，到乌布皇宫约 5.1 公里，距离机场约 40 公里。
+
+设施｜超过 60 平方米的无边泳池带按摩池，搭配花园和躺椅。开放式起居空间有完整厨房、大餐桌、客厅和台球桌，适合一群人聚在一起。提供免费 Wi-Fi、免费停车（车位有限）和每日客房清洁，另可加购漂浮早餐、上门主厨、机场接送和按摩。
+
+客房｜别墅面积约 900 平方米，共 6 间卧室，每间都有独立卫浴，床型为 6 张特大双人床加 1 组上下铺。标准入住 12 人，最多可到 14 人，第 13、14 位成人每人每晚加收 IDR 400,000（现场支付，金额以预订时为准）。入住时间 15:00～20:00，退房 07:00～11:00，晚上 23:00 到早上 06:00 为安静时段，不可办派对、不可携带宠物。房价不含早餐，入住前一天需先电话联系。
+
+评价｜台湾住客分享，6 间房风格各不相同，可以挑自己喜欢的，按摩池是温的，灯光和气氛都很好；上门按摩费用合理，早晚餐也能安排主厨料理。也有住客提到管家协助备餐，还帮忙找来烧烤架现场烧烤，环境清静，很适合放松度假。
+
+> **Villa La Canopée 房价 & 空房查询** [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=61953838) | [Trip](https://www.trip.com/hotels/bali-hotel-detail-123326646/la-canopee-6br-mediterranean-inspired-in-ubud/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D21717831) | [Booking](https://booking.tpk.lv/bAnP5QmR)
 
 {{block:住宿}}
