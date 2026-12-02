@@ -3,7 +3,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
     <name>峇里島醫院 / 診所 by gobaligo</name>
-    <description>資料來源：OpenStreetMap © OpenStreetMap contributors | 最後更新：2026-11-01 | 總計 215 筆</description>
+    <description>資料來源：OpenStreetMap © OpenStreetMap contributors | 最後更新：2026-12-02 | 總計 220 筆</description>
     <Folder>
       <name>國際醫院</name>
       <Placemark>
@@ -59,7 +59,7 @@
         <name>Bali International Hospital</name>
         <description><![CDATA[📍 Denpasar<br>🗺️ Jalan Bypass Ngurah Rai<br>🚨 急診 24H<br><a href="https://www.openstreetmap.org/way/37374977" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
-          <coordinates>115.2606345,-8.677385,0</coordinates>
+          <coordinates>115.2606552,-8.6773757,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
@@ -426,6 +426,13 @@
         </Point>
       </Placemark>
       <Placemark>
+        <name>PosTu Desa Bulian</name>
+        <description><![CDATA[📍 Singaraja (North Bali)<br>🗺️ Jalan Pura Taman<br><a href="https://www.openstreetmap.org/node/14418793706" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.199382,-8.115741,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
         <name>RSUD Karangasem</name>
         <description><![CDATA[🏥 Karangasem Regional Hospital<br>📍 Karangasem (East Bali)<br>🗺️ Jalan Ngurah Rai<br>🚨 急診 24H<br><a href="https://www.openstreetmap.org/way/209531912" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
@@ -601,6 +608,13 @@
         </Point>
       </Placemark>
       <Placemark>
+        <name>PUSKESMAS BULELENG 2</name>
+        <description><![CDATA[📍 Singaraja (North Bali)<br>🗺️ Jalan Seririt-Singaraja<br>🚨 急診 24H<br><a href="https://www.openstreetmap.org/way/593489048" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.049706,-8.1453537,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
         <name>Rumah Sakit Dharma Kerti</name>
         <description><![CDATA[📍 Tabanan<br><a href="https://www.openstreetmap.org/way/595835427" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
@@ -643,6 +657,13 @@
         </Point>
       </Placemark>
       <Placemark>
+        <name>Puskesmas pembantu desa pakisan</name>
+        <description><![CDATA[📍 Singaraja (North Bali)<br><a href="https://www.openstreetmap.org/way/604455201" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.2016037,-8.150287,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
         <name>RUMAH SAKIT UMUM DAERAH TANGGUWISIA</name>
         <description><![CDATA[📍 Singaraja (North Bali)<br><a href="https://www.openstreetmap.org/way/609047481" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
@@ -653,7 +674,7 @@
         <name>Rumah Sakit Umum Daerah Bali Mandara</name>
         <description><![CDATA[📍 Denpasar<br>🗺️ Jalan By Pass Ngurah Rai No.548, Sanur Kauh, Kec. Denpasar Selatan, Kota Denpasar, Bali<br><a href="https://rsbm.baliprov.go.id/" target="_blank" rel="noopener">網站</a><br><a href="https://www.openstreetmap.org/way/722943088" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
-          <coordinates>115.2488333,-8.7034946,0</coordinates>
+          <coordinates>115.2487987,-8.7034946,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
@@ -703,6 +724,13 @@
         <description><![CDATA[📍 Singaraja (North Bali)<br><a href="https://www.openstreetmap.org/way/1053543757" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
           <coordinates>115.144194,-8.0822263,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Puskesmas Selemadeg Barat</name>
+        <description><![CDATA[📍 Lainnya (Bali)<br>🗺️ Jalan Raya Denpasar-Gilimanuk<br>🚨 急診 24H<br><a href="https://www.openstreetmap.org/way/1117848456" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>114.962597,-8.4937507,0</coordinates>
         </Point>
       </Placemark>
     </Folder>
@@ -1139,6 +1167,13 @@
         </Point>
       </Placemark>
       <Placemark>
+        <name>Posyandu Kelurahan kampung Bugis</name>
+        <description><![CDATA[📍 Singaraja (North Bali)<br>🗺️ Jalan Patimura<br><a href="https://www.openstreetmap.org/node/14414489684" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.0862624,-8.1049352,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
         <name>Puskesmas Pembantu Subagan</name>
         <description><![CDATA[📍 Karangasem (East Bali)<br><a href="https://www.openstreetmap.org/way/209283007" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
@@ -1513,7 +1548,7 @@
         <name>Puskesmas II Denpasar Selatan</name>
         <description><![CDATA[📍 Denpasar<br>🗺️ Jl. Danau Buyan III, Sanur, Denpasar Selatan, Kota Denpasar, Bali<br><a href="https://www.openstreetmap.org/way/1236050069" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
-          <coordinates>115.2571846,-8.6830244,0</coordinates>
+          <coordinates>115.257172,-8.6830388,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
