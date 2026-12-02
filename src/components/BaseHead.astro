@@ -76,6 +76,9 @@ const fontsHref = fontsPath.startsWith('/zh-cn/')
 <!-- Global Metadata -->
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=5" />
+<!-- 允許 Google 在搜尋、Discover 與生成式 AI 功能中顯示大圖預覽（預設只有標準尺寸）。
+     需要 noindex 的頁面會另外輸出自己的 robots meta；Google 會合併多個 robots 標記並採用最嚴格的值。 -->
+<meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 
 <!--
   Facebook / Instagram 內建瀏覽器（in-app WebView）已知問題：
