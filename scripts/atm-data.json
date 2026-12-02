@@ -5376,8 +5376,8 @@
   {
     "type": "node",
     "id": 10264804895,
-    "lat": -8.707833,
-    "lon": 115.2568853,
+    "lat": -8.7078367,
+    "lon": 115.2568782,
     "tags": {
       "amenity": "atm",
       "brand": "Commonwealth Bank",
@@ -5869,6 +5869,7 @@
       "atm": "yes",
       "brand": "Bank Central Asia",
       "brand:wikidata": "Q806626",
+      "level": "1",
       "name": "BCA",
       "operator": "Bank Central Asia",
       "operator:wikidata": "Q806626"
