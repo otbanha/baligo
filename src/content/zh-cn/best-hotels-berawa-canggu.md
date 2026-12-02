@@ -19,17 +19,18 @@ author: 小傑爸
 private: false
 shuffle_h2: false
 embeds: []
-contentUpdatedAt: '2026-11-12T09:30:19+08:00'
-updatedDate: 2026-11-12T00:00:00.000Z
+contentUpdatedAt: '2026-12-02T08:09:17+08:00'
+updatedDate: 2026-12-02T00:00:00.000Z
 lang: zh-cn
-_srcHash: f7e376516423e5d4ebf8ea5ee1dafe03
+_srcHash: PENDING_RETRY_39da02c7659bc6063e5c556ff4c90810
+_translateAttempts: 1
 ---
 
 # 坎古贝拉瓦住宿推荐：10 间依需求分类，选对区域更省心
 
-如果你问我坎古哪一区最适合住，我通常会推荐贝拉瓦。这里在坎古的西南海岸，有冲浪点、咖啡厅、瑜伽和精品店，傍晚还能看到夕阳落在印度洋上。以前这一带比较安静，现在情侣、家庭、独行者和数字游民的朋友都很多，但整体气氛依然很放松。
+如果你问我坎古哪一区最适合住，我通常会推荐贝拉瓦。这里在坎古的西南海岸，有冲浪点、咖啡厅、瑜伽和精品店，傍晚还能看到夕阳落在印度洋上。以前这一带比较安静，现在情侣、家庭、独旅者和数字游牧的朋友都很多，但整体气氛依然很放松。
 
-我自己住过 Citadines Berawa Beach Bali Resort、LV8，印象最深的是房型很适合长住：有小厨房、阳台和书桌，早餐品质也不错，泳池旁的休闲设施让人想待在这里不想出门。下面这 10 间，我依需求分类整理。
+我自己住过 Citadines Berawa Beach Bali Resort、LV8，印象最深的是房型很适合长住：有小厨房、阳台和书桌，早餐品质也不错，泳池旁的休闲设施让人想待在这里不想出门。下面这 10 间，我依照需求分类整理。
 
 ## 想要海边度假感
 
@@ -51,7 +52,7 @@ _srcHash: f7e376516423e5d4ebf8ea5ee1dafe03
 
 ### **White Goose Boutique Hotel**
 
-就在 FINNS 正对面，离海滩走路约两分钟。顶楼的房间可以看到海景和夕阳，还有泳池、花园、露台、意大利餐厅和SPA。位置便利又不用走很远，第一次来Berawa或是小团体旅行的人很容易上手。
+就在 FINNS 正对面，离海滩走路约两分钟。顶楼的房间可以看到海景和夕阳，还有泳池、花园、露台、意大利餐厅和 SPA。位置便利又不用走很远，第一次来 Berawa 或是小团体旅行的人很容易上手。
 
 ![raw-image](https://images.gobaligo.id/images/2026-11/1794403758430-15586.jpg)
 
@@ -61,7 +62,7 @@ _srcHash: f7e376516423e5d4ebf8ea5ee1dafe03
 
 ### **TUI Blue Berawa Hotel and Villas**
 
-客房、套房和私人泳池别墅都有，设计现代。屋顶的无边际泳池视野开阔，还有SPA和健身房，早餐采用单点。酒店提供免费接驳车往海滩俱乐部，不想自己骑车或叫车的人会觉得很方便。住套房或别墅，室外空间最大，也最有隐私。
+客房、套房和私人泳池别墅都有，设计现代。屋顶的无边际泳池视野开阔，还有 SPA 和健身房，早餐采单点。酒店提供免费接驳车往海滩俱乐部，不想自己骑车或叫车的人会觉得很方便。住套房或别墅，室外空间最大，也最有隐私。
 
 ![raw-image](https://images.gobaligo.id/images/2026-11/1794405761347-15590.webp)
 
@@ -69,7 +70,7 @@ _srcHash: f7e376516423e5d4ebf8ea5ee1dafe03
 
 ### **Aradhana Villas by Ekosistem**
 
-花园别墅隐藏在巷弄里，安静但离海滩、餐厅和超市都不远。每一间都有私人泳池，客厅与室外空间相连，有种在自家花园度假的感觉。酒店提供免费Wi-Fi，有时还会附早餐或免费按摩，适合情侣或小团体包下一栋慢慢住。
+花园别墅隐藏在巷弄里，安静但离海滩、餐厅和超市都不远。每一间都有私人泳池，客厅与室外空间相连，有种在自家花园度假的感觉。酒店提供免费Wi-Fi，有时还会附赠早餐或免费按摩，适合情侣或小团体包下一栋慢慢住。
 
 ![raw-image](https://images.gobaligo.id/images/2026-11/1794406190564-15592.webp)
 
@@ -77,7 +78,7 @@ _srcHash: f7e376516423e5d4ebf8ea5ee1dafe03
 
 ### **Lalasa Villas**
 
-提供一房或两房的独栋别墅，附小厨房和泳池，浴室则是户外设计，里面有浴缸，泡澡时可以看见天空。整体是花园造景，空间私密。很适合蜜月、情侣，或是带小孩的小家庭。
+提供一房或两房的独栋别墅，附带小厨房和泳池，浴室则是户外设计，里面有浴缸，泡澡时可以看到天空。整体是花园造景，空间私密。很适合蜜月、情侣，或是带小孩的小家庭。
 
 > Lalasa Villas 订房 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=774143) [Trip](https://www.trip.com/hotels/bali-hotel-detail-2803184/lalasa-villas/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D21092017) [Booking](https://booking.tpm.li/YYsCwCtQ)
 
@@ -93,7 +94,7 @@ _srcHash: f7e376516423e5d4ebf8ea5ee1dafe03
 
 ### **Citadines Berawa Beach Bali Resort**
 
-公寓式套房，有小厨房、阳台和书桌，适合白天工作、傍晚出门。屋顶的无边泳池、第二座泳池、SPA、健身房和花园都在园区内。酒店位于安静的小巷，离海滩和 FINNS 只要几分钟。它是该区唯一接受宠物入住的酒店，但需要事先另外安排。数字游民的朋友特别喜欢这里的长住空间。
+公寓式套房，有小厨房、阳台和书桌，适合白天工作、傍晚出门。屋顶的无边际泳池、第二座泳池、SPA、健身房和花园都在园区内。饭店位在安静的小巷，离海滩和 FINNS 只要几分钟。它是这区唯一接受宠物入住的饭店，但需要事先另外安排。数字游牧的朋友特别喜欢这里的长住空间。
 
 ![](https://images.gobaligo.id/images/2026-08/1787239168350-a32a1430885482ac433597f323d50d60.jpg)
 
@@ -101,7 +102,7 @@ _srcHash: f7e376516423e5d4ebf8ea5ee1dafe03
 
 ### **Secana Beachtown Resort & Residences**
 
-这是较新、定位偏高级的度假住宿，提供私人泳池别墅和公寓式住宅。设施很完整：顶楼泳池和酒吧、多间餐厅、健身房（附恢复区）、身心疗愈中心，还有普拉提课程和共享办公空间。住宿景观可选海景或花园景，也是 FINNS 免费接驳路线的一站，很适合长住的人。
+这是较新、定位偏高级的度假住宿，提供私人泳池别墅和公寓式住宅。设施很完整：顶楼泳池和酒吧、多间餐厅、健身房（附恢复区）、身心疗愈中心，还有皮拉提斯课程和共享办公空间。住宿景观可以选海景或花园景，也是 FINNS 免费接驳路线的一站，很适合长住的人。
 
 ![raw-image](https://images.gobaligo.id/images/2026-11/1794407773903-15604.jpg)
 
@@ -111,33 +112,58 @@ _srcHash: f7e376516423e5d4ebf8ea5ee1dafe03
 
 ### **The Komu Canggu Bali**
 
-房间质感细致，顶楼有海景泳池和酒吧，园区内也有餐厅。位置在 Berawa 的中心地带，地点集中，出门走路就能到附近的店家和咖啡厅。定位在中高到高级之间，适合想要设计感又不想离市区太远的旅客。
+房间质感细致，顶楼有海景泳池和酒吧，园区内也有餐厅。位置在 Berawa 的中心地带，地点集中，出门走路就能到附近的店家咖啡厅。定位在中高到高级之间，适合想要设计感又不想离市区太远的旅客。
 
 ![raw-image](https://images.gobaligo.id/images/2026-11/1794408475637-15607.jpg)
 
 > The Komu Canggu Bali 订房 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=44918697) [Trip](https://www.trip.com/hotels/bali-hotel-detail-111981728/the-komu-canggu-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D21092017) [Booking](https://booking.tpm.li/kNfjTwIa)
 
+### Berawa 傍晚去哪？日落市集与海滩一次排好
+
+住在坎古，傍晚不用跑远。2026 年 11 月 28 日开幕的 [Berawa Sunset Market](https://gobaligo.id/zh-cn/blog/berawa-sunset-market-canggu/) 位于 Badung 县 Tibubeneng 村，由 LV8 Resort 与当地居民合作，走类似艺术市场的路线。
+
+https://www.instagram.com/reel/DgU2oppgjpP/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==
+
+**市集重点**
+
+- 每天巴厘岛时间下午 3 点开始
+- 开幕初期有 35 个摊位，卖艺术品、服饰和餐饮
+- 采用宠物友好概念，带毛小孩也能逛
+- 开幕当天下午安排了巴厘岛传统 Kecak 舞表演
+
+**日落时间看海滩**
+逛完市集，沿 Jalan Pantai Berawa 走到底就是 Berawa 海滩。灰黑色的火山沙滩很宽阔，下午 4 点半到 6 点半光线最漂亮，沙滩上的懒人座位也在这个时段最热闹。海滩本身免门票，只收停车费：摩托车 Rp 2,000、汽车 Rp 5,000，实际以现场为准。海滩俱乐部正前方人最多，往旁边多走一段，就能找到比较安静的位置。
+
+**天黑之后**
+Finns Beach Club 免费入场，傍晚的灯光会打到外面的公共沙滩，在那里拍夕阳人像很好看。想待久一点，可以去 Atlas，里面有主题泳池、商店街和美食区。想慢慢喝一杯，Café del Mar Bali 主打海景与日落。
+
+**我会这样排**
+
+1. 下午 3 點後到市集，逛藝術品和服飾攤位，順便找點吃的
+2. 約下午 4 點半走到海灘，挑好位置等日落
+3. 天黑後到 Finns 或 Atlas 續攤，或回 Jalan Pantai Berawa 吃晚餐
+
+2. 约下午4点半走到海滩，挑好位置等日落
+
+3. 天黑后去Finns或Atlas续摊，或回Jalan Pantai Berawa吃晚餐
+
 ## 选择时的几个提醒
 
 旺季要提早订：7到8月和圣诞到新年是旺季，最好提早预订。
 
-留意套餐：有些住宿会把早餐或机场接送打包在一起，比较划算。
+{{block:包車}}
+
+留意套票：有些住宿会把早餐或机场接送打包在一起，比较划算。
 
 交通方式：Berawa对巴厘岛来说算是好走的区域，骑摩托车、搭Grab或Gojek，或搭接驳车都方便。走路也可以，但白天天气热，长距离还是建议叫车。
 
-{{block:包車}}
-
-## Berawa 或 Batu Bolong？
+## Berawa或Batu Bolong？
 
 如果你想要人少一点、车流也少一点，Berawa会比Batu Bolong更舒服。两者搭Gojek/Grab只要一小段路。
 
-机场距离：从机场过来大约45到60分钟，视交通状况而定。
-
-住宿的价位大致落在中高到高档之间，正式订房前请直接到您常用的平台页面确认当下房价与优惠。
-
 {{block:canggu}}
 
-## 延伸阅读
+机场距离：从机场过来大约45到60分钟，视交通状况而定。
 
 > 整个巴厘岛的住宿比较，可以看 [住宿推荐分类](https://gobaligo.id/zh-cn/blog/category/%E4%BD%8F%E5%AE%BF%E6%8E%A8%E8%96%A6/)
 

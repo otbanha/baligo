@@ -12,15 +12,15 @@ tags:
   - 峇里島司機名人榜
   - 峇里島包車評價實測
 imageAlt: ''
+shuffle_h2: true
+embeds: []
+contentUpdatedAt: '2026-12-02T21:36:54+08:00'
 originalUrl: ''
 source: ''
 sourceUrl: ''
-shuffle_h2: true
-embeds: []
-contentUpdatedAt: '2026-11-06T07:39:13+08:00'
-updatedDate: 2026-11-06T00:00:00.000Z
+updatedDate: 2026-12-02T00:00:00.000Z
 lang: zh-cn
-_srcHash: 8ad8d1ac9a4e1cf30e70f0d8eae32849
+_srcHash: 364366b689718dd7b9ceb7258b298398
 ---
 
 **本页是什么**：巴厘岛包车司机推荐名单的**第二页**，收录20+**位司机、258 则团友在脸书社团自己发文的搭乘分享**。每位司机底下那排数字都是原始贴文链接，可以自己点开查证。
@@ -79,11 +79,11 @@ _srcHash: 8ad8d1ac9a4e1cf30e70f0d8eae32849
 
 👍🏼[网友推荐1](https://www.facebook.com/share/p/JUg9QjCMDG7K75nr/) 👍🏼[网友推荐2](https://www.facebook.com/share/p/s39xGpq4cVsh9bjG/) 👍🏼[网友推荐3](https://www.facebook.com/share/p/t3EHqhCL5htfXfVQ/) 👍🏼[网友推荐4](https://www.facebook.com/share/p/5egs8Vg4Ud9e6cyW/) 👍🏼[网友推荐5](https://www.facebook.com/share/p/CqraR8WkCsspJLvb/) 👍🏼[网友推荐6](https://www.facebook.com/share/p/r9ftMBeDm9Cgumhs/) 👍🏼[网友推荐7](https://www.facebook.com/share/p/dPAw1ahmB7PcpktD/) 👍🏼[网友推荐8](https://www.facebook.com/share/p/1Gcd2DLgiS/) 👍🏼[网友推荐9](https://www.facebook.com/share/p/169eEJ8G1q/) 👍🏼[网友推荐10](https://www.facebook.com/share/p/1Ch6jkpijW/) 👍🏼[网友推荐11](https://www.facebook.com/share/p/18rmP59Es5/) 👍🏼[网友推荐12](https://www.facebook.com/share/p/19MbmtqtFT/) 👍🏼[网友推荐13](https://www.facebook.com/share/p/1JPdv41NmJ/)
 
-## Satrya Gede
+## Gede Mahema
 
-![Satrya Gede](https://images.gobaligo.id/images/2026-03/1774787820408-satrya_gede_new.jpg)
+![](https://images.gobaligo.id/vocus/vocus_b7880431d7ebd0564f47b379a0e30127.png)
 
-👍🏼[网友推荐1](https://www.facebook.com/share/p/5wgq1Z6i5eqUBJKj/) 👍🏼[网友推荐2](https://www.facebook.com/share/p/AEiVmT3yQBo3DKhm/) 👍🏼[网友推荐3](https://www.facebook.com/share/p/8J5yshrP6CtvTjGQ/) 👍🏼[网友推荐4](https://www.facebook.com/share/p/NY997TTXwZruajcj/) 👍🏼[网友推荐5](https://www.facebook.com/share/p/AjvWujMgEdwYyBKo/) 👍🏼[网友推荐6](https://www.facebook.com/groups/baligo/permalink/1645280722685833/) 👍🏼[网友推荐7](https://www.facebook.com/share/18Ya4FGwZX/) 👍🏼[网友推荐8](https://www.facebook.com/share/p/19u7ydTkaB/) 👍🏼[网友推荐9](https://www.facebook.com/share/p/1AyrDVV6WG/)
+👍🏼[网友推荐1](https://www.facebook.com/share/p/STuNxqR73ZZFPK2u/) 👍🏼[网友推荐2](https://www.facebook.com/share/p/Xm5jTtnPQPBo6oqG/) 👍🏼[网友推荐3](https://www.facebook.com/share/p/KJwUVWbP99bC7Wnw/) 👍🏼[网友推荐4](https://www.facebook.com/share/p/Rv5XSyAEKuedtWi6/) 👍🏼[网友推荐5](https://www.facebook.com/share/p/RDyarvBUSycxdh3y/) 👍🏼[网友推荐6](https://www.facebook.com/share/p/Xsfw3sEeD7u4Nngu/) 👍🏼[网友推荐7](https://www.facebook.com/share/p/15aJF3dLmK/) 👍🏼[网友推荐8](https://www.facebook.com/share/p/16HTnwHGFi/) 👍🏼[网友推荐9](https://www.facebook.com/share/p/1ABia4u9MD/) 👍🏼[网友推荐10](https://www.facebook.com/share/v/1BoUyc4YfZ/) 👍🏼[网友推荐11](https://www.facebook.com/share/p/1QLAmoxkox/) 👍🏼[网友推荐12](https://www.facebook.com/share/p/19XBo22eSd/) 👍🏼[网友推荐13](https://www.facebook.com/share/p/1Ceax3HyFr/) 👍🏼[网友推荐14](https://www.facebook.com/share/p/1AAVGjw14V/) 👍🏼[网友推荐15](https://www.facebook.com/share/p/185JM5bBCA/) 👍🏼[网友推荐16](https://www.facebook.com/share/p/1BJni5S98k/) 👍🏼[网友推荐17](https://www.facebook.com/share/p/1KZ89irDsf/) 👍🏼[网友推荐18](https://www.facebook.com/share/p/19J6zyoa3B/)
 
 ## Ok Bali
 
@@ -133,14 +133,6 @@ _srcHash: 8ad8d1ac9a4e1cf30e70f0d8eae32849
 
 👍🏼[网友推荐1](https://www.facebook.com/share/p/1AMUy8XQJC/) 👍🏼[网友推荐2](https://www.facebook.com/share/p/186Vs8hbsD/) 👍🏼[网友推荐3](https://www.facebook.com/share/1ED9boaUC7/) 👍🏼[网友推荐4](https://www.facebook.com/share/p/1AK9XoQjiH/) 👍🏼[网友推荐5](https://www.facebook.com/share/p/15tr79GCtL/) 👍🏼[网友推荐6](https://www.facebook.com/share/p/1GHbhFPc3F/)
 
-##
-
-## Gede Mahendra
-
-![Gede Mahendra](https://images.gobaligo.id/images/2026-06/1781330328310-_2026-06-13_12.57.02.png)
-
-👍🏼[网友推荐1](https://www.facebook.com/share/p/1ENRDfkjEw/) 👍🏼[网友推荐2](https://www.facebook.com/share/p/17qogSzHU1/) 👍🏼[网友推荐3](https://www.facebook.com/share/p/1FVRdBgbNL/) 👍🏼[网友推荐4](https://www.facebook.com/share/p/1Kw5mTbHAa/) 👍🏼[网友推荐5](https://www.facebook.com/share/p/1JYmnQC1w9/) 👍🏼[网友推荐6](https://www.facebook.com/share/p/1CwwL8mTrC/)
-
 ## **Manx Liega**
 
 ![](https://images.gobaligo.id/images/2026-06/1781187526230-_2026-06-11_20.39.43.png)
@@ -159,15 +151,33 @@ _srcHash: 8ad8d1ac9a4e1cf30e70f0d8eae32849
 
 ## Amy Utama
 
-![raw-image](https://images.gobaligo.id/images/2026-08/1787724252955-index.jpg)
+
 
 👍🏼[网友推荐 1](https://www.facebook.com/share/p/1DxVS5j8HN/) 👍🏼[网友推荐2](https://www.facebook.com/share/p/1Bj2tSZRkq/) 👍🏼[网友推荐3](https://www.facebook.com/share/p/1DTkEheKG7/) 👍🏼[网友推荐4](https://www.facebook.com/share/p/1DKCtkBf7b/) 👍🏼[网友推荐5](https://www.facebook.com/share/p/1HiWgmwJu9/) 👍🏼[网友推荐6](https://www.facebook.com/share/p/1E2265aPKi/) 👍🏼[网友推荐7](https://www.facebook.com/share/p/1DRgBTU1pq/) 👍🏼[网友推荐8 ](https://www.facebook.com/share/p/19QSZ8VTs3/)👍🏼[网友推荐9](https://www.facebook.com/share/p/19Hj8nNgVo/) [网友推荐10](https://www.facebook.com/share/p/19D1wqysKm/)
 
-## Jon Devn (Agus)
+## （中文司机）Dewa R
 
-![](https://images.gobaligo.id/vocus/vocus_e3807e924227e1f84d02c4dbf3775962.png)
+![](https://images.gobaligo.id/images/2026-07/1784199857594-_2026-07-16_17.58.37.png)
 
-👍🏼[网友推荐1](https://www.facebook.com/groups/baligo/permalink/1526195867927653/) 👍🏼[网友推荐2](https://www.facebook.com/groups/baligo/permalink/1526515297895710/) 👍🏼[网友推荐3](https://www.facebook.com/groups/baligo/permalink/1526526447894595/) 👍🏼[网友推荐](https://www.facebook.com/groups/baligo/permalink/1519567841923789/)[4](https://www.facebook.com/groups/baligo/permalink/1519567841923789/) 👍🏼[网友推荐5](https://www.facebook.com/groups/baligo/permalink/1538004816746758/) 👍🏼[网友推荐6](https://www.facebook.com/groups/baligo/permalink/1526540011226572/) 👍🏼[网友推荐7](https://www.facebook.com/groups/baligo/permalink/1587991575081415/)👍🏼[网友推荐8](https://www.facebook.com/groups/baligo/permalink/1563962710817635/) 👍🏼[网友推荐9](https://www.facebook.com/groups/baligo/permalink/1590943894786183/) 👍🏼[网友推荐10](https://www.facebook.com/share/p/4Eev2drzrfF5SKtc/) 👍🏼[网友推荐11](https://www.facebook.com/share/p/6WBU99FVzzoMyKxX/) 👍🏼[网友推荐12](https://www.facebook.com/share/p/EdQnB6HJuKmUuLkG/) 👍🏼[网友推荐13](https://www.facebook.com/share/p/14jZ6DXCbi/) 👍🏼[网友推荐14](https://www.facebook.com/share/p/1BGQxkPaMh/) 👍🏼[网友推荐15](https://www.facebook.com/share/p/1GZVcrBKdK/) 👍🏼[网友推荐16](https://www.facebook.com/share/p/14NuU8JxQih/) 👍🏼[网友推荐17](https://www.facebook.com/share/p/17TxuW7aF6/) 👍🏼[网友推荐18](https://www.facebook.com/share/p/1QP4H6kkdZ/) 👍🏼[网友推荐19](https://www.facebook.com/share/p/18WqAmhZDE/) 👍🏼[网友推荐20](https://www.facebook.com/share/p/1Cjq4T2Dpd/) 👍🏼[网友推荐21](https://www.facebook.com/share/p/1DfhWtfhJJ/)
+👍🏼[网友推荐1](https://www.facebook.com/groups/baligo/permalink/1366939190519989/) 👍🏼[网友推荐2](https://www.facebook.com/groups/baligo/permalink/1447013362512571/) 👍🏼[网友推荐3](https://www.facebook.com/groups/baligo/permalink/1495091557704751/) 👍🏼[网友推荐4](https://www.facebook.com/groups/baligo/permalink/1497336484146925/) 👍🏼[网友推荐5](https://www.facebook.com/groups/baligo/permalink/1522982868248953/) 👍🏼[网友推荐6](https://www.facebook.com/groups/baligo/permalink/1528850604328846/) 👍🏼[网友推荐7](https://www.facebook.com/groups/baligo/permalink/1543643289516244/) 👍🏼[网友推荐8](https://www.facebook.com/groups/baligo/permalink/1549683492245557/) 👍🏼[网友推荐9](https://www.facebook.com/groups/baligo/permalink/1564222610791645/) 👍🏼[网友推荐10](https://www.facebook.com/groups/baligo/permalink/1577975866082986/) 👍🏼[网友推荐11](https://www.facebook.com/share/p/EWiYSJqasir9Z85R/) 👍🏼[网友推荐12](https://www.facebook.com/share/12GM9yn3g3n/) 👍🏼[网友推荐13](https://www.facebook.com/share/v/1AbMmEL6W6/) 👍🏼[网友推荐14](https://www.facebook.com/share/p/1AoD8z9Ssg/) 👍🏼[网友推荐15](https://www.facebook.com/share/p/18sRFoYpG2/) 👍🏼[网友推荐16](https://www.facebook.com/share/p/12KbAAHdaG7/) 👍🏼[网友推荐17](https://www.facebook.com/share/p/15wtNTuQZy/) 👍🏼[网友推荐18](https://www.facebook.com/share/p/1AKwpj8C8A/) 👍🏼[网友推荐19](https://www.facebook.com/share/p/18sq4SANWh/) 👍🏼[网友推荐20](https://www.facebook.com/share/p/19CbHNn836/) 👍🏼[网友推荐21](https://www.facebook.com/share/p/14KnVA9VvS8/) 👍🏼[网友推荐22](https://www.facebook.com/share/p/1DJMmebFuo/) 👍🏼[网友推荐23](https://www.facebook.com/share/p/18UCBsdjH4/) 👍🏼[网友推荐24](https://www.facebook.com/share/p/1BKtNTarbD/) 👍🏼[网友推荐25](https://www.facebook.com/share/p/1BzirThF1Z/) 👍🏼[网友推荐26](https://www.facebook.com/share/p/1F1DEgEYyz/) 👍🏼[网友推荐27](https://www.facebook.com/share/p/1E1tWZVkNy/) 👍🏼[网友推荐28](https://www.facebook.com/share/p/1CyVJdesnS/) 👍🏼[网友推荐29](https://www.facebook.com/share/p/19JErY1voB/) 👍🏼[网友推荐30](https://www.facebook.com/share/p/19EzBj88RK/) 👍🏼[网友推荐31](https://www.facebook.com/share/p/1itP9EST5R/)  👍🏼[网友推荐32](https://www.facebook.com/share/p/19Xk2YcyFB/)
+
+## （中文司机）Gung Bali Wangzi 王子
+
+![](https://images.gobaligo.id/images/2026-08/1787376482547-index.jpg)
+
+👍🏼[网友推荐1](https://www.facebook.com/share/p/1Cd1X626mG/) 👍🏼[网友推荐2](https://www.facebook.com/share/p/1JciR5VxMg/) 👍🏼[网友推荐3](https://www.facebook.com/share/p/1E7DvWs6xZ/) 👍🏼[网友推荐4](https://www.facebook.com/share/p/17fp8NSmsP/) 👍🏼[网友推荐5](https://www.facebook.com/share/p/1NudQpposu/) 👍🏼[网友推荐6](https://www.facebook.com/share/p/1DrCn85wh6/) 👍🏼[网友推荐7](https://www.facebook.com/share/p/18kDiE3w2r/) 👍🏼[网友推荐8](https://www.facebook.com/share/p/1BP7AELXeB/) 👍🏼[网友推荐9](https://www.facebook.com/share/p/1DvCnKCrA7/) 👍🏼[网友推荐10](https://www.facebook.com/share/p/17i5s3LAJF/) 👍🏼[网友推荐11](https://www.facebook.com/share/p/1D6AWxdR57/) 👍🏼[网友推荐12](https://www.facebook.com/share/p/1BYaLyET5w/) 👍🏼[网友推荐13](https://www.facebook.com/share/p/18d6a34JTF/) 👍🏼[网友推荐14](https://www.facebook.com/share/p/1D8QNjhKF6/) 👍🏼[网友推荐15](https://www.facebook.com/share/p/18hwbDNCPh/) 👍🏼[网友推荐16](https://www.facebook.com/share/p/1AsUcdwar2/) 👍🏼[网友推荐17](https://www.facebook.com/share/p/1Q6GLc2v7v/) 👍🏼[网友推荐18](https://www.facebook.com/share/p/19VN7exSjF/) 👍🏼[网友推荐19](https://www.facebook.com/share/p/19RU8MBhTG/) 👍🏼[网友推荐20](https://www.facebook.com/share/p/1GbTf3McJy/) 👍🏼[网友推荐21](https://www.facebook.com/share/p/19dzc7nWPA/) 👍🏼[网友推荐22](https://www.facebook.com/share/p/195wHqRiJe/)
+
+## Putu Dimas
+
+![](https://images.gobaligo.id/images/2026-07/1785244606331-untitled.jpg)
+
+👍🏼[网友推荐1](https://www.facebook.com/share/p/1ESoigNQ2h/) 👍🏼[网友推荐2](https://www.facebook.com/share/p/1ApnuYW744/) 👍🏼[网友推荐3](https://www.facebook.com/share/p/1AtAt69yE2/) 👍🏼[网友推荐4](https://www.facebook.com/share/p/1KhoUWKk8J/) 👍🏼[网友推荐5](https://www.facebook.com/share/p/1DXtpVrXjz/) 👍🏼[网友推荐6](https://www.facebook.com/share/p/18nHVoCWo8/) 👍🏼[网友推荐7](https://www.facebook.com/share/p/1Cdc1dWKHk/) 👍🏼[网友推荐8](https://www.facebook.com/share/p/1D1goxHNqs/) 👍🏼[网友推荐9](https://www.facebook.com/share/p/1CqNJXhzX8/) 👍🏼[网友推荐10](https://www.facebook.com/share/p/1J8VjCztAU/)
+
+## **（中文司机）Yoga Setiawan**
+
+![](https://images.gobaligo.id/vocus/vocus_458b983ef0ab6b298514e985cfcf5848.png)
+
+👍🏼[网友推荐1](https://www.facebook.com/share/p/1AP58KzH2d/) 👍🏼[网友推荐2](https://www.facebook.com/share/p/1C4aXxQwhq/) 👍🏼[网友推荐3](https://www.facebook.com/share/p/1ASdzcswfr/) 👍🏼[网友推荐4](https://www.facebook.com/share/p/1Ah7xbBpKs/) 👍🏼[网友推荐5](https://www.facebook.com/share/p/1BFRHsCER6/) 👍🏼[网友推荐6](https://www.facebook.com/share/p/1BbLb1W2bd/) 👍🏼[网友推荐7](https://www.facebook.com/share/p/15xR6QFQeD/) 👍🏼[网友推荐8](https://www.facebook.com/share/p/1Crf66PdE2/) 👍🏼[网友推荐9](https://www.facebook.com/share/p/19NUnKFN3w/) 👍🏼[网友推荐10](https://www.facebook.com/share/p/19Jg1L5WjX/) 👍🏼[网友推荐11](https://www.facebook.com/share/p/1LabkyckKP/)
 
 ***
 

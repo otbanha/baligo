@@ -1,13 +1,11 @@
 ---
-title: >-
-  ⭐⭐【Lebaran/Libur Panjang Tanpa Kena Biaya Tambahan】Paket Mewah Bali 6 Hari 5
-  Malam｜AYANA + Taman Safari + Villa Ubud｜USD$866⭐⭐
+title: '⭐⭐【過年/連假不加價】峇里島奢華6天5夜｜AYANA＋野生動物園＋烏布Villa｜ NT$26,833⭐⭐'
 slug: family-ayana-tour
 description: >-
-  Paket perjalanan mewah Bali 6 hari 5 malam, menginap di AYANA, hotel Taman
-  Safari, dan Villa kolam renang pribadi Ubud. Nikmati pengalaman pilihan
-  seperti sunset, gunung berapi, sawah terasering, SPA, dan lainnya. Promo
-  USD$866/orang, tanpa biaya tambahan saat libur panjang!
+  Paket Liburan Mewah Bali 6 Hari 5 Malam, menginap di AYANA, hotel kebun
+  binatang, dan Villa kolam renang pribadi di Ubud, nikmati pengalaman pilihan
+  seperti sunset, gunung berapi, sawah terasering, SPA, dll. Promo
+  USD$865/orang, tanpa biaya tambahan di hari libur panjang!
 pubDate: 2026-08-08T00:00:00.000Z
 pubHour: 22
 category:
@@ -26,40 +24,40 @@ tags:
   - 峇里島親子旅遊
 heroImage: 'https://images.gobaligo.id/images/2026-10/1790914056259-26833-1.jfif'
 imageAlt: ''
-originalUrl: ''
-source: ''
-sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
-contentUpdatedAt: '2026-10-02T12:11:18+08:00'
-updatedDate: 2026-10-02T00:00:00.000Z
+contentUpdatedAt: '2026-12-02T23:21:21+08:00'
+originalUrl: ''
+source: ''
+sourceUrl: ''
+updatedDate: 2026-12-02T00:00:00.000Z
 lang: id
-_srcHash: 5b522d7ba9ad3f18fcab6ecf5dd4e9fc
-_translateIncomplete: true
+_srcHash: PENDING_RETRY_5d3037edba0a7f1cfbf17b72b886efbb
+_translateAttempts: 1
 ---
 
 # Bali Mewah 6 Hari 5 Malam｜AYANA × Taman Safari × Villa Kolam Renang Pribadi Ubud
 
-## 🐦 Pesan Sekarang, USD$866/orang
+## 🐦 Pesan sekarang, USD$866/orang
 
-Mau dapat harga lebih murah untuk menginap di AYANA, hotel Taman Safari, dan Villa kolam renang pribadi Ubud?
+Mau nginep di AYANA, hotel kebun binatang, atau villa kolam renang pribadi di Ubud dengan harga lebih miring?
 
 Sekarang ada **promo spesial**!
 
-Kalau kamu lagi cari liburan ke Bali yang **nggak perlu buru-buru ke sana kemari, tapi tiap hari ada momen seru**, paket **6 hari 5 malam mewah** ini layak banget dipertimbangkan.
+Kalau kamu lagi nyari liburan ke Bali yang 'nggak perlu buru-buru, tapi tiap hari ada momen seru', trip **6 hari 5 malam mewah** ini wajib banget kamu pertimbangkan.
 
-Mulai dari resort mewah terkenal di Bali, nginep unik bareng satwa liar, sampai Villa kolam renang pribadi di Ubud yang dikelilingi hutan tropis — perjalanan ini menggabungkan **pantai, sunset, satwa liar, air terjun, gunung berapi, sawah terasering, SPA, dan kuliner** dalam satu paket.
+Dari resor mewah terkenal di Bali, sampai penginapan unik yang bisa nginep bareng satwa liar, plus villa pribadi dengan kolam renang di Ubud yang dikelilingi hutan tropis — perjalanan ini merangkum **pantai, sunset, satwa liar, air terjun, gunung berapi, sawah terasering, SPA, dan kuliner** dalam satu paket lengkap banget.
 
-Plus, kamu nggak perlu bangun pagi-pagi tiap hari buat kejar tempat wisata. Beneran bisa nikmatin liburan ala 'ke Bali buat healing'.
+Dan nggak perlu tiap hari bangun pagi buru-buru ke tempat wisata, bikin kamu beneran menikmati nuansa 'liburan ke Bali'.
 
-> ※ Urutan destinasi dan aktivitas di bawah hanya referensi. Penyesuaian bisa dilakukan tergantung kondisi lalu lintas, cuaca, dan situasi tempat wisata setempat.
+※ Urutan tempat wisata dan aktivitas di bawah ini hanya sebagai referensi. Penyesuaian bisa dilakukan sesuai kondisi lalu lintas, cuaca, dan situasi tempat wisata setempat.
 
-## 🏨 Tiga Gaya Menginap Mewah, Rasakan Bali yang Benar-Benar Berbeda
+## 🏨 Tiga Gaya Menginap Mewah, Rasakan Sisi Lain Bali
 
-Salah satu keunikan perjalanan ini adalah menginap di tiga pengalaman akomodasi yang sangat berbeda.
+Salah satu keunikan perjalanan ini adalah menginap di tiga akomodasi yang benar-benar berbeda.
 
-### 🌴 AYANA Resort & Spa Bali｜Liburan Mewah Klasik Bali
+### 🌴 AYANA Resort & Spa Bali｜Liburan Mewah Klasik ala Bali
 
 ![raw-image](https://images.gobaligo.id/images/2026-08/1786173578272-c64e66d592a7be20d6c9cf2f79c26bd5.jpg)
 
@@ -69,81 +67,81 @@ Resor besar di pesisir Jimbaran ini terkenal dengan pemandangan laut yang spekta
 
 Selama menginap, kamu bisa menikmati waktu sendiri tanpa harus keluar terus.
 
-Siang hari, nikmati fasilitas resor yang melimpah, kolam renang, dan pantai. Sore harinya, mampir ke **Rock Bar** yang legendaris, sambil menikmati matahari terbenam di Samudra Hindia ditemani minuman dan makan malam.
+Siang hari, nikmati fasilitas resor yang lengkap, kolam renang, dan pantai. Sore harinya, mampir ke **Rock Bar** yang ikonik sambil menikmati matahari terbenam di Samudra Hindia, ditemani minuman dan makan malam.
 
 ![raw-image](https://images.gobaligo.id/images/2026-08/1786173673189-rock-bar-sunset.jpg)
 
-Kalau kamu tipe yang merasa 'nginap di hotel itu bagian dari perjalanan', AYANA pasti jadi highlight utama trip ini.
+Kalau kamu suka konsep 'nginap di hotel itu sendiri sudah jadi bagian dari perjalanan', AYANA pasti jadi highlight utama trip ini.
 
-### 🦁 Bali Safari & Marine Park Hotel｜Menginap di Dunia Satwa yang Fantastis
+### 🦁 Mara River Safari Lodge Bali｜Tinggal di Dunia Satwa yang Fantastis
 
 ![raw-image](https://images.gobaligo.id/images/2026-08/1786173757836-1774321934411.jpg)
 
-Selanjutnya, ganti suasana dengan pengalaman traveling yang benar-benar beda.
+Selanjutnya, ganti suasana dengan pengalaman liburan yang benar-benar beda.
 
-Menginap di **Bali Safari & Marine Park Hotel**, bukan sekadar hotel biasa — ini bikin 'taman safari' jadi latar liburan kamu.
+Menginap di **Bali Safari & Marine Park Hotel**, bukan sekadar hotel biasa — taman safari langsung jadi latar liburanmu.
 
-Siang hari bisa naik tram keliling taman, nonton pertunjukan satwa, bahkan main ke water park buat ngadem. Malamnya, bisa ikut Night Safari buat eksplorasi satwa di malam hari.
+Siang hari, kamu bisa naik mobil safari keliling taman, nonton pertunjukan satwa, atau main ke water park buat nyegarin diri. Malamnya, bisa ikut Night Safari buat eksplorasi satwa di malam hari — seru banget!
 
-Kalau budget cukup, bisa upgrade ke pengalaman spesial, misalnya lihat dari dekat atau kasih makan kucing besar.
+Kalau budget memungkinkan, kamu juga bisa upgrade ke pengalaman spesial, misalnya lihat dari dekat atau kasih makan kucing besar. Wajib coba sih!
 
-Selain itu, bisa pilih **Varuna Deluxe Package**, yang menggabungkan akuarium, dinner dengan pemandangan, dan pertunjukan tematik dalam satu paket.
+Selain itu, bisa pilih **Paket Varuna Deluxe**, yang menggabungkan akuarium, makan malam dengan pemandangan, dan pertunjukan tematik dalam satu paket.
 
-Pengalaman 'siang lihat satwa, malam nginep di dekat taman' ini cocok banget buat keluarga dengan anak-anak.
+Pengalaman 'siang lihat satwa, malam tidur di samping taman safari' ini cocok banget buat keluarga dengan anak-anak.
 
-### 🌿 Villa Kolam Renang Pribadi di Ubud dengan Pemandangan Bintang｜Nikmati Malam Terakhir Sendiri
+### 🌿 Villa Kolam Renang Pribadi di Ubud｜Nikmati Malam Terakhir untuk Dirimu Sendiri
 
 ![raw-image](https://images.gobaligo.id/images/2026-08/1786173803582-642076904.jpg)
 
 Dari pesisir yang ramai dan taman safari, kamu bakal pindah ke Ubud yang hijau dan asri.
 
-Menginap di **Villa dengan Kolam Renang Pribadi** yang dikelilingi alam, nikmati suasana Bali yang beda banget.
+Menginap di **Villa dengan Kolam Renang Pribadi** yang dikelilingi alam, nikmati suasana Bali yang benar-benar berbeda.
 
-Gak ada keramaian resort besar, lebih banyak ruang pribadi buat kamu sendiri.
+Gak ada keramaian resort besar, lebih banyak ruang pribadi buat kamu.
 
-Pagi bisa bangun siang, sarapan dan berenang di villa. Malamnya, bisa BBQ di tepi kolam, atau nikmati Aroma SPA di dalam villa.
+Pagi hari bisa bangun siang, sarapan di villa sambil berenang. Malamnya, bisa BBQ di tepi kolam atau manjain diri dengan Aroma SPA di villa.
 
-Ini juga yang menurutku jadi desain keren dari perjalanan ini — bagian pertama seru banget, bagian kedua pelan-pelan jadi lebih santai.
+Ini juga yang bikin aku merasa perjalanan ini didesain dengan keren banget — bagian pertama seru abis, bagian kedua pelan-pelan santai.
 
-## 🌅 Pantai Kuta saat Sunset + Seafood Raksasa
+## 🌅 Sunset di Pantai Kuta + Makan Malam Seafood Raksasa
 
 ![raw-image](https://images.gobaligo.id/images/2026-08/1786175282916-kuta-beach1.webp)
 
-Sesampainya di Bali, mulai dulu dengan mode liburan pantai paling klasik.
+Sesampainya di Bali, kita mulai dengan mode liburan pantai paling klasik dulu.
 
-Setelah dijemput dari bandara, disediakan mobil pribadi untuk bantu tukar uang, lalu lanjut jalan-jalan ke area Kuta, lihat-lihat pasar seni dan jalan-jalan di pantai.
+Setelah dijemput dari bandara, ada mobil khusus buat anter kamu tukar uang, lalu lanjut jalan-jalan ke Kuta — lihat-lihat pasar seni, jalan-jalan di pantai.
 
-Kalau waktunya pas sore, Kuta Beach cocok banget buat jalan santai sambil lihat sunset.
+Kalau waktunya pas sore hari, Pantai Kuta adalah tempat yang cocok banget buat jalan santai sambil lihat sunset.
 
-Makan malam bisa pesan seafood raksasa, biar malam pertama langsung terasa suasana liburan Bali.
+Makan malam bisa pesen seafood raksasa, biar malam pertama langsung terasa suasana liburan Bali yang kental.
 
-Abis makan, mampir ke supermarket buat beli camilan, minuman, dan perlengkapan perjalanan, lalu balik ke AYANA buat istirahat.
+Abis makan, mampir sebentar ke supermarket buat beli camilan, minuman, dan perlengkapan yang dibutuhkan selama perjalanan, lalu balik ke AYANA buat istirahat total.
 
-## 🍹 AYANA Full Day Staycation + Rock Bar Sunset
+## 🍹 Full Day di AYANA + Sunset di Rock Bar
 
-Kalau nginep di AYANA, beneran nggak perlu tiap hari isi jadwal penuh tempat wisata.
+Kalau nginep di AYANA, beneran nggak perlu tiap hari diisi tempat wisata penuh.
 
-Perjalanan ini sengaja kasih waktu bebas penuh, biar tamu bisa menikmati resort dengan maksimal.
+Perjalanan ini sengaja ngasih waktu bebas yang cukup, biar kamu bisa menikmati resort dengan maksimal.
 
-Banyak kolam renang, pantai pribadi, dan berbagai fasilitas di dalam resort bisa kamu nikmati sesuai ritme sendiri.
+Banyak kolam renang, pantai pribadi, dan berbagai fasilitas di resort bisa kamu nikmati sesuai ritme sendiri.
 
 Menjelang sore, mampirlah ke salah satu bar sunset paling ikonik di Bali — **Rock Bar**.
 
-Duduk di tepi tebing sambil melihat matahari perlahan tenggelam ke Samudra Hindia, inilah yang disebut 'liburan Bali' versi banyak orang.
+Duduk di tebing dengan pemandangan laut, lihat matahari perlahan tenggelam ke Samudra Hindia — inilah yang banyak orang bayangkan sebagai 'liburan Bali'.
 
 https://www.instagram.com/reel/Dacl3-jzsmx/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==
 
-Biaya makan dan minum bisa diatur sendiri sesuai kebutuhan.
+Biaya makan bisa diatur sendiri sesuai kebutuhan masing-masing.
 
-> Referensi cepat: [Sekali Baca, Paham Semua Keunggulan Ayana Bali](https://gobaligo.id/id/blog/ayana-resort-bali-guide/)
+> Referensi cepat: [Sekilas semua highlight Ayana Bali](https://gobaligo.id/id/blog/ayana-resort-bali-guide/)
 
-## 🦒 Taman Safari Bali: Seru di Siang, Makin Seru di Malam
+## 🦒 Safari Taman Margasatwa Bali: Seru di Siang, Makin Seru di Malam
 
-Selain akomodasi, taman safari ini juga jadi salah satu spot paling unik di perjalanan ini.
+Selain akomodasi, taman margasatwa ini jadi salah satu spot paling unik di perjalanan ini.
 
-Siang hari kamu bisa naik wahana keliling taman, nonton pertunjukan satwa yang keren, atau main ke water park kalau cuaca panas.
+Siang hari kamu bisa naik mobil keliling taman, nonton pertunjukan satwa yang keren, atau main di water park kalau cuaca panas.
 
-Kalau mau pengalaman yang lebih spesial, wajib banget tambah paket **Night Safari** — eksplorasi taman safari di malam hari.
+Kalau mau pengalaman yang lebih spesial, wajib tambahin **Night Safari — petualangan eksplorasi taman margasatwa malam hari**.
 
 > Referensi cepat: [Panduan Bali Safari Park](https://gobaligo.id/id/blog/bali-safari-night-experience/)
 
@@ -151,17 +149,17 @@ Kalau mau pengalaman yang lebih spesial, wajib banget tambah paket **Night Safar
 
 https://www.instagram.com/reel/DbiIYdLuuQW/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==
 
-**Dewasa USD$71 / Anak (di bawah 12 tahun) USD$58**
+**Dewasa USD$71 / Anak-anak (di bawah 12 tahun) USD$58**
 
 Termasuk:
 
-- Night Safari petualangan malam
+- Petualangan Night Safari
 - Makan malam yang mengenyangkan
 - Pertunjukan tari budaya Bali
 
 Pilihan lainnya:
 
-### Varuna Deluxe Package
+### Paket Varuna Deluxe
 
 https://www.instagram.com/reel/DahPwPDxUpq/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==
 
@@ -173,101 +171,101 @@ Termasuk:
 - Makan malam dengan pemandangan
 - Pertunjukan spektakuler bertema
 
-Kalau kamu traveling bareng keluarga, aku lebih saranin buat nikmatin pengalaman safari secara utuh, karena kegiatan kayak gini jarang banget bisa diatur di itinerary Bali biasa.
+Kalau kamu traveling bareng keluarga, aku lebih saranin untuk nikmatin pengalaman safari secara lengkap, karena kegiatan kayak gini susah banget diatur di itinerary Bali biasa.
 
-## 💦 Hidden Gem Air Terjun + Wisata Budaya Ubud
+## 💦 Air Terjun Tersembunyi + Wisata Budaya Ubud
 
 ![raw-image](https://images.gobaligo.id/images/2026-08/1786174070701-omma.webp)
 
-Pas di Ubud, sayang banget kalau cuma diem di Villa doang.
+Sampai di Ubud, tentu nggak bisa cuma diem di Villa doang.
 
-Tegenungan Waterfall adalah salah satu air terjun paling populer di Bali, dan di sekitarnya juga ada banyak spot foto yang kece.
+Tegenungan Waterfall adalah salah satu air terjun paling populer di Bali, dan di sekitarnya ada banyak spot foto yang kece banget.
 
-Di sebelahnya ada **Omma Dayclub Bali** yang menggabungkan pemandangan air terjun dengan suasana resort. Kamu bisa duduk santai, makan, atau kalau mau bisa coba ayunan ketinggian (bayar sendiri).
+Di sampingnya ada **Omma Dayclub Bali** yang menggabungkan pemandangan air terjun dengan suasana resort. Kamu bisa duduk santai, makan, atau bayar sendiri buat naik ayunan ketinggian.
 
 https://youtube.com/shorts/BBIXmPYUPZo
 
-Setelah itu, lanjut jalan ke pusat kota Ubud, mampir ke **Ubud Palace & Pasar Tradisional Ubud**, biar makin terasa nuansa seni dan budaya Bali.
+Setelah itu, masuk ke pusat kota Ubud, mampir ke **Istana Ubud dan Pasar Tradisional Ubud**, rasakan seni dan budaya tradisional Bali.
 
-Malamnya balik ke private Villa, ada chef pribadi yang siapin BBQ di pinggir kolam renang.
+Malamnya balik ke private Villa, ada chef pribadi yang siapin BBQ pinggir kolam renang.
 
-Dari air terjun, budaya, sampai dinner di private Villa — dalam satu hari aja kamu bisa ngerasain sisi Bali yang beda banget.
+Dari air terjun, budaya, sampai dinner di private Villa, dalam satu hari aja kamu bisa ngerasain sisi Bali yang beda banget.
 
-## 🌋 Gunung Batur Kintamani + Kolam Renang Sawah Hutan
+## 🌋 Gunung Batur Kintamani + Kolam Renang di Tengah Sawah
 
 ![raw-image](https://images.gobaligo.id/images/2026-08/1786174277169-569875423.jpg)
 
-Bali nggak cuma pantai aja, lho.
+Bali nggak cuma pantai.
 
-Ke daerah Kintamani, kamu bisa lihat pemandangan gunung berapi dan danau dari ketinggian, sambil makan siang dan nikmatin pemandangan pegunungan paling ikonik di Bali.
+Ke daerah Kintamani, kamu bisa lihat pemandangan gunung berapi dan danau yang megah dari ketinggian, sambil makan siang dan nikmatin pemandangan pegunungan paling ikonik di Bali.
 
-Abis itu lanjut ke **Alas Harum Bali / Cretya Ubud**, langsung dapet paket lengkap: sawah terasering + kolam renang + hutan.
+Setelah itu, lanjut ke **Alas Harum Bali / Cretya Ubud**, langsung dapet tiga suasana sekaligus: sawah terasering + kolam renang + hutan.
 
 ![raw-image](https://images.gobaligo.id/images/2026-08/1786174441284-cretyaubud_into-the-pool-and.jpg)
 
-Tempat ini wajib banget buat foto-foto, cocok juga buat ngabisin sore yang santai.
+Tempat ini cocok banget buat foto-foto, juga pas buat ngisi sore yang santai.
 
-Dan setelah kembali ke Villa, kamu bisa menikmati **Aroma SPA selama 60 menit**.
+Setelah kembali ke Villa, kamu juga bisa menikmati **Aroma SPA 60 menit**.
 
-Kalau beberapa hari sebelumnya sudah banyak jalan-jalan ke tempat wisata, momen SPA di sini bikin liburan terasa jauh lebih nyaman banget.
+Kalau beberapa hari sebelumnya sudah banyak jalan-jalan ke tempat wisata, momen SPA kayak gini bikin liburan makin terasa nyaman banget.
 
 # ✈️ Hari Terakhir｜Bangun Siang Santai, Beli Oleh-oleh Lalu ke Bandara
 
-Di hari terakhir perjalanan, nggak perlu jadwal yang padat.
+Di hari terakhir perjalanan, nggak perlu jadwal yang terlalu padat.
 
-Pagi hari bisa bangun siang santai, nikmati fasilitas private pool Villa, lalu check-out.
+Pagi hari bisa bangun siang santai, nikmati fasilitas private pool Villa, lalu check out.
 
-Setelah itu, mampir ke **Icon Mall 濱海購物廣場** yang baru buat belanja sambil makan siang.
+Setelah itu, lanjut ke **Icon Mall 濱海購物廣場** yang baru dibuka buat belanja sambil makan siang.
 
-Terakhir, diantar mobil ke Bandara Internasional Ngurah Rai Bali, siap pulang dengan penuh kenangan dan oleh-oleh.
+Terakhir, diantar mobil menuju Bandara Internasional Ngurah Rai Bali, siap pulang dengan penuh kenangan dan oleh-oleh.
 
-> ※ Jadwal ke Icon Mall bisa berubah tergantung kondisi lalu lintas, jam operasional, dan situasi hari itu; biaya makan siang ditanggung sendiri.
+> ※ Kunjungan ke Icon Mall akan disesuaikan dengan kondisi lalu lintas, jam operasional, dan jadwal perjalanan hari itu; biaya makan siang ditanggung sendiri.
 
-# ✨ Satu Perjalanan, Tiga Cara Menikmati Bali
+# ✨ Satu Perjalanan, Tiga Cara Seru Menikmati Bali
 
-Yang paling spesial dari trip 6 hari 5 malam ini bukanlah 'berapa banyak tempat yang dikunjungi', tapi bagaimana semua gaya liburan khas Bali digabung jadi satu.
+Yang bikin perjalanan 6 hari 5 malam ini spesial bukanlah 'berapa banyak tempat yang dikunjungi', tapi bagaimana semua gaya traveling paling ikonik di Bali dirangkai jadi satu.
 
-🌴 **AYANA 阿雅娜** —— Nikmati Resor Pemandangan Laut Mewah
+🌴 **AYANA 阿雅娜** —— Nikmati Resor Bintang Lima di Tepi Laut
 
-🦁 **Hotel Safari** —— Rasakan Liburan Fantastis Tidur Bareng Satwa Liar
+🦁 **Hotel Kebun Binatang** —— Liburan Seru Tidur Bareng Satwa Liar
 
-🌿 **Villa Kolam Pribadi di Ubud** —— Nikmati Ruang Pribadimu di Tengah Hutan
+🌿 **Villa Kolam Renang Pribadi di Ubud** —— Ruang Pribadi di Tengah Hutan Tropis
 
-🌅 **Pantai Kuta + Rock Bar** —— Saksikan Sunset Klasik Bali
+🌅 **Pantai Kuta + Rock Bar** —— Saksikan Sunset Legendaris Bali
 
 💦 **Air Terjun + Kolam Hutan** —— Rasakan Keindahan Alam Bali
 
 🌋 **Gunung Kintamani** —— Nikmati Pemandangan Gunung yang Megah
 
-💆 **Villa Aroma SPA** —— Bikin Perjalananmu Benar-benar Santai
+💆 **Villa Aroma SPA** —— Bikin Liburan Kamu Benar-benar Santai
 
-🍖 **BBQ Chef Villa** —— Nikmati Makan Malam Eksklusif di Pinggir Kolam Pribadi
+🍖 **BBQ Chef Villa** —— Makan Malam Eksklusif di Pinggir Kolam Pribadi
 
-Kalau kamu nggak mau 'dari pagi sampai malam terus jalan-jalan', tapi **pengin nginep enak, makan enak, pemandangan bagus, plus ada pengalaman spesial**, konsep kayak gini bakal jadi cara main Bali yang super nyaman.
+Kalau kamu nggak mau 'dari pagi sampai malam' buru-buru, tapi **pengin nginep enak, makan enak, pemandangan cakep, plus ada pengalaman spesial**, itinerary kayak gini bakal jadi cara main di Bali yang super nyaman.
 
-## 🎉 Harga Promo｜USD$866／orang
+## 🎉 Harga Promo｜USD$865/orang
 
-**Masa Promo:** Mulai sekarang sampai **31 Desember 2026**
+**Periode Promo:** Mulai sekarang hingga **31 Desember 2027**
 
-**Periode Keberangkatan:** Mulai sekarang sampai **Desember 2027**
+**Periode Keberangkatan:** Mulai sekarang hingga **Desember 2027**
 
-🔥 **Masa berlaku super panjang, libur nasional tanpa biaya tambahan!**
+🔥 **Masa berlaku super panjang, tanpa biaya tambahan di hari libur!**
 
 ※ Kuota promo terbatas, ketersediaan tanggal dan tipe kamar tergantung konfirmasi saat pemesanan.
 
-## 📌 Layanan Spesial & Detail Paket
+## 📌 Layanan & Penjelasan Paket
 
-Harga promo paket ini mulai dari **USD$866/orang**, sudah termasuk mobil pribadi, itinerary, dan harga spesial akomodasi, **tidak termasuk tiket pesawat internasional**. Tiket pesawat bisa kamu beli sendiri, atau minta bantuan CS kami untuk memesankannya secara gratis.
+Harga promo paket ini mulai dari **USD$866/orang**, sudah termasuk mobil pribadi, itinerary, dan harga akomodasi spesial, **tidak termasuk tiket pesawat internasional**. Tiket pesawat bisa kamu beli sendiri, atau minta bantuan CS kami untuk memesankannya gratis.
 
-Harga ini adalah **harga spesial cash untuk 2 orang**; untuk jumlah orang berbeda atau anak tanpa tempat tidur, bisa hubungi kami untuk promo khusus.
+Harga ini adalah **harga promo cash untuk 2 orang**; untuk jumlah orang berbeda atau anak tanpa tempat tidur, bisa hubungi kami untuk promo khusus.
 
-⚠️ **Setelah pemesanan akomodasi, tidak bisa dibatalkan atau diubah**; untuk mobil pribadi, tempat wisata, tiket masuk, dan sebagian itinerary bisa disesuaikan sesuai kebutuhan. Penyesuaian tergantung ketersediaan, lalu lintas, dan cuaca.
+⚠️ **Setelah pemesanan akomodasi, tidak bisa dibatalkan atau diubah**; mobil pribadi, tempat wisata, tiket masuk, dan beberapa aktivitas bisa disesuaikan sesuai kebutuhan. Penyesuaian akhir tergantung ketersediaan, lalu lintas, dan cuaca.
 
-> 💗 Mau tahu referensi harga tiket tempat wisata lainnya? [Daftar Harga Tiket Masuk Bali](/id/tickets/) udah ngumpulin referensi harga real-time dari 50+ tempat populer, lengkap dengan link perbandingan harga dari Klook/Trip.com.
+> 💰 Mau tahu referensi harga tiket tempat wisata lainnya? [Daftar Harga Tiket Masuk Bali](/id/tickets/) sudah merangkum referensi harga real-time dari 50+ tempat populer, lengkap dengan link perbandingan Klook/Trip.com.
 
 ### ✈️ Mau rebut promo?
 
-**Kuota terbatas, isi formulir pendaftaran di bawah ini, biarkan customer service kami memastikan tanggal keberangkatan dan paket promo untuk kamu! 👇**
+**Kuota terbatas, isi formulir pendaftaran di bawah ini, biarkan customer service kami memastikan tanggal keberangkatan dan paket promo untukmu! 👇**
 
 <iframe src="/forms/luxury-family-trip-form.html" width="100%" style="border:none; min-height:1400px;" title="Bali Luxury Family Trip 峇里島奢華親子遊"></iframe>
 

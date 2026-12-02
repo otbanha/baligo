@@ -1,10 +1,8 @@
 ---
-title: 2026–2027 峇里島聖誕跨年攻略：派對陣容、住宿分區、避雷同交通，一篇睇晒
+title: 2026–2027 峇里島聖誕跨年攻略：跨年派對、聖誕晚餐、12月活動總整理
 slug: bali-christmas-new-year-2026-2027-guide
-description: 2026–2027 峇里島聖誕跨年點玩？整理 FINNS、Atlas、Savaya 最新陣容、跨年晚餐、免費煙火點，配合本站分區同交通攻略，一次過規劃好。
-pubDate: 2026-11-17T00:00:00.000Z
-updatedDate: 2026-11-14T00:00:00.000Z
-contentUpdatedAt: '2026-11-14T07:05:33+08:00'
+description: 2026 峇里島 12月點玩好？整理咗聖誕市集、音樂會、聖誕大餐同跨年派對，再配合分區住宿同交通攻略，一次過幫你規劃好。
+pubDate: 2026-11-30T00:00:00.000Z
 pubHour: 20
 category:
   - 旅遊專題
@@ -26,15 +24,47 @@ author: 小傑爸
 private: false
 shuffle_h2: false
 embeds: []
+contentUpdatedAt: '2026-12-02T22:56:09+08:00'
+updatedDate: 2026-12-02T00:00:00.000Z
 lang: zh-hk
-_srcHash: df8e0bb009e5af73c525553fa06e233c
+_srcHash: 7d92332f2e277bf60c8ac066ca4e09aa
 ---
 
 # 2026–2027 峇里島聖誕跨年攻略：派對陣容、住宿分區、避雷同交通
 
-2026 年嘅跨年夜係 12 月 31 日（星期四）。峇里島呢一晚可以係坎古嘅沙灘音樂祭，亦可以係金巴蘭嘅海邊晚餐，或者 Amed 嘅寧靜夜晚。呢篇先幫你揀出今年嘅派對同晚餐，再根據「你想點過」配上住宿區域同交通安排，並串連本站已有嘅分區同交通攻略。
+### 峇里島 12月活動：聖誕節前已經好熱鬧
 
-## 一、先揀區域：你想點跨年？
+12月嚟峇里島，行程唔使淨係留俾跨年夜。由月頭嘅派對、音樂會，到聖誕市集同年底嘅城市慶典，都可以排入假期。
+
+#### 音樂同表演
+
+- **12/4｜Defected at Savaya**：倫敦浩室音樂廠牌嘅派對，由日落玩到夜晚，有 Sam Divine 同 TSHA，限21歲以上。時間15:00–23:59。
+- **12/5｜Spectra Fest 2026**：地點喺登巴薩 Renon，15:00–23:00。陣容有 Dewa 19、Ari Lasso、Pamungkas、Yura Yunita、Yovie & Nuno，仲有煙火騷，Dewatiket 售票。
+- **12/11–12｜燭光音樂會**：喺[烏魯瓦圖](https://gobaligo.id/zh-hk/blog/uluwatu-guide/)嘅 Renaissance Bali Uluwatu，19:00–20:00。弦樂四重奏演出 Adele、Coldplay、Queen vs ABBA、韋華第等曲目。IDR 270,000 起，淨係喺 Fever 售票，現場唔賣。
+- **12/12｜Angkara Wicwakarma**：學生主辦嘅音樂會，16:00 起，IDR 185,000 起另加手續費，Pytixs 售票，地點喺登巴薩（確實場地未公布）。
+- **12/13｜Björn Again ABBA 致敬騷**：喺[努沙杜瓦](https://gobaligo.id/zh-hk/blog/nusa-dua-guide/)嘅BNDCC會議中心，19:30–22:00，只演一晚。IDR 550,000起，Megatix售票。
+
+#### 聖誕市集同埋年尾慶典
+
+- **12/11–20｜8 Days of Christmas Market**：地點係Tabanan嘅Nuanu Block42，有美食、本地手作品牌同工作坊。成人IDR 75,000，4–12歲細路IDR 20,000。留意12/14、15休息。
+- 登巴薩年尾慶典 Denpasar Festival（Denfest）
+
+#### 路跑活動
+
+**12/5–6｜NusantaRun Chapter 14**：橫跨東峇里嘅公益超馬，終點區喺[Amed](https://gobaligo.id/zh-hk/blog/amed-tulamben-diving-guide/)。跑手報名已經截止，仍然可以捐款或者到場打氣。
+
+- **12/5–6｜NusantaRun Chapter 14**：橫跨東峇里嘅公益超馬，終點區喺 [Amed](https://gobaligo.id/zh-hk/blog/amed-tulamben-diving-guide/)。跑手報名已經截止，但係仲可以捐款或者去現場打氣。
+- #### 峇里傳統聖日
+
+行寺廟嗰陣，有機會見到當地人嘅祭祀日常：
+
+行寺廟嘅時候，有機會見到當地人嘅祭祀日常：
+
+- **12/9 Tilem（新月）**：祈禱同淨化嘅日子，寺廟好多人
+- **12/19 Tumpek Uduh**：向植物同樹木獻供，特別係果樹同椰子樹
+- **12/23 Purnama（滿月）**：寺廟喺朝早同傍晚最熱鬧
+
+## 一、先揀區域：你想點樣跨年？
 
 跨年夜最好成晚留喺同一區，所以先決定玩法，再訂住宿。
 
@@ -50,27 +80,27 @@ _srcHash: df8e0bb009e5af73c525553fa06e233c
 
 - [峇里島住宿推薦：Canggu Top 20+ 你不能錯過嘅住宿推薦](/zh-hk/blog/canggu-top-hotels-guide/)
 - [坎古區 10+ 私人泳池別墅推薦 Canggu Villa 你不能錯過嘅峇里島別墅](/zh-hk/blog/canggu-villas-guide/)
-- [坎古Berawa住宿推薦10間：海景、泳池別墅、情侶家庭同工作者點樣揀](https://gobaligo.id/zh-hk/blog/best-hotels-berawa-canggu/)
+- [Canggu Berawa 住宿推薦 10 間：海景、泳池別墅、情侶家庭同工作者點樣揀](https://gobaligo.id/zh-hk/blog/best-hotels-berawa-canggu/)
 
 ### 烏布嘅住宿主題介紹
 
 - [【峇里島烏布住宿】烏布特色住宿推薦30+，體驗峇里島山林美景中嘅奇幻之旅！](/zh-hk/blog/ubud-resorts-guide/)
 - [【烏布住宿推薦】烏布villa泳池別墅私密天堂: 20+令人驚艷嘅峇里島villa推薦](/zh-hk/blog/ubud-villa-pool-guide/)
 - [峇里島烏布瑜伽住宿推薦：10間結合瑜珈課程同心靈放鬆嘅夢幻選擇](/zh-hk/blog/ubud-yoga-retreats-bali/)
-- [峇里島團體自由行旅遊：烏布包棟villa三房/四房/五房/六房以上嘅家庭別墅住宿推薦](/zh-hk/blog/bali-group-villa-stay/)
+- [峇里島團體自由行旅遊：烏布包棟villa 三房/四房/五房/六房以上嘅家庭別墅住宿推薦](/zh-hk/blog/bali-group-villa-stay/)
 
 ### Nataru：印尼人都在放聖誕跨年假
 
-呢段期間喺印尼叫Nataru，由Natal（聖誕）同Tahun Baru（新年）合成。佢本身唔係法定假期，而係成段年末連假嘅統稱，亦係印尼全國國內旅遊最旺嘅時候。
+呢段時間喺印尼叫 Nataru，由 Natal（聖誕）同 Tahun Baru（新年）合成。佢本身唔係國定假日，而係成段年末連假嘅統稱，亦係印尼全國國內旅遊最忙嘅時候。
 
-2026–2027嘅官方日期如下：
+2026–2027 嘅官方日期如下：
 
 - 12/24（四）：聖誕節共同休假（cuti bersama）
-- 12/25（五）：聖誕節，公眾假期
-- 12/26–27：週末，所以聖誕連放總共4日
-- 1/1（五）：元旦，公眾假期，連埋週末放3日
+- 12/25（五）：聖誕節，國定假日
+- 12/26–27：週末，所以聖誕連休總共4日
+- 1/1（五）：元旦，法定假期，連埋週末放3日
 - 12/28–31：唔係法定假期，要靠請年假
-- 1/5（二）：Isra Mikraj，公眾假期
+- 1/5（二）：Isra Mikraj，法定假期
 
 12/24嘅共同休假係公務員適用，私人公司由公司決定。印尼打工仔如果請12/28–31四日年假，就可以由12/24放到1/3，總共11日，所以好多人會湧去峇里島。
 
@@ -80,7 +110,7 @@ _srcHash: df8e0bb009e5af73c525553fa06e233c
 
 ### FINNS Beach Club（坎古）
 
-今年第一次擴大成兩日嘅NYE Festival。12/30有Major Lazer、Diplo、Elderbrook、CYRIL；12/31有Tame Impala、GORDO、The Temper Trap。限18歲以上，兩日通行證而家由IDR 3.1m起。活動去到凌晨2點，全場冇現金支付。
+今年第一次擴大成兩日嘅NYE Festival。12/30有Major Lazer、Diplo、Elderbrook、CYRIL；12/31有Tame Impala、GORDO、The Temper Trap。限18歲以上，兩日通行證目前由IDR 3.1m起。活動到凌晨2點，全場唔收現金。
 
 > [官網連結](https://nye2026.finnsbeachclub.com)
 
@@ -104,9 +134,9 @@ Carl Cox、Nic Fanciulli、Prospa 領軍，午夜有海上煙花。Sara Siu 9 �
 
 ### 預算友善、可以帶細路
 
-- **White Rock（Melasti）**：晏晝 1 點開場，戴住手環可以再入場，總共有八組 DJ，午夜放煙花，早鳥企位 IDR 182,000 起包一杯飲品
+- **White Rock（Melasti）**：晏晝 1 點開場，持手環可以再入場，總共八組 DJ，午夜煙花，早鳥企位 IDR 182,000 起包一杯飲品
 
-> [White Rock Beach Club 全日通行證](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1565728&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F83057-white-rock-beach-club-day-pass-ungasan-south-kuta-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D1ea719a030)
+> [White Rock Beach Club通行證](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1565728&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F83057-white-rock-beach-club-day-pass-ungasan-south-kuta-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D1ea719a030)
 
 - **Roosterfish（Pandawa）**：中午開始，有親子泡泡派對同午夜煙花，IDR 250,000 nett 起
 
@@ -123,7 +153,7 @@ Carl Cox、Nic Fanciulli、Prospa 領軍，午夜有海上煙花。Sara Siu 9 �
 - [Zumana](https://zumanabali.com/events/new-years-eve-pre-reg)
 - Bali Dynasty Resort（H2O）
 
-**Uluwatu / 烏魯瓦圖**
+**烏魯瓦圖**
 
 - [Karma Beach（Karma Group 官網）](https://karmagroup.com/)
 
@@ -147,8 +177,18 @@ Carl Cox、Nic Fanciulli、Prospa 領軍，午夜有海上煙花。Sara Siu 9 �
 
 **Ubud / 烏布**
 
+- Apéritif 嘅 Midnight Masquerade 化裝晚宴
 - [Apéritif 官網](https://aperitif.com/)
 - Embers、Cretya Ubud、Copper Kitchen & Bar
+
+#### 跨年夜更多選擇
+
+- **GWK Bali Countdown（Ungasan）**：戶外倒數加煙火，查詢當時預售票 IDR 200,000，越近日期越貴
+- [**坎古**](https://gobaligo.id/zh-hk/blog/canggu-guide/)：La Brisa（Enzo Siragusa）、Old Man's 嘅 Dirty Ol' NYE
+- [**水明漾**](https://gobaligo.id/zh-hk/blog/seminyak-guide/)：KU DE TA、Motel Mexicola
+- **烏魯瓦圖**：Sundays Beach Club 海灘派對、Ulu Cliffhouse（Kinder）、El Kabron 嘅 Techno Flower Party
+
+以上除咗 GWK 之外，時間同票價請向各場地查詢。跨年夜建議住宿同派對揀喺同一區，移動方式可以參考[峇里島交通同包車攻略](https://gobaligo.id/zh-hk/blog/bali-transportation-guide-car-rental/)。
 
 ## 三、唔想逼派對：跨年晚餐
 
@@ -160,43 +200,49 @@ Carl Cox、Nic Fanciulli、Prospa 領軍，午夜有海上煙花。Sara Siu 9 �
 
 ## 四、免費睇煙花
 
-Jimbaran 視野最闊；Seminyak、Legian、Kuta、Berawa、Batu Bolong、Melasti 都睇到。公共沙灘好快就爆滿，建議 11 點前到。沙努爾比較靜、適合家庭；庫塔最熱鬧亦最逼。
+Jimbaran 視野最闊；Seminyak、Legian、Kuta、Berawa、Batu Bolong、Melasti 都睇到。公共海灘好快就滿，建議 11 點前到。沙努爾比較靜、適合家庭；庫塔最熱鬧亦最逼。
 
 ## 五、聖誕節點樣安排
 
-多數節日菜單集中喺 12/24 晚餐同 12/25 早午餐，單獨嘅聖誕當日晚餐反而比較少，想食大餐就鎖定 24 號夜晚或者 25 號中午。
+多數節慶菜單集中喺 12/24 晚餐同 12/25 早午餐，單獨嘅聖誕當日晚餐反而比較少，想食大餐就鎖定 24 號夜晚或者 25 號中午。
 
-## 六、三個一定要知嘅地雷
+#### 聖誕大餐推薦
+
+- **Sundays Beach Club（烏魯瓦圖）Christmas Asado**：12/24–26，13:30–17:30。明火燒烤嘅海灘分享餐，餐點 IDR 800,000++ 起，入場費另計。
+- **Copper（**[**烏布**](https://gobaligo.id/zh-hk/blog/ubud-guide/)** Jalan Bisma 屋頂）**：五道式晚餐、現場音樂，細路用 angklung 伴奏唱聖詩。17:30–23:00，素食套餐 IDR 950,000++，海陸套餐 IDR 1,450,000++；聖詩表演喺 12/24、25。
+- **Apéritif（烏布）**：12/24–25，七道式品嚐菜單配飲品，IDR 2,500,000++ 起，需要正式休閒裝扮。活動頁列出嘅時間係 18:00–21:00，想訂午餐就要先同餐廳確認。
+
+## 六、三個必先知道嘅地雷
 
 ![raw-image](https://images.gobaligo.id/images/2026-11/1794583620288-15636.jpg)
 
 **1. 強制性跨年晚餐 / 娛樂附加費**
-有啲高級度假村會對 12/31 住宿加收強制項目。例如 The Mulia 喺 2025 年嘅跨年檔期就列有強制性嘅跨年娛樂附加費，訂房前一定要睇清楚條款。
+有啲高級度假村會對 12/31 住宿加收強制項目。例如 The Mulia 喺 2025 年嘅跨年檔期就列咗強制性嘅跨年娛樂附加費，訂房前一定要睇清楚條款。
 
 **2. 最少入住晚數**
 有旅遊平台指出，聖誕到新年嘅旺季，高級度假村成日要求 5–7 晚起嘅最低入住，每間酒店唔同，早啲訂會多啲選擇。
 
 **3. 跨區移動幾乎等於自殺**
-最塞車嘅係坎古、水明漾、庫塔、雷吉安同烏魯瓦圖，午夜前後最難行，地圖預計時間會唔準，有時最後一段要用行嘅。唔好喺水明漾食晚餐、走去坎古睇煙花、再殺去烏魯瓦圖繼續玩。
+最塞嘅係坎古、水明漾、庫塔、雷吉安同烏魯瓦圖，午夜前後最難行，地圖預計時間會唔準，有時最後一段要用行嘅。唔好喺水明漾食晚餐、走去坎古睇煙火、再殺去烏魯瓦圖續攤。
 
 ## 七、交通同行前準備
 
-- 行得就行；提早預約包車司機。Grab、Gojek 需求大，司機可能會喺塞車嗰陣取消。點樣揀包車定叫車？
+- 行得就行；提早約定包車司機。Grab、Gojek 需求大，司機可能會喺塞車嗰陣取消。點樣揀包車定係叫車？
 
 >[【峇里島交通全攻略】幾時要包車？咩場合用 Gojek/Grab？包車 vs. 叫車優缺點同場景分析](https://gobaligo.id/zh-hk/blog/bali-transportation-guide-car-rental/)
 
-- 唔建議除夕夜自己揸電單車
-- 一定要郁就晏晝出發，並提前攞定現金，熱門區 ATM 可能俾人攞晒。
+- 唔建議跨年夜自己揸電單車
+- 一定要郁就晏晝出發，同埋提早攞定現金，熱門區嘅 ATM 可能會俾人攞晒。
 
-> 換匯方法見 [印尼/峇里島換匯：直接換 vs 先換美金再換印尼盾，邊個抵啲？](https://gobaligo.id/zh-hk/blog/bali-currency-exchange-tips/)
+> 換匯方法睇 [印尼/峇里島換匯：直接換 vs 先換美金再換印尼盾，邊個抵啲？](https://gobaligo.id/zh-hk/blog/bali-currency-exchange-tips/)
 
 - 12 月日頭大約 29–31°C、夜晚 24–26°C，濕度高，屬於雨季，帶件輕便雨褸
 
 > [落雨避太陽必睇！60 個超強室內行程：由新開幕購物中心、五星級下午茶到頂級手作體驗](https://gobaligo.id/zh-hk/blog/2026-bali-indoor-activities/)
 
-## 結語
+## 總結
 
-除夕夜嘅峇里島可以好癲，亦可以好靜，關鍵係將住宿同活動綁喺同一區。派對精揀坎古或者烏魯瓦圖，親子行努沙杜瓦或者金巴蘭，想清靜就去烏布、東部或者北部，北部可以睇〔[15個前往峇里島北部旅遊嘅小貼士](https://gobaligo.id/zh-hk/blog/north-bali-travel-guide/)〕。票價、卡士同時間可能會調整，落單前請再到各場館官網確認。
+跨年夜嘅峇里島可以好癲，亦可以好靜，關鍵係將住宿同活動綁喺同一區。派對咖鎖定坎古或者烏魯瓦圖，親子嘅就去努沙杜瓦或者金巴蘭，想清靜嘅就去烏布、東部或者北部，北部可以睇〔[15個去峇里島北部旅遊嘅小貼士](https://gobaligo.id/zh-hk/blog/north-bali-travel-guide/)〕。票價、陣容同時間可能會調整，落單前請再到各場館官網確認。
 
 {{block:戶外}}
 
