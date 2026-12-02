@@ -1326,11 +1326,54 @@
     }
   },
   {
+    "type": "node",
+    "id": 14414489684,
+    "lat": -8.1049352,
+    "lon": 115.0862624,
+    "tags": {
+      "addr:city": "Singaraja",
+      "addr:district": "Buleleng",
+      "addr:housenumber": "101",
+      "addr:postcode": "81115",
+      "addr:province": "Bali",
+      "addr:street": "Jalan Patimura",
+      "addr:subdistrict": "Kampung Bugis",
+      "amenity": "clinic",
+      "healthcare": "clinic",
+      "name": "Posyandu Kelurahan kampung Bugis",
+      "operator": "Posyandu",
+      "operator:type": "private",
+      "operator:wikidata": "Q12506263"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14418793706,
+    "lat": -8.115741,
+    "lon": 115.199382,
+    "tags": {
+      "addr:city": "Buleleng",
+      "addr:district": "Kubutambahan",
+      "addr:housename": "PosTu Desa Bulian",
+      "addr:postcode": "81172",
+      "addr:province": "Bali",
+      "addr:street": "Jalan Pura Taman",
+      "addr:subdistrict": "Bulian",
+      "addr:unit": "1",
+      "amenity": "hospital",
+      "healthcare": "hospital",
+      "name": "PosTu Desa Bulian",
+      "operator": "Puskesmas Kubutambahan 1",
+      "operator:type": "public",
+      "wheelchair": "yes"
+    }
+  },
+  {
     "type": "way",
     "id": 37374977,
     "center": {
-      "lat": -8.677385,
-      "lon": 115.2606345
+      "lat": -8.6773757,
+      "lon": 115.2606552
     },
     "nodes": [
       11874117246,
@@ -1345,7 +1388,9 @@
       436249952,
       3965149794,
       436249955,
+      14412644158,
       3965149797,
+      14416837335,
       3965149796,
       436249960,
       3965149795,
@@ -1353,12 +1398,16 @@
       3965149798,
       436249967,
       3965149801,
+      14416837327,
+      14416837326,
+      14416837325,
       3965149800,
       436249970,
       3965149802,
       13271786938,
       13271786937,
       3965149803,
+      14381691738,
       436249973,
       436249976,
       436249978,
@@ -1369,14 +1418,19 @@
       436249981,
       3965149806,
       3965149807,
+      14416581563,
       3965149808,
+      14416581564,
       436249985,
       3965149810,
       3965149809,
       3965149811,
+      13768781340,
       436249991,
       11874117247,
       11874117239,
+      14408816114,
+      14129831989,
       11874117228,
       11874117240,
       11874117246
@@ -1389,11 +1443,13 @@
       "emergency": "yes",
       "fixme": "needs resurvey",
       "healthcare": "hospital",
+      "highway": "footway",
       "name": "Bali International Hospital",
-      "opening_date": "2023"
+      "opening_date": "2023",
+      "surface": "concrete"
     },
-    "lat": -8.677385,
-    "lon": 115.2606345
+    "lat": -8.6773757,
+    "lon": 115.2606552
   },
   {
     "type": "way",
@@ -3739,6 +3795,36 @@
   },
   {
     "type": "way",
+    "id": 593489048,
+    "center": {
+      "lat": -8.1453537,
+      "lon": 115.049706
+    },
+    "nodes": [
+      5661670699,
+      5661670696,
+      5661670697,
+      5661670698,
+      5661670699
+    ],
+    "tags": {
+      "addr:city": "Buleleng",
+      "addr:district": "BULELENG",
+      "addr:housename": "PUSKESMAS BULELENG 2",
+      "addr:province": "BALI",
+      "addr:street": "Jalan Seririt-Singaraja",
+      "addr:subdistrict": "ANTURAN",
+      "addr:unit": "1",
+      "amenity": "hospital",
+      "emergency": "yes",
+      "healthcare": "hospital",
+      "name": "PUSKESMAS BULELENG 2"
+    },
+    "lat": -8.1453537,
+    "lon": 115.049706
+  },
+  {
+    "type": "way",
     "id": 594316549,
     "center": {
       "lat": -8.6492418,
@@ -4045,6 +4131,35 @@
   },
   {
     "type": "way",
+    "id": 604455201,
+    "center": {
+      "lat": -8.150287,
+      "lon": 115.2016037
+    },
+    "nodes": [
+      5735496658,
+      5735496657,
+      5735496656,
+      5735496655,
+      5735496658
+    ],
+    "tags": {
+      "addr:city": "Buleleng",
+      "addr:district": "Kubutambahan",
+      "addr:postcode": "81172",
+      "addr:province": "Bali",
+      "addr:subdistrict": "Desa pakisan",
+      "amenity": "hospital",
+      "healthcare": "hospital",
+      "healthcare:speciality": "community",
+      "name": "Puskesmas pembantu desa pakisan",
+      "operator": "GEDE Ariawan"
+    },
+    "lat": -8.150287,
+    "lon": 115.2016037
+  },
+  {
+    "type": "way",
     "id": 609047481,
     "center": {
       "lat": -8.1910684,
@@ -4070,7 +4185,7 @@
     "id": 722943088,
     "center": {
       "lat": -8.7034946,
-      "lon": 115.2488333
+      "lon": 115.2487987
     },
     "nodes": [
       6781038817,
@@ -4101,7 +4216,7 @@
       "wikidata": "Q87851360"
     },
     "lat": -8.7034946,
-    "lon": 115.2488333
+    "lon": 115.2487987
   },
   {
     "type": "way",
@@ -4722,10 +4837,49 @@
   },
   {
     "type": "way",
+    "id": 1117848456,
+    "center": {
+      "lat": -8.4937507,
+      "lon": 114.962597
+    },
+    "nodes": [
+      10223851793,
+      10223851794,
+      10223851795,
+      10223851796,
+      10223851797,
+      10223851798,
+      10223851799,
+      10223851800,
+      10223851801,
+      6783123078,
+      10223873919,
+      6783123077,
+      274757682,
+      10223851802,
+      8703410686,
+      10223851793
+    ],
+    "tags": {
+      "addr:city": "Tabanan",
+      "addr:district": "Selemadeg Barat",
+      "addr:province": "Bali",
+      "addr:street": "Jalan Raya Denpasar-Gilimanuk",
+      "addr:subdistrict": "Lalanglinggah",
+      "amenity": "hospital",
+      "emergency": "yes",
+      "healthcare": "hospital",
+      "name": "Puskesmas Selemadeg Barat"
+    },
+    "lat": -8.4937507,
+    "lon": 114.962597
+  },
+  {
+    "type": "way",
     "id": 1236050069,
     "center": {
-      "lat": -8.6830244,
-      "lon": 115.2571846
+      "lat": -8.6830388,
+      "lon": 115.257172
     },
     "nodes": [
       11476181511,
@@ -4751,10 +4905,12 @@
       "operator:en": "Ministry of Health",
       "operator:id": "Kementerian Kesehatan",
       "operator:type": "government",
-      "operator:wikidata": "Q12490745"
+      "operator:wikidata": "Q12490745",
+      "roof:colour": "orange",
+      "roof:material": "roof_tiles"
     },
-    "lat": -8.6830244,
-    "lon": 115.2571846
+    "lat": -8.6830388,
+    "lon": 115.257172
   },
   {
     "type": "way",
