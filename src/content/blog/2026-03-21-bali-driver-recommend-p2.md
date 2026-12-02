@@ -12,12 +12,12 @@ tags:
   - 峇里島司機名人榜
   - 峇里島包車評價實測
 imageAlt: ''
+shuffle_h2: true
+embeds: []
+contentUpdatedAt: 2026-11-06T07:39:13+08:00
 originalUrl: ''
 source: ''
 sourceUrl: ''
-shuffle_h2: true
-embeds: []
-contentUpdatedAt: '2026-11-06T07:39:13+08:00'
 updatedDate: 2026-11-06
 ---
 
@@ -81,7 +81,7 @@ updatedDate: 2026-11-06
 
 ![Satrya Gede](https://images.gobaligo.id/images/2026-03/1774787820408-satrya_gede_new.jpg)
 
-👍🏼[網友推薦1](https://www.facebook.com/share/p/5wgq1Z6i5eqUBJKj/) 👍🏼[網友推薦2](https://www.facebook.com/share/p/AEiVmT3yQBo3DKhm/) 👍🏼[網友推薦3](https://www.facebook.com/share/p/8J5yshrP6CtvTjGQ/) 👍🏼[網友推薦4](https://www.facebook.com/share/p/NY997TTXwZruajcj/) 👍🏼[網友推薦5](https://www.facebook.com/share/p/AjvWujMgEdwYyBKo/) 👍🏼[網友推薦6](https://www.facebook.com/groups/baligo/permalink/1645280722685833/) 👍🏼[網友推薦7](https://www.facebook.com/share/18Ya4FGwZX/) 👍🏼[網友推薦8](https://www.facebook.com/share/p/19u7ydTkaB/) 👍🏼[網友推薦9](https://www.facebook.com/share/p/1AyrDVV6WG/)
+👍🏼[網友推薦1](https://www.facebook.com/share/p/1QxYn4khs3/) 👍🏼[網友推薦2](https://www.facebook.com/share/p/1DscYS4A4o/) 👍🏼[網友推薦3](https://www.facebook.com/share/p/1CdztT1kGW/) 👍🏼[網友推薦4](https://www.facebook.com/share/p/1Cg749FXnz/) 👍🏼[網友推薦5](https://www.facebook.com/share/p/1JBArgUJpj/) 👍🏼[網友推薦6](https://www.facebook.com/share/p/1ERsVUpSXu/) 👍🏼[網友推薦7](https://www.facebook.com/share/p/1A2aH9iaum/) 👍🏼[網友推薦8](https://www.facebook.com/share/p/1csJhbo2cc/) 👍🏼[網友推薦9](https://www.facebook.com/share/p/1A1t6A8NaA/)
 
 ## Ok Bali
 
