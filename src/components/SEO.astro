@@ -7,7 +7,8 @@
  *   峇里島分區攻略 → Article + TouristDestination
  *   簽證通關      → Article + HowTo (steps from H2 headings)
  *   新手指南
- *   旅遊專題      → Article + FAQPage (Q from H2 headings)
+ *   旅遊專題      → Article + FAQPage (Q from every H2 heading)
+ *   所有分類      → FAQPage：「常見問題」區塊的每一題 + 問句式 H2（見 src/lib/faqSchema.ts）
  *   美食景點活動   → Article + LocalBusiness
  *   新聞存檔      → NewsArticle
  *   家庭親子 / 叫車包車 / 遊記分享 → Article only
@@ -22,6 +23,7 @@ import { readFileSync, existsSync } from 'fs';
 import { enhancedTitle, enhancedDescription, applyHkSubs } from '../utils/seo-keywords';
 import { getMapSlugByBlogUrl } from '../data/mapBlogMapping';
 import { authorOrgFor } from '../data/author';
+import { buildFaqItems } from '../lib/faqSchema';
 import { getPublishTime } from '../lib/pubTime';
 
 interface Props {
@@ -37,6 +39,8 @@ interface Props {
   updatedDate?: Date | string;
   heroImage?: string;
   newsCategory?: string;
+  /** 頁面已由其他元件輸出 FAQPage（例：SPA 指南）時設 true，避免同頁出現兩個 FAQPage */
+  suppressFaq?: boolean;
 }
 
 const {
@@ -52,6 +56,7 @@ const {
   updatedDate,
   heroImage,
   newsCategory,
+  suppressFaq = false,
 } = Astro.props;
 
 // ── Helpers ──────────────────────────────────────────────────────────────────
@@ -84,75 +89,6 @@ const titleKey = normalizeHeading(title ?? '');
 const h2s = headings.filter(
   h => h.depth === 2 && (!titleKey || normalizeHeading(h.text ?? '') !== titleKey),
 );
-
-// ── Markdown answer extraction (for FAQPage) ─────────────────────────────────
-// 擷取每個 H2 底下的第一個內容區塊（段落或清單）作為 FAQ 的真實答案，
-// 避免產生「詳見：URL」這種空答案佔位字（Google 會判定為無效 FAQ）。
-const stripInline = (s: string): string =>
-  s
-    .replace(/!\[[^\]]*\]\([^)]*\)/g, '')       // 圖片
-    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')    // 連結 → 純文字
-    .replace(/\{\{[^}]*\}\}/g, '')              // remark {{block}} 指令
-    .replace(/[*_~`#>]+/g, '')                  // 強調/程式碼/標題/引用符號
-    .replace(/<[^>]+>/g, '')                    // 內嵌 HTML
-    .replace(/\s+/g, ' ')
-    .trim();
-
-const isHeading   = (l: string): boolean => /^#{1,6}\s/.test(l);
-const isListItem  = (l: string): boolean => /^\s*([-*+]|\d+\.)\s+/.test(l);
-const isBareUrl   = (l: string): boolean => /^https?:\/\/\S+$/.test(l.trim());
-const isImageOnly = (l: string): boolean => /^!\[[^\]]*\]\([^)]*\)\s*$/.test(l.trim());
-
-// 從 H2 之後、下一個標題之前的行中，取出第一個有意義的段落或清單
-function firstAnswerBlock(lines: string[]): string {
-  let i = 0;
-  while (i < lines.length) {
-    const t = lines[i].trim();
-    if (!t || isImageOnly(t) || isBareUrl(t)) { i++; continue; }
-    break;
-  }
-  if (i >= lines.length) return '';
-
-  const parts: string[] = [];
-  const startIsList = isListItem(lines[i]);
-  for (; i < lines.length; i++) {
-    const raw = lines[i];
-    const t = raw.trim();
-    if (!t) break;                              // 空行 → 區塊結束
-    if (isHeading(t)) break;                     // 下個標題 → 結束
-    if (startIsList && !isListItem(raw)) break;  // 清單結束
-    const cleaned = stripInline(raw.replace(/^\s*([-*+]|\d+\.)\s+/, ''));
-    if (cleaned) parts.push(cleaned);
-  }
-  let text = parts.join(startIsList ? '；' : ' ').replace(/\s+/g, ' ').trim();
-
-  const LIMIT = 300;
-  if (text.length > LIMIT) {
-    const cut = text.slice(0, LIMIT);
-    const stop = Math.max(
-      cut.lastIndexOf('。'), cut.lastIndexOf('！'),
-      cut.lastIndexOf('？'), cut.lastIndexOf('.'),
-    );
-    text = stop > 120 ? cut.slice(0, stop + 1) : cut.trim() + '…';
-  }
-  return text;
-}
-
-// 掃描原始 markdown，建立「H2 標題文字 → 首段答案」對照表
-function buildAnswerMap(md: string): Map<string, string> {
-  const map = new Map<string, string>();
-  const lines = md.split(/\r?\n/);
-  for (let i = 0; i < lines.length; i++) {
-    const m = /^##\s+(.+?)\s*$/.exec(lines[i]);  // 只吃 H2（### 不符 ^##\s）
-    if (!m) continue;
-    const key = stripInline(m[1]);
-    const buf: string[] = [];
-    for (let j = i + 1; j < lines.length && !isHeading(lines[j]); j++) buf.push(lines[j]);
-    const answer = firstAnswerBlock(buf);
-    if (key && answer.length >= 12 && !map.has(key)) map.set(key, answer);
-  }
-  return map;
-}
 
 // ── Hotel cache (build-time file read) ───────────────────────────────────────
 const CACHE_FILE = './src/data/hotel-cache.json';
@@ -345,27 +281,30 @@ if ((cats.includes('簽證通關') || cats.includes('签证通关')) && h2s.leng
   });
 }
 
-// ── [新手指南] & [旅遊專題] FAQPage ──────────────────────────────────────────
-// 只在 H2 底下能擷取到真實答案時才產出 FAQ，避免空答案佔位字。
-if (cats.includes('新手指南') || cats.includes('旅遊專題')) {
-  const answerMap = buildAnswerMap(body);
-  const faqItems = h2s
-    .filter(h => h.text?.trim())
-    .slice(0, 10)
-    .map(h => ({ h, answer: answerMap.get(stripInline(h.text)) }))
-    .filter((x): x is { h: typeof h2s[number]; answer: string } => !!x.answer);
+// ── FAQPage（所有分類）────────────────────────────────────────────────────────
+// 題目來源：「常見問題」區塊的每一題 + 問句式 H2；新手指南／旅遊專題沿用「所有 H2」。
+// 只收擷取得到真實答案的題目，避免空答案佔位字（Google 會判定為無效 FAQ）。
+// 內文已自帶 FAQPage JSON-LD（例：天空之門那篇）也跳過，避免同頁兩個 FAQPage。
+const bodyHasFaqSchema = /"@type"\s*:\s*"FAQPage"/.test(body);
+if (!suppressFaq && !bodyHasFaqSchema) {
+  const faqItems = buildFaqItems({
+    body,
+    headings,
+    title,
+    includeAllH2: cats.includes('新手指南') || cats.includes('旅遊專題'),
+  });
 
   if (faqItems.length > 0) {
     extraSchemas.push({
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "mainEntity": faqItems.map(({ h, answer }) => ({
+      "mainEntity": faqItems.map(({ question, answer, anchor }) => ({
         "@type": "Question",
-        "name": h.text.trim(),
+        "name": question,
         "acceptedAnswer": {
           "@type": "Answer",
           "text": answer,
-          "url": `${articleUrl}#${h.slug}`,
+          ...(anchor ? { "url": `${articleUrl}#${anchor}` } : {}),
         },
       })),
     });
