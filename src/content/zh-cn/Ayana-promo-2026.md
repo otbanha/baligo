@@ -22,20 +22,21 @@ tags:
   - 峇里島飯店優惠
 heroImage: 'https://images.gobaligo.id/images/2026-07/1783648570714-ayana5833.jpg'
 imageAlt: ''
-originalUrl: ''
-source: ''
-sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
-updatedDate: 2026-08-24T00:00:00.000Z
+contentUpdatedAt: '2026-12-02T23:02:43+08:00'
+originalUrl: ''
+source: ''
+sourceUrl: ''
+updatedDate: 2026-12-02T00:00:00.000Z
 lang: zh-cn
-_srcHash: 26ef815efa14108b1154ea9f3d870fed
+_srcHash: 73ea52d1a77be82b19299f34c5b2a797
 ---
 
 想入住巴厘岛最具代表性的五星级度假村，现在就是最佳时机！
 
-**本站独家推出 AYANA Resort Bali（阿雅娜度假村）限时优惠**，每晚 **USD$220 起（含税，原$188已售完）**，除了享有超值房价，还包含双人早餐及热门 Rock Bar 优先预约资格，2027连假、暑假都还有$220房型喔！让你用更优惠的价格入住世界级度假天堂。
+**本站独家推出 AYANA Resort Bali（阿雅娜度假村）限时优惠**，每晚 **USD$220 起（含税，原$188已售完）**，除了享有超值房价，还包含双人早餐及热门 Rock Bar 优先预约资格，2027连假、暑假都还有USD$220房型喔！让你用更优惠的价格入住世界级度假天堂。
 
 ![raw-image](https://images.gobaligo.id/images/2026-07/1783680661852-22701036.jpg)
 
@@ -65,10 +66,10 @@ _srcHash: 26ef815efa14108b1154ea9f3d870fed
 ## 订购与入住期间
 
 **订购期限**
-即日起至 **2026 年 11 月 30 日**（数量有限，售完为止）。
+即日起至 **2027 年 03 月 31 日**（数量有限，售完为止）。
 
 **入住期限**
-即日起至 **2027 年 11 月 30 日**，超长有效期，跨年/连假提早占位!!
+即日起至 **2027 年 11 月 30 日**，超长有效期，跨年/连假提早占位！！
 
 可提早安排寒暑假、跨年及连续假期。
 
@@ -92,7 +93,7 @@ _srcHash: 26ef815efa14108b1154ea9f3d870fed
 
 ![raw-image](https://images.gobaligo.id/images/2026-07/1783680866239-128367772.jpg)
 
-另有多种房型同步享有优惠价格，欢迎咨询获取最新报价。
+另有多样房型同步享有优惠价格，欢迎咨询获取最新报价。
 
 ## 注意事项
 
@@ -124,7 +125,7 @@ AYANA Resort 是巴厘岛最受欢迎的五星级度假村之一，拥有私人�
 
 ## 立即预订本站独家优惠
 
-如果你正在寻找 **巴厘岛 AYANA Resort 优惠、阿雅娜度假村优惠、巴厘岛五星级饭店推荐**，这次本站独家推出的限时方案绝对值得把握。
+如果你正在寻找 **巴厘岛 AYANA Resort 优惠、阿雅娜度假村优惠、巴厘岛五星级酒店推荐**，这次本站独家推出的限时方案绝对值得把握。
 
 https://www.instagram.com/reel/DJEW_OSzKKW/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==
 
