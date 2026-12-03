@@ -1,12 +1,12 @@
 ---
 title: >-
-  Daftar Rekomendasi Driver Sewa Mobil di Bali (Halaman 2)｜Review Asli dari Grup
-  Facebook
+  Daftar Rekomendasi Driver Sewa Mobil di Bali (Halaman 2)｜Review Asli dari
+  Komunitas
 slug: bali-drivers-recommendations-2
 description: >-
   Halaman kedua rekomendasi driver sewa mobil di Bali. Setiap link di bawah nama
-  driver bisa diklik untuk cek postingan asli di grup. Lengkap dengan harga sewa
-  2026 dan info yang perlu kamu kasih waktu chat.
+  driver bisa diklik untuk cek postingan asli di grup Facebook. Lengkap dengan
+  harga sewa 2026 dan info yang perlu kamu siapkan saat menghubungi.
 pubDate: 2026-01-01T00:00:00.000Z
 pubHour: null
 category:
@@ -26,16 +26,16 @@ sourceUrl: ''
 updatedDate: 2026-12-02T00:00:00.000Z
 lang: id
 _srcHash: PENDING_RETRY_364366b689718dd7b9ceb7258b298398
-_translateAttempts: 1
+_translateAttempts: 2
 ---
 
-**Apa isi halaman ini**: Ini **halaman kedua** dari daftar rekomendasi driver sewa mobil di Bali. Ada 20+ **driver, 258 review perjalanan yang ditulis langsung anggota grup Facebook**. Angka-angka di bawah setiap driver adalah link ke postingan asli — bisa kamu klik sendiri buat verifikasi.
+**Apa isi halaman ini**: Ini adalah **halaman kedua** dari daftar rekomendasi driver sewa mobil di Bali. Ada 20+ **driver, 258 review perjalanan yang diposting langsung oleh anggota grup di Facebook**. Angka-angka di bawah setiap driver adalah link ke postingan asli — bisa kamu klik sendiri untuk verifikasi.
 
-Harga sewa sekitar **Rp 600.000–800.000 / 10 jam / mobil 5 penumpang** (harga per mobil, bukan per orang, untuk area selatan Ubud). Mulai 1 Juli 2026 ada tambahan biaya bensin (Rp 50.000 untuk setengah hari, Rp 100.000 untuk sehari penuh). Biaya tambahan lintas zona, tarif overtime, dan cara booking udah dirangkum di [halaman pertama](/id/blog/bali-private-car-drivers-guide/).
+Harga sewa sekitar **Rp 600.000–800.000 / 10 jam / mobil 5 penumpang** (harga per mobil, bukan per orang, untuk area selatan Ubud). Mulai 1 Juli 2026 ada tambahan biaya bensin (Rp 50.000 untuk setengah hari, Rp 100.000 untuk sehari penuh). Biaya tambahan lintas zona, tarif overtime, dan cara booking sudah dirangkum di [halaman pertama](/id/blog/bali-private-car-drivers-guide/).
 
-> Pas chat driver, kasih info lengkap: **tanggal, berapa hari, jumlah orang & barang bawaan, lokasi jemput & antar, tempat wisata yang mau dikunjungi**. Jangan lupa tanya total harga termasuk biaya lintas zona. ⚠️ Untuk Line, akun lintas zona nggak bisa ditambah pakai ID, harus **scan QR Code**.
+> Saat menghubungi driver, tolong jelaskan sekaligus: **tanggal, berapa hari, jumlah orang & barang bawaan, lokasi jemput & antar, tempat wisata yang mau dikunjungi**, dan tanyakan total harga termasuk biaya lintas zona. ⚠️ Untuk Line, akun lintas zona nggak bisa ditambah pakai ID, harus **scan QR Code**.
 
-**👉 Di halaman pertama ada 24 driver lain (termasuk 9 driver yang bisa bahasa Mandarin):** [**Daftar Rekomendasi Driver Sewa Mobil di Bali (Halaman 1)**](/id/blog/bali-private-car-drivers-guide/)
+**👉 Di halaman pertama ada 24 driver lainnya (termasuk 9 driver yang bisa bahasa Mandarin):** [**Daftar Rekomendasi Driver Sewa Mobil di Bali (Halaman 1)**](/id/blog/bali-private-car-drivers-guide/)
 
 ## Daftar 20+ Driver di Halaman Ini
 
@@ -43,7 +43,7 @@ Urutan **bukan peringkat**,
 
 <!-- shuffle-start -->
 
-## Jimmi Liu
+## Jimmi Liu 吉米劉
 
 ![Jimmi Liu 吉米劉](https://images.gobaligo.id/images/2026-03/1774787449808-jimmi_new.jpg)
 
@@ -77,31 +77,31 @@ Urutan **bukan peringkat**,
 
 ![Gede Ari](https://images.gobaligo.id/images/2026-03/1774787742788-new.jpg)
 
-👍🏼[Rekomendasi Netizen 1](https://www.facebook.com/share/p/qPecBumSKb19n61H/) 👍🏼[Rekomendasi Netizen 2](https://www.facebook.com/share/p/vSz6uDCaHkXa5C7i/) 👍🏼[Rekomendasi Netizen 3](https://www.facebook.com/share/p/z1LKhZJsymmzh8cP/) 👍🏼[Rekomendasi Netizen 4](https://www.facebook.com/share/p/YNkX9QPboM4WAaFf/) 👍🏼[Rekomendasi Netizen 5](https://www.facebook.com/share/p/MN4UgdQoviK2guhC/) 👍🏼[Rekomendasi Netizen 6](https://www.facebook.com/share/p/15g2iwHiRi/) 👍🏼[Rekomendasi Netizen 7](https://www.facebook.com/share/p/18pEtoE38n/) 👍🏼[Rekomendasi Netizen 8](https://www.facebook.com/share/p/1778WSPqsX/) 👍🏼[Rekomendasi Netizen 9](https://www.facebook.com/share/p/1AZpuDq2AR/)
+👍🏼[Rekomendasi netizen 1](https://www.facebook.com/share/p/qPecBumSKb19n61H/) 👍🏼[Rekomendasi netizen 2](https://www.facebook.com/share/p/vSz6uDCaHkXa5C7i/) 👍🏼[Rekomendasi netizen 3](https://www.facebook.com/share/p/z1LKhZJsymmzh8cP/) 👍🏼[Rekomendasi netizen 4](https://www.facebook.com/share/p/YNkX9QPboM4WAaFf/) 👍🏼[Rekomendasi netizen 5](https://www.facebook.com/share/p/MN4UgdQoviK2guhC/) 👍🏼[Rekomendasi netizen 6](https://www.facebook.com/share/p/15g2iwHiRi/) 👍🏼[Rekomendasi netizen 7](https://www.facebook.com/share/p/18pEtoE38n/) 👍🏼[Rekomendasi netizen 8](https://www.facebook.com/share/p/1778WSPqsX/) 👍🏼[Rekomendasi netizen 9](https://www.facebook.com/share/p/1AZpuDq2AR/)
 
 ## Benny Surya Pragosa
 
 ![Benny Surya Pragosa](https://images.gobaligo.id/images/2026-03/1774787781378-banny_new.jpg)
 
-👍🏼[Rekomendasi Netizen 1](https://www.facebook.com/share/p/JUg9QjCMDG7K75nr/) 👍🏼[Rekomendasi Netizen 2](https://www.facebook.com/share/p/s39xGpq4cVsh9bjG/) 👍🏼[Rekomendasi Netizen 3](https://www.facebook.com/share/p/t3EHqhCL5htfXfVQ/) 👍🏼[Rekomendasi Netizen 4](https://www.facebook.com/share/p/5egs8Vg4Ud9e6cyW/) 👍🏼[Rekomendasi Netizen 5](https://www.facebook.com/share/p/CqraR8WkCsspJLvb/) 👍🏼[Rekomendasi Netizen 6](https://www.facebook.com/share/p/r9ftMBeDm9Cgumhs/) 👍🏼[Rekomendasi Netizen 7](https://www.facebook.com/share/p/dPAw1ahmB7PcpktD/) 👍🏼[Rekomendasi Netizen 8](https://www.facebook.com/share/p/1Gcd2DLgiS/) 👍🏼[Rekomendasi Netizen 9](https://www.facebook.com/share/p/169eEJ8G1q/) 👍🏼[Rekomendasi Netizen 10](https://www.facebook.com/share/p/1Ch6jkpijW/) 👍🏼[Rekomendasi Netizen 11](https://www.facebook.com/share/p/18rmP59Es5/) 👍🏼[Rekomendasi Netizen 12](https://www.facebook.com/share/p/19MbmtqtFT/) 👍🏼[Rekomendasi Netizen 13](https://www.facebook.com/share/p/1JPdv41NmJ/)
+👍🏼[Rekomendasi netizen 1](https://www.facebook.com/share/p/JUg9QjCMDG7K75nr/) 👍🏼[Rekomendasi netizen 2](https://www.facebook.com/share/p/s39xGpq4cVsh9bjG/) 👍🏼[Rekomendasi netizen 3](https://www.facebook.com/share/p/t3EHqhCL5htfXfVQ/) 👍🏼[Rekomendasi netizen 4](https://www.facebook.com/share/p/5egs8Vg4Ud9e6cyW/) 👍🏼[Rekomendasi netizen 5](https://www.facebook.com/share/p/CqraR8WkCsspJLvb/) 👍🏼[Rekomendasi netizen 6](https://www.facebook.com/share/p/r9ftMBeDm9Cgumhs/) 👍🏼[Rekomendasi netizen 7](https://www.facebook.com/share/p/dPAw1ahmB7PcpktD/) 👍🏼[Rekomendasi netizen 8](https://www.facebook.com/share/p/1Gcd2DLgiS/) 👍🏼[Rekomendasi netizen 9](https://www.facebook.com/share/p/169eEJ8G1q/) 👍🏼[Rekomendasi netizen 10](https://www.facebook.com/share/p/1Ch6jkpijW/) 👍🏼[Rekomendasi netizen 11](https://www.facebook.com/share/p/18rmP59Es5/) 👍🏼[Rekomendasi netizen 12](https://www.facebook.com/share/p/19MbmtqtFT/) 👍🏼[Rekomendasi netizen 13](https://www.facebook.com/share/p/1JPdv41NmJ/)
 
 ## Gede Mahema
 
 ![](https://images.gobaligo.id/vocus/vocus_b7880431d7ebd0564f47b379a0e30127.png)
 
-👍🏼[Rekomendasi Netizen 1](https://www.facebook.com/share/p/STuNxqR73ZZFPK2u/) 👍🏼[Rekomendasi Netizen 2](https://www.facebook.com/share/p/Xm5jTtnPQPBo6oqG/) 👍🏼[Rekomendasi Netizen 3](https://www.facebook.com/share/p/KJwUVWbP99bC7Wnw/) 👍🏼[Rekomendasi Netizen 4](https://www.facebook.com/share/p/Rv5XSyAEKuedtWi6/) 👍🏼[Rekomendasi Netizen 5](https://www.facebook.com/share/p/RDyarvBUSycxdh3y/) 👍🏼[Rekomendasi Netizen 6](https://www.facebook.com/share/p/Xsfw3sEeD7u4Nngu/) 👍🏼[Rekomendasi Netizen 7](https://www.facebook.com/share/p/15aJF3dLmK/) 👍🏼[Rekomendasi Netizen 8](https://www.facebook.com/share/p/16HTnwHGFi/) 👍🏼[Rekomendasi Netizen 9](https://www.facebook.com/share/p/1ABia4u9MD/) 👍🏼[Rekomendasi Netizen 10](https://www.facebook.com/share/v/1BoUyc4YfZ/) 👍🏼[Rekomendasi Netizen 11](https://www.facebook.com/share/p/1QLAmoxkox/) 👍🏼[Rekomendasi Netizen 12](https://www.facebook.com/share/p/19XBo22eSd/) 👍🏼[Rekomendasi Netizen 13](https://www.facebook.com/share/p/1Ceax3HyFr/) 👍🏼[Rekomendasi Netizen 14](https://www.facebook.com/share/p/1AAVGjw14V/) 👍🏼[Rekomendasi Netizen 15](https://www.facebook.com/share/p/185JM5bBCA/) 👍🏼[Rekomendasi Netizen 16](https://www.facebook.com/share/p/1BJni5S98k/) 👍🏼[Rekomendasi Netizen 17](https://www.facebook.com/share/p/1KZ89irDsf/) 👍🏼[Rekomendasi Netizen 18](https://www.facebook.com/share/p/19J6zyoa3B/)
+👍🏼[Rekomendasi netizen 1](https://www.facebook.com/share/p/STuNxqR73ZZFPK2u/) 👍🏼[Rekomendasi netizen 2](https://www.facebook.com/share/p/Xm5jTtnPQPBo6oqG/) 👍🏼[Rekomendasi netizen 3](https://www.facebook.com/share/p/KJwUVWbP99bC7Wnw/) 👍🏼[Rekomendasi netizen 4](https://www.facebook.com/share/p/Rv5XSyAEKuedtWi6/) 👍🏼[Rekomendasi netizen 5](https://www.facebook.com/share/p/RDyarvBUSycxdh3y/) 👍🏼[Rekomendasi netizen 6](https://www.facebook.com/share/p/Xsfw3sEeD7u4Nngu/) 👍🏼[Rekomendasi netizen 7](https://www.facebook.com/share/p/15aJF3dLmK/) 👍🏼[Rekomendasi netizen 8](https://www.facebook.com/share/p/16HTnwHGFi/) 👍🏼[Rekomendasi netizen 9](https://www.facebook.com/share/p/1ABia4u9MD/) 👍🏼[Rekomendasi netizen 10](https://www.facebook.com/share/v/1BoUyc4YfZ/) 👍🏼[Rekomendasi netizen 11](https://www.facebook.com/share/p/1QLAmoxkox/) 👍🏼[Rekomendasi netizen 12](https://www.facebook.com/share/p/19XBo22eSd/) 👍🏼[Rekomendasi netizen 13](https://www.facebook.com/share/p/1Ceax3HyFr/) 👍🏼[Rekomendasi netizen 14](https://www.facebook.com/share/p/1AAVGjw14V/) 👍🏼[Rekomendasi netizen 15](https://www.facebook.com/share/p/185JM5bBCA/) 👍🏼[Rekomendasi netizen 16](https://www.facebook.com/share/p/1BJni5S98k/) 👍🏼[Rekomendasi netizen 17](https://www.facebook.com/share/p/1KZ89irDsf/) 👍🏼[Rekomendasi netizen 18](https://www.facebook.com/share/p/19J6zyoa3B/)
 
 ## Ok Bali
 
 ![Ok Bali](https://images.gobaligo.id/images/2026-03/1774787856119-ok_bali_new.jpg)
 
-👍🏼[Rekomendasi Netizen 1](https://www.facebook.com/share/p/15mCz3P1kY/) 👍🏼[Rekomendasi Netizen 2](https://www.facebook.com/share/p/1SRP58oXXu/) 👍🏼[Rekomendasi Netizen 3](https://www.facebook.com/share/p/1BFVR9i9Uq/) 👍🏼[Rekomendasi Netizen 4](https://www.facebook.com/share/p/12DosfnXN2x/) 👍🏼[Rekomendasi Netizen 5](https://www.facebook.com/share/p/12FmFcPRLSk/) 👍🏼[Rekomendasi Netizen 6](https://www.facebook.com/share/p/19KS4osEn7/) 👍🏼[Rekomendasi Netizen 7](https://www.facebook.com/share/p/17VpLVZLeg/) 👍🏼[Rekomendasi Netizen 8](https://www.facebook.com/share/p/1AqLpg8w3P/) 👍🏼[Rekomendasi Netizen 9](https://www.facebook.com/share/p/1AUBSD62BY/) 👍🏼[Rekomendasi Netizen 10](https://www.facebook.com/share/p/16oadyoLab/) 👍🏼[Rekomendasi Netizen 11](https://www.facebook.com/share/p/17LGecvBqa/) 👍🏼[Rekomendasi Netizen 12](https://www.facebook.com/share/p/16Xti3BogQ/) 👍🏼[Rekomendasi Netizen 13](https://www.facebook.com/share/p/1FvfUX1Uaf/) 👍🏼[Rekomendasi Netizen 14](https://www.facebook.com/share/p/17sY8L42wu/) 👍🏼[Rekomendasi Netizen 15](https://www.facebook.com/share/p/1FhxnKv2zq/) 👍🏼[Rekomendasi Netizen 16](https://www.facebook.com/share/p/1P1HdctcH5/) 👍🏼[Rekomendasi Netizen 17](https://www.facebook.com/share/p/1MkMRMSnyn/) 👍🏼[Rekomendasi Netizen 18](https://www.facebook.com/share/p/14ceo2DYRKU/) 👍🏼[Rekomendasi Netizen 19](https://www.facebook.com/share/p/14dHRKTTwCJ/) 👍🏼[Rekomendasi Netizen 20](https://www.facebook.com/share/p/1b4HP8SvMa/) 👍🏼[Rekomendasi Netizen 21](https://www.facebook.com/share/v/18nfjeP9AX/) 👍🏼[Rekomendasi Netizen 22](https://www.facebook.com/share/p/191ENxgyVP/) 👍🏼[Rekomendasi Netizen 23](https://www.facebook.com/share/p/1EYiM3an9m/) 👍🏼[Rekomendasi Netizen 24](https://www.facebook.com/share/p/1Bzyyk27XJ/)
+👍🏼[Rekomendasi netizen 1](https://www.facebook.com/share/p/15mCz3P1kY/) 👍🏼[Rekomendasi netizen 2](https://www.facebook.com/share/p/1SRP58oXXu/) 👍🏼[Rekomendasi netizen 3](https://www.facebook.com/share/p/1BFVR9i9Uq/) 👍🏼[Rekomendasi netizen 4](https://www.facebook.com/share/p/12DosfnXN2x/) 👍🏼[Rekomendasi netizen 5](https://www.facebook.com/share/p/12FmFcPRLSk/) 👍🏼[Rekomendasi netizen 6](https://www.facebook.com/share/p/19KS4osEn7/) 👍🏼[Rekomendasi netizen 7](https://www.facebook.com/share/p/17VpLVZLeg/) 👍🏼[Rekomendasi netizen 8](https://www.facebook.com/share/p/1AqLpg8w3P/) 👍🏼[Rekomendasi netizen 9](https://www.facebook.com/share/p/1AUBSD62BY/) 👍🏼[Rekomendasi netizen 10](https://www.facebook.com/share/p/16oadyoLab/) 👍🏼[Rekomendasi netizen 11](https://www.facebook.com/share/p/17LGecvBqa/) 👍🏼[Rekomendasi netizen 12](https://www.facebook.com/share/p/16Xti3BogQ/) 👍🏼[Rekomendasi netizen 13](https://www.facebook.com/share/p/1FvfUX1Uaf/) 👍🏼[Rekomendasi netizen 14](https://www.facebook.com/share/p/17sY8L42wu/) 👍🏼[Rekomendasi netizen 15](https://www.facebook.com/share/p/1FhxnKv2zq/) 👍🏼[Rekomendasi netizen 16](https://www.facebook.com/share/p/1P1HdctcH5/) 👍🏼[Rekomendasi netizen 17](https://www.facebook.com/share/p/1MkMRMSnyn/) 👍🏼[Rekomendasi netizen 18](https://www.facebook.com/share/p/14ceo2DYRKU/) 👍🏼[Rekomendasi netizen 19](https://www.facebook.com/share/p/14dHRKTTwCJ/) 👍🏼[Rekomendasi netizen 20](https://www.facebook.com/share/p/1b4HP8SvMa/) 👍🏼[Rekomendasi netizen 21](https://www.facebook.com/share/v/18nfjeP9AX/) 👍🏼[Rekomendasi netizen 22](https://www.facebook.com/share/p/191ENxgyVP/) 👍🏼[Rekomendasi netizen 23](https://www.facebook.com/share/p/1EYiM3an9m/) 👍🏼[Rekomendasi netizen 24](https://www.facebook.com/share/p/1Bzyyk27XJ/)
 
 ## Maday
 
 ![Maday](https://images.gobaligo.id/images/2026-03/1774787915089-maday_new.jpg)
 
-👍🏼[Rekomendasi Netizen 1](https://www.facebook.com/share/p/1ZAH5Hd7nB/) 👍🏼[Rekomendasi Netizen 2](https://www.facebook.com/share/p/18DJzD9WRR/) 👍🏼[Rekomendasi Netizen 3](https://www.facebook.com/share/p/15dpkWJEPn/) 👍🏼[Rekomendasi Netizen 4](https://www.facebook.com/share/p/1Xm2rzrEee/) 👍🏼[Rekomendasi Netizen 5](https://www.facebook.com/share/p/16t1D7TaMU/)
+👍🏼[Rekomendasi netizen 1](https://www.facebook.com/share/p/1ZAH5Hd7nB/) 👍🏼[Rekomendasi netizen 2](https://www.facebook.com/share/p/18DJzD9WRR/) 👍🏼[Rekomendasi netizen 3](https://www.facebook.com/share/p/15dpkWJEPn/) 👍🏼[Rekomendasi netizen 4](https://www.facebook.com/share/p/1Xm2rzrEee/) 👍🏼[Rekomendasi netizen 5](https://www.facebook.com/share/p/16t1D7TaMU/)
 
 ## Dody
 
@@ -159,7 +159,7 @@ Urutan **bukan peringkat**,
 
 
 
-👍🏼[Rekomendasi netizen 1](https://www.facebook.com/share/p/1DxVS5j8HN/) 👍🏼[Rekomendasi netizen 2](https://www.facebook.com/share/p/1Bj2tSZRkq/) 👍🏼[Rekomendasi netizen 3](https://www.facebook.com/share/p/1DTkEheKG7/) 👍🏼[Rekomendasi netizen 4](https://www.facebook.com/share/p/1DKCtkBf7b/) 👍🏼[Rekomendasi netizen 5](https://www.facebook.com/share/p/1HiWgmwJu9/) 👍🏼[Rekomendasi netizen 6](https://www.facebook.com/share/p/1E2265aPKi/) 👍🏼[Rekomendasi netizen 7](https://www.facebook.com/share/p/1DRgBTU1pq/) 👍🏼[Rekomendasi netizen 8](https://www.facebook.com/share/p/19QSZ8VTs3/)👍🏼[Rekomendasi netizen 9](https://www.facebook.com/share/p/19Hj8nNgVo/) [Rekomendasi netizen 10](https://www.facebook.com/share/p/19D1wqysKm/)
+👍🏼[Rekomendasi netizen 1](https://www.facebook.com/share/p/1DxVS5j8HN/) 👍🏼[Rekomendasi netizen 2](https://www.facebook.com/share/p/1Bj2tSZRkq/) 👍🏼[Rekomendasi netizen 3](https://www.facebook.com/share/p/1DTkEheKG7/) 👍🏼[Rekomendasi netizen 4](https://www.facebook.com/share/p/1DKCtkBf7b/) 👍🏼[Rekomendasi netizen 5](https://www.facebook.com/share/p/1HiWgmwJu9/) 👍🏼[Rekomendasi netizen 6](https://www.facebook.com/share/p/1E2265aPKi/) 👍🏼[Rekomendasi netizen 7](https://www.facebook.com/share/p/1DRgBTU1pq/) 👍🏼[Rekomendasi netizen 8](https://www.facebook.com/share/p/19QSZ8VTs3/) 👍🏼[Rekomendasi netizen 9](https://www.facebook.com/share/p/19Hj8nNgVo/) [Rekomendasi netizen 10](https://www.facebook.com/share/p/19D1wqysKm/)
 
 ## (Sopir berbahasa Mandarin) Dewa R
 
@@ -189,6 +189,6 @@ Urutan **bukan peringkat**,
 
 <!-- no-shuffle -->
 
-👈 **Kembali ke Panduan Utama Liburan ke Bali**
+👈 **Kembali ke Panduan Lengkap Liburan ke Bali**
 
-Mau lihat paket lengkap untuk pemula? [Klik di sini untuk baca «Panduan Utama Liburan ke Bali 2026»](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.
+Mau lihat panduan lengkap untuk pemula? [Klik di sini untuk baca 「Panduan Lengkap Liburan ke Bali 2026」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.
