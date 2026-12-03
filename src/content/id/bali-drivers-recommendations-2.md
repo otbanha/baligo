@@ -4,9 +4,9 @@ title: >-
   Komunitas
 slug: bali-drivers-recommendations-2
 description: >-
-  Halaman kedua rekomendasi driver sewa mobil di Bali. Setiap link di bawah nama
-  driver bisa diklik untuk cek postingan asli di grup Facebook. Lengkap dengan
-  harga sewa 2026 dan info yang perlu kamu siapkan saat menghubungi.
+  Halaman kedua rekomendasi driver sewa mobil di Bali. Setiap driver punya link
+  postingan asli dari grup Facebook yang bisa kamu klik buat cek sendiri.
+  Lengkap dengan harga sewa 2026 dan info yang perlu kamu kasih waktu kontak.
 pubDate: 2026-01-01T00:00:00.000Z
 pubHour: null
 category:
@@ -25,17 +25,17 @@ source: ''
 sourceUrl: ''
 updatedDate: 2026-12-02T00:00:00.000Z
 lang: id
-_srcHash: PENDING_RETRY_364366b689718dd7b9ceb7258b298398
-_translateAttempts: 2
+_srcHash: 364366b689718dd7b9ceb7258b298398
+_translateIncomplete: true
 ---
 
-**Apa isi halaman ini**: Ini adalah **halaman kedua** dari daftar rekomendasi driver sewa mobil di Bali. Ada 20+ **driver, 258 review perjalanan yang diposting langsung oleh anggota grup di Facebook**. Angka-angka di bawah setiap driver adalah link ke postingan asli — bisa kamu klik sendiri untuk verifikasi.
+**Tentang halaman ini**: Ini adalah **halaman kedua** dari daftar rekomendasi driver sewa mobil di Bali. Ada 20+ **driver dengan 258 review perjalanan** yang ditulis langsung oleh anggota grup di Facebook. Angka-angka di bawah setiap driver adalah link ke postingan asli — bisa kamu klik buat verifikasi sendiri.
 
-Harga sewa sekitar **Rp 600.000–800.000 / 10 jam / mobil 5 penumpang** (harga per mobil, bukan per orang, untuk area selatan Ubud). Mulai 1 Juli 2026 ada tambahan biaya bensin (Rp 50.000 untuk setengah hari, Rp 100.000 untuk sehari penuh). Biaya tambahan lintas zona, tarif overtime, dan cara booking sudah dirangkum di [halaman pertama](/id/blog/bali-private-car-drivers-guide/).
+Harga sewa sekitar **Rp 600.000–800.000 / 10 jam / mobil 5 penumpang** (harga per mobil, bukan per orang, untuk area selatan Ubud). Mulai 1 Juli 2026 ada tambahan biaya bensin (Rp 50.000 untuk setengah hari, Rp 100.000 untuk sehari penuh). Biaya tambahan antar zona, tarif overtime, dan cara booking udah dirangkum di [halaman pertama](/id/blog/bali-private-car-drivers-guide/).
 
-> Saat menghubungi driver, tolong jelaskan sekaligus: **tanggal, berapa hari, jumlah orang & barang bawaan, lokasi jemput & antar, tempat wisata yang mau dikunjungi**, dan tanyakan total harga termasuk biaya lintas zona. ⚠️ Untuk Line, akun lintas zona nggak bisa ditambah pakai ID, harus **scan QR Code**.
+> Waktu kontak driver, kasih info lengkap: **tanggal, berapa hari, jumlah orang & barang bawaan, lokasi jemput & turun, tempat wisata yang mau dikunjungi**. Jangan lupa tanya total harga termasuk biaya antar zona. ⚠️ Di Line, akun antar zona nggak bisa ditambah pakai ID, harus **scan QR Code**.
 
-**👉 Di halaman pertama ada 24 driver lainnya (termasuk 9 driver yang bisa bahasa Mandarin):** [**Daftar Rekomendasi Driver Sewa Mobil di Bali (Halaman 1)**](/id/blog/bali-private-car-drivers-guide/)
+**👉 Di halaman pertama ada 24 driver lain (termasuk 9 driver yang bisa bahasa Mandarin):** [**Daftar Rekomendasi Driver Sewa Mobil di Bali (Halaman 1)**](/id/blog/bali-private-car-drivers-guide/)
 
 ## Daftar 20+ Driver di Halaman Ini
 
@@ -43,7 +43,7 @@ Urutan **bukan peringkat**,
 
 <!-- shuffle-start -->
 
-## Jimmi Liu 吉米劉
+## Jimmi Liu
 
 ![Jimmi Liu 吉米劉](https://images.gobaligo.id/images/2026-03/1774787449808-jimmi_new.jpg)
 
@@ -179,7 +179,7 @@ Urutan **bukan peringkat**,
 
 👍🏼[Rekomendasi netizen 1](https://www.facebook.com/share/p/1ESoigNQ2h/) 👍🏼[Rekomendasi netizen 2](https://www.facebook.com/share/p/1ApnuYW744/) 👍🏼[Rekomendasi netizen 3](https://www.facebook.com/share/p/1AtAt69yE2/) 👍🏼[Rekomendasi netizen 4](https://www.facebook.com/share/p/1KhoUWKk8J/) 👍🏼[Rekomendasi netizen 5](https://www.facebook.com/share/p/1DXtpVrXjz/) 👍🏼[Rekomendasi netizen 6](https://www.facebook.com/share/p/18nHVoCWo8/) 👍🏼[Rekomendasi netizen 7](https://www.facebook.com/share/p/1Cdc1dWKHk/) 👍🏼[Rekomendasi netizen 8](https://www.facebook.com/share/p/1D1goxHNqs/) 👍🏼[Rekomendasi netizen 9](https://www.facebook.com/share/p/1CqNJXhzX8/) 👍🏼[Rekomendasi netizen 10](https://www.facebook.com/share/p/1J8VjCztAU/)
 
-## **Yoga Setiawan (Sopir Berbahasa Mandarin)**
+## **（Sopir Bisa Bahasa Mandarin）Yoga Setiawan**
 
 ![](https://images.gobaligo.id/vocus/vocus_458b983ef0ab6b298514e985cfcf5848.png)
 
