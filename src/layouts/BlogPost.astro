@@ -21,6 +21,7 @@ import { catUrlSlug } from '../lib/categoryConfig';
 import bridgeEnabledSlugs from '../data/bridge-enabled.json';
 import { readFileSync } from 'fs';
 import { join } from 'path';
+import { getAccommodationPillar } from '../data/accommodationPillars';
 
 type Driver = {
   name: string;
@@ -274,6 +275,9 @@ const isNewsArticle = isZhTw && cats.includes('新聞存檔');
 // 全站唯一連到該分類頁的可見連結只有側欄那顆「住宿推薦」，錨文字不含目標關鍵字
 // 「峇里島住宿推薦」。這裡替 100+ 篇住宿文各補一條可見、帶關鍵字的內部連結。
 const isAccommodationArticle = isZhTw && cats.includes('住宿推薦');
+// 再往下一層：開箱文／子題文連回所屬區域的主力文（例：烏布單間開箱 → 烏布住宿推薦），
+// 讓每個區域字只有一篇主力文吃內部連結，不再被同區十幾篇文章分散。
+const accommodationPillar = isAccommodationArticle && slug ? getAccommodationPillar(slug, title) : null;
 
 const canonicalUrl = `https://gobaligo.id${blogBase}/${slug}/`;
 
@@ -706,6 +710,15 @@ const spaFaqSchema = isSpaGuide ? {
               <a href="/news/">
                 <span aria-hidden="true">📰</span>
                 看更多<strong>峇里島新聞</strong>：每日更新入境規定、天氣火山、交通與治安提醒 →
+              </a>
+            </nav>
+          )}
+
+          {accommodationPillar && (
+            <nav class="news-hub-backlink" aria-label={accommodationPillar.keyword}>
+              <a href={`/blog/${accommodationPillar.slug}/`}>
+                <span aria-hidden="true">📍</span>
+                看更多<strong>{accommodationPillar.keyword}</strong>：{accommodationPillar.blurb} →
               </a>
             </nav>
           )}
