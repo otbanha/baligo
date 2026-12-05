@@ -1,5 +1,5 @@
 ---
-title: "The Maya Seminyak Villas｜水明漾鬧中取靜私人泳池 Villa 推薦 2026 - Go Bali Go"
+title: "The Maya Seminyak Villas｜水明漾鬧中取靜私人泳池 Villa 推薦 2026"
 slug: 'the-maya-seminyak-villas'
 description: "水明漾最具隱私感的精品 Villa！The Maya Seminyak Villas 藏身 Kayu Aya 街巷弄，11 間全私人泳池別墅，步行可達頂級餐廳與購物中心。詳解住宿體驗、房型差異與 Maya Sayang Spa，水明漾蜜月 Villa 的絕佳選擇。"
 pubDate: 2026-04-16
