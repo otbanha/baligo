@@ -1,10 +1,10 @@
 // 行程規劃 V3「加入附近景點」的手動景點（Atlas 後台 → 附近景點）
 // 存在 RATE_LIMIT KV 的 "config:trip-planner-v3-spots"
-// GET  /api/trip-planner-spots → { spots: [...], hidden: [...] }
+// GET  /api/trip-planner-spots → { spots: [...], hidden: [...], overrides: { 內建景點id: {...修改後的欄位} } }
 // POST /api/trip-planner-spots → 整份覆蓋（需要 X-Admin-Token）
 
 const KV_KEY = 'config:trip-planner-v3-spots';
-const EMPTY = { spots: [], hidden: [] };
+const EMPTY = { spots: [], hidden: [], overrides: {} };
 
 const ZONES = new Set(['airport', 'kuta', 'denpasar', 'seminyak', 'canggu', 'tanah-lot', 'jimbaran', 'gwk', 'uluwatu', 'nusa-dua', 'benoa', 'sanur', 'ubud', 'ubud-west', 'ubud-south', 'tegallalang', 'tampaksiring', 'gianyar-coast', 'bangli', 'kintamani', 'bedugul', 'karangasem', 'north']);
 const REGIONS = new Set(['kuta', 'seminyak', 'canggu', 'jimbaran', 'uluwatu', 'nusa-dua', 'sanur', 'ubud', 'east-bali', 'nusa-penida', 'lembongan', 'komodo']);
@@ -37,8 +37,32 @@ function clean(body) {
       enabled: s.enabled !== false,
     };
   });
+  // 內建景點的修改：整筆覆蓋（名稱、區域、位置、停留、時段、適合誰、攻略、備註）
+  const overrides = {};
+  const src = body.overrides && typeof body.overrides === 'object' ? body.overrides : {};
+  for (const [id, o] of Object.entries(src).slice(0, 300)) {
+    if (!/^[a-z0-9_]{1,40}$/.test(id) || !o || typeof o !== 'object') continue;
+    const name = str(o.name, 60);
+    if (!name) throw new Error(`內建景點 ${id} 沒有名稱`);
+    if (o.zone && !ZONES.has(o.zone)) throw new Error(`${name}：位置不正確`);
+    if (!REGIONS.has(o.region)) throw new Error(`${name}：區域不正確`);
+    const hours = Number(o.durationHours);
+    const blogUrl = str(o.blogUrl, 300);
+    if (blogUrl && !/^(\/|https:\/\/)/.test(blogUrl)) throw new Error(`${name}：網址請以 / 或 https:// 開頭`);
+    const audience = Array.isArray(o.audience) ? o.audience.filter((a) => AUDIENCE.has(a)) : [];
+    overrides[id] = {
+      name,
+      region: o.region,
+      zone: o.zone || '',
+      durationHours: Number.isFinite(hours) ? Math.min(12, Math.max(0.5, hours)) : 1.5,
+      allowedTimes: Array.isArray(o.allowedTimes) ? o.allowedTimes.filter((x) => TIMES.has(x)) : [],
+      audience: audience.length ? audience : [...AUDIENCE],
+      blogUrl,
+      notes: str(o.notes, 200),
+    };
+  }
   const hidden = Array.isArray(body.hidden) ? body.hidden.filter((h) => typeof h === 'string' && /^[a-z0-9_]{1,40}$/.test(h)).slice(0, 300) : [];
-  return { spots, hidden };
+  return { spots, hidden, overrides };
 }
 
 export async function onRequestGet({ env }) {
@@ -58,5 +82,5 @@ export async function onRequestPost({ request, env }) {
     return Response.json({ error: e.message || 'Invalid body' }, { status: 400 });
   }
   await env.RATE_LIMIT.put(KV_KEY, JSON.stringify(data));
-  return Response.json({ ok: true, count: data.spots.length });
+  return Response.json({ ok: true, count: data.spots.length, edited: Object.keys(data.overrides).length });
 }
