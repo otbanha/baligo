@@ -871,7 +871,7 @@ export interface NearbySpot {
   spot: Spot;
   /** 從當天行程最近一站（或飯店）過去的離峰車程 */
   minutes: number;
-  /** 最近的是哪一站 */
+  /** 最近的是哪一站（飯店以該區地標顯示，例如「烏布皇宮」） */
   fromTitle: string;
 }
 
@@ -890,7 +890,8 @@ export function nearbySpots(
   const anchors: { zone: ZoneId; title: string }[] = [];
   const hotelRegion = day.type === 'departure' ? allDays[day.dayNumber - 2]?.hotelRegion : day.hotelRegion;
   if (hotelRegion && REGION_HOME_ZONE[hotelRegion]) {
-    anchors.push({ zone: REGION_HOME_ZONE[hotelRegion]!, title: `${REGION_INFO[hotelRegion].label}飯店` });
+    anchors.push({ zone: REGION_HOME_ZONE[hotelRegion]!, title: ZONES[REGION_HOME_ZONE[hotelRegion]!].landmark ?? `${REGION_INFO[hotelRegion].label}飯店` });
+    // 不知道旅客住哪間飯店：以該區地標（例如烏布皇宮）計
   }
   if (day.type !== 'departure') {
     for (const it of day.items) if (it.kind === 'spot' && it.zone) anchors.push({ zone: it.zone, title: it.title });
