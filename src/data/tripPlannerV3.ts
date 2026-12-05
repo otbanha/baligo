@@ -608,11 +608,13 @@ function routeDay(
 }
 
 /** 一日遊要去哪：在可達範圍內，挑「附近好景點最多」的小區 */
-function pickFocusZone(ctx: DayCtx, hotelZone: ZoneId): ZoneId {
+function pickFocusZone(ctx: DayCtx, hotelZone: ZoneId, otherStays: Set<RegionId>): ZoneId {
+  // 別晚會住的區，留到住那裡的日子玩，不要從這區專程跑回去（例：烏布 → 長谷，住長谷那天不排回烏布）
+  const elsewhere = (s: Spot) => otherStays.has(s.region) || (!!s.zone && !!ZONES[s.zone].region && otherStays.has(ZONES[s.zone].region!));
   // 使用者勾的景點還沒排：優先去那裡（單程上限放寬 20 分）
   const must = (ctx.input.mustSpotIds ?? [])
     .map((id) => spotById[id])
-    .filter((s): s is Spot => !!s && !!s.zone && !s.isFullDay && !isDayTour(s) && !ctx.used.has(s.id) && suitable(s, ctx.input))
+    .filter((s): s is Spot => !!s && !!s.zone && !s.isFullDay && !isDayTour(s) && !ctx.used.has(s.id) && suitable(s, ctx.input) && !elsewhere(s))
     .map((s) => ({ s, m: driveTime(hotelZone, s.zone!).normal }))
     .filter((x) => x.m <= ctx.pace.maxReach + 20)
     .sort((x, y) => x.m - y.m)[0];
@@ -620,6 +622,8 @@ function pickFocusZone(ctx: DayCtx, hotelZone: ZoneId): ZoneId {
   let best: { z: ZoneId; v: number } = { z: hotelZone, v: -Infinity };
   for (const z of Object.keys(ZONES) as ZoneId[]) {
     if (z === 'airport') continue;
+    const zr = ZONES[z].region;
+    if (zr && otherStays.has(zr)) continue;
     const reach = driveTime(hotelZone, z).normal;
     if (z !== hotelZone && reach > ctx.pace.maxReach) continue;
     const top = poolNear(z, 35, ctx)
@@ -812,7 +816,20 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
         }
         // 順路景點：繞路不超過 30 分
         const direct = driveTime(from, hotel).normal;
-        const enRoute = tripPlannerSpots
+        const moveFrom = from;
+        const canStartSoon = (s: Spot) => {
+          const arrive = t + driveTime(moveFrom, s.zone!).normal;
+          const st = startTimeFor(s, arrive);
+          return st !== null && st - arrive <= MAX_WAIT;
+        };
+        // 使用者勾的景點還沒排、又在剛離開的這區：換區當天上午先去（繞路 60 分內），免得之後要專程跑回來
+        const detour = (s: Spot) => driveTime(moveFrom, s.zone!).normal + driveTime(s.zone!, hotel).normal - direct;
+        const mustOnTheWay = (input.mustSpotIds ?? [])
+          .map((id) => spotById[id])
+          .filter((s): s is Spot => !!s && !!s.zone && !s.isFullDay && !isDayTour(s) && !ctx.used.has(s.id) && suitable(s, input))
+          .filter((s) => s.zone !== hotel && detour(s) <= 60 && canStartSoon(s))
+          .sort((a, b) => detour(a) - detour(b))[0];
+        const enRoute = mustOnTheWay ?? tripPlannerSpots
           .filter((s) => s.zone && !s.isFullDay && !isDayTour(s) && !isMeal(s) && !ctx.used.has(s.id) && suitable(s, input))
           .filter((s) => driveTime(from, s.zone!).normal + driveTime(s.zone!, hotel).normal <= direct + 30)
           .filter((s) => s.zone !== hotel && s.zone !== from)
@@ -823,7 +840,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
             return st !== null && st - arrive <= MAX_WAIT;
           })
           .sort((a, b) => interestScore(b, input) - interestScore(a, input))[0];
-        if (enRoute && interestScore(enRoute, input) > 0) {
+        if (enRoute && (enRoute === mustOnTheWay || interestScore(enRoute, input) > 0)) {
           const d1 = drive(from, enRoute.zone!, t);
           items.push({ kind: 'drive', start: t, end: t + d1.minutes, title: `順路前往 ${enRoute.name}`, peak: d1.peak, zone: enRoute.zone });
           t += d1.minutes;
@@ -845,7 +862,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
         title = `換區・${REGION_INFO[lastNight].label} → ${REGION_INFO[tonight].label}`;
       } else {
         // ── 一般日 ──
-        focus = pickFocusZone(ctx, hotel);
+        focus = pickFocusZone(ctx, hotel, new Set(nightRegion.filter((x) => x !== tonight)));
         const reach = driveTime(hotel, focus).normal;
         const r = routeDay(ctx, {
           startZone: hotel, hotelZone: hotel, t: ctx.pace.start, focus, radius: 35, maxStops: ctx.pace.maxStops,
