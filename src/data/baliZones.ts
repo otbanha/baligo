@@ -9,6 +9,13 @@
  * （KNOWN_NORMAL），表上沒有的組合才用座標距離估算。數字取常見區間偏高的一端：
  * 寧可排鬆，不要讓旅客整天在車上趕。尖峰（傍晚）再乘上塞車係數。
  *
+ * 地標（站長 2026-12-05）：每個大區的車程一律以當地地標為起訖點計算，
+ * 住在那一區＝從地標出發；換區、往返機場、區與區之間也都是地標到地標。
+ *   庫塔 Beachwalk Shopping Center、水明漾 Seminyak Square、長谷 Love Anchor、
+ *   烏布 烏布皇宮、東部 Tirta Gangga、北部 Lovina、金巴蘭 GWK、
+ *   烏魯瓦圖 downtown、努沙杜瓦 Bali Collection、沙努爾 Icon Bali Mall
+ * 離地標很遠的景點（例如巴杜爾火山、Bali Farm House）仍用自己的小區算實際車程。
+ *
  * 跳島（佩尼達/藍夢/科摩多）不走公路，不在這裡算，交給行程演算法當整天行程處理。
  */
 
@@ -49,6 +56,8 @@ export type ZoneId =
 type RoadClass = 'city' | 'town' | 'rural' | 'mountain';
 
 export interface Zone {
+  /** 大區的計算地標（只有代表大區的小區才有） */
+  landmark?: string;
   /** 後台選位置用的說明（前台一律只顯示 label：網站用的大區名） */
   detail: string;
   id: ZoneId;
@@ -62,18 +71,18 @@ export interface Zone {
 
 export const ZONES: Record<ZoneId, Zone> = {
   airport:        { id: 'airport',       label: '機場', detail: '機場',                lat: -8.748, lng: 115.167, road: 'city',     region: null },
-  kuta:           { id: 'kuta',          label: '庫塔', detail: '庫塔（海灘、市區）',         lat: -8.715, lng: 115.170, road: 'city',     region: 'kuta' },
+  kuta:           { landmark: 'Beachwalk Shopping Center', id: 'kuta',          label: '庫塔', detail: '庫塔（地標：Beachwalk Shopping Center）',         lat: -8.7178, lng: 115.1686, road: 'city',     region: 'kuta' },
   denpasar:       { id: 'denpasar',      label: '庫塔', detail: '庫塔（往登巴薩市區方向）',              lat: -8.680, lng: 115.205, road: 'city',     region: 'kuta' },
-  seminyak:       { id: 'seminyak',      label: '水明漾', detail: '水明漾',              lat: -8.688, lng: 115.160, road: 'city',     region: 'seminyak' },
-  canggu:         { id: 'canggu',        label: '長谷', detail: '長谷',         lat: -8.650, lng: 115.135, road: 'city',     region: 'canggu' },
+  seminyak:       { landmark: 'Seminyak Square', id: 'seminyak',      label: '水明漾', detail: '水明漾（地標：Seminyak Square）',              lat: -8.6905, lng: 115.1586, road: 'city',     region: 'seminyak' },
+  canggu:         { landmark: 'Love Anchor', id: 'canggu',        label: '長谷', detail: '長谷（地標：Love Anchor）',         lat: -8.6493, lng: 115.132, road: 'city',     region: 'canggu' },
   'tanah-lot':    { id: 'tanah-lot',     label: '長谷', detail: '長谷（海神廟一帶）',        lat: -8.622, lng: 115.092, road: 'rural',    region: 'canggu' },
-  jimbaran:       { id: 'jimbaran',      label: '金巴蘭', detail: '金巴蘭',              lat: -8.775, lng: 115.165, road: 'city',     region: 'jimbaran' },
-  gwk:            { id: 'gwk',           label: '金巴蘭', detail: '金巴蘭（GWK 文化公園一帶）',         lat: -8.812, lng: 115.168, road: 'town',     region: 'jimbaran' },
-  uluwatu:        { id: 'uluwatu',       label: '烏魯瓦圖', detail: '烏魯瓦圖',            lat: -8.820, lng: 115.100, road: 'town',     region: 'uluwatu' },
-  'nusa-dua':     { id: 'nusa-dua',      label: '努沙杜瓦', detail: '努沙杜瓦',            lat: -8.800, lng: 115.230, road: 'town',     region: 'nusa-dua' },
+  jimbaran:       { id: 'jimbaran',      label: '金巴蘭', detail: '金巴蘭（海灘、海鮮餐廳一帶）',              lat: -8.775, lng: 115.165, road: 'city',     region: 'jimbaran' },
+  gwk:            { landmark: 'GWK', id: 'gwk',           label: '金巴蘭', detail: '金巴蘭（地標：GWK 文化公園）',         lat: -8.8104, lng: 115.1676, road: 'town',     region: 'jimbaran' },
+  uluwatu:        { landmark: 'Uluwatu downtown', id: 'uluwatu',       label: '烏魯瓦圖', detail: '烏魯瓦圖（地標：Uluwatu downtown）',            lat: -8.812, lng: 115.106, road: 'town',     region: 'uluwatu' },
+  'nusa-dua':     { landmark: 'Bali Collection', id: 'nusa-dua',      label: '努沙杜瓦', detail: '努沙杜瓦（地標：Bali Collection）',            lat: -8.7983, lng: 115.229, road: 'town',     region: 'nusa-dua' },
   benoa:          { id: 'benoa',         label: '努沙杜瓦', detail: '努沙杜瓦（水上活動、海龜島碼頭一帶）',          lat: -8.765, lng: 115.222, road: 'city',     region: 'nusa-dua' },
-  sanur:          { id: 'sanur',         label: '沙努爾', detail: '沙努爾',              lat: -8.690, lng: 115.262, road: 'city',     region: 'sanur' },
-  ubud:           { id: 'ubud',          label: '烏布', detail: '烏布（市區、皇宮、市場）',            lat: -8.507, lng: 115.263, road: 'town',     region: 'ubud' },
+  sanur:          { landmark: 'Icon Bali Mall', id: 'sanur',         label: '沙努爾', detail: '沙努爾（地標：Icon Bali Mall）',              lat: -8.6905, lng: 115.2622, road: 'city',     region: 'sanur' },
+  ubud:           { landmark: '烏布皇宮', id: 'ubud',          label: '烏布', detail: '烏布（地標：烏布皇宮；市區、市場）',            lat: -8.5069, lng: 115.2625, road: 'town',     region: 'ubud' },
   'ubud-west':    { id: 'ubud-west',     label: '烏布', detail: '烏布（西側：仙女園、叢林泳池、泛舟）',   lat: -8.470, lng: 115.240, road: 'rural',    region: 'ubud' },
   'ubud-south':   { id: 'ubud-south',    label: '烏布', detail: '烏布（南側：動物園、鳥園、瀑布）',  lat: -8.585, lng: 115.255, road: 'rural',    region: 'ubud' },
   tegallalang:    { id: 'tegallalang',   label: '烏布', detail: '烏布（北側：梯田、叢林鞦韆）',            lat: -8.432, lng: 115.279, road: 'rural',    region: 'ubud' },
@@ -82,16 +91,16 @@ export const ZONES: Record<ZoneId, Zone> = {
   bangli:         { id: 'bangli',        label: '烏布', detail: '烏布（東側：Penglipuran 傳統村落）',              lat: -8.422, lng: 115.359, road: 'mountain', region: null },
   kintamani:      { id: 'kintamani',     label: '烏布', detail: '烏布（巴杜爾火山、巴杜爾湖，離市區 1 小時多）',lat: -8.262, lng: 115.360, road: 'mountain', region: null },
   bedugul:        { id: 'bedugul',       label: '烏布', detail: '烏布（中部山區：Bedugul、Bali Farm House 一帶）', lat: -8.265, lng: 115.165, road: 'mountain', region: null },
-  karangasem:     { id: 'karangasem',    label: '東部', detail: '東部（天空之門、恆河聖泉）',    lat: -8.400, lng: 115.600, road: 'mountain', region: 'east-bali' },
-  north:          { id: 'north',         label: '北部', detail: '北部（只有沿海：羅威那 Lovina 一帶）',      lat: -8.230, lng: 115.100, road: 'mountain', region: null },
+  karangasem:     { landmark: 'Tirta Gangga', id: 'karangasem',    label: '東部', detail: '東部（地標：Tirta Gangga 恆河聖泉；天空之門也在這區）',    lat: -8.4121, lng: 115.5872, road: 'mountain', region: 'east-bali' },
+  north:          { landmark: 'Lovina', id: 'north',         label: '北部', detail: '北部（地標：Lovina；只有沿海）',      lat: -8.1595, lng: 115.026, road: 'mountain', region: null },
 };
 
-/** 住宿大區 → 住宿時的出發小區（飯店大致位置） */
+/** 大區 → 計算車程用的地標小區（住宿、換區、機場接送都從這裡算） */
 export const REGION_HOME_ZONE: Partial<Record<RegionId, ZoneId>> = {
   kuta: 'kuta',
   seminyak: 'seminyak',
   canggu: 'canggu',
-  jimbaran: 'jimbaran',
+  jimbaran: 'gwk',
   uluwatu: 'uluwatu',
   'nusa-dua': 'nusa-dua',
   sanur: 'sanur',
@@ -133,7 +142,7 @@ const KNOWN_NORMAL: [ZoneId, ZoneId, number][] = [
   ['sanur', 'karangasem', 120], ['sanur', 'kintamani', 110],
   ['ubud', 'ubud-west', 30], ['ubud', 'ubud-south', 35], ['ubud', 'tegallalang', 30],
   ['ubud', 'tampaksiring', 40], ['ubud', 'gianyar-coast', 45], ['ubud', 'bangli', 55],
-  ['ubud', 'kintamani', 75], ['ubud', 'karangasem', 130], ['ubud', 'north', 150],
+  ['ubud', 'kintamani', 75], ['ubud', 'karangasem', 110], ['ubud', 'north', 150],
   ['tegallalang', 'tampaksiring', 20], ['tegallalang', 'kintamani', 50],
   ['tampaksiring', 'kintamani', 45], ['tampaksiring', 'bangli', 30],
   ['bangli', 'kintamani', 45], ['karangasem', 'kintamani', 120],
@@ -143,8 +152,15 @@ const KNOWN_NORMAL: [ZoneId, ZoneId, number][] = [
   // Bedugul 中部山區（Bali Farm House）：網站歸在烏布
   ['ubud', 'bedugul', 95], ['ubud-west', 'bedugul', 85], ['seminyak', 'bedugul', 120], ['canggu', 'bedugul', 105],
   ['tanah-lot', 'bedugul', 80], ['kuta', 'bedugul', 125], ['airport', 'bedugul', 130], ['sanur', 'bedugul', 120],
-  ['jimbaran', 'bedugul', 140], ['nusa-dua', 'bedugul', 145], ['uluwatu', 'bedugul', 155], ['north', 'bedugul', 55],
+  ['jimbaran', 'bedugul', 140], ['nusa-dua', 'bedugul', 145], ['uluwatu', 'bedugul', 155], ['north', 'bedugul', 60],
   ['kintamani', 'bedugul', 110],
+  // 地標到地標（2026-12-05 起所有大區車程以地標計）：補齊 GWK、Tirta Gangga、Lovina 的組合
+  ['gwk', 'canggu', 80], ['gwk', 'karangasem', 160], ['gwk', 'north', 190], ['gwk', 'kintamani', 150],
+  ['gwk', 'bedugul', 145], ['gwk', 'tanah-lot', 100], ['gwk', 'ubud-south', 85], ['gwk', 'gianyar-coast', 80],
+  ['karangasem', 'airport', 145], ['karangasem', 'canggu', 170], ['karangasem', 'nusa-dua', 150],
+  ['karangasem', 'north', 180], ['karangasem', 'gianyar-coast', 75], ['karangasem', 'bangli', 80],
+  ['north', 'airport', 185], ['north', 'kuta', 180], ['north', 'sanur', 180], ['north', 'nusa-dua', 195],
+  ['north', 'uluwatu', 210], ['north', 'kintamani', 90], ['north', 'tanah-lot', 150], ['north', 'tegallalang', 140],
 ];
 
 /** 公式備援：每「直線公里」要花的分鐘數，依兩端路況平均 */

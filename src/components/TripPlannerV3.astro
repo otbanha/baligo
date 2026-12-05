@@ -151,7 +151,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
       <div class="tp3-grid">
         <div>
           <h2 class="tp3-h2">要住哪幾區？</h2>
-          <p class="tp3-muted">點「加入」排進右邊的住宿順序。卡片上的車程是從機場出發、離峰時間。</p>
+          <p class="tp3-muted">點「加入」排進右邊的住宿順序。卡片上的車程是從機場到該區地標（例如水明漾 Seminyak Square、烏布皇宮）、離峰時間。</p>
           <div id="tp3-regions" class="tp3-regions"></div>
         </div>
         <aside class="tp3-side">
@@ -188,7 +188,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
         </div>
       </div>
       <div id="tp3-must"></div>
-      <p class="tp3-info">每一段車程都算進時間：從飯店出發、景點之間、回飯店。早上 7–9:30、傍晚 16–19 點出發用尖峰車程。刪除、調整順序或加入景點後，時間會自動重算。</p>
+      <p class="tp3-info">每一段車程都算進時間：從飯店出發、景點之間、回飯店。飯店位置以各區地標計（例如烏布皇宮、Seminyak Square）。早上 7–9:30、傍晚 16–19 點出發用尖峰車程。刪除、調整順序或加入景點後，時間會自動重算。</p>
       <div class="tp3-grid">
         <div id="tp3-days-list" class="tp3-days"></div>
         <aside class="tp3-side">
@@ -209,7 +209,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
 
     <section class="tp3-faq">
       <h2 class="tp3-h2">常見問題</h2>
-      <details><summary>車程是怎麼算的？</summary><p>用在地常見的實際車程，取偏保守的一端；早上 7–9:30、傍晚 16–19 點出發改用尖峰車程。同一區內的景點之間也會算 10 分鐘移動。實際仍以當天路況與司機建議為準。</p></details>
+      <details><summary>車程是怎麼算的？</summary><p>每一區的車程都以當地地標為起訖點計算：庫塔 Beachwalk Shopping Center、水明漾 Seminyak Square、長谷 Love Anchor、烏布 烏布皇宮、東部 Tirta Gangga、北部 Lovina、金巴蘭 GWK、烏魯瓦圖 downtown、努沙杜瓦 Bali Collection、沙努爾 Icon Bali Mall。住在哪一區就從那區的地標出發，換區、往返機場也是地標到地標。離地標較遠的景點（例如巴杜爾火山）照景點實際位置算。車程用在地常見的實際時間，取偏保守的一端；早上 7–9:30、傍晚 16–19 點出發改用尖峰車程。同一區內的景點之間也會算 10 分鐘移動。實際仍以當天路況與司機建議為準。</p></details>
       <details><summary>為什麼「加入附近景點」只看得到一部分？</summary><p>只列出離當天行程（含飯店）60 分鐘車程內的景點，避免同一天南北來回跑。想去更遠的地方，建議排在住那一區的日子，或回上一步調整住宿區域。</p></details>
       <details><summary>行程會存在哪裡？要註冊嗎？</summary><p>不用註冊。行程存在你的瀏覽器，按「分享連結」可以把整份行程傳給旅伴。</p></details>
     </section>
