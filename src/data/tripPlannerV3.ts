@@ -467,7 +467,7 @@ function poolNear(zone: ZoneId, maxMinutes: number, ctx: DayCtx, opts: { allowFu
     (s) =>
       !!s.zone &&
       !ctx.used.has(s.id) &&
-      (opts.allowFullDay || !s.isFullDay) &&
+      (opts.allowFullDay || (!s.isFullDay && !isDayTour(s))) &&
       suitable(s, ctx.input) &&
       driveTime(zone, s.zone).normal <= maxMinutes,
   );
@@ -610,7 +610,7 @@ function pickFocusZone(ctx: DayCtx, hotelZone: ZoneId): ZoneId {
   // 使用者勾的景點還沒排：優先去那裡（單程上限放寬 20 分）
   const must = (ctx.input.mustSpotIds ?? [])
     .map((id) => spotById[id])
-    .filter((s): s is Spot => !!s && !!s.zone && !s.isFullDay && !ctx.used.has(s.id) && suitable(s, ctx.input))
+    .filter((s): s is Spot => !!s && !!s.zone && !s.isFullDay && !isDayTour(s) && !ctx.used.has(s.id) && suitable(s, ctx.input))
     .map((s) => ({ s, m: driveTime(hotelZone, s.zone!).normal }))
     .filter((x) => x.m <= ctx.pace.maxReach + 20)
     .sort((x, y) => x.m - y.m)[0];
@@ -785,7 +785,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
         // 順路景點：繞路不超過 30 分
         const direct = driveTime(from, hotel).normal;
         const enRoute = tripPlannerSpots
-          .filter((s) => s.zone && !s.isFullDay && !isMeal(s) && !ctx.used.has(s.id) && suitable(s, input))
+          .filter((s) => s.zone && !s.isFullDay && !isDayTour(s) && !isMeal(s) && !ctx.used.has(s.id) && suitable(s, input))
           .filter((s) => driveTime(from, s.zone!).normal + driveTime(s.zone!, hotel).normal <= direct + 30)
           .filter((s) => s.zone !== hotel && s.zone !== from)
           .filter((s) => {
@@ -899,7 +899,7 @@ export function nearbySpots(
 
   const out: NearbySpot[] = [];
   for (const s of tripPlannerSpots) {
-    if (!s.zone || s.isFullDay || used.has(s.id) || hiddenNearby.has(s.id) || !suitable(s, input)) continue;
+    if (!s.zone || s.isFullDay || isDayTour(s) || used.has(s.id) || hiddenNearby.has(s.id) || !suitable(s, input)) continue;
     let best: NearbySpot | null = null;
     for (const a of anchors) {
       const m = a.zone === s.zone ? 10 : driveTime(a.zone, s.zone).normal;
@@ -991,6 +991,19 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
     // 餐在當下所在的區吃；飯店、景點各有自己的位置
     const target = st.kind === 'meal' ? zone : st.zone ?? (st.kind === 'hotel' ? hotelZone : zone);
     const label = st.kind === 'hotel' ? (st.title.startsWith('入住') ? `前往${st.title.slice(2)}` : '回飯店') : `前往 ${st.title}`;
+    const spotDef = st.spotId ? spotById[st.spotId] : undefined;
+    if (isDayTour(spotDef)) {
+      // 一日遊：09:00 開始、16:00 結束；離島的從沙努爾碼頭集合
+      const lead = DAY_TOUR_START - (target === zone ? 0 : driveTime(zone, target).peak);
+      // 一日遊前沒有其他景點：準時 09:00 開始，需要的話提早出門
+      t = out.some((o) => o.kind === 'spot' || o.kind === 'meal') ? Math.max(t, lead) : lead;
+      goTo(target, spotDef!.zone ? label : '前往沙努爾碼頭集合');
+      if (t > DAY_TOUR_START) alerts.push({ level: 'error', message: `${st.title}是 09:00–16:00 的一日遊，前面排了其他行程會趕不上，請把它排在空的一天。` });
+      const start = Math.max(t, DAY_TOUR_START);
+      out.push({ ...st, zone: target, start, end: start + (DAY_TOUR_END - DAY_TOUR_START) });
+      t = start + (DAY_TOUR_END - DAY_TOUR_START);
+      return;
+    }
     if (target === zone && idx > 0 && st.kind === 'spot' && stops[idx - 1].kind === 'spot') {
       out.push({ kind: 'drive', start: t, end: t + 10, title: '同區移動', peak: false, zone: target });
       t += 10;
@@ -1028,11 +1041,31 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
   return { items: out, totalDriveMinutes: driveTotal, endTime, alerts };
 }
 
+/** 一日遊（站長 2026-12-05）：一律 09:00 開始、16:00 結束，整天就是這一個行程 */
+export const DAY_TOUR_START = hm(9);
+export const DAY_TOUR_END = hm(16);
+export function isDayTour(s?: Spot): boolean {
+  return !!s && (s.name.includes('一日遊') || (!!s.isFullDay && !s.zone));
+}
+/** 一日遊只能排在「一般日」：抵達、換區、回程、離島日都排不下 09:00–16:00 */
+export function canHostDayTour(day: PlannedDay): boolean {
+  return day.type === 'normal';
+}
+
 /** 加入附近景點：插在最近那一站後面；離飯店最近就排在當天最後（回程日排在去機場前） */
 export function insertSpot(day: PlannedDay, near: NearbySpot): PlannedDay {
   const s = near.spot;
   // 跳島一日遊沒有 zone：從沙努爾碼頭出發
   const item: TimelineItem = { kind: 'spot', start: 0, end: s.durationHours * 60, title: s.name, spotId: s.id, zone: s.zone ?? REGION_HOME_ZONE[s.region] ?? 'sanur', blogUrl: s.blogUrl };
+  if (isDayTour(s)) {
+    // 一日遊佔掉整個白天：拿掉這天其他景點和午餐（含在一日遊裡），只留飯店、晚餐等
+    item.start = DAY_TOUR_START;
+    item.end = DAY_TOUR_END;
+    const keep = day.items.filter((i) => i.kind !== 'drive' && i.kind !== 'spot' && !(i.kind === 'meal' && i.title === '午餐'));
+    const at = keep.findIndex((i) => i.kind !== 'hotel' || i.start >= DAY_TOUR_START);
+    keep.splice(at < 0 ? keep.length : at, 0, item);
+    return { ...day, items: keep };
+  }
   const items = day.items.filter((i) => i.kind !== 'drive');
   let idx = items.findIndex((i) => i.kind === 'spot' && i.title === near.fromTitle);
   if (idx >= 0) idx += 1;

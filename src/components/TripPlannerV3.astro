@@ -405,7 +405,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
 <script>
   import {
     REGION_INFO, INTEREST_SPOTS, accommodationArticle, checkStays, suggestStays, buildItinerary,
-    retimeDay, nearbySpots, NEARBY_MINUTES, insertSpot, isEditable, formatClock, spotById, registerExtraSpots,
+    retimeDay, nearbySpots, NEARBY_MINUTES, isDayTour, canHostDayTour, insertSpot, isEditable, formatClock, spotById, registerExtraSpots,
     SOUVENIR_ID, souvenirItem, dayStartZone,
     type TripInput, type Stay, type PlannedDay, type TimelineItem, type InterestId, type NearbySpot,
   } from '../data/tripPlannerV3';
@@ -771,7 +771,8 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
         it.blogUrl ? `<a href="${esc(it.blogUrl)}">看攻略</a>` : '',
         spot?.klookKeyword ? `<a href="https://www.klook.com/zh-TW/search/result/?query=${encodeURIComponent(spot.klookKeyword)}" rel="nofollow sponsored noopener" target="_blank">Klook 票券</a>` : '',
       ].join('');
-      const moveOpts = all.map((x, j) => (j === di || x.items.some((i) => i.kind === 'boat') ? '' : `<option value="${j}">移到 D${x.dayNumber}</option>`)).join('');
+      const tour = isDayTour(it.spotId ? spotById[it.spotId] : undefined);
+      const moveOpts = all.map((x, j) => (j === di || x.items.some((i) => i.kind === 'boat') || (tour && !canHostDayTour(x)) ? '' : `<option value="${j}">移到 D${x.dayNumber}</option>`)).join('');
       rows.push(`<li><div class="tp3-stop${edit ? ' edit' : ''}">
         <span class="tp3-dot" aria-hidden="true">${itemIcon(it)}</span>
         <span class="tp3-stop-time">${formatClock(it.start)}–${formatClock(it.end)}</span>
@@ -847,7 +848,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
     const all = state.days!;
     let best = -1, bestM = Infinity;
     all.forEach((d, i) => {
-      if (d.items.some((x) => x.kind === 'boat') || d.type === 'arrival') return;
+      if (d.items.some((x) => x.kind === 'boat') || d.type === 'arrival' || (isDayTour(s) && !canHostDayTour(d))) return;
       const r = d.hotelRegion ?? all[i - 1]?.hotelRegion;
       const home = r ? REGION_HOME_ZONE[r] : undefined;
       if (!home) return;
@@ -867,10 +868,11 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
         const s = spotById[id];
         const bd = bestDayFor(id);
         const where = s.zone ? ZONES[s.zone].label : label(s.region);
-        const opts = state.days!.map((d, i) => (d.items.some((x) => x.kind === 'boat') ? '' : `<option value="${i}" ${i === bd ? 'selected' : ''}>D${d.dayNumber} ${esc(d.title)}</option>`)).join('');
-        return `<div class="tp3-must-row"><span><b>${esc(s.name)}</b>・${esc(where)}・停留約 ${formatMinutes(s.durationHours * 60)}${s.isFullDay ? '（整天行程）' : ''}</span>
-          <select data-must-day="${id}" aria-label="把${esc(s.name)}排在哪一天">${opts}</select>
-          <button type="button" class="tp3-btn tp3-btn-primary" data-action="must-add" data-id="${id}">排進去</button></div>`;
+        const tour = isDayTour(s);
+        const opts = state.days!.map((d, i) => (d.items.some((x) => x.kind === 'boat') || (tour && !canHostDayTour(d)) ? '' : `<option value="${i}" ${i === bd ? 'selected' : ''}>D${d.dayNumber} ${esc(d.title)}</option>`)).join('');
+        return `<div class="tp3-must-row"><span><b>${esc(s.name)}</b>・${esc(where)}${isDayTour(s) ? '・一日遊 09:00–16:00，會佔掉那一天' : `・停留約 ${formatMinutes(s.durationHours * 60)}${s.isFullDay ? '（整天行程）' : ''}`}</span>
+          ${opts ? `<select data-must-day="${id}" aria-label="把${esc(s.name)}排在哪一天">${opts}</select>
+          <button type="button" class="tp3-btn tp3-btn-primary" data-action="must-add" data-id="${id}">排進去</button>` : '<span class="tp3-muted">沒有完整的一天可以排，可回上一步多住一晚。</span>'}</div>`;
       }).join('')}</div>`;
   }
 
@@ -949,10 +951,12 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
       case 'must-add': {
         const id = el.dataset.id!;
         const sel = root.querySelector<HTMLSelectElement>(`[data-must-day="${id}"]`);
-        const di = Number(sel?.value ?? -1);
+        const di = sel && sel.value !== '' ? Number(sel.value) : -1;
         if (di >= 0 && spotById[id]) {
+          const tour = isDayTour(spotById[id]);
+          if (tour && state.days![di].items.some((x) => x.kind === 'spot') && !confirm(`${spotById[id].name}是 09:00–16:00 的一日遊，D${di + 1} 原本的景點會被拿掉，確定嗎？`)) break;
           state.days![di] = insertSpot(state.days![di], { spot: spotById[id], minutes: 0, fromTitle: '' });
-          toast(`已把 ${spotById[id].name} 排進 D${di + 1}`);
+          toast(tour ? `D${di + 1} 改成 ${spotById[id].name}（09:00–16:00）` : `已把 ${spotById[id].name} 排進 D${di + 1}`);
           renderStep3();
           root.querySelector(`#tp3-day-${di}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
