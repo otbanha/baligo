@@ -1,0 +1,728 @@
+---
+/**
+ * 行程規劃 V3（預覽版）：旅行資料 → 選擇住宿區域 → 逐日行程
+ * 邏輯全部在 src/data/tripPlannerV3.ts，這裡只有畫面與操作。
+ * 規格：docs/trip-planner-v3-spec.md
+ */
+import { INTEREST_LABEL } from '../data/tripPlannerV3';
+
+const companions = [
+  ['couple', '情侶・蜜月'], ['family', '親子'], ['friends', '朋友'],
+  ['solo', '一個人'], ['elderly', '帶長輩'], ['group', '團體'],
+];
+const flights = [['am', '上午'], ['pm', '下午'], ['eve', '晚上']];
+const budgets = [['budget', '省錢'], ['mid', '中等'], ['luxury', '享受']];
+const interests = Object.entries(INTEREST_LABEL);
+---
+
+<div class="tp3" id="tp3">
+  <section class="tp3-hero">
+    <div class="tp3-wrap">
+      <ol class="tp3-steps" aria-label="步驟">
+        <li data-step-tab="1"><span>1</span>旅行資料</li>
+        <li data-step-tab="2"><span>2</span>選擇住宿區域</li>
+        <li data-step-tab="3"><span>3</span>逐日行程</li>
+      </ol>
+      <h1 class="tp3-h1" id="tp3-title">峇里島行程規劃</h1>
+      <p class="tp3-lead" id="tp3-lead">先填旅行資料，再自己選要住哪幾區，最後排出每天行程。每一段車程都算進時間。</p>
+    </div>
+  </section>
+
+  <div class="tp3-wrap tp3-body">
+    <!-- 步驟 1 -->
+    <form id="tp3-step1" class="tp3-card tp3-form" data-step="1" novalidate>
+      <fieldset>
+        <legend>誰一起去？</legend>
+        <div class="tp3-chips">
+          {companions.map(([v, l], i) => (
+            <label class="tp3-chip"><input type="radio" name="companion" value={v} checked={i === 0} /><span>{l}</span></label>
+          ))}
+        </div>
+      </fieldset>
+
+      <div class="tp3-row">
+        <label class="tp3-field">
+          <span>出發日期（選填）</span>
+          <input type="date" name="startDate" />
+        </label>
+        <div class="tp3-field">
+          <span id="tp3-days-label">總天數（含搭機日）</span>
+          <div class="tp3-stepper" role="group" aria-labelledby="tp3-days-label">
+            <button type="button" data-days="-1" aria-label="少一天">−</button>
+            <output name="days" id="tp3-days">5</output>
+            <button type="button" data-days="1" aria-label="多一天">+</button>
+          </div>
+          <small id="tp3-nights">5 天 4 夜</small>
+        </div>
+      </div>
+
+      <div class="tp3-row">
+        <fieldset>
+          <legend>去程幾點抵達峇里島？</legend>
+          <div class="tp3-chips">
+            {flights.map(([v, l], i) => (
+              <label class="tp3-chip"><input type="radio" name="arrival" value={v} checked={i === 1} /><span>{l}</span></label>
+            ))}
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>回程幾點起飛？</legend>
+          <div class="tp3-chips">
+            {flights.map(([v, l], i) => (
+              <label class="tp3-chip"><input type="radio" name="departure" value={v} checked={i === 2} /><span>{l}</span></label>
+            ))}
+          </div>
+        </fieldset>
+      </div>
+
+      <fieldset>
+        <legend>想玩什麼？（可複選）</legend>
+        <div class="tp3-chips">
+          {interests.map(([v, l]) => (
+            <label class="tp3-chip"><input type="checkbox" name="interests" value={v} /><span>{l}</span></label>
+          ))}
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>住宿預算</legend>
+        <div class="tp3-chips">
+          {budgets.map(([v, l], i) => (
+            <label class="tp3-chip"><input type="radio" name="budget" value={v} checked={i === 1} /><span>{l}</span></label>
+          ))}
+        </div>
+      </fieldset>
+
+      <div class="tp3-actions">
+        <button type="submit" class="tp3-btn tp3-btn-primary">下一步：選擇住宿區域</button>
+      </div>
+    </form>
+
+    <!-- 步驟 2 -->
+    <section id="tp3-step2" data-step="2" hidden>
+      <div class="tp3-grid">
+        <div>
+          <h2 class="tp3-h2">要住哪幾區？</h2>
+          <p class="tp3-muted">點「加入」排進右邊的住宿順序。卡片上的車程是從機場出發、離峰時間。</p>
+          <div id="tp3-regions" class="tp3-regions"></div>
+        </div>
+        <aside class="tp3-side">
+          <div class="tp3-card">
+            <h3 class="tp3-h3">不知道怎麼選？</h3>
+            <p class="tp3-muted">依你的天數、同行者和興趣，幫你排好住宿區域與晚數，之後還能再改。</p>
+            <button type="button" class="tp3-btn tp3-btn-ghost" data-action="suggest">我不會選，幫我建議</button>
+            <p id="tp3-suggest-note" class="tp3-note" hidden></p>
+          </div>
+          <div class="tp3-card">
+            <h3 class="tp3-h3">住宿順序</h3>
+            <div id="tp3-stays"></div>
+            <div id="tp3-warnings"></div>
+            <div class="tp3-actions">
+              <button type="button" class="tp3-btn tp3-btn-ghost" data-goto="1">上一步</button>
+              <button type="button" class="tp3-btn tp3-btn-primary" data-action="build">排出逐日行程</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 步驟 3 -->
+    <section id="tp3-step3" data-step="3" hidden>
+      <div class="tp3-toolbar">
+        <div id="tp3-summary" class="tp3-pills"></div>
+        <div class="tp3-toolbar-btns">
+          <button type="button" class="tp3-btn tp3-btn-ghost" data-goto="2">改住宿區域</button>
+          <button type="button" class="tp3-btn tp3-btn-ghost" data-action="reset-days">重排行程</button>
+          <button type="button" class="tp3-btn tp3-btn-ghost" data-action="print">存成 PDF</button>
+          <button type="button" class="tp3-btn tp3-btn-primary" data-action="share">分享連結</button>
+        </div>
+      </div>
+      <p class="tp3-info">每一段車程都算進時間：從飯店出發、景點之間、回飯店。早上 7–9:30、傍晚 16–19 點出發用尖峰車程。刪除、調整順序或加入景點後，時間會自動重算。</p>
+      <div class="tp3-grid">
+        <div id="tp3-days-list" class="tp3-days"></div>
+        <aside class="tp3-side">
+          <div class="tp3-card">
+            <h3 class="tp3-h3">住宿推薦</h3>
+            <p class="tp3-muted">gobaligo 整理的各區住宿攻略</p>
+            <div id="tp3-accom"></div>
+          </div>
+          <div class="tp3-card tp3-dark">
+            <p class="tp3-kicker" id="tp3-trip-drive"></p>
+            <h3 class="tp3-h3">一日遊和換區那天，包車最省心</h3>
+            <p>司機全程等你，行李放車上就能邊走邊玩。</p>
+            <a class="tp3-btn tp3-btn-light" href="/blog/bali-private-car-drivers-guide/">閱讀峇里島包車攻略</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="tp3-faq">
+      <h2 class="tp3-h2">常見問題</h2>
+      <details><summary>車程是怎麼算的？</summary><p>用在地常見的實際車程，取偏保守的一端；早上 7–9:30、傍晚 16–19 點出發改用尖峰車程。同一區內的景點之間也會算 10 分鐘移動。實際仍以當天路況與司機建議為準。</p></details>
+      <details><summary>為什麼「加入附近景點」只看得到一部分？</summary><p>只列出離當天行程（含飯店）40 分鐘車程內的景點，避免同一天南北來回跑。想去更遠的地方，建議排在住那一區的日子，或回上一步調整住宿區域。</p></details>
+      <details><summary>行程會存在哪裡？要註冊嗎？</summary><p>不用註冊。行程存在你的瀏覽器，按「分享連結」可以把整份行程傳給旅伴。</p></details>
+    </section>
+  </div>
+  <div class="tp3-toast" id="tp3-toast" role="status" aria-live="polite"></div>
+</div>
+
+<style is:global>
+.tp3{--ink:#0C4A6E;--blue:#0369A1;--orange:#C2410C;--sand:#FDBA74;--line:#BAD9EA;--soft:#F2FAFE;--muted:#475569;background:#F0F9FF;color:var(--ink);font-family:'Noto Sans TC',system-ui,sans-serif;padding-bottom:64px}
+.tp3 *{box-sizing:border-box}
+.tp3 [hidden]{display:none!important}
+.tp3 a{color:var(--blue)}
+.tp3-wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.tp3-hero{background:radial-gradient(ellipse 55% 130% at 10% 0%,#7DD3FC 0%,transparent 60%),radial-gradient(ellipse 45% 110% at 92% 10%,#FDBA74 0%,transparent 62%),#E0F2FE;padding:24px 0 32px}
+.tp3-steps{list-style:none;padding:0;margin:0 0 20px;display:flex;gap:8px;flex-wrap:wrap}
+.tp3-steps li{flex:1 1 180px;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;background:rgba(255,255,255,.85);font-size:14px;font-weight:700}
+.tp3-steps li span{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#E0F2FE}
+.tp3-steps li[aria-current="step"]{background:var(--ink);color:#fff}
+.tp3-steps li[aria-current="step"] span{background:var(--sand);color:var(--ink)}
+.tp3-steps li.done span{background:#166534;color:#fff}
+.tp3-h1{font-family:'Noto Serif TC',serif;font-weight:900;font-size:clamp(26px,4vw,34px);line-height:1.3;margin:0 0 8px}
+.tp3-lead{margin:0;font-size:15px;line-height:1.7;max-width:720px}
+.tp3-body{margin-top:24px}
+.tp3-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 6px 24px rgba(12,74,110,.07)}
+.tp3-form{display:flex;flex-direction:column;gap:22px}
+.tp3 fieldset{border:0;padding:0;margin:0;min-width:0}
+.tp3 legend,.tp3-field>span{font-weight:700;font-size:15px;margin-bottom:10px;display:block;padding:0}
+.tp3-row{display:flex;flex-wrap:wrap;gap:22px}
+.tp3-row>*{flex:1 1 280px}
+.tp3-chips{display:flex;flex-wrap:wrap;gap:8px}
+.tp3-chip{position:relative}
+.tp3-chip input{position:absolute;opacity:0;width:1px;height:1px}
+.tp3-chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-size:15px;cursor:pointer}
+.tp3-chip input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:700}
+.tp3-chip input:focus-visible+span{outline:3px solid var(--blue);outline-offset:2px}
+.tp3-field input[type=date]{min-height:44px;padding:0 12px;border:1.5px solid var(--line);border-radius:12px;font:inherit;color:inherit;width:100%;max-width:260px}
+.tp3-field small{display:block;margin-top:6px;color:var(--muted)}
+.tp3-stepper{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:12px;overflow:hidden}
+.tp3-stepper button{width:48px;height:44px;border:0;background:var(--soft);font-size:20px;color:var(--ink);cursor:pointer}
+.tp3-stepper output{min-width:52px;text-align:center;font-weight:700;font-size:18px}
+.tp3-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;justify-content:flex-end}
+.tp3-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:999px;font:inherit;font-size:15px;font-weight:700;cursor:pointer;text-decoration:none;border:1.5px solid transparent}
+.tp3-btn-primary{background:var(--orange);color:#fff}
+.tp3-btn-primary:disabled{background:#CBD5E1;color:#475569;cursor:not-allowed}
+.tp3-btn-ghost{background:#fff;border-color:var(--ink);color:var(--ink)}
+.tp3-btn-light{background:var(--sand);color:var(--ink)!important}
+.tp3 button:focus-visible,.tp3 a:focus-visible,.tp3 summary:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.tp3-grid{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+.tp3-grid>:first-child{flex:999 1 560px;min-width:0}
+.tp3-side{flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:16px}
+@media (min-width:960px){.tp3-side{position:sticky;top:16px}}
+.tp3-h2{font-family:'Noto Serif TC',serif;font-weight:900;font-size:24px;margin:0 0 8px}
+.tp3-h3{font-family:'Noto Serif TC',serif;font-weight:700;font-size:17px;margin:0 0 6px}
+.tp3-muted{color:var(--muted);font-size:14px;line-height:1.65;margin:0 0 12px}
+.tp3-note{font-size:14px;line-height:1.65;background:#ECFDF5;color:#14532D;border-radius:12px;padding:10px 12px;margin:12px 0 0}
+.tp3-regions{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.tp3-region{display:flex;flex-direction:column;gap:8px}
+.tp3-region h3{margin:0;font-size:18px}
+.tp3-region .meta{font-size:13px;color:var(--muted)}
+.tp3-region ul{margin:0;padding-left:18px;font-size:13px;line-height:1.7}
+.tp3-region .tp3-btn{align-self:flex-start}
+.tp3-region.on{border-color:var(--orange);box-shadow:0 0 0 2px var(--orange) inset}
+.tp3-stay{display:flex;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid #D9ECF7;flex-wrap:wrap}
+.tp3-stay b{flex:1 1 90px}
+.tp3-stay small{display:block;color:var(--muted);font-weight:400}
+.tp3-icon{width:44px;height:44px;border-radius:12px;border:0;background:var(--soft);color:var(--ink);cursor:pointer;font-size:16px;display:inline-flex;align-items:center;justify-content:center}
+.tp3-icon:disabled{opacity:.35;cursor:default}
+.tp3-leg{font-size:13px;color:var(--muted);padding:6px 0 6px 14px;border-left:2px dashed #94A3B8;margin-left:8px}
+.tp3-leg.long{color:#9A3412;border-color:#FB923C}
+.tp3-warn{font-size:14px;line-height:1.6;border-radius:12px;padding:10px 12px;margin-top:8px}
+.tp3-warn.error{background:#FEE2E2;color:#7F1D1D}
+.tp3-warn.warn{background:#FEF3C7;color:#78350F}
+.tp3-warn.info{background:#E0F2FE;color:var(--ink)}
+.tp3-warn b{margin-right:6px}
+.tp3-toolbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;margin-bottom:12px}
+.tp3-toolbar-btns{display:flex;flex-wrap:wrap;gap:8px}
+.tp3-pills{display:flex;flex-wrap:wrap;gap:8px}
+.tp3-pills span{background:#fff;border:1px solid var(--line);padding:6px 12px;border-radius:999px;font-size:13px}
+.tp3-info{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:14px;line-height:1.65;margin:0 0 20px}
+.tp3-days{display:flex;flex-direction:column;gap:20px}
+.tp3-day{padding:0;overflow:hidden}
+.tp3-day-head{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:14px 18px;background:var(--soft);border-bottom:1px solid #D9ECF7}
+.tp3-day-tag{width:48px;height:48px;border-radius:14px;background:var(--ink);color:var(--sand);font-weight:700;display:flex;align-items:center;justify-content:center;flex:none}
+.tp3-day-title{flex:1 1 220px}
+.tp3-day-title b{font-family:'Noto Serif TC',serif;font-size:18px;display:block}
+.tp3-day-title small{color:var(--muted);font-size:13px}
+.tp3-day-drive{text-align:right;font-size:12px;color:var(--muted)}
+.tp3-day-drive b{display:block;font-size:16px;color:var(--ink)}
+.tp3-day-drive b.long{color:#9A3412}
+.tp3-day .tp3-warn{border-radius:0;margin:0}
+.tp3-tl{list-style:none;margin:0;padding:12px 18px 4px}
+.tp3-drive{display:flex;align-items:center;gap:8px;margin-left:13px;padding:6px 0 6px 18px;border-left:2px dashed #94A3B8;font-size:13px;color:var(--muted);flex-wrap:wrap}
+.tp3-drive.long{color:#9A3412;border-color:#FB923C}
+.tp3-drive time{width:44px;font-variant-numeric:tabular-nums}
+.tp3-peak{background:#FFEDD5;color:#9A3412;border-radius:6px;padding:1px 6px;font-size:12px;font-weight:700}
+.tp3-gap{margin-left:13px;padding:6px 0 6px 18px;border-left:2px dotted #94A3B8;font-size:13px;color:var(--muted)}
+.tp3-stop{display:flex;align-items:center;gap:10px;padding:10px;border-radius:14px;border:1px solid #E2E8F0;background:#F8FAFC;flex-wrap:wrap}
+.tp3-stop.edit{background:#fff;border-color:#D9ECF7}
+.tp3-dot{width:28px;height:28px;flex:none;border-radius:50%;background:#E0F2FE;color:var(--ink);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700}
+.tp3-stop.edit .tp3-dot{background:var(--ink);color:var(--sand)}
+.tp3-stop-time{width:96px;flex:none;font-size:14px;font-weight:700;color:var(--blue);font-variant-numeric:tabular-nums}
+.tp3-stop-main{flex:1 1 160px;min-width:0}
+.tp3-stop-main b{font-size:16px;display:block}
+.tp3-stop-main small{font-size:13px;color:var(--muted)}
+.tp3-stop-main a{font-size:13px;font-weight:700;margin-right:10px}
+.tp3-stop-ctrl{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.tp3-stop-ctrl select{min-height:44px;border-radius:12px;border:1px solid var(--line);font:inherit;font-size:13px;padding:0 8px;background:#fff;color:var(--ink)}
+.tp3-accom-day{margin:8px 18px 0;padding:12px 14px;border-radius:14px;background:#ECFDF5;color:#14532D;display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:14px}
+.tp3-accom-day span{flex:1 1 200px}
+.tp3-accom-day a{background:#166534;color:#fff;border-radius:10px;min-height:44px;display:inline-flex;align-items:center;padding:0 14px;text-decoration:none;font-weight:700}
+.tp3-day-foot{padding:12px 18px 18px}
+.tp3-add{min-height:44px;padding:0 16px;border-radius:12px;border:1.5px dashed #5E8DA8;background:#fff;color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
+.tp3-near{margin-top:12px;border:1px solid var(--line);border-radius:16px;padding:12px 14px;background:var(--soft)}
+.tp3-near-row{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid #D9ECF7}
+.tp3-near-row:last-child{border-bottom:0}
+.tp3-near-row em{font-style:normal;width:56px;flex:none;text-align:center;font-size:13px;font-weight:700;color:var(--blue);background:#E0F2FE;border-radius:8px;padding:4px 0}
+.tp3-near-row div{flex:1;min-width:0}
+.tp3-near-row b{display:block;font-size:15px}
+.tp3-near-row small{font-size:13px;color:var(--muted)}
+.tp3-near-row button{min-height:44px;padding:0 16px;border-radius:10px;border:0;background:var(--blue);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.tp3-accom-link{display:flex;gap:10px;align-items:center;padding:12px;border-radius:14px;background:var(--soft);text-decoration:none;color:var(--ink)!important;margin-top:8px}
+.tp3-accom-link em{font-style:normal;flex:none;font-size:12px;font-weight:700;color:#9A3412;background:#FFEDD5;padding:3px 8px;border-radius:6px}
+.tp3-accom-link span{font-size:14px;font-weight:700;line-height:1.5}
+.tp3-dark{background:var(--ink);color:#F0F9FF;border-color:var(--ink)}
+.tp3-dark p{color:#E0F2FE;line-height:1.7}
+.tp3-kicker{color:var(--sand)!important;font-weight:700;font-size:13px;margin:0 0 6px}
+.tp3-faq{margin-top:48px;display:flex;flex-direction:column;gap:10px}
+.tp3-faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px}
+.tp3-faq summary{font-weight:700;cursor:pointer;min-height:24px}
+.tp3-faq p{margin:12px 0 0;line-height:1.75;color:var(--muted)}
+.tp3-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s}
+.tp3-toast.show{opacity:1}
+@media (prefers-reduced-motion:reduce){.tp3-toast{transition:none}}
+@media print{
+  .tp3-hero .tp3-steps,.tp3-toolbar-btns,.tp3-side,.tp3-day-foot,.tp3-stop-ctrl,.tp3-faq,.tp3-info,header,footer,nav{display:none!important}
+  .tp3{background:#fff}
+  .tp3-card{box-shadow:none;break-inside:avoid}
+}
+</style>
+
+<script>
+  import {
+    REGION_INFO, INTEREST_SPOTS, accommodationArticle, checkStays, suggestStays, buildItinerary,
+    retimeDay, nearbySpots, insertSpot, isEditable, formatClock, spotById,
+    type TripInput, type Stay, type PlannedDay, type TimelineItem, type InterestId, type NearbySpot,
+  } from '../data/tripPlannerV3';
+  import { REGION_HOME_ZONE, ZONES, driveTime, formatMinutes, formatDrive } from '../data/baliZones';
+  import type { RegionId, Audience } from '../data/tripPlannerSpots';
+
+  const STORE_KEY = 'gobaligo.tripPlannerV3';
+  const root = document.getElementById('tp3')!;
+  const $ = <T extends HTMLElement = HTMLElement>(sel: string) => root.querySelector(sel) as T;
+
+  interface State {
+    step: 1 | 2 | 3;
+    input: TripInput & { budget?: string };
+    stays: Stay[];
+    days: PlannedDay[] | null;
+    nearOpen: number;
+    aiNote?: string;
+  }
+
+  const state: State = {
+    step: 1,
+    input: { companion: 'couple', days: 5, arrival: 'pm', departure: 'eve', interests: [], budget: 'mid' },
+    stays: [],
+    days: null,
+    nearOpen: -1,
+  };
+
+  const esc = (s: unknown) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+  const label = (r: RegionId) => REGION_INFO[r].label;
+
+  // ── 儲存與分享：只存「每一天的順序」，打開時用同一套邏輯重算 ──
+  function encodeDays(days: PlannedDay[], base: PlannedDay[]): string[][] {
+    return days.map((d, di) => {
+      const fixed = base[di].items.filter((i) => i.kind !== 'drive' && !isEditable(i));
+      return d.items.filter((i) => i.kind !== 'drive').map((i) => {
+        if (i.kind === 'spot' && i.spotId) return 's' + i.spotId;
+        if (i.kind === 'meal') return 'm' + i.title;
+        const k = fixed.findIndex((f) => f.kind === i.kind && f.title === i.title);
+        return 'x' + Math.max(0, k);
+      });
+    });
+  }
+  function decodeDays(seq: string[][], base: PlannedDay[]): PlannedDay[] {
+    return base.map((d, di) => {
+      const tokens = seq[di];
+      if (!tokens || d.items.some((i) => i.kind === 'boat')) return d;
+      const fixed = d.items.filter((i) => i.kind !== 'drive' && !isEditable(i));
+      const items: TimelineItem[] = [];
+      for (const tk of tokens) {
+        const kind = tk[0], v = tk.slice(1);
+        if (kind === 'x' && fixed[+v]) items.push(fixed[+v]);
+        else if (kind === 'm') items.push({ kind: 'meal', start: 0, end: v === '晚餐' ? 75 : 60, title: v });
+        else if (kind === 's' && spotById[v]) {
+          const s = spotById[v];
+          items.push({ kind: 'spot', start: 0, end: s.durationHours * 60, title: s.name, spotId: s.id, zone: s.zone, blogUrl: s.blogUrl });
+        }
+      }
+      // 固定項目（航班、飯店）一定要在
+      if (fixed.some((f) => !items.includes(f))) return d;
+      return { ...d, items };
+    });
+  }
+  function snapshot() {
+    const base = state.days ? buildItinerary(state.input, state.stays) : null;
+    return { v: 3, step: state.step, input: state.input, stays: state.stays, seq: state.days && base ? encodeDays(state.days, base) : null };
+  }
+  function save() {
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(snapshot())); } catch { /* 無痕模式 */ }
+  }
+  function restore(data: any) {
+    if (!data || data.v !== 3 || !data.input) return;
+    state.input = { ...state.input, ...data.input };
+    state.stays = Array.isArray(data.stays) ? data.stays.filter((s: Stay) => REGION_INFO[s.region]) : [];
+    state.step = data.step === 3 && data.seq ? 3 : data.step === 2 ? 2 : 1;
+    if (state.step === 3) {
+      const base = buildItinerary(state.input, state.stays);
+      state.days = decodeDays(data.seq, base);
+    }
+  }
+  function shareUrl(): string {
+    const json = JSON.stringify(snapshot());
+    const b64 = btoa(unescape(encodeURIComponent(json))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    return `${location.origin}${location.pathname}#p=${b64}`;
+  }
+  function fromHash(): any {
+    const m = location.hash.match(/#p=([\w-]+)/);
+    if (!m) return null;
+    try {
+      const b64 = m[1].replace(/-/g, '+').replace(/_/g, '/');
+      return JSON.parse(decodeURIComponent(escape(atob(b64))));
+    } catch { return null; }
+  }
+
+  function toast(msg: string) {
+    const t = $('#tp3-toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 2200);
+  }
+
+  // ── 步驟切換 ──
+  function go(step: 1 | 2 | 3) {
+    state.step = step;
+    root.querySelectorAll<HTMLElement>('[data-step]').forEach((el) => { el.hidden = el.dataset.step !== String(step); });
+    root.querySelectorAll<HTMLElement>('[data-step-tab]').forEach((el) => {
+      const n = Number(el.dataset.stepTab);
+      if (n === step) el.setAttribute('aria-current', 'step'); else el.removeAttribute('aria-current');
+      el.classList.toggle('done', n < step);
+      el.querySelector('span')!.textContent = n < step ? '✓' : String(n);
+    });
+    const nights = state.input.days - 1;
+    $('#tp3-title').textContent = step === 1 ? '峇里島行程規劃' : `峇里島 ${state.input.days} 天 ${nights} 夜`;
+    $('#tp3-lead').textContent =
+      step === 1 ? '先填旅行資料，再自己選要住哪幾區，最後排出每天行程。每一段車程都算進時間。'
+      : step === 2 ? `${state.input.days} 天要住 ${nights} 晚。選好住哪幾區、各住幾晚，不會選再按「幫我建議」。`
+      : '每天的行程都從飯店出發、算進車程。可以刪除、調整順序，或加入當天附近的景點。';
+    if (step === 1) fillForm();
+    if (step === 2) renderStep2();
+    if (step === 3) renderStep3();
+    save();
+  }
+
+  // ── 步驟 1 ──
+  const form = $<HTMLFormElement>('#tp3-step1');
+  function fillForm() {
+    const i = state.input;
+    form.querySelectorAll<HTMLInputElement>('input[type=radio]').forEach((el) => {
+      const v = (i as any)[el.name];
+      el.checked = el.value === v;
+    });
+    form.querySelectorAll<HTMLInputElement>('input[name=interests]').forEach((el) => { el.checked = i.interests.includes(el.value as InterestId); });
+    (form.elements.namedItem('startDate') as HTMLInputElement).value = i.startDate ?? '';
+    setDays(i.days);
+  }
+  function setDays(n: number) {
+    state.input.days = Math.min(14, Math.max(2, n));
+    $('#tp3-days').textContent = String(state.input.days);
+    $('#tp3-nights').textContent = `${state.input.days} 天 ${state.input.days - 1} 夜`;
+  }
+  form.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-days]');
+    if (b) setDays(state.input.days + Number(b.dataset.days));
+  });
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const fd = new FormData(form);
+    const prevDays = state.input.days;
+    state.input = {
+      ...state.input,
+      companion: fd.get('companion') as Audience,
+      arrival: fd.get('arrival') as TripInput['arrival'],
+      departure: fd.get('departure') as TripInput['departure'],
+      interests: fd.getAll('interests') as InterestId[],
+      startDate: (fd.get('startDate') as string) || undefined,
+      budget: fd.get('budget') as string,
+    };
+    if (prevDays !== state.input.days) state.aiNote = undefined;
+    state.days = null;
+    go(2);
+    $('#tp3-step2').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  // ── 步驟 2 ──
+  const REGION_ORDER: RegionId[] = ['ubud', 'seminyak', 'canggu', 'kuta', 'jimbaran', 'uluwatu', 'nusa-dua', 'sanur', 'east-bali', 'nusa-penida', 'lembongan'];
+  function interestMatches(r: RegionId): string[] {
+    const ids = new Set(state.input.interests.flatMap((i) => INTEREST_SPOTS[i] ?? []));
+    const names = [...ids].map((id) => spotById[id]).filter((s) => s && s.region === r && s.audience.includes(state.input.companion)).map((s) => s.name);
+    return [...new Set(names)].slice(0, 4);
+  }
+  function airportText(r: RegionId): string {
+    const z = REGION_HOME_ZONE[r];
+    if (r === 'nusa-penida' || r === 'lembongan') return '機場到沙努爾碼頭約 40 分＋快艇';
+    if (!z) return '';
+    return `離機場${formatDrive(driveTime('airport', z))}`;
+  }
+  function transferText(a: RegionId, b: RegionId): { text: string; long: boolean } {
+    const off = (r: RegionId) => r === 'nusa-penida' || r === 'lembongan';
+    if (off(a) || off(b)) return { text: '經沙努爾碼頭搭快艇', long: false };
+    const za = REGION_HOME_ZONE[a], zb = REGION_HOME_ZONE[b];
+    if (!za || !zb) return { text: '', long: false };
+    const t = driveTime(za, zb);
+    return { text: `換區車程${formatDrive(t)}`, long: t.normal >= 120 };
+  }
+  function renderStep2() {
+    const used = new Set(state.stays.map((s) => s.region));
+    $('#tp3-regions').innerHTML = REGION_ORDER.map((r) => {
+      const info = REGION_INFO[r];
+      const m = interestMatches(r);
+      const acc = accommodationArticle(r);
+      return `<article class="tp3-card tp3-region${used.has(r) ? ' on' : ''}">
+        <h3>${esc(info.label)}</h3>
+        <div class="meta">${esc(airportText(r))}</div>
+        <p class="tp3-muted" style="margin:0">${esc(info.blurb)}。適合：${esc(info.goodFor)}</p>
+        ${m.length ? `<div class="meta"><b>符合你的興趣</b></div><ul>${m.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>` : ''}
+        <button type="button" class="tp3-btn ${used.has(r) ? 'tp3-btn-ghost' : 'tp3-btn-primary'}" data-action="add-region" data-region="${r}">${used.has(r) ? '再加一段' : '加入'}</button>
+        <a href="${esc(acc.url)}">${esc(info.label)}住宿推薦</a>
+      </article>`;
+    }).join('');
+
+    const parts: string[] = [];
+    const first = state.stays[0];
+    if (first) parts.push(`<div class="tp3-leg">機場 → ${esc(label(first.region))}・${esc(airportText(first.region).replace(/^離機場/, ''))}</div>`);
+    let night = 0;
+    state.stays.forEach((s, i) => {
+      if (i > 0) {
+        const t = transferText(state.stays[i - 1].region, s.region);
+        parts.push(`<div class="tp3-leg${t.long ? ' long' : ''}">${esc(t.text)}</div>`);
+      }
+      const from = night + 1, to = night + s.nights;
+      night = to;
+      parts.push(`<div class="tp3-stay">
+        <b>${esc(label(s.region))}<small>第 ${from}${to > from ? `–${to}` : ''} 晚${dateRange(from, to)}</small></b>
+        <button type="button" class="tp3-icon" data-action="nights" data-i="${i}" data-d="-1" aria-label="${esc(label(s.region))}少住一晚" ${s.nights <= 1 ? 'disabled' : ''}>−</button>
+        <span aria-live="polite">${s.nights} 晚</span>
+        <button type="button" class="tp3-icon" data-action="nights" data-i="${i}" data-d="1" aria-label="${esc(label(s.region))}多住一晚">+</button>
+        <button type="button" class="tp3-icon" data-action="move-stay" data-i="${i}" data-d="-1" aria-label="${esc(label(s.region))}往前" ${i === 0 ? 'disabled' : ''}>↑</button>
+        <button type="button" class="tp3-icon" data-action="move-stay" data-i="${i}" data-d="1" aria-label="${esc(label(s.region))}往後" ${i === state.stays.length - 1 ? 'disabled' : ''}>↓</button>
+        <button type="button" class="tp3-icon" data-action="remove-stay" data-i="${i}" aria-label="移除${esc(label(s.region))}">✕</button>
+      </div>`);
+    });
+    const last = state.stays[state.stays.length - 1];
+    if (last) parts.push(`<div class="tp3-leg">${esc(label(last.region))} → 機場</div>`);
+    if (!state.stays.length) parts.push('<p class="tp3-muted">還沒選。從左邊加入住宿區域。</p>');
+    $('#tp3-stays').innerHTML = parts.join('');
+
+    const warnings = state.stays.length ? checkStays(state.input, state.stays) : [];
+    const tag = { error: '無法排', warn: '注意', info: '建議' } as const;
+    $('#tp3-warnings').innerHTML = warnings.map((w) => `<div class="tp3-warn ${w.level}"><b>${tag[w.level]}</b>${esc(w.message)}</div>`).join('');
+    const blocked = !state.stays.length || warnings.some((w) => w.level === 'error');
+    $<HTMLButtonElement>('[data-action="build"]').disabled = blocked;
+    const note = $('#tp3-suggest-note');
+    note.hidden = !state.aiNote;
+    note.textContent = state.aiNote ?? '';
+    save();
+  }
+  function dateRange(from: number, to: number): string {
+    if (!state.input.startDate) return '';
+    const d = (n: number) => { const x = new Date(`${state.input.startDate}T00:00:00`); x.setDate(x.getDate() + n - 1); return `${x.getMonth() + 1}/${x.getDate()}`; };
+    return `・${d(from)}–${d(to + 1)}`;
+  }
+
+  // ── 步驟 3 ──
+  function hotelLabelFor(d: PlannedDay, all: PlannedDay[]): RegionId | undefined {
+    return d.hotelRegion ?? all[d.dayNumber - 2]?.hotelRegion;
+  }
+  function itemIcon(i: TimelineItem): string {
+    return i.kind === 'flight' ? '✈' : i.kind === 'hotel' ? 'H' : i.kind === 'meal' ? '食' : i.kind === 'boat' ? '船' : '景';
+  }
+  function renderDay(d: PlannedDay, di: number, all: PlannedDay[]): { html: string; drive: number } {
+    const r = retimeDay(d, all, state.input);
+    const island = d.items.some((i) => i.kind === 'boat');
+    const editIdx: number[] = [];
+    d.items.forEach((it, k) => { if (it.kind !== 'drive' && isEditable(it)) editIdx.push(k); });
+    // retime 的非車程項目與 d.items 的非車程項目一一對應
+    const srcStops = d.items.map((it, k) => ({ it, k })).filter((x) => x.it.kind !== 'drive');
+    let si = 0;
+    const rows: string[] = [];
+    let prevEnd: number | null = null;
+    for (const it of r.items) {
+      if (it.kind === 'drive') {
+        const m = it.end - it.start;
+        rows.push(`<li class="tp3-drive${m >= 60 ? ' long' : ''}"><time>${formatClock(it.start)}</time><span>${esc(it.title)}・<b>${formatMinutes(m)}</b></span>${it.peak ? '<span class="tp3-peak">尖峰</span>' : ''}</li>`);
+        prevEnd = it.end;
+        continue;
+      }
+      if (prevEnd !== null && it.start - prevEnd >= 45) {
+        rows.push(`<li class="tp3-gap">${formatClock(prevEnd)} 空檔 ${formatMinutes(it.start - prevEnd)}：可回飯店休息或自由逛逛</li>`);
+      }
+      const src = island ? null : srcStops[si++];
+      const k = src ? src.k : -1;
+      const edit = !island && isEditable(it);
+      const pos = editIdx.indexOf(k);
+      const spot = it.spotId ? spotById[it.spotId] : undefined;
+      const meta = it.kind === 'spot' && it.zone ? `${ZONES[it.zone].label}・停留 ${formatMinutes(it.end - it.start)}` : it.note ?? (it.zone ? ZONES[it.zone].label : '');
+      const links = [
+        it.blogUrl ? `<a href="${esc(it.blogUrl)}">攻略</a>` : '',
+        spot?.klookKeyword ? `<a href="https://www.klook.com/zh-TW/search/result/?query=${encodeURIComponent(spot.klookKeyword)}" rel="nofollow sponsored noopener" target="_blank">Klook 票券</a>` : '',
+      ].join('');
+      const moveOpts = all.map((x, j) => (j === di || x.items.some((i) => i.kind === 'boat') ? '' : `<option value="${j}">移到 D${x.dayNumber}</option>`)).join('');
+      rows.push(`<li><div class="tp3-stop${edit ? ' edit' : ''}">
+        <span class="tp3-dot" aria-hidden="true">${itemIcon(it)}</span>
+        <span class="tp3-stop-time">${formatClock(it.start)}–${formatClock(it.end)}</span>
+        <div class="tp3-stop-main"><b>${esc(it.title)}</b>${meta ? `<small>${esc(meta)}</small>` : ''}${links ? `<div>${links}</div>` : ''}</div>
+        ${edit ? `<div class="tp3-stop-ctrl">
+          <button type="button" class="tp3-icon" data-action="item-up" data-d="${di}" data-k="${k}" aria-label="${esc(it.title)}往前" ${pos <= 0 ? 'disabled' : ''}>↑</button>
+          <button type="button" class="tp3-icon" data-action="item-down" data-d="${di}" data-k="${k}" aria-label="${esc(it.title)}往後" ${pos === editIdx.length - 1 ? 'disabled' : ''}>↓</button>
+          ${it.kind === 'spot' ? `<select data-action="item-move" data-d="${di}" data-k="${k}" aria-label="把${esc(it.title)}移到別天"><option value="">移到…</option>${moveOpts}</select>` : ''}
+          <button type="button" class="tp3-icon" data-action="item-del" data-d="${di}" data-k="${k}" aria-label="刪除${esc(it.title)}">✕</button>
+        </div>` : ''}
+      </div></li>`);
+      prevEnd = it.end;
+    }
+    const alerts = [...d.notes.filter((n) => !/坐車合計/.test(n)).map((m) => ({ level: 'info' as const, message: m })), ...r.alerts];
+    const spots = d.items.filter((i) => i.kind === 'spot').length;
+    const endText = d.type === 'departure' ? `${formatClock(r.endTime)} 抵達機場` : `${formatClock(r.items[r.items.length - 1]?.end ?? r.endTime)} 回到飯店`;
+    const hotelR = hotelLabelFor(d, all);
+    let near = '';
+    if (state.nearOpen === di) {
+      const list = nearbySpots(d, all, state.input).slice(0, 12);
+      near = `<div class="tp3-near" id="tp3-near-${di}">
+        <p class="tp3-muted" style="margin:0 0 4px">只列出離這天行程（含飯店）<b>40 分鐘車程內</b>、還沒排進去的景點，由近到遠。</p>
+        ${list.length ? list.map((n, j) => `<div class="tp3-near-row"><em>${n.minutes} 分</em><div><b>${esc(n.spot.name)}</b><small>離「${esc(n.fromTitle)}」${n.minutes} 分・停留約 ${formatMinutes(n.spot.durationHours * 60)}</small></div><button type="button" data-action="near-add" data-d="${di}" data-j="${j}">加入</button></div>`).join('') : '<p>附近沒有還沒排進去的景點了。</p>'}
+      </div>`;
+    }
+    const html = `<article class="tp3-card tp3-day" id="tp3-day-${di}">
+      <div class="tp3-day-head">
+        <span class="tp3-day-tag">D${d.dayNumber}</span>
+        <div class="tp3-day-title"><b>${esc(d.title)}</b><small>${d.dateLabel ? esc(d.dateLabel) + '・' : ''}${spots} 個景點・${endText}</small></div>
+        <div class="tp3-day-drive">今天坐車<b class="${r.totalDriveMinutes >= 180 ? 'long' : ''}">${formatMinutes(r.totalDriveMinutes)}</b></div>
+      </div>
+      ${alerts.map((a) => `<div class="tp3-warn ${a.level}">${esc(a.message)}</div>`).join('')}
+      <ol class="tp3-tl">${rows.join('')}</ol>
+      ${d.accommodation && d.hotelRegion ? `<div class="tp3-accom-day"><span><b>今晚入住${esc(label(d.hotelRegion))}</b>・還沒訂飯店？看本站整理的${esc(label(d.hotelRegion))}住宿</span><a href="${esc(d.accommodation.url)}">${esc(label(d.hotelRegion))}住宿推薦</a></div>` : ''}
+      ${island ? '<div class="tp3-day-foot"><p class="tp3-muted" style="margin:0">離島日依快艇時間安排，不能加景點。</p></div>' : `<div class="tp3-day-foot">
+        <button type="button" class="tp3-add" data-action="near-toggle" data-d="${di}" aria-expanded="${state.nearOpen === di}" aria-controls="tp3-near-${di}">＋ 加入${hotelR ? esc(label(hotelR)) : ''}附近景點</button>
+        ${near}
+      </div>`}
+    </article>`;
+    return { html, drive: r.totalDriveMinutes };
+  }
+  function renderStep3() {
+    if (!state.days) state.days = buildItinerary(state.input, state.stays);
+    const all = state.days;
+    let total = 0;
+    $('#tp3-days-list').innerHTML = all.map((d, di) => { const x = renderDay(d, di, all); total += x.drive; return x.html; }).join('');
+    $('#tp3-trip-drive').textContent = `這份行程坐車合計 ${formatMinutes(total)}`;
+    const nights = state.stays.map((s) => `${label(s.region)} ${s.nights} 晚`).join(' → ');
+    const range = state.input.startDate && all[0].dateLabel ? `${all[0].dateLabel} – ${all[all.length - 1].dateLabel}` : `${state.input.days} 天 ${state.input.days - 1} 夜`;
+    $('#tp3-summary').innerHTML = `<span>${esc(range)}</span><span>住宿：${esc(nights)}</span>`;
+    const regions = [...new Set(state.stays.map((s) => s.region))];
+    $('#tp3-accom').innerHTML = regions.map((r) => {
+      const a = accommodationArticle(r);
+      return `<a class="tp3-accom-link" href="${esc(a.url)}"><em>${esc(label(r))}</em><span>${esc(a.title)}</span></a>`;
+    }).join('') + `<a class="tp3-accom-link" href="/blog/bali-accommodation-area-guide/"><em>總覽</em><span>峇里島住宿區域怎麼選</span></a>`;
+    save();
+  }
+
+  function editDay(di: number, fn: (stops: TimelineItem[]) => void) {
+    const d = state.days![di];
+    const stops = d.items.filter((i) => i.kind !== 'drive');
+    fn(stops);
+    state.days![di] = { ...d, items: stops };
+  }
+  /** d.items 的索引 → 去掉車程後的索引 */
+  function stopIndex(di: number, k: number): number {
+    return state.days![di].items.slice(0, k).filter((i) => i.kind !== 'drive').length;
+  }
+
+  // ── 事件 ──
+  root.addEventListener('click', (e) => {
+    const el = (e.target as HTMLElement).closest<HTMLElement>('[data-action],[data-goto]');
+    if (!el || el.tagName === 'SELECT') return;
+    if (el.dataset.goto) { go(Number(el.dataset.goto) as 1 | 2 | 3); return; }
+    const a = el.dataset.action;
+    const i = Number(el.dataset.i), d = Number(el.dataset.d), k = Number(el.dataset.k);
+    switch (a) {
+      case 'add-region': {
+        const r = el.dataset.region as RegionId;
+        const used = state.stays.reduce((n, s) => n + s.nights, 0);
+        state.stays.push({ region: r, nights: Math.max(1, Math.min(2, state.input.days - 1 - used)) });
+        state.aiNote = undefined;
+        renderStep2();
+        break;
+      }
+      case 'nights': state.stays[i].nights = Math.max(1, state.stays[i].nights + d); renderStep2(); break;
+      case 'move-stay': { const j = i + d; [state.stays[i], state.stays[j]] = [state.stays[j], state.stays[i]]; renderStep2(); break; }
+      case 'remove-stay': state.stays.splice(i, 1); renderStep2(); break;
+      case 'suggest': {
+        state.stays = suggestStays(state.input);
+        state.aiNote = `建議：${state.stays.map((s) => `${label(s.region)} ${s.nights} 晚`).join(' → ')}。依天數、同行者與興趣排的，可以再自己調整。`;
+        renderStep2();
+        break;
+      }
+      case 'build': state.days = null; state.nearOpen = -1; go(3); $('#tp3-step3').scrollIntoView({ behavior: 'smooth', block: 'start' }); break;
+      case 'reset-days': if (confirm('重排會清掉你對每天行程的修改，確定嗎？')) { state.days = null; state.nearOpen = -1; renderStep3(); } break;
+      case 'print': window.print(); break;
+      case 'share': {
+        const url = shareUrl();
+        (navigator.clipboard?.writeText(url) ?? Promise.reject()).then(() => toast('已複製分享連結'), () => { prompt('複製這個連結分享給旅伴', url); });
+        break;
+      }
+      case 'item-del': editDay(d, (s) => { s.splice(stopIndex(d, k), 1); }); renderStep3(); break;
+      case 'item-up':
+      case 'item-down': {
+        editDay(d, (s) => {
+          const from = stopIndex(d, k);
+          let to = from;
+          do { to += a === 'item-up' ? -1 : 1; } while (to >= 0 && to < s.length && !isEditable(s[to]));
+          if (to < 0 || to >= s.length) return;
+          [s[from], s[to]] = [s[to], s[from]];
+        });
+        renderStep3();
+        root.querySelector<HTMLElement>(`#tp3-day-${d} [data-action="${a}"]:not([disabled])`)?.focus();
+        break;
+      }
+      case 'near-toggle': state.nearOpen = state.nearOpen === d ? -1 : d; renderStep3(); root.querySelector<HTMLElement>(`#tp3-day-${d} [data-action="near-toggle"]`)?.focus(); break;
+      case 'near-add': {
+        const list: NearbySpot[] = nearbySpots(state.days![d], state.days!, state.input).slice(0, 12);
+        const n = list[Number(el.dataset.j)];
+        if (n) { state.days![d] = insertSpot(state.days![d], n); toast(`已加入 ${n.spot.name}`); }
+        state.nearOpen = -1;
+        renderStep3();
+        break;
+      }
+    }
+  });
+  root.addEventListener('change', (e) => {
+    const el = e.target as HTMLSelectElement;
+    if (el.dataset.action !== 'item-move' || el.value === '') return;
+    const d = Number(el.dataset.d), k = Number(el.dataset.k), to = Number(el.value);
+    const it = state.days![d].items[k];
+    editDay(d, (s) => { s.splice(stopIndex(d, k), 1); });
+    const target = state.days![to];
+    if (it.spotId && spotById[it.spotId]) state.days![to] = insertSpot(target, { spot: spotById[it.spotId], minutes: 0, fromTitle: '' });
+    toast(`已把 ${it.title} 移到 D${target.dayNumber}`);
+    renderStep3();
+  });
+
+  // ── 啟動 ──
+  const shared = fromHash();
+  if (shared) { restore(shared); history.replaceState(null, '', location.pathname); }
+  else { try { restore(JSON.parse(localStorage.getItem(STORE_KEY) ?? 'null')); } catch { /* ignore */ } }
+  go(state.step);
+</script>

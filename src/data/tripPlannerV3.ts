@@ -559,7 +559,7 @@ function routeDay(
   const restUntil = eveningPick ? eveningWindowOf(eveningPick)[0] - driveTime(opts.hotelZone, eveningPick.zone!).normal : hm(18, 30);
   if (!opts.skipDinner && !opts.hardEnd && zone !== opts.hotelZone && restUntil - t - driveTime(zone, opts.hotelZone).normal >= 90) {
     pushDrive(opts.hotelZone, '回飯店休息');
-    items.push({ kind: 'hotel', start: t, end: Math.max(t, restUntil), title: '飯店休息、泳池時間' });
+    items.push({ kind: 'hotel', start: t, end: Math.max(t, restUntil), title: '飯店休息、泳池時間', zone: opts.hotelZone });
     t = Math.max(t, restUntil);
   }
 
@@ -664,7 +664,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
       const d = drive(AIRPORT, hotel, t);
       items.push({ kind: 'drive', start: t, end: t + d.minutes, title: `前往${REGION_INFO[tonight].label}飯店`, peak: d.peak, zone: hotel });
       t += d.minutes;
-      items.push({ kind: 'hotel', start: t, end: t + 45, title: `入住${REGION_INFO[tonight].label}飯店`, note: '多數飯店 14:00 後才能進房，可先寄放行李' });
+      items.push({ kind: 'hotel', start: t, end: t + 45, title: `入住${REGION_INFO[tonight].label}飯店`, zone: hotel, note: '多數飯店 14:00 後才能進房，可先寄放行李' });
       t += 45;
       focus = hotel;
       if (t < hm(20)) {
@@ -687,7 +687,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
       focus = hotel;
       let t = paceOf(input.companion).start;
       if (leaveHotel - t >= 150) {
-        items.push({ kind: 'hotel', start: t - 30, end: t, title: '退房，行李寄放飯店' });
+        items.push({ kind: 'hotel', start: t - 30, end: t, title: '退房，行李寄放飯店', zone: hotel });
         const r = routeDay(ctx, {
           startZone: hotel, hotelZone: hotel, t, focus: hotel, radius: 25,
           maxStops: leaveHotel - t >= 360 ? 2 : 1, hardEnd: leaveHotel - 30, skipDinner: true,
@@ -744,7 +744,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
           t += (boat?.minutes ?? 45) + 20;
           from = 'sanur';
         } else {
-          items.push({ kind: 'hotel', start: t - 30, end: t, title: `${REGION_INFO[lastNight].label}退房` });
+          items.push({ kind: 'hotel', start: t - 30, end: t, title: `${REGION_INFO[lastNight].label}退房`, zone: from });
         }
         // 順路景點：繞路不超過 30 分
         const direct = driveTime(from, hotel).normal;
@@ -767,7 +767,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
         const d2 = drive(from, hotel, t);
         items.push({ kind: 'drive', start: t, end: t + d2.minutes, title: `前往${REGION_INFO[tonight].label}飯店`, peak: d2.peak, zone: hotel, note: `換區車程${formatDrive(driveTime(from, hotel))}` });
         t += d2.minutes;
-        items.push({ kind: 'hotel', start: t, end: t + 45, title: `入住${REGION_INFO[tonight].label}飯店` });
+        items.push({ kind: 'hotel', start: t, end: t + 45, title: `入住${REGION_INFO[tonight].label}飯店`, zone: hotel });
         t += 45;
         const r = routeDay(ctx, { startZone: hotel, hotelZone: hotel, t, focus: hotel, radius: 30, maxStops: 2 });
         items.push(...r.items);
@@ -857,3 +857,132 @@ export function nearbySpots(
 }
 
 export { spotById };
+
+// ── 步驟 4：編輯後重算整天時間 ──────────────────────────────────────
+
+/** 使用者可以拖拉、刪除的項目 */
+export function isEditable(it: TimelineItem): boolean {
+  return it.kind === 'spot' || it.kind === 'meal';
+}
+
+/** 這天的起點：抵達日從機場，其他天從前一晚的飯店 */
+export function dayStartZone(day: PlannedDay, allDays: PlannedDay[]): ZoneId {
+  if (day.type === 'arrival') return AIRPORT;
+  const prev = allDays[day.dayNumber - 2]?.hotelRegion;
+  return prev ? homeZone(prev) : AIRPORT;
+}
+
+export interface RetimeResult {
+  items: TimelineItem[];
+  totalDriveMinutes: number;
+  /** 回到飯店（回程日：抵達機場）的時間 */
+  endTime: number;
+  /** 編輯後才出現的問題：會遲到、太晚回飯店 */
+  alerts: StayWarning[];
+}
+
+/**
+ * 依目前順序重算整天：保留非車程的項目（航班、飯店、景點、餐），車程全部重算。
+ * 景點的時段窗只在「排不進去就提醒」時使用，不會自動刪除使用者加的景點。
+ * 離島日（含快艇）不重算，原樣回傳。
+ */
+export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInput): RetimeResult {
+  if (day.items.some((i) => i.kind === 'boat')) {
+    const end = day.items.length ? day.items[day.items.length - 1].end : 0;
+    return { items: day.items, totalDriveMinutes: sumDrive(day.items), endTime: end, alerts: [] };
+  }
+  const stops = day.items.filter((i) => i.kind !== 'drive');
+  const out: TimelineItem[] = [];
+  const alerts: StayWarning[] = [];
+  const pace = paceOf(input.companion);
+  let zone = dayStartZone(day, allDays);
+  const first = stops[0];
+  let t = first && (first.kind === 'hotel' || (first.kind === 'flight' && day.type === 'arrival'))
+    ? first.start
+    : first?.kind === 'flight' ? hm(4) : pace.start;
+  let driveTotal = 0;
+  const hotelZone = day.hotelRegion ? homeZone(day.hotelRegion) : zone;
+
+  const goTo = (to: ZoneId, title: string, forcePeak = false) => {
+    if (to === zone) return;
+    const d = drive(zone, to, t);
+    const minutes = forcePeak ? driveTime(zone, to).peak : d.minutes;
+    out.push({ kind: 'drive', start: t, end: t + minutes, title, peak: forcePeak || d.peak, zone: to });
+    t += minutes;
+    driveTotal += minutes;
+    zone = to;
+  };
+
+  stops.forEach((st, idx) => {
+    const len = st.end - st.start;
+    if (st.kind === 'flight' && day.type !== 'arrival') {
+      // 回程：起飛前 3 小時到機場，用尖峰車程估；沒事做就在飯店等
+      goTo(hotelZone, '回飯店拿行李');
+      t = Math.max(t, st.start - driveTime(zone, AIRPORT).peak);
+      goTo(AIRPORT, '前往機場', true);
+      if (t > st.start) alerts.push({ level: 'error', message: `會晚 ${formatMinutes(t - st.start)} 到機場（國際線建議起飛前 3 小時報到），請刪掉一個景點。` });
+      out.push({ ...st, start: Math.max(t, st.start), end: Math.max(t, st.start) + len });
+      t = Math.max(t, st.start) + len;
+      return;
+    }
+    if (st.kind === 'flight') {
+      out.push({ ...st });
+      t = st.end;
+      zone = AIRPORT;
+      return;
+    }
+    // 餐在當下所在的區吃；飯店、景點各有自己的位置
+    const target = st.kind === 'meal' ? zone : st.zone ?? (st.kind === 'hotel' ? hotelZone : zone);
+    const label = st.kind === 'hotel' ? (st.title.startsWith('入住') ? `前往${st.title.slice(2)}` : '回飯店') : `前往 ${st.title}`;
+    if (target === zone && idx > 0 && st.kind === 'spot' && stops[idx - 1].kind === 'spot') {
+      out.push({ kind: 'drive', start: t, end: t + 10, title: '同區移動', peak: false, zone: target });
+      t += 10;
+      driveTotal += 10;
+    } else {
+      goTo(target, label);
+    }
+    let start = t;
+    const spot = st.spotId ? spotById[st.spotId] : undefined;
+    if (spot) {
+      const s = startTimeFor(spot, t);
+      const lastStart = Math.max(...windowsOf(spot).map((w) => w[1]));
+      if (s !== null && s - t <= 150) start = s; // 等開門／等傍晚時段
+      else if (s === null && t > lastStart + 30) alerts.push({ level: 'warn', message: `${st.title}建議的時段已經過了（現在 ${formatClock(t)} 才到）。` });
+    } else if (st.kind === 'meal' && st.title === '午餐') {
+      start = Math.max(t, hm(11, 30));
+    } else if (st.kind === 'meal' && st.title === '晚餐') {
+      start = t < hm(17, 30) ? hm(18, 30) : t;
+    } else if (st.kind === 'hotel' && st.end > t && !st.title.startsWith('入住') && idx > 0) {
+      start = t; // 飯店休息：延長到原本的結束時間
+      out.push({ ...st, zone: target, start, end: Math.max(st.end, t + 30) });
+      t = Math.max(st.end, t + 30);
+      return;
+    }
+    out.push({ ...st, zone: st.kind === 'meal' ? target : st.zone ?? target, start, end: start + len });
+    t = start + len;
+  });
+
+  if (day.type !== 'departure' && day.hotelRegion) {
+    goTo(hotelZone, `回${REGION_INFO[day.hotelRegion].label}飯店`);
+    if (day.type !== 'arrival' && t > pace.end + 60) alerts.push({ level: 'warn', message: `今天 ${formatClock(t)} 才回到飯店，比較累，建議刪掉一個景點。` });
+  }
+  if (driveTotal >= 180) alerts.push({ level: 'info', message: `今天坐車合計約 ${formatMinutes(driveTotal)}，建議包車。` });
+  const endTime = day.type === 'departure' ? (stops.find((s) => s.kind === 'flight')?.start ?? t) : t;
+  return { items: out, totalDriveMinutes: driveTotal, endTime, alerts };
+}
+
+/** 加入附近景點：插在最近那一站後面；離飯店最近就排在當天最後（回程日排在去機場前） */
+export function insertSpot(day: PlannedDay, near: NearbySpot): PlannedDay {
+  const s = near.spot;
+  const item: TimelineItem = { kind: 'spot', start: 0, end: s.durationHours * 60, title: s.name, spotId: s.id, zone: s.zone, blogUrl: s.blogUrl };
+  const items = day.items.filter((i) => i.kind !== 'drive');
+  let idx = items.findIndex((i) => i.kind === 'spot' && i.title === near.fromTitle);
+  if (idx >= 0) idx += 1;
+  else {
+    const flight = day.type === 'departure' ? items.findIndex((i) => i.kind === 'flight') : -1;
+    const dinner = items.findIndex((i) => i.kind === 'meal' && i.title === '晚餐');
+    idx = flight >= 0 ? flight : dinner >= 0 ? dinner : items.length;
+  }
+  items.splice(idx, 0, item);
+  return { ...day, items };
+}
