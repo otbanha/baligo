@@ -167,6 +167,22 @@ export const INTEREST_SPOTS: Record<InterestId, string[]> = {
 /** 「招牌」景點：沒有特別興趣時也值得排 */
 const SIGNATURE = new Set(['u_terraces', 'u_tirta', 'u_monkey', 'u_palace', 'cg_tanah', 'ul_temple', 'ul_kecak', 'ji_seafood', 'se_sunset', 'u_swing', 'ji_gwk']);
 
+// ── 伴手禮採買：回程日一律排入（站長 2026-12-05） ────────────────────
+
+export const SOUVENIR_ID = 'souvenir';
+const SOUVENIR_MINUTES = 60;
+export const SOUVENIR_URL = '/blog/bali-souvenirs-gift-guide/';
+spotById[SOUVENIR_ID] = {
+  id: SOUVENIR_ID, name: '伴手禮採買', region: 'kuta', durationHours: SOUVENIR_MINUTES / 60, bestTime: 'any',
+  audience: ['solo', 'couple', 'family', 'friends', 'elderly', 'group'], intensity: 1,
+  allowedTimes: ['morning', 'afternoon', 'sunset', 'evening'], blogUrl: SOUVENIR_URL,
+};
+export const isSouvenir = (i: TimelineItem) => i.spotId === SOUVENIR_ID;
+/** 伴手禮項目：在飯店附近買，不另外算車程 */
+export function souvenirItem(zone: ZoneId, start: number): TimelineItem {
+  return { kind: 'spot', start, end: start + SOUVENIR_MINUTES, title: '伴手禮採買', spotId: SOUVENIR_ID, zone, blogUrl: SOUVENIR_URL, note: '超市、Krisna 伴手禮店或飯店附近商店' };
+}
+
 /** 本身就是一餐的景點（排了就不再另外排晚餐） */
 const MEAL_SPOTS = new Set(['cg_labrisa', 'se_sunset', 'ji_hightea', 'se_sugarsand']);
 const isMeal = (s: Spot) => MEAL_SPOTS.has(s.id) || /food|eatstreet|buffet|lobster|seafood|kidsrest/.test(s.id);
@@ -591,6 +607,14 @@ function routeDay(
 
 /** 一日遊要去哪：在可達範圍內，挑「附近好景點最多」的小區 */
 function pickFocusZone(ctx: DayCtx, hotelZone: ZoneId): ZoneId {
+  // 使用者勾的景點還沒排：優先去那裡（單程上限放寬 20 分）
+  const must = (ctx.input.mustSpotIds ?? [])
+    .map((id) => spotById[id])
+    .filter((s): s is Spot => !!s && !!s.zone && !s.isFullDay && !ctx.used.has(s.id) && suitable(s, ctx.input))
+    .map((s) => ({ s, m: driveTime(hotelZone, s.zone!).normal }))
+    .filter((x) => x.m <= ctx.pace.maxReach + 20)
+    .sort((x, y) => x.m - y.m)[0];
+  if (must) return must.s.zone!;
   let best: { z: ZoneId; v: number } = { z: hotelZone, v: -Infinity };
   for (const z of Object.keys(ZONES) as ZoneId[]) {
     if (z === 'airport') continue;
@@ -686,22 +710,30 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
       const leaveHotel = fly - 180 - toAirport.peak;
       focus = hotel;
       let t = paceOf(input.companion).start;
-      if (leaveHotel - t >= 150) {
+      const SHOP = SOUVENIR_MINUTES;
+      if (leaveHotel - t >= 150 + SHOP) {
         items.push({ kind: 'hotel', start: t - 30, end: t, title: '退房，行李寄放飯店', zone: hotel });
         const r = routeDay(ctx, {
           startZone: hotel, hotelZone: hotel, t, focus: hotel, radius: 25,
-          maxStops: leaveHotel - t >= 360 ? 2 : 1, hardEnd: leaveHotel - 30, skipDinner: true,
+          maxStops: leaveHotel - t >= 360 + SHOP ? 2 : 1, hardEnd: leaveHotel - 30 - SHOP, skipDinner: true,
         });
         items.push(...r.items);
         t = r.t;
         if (r.zone !== hotel) {
           const d = drive(r.zone, hotel, t);
-          items.push({ kind: 'drive', start: t, end: t + d.minutes, title: '回飯店拿行李', peak: d.peak, zone: hotel });
+          items.push({ kind: 'drive', start: t, end: t + d.minutes, title: '回飯店附近', peak: d.peak, zone: hotel });
+          t += d.minutes;
         }
+        items.push(souvenirItem(hotel, t));
+      } else if (leaveHotel - Math.max(t, hm(9)) >= SHOP) {
+        // 時間不多：退房前後在飯店附近買伴手禮
+        const s = Math.max(hm(9), leaveHotel - SHOP - 30);
+        items.push(souvenirItem(hotel, s));
+        notes.push('時間只夠在飯店附近買個伴手禮，就要出發去機場。');
       } else if (input.departure === 'am') {
-        notes.push('上午的班機，今天只安排前往機場。');
+        notes.push('上午的班機，今天只安排前往機場；伴手禮排在前一天。');
       } else {
-        notes.push('時間只夠在飯店悠閒吃早餐、整理行李，就要出發去機場。');
+        notes.push('時間只夠在飯店悠閒吃早餐、整理行李，就要出發去機場；伴手禮排在前一天。');
       }
       const start = Math.max(leaveHotel, hm(4));
       items.push({ kind: 'drive', start, end: start + toAirport.peak, title: '前往機場', peak: true, zone: AIRPORT, note: `車程${formatDrive(toAirport)}，已用尖峰時間估算` });
@@ -752,7 +784,12 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
           .filter((s) => s.zone && !s.isFullDay && !isMeal(s) && !ctx.used.has(s.id) && suitable(s, input))
           .filter((s) => driveTime(from, s.zone!).normal + driveTime(s.zone!, hotel).normal <= direct + 30)
           .filter((s) => s.zone !== hotel && s.zone !== from)
-          .filter((s) => startTimeFor(s, t + driveTime(from, s.zone!).normal) !== null)
+          .filter((s) => {
+            // 順路景點要能馬上玩：等開門（或等傍晚時段）超過 45 分就不排
+            const arrive = t + driveTime(from, s.zone!).normal;
+            const st = startTimeFor(s, arrive);
+            return st !== null && st - arrive <= MAX_WAIT;
+          })
           .sort((a, b) => interestScore(b, input) - interestScore(a, input))[0];
         if (enRoute && interestScore(enRoute, input) > 0) {
           const d1 = drive(from, enRoute.zone!, t);
@@ -806,6 +843,16 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
       notes,
     });
   }
+  // 回程日排不下伴手禮：排到前一天（離島日除外）
+  const last = days[days.length - 1];
+  const prev = days[days.length - 2];
+  if (last && prev && !last.items.some(isSouvenir) && prev.hotelRegion && !prev.items.some((i) => i.kind === 'boat')) {
+    const stops = prev.items.filter((i) => i.kind !== 'drive');
+    const dinner = stops.findIndex((i) => i.kind === 'meal' && i.title === '晚餐');
+    stops.splice(dinner >= 0 ? dinner : stops.length, 0, souvenirItem(homeZone(prev.hotelRegion), 0));
+    const r = retimeDay({ ...prev, items: stops }, days, input);
+    days[days.length - 2] = { ...prev, items: r.items, totalDriveMinutes: r.totalDriveMinutes };
+  }
   return days;
 }
 
@@ -842,7 +889,7 @@ export function nearbySpots(
 
   const out: NearbySpot[] = [];
   for (const s of tripPlannerSpots) {
-    if (!s.zone || s.isFullDay || used.has(s.id) || !suitable(s, input)) continue;
+    if (!s.zone || s.isFullDay || used.has(s.id) || hiddenNearby.has(s.id) || !suitable(s, input)) continue;
     let best: NearbySpot | null = null;
     for (const a of anchors) {
       const m = a.zone === s.zone ? 10 : driveTime(a.zone, s.zone).normal;
@@ -974,7 +1021,8 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
 /** 加入附近景點：插在最近那一站後面；離飯店最近就排在當天最後（回程日排在去機場前） */
 export function insertSpot(day: PlannedDay, near: NearbySpot): PlannedDay {
   const s = near.spot;
-  const item: TimelineItem = { kind: 'spot', start: 0, end: s.durationHours * 60, title: s.name, spotId: s.id, zone: s.zone, blogUrl: s.blogUrl };
+  // 跳島一日遊沒有 zone：從沙努爾碼頭出發
+  const item: TimelineItem = { kind: 'spot', start: 0, end: s.durationHours * 60, title: s.name, spotId: s.id, zone: s.zone ?? REGION_HOME_ZONE[s.region] ?? 'sanur', blogUrl: s.blogUrl };
   const items = day.items.filter((i) => i.kind !== 'drive');
   let idx = items.findIndex((i) => i.kind === 'spot' && i.title === near.fromTitle);
   if (idx >= 0) idx += 1;
@@ -985,4 +1033,40 @@ export function insertSpot(day: PlannedDay, near: NearbySpot): PlannedDay {
   }
   items.splice(idx, 0, item);
   return { ...day, items };
+}
+
+// ── 後台手動新增的景點（Atlas → 附近景點，/api/trip-planner-spots） ────
+
+export interface ExtraSpot {
+  id: string;
+  name: string;
+  region: RegionId;
+  zone: ZoneId;
+  durationHours: number;
+  allowedTimes?: SlotTime[];
+  audience?: Audience[];
+  blogUrl?: string;
+  notes?: string;
+  enabled?: boolean;
+}
+
+/** 後台設定「不要出現在附近景點」的內建景點 */
+const hiddenNearby = new Set<string>();
+
+/** 把後台的景點加進景點庫：之後的「加入附近景點」、排行程都會用到 */
+export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[] }): void {
+  for (const h of data.hidden ?? []) hiddenNearby.add(h);
+  for (const x of data.spots ?? []) {
+    if (x.enabled === false || !x.name || !ZONES[x.zone] || !REGION_INFO[x.region] || spotById[x.id]) continue;
+    const spot: Spot = {
+      id: x.id, name: x.name, region: x.region, zone: x.zone,
+      durationHours: x.durationHours || 1.5, bestTime: 'any',
+      audience: x.audience?.length ? x.audience : ['solo', 'couple', 'family', 'friends', 'elderly', 'group'],
+      intensity: 1,
+      allowedTimes: x.allowedTimes?.length ? x.allowedTimes : undefined,
+      blogUrl: x.blogUrl || undefined, notes: x.notes || undefined,
+    };
+    tripPlannerSpots.push(spot);
+    spotById[spot.id] = spot;
+  }
 }

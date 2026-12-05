@@ -1,0 +1,62 @@
+// 行程規劃 V3「加入附近景點」的手動景點（Atlas 後台 → 附近景點）
+// 存在 RATE_LIMIT KV 的 "config:trip-planner-v3-spots"
+// GET  /api/trip-planner-spots → { spots: [...], hidden: [...] }
+// POST /api/trip-planner-spots → 整份覆蓋（需要 X-Admin-Token）
+
+const KV_KEY = 'config:trip-planner-v3-spots';
+const EMPTY = { spots: [], hidden: [] };
+
+const ZONES = new Set(['airport', 'kuta', 'denpasar', 'seminyak', 'canggu', 'tanah-lot', 'jimbaran', 'gwk', 'uluwatu', 'nusa-dua', 'benoa', 'sanur', 'ubud', 'ubud-west', 'ubud-south', 'tegallalang', 'tampaksiring', 'gianyar-coast', 'bangli', 'kintamani', 'karangasem', 'north']);
+const REGIONS = new Set(['kuta', 'seminyak', 'canggu', 'jimbaran', 'uluwatu', 'nusa-dua', 'sanur', 'ubud', 'east-bali', 'nusa-penida', 'lembongan', 'komodo']);
+const TIMES = new Set(['sunrise', 'morning', 'afternoon', 'sunset', 'evening']);
+const AUDIENCE = new Set(['solo', 'couple', 'family', 'friends', 'elderly', 'group']);
+
+const str = (v, max) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
+
+function clean(body) {
+  if (!body || typeof body !== 'object' || !Array.isArray(body.spots)) throw new Error('spots 必須是陣列');
+  const spots = body.spots.slice(0, 300).map((s, i) => {
+    const name = str(s.name, 60);
+    if (!name) throw new Error(`第 ${i + 1} 筆沒有名稱`);
+    if (!ZONES.has(s.zone)) throw new Error(`${name}：位置不正確`);
+    if (!REGIONS.has(s.region)) throw new Error(`${name}：區域不正確`);
+    const hours = Number(s.durationHours);
+    const blogUrl = str(s.blogUrl, 300);
+    if (blogUrl && !/^(\/|https:\/\/)/.test(blogUrl)) throw new Error(`${name}：網址請以 / 或 https:// 開頭`);
+    const audience = Array.isArray(s.audience) ? s.audience.filter((a) => AUDIENCE.has(a)) : [];
+    return {
+      id: /^x_[a-z0-9]{4,20}$/.test(s.id) ? s.id : `x_${Date.now().toString(36)}${i}`,
+      name,
+      region: s.region,
+      zone: s.zone,
+      durationHours: Number.isFinite(hours) ? Math.min(8, Math.max(0.5, hours)) : 1.5,
+      allowedTimes: Array.isArray(s.allowedTimes) ? s.allowedTimes.filter((t) => TIMES.has(t)) : [],
+      audience: audience.length ? audience : [...AUDIENCE],
+      blogUrl,
+      notes: str(s.notes, 200),
+      enabled: s.enabled !== false,
+    };
+  });
+  const hidden = Array.isArray(body.hidden) ? body.hidden.filter((h) => typeof h === 'string' && /^[a-z0-9_]{1,40}$/.test(h)).slice(0, 300) : [];
+  return { spots, hidden };
+}
+
+export async function onRequestGet({ env }) {
+  if (!env.RATE_LIMIT) return Response.json(EMPTY);
+  const raw = await env.RATE_LIMIT.get(KV_KEY);
+  return Response.json(raw ? JSON.parse(raw) : EMPTY, { headers: { 'Cache-Control': 'public, max-age=60' } });
+}
+
+export async function onRequestPost({ request, env }) {
+  const token = request.headers.get('X-Admin-Token') || '';
+  if (!env.ADMIN_TOKEN || token !== env.ADMIN_TOKEN) return Response.json({ error: 'Unauthorized' }, { status: 401 });
+  if (!env.RATE_LIMIT) return Response.json({ error: 'KV not configured' }, { status: 500 });
+  let data;
+  try {
+    data = clean(await request.json());
+  } catch (e) {
+    return Response.json({ error: e.message || 'Invalid body' }, { status: 400 });
+  }
+  await env.RATE_LIMIT.put(KV_KEY, JSON.stringify(data));
+  return Response.json({ ok: true, count: data.spots.length });
+}
