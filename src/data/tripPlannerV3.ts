@@ -8,7 +8,7 @@
  *      checkStays() 即時提醒：換太多次飯店、只住一晚、區間車程太長、深夜抵達還要開很遠…
  *   3. 產生逐日行程 buildItinerary()：每一段都算真實車程（飯店出發、景點之間、回飯店），
  *      早上/傍晚尖峰用尖峰車程，排不下就不排。
- *   4. 編輯：每天的「新增景點」只列 nearbySpots()——離當天行程 40 分鐘車程內的景點。
+ *   4. 編輯：每天的「新增景點」只列 nearbySpots()——離當天行程 60 分鐘車程內的景點。
  *
  * 住宿推薦一律連到站內住宿攻略（accommodationArticle），不連 Agoda。
  */
@@ -864,6 +864,9 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
 
 // ── 步驟 4：每天「新增景點」只列附近的 ────────────────────────────
 
+/** 「加入附近景點」的範圍：離當天任何一站（含飯店）幾分鐘車程內（站長 2026-12-05 由 40 改 60） */
+export const NEARBY_MINUTES = 60;
+
 export interface NearbySpot {
   spot: Spot;
   /** 從當天行程最近一站（或飯店）過去的離峰車程 */
@@ -880,7 +883,7 @@ export function nearbySpots(
   day: PlannedDay,
   allDays: PlannedDay[],
   input: TripInput,
-  maxMinutes = 40,
+  maxMinutes = NEARBY_MINUTES,
 ): NearbySpot[] {
   if (day.type === 'island') return [];
   const used = new Set(allDays.flatMap((d) => d.items.map((i) => i.spotId).filter(Boolean) as string[]));

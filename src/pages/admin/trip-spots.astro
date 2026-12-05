@@ -64,7 +64,7 @@ const builtIn = tripPlannerSpots.filter((s) => s.zone && !s.isFullDay).map((s) =
 <body>
 <div class="container">
   <h1>📍 行程規劃：附近景點</h1>
-  <p class="lead">在這裡新增的景點，會出現在新版行程規劃每一天的「加入附近景點」清單：只要離當天行程（含飯店）40 分鐘車程內就會列出來。排行程時也會用到。內建景點可以在下方勾選隱藏。</p>
+  <p class="lead">在這裡新增的景點，會出現在新版行程規劃每一天的「加入附近景點」清單：只要離當天行程（含飯店）60 分鐘車程內就會列出來。排行程時也會用到。內建景點可以在下方勾選隱藏。</p>
 
   <div id="auth-wall">
     <h2>請輸入管理密碼</h2>
@@ -205,10 +205,10 @@ const builtIn = tripPlannerSpots.filter((s) => s.zone && !s.isFullDay).map((s) =
     const rows = Object.entries(REGION_HOME_ZONE)
       .map(([r, home]) => ({ r, m: home === z ? 10 : driveTime(home as ZoneId, z).normal }))
       .sort((a, b) => a.m - b.m);
-    const near = rows.filter((x) => x.m <= 40);
+    const near = rows.filter((x) => x.m <= 60);
     $('near').innerHTML = near.length
       ? `住在這些區的那幾天會列出來：${near.map((x) => `${esc(regionLabel(x.r))}飯店 ${x.m} 分`).join('、')}<br>（也會列在當天行程有附近景點的日子）`
-      : `離各區飯店都超過 40 分（最近：${esc(regionLabel(rows[0].r))} ${rows[0].m} 分），只有當天行程經過附近時才會列出。`;
+      : `離各區飯店都超過 60 分（最近：${esc(regionLabel(rows[0].r))} ${rows[0].m} 分），只有當天行程經過附近時才會列出。`;
   }
 
   function renderList() {
