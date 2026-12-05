@@ -1103,6 +1103,13 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
     } catch { /* 沒有也能用 */ }
   }
   loadExtraSpots().finally(() => {
+    // 後台改過名稱的內建景點：第 1 步的選項也跟著改
+    form.querySelectorAll<HTMLInputElement>('input[name=must]').forEach((el) => {
+      const s = spotById[el.value];
+      const span = el.nextElementSibling;
+      if (s && span && span.textContent !== s.name) span.textContent = s.name;
+      if (s && PREVIEW[s.id]) PREVIEW[s.id].name = s.name;
+    });
     const shared = fromHash();
     if (shared) { restore(shared); history.replaceState(null, '', location.pathname); }
     else { try { restore(JSON.parse(localStorage.getItem(STORE_KEY) ?? 'null')); } catch { /* ignore */ } }

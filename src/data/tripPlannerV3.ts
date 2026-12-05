@@ -1137,8 +1137,34 @@ export interface ExtraSpot {
 const hiddenNearby = new Set<string>();
 
 /** 把後台的景點加進景點庫：之後的「加入附近景點」、排行程都會用到 */
-export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[] }): void {
+/** 後台修改內建景點的欄位（整筆覆蓋） */
+export interface SpotOverride {
+  name: string;
+  region: RegionId;
+  zone?: ZoneId | '';
+  durationHours: number;
+  allowedTimes?: SlotTime[];
+  audience?: Audience[];
+  blogUrl?: string;
+  notes?: string;
+}
+
+export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[]; overrides?: Record<string, SpotOverride> }): void {
   for (const h of data.hidden ?? []) hiddenNearby.add(h);
+  // 內建景點的修改：直接改景點庫裡那一筆（tripPlannerSpots 與 spotById 是同一個物件）
+  for (const [id, o] of Object.entries(data.overrides ?? {})) {
+    const s = spotById[id];
+    if (!s || id === SOUVENIR_ID || !o?.name || !REGION_INFO[o.region]) continue;
+    if (o.zone && !ZONES[o.zone]) continue;
+    s.name = o.name;
+    s.region = o.region;
+    s.zone = o.zone || undefined;
+    s.durationHours = o.durationHours || s.durationHours;
+    s.allowedTimes = o.allowedTimes?.length ? o.allowedTimes : undefined;
+    if (o.audience?.length) s.audience = o.audience;
+    s.blogUrl = o.blogUrl || undefined;
+    s.notes = o.notes || undefined;
+  }
   for (const x of data.spots ?? []) {
     if (x.enabled === false || !x.name || !ZONES[x.zone] || !REGION_INFO[x.region] || spotById[x.id]) continue;
     const spot: Spot = {

@@ -7,7 +7,11 @@ import { REGION_INFO } from '../../data/tripPlannerV3';
 
 const regions = Object.values(REGION_INFO).filter((r) => r.id !== 'komodo').map((r) => ({ id: r.id, label: r.label }));
 const zones = Object.values(ZONES).filter((z) => z.id !== 'airport').map((z) => ({ id: z.id, label: z.detail }));
-const builtIn = tripPlannerSpots.filter((s) => s.zone && !s.isFullDay).map((s) => ({ id: s.id, name: s.name, region: s.region, zone: s.zone }));
+const builtIn = tripPlannerSpots.map((s) => ({
+  id: s.id, name: s.name, region: s.region, zone: s.zone ?? '', durationHours: s.durationHours,
+  allowedTimes: s.allowedTimes ?? [], audience: s.audience ?? [], blogUrl: s.blogUrl ?? '', notes: s.notes ?? '',
+  fullDay: !!s.isFullDay,
+}));
 ---
 <!DOCTYPE html>
 <html lang="zh-TW">
@@ -57,14 +61,18 @@ const builtIn = tripPlannerSpots.filter((s) => s.zone && !s.isFullDay).map((s) =
     #save-status { font-size: .85rem; }
     .dirty { color: #b45309; font-size: .82rem; }
     details.builtin summary { cursor: pointer; font-size: .9rem; font-weight: 600; color: #444; }
-    .bi { display: flex; align-items: center; gap: .4rem; font-size: .82rem; padding: .2rem 0; }
+    .bi { display: flex; align-items: center; gap: .5rem; font-size: .84rem; padding: .3rem .2rem; border-bottom: 1px solid #f0f0f0; }
+    .bi .bi-name { flex: 1; min-width: 0; }
     .bi small { color: #999; }
+    .bi .tag { background: #fef3c7; color: #92400e; border-radius: 4px; padding: 0 .35rem; font-size: .72rem; margin-left: .3rem; }
+    .bi.editing { background: #fffbeb; }
+    .bi label { display: inline-flex; align-items: center; gap: .2rem; font-size: .78rem; color: #777; white-space: nowrap; cursor: pointer; }
   </style>
 </head>
 <body>
 <div class="container">
   <h1>📍 行程規劃：附近景點</h1>
-  <p class="lead">在這裡新增的景點，會出現在新版行程規劃每一天的「加入附近景點」清單：只要離當天行程或住宿區地標（例如烏布皇宮、Seminyak Square）60 分鐘車程內就會列出來。排行程時也會用到。內建景點可以在下方勾選隱藏。</p>
+  <p class="lead">在這裡新增的景點，會出現在新版行程規劃每一天的「加入附近景點」清單：只要離當天行程或住宿區地標（例如烏布皇宮、Seminyak Square）60 分鐘車程內就會列出來。排行程時也會用到。內建景點可以在下方修改（名稱、位置、停留時間、時段、攻略連結…），或勾選隱藏。</p>
 
   <div id="auth-wall">
     <h2>請輸入管理密碼</h2>
@@ -88,11 +96,10 @@ const builtIn = tripPlannerSpots.filter((s) => s.zone && !s.isFullDay).map((s) =
           <div id="list"></div>
         </div>
         <div class="panel">
-          <details class="builtin">
-            <summary>內建景點（勾選＝不出現在附近景點）</summary>
-            <p class="hint">內建景點在程式裡，這裡只能設定要不要出現在「加入附近景點」清單。</p>
-            <div id="builtin"></div>
-          </details>
+          <h2>內建景點</h2>
+          <p class="hint">按「編輯」在右邊修改，改過的會標「已修改」，可以按「還原」回到原本的設定。勾選「隱藏」＝不出現在「加入附近景點」清單。</p>
+          <input type="text" id="bi-search" placeholder="搜尋景點名稱" style="width:100%;padding:.45rem .6rem;border:1px solid #ccc;border-radius:6px;font-size:.88rem;margin-bottom:.4rem" />
+          <div id="builtin"></div>
         </div>
       </div>
 
@@ -145,15 +152,19 @@ const builtIn = tripPlannerSpots.filter((s) => s.zone && !s.isFullDay).map((s) =
   const seed = JSON.parse(document.getElementById('seed')!.textContent!);
   const REGIONS: { id: string; label: string }[] = seed.regions;
   const ZONE_LIST: { id: string; label: string }[] = seed.zones;
-  const BUILT_IN: { id: string; name: string; region: string; zone: string }[] = seed.builtIn;
+  interface BuiltIn { id: string; name: string; region: string; zone: string; durationHours: number; allowedTimes: string[]; audience: string[]; blogUrl: string; notes: string; fullDay: boolean }
+  const BUILT_IN: BuiltIn[] = seed.builtIn;
   const regionLabel = (id: string) => REGIONS.find((r) => r.id === id)?.label ?? id;
   const zoneLabel = (id: string) => ZONE_LIST.find((z) => z.id === id)?.label ?? id;
   const TIME_LABEL: Record<string, string> = { sunrise: '日出', morning: '上午', afternoon: '下午', sunset: '夕陽', evening: '晚上' };
 
   interface Extra { id: string; name: string; region: string; zone: string; durationHours: number; allowedTimes: string[]; audience: string[]; blogUrl: string; notes: string; enabled: boolean }
   let token = '';
-  let data: { spots: Extra[]; hidden: string[] } = { spots: [], hidden: [] };
+  type Override = Omit<Extra, 'id' | 'enabled'>;
+  let data: { spots: Extra[]; hidden: string[]; overrides: Record<string, Override> } = { spots: [], hidden: [], overrides: {} };
   let editing = -1;
+  /** 正在編輯的內建景點 id */
+  let editingBuiltIn = '';
   const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
   const esc = (s: unknown) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
   const markDirty = () => { $('dirty').hidden = false; };
@@ -180,7 +191,7 @@ const builtIn = tripPlannerSpots.filter((s) => s.zone && !s.isFullDay).map((s) =
     $('main-ui').style.display = 'block';
     try {
       const res = await fetch('/api/trip-planner-spots', { cache: 'no-store' });
-      if (res.ok) { const d = await res.json(); data = { spots: d.spots ?? [], hidden: d.hidden ?? [] }; }
+      if (res.ok) { const d = await res.json(); data = { spots: d.spots ?? [], hidden: d.hidden ?? [], overrides: d.overrides ?? {} }; }
     } catch { /* 用空的 */ }
     fillSelects();
     renderList();
@@ -189,7 +200,7 @@ const builtIn = tripPlannerSpots.filter((s) => s.zone && !s.isFullDay).map((s) =
 
   function fillSelects() {
     $('f-region').innerHTML = REGIONS.map((r) => `<option value="${r.id}">${esc(r.label)}</option>`).join('');
-    $('f-zone').innerHTML = ZONE_LIST.map((z) => `<option value="${z.id}">${esc(z.label)}</option>`).join('');
+    $('f-zone').innerHTML = ZONE_LIST.map((z) => `<option value="${z.id}">${esc(z.label)}</option>`).join('') + '<option value="">不算車程（跳島、離島、外島行程）</option>';
     syncZone();
   }
   // 選區域時，位置預設成該區的地標
@@ -202,6 +213,7 @@ const builtIn = tripPlannerSpots.filter((s) => s.zone && !s.isFullDay).map((s) =
   $('f-zone').addEventListener('change', showNear);
   function showNear() {
     const z = $('f-zone').value as ZoneId;
+    if (!z) { $('near').innerHTML = '不走公路：排行程時當作整天的跳島／外島行程。'; return; }
     const rows = Object.entries(REGION_HOME_ZONE)
       .map(([r, home]) => ({ r, lm: ZONES[home as ZoneId].landmark ?? '', m: home === z ? 10 : driveTime(home as ZoneId, z).normal }))
       .sort((a, b) => a.m - b.m);
@@ -236,14 +248,40 @@ const builtIn = tripPlannerSpots.filter((s) => s.zone && !s.isFullDay).map((s) =
     renderList();
   });
 
+  /** 內建景點目前的設定（有修改就用修改後的） */
+  const current = (s: BuiltIn): BuiltIn => ({ ...s, ...(data.overrides[s.id] ?? {}) });
   function renderBuiltIn() {
     const hidden = new Set(data.hidden);
+    const q = $('bi-search').value.trim().toLowerCase();
+    const all = BUILT_IN.map(current).filter((s) => !q || s.name.toLowerCase().includes(q) || s.id.includes(q));
     document.getElementById('builtin')!.innerHTML = REGIONS.map((r) => {
-      const items = BUILT_IN.filter((s) => s.region === r.id);
+      const items = all.filter((s) => s.region === r.id);
       if (!items.length) return '';
-      return `<div class="group"><h3>${esc(r.label)}</h3>${items.map((s) => `<label class="bi"><input type="checkbox" data-hide="${s.id}" ${hidden.has(s.id) ? 'checked' : ''}/>${esc(s.name)} <small>${esc(zoneLabel(s.zone))}</small></label>`).join('')}</div>`;
-    }).join('');
+      return `<div class="group"><h3>${esc(r.label)}（${items.length}）</h3>${items.map((s) => `<div class="bi${editingBuiltIn === s.id ? ' editing' : ''}">
+        <span class="bi-name">${esc(s.name)}${data.overrides[s.id] ? '<span class="tag">已修改</span>' : ''}<br><small>${s.zone ? esc(zoneLabel(s.zone)) : '跳島／外島'}・停留 ${s.durationHours} 小時${s.blogUrl ? '・' + esc(s.blogUrl) : ''}</small></span>
+        ${s.zone && !s.fullDay ? `<label><input type="checkbox" data-hide="${s.id}" ${hidden.has(s.id) ? 'checked' : ''}/>隱藏</label>` : ''}
+        <button class="btn-icon" data-bi="edit" data-id="${s.id}">編輯</button>
+        ${data.overrides[s.id] ? `<button class="btn-icon del" data-bi="reset" data-id="${s.id}">還原</button>` : ''}
+      </div>`).join('')}</div>`;
+    }).join('') || '<p class="hint">找不到符合的景點。</p>';
   }
+  $('bi-search').addEventListener('input', renderBuiltIn);
+  document.getElementById('builtin')!.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLElement>('[data-bi]');
+    if (!b) return;
+    const id = b.dataset.id!;
+    const s = BUILT_IN.find((x) => x.id === id);
+    if (!s) return;
+    if (b.dataset.bi === 'reset') {
+      if (!confirm(`「${current(s).name}」還原成原本的設定？`)) return;
+      delete data.overrides[id];
+      markDirty();
+      if (editingBuiltIn === id) resetForm();
+      renderBuiltIn();
+      return;
+    }
+    startEditBuiltIn(s);
+  });
   document.getElementById('builtin')!.addEventListener('change', (e) => {
     const cb = e.target as HTMLInputElement;
     const id = cb.dataset.hide;
@@ -256,9 +294,33 @@ const builtIn = tripPlannerSpots.filter((s) => s.zone && !s.isFullDay).map((s) =
   const checked = (box: string) => [...document.querySelectorAll<HTMLInputElement>(`#${box} input:checked`)].map((x) => x.value);
   const setChecked = (box: string, vals: string[]) => document.querySelectorAll<HTMLInputElement>(`#${box} input`).forEach((x) => { x.checked = vals.includes(x.value); });
 
+  function fillForm(s: { name: string; region: string; zone: string; durationHours: number; allowedTimes?: string[]; audience?: string[]; blogUrl?: string; notes?: string }) {
+    $('f-name').value = s.name;
+    $('f-region').value = s.region;
+    $('f-zone').value = s.zone ?? '';
+    $('f-hours').value = String(s.durationHours);
+    setChecked('f-times', s.allowedTimes ?? []);
+    setChecked('f-aud', s.audience?.length === 6 ? [] : s.audience ?? []);
+    $('f-url').value = s.blogUrl ?? '';
+    $('f-notes').value = s.notes ?? '';
+    $('f-cancel').hidden = false;
+    showNear();
+    $('f-name').focus();
+  }
+  function startEditBuiltIn(s: BuiltIn) {
+    editing = -1;
+    editingBuiltIn = s.id;
+    const c = current(s);
+    $('form-title').textContent = `修改內建景點：${c.name}`;
+    $('f-submit').textContent = '更新這個內建景點';
+    fillForm(c);
+    $('f-hours').max = '12';
+    document.querySelector('.form')!.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
   function startEdit(i: number) {
     const s = data.spots[i];
     editing = i;
+    editingBuiltIn = '';
     $('form-title').textContent = `編輯：${s.name}`;
     $('f-name').value = s.name;
     $('f-region').value = s.region;
@@ -275,6 +337,10 @@ const builtIn = tripPlannerSpots.filter((s) => s.zone && !s.isFullDay).map((s) =
   }
   function resetForm() {
     editing = -1;
+    editingBuiltIn = '';
+    $('f-hours').max = '8';
+    $('f-zone').value = $('f-zone').querySelector('option')!.value;
+    syncZone();
     $('form-title').textContent = '新增景點';
     ['f-name', 'f-url', 'f-notes'].forEach((id) => { $(id).value = ''; });
     $('f-hours').value = '1.5';
@@ -289,6 +355,20 @@ const builtIn = tripPlannerSpots.filter((s) => s.zone && !s.isFullDay).map((s) =
     const url = $('f-url').value.trim();
     if (!name) { alert('請填景點名稱'); return; }
     if (url && !/^(\/|https:\/\/)/.test(url)) { alert('網址請以 / 或 https:// 開頭'); return; }
+    if (editingBuiltIn) {
+      const id = editingBuiltIn;
+      data.overrides[id] = {
+        name, region: $('f-region').value, zone: $('f-zone').value,
+        durationHours: Number($('f-hours').value) || 1.5,
+        allowedTimes: checked('f-times'), audience: checked('f-aud'),
+        blogUrl: url, notes: $('f-notes').value.trim(),
+      };
+      markDirty();
+      resetForm();
+      renderBuiltIn();
+      return;
+    }
+    if (!$('f-zone').value) { alert('新增的景點請選實際位置'); return; }
     const spot: Extra = {
       id: editing >= 0 ? data.spots[editing].id : 'x_' + Date.now().toString(36),
       name, region: $('f-region').value, zone: $('f-zone').value,
@@ -311,7 +391,7 @@ const builtIn = tripPlannerSpots.filter((s) => s.zone && !s.isFullDay).map((s) =
     try {
       const res = await fetch('/api/trip-planner-spots', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Admin-Token': token }, body: JSON.stringify(data) });
       const body = await res.json().catch(() => ({}));
-      if (res.ok) { st.textContent = `✅ 已儲存（${body.count ?? data.spots.length} 個景點）`; st.style.color = '#276749'; $('dirty').hidden = true; }
+      if (res.ok) { st.textContent = `✅ 已儲存（新增 ${body.count ?? data.spots.length} 個、修改內建 ${body.edited ?? Object.keys(data.overrides).length} 個）`; st.style.color = '#276749'; $('dirty').hidden = true; }
       else { st.textContent = `❌ 儲存失敗：${body.error ?? res.status}`; st.style.color = '#c53030'; }
     } catch {
       st.textContent = '❌ 網路錯誤';
