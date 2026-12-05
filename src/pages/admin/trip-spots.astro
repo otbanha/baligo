@@ -6,7 +6,7 @@ import { ZONES } from '../../data/baliZones';
 import { REGION_INFO } from '../../data/tripPlannerV3';
 
 const regions = Object.values(REGION_INFO).filter((r) => r.id !== 'komodo').map((r) => ({ id: r.id, label: r.label }));
-const zones = Object.values(ZONES).filter((z) => z.id !== 'airport').map((z) => ({ id: z.id, label: z.label }));
+const zones = Object.values(ZONES).filter((z) => z.id !== 'airport').map((z) => ({ id: z.id, label: z.detail }));
 const builtIn = tripPlannerSpots.filter((s) => s.zone && !s.isFullDay).map((s) => ({ id: s.id, name: s.name, region: s.region, zone: s.zone }));
 ---
 <!DOCTYPE html>
@@ -102,7 +102,7 @@ const builtIn = tripPlannerSpots.filter((s) => s.zone && !s.isFullDay).map((s) =
         <input type="text" id="f-name" maxlength="60" placeholder="例：Krisna 伴手禮店" />
         <label class="f" for="f-region">屬於哪個區域（行程規劃第 2 步的分區）</label>
         <select id="f-region"></select>
-        <label class="f" for="f-zone">實際位置（算車程用）</label>
+        <label class="f" for="f-zone">實際位置（算車程用；前台只顯示大區名）</label>
         <select id="f-zone"></select>
         <div class="near" id="near"></div>
         <label class="f" for="f-hours">建議停留（小時）</label>

@@ -32,7 +32,7 @@ export const ACCOMMODATION_GUIDES: Partial<Record<RegionId, AccommodationGuide[]
   canggu: [
     { tag: '飯店', title: '長谷住宿推薦：20+ Canggu 精選飯店與度假村', slug: 'canggu-top-hotels-guide' },
     { tag: '泳池 Villa', title: '長谷 Villa 推薦：10+ 私人泳池別墅', slug: 'canggu-villas-guide' },
-    { tag: 'Berawa', title: 'Canggu Berawa 住宿推薦 10 間', slug: 'best-hotels-berawa-canggu' },
+    { tag: '海景＋Villa', title: '長谷海灘區住宿推薦 10 間', slug: 'best-hotels-berawa-canggu' },
     { tag: '親子', title: 'Holiday Inn Resort Bali Canggu 長谷假日酒店', slug: 'holiday-inn-bali-canggu' },
     { tag: '頂級奢華', title: '麗晶峇里島長谷 Regent Bali Canggu', slug: 'regent-bali-canggu' },
   ],
