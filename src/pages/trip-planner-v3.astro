@@ -1,0 +1,23 @@
+---
+// 行程規劃 V3 預覽頁：站長確認前不給搜尋引擎收錄，確認後再取代 /trip-planner/
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import TripPlannerV3 from '../components/TripPlannerV3.astro';
+---
+
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <BaseHead
+    title="峇里島行程規劃工具（新版預覽）"
+    description="先填旅行資料、自己選住宿區域，再排出含真實車程的每日行程。"
+  />
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <Header basePath="trip-planner" />
+  <TripPlannerV3 />
+  <Footer />
+</body>
+</html>
