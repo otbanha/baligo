@@ -1,0 +1,325 @@
+---
+// Atlas → 附近景點：行程規劃 V3「加入附近景點」清單的手動景點
+export const prerender = true;
+import { tripPlannerSpots } from '../../data/tripPlannerSpots';
+import { ZONES } from '../../data/baliZones';
+import { REGION_INFO } from '../../data/tripPlannerV3';
+
+const regions = Object.values(REGION_INFO).filter((r) => r.id !== 'komodo').map((r) => ({ id: r.id, label: r.label }));
+const zones = Object.values(ZONES).filter((z) => z.id !== 'airport').map((z) => ({ id: z.id, label: z.label }));
+const builtIn = tripPlannerSpots.filter((s) => s.zone && !s.isFullDay).map((s) => ({ id: s.id, name: s.name, region: s.region, zone: s.zone }));
+---
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>附近景點 — gobaligo 後台</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f5f5f5; color: #222; padding: 1.5rem 1rem; }
+    .container { max-width: 1100px; margin: 0 auto; }
+    h1 { font-size: 1.25rem; margin-bottom: .4rem; }
+    .lead { font-size: .85rem; color: #666; margin-bottom: 1.2rem; line-height: 1.6; }
+    #auth-wall { background: #fff; border-radius: 10px; padding: 2rem; box-shadow: 0 1px 6px rgba(0,0,0,.1); max-width: 360px; }
+    #auth-wall h2 { font-size: 1rem; margin-bottom: 1rem; }
+    .auth-row { display: flex; gap: .5rem; }
+    .auth-row input { flex: 1; padding: .5rem .8rem; border: 1px solid #ccc; border-radius: 6px; font-size: .95rem; }
+    .auth-err { color: #c53030; font-size: .82rem; margin-top: .5rem; display: none; }
+    #main-ui { display: none; }
+    .layout { display: grid; grid-template-columns: 1fr 380px; gap: 1.2rem; align-items: start; }
+    @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+    .panel { background: #fff; border-radius: 10px; padding: 1.1rem 1.3rem; box-shadow: 0 1px 6px rgba(0,0,0,.1); margin-bottom: 1.2rem; }
+    .panel h2 { font-size: .98rem; margin-bottom: .7rem; color: #444; }
+    .hint { font-size: .78rem; color: #888; margin-bottom: .7rem; line-height: 1.5; }
+    .group h3 { font-size: .85rem; color: #5D4037; margin: .9rem 0 .4rem; }
+    .item { display: flex; align-items: center; gap: .6rem; padding: .55rem .7rem; background: #f9f9f9; border: 1px solid #e5e5e5; border-radius: 7px; margin-bottom: .35rem; }
+    .item.off { opacity: .5; }
+    .item-body { flex: 1; min-width: 0; }
+    .item-name { font-size: .9rem; font-weight: 600; }
+    .item-meta { font-size: .75rem; color: #777; margin-top: .15rem; }
+    .btn-icon { background: #fff; border: 1px solid #ddd; border-radius: 5px; padding: .25rem .55rem; font-size: .8rem; cursor: pointer; color: #555; font-family: inherit; }
+    .btn-icon:hover { background: #f0f0f0; }
+    .btn-icon.del:hover { background: #fff0f0; border-color: #fca5a5; color: #c53030; }
+    .form label.f { font-size: .8rem; font-weight: 600; color: #555; display: block; margin: .7rem 0 .25rem; }
+    .form input[type=text], .form input[type=number], .form select { width: 100%; padding: .45rem .6rem; border: 1px solid #ccc; border-radius: 6px; font-size: .88rem; font-family: inherit; }
+    .checks { display: flex; flex-wrap: wrap; gap: .3rem .8rem; font-size: .82rem; }
+    .checks label { display: inline-flex; align-items: center; gap: .25rem; cursor: pointer; }
+    .near { font-size: .78rem; color: #2d6a4f; background: #ecfdf5; border-radius: 6px; padding: .5rem .6rem; margin-top: .6rem; line-height: 1.6; }
+    .row-btns { display: flex; gap: .5rem; margin-top: 1rem; }
+    .btn { padding: .5rem 1.1rem; border: none; border-radius: 8px; font-size: .9rem; font-weight: 700; cursor: pointer; font-family: inherit; }
+    .btn-green { background: #2d6a4f; color: #fff; }
+    .btn-brown { background: #5D4037; color: #fff; }
+    .btn-gray { background: #e5e5e5; color: #333; }
+    .btn:disabled { opacity: .45; cursor: not-allowed; }
+    .savebar { position: sticky; top: 0; z-index: 5; background: #f5f5f5; padding: .5rem 0 .8rem; display: flex; align-items: center; gap: .8rem; }
+    #save-status { font-size: .85rem; }
+    .dirty { color: #b45309; font-size: .82rem; }
+    details.builtin summary { cursor: pointer; font-size: .9rem; font-weight: 600; color: #444; }
+    .bi { display: flex; align-items: center; gap: .4rem; font-size: .82rem; padding: .2rem 0; }
+    .bi small { color: #999; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <h1>📍 行程規劃：附近景點</h1>
+  <p class="lead">在這裡新增的景點，會出現在新版行程規劃每一天的「加入附近景點」清單：只要離當天行程（含飯店）40 分鐘車程內就會列出來。排行程時也會用到。內建景點可以在下方勾選隱藏。</p>
+
+  <div id="auth-wall">
+    <h2>請輸入管理密碼</h2>
+    <div class="auth-row">
+      <input type="password" id="token-input" placeholder="Admin token" />
+      <button class="btn btn-brown" id="token-submit">進入</button>
+    </div>
+    <div class="auth-err" id="auth-err">密碼錯誤，請再試一次</div>
+  </div>
+
+  <div id="main-ui">
+    <div class="savebar">
+      <button class="btn btn-brown" id="save-btn">儲存全部</button>
+      <span id="save-status"></span>
+      <span class="dirty" id="dirty" hidden>有修改還沒儲存</span>
+    </div>
+    <div class="layout">
+      <div>
+        <div class="panel">
+          <h2>我新增的景點</h2>
+          <div id="list"></div>
+        </div>
+        <div class="panel">
+          <details class="builtin">
+            <summary>內建景點（勾選＝不出現在附近景點）</summary>
+            <p class="hint">內建景點在程式裡，這裡只能設定要不要出現在「加入附近景點」清單。</p>
+            <div id="builtin"></div>
+          </details>
+        </div>
+      </div>
+
+      <div class="panel form">
+        <h2 id="form-title">新增景點</h2>
+        <label class="f" for="f-name">景點名稱</label>
+        <input type="text" id="f-name" maxlength="60" placeholder="例：Krisna 伴手禮店" />
+        <label class="f" for="f-region">屬於哪個區域（行程規劃第 2 步的分區）</label>
+        <select id="f-region"></select>
+        <label class="f" for="f-zone">實際位置（算車程用）</label>
+        <select id="f-zone"></select>
+        <div class="near" id="near"></div>
+        <label class="f" for="f-hours">建議停留（小時）</label>
+        <input type="number" id="f-hours" min="0.5" max="8" step="0.5" value="1.5" />
+        <span class="f" style="display:block;font-size:.8rem;font-weight:600;color:#555;margin:.7rem 0 .25rem">適合的時段（不勾＝上午、下午都可以）</span>
+        <div class="checks" id="f-times">
+          <label><input type="checkbox" value="sunrise" />日出</label>
+          <label><input type="checkbox" value="morning" />上午</label>
+          <label><input type="checkbox" value="afternoon" />下午</label>
+          <label><input type="checkbox" value="sunset" />夕陽</label>
+          <label><input type="checkbox" value="evening" />晚上</label>
+        </div>
+        <span style="display:block;font-size:.8rem;font-weight:600;color:#555;margin:.7rem 0 .25rem">適合誰（不勾＝全部）</span>
+        <div class="checks" id="f-aud">
+          <label><input type="checkbox" value="couple" />情侶</label>
+          <label><input type="checkbox" value="family" />親子</label>
+          <label><input type="checkbox" value="friends" />朋友</label>
+          <label><input type="checkbox" value="solo" />一個人</label>
+          <label><input type="checkbox" value="elderly" />長輩</label>
+          <label><input type="checkbox" value="group" />團體</label>
+        </div>
+        <label class="f" for="f-url">攻略網址（選填，/blog/xxx/）</label>
+        <input type="text" id="f-url" placeholder="/blog/xxx/" />
+        <label class="f" for="f-notes">備註（選填，顯示在景點下方）</label>
+        <input type="text" id="f-notes" maxlength="200" />
+        <div class="row-btns">
+          <button class="btn btn-green" id="f-submit">＋ 加入清單</button>
+          <button class="btn btn-gray" id="f-cancel" hidden>取消編輯</button>
+        </div>
+        <p class="hint" style="margin-top:.6rem">加入或修改後，記得按上方「儲存全部」。</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script id="seed" type="application/json" set:html={JSON.stringify({ regions, zones, builtIn })}></script>
+<script>
+  import { driveTime, REGION_HOME_ZONE, type ZoneId } from '../../data/baliZones';
+
+  const seed = JSON.parse(document.getElementById('seed')!.textContent!);
+  const REGIONS: { id: string; label: string }[] = seed.regions;
+  const ZONE_LIST: { id: string; label: string }[] = seed.zones;
+  const BUILT_IN: { id: string; name: string; region: string; zone: string }[] = seed.builtIn;
+  const regionLabel = (id: string) => REGIONS.find((r) => r.id === id)?.label ?? id;
+  const zoneLabel = (id: string) => ZONE_LIST.find((z) => z.id === id)?.label ?? id;
+  const TIME_LABEL: Record<string, string> = { sunrise: '日出', morning: '上午', afternoon: '下午', sunset: '夕陽', evening: '晚上' };
+
+  interface Extra { id: string; name: string; region: string; zone: string; durationHours: number; allowedTimes: string[]; audience: string[]; blogUrl: string; notes: string; enabled: boolean }
+  let token = '';
+  let data: { spots: Extra[]; hidden: string[] } = { spots: [], hidden: [] };
+  let editing = -1;
+  const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
+  const esc = (s: unknown) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+  const markDirty = () => { $('dirty').hidden = false; };
+
+  // ── 登入（與其他後台共用 sl-token） ──
+  async function verify(t: string) {
+    const res = await fetch('/api/shortlinks?id=__verify__', { method: 'DELETE', headers: { 'X-Admin-Token': t } });
+    return res.status !== 401;
+  }
+  $('token-submit').addEventListener('click', async () => {
+    const t = $('token-input').value.trim();
+    if (!t) return;
+    if (!(await verify(t))) { $('auth-err').style.display = 'block'; return; }
+    sessionStorage.setItem('sl-token', t);
+    unlock(t);
+  });
+  $('token-input').addEventListener('keydown', (e) => { if (e.key === 'Enter') $('token-submit').click(); });
+  const saved = sessionStorage.getItem('sl-token');
+  if (saved) unlock(saved);
+
+  async function unlock(t: string) {
+    token = t;
+    $('auth-wall').style.display = 'none';
+    $('main-ui').style.display = 'block';
+    try {
+      const res = await fetch('/api/trip-planner-spots', { cache: 'no-store' });
+      if (res.ok) { const d = await res.json(); data = { spots: d.spots ?? [], hidden: d.hidden ?? [] }; }
+    } catch { /* 用空的 */ }
+    fillSelects();
+    renderList();
+    renderBuiltIn();
+  }
+
+  function fillSelects() {
+    $('f-region').innerHTML = REGIONS.map((r) => `<option value="${r.id}">${esc(r.label)}</option>`).join('');
+    $('f-zone').innerHTML = ZONE_LIST.map((z) => `<option value="${z.id}">${esc(z.label)}</option>`).join('');
+    syncZone();
+  }
+  // 選區域時，位置預設成該區的飯店區
+  function syncZone() {
+    const home = REGION_HOME_ZONE[$('f-region').value as keyof typeof REGION_HOME_ZONE];
+    if (home) $('f-zone').value = home;
+    showNear();
+  }
+  $('f-region').addEventListener('change', syncZone);
+  $('f-zone').addEventListener('change', showNear);
+  function showNear() {
+    const z = $('f-zone').value as ZoneId;
+    const rows = Object.entries(REGION_HOME_ZONE)
+      .map(([r, home]) => ({ r, m: home === z ? 10 : driveTime(home as ZoneId, z).normal }))
+      .sort((a, b) => a.m - b.m);
+    const near = rows.filter((x) => x.m <= 40);
+    $('near').innerHTML = near.length
+      ? `住在這些區的那幾天會列出來：${near.map((x) => `${esc(regionLabel(x.r))}飯店 ${x.m} 分`).join('、')}<br>（也會列在當天行程有附近景點的日子）`
+      : `離各區飯店都超過 40 分（最近：${esc(regionLabel(rows[0].r))} ${rows[0].m} 分），只有當天行程經過附近時才會列出。`;
+  }
+
+  function renderList() {
+    const el = document.getElementById('list')!;
+    if (!data.spots.length) { el.innerHTML = '<p class="hint">還沒有新增景點，從右邊新增。</p>'; return; }
+    const groups = REGIONS.map((r) => ({ r, items: data.spots.map((s, i) => ({ s, i })).filter((x) => x.s.region === r.id) })).filter((g) => g.items.length);
+    el.innerHTML = groups.map((g) => `<div class="group"><h3>${esc(g.r.label)}（${g.items.length}）</h3>${g.items.map(({ s, i }) => `
+      <div class="item${s.enabled === false ? ' off' : ''}">
+        <div class="item-body">
+          <div class="item-name">${esc(s.name)}</div>
+          <div class="item-meta">${esc(zoneLabel(s.zone))}・停留 ${s.durationHours} 小時${s.allowedTimes?.length ? '・' + s.allowedTimes.map((t) => TIME_LABEL[t]).join('/') : ''}${s.blogUrl ? '・' + esc(s.blogUrl) : ''}</div>
+        </div>
+        <button class="btn-icon" data-act="toggle" data-i="${i}">${s.enabled === false ? '啟用' : '停用'}</button>
+        <button class="btn-icon" data-act="edit" data-i="${i}">編輯</button>
+        <button class="btn-icon del" data-act="del" data-i="${i}">刪除</button>
+      </div>`).join('')}</div>`).join('');
+  }
+  document.getElementById('list')!.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLElement>('[data-act]');
+    if (!b) return;
+    const i = Number(b.dataset.i);
+    if (b.dataset.act === 'del') { if (!confirm(`刪除「${data.spots[i].name}」？`)) return; data.spots.splice(i, 1); markDirty(); }
+    if (b.dataset.act === 'toggle') { data.spots[i].enabled = data.spots[i].enabled === false; markDirty(); }
+    if (b.dataset.act === 'edit') startEdit(i);
+    renderList();
+  });
+
+  function renderBuiltIn() {
+    const hidden = new Set(data.hidden);
+    document.getElementById('builtin')!.innerHTML = REGIONS.map((r) => {
+      const items = BUILT_IN.filter((s) => s.region === r.id);
+      if (!items.length) return '';
+      return `<div class="group"><h3>${esc(r.label)}</h3>${items.map((s) => `<label class="bi"><input type="checkbox" data-hide="${s.id}" ${hidden.has(s.id) ? 'checked' : ''}/>${esc(s.name)} <small>${esc(zoneLabel(s.zone))}</small></label>`).join('')}</div>`;
+    }).join('');
+  }
+  document.getElementById('builtin')!.addEventListener('change', (e) => {
+    const cb = e.target as HTMLInputElement;
+    const id = cb.dataset.hide;
+    if (!id) return;
+    data.hidden = data.hidden.filter((h) => h !== id);
+    if (cb.checked) data.hidden.push(id);
+    markDirty();
+  });
+
+  const checked = (box: string) => [...document.querySelectorAll<HTMLInputElement>(`#${box} input:checked`)].map((x) => x.value);
+  const setChecked = (box: string, vals: string[]) => document.querySelectorAll<HTMLInputElement>(`#${box} input`).forEach((x) => { x.checked = vals.includes(x.value); });
+
+  function startEdit(i: number) {
+    const s = data.spots[i];
+    editing = i;
+    $('form-title').textContent = `編輯：${s.name}`;
+    $('f-name').value = s.name;
+    $('f-region').value = s.region;
+    $('f-zone').value = s.zone;
+    $('f-hours').value = String(s.durationHours);
+    setChecked('f-times', s.allowedTimes ?? []);
+    setChecked('f-aud', s.audience?.length === 6 ? [] : s.audience ?? []);
+    $('f-url').value = s.blogUrl ?? '';
+    $('f-notes').value = s.notes ?? '';
+    $('f-submit').textContent = '更新這個景點';
+    $('f-cancel').hidden = false;
+    showNear();
+    $('f-name').focus();
+  }
+  function resetForm() {
+    editing = -1;
+    $('form-title').textContent = '新增景點';
+    ['f-name', 'f-url', 'f-notes'].forEach((id) => { $(id).value = ''; });
+    $('f-hours').value = '1.5';
+    setChecked('f-times', []);
+    setChecked('f-aud', []);
+    $('f-submit').textContent = '＋ 加入清單';
+    $('f-cancel').hidden = true;
+  }
+  $('f-cancel').addEventListener('click', resetForm);
+  $('f-submit').addEventListener('click', () => {
+    const name = $('f-name').value.trim();
+    const url = $('f-url').value.trim();
+    if (!name) { alert('請填景點名稱'); return; }
+    if (url && !/^(\/|https:\/\/)/.test(url)) { alert('網址請以 / 或 https:// 開頭'); return; }
+    const spot: Extra = {
+      id: editing >= 0 ? data.spots[editing].id : 'x_' + Date.now().toString(36),
+      name, region: $('f-region').value, zone: $('f-zone').value,
+      durationHours: Number($('f-hours').value) || 1.5,
+      allowedTimes: checked('f-times'), audience: checked('f-aud'),
+      blogUrl: url, notes: $('f-notes').value.trim(),
+      enabled: editing >= 0 ? data.spots[editing].enabled : true,
+    };
+    if (editing >= 0) data.spots[editing] = spot; else data.spots.push(spot);
+    markDirty();
+    resetForm();
+    renderList();
+  });
+
+  $('save-btn').addEventListener('click', async () => {
+    const btn = $('save-btn'), st = document.getElementById('save-status')!;
+    btn.disabled = true;
+    st.textContent = '儲存中…';
+    st.style.color = '#555';
+    try {
+      const res = await fetch('/api/trip-planner-spots', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Admin-Token': token }, body: JSON.stringify(data) });
+      const body = await res.json().catch(() => ({}));
+      if (res.ok) { st.textContent = `✅ 已儲存（${body.count ?? data.spots.length} 個景點）`; st.style.color = '#276749'; $('dirty').hidden = true; }
+      else { st.textContent = `❌ 儲存失敗：${body.error ?? res.status}`; st.style.color = '#c53030'; }
+    } catch {
+      st.textContent = '❌ 網路錯誤';
+      st.style.color = '#c53030';
+    }
+    btn.disabled = false;
+  });
+  window.addEventListener('beforeunload', (e) => { if (!$('dirty').hidden) e.preventDefault(); });
+</script>
+</body>
+</html>

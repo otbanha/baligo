@@ -84,6 +84,16 @@
 - 預覽頁 `/trip-planner-v3/`（`src/pages/trip-planner-v3.astro`＋`src/components/TripPlannerV3.astro`）：noindex、不進 sitemap，舊的 `/trip-planner/` 不動。
 - 已完成：三個步驟、即時提醒、規則版「幫我建議」、逐日時間軸（`retimeDay` 每次修改後重算車程）、刪除／調整順序／移到別天、附近景點（`nearbySpots`＋`insertSpot`）、站內住宿推薦、存在瀏覽器、分享連結（網址只存每天的順序，打開時重算）、存成 PDF（列印）。
 
+## 2026-12-05 站長補充
+
+- 步驟 1 加回舊版的「有特定想去的景點嗎？」（熱門快選＋各區景點＋ⓘ 預覽，`src/data/tripPlannerSpotPreview.ts`）。勾的景點排行程時優先決定當天去哪；排不進去的列在步驟 3 最上方，讓使用者選一天排進去。
+- 「加入附近景點」的後台：Atlas → 附近景點（`/admin/trip-spots/`，API `/api/trip-planner-spots`，KV `config:trip-planner-v3-spots`）。可新增景點（名稱、區域、實際位置、停留時間、時段、適合誰、攻略網址），也可隱藏內建景點。
+- 住宿推薦改成各區多個主題（飯店、Villa、平價、親子…）：`src/data/accommodationGuides.ts`，另依同行者加主題文（蜜月、親子、包棟）。
+- 地名只用網站上出現過的：克羅柏坎 → 水明漾，賓金 → 烏魯瓦圖，坦帕克西林 → Tampaksiring，班厘 → Bangli。
+- 回程日一律排「伴手禮採買」（連 `/blog/bali-souvenirs-gift-guide/`）；上午班機排不下就排在前一天。
+- 火山咖啡在巴杜爾湖（金塔瑪尼），不是德格拉朗。
+- 「攻略」連結改成按鈕「看攻略」。
+
 ## 尚未做（逐步確認）
 
 1. 站長確認預覽頁 → 取代 `/trip-planner/`，再做英文版（其他語言視需要）。

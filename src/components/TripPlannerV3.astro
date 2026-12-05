@@ -4,7 +4,9 @@
  * 邏輯全部在 src/data/tripPlannerV3.ts，這裡只有畫面與操作。
  * 規格：docs/trip-planner-v3-spec.md
  */
-import { INTEREST_LABEL } from '../data/tripPlannerV3';
+import { INTEREST_LABEL, REGION_INFO } from '../data/tripPlannerV3';
+import { tripPlannerSpots } from '../data/tripPlannerSpots';
+import { SPOT_PREVIEW } from '../data/tripPlannerSpotPreview';
 
 const companions = [
   ['couple', '情侶・蜜月'], ['family', '親子'], ['friends', '朋友'],
@@ -13,6 +15,27 @@ const companions = [
 const flights = [['am', '上午'], ['pm', '下午'], ['eve', '晚上']];
 const budgets = [['budget', '省錢'], ['mid', '中等'], ['luxury', '享受']];
 const interests = Object.entries(INTEREST_LABEL);
+
+// 「有特定想去的景點嗎？」：舊版的熱門快選＋各區景點全部搬過來
+const HOT_PICKS = ['u_tirta', 'u_terraces', 'u_swing', 'cg_tanah', 'ul_temple', 'ul_kecak', 'ji_rockbar', 'k_waterbom', 'nd_watersport'];
+const GROUP_TITLE: Record<string, string> = {
+  ubud: '🌿 烏布必訪景點', kuta: '🏖️ 庫塔必訪景點', seminyak: '💅 水明漾必訪景點', canggu: '☕ 長谷必訪景點',
+  jimbaran: '🦞 金巴蘭必訪景點', uluwatu: '🌅 烏魯瓦圖必訪景點', 'nusa-dua': '🏨 努沙杜瓦必訪景點', sanur: '⛵ 沙努爾必訪景點',
+  'east-bali': '⛩️ 東部峇里', 'nusa-penida': '🤿 佩尼達島', lembongan: '🏝️ 藍夢島', komodo: '🦎 科摩多島',
+};
+const spotGroups = Object.keys(GROUP_TITLE).map((r) => ({
+  region: r,
+  title: GROUP_TITLE[r],
+  spots: tripPlannerSpots.filter((s) => s.region === r),
+})).filter((g) => g.spots.length);
+const spotName = (id: string) => tripPlannerSpots.find((s) => s.id === id)?.name ?? id;
+const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) => [s.id, {
+  name: s.name,
+  title: SPOT_PREVIEW[s.id]?.title ?? s.name,
+  tag: SPOT_PREVIEW[s.id]?.tag ?? REGION_INFO[s.region].label,
+  image: SPOT_PREVIEW[s.id]?.image ?? '',
+  url: s.blogUrl ?? '',
+}])));
 ---
 
 <div class="tp3" id="tp3">
@@ -84,6 +107,31 @@ const interests = Object.entries(INTEREST_LABEL);
         </div>
       </fieldset>
 
+      <fieldset class="tp3-must">
+        <legend>有特定想去的景點嗎？<small>可多選，排行程時會優先排進去</small></legend>
+        <div class="tp3-hot">
+          <div class="tp3-hot-title">🔥 熱門必訪快選</div>
+          <div class="tp3-chips tp3-scroll">
+            {HOT_PICKS.map((id) => (
+              <label class="tp3-chip"><input type="checkbox" name="must" value={id} data-hot /><span>{spotName(id)}</span></label>
+            ))}
+          </div>
+        </div>
+        {spotGroups.map((g, i) => (
+          <details class="tp3-group" open={i === 0}>
+            <summary>{g.title}<span class="tp3-count" data-count={g.region}></span></summary>
+            <div class="tp3-chips">
+              {g.spots.map((s) => (
+                <span class="tp3-chip tp3-chip-i">
+                  <label><input type="checkbox" name="must" value={s.id} /><span>{s.name}</span></label>
+                  <button type="button" class="tp3-i" data-preview={s.id} aria-label={`${s.name}介紹`} aria-haspopup="dialog">ⓘ</button>
+                </span>
+              ))}
+            </div>
+          </details>
+        ))}
+      </fieldset>
+
       <fieldset>
         <legend>住宿預算</legend>
         <div class="tp3-chips">
@@ -137,6 +185,7 @@ const interests = Object.entries(INTEREST_LABEL);
           <button type="button" class="tp3-btn tp3-btn-primary" data-action="share">分享連結</button>
         </div>
       </div>
+      <div id="tp3-must"></div>
       <p class="tp3-info">每一段車程都算進時間：從飯店出發、景點之間、回飯店。早上 7–9:30、傍晚 16–19 點出發用尖峰車程。刪除、調整順序或加入景點後，時間會自動重算。</p>
       <div class="tp3-grid">
         <div id="tp3-days-list" class="tp3-days"></div>
@@ -164,6 +213,16 @@ const interests = Object.entries(INTEREST_LABEL);
     </section>
   </div>
   <div class="tp3-toast" id="tp3-toast" role="status" aria-live="polite"></div>
+  <div class="tp3-pop" id="tp3-pop" role="dialog" aria-modal="false" aria-labelledby="tp3-pop-title" hidden>
+    <img id="tp3-pop-img" alt="" loading="lazy" />
+    <div class="tp3-pop-body">
+      <span class="tp3-pop-tag" id="tp3-pop-tag"></span>
+      <b id="tp3-pop-title"></b>
+      <a id="tp3-pop-link" href="#">看攻略</a>
+    </div>
+    <button type="button" class="tp3-pop-x" data-pop-close aria-label="關閉">✕</button>
+  </div>
+  <script id="tp3-preview" type="application/json" set:html={previewJson}></script>
 </div>
 
 <style is:global>
@@ -263,7 +322,10 @@ const interests = Object.entries(INTEREST_LABEL);
 .tp3-stop-main{flex:1 1 160px;min-width:0}
 .tp3-stop-main b{font-size:16px;display:block}
 .tp3-stop-main small{font-size:13px;color:var(--muted)}
-.tp3-stop-main a{font-size:13px;font-weight:700;margin-right:10px}
+.tp3-stop-main div{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tp3-stop-main a{display:inline-flex;align-items:center;gap:4px;min-height:36px;padding:0 14px;border-radius:999px;background:var(--blue);color:#fff!important;font-size:13px;font-weight:700;text-decoration:none}
+.tp3-stop-main a:hover{background:var(--ink)}
+.tp3-stop-main a[href*='klook']{background:#FFEDD5;color:#9A3412!important}
 .tp3-stop-ctrl{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
 .tp3-stop-ctrl select{min-height:44px;border-radius:12px;border:1px solid var(--line);font:inherit;font-size:13px;padding:0 8px;background:#fff;color:var(--ink)}
 .tp3-accom-day{margin:8px 18px 0;padding:12px 14px;border-radius:14px;background:#ECFDF5;color:#14532D;display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:14px}
@@ -289,6 +351,42 @@ const interests = Object.entries(INTEREST_LABEL);
 .tp3-faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px}
 .tp3-faq summary{font-weight:700;cursor:pointer;min-height:24px}
 .tp3-faq p{margin:12px 0 0;line-height:1.75;color:var(--muted)}
+.tp3 legend small{font-weight:400;color:var(--muted);font-size:13px;margin-left:8px}
+.tp3-hot{background:#FFF7ED;border:1px solid #FED7AA;border-radius:16px;padding:14px;margin-bottom:12px}
+.tp3-hot-title{font-weight:700;font-size:14px;margin-bottom:10px}
+.tp3-scroll{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}
+.tp3-scroll .tp3-chip{flex:none}
+.tp3-group{border:1px solid #E2E8F0;border-radius:16px;padding:0 14px;margin-bottom:10px;background:#fff}
+.tp3-group summary{font-weight:700;font-size:15px;min-height:48px;display:flex;align-items:center;gap:8px;cursor:pointer}
+.tp3-group[open] summary{margin-bottom:4px}
+.tp3-group .tp3-chips{padding-bottom:14px}
+.tp3-count{font-size:12px;font-weight:700;color:#fff;background:var(--orange);border-radius:999px;padding:1px 8px}
+.tp3-count:empty{display:none}
+.tp3-chip-i{display:inline-flex;align-items:stretch}
+.tp3-chip-i label{position:relative}
+.tp3-chip-i label span{border-radius:999px 0 0 999px;border-right:0;padding-right:10px}
+.tp3-chip-i input{position:absolute;opacity:0;width:1px;height:1px}
+.tp3-chip-i input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:700}
+.tp3-chip-i input:focus-visible+span{outline:3px solid var(--blue);outline-offset:2px}
+.tp3-i{min-width:36px;min-height:44px;border:1.5px solid var(--line);border-left:0;border-radius:0 999px 999px 0;background:#fff;color:var(--muted);cursor:pointer;font-size:14px;padding:0 10px 0 4px}
+.tp3-chip-i:has(input:checked) .tp3-i{background:var(--ink);border-color:var(--ink);color:#fff}
+.tp3-pop{position:fixed;z-index:50;width:240px;background:#fff;border-radius:14px;box-shadow:0 12px 32px rgba(12,74,110,.25);overflow:hidden}
+.tp3-pop img{display:block;width:100%;height:130px;object-fit:cover}
+.tp3-pop.noimg img{display:none}
+.tp3-pop-body{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px}
+.tp3-pop-tag{align-self:flex-start;font-size:12px;font-weight:700;color:#9A3412;background:#FFEDD5;padding:2px 8px;border-radius:6px}
+.tp3-pop-body b{font-size:14px;line-height:1.5}
+.tp3-pop-body a{font-size:14px;font-weight:700}
+.tp3-pop-x{position:absolute;top:6px;right:6px;width:32px;height:32px;border-radius:50%;border:0;background:rgba(255,255,255,.9);cursor:pointer}
+.tp3-must-box{background:#FFF7ED;border:1px solid #FED7AA;border-radius:16px;padding:14px 16px;margin:0 0 20px}
+.tp3-must-box h3{margin:0 0 4px;font-size:16px}
+.tp3-must-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #FED7AA}
+.tp3-must-row span{flex:1 1 240px;font-size:14px;line-height:1.6}
+.tp3-must-row select{min-height:44px;border-radius:12px;border:1px solid var(--line);font:inherit;font-size:14px;padding:0 8px}
+.tp3-topics{display:flex;flex-wrap:wrap;gap:6px}
+.tp3-topics a{font-size:13px;font-weight:700;background:#ECFDF5;color:#14532D!important;border-radius:999px;padding:6px 10px;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.tp3-accom-group{margin-top:12px}
+.tp3-accom-group h4{margin:0 0 2px;font-size:14px}
 .tp3-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s}
 .tp3-toast.show{opacity:1}
 @media (prefers-reduced-motion:reduce){.tp3-toast{transition:none}}
@@ -302,11 +400,13 @@ const interests = Object.entries(INTEREST_LABEL);
 <script>
   import {
     REGION_INFO, INTEREST_SPOTS, accommodationArticle, checkStays, suggestStays, buildItinerary,
-    retimeDay, nearbySpots, insertSpot, isEditable, formatClock, spotById,
+    retimeDay, nearbySpots, insertSpot, isEditable, formatClock, spotById, registerExtraSpots,
+    SOUVENIR_ID, souvenirItem, dayStartZone,
     type TripInput, type Stay, type PlannedDay, type TimelineItem, type InterestId, type NearbySpot,
   } from '../data/tripPlannerV3';
   import { REGION_HOME_ZONE, ZONES, driveTime, formatMinutes, formatDrive } from '../data/baliZones';
   import type { RegionId, Audience } from '../data/tripPlannerSpots';
+  import { ACCOMMODATION_GUIDES, COMPANION_GUIDES, guideUrl } from '../data/accommodationGuides';
 
   const STORE_KEY = 'gobaligo.tripPlannerV3';
   const root = document.getElementById('tp3')!;
@@ -354,7 +454,10 @@ const interests = Object.entries(INTEREST_LABEL);
         const kind = tk[0], v = tk.slice(1);
         if (kind === 'x' && fixed[+v]) items.push(fixed[+v]);
         else if (kind === 'm') items.push({ kind: 'meal', start: 0, end: v === '晚餐' ? 75 : 60, title: v });
-        else if (kind === 's' && spotById[v]) {
+        else if (kind === 's' && v === SOUVENIR_ID) {
+          const zone = d.type === 'departure' ? dayStartZone(d, base) : d.hotelRegion ? REGION_HOME_ZONE[d.hotelRegion] : undefined;
+          if (zone) items.push(souvenirItem(zone, 0));
+        } else if (kind === 's' && spotById[v]) {
           const s = spotById[v];
           items.push({ kind: 'spot', start: 0, end: s.durationHours * 60, title: s.name, spotId: s.id, zone: s.zone, blogUrl: s.blogUrl });
         }
@@ -433,6 +536,8 @@ const interests = Object.entries(INTEREST_LABEL);
       el.checked = el.value === v;
     });
     form.querySelectorAll<HTMLInputElement>('input[name=interests]').forEach((el) => { el.checked = i.interests.includes(el.value as InterestId); });
+    form.querySelectorAll<HTMLInputElement>('input[name=must]').forEach((el) => { el.checked = !!i.mustSpotIds?.includes(el.value); });
+    updateMustCounts();
     (form.elements.namedItem('startDate') as HTMLInputElement).value = i.startDate ?? '';
     setDays(i.days);
   }
@@ -445,6 +550,58 @@ const interests = Object.entries(INTEREST_LABEL);
     const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-days]');
     if (b) setDays(state.input.days + Number(b.dataset.days));
   });
+  // 熱門快選與各區清單是同一個景點：勾一邊，另一邊同步
+  function updateMustCounts() {
+    root.querySelectorAll<HTMLElement>('[data-count]').forEach((el) => {
+      const n = el.closest('details')!.querySelectorAll('input[name=must]:checked').length;
+      el.textContent = n ? `已選 ${n}` : '';
+    });
+  }
+  form.addEventListener('change', (e) => {
+    const el = e.target as HTMLInputElement;
+    if (el.name !== 'must') return;
+    form.querySelectorAll<HTMLInputElement>(`input[name=must][value="${el.value}"]`).forEach((x) => { x.checked = el.checked; });
+    updateMustCounts();
+  });
+
+  // ⓘ 景點預覽
+  const PREVIEW: Record<string, { name: string; title: string; tag: string; image: string; url: string }> = JSON.parse($('#tp3-preview').textContent || '{}');
+  const pop = $('#tp3-pop');
+  let popFor: HTMLElement | null = null;
+  function closePop() { pop.hidden = true; popFor?.setAttribute('aria-expanded', 'false'); popFor = null; }
+  function openPop(btn: HTMLElement) {
+    const info = PREVIEW[btn.dataset.preview!];
+    if (!info) return;
+    if (popFor === btn) { closePop(); return; }
+    popFor?.setAttribute('aria-expanded', 'false');
+    popFor = btn;
+    btn.setAttribute('aria-expanded', 'true');
+    const img = $<HTMLImageElement>('#tp3-pop-img');
+    pop.classList.toggle('noimg', !info.image);
+    if (info.image) { img.src = info.image; img.alt = info.name; }
+    $('#tp3-pop-tag').textContent = info.tag;
+    $('#tp3-pop-title').textContent = info.title;
+    const link = $<HTMLAnchorElement>('#tp3-pop-link');
+    link.hidden = !info.url;
+    link.href = info.url || '#';
+    if (/^https?:/.test(info.url)) { link.target = '_blank'; link.rel = 'noopener'; } else { link.removeAttribute('target'); }
+    pop.hidden = false;
+    const r = btn.getBoundingClientRect();
+    const w = 240, h = pop.offsetHeight;
+    const left = Math.max(8, Math.min(r.left + r.width / 2 - w / 2, innerWidth - w - 8));
+    const top = r.bottom + 8 + h > innerHeight - 8 ? r.top - h - 8 : r.bottom + 8;
+    pop.style.left = `${left}px`;
+    pop.style.top = `${Math.max(8, top)}px`;
+    link.focus();
+  }
+  root.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLElement>('[data-preview]');
+    if (b) { e.preventDefault(); openPop(b); return; }
+    if ((e.target as HTMLElement).closest('[data-pop-close]') || (!pop.hidden && !pop.contains(e.target as Node))) closePop();
+  });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !pop.hidden) { const b = popFor; closePop(); b?.focus(); } });
+  addEventListener('scroll', () => { if (!pop.hidden) closePop(); }, { passive: true });
+
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     const fd = new FormData(form);
@@ -455,6 +612,7 @@ const interests = Object.entries(INTEREST_LABEL);
       arrival: fd.get('arrival') as TripInput['arrival'],
       departure: fd.get('departure') as TripInput['departure'],
       interests: fd.getAll('interests') as InterestId[],
+      mustSpotIds: [...new Set(fd.getAll('must') as string[])],
       startDate: (fd.get('startDate') as string) || undefined,
       budget: fd.get('budget') as string,
     };
@@ -470,6 +628,27 @@ const interests = Object.entries(INTEREST_LABEL);
     const ids = new Set(state.input.interests.flatMap((i) => INTEREST_SPOTS[i] ?? []));
     const names = [...ids].map((id) => spotById[id]).filter((s) => s && s.region === r && s.audience.includes(state.input.companion)).map((s) => s.name);
     return [...new Set(names)].slice(0, 4);
+  }
+  /** 使用者勾的景點，在這區（或離這區飯店 40 分內）的 */
+  function mustNear(r: RegionId): string[] {
+    const home = REGION_HOME_ZONE[r];
+    return (state.input.mustSpotIds ?? []).map((id) => spotById[id]).filter((s) => s && (s.region === r || (home && s.zone && driveTime(home, s.zone).normal <= 40))).map((s) => s.name);
+  }
+  /** 勾的景點離所有住宿區都很遠 → 提醒 */
+  function mustWarnings(): { level: 'warn'; message: string }[] {
+    const out: { level: 'warn'; message: string }[] = [];
+    if (!state.stays.length) return out;
+    for (const id of state.input.mustSpotIds ?? []) {
+      const s = spotById[id];
+      if (!s) continue;
+      if (!s.zone) {
+        if (!state.stays.some((x) => x.region === s.region)) out.push({ level: 'warn', message: `你想去的「${s.name}」要搭船或另外安排一日遊，排行程時會列在最上方讓你自己選哪天。` });
+        continue;
+      }
+      const best = Math.min(...state.stays.map((x) => { const h = REGION_HOME_ZONE[x.region]; return h ? driveTime(h, s.zone!).normal : 999; }));
+      if (best > 90) out.push({ level: 'warn', message: `你想去的「${s.name}」離選的住宿區最近也要 ${formatMinutes(best)}（單程），會是一日遊；想輕鬆一點可以住近一點。` });
+    }
+    return out;
   }
   function airportText(r: RegionId): string {
     const z = REGION_HOME_ZONE[r];
@@ -491,13 +670,17 @@ const interests = Object.entries(INTEREST_LABEL);
       const info = REGION_INFO[r];
       const m = interestMatches(r);
       const acc = accommodationArticle(r);
+      const must = mustNear(r);
+      const topics = ACCOMMODATION_GUIDES[r] ?? [];
       return `<article class="tp3-card tp3-region${used.has(r) ? ' on' : ''}">
         <h3>${esc(info.label)}</h3>
         <div class="meta">${esc(airportText(r))}</div>
         <p class="tp3-muted" style="margin:0">${esc(info.blurb)}。適合：${esc(info.goodFor)}</p>
+        ${must.length ? `<div class="meta"><b>你想去的景點在附近（${must.length}）</b></div><ul>${must.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>` : ''}
         ${m.length ? `<div class="meta"><b>符合你的興趣</b></div><ul>${m.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>` : ''}
         <button type="button" class="tp3-btn ${used.has(r) ? 'tp3-btn-ghost' : 'tp3-btn-primary'}" data-action="add-region" data-region="${r}">${used.has(r) ? '再加一段' : '加入'}</button>
-        <a href="${esc(acc.url)}">${esc(info.label)}住宿推薦</a>
+        <div class="meta"><b>${esc(info.label)}住宿推薦</b></div>
+        <div class="tp3-topics">${(topics.length ? topics.map((g) => ({ tag: g.tag, url: guideUrl(g) })) : [{ tag: '住宿攻略', url: acc.url }]).map((g) => `<a href="${esc(g.url)}">${esc(g.tag)}</a>`).join('')}</div>
       </article>`;
     }).join('');
 
@@ -527,7 +710,7 @@ const interests = Object.entries(INTEREST_LABEL);
     if (!state.stays.length) parts.push('<p class="tp3-muted">還沒選。從左邊加入住宿區域。</p>');
     $('#tp3-stays').innerHTML = parts.join('');
 
-    const warnings = state.stays.length ? checkStays(state.input, state.stays) : [];
+    const warnings = state.stays.length ? [...checkStays(state.input, state.stays), ...mustWarnings()] : [];
     const tag = { error: '無法排', warn: '注意', info: '建議' } as const;
     $('#tp3-warnings').innerHTML = warnings.map((w) => `<div class="tp3-warn ${w.level}"><b>${tag[w.level]}</b>${esc(w.message)}</div>`).join('');
     const blocked = !state.stays.length || warnings.some((w) => w.level === 'error');
@@ -563,6 +746,9 @@ const interests = Object.entries(INTEREST_LABEL);
     for (const it of r.items) {
       if (it.kind === 'drive') {
         const m = it.end - it.start;
+        if (prevEnd !== null && it.start - prevEnd >= 45) {
+          rows.push(`<li class="tp3-gap">${formatClock(prevEnd)} 自由時間 ${formatMinutes(it.start - prevEnd)}：${d.type === 'departure' ? '回飯店休息、整理行李' : '可回飯店休息或自由逛逛'}</li>`);
+        }
         rows.push(`<li class="tp3-drive${m >= 60 ? ' long' : ''}"><time>${formatClock(it.start)}</time><span>${esc(it.title)}・<b>${formatMinutes(m)}</b></span>${it.peak ? '<span class="tp3-peak">尖峰</span>' : ''}</li>`);
         prevEnd = it.end;
         continue;
@@ -577,7 +763,7 @@ const interests = Object.entries(INTEREST_LABEL);
       const spot = it.spotId ? spotById[it.spotId] : undefined;
       const meta = it.kind === 'spot' && it.zone ? `${ZONES[it.zone].label}・停留 ${formatMinutes(it.end - it.start)}` : it.note ?? (it.zone ? ZONES[it.zone].label : '');
       const links = [
-        it.blogUrl ? `<a href="${esc(it.blogUrl)}">攻略</a>` : '',
+        it.blogUrl ? `<a href="${esc(it.blogUrl)}">看攻略</a>` : '',
         spot?.klookKeyword ? `<a href="https://www.klook.com/zh-TW/search/result/?query=${encodeURIComponent(spot.klookKeyword)}" rel="nofollow sponsored noopener" target="_blank">Klook 票券</a>` : '',
       ].join('');
       const moveOpts = all.map((x, j) => (j === di || x.items.some((i) => i.kind === 'boat') ? '' : `<option value="${j}">移到 D${x.dayNumber}</option>`)).join('');
@@ -614,7 +800,7 @@ const interests = Object.entries(INTEREST_LABEL);
       </div>
       ${alerts.map((a) => `<div class="tp3-warn ${a.level}">${esc(a.message)}</div>`).join('')}
       <ol class="tp3-tl">${rows.join('')}</ol>
-      ${d.accommodation && d.hotelRegion ? `<div class="tp3-accom-day"><span><b>今晚入住${esc(label(d.hotelRegion))}</b>・還沒訂飯店？看本站整理的${esc(label(d.hotelRegion))}住宿</span><a href="${esc(d.accommodation.url)}">${esc(label(d.hotelRegion))}住宿推薦</a></div>` : ''}
+      ${d.accommodation && d.hotelRegion ? `<div class="tp3-accom-day"><span><b>今晚入住${esc(label(d.hotelRegion))}</b>・還沒訂飯店？看本站整理的${esc(label(d.hotelRegion))}住宿</span><a href="${esc(d.accommodation.url)}">${esc(label(d.hotelRegion))}住宿推薦</a>${topicLinks(d.hotelRegion)}</div>` : ''}
       ${island ? '<div class="tp3-day-foot"><p class="tp3-muted" style="margin:0">離島日依快艇時間安排，不能加景點。</p></div>' : `<div class="tp3-day-foot">
         <button type="button" class="tp3-add" data-action="near-toggle" data-d="${di}" aria-expanded="${state.nearOpen === di}" aria-controls="tp3-near-${di}">＋ 加入${hotelR ? esc(label(hotelR)) : ''}附近景點</button>
         ${near}
@@ -633,10 +819,53 @@ const interests = Object.entries(INTEREST_LABEL);
     $('#tp3-summary').innerHTML = `<span>${esc(range)}</span><span>住宿：${esc(nights)}</span>`;
     const regions = [...new Set(state.stays.map((s) => s.region))];
     $('#tp3-accom').innerHTML = regions.map((r) => {
-      const a = accommodationArticle(r);
-      return `<a class="tp3-accom-link" href="${esc(a.url)}"><em>${esc(label(r))}</em><span>${esc(a.title)}</span></a>`;
-    }).join('') + `<a class="tp3-accom-link" href="/blog/bali-accommodation-area-guide/"><em>總覽</em><span>峇里島住宿區域怎麼選</span></a>`;
+      const guides = ACCOMMODATION_GUIDES[r];
+      const list = guides?.length ? guides.map((g) => ({ tag: g.tag, title: g.title, url: guideUrl(g) })) : [{ tag: '住宿', ...accommodationArticle(r) }];
+      return `<div class="tp3-accom-group"><h4>${esc(label(r))}</h4>${list.map((g) => `<a class="tp3-accom-link" href="${esc(g.url)}"><em>${esc(g.tag)}</em><span>${esc(g.title)}</span></a>`).join('')}</div>`;
+    }).join('') + (() => {
+      const extra = COMPANION_GUIDES[state.input.companion] ?? [];
+      return `<div class="tp3-accom-group"><h4>其他</h4>${extra.map((g) => `<a class="tp3-accom-link" href="${guideUrl(g)}"><em>${esc(g.tag)}</em><span>${esc(g.title)}</span></a>`).join('')}<a class="tp3-accom-link" href="/blog/bali-accommodation-area-guide/"><em>總覽</em><span>峇里島住宿區域怎麼選</span></a></div>`;
+    })();
+    renderMust();
     save();
+  }
+
+  function topicLinks(r: RegionId): string {
+    const g = ACCOMMODATION_GUIDES[r]?.slice(1) ?? [];
+    return g.length ? `<div class="tp3-topics" style="flex-basis:100%">${g.map((x) => `<a href="${guideUrl(x)}">${esc(x.tag)}</a>`).join('')}</div>` : '';
+  }
+
+  /** 使用者勾了、但行程沒排進去的景點：建議排在哪天，讓使用者自己按 */
+  function bestDayFor(id: string): number {
+    const s = spotById[id];
+    const all = state.days!;
+    let best = -1, bestM = Infinity;
+    all.forEach((d, i) => {
+      if (d.items.some((x) => x.kind === 'boat') || d.type === 'arrival') return;
+      const r = d.hotelRegion ?? all[i - 1]?.hotelRegion;
+      const home = r ? REGION_HOME_ZONE[r] : undefined;
+      if (!home) return;
+      const m = driveTime(home, s.zone ?? 'sanur').normal + (d.type === 'normal' ? 0 : 30);
+      if (m < bestM) { bestM = m; best = i; }
+    });
+    return best;
+  }
+  function renderMust() {
+    const used = new Set(state.days!.flatMap((d) => d.items.map((i) => i.spotId)));
+    const missing = (state.input.mustSpotIds ?? []).filter((id) => spotById[id] && !used.has(id));
+    const box = $('#tp3-must');
+    if (!missing.length) { box.innerHTML = ''; return; }
+    box.innerHTML = `<div class="tp3-must-box"><h3>你想去、但還沒排進去的景點</h3>
+      <p class="tp3-muted" style="margin:0 0 6px">離住宿區太遠或時段排不下。選一天排進去，時間和車程會自動重算。</p>
+      ${missing.map((id) => {
+        const s = spotById[id];
+        const bd = bestDayFor(id);
+        const where = s.zone ? ZONES[s.zone].label : label(s.region);
+        const opts = state.days!.map((d, i) => (d.items.some((x) => x.kind === 'boat') ? '' : `<option value="${i}" ${i === bd ? 'selected' : ''}>D${d.dayNumber} ${esc(d.title)}</option>`)).join('');
+        return `<div class="tp3-must-row"><span><b>${esc(s.name)}</b>・${esc(where)}・停留約 ${formatMinutes(s.durationHours * 60)}${s.isFullDay ? '（整天行程）' : ''}</span>
+          <select data-must-day="${id}" aria-label="把${esc(s.name)}排在哪一天">${opts}</select>
+          <button type="button" class="tp3-btn tp3-btn-primary" data-action="must-add" data-id="${id}">排進去</button></div>`;
+      }).join('')}</div>`;
   }
 
   function editDay(di: number, fn: (stops: TimelineItem[]) => void) {
@@ -697,6 +926,18 @@ const interests = Object.entries(INTEREST_LABEL);
         root.querySelector<HTMLElement>(`#tp3-day-${d} [data-action="${a}"]:not([disabled])`)?.focus();
         break;
       }
+      case 'must-add': {
+        const id = el.dataset.id!;
+        const sel = root.querySelector<HTMLSelectElement>(`[data-must-day="${id}"]`);
+        const di = Number(sel?.value ?? -1);
+        if (di >= 0 && spotById[id]) {
+          state.days![di] = insertSpot(state.days![di], { spot: spotById[id], minutes: 0, fromTitle: '' });
+          toast(`已把 ${spotById[id].name} 排進 D${di + 1}`);
+          renderStep3();
+          root.querySelector(`#tp3-day-${di}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+        break;
+      }
       case 'near-toggle': state.nearOpen = state.nearOpen === d ? -1 : d; renderStep3(); root.querySelector<HTMLElement>(`#tp3-day-${d} [data-action="near-toggle"]`)?.focus(); break;
       case 'near-add': {
         const list: NearbySpot[] = nearbySpots(state.days![d], state.days!, state.input).slice(0, 12);
@@ -720,9 +961,20 @@ const interests = Object.entries(INTEREST_LABEL);
     renderStep3();
   });
 
-  // ── 啟動 ──
-  const shared = fromHash();
-  if (shared) { restore(shared); history.replaceState(null, '', location.pathname); }
-  else { try { restore(JSON.parse(localStorage.getItem(STORE_KEY) ?? 'null')); } catch { /* ignore */ } }
-  go(state.step);
+  // ── 啟動：先載入後台手動新增的景點（Atlas → 附近景點），最多等 2.5 秒 ──
+  async function loadExtraSpots() {
+    try {
+      const ctl = new AbortController();
+      const timer = setTimeout(() => ctl.abort(), 2500);
+      const res = await fetch('/api/trip-planner-spots', { signal: ctl.signal });
+      clearTimeout(timer);
+      if (res.ok) registerExtraSpots(await res.json());
+    } catch { /* 沒有也能用 */ }
+  }
+  loadExtraSpots().finally(() => {
+    const shared = fromHash();
+    if (shared) { restore(shared); history.replaceState(null, '', location.pathname); }
+    else { try { restore(JSON.parse(localStorage.getItem(STORE_KEY) ?? 'null')); } catch { /* ignore */ } }
+    go(state.step);
+  });
 </script>

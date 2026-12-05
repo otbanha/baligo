@@ -250,6 +250,7 @@ const privatePostsJson = JSON.stringify(privatePosts.map(p => ({
     <button class="tab"        data-tab="featured"><span class="icon">⭐</span><span class="tab-label"> 精選</span></button>
     <button class="tab"        data-tab="videos">   <span class="icon">🎬</span><span class="tab-label"> 視頻</span></button>
     <button class="tab"        data-tab="triplinks"><span class="icon">🗺️</span><span class="tab-label"> 行程規劃</span></button>
+    <button class="tab"        data-tab="tripspots"><span class="icon">📍</span><span class="tab-label"> 附近景點</span></button>
     <button class="tab"        data-tab="private"> <span class="icon">🔒</span><span class="tab-label"> 私密</span></button>
     <button class="tab"        data-tab="comments"><span class="icon">💬</span><span class="tab-label"> 留言</span></button>
   </nav>
@@ -292,6 +293,11 @@ const privatePostsJson = JSON.stringify(privatePosts.map(p => ({
       <iframe id="iframe-triplinks" title="行程規劃連結管理"></iframe>
     </div>
 
+    <!-- 📍 行程規劃 V3 附近景點 -->
+    <div class="panel" id="panel-tripspots">
+      <iframe id="iframe-tripspots" title="行程規劃附近景點管理"></iframe>
+    </div>
+
     <!-- 🔒 私密文章 -->
     <div class="panel" id="panel-private">
       <div class="private-panel">
@@ -328,6 +334,7 @@ const privatePostsJson = JSON.stringify(privatePosts.map(p => ({
     featured:  '/admin/featured/',
     videos:    '/admin/videos/',
     triplinks: '/admin/trip-planner/',
+    tripspots: '/admin/trip-spots/',
   };
 
   var privatePosts = JSON.parse(privatePostsJson);
