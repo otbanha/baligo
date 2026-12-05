@@ -1,7 +1,7 @@
 # Trip Planner V3 — 邏輯規格（2026-12-05 站長修正）
 
 取代 2.0 規格（`claude/relaxed-wozniak-gn1um2` 分支的 `docs/trip-planner-v2-spec.md`）裡「問卷填完直接 AI 生成」的流程。
-畫面稿：https://claude.ai/artifact/FazRykD45MzbZmMEh7JEgb（尚未依本文件更新）。
+畫面稿：https://claude.ai/artifact/FazRykD45MzbZmMEh7JEgb（已依本文件更新：旅行資料、選擇住宿區域、逐日行程桌機＋手機）。
 
 ## 站長指出的問題
 
