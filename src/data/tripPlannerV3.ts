@@ -108,9 +108,9 @@ export const REGION_INFO: Record<RegionId, RegionInfo> = {
   'nusa-dua':    { id: 'nusa-dua', label: '努沙杜瓦', blurb: '五星渡假村集中、海灘平緩、安靜安全', goodFor: '親子、長輩、渡假放空', stayable: true },
   sanur:         { id: 'sanur', label: '沙努爾', blurb: '悠閒海濱、跳島快艇碼頭所在地', goodFor: '長輩、親子、要去佩尼達/藍夢島', stayable: true },
   ubud:          { id: 'ubud', label: '烏布', blurb: '梯田、寺廟、叢林 Villa、SPA 與藝術', goodFor: '第一次來必住、文化、自然', stayable: true },
-  'east-bali':   { id: 'east-bali', label: '東部峇里', blurb: '天空之門、恆河聖泉、潛水，離哪裡都遠', goodFor: '7 天以上、第二次來', stayable: true },
+  'east-bali':   { id: 'east-bali', label: '東部', blurb: '天空之門、恆河聖泉、潛水，離哪裡都遠', goodFor: '7 天以上、第二次來', stayable: true },
   'nusa-penida': { id: 'nusa-penida', label: '佩尼達島', blurb: '惡魔的眼淚、精靈海灘，需搭快艇', goodFor: '住一晚才玩得從容', stayable: true },
-  lembongan:     { id: 'lembongan', label: '藍夢島', blurb: '浮潛、黃橋、悠閒小島，需搭快艇', goodFor: '浮潛、想遠離人潮', stayable: true },
+  lembongan:     { id: 'lembongan', label: '藍夢島/金銀島', blurb: '浮潛、黃橋、悠閒小島，需搭快艇', goodFor: '浮潛、想遠離人潮', stayable: true },
   komodo:        { id: 'komodo', label: '科摩多島', blurb: '需另外搭機到 Labuan Bajo', goodFor: '另外安排 3 天以上', stayable: false },
 };
 
@@ -657,9 +657,13 @@ function backToHotel(items: TimelineItem[], from: ZoneId, hotel: ZoneId, t: numb
 }
 
 function dayTitle(items: TimelineItem[], fallback: string): string {
-  const zones = items.filter((i) => i.kind === 'spot' && i.zone).map((i) => ZONES[i.zone!].label);
-  const uniq = [...new Set(zones)].slice(0, 2);
-  return uniq.length ? uniq.join('＋') : fallback;
+  // 地名只用大區（label）；同一區就補上前兩個景點名
+  const spots = items.filter((i) => i.kind === 'spot' && i.zone);
+  const areas = [...new Set(spots.map((i) => ZONES[i.zone!].label))].slice(0, 2);
+  if (!areas.length) return fallback;
+  if (areas.length > 1) return areas.join('＋');
+  const names = spots.map((i) => i.title).slice(0, 2).join('、');
+  return `${areas[0]}：${names}`;
 }
 
 export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
@@ -821,7 +825,9 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
         items.push(...r.items);
         backToHotel(items, r.zone, hotel, r.t, tonight);
         if (focus !== hotel && reach >= 60) {
-          notes.push(`今天是一日遊：從飯店到${ZONES[focus].label}單程${formatDrive(driveTime(hotel, focus))}，建議包車。`);
+          const firstThere = items.find((i) => i.kind === 'spot' && i.zone === focus)?.title;
+          const where = firstThere ?? ZONES[focus].label;
+          notes.push(`今天是一日遊：從飯店到${where}單程${formatDrive(driveTime(hotel, focus))}，建議包車。`);
         }
         title = dayTitle(items, REGION_INFO[tonight].label);
       }

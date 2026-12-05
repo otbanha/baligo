@@ -48,6 +48,8 @@ export type ZoneId =
 type RoadClass = 'city' | 'town' | 'rural' | 'mountain';
 
 export interface Zone {
+  /** 後台選位置用的說明（前台一律只顯示 label：網站用的大區名） */
+  detail: string;
   id: ZoneId;
   label: string;
   lat: number;
@@ -58,28 +60,28 @@ export interface Zone {
 }
 
 export const ZONES: Record<ZoneId, Zone> = {
-  airport:        { id: 'airport',       label: '機場',                lat: -8.748, lng: 115.167, road: 'city',     region: null },
-  kuta:           { id: 'kuta',          label: '庫塔/雷吉安',         lat: -8.715, lng: 115.170, road: 'city',     region: 'kuta' },
-  denpasar:       { id: 'denpasar',      label: '登巴薩',              lat: -8.680, lng: 115.205, road: 'city',     region: 'kuta' },
-  seminyak:       { id: 'seminyak',      label: '水明漾',              lat: -8.688, lng: 115.160, road: 'city',     region: 'seminyak' },
-  canggu:         { id: 'canggu',        label: '長谷/Berawa',         lat: -8.650, lng: 115.135, road: 'city',     region: 'canggu' },
-  'tanah-lot':    { id: 'tanah-lot',     label: '海神廟/Nuanu',        lat: -8.622, lng: 115.092, road: 'rural',    region: 'canggu' },
-  jimbaran:       { id: 'jimbaran',      label: '金巴蘭',              lat: -8.775, lng: 115.165, road: 'city',     region: 'jimbaran' },
-  gwk:            { id: 'gwk',           label: 'GWK/Ungasan',         lat: -8.812, lng: 115.168, road: 'town',     region: 'jimbaran' },
-  uluwatu:        { id: 'uluwatu',       label: '烏魯瓦圖',            lat: -8.820, lng: 115.100, road: 'town',     region: 'uluwatu' },
-  'nusa-dua':     { id: 'nusa-dua',      label: '努沙杜瓦',            lat: -8.800, lng: 115.230, road: 'town',     region: 'nusa-dua' },
-  benoa:          { id: 'benoa',         label: '丹戎貝諾瓦',          lat: -8.765, lng: 115.222, road: 'city',     region: 'nusa-dua' },
-  sanur:          { id: 'sanur',         label: '沙努爾',              lat: -8.690, lng: 115.262, road: 'city',     region: 'sanur' },
-  ubud:           { id: 'ubud',          label: '烏布市區',            lat: -8.507, lng: 115.263, road: 'town',     region: 'ubud' },
-  'ubud-west':    { id: 'ubud-west',     label: '烏布西側/Payangan',   lat: -8.470, lng: 115.240, road: 'rural',    region: 'ubud' },
-  'ubud-south':   { id: 'ubud-south',    label: '烏布南側/Singapadu',  lat: -8.585, lng: 115.255, road: 'rural',    region: 'ubud' },
-  tegallalang:    { id: 'tegallalang',   label: '德格拉朗',            lat: -8.432, lng: 115.279, road: 'rural',    region: 'ubud' },
-  tampaksiring:   { id: 'tampaksiring',  label: 'Tampaksiring',        lat: -8.415, lng: 115.315, road: 'rural',    region: 'ubud' },
-  'gianyar-coast':{ id: 'gianyar-coast', label: '吉安雅海岸',          lat: -8.582, lng: 115.355, road: 'rural',    region: 'ubud' },
-  bangli:         { id: 'bangli',        label: 'Bangli',              lat: -8.422, lng: 115.359, road: 'mountain', region: null },
-  kintamani:      { id: 'kintamani',     label: '金塔瑪尼',            lat: -8.262, lng: 115.360, road: 'mountain', region: null },
-  karangasem:     { id: 'karangasem',    label: '東部（卡朗阿森）',    lat: -8.400, lng: 115.600, road: 'mountain', region: 'east-bali' },
-  north:          { id: 'north',         label: '北部（布勒冷）',      lat: -8.230, lng: 115.100, road: 'mountain', region: null },
+  airport:        { id: 'airport',       label: '機場', detail: '機場',                lat: -8.748, lng: 115.167, road: 'city',     region: null },
+  kuta:           { id: 'kuta',          label: '庫塔', detail: '庫塔（海灘、市區）',         lat: -8.715, lng: 115.170, road: 'city',     region: 'kuta' },
+  denpasar:       { id: 'denpasar',      label: '庫塔', detail: '庫塔（往登巴薩市區方向）',              lat: -8.680, lng: 115.205, road: 'city',     region: 'kuta' },
+  seminyak:       { id: 'seminyak',      label: '水明漾', detail: '水明漾',              lat: -8.688, lng: 115.160, road: 'city',     region: 'seminyak' },
+  canggu:         { id: 'canggu',        label: '長谷', detail: '長谷',         lat: -8.650, lng: 115.135, road: 'city',     region: 'canggu' },
+  'tanah-lot':    { id: 'tanah-lot',     label: '長谷', detail: '長谷（海神廟一帶）',        lat: -8.622, lng: 115.092, road: 'rural',    region: 'canggu' },
+  jimbaran:       { id: 'jimbaran',      label: '金巴蘭', detail: '金巴蘭',              lat: -8.775, lng: 115.165, road: 'city',     region: 'jimbaran' },
+  gwk:            { id: 'gwk',           label: '金巴蘭', detail: '金巴蘭（GWK 文化公園一帶）',         lat: -8.812, lng: 115.168, road: 'town',     region: 'jimbaran' },
+  uluwatu:        { id: 'uluwatu',       label: '烏魯瓦圖', detail: '烏魯瓦圖',            lat: -8.820, lng: 115.100, road: 'town',     region: 'uluwatu' },
+  'nusa-dua':     { id: 'nusa-dua',      label: '努沙杜瓦', detail: '努沙杜瓦',            lat: -8.800, lng: 115.230, road: 'town',     region: 'nusa-dua' },
+  benoa:          { id: 'benoa',         label: '努沙杜瓦', detail: '努沙杜瓦（水上活動、海龜島碼頭一帶）',          lat: -8.765, lng: 115.222, road: 'city',     region: 'nusa-dua' },
+  sanur:          { id: 'sanur',         label: '沙努爾', detail: '沙努爾',              lat: -8.690, lng: 115.262, road: 'city',     region: 'sanur' },
+  ubud:           { id: 'ubud',          label: '烏布', detail: '烏布（市區、皇宮、市場）',            lat: -8.507, lng: 115.263, road: 'town',     region: 'ubud' },
+  'ubud-west':    { id: 'ubud-west',     label: '烏布', detail: '烏布（西側：仙女園、叢林泳池、泛舟）',   lat: -8.470, lng: 115.240, road: 'rural',    region: 'ubud' },
+  'ubud-south':   { id: 'ubud-south',    label: '烏布', detail: '烏布（南側：動物園、鳥園、瀑布）',  lat: -8.585, lng: 115.255, road: 'rural',    region: 'ubud' },
+  tegallalang:    { id: 'tegallalang',   label: '烏布', detail: '烏布（北側：梯田、叢林鞦韆）',            lat: -8.432, lng: 115.279, road: 'rural',    region: 'ubud' },
+  tampaksiring:   { id: 'tampaksiring',  label: '烏布', detail: '烏布（聖泉寺一帶）',        lat: -8.415, lng: 115.315, road: 'rural',    region: 'ubud' },
+  'gianyar-coast':{ id: 'gianyar-coast', label: '烏布', detail: '烏布（東南海岸：Bali Safari、Varuna）',          lat: -8.582, lng: 115.355, road: 'rural',    region: 'ubud' },
+  bangli:         { id: 'bangli',        label: '烏布', detail: '烏布（東側：Penglipuran 傳統村落）',              lat: -8.422, lng: 115.359, road: 'mountain', region: null },
+  kintamani:      { id: 'kintamani',     label: '北部', detail: '北部（巴杜爾火山、巴杜爾湖）',            lat: -8.262, lng: 115.360, road: 'mountain', region: null },
+  karangasem:     { id: 'karangasem',    label: '東部', detail: '東部（天空之門、恆河聖泉）',    lat: -8.400, lng: 115.600, road: 'mountain', region: 'east-bali' },
+  north:          { id: 'north',         label: '北部', detail: '北部（Bali Farm House 等北海岸）',      lat: -8.230, lng: 115.100, road: 'mountain', region: null },
 };
 
 /** 住宿大區 → 住宿時的出發小區（飯店大致位置） */
