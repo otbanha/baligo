@@ -3,7 +3,7 @@ title: "The Club Villas Seminyak｜隱身水明漾美食街巷內的傳統泳池
 slug: 'the-club-villas-seminyak'
 description: 想住進水明漾的心臟地帶？開箱 The Club Villas Seminyak。這座別墅緊鄰著名的 Eat Street，出門即是熱門餐廳，關門享有傳統峇里島風格的私人泳池空間。解析其適合家庭的 1-2 房型設計、極高隱私度與 2026 最新入住心得。帶您在繁華鬧區中，尋找最超值的南洋慢活秘境。
 pubDate: 2026-04-20
-updatedDate: 2026-07-21
+updatedDate: 2026-12-05
 pubHour: 16
 category:
   - 住宿推薦
