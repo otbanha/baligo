@@ -498,7 +498,7 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
 <html lang="zh-TW">
 <head>
   <BaseHead title={config.title} description={config.description} noSuffix={true} />
-  <link rel="canonical" href={canonicalUrl} />
+  <!-- canonical 由 BaseHead 輸出（同一網址），這裡不再重複一條 -->
   <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
   <link rel="alternate" hreflang="zh-TW" href={canonicalUrl} />
   <link rel="alternate" hreflang="zh-HK" href={`https://gobaligo.id/zh-hk/blog/category/${encodeURIComponent(cat)}/`} />
