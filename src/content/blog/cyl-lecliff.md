@@ -3,6 +3,7 @@ slug: 'le-cliff-bali-uluwatu-review'
 title: "Le Cliff Bali 開箱評測｜烏魯瓦圖懸崖 Villa 私人泳池體驗 2026"
 description: "烏魯瓦圖懸崖海景頂選！Le Cliff Bali 擁有一望無際的印度洋海景與高私密性私人泳池，是峇里島蜜月與情侶旅行的夢幻住所。真實開箱房型體驗、餐廳與 SPA，帶你了解 Le Cliff Bali 的真實樣貌。"
 pubDate: 2026-04-16
+updatedDate: 2026-12-05
 pubHour: 21
 category:
   - 遊記分享

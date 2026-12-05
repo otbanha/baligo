@@ -3,7 +3,7 @@ title: "Seminyak Square Hotel and Villas｜水明漾購物中心正上方絕佳�
 slug: 'seminyak-square-hotel-villas'
 description: "峇里島最方便的住宿地點！Seminyak Square Hotel and Villas 坐落水明漾知名購物廣場樓上，步行即達頂級餐廳、SPA 與海灘。詳解各房型設施、適合族群與訂房攻略，第一次訪水明漾最省心的住宿選擇。"
 pubDate: 2026-04-17
-updatedDate: 2026-07-21
+updatedDate: 2026-12-05
 pubHour: 16
 category:
   - 住宿推薦
