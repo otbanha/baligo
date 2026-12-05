@@ -405,7 +405,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
 <script>
   import {
     REGION_INFO, INTEREST_SPOTS, accommodationArticle, checkStays, suggestStays, buildItinerary,
-    retimeDay, nearbySpots, NEARBY_MINUTES, isDayTour, canHostDayTour, insertSpot, isEditable, formatClock, spotById, registerExtraSpots,
+    retimeDay, nearbySpots, NEARBY_MINUTES, isDayTour, canHostDayTour, currentDayTitle, insertSpot, isEditable, formatClock, spotById, registerExtraSpots,
     SOUVENIR_ID, souvenirItem, dayStartZone,
     type TripInput, type Stay, type PlannedDay, type TimelineItem, type InterestId, type NearbySpot,
   } from '../data/tripPlannerV3';
@@ -415,6 +415,14 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
 
   const STORE_KEY = 'gobaligo.tripPlannerV3';
   const root = document.getElementById('tp3')!;
+  // 站長 2026-12-05：規劃工具裡所有連結一律開新分頁，行程不會因為點連結而跑掉
+  const newTab = (scope: ParentNode) => scope.querySelectorAll<HTMLAnchorElement>('a[href]').forEach((a) => {
+    if (a.getAttribute('href')!.startsWith('#')) return;
+    a.target = '_blank';
+    if (!/\bnoopener\b/.test(a.rel)) a.rel = `${a.rel} noopener`.trim();
+  });
+  newTab(root);
+  new MutationObserver(() => newTab(root)).observe(root, { childList: true, subtree: true });
   const $ = <T extends HTMLElement = HTMLElement>(sel: string) => root.querySelector(sel) as T;
 
   interface State {
@@ -752,7 +760,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
       if (it.kind === 'drive') {
         const m = it.end - it.start;
         if (prevEnd !== null && it.start - prevEnd >= 45) {
-          rows.push(`<li class="tp3-gap">${formatClock(prevEnd)} 自由時間 ${formatMinutes(it.start - prevEnd)}：${d.type === 'departure' ? '回飯店休息、整理行李' : '可回飯店休息或自由逛逛'}</li>`);
+          rows.push(`<li class="tp3-gap">${formatClock(prevEnd)} 自由時間 ${formatMinutes(it.start - prevEnd)}：${d.type === 'departure' ? (d.items.some((x) => x.kind === 'hotel' && x.title.includes('車上')) ? '找間咖啡店坐坐、自由逛逛' : '回飯店休息、整理行李') : '可回飯店休息或自由逛逛'}</li>`);
         }
         rows.push(`<li class="tp3-drive${m >= 60 ? ' long' : ''}"><time>${formatClock(it.start)}</time><span>${esc(it.title)}・<b>${formatMinutes(m)}</b></span>${it.peak ? '<span class="tp3-peak">尖峰</span>' : ''}</li>`);
         prevEnd = it.end;
@@ -801,7 +809,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
     const html = `<article class="tp3-card tp3-day" id="tp3-day-${di}">
       <div class="tp3-day-head">
         <span class="tp3-day-tag">D${d.dayNumber}</span>
-        <div class="tp3-day-title"><b>${esc(d.title)}</b><small>${d.dateLabel ? esc(d.dateLabel) + '・' : ''}${spots} 個景點・${endText}</small></div>
+        <div class="tp3-day-title"><b>${esc(currentDayTitle(d))}</b><small>${d.dateLabel ? esc(d.dateLabel) + '・' : ''}${spots} 個景點・${endText}</small></div>
         <div class="tp3-day-drive">今天坐車<b class="${r.totalDriveMinutes >= 180 ? 'long' : ''}">${formatMinutes(r.totalDriveMinutes)}</b></div>
       </div>
       ${alerts.map((a) => `<div class="tp3-warn ${a.level}">${esc(a.message)}</div>`).join('')}
@@ -869,7 +877,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
         const bd = bestDayFor(id);
         const where = s.zone ? ZONES[s.zone].label : label(s.region);
         const tour = isDayTour(s);
-        const opts = state.days!.map((d, i) => (d.items.some((x) => x.kind === 'boat') || (tour && !canHostDayTour(d)) ? '' : `<option value="${i}" ${i === bd ? 'selected' : ''}>D${d.dayNumber} ${esc(d.title)}</option>`)).join('');
+        const opts = state.days!.map((d, i) => (d.items.some((x) => x.kind === 'boat') || (tour && !canHostDayTour(d)) ? '' : `<option value="${i}" ${i === bd ? 'selected' : ''}>D${d.dayNumber} ${esc(currentDayTitle(d))}</option>`)).join('');
         return `<div class="tp3-must-row"><span><b>${esc(s.name)}</b>・${esc(where)}${isDayTour(s) ? '・一日遊 09:00–16:00，會佔掉那一天' : `・停留約 ${formatMinutes(s.durationHours * 60)}${s.isFullDay ? '（整天行程）' : ''}`}</span>
           ${opts ? `<select data-must-day="${id}" aria-label="把${esc(s.name)}排在哪一天">${opts}</select>
           <button type="button" class="tp3-btn tp3-btn-primary" data-action="must-add" data-id="${id}">排進去</button>` : '<span class="tp3-muted">沒有完整的一天可以排，可回上一步多住一晚。</span>'}</div>`;

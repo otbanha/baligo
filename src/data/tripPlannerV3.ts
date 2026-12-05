@@ -177,10 +177,12 @@ spotById[SOUVENIR_ID] = {
   audience: ['solo', 'couple', 'family', 'friends', 'elderly', 'group'], intensity: 1,
   allowedTimes: ['morning', 'afternoon', 'sunset', 'evening'], blogUrl: SOUVENIR_URL,
 };
+/** 最後一天的伴手禮在庫塔（Beachwalk 一帶、Krisna、超市），買完直接去機場 */
+export const SOUVENIR_ZONE: ZoneId = 'kuta';
 export const isSouvenir = (i: TimelineItem) => i.spotId === SOUVENIR_ID;
 /** 伴手禮項目：在飯店附近買，不另外算車程 */
 export function souvenirItem(zone: ZoneId, start: number): TimelineItem {
-  return { kind: 'spot', start, end: start + SOUVENIR_MINUTES, title: '伴手禮採買', spotId: SOUVENIR_ID, zone, blogUrl: SOUVENIR_URL, note: '超市、Krisna 伴手禮店或飯店附近商店' };
+  return { kind: 'spot', start, end: start + SOUVENIR_MINUTES, title: '伴手禮採買', spotId: SOUVENIR_ID, zone, blogUrl: SOUVENIR_URL, note: zone === SOUVENIR_ZONE ? '庫塔：Krisna 伴手禮店、Beachwalk、超市' : '超市、Krisna 伴手禮店或飯店附近商店' };
 }
 
 /** 本身就是一餐的景點（排了就不再另外排晚餐） */
@@ -666,6 +668,18 @@ function dayTitle(items: TimelineItem[], fallback: string): string {
   return `${areas[0]}：${names}`;
 }
 
+/**
+ * 目前的標題：使用者刪除、加入、移動景點後要跟著變。
+ * 一般日依現在的景點重算；排了一日遊就用一日遊的名稱；抵達、換區、回程、離島日維持原標題。
+ */
+export function currentDayTitle(day: PlannedDay): string {
+  if (day.type !== 'normal') return day.title;
+  const tour = day.items.find((i) => i.kind === 'spot' && isDayTour(i.spotId ? spotById[i.spotId] : undefined));
+  if (tour) return tour.title;
+  const region = day.hotelRegion ? REGION_INFO[day.hotelRegion].label : day.title;
+  return dayTitle(day.items.filter((i) => !i.spotId || !isSouvenir(i)), region);
+}
+
 export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
   const ctx: DayCtx = { input, pace: paceOf(input.companion), used: new Set() };
   // 每晚住哪
@@ -715,32 +729,46 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
       focus = hotel;
       let t = paceOf(input.companion).start;
       const SHOP = SOUVENIR_MINUTES;
-      if (leaveHotel - t >= 150 + SHOP) {
-        items.push({ kind: 'hotel', start: t - 30, end: t, title: '退房，行李寄放飯店', zone: hotel });
+      // 最後一天的伴手禮一律在庫塔買（站長 2026-12-05）：飯店 → 庫塔 → 機場，行李放車上
+      const toShop = hotel === SOUVENIR_ZONE ? 0 : driveTime(hotel, SOUVENIR_ZONE).peak;
+      const shopToAirport = driveTime(SOUVENIR_ZONE, AIRPORT).peak;
+      const shopStart = fly - 180 - shopToAirport - SHOP;
+      const leaveForShop = shopStart - toShop;
+      const goShop = () => {
+        if (toShop) items.push({ kind: 'drive', start: leaveForShop, end: shopStart, title: items.some((i) => i.kind === 'hotel') ? '前往庫塔買伴手禮' : '退房，前往庫塔買伴手禮', peak: true, zone: SOUVENIR_ZONE, note: '行李放車上，買完直接去機場' });
+        items.push(souvenirItem(SOUVENIR_ZONE, shopStart));
+        items.push({ kind: 'drive', start: shopStart + SHOP, end: shopStart + SHOP + shopToAirport, title: '前往機場', peak: true, zone: AIRPORT, note: `車程${formatDrive(driveTime(SOUVENIR_ZONE, AIRPORT))}，已用尖峰時間估算` });
+      };
+      let shopped = false;
+      if (leaveForShop - t >= 150) {
+        items.push({ kind: 'hotel', start: t - 30, end: t, title: '退房，行李放車上', zone: hotel, note: '包車的話行李整天放車上，最後在庫塔買完伴手禮直接去機場' });
         const r = routeDay(ctx, {
           startZone: hotel, hotelZone: hotel, t, focus: hotel, radius: 25,
-          maxStops: leaveHotel - t >= 360 + SHOP ? 2 : 1, hardEnd: leaveHotel - 30 - SHOP, skipDinner: true,
+          maxStops: leaveForShop - t >= 300 ? 2 : 1, hardEnd: leaveForShop - 15, skipDinner: true,
         });
         items.push(...r.items);
         t = r.t;
-        if (r.zone !== hotel) {
-          const d = drive(r.zone, hotel, t);
-          items.push({ kind: 'drive', start: t, end: t + d.minutes, title: '回飯店附近', peak: d.peak, zone: hotel });
-          t += d.minutes;
+        // 回程日也要吃午餐：景點早早結束就在附近吃完再去庫塔
+        if (!items.some((i) => i.kind === 'meal' && i.title === '午餐') && leaveForShop - Math.max(t, hm(11, 30)) >= 60) {
+          const s = Math.max(t, hm(11, 30));
+          items.push({ kind: 'meal', start: s, end: s + 60, title: '午餐', zone: r.zone });
+          t = s + 60;
         }
-        items.push(souvenirItem(hotel, t));
-      } else if (leaveHotel - Math.max(t, hm(9)) >= SHOP) {
-        // 時間不多：退房前後在飯店附近買伴手禮
-        const s = Math.max(hm(9), leaveHotel - SHOP - 30);
-        items.push(souvenirItem(hotel, s));
-        notes.push('時間只夠在飯店附近買個伴手禮，就要出發去機場。');
+        goShop();
+        shopped = true;
+      } else if (leaveForShop >= Math.max(t, hm(9))) {
+        goShop();
+        shopped = true;
+        notes.push('時間只夠在去機場的路上，到庫塔買個伴手禮。');
       } else if (input.departure === 'am') {
         notes.push('上午的班機，今天只安排前往機場；伴手禮排在前一天。');
       } else {
         notes.push('時間只夠在飯店悠閒吃早餐、整理行李，就要出發去機場；伴手禮排在前一天。');
       }
-      const start = Math.max(leaveHotel, hm(4));
-      items.push({ kind: 'drive', start, end: start + toAirport.peak, title: '前往機場', peak: true, zone: AIRPORT, note: `車程${formatDrive(toAirport)}，已用尖峰時間估算` });
+      if (!shopped) {
+        const start = Math.max(leaveHotel, hm(4));
+        items.push({ kind: 'drive', start, end: start + toAirport.peak, title: '前往機場', peak: true, zone: AIRPORT, note: `車程${formatDrive(toAirport)}，已用尖峰時間估算` });
+      }
       items.push({ kind: 'flight', start: fly - 180, end: fly, title: '辦理登機、起飛', note: '國際線建議起飛前 3 小時抵達機場' });
       title = `回程日・${REGION_INFO[region].label}出發`;
     } else if (OFFSHORE.has(tonight) || (lastNight && OFFSHORE.has(lastNight) && lastNight === tonight)) {
@@ -974,7 +1002,8 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
     const len = st.end - st.start;
     if (st.kind === 'flight' && day.type !== 'arrival') {
       // 回程：起飛前 3 小時到機場，用尖峰車程估；沒事做就在飯店等
-      goTo(hotelZone, '回飯店拿行李');
+      // 剛在庫塔買完伴手禮：行李在車上，直接去機場
+      if (!(idx > 0 && isSouvenir(stops[idx - 1]))) goTo(hotelZone, '回飯店拿行李');
       t = Math.max(t, st.start - driveTime(zone, AIRPORT).peak);
       goTo(AIRPORT, '前往機場', true);
       if (t > st.start) alerts.push({ level: 'error', message: `會晚 ${formatMinutes(t - st.start)} 到機場（國際線建議起飛前 3 小時報到），請刪掉一個景點。` });
@@ -992,6 +1021,17 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
     const target = st.kind === 'meal' ? zone : st.zone ?? (st.kind === 'hotel' ? hotelZone : zone);
     const label = st.kind === 'hotel' ? (st.title.startsWith('入住') ? `前往${st.title.slice(2)}` : '回飯店') : `前往 ${st.title}`;
     const spotDef = st.spotId ? spotById[st.spotId] : undefined;
+    const nextStop = stops[idx + 1];
+    if (isSouvenir(st) && day.type === 'departure' && nextStop?.kind === 'flight') {
+      // 回程日的伴手禮：盡量晚一點去庫塔，買完直接去機場
+      const latest = nextStop.start - driveTime(target, AIRPORT).peak - len;
+      t = Math.max(t, latest - (target === zone ? 0 : driveTime(zone, target).peak));
+      goTo(target, target === hotelZone ? '前往伴手禮店' : `前往${ZONES[target].label}買伴手禮`, true);
+      const start = Math.max(t, Math.min(latest, t));
+      out.push({ ...st, zone: target, start, end: start + len });
+      t = start + len;
+      return;
+    }
     if (isDayTour(spotDef)) {
       // 一日遊：09:00 開始、16:00 結束；離島的從沙努爾碼頭集合
       const lead = DAY_TOUR_START - (target === zone ? 0 : driveTime(zone, target).peak);
