@@ -35,6 +35,7 @@ export type ZoneId =
   | 'gianyar-coast'
   | 'bangli'
   | 'kintamani'
+  | 'bedugul'
   | 'karangasem'
   | 'north';
 
@@ -80,8 +81,9 @@ export const ZONES: Record<ZoneId, Zone> = {
   'gianyar-coast':{ id: 'gianyar-coast', label: '烏布', detail: '烏布（東南海岸：Bali Safari、Varuna）',          lat: -8.582, lng: 115.355, road: 'rural',    region: 'ubud' },
   bangli:         { id: 'bangli',        label: '烏布', detail: '烏布（東側：Penglipuran 傳統村落）',              lat: -8.422, lng: 115.359, road: 'mountain', region: null },
   kintamani:      { id: 'kintamani',     label: '烏布', detail: '烏布（巴杜爾火山、巴杜爾湖，離市區 1 小時多）',lat: -8.262, lng: 115.360, road: 'mountain', region: null },
+  bedugul:        { id: 'bedugul',       label: '烏布', detail: '烏布（中部山區：Bedugul、Bali Farm House 一帶）', lat: -8.265, lng: 115.165, road: 'mountain', region: null },
   karangasem:     { id: 'karangasem',    label: '東部', detail: '東部（天空之門、恆河聖泉）',    lat: -8.400, lng: 115.600, road: 'mountain', region: 'east-bali' },
-  north:          { id: 'north',         label: '北部', detail: '北部（Bali Farm House 等北海岸）',      lat: -8.230, lng: 115.100, road: 'mountain', region: null },
+  north:          { id: 'north',         label: '北部', detail: '北部（只有沿海：羅威那 Lovina 一帶）',      lat: -8.230, lng: 115.100, road: 'mountain', region: null },
 };
 
 /** 住宿大區 → 住宿時的出發小區（飯店大致位置） */
@@ -138,6 +140,11 @@ const KNOWN_NORMAL: [ZoneId, ZoneId, number][] = [
   ['seminyak', 'karangasem', 165], ['seminyak', 'kintamani', 150], ['seminyak', 'north', 180],
   ['canggu', 'north', 165], ['kuta', 'karangasem', 155], ['kuta', 'kintamani', 150],
   ['uluwatu', 'karangasem', 170],
+  // Bedugul 中部山區（Bali Farm House）：網站歸在烏布
+  ['ubud', 'bedugul', 95], ['ubud-west', 'bedugul', 85], ['seminyak', 'bedugul', 120], ['canggu', 'bedugul', 105],
+  ['tanah-lot', 'bedugul', 80], ['kuta', 'bedugul', 125], ['airport', 'bedugul', 130], ['sanur', 'bedugul', 120],
+  ['jimbaran', 'bedugul', 140], ['nusa-dua', 'bedugul', 145], ['uluwatu', 'bedugul', 155], ['north', 'bedugul', 55],
+  ['kintamani', 'bedugul', 110],
 ];
 
 /** 公式備援：每「直線公里」要花的分鐘數，依兩端路況平均 */

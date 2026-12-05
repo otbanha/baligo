@@ -6,7 +6,7 @@
 const KV_KEY = 'config:trip-planner-v3-spots';
 const EMPTY = { spots: [], hidden: [] };
 
-const ZONES = new Set(['airport', 'kuta', 'denpasar', 'seminyak', 'canggu', 'tanah-lot', 'jimbaran', 'gwk', 'uluwatu', 'nusa-dua', 'benoa', 'sanur', 'ubud', 'ubud-west', 'ubud-south', 'tegallalang', 'tampaksiring', 'gianyar-coast', 'bangli', 'kintamani', 'karangasem', 'north']);
+const ZONES = new Set(['airport', 'kuta', 'denpasar', 'seminyak', 'canggu', 'tanah-lot', 'jimbaran', 'gwk', 'uluwatu', 'nusa-dua', 'benoa', 'sanur', 'ubud', 'ubud-west', 'ubud-south', 'tegallalang', 'tampaksiring', 'gianyar-coast', 'bangli', 'kintamani', 'bedugul', 'karangasem', 'north']);
 const REGIONS = new Set(['kuta', 'seminyak', 'canggu', 'jimbaran', 'uluwatu', 'nusa-dua', 'sanur', 'ubud', 'east-bali', 'nusa-penida', 'lembongan', 'komodo']);
 const TIMES = new Set(['sunrise', 'morning', 'afternoon', 'sunset', 'evening']);
 const AUDIENCE = new Set(['solo', 'couple', 'family', 'friends', 'elderly', 'group']);
