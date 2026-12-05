@@ -166,6 +166,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
             <div id="tp3-stays"></div>
             <div id="tp3-warnings"></div>
             <div class="tp3-actions">
+              <button type="button" class="tp3-btn tp3-btn-ghost" data-action="restart">重新規劃</button>
               <button type="button" class="tp3-btn tp3-btn-ghost" data-goto="1">上一步</button>
               <button type="button" class="tp3-btn tp3-btn-primary" data-action="build">排出逐日行程</button>
             </div>
@@ -179,6 +180,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
       <div class="tp3-toolbar">
         <div id="tp3-summary" class="tp3-pills"></div>
         <div class="tp3-toolbar-btns">
+          <button type="button" class="tp3-btn tp3-btn-ghost" data-action="restart">重新規劃</button>
           <button type="button" class="tp3-btn tp3-btn-ghost" data-goto="2">改住宿區域</button>
           <button type="button" class="tp3-btn tp3-btn-ghost" data-action="reset-days">重排行程</button>
           <button type="button" class="tp3-btn tp3-btn-ghost" data-action="print">存成 PDF</button>
@@ -208,7 +210,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
     <section class="tp3-faq">
       <h2 class="tp3-h2">常見問題</h2>
       <details><summary>車程是怎麼算的？</summary><p>用在地常見的實際車程，取偏保守的一端；早上 7–9:30、傍晚 16–19 點出發改用尖峰車程。同一區內的景點之間也會算 10 分鐘移動。實際仍以當天路況與司機建議為準。</p></details>
-      <details><summary>為什麼「加入附近景點」只看得到一部分？</summary><p>只列出離當天行程（含飯店）40 分鐘車程內的景點，避免同一天南北來回跑。想去更遠的地方，建議排在住那一區的日子，或回上一步調整住宿區域。</p></details>
+      <details><summary>為什麼「加入附近景點」只看得到一部分？</summary><p>只列出離當天行程（含飯店）60 分鐘車程內的景點，避免同一天南北來回跑。想去更遠的地方，建議排在住那一區的日子，或回上一步調整住宿區域。</p></details>
       <details><summary>行程會存在哪裡？要註冊嗎？</summary><p>不用註冊。行程存在你的瀏覽器，按「分享連結」可以把整份行程傳給旅伴。</p></details>
     </section>
   </div>
@@ -330,7 +332,10 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
 .tp3-stop-ctrl select{min-height:44px;border-radius:12px;border:1px solid var(--line);font:inherit;font-size:13px;padding:0 8px;background:#fff;color:var(--ink)}
 .tp3-accom-day{margin:8px 18px 0;padding:12px 14px;border-radius:14px;background:#ECFDF5;color:#14532D;display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:14px}
 .tp3-accom-day span{flex:1 1 200px}
-.tp3-accom-day a{background:#166534;color:#fff;border-radius:10px;min-height:44px;display:inline-flex;align-items:center;padding:0 14px;text-decoration:none;font-weight:700}
+.tp3-accom-day .tp3-topics{gap:8px}
+.tp3-accom-day .tp3-topics a{background:#fff;border:1.5px solid #166534;color:#14532D!important;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;padding:0 16px;text-decoration:none;font-weight:700;font-size:14px}
+.tp3-accom-day .tp3-topics a:hover{background:#166534;color:#fff!important}
+.tp3-near{max-height:520px;overflow-y:auto}
 .tp3-day-foot{padding:12px 18px 18px}
 .tp3-add{min-height:44px;padding:0 16px;border-radius:12px;border:1.5px dashed #5E8DA8;background:#fff;color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
 .tp3-near{margin-top:12px;border:1px solid var(--line);border-radius:16px;padding:12px 14px;background:var(--soft)}
@@ -400,7 +405,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
 <script>
   import {
     REGION_INFO, INTEREST_SPOTS, accommodationArticle, checkStays, suggestStays, buildItinerary,
-    retimeDay, nearbySpots, insertSpot, isEditable, formatClock, spotById, registerExtraSpots,
+    retimeDay, nearbySpots, NEARBY_MINUTES, insertSpot, isEditable, formatClock, spotById, registerExtraSpots,
     SOUVENIR_ID, souvenirItem, dayStartZone,
     type TripInput, type Stay, type PlannedDay, type TimelineItem, type InterestId, type NearbySpot,
   } from '../data/tripPlannerV3';
@@ -632,7 +637,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
   /** 使用者勾的景點，在這區（或離這區飯店 40 分內）的 */
   function mustNear(r: RegionId): string[] {
     const home = REGION_HOME_ZONE[r];
-    return (state.input.mustSpotIds ?? []).map((id) => spotById[id]).filter((s) => s && (s.region === r || (home && s.zone && driveTime(home, s.zone).normal <= 40))).map((s) => s.name);
+    return (state.input.mustSpotIds ?? []).map((id) => spotById[id]).filter((s) => s && (s.region === r || (home && s.zone && driveTime(home, s.zone).normal <= NEARBY_MINUTES))).map((s) => s.name);
   }
   /** 勾的景點離所有住宿區都很遠 → 提醒 */
   function mustWarnings(): { level: 'warn'; message: string }[] {
@@ -786,9 +791,9 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
     const hotelR = hotelLabelFor(d, all);
     let near = '';
     if (state.nearOpen === di) {
-      const list = nearbySpots(d, all, state.input).slice(0, 12);
+      const list = nearbySpots(d, all, state.input);
       near = `<div class="tp3-near" id="tp3-near-${di}">
-        <p class="tp3-muted" style="margin:0 0 4px">只列出離這天行程（含飯店）<b>40 分鐘車程內</b>、還沒排進去的景點，由近到遠。</p>
+        <p class="tp3-muted" style="margin:0 0 4px">列出離這天行程（含飯店）<b>${NEARBY_MINUTES} 分鐘車程內</b>、還沒排進去的景點，由近到遠${list.length ? `，共 ${list.length} 個` : ''}。</p>
         ${list.length ? list.map((n, j) => `<div class="tp3-near-row"><em>${n.minutes} 分</em><div><b>${esc(n.spot.name)}</b><small>離「${esc(n.fromTitle)}」${n.minutes} 分・停留約 ${formatMinutes(n.spot.durationHours * 60)}</small></div><button type="button" data-action="near-add" data-d="${di}" data-j="${j}">加入</button></div>`).join('') : '<p>附近沒有還沒排進去的景點了。</p>'}
       </div>`;
     }
@@ -800,7 +805,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
       </div>
       ${alerts.map((a) => `<div class="tp3-warn ${a.level}">${esc(a.message)}</div>`).join('')}
       <ol class="tp3-tl">${rows.join('')}</ol>
-      ${d.accommodation && d.hotelRegion ? `<div class="tp3-accom-day"><span><b>今晚入住${esc(label(d.hotelRegion))}</b>・還沒訂飯店？看本站整理的${esc(label(d.hotelRegion))}住宿</span><a href="${esc(d.accommodation.url)}">${esc(label(d.hotelRegion))}住宿推薦</a>${topicLinks(d.hotelRegion)}</div>` : ''}
+      ${d.accommodation && d.hotelRegion ? `<div class="tp3-accom-day"><span><b>今晚入住${esc(label(d.hotelRegion))}</b>・還沒訂飯店？看本站整理的${esc(label(d.hotelRegion))}住宿</span>${topicLinks(d.hotelRegion)}</div>` : ''}
       ${island ? '<div class="tp3-day-foot"><p class="tp3-muted" style="margin:0">離島日依快艇時間安排，不能加景點。</p></div>' : `<div class="tp3-day-foot">
         <button type="button" class="tp3-add" data-action="near-toggle" data-d="${di}" aria-expanded="${state.nearOpen === di}" aria-controls="tp3-near-${di}">＋ 加入${hotelR ? esc(label(hotelR)) : ''}附近景點</button>
         ${near}
@@ -831,8 +836,9 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
   }
 
   function topicLinks(r: RegionId): string {
-    const g = ACCOMMODATION_GUIDES[r]?.slice(1) ?? [];
-    return g.length ? `<div class="tp3-topics" style="flex-basis:100%">${g.map((x) => `<a href="${guideUrl(x)}">${esc(x.tag)}</a>`).join('')}</div>` : '';
+    const g = ACCOMMODATION_GUIDES[r] ?? [];
+    const list = g.length ? g.map((x) => ({ tag: x.tag, title: x.title, url: guideUrl(x) })) : [{ tag: '住宿推薦', ...accommodationArticle(r) }];
+    return `<div class="tp3-topics" style="flex-basis:100%">${list.map((x) => `<a href="${esc(x.url)}" title="${esc(x.title)}">${esc(x.tag)}</a>`).join('')}</div>`;
   }
 
   /** 使用者勾了、但行程沒排進去的景點：建議排在哪天，讓使用者自己按 */
@@ -907,6 +913,20 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
       case 'build': state.days = null; state.nearOpen = -1; go(3); $('#tp3-step3').scrollIntoView({ behavior: 'smooth', block: 'start' }); break;
       case 'reset-days': if (confirm('重排會清掉你對每天行程的修改，確定嗎？')) { state.days = null; state.nearOpen = -1; renderStep3(); } break;
       case 'print': window.print(); break;
+      case 'restart': {
+        if (!confirm('重新規劃會清掉目前的旅行資料、住宿區域和行程，確定嗎？')) break;
+        try { localStorage.removeItem(STORE_KEY); } catch { /* ignore */ }
+        state.input = { companion: 'couple', days: 5, arrival: 'pm', departure: 'eve', interests: [], mustSpotIds: [], budget: 'mid' };
+        state.stays = [];
+        state.days = null;
+        state.nearOpen = -1;
+        state.aiNote = undefined;
+        fillForm();
+        go(1);
+        scrollTo({ top: 0, behavior: 'smooth' });
+        toast('已清空，可以重新規劃');
+        break;
+      }
       case 'share': {
         const url = shareUrl();
         (navigator.clipboard?.writeText(url) ?? Promise.reject()).then(() => toast('已複製分享連結'), () => { prompt('複製這個連結分享給旅伴', url); });
@@ -940,7 +960,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
       }
       case 'near-toggle': state.nearOpen = state.nearOpen === d ? -1 : d; renderStep3(); root.querySelector<HTMLElement>(`#tp3-day-${d} [data-action="near-toggle"]`)?.focus(); break;
       case 'near-add': {
-        const list: NearbySpot[] = nearbySpots(state.days![d], state.days!, state.input).slice(0, 12);
+        const list: NearbySpot[] = nearbySpots(state.days![d], state.days!, state.input);
         const n = list[Number(el.dataset.j)];
         if (n) { state.days![d] = insertSpot(state.days![d], n); toast(`已加入 ${n.spot.name}`); }
         state.nearOpen = -1;
