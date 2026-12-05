@@ -145,7 +145,7 @@ export const INTEREST_LABEL: Record<InterestId, string> = {
   photo: '網美打卡', rafting: '泛舟', atv: 'ATV 越野', beachclub: '海灘俱樂部', volcano: '火山健行',
 };
 
-const INTEREST_SPOTS: Record<InterestId, string[]> = {
+export const INTEREST_SPOTS: Record<InterestId, string[]> = {
   beach: ['k_azul', 'se_sunset', 'cg_beachclub', 'ji_beachclub', 'ul_beach', 'ul_beachclub', 'se_horse', 'cg_horse', 'ji_camel', 'sa_cycling', 'ji_seafood'],
   surf: ['k_surf', 'se_surf', 'cg_surf', 'ul_surf'],
   culture: ['u_palace', 'u_tirta', 'u_penglipuran', 'cg_tanah', 'ul_temple', 'ul_kecak', 'ji_gwk', 'eb_lempuyang', 'eb_tirta', 'u_market', 'nd_devdan', 'u_varuna'],
