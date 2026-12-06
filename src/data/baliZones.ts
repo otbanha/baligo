@@ -228,6 +228,26 @@ export function regionDriveTime(from: RegionId, to: RegionId): DriveTime | null 
   return driveTime(a, b);
 }
 
+/** 各大區的地標小區（後台手動填車程用） */
+export const LANDMARK_ZONES: ZoneId[] = (Object.keys(ZONES) as ZoneId[]).filter((z) => ZONES[z].landmark);
+
+/**
+ * 後台手動填的車程（站長 2026-12-06）：某個景點離各區地標幾分鐘。
+ * 為這個景點建一個專屬小區：位置沿用選的「實際位置」，填了的地標組合一律用手動的分鐘數，
+ * 沒填的照原本方式估算。回傳新小區的 id，景點的 zone 改成它。
+ */
+export function registerCustomZone(id: string, base: ZoneId, minutes: Partial<Record<string, number>>): ZoneId {
+  const b = ZONES[base];
+  if (!b) return base;
+  const zid = id as ZoneId;
+  (ZONES as Record<string, Zone>)[zid] = { ...b, id: zid, landmark: undefined };
+  for (const [z, m] of Object.entries(minutes)) {
+    if (ZONES[z as ZoneId] && typeof m === 'number' && m > 0) known.set(pairKey(zid, z as ZoneId), Math.round(m));
+  }
+  cache.clear();
+  return zid;
+}
+
 /** 105 → 「1 小時 45 分」 */
 export function formatMinutes(m: number): string {
   if (m < 60) return `${m} 分`;
