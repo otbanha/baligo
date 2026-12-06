@@ -10,6 +10,17 @@ const ZONES = new Set(['airport', 'kuta', 'denpasar', 'seminyak', 'canggu', 'tan
 const REGIONS = new Set(['kuta', 'seminyak', 'canggu', 'jimbaran', 'uluwatu', 'nusa-dua', 'sanur', 'ubud', 'east-bali', 'nusa-penida', 'lembongan', 'komodo']);
 const TIMES = new Set(['sunrise', 'morning', 'afternoon', 'sunset', 'evening']);
 const AUDIENCE = new Set(['solo', 'couple', 'family', 'friends', 'elderly', 'group']);
+// 手動車程：離各區地標幾分鐘（庫塔 Beachwalk、水明漾 Seminyak Square、長谷 Love Anchor、烏布皇宮、東部 Tirta Gangga、北部 Lovina、金巴蘭 GWK、烏魯瓦圖、努沙杜瓦 Bali Collection、沙努爾 Icon Bali Mall）
+const LANDMARKS = new Set(['kuta', 'seminyak', 'canggu', 'ubud', 'karangasem', 'north', 'gwk', 'uluwatu', 'nusa-dua', 'sanur']);
+function cleanDrive(d) {
+  const out = {};
+  if (!d || typeof d !== 'object') return out;
+  for (const [k, v] of Object.entries(d)) {
+    const m = Math.round(Number(v));
+    if (LANDMARKS.has(k) && Number.isFinite(m) && m >= 1 && m <= 400) out[k] = m;
+  }
+  return out;
+}
 
 const str = (v, max) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
 
@@ -34,6 +45,7 @@ function clean(body) {
       audience: audience.length ? audience : [...AUDIENCE],
       blogUrl,
       notes: str(s.notes, 200),
+      drive: cleanDrive(s.drive),
       enabled: s.enabled !== false,
     };
   });
@@ -59,6 +71,7 @@ function clean(body) {
       audience: audience.length ? audience : [...AUDIENCE],
       blogUrl,
       notes: str(o.notes, 200),
+      drive: o.zone ? cleanDrive(o.drive) : {},
     };
   }
   const hidden = Array.isArray(body.hidden) ? body.hidden.filter((h) => typeof h === 'string' && /^[a-z0-9_]{1,40}$/.test(h)).slice(0, 300) : [];
