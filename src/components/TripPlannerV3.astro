@@ -417,7 +417,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
 <script>
   import {
     REGION_INFO, INTEREST_SPOTS, accommodationArticle, checkStays, suggestStays, buildItinerary,
-    retimeDay, nearbySpots, NEARBY_MINUTES, isDayTour, canHostDayTour, currentDayTitle, insertSpot, isEditable, formatClock, spotById, registerExtraSpots,
+    retimeDay, nearbySpots, NEARBY_MINUTES, isDayTour, canHostDayTour, currentDayTitle, placeSpot, slotText, isEditable, formatClock, spotById, registerExtraSpots,
     SOUVENIR_ID, SOUVENIR_ZONE, souvenirItem,
     type TripInput, type Stay, type PlannedDay, type TimelineItem, type InterestId, type NearbySpot,
   } from '../data/tripPlannerV3';
@@ -1062,7 +1062,9 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
         if (di >= 0 && spotById[id]) {
           const tour = isDayTour(spotById[id]);
           if (tour && state.days![di].items.some((x) => x.kind === 'spot') && !confirm(`${spotById[id].name}是 09:00–16:00 的一日遊，D${di + 1} 原本的景點會被拿掉，確定嗎？`)) break;
-          state.days![di] = insertSpot(state.days![di], { spot: spotById[id], minutes: 0, fromTitle: '' });
+          const placed = placeSpot(state.days![di], { spot: spotById[id], minutes: 0, fromTitle: '' }, state.days!, state.input);
+          if (!placed) { toast(`D${di + 1} 排不進 ${spotById[id].name}（只適合${slotText(spotById[id])}），換一天或先刪掉別的景點`); break; }
+          state.days![di] = placed;
           toast(tour ? `D${di + 1} 改成 ${spotById[id].name}（09:00–16:00）` : `已把 ${spotById[id].name} 排進 D${di + 1}`);
           renderStep3();
           root.querySelector(`#tp3-day-${di}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -1073,7 +1075,11 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
       case 'near-add': {
         const list: NearbySpot[] = nearbySpots(state.days![d], state.days!, state.input);
         const n = list[Number(el.dataset.j)];
-        if (n) { state.days![d] = insertSpot(state.days![d], n); toast(`已加入 ${n.spot.name}`); }
+        if (n) {
+          const placed = placeSpot(state.days![d], n, state.days!, state.input);
+          if (placed) { state.days![d] = placed; toast(`已加入 ${n.spot.name}`); }
+          else { toast(`這天排不進 ${n.spot.name}（只適合${slotText(n.spot)}），可以先刪掉別的景點`); break; }
+        }
         state.nearOpen = -1;
         renderStep3();
         break;
@@ -1085,9 +1091,13 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
     if (el.dataset.action !== 'item-move' || el.value === '') return;
     const d = Number(el.dataset.d), k = Number(el.dataset.k), to = Number(el.value);
     const it = state.days![d].items[k];
-    editDay(d, (s) => { s.splice(stopIndex(d, k), 1); });
     const target = state.days![to];
-    if (it.spotId && spotById[it.spotId]) state.days![to] = insertSpot(target, { spot: spotById[it.spotId], minutes: 0, fromTitle: '' });
+    if (it.spotId && spotById[it.spotId]) {
+      const placed = placeSpot(target, { spot: spotById[it.spotId], minutes: 0, fromTitle: '' }, state.days!, state.input);
+      if (!placed) { toast(`D${target.dayNumber} 排不進 ${it.title}（只適合${slotText(spotById[it.spotId])}）`); el.value = ''; return; }
+      editDay(d, (s) => { s.splice(stopIndex(d, k), 1); });
+      state.days![to] = placed;
+    }
     toast(`已把 ${it.title} 移到 D${target.dayNumber}`);
     renderStep3();
   });

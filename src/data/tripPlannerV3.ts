@@ -1074,7 +1074,7 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
       const s = startTimeFor(spot, t);
       const lastStart = Math.max(...windowsOf(spot).map((w) => w[1]));
       if (s !== null && s - t <= 150) start = s; // 等開門／等傍晚時段
-      else if (s === null && t > lastStart + 30) alerts.push({ level: 'warn', message: `${st.title}建議的時段已經過了（現在 ${formatClock(t)} 才到）。` });
+      else if (s === null && t > lastStart + 30) alerts.push({ level: 'warn', message: `${st.title}只適合${slotText(spot)}，現在 ${formatClock(t)} 才到，請往前移或刪掉。` });
     } else if (st.kind === 'meal' && st.title === '午餐') {
       start = Math.max(t, hm(11, 30));
     } else if (st.kind === 'meal' && st.title === '晚餐') {
@@ -1133,6 +1133,54 @@ export function insertSpot(day: PlannedDay, near: NearbySpot): PlannedDay {
   }
   items.splice(idx, 0, item);
   return { ...day, items };
+}
+
+/** 這個景點排在 start 開始，符不符合後台設定的時段（沒勾「晚上」就不能排到晚上） */
+export function fitsSlot(spot: Spot, start: number): boolean {
+  if (isDayTour(spot) || spot.id === SOUVENIR_ID) return true;
+  return windowsOf(spot).some(([lo, hi]) => start >= lo && start <= hi);
+}
+
+/**
+ * 加入景點並找一個合時段的位置：先試 insertSpot 建議的位置，再試當天其他空檔，
+ * 都排不進允許的時段就回傳 null（例如只能下午／夕陽的沙灘騎馬，不會被排到晚上）。
+ */
+export function placeSpot(day: PlannedDay, near: NearbySpot, allDays: PlannedDay[], input: TripInput): PlannedDay | null {
+  const first = insertSpot(day, near);
+  if (isDayTour(near.spot)) return first;
+  const base = day.items.filter((i) => i.kind !== 'drive');
+  const item = first.items.find((i) => i.spotId === near.spot.id && !base.includes(i))!;
+  const firstIdx = first.items.indexOf(item);
+  // 可以插的位置：第一個非飯店／航班項目之後都行，但不能排在回程航班後面
+  const flightIdx = base.findIndex((i) => i.kind === 'flight' && day.type === 'departure');
+  const lastOk = flightIdx >= 0 ? flightIdx : base.length;
+  const firstOk = Math.max(0, base.findIndex((i) => i.kind !== 'hotel' && i.kind !== 'flight'));
+  const positions = [firstIdx, ...Array.from({ length: lastOk - Math.min(firstOk, lastOk) + 1 }, (_, k) => Math.min(firstOk, lastOk) + k)]
+    .filter((v, i, a) => a.indexOf(v) === i);
+  // 原本就不在時段內的景點不算；新加的景點不能把別的景點擠出它們的時段
+  const outOfSlot = (items: TimelineItem[]) => new Set(items.filter((i) => i.kind === 'spot' && i.spotId && spotById[i.spotId] && !fitsSlot(spotById[i.spotId], i.start)).map((i) => i.spotId!));
+  const before = outOfSlot(retimeDay(day, allDays, input).items);
+  let best: { day: PlannedDay; alerts: number; dist: number } | null = null;
+  for (const pos of positions) {
+    const items = [...base];
+    items.splice(pos, 0, item);
+    if (day.type === 'arrival' && items.findIndex((i) => i.kind === 'hotel') > pos) continue;
+    const cand = { ...day, items };
+    const r = retimeDay(cand, allDays, input);
+    const placed = r.items.find((i) => i === item || (i.spotId === item.spotId && i.title === item.title));
+    if (!placed || !fitsSlot(near.spot, placed.start)) continue;
+    if ([...outOfSlot(r.items)].some((id) => id !== near.spot.id && !before.has(id))) continue;
+    const alerts = r.alerts.filter((a) => a.level !== 'info').length;
+    const dist = Math.abs(pos - firstIdx);
+    if (!best || alerts < best.alerts || (alerts === best.alerts && dist < best.dist)) best = { day: cand, alerts, dist };
+  }
+  return best?.day ?? null;
+}
+
+/** 「沙灘騎馬只適合下午、夕陽」這類說明 */
+export function slotText(spot: Spot): string {
+  const L: Record<SlotTime, string> = { sunrise: '日出', morning: '上午', afternoon: '下午', sunset: '夕陽', evening: '晚上' };
+  return spot.allowedTimes?.length ? spot.allowedTimes.map((x) => L[x]).join('、') : '上午、下午';
 }
 
 // ── 後台手動新增的景點（Atlas → 附近景點，/api/trip-planner-spots） ────
