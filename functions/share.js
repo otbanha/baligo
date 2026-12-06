@@ -28,10 +28,10 @@ export async function onRequestGet(context) {
   const url = new URL(context.request.url);
   const p = url.searchParams;
 
-  // No trip-planner params → serve the static unfurl tool page
+  // No trip-planner params → the share wall page was removed; send visitors home
   const TRIP_PARAMS = ['c', 'd', 'i', 'b', 'a', 's'];
   if (!TRIP_PARAMS.some(k => p.has(k))) {
-    return context.next();
+    return Response.redirect(`${url.origin}/`, 302);
   }
 
   const companion = COMPANION_ZH[p.get('c')] || '';
