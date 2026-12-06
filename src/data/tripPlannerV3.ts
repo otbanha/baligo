@@ -194,10 +194,18 @@ const isSpa = (s: Spot) => /spa/.test(s.id);
 /** 多個大區都有的同類 SPA，只當補位，不要每天都排 */
 const GENERIC_SPA = new Set(['k_spa', 'se_spa', 'cg_spa', 'ji_spa', 'ul_spa', 'nd_spa', 'sa_spa']);
 
+/**
+ * 站長指定優先排入推薦行程的店家（站長 2026-12-06）：
+ * 龍蝦先生海鮮大餐（努沙杜瓦晚餐）、台灣老闆娘五星 SPA（Ann Spa，金巴蘭）。
+ * 分數高於一般興趣、低於使用者自己勾的必去景點；附近有排到那一帶就會優先放進去。
+ */
+const FEATURED = new Set(['nd_lobster', 'ji_annspa']);
+
 function interestScore(spot: Spot, input: TripInput): number {
   let score = 0;
   for (const i of input.interests) if (INTEREST_SPOTS[i]?.includes(spot.id)) score += 2;
   if (SIGNATURE.has(spot.id)) score += 1.5;
+  if (FEATURED.has(spot.id)) score += 4;
   if (input.mustSpotIds?.includes(spot.id)) score += 10;
   if (GENERIC_SPA.has(spot.id)) score -= 1;
   return score;
@@ -611,7 +619,8 @@ function routeDay(
     const arrive = t + d.minutes;
     const start = arrive <= hi ? Math.max(arrive, lo) : null;
     const back = driveTime(eveningPick.zone!, endZone).peak;
-    if (start !== null && start + eveningPick.durationHours * 60 + back <= limit + 30) {
+    // 晚餐類（例如龍蝦先生）本來就吃到 20 點多，回飯店時間放寬一點
+    if (start !== null && start + eveningPick.durationHours * 60 + back <= limit + (isMeal(eveningPick) ? 90 : 30)) {
       pushDrive(eveningPick.zone!, `前往 ${eveningPick.name}`);
       const s = Math.max(t, start);
       const e = s + eveningPick.durationHours * 60;
