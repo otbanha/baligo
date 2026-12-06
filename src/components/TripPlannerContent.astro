@@ -1362,6 +1362,8 @@ const ITIN = (function initItinerary() {
   const CLUSTERS = [['kuta','seminyak','canggu'], ['jimbaran','uluwatu','nusa-dua']];
   const AIRPORT_NEAR = new Set(['kuta','seminyak','canggu','jimbaran','uluwatu','nusa-dua','sanur']);
   const OFFSHORE = new Set(['nusa-penida','lembongan','komodo']);
+  // 佩尼達、藍夢島（含金銀島）的快艇都從沙努爾出發：一律安排出發前一晚住沙努爾
+  const SANUR_BOAT = new Set(['nusa-penida','lembongan']);
   const SLOT_ORDER = ['sunrise','morning','afternoon','sunset','evening'];
   const ROUTE_PRIORITY = ['kuta','seminyak','canggu','ubud','east-bali','sanur','nusa-penida','lembongan','komodo','nusa-dua','uluwatu','jimbaran'];
   const REGION_LABEL = lang === 'id' ? {
@@ -1586,8 +1588,12 @@ const ITIN = (function initItinerary() {
     const offshoreKept = kept.filter(r => OFFSHORE.has(r));
     let mainlandKept = kept.filter(r => !OFFSHORE.has(r));
 
-    // 跳島需搭快艇，建議前一晚住在沙努爾或努沙杜瓦（快艇主要由 Sanur 出發）
-    if (offshoreKept.length > 0 && !mainlandKept.some(r => r === 'sanur' || r === 'nusa-dua')) {
+    // 佩尼達／藍夢島：快艇由沙努爾出發，不論有沒有選其他區，一律加入沙努爾作為出發前一晚的住宿
+    // 其他離島（科摩多）維持原規則：本島已有沙努爾或努沙杜瓦就不另外加
+    const needsSanur = offshoreKept.some(r => SANUR_BOAT.has(r))
+      ? !mainlandKept.includes('sanur')
+      : offshoreKept.length > 0 && !mainlandKept.some(r => r === 'sanur' || r === 'nusa-dua');
+    if (needsSanur) {
       mainlandKept = [...mainlandKept, 'sanur'];
     }
 
@@ -1624,6 +1630,14 @@ const ITIN = (function initItinerary() {
     const base = Math.floor(mainlandDays / n);
     let rem = mainlandDays - base * n;
     const nights = mainland.map(() => { let d = base; if (rem > 0) { d++; rem--; } return d; });
+    // 沙努爾是本島最後一站時，跳島會插在沙努爾的第一晚之後，回程前還要再住一晚沙努爾，
+    // 所以沙努爾至少要 2 晚；不夠時從晚數最多的其他住宿區借一晚
+    const si = mainland.indexOf('sanur');
+    if (offshore.some(r => SANUR_BOAT.has(r)) && si === mainland.length - 1 && nights[si] < 2) {
+      let donor = -1;
+      nights.forEach((d, i) => { if (i !== si && d >= 2 && (donor < 0 || d > nights[donor])) donor = i; });
+      if (donor >= 0) { nights[donor]--; nights[si]++; }
+    }
     return { mainland, offshore, nights };
   }
 
@@ -1707,6 +1721,11 @@ const ITIN = (function initItinerary() {
     let insertPos = 1;
     while (insertPos < mainlandDays.length && mainlandDays[insertPos].region === mainlandDays[0].region) {
       insertPos++;
+    }
+    // 佩尼達／藍夢島：改排在沙努爾第一晚之後，確保跳島前一晚住沙努爾，回程再回沙努爾
+    if (offshoreDays.some(d => SANUR_BOAT.has(d.region))) {
+      const sanurNight = mainlandDays.findIndex(d => (d.checkInRegion || d.region) === 'sanur');
+      if (sanurNight >= 0 && sanurNight < mainlandDays.length - 1) insertPos = sanurNight + 1;
     }
     const reordered = [...mainlandDays.slice(0, insertPos), ...offshoreDays, ...mainlandDays.slice(insertPos)];
     let prev = null;
