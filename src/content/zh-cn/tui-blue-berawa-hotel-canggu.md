@@ -1,9 +1,9 @@
 ---
 slug: tui-blue-berawa-hotel-canggu
-title: 【Canggu酒店推荐】新开业TUI BLUE Berawa Hotel and Villas
+title: TUI BLUE Berawa Hotel and Villas｜坎古 Berawa 酒店介绍
 description: "德国旅游巨头TUI震撼登陆巴厘岛坎古！\U0001F3E8\U0001F30A  2024年12月刚开业的TUI Blue Berawa酒店，将颠覆你的度假想象！"
 pubDate: 2025-01-20T00:00:00.000Z
-updatedDate: 2026-07-20T00:00:00.000Z
+updatedDate: 2026-12-05T00:00:00.000Z
 category:
   - 住宿推薦
 tags:
@@ -21,13 +21,13 @@ agoda_star_rating: 5
 latitude: -8.660595
 longitude: 115.13974
 lang: zh-cn
-_srcHash: fcb237a12b7d93f3c27ed76545890098
+_srcHash: d9b5c293b75f57c89925f245f05ea6ca
 ---
 ### TUI BLUE Berawa Hotel and Villas：巴厘岛坎古的奢华度假体验
 
 ![TUI BLUE Berawa Hotel and Villas：峇里島倉古/長谷的奢華度假體驗](https://images.gobaligo.id/vocus/vocus_976ff3cb5c3a95b10db25df778f18265.jpg)
 
-**先说结论**：TUI BLUE Berawa Hotel and Villas 是德国旅游巨头 TUI 于 **2024 年 12 月**在坎古开业的五星酒店，适合想体验国际连锁品牌服务质量、又想住在坎古潮流区域的旅客。
+**先说结论**：TUI BLUE Berawa Hotel and Villas 是德国旅游巨头 TUI 于 **2024 年 12 月**在坎古开业的五星酒店，适合想体验国际连锁品牌服务品质、又想住在坎古潮流区域的旅客。
 
 ## 为什么选择TUI BLUE Berawa Hotel and Villas？
 
@@ -82,7 +82,7 @@ TUI BLUE Berawa Hotel and Villas位于坎古的贝拉瓦区，距离贝拉瓦海
 
 总的来说，TUI BLUE Berawa Hotel and Villas无论是地理位置、设施还是服务，都让人感到物超所值。
 
-酒店拥有 **119 间客房与套房**及 **14 栋私人泳池别墅**，设施包括健身中心、瑜伽室、共享办公空间及高级餐厅，还与印尼顶级巧克力品牌RR Chocolate合作，为客人提供独特体验。无论是家庭、蜜月旅客，还是寻求奢华与舒适的游客，都能找到满足需求的住宿选择。
+酒店拥有 **119 间客房与套房**及 **14 栋私人泳池别墅**，设施包括健身中心、瑜伽室、共享办公空间及高级餐厅，还与印尼顶级巧克力品牌 RR Chocolate 合作，为客人提供独特体验。无论是家庭、蜜月旅客，还是寻求奢华与舒适的游客，都能找到满足需求的住宿选择。
 
 > ▶TUI BLUE Berawa Hotel and Villas [Agoda优惠价](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=61670353) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-123784342/tui-blue-berawa-hotel-and-villas/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/4eoziH0p)
 

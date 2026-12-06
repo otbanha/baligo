@@ -1,8 +1,8 @@
 ---
-title: 巴厘岛住宿推荐：坎古 20+ 你不能错过的住宿推荐
+title: 坎古住宿推荐 2026｜Canggu 20+ 精选酒店与度假村完整攻略
 slug: canggu-top-hotels-guide
 description: >-
-  巴厘岛住宿推荐：在坎古度过一段惬意的假期时，选择一家令人惊艳的住宿是确保您旅程愉快的关键之一。坎古以其独特的波希米亚氛围和蓬勃发展的咖啡文化而闻名。无论您是想在沙滩上沐浴阳光，还是在充满异国风情的小巷间漫游，坎古都拥有吸引人的魅力。
+  巴厘岛住宿推荐：在Canggu度过一段惬意的假期时，选择一家令人惊艳的住宿是确保您旅程愉快的关键之一。Canggu以其独特的波希米亚氛围和蓬勃发展的咖啡文化而闻名。无论您是想在沙滩上沐浴阳光，还是在充满异国风情的小巷间漫游，Canggu都拥有吸引人的魅力。
 pubDate: 2025-06-02T00:00:00.000Z
 pubHour: null
 category:
@@ -24,29 +24,29 @@ originalUrl: 'https://vocus.cc/article/651b8da8fd89780001974847'
 source: ''
 sourceUrl: ''
 contentUpdatedAt: '2026-10-11T22:31:43+08:00'
-updatedDate: 2026-10-11T00:00:00.000Z
+updatedDate: 2026-12-05T00:00:00.000Z
 update: 2026/05/24
 lang: zh-cn
-_srcHash: 1a975232412290a705ff89339a37e387
+_srcHash: 2ffc2aa8888183436ab243882de82e58
 ---
 
 ![峇里島住宿推薦：Canggu Top 18 你不能錯過的住宿推薦](https://images.gobaligo.id/vocus/vocus_70db4d4278079bda9256ae9b7375328c.jpg)
 
 **先讲结论**：坎古（Canggu）位于巴厘岛西南部，以波希米亚氛围与咖啡文化闻名，本文精选 **20+住宿**涵盖奢华与平价选项，适合喜欢海滨漫步、异国小巷风情，同时想住在潮流生活圈内的旅客依预算挑选。
 
-当您计划前往印尼巴厘岛的坎古度过一段惬意的假期时，选择一家令人惊艳的住宿是确保您旅程愉快的关键之一。坎古位于巴厘岛的西南部，以其壮观的海滨美景、独特的波希米亚氛围和蓬勃发展的咖啡文化而闻名。无论您是想在沙滩上沐浴阳光，还是在充满异国风情的小巷间漫游，坎古都拥有吸引人的魅力。为了帮助您轻松选择理想的住宿，我们特别整理了坎古的前20家住宿推荐，让您在这个迷人的度假胜地中度过难忘的时光。无论您是一位崇尚奢华的旅行者，还是追求舒适和放松的度假者，这份推荐清单都将帮助您找到最适合的住宿选择。
+当您计划前往印尼巴厘岛的Canggu度过一段惬意的假期时，选择一家令人惊艳的住宿是确保您旅程愉快的关键之一。Canggu位于巴厘岛的西南部，以其壮观的海滨美景、独特的波希米亚氛围和蓬勃发展的咖啡文化而闻名。无论您是想在沙滩上沐浴阳光，还是在充满异国风情的小巷间漫游，Canggu都拥有吸引人的魅力。为了帮助您轻松选择理想的住宿，我们特别整理了Canggu的前20家住宿推荐，让您在这个迷人的度假胜地中度过难忘的时光。无论您是一位崇尚奢华的旅行者，还是追求舒适和放松的度假者，这份推荐清单都将帮助您找到最适合的住宿选择。
 
 ### 你一定也想看：
 
 > ▶[Canngu攻略上集](/zh-cn/blog/canggu-surf-food-guide/)
 > ▶[Canggu攻略下集](/zh-cn/blog/canggu-bali-travel-guide/)
 
-### 【别错过这些坎古购票优惠】
+### 【别错过这些Canggu购票优惠】
 
 * Atlas Beach Fest 全亚洲最大的海滩俱乐部[优惠入场券](https://affiliate.klook.com/redirect?aid=116349&aff_adid=758228&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F80472-atlas-beach-club-admission-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dad7b2e5830)
 * Finns Beach Club海滩俱乐部[畅玩通票](https://affiliate.klook.com/redirect?aid=116349&aff_adid=758228&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F14201-finns-beach-club-pass-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D92e834a4de)
 * Cafe del Mar海滩俱乐部[一日通行证](https://affiliate.klook.com/redirect?aid=116349&aff_adid=758228&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F85626-cafe-del-mar-beach-club-day-pass-canggu-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D07c5d6c77c)
-* Old Man沙滩[两小时冲浪教学](https://affiliate.klook.com/redirect?aid=116349&aff_adid=758228&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F32669-surfing-lesson-old-mans-beach-canggu%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dd23f3ea4ef)
+* 老男人沙滩[两小时冲浪教学](https://affiliate.klook.com/redirect?aid=116349&aff_adid=758228&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F32669-surfing-lesson-old-mans-beach-canggu%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dd23f3ea4ef)
 * 坎古[沙滩骑马](https://affiliate.klook.com/redirect?aid=116349&aff_adid=763917&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F77068-horse-riding-combo-experience-bali-trip-premium%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D6afc1c8830)
 * 坎古[烹饪课程文化体验](https://affiliate.klook.com/redirect?aid=116349&aff_adid=758228&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F47581-plataran-canggu-cooking-class-cook-like-local%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D7412a2aad0)
 * 坎古 [Spa & Yoga高级体验](https://affiliate.klook.com/redirect?aid=116349&aff_adid=758228&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F84034-yoga-bodyworks-sundari-zahra-spa-yoga-barn-practice-samadi-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D9a66e55c7a)
@@ -61,7 +61,7 @@ _srcHash: 1a975232412290a705ff89339a37e387
 
 COMO Uma Canggu的位置绝对令人惊叹。酒店坐落紧邻海滩，为游客提供了壮观的海滨美景，欣赏着夕阳美景。
 
-COMO Uma Canggu本身也是一个美不胜收的建筑。酒店设计简约而现代，融合了巴厘岛的当地风格和国际化的设计元素。同时这里以其一流的设施而闻名，让您感受到极致的舒适和放松。
+COMO Uma Canggu本身也是一个美不胜收的建筑物。酒店设计简约而现代，融合了巴厘岛的当地风格和国际化的设计元素。同时这里以其一流的设施而闻名，让您感受到极致的舒适和放松。
 
 [> ▶[Agoda优惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=23070744) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-15772747/como-uma-canggu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/IILBFWDi)
 
@@ -93,7 +93,7 @@ La Reserve 1785 Canggu Beach是一家于2022年开幕的全新度假胜地，坐
 
 ![5.ZIN Canggu Resort & Villas](https://images.gobaligo.id/vocus/vocus_00517035bd0e2005c3cff58ed044eb83.jpg)
 
-坎古地区的四星级精品度假胜地ZIN Canggu Resort & Villas于2018年开业，获得惊人好评。度假村位于Nelayan Beach，距离Echo Beach和Batu Bolong Beach仅几步之遥。度假村内除了一般的旅馆房型，还有私密的泳池别墅可供选择。
+坎古地区的四星级精品度假胜地ZIN Canggu Resort & Villas于2018年开业，好评如潮。度假村位于Nelayan Beach，距离Echo Beach和Batu Bolong Beach仅几步之遥。度假村内除了一般的旅馆房型，还有私密的泳池别墅可供选择。
 
 > ▶[Agoda优惠价](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=34850151) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-23962763/zin-canggu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/v8XYuX6B)
 
@@ -109,7 +109,7 @@ Shore Amora Canggu是坎古区一个极具吸引力的优质住宿选择。坐�
 
 ![7.Theanna Villa and Spa Canggu](https://images.gobaligo.id/vocus/vocus_42aad205d506c218ae03d6ee72e297aa.jpg)
 
-如果您正在寻找一个可以放松身心、享受度假的完美之地，那么Theanna Villa and Spa Canggu绝对值得一试。Theanna Villa and Spa Canggu度假村距海滩仅5分钟步行路程。度假村共有25间别墅，每间别墅都设有私人泳池、阳台和室外淋浴。荣获tripadvisor Travellers' Choice 2023年"**Best of the Best**"殊荣。是享受宁静和放松假期的理想场所。
+如果您正在寻找一个可以放松身心，享受度假的完美之地，那么Theanna Villa and Spa Canggu绝对值得一试。Theanna Villa and Spa Canggu 度假村距海滩仅 5 分钟步行路程。度假村共有 25 间别墅，每间别墅都设有私人泳池、阳台和室外淋浴。荣获 tripadvisor Travellers' Choice 2023年 "**Best of the Best**" 殊荣。是享受宁静和放松假期的理想场所。
 
 > ▶[Agoda优惠价](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1203712) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-7596238/theanna-eco-villa-and-spa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/gaREzIJE)
 
@@ -149,7 +149,7 @@ Holiday Inn Resort Bali Canggu于2024八月正式开幕，成为巴厘岛南岸�
 
 ![12.TUI BLUE Berawa Hotel and Villas](https://images.gobaligo.id/vocus/vocus_d6bfb73b55940f19cd26d940526bbfbd.jpg)
 
-**TUI Blue Berawa 酒店与别墅**于 2024 年 12 月 13 日在巴厘岛坎古开业，成为德国旅游巨头 TUI 集团在巴厘岛的首个旗舰项目。酒店位于热闹的 Berawa 区，周边汇聚了坎古的知名景点。
+**TUI Blue Berawa 酒店与别墅**于 2024 年 12 月 13 日在巴厘岛坎古开幕，成为德国旅游巨头 TUI 集团在巴厘岛的首个旗舰项目。酒店位于热闹的 Berawa 区，周边汇聚了坎古的知名景点。
 
 酒店拥有 **119 间客房与套房**及 **14 栋私人泳池别墅**，设施包括健身中心、瑜伽室、共享办公空间及高级餐厅，还与印尼顶级巧克力品牌 RR Chocolate 合作，为客人提供独特体验。无论是家庭、蜜月旅客，还是寻求奢华与舒适的游客，都能找到满足需求的住宿选择。
 
@@ -159,7 +159,7 @@ Holiday Inn Resort Bali Canggu于2024八月正式开幕，成为巴厘岛南岸�
 
 ![13.Oshom Bali](https://images.gobaligo.id/vocus/vocus_f7670907705e51bad1bd83b39e8f8eb9.jpg)
 
-2024/11月开业的 Oshom Bali 是一间仅有 11 间客房的精品旅馆，坐落于巴厘岛塔巴南的 Nuanu 创意城市内，背倚悬崖，面朝黑沙海滩。旅馆还拥有七座红树林树屋、盐水泳池、精致餐厅，以及即将开放的粉橘色屋顶酒吧。房内设计极简奢华，配备全景落地窗、智能设备及印尼传统手工艺品，并提供每日睡前故事与静心冥想空间，让旅人彻底放松。此外，旅馆创办人 Daisy Angus 策划了绘画工作坊与「床边对谈」等创意活动，激发灵感与创造力。
+2024/11月开幕的 Oshom Bali 是一间仅有 11 间客房的精品旅馆，坐落于巴厘岛塔巴南的 Nuanu 创意城市内，背倚悬崖，面朝黑沙海滩。旅馆还拥有七座红树林树屋、盐水泳池、精致餐厅，以及即将开放的粉橘色屋顶酒吧。房内设计极简奢华，配备全景落地窗、智能设备及印尼传统手工艺品，并提供每日睡前故事与静心冥想空间，让旅人彻底放松。此外，旅馆创办人 Daisy Angus 策划了绘画工作坊与“床边对谈”等创意活动，激发灵感与创造力。
 
 Oshom 周边设施丰富，距离全球最大的木火蒸气疗愈穹顶 Lumeira 温泉疗养馆仅需短程车程，提供芬兰传统桑拿等疗愈体验。旅馆餐厅供应巴厘岛传统与西式美食，步行 1 分钟即可抵达 [Luna Beach Club](/zh-cn/blog/canggu-guide/)，享受泳池、酒吧与海滩派对。Oshom 结合艺术、自然与灵感，是追求独特度假体验的理想选择。
 
@@ -187,13 +187,13 @@ Oshom 周边设施丰富，距离全球最大的木火蒸气疗愈穹顶 Lumeira
 
 ![14.Leafy Lofts Canggu](https://images.gobaligo.id/images/2026-03/1774413142927-633689616.jpg)
 
-位于巴厘岛坎古中心，结合现代设计与热带风情，是追求舒适与宁静旅客的理想住宿选择。
+位于巴厘岛坎古中心，融合现代设计与热带风情，是追求舒适与宁静旅客的理想住宿选择。
 
-这里共有 **10间双层阁楼**，每间均设有宽敞的生活空间，包括私人客厅、设备齐全的厨房，方便长住或短期旅客使用。阁楼围绕着 **热带花园泳池**，让住客随时能享受清凉的水上时光。此外，馆内还提供 **迷你吧/咖啡馆**、共享娱乐室与高速无线网络的共同工作空间，特别适合数字游牧族群。
+这里共有 **10间双层阁楼**，每间均设有宽敞的生活空间，包括私人客厅、设备齐全的厨房，方便长住或短期旅客使用。阁楼环绕着 **热带花园泳池**，让住客随时能享受清凉的水上时光。此外，馆内还提供 **迷你吧/咖啡馆**、共享娱乐室与高速无线网络的共同工作空间，特别适合数字游牧族群。
 
 地理位置便利，距离坎古主要活动区约 **5分钟车程**，既能轻松探索繁华的咖啡馆与精品店，亦能享受安静的住宿环境。附近热门景点包括 **巴图博龙海滩（Batu Bolong Beach）** 和 **贝拉瓦海滩（Berawa Beach）**，皆为冲浪和欣赏日落的绝佳地点。
 
-Leafy Lofts Canggu 提供单卧室&双卧室的选项，其时尚的设计、完善的设施与绝佳的地理位置，都能为旅客提供一个放松且富有隐私的住宿体验，无论是度假或远程工作，都能在这里找到属于自己的热带天堂。
+Leafy Lofts Canggu 提供单卧室和双卧室的选项，其时尚的设计、完善的设施与绝佳的地理位置，都能为旅客提供一个放松且富有隐私的住宿体验，无论是度假或远程工作，都能在这里找到属于自己的热带天堂。
 
 > ▶[Agoda优惠价](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=55807530) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-114288196/leafy-lofts-canggu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/NB4QtcRF)
 
@@ -226,9 +226,9 @@ Belajar Bali Boutique Hotel and Retreat 距离 Batu Bolong 海滩仅 2.8 公里�
 * 户外泳池：客房设有私人露台，可欣赏泳池景观，营造放松的度假氛围。
 * 贴心服务：24 小时前台、行李寄存，并提供 共用厨房，方便旅客使用。
 * 设计风格：每间客房均配备空调、书桌、保险箱及私人卫浴，简约中展现巴厘岛风情。
-* 交通便利：距离坎古海滩同样2.8公里，前往佩蒂滕格特寺约8.4公里，距伍拉·赖国际机场仅17公里。
+* 交通便利：距离 Canggu Beach 同样 2.8 公里，前往 Petitenget Temple 约 8.4 公里，距 伍拉·赖国际机场 仅 17 公里。
 
-Belajar Bali 结合自然与现代化设施，适合追求隐逸假期或深度体验坎古波希米亚风情的旅客。
+Belajar Bali 结合自然与现代化设施，适合追求隐逸假期或深度体验 Canggu 波西米亚风情的旅客。
 
 > ▶[Agoda优惠价](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=49488356) [Booking](https://booking.tpm.li/SvuReSuQ)
 
@@ -294,7 +294,7 @@ MAJA Canggu 这家5星级度假酒店，主打精致设施与悠闲氛围。酒�
 
 IHG旗下Regent品牌选在Batu Bolong海岸开幕，这是Regent进入印尼的第一间，也是目前坎古硬件规格最高的住宿。
 
-直接面对黑沙滩，步行可达Echo Beach跟Batu Bolong Beach。150间海景或花园景套房与Villa，全部King bed标准。入门房就附无限洗衣和全日早餐，柚木浴缸。顶级Penthouse有30坪私人无边泳池。
+直接面对黑沙滩，步行可达Echo Beach跟Batu Bolong Beach。150间海景或花园景套房与Villa，全部King bed标准。入门房就附无限洗衣和全日早餐，柚木浴缸。顶级Penthouse有30坪私人无边际泳池。
 
 餐饮这块特别有料：6个场所，其中两个由米其林星级主厨**Andrew Walsh**主理。**Sazón**主打地中海火烤海鲜分享菜单，**Taru**则是正宗印尼料理，soto ayam、rendang sapi都有。
 
@@ -352,9 +352,9 @@ Agoda 住客评分 9.0、Trip.com 9.2，这种分数对才开业没多久的小�
 
 **La Mewali Resort & Spa Canggu** 是坎古（Canggu）2026 年最新开业的精品度假村，也是近期最受瞩目的新酒店之一。由 Ini Vie Hospitality 打造，以 **Modern Cave Retreat（现代洞穴风）** 为设计概念，结合流线建筑、雕塑感陶土墙面、天然石材与木质元素，营造出宛如现代岩洞般的静谧空间，在一片热带 Villa 中展现截然不同的风格。
 
-度假村最大的亮点，是全新推出的 **洞穴风泳池 Villa**。房内采用大量弧形线条与柔和自然光，搭配私人 Plunge Pool、直通泻湖的 Lagoon Access，以及充满包覆感的空间设计，打造兼具隐私与设计美学的住宿体验，无论情侣、蜜月旅行或喜欢特色旅宿的旅客，都相当值得体验。
+度假村最大的亮点，是全新推出的 **洞穴风泳池 Villa**。房内采用大量弧形线条与柔和自然光，搭配私人 Plunge Pool、直通潟湖的 Lagoon Access，以及充满包覆感的空间设计，打造兼具隐私与设计美学的住宿体验，无论情侣、蜜月旅行或喜欢特色旅宿的旅客，都相当值得体验。
 
-除了极具辨识度的房型，La Mewali 还拥有环绕园区的潟湖泳池、下沉式泳池酒吧、屋顶餐厅、现代印尼料理餐厅，以及结合水疗与声疗概念的 Svaha Spa。对于想入住巴厘岛最新设计旅宿、体验不同于传统度假村氛围的旅客来说，La Mewali 无疑是今年最值得关注的新选择之一。
+除了极具辨识度的房型，La Mewali 还拥有环绕园区的潟湖泳池、沉入式泳池酒吧、屋顶餐厅、现代印尼料理餐厅，以及结合水疗与声疗概念的 Svaha Spa。对于想入住巴厘岛最新设计旅宿、体验不同于传统度假村氛围的旅客来说，La Mewali 无疑是今年最值得关注的新选择之一。
 
 > 订房链接：[Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=87068445) | [Trip](https://hk.trip.com/hotels/bali-hotel-detail-134294957/la-mewali-resort-spa-canggu-by-ini-vie-hospitality/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) | [Booking](https://booking.tpm.li/FO15wODW)
 
@@ -384,7 +384,7 @@ Agoda 住客评分 9.0、Trip.com 9.2，这种分数对才开业没多久的小�
 
 **位置**｜酒店距Berawa Beach仅3分钟步行距离，位于Berawa-Canggu心脏位置。周边咖啡厅、餐厅、冲浪点聚集，步行即达Finns酒吧。距机场约30分钟，交通极为便利。
 
-**设施**｜屋顶泳池和水疗设施是度假亮点，一楼泳池边设台球桌、国际象棋等娱乐设施。另有健身中心、儿童游乐场、免费洗衣机、24小时房间服务。入住享迎宾饮料与小点，宠物友善设屋顶宠物游乐场。早餐加购值得，有现做蛋料理、汤面、松饼与现烤肉丸。
+**设施**｜屋顶泳池和水疗设施是度假亮点，一楼泳池边设台球桌、国际象棋等娱乐设施。另有健身中心、儿童游乐场、免费洗衣机、24小时房间服务。入住享迎宾饮料与小点，宠物友好设屋顶宠物游乐场。早餐加购值得，有现做蛋料理、汤面、松饼与现烤肉丸。
 
 **客房**｜Studio Executive（31m²）至总统套房（223m²）多种选择。所有客房配备迷你厨房、微波炉、冰箱、平面电视及私人浴室。连通房宽敞，配大阳台可远眺海景，附餐桌与流理台，最适合带小孩家庭。
 
@@ -411,9 +411,9 @@ Agoda 住客评分 9.0、Trip.com 9.2，这种分数对才开业没多久的小�
 * Old Man沙滩[两小时冲浪教学](https://affiliate.klook.com/redirect?aid=116349&aff_adid=758228&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F32669-surfing-lesson-old-mans-beach-canggu%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dd23f3ea4ef)
 * 坎古[沙滩骑马](https://affiliate.klook.com/redirect?aid=116349&aff_adid=763917&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F77068-horse-riding-combo-experience-bali-trip-premium%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D6afc1c8830)
 * 坎古[烹饪课程文化体验](https://affiliate.klook.com/redirect?aid=116349&aff_adid=758228&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F47581-plataran-canggu-cooking-class-cook-like-local%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D7412a2aad0)
-* 坎古 [Spa & Yoga高级体验](https://affiliate.klook.com/redirect?aid=116349&aff_adid=758228&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F84034-yoga-bodyworks-sundari-zahra-spa-yoga-barn-practice-samadi-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D9a66e55c7a)
+* 坎古 [Spa & 瑜伽高级体验](https://affiliate.klook.com/redirect?aid=116349&aff_adid=758228&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F84034-yoga-bodyworks-sundari-zahra-spa-yoga-barn-practice-samadi-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D9a66e55c7a)
 * 坎古 [按摩SPA不踩雷推荐](/zh-cn/blog/spa/)
-* 坎古 [到府按摩服务](https://affiliate.klook.com/redirect?aid=116349&aff_adid=758228&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F62599-home-service-spa-bali-body-spa-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D78adf0995c)
+* 坎古 [上门按摩服务](https://affiliate.klook.com/redirect?aid=116349&aff_adid=758228&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F62599-home-service-spa-bali-body-spa-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D78adf0995c)
 * 坎古 [美食优惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=931889&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fdestination%2Fp50218418-canggu%2F2-food-and-dining%2F)
 
 {{block:canggu}}

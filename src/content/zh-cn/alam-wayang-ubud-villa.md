@@ -1,9 +1,9 @@
 ---
 slug: alam-wayang-ubud-villa
-title: 【乌布villa推荐】Alam Wayang Ubud
+title: Alam Wayang Ubud｜乌布 Villa 住宿介绍
 description: "当繁华的乌布市区遇上宁静，一处结合巴厘岛传统建筑与现代奢华设计的度假天堂——Alam Wayang Ubud，为您带来与众不同的假期体验！\U0001F334"
 pubDate: 2025-01-19T00:00:00.000Z
-updatedDate: 2026-07-20T00:00:00.000Z
+updatedDate: 2026-12-05T00:00:00.000Z
 category:
   - 住宿推薦
 tags:
@@ -21,9 +21,9 @@ agoda_star_rating: 5
 latitude: -8.503674507141113
 longitude: 115.24826049804688
 lang: zh-cn
-_srcHash: b2b32579770c62d3d19330df71bc317f
+_srcHash: 74a0ec27ff85395c70e971dfed9d3138
 ---
-**先说结论**：Alam Wayang Ubud 适合**想住乌布私人泳池 Villa、又不想离市区太远**的旅客——藏在乌布「老外村」Kampoeng Bule 的安静巷弄，距布兰科博物馆 800 米、车程 10 分钟到乌布皇宫与市集。全馆 13 间房，有 1-3 卧室的私人泳池别墅可选，蜜月、家庭、朋友团体都放得下，巴厘岛传统建筑混现代设计。
+**先说结论**：Alam Wayang Ubud 适合**想住乌布私人泳池 Villa、又不想离市区太远**的旅客——藏在乌布「老外村」Kampoeng Bule 的安静巷弄，距布兰科博物馆 800 米、车程 10 分钟到乌布皇宫与集市。全馆 13 间房，有 1-3 卧室的私人泳池别墅可选，蜜月、家庭、朋友团体都放得下，巴厘岛传统建筑混现代设计。
 
 ### 乌布隐世天堂：Alam Wayang Ubud
 
@@ -41,7 +41,7 @@ _srcHash: b2b32579770c62d3d19330df71bc317f
 
 📍 距离布兰科博物馆仅 800 米 🏛
 
-📍 10 分钟车程即可抵达[乌布皇宫](/zh-cn/blog/ubud-royal-palace-tour-guide/)与市集 👑
+📍 10 分钟车程即可抵达[乌布皇宫](/zh-cn/blog/ubud-royal-palace-tour-guide/)与集市 👑
 
 📍 步行可探索[天空步道](/zh-cn/blog/ubud-campuhan-ridge-walk/)与周边精品店 🧘‍♀️
 
@@ -81,7 +81,7 @@ Alam Wayang Ubud 为旅人提供了全面而精致的设施，让每位访客都
 
 🚗 协助安排文化导览、瑜伽课程及交通接送
 
-### **特色体验：感受乌布的灵魂**
+### **特色体验：感受乌布的靈魂**
 
 ✨ **传统与现代的融合**：在历史故事与设计艺术中找到灵感
 

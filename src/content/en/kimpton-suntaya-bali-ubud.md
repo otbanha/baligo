@@ -1,11 +1,13 @@
 ---
-title: 'Kimpton Suntaya Bali Ubud Review: The Newest Kimpton Hotel in Ubud, Bali'
+title: 'Kimpton Suntaya Bali Ubud Review | The Newest Kimpton Hotel in Ubud, Bali'
 slug: kimpton-suntaya-bali-ubud
 description: >-
   Indonesia's first Kimpton opens in Ubud! Kimpton Suntaya Bali Ubud is located
   on Jalan Bisma, with suites and villas featuring private pools. Here's a
-  rundown of the location, facilities, rooms, and first guest impressions.
+  rundown of the location, facilities, rooms, and first-guest impressions.
 pubDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-05T00:00:00.000Z
+contentUpdatedAt: '2026-12-05T10:42:58+08:00'
 pubHour: 20
 category:
   - 住宿推薦
@@ -18,6 +20,7 @@ tags:
   - 峇里島新飯店
   - 烏布私人泳池套房
   - IHG 峇里島
+  - Kimpton review
 heroImage: 'https://images.gobaligo.id/images/2026-12/1796387877522-_.jpg'
 imageAlt: ''
 author: 小傑爸
@@ -25,7 +28,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: 95bca197d165af5129a16fc5ded5b701
+_srcHash: 67e26d7ea8f390768a6011ea7e5152d5
 ---
 
 # A New Highlight in Central Ubud - Kimpton Suntaya Bali Ubud
@@ -34,11 +37,11 @@ One of Ubud's most anticipated new hotels has opened its doors! Kimpton Suntaya 
 
 ## Brand | About Kimpton
 
-Kimpton was founded in 1981 by Bill Kimpton in San Francisco, USA, pioneering the boutique hotel movement in America. Its very first hotel introduced complimentary wine hour, treating guests to a drink.
+Kimpton was founded in 1981 by Bill Kimpton in San Francisco, USA, pioneering the boutique hotel scene in America. Its first hotel introduced a complimentary wine hour, treating guests to a drink.
 
-The brand's inspiration came from the founder's travels in Europe: small inns that treat every guest like family, with a warm, unpretentious atmosphere. Since 2015, Kimpton has been part of the IHG family, expanding globally.
+The brand's inspiration came from the founder's travels in Europe: small inns that welcomed every guest like family, with a warm, unpretentious vibe. Since 2015, Kimpton has been part of the IHG family, expanding globally.
 
-This time in Ubud, the Kimpton Social, Kimpton Kickstart, and pet-friendly policy are all continuations of the brand's signature style.
+This time in Ubud, the Kimpton Social, Kimpton Kickstart, and pet-friendly policy are all extensions of the brand's signature style.
 
 ![raw-image](https://images.gobaligo.id/images/2026-12/1796388775996-0220j12000tm3onada894_w_1280_853_r5.webp)
 
@@ -64,9 +67,9 @@ This time in Ubud, the Kimpton Social, Kimpton Kickstart, and pet-friendly polic
 
 The address is Jalan Bisma No.31, built along the Wos River valley, with the property cascading down the hillside toward the river.
 
-It's within walking distance to [Ubud Palace](https://gobaligo.id/en/blog/ubud-royal-palace-tour-guide/), [Ubud Art Market](https://gobaligo.id/en/blog/ubud-art-markets-guide/), and [Campuhan Ridge Walk](https://gobaligo.id/en/blog/ubud-campuhan-ridge-walk/). Booking sites indicate it's about 0.5 km from Ubud Palace, a 6-minute walk.
+Within walking distance to [Ubud Palace](https://gobaligo.id/en/blog/ubud-royal-palace-tour-guide/), [Ubud Art Market](https://gobaligo.id/en/blog/ubud-art-markets-guide/), and [Campuhan Ridge Walk](https://gobaligo.id/en/blog/ubud-campuhan-ridge-walk/). Booking sites indicate it's about 0.5 km to Ubud Palace, a 6-minute walk.
 
-In the morning, take a stroll along the ridge walk, come back for breakfast, then wander through the market in the afternoon—your itinerary can be quite relaxed. For more nearby activities, check out [20 Ubud Attractions](https://gobaligo.id/en/blog/ubud-top-20-attractions-guide/).
+Head out for a morning ridge walk, return for breakfast, then explore the market in the afternoon—it's easy to keep the itinerary relaxed. For more nearby activities, check out [20 Ubud Attractions Guide](https://gobaligo.id/en/blog/ubud-top-20-attractions-guide/).
 
 ## Facilities |
 
@@ -86,16 +89,16 @@ In the morning, take a stroll along the ridge walk, come back for breakfast, the
 
 ![raw-image](https://images.gobaligo.id/images/2026-12/1796388691093-0223x12000u317poi75ec_w_1280_853_r5.webp)
 
-- **Imamura Ubud**: An omakase with only 9 seats, helmed by Michelin-starred chef Hirofumi Imamura, using Japanese techniques to prepare Balinese ingredients.
-- **Shaku by Imamura**: A relaxed izakaya with a speakeasy vibe.
-- **Cascara**: Modern Indonesian cuisine.
-- **Samana**: International dishes and non-alcoholic beverages.
-- **Pelago Day Club**: Perched above the Wos River, where you can play in the water while eating and drinking.
+- **Imamura Ubud**: An omakase with just 9 seats, helmed by Michelin-starred chef Hirofumi Imamura, using Japanese techniques to prepare Balinese ingredients
+- **Shaku by Imamura**: A relaxed izakaya with a speakeasy vibe
+- **Cascara**: Modern Indonesian cuisine
+- **Samana**: International dishes and non-alcoholic beverages
+- **Pelago Day Club**: Perched above the Wos River, where you can play in the water while eating and drinking
 
 **Relaxation & Activities:**
 
 - **Sakshi Spa**: Balinese-style treatments with sauna and steam room
-- **Movement Lab**: A two-floor gym for strength and mobility training, plus contrast therapy and recovery equipment; early guests also raved about it
+- **Movement Lab**: A two-story gym for strength and mobility training, plus contrast therapy and recovery equipment; early guests also raved about it
 
 ![raw-image](https://images.gobaligo.id/images/2026-12/1796394669998-gym.jpg)
 
@@ -106,13 +109,13 @@ In the morning, take a stroll along the ridge walk, come back for breakfast, the
 - **Forgot It? We've Got It**: Forgot your daily essentials? The hotel has you covered
 - Pet-friendly
 
-For breakfast, the IHG [website](https://www.ihg.com/kimptonhotels/hotels/us/en/bali/dpsud/hoteldetail) lists complimentary breakfast and free kids' meals, served from 6:30–10:30 AM. Early guests shared that breakfast is a mix of à la carte and a small buffet. When booking, double-check if your rate includes it.
+For breakfast, the IHG [official site](https://www.ihg.com/kimptonhotels/hotels/us/en/bali/dpsud/hoteldetail) lists complimentary breakfast and free kids' meals, served from 6:30–10:30 AM. Early guests shared that breakfast is a la carte with a small buffet. Be sure to confirm whether your rate includes it when booking.
 
-Also, the hotel only accepts cashless payments, so remember to bring a credit card.
+Also, the official site notes the hotel only accepts cashless payments, so remember to bring a credit card.
 
 ## Rooms |
 
-- **Essential Room**: Entry-level room type, starting at nearly 50 square meters, with floor-to-ceiling windows overlooking the jungle.
+- **Essential Room**: Entry-level room, starting at nearly 50 square meters, with floor-to-ceiling windows overlooking the jungle.
 - **One-Bedroom Suite**: Comes with a private pool.
 - **One-Bedroom/Two-Bedroom Villa**: Features a private pool, larger living space, ideal for families or groups.
 
@@ -124,27 +127,22 @@ https://www.instagram.com/reel/Dfl0_q6iRSh/?utm_source=ig_web_copy_link&dmpr=MzR
 
 ## Review |
 
-The hotel has just opened, and at the time of checking, there were no guest reviews on Tripadvisor yet, so there is no reliable overall rating available.
+The hotel just opened, and at the time of checking, there were no guest reviews on Tripadvisor, so there's no reliable overall rating yet.
 
-One early guest shared their experience from the soft opening:
-
-- Booked two nights with 90,000 points, then used a suite upgrade certificate to get a suite with a private pool.
-- The two-story gym is excellent
-- Breakfast quality is outstanding
-- Overall satisfied and would return
-
-Note: Some areas were still under construction during this guest's stay, though most facilities and dining outlets were already open. (Source: online guest review, single entry, for reference only)
+I've been keeping an eye on this Kimpton, and recently saw some early guest feedback. Here's a summary of the highlights! They were upgraded to a suite with a private pool. During the soft opening, some areas were still under construction, but most facilities and dining options were already open. What intrigued me most was the two-story gym and the breakfast, which is a mix of à la carte and a small buffet. The reviews were positive, and they said they'd stay again. If I get a chance to experience it myself, I'll share more!
 
 {{block:ubud}}
 
-Best for: travelers who want to stay in central Ubud and walk to attractions; IHG members and points enthusiasts; couples or families seeking a private pool; those traveling with pets.
+Best for: Those who want to stay in central Ubud and explore attractions on foot; IHG members and points enthusiasts; couples or families looking for a private pool; travelers with pets.
 
-Might want to wait: If you're sensitive to construction noise or prefer booking after reading many reviews, consider reserving later and confirming the construction progress with the hotel before your trip.
+You may want to wait: If you're sensitive to construction noise or prefer to book after reading plenty of reviews, it's best to hold off and confirm the project's progress with the hotel before your trip.
 
-To compare other options, check out [Ubud Resort Guide](https://gobaligo.id/en/blog/ubud-resorts-guide/) and [Ubud Pool Villa Guide](https://gobaligo.id/en/blog/ubud-villa-pool-guide/).
+To compare other options, check out the [Ubud Resort Guide](https://gobaligo.id/en/blog/ubud-resorts-guide/) and [Ubud Pool Villa Recommendations](https://gobaligo.id/en/blog/ubud-villa-pool-guide/).
 
 **Basic Info**
 
 - Name: Kimpton Suntaya Bali Ubud
 - Address: Jalan Bisma No.31, Ubud, Bali 80571
 - Phone: +62-361-2010888
+
+> Check Kimpton Suntaya Bali Ubud availability & rates on [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=85345884) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-132010101/kimpton-suntaya-bali-ubud-by-ihg/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D21831945) [Booking](https://booking.tpk.lv/HKOK1y3d)
