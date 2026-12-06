@@ -1,13 +1,13 @@
 ---
 slug: oshom-bali-nuanu-creative-city
-title: '【Rekomendasi Penginapan Canggu】Butik Hotel di Nuanu Creative City: Oshom Bali'
+title: 'Oshom Bali｜Boutique Hotel di Canggu, Nuanu Creative City'
 description: >-
-  Oshom Bali adalah butik hotel yang baru buka November 2024, terletak di dalam
-  Nuanu Creative City di Tabanan, Bali. 'Kota Kreatif' ini nggak jauh dari
+  Oshom Bali adalah hotel butik yang baru buka November 2024, terletak di dalam
+  Nuanu Creative City di Tabanan, Bali. 'Kota kreatif' ini nggak jauh dari
   Seminyak dan Canggu yang terkenal, menggabungkan seni, budaya, dan konsep
   keberlanjutan, bikin pengalaman liburan yang unik banget.
 pubDate: 2025-02-02T00:00:00.000Z
-updatedDate: 2026-07-20T00:00:00.000Z
+updatedDate: 2026-12-05T00:00:00.000Z
 category:
   - 住宿推薦
 tags:
@@ -40,22 +40,22 @@ agoda_star_rating: 5
 latitude: -8.630688
 longitude: 115.095566
 lang: id
-_srcHash: aa08500cc893433542f71a9c6593d11e
+_srcHash: 78c7cc36b3ca240d49faeb45057ae913
 ---
 
-Oshom Bali adalah butik hotel yang baru buka November 2024, terletak di dalam Nuanu Creative City di Tabanan, Bali. 'Kota Kreatif' ini nggak jauh dari Seminyak dan Canggu yang terkenal, menggabungkan seni, budaya, dan konsep keberlanjutan, bikin pengalaman liburan yang unik banget.
+Oshom Bali adalah hotel butik yang baru buka November 2024, terletak di dalam Nuanu Creative City di Tabanan, Bali. 'Kota kreatif' ini nggak jauh dari Seminyak dan Canggu yang terkenal, menggabungkan seni, budaya, dan konsep keberlanjutan, bikin pengalaman liburan yang unik banget.
 
 ![【Canggu住宿推薦】Nuanu Creative City 的精品旅館：Oshom Bali](https://images.gobaligo.id/vocus/vocus_6d35a594e48ed55c23325be3bfd2b672.jpg)
 
 ![【Canggu住宿推薦】Nuanu Creative City 的精品旅館：Oshom Bali](https://images.gobaligo.id/vocus/vocus_d37530d8b4a80bca04bb6e451368fab4.jpg)
 
-Hotel ini bersandar di tebing, menghadap ke pantai pasir hitam, cuma punya 11 kamar; plus ada tujuh treehouse yang dibangun di atas hutan bakau, satu kolam renang air asin, dan restoran yang kece. Sebentar lagi bakal ada rooftop bar warna pink-oranye, plus ruang baca dan yoga room, buat kamu yang pengen lebih tenang.
+Hotel ini bersandar di tebing, menghadap ke pantai pasir hitam, cuma punya 11 kamar; plus tujuh treehouse yang dibangun di atas hutan bakau, kolam renang air asin, dan restoran yang kece. Dalam waktu dekat juga bakal ada rooftop bar warna pink-oranye, ruang baca, dan ruang yoga buat tamu yang pengen lebih tenang.
 
-Selain itu, pendiri hotel Daisy Angus udah nyiapin serangkaian aktivitas kreatif, kayak workshop melukis di halaman, dan 'Bed Talks' spesial yang mirip TED Talks, tujuannya buat memicu inspirasi dan kreativitas para tamu.
+Selain itu, pendiri hotel, Daisy Angus, udah siapin serangkaian aktivitas kreatif, kayak workshop melukis di halaman, dan 'Bed Talks' yang spesial—mirip TED Talks—buat memicu inspirasi dan kreativitas para tamu.
 
 ## 🛏️ Tipe Kamar Unik Oshom
 
-Pas masuk kamar, yang pertama keliatan adalah pintu ukiran tradisional Indonesia, interiornya luas banget, bahkan tiga kali lipat dari beberapa apartemen.
+Pas masuk kamar, yang pertama keliatan adalah pintu ukiran tradisional Indonesia, interiornya luas banget, bahkan tiga kali lebih besar dari beberapa apartemen.
 
 ![Oshom 的獨特房型](https://images.gobaligo.id/vocus/vocus_cc8584ee4552bacdcec960a23e800b28.jpg)
 
@@ -65,32 +65,32 @@ Pas masuk kamar, yang pertama keliatan adalah pintu ukiran tradisional Indonesia
 
 ![Oshom 的獨特房型](https://images.gobaligo.id/vocus/vocus_106b219a3239c0f3aecc0c6ffc473408.jpg)
 
-Desain kamar minimalis tapi mewah, dilengkapi:
+Kamar punya desain minimalis tapi mewah, dilengkapi:
 
-- Tempat tidur King-size
-- Kamar mandi lengkap: bathtub gede, wastafel ganda, shower dan toilet terpisah
-- Jendela panorama full: langsung bisa lihat pemandangan ombak yang keren
-- Smart device: kontrol lampu dan tirai pakai iPad, bikin nginep makin praktis
+- Tempat tidur king-size
+- Kamar mandi lengkap: bathtub besar, dua wastafel, shower terpisah, dan toilet
+- Jendela panorama full kaca: bisa langsung lihat pemandangan ombak yang spektakuler
+- Peralatan pintar: lampu dan gorden bisa diatur pakai iPad, bikin nginep makin nyaman
 
 ![Oshom 的獨特房型](https://images.gobaligo.id/vocus/vocus_7f77840f495ab79c2c821d21250679bf.jpg)
 
-## ✨ Sorotan Desain Hotel:
+## ✨ Keunggulan Desain Hotel:
 
-- Lemari dengan Glitter Ball, bikin suasana romantis dan dreamy banget
-- Dinding kamar pakai dekorasi pasir hitam dari pantai vulkanik di depan hotel
-- Semua furnitur dan dekorasi pilih dari kerajinan tangan lokal Indonesia, konsep sustainable banget
+- Ada lampu bola glitter di dalam lemari, bikin suasana romantis dan dreamy banget
+- Dinding kamar dihias pakai pasir hitam dari pantai vulkanik di depan hotel
+- Semua furnitur dan dekorasi pilihannya dari kerajinan tangan lokal Indonesia, konsep sustainable banget
 
-Hotel ini punya tradisi unik: cerita pengantar tidur setiap malam. Mereka ninggalin cerita pendek pilihan di samping tempat tidur, biar kamu bisa tidur dengan cara paling santai.
+Hotel ini juga punya tradisi unik: cerita pengantar tidur setiap malam. Mereka ninggalin cerita pendek pilihan di samping tempat tidur, biar tamu bisa tidur dengan nyaman.
 
-Oh iya, hotel ini gak ada TV di kamar, tapi bisa diminta kalau perlu. Pendiri hotel, Daisy, pengen tamu benar-benar tenggelam dalam suasana dan memicu kreativitas dalam diri.
+Selain itu, di hotel nggak ada TV — tapi bisa diminta kalau perlu. Pendiri hotel, Daisy, pengen tamu benar-benar bisa tenggelam dalam suasana sekitar, biar kreativitas makin terpacu.
 
-Di kamar juga ada area meditasi yang tenang, lengkap dengan Sound Drum, plus meja kursi dan buku sketsa — cocok buat kamu yang suka seni dan butuh inspirasi.
+Di dalam kamar juga ada ruang meditasi yang tenang, lengkap dengan sound drum, plus meja kursi dan buku sketsa — cocok banget buat traveler yang suka seni dan butuh inspirasi.
 
-## 🍽️ Kuliner & Nightlife
+## 🍽️ Pengalaman Kuliner & Nightlife
 
 ### Restoran
 
-Oshom Bali nyajiin makanan tradisional Bali dan Western. Kamu bisa nikmatin sambil duduk di restoran dekat kolam renang.
+Oshom Bali menyajikan makanan tradisional Bali dan hidangan ala Barat. Kamu bisa menikmati makanan sambil bersantai di restoran tepi kolam renang.
 
 ![餐廳](https://images.gobaligo.id/vocus/vocus_b9eec4d74cfd62c8c277b148014d3ff5.jpg)
 
@@ -98,15 +98,15 @@ Oshom Bali nyajiin makanan tradisional Bali dan Western. Kamu bisa nikmatin samb
 
 ![Luna Beach Club](https://images.gobaligo.id/vocus/vocus_fca1b66cdf18d17de893b0bc2b70aa18.jpg)
 
-Kalau mau nightlife yang lebih seru, tinggal jalan 1 menit aja ke Luna Beach Club. Di sini ada banyak kolam renang, bar, dan area pesta pantai. Malam hari ada pertunjukan lampu yang spektakuler.
+Kalau mau ngerasain kehidupan malam yang lebih seru, tinggal jalan kaki 1 menit aja udah sampai Luna Beach Club. Tempat ini punya beberapa kolam renang, bar, dan area pesta pantai. Malam harinya, ada pertunjukan lampu yang spektakuler banget.
 
-Di sini kamu bisa makan di restoran bambu 369, nikmatin makanan berkualitas tinggi. Suasananya santai dan asyik — meskipun bukan pecinta party, kamu tetap bisa nemuin momen relaksasi sendiri.
+Di sini, kamu bisa makan di restoran bambu 369 dan menikmati hidangan berkualitas tinggi. Suasananya santai dan menyenangkan, jadi meskipun kamu bukan penggemar pesta, tetap bisa nemuin momen relaksasi yang pas.
 
-## 🏝️ Penutup: Oshom Bali, Perpaduan Sempurna Antara Inspirasi dan Relaksasi
+## 🏝️ Penutup: Oshom Bali, Perpaduan Sempurna antara Inspirasi dan Relaksasi
 
-Oshom Bali bukan sekadar hotel — ini adalah ruang yang memicu kreativitas dan ketenangan. Dari suara terapi pantai pasir hitam, hingga pengalaman menginap impian dengan bola lampu berkilau dan treehouse, semuanya di sini bikin traveler bisa relaks total, jauh dari hiruk-pikuk, dan menemukan kedamaian serta inspirasi batin.
+Oshom Bali bukan cuma sekadar hotel, tapi juga ruang yang memicu kreativitas dan ketenangan. Mulai dari suara terapi pantai pasir hitam, lampu bola berkilau, sampai pengalaman menginap di tree house yang mimpi banget — semuanya bikin traveler bisa benar-benar lepas dari hiruk-pikuk dan nemuin kedamaian serta inspirasi batin.
 
-Kalau kamu lagi merencanakan liburan unik yang memadukan seni, alam, dan inspirasi, Oshom Bali wajib banget masuk daftar!
+Kalau kamu lagi merencanakan liburan unik yang menggabungkan seni, alam, dan inspirasi, Oshom Bali wajib banget masuk daftar!
 
 > ▶[**Link Booking Oshom Bali**](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=64716205) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-117153593/oshom-bali-at-nuanu-creative-city/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/zXbwVorS)
 
@@ -114,19 +114,19 @@ Kalau kamu lagi merencanakan liburan unik yang memadukan seni, alam, dan inspira
 
 ![旅客評論](https://images.gobaligo.id/vocus/vocus_5632ec2b0d5dcd05655cb651afef477b.jpg)
 
-Oshom Bali benar-benar beda dari resort lain yang pernah saya coba. Perpaduan resort dengan alam sekitarnya bikin takjub — kamu bakal merasa benar-benar tenggelam dalam suasana tenang, sambil tetap menikmati fasilitas mewah kelas atas.
+Oshom Bali benar-benar beda dari resort lain yang pernah aku coba. Perpaduan resort dengan alam sekitarnya bikin takjub banget, kamu bakal merasa benar-benar tenggelam dalam ketenangan, tapi tetap bisa menikmati fasilitas mewah kelas atas.
 
-Yang bikin Oshom standout adalah pelayanannya yang luar biasa. Stafnya super perhatian — mereka hafal preferensi kamu sejak hari pertama, bikin setiap momen terasa personal dan spesial. Kelas yoga sunrise di dek benar-benar terapi jiwa, jadi awal hari yang sempurna.
+Yang bikin Oshom standout adalah pelayanannya yang luar biasa. Stafnya super perhatian, mereka hafal preferensi kamu dari hari pertama, bikin setiap momen terasa personal dan spesial. Kelas yoga sunrise di deck itu kayak pembersihan jiwa, jadi awal hari yang sempurna banget.
 
-Setiap detail di Oshom, dari desain sampai aktivitasnya, penuh pemikiran dan kreativitas. Worth it banget, tempat ini wajib dikunjungi siapa pun yang cari pengalaman perjalanan unik dan menyegarkan!
+Setiap detail di Oshom, dari desain sampai aktivitasnya, penuh pemikiran dan kreativitas. Worth it banget, wajib dikunjungi buat siapa pun yang cari pengalaman unik dan menyegarkan!
 
 ![旅客評論](https://images.gobaligo.id/vocus/vocus_df995ffa39a727de8bbf1a4a9ab14d23.jpg)
 
-Oshom Bali adalah tempat yang sangat indah dan estetik — kami menghabiskan waktu yang luar biasa di sini. Sarapannya enak banget, variasi menunya mengesankan. Stafnya super ramah dan helpful, selalu sigap memenuhi kebutuhan kami.
+Oshom Bali tempat yang cantik banget dan penuh estetika, kami habiskan waktu yang indah di sini. Sarapannya enak banget, variatif, dan mengesankan. Stafnya super ramah dan helpful, selalu siap memenuhi kebutuhan kami.
 
-Yang paling bikin kami terharu, pemilik hotel noticing kalau saya baru saja berulang tahun beberapa hari lalu. Pas sarapan, staf sengaja ngasih ucapan selamat — kejutan yang bikin hati hangat dan terasa banget perhatiannya.
+Yang paling bikin terharu, host hotel noticing kalau aku baru ultah beberapa hari lalu, jadi pas sarapan, staf khusus ngucapin selamat. Kejutan itu bikin rasanya hangat dan贴心 banget.
 
-Desain kamarnya hangat dan cantik banget, dari tempat tidur aja udah bisa denger suara ombak — pengalaman ini bener-bener keren sih. Secara keseluruhan, Oshom kasih pengalaman menginap yang unik dan nggak terlupakan, kami sangat rekomendasiin tempat ini!
+Desain kamarnya cozy dan cantik, tidur di kasur bisa denger suara ombak, pengalaman ini keren banget. Secara keseluruhan, Oshom kasih pengalaman menginap yang unik dan tak terlupakan, kami rekomendasi banget!
 
 {{block:canggu}}
 {{block:住宿}}

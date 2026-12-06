@@ -1,11 +1,11 @@
 ---
 slug: oshom-bali-nuanu-creative-city
-title: 【坎古住宿推荐】Nuanu Creative City 的精品旅馆：Oshom Bali
+title: Oshom Bali｜坎古 Nuanu Creative City 的精品旅馆
 description: >-
   Oshom Bali 是一间2024年11月开幕的精品旅馆，位于巴厘岛塔巴南（Tabanan）的 Nuanu 创意城市（Nuanu Creative
   City）内。这座「创意城市」距离著名的水明漾（Seminyak）和坎古（Canggu）不远，融合艺术、文化与可持续发展概念，致力于打造独一无二的度假
 pubDate: 2025-02-02T00:00:00.000Z
-updatedDate: 2026-07-20T00:00:00.000Z
+updatedDate: 2026-12-05T00:00:00.000Z
 category:
   - 住宿推薦
 tags:
@@ -38,7 +38,7 @@ agoda_star_rating: 5
 latitude: -8.630688
 longitude: 115.095566
 lang: zh-cn
-_srcHash: aa08500cc893433542f71a9c6593d11e
+_srcHash: 78c7cc36b3ca240d49faeb45057ae913
 ---
 
 Oshom Bali 是一间2024年11月开幕的精品旅馆，位于巴厘岛塔巴南（Tabanan）的 Nuanu 创意城市（Nuanu Creative City）内。这座「创意城市」距离著名的水明漾（Seminyak）和坎古（Canggu）不远，融合艺术、文化与可持续发展概念，致力于打造独一无二的度假体验。
@@ -80,7 +80,7 @@ Oshom Bali 是一间2024年11月开幕的精品旅馆，位于巴厘岛塔巴南
 
 旅馆特别提供每日睡前故事，每晚在床边留下精心挑选的短篇故事，让旅人以最惬意的方式进入梦乡。
 
-此外，旅馆内没有电视，但可依需求提供。创始人 Daisy 希望旅人能真正沉浸在环境之中，激发内在创造力。
+此外，旅馆内没有电视，但可依需求提供。创办人 Daisy 希望旅人能真正沉浸在环境之中，激发内在创造力。
 
 房内还设有静心冥想空间，备有声音鼓（Sound Drum），以及一张桌椅和素描本，为喜爱艺术创作的旅人提供灵感场域。
 

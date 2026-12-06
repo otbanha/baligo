@@ -5,6 +5,8 @@ description: >-
   印尼首间 Kimpton 在乌布开幕！Kimpton Suntaya Bali Ubud 位于 Jalan Bisma，套房与 Villa
   附私人泳池，整理位置、设施、客房与首批住客心得。
 pubDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-05T00:00:00.000Z
+contentUpdatedAt: '2026-12-05T10:42:58+08:00'
 pubHour: 20
 category:
   - 住宿推薦
@@ -17,6 +19,7 @@ tags:
   - 峇里島新飯店
   - 烏布私人泳池套房
   - IHG 峇里島
+  - Kimpton review
 heroImage: 'https://images.gobaligo.id/images/2026-12/1796387877522-_.jpg'
 imageAlt: ''
 author: 小傑爸
@@ -24,7 +27,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: 95bca197d165af5129a16fc5ded5b701
+_srcHash: 67e26d7ea8f390768a6011ea7e5152d5
 ---
 
 # 乌布市中心新亮点 - Kimpton Suntaya Bali Ubud
@@ -63,9 +66,9 @@ Kimpton 1981 年由 Bill Kimpton 在美国旧金山创立，是美国精品旅�
 
 地址在 Jalan Bisma No.31，沿着 Wos River 河谷而建，园区顺着山坡一路往河边下降。
 
-走路就能到 [乌布皇宫](https://gobaligo.id/zh-cn/blog/ubud-royal-palace-tour-guide/)、[乌布艺术市场](https://gobaligo.id/zh-cn/blog/ubud-art-markets-guide/) 和 [坎普罕山脊步道](https://gobaligo.id/zh-cn/blog/ubud-campuhan-ridge-walk/)。订房网站显示到乌布皇宫约 0.5 公里、步行 6 分钟。
+走路就能到 [Ubud Palace](https://gobaligo.id/zh-cn/blog/ubud-royal-palace-tour-guide/)、[Ubud Art Market](https://gobaligo.id/zh-cn/blog/ubud-art-markets-guide/) 和 [Campuhan Ridge Walk](https://gobaligo.id/zh-cn/blog/ubud-campuhan-ridge-walk/)。订房网站标示到 Ubud Palace 约 0.5 公里、步行 6 分钟。
 
-早上去走山脊步道，回来吃早餐，下午再逛市场，行程可以安排得很轻松。想看更多周边玩法，可以参考[乌布 20 个景点推荐](https://gobaligo.id/zh-cn/blog/ubud-top-20-attractions-guide/)。
+早上去走山脊步道，回来吃早餐，下午再逛市场，行程可以排得很松。想看更多周边玩法，可以参考[乌布 20 个景点推荐](https://gobaligo.id/zh-cn/blog/ubud-top-20-attractions-guide/)。
 
 ## 设施｜
 
@@ -113,9 +116,9 @@ Kimpton 1981 年由 Bill Kimpton 在美国旧金山创立，是美国精品旅�
 
 - **Essential Room**：入门房型，将近 50 平方米起，有面向丛林的落地窗
 - **One-Bedroom Suite**：附私人泳池
-- **One-Bedroom／Two-Bedroom Villa**：附私人泳池，起居空间更大，家庭或多人同行比较好用
+- **One-Bedroom／Two-Bedroom Villa**：附私人泳池，起居空间更大，适合家庭或多人同行
 
-室内用天然木材、本地石材与巴厘艺术品布置。浴室走大气路线，绿色大理石双洗手台、玻璃淋浴间，还有靠窗的独立浴缸。
+室内用天然木材、本地石材与巴厘岛艺术品布置。浴室走大气路线，绿色大理石双洗手台、玻璃淋浴间，还有靠窗的独立浴缸。
 
 价格方面，房价为 IDR 6,435,000++ 起。实际价格以订房当天为准。
 
@@ -123,27 +126,22 @@ https://www.instagram.com/reel/Dfl0_q6iRSh/?utm_source=ig_web_copy_link&dmpr=MzR
 
 ## 评价｜
 
-酒店刚开业，查询时 Tripadvisor 还没有任何住客评论，所以目前没有可靠的总评分。
+酒店刚开业，查询时Tripadvisor还没有任何住客评论，所以目前没有可靠的总评分。
 
-网上有一位首批住客分享了试营业的入住心得：
-
-- 用 9 万积分订了两晚，再用套房升等券换到附私人泳池的套房
-- 两层的健身房很棒
-- 早餐品质出色
-- 整体满意，会想再回访
-
-要注意的是，这位住客入住时部分区域仍在施工，不过多数设施与餐饮场所已经开放。（来源：网络住客分享，仅一则，仅供参考）
+我一直在关注这家Kimpton，最近看到首批住客的分享，帮大家整理重点！他升级到附私人泳池的套房。试营业期间部分区域还在施工，不过多数设施和餐饮都开了。最让我感兴趣的是两层的健身房，还有单点加小型自助餐的早餐，他的评价很好，也说会想再住。我之后如果有机会去体验，再跟大家分享！
 
 {{block:ubud}}
 
-适合：想住在乌布市区、走路就能逛景点的人；IHG 会员与积分玩家；想要私人泳池的情侣或家庭；带毛小孩旅行的人。
+适合：想住在乌布市区、走路就能逛景点的人；IHG会员与积分玩家；想要私人泳池的情侣或家庭；带宠物旅行的人。
 
 可以先观望：对施工很敏感、或习惯看过大量评价才下单的人，建议晚一点再订，出发前先向酒店确认工程进度。
 
-想比较其他选择，可以看[乌布度假村推荐](https://gobaligo.id/zh-cn/blog/ubud-resorts-guide/)和[乌布泳池 Villa 推荐](https://gobaligo.id/zh-cn/blog/ubud-villa-pool-guide/)。
+想比较其他选择，可以看[乌布度假村推荐](https://gobaligo.id/zh-cn/blog/ubud-resorts-guide/)和[乌布泳池Villa推荐](https://gobaligo.id/zh-cn/blog/ubud-villa-pool-guide/)。
 
 **基本信息**
 
 - 名称：Kimpton Suntaya Bali Ubud
 - 地址：Jalan Bisma No.31, Ubud, Bali 80571
 - 电话：+62-361-2010888
+
+> Kimpton Suntaya Bali Ubud 空房 & 房价查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=85345884) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-132010101/kimpton-suntaya-bali-ubud-by-ihg/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D21831945) [Booking](https://booking.tpk.lv/HKOK1y3d)
