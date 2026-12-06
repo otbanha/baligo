@@ -863,7 +863,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
         spot?.klookKeyword ? `<a href="https://www.klook.com/zh-TW/search/result/?query=${encodeURIComponent(spot.klookKeyword)}" rel="nofollow sponsored noopener" target="_blank">Klook 票券</a>` : '',
       ].join('');
       const tour = isDayTour(it.spotId ? spotById[it.spotId] : undefined);
-      const moveOpts = all.map((x, j) => (j === di || x.items.some((i) => i.kind === 'boat') || (tour && !canHostDayTour(x)) ? '' : `<option value="${j}">移到 D${x.dayNumber}</option>`)).join('');
+      const moveOpts = all.map((x, j) => (j === di || x.items.some((i) => i.kind === 'boat') || (tour && !canHostDayTour(x, it.spotId ? spotById[it.spotId] : undefined)) ? '' : `<option value="${j}">移到 D${x.dayNumber}</option>`)).join('');
       rows.push(`<li><div class="tp3-stop${edit ? ' edit' : ''}">
         <span class="tp3-dot" aria-hidden="true">${itemIcon(it)}</span>
         <span class="tp3-stop-time">${formatClock(it.start)}–${formatClock(it.end)}</span>
@@ -936,7 +936,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
     const all = state.days!;
     let best = -1, bestM = Infinity;
     all.forEach((d, i) => {
-      if (d.items.some((x) => x.kind === 'boat') || d.type === 'arrival' || (isDayTour(s) && !canHostDayTour(d))) return;
+      if (d.items.some((x) => x.kind === 'boat') || d.type === 'arrival' || (isDayTour(s) && !canHostDayTour(d, s))) return;
       const r = d.hotelRegion ?? all[i - 1]?.hotelRegion;
       const home = r ? REGION_HOME_ZONE[r] : undefined;
       if (!home) return;
@@ -957,7 +957,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
         const bd = bestDayFor(id);
         const where = s.zone ? ZONES[s.zone].label : label(s.region);
         const tour = isDayTour(s);
-        const opts = state.days!.map((d, i) => (d.items.some((x) => x.kind === 'boat') || (tour && !canHostDayTour(d)) ? '' : `<option value="${i}" ${i === bd ? 'selected' : ''}>D${d.dayNumber} ${esc(currentDayTitle(d))}</option>`)).join('');
+        const opts = state.days!.map((d, i) => (d.items.some((x) => x.kind === 'boat') || (tour && !canHostDayTour(d, s)) ? '' : `<option value="${i}" ${i === bd ? 'selected' : ''}>D${d.dayNumber} ${esc(currentDayTitle(d))}</option>`)).join('');
         return `<div class="tp3-must-row"><span><b>${esc(s.name)}</b>・${esc(where)}${isDayTour(s) ? '・一日遊 09:00–16:00，會佔掉那一天' : `・停留約 ${formatMinutes(s.durationHours * 60)}${s.isFullDay ? '（整天行程）' : ''}`}</span>
           ${opts ? `<select data-must-day="${id}" aria-label="把${esc(s.name)}排在哪一天">${opts}</select>
           <button type="button" class="tp3-btn tp3-btn-primary" data-action="must-add" data-id="${id}">排進去</button>` : '<span class="tp3-muted">沒有完整的一天可以排，可回上一步多住一晚。</span>'}</div>`;

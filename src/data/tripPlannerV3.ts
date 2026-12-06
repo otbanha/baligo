@@ -74,6 +74,8 @@ export interface PlannedDay {
   title: string;
   /** 當晚住宿區（回程日為 undefined） */
   hotelRegion?: RegionId;
+  /** 換區日：前一晚住哪 */
+  fromRegion?: RegionId;
   /** 當天主要活動小區（用來找「附近景點」） */
   focusZone: ZoneId;
   items: TimelineItem[];
@@ -324,7 +326,7 @@ export function checkStays(input: TripInput, stays: Stay[]): StayWarning[] {
     }
   }
 
-  const changes = stays.length - 1;
+  const changes = stays.length - 1 - stays.filter((s, i) => i > 0 && i < stays.length - 1 && isIslandStopover(input, s)).length;
   const maxChanges = Math.max(0, Math.floor((nights - 1) / 2));
   if (changes > maxChanges) {
     w.push({
@@ -335,7 +337,7 @@ export function checkStays(input: TripInput, stays: Stay[]): StayWarning[] {
 
   stays.forEach((s, i) => {
     const middle = i > 0 && i < stays.length - 1;
-    if (s.nights === 1 && middle && !OFFSHORE.has(s.region)) {
+    if (s.nights === 1 && middle && !OFFSHORE.has(s.region) && !isIslandStopover(input, s)) {
       w.push({ level: 'warn', message: `${REGION_INFO[s.region].label}只住 1 晚就換，等於隔天一早又要退房，實際能玩的時間只有半天。` });
     }
   });
@@ -412,7 +414,29 @@ function regionScores(input: TripInput): Map<RegionId, number> {
 }
 
 /** 規則版住宿建議：烏布＋一到兩個海邊區，最後一晚靠機場 */
+/**
+ * 幫我建議：勾了離島一日遊（佩尼達、藍夢島），又沒排離島住宿 → 一日遊前一晚住沙努爾（碼頭在沙努爾）。
+ * 沙努爾那晚放在最後一區之前（只有一區就放第一晚），隔天早上從碼頭出發，回來再去下一區。
+ */
 export function suggestStays(input: TripInput): Stay[] {
+  const base = suggestStaysBase(input);
+  const nights = base.reduce((n, s) => n + s.nights, 0);
+  if (!wantsIslandTour(input) || nights < 2 || base.some((s) => s.region === 'sanur')) return base;
+  const out = base.map((s) => ({ ...s }));
+  const donor = out[out.length - 1].nights > 1 ? out.length - 1 : out.reduce((bi, s, i) => (s.nights > out[bi].nights ? i : bi), 0);
+  out[donor].nights--;
+  out.splice(out.length === 1 ? 0 : out.length - 1, 0, { region: 'sanur', nights: 1 });
+  return out.filter((s) => s.nights > 0);
+}
+function wantsIslandTour(input: TripInput): boolean {
+  return (input.mustSpotIds ?? []).some((id) => isIslandTour(spotById[id]));
+}
+/** 沙努爾住 1 晚、隔天搭船去離島一日遊：不算一般的「只住一晚就換」 */
+function isIslandStopover(input: TripInput, s: Stay): boolean {
+  return s.region === 'sanur' && s.nights === 1 && wantsIslandTour(input);
+}
+
+function suggestStaysBase(input: TripInput): Stay[] {
   const nights = Math.max(1, input.days - 1);
   const scores = regionScores(input);
   const beachRegions: RegionId[] = ['seminyak', 'canggu', 'kuta', 'jimbaran', 'uluwatu', 'nusa-dua', 'sanur'];
@@ -677,6 +701,10 @@ function dayTitle(items: TimelineItem[], fallback: string): string {
  * 一般日依現在的景點重算；排了一日遊就用一日遊的名稱；抵達、換區、回程、離島日維持原標題。
  */
 export function currentDayTitle(day: PlannedDay): string {
+  if (day.type === 'move' && day.hotelRegion) {
+    const t = day.items.find((i) => i.kind === 'spot' && isDayTour(i.spotId ? spotById[i.spotId] : undefined));
+    if (t) return `${t.title}・晚上入住${REGION_INFO[day.hotelRegion].label}`;
+  }
   if (day.type !== 'normal') return day.title;
   const tour = day.items.find((i) => i.kind === 'spot' && isDayTour(i.spotId ? spotById[i.spotId] : undefined));
   if (tour) return tour.title;
@@ -829,7 +857,17 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
           .filter((s): s is Spot => !!s && !!s.zone && !s.isFullDay && !isDayTour(s) && !ctx.used.has(s.id) && suitable(s, input))
           .filter((s) => s.zone !== hotel && detour(s) <= 60 && canStartSoon(s))
           .sort((a, b) => detour(a) - detour(b))[0];
-        const enRoute = mustOnTheWay ?? tripPlannerSpots
+        // 從沙努爾換區、又勾了離島一日遊：早上退房從碼頭出發，16:00 回來再去新飯店
+        const islandTour = lastNight === 'sanur'
+          ? (input.mustSpotIds ?? []).map((id) => spotById[id]).find((s) => isIslandTour(s) && !ctx.used.has(s.id) && !nightRegion.includes(s!.region))
+          : undefined;
+        if (islandTour) {
+          items[items.length - 1] = { ...items[items.length - 1], ...EARLY_CHECKOUT };
+          items.push({ kind: 'spot', start: DAY_TOUR_START, end: DAY_TOUR_END, title: islandTour.name, spotId: islandTour.id, zone: 'sanur', blogUrl: islandTour.blogUrl, note: islandTour.notes });
+          ctx.used.add(islandTour.id);
+          t = DAY_TOUR_END;
+        }
+        const enRoute = islandTour ? undefined : mustOnTheWay ?? tripPlannerSpots
           .filter((s) => s.zone && !s.isFullDay && !isDayTour(s) && !isMeal(s) && !ctx.used.has(s.id) && suitable(s, input))
           .filter((s) => driveTime(from, s.zone!).normal + driveTime(s.zone!, hotel).normal <= direct + 30)
           .filter((s) => s.zone !== hotel && s.zone !== from)
@@ -887,6 +925,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
       type,
       title,
       hotelRegion: tonight,
+      fromRegion: type === 'move' ? lastNight : undefined,
       focusZone: focus,
       items,
       totalDriveMinutes,
@@ -955,7 +994,10 @@ export function nearbySpots(
   out.sort((a, b) => a.minutes - b.minutes || interestScore(b.spot, input) - interestScore(a.spot, input));
   // 各區都有的「SPA按摩」之類同名項目，只留最近的一個
   const seen = new Set<string>();
-  return out.filter((n) => (seen.has(n.spot.name) ? false : (seen.add(n.spot.name), true)));
+  // 只列排得進去的：加進來時段合（沒勾晚上就不排晚上）、也不會把別的景點擠出時段
+  return out
+    .filter((n) => (seen.has(n.spot.name) ? false : (seen.add(n.spot.name), true)))
+    .filter((n) => placeSpot(day, n, allDays, input) !== null);
 }
 
 export { spotById };
@@ -1104,10 +1146,19 @@ export const DAY_TOUR_END = hm(16);
 export function isDayTour(s?: Spot): boolean {
   return !!s && (s.name.includes('一日遊') || (!!s.isFullDay && !s.zone));
 }
-/** 一日遊只能排在「一般日」：抵達、換區、回程、離島日都排不下 09:00–16:00 */
-export function canHostDayTour(day: PlannedDay): boolean {
-  return day.type === 'normal';
+/** 離島一日遊（佩尼達、藍夢島…）：從沙努爾碼頭出發 */
+export function isIslandTour(s?: Spot): boolean {
+  return !!s && isDayTour(s) && !s.zone && (s.region === 'nusa-penida' || s.region === 'lembongan');
 }
+/**
+ * 一日遊能排在哪天：一般日都可以；
+ * 離島一日遊也可以排在「從沙努爾換區」那天（早上退房、行李寄放，從碼頭出發，16:00 回來再去新飯店）。
+ */
+export function canHostDayTour(day: PlannedDay, spot?: Spot): boolean {
+  if (day.type === 'normal') return true;
+  return day.type === 'move' && day.fromRegion === 'sanur' && isIslandTour(spot);
+}
+const EARLY_CHECKOUT = { start: hm(8, 15), end: hm(8, 45), note: '一早退房，行李寄放飯店或放包車上，從沙努爾碼頭出發' };
 
 /** 加入附近景點：插在最近那一站後面；離飯店最近就排在當天最後（回程日排在去機場前） */
 export function insertSpot(day: PlannedDay, near: NearbySpot): PlannedDay {
@@ -1118,8 +1169,10 @@ export function insertSpot(day: PlannedDay, near: NearbySpot): PlannedDay {
     // 一日遊佔掉整個白天：拿掉這天其他景點和午餐（含在一日遊裡），只留飯店、晚餐等
     item.start = DAY_TOUR_START;
     item.end = DAY_TOUR_END;
-    const keep = day.items.filter((i) => i.kind !== 'drive' && i.kind !== 'spot' && !(i.kind === 'meal' && i.title === '午餐'));
-    const at = keep.findIndex((i) => i.kind !== 'hotel' || i.start >= DAY_TOUR_START);
+    const keep = day.items
+      .filter((i) => i.kind !== 'drive' && i.kind !== 'spot' && !(i.kind === 'meal' && i.title === '午餐'))
+      .map((i) => (day.type === 'move' && i.kind === 'hotel' && !i.title.startsWith('入住') ? { ...i, ...EARLY_CHECKOUT } : i));
+    const at = keep.findIndex((i) => i.kind !== 'hotel' || i.title.startsWith('入住') || (day.type !== 'move' && i.start >= DAY_TOUR_START));
     keep.splice(at < 0 ? keep.length : at, 0, item);
     return { ...day, items: keep };
   }
