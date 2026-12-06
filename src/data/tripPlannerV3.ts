@@ -16,7 +16,7 @@
 import type { Audience, RegionId, SlotTime, Spot } from './tripPlannerSpots';
 import { tripPlannerSpots, spotById } from './tripPlannerSpots';
 import { AREA_PILLARS } from './accommodationPillars';
-import { ZONES, REGION_HOME_ZONE, driveTime, formatDrive, formatMinutes, type ZoneId } from './baliZones';
+import { ZONES, REGION_HOME_ZONE, driveTime, formatDrive, formatMinutes, registerCustomZone, type ZoneId } from './baliZones';
 
 // ── 型別 ────────────────────────────────────────────────────────────
 
@@ -1249,6 +1249,8 @@ export interface ExtraSpot {
   blogUrl?: string;
   notes?: string;
   enabled?: boolean;
+  /** 後台手動填的車程：離各區地標幾分鐘（key 是地標小區 id） */
+  drive?: Record<string, number>;
 }
 
 /** 後台設定「不要出現在附近景點」的內建景點 */
@@ -1265,7 +1267,10 @@ export interface SpotOverride {
   audience?: Audience[];
   blogUrl?: string;
   notes?: string;
+  drive?: Record<string, number>;
 }
+
+const hasDrive = (d?: Record<string, number>) => !!d && Object.values(d).some((m) => typeof m === 'number' && m > 0);
 
 export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[]; overrides?: Record<string, SpotOverride> }): void {
   for (const h of data.hidden ?? []) hiddenNearby.add(h);
@@ -1276,7 +1281,7 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
     if (o.zone && !ZONES[o.zone]) continue;
     s.name = o.name;
     s.region = o.region;
-    s.zone = o.zone || undefined;
+    s.zone = o.zone ? (hasDrive(o.drive) ? registerCustomZone(`c:${id}`, o.zone, o.drive!) : o.zone) : undefined;
     s.durationHours = o.durationHours || s.durationHours;
     s.allowedTimes = o.allowedTimes?.length ? o.allowedTimes : undefined;
     if (o.audience?.length) s.audience = o.audience;
@@ -1286,7 +1291,7 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
   for (const x of data.spots ?? []) {
     if (x.enabled === false || !x.name || !ZONES[x.zone] || !REGION_INFO[x.region] || spotById[x.id]) continue;
     const spot: Spot = {
-      id: x.id, name: x.name, region: x.region, zone: x.zone,
+      id: x.id, name: x.name, region: x.region, zone: hasDrive(x.drive) ? registerCustomZone(`c:${x.id}`, x.zone, x.drive!) : x.zone,
       durationHours: x.durationHours || 1.5, bestTime: 'any',
       audience: x.audience?.length ? x.audience : ['solo', 'couple', 'family', 'friends', 'elderly', 'group'],
       intensity: 1,
