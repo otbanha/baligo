@@ -5,8 +5,10 @@ on:
     branches: [main]
     paths:
       - 'src/content/blog/**'
+      # 繁中內容區塊（只看第一層；翻譯版在子資料夾 en/ zh-cn/ ... 不會觸發）
+      - 'src/content/blocks/*.md'
 
-  # 每天 Jakarta 時間凌晨 2:00（UTC 19:00）自動同步文章
+  # 每天 Jakarta 時間凌晨 2:00（UTC 19:00）自動同步文章 + 補翻內容區塊
   schedule:
     - cron: '0 19 * * *'
 
@@ -18,42 +20,83 @@ on:
         required: false
         default: 'false'
 
+# 同時只跑一個翻譯，避免 CMS 連續存檔時多個 run 同時 push 互相衝突
+concurrency:
+  group: translate
+  cancel-in-progress: false
+
 jobs:
   # ── 第一步：時間檢查 + 計算待翻譯數量 ───────────────────────────────────────
   check:
     runs-on: ubuntu-latest
     outputs:
-      skip:             ${{ steps.gate.outputs.skip }}
+      skip:             ${{ steps.mode.outputs.skip }}
+      run_blocks:       ${{ steps.mode.outputs.run_blocks }}
+      run_blog:         ${{ steps.mode.outputs.run_blog }}
       translate_count:  ${{ steps.count.outputs.translate_count }}
       needs_approval:   ${{ steps.count.outputs.needs_approval }}
 
     steps:
-      - name: 時間與 commit 訊息檢查
+      - name: Commit 訊息檢查
         id: gate
+        env:
+          COMMIT_MSG: ${{ github.event.head_commit.message }}
         run: |
-          if [ "${{ github.event_name }}" = "push" ]; then
-            COMMIT_MSG="${{ github.event.head_commit.message }}"
-            if echo "$COMMIT_MSG" | grep -qE '\[(skip ci|skip translate)\]'; then
-              echo "⏭️ Commit 含 [skip ci] 或 [skip translate]，跳過翻譯"
-              echo "skip=true" >> $GITHUB_OUTPUT
-              exit 0
-            fi
-            HOUR=$(date -u +%H)
-            echo "目前 UTC 時間：$(date -u)"
-            if [ "$HOUR" -lt 19 ] || [ "$HOUR" -ge 23 ]; then
-              echo "⏭️ 跳過（UTC $HOUR 時，僅 19-23 時執行）"
-              echo "skip=true" >> $GITHUB_OUTPUT
-              exit 0
-            fi
+          if [ "${{ github.event_name }}" = "push" ] && echo "$COMMIT_MSG" | grep -qE '\[(skip ci|skip translate)\]'; then
+            echo "⏭️ Commit 含 [skip ci] 或 [skip translate]，跳過翻譯"
+            echo "skip=true" >> $GITHUB_OUTPUT
+          else
+            echo "skip=false" >> $GITHUB_OUTPUT
           fi
-          echo "skip=false" >> $GITHUB_OUTPUT
 
       - name: Checkout
         if: steps.gate.outputs.skip != 'true'
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # 決定這次要翻什麼：
+      #  - 手動觸發：依 only_blocks 只翻區塊或只翻文章
+      #  - 排程：文章 + 區塊（區塊是增量翻譯，沒變動就全部跳過，也順便補翻上次失敗的段落）
+      #  - push：改到區塊就立刻翻區塊；改到文章則只在 UTC 19-23 時翻文章（原本的時段限制）
+      - name: 判斷翻譯範圍
+        id: mode
+        env:
+          BEFORE: ${{ github.event.before }}
+          ONLY_BLOCKS: ${{ github.event.inputs.only_blocks }}
+        run: |
+          RUN_BLOCKS=false
+          RUN_BLOG=false
+          if [ "${{ steps.gate.outputs.skip }}" != "true" ]; then
+            case "${{ github.event_name }}" in
+              workflow_dispatch)
+                if [ "$ONLY_BLOCKS" = "true" ]; then RUN_BLOCKS=true; else RUN_BLOG=true; fi ;;
+              schedule)
+                RUN_BLOCKS=true; RUN_BLOG=true ;;
+              push)
+                if [ -z "$BEFORE" ] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then BEFORE="HEAD~1"; fi
+                CHANGED=$(git diff --name-only "$BEFORE" "${{ github.sha }}")
+                echo "變動檔案："; echo "$CHANGED"
+                if echo "$CHANGED" | grep -qE '^src/content/blocks/[^/]+\.md$'; then RUN_BLOCKS=true; fi
+                if echo "$CHANGED" | grep -qE '^src/content/blog/'; then
+                  HOUR=$(date -u +%H)
+                  if [ "$HOUR" -ge 19 ] && [ "$HOUR" -lt 23 ]; then
+                    RUN_BLOG=true
+                  else
+                    echo "⏭️ 文章翻譯跳過（UTC $HOUR 時，僅 19-23 時執行）"
+                  fi
+                fi ;;
+            esac
+          fi
+          SKIP=true
+          if [ "$RUN_BLOCKS" = "true" ] || [ "$RUN_BLOG" = "true" ]; then SKIP=false; fi
+          echo "📦 區塊：$RUN_BLOCKS ｜ 📝 文章：$RUN_BLOG"
+          echo "run_blocks=$RUN_BLOCKS" >> $GITHUB_OUTPUT
+          echo "run_blog=$RUN_BLOG" >> $GITHUB_OUTPUT
+          echo "skip=$SKIP" >> $GITHUB_OUTPUT
 
       - name: 計算待翻譯文章數
-        if: steps.gate.outputs.skip != 'true' && github.event.inputs.only_blocks != 'true'
+        if: steps.mode.outputs.run_blog == 'true'
         id: count
         run: |
           COUNT=$(python3 <<'PYEOF'
@@ -171,10 +214,11 @@ jobs:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           TRANSLATE_BATCH_SIZE: '10'
         run: |
-          if [ "${{ github.event.inputs.only_blocks }}" = "true" ]; then
-            echo "📦 只翻譯內容區塊"
+          if [ "${{ needs.check.outputs.run_blocks }}" = "true" ]; then
+            echo "📦 翻譯內容區塊（只翻新增/修改的）"
             node scripts/translate.mjs --blocks
-          else
+          fi
+          if [ "${{ needs.check.outputs.run_blog }}" = "true" ]; then
             echo "📝 翻譯文章（${{ needs.check.outputs.translate_count }} 篇）"
             node scripts/translate.mjs
           fi
