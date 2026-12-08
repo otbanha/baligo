@@ -3,10 +3,8 @@ title: 峇里島親子酒店 The Westin Resort Nusa Dua：全新親子兒童俱�
 slug: westin-nusa-dua-family-kids-club
 description: >-
   The Westin Resort Nusa Dua 全新裝修 Westin Family Kids
-  Club，設有學習區、遊戲區同幼兒區，住宿嘅小朋友可以免費使用。整理咗位置、設施、客房同旅客評價。
+  Club，設有學習區、遊戲區同幼兒區，住宿嘅細路免費使用。整理位置、設施、客房同旅客評價。
 pubDate: 2026-12-01T00:00:00.000Z
-updatedDate: 2026-11-28T00:00:00.000Z
-contentUpdatedAt: '2026-11-28T15:21:30+08:00'
 pubHour: 20
 category:
   - 住宿推薦
@@ -28,47 +26,51 @@ author: 小傑爸
 private: false
 shuffle_h2: false
 embeds: []
+contentUpdatedAt: '2026-12-08T09:45:37+08:00'
+updatedDate: 2026-12-08T00:00:00.000Z
 lang: zh-hk
-_srcHash: 67d314325ffd9b433f1b034f0e84d609
+_srcHash: dadddfb3a69a9f68c47b89373fb3563e
 ---
 
 ## 帶住細路住 Nusa Dua，威斯汀嘅兒童俱樂部翻新咗
 
-The Westin Resort Nusa Dua 一直以來都係峇里島親子酒店嘅標杆。酒店面向 Nusa Dua 沙灘，有兒童俱樂部、兒童池同滑水道俾細路盡情玩，爸爸媽媽都可以去健身室做運動、去 Spa 放鬆，成家嘅假期喺度假村入面就可以安排得好充實。
+The Westin Resort Nusa Dua 一直以嚟都係峇里島親子酒店嘅標杆。酒店面向 Nusa Dua 沙灘，有兒童俱樂部、兒童池同滑水道俾細路盡情玩，爸爸媽媽都可以去健身室做運動、去 Spa 放鬆，成家人嘅假期喺度假村入面就可以安排得好充實。
 
-今次，喺 [2026 年 10 月 27 日發布消息](https://www.prnewswire.com/apac/news-releases/the-westin-resort-nusa-dua-bali-introduces-a-new-westin-family-kids-club-with-expanded-play-learning-and-wellness-experiences-302919087.html)，Westin Family Kids Club 重新設計之後亮相。室內外空間都大咗，多咗幼兒區，住宿嘅小朋友可以免費使用。
+今次，喺 [2026 年 10 月 27 日發布消息](https://www.prnewswire.com/apac/news-releases/the-westin-resort-nusa-dua-bali-introduces-a-new-westin-family-kids-club-with-expanded-play-learning-and-wellness-experiences-302919087.html)，Westin Family Kids Club 重新設計之後亮相。室內外空間都大咗，多咗幼兒區，住宿嘅細路可以免費使用。
 
 今次更新唔止俱樂部。度假村嘅親子安排仲包括大堂兒童角落、戶外嘅 Kids Courtyard、兒童迎賓禮、家庭套房同兒童身心健康活動。
 
 https://www.instagram.com/p/CnCA2mgvwZ4/?utm_source=ig_web_copy_link&cnvx=NTc4MTIwNjQ2YQ==
 
-## 位置｜Nusa Dua 沙灘前面，隔籬就係會議中心
+## 位置｜Nusa Dua 沙灘前，隔籬就係會議中心
 
 酒店位於峇里島南部嘅 Nusa Dua 度假區（ITDC Lot N-3），面向沙灘，隔籬就係 Bali International Convention Centre。
 
-- 距離 [Bali Collection 購物中心](https://gobaligo.id/zh-hk/blog/bali-collection-nusa-dua-shopping/)大約 0.8 公里，[Pasifika Museum](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1600930&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F31072-museum-pasifika-ticket-bali%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3Def192ebb75) 大約 1 公里
-- 由伍拉賴國際機場揸車大約 21 分鐘，實際時間要睇路況
+- 距離 [Bali Collection 購物中心](https://gobaligo.id/zh-hk/blog/bali-collection-nusa-dua-shopping/)約 0.8 公里，[Pasifika Museum](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1600930&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F31072-museum-pasifika-ticket-bali%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3Def192ebb75) 約 1 公里
+- 由伍拉賴國際機場揸車大約 21 分鐘，實際時間要睇路面情況
 
 ## 設施｜兩大主題區加幼兒區嘅新俱樂部
 
-新嘅 Westin Family Kids Club 位於度假村中心，近大堂同客房，被熱帶綠意同兩座主泳池包圍。室內空間大咗，有幾面自然光，仲設有適合做手工嘅安靜角落。
+![raw-image](https://images.gobaligo.id/images/2026-12/1796694228105-049b91e1-post_image.jpeg)
+
+新嘅 Westin Family Kids Club 位於度假村中心，近大堂同客房，被熱帶綠意同兩個主泳池包圍。室內空間大咗，有幾面自然光，仲設有適合做勞作嘅安靜角落。
 
 | 區域 | 內容 |
 | --- | --- |
-| 學習區 Learning Zone | 手工藝同峇里島文化體驗，用適齡活動認識當地傳統同工藝 |
+| 學習區 Learning Zone | 勞作手工同峇里島文化體驗，用適齡活動認識當地傳統同工藝 |
 | 遊戲區 Playing Zone | 想像力遊戲同戶外遊戲，鼓勵小朋友活動同互動 |
 | 幼兒區 Toddler Area | 獨立空間，按幼兒發展階段準備新玩具同設備 |
 | 戶外遊戲區 Outdoor Play Area | 喺熱帶環境入面跑跳放電 |
 
-學習區同遊戲區分開，工作人員可以調配靜態創作同動態遊玩嘅比重。住宿兒童免費使用，活動由專屬團隊帶領同睇顧。
+學習區同遊戲區分開，工作人員可以調配靜態創作同動態遊玩嘅比重。住宿嘅小朋友免費使用，活動由專屬團隊帶領同睇住。
 
 ### 將健康習慣融入假期
 
-Westin 嘅 "Eat Well、Move Well" 兒童計劃透過戶外活動、新鮮嘗試、營養飲食、創作同交朋友，令小朋友喺玩樂中接觸健康生活，唔使跟死時間表。度假村另有按年齡設計嘅兒童健康活動，重點放喺運動同好習慣。
+Westin 嘅 "Eat Well、Move Well" 兒童計劃透過戶外活動、新鮮嘗試、營養飲食、創作同交朋友，等小朋友喺玩樂中接觸健康生活，唔使跟死時間表。度假村仲有按年齡設計嘅兒童健康活動，重點放喺運動同好習慣。
 
 ### 酒店點講
 
-區域總經理 Arun Kumar 表示，好嘅家庭假期係小朋友可以自由探索、學習同玩樂，爸爸媽媽都可以放心小朋友喺安全又有啟發性嘅環境。新俱樂部結合咗峇里島文化、自然環境同酒店嘅身心健康理念。
+區域總經理 Arun Kumar 表示，好嘅家庭假期係小朋友可以自由探索、學習同玩樂，而爸媽都可以放心小朋友身處安全又有啟發性嘅環境。新俱樂部結合咗峇里島文化、自然環境同酒店嘅身心健康理念。
 
 ### 俱樂部以外嘅親子設施
 
@@ -120,15 +122,15 @@ Tripadvisor 嘅整體評分係 4.6 分（滿分 5 分），累積咗 6,056 則�
 **旅客鍾意嘅地方（2026 年評論）**
 
 - 海面好平靜、冇大浪，啱晒帶細路玩水；亦有人鍾意每日沿海灘散步。
-- 員工好親切，多個 10 月嘅評論都話服務好。
+- 員工好親切，多個 10 月嘅評論都話服務唔錯。
 - 泳池大人細路都玩得好開心。
 - 11 月有位旅客讚親子設施，兒童俱樂部好得意、活動又多，仲推薦酒店嘅家庭攝影；客房舒服、保養得幾好，不過就覺得有啲細。
 
-> 訂房連結 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1833304&hid=104013) | [Booking](https://booking.tpk.lv/WzyFZLAy) | [Trip](https://www.trip.com/hotels/bali-hotel-detail-992162/the-westin-resort-nusa-dua-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D21638556)
+> 訂房連結 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1833304&hid=104013)  [Booking](https://booking.tpk.lv/WzyFZLAy)  [Trip](https://www.trip.com/hotels/bali-hotel-detail-992162/the-westin-resort-nusa-dua-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D21638556)
 
 {{block:親子}}
 
-## 將假期留俾全家人
+## 將假期留俾成家人
 
 想搵一間細路有得玩、大人又可以做運動同做 Spa 嘅海邊度假村，換咗新俱樂部嘅 The Westin Resort Nusa Dua 值得放入口袋名單。
 

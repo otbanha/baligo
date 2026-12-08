@@ -1,14 +1,14 @@
 ---
 title: >-
-  【2026 Denpasar Guide】Exploring a Global Top 100 City: Culture, History, and
-  Food Map of Bali's Capital
+  [2026 Denpasar Guide] Exploring a Global Top 100 City: Bali's Capital Through
+  Culture, History, and Food
 slug: denpasar-culture-guide
 description: >-
-  Discover Denpasar, the capital of Bali, which was named one of the world's top
-  100 cities in 2025. This comprehensive guide covers Denpasar's cultural map,
-  including Bajra Sandhi Monument, Bali Museum, traditional markets, and
-  authentic food recommendations. Dive into the city's cultural heritage and see
-  the most authentic side of Balinese life.
+  Discover Denpasar, the capital of Bali, which has been named one of the
+  world's top 100 cities in 2025. This guide offers a complete cultural map of
+  Denpasar, including the Bajra Sandhi Monument, Bali Museum, traditional
+  markets, and authentic local food recommendations. Dive into the city's rich
+  heritage and experience the most genuine side of Balinese life.
 pubDate: 2025-03-08T00:00:00.000Z
 pubHour: null
 category:
@@ -25,30 +25,30 @@ tags:
   - 巴厘岛首府深度游
   - Denpasar travel guide 2026
   - Best things to do in Denpasar
-heroImage: 'https://images.gobaligo.id/vocus/vocus_832915d1992752e67d6e2819f83e091c.jpg'
+heroImage: 'https://images.gobaligo.id/images/2026-12/1796643350517-index_2.jpeg'
 imageAlt: ''
-contentUpdatedAt: '2026-11-18T16:53:10+08:00'
 originalUrl: 'https://vocus.cc/article/67cbb3befd89780001c01e9b'
+contentUpdatedAt: '2026-12-07T19:41:27+08:00'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-11-18T00:00:00.000Z
+updatedDate: 2026-12-07T00:00:00.000Z
 lang: en
-_srcHash: 09b617cc8aab3c9a38d78ba4e21ba270
+_srcHash: 62328279e8b591e08da6a17264286781
 ---
 
-Update: 2026/05/20
+Updated: 2026/05/20
 
-**Bottom Line**: Denpasar was ranked **94th** among the world's top 100 cities in 2025, serving as Bali's cultural and historical heart. Key attractions include Bajra Sandhi Monument and Bali Museum, perfect for a half-day to full-day trip to experience the real urban life of Bali beyond the beach resorts.
+**Bottom Line**: Denpasar was ranked **94th** among the world's top 100 cities in 2025, serving as Bali's cultural and historical heart. Key attractions include the Bajra Sandhi Monument and Bali Museum, making it ideal for a half-day to full-day trip to experience the authentic urban Balinese lifestyle beyond the beach resorts.
 
-Bali's capital, Denpasar, was recently [listed among the world's top 100 cities for 2025](https://www.forbes.com/sites/laurabegleybloom/2025/02/27/the-100-best-cities-in-the-world-to-visit-in-2025-according-to-a-new-report/), ranking 94th. This ancient city is not only Bali's cultural center but also boasts a rich historical heritage and a vibrant modern art scene, making it an excellent alternative for travelers exploring Bali.
+Bali's capital, Denpasar, has recently been named one of the [world's top 100 cities in 2025](https://www.forbes.com/sites/laurabegleybloom/2025/02/27/the-100-best-cities-in-the-world-to-visit-in-2025-according-to-a-new-report/), ranking 94th. This ancient city is not only Bali's cultural hub but also boasts a wealth of historical heritage and a vibrant contemporary art scene, making it an excellent alternative for travelers exploring Bali.
 
-## The Unique Charm of Denpasar
+## Denpasar's Unique Charm
 
-Denpasar is not just the administrative hub of Bali; it's a vibrant cultural melting pot. With traditional markets, ancient temples, modern art exhibitions, and music events, it offers travelers an immersive experience of authentic Balinese life. Compared to other popular tourist spots in Bali, Denpasar sees fewer visitors, providing a more localized experience away from the tourist crowds, allowing you to feel the city's unique charm.
+Denpasar is more than just Bali's administrative center—it's a vibrant cultural melting pot. With traditional markets, ancient temples, modern art exhibitions, and live music events, it offers visitors an immersive experience into the real Bali. Compared to other popular tourist spots on the island, Denpasar sees fewer crowds, providing a more localized experience away from the tourist hustle and bustle, allowing travelers to feel the city's unique allure.
 
-## Global Top 100 City Selection
+## Global Top 100 City Ranking
 
-According to [Euromonitor International's ranking](https://www.forbes.com/sites/laurabegleybloom/2025/02/27/the-100-best-cities-in-the-world-to-visit-in-2025-according-to-a-new-report/), Denpasar entered the global top 100 cities for the first time, excelling in tourism performance, cultural appeal, and sustainable development. The 2025 ranking, based on 2024 data, attributes Denpasar's success not only to its rich cultural heritage but also to the local government's active promotion of tourism.
+According to [Euromonitor International's ranking](https://www.forbes.com/sites/laurabegleybloom/2025/02/27/the-100-best-cities-in-the-world-to-visit-in-2025-according-to-a-new-report/), Denpasar has entered the global top 100 cities list for the first time, excelling in metrics such as tourism performance, cultural appeal, and sustainability. The 2025 ranking is based on 2024 data, and Denpasar's success is attributed not only to its rich cultural heritage but also to the local government's proactive efforts in promoting tourism.
 
 ## Must-Visit Attractions in Denpasar
 
@@ -56,13 +56,13 @@ According to [Euromonitor International's ranking](https://www.forbes.com/sites/
 
 ![巴東市場（Badung Market）](https://images.gobaligo.id/images/2026-03/1774614720760-badung_market.jpg)
 
-Located in the city center, Badung Market is one of Bali's largest and oldest traditional markets. It's not only a daily shopping spot for locals but also a fantastic place for travelers to experience the vibrant local culture. Across from the market, Pura Desa Temple stands as one of Bali's most important Hindu temples.
+Located in the city center, Badung Market is one of Bali's largest and oldest traditional markets. It's not only a daily shopping spot for locals but also a fantastic place for travelers to experience the local culture. Across from the market, Pura Desa Temple is one of Bali's most important Hindu temples.
 
 ### **Kumbasari Art Market**
 
 ![Kumbasari藝術市場](https://images.gobaligo.id/images/2026-03/1774614765807-kumbasari.jpg)
 
-Just a street away from Badung Market, Kumbasari Market is the best place to buy traditional Balinese handicrafts and souvenirs. It's also where locals purchase items for religious ceremonies, immersing visitors in a rich cultural atmosphere.
+Just a street away from Badung Market, Kumbasari Market is the best place to buy traditional Balinese handicrafts and souvenirs. It's also where locals purchase religious ceremonial items, brimming with a rich cultural atmosphere.
 
 ### **Bajra Sandhi Monument**
 
@@ -84,28 +84,28 @@ This is Denpasar's most important Hindu temple, dedicated to Sang Hyang Widhi Wa
 
 https://youtu.be/gEcE2e4TFaM
 
-As part of Bali's river revitalization project, Taman Tukad Korea Riverside Park is an emerging attraction in Denpasar. It features lush walking paths, rest areas, children's playgrounds, and an open-air performance venue, making it a perfect spot for locals and travelers to unwind.
+As part of Bali's river revitalization project, Taman Tukad Korea Riverside Park is an emerging attraction in Denpasar. Featuring lush green pathways, rest areas, children's playgrounds, and an open-air performance venue, it's a perfect spot for locals and travelers to unwind.
 
 ### **Pasar Kreneng Night Market**
 
 https://youtu.be/FphhiUzB7gM
 
-As the largest night market in Bali, Pasar Kreneng is an excellent place to experience local nightlife. It gathers a wide variety of food stalls, offering everything from traditional Balinese dishes to Indonesian specialties from across the archipelago. The lively atmosphere and diverse culinary options allow visitors to deeply immerse themselves in Bali's nighttime charm.
+As the largest night market in Bali, Pasar Kreneng is an excellent place to experience local nightlife. It gathers a wide variety of food stalls, offering everything from traditional Balinese dishes to specialties from across Indonesia. The lively atmosphere and diverse culinary options allow visitors to deeply immerse themselves in Bali's nighttime charm.
 
-> [Bali's Largest Night Market Food Adventure: Exploring Authentic Flavors at Kreneng Night Market with a Local Chinese-Speaking Guide](/en/blog/2025-06-05-684118d7fd897800017b1abb/)
+> [Bali's Largest Night Market Food Adventure: Exploring Kreneng Night Market's Authentic Delicacies with a Local Chinese-Speaking Guide](/en/blog/2025-06-05-684118d7fd897800017b1abb/)
 
-### Taman Ayun Temple: A Peaceful Sanctuary in Bali
+### Taman Ayun Temple: A Serene Sanctuary in Bali
 
-Taman Ayun Water Temple, located about 18 kilometers from Denpasar, was built in 1634 and once served as the royal temple of the Mengwi Kingdom. Renowned for its unique architecture and serene surroundings, it was designated a UNESCO World Heritage Site in 2012.
+Taman Ayun Water Temple, located about 18 kilometers from Denpasar, was built in 1634 and once served as the royal temple of the Mengwi Kingdom. Renowned for its unique architectural style and tranquil surroundings, it was designated a UNESCO World Heritage Site in 2012.
 
 ![](https://res.cloudinary.com/dksxqobud/image/upload/v1774091103/MixCollage-08-Mar-2025-11-02-AM-4254_wxvvry.jpg)
 
-**Key Highlights**
+**Highlights**
 
 1. **Moat and Gardens**
    The temple is surrounded by a wide moat, symbolizing sanctity and seclusion, complemented by meticulously designed gardens that create a serene atmosphere.
 2. **Multi-Tiered Shrines**
-   The multi-tiered shrines (Meru) within the temple represent the sacred Mount Meru of Hinduism, making them a favorite for photography enthusiasts, especially against a clear blue sky.
+   The multi-tiered shrines (Meru) within the temple represent the sacred Mount Meru of Hindu mythology, making them a favorite for photography enthusiasts, especially striking against a blue sky.
 3. **Traditional Ceremonies**
    Visitors have the chance to witness locals performing traditional ceremonies, offering deep insights into Bali's religious culture.
 
@@ -115,43 +115,61 @@ Taman Ayun Temple blends natural beauty with cultural heritage, making it a must
 
 ![Living World Denpasar](https://images.gobaligo.id/images/2026-03/1774615058614-living_world_denpasar.jpg)
 
-Living World Denpasar is currently the largest and most magnificent shopping mall in Bali, combining fashion, entertainment, and dining to become a popular destination for locals and travelers alike. It features international and local brand stores, a modern cinema, and a diverse range of dining options, from authentic Balinese cuisine to international dishes. The mall's design is spacious and bright, incorporating traditional Balinese elements for a comfortable shopping experience. Whether you're shopping, enjoying a meal, or spending leisure time with family and friends, Living World Denpasar is a must-visit modern attraction in Denpasar!
+Living World Denpasar is currently the largest and most magnificent shopping mall in Bali, combining fashion, entertainment, and dining to become a popular spot for both locals and tourists. It features international and local brand stores, a modern cinema, and a diverse range of dining options, from authentic Balinese cuisine to international dishes. The mall's design is spacious and bright, incorporating traditional Balinese elements for a comfortable shopping experience. Whether you're shopping, enjoying a meal, or spending leisure time with family and friends, Living World Denpasar is a must-visit modern attraction in Denpasar!
 
-> [【Living World Denpasar】Bali's Largest Mall Guide｜Brands, Food (Bali Haidilao), Supermarket, Transportation](https://gobaligo.id/en/blog/Living-World-Denpasar/)
+> [【Living World Denpasar】Bali's Largest Mall Guide｜Brands, Food (Bali Haidilao), Supermarket, Transportation at a Glance](https://gobaligo.id/en/blog/Living-World-Denpasar/)
+
+### Peek A Boo Reborn Playground
+
+https://www.instagram.com/reel/DgnU_zjyjda/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==
+
+This indoor playground is located on Jl. Buana Raya in Padangsambian, open daily from 10:00 AM to 10:00 PM. It's fully air-conditioned and features a zip line, flying fox, ball pit, trampolines, and slides, with a café nearby where adults can sit and relax. Start your day exploring the city, bring the kids in around midday to burn off energy, then head out for dinner in the evening—a smooth rhythm for the day. A weekday 2-hour ticket costs Rp110,000, which includes one child and one accompanying adult. Both adults and children must wear socks to enter, so remember to bring them before heading out. There aren't many kid-friendly spots in Denpasar, but this one has a 4.5-star rating on Google, making it a practical addition to your city itinerary.
+
+### Milky Verse Playground
+
+https://www.instagram.com/reel/DfvT6XpyZWQ/?utm_source=ig_web_button_share_sheet
+
+Milky Verse is a space-themed indoor playground located inside Ramayana Bali Mall, covering approximately 1,400 square meters and opening on November 12, 2025. It features around 30 rides and attractions, all accessible with a single ticket, including a Flying Fox, Ninja Warrior course, ball pit, slides, rope challenges, and rock climbing. There is also a dedicated safe zone for toddlers. Children of all ages can find something they enjoy, and adults can join in the fun too. The entire venue is air-conditioned, making it a great option for rainy or scorching hot days. Visitors have shared that this combination of activities is enough to tire kids out completely.
+
+After playing, you can dine and shop in the same mall, so there's no need to find another place for the next stop when the kids are tired. The opening ticket price was Rp 90,000 for 2 hours, including a pair of socks. To avoid crowds, consider visiting on weekdays. For the latest opening hours and ticket prices, it's best to check Instagram or the mall's information before you go, as prices may change.
+
+If you're planning a family trip in Denpasar or need a rainy-day backup plan, Milky Verse can be added to your list alongside PEEK A BOO REBORN, depending on which one is more convenient based on your accommodation.
+
+> [Traveloka Discount Ticket](https://tpk.lv/lf8MLnA9)
 
 ## Denpasar Food
 
 ### Kaneshiro Resto: A Japanese All-You-Can-Eat Paradise in Denpasar
 
-Kaneshiro Resto is a renowned Japanese all-you-can-eat hot pot restaurant in Denpasar, beloved by locals and travelers for its high-quality Japanese cuisine and extensive menu. It offers fresh sushi, sashimi, tempura, grilled meats, and other classic Japanese dishes, with all ingredients carefully selected to ensure flavor and quality. The restaurant boasts a comfortable environment and attentive service, perfect for sharing a meal with family and friends. Whether you're a Japanese food enthusiast or looking to try diverse culinary experiences, Kaneshiro Resto will satisfy your taste buds—a must-visit food destination in Denpasar!
+Kaneshiro Resto is a well-known Japanese all-you-can-eat hotpot restaurant in Denpasar, beloved by locals and travelers alike for its high-quality Japanese cuisine and extensive menu. It offers fresh sushi, sashimi, tempura, grilled meat, and other classic Japanese dishes, all made with carefully selected ingredients to ensure flavor and quality. The restaurant has a comfortable atmosphere and attentive service, making it perfect for sharing a meal with family and friends. Whether you're a Japanese food lover or looking to try a variety of culinary experiences, Kaneshiro Resto will satisfy your taste buds—a must-visit food destination in Denpasar!
 
 ### Ameno Coffee and Eatery
 
-Located in Denpasar, Ameno Coffee and Eatery is a place I've visited twice for coffee. With an impressive 4.8-star rating online, it's a beloved local café and gathering space. The environment is comfortable and the atmosphere relaxed, making it a favorite among coffee lovers and locals alike.
+Located in Denpasar, Ameno Coffee and Eatery is a place I've visited twice for coffee. It boasts an excellent 4.8-star rating online and is a beloved quality café and gathering spot among locals. The environment is comfortable, the atmosphere relaxing, and it's highly regarded by coffee enthusiasts and residents alike.
 
-When visiting this shop, you absolutely cannot miss their signature coffee. Many reviews highlight its unique blend with rich layers of flavor and aromatic intensity, perfectly balancing the coffee beans' full-bodied and smooth texture. It's a stunning experience from the first sip and a soulful highlight that draws many to make a special pilgrimage here!
+When visiting, you absolutely must try their signature coffee. Many reviews highlight its unique blend with rich layers of flavor and a strong aroma, perfectly balancing the coffee beans' boldness with a smooth texture. It's so impressive that many people make a special trip just for this soulful highlight!
 
 ### Warung Wardani (Yudistira)
 
-Located in the heart of Denpasar, Warung Wardani - Yudistira is a renowned local spot for traditional Indonesian Nasi Campur. The shop is clean and bright, and its signature dish brings together a variety of classic Indonesian delights, including crispy fried shrimp crackers, flavorful beef chunks, satay, and shredded chicken, all paired with a special mildly spicy sauce that is both rich and delicious. With its universally appealing flavors and excellent hygiene standards, it is not only a favorite among tourists but also a popular choice for local businesspeople and family gatherings.
+Located in the heart of Denpasar, Warung Wardani - Yudistira is a renowned local spot for traditional Indonesian Nasi Campur. The restaurant is clean and bright, and its signature dish brings together a variety of classic Indonesian delights, including crispy fried shrimp crackers, flavorful beef chunks, satay, and shredded chicken, all served with a special mildly spicy sauce—rich and delicious. With its crowd-pleasing flavors and excellent hygiene standards, it’s not only a favorite among tourists but also a popular choice for local businesspeople and family gatherings.
 
 ### Ayam Betutu Khas Gilimanuk
 
-This restaurant is a landmark old establishment for tasting Bali's traditional spiced roast chicken (Ayam Betutu). It specializes in coating a whole chicken with turmeric, galangal, garlic, lemongrass, and various other spices, then slow-cooking it over a long period until the meat is fall-off-the-bone tender and juicy. The rich spice essence fully penetrates the meat, and when paired with the special Sambal Matah (raw shallot chili) and stir-fried water spinach, it creates a spicy and layered flavor profile—the perfect place to experience authentic, bold Indonesian cuisine.
+This restaurant is a legendary establishment for tasting Bali's traditional spiced roast chicken (Ayam Betutu). The specialty involves marinating a whole chicken with turmeric, galangal, garlic, lemongrass, and various spices, then slow-cooking it over low heat until the meat is fall-off-the-bone tender and juicy. The rich spice essence fully permeates the chicken, and it's served with a special Sambal Matah (raw shallot chili) and stir-fried water spinach, creating a spicy and aromatic interplay with layered flavors. It's the perfect spot to experience authentic, bold Indonesian cuisine.
 
 ### Warung Babi Guling Pan Ana
 
-Tucked away in the alleys of downtown Denpasar, Babi Guling Pan Ana is a local's secret spot for crispy roast suckling pig (Babi Guling). The skin here is roasted to an incredibly crispy perfection, while the inner meat remains tender and juicy. A standard set meal includes roast pork, spicy shredded pork, blood sausage, and crispy pork skin, all accompanied by uniquely flavored traditional spices and chili sauce. The overall texture is distinct and full of local character, making it a must-visit for meat lovers and traditional snack enthusiasts.
+Tucked away in the alleys of Denpasar, Babi Guling Pan Ana is a hidden gem beloved by locals for its crispy roast suckling pig (Babi Guling). The skin is roasted to an incredibly crunchy perfection, while the meat inside remains tender and juicy. A standard set meal includes roasted pork, spicy shredded pork, blood sausage, and crispy pork skin, all served with uniquely flavorful traditional spices and chili sauce. The overall texture is layered and rich, brimming with local character—a must-visit for meat lovers and fans of traditional street food.
 
 ### Sate Plecing Arjuna
 
-Famous for its unique flavored satay. Unlike the common peanut sauce satay, this place specializes in the distinctive Plecing sauce—made with plenty of red chili, tomatoes, and shrimp paste, offering a tangy and spicy appetizing taste. The freshly grilled skewers carry a light charcoal aroma, and when dipped in the refreshing yet palate-tingling special chili sauce, they keep you coming back for more. It's a highly representative local street food gem.
+Famous for its unique flavor of satay, this place differs from the common peanut sauce satay by featuring Indonesia's distinctive Plecing sauce—made with plenty of red chili, tomatoes, and shrimp paste, offering a tangy and spicy appetizing taste. The freshly grilled skewers carry a subtle charcoal aroma, and when dipped in the refreshing yet palate-tingling special chili sauce, they become utterly addictive. It's a quintessential local street food in the city center.
 
 {{block:klook}}
 
 ## Denpasar Travel Plan
 
-Denpasar Tourism Director Ni Luh Putu Riyastiti stated that Denpasar aims to attract 2.1 million tourists in 2025 (for reference, Bali sees over 6 million visitors annually). To achieve this goal, the local government will actively promote Denpasar's tourism resources through social media, online campaigns, and partnerships with travel industry players. Additionally, Denpasar plans to enhance the quality of tourist attractions and host diverse cultural events to further boost the city's appeal.
+Denpasar Tourism Office Head Ni Luh Putu Riyastiti stated that in 2025, Denpasar aims to attract 2.1 million tourists (for reference, Bali receives over 6 million tourists annually). To achieve this goal, the local government will actively promote Denpasar's tourism resources through social media, online campaigns, and partnerships with tourism operators. Additionally, Denpasar plans to enhance the quality of tourist attractions and host diverse cultural events to further boost the city's appeal.
 
 ## Bali Arts Festival
 
@@ -161,13 +179,13 @@ Held annually from mid-June to mid-July, the Bali Arts Festival is one of Denpas
 
 ## Klook Denpasar World Heritage Day Tour
 
-You can also join Klook's Denpasar day tour, which offers an immersive experience into Indonesia's rich culture and heritage. The itinerary includes hotel pickup, visits to the UNESCO World Heritage-listed Taman Ayun Water Temple, Bali Museum, Bajra Sandhi Monument, and other historical landmarks. You'll also explore Denpasar's largest traditional markets, Badung and Kumbasari, browsing a variety of interesting local products and enjoying the thrill of local shopping.
+You can also join Klook's Denpasar day tour, which allows you to deeply experience Indonesia's rich culture and heritage. The itinerary includes hotel pickup, visits to the UNESCO World Heritage site Taman Ayun Water Temple, the Bali Museum, Bajra Sandhi Monument, and other historical landmarks. You'll also explore Denpasar's largest traditional markets, Badung and Kumbasari, browsing a variety of interesting local products and enjoying the fun of local shopping.
 
-Along the way, you'll savor local delicacies such as suckling pig (Babi Guling) or Balinese roasted chicken (Ayam Betutu). The tour concludes with a sunset view at Jimbaran and a delicious seafood dinner by the beach. This journey offers a comprehensive experience of Bali's culture and cuisine.
+Along the way, you'll savor famous local dishes such as suckling pig (Babi Guling) or Balinese grilled chicken (Ayam Betutu). Finally, the tour takes you to Jimbaran to watch the sunset and enjoy a delicious seafood dinner by the beach. This journey offers a comprehensive experience of Bali's culture and cuisine.
 
 > Join the [Klook Denpasar Day Tour](https://affiliate.klook.com/redirect?aid=116349&aff_adid=866750&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F26729-bali-food-denpasar-city-heritage-private-trip%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D66e264fb62)
 
-As Bali's cultural capital, Denpasar boasts a rich historical heritage and a vibrant modern art scene, gradually becoming a new favorite among global travelers. In 2025, with tourism initiatives and cultural events underway, Denpasar will continue to showcase its unique charm, making it a must-visit destination on any Bali trip. If you're planning your next Bali adventure, consider adding Denpasar to your itinerary to explore this dynamic city in depth.
+As Bali's cultural capital, Denpasar boasts a rich historical heritage and a vibrant modern arts scene, gradually becoming a new favorite among global travelers. In 2025, with advancing travel plans and cultural events, Denpasar will continue to showcase its unique charm, making it a must-visit destination in Bali. If you're planning your next Bali trip, consider adding Denpasar to your itinerary to explore this dynamic city in depth.
 
 ***
 
@@ -175,10 +193,10 @@ As Bali's cultural capital, Denpasar boasts a rich historical heritage and a vib
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1qf8jdykPPjEIcpg0_e62iM58ye_8dK4&ehbc=2E312F&noprof=1" width="640" height="480"></iframe>
 
-> [Denpasar Travel Map](/map/denpasar/)
+[Denpasar Guide Map](/map/denpasar/)
 
-All the attractions above are collected in the "Denpasar Travel Map." Click [here](/map/denpasar/) to save it to your phone!
+All the attractions above are already collected in the 'Denpasar Guide Map.' Click [here](/map/denpasar/) to save it to your phone!
 
-> [Denpasar Heritage & Street Food Evening Tour](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1256541&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F197385-denpasar-heritage-street-food-evening-tour%2F)
+[Denpasar Heritage & Street Food Evening Tour](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1256541&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F197385-denpasar-heritage-street-food-evening-tour%2F)
 
 {{block:攻略}}
