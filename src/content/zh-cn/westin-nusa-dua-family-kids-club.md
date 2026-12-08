@@ -5,8 +5,6 @@ description: >-
   The Westin Resort Nusa Dua 全新改装 Westin Family Kids
   Club，设有学习区、游戏区与幼儿区，住宿儿童免费使用。整理位置、设施、客房与旅客评价。
 pubDate: 2026-12-01T00:00:00.000Z
-updatedDate: 2026-11-28T00:00:00.000Z
-contentUpdatedAt: '2026-11-28T15:21:30+08:00'
 pubHour: 20
 category:
   - 住宿推薦
@@ -28,8 +26,10 @@ author: 小傑爸
 private: false
 shuffle_h2: false
 embeds: []
+contentUpdatedAt: '2026-12-08T09:45:37+08:00'
+updatedDate: 2026-12-08T00:00:00.000Z
 lang: zh-cn
-_srcHash: 67d314325ffd9b433f1b034f0e84d609
+_srcHash: dadddfb3a69a9f68c47b89373fb3563e
 ---
 
 ## 带孩子住努沙杜瓦，威斯汀的儿童俱乐部换新了
@@ -50,6 +50,8 @@ https://www.instagram.com/p/CnCA2mgvwZ4/?utm_source=ig_web_copy_link&cnvx=NTc4MT
 - 从伍拉赖国际机场开车约 21 分钟，实际时间看路况
 
 ## 设施｜两大主题区加幼儿区的新俱乐部
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1796694228105-049b91e1-post_image.jpeg)
 
 新的 Westin Family Kids Club 位于度假村中心，靠近大厅和客房，被热带绿意与两座主泳池围绕。室内空间加大，从好几面采自然光，另设有适合美劳创作的安静角落。
 
@@ -103,7 +105,7 @@ Westin 的 "Eat Well、Move Well" 儿童计划通过户外活动、新鲜尝试�
 
 ![raw-image](https://images.gobaligo.id/images/2026-11/1795844324595-15933.jpg)
 
-度假村共有 432 间客房。这次推出的新家庭套房针对家庭和多代同游设计，发布稿未公开面积和床型。
+度假村共有 432 间客房。这次推出的新家庭套房针对家庭和多代同游设计，发布稿未公开坪数和床型。
 
 以下是订房平台目前列出的房型资料，可先拿来比较：
 
@@ -124,7 +126,7 @@ Tripadvisor 上的整体评分是 4.6 分（满分 5 分），累积 6,056 条�
 - 泳池大人小孩都玩得开心。
 - 11 月一位旅客称赞亲子设施，儿童俱乐部可爱、活动多，也推荐饭店的家庭摄影；客房舒适、维护得好，只是觉得稍微偏小。
 
-> 订房链接 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1833304&hid=104013) | [Booking](https://booking.tpk.lv/WzyFZLAy) | [Trip](https://www.trip.com/hotels/bali-hotel-detail-992162/the-westin-resort-nusa-dua-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D21638556)
+> 订房链接 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1833304&hid=104013)  [Booking](https://booking.tpk.lv/WzyFZLAy)  [Trip](https://www.trip.com/hotels/bali-hotel-detail-992162/the-westin-resort-nusa-dua-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D21638556)
 
 {{block:親子}}
 

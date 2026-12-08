@@ -20,15 +20,15 @@ tags:
   - 巴厘岛首府深度游
   - Denpasar travel guide 2026
   - Best things to do in Denpasar
-heroImage: 'https://images.gobaligo.id/vocus/vocus_832915d1992752e67d6e2819f83e091c.jpg'
+heroImage: 'https://images.gobaligo.id/images/2026-12/1796643350517-index_2.jpeg'
 imageAlt: ''
-contentUpdatedAt: '2026-11-18T16:53:10+08:00'
 originalUrl: 'https://vocus.cc/article/67cbb3befd89780001c01e9b'
+contentUpdatedAt: '2026-12-07T19:41:27+08:00'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-11-18T00:00:00.000Z
+updatedDate: 2026-12-07T00:00:00.000Z
 lang: zh-cn
-_srcHash: 09b617cc8aab3c9a38d78ba4e21ba270
+_srcHash: 62328279e8b591e08da6a17264286781
 ---
 
 update：2026/05/20
@@ -91,7 +91,7 @@ https://youtu.be/FphhiUzB7gM
 
 ### Taman Ayun 神庙：巴厘岛的宁静圣地
 
-Taman Ayun Water Temple 距离登巴萨约18公里，建于1634年，曾是孟格威王国的皇家寺庙。这座寺庙以其独特的建筑风格和宁静的环境闻名，并于2012年被列为世界文化遗产。
+Taman Ayun Water Temple 距离登巴萨约18公里，建于1634年，曾是孟格威王国的皇家寺庙。这座寺庙以其独特的建筑风格和宁静的环境闻名，并于2012年被列为世界文化遗产。
 
 ![](https://res.cloudinary.com/dksxqobud/image/upload/v1774091103/MixCollage-08-Mar-2025-11-02-AM-4254_wxvvry.jpg)
 
@@ -114,6 +114,24 @@ Living World Denpasar 是巴厘岛目前占地最大、规模最宏伟的购物�
 
 > [【Living World Denpasar】巴厘岛最大购物中心攻略｜品牌、美食(巴厘岛海底捞)、超市、交通一次看](https://gobaligo.id/zh-cn/blog/Living-World-Denpasar/)
 
+### Peek A Boo Reborn 游乐场
+
+https://www.instagram.com/reel/DgnU_zjyjda/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==
+
+这间室内游乐场位在 Padangsambian 的 Jl. Buana Raya，每天 10:00 到 22:00 营业，场内全程冷气，有溜索、飞狐、球池、弹跳床与滑梯，旁边还有咖啡厅可以让大人坐下来休息。早上先逛市区，中午前后进场让孩子放电，晚上再安排用餐，一天的节奏很顺。平日 2 小时票价 Rp110,000，一张票包含一位小朋友与一位陪同大人。入场大人和小孩都要穿袜子，出门前记得带上。登巴萨适合孩子的地方不算多，这一间在 Google 上有 4.5 颗星的评价，用来串联市区景点很实用。
+
+### Milky Verse 游乐场
+
+https://www.instagram.com/reel/DfvT6XpyZWQ/?utm_source=ig_web_button_share_sheet
+
+Milky Verse 是一座太空主题的室内游乐场，位于 Ramayana Bali Mall 内，面积约 1,400 平方米，2025 年 11 月 12 日开业。场内约有 30 项游乐设施，买一次票就能全部玩，包括 Flying Fox、Ninja Warrior、球池、滑梯、绳索挑战与攀岩，另有设置独立安全区域的幼儿专区。不同年纪的孩子都能找到自己喜欢的项目，大人也能一起参与。场内全程空调，下雨或大太阳的日子都适合来放电。有游客分享，这样的设施组合足以让孩子玩到筋疲力尽。
+
+玩完可以直接在同一栋商场用餐、购物，孩子玩累了，大人不用另外找地方安排下一站。开业时的票价是 2 小时 Rp 90,000，并附赠袜子。想避开人潮，可以选择平日前往。营业时间与最新票价，建议出发前到 Instagram 或商场信息确认，价格可能调整。
+
+如果你正在规划登巴萨的亲子行程，或需要一个雨天备案，Milky Verse 可以和前面介绍的 PEEK A BOO REBORN 一起排进清单，依住宿位置选择比较顺路的一间。
+
+> [Traveloka 优惠票](https://tpk.lv/lf8MLnA9)
+
 ## 登巴萨美食
 
 ### Kaneshiro Resto：登巴萨的日式放题美食天堂
@@ -122,17 +140,17 @@ Kaneshiro Resto 是登巴萨知名的日式放题火锅餐厅（All You Can Eat�
 
 ### Ameno Coffee and Eatery
 
-位于登巴萨的Ameno Coffee and Eatery来这里喝过两次咖啡，在网络上拥有高达 4.8 星的极佳评论，是当地备受喜爱的质感咖啡馆与聚会空间。这里的环境舒适、氛围放松，深受咖啡爱好者与在地居民的推崇。
+位于登巴萨的 Ameno Coffee and Eatery 来这里喝过两次咖啡，在网络上拥有高达 4.8 星的极佳评论，是当地备受喜爱的质感咖啡馆与聚会空间。这里的环境舒适、氛围放松，深受咖啡爱好者与在地居民的推崇。
 
-造访这家店绝对不能错过他们的招牌特调咖啡（Signature Coffee）。许多评论指出，其独特的特调风味层次丰富、香气浓郁，完美平衡了咖啡豆本身的醇厚与顺滑口感，让人一喝就惊艳，是许多人特地前往朝圣的灵魂亮点！
+造访这家店绝对不能错过他们的招牌特调咖啡（Signature Coffee）。许多评论指出，其独特的特调风味层次丰富、香气浓郁，完美平衡了咖啡豆本身的醇厚与滑顺口感，让人一喝就惊艳，是许多人特地前往朝圣的灵魂亮点！
 
 ### Warung Wardani (Yudistira)
 
-位于登巴萨市中心的Warung Wardani - Yudistira，是当地极具名气的印尼传统复合饭（Nasi Campur）名店。店内干净明亮，招牌餐点集结了多种印尼经典好料，包括香酥炸虾饼、风味牛肉块、沙嗲与鸡肉丝等，搭配特制的微辣酱汁，丰富且美味。由于口味大众化且卫生品质极佳，不仅深受观光客喜爱，也是当地商务人士与家庭聚餐的热门选择。
+位于登巴萨市中心的Warung Wardani - Yudistira，是当地极具人气的印尼传统复合饭（Nasi Campur）名店。店内干净明亮，招牌餐点集结了多种印尼经典好料，包括香酥炸虾饼、风味牛肉块、沙嗲与鸡肉丝等，搭配特制的微辣酱汁，丰富且美味。由于口味大众化且卫生品质极佳，不仅深受观光客喜爱，也是当地商务人士与家庭聚餐的热门选择。
 
 ### Ayam Betutu Khas Gilimanuk
 
-这家餐厅是品尝巴厘岛传统香料烤鸡（Ayam Betutu）的指标性老店。主打将全鸡裹满姜黄、南姜、蒜头与香茅等多种辛香料后，经长时间慢火炖烤，使肉质达到骨肉分离、鲜嫩多汁的状态。浓郁的香料精华完全渗透，搭配特制的 Sambal Matah（生红葱辣椒）与炒空心菜，香辣交织且层次丰富，是体验地道重口味印尼料理的最佳去处。
+这家餐厅是品尝巴厘岛传统香料烤鸡（Ayam Betutu）的指标性老店。主打将全鸡裹满姜黄、南姜、蒜头与香茅等多种辛香料后，经长时间慢火炖烤，使肉质达到骨肉分离、鲜嫩多汁的状态。浓郁的香料精华完全渗透，搭配特制的Sambal Matah（生红葱辣椒）与炒空心菜，香辣交织且层次丰富，是体验地道重口味印尼料理的最佳去处。
 
 ### Warung Babi Guling Pan Ana
 
@@ -140,7 +158,7 @@ Kaneshiro Resto 是登巴萨知名的日式放题火锅餐厅（All You Can Eat�
 
 ### Sate Plecing Arjuna
 
-以独特的风味沙嗲闻名。与一般常见的花生酱沙嗲不同，这里主打印尼特有的 Plecing 酱汁——以大量红辣椒、西红柿与虾酱调配而成，口感酸辣开胃。现烤的肉串带有淡淡炭火香气，沾上清爽又刺激味蕾的特制辣椒酱，让人一口接一口，是极具代表性的市区平民美食。
+以独特的风味沙嗲闻名。与一般常见的花生酱沙嗲不同，这里主打印尼特有的Plecing酱汁——以大量红辣椒、西红柿与虾酱调配而成，口感酸辣开胃。现烤的肉串带有淡淡炭火香气，沾上清爽又刺激味蕾的特制辣椒酱，让人一口接一口，是极具代表性的市区平民美食。
 
 {{block:klook}}
 
@@ -156,7 +174,7 @@ Kaneshiro Resto 是登巴萨知名的日式放题火锅餐厅（All You Can Eat�
 
 ## Klook登巴萨世界遗产一日游
 
-你也可以参加Klook的登巴萨一日游，这个行程让你可以深入体验印尼的丰富文化和遗产。行程包括旅馆接送、参观联合国教科文组织世界遗产之一的塔曼阿云神庙（Taman Ayun Water Temple）、巴厘博物馆、Bajra Sandhi 纪念碑等历史地标。你还可以到登巴萨最大的Badung和Kumbasari传统市场，浏览各种有趣的本地产品，感受在地购物的乐趣。
+你也可以参加Klook的登巴萨一日游，这个行程让你可以深入体验印尼的丰富文化和遗产。行程包括旅馆接送、参观联合国教科文组织世界遗产之一的塔曼阿云神庙（Taman Ayun Water Temple）、巴厘博物馆、Bajra Sandhi纪念碑等历史地标。你还可以到登巴萨最大的Badung和Kumbasari传统市场，浏览各种有趣的本地产品，感受在地购物的乐趣。
 
 途中，你将品尝到当地著名的美食，如乳猪（Babi Guling）或巴厘岛烤鸡（Ayam Betutu）。最后，行程将带你前往金巴兰欣赏日落，并在海边享用美味的海鲜晚餐。这趟旅程绝对能让你全方位体验巴厘岛的文化与美食。
 
@@ -170,10 +188,10 @@ Kaneshiro Resto 是登巴萨知名的日式放题火锅餐厅（All You Can Eat�
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1qf8jdykPPjEIcpg0_e62iM58ye_8dK4&ehbc=2E312F&noprof=1" width="640" height="480"></iframe>
 
-> [登巴萨攻略地图](/map/denpasar/)
+[登巴萨攻略地图](/map/denpasar/)
 
-以上的景点位置都已经收集在「登巴萨攻略地图」，点击[这里](/map/denpasar/)保存到你的手机吧！
+以上景点位置都已收录在「登巴萨攻略地图」，点击[这里](/map/denpasar/)保存到你的手机吧！
 
-> [登巴萨文化遗产与街头美食夜间导览](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1256541&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F197385-denpasar-heritage-street-food-evening-tour%2F)
+[登巴萨文化遗产与街头美食夜间导览](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1256541&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F197385-denpasar-heritage-street-food-evening-tour%2F)
 
 {{block:攻略}}
