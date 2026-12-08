@@ -22,7 +22,7 @@ imageAlt: ''
 private: false
 shuffle_h2: false
 embeds: []
-contentUpdatedAt: 2026-10-01T23:13:15+08:00
+contentUpdatedAt: '2026-12-08T19:25:42+08:00'
 agoda_hotel_id: 50081294
 agoda_hotel_name: 美魯薩努爾飯店
 agoda_star_rating: 5
@@ -30,7 +30,7 @@ longitude: 115.2635269165039
 originalUrl: ''
 source: ''
 sourceUrl: ''
-updatedDate: 2026-12-05
+updatedDate: 2026-12-08
 update: 2026/05/22
 latitude: -8.678433418273926
 ---
