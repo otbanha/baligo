@@ -1,5 +1,5 @@
 ---
-title: "The Meru Sanur｜沙努爾五星療癒度假村 全套房海景＆頂級 SPA 2026"
+title: The Meru Sanur｜沙努爾五星療癒度假村 全套房海景＆頂級 SPA 2026
 slug: the-meru-sanur
 description: 沙努爾最美五星全套房度假村！The Meru Sanur 擁有壯闊海景套房、奧運規格泳池與世界級養生中心，2024 年底開幕即獲 Agoda 評分 9.1 旅人鑑賞優勝。詳解位置優勢、家庭設施與 2026 最新入住體驗，沙努爾高端放鬆的終極選擇。
 pubDate: 2026-04-17
@@ -17,20 +17,20 @@ tags:
   - 巴厘岛沙努尔豪华酒店推荐 2026
   - The Meru Sanur wellness center
   - Best luxury stay in Sanur Bali
-heroImage: https://images.gobaligo.id/images/2026-04/1776438711480-549267171.jpg
+heroImage: https://images.gobaligo.id/images/2026-12/1796729037488-_.jpeg
 imageAlt: ''
-originalUrl: ''
-source: ''
-sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
-longitude: 115.2635269165039
-agoda_star_rating: 5
-agoda_hotel_name: 美魯薩努爾飯店
+contentUpdatedAt: 2026-10-01T23:13:15+08:00
 agoda_hotel_id: 50081294
+agoda_hotel_name: 美魯薩努爾飯店
+agoda_star_rating: 5
+longitude: 115.2635269165039
+originalUrl: ''
+source: ''
+sourceUrl: ''
 updatedDate: 2026-12-05
-contentUpdatedAt: '2026-10-01T23:13:15+08:00'
 update: 2026/05/22
 latitude: -8.678433418273926
 ---
@@ -143,6 +143,8 @@ https://www.instagram.com/p/DW8KozagCUI/?utm_source=ig_web_button_share_sheet
 一位住客表示，這裡的早餐自助餐非常精彩，員工態度親切，沙努爾北端位置讓人感到特別放鬆，周邊購物和海灘都很好到達。（來源：Agoda ⭐ 9.1）
 
 一位歐洲旅客描述入住體驗時說，走進渡假村就像走進一座博物館，從走廊雕像到大廳水景，整個視覺體驗令人印象深刻，Svasana Spa 的按摩是本次旅程最難忘的環節之一。（來源：Tripadvisor）
+
+https://www.instagram.com/reel/Db77-OBTrGK/?utm_source=ig_web_copy_link&bqrl=NTc4MTIwNjQ2YQ==
 
 ***
 
