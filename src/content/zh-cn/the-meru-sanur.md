@@ -19,31 +19,31 @@ tags:
   - 巴厘岛沙努尔豪华酒店推荐 2026
   - The Meru Sanur wellness center
   - Best luxury stay in Sanur Bali
-heroImage: 'https://images.gobaligo.id/images/2026-04/1776438711480-549267171.jpg'
+heroImage: 'https://images.gobaligo.id/images/2026-12/1796729037488-_.jpeg'
 imageAlt: ''
-originalUrl: ''
-source: ''
-sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
-longitude: 115.2635269165039
-agoda_star_rating: 5
-agoda_hotel_name: 美魯薩努爾飯店
+contentUpdatedAt: '2026-12-08T19:25:42+08:00'
 agoda_hotel_id: 50081294
-updatedDate: 2026-12-05T00:00:00.000Z
-contentUpdatedAt: '2026-10-01T23:13:15+08:00'
+agoda_hotel_name: 美魯薩努爾飯店
+agoda_star_rating: 5
+longitude: 115.2635269165039
+originalUrl: ''
+source: ''
+sourceUrl: ''
+updatedDate: 2026-12-08T00:00:00.000Z
 update: 2026/05/22
 latitude: -8.678433418273926
 lang: zh-cn
-_srcHash: 79c4c2e1d8e52e2ebdd86beed6655de9
+_srcHash: 90cbf8eb40b9e24eacfcf7f38ed15459
 ---
 
 如果你对巴厘岛的印象只停留在库塔的喧嚣或水明漾的夜生活，那 The Meru Sanur 可能会让你重新定义「巴厘岛度假」这件事。
 
 ![The Meru Sanur｜沙努爾五星療癒度假村 全套房海景＆頂級 SPA 2026 - Go Bali Go](https://images.gobaligo.id/images/2026-04/1776438711480-549267171.jpg)
 
-这间五星级全套房渡假村 2024 年年底在沙努尔开幕，Agoda 整体评分 9.1，更荣获 【2025 旅人鉴赏优胜】。它坐落在巴厘岛东岸最安静的海岸线上，主打高端疗愈感，从建筑设计到餐饮到 Spa，每一个环节都像是刻意慢下来的——这在巴厘岛其实不容易做到。
+这间五星级全套房度假村 2024 年年底在沙努尔开幕，Agoda 整体评分 9.1，更荣获 【2025 旅人鉴赏优胜】。它坐落在巴厘岛东岸最安静的海岸线上，主打高端疗愈感，从建筑设计到餐饮到 Spa，每一个环节都像是刻意慢下来的——这在巴厘岛其实不容易做到。
 
 ***
 
@@ -65,7 +65,7 @@ The Meru Sanur 位于沙努尔北端，紧邻白沙海滩，步行几分钟就�
 
 ![設施介紹](https://images.gobaligo.id/images/2026-04/1776438822906-151d9dfd097595970022cdd4bf5833d3.webp)
 
-进入 The Meru 的第一个印象就是那条「隧道走廊」——从车道步行到大厅，你得穿过一段用粗纹大理石与镜面天花板打造的走廊，两侧摆放着演奏巴厘传统乐器的石雕像。走完整条廊道再步入挑高大廳的瞬间，说真的，有点被震撼到。
+进入 The Meru 的第一个印象就是那条「隧道走廊」——从车道步行到大厅，你得穿过一段用粗纹大理石与镜面天花板打造的走廊，两侧摆放着演奏巴厘传统乐器的石雕像。走完整条廊道再步入挑高大厅的瞬间，说真的，有点被震撼到。
 
 大厅宽敞通透，深色大理石地板搭配藤编墙面，泉水声贯穿整个空间，氛围高级但不冷漠。
 
@@ -91,7 +91,7 @@ The Meru Sanur 位于沙努尔北端，紧邻白沙海滩，步行几分钟就�
 
 ## 🛏️ 房型介绍
 
-The Meru Sanur 是一间「全套房」度假村，184 间客房全部是 Suite 规格，没有普通标准房，最小的房间都有 **83 平方米**起跳，最大的总统套房达 **209 平方米**。
+The Meru Sanur 是一家「全套房」度假村，184间客房全部是Suite规格，没有普通标准房，最小的房间都有**83平方米**起跳，最大的总统套房达**209平方米**。
 
 ![房型介紹](https://images.gobaligo.id/images/2026-04/1776439080704-537982447.jpg)
 
@@ -118,17 +118,17 @@ The Meru Sanur 是一间「全套房」度假村，184 间客房全部是 Suite 
 - **Tropical Suite（83㎡）** — 入门款，依然宽敞，有私人阳台或露台，卫浴含雨淋浴与浸泡浴缸，部分可看花园景观
 - **Premier Tropical Suite（125㎡）** — 含独立卧室与客厅区，部分一楼房型附私人花园，适合想多一点户外空间的旅客
 - **Meru Suite Ocean View（160㎡）** — 面海景观更完整，浴缸直接对着日出方向，早上泡澡顺便看sunrise是真的可以实现的事
-- **Presidential Suite（209㎡）** — 不用多说，就是最大最好的那间
+- **Presidential Suite（209㎡）** — 不用多说，就是最大最好那间
 
 每个套房都配备独立衣帽间、雨淋浴、干湿分离浴室、私人阳台或露台、智能电视（可串流）、迷你吧、24小时客房服务。
 
-想看海景、享受沙努尔日出的旅客建议直接选 Ocean View 房型，值得加价。
+想看海景、享受沙努尔日出的旅客建议直接选Ocean View房型，值得加价。
 
 ***
 
 ## 👥 适合族群
 
-**蜜月旅客和情侣**最适合——沙努尔安静、日出美、Spa 资源丰富，加上套房空间大，不会住得挤。**带孩子的家庭**也很合适，Kids Club 完善，泳池有儿童友善区域。另外，**长住疗养型旅客**或有医疗需求、养生需求的旅客，选在 Sanur SEZ 特区内的 The Meru 非常方便。
+**蜜月旅客和情侣**最适合——沙努尔安静、日出美、Spa 资源丰富，加上套房空间大，不会住得挤。**带孩子的家庭**也很合适，Kids Club 完善，泳池有儿童友善区域。另外，**长住疗养型旅客**或有医疗需求、养生需求的旅客，选在Sanur SEZ特区内的The Meru非常方便。
 
 ![適合族群](https://images.gobaligo.id/images/2026-04/1776439230848-2024-07-02.webp)
 
@@ -136,7 +136,7 @@ The Meru Sanur 是一间「全套房」度假村，184 间客房全部是 Suite 
 
 ## 🏅刚开幕就获奖
 
-2026年刚拿下了亚洲最具份量的旅游媒体之一 Tatler Asia，在「2026 印尼最佳新饭店」评选中的最高荣誉，同时也入选「印尼最佳饭店二十强」名单。
+2026年刚拿下了亚洲最具份量的旅游媒体之一Tatler Asia，在「2026 印尼最佳新饭店」评选中的最高荣誉，同时也入选「印尼最佳饭店二十强」名单。
 
 https://www.instagram.com/p/DW8KozagCUI/?utm_source=ig_web_button_share_sheet
 
@@ -146,11 +146,13 @@ https://www.instagram.com/p/DW8KozagCUI/?utm_source=ig_web_button_share_sheet
 
 一位住客表示，这里的早餐自助餐非常精彩，员工态度亲切，沙努尔北端位置让人感到特别放松，周边购物和海滩都很好到达。（来源：Agoda ⭐ 9.1）
 
-一位欧洲旅客描述入住体验时说，走进度假村就像走进一座博物馆，从走廊雕像到大厅水景，整个视觉体验令人印象深刻，Svasana Spa 的按摩是本次旅程最难忘的环节之一。（来源：Tripadvisor）
+一位欧洲旅客描述入住体验时说，走进度假村就像走进一座博物馆，从走廊雕像到大堂水景，整个视觉体验令人印象深刻，Svasana Spa的按摩是本次旅程最难忘的环节之一。（来源：Tripadvisor）
+
+https://www.instagram.com/reel/Db77-OBTrGK/?utm_source=ig_web_copy_link&bqrl=NTc4MTIwNjQ2YQ==
 
 ***
 
-## 📌 订房信息
+## 📌 订房资讯
 
 > 评分：Tripadvisor 高度推荐 | Agoda 住客评分 ⭐ 9.1（2025 旅人鉴赏优胜）
 > [点我在 Agoda 查看 The Meru Sanur 最新房价与空房 →](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=50081294) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-116694051/the-meru-sanur/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/Pb1nQOIo)
