@@ -3,11 +3,11 @@ slug: bali-bamboo-villa-experience
 title: 巴厘岛一晚居然不到$65!? 住这里是什么感觉? 体验巴厘岛隐世竹子民宿
 description: 巴厘岛树屋型的竹子别墅 bamboo villa住宿体验
 pubDate: 2024-04-04T00:00:00.000Z
-updatedDate: 2026-07-20T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 住宿推薦
 tags:
-  - 峇里島烏布竹屋推薦 2026
+  - 峇里島烏布竹屋推薦 2027
   - Le Sabot Ubud 住宿心得
   - 烏布叢林別墅開箱
   - 峇里島特色民宿 Bamboo Villa
@@ -23,7 +23,7 @@ tags:
   - 巴厘岛网红竹屋拍照
   - 乌布世外桃源住宿
   - 巴厘岛自然系民宿推荐
-  - Le Sabot Ubud review 2026
+  - Le Sabot Ubud review 2027
   - Best Bamboo Villa in Ubud Bali
   - Eco-friendly accommodation Ubud
   - Ubud bamboo house with private pond

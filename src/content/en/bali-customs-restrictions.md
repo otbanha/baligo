@@ -1,11 +1,11 @@
 ---
 title: >-
-  2026 Bali Customs Prohibited Items Guide | Must-Read for Travelers from
+  2027 Bali Customs Prohibited Items Guide | Must-Read for Travelers from
   Taiwan, Hong Kong, Singapore & Malaysia ⚠️ Fines Up to USD$32,258
 slug: bali-customs-restrictions
 description: >-
   Before you jet off on vacation, don't get slapped with a six-figure fine at
-  customs! Here's the latest 2026 update on prohibited items for entry and exit
+  customs! Here's the latest 2027 update on prohibited items for entry and exit
   at Ngurah Rai Airport (DPS). This guide covers everything: new rules for
   checking in Bluetooth earphones and power banks, why hand warmers and cordless
   curling wands are a no-go for carry-on, common customs pitfalls for travelers
@@ -13,21 +13,21 @@ description: >-
   produce) that will definitely be confiscated on your return trip. Your
   ultimate guide to staying safe and avoiding trouble.
 pubDate: 2026-06-18T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 15
 category:
   - 旅遊專題
 tags:
-  - 2026 海關禁帶物品更新
+  - 2027 海關禁帶物品更新
   - 藍牙耳機 行動電源 託運 登機
-  - 峇里島 伍拉賴機場 海關申報 2026
+  - 峇里島 伍拉賴機場 海關申報 2027
   - 無線電棒捲 暖暖包 飛機 限制
   - 峇里島 伴手禮 回台 海關 沒收
   - 印尼 泡麵 肉鬆 帶回台灣 規定
   - 桃園機場 出境 違禁品 最高罰款
   - 空拍機 鋰電池 登機 規定 峇里島
   - 機場 安檢 踩雷 伴手禮
-  - Bali customs forbidden items 2026
+  - Bali customs forbidden items 2027
 heroImage: >-
   https://images.gobaligo.id/images/2026-06/1781766881404-mixcollage-18-jun-2026-02-14-pm-975.jpg
 originalUrl: ''

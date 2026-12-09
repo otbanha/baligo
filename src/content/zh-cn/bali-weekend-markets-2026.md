@@ -1,9 +1,9 @@
 ---
 slug: bali-weekend-markets-2026
-title: 【2026年版】还有在举办的巴厘岛四个假日市集：最接地气的购物体验
+title: 【2027年版】还有在举办的巴厘岛四个假日市集：最接地气的购物体验
 description: 2024年仍持续举办的假日市集
 pubDate: '2024-02-25'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_189eda1ec3d044932cb95fbd6120cd77.png'
 tags:
   - 峇里島假日市集

@@ -4,7 +4,7 @@ title: >-
   Recommendations for Elegant Indoor Moments During Afternoon Showers
 slug: bali-rainy-season-five-star-afternoon-tea
 description: >-
-  The 2026 rainy season in Bali is arriving later than usual, with the southern
+  The 2027 rainy season in Bali is arriving later than usual, with the southern
   region not expected to officially start until mid-December. However, once it
   begins, the rainfall may be more concentrated. Here's a curated list of 5-star
   hotel afternoon teas and rainy-day alternatives in Nusa Dua, Uluwatu,

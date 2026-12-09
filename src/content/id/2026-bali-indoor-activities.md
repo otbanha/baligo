@@ -1,13 +1,13 @@
 ---
 title: >-
-  【2026 Bali Rencana Cadangan Saat Hujan/Lindung dari Matahari】Wajib Lihat! 60+
+  【2027 Bali Rencana Cadangan Saat Hujan/Lindung dari Matahari】Wajib Lihat! 60+
   Rencana Indoor Keren: Dari Mal Baru, Teh Sore Bintang Lima, sampai Pengalaman
   Kerajinan Tangan Mewah
 slug: 2026-bali-indoor-activities
 description: >-
   Mau ke Bali tapi khawatir musim hujan? Atau cari tempat buat lindung dari
   terik matahari? Aku udah ngumpulin 60+ rencana indoor paling oke di seluruh
-  pulau: termasuk mal Icon Bali yang baru buka tahun 2026, taman bermain indoor
+  pulau: termasuk mal Icon Bali yang baru buka tahun 2027, taman bermain indoor
   yang cocok buat keluarga, rekomendasi SPA mewah dan teh sore di hotel bintang
   lima di berbagai area. Artikel ini mencakup Ubud, Canggu, Sanur, Nusa Dua —
   kasih tahu cara biar cuaca nggak ganggu liburanmu, dan bikin rencana indoor
@@ -19,7 +19,7 @@ category:
   - 新手指南
 tags:
   - 峇里島雨季備案推薦
-  - 2026 峇里島室內景點
+  - 2027 峇里島室內景點
   - 下雨躲太陽行程規劃
   - 峇里島購物中心 Icon Bali
   - 五星級飯店下午茶建議
@@ -34,7 +34,7 @@ originalUrl: 'https://vocus.cc/article/6598c6fffd89780001047d76'
 contentUpdatedAt: '2026-12-07T19:44:46+08:00'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-12-07T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: id
 _srcHash: PENDING_RETRY_655c10d2718f9b718a15662962acf845
 _translateAttempts: 2
@@ -46,7 +46,7 @@ Saat liburan di **Bali**, yang paling ditakutin adalah hujan deras di sore hari 
 
 Sebelum keluar, cek dulu [cuaca real-time Bali](/id/weather/), biar tahu apakah hari ini beneran perlu rencana cadangan atau cuma hujan sebentar sore.
 
-![【2026 峇里島下雨/躲太陽行程備案】下雨躲太陽必看！60 個超強室內行程：從新開幕購物中心、五星級下午茶到頂級手作體](https://images.gobaligo.id/images/2026-04/1775523399587-mixcollage-07-apr-2026-07-56-am-5133.jpg)
+![【2027 峇里島下雨/躲太陽行程備案】下雨躲太陽必看！60 個超強室內行程：從新開幕購物中心、五星級下午茶到頂級手作體](https://images.gobaligo.id/images/2026-04/1775523399587-mixcollage-07-apr-2026-07-56-am-5133.jpg)
 
 Panduan Rencana Cadangan Saat Hujan/Lindung dari Matahari di Bali
 

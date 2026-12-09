@@ -5,7 +5,7 @@ description: >-
   Indonesia Electronic Customs Declaration
   (e-CD)係一種網上填嘅海關申報表，所有去印尼嘅旅客都要填。請睇我哋嘅教學說明
 pubDate: '2023-08-20'
-updatedDate: 2026-07-25T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_a96194b8dfd5f1abf1f403a768645e50.jpg'
 tags:
   - ecd
@@ -45,4 +45,4 @@ e-CD表格嘅詳細資料如下：你要提供關於自己嘅身份資料、旅�
 
 👈 **返到峇里島自由行終極指南**
 
-想睇晒成個新手懶人包？[撳呢度睇「2026峇里島自由行終極指南」](/zh-hk/blog/bali-ultimate-guide-2026/)，一次過搞掂出發前要做嘅嘢。
+想睇晒成個新手懶人包？[撳呢度睇「2027峇里島自由行終極指南」](/zh-hk/blog/bali-ultimate-guide-2026/)，一次過搞掂出發前要做嘅嘢。

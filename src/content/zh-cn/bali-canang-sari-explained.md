@@ -5,7 +5,7 @@ description: >-
   走在巴厘岛街头随处可见的精致小竹篮是什么？深度解析 Canang
   Sari（扎囊萨利）的宗教意义：从五颜六色的花瓣象征到每日供奉的虔诚心意。本篇带您走进巴厘岛印度教的灵魂，理解这座神仙之岛如何透过小小的祭品与神明沟通，让您的旅程不只是观光，更是一场心灵洗礼。
 pubDate: 2024-07-16T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 旅遊專題
 tags:
@@ -17,7 +17,7 @@ tags:
   - 巴厘岛街頭祭品是什麼
   - 峇里島印度教文化深度遊
   - 峇里島路邊祭品踩到處理
-  - Bali Canang Sari meaning 2026
+  - Bali Canang Sari meaning 2027
   - Etiquette for offerings in Bali
 heroImage: 'https://images.gobaligo.id/vocus/vocus_38eac710ef37ffaf4bfdd348e071bb02.jpg'
 originalUrl: 'https://vocus.cc/article/66964aa7fd89780001c7051c'

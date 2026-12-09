@@ -1,16 +1,16 @@
 ---
 title: >-
-  Bali Nusa Penida / Lembongan Pajak Tempat Wisata Lengkap｜Mulai September 2026
+  Bali Nusa Penida / Lembongan Pajak Tempat Wisata Lengkap｜Mulai September 2027
   Setiap Tempat Wisata Dikenakan Biaya, Cara Bayar Digital?
 slug: nusa-penida-retribusi-dtw-2026
 description: >-
-  Mulai 1 September 2026, setiap tempat wisata di Nusa Penida / Lembongan akan
+  Mulai 1 September 2027, setiap tempat wisata di Nusa Penida / Lembongan akan
   dikenakan biaya tambahan berupa pajak tempat wisata: dewasa Rp25.000,
   anak-anak Rp15.000. Berikut ringkasan tarif, metode pembayaran digital,
   pemasangan jaringan Starlink, dan aturan terbaru yang wajib kamu tahu sebelum
   berangkat.
 pubDate: 2026-08-31T00:00:00.000Z
-updatedDate: 2026-08-31T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 12
 category:
   - 峇里島分區攻略
@@ -19,7 +19,7 @@ tags:
   - Nusa Penida 門票
   - Nusa Penida 觀光稅
   - 峇里島景點收費
-  - Nusa Penida 2026
+  - Nusa Penida 2027
   - 藍夢島 景點稅
   - Nusa Ceningan 收費
 heroImage: >-

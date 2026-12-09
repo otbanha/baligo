@@ -1,5 +1,5 @@
 ---
-title: 坎古住宿推薦 2026｜Canggu 20+ 精選酒店同度假村完整攻略
+title: 坎古住宿推薦 2027｜Canggu 20+ 精選酒店同度假村完整攻略
 slug: canggu-top-hotels-guide
 description: >-
   峇里島住宿推薦：喺Canggu過一段寫意假期，揀一間令人驚艷嘅住宿係確保你旅程愉快嘅關鍵之一。Canggu以佢獨特嘅波希米亞氛圍同蓬勃發展嘅咖啡文化聞名。無論你想喺沙灘曬太陽，定係喺充滿異國風情嘅小巷穿梭，Canggu都有佢吸引人嘅魅力。
@@ -24,7 +24,7 @@ originalUrl: 'https://vocus.cc/article/651b8da8fd89780001974847'
 source: ''
 sourceUrl: ''
 contentUpdatedAt: '2026-10-11T22:31:43+08:00'
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/05/24
 lang: zh-hk
 _srcHash: 2ffc2aa8888183436ab243882de82e58

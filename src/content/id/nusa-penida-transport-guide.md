@@ -100,4 +100,4 @@ Terus gimana cara cari supir sewa mobil di Nusa Penida? Cek aja: [Cara Pilih Sup
 
 👈 **Kembali ke Panduan Utama Liburan ke Bali**
 
-Mau lihat panduan lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan ke Bali 2026」](/id/blog/bali-ultimate-guide-2026/), biar semua persiapan sebelum berangkat beres!
+Mau lihat panduan lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan ke Bali 2027」](/id/blog/bali-ultimate-guide-2026/), biar semua persiapan sebelum berangkat beres!

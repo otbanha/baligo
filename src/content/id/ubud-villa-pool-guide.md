@@ -5,17 +5,17 @@ title: >-
 slug: ubud-villa-pool-guide
 description: >-
   Cari villa Ubud yang kece abis? Artikel ini pilihkan 20 villa kolam renang
-  terbaik di Ubud tahun 2026, mulai dari surga pribadi tersembunyi di hutan
+  terbaik di Ubud tahun 2027, mulai dari surga pribadi tersembunyi di hutan
   tropis, villa mewah dengan pemandangan sawah, sampai pilihan untuk keluarga.
   Mau bulan madu atau sekadar relaksasi, daftar anti gagal ini bakal bantu kamu
   nemuin penginapan impian di Bali!
 pubDate: 2025-10-20T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-10-06T20:21:42+08:00'
 category:
   - 住宿推薦
 tags:
-  - 烏布 Villa 推薦 2026
+  - 烏布 Villa 推薦 2027
   - 峇里島烏布泳池別墅
   - 烏布私人 Villa 避世天堂
   - 烏布包棟 Villa 推薦

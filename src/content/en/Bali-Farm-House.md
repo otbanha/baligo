@@ -6,13 +6,13 @@ slug: Bali-Farm-House
 description: >-
   No need to fly to Europe—get up close with alpacas on a tropical island! A
   complete guide to Bali Farm House, the trending new attraction in the central
-  highlands of Bali in 2026. This article covers everything: Alpine
+  highlands of Bali in 2027. This article covers everything: Alpine
   European-style estate architecture, up-close feeding of alpacas and miniature
   horses, the latest ticket and dining voucher info, plus essential tips on
   staying warm in the mountains and avoiding common pitfalls with chartered
   transport.
 pubDate: 2026-06-10T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 14
 category:
   - 家庭親子
@@ -22,12 +22,12 @@ tags:
   - Bali Farm House
   - 峇里島 草泥馬 農場
   - 峇里島 歐式莊園 景點
-  - Bedugul 景點 2026
+  - Bedugul 景點 2027
   - Bali Farm House 交通 包車
   - 峇里島 親子 餵動物 體驗
   - 峇里島 羊駝 互動 農場
   - 峇里島 中北部山區 避暑 行程
-  - Bali Farm House ticket price 2026
+  - Bali Farm House ticket price 2027
 heroImage: 'https://images.gobaligo.id/images/2026-06/1781074398642-index1.jpg'
 originalUrl: ''
 private: false

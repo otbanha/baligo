@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 East Bali Guide】Heaven's Gate, Tirta Gangga, Taman Ujung: A Complete
+  【2027 East Bali Guide】Heaven's Gate, Tirta Gangga, Taman Ujung: A Complete
   Guide to Photographing and Getting to These Fairy-Tale Spots
 slug: bali-east-tour-guide
 description: >-
@@ -10,7 +10,7 @@ description: >-
   includes the latest queue tips, photography tricks, car rental advice, and
   itinerary planning to help you capture stunning, life-changing photos!
 pubDate: 2026-01-29T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 美食景點活動

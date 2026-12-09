@@ -1,11 +1,11 @@
 ---
-title: 【2026 巴厘岛东部攻略】天空之门、恒河圣泉花园、乌戎水宫：仙境景点拍照与交通全指南
+title: 【2027 巴厘岛东部攻略】天空之门、恒河圣泉花园、乌戎水宫：仙境景点拍照与交通全指南
 slug: bali-east-tour-guide
 description: >-
   想去巴厘岛最具代表性的天空之门？本篇完整收录东部三大仙境：连普扬寺 (Lempuyang)、蒂尔塔冈加/恒河圣泉花园 (Tirta Gangga)
   与乌戎水宫 (Taman Ujung)。内含最新排队攻略、拍照技巧、包车建议与行程安排，助你轻松拍出震撼视觉的人生大片！
 pubDate: 2026-01-29T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 美食景點活動

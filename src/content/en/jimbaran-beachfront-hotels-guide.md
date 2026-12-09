@@ -11,7 +11,7 @@ description: >-
   sunset dining, and indulgent spa experiences. Get ready to drift off to sleep
   to the sound of waves on golden sands for a truly healing getaway.
 pubDate: 2025-07-22T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 住宿推薦
@@ -24,7 +24,7 @@ tags:
   - 金巴蘭海鮮燒烤周邊住宿
   - 峇里島看日落最好的住宿
   - 金巴蘭高 CP 值海景 Villa
-  - Jimbaran beach resorts 2026
+  - Jimbaran beach resorts 2027
   - Best sunset hotels in Bali
 heroImage: 'https://images.gobaligo.id/images/2026-05/1780129272793-index.jpg'
 originalUrl: 'https://vocus.cc/article/654c6271fd8978000174ff5e'

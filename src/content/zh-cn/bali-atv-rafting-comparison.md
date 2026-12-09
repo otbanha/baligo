@@ -2,7 +2,7 @@
 title: 巴厘岛ATV越野车vs阿勇河漂流懒人包：行程安排、必带物品与新手安全须知
 slug: bali-atv-rafting-comparison
 description: >-
-  不再纠结行程怎么安排！深度解析巴厘岛乌布区最强冒险组合。整理ATV越野车路线（含山洞、瀑布）与阿勇河漂流（难度分级、适合年龄层）的详细信息。提供专业教练挑选建议、防晒防泥准备与包车接送规划，让您的2026巴厘岛假期充满肾上腺素！
+  不再纠结行程怎么安排！深度解析巴厘岛乌布区最强冒险组合。整理ATV越野车路线（含山洞、瀑布）与阿勇河漂流（难度分级、适合年龄层）的详细信息。提供专业教练挑选建议、防晒防泥准备与包车接送规划，让您的2027巴厘岛假期充满肾上腺素！
 pubDate: 2025-07-27T00:00:00.000Z
 pubHour: null
 category:
@@ -22,7 +22,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_bbae207c7b2357fcc9e3128889589708.jpg'
 imageAlt: ''
 originalUrl: 'https://vocus.cc/article/68861b2efd8978000104cf9b'
-updatedDate: 2026-11-25T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-25T11:49:09+08:00'
 source: ''
 sourceUrl: ''

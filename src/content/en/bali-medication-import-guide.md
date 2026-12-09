@@ -1,12 +1,12 @@
 ---
 slug: bali-medication-import-guide
-title: 'Bringing Medication into Bali 2026: Rules & Declaration'
+title: 'Bringing Medication into Bali 2027: Rules & Declaration'
 description: >-
   Some legal prescription drugs back home, including sleeping pills, count as
   controlled substances in Indonesia. Here's what's banned and how to declare
   it.
 pubDate: '2024-03-16'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_7049673c0e149aad75e52ec534d61049.png'
 tags:
   - 入境峇里島

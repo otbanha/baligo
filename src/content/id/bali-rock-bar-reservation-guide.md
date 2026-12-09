@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 Panduan Reservasi Rock Bar Jimbaran】Tips Dapat Tempat untuk Non-Tamu,
+  【2027 Panduan Reservasi Rock Bar Jimbaran】Tips Dapat Tempat untuk Non-Tamu,
   Aturan Berpakaian & Panduan Akhir Menikmati Sunset
 slug: bali-rock-bar-reservation-guide
 description: >-
@@ -11,7 +11,7 @@ description: >-
   terbaik datang biar nggak rame. Dijamin sunset di Jimbaran kamu makin elegan
   dan lancar.
 pubDate: 2025-11-03T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 美食景點活動
@@ -21,7 +21,7 @@ tags:
   - AYANA Resort Rock Bar 最低消費
   - Rock Bar 穿著規定 (Dress Code)
   - 著裝規定
-  - 峇里島 Rock Bar 預約 2026
+  - 峇里島 Rock Bar 預約 2027
   - Best sunset bar in Jimbaran Bali
   - 峇里島看日落最美酒吧推薦
   - 巴厘岛岩石酒吧攻略

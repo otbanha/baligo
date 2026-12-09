@@ -1,12 +1,12 @@
 ---
 slug: bali-child-visa-guide
-title: 'Bali Visa for Children 2026: Rules, Fees & Family Tips'
+title: 'Bali Visa for Children 2027: Rules, Fees & Family Tips'
 description: >-
   Traveling to Bali with kids? Does your child need their own visa, can the
   family queue together on arrival? This guide answers both, with fees to
   expect.
 pubDate: 2025-12-24T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 簽證通關
 tags: []

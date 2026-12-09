@@ -1,5 +1,5 @@
 ---
-title: 【2026 坎古攻略】Canggu 旅游地图 100 选：网红咖啡厅、冲浪秘境与最潮市集全收录
+title: 【2027 坎古攻略】Canggu 旅游地图 100 选：网红咖啡厅、冲浪秘境与最潮市集全收录
 slug: canggu-guide
 description: >-
   走进巴厘岛最酷的区域！本篇终极攻略揭示坎古 (Canggu) 100 个必游地点，包含 Instagram 热门打卡咖啡厅、连两年爆红的 La Brisa
@@ -17,7 +17,7 @@ tags:
   - 巴厘岛长谷旅游指南
   - 仓古网红餐厅推荐
   - 长谷數位遊牧攻略
-  - Canggu travel guide 2026
+  - Canggu travel guide 2027
   - Best things to do in Canggu Bali
 heroImage: >-
   https://images.gobaligo.id/images/2026-09/1788789293076-mixcollage-07-sep-2026-09-54-pm-6605.jpg
@@ -26,7 +26,7 @@ originalUrl: 'https://vocus.cc/article/64db6b7efd897800013a9815'
 contentUpdatedAt: '2026-11-30T09:14:02+08:00'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-11-30T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-cn
 _srcHash: f965485ee465ed4d7b8c28208b7b8540
 ---

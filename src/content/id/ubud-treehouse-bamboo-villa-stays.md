@@ -30,7 +30,7 @@ contentUpdatedAt: '2026-11-19T10:45:11+08:00'
 originalUrl: 'https://vocus.cc/article/660d4c83fd89780001ddf0ad'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-11-19T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/05/24
 lang: id
 _srcHash: fdda4d62fa2d06b9a751a5d747aa6f33
@@ -264,7 +264,7 @@ Selain nginepnya, Ubud juga jadi basecamp yang oke banget buat ngerasain vibe sa
 
 ### Baca Juga:
 
-1. [Panduan Lengkap Ubud Bali 2026: 100 Cara Kenal Lebih Dekat Ubud | Eksplor Pesona Ubud](/id/blog/ubud-guide/)
+1. [Panduan Lengkap Ubud Bali 2027: 100 Cara Kenal Lebih Dekat Ubud | Eksplor Pesona Ubud](/id/blog/ubud-guide/)
 2. [Panduan Aktivitas Liburan Keluarga di Bali: 55 Aktivitas Seru di Ubud Buat Anak-anak Paling Santai!](/id/blog/ubud-with-kids-guide/)
 3. [【Akomodasi Ubud Bali】30+ Penginapan Unik di Ubud, Nikmati Keindahan Alam Pegunungan Bali!](/id/blog/ubud-resorts-guide/)
 4. [【Rekomendasi Penginapan Ubud】Surga Pribadi Villa dengan Kolam Renang: 20+ Villa Bali yang Memukau di Ubud](/id/blog/ubud-villa-pool-guide/)

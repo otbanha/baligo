@@ -6,17 +6,17 @@ slug: uluwatu-temple-travel-guide
 description: >-
   Landmark spektakuler yang berdiri di atas tebing setinggi 70 meter! Panduan
   wisata terbaru Pura Uluwatu (Uluwatu Temple/Tebing Cinta) di selatan Bali
-  tahun 2026. Satu artikel lengkap: spot terbaik menikmati sunset di tebing
+  tahun 2027. Satu artikel lengkap: spot terbaik menikmati sunset di tebing
   Samudra Hindia, cara booking tiket Tari Kecak (Kecak Show) yang populer, tips
   jitu menghindari monyet liar yang suka menjarah barang berharga, serta rencana
   transportasi paket mobil yang lancar.
 pubDate: 2025-01-18T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 美食景點活動
 tags:
-  - 烏魯瓦圖廟 攻略 2026
+  - 烏魯瓦圖廟 攻略 2027
   - 峇里島 情人崖 旅遊指南
   - Uluwatu Temple 凱查舞 門票
   - 烏魯瓦圖 火舞 表演時間

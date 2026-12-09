@@ -1,6 +1,6 @@
 ---
 slug: 2026-bali-food-guide
-title: 【2026 峇里島美食攻略】10 大必食經典同街頭小食：烤乳豬、沙嗲到髒鴨飯全紀錄
+title: 【2027 峇里島美食攻略】10 大必食經典同街頭小食：烤乳豬、沙嗲到髒鴨飯全紀錄
 description: >-
   唔使再為搵餐廳煩惱！深度評測 10
   款峇里島必食美食，由朝早嘅傳統烤乳豬到深夜嘅街頭沙嗲。我哋整理咗各區最值得去嘅指標店鋪，仲提供埋點餐貼士同口味指南，等您嘅峇里島美食探索之旅又地道又精準。
@@ -13,10 +13,10 @@ tags:
   - 印尼沙嗲 (Sate) 哪裡好吃
   - 峇里島髒鴨飯評價
   - 峇里島經典小吃懶人包
-  - 巴厘岛美食攻略 2026
+  - 巴厘岛美食攻略 2027
   - 巴厘岛必吃 10 大美食
   - 巴厘岛传统香料料理
-  - Best Bali local food 2026
+  - Best Bali local food 2027
   - Must eat food in Bali Indonesia
 heroImage: 'https://images.gobaligo.id/vocus/vocus_40beff859947516744ace348624bbaba.jpg'
 originalUrl: 'https://vocus.cc/article/693aaf9dfd897800013bfe3f'

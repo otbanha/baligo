@@ -1,7 +1,7 @@
 ---
 title: >-
   What is Indonesian QRIS? A Complete Guide to Cashless Digital Payments in Bali
-  by 2026 | How Travelers from Taiwan and Hong Kong Can Use It
+  by 2027 | How Travelers from Taiwan and Hong Kong Can Use It
 slug: QRIS
 description: >-
   Can travelers from Taiwan and Hong Kong pay by scanning QRIS with their phones
@@ -38,7 +38,7 @@ sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
-updatedDate: 2026-09-25T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: en
 _srcHash: 49c294140c3a3084cbf395393ee84458
 ---

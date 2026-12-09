@@ -7,7 +7,7 @@ description: >-
   Stop stressing over your itinerary! Dive deep into Ubud's ultimate adventure
   combo. Detailed info on ATV routes (including caves and waterfalls) and Ayung
   River rafting (difficulty levels, age suitability). Get pro tips on choosing
-  guides, sun and mud protection, and private car arrangements to make your 2026
+  guides, sun and mud protection, and private car arrangements to make your 2027
   Bali trip adrenaline-packed!
 pubDate: 2025-07-27T00:00:00.000Z
 pubHour: null
@@ -28,7 +28,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_bbae207c7b2357fcc9e3128889589708.jpg'
 imageAlt: ''
 originalUrl: 'https://vocus.cc/article/68861b2efd8978000104cf9b'
-updatedDate: 2026-11-25T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-25T11:49:09+08:00'
 source: ''
 sourceUrl: ''

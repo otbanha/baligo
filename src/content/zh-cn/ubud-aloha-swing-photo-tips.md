@@ -3,7 +3,7 @@ slug: ubud-aloha-swing-photo-tips
 title: 推荐巴厘岛乌布必去网红美照荡秋千｜网红仙气美照怎么拍？｜Aloha Ubud Swing 免排队！
 description: 巴厘岛最具特色的网红/网美仙女美照荡秋千，Bali Swing/Aloha Swing必玩！巴厘岛行程规划/心得分享。鸟巢拍照、秋千航拍达成
 pubDate: 2020-10-12T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 美食景點活動
 tags:
@@ -11,7 +11,7 @@ tags:
   - 峇里島
   - 盪鞦韆
   - swing
-  - 2026北藝嚴選
+  - 2027北藝嚴選
 heroImage: 'https://images.gobaligo.id/vocus/vocus_3889e90715db99da85399e3bceaa9c3b.jpg'
 originalUrl: 'https://vocus.cc/article/64db6b70fd897800013a940a'
 lang: zh-cn

@@ -1,12 +1,12 @@
 ---
 title: >-
-  【2026 Nusa Dua Hotel Baru】Paradisus by Meliá Bali Unboxing: Resort
+  【2027 Nusa Dua Hotel Baru】Paradisus by Meliá Bali Unboxing: Resort
   All-Inclusive Mewah Pertama di Asia, Water Park Eksklusif & Pengalaman Mewah
   Khusus Dewasa
 slug: Paradisus-by-Melia-Bali
 description: >-
   Transformasi Mewah Meliá yang Legendaris! Paradisus by Meliá Bali, yang resmi
-  dibuka pada Februari 2026, terletak di pantai premium Nusa Dua. Resort raksasa
+  dibuka pada Februari 2027, terletak di pantai premium Nusa Dua. Resort raksasa
   dengan 492 kamar ini mengusung konsep Luxury All-Inclusive: termasuk makanan
   dan minuman kelas atas, water park, YHI Spa yang elegan, dan pengalaman
   Destination Inclusive® yang terintegrasi dengan budaya lokal. Artikel ini akan
@@ -17,23 +17,23 @@ pubHour: 10
 category:
   - 住宿推薦
 tags:
-  - Paradisus by Meliá Bali 評價 2026
+  - Paradisus by Meliá Bali 評價 2027
   - 努沙杜瓦全包式飯店推薦
   - Paradisus Bali 房型開箱
   - 峇里島奢華 All-Inclusive 度假村
-  - Meliá Bali 改建 2026
+  - Meliá Bali 改建 2027
   - Paradisus Bali 水上樂園設施
   - 努沙杜瓦親子五星級飯店
   - Paradisus Bali The Reserve 大人限定
   - 峇里島 Destination Inclusive 體驗
-  - Nusa Dua 新開幕住宿 2026
+  - Nusa Dua 新開幕住宿 2027
 heroImage: 'https://images.gobaligo.id/images/2026-05/1779331387114-index.jpg'
 imageAlt: ''
 private: false
 shuffle_h2: false
 embeds: []
 originalUrl: ''
-updatedDate: 2026-12-08T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-12-08T19:15:37+08:00'
 lang: id
 _srcHash: 30303964d1941e8a74d63816c2c4c17f

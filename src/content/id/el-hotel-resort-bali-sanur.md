@@ -1,8 +1,8 @@
 ---
-title: 'Hotel Baru di Sanur, Bali｜éL Hotel & Resort Bali Buka Tahun 2026'
+title: 'Hotel Baru di Sanur, Bali｜éL Hotel & Resort Bali Buka Tahun 2027'
 slug: el-hotel-resort-bali-sanur
 description: >-
-  Hotel tepi laut terbaru yang buka April 2026 di Sanur! 109 kamar, langsung
+  Hotel tepi laut terbaru yang buka April 2027 di Sanur! 109 kamar, langsung
   menghadap Pantai Karang, pengalaman aktivitas air yang unik. Cocok banget buat
   liburan keluarga, bulan madu, atau yang mau nginep lama.
 pubDate: 2026-08-21T00:00:00.000Z
@@ -15,7 +15,7 @@ tags:
   - Sanur海灘度假
   - Karang Beach
   - Sanur住宿推薦
-  - 峇里島新飯店2026
+  - 峇里島新飯店2027
   - 家庭度假飯店
   - Sanur最新開幕飯店
   - Sanur海景飯店
@@ -30,7 +30,7 @@ private: false
 shuffle_h2: false
 embeds: []
 contentUpdatedAt: '2026-10-14T19:20:11+08:00'
-updatedDate: 2026-10-14T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: id
 _srcHash: b4a0488c1d8e1a7d4101a30682351bc2
 ---

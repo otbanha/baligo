@@ -7,7 +7,7 @@ description: >-
   will take you through the highlights of Canggu, from transportation tips to
   must-see attractions, culinary experiences, and beach life.
 pubDate: 2024-04-25T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 峇里島分區攻略
 tags:
@@ -156,7 +156,7 @@ Ready to embark on an adventure in Canggu? Click the link below for an incredibl
 
 #### Further Reading
 
-> [The Ultimate Canggu Adventure Map: 100 Must-Visit Spots in Canggu | 2026 Guide](/en/blog/canggu-guide/)
+> [The Ultimate Canggu Adventure Map: 100 Must-Visit Spots in Canggu | 2027 Guide](/en/blog/canggu-guide/)
 
 > [Top 11 Canggu Hotels: Unmissable Accommodation Recommendations in Bali](/en/blog/canggu-top-hotels-guide/)
 

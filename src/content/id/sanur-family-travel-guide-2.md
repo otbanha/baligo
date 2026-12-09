@@ -1,7 +1,7 @@
 ---
 slug: sanur-family-travel-guide-2
 title: >-
-  【2026 Liburan Keluarga ke Bali】Panduan Lengkap Sanur: Tempat Liburan Paling
+  【2027 Liburan Keluarga ke Bali】Panduan Lengkap Sanur: Tempat Liburan Paling
   Santai buat Bawa Anak Saat Liburan Sekolah
 description: >-
   Mau ajak anak liburan ke Bali pas musim panas? Ini dia panduan lengkap liburan
@@ -10,7 +10,7 @@ description: >-
   sampai rekomendasi penginapan. Dijamin liburan keluarga kamu aman, tenang, dan
   seru banget!
 pubDate: 2025-02-22T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 峇里島分區攻略
   - 住宿推薦

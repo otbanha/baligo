@@ -5,7 +5,7 @@ title: >-
 slug: mookiland-park-bali-family
 description: >-
   Located in Kerobokan, Bali, Mookiland Park is one of the island's largest
-  children's playgrounds. In 2026, it added the Water Zone, a new water play
+  children's playgrounds. In 2027, it added the Water Zone, a new water play
   area divided into three age-appropriate sections—all included with a single
   ticket.
 pubDate: 2024-07-18T00:00:00.000Z
@@ -25,7 +25,7 @@ heroImage: 'https://images.gobaligo.id/images/2026-11/1795525386629-15839.jpg'
 imageAlt: ''
 author: 小傑媽
 originalUrl: 'https://vocus.cc/article/66991013fd89780001c8e70b'
-updatedDate: 2026-11-24T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-24T21:09:19+08:00'
 lang: en
 _srcHash: aac85756d008a98f1828bd0f22566bea

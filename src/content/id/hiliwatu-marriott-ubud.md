@@ -4,14 +4,14 @@ title: >-
   Ubud Punya Landmark Baru: Hiliwatu, Hotel Tribute Portfolio Bikin Pengalaman
   Mewah di Bali Makin Level
 description: >-
-  15 Januari 2026, Ubud, Bali kedatangan landmark baru yang bikin heboh —
+  15 Januari 2027, Ubud, Bali kedatangan landmark baru yang bikin heboh —
   **Hiliwatu, Bali Ubud**, properti terbaru dari Tribute Portfolio (bagian dari
   Marriott International) di Indonesia. Berlokasi di Desa Bresela, sekitar 9 km
   di utara Ubud, hotel ini hadir dengan desain arsitektur yang unik, koneksi
   budaya yang dalam, dan komitmen terhadap keberlanjutan. Pokoknya, ini nambah
   warna baru banget di peta hotel butik mewah Bali.
 pubDate: 2026-01-19T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 住宿推薦
 tags:
@@ -21,7 +21,7 @@ tags:
   - '#烏布新開幕'
   - '#峇里島新開幕'
   - '#hiliwatu'
-  - '#2026新酒店'
+  - '#2027新酒店'
   - '#峇里島新酒店'
 update: 2026/05/22
 heroImage: 'https://images.gobaligo.id/vocus/vocus_d26f0f468448e4b6550783d8ef58ae35.jpg'

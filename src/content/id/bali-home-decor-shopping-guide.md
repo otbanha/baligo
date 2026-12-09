@@ -17,13 +17,13 @@ category:
 tags:
   - 峇里島居家裝飾推薦
   - 峇里島家飾批發市場攻略
-  - 峇里島貝殼吊燈價格 2026
+  - 峇里島貝殼吊燈價格 2027
   - 峇里島木雕寄送台灣海運
   - 峇里島手工編織品必買
   - 巴厘岛居家用品挖宝清单
   - 峇里島購物殺價技巧
   - 烏布與德哥拉朗家飾區
-  - Bali home decor shopping guide 2026
+  - Bali home decor shopping guide 2027
   - Shipping home decor from Bali to Taiwan
 heroImage: ''
 imageAlt: ''
@@ -33,7 +33,7 @@ sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
-updatedDate: 2026-09-27T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 updatedAt: '2026-09-27T12:11:29+08:00'
 lang: id
 _srcHash: 0a9783624d0273f200f20d84136bceb8

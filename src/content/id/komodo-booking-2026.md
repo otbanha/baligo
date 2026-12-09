@@ -1,9 +1,9 @@
 ---
 title: >-
-  【Peringatan Darurat】Komodo Resmi 'Batasi Pengunjung'! 2026 Gak Punya Reservasi
+  【Peringatan Darurat】Komodo Resmi 'Batasi Pengunjung'! 2027 Gak Punya Reservasi
   Langsung Disuruh Balik ke Darat, 'Pergi Kapan Aja' Udah Jadi Sejarah!
 description: >-
-  Rencana ke Komodo lihat komodo? Kebijakan terbaru 2026: Taman Nasional Komodo
+  Rencana ke Komodo lihat komodo? Kebijakan terbaru 2027: Taman Nasional Komodo
   (Komodo National Park) memberlakukan batasan jumlah pengunjung harian. Artikel
   ini bakal ngebahas cara pakai sistem reservasi resmi, pulau-pulau populer yang
   kena dampak (kayak Padar Island, Pink Beach), dan saran booking awal untuk
@@ -14,16 +14,16 @@ pubHour: 12
 category:
   - 旅遊專題
 tags:
-  - 2026 科摩多國家公園限客政策
+  - 2027 科摩多國家公園限客政策
   - Komodo National Park booking system
   - 科摩多龍入園預約教學
   - 帕達爾島 (Padar Island) 每日限額
   - 科摩多跳島船宿預訂建議
-  - 2026 印尼旅遊新制
+  - 2027 印尼旅遊新制
   - 粉紅沙灘 (Pink Beach) 入場限制
-  - 巴厘岛前往科莫多交通 2026
+  - 巴厘岛前往科莫多交通 2027
   - Labuan Bajo 旅遊攻略
-  - Komodo island entry fee 2026
+  - Komodo island entry fee 2027
 heroImage: ''
 originalUrl: ''
 private: false

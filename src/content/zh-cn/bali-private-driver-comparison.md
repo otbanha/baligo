@@ -17,7 +17,7 @@ imageAlt: ''
 originalUrl: 'https://vocus.cc/article/65b332dbfd89780001708a23'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-09-23T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-cn
 _srcHash: e1cd5130b068926aa24f9b47214b874b
 ---
@@ -74,4 +74,4 @@ _srcHash: e1cd5130b068926aa24f9b47214b874b
 
 👈 **回到巴厘岛自由行终极指南**
 
-想看完整的新手懒人包？[点这里阅读「2026巴厘岛自由行终极指南」](/zh-cn/blog/bali-ultimate-guide-2026/)，一次搞懂出发前该做什么。
+想看完整的新手懒人包？[点这里阅读「2027巴厘岛自由行终极指南」](/zh-cn/blog/bali-ultimate-guide-2026/)，一次搞懂出发前该做什么。

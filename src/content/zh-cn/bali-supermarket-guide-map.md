@@ -1,16 +1,16 @@
 ---
 update: 2026/05/19
-title: 【2026 巴厘岛超市总攻略】30+ 间大型超市地图指南：Grand Lucky、Pepito、Bintang 全解析与当地人必买清单
+title: 【2027 巴厘岛超市总攻略】30+ 间大型超市地图指南：Grand Lucky、Pepito、Bintang 全解析与当地人必买清单
 slug: bali-supermarket-guide-map
 description: >-
-  出发度假第一站！2026 巴厘岛 30+ 间大型超市完整地图指南。深度解析高档进口 Grand Lucky、生活必备 Pepito、平价量贩 Bintang
+  出发度假第一站！2027 巴厘岛 30+ 间大型超市完整地图指南。深度解析高档进口 Grand Lucky、生活必备 Pepito、平价量贩 Bintang
   与 Local 最爱的大型超市。附上当地人私藏的零食、泡面、伴手礼必买清单与防坑指南，让您一入境就轻松补满 Villa 冰箱！
 pubDate: 2026-05-19T00:00:00.000Z
 pubHour: 18
 category:
   - 峇里島分區攻略
 tags:
-  - 峇里島大型超市推薦 2026
+  - 峇里島大型超市推薦 2027
   - Grand Lucky Bali 必買
   - Pepito Supermarket 推薦分店
   - 峇里島伴手禮零食採購

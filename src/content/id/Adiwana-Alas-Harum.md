@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 Ubud Hotel Baru】Review Adiwana Alas Harum: Kolam Renang Pribadi di
+  【2027 Ubud Hotel Baru】Review Adiwana Alas Harum: Kolam Renang Pribadi di
   Tengah Hutan, Pemandangan Sawah Terasering Tegallalang, & Panduan Liburan
   Anti-stres
 slug: Adiwana-Alas-Harum
@@ -34,7 +34,7 @@ sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
-updatedDate: 2026-10-13T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-10-13T16:05:09+08:00'
 lang: id
 _srcHash: 25f5d6868ad1713cca4ff6df222501ae

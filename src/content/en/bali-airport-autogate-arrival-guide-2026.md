@@ -1,10 +1,10 @@
 ---
 title: >-
-  【2026 Bali Airport New System】Immigration Process Overhaul: Complete Route
+  【2027 Bali Airport New System】Immigration Process Overhaul: Complete Route
   Reorganization, Automated Gates (Autogate) Queue-Free Guide
 slug: bali-airport-autogate-arrival-guide-2026
 description: >-
-  No more endless queues! In 2026, Bali Airport will completely reorganize its
+  No more endless queues! In 2027, Bali Airport will completely reorganize its
   international arrival routes, eliminating the chaotic central area counters.
   This article details the latest 'instant customs clearance' process: how to
   use e-VOA for automated gates (Autogate), pre-fill electronic customs
@@ -15,11 +15,11 @@ pubHour: 19
 category:
   - 簽證通關
 tags:
-  - 2026 峇里島機場入境流程
+  - 2027 峇里島機場入境流程
   - 峇里島自動通關 Autogate 條件
   - 峇里島機場大改造最新消息
   - e-VOA 峇里島機場快速通關
-  - 峇里島海關電子申報 e-CD 2026
+  - 峇里島海關電子申報 e-CD 2027
   - 峇里島入境排隊多久
   - 伍拉賴機場動線調整
   - 峇里島旅遊稅線上繳納

@@ -1,17 +1,17 @@
 ---
-title: 巴厘岛 Penjor Festival 2026｜GWK免费文化节、活动日期与表演时间
+title: 巴厘岛 Penjor Festival 2027｜GWK免费文化节、活动日期与表演时间
 slug: Penjor-Festival-2026
 description: >-
-  巴厘岛 GWK Penjor Festival 2026 将于11月5日至8日在 Lotus Pond 免费登场！欣赏传统 Penjor
+  巴厘岛 GWK Penjor Festival 2027 将于11月5日至8日在 Lotus Pond 免费登场！欣赏传统 Penjor
   竹饰、巴厘岛音乐表演、文化工作坊及在地美食市集，完整活动信息一次看。
 pubDate: 2026-11-05T00:00:00.000Z
-updatedDate: 2026-11-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-05T23:37:37+08:00'
 pubHour: 14
 category:
   - 美食景點活動
 tags:
-  - 峇里島 Penjor Festival 2026
+  - 峇里島 Penjor Festival 2027
   - GWK Cultural Park
   - 峇里島免費活動
   - 峇里島文化節

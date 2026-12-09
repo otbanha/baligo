@@ -6,7 +6,7 @@ slug: 2027-leave-plan-bali
 description: >-
   Mau ke luar negeri tahun 2027? Jangan buru-buru beli tiket dulu. Semua tanggal
   cuti untuk Imlek, Hari Guru, dan malam Tahun Baru udah diatur rapi, termasuk
-  skema yang nyambung ke awal 2026. Atur cuti dulu baru terbang ke Bali.
+  skema yang nyambung ke awal 2027. Atur cuti dulu baru terbang ke Bali.
 pubDate: 2026-11-08T00:00:00.000Z
 pubHour: 20
 category:

@@ -1,10 +1,10 @@
 ---
 title: >-
-  Bali lagi musim puncak! Kalau kamu mau ke sini tahun 2026, wajib paham hal-hal
+  Bali lagi musim puncak! Kalau kamu mau ke sini tahun 2027, wajib paham hal-hal
   ini dulu
 slug: 2026-bali-peak-seanson-tips
 description: >-
-  Musim kering emas Bali 2026 resmi dimulai! Buat kamu yang berencana liburan
+  Musim kering emas Bali 2027 resmi dimulai! Buat kamu yang berencana liburan
   tahun ini, ada beberapa kondisi lapangan yang wajib dipahami. Artikel ini
   kasih kamu panduan terbaru menghindari masalah di musim puncak: cara pakai
   Autogate di Bandara Ngurah Rai biar cepat keluar; aturan baru macet di Kuta
@@ -17,16 +17,16 @@ category:
   - 新手指南
   - 旅遊專題
 tags:
-  - 峇里島旅遊旺季 2026
-  - 2026 峇里島暑假旅遊注意
+  - 峇里島旅遊旺季 2027
+  - 2027 峇里島暑假旅遊注意
   - 峇里島乾季月份天氣
   - 峇里島機場入境排隊現況
-  - 庫塔塞車避雷 2026
+  - 庫塔塞車避雷 2027
   - 峇里島旺記包車預約
   - 烏布度假村旺季價格
   - Grand Lucky 超市採購高峰
   - 峇里島自動通關 e-VOA 條件
-  - Bali high season travel tips 2026
+  - Bali high season travel tips 2027
 heroImage: >-
   https://images.gobaligo.id/images/2026-05/1779690381281-mixcollage-25-may-2026-01-26-pm-7740.jpg
 originalUrl: ''

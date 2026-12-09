@@ -1,5 +1,5 @@
 ---
-title: 坎古住宿推荐 2026｜Canggu 20+ 精选酒店与度假村完整攻略
+title: 坎古住宿推荐 2027｜Canggu 20+ 精选酒店与度假村完整攻略
 slug: canggu-top-hotels-guide
 description: >-
   巴厘岛住宿推荐：在Canggu度过一段惬意的假期时，选择一家令人惊艳的住宿是确保您旅程愉快的关键之一。Canggu以其独特的波希米亚氛围和蓬勃发展的咖啡文化而闻名。无论您是想在沙滩上沐浴阳光，还是在充满异国风情的小巷间漫游，Canggu都拥有吸引人的魅力。
@@ -24,7 +24,7 @@ originalUrl: 'https://vocus.cc/article/651b8da8fd89780001974847'
 source: ''
 sourceUrl: ''
 contentUpdatedAt: '2026-10-11T22:31:43+08:00'
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/05/24
 lang: zh-cn
 _srcHash: 2ffc2aa8888183436ab243882de82e58

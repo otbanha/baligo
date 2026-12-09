@@ -1,14 +1,14 @@
 ---
-title: Apurva Kempinski Bali｜Kempinski Nusa Dua Resort Mewah Panduan Lengkap 2026
+title: Apurva Kempinski Bali｜Kempinski Nusa Dua Resort Mewah Panduan Lengkap 2027
 slug: apurva-kempinski-bali-nusa-dua
 description: >-
   Hotel bintang lima terbaik di Nusa Dua! Apurva Kempinski Bali memadukan
   arsitektur tradisional Bali dengan kemewahan modern, dilengkapi pantai
   pribadi, kolam renang tanpa batas, dan pusat spa kelas dunia. Simak panduan
-  lengkap tipe kamar terbaik 2026, tips booking, dan pengalaman menginap —
+  lengkap tipe kamar terbaik 2027, tips booking, dan pengalaman menginap —
   pilihan utama di Bali untuk bulan madu dan liburan keluarga.
 pubDate: 2026-03-07T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 住宿推薦

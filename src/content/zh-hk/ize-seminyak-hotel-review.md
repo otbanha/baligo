@@ -1,11 +1,11 @@
 ---
-title: IZE Seminyak｜水明漾高CP值精品酒店深度評測2026
+title: IZE Seminyak｜水明漾高CP值精品酒店深度評測2027
 slug: ize-seminyak-hotel-review
 description: >-
   水明漾CP值最高嘅精品設計旅館之一！IZE Seminyak
   以合理價位提供精緻設計感客房、屋頂無邊際泳池同超方便位置。詳解各房型差異、設施使用心得同訂房時機，首訪水明漾旅客嘅強力推薦。
 pubDate: 2026-04-18T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 16
 category:
   - 住宿推薦
@@ -17,7 +17,7 @@ tags:
   - LifestyleRetreats 飯店推薦
   - 水明漾美食街 (Eat Street) 住宿
   - IZE Seminyak Meja Restaurant
-  - 巴厘岛水明漾精品酒店推荐 2026
+  - 巴厘岛水明漾精品酒店推荐 2027
   - IZE Seminyak rooftop pool
   - Best value design hotel in Seminyak Bali
 update: 2026/05/22

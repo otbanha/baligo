@@ -1,22 +1,22 @@
 ---
 slug: indonesia-dry-season-2026
-title: 'Bali Rainy Season 2026–27: Month by Month, and When It Ends'
+title: 'Bali Rainy Season 2027–27: Month by Month, and When It Ends'
 description: >-
   Bali's rainy season runs November to March and the dry season April to
   October, with January the wettest month and August the driest. Here is the
   month-by-month rainfall, how much rain really disrupts a trip, which parts of
   the island stay drier, and BMKG's latest forecast.
 pubDate: 2026-04-03T00:00:00.000Z
-updatedDate: 2026-08-09T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 旅遊專題
 tags:
   - 印尼雨季結束
-  - 2026 印尼氣候
+  - 2027 印尼氣候
   - 峇里島旱季
   - 爪哇島旅遊
   - BMKG 預測
-  - 2026 峇里島天氣預報
+  - 2027 峇里島天氣預報
   - 印尼換季時間
   - 爪哇島火山旅遊月份
   - 印尼 5 月旅遊建議

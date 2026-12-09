@@ -7,10 +7,10 @@ description: >-
   Bali aman nggak sih? Bocoran 6 Penipuan Wisata Terbaru! Secara keseluruhan
   Bali aman banget, penduduk lokalnya juga ramah dan baik. Tapi selama itu
   daerah wisata, pasti ada 'modusnya'. Biar liburan kamu cuma diisi pemandangan
-  indah tanpa jebakan, waspada sama modus penipuan yang umum di 2026 ini. ⚠️
+  indah tanpa jebakan, waspada sama modus penipuan yang umum di 2027 ini. ⚠️
   'Jebakan Wisata' yang Harus Kamu Hindari
 pubDate: 2026-02-28T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 旅遊專題

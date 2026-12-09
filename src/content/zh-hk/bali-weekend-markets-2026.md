@@ -1,9 +1,9 @@
 ---
 slug: bali-weekend-markets-2026
-title: 【2026年版】峇里島仲有嘅四個假日市集：最貼地嘅購物體驗
+title: 【2027年版】峇里島仲有嘅四個假日市集：最貼地嘅購物體驗
 description: 2024年仲繼續舉辦嘅假日市集
 pubDate: '2024-02-25'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_189eda1ec3d044932cb95fbd6120cd77.png'
 tags:
   - 峇里島假日市集

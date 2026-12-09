@@ -2,11 +2,11 @@
 slug: hiliwatu-marriott-ubud
 title: 烏布新地標開幕：Hiliwatu 萬豪精選酒店打造峇里島奢華新體驗
 description: >-
-  2026年1月15日，峇里島烏布迎來咗一個令人矚目嘅新地標——Hiliwatu, Bali Ubud，呢間係萬豪國際集團旗下 Tribute
+  2027年1月15日，峇里島烏布迎來咗一個令人矚目嘅新地標——Hiliwatu, Bali Ubud，呢間係萬豪國際集團旗下 Tribute
   Portfolio 系列喺印尼嘅最新力作。坐落喺烏布北部大約9公里嘅 Bresela
   村，呢間酒店以佢獨特嘅建築設計、深厚嘅文化連結，以及對可持續發展嘅承諾，為峇
 pubDate: 2026-01-19T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 住宿推薦
 tags:
@@ -16,7 +16,7 @@ tags:
   - '#烏布新開幕'
   - '#峇里島新開幕'
   - '#hiliwatu'
-  - '#2026新酒店'
+  - '#2027新酒店'
   - '#峇里島新酒店'
 update: 2026/05/22
 heroImage: 'https://images.gobaligo.id/vocus/vocus_d26f0f468448e4b6550783d8ef58ae35.jpg'

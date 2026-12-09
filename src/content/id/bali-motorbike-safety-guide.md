@@ -12,7 +12,7 @@ description: >-
   nikmatin pemandangan tanpa harus nanggung biaya rumah sakit gede atau masalah
   hukum gara-gara kelalaian.
 pubDate: 2024-06-10T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 叫車包車
   - 新手指南
@@ -72,4 +72,4 @@ Semoga semua traveler yang bakal ke Bali bisa punya liburan yang aman dan menyen
 
 👈 **Kembali ke Panduan Utama Liburan Mandiri ke Bali**
 
-Mau lihat paket lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan Mandiri ke Bali 2026」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.
+Mau lihat paket lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan Mandiri ke Bali 2027」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.

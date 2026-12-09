@@ -6,7 +6,7 @@ title: >-
 slug: seminyak-beach-resorts-guide
 description: >-
   Tinggal di garis pantai paling romantis di Seminyak! Pilihan 10+ penginapan
-  tematik di Seminyak tahun 2026 yang fokus pada desain estetik dan tepi pantai.
+  tematik di Seminyak tahun 2027 yang fokus pada desain estetik dan tepi pantai.
   Mulai dari hotel butik ikonik dengan sentuhan seni modern, sampai villa mewah
   yang tenang di tengah keramaian — semua ada. Tinggal turun langsung ke pantai,
   jalan kaki ke Eat Street, siap-siap packing liburan impian dengan sunset
@@ -16,7 +16,7 @@ pubHour: null
 category:
   - 住宿推薦
 tags:
-  - 水明漾濱海飯店推薦 2026
+  - 水明漾濱海飯店推薦 2027
   - Seminyak Beachfront Hotels
   - 水明漾海景精品住宿
   - 峇里島水明漾設計感 Villa
@@ -31,7 +31,7 @@ imageAlt: ''
 originalUrl: 'https://vocus.cc/article/65472977fd89780001cf3ce6'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-10-12T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-10-12T07:39:29+08:00'
 update: 2026/05/24
 lang: id

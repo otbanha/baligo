@@ -1,5 +1,5 @@
 ---
-title: Rekomendasi Menginap di Nusa Dua 2026｜16 Resort Bintang Lima Nusa Dua Lengkap
+title: Rekomendasi Menginap di Nusa Dua 2027｜16 Resort Bintang Lima Nusa Dua Lengkap
 slug: nusa-dua-resorts-guide
 description: >-
   Pusat hotel bintang lima paling mewah di Bali! Pilihan 16 resort mewah di Nusa
@@ -38,7 +38,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/images/2026-11/1795854276410-15948.jpg'
 imageAlt: ''
 originalUrl: 'https://vocus.cc/article/66a4562afd89780001d70329'
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-28T16:38:33+08:00'
 lang: id
 _srcHash: ba8f692964fb47accd84dde6c8f696ac

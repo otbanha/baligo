@@ -1,16 +1,16 @@
 ---
 title: >-
-  Sebelum ke Bali wajib baca—aturan larangan turis terbaru 2026, beneran ada
+  Sebelum ke Bali wajib baca—aturan larangan turis terbaru 2027, beneran ada
   yang dideportasi gara-gara ini
 slug: tourists-rules-2026
 description: >-
-  Wajib baca sebelum ke Bali tahun 2026! Aturan resmi buat turis udah di-upgrade
+  Wajib baca sebelum ke Bali tahun 2027! Aturan resmi buat turis udah di-upgrade
   total, dari visa, SIM motor, sampai etika di pura. Pajak turis 150.000 rupiah,
   naik motor tanpa SIM kena tilang, dan kalau nista tempat suci langsung
   dideportasi—udah 1.430 orang diusir karena melanggar. Dari cara berpakaian
   sampai soal lingkungan, pahami aturan baru ini biar kamu nggak kena masalah.
 pubDate: 2026-07-27T00:00:00.000Z
-updatedDate: 2026-07-27T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 8
 category:
   - 旅遊專題

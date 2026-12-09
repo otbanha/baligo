@@ -1,14 +1,14 @@
 ---
 slug: four-seasons-bali-jimbaran-bay
-title: Four Seasons Resort Bali at Jimbaran Bay | A First Look at the 2026 Experience
+title: Four Seasons Resort Bali at Jimbaran Bay | A First Look at the 2027 Experience
 description: >-
   Ranked among the top 25 luxury resort hotels worldwide! Four Seasons Resort
   Bali at Jimbaran Bay boasts a private beach and terraced pool villas
   overlooking stunning sunsets over Jimbaran Bay. This detailed first look
-  covers the 2026 stay experience, best room types, and booking tips—an ideal
+  covers the 2027 stay experience, best room types, and booking tips—an ideal
   choice for top-tier family vacations in Bali.
 pubDate: 2025-08-21T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 住宿推薦
 tags:

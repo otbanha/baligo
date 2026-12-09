@@ -17,7 +17,7 @@ heroImage: 'https://images.gobaligo.id/vocus/vocus_c4ccb85aed4e875424812c7fbb567
 imageAlt: ''
 author: 小傑爸
 originalUrl: 'https://vocus.cc/article/64e8910efd89780001248a09'
-updatedDate: 2026-11-13T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-13T09:44:23+08:00'
 lang: zh-hk
 _srcHash: 7d2c7c279a3b41a52fd2e125b441bc28
@@ -149,7 +149,7 @@ https://youtu.be/ByGkcmys01g?si=dExReEOs3vxP69xr
 
 **保持聯絡：**買張當地SIM卡，攞最抵嘅上網計劃同穩定嘅訊號覆蓋。Telkomsel同XL係峇里島最好嘅兩間手機網絡供應商。另外，俾多少少錢用VPN服務係值得嘅，連接公共Wi-Fi嗰陣可以用，而且印尼有啲網站上唔到，用VPN就可以繞過印尼嘅網絡審查。
 
-> [峇里島 SIM 卡 / eSIM 完整指南（2026 最新）｜機場買法、品牌比較、訊號實測](https://gobaligo.id/zh-hk/blog/bali-sim-card-esim-guide/)
+> [峇里島 SIM 卡 / eSIM 完整指南（2027 最新）｜機場買法、品牌比較、訊號實測](https://gobaligo.id/zh-hk/blog/bali-sim-card-esim-guide/)
 
 **健康同安全：**雖然峇里島有好多好嘅醫療設施，但你都要確保自己喺外地有足夠嘅旅遊健康保險，萬一需要海外治療嘅緊急情況都有保障。仲有一樣好重要，就係要記低緊急事故嘅聯絡電話同峇里島信譽良好嘅醫院。
 
@@ -165,6 +165,6 @@ https://www.youtube.com/watch?v=VuG8s-u_I0Q&t=26s
 
 👈 **返到峇里島自由行終極指南**
 
-想睇晒成個新手懶人包？[撳呢度睇「2026峇里島自由行終極指南」](/zh-hk/blog/bali-ultimate-guide-2026/)，一次過搞掂出發前要做嘅嘢。
+想睇晒成個新手懶人包？[撳呢度睇「2027峇里島自由行終極指南」](/zh-hk/blog/bali-ultimate-guide-2026/)，一次過搞掂出發前要做嘅嘢。
 
 {{block:klook}}

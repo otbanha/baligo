@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 Bali Travel Alert】Waste Crisis Escalates: Current Street Conditions,
+  【2027 Bali Travel Alert】Waste Crisis Escalates: Current Street Conditions,
   Impact on Tourists, and Eco-Tourism Recommendations After Major Landfill
   Closure
 slug: bali-waste-crisis-2026
@@ -17,11 +17,11 @@ pubHour: 18
 category:
   - 旅遊專題
 tags:
-  - 峇里島垃圾危機 2026
+  - 峇里島垃圾危機 2027
   - 峇里島環保旅遊建議
   - Suwung 垃圾場關閉影響
   - 峇里島街道垃圾現況
-  - 峇里島減塑政策 2026
+  - 峇里島減塑政策 2027
   - 峇里島永續旅遊飯店
   - 峇里島觀光區衛生狀況
   - 旅人如何保護峇里島環境

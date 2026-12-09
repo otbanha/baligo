@@ -3,10 +3,10 @@ title: Jas Green Villas and Spa｜水明漾 CP 值令人驚喜嘅 Villa
 slug: Jas-Green-Villas-and-Spa
 description: >-
   想住水明漾私人 Villa 又怕超支？呢篇文章深度開箱 Jas Green Villas and Spa！呢間別墅以驚人嘅 CP
-  值聞名，每棟別墅都有獨立泳池、簡易廚房同半開放式客廳。行幾步就到超市同熱鬧街區，生活機能一流。附上最新房型比較同避雷貼士，係你 2026
+  值聞名，每棟別墅都有獨立泳池、簡易廚房同半開放式客廳。行幾步就到超市同熱鬧街區，生活機能一流。附上最新房型比較同避雷貼士，係你 2027
   年峇里島自由行嘅慳錢首選！
 pubDate: 2026-05-16T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 18
 category:
   - 住宿推薦

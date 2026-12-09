@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 Canggu Akomodasi】Review La Mewali Resort: Kolam Renang Villa 'Gua
+  【2027 Canggu Akomodasi】Review La Mewali Resort: Kolam Renang Villa 'Gua
   Modern' Pertama, Laguna Panorama & Panduan Hindari Jebakan di Canggu
 slug: La-Mewali
 description: >-
@@ -12,12 +12,12 @@ description: >-
   terisolasi di tengah hiruk-pikuk kawasan Canggu — surga penyembuhan air yang
   wajib kamu coba.
 pubDate: 2026-07-04T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 18
 category:
   - 住宿推薦
 tags:
-  - La Mewali Resort Spa Canggu 2026
+  - La Mewali Resort Spa Canggu 2027
   - 長谷 洞穴別墅 飯店 推薦
   - 峇里島 洞穴飯店 獨特住宿
   - 峇里島 Canggu Villa 評價
@@ -26,7 +26,7 @@ tags:
   - 長谷 避世 精品度假村 推薦
   - 峇里島 雙人 SPA 音療 長谷
   - 峇里島 蜜月 拍照打卡 飯店
-  - Best cave inspired resort Bali 2026
+  - Best cave inspired resort Bali 2027
 heroImage: 'https://images.gobaligo.id/images/2026-07/1783151742632-index.jpg'
 originalUrl: ''
 private: false

@@ -9,7 +9,7 @@ pubHour: null
 category:
   - 美食景點活動
 tags:
-  - 峇里島 海神廟 攻略 2026
+  - 峇里島 海神廟 攻略 2027
   - Tanah Lot 潮汐 時間 查詢
   - 海神廟 門票 交通 包車
   - 峇里島 必去景點 懶人包
@@ -24,7 +24,7 @@ imageAlt: ''
 originalUrl: 'https://vocus.cc/article/671f86f1fd89780001de9fae'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-07-31T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-cn
 _srcHash: 758cfefdcba711f11776408c733f3bba
 ---

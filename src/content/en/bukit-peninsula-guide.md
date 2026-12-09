@@ -1,7 +1,7 @@
 ---
 slug: bukit-peninsula-guide
 title: >-
-  [2026 Ultimate Guide to Southern Bali] Bukit Peninsula Secrets: Jimbaran
+  [2027 Ultimate Guide to Southern Bali] Bukit Peninsula Secrets: Jimbaran
   Sunsets, Uluwatu Cliffs, and Hidden Beach Collection
 description: >-
   Explore Bali's most dramatic coastline! This in-depth guide breaks down the

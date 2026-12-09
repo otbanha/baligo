@@ -1,17 +1,17 @@
 ---
-title: 【2026 峇里島稻米節】Jatiluwih Festival 嘉蒂盧維攻略：親手體驗世界遺產收割季同梯田單車指南
+title: 【2027 峇里島稻米節】Jatiluwih Festival 嘉蒂盧維攻略：親手體驗世界遺產收割季同梯田單車指南
 slug: jatiluwih-festival-2026
 description: >-
-  走入世界文化遺產嘅黃金收割慶典！2026 峇里島嘉蒂盧維稻米節（Festival
+  走入世界文化遺產嘅黃金收割慶典！2027 峇里島嘉蒂盧維稻米節（Festival
   Jatiluwih）最新現場指南。一文打包：親手體驗傳統稻米收割同打穀、古老蘇巴克（Subak）灌溉祭祀儀式、在地藝術家梯田音樂會，同埋去百度庫山區嘅包車交通同防曬避雨自保心法。
 pubDate: 2026-06-14T00:00:00.000Z
 pubHour: 9
 category:
   - 美食景點活動
 tags:
-  - 峇里島 稻米節 2026
+  - 峇里島 稻米節 2027
   - 嘉蒂盧維 稻米節 攻略
-  - Festival Jatiluwih 2026 時間
+  - Festival Jatiluwih 2027 時間
   - 嘉蒂盧維 梯田 門票 交通
   - 峇里島 世界文化遺產 蘇巴克
   - 峇里島 傳統 農業 體驗

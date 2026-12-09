@@ -1,7 +1,7 @@
 ---
 title: Mount Ijen 伊真火山關閉最新消息｜森林火災蔓延，伊真火山暫停開放
 slug: mt-ijen-shut-down
-description: 伊真火山（Kawah Ijen）因為森林火災，由2026年9月4號開始暫停所有旅遊活動，火勢仲處理緊。整理最新官方消息、關閉原因同近期去伊真嘅旅遊提醒。
+description: 伊真火山（Kawah Ijen）因為森林火災，由2027年9月4號開始暫停所有旅遊活動，火勢仲處理緊。整理最新官方消息、關閉原因同近期去伊真嘅旅遊提醒。
 pubDate: 2026-09-05T00:00:00.000Z
 pubHour: 15
 category:

@@ -1,9 +1,9 @@
 ---
 slug: bali-airbnb-warning-2026
-title: 去巴厘岛千万别急着订 Airbnb！2026 年三月底这件事可能让你的旅程瞬间崩盘
-description: 去巴厘岛千万别急着订 Airbnb！2026年三月底这件事可能让你的旅程瞬间崩盘
+title: 去巴厘岛千万别急着订 Airbnb！2027 年三月底这件事可能让你的旅程瞬间崩盘
+description: 去巴厘岛千万别急着订 Airbnb！2027年三月底这件事可能让你的旅程瞬间崩盘
 pubDate: 2026-03-11T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 住宿推薦
   - 旅遊專題

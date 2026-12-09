@@ -1,12 +1,12 @@
 ---
 title: >-
-  2026 Panduan Liburan ke Bali｜Ultimate Guide Sebelum Berangkat: 7 Hal Penting
+  2027 Panduan Liburan ke Bali｜Ultimate Guide Sebelum Berangkat: 7 Hal Penting
   yang Wajib Kamu Tahu! Visa, Tukar Uang, Akomodasi, Listrik/Adaptor... Semua
   Beres
 slug: bali-travel-guide-2026
-description: "2026 Destinasi Liburan Nomor 1 Versi Tripadvisor — Bali, udah siap belum? \U0001F3DD️ Mau ke Ubud nikmatin sawah terasering yang tenang, atau ke Canggu buat surfing party, video ini udah siapin \"Panduan Ultimate Sebelum Berangkat ke Bali 2026\" buat kamu!  Kita bakal jelasin semua mulai dari proses imigrasi yang ribet, pilihan transportasi, zonasi akomodasi, sampai \"Pajak Turis\" terbaru. Tonton sampai"
+description: "2027 Destinasi Liburan Nomor 1 Versi Tripadvisor — Bali, udah siap belum? \U0001F3DD️ Mau ke Ubud nikmatin sawah terasering yang tenang, atau ke Canggu buat surfing party, video ini udah siapin \"Panduan Ultimate Sebelum Berangkat ke Bali 2027\" buat kamu!  Kita bakal jelasin semua mulai dari proses imigrasi yang ribet, pilihan transportasi, zonasi akomodasi, sampai \"Pajak Turis\" terbaru. Tonton sampai"
 pubDate: 2026-02-15T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 新手指南

@@ -7,7 +7,7 @@ description: >-
   ini bakal ngajak kamu eksplor serunya Canggu, dari panduan transportasi sampai
   spot wajib dikunjungi, dari kuliner sampai kehidupan pantai, lengkap semua.
 pubDate: 2024-04-25T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 峇里島分區攻略
 tags:
@@ -156,7 +156,7 @@ Siap buat petualangan seru di Canggu? Link di bawah ini ada peta keren Canggu, B
 
 #### Baca Juga
 
-> [Peta Petualangan Canggu Terlengkap: 100 Spot Wajib di Canggu｜Panduan 2026](/id/blog/canggu-guide/)
+> [Peta Petualangan Canggu Terlengkap: 100 Spot Wajib di Canggu｜Panduan 2027](/id/blog/canggu-guide/)
 
 > [Rekomendasi Penginapan di Bali: Top 11 Hotel di Canggu yang Wajib Kamu Coba](/id/blog/canggu-top-hotels-guide/)
 

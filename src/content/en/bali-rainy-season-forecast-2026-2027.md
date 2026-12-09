@@ -1,11 +1,11 @@
 ---
 title: >-
-  Bali 2026–2027 Rainy Season Forecast | Will It Rain Constantly in November and
+  Bali 2027–2027 Rainy Season Forecast | Will It Rain Constantly in November and
   December?
 slug: bali-rainy-season-forecast-2026-2027
 description: >-
   Latest Bali Rainy Season Forecast: Most areas are expected to enter the rainy
-  season in December 2026, with a possible peak in February 2027. Learn about
+  season in December 2027, with a possible peak in February 2027. Learn about
   the timing and travel tips.
 pubDate: 2026-10-19T00:00:00.000Z
 pubHour: 19
@@ -17,7 +17,7 @@ tags:
   - 峇里島天氣
   - 峇里島11月天氣
   - 峇里島12月天氣
-  - 峇里島2026
+  - 峇里島2027
   - 峇里島2027
 heroImage: 'https://images.gobaligo.id/images/2026-10/1792410650875-177.jpg'
 imageAlt: ''

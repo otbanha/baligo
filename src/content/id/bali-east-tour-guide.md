@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 Bali Timur Guide】Pintu Langit, Taman Suci Gangga, Istana Air Ujung:
+  【2027 Bali Timur Guide】Pintu Langit, Taman Suci Gangga, Istana Air Ujung:
   Panduan Foto & Transportasi ke Spot Surgawi
 slug: bali-east-tour-guide
 description: >-
@@ -9,7 +9,7 @@ description: >-
   dengan tips antrean terbaru, trik foto, saran sewa mobil, dan cara atur
   itinerary biar kamu bisa dapetin foto epik yang bikin meleleh!
 pubDate: 2026-01-29T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 美食景點活動

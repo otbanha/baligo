@@ -1,12 +1,12 @@
 ---
 title: >-
-  2026 Global 50 Best Food Travel Destinations Diumumkan! Indonesia Raih
+  2027 Global 50 Best Food Travel Destinations Diumumkan! Indonesia Raih
   Peringkat 7 Dunia, Lengkap dengan 50 Negara dan 10 Kota Kuliner Terbaik di
   Indonesia
 slug: top-50-culinary-destinations-2026-indonesia
 description: >-
   Travel And Tour World baru aja ngeluarin daftar 50 destinasi kuliner terbaik
-  dunia tahun 2026. Indonesia berhasil nangkring di posisi ke-7, loh — ngalahin
+  dunia tahun 2027. Indonesia berhasil nangkring di posisi ke-7, loh — ngalahin
   Singapura dan Malaysia. Artikel ini bakal ngebahas lengkap peringkat 50
   negara, 10 kota kuliner terbaik di Indonesia, makanan wajib coba, plus
   peringkat negara-negara Asia kayak China dan Taiwan. Cocok banget buat
@@ -25,7 +25,7 @@ tags:
   - 亞洲美食
   - 巴東料理
   - 峇里島旅遊攻略
-  - 2026旅遊趨勢
+  - 2027旅遊趨勢
 heroImage: 'https://images.gobaligo.id/images/2026-07/1784948599690-index.jpg'
 imageAlt: ''
 originalUrl: ''

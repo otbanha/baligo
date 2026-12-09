@@ -1,5 +1,5 @@
 ---
-title: 【2026 水明漾攻略】100 个必去地点地图：精品购物、网红咖啡厅与SPA全收录
+title: 【2027 水明漾攻略】100 个必去地点地图：精品购物、网红咖啡厅与SPA全收录
 slug: seminyak-guide
 description: >-
   计划去巴厘岛最潮的水明漾 (Seminyak)？本篇终极攻略整理100个吃喝玩乐景点，包含Seminyak
@@ -17,7 +17,7 @@ tags:
   - 巴厘岛水明漾旅游指南
   - 水明漾精品店推荐
   - 水明漾下午茶打卡
-  - Seminyak travel map 2026
+  - Seminyak travel map 2027
   - Best things to do in Seminyak
 heroImage: 'https://images.gobaligo.id/vocus/vocus_54fd431cfc274e4e0093c3fd351bb395.jpg'
 imageAlt: ''
@@ -25,7 +25,7 @@ originalUrl: 'https://vocus.cc/article/64db7fc2fd897800013d367c'
 source: ''
 sourceUrl: ''
 contentUpdatedAt: '2026-10-07T09:46:02+08:00'
-updatedDate: 2026-10-07T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-cn
 _srcHash: ac742450fadf9625ff925834e8cdb403
 ---

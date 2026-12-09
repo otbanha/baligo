@@ -6,7 +6,7 @@ description: >-
   that all travelers to Indonesia must complete. Check out our guide for
   instructions.
 pubDate: '2023-08-20'
-updatedDate: 2026-07-25T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_a96194b8dfd5f1abf1f403a768645e50.jpg'
 tags:
   - ecd
@@ -46,4 +46,4 @@ Details of the e-CD form: You must provide up-to-date information about your ide
 
 👈 **Back to the Ultimate Bali Travel Guide**
 
-Want the complete beginner's guide? [Click here to read the '2026 Bali Ultimate Travel Guide'](/en/blog/bali-ultimate-guide-2026/) to get everything sorted before you go.
+Want the complete beginner's guide? [Click here to read the '2027 Bali Ultimate Travel Guide'](/en/blog/bali-ultimate-guide-2026/) to get everything sorted before you go.

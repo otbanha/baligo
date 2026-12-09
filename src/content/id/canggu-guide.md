@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 Canggu攻略】Peta Wisata Canggu 100 Pilihan: Kafe Estetik, Hidden Gem
+  【2027 Canggu攻略】Peta Wisata Canggu 100 Pilihan: Kafe Estetik, Hidden Gem
   Surfing, dan Pasar Paling Hits
 slug: canggu-guide
 description: >-
@@ -22,7 +22,7 @@ tags:
   - 巴厘岛长谷旅游指南
   - 仓古网红餐厅推荐
   - 长谷數位遊牧攻略
-  - Canggu travel guide 2026
+  - Canggu travel guide 2027
   - Best things to do in Canggu Bali
 heroImage: >-
   https://images.gobaligo.id/images/2026-09/1788789293076-mixcollage-07-sep-2026-09-54-pm-6605.jpg
@@ -31,7 +31,7 @@ originalUrl: 'https://vocus.cc/article/64db6b7efd897800013a9815'
 contentUpdatedAt: '2026-11-30T09:14:02+08:00'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-11-30T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: id
 _srcHash: f965485ee465ed4d7b8c28208b7b8540
 ---

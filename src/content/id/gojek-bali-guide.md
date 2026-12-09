@@ -6,7 +6,7 @@ description: >-
   banget jadi aplikasi andalan kamu. Yuk, kita bahas gimana aplikasi keren ini
   bisa bikin perjalananmu makin praktis dan seru.
 pubDate: '2023-08-20'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_015877549b862e625956b9ace10cf456.jpg'
 tags:
   - gojek
@@ -56,4 +56,4 @@ Pas liburan di Indonesia atau Bali, Gojek tuh wajib banget jadi andalan kamu. Ap
 
 👈 **Kembali ke Panduan Ultimate Liburan ke Bali**
 
-Mau baca panduan lengkap buat pemula? [Klik di sini buat baca 'Panduan Ultimate Liburan ke Bali 2026'](/id/blog/bali-ultimate-guide-2026/) — langsung paham semua yang perlu disiapin sebelum berangkat.
+Mau baca panduan lengkap buat pemula? [Klik di sini buat baca 'Panduan Ultimate Liburan ke Bali 2027'](/id/blog/bali-ultimate-guide-2026/) — langsung paham semua yang perlu disiapin sebelum berangkat.

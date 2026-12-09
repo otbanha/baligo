@@ -1,12 +1,12 @@
 ---
-title: 'Jimbaran Seafood 2026: 11 Best Restaurants & Prices'
+title: 'Jimbaran Seafood 2027: 11 Best Restaurants & Prices'
 slug: jimbaran-seafood-restaurants-list
 description: >-
   Jimbaran's beachfront seafood scene is famous, but overpriced traps are
   common. Here are 11 restaurants worth booking, from sunset spots to local
   gems.
 pubDate: 2026-05-02T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 10
 category:
   - 峇里島分區攻略

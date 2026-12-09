@@ -1,12 +1,12 @@
 ---
 title: >-
-  【2026 Cara Baru Berenang di Bali】Panduan Day Pass Hotel Bintang 5: Tanpa
+  【2027 Cara Baru Berenang di Bali】Panduan Day Pass Hotel Bintang 5: Tanpa
   Menginap, Tiket Masuk Kolam Renang Bisa Ditebus dengan Makanan, Gimana Cara
   Pilihnya?
 slug: bali-day-pass
 description: >-
   Gak perlu keluar banyak uang buat nginep, kamu tetap bisa berenang di kolam
-  renang mewah hotel bintang 5! Panduan Day Pass terbaru Bali 2026 ini bakal
+  renang mewah hotel bintang 5! Panduan Day Pass terbaru Bali 2027 ini bakal
   ngajarin cara memanfaatkan diskon penuh dari makanan dan minuman buat akses
   kolam renang, kursi santai, dan fasilitas pantai. Plus, review jujur cara
   milih resor di Jimbaran, Nusa Dua, dan Uluwatu biar gak salah pilih.
@@ -15,7 +15,7 @@ pubHour: 21
 category:
   - 美食景點活動
 tags:
-  - 峇里島 五星級飯店 Day Pass 2026
+  - 峇里島 五星級飯店 Day Pass 2027
   - 峇里島 泳池 日間通行證 推薦
   - 峇里島 飯店泳池 點餐 使用
   - 金巴蘭 飯店 泳池 一日遊
@@ -24,7 +24,7 @@ tags:
   - 峇里島 網美泳池 免住宿
   - 峇里島 飯店 設施 外客開放
   - 烏魯瓦圖 懸崖泳池 Day Pass
-  - Best Bali hotel pool day pass 2026
+  - Best Bali hotel pool day pass 2027
 heroImage: 'https://images.gobaligo.id/images/2026-07/1783349730855-index.png'
 originalUrl: ''
 private: false

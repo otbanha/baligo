@@ -2,10 +2,10 @@
 title: Dune Seseh 長谷隔籬最新秘境美學公寓 極簡野奢
 slug: dune-seseh
 description: >-
-  想逃離長谷嘅喧囂？2026 峇里島最新奢華焦點 Dune Seseh 坐落喺寧靜嘅色色海灘一線。呢個融合 Wabi-Sabi
+  想逃離長谷嘅喧囂？2027 峇里島最新奢華焦點 Dune Seseh 坐落喺寧靜嘅色色海灘一線。呢個融合 Wabi-Sabi
   侘寂美學同現代科技嘅高端海景公寓，落樓行幾步就係黑沙灘，開窗就見到稻田同印度洋。本文帶你直擊頂級複式房型、專屬私人泳池同周邊避雷交通指南，開啟你嘅頂級海島避世假期！
 pubDate: 2026-05-29T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 23
 category:
   - 住宿推薦

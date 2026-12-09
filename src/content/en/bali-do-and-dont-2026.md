@@ -1,10 +1,10 @@
 ---
 title: >-
-  Essential Bali Travel Tips for 2026: Avoid Deportation! 5 Taboos That Will Get
+  Essential Bali Travel Tips for 2027: Avoid Deportation! 5 Taboos That Will Get
   You Expelled & 6 Tips to Win Over Locals
 slug: bali-do-and-dont-2026
 description: >-
-  Must-read before heading to Bali! In 2026, Indonesian authorities will
+  Must-read before heading to Bali! In 2027, Indonesian authorities will
   intensify scrutiny of tourist behavior. What actions could lead to immediate
   deportation? This article outlines the latest travel taboos, including sacred
   site etiquette, dress codes, and legal boundaries. Plus, discover how simple
@@ -15,7 +15,7 @@ pubHour: 10
 category:
   - 旅遊專題
 tags:
-  - 峇里島旅遊禁忌 2026
+  - 峇里島旅遊禁忌 2027
   - 峇里島遣返原因盤點
   - 峇里島神廟穿著規定
   - 峇里島入境注意事項

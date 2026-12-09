@@ -1,7 +1,7 @@
 ---
 slug: seminyak-family-travel-2026
 title: >-
-  【2026 Bali Family Travel】Complete Guide to Seminyak for Summer & Winter
+  【2027 Bali Family Travel】Complete Guide to Seminyak for Summer & Winter
   Breaks: Boutique Hotels, Instagrammable Restaurants, and Kids' Clubs
 description: >-
   You can vacation in style even with kids! This guide covers everything about
@@ -9,7 +9,7 @@ description: >-
   clubs, family-friendly trendy restaurants, and a handy shopping map. Enjoy
   Bali's coolest vibes while keeping your little ones entertained and safe.
 pubDate: 2025-02-15T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 峇里島分區攻略
   - 家庭親子

@@ -1,7 +1,7 @@
 ---
 title: >-
   Don't Park Illegally in Ubud, Bali! Electronic Ticketing System (ETLE)
-  Launches in 2026: Fines, Road Sections, and Parking Guide
+  Launches in 2027: Fines, Road Sections, and Parking Guide
 slug: ubud-etle-parking
 description: >-
   Ubud Traffic Overhaul! Bali authorities have officially launched the
@@ -15,7 +15,7 @@ pubHour: 10
 category:
   - 旅遊專題
 tags:
-  - 烏布交通違規罰單 2026
+  - 烏布交通違規罰單 2027
   - 峇里島電子罰款系統 ETLE
   - 烏布停車規定教學
   - 烏布皇宮附近停車場

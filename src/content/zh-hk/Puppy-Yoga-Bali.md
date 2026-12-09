@@ -2,14 +2,14 @@
 title: 【可愛到融】Puppy Yoga 小狗瑜伽攻略：結合狗狗領養、身心靈療癒同網美打卡避雷指南
 slug: Puppy-Yoga-Bali
 description: >-
-  全島最融化嘅療癒系體驗！2026 峇里島最熱門小眾夜生活同日間行程備案：Puppy
+  全島最融化嘅療癒系體驗！2027 峇里島最熱門小眾夜生活同日間行程備案：Puppy
   Yoga（小狗瑜伽）。一文詳解：點樣喺專業瑜伽放鬆中同超萌浪浪幼犬互動、活動背後嘅動物福利同流浪狗公益領養機制，同埋熱門場次搶票預約防坑指南。
 pubDate: 2026-06-11T00:00:00.000Z
 pubHour: 14
 category:
   - 美食景點活動
 tags:
-  - 峇里島 Puppy Yoga 推薦 2026
+  - 峇里島 Puppy Yoga 推薦 2027
   - 峇里島 狗狗瑜珈 預約
   - 烏布 長谷 小眾療癒行程
   - 峇里島 流浪狗 公益旅遊
@@ -28,7 +28,7 @@ private: false
 shuffle_h2: false
 embeds: []
 contentUpdatedAt: '2026-10-29T16:31:48+08:00'
-updatedDate: 2026-10-29T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-hk
 _srcHash: 5586835a1ec6c3ba059150366f15ac67
 ---

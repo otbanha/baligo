@@ -9,7 +9,7 @@ tags:
   - 峇里島
   - 海灘垃圾
   - 塑膠垃圾
-  - 2026北藝嚴選
+  - 2027北藝嚴選
 originalUrl: 'https://vocus.cc/article/676b9cc9fd89780001aa5a53'
 category:
   - 旅遊專題

@@ -1,6 +1,6 @@
 ---
 title: >-
-  [2026 Indonesia/Bali Must-Buy Medicines] The Complete Guide to Three Household
+  [2027 Indonesia/Bali Must-Buy Medicines] The Complete Guide to Three Household
   Essentials: Soffell Mosquito Repellent, Cajuput Oil, and Bee Oil
 slug: indonesia-three-essential-oils
 description: >-

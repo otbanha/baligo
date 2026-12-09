@@ -5,7 +5,7 @@ title: >-
 slug: bali-local-badung-market
 description: >-
   Bosan sama kafe estetik yang hits di Instagram? Jiwa Bali yang paling autentik
-  di tahun 2026 sebenarnya tersembunyi di pasar tradisional (Pasar) lokal!
+  di tahun 2027 sebenarnya tersembunyi di pasar tradisional (Pasar) lokal!
   Artikel ini bakal ajak kamu menyusuri pasar-pasar klasik di Ubud, Denpasar,
   dan lainnya — merasakan langsung ritual persembahan pagi yang bikin merinding,
   mencicipi jajanan tradisional dan babi guling yang cuma diketahui warga lokal.
@@ -15,7 +15,7 @@ pubHour: 22
 category:
   - 美食景點活動
 tags:
-  - 峇里島傳統市場推薦 2026
+  - 峇里島傳統市場推薦 2027
   - 烏布傳統市場 早上 菜市場
   - 登巴薩 Badung Market 體驗
   - 峇里島在地伴手禮哪裡買

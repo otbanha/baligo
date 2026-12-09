@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 Seminyak Eat Street 住宿】Wajib Punya Buat Foodies! 8 Pilihan Villa & Hotel
+  【2027 Seminyak Eat Street 住宿】Wajib Punya Buat Foodies! 8 Pilihan Villa & Hotel
   Keren dengan Harga Worth It, Jalan Kaki Sampai
 slug: seminyak-eat-street-hotels-villas
 description: >-
@@ -15,14 +15,14 @@ pubHour: 22
 category:
   - 住宿推薦
 tags:
-  - 水明漾 Eat Street 住宿推薦 2026
+  - 水明漾 Eat Street 住宿推薦 2027
   - Seminyak Jalan Kayu Aya 飯店
   - 水明漾美食街附近 Villa
   - 峇里島水明漾質感住宿
   - 水明漾鬧中取靜飯店
   - 峇里島水明漾平價 Villa
   - Seminyak Square 周邊別墅
-  - 水明漾 CP 值住宿 2026
+  - 水明漾 CP 值住宿 2027
   - 峇里島美食地圖住宿建議
   - 水明漾步行可達餐廳住宿
 heroImage: 'https://images.gobaligo.id/images/2026-05/1778943621649-8_stay_eat_street.png'
@@ -33,7 +33,7 @@ sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-10-12T07:47:24+08:00'
 update: 2026/05/24
 lang: id

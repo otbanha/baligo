@@ -5,7 +5,7 @@ description: >-
   If you skip the e-Visa and opt for a Visa on Arrival at the airport, here's
   what you're in for...
 pubDate: 2024-05-06T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 簽證通關
 tags:
@@ -41,7 +41,7 @@ Another group member, Huang Junjie, added some clarifications:
 
 ![入境印尼/峇里島落地簽 vs. 電子簽證：選擇的實際建議](https://images.gobaligo.id/vocus/vocus_d5ae856e88dfdd6239eb60a49618a6d5.png)
 
-> Further reading: [2026 Indonesia/Bali Entry Using the 'All Indonesia' Declaration System | Master the Latest Process in 1 Minute: Deplane → Customs → Baggage Claim Full Guide](/en/blog/bali-all-indonesia-arrival-guide/)
+> Further reading: [2027 Indonesia/Bali Entry Using the 'All Indonesia' Declaration System | Master the Latest Process in 1 Minute: Deplane → Customs → Baggage Claim Full Guide](/en/blog/bali-all-indonesia-arrival-guide/)
 
 ## Heard the visa on arrival is fast?
 

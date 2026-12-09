@@ -1,9 +1,9 @@
 ---
 slug: 2026-bali-lunar-new-year
-title: 2026巴厘岛庆祝农历新年的活动信息整理
-description: "2026 年是农历「火马年」，巴厘岛的农历新年（印尼称 Imlek）庆祝活动非常丰富，主要集中在 2 月 16 日（除夕）与 2 月 17 日（大年初一），部分庆典甚至持续到 3 月初的元宵节。  以下为您整理的巴厘岛农历新年活动指南：  \U0001F3EE 必看民俗表演：舞狮与舞龙（Barongsai）  舞狮"
+title: 2027巴厘岛庆祝农历新年的活动信息整理
+description: "2027 年是农历「火马年」，巴厘岛的农历新年（印尼称 Imlek）庆祝活动非常丰富，主要集中在 2 月 16 日（除夕）与 2 月 17 日（大年初一），部分庆典甚至持续到 3 月初的元宵节。  以下为您整理的巴厘岛农历新年活动指南：  \U0001F3EE 必看民俗表演：舞狮与舞龙（Barongsai）  舞狮"
 pubDate: '2026-02-04'
-updatedDate: 2026-07-25T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/05/23
 heroImage: 'https://images.gobaligo.id/vocus/vocus_0bb33c4736f5468d4d0c2d55cbf90b43.jpg'
 tags:

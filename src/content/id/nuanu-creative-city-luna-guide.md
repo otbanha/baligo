@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 Bali Landmark Baru】Panduan Lengkap Nuanu Creative City: Kumpulan LUNA
+  【2027 Bali Landmark Baru】Panduan Lengkap Nuanu Creative City: Kumpulan LUNA
   Beach Club & Seni Cahaya
 slug: nuanu-creative-city-luna-guide
 description: >-
@@ -11,7 +11,7 @@ description: >-
   menggabungkan teknologi, seni, dan alam ini, dan rasakan level baru liburan di
   Bali.
 pubDate: 2026-01-18T00:00:00.000Z
-updatedDate: 2026-10-07T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-10-07T16:15:11+08:00'
 pubHour: null
 category:

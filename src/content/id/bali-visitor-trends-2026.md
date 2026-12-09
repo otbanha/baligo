@@ -1,11 +1,11 @@
 ---
 title: >-
-  【2026 Bali Data Turis】Peta Pariwisata Berubah Total: Malaysia untuk Pertama
+  【2027 Bali Data Turis】Peta Pariwisata Berubah Total: Malaysia untuk Pertama
   Kalinya Puncaki Peringkat, Turis China Kembali, Turis Australia Jatuh ke
   Peringkat ke Berapa?
 slug: bali-visitor-trends-2026
 description: >-
-  Ekologi pariwisata Bali berubah banget! Data resmi terbaru 2026 menunjukkan
+  Ekologi pariwisata Bali berubah banget! Data resmi terbaru 2027 menunjukkan
   Malaysia berhasil menggeser Australia yang bertahun-tahun jadi juara, menjadi
   negara asal turis terbanyak. Sementara itu, turis China kembali dengan
   kecepatan yang mencengangkan, meraih penghargaan pertumbuhan. Artikel ini
@@ -17,11 +17,11 @@ pubHour: 9
 category:
   - 旅遊專題
 tags:
-  - 2026 峇里島觀光統計
+  - 2027 峇里島觀光統計
   - 峇里島遊客來源國排名
   - 峇里島馬來西亞遊客增加原因
   - 峇里島中國客回流趨勢
-  - 峇里島旅遊市場分析 2026
+  - 峇里島旅遊市場分析 2027
   - 澳洲遊客在峇里島的變化
   - 峇里島旅遊景氣復甦情況
   - 峇里島觀光版圖洗牌影響

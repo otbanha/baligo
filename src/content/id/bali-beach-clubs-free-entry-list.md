@@ -10,7 +10,7 @@ description: >-
   bikini yang kece. Artikel ini kasih tips hindari jebakan dan cara reservasi
   biar kamu bisa nikmatin liburan ala resort kelas dunia dengan budget irit.
 pubDate: 2025-08-15T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 美食景點活動
   - 峇里島分區攻略
@@ -20,7 +20,7 @@ tags:
   - 水明漾 (Seminyak) 海鮮與酒吧
   - 長古 (Canggu) 衝浪與派對景點
   - 峇里島看夕陽最好的地方
-  - 巴厘岛免门票海滩俱乐部 2026
+  - 巴厘岛免门票海滩俱乐部 2027
   - 巴厘岛泳池派對推薦
   - 峇里島比基尼網美打卡點
   - Best free entry Beach Clubs Bali

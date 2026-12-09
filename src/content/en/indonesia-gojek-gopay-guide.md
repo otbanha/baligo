@@ -1,12 +1,12 @@
 ---
 slug: indonesia-gojek-gopay-guide
-title: 'GoPay for Tourists 2026: Set Up Gojek Payments in Bali'
+title: 'GoPay for Tourists 2027: Set Up Gojek Payments in Bali'
 description: >-
   GoPay is Bali's most useful app wallet, but signing up as a tourist trips
   people up. Here's how to register, top up, and pay with Gojek for rides and
   food.
 pubDate: 2024-10-13T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 旅遊專題
 tags:

@@ -2,7 +2,7 @@
 title: 【峇里島懶人包】唔使諗咁多，爽玩就得：專業定制行程、專屬包車司機同埋在地秘境全攻略
 slug: bali-custom-tour-planning
 description: >-
-  想去峇里島但冇時間做功課？專業旅遊團隊為你打造 2026
+  想去峇里島但冇時間做功課？專業旅遊團隊為你打造 2027
   專屬假期。無論係家族旅行、浪漫蜜月定係員工旅遊，我哋提供唔入購物站、冇自費行程嘅純玩體驗。呢篇會解析點樣透過一對一定制服務，搞掂機場接送、熱門餐廳預約同私房景點，令你真係可以拎住行李就出發。
 pubDate: 2026-01-23T00:00:00.000Z
 pubHour: null
@@ -24,7 +24,7 @@ imageAlt: ''
 originalUrl: 'https://vocus.cc/article/65d887c6fd89780001d86b41'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-09-15T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-hk
 _srcHash: 50ab92dd28ec6a4fedb7b845e02296be
 ---

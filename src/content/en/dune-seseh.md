@@ -4,7 +4,7 @@ title: >-
   Wabi-Sabi with Wild Luxury
 slug: dune-seseh
 description: >-
-  Escape the chaos of Canggu! Set to be Bali's latest luxury hotspot in 2026,
+  Escape the chaos of Canggu! Set to be Bali's latest luxury hotspot in 2027,
   Dune Seseh sits right on the serene Seseh Beach. This high-end sea-view
   apartment complex blends Wabi-Sabi aesthetics with modern technology—just
   steps from the black sand beach, with rice paddies and the Indian Ocean right
@@ -12,7 +12,7 @@ description: >-
   suites, private pools, and essential traffic tips to start your ultimate
   island escape.
 pubDate: 2026-05-29T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 23
 category:
   - 住宿推薦

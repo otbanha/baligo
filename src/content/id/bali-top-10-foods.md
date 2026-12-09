@@ -5,16 +5,16 @@ title: >-
 slug: bali-top-10-foods
 description: >-
   Pesta Lidah di Pulau Dewata! Panduan Rekomendasi 10 Makanan Khas Bali Terbaru
-  2026. Artikel ini jujur banget: Babi Guling renyah warisan turun-temurun,
+  2027. Artikel ini jujur banget: Babi Guling renyah warisan turun-temurun,
   Bebek Betutu gurih tradisional, seafood bakar Jimbaran, plus jajanan pasar
   tradisional dan kafe kekinian di Sanur & Canggu.
 pubDate: 2023-05-02T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 美食景點活動
 tags:
-  - 2026 峇里島美食推薦 Top 10
+  - 2027 峇里島美食推薦 Top 10
   - 峇里島 必吃 在地美食 懶人包
   - 峇里島 烤豬飯 髒鴨飯 推薦
   - 金巴蘭 海鮮燒烤 價格 避雷
@@ -23,7 +23,7 @@ tags:
   - 峇里島 網美 咖啡廳 早午餐
   - 峇里島 髒鴨餐 創始店 評價
   - 預防 峇里肚 飲食 注意事項
-  - Best local food in Bali 2026
+  - Best local food in Bali 2027
 heroImage: >-
   https://images.gobaligo.id/images/2026-06/1782197108428-mixcollage-23-jun-2026-01-44-pm-455.jpg
 originalUrl: 'https://vocus.cc/article/64db6b81fd897800013a98e3'

@@ -1,16 +1,16 @@
 ---
 title: >-
   Bali Nusa Penida / Lembongan Island Attraction Tax Guide | Starting September
-  2026, Each Attraction Will Charge a Fee — How to Use Digital Payments?
+  2027, Each Attraction Will Charge a Fee — How to Use Digital Payments?
 slug: nusa-penida-retribusi-dtw-2026
 description: >-
-  Starting September 1, 2026, every tourist attraction on Nusa Penida and
+  Starting September 1, 2027, every tourist attraction on Nusa Penida and
   Lembongan Island will charge an additional attraction tax: IDR 25,000 for
   adults and IDR 15,000 for children. Here's a breakdown of the fee structure,
   digital payment methods, Starlink network deployment, and the latest rules you
   must know before you go.
 pubDate: 2026-08-31T00:00:00.000Z
-updatedDate: 2026-08-31T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 12
 category:
   - 峇里島分區攻略
@@ -19,7 +19,7 @@ tags:
   - Nusa Penida 門票
   - Nusa Penida 觀光稅
   - 峇里島景點收費
-  - Nusa Penida 2026
+  - Nusa Penida 2027
   - 藍夢島 景點稅
   - Nusa Ceningan 收費
 heroImage: >-

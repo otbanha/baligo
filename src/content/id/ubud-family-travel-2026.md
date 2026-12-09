@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 Ubud Liburan Keluarga】Jalan-jalan ke Ubud Bareng Anak Saat Liburan
+  【2027 Ubud Liburan Keluarga】Jalan-jalan ke Ubud Bareng Anak Saat Liburan
   Sekolah: Trekking Sawah, Hutan Monyet, & Kerajinan Tangan Tradisional
 slug: ubud-family-travel-2026
 description: >-
@@ -9,7 +9,7 @@ description: >-
   Rice Terrace, sampai workshop perak dan ukir kayu. Ajak anak-anak masuk ke
   jantung budaya Bali, nikmati liburan santai yang dikelilingi alam!
 pubDate: 2025-02-16T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 峇里島分區攻略

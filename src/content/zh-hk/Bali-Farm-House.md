@@ -2,10 +2,10 @@
 title: 【峇里島親子景點】Bali Farm House 攻略：峇里島山區歐洲莊園、草泥馬互動同門票避雷指南
 slug: Bali-Farm-House
 description: >-
-  唔使飛去歐洲，喺熱帶島嶼都可以親近草泥馬！2026 峇里島中北部山區爆紅新景點 Bali Farm
+  唔使飛去歐洲，喺熱帶島嶼都可以親近草泥馬！2027 峇里島中北部山區爆紅新景點 Bali Farm
   House（峇里島農家樂）完全攻略。一文詳解：阿爾卑斯山歐式莊園建築、零距離餵羊駝同迷你馬、最新門票同園區餐飲抵用券資訊，以及高山防寒同交通包車防坑必睇指南！
 pubDate: 2026-06-10T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 14
 category:
   - 家庭親子
@@ -15,12 +15,12 @@ tags:
   - Bali Farm House
   - 峇里島 草泥馬 農場
   - 峇里島 歐式莊園 景點
-  - Bedugul 景點 2026
+  - Bedugul 景點 2027
   - Bali Farm House 交通 包車
   - 峇里島 親子 餵動物 體驗
   - 峇里島 羊駝 互動 農場
   - 峇里島 中北部山區 避暑 行程
-  - Bali Farm House ticket price 2026
+  - Bali Farm House ticket price 2027
 heroImage: 'https://images.gobaligo.id/images/2026-06/1781074398642-index1.jpg'
 originalUrl: ''
 private: false

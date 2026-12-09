@@ -4,12 +4,12 @@ title: >-
   Lengkap
 description: >-
   Mau bawa drone ke Bali buat ngerekam tebing-tebing cantik? Ini dia rangkuman
-  aturan penerbangan drone Indonesia 2026 terbaru: batas ketinggian 150 meter,
+  aturan penerbangan drone Indonesia 2027 terbaru: batas ketinggian 150 meter,
   zona terlarang di sekitar bandara dan pura, plus panduan registrasi SIDOPI /
   Sidrone buat turis asing. Hindari area militer dan tempat sensitif budaya biar
   hasil jepretanmu keren tapi tetap aman.
 pubDate: 2026-04-20T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 13
 category:
   - 旅遊專題
@@ -23,9 +23,9 @@ tags:
   - 無人機禁飛區
   - 无人机禁飞区
   - NoFlyZoneBali
-  - 2026峇里島旅遊
-  - 2026巴厘岛旅游
-  - Bali2026
+  - 2027峇里島旅遊
+  - 2027巴厘岛旅游
+  - Bali2027
   - 空拍器材註冊
   - 无人机注册
   - DroneRegistrationIndonesia

@@ -23,7 +23,7 @@ tags:
   - 巴里島上網方案比較
   - 印尼旅遊網路流量建議
   - 峇里島自由行必備網路
-  - Bali SIM card 2026
+  - Bali SIM card 2027
   - Best eSIM for Bali travel
 heroImage: 'https://images.gobaligo.id/vocus/vocus_dc48db1d4d9af371c1a100564890c868.jpg'
 originalUrl: 'https://vocus.cc/article/65f916bbfd89780001b916e0'
@@ -85,4 +85,4 @@ Kalau HP kamu support eSIM, sinyal paling stabil dan paling recommended sih paka
 
 👈 **Kembali ke Panduan Lengkap Trip ke Bali**
 
-Mau baca panduan lengkap untuk pemula? [Klik di sini buat baca 'Panduan Lengkap Trip ke Bali 2026'](/id/blog/bali-ultimate-guide-2026/), biar semua persiapan sebelum berangkat beres dalam satu baca.
+Mau baca panduan lengkap untuk pemula? [Klik di sini buat baca 'Panduan Lengkap Trip ke Bali 2027'](/id/blog/bali-ultimate-guide-2026/), biar semua persiapan sebelum berangkat beres dalam satu baca.

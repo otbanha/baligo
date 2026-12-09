@@ -3,7 +3,7 @@ slug: ubud-aloha-swing-photo-tips
 title: 推薦峇里島烏布必去網紅美照盪鞦韆｜網美仙氣美照點影？｜Aloha Ubud Swing 唔使排隊！
 description: 峇里島最有特色嘅網紅/網美仙女美照盪鞦韆，Bali Swing/Aloha Swing必玩！峇里島行程規劃/心得分享。鳥巢影相、鞦韆空拍達成
 pubDate: 2020-10-12T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 美食景點活動
 tags:
@@ -11,7 +11,7 @@ tags:
   - 峇里島
   - 盪鞦韆
   - swing
-  - 2026北藝嚴選
+  - 2027北藝嚴選
 heroImage: 'https://images.gobaligo.id/vocus/vocus_3889e90715db99da85399e3bceaa9c3b.jpg'
 originalUrl: 'https://vocus.cc/article/64db6b70fd897800013a940a'
 lang: zh-hk

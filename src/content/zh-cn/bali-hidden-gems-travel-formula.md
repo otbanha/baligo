@@ -1,5 +1,5 @@
 ---
-title: 【2026 巴厘岛景点】别再搜必去清单！解锁你的专属行程公式与隐藏版秘境
+title: 【2027 巴厘岛景点】别再搜必去清单！解锁你的专属行程公式与隐藏版秘境
 slug: bali-hidden-gems-travel-formula
 description: >-
   巴厘岛真的有「必去」景点吗？其实最完美的旅行是没有必去清单！本篇打破旅游迷思，教你如何根据个人喜好（如：丛林冒险、海滩放松、文化体验）打造专属行程。加码分享在地人才知道的私房景点，拒绝大众打卡，玩出不一样的巴厘岛！
@@ -25,7 +25,7 @@ contentUpdatedAt: '2026-11-18T11:45:30+08:00'
 originalUrl: 'https://vocus.cc/article/68a00fc1fd89780001f621c5'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-11-18T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-cn
 _srcHash: 32440a2831dffe54b21c913e5d6ffbb8
 ---

@@ -7,9 +7,9 @@ description: >-
   its incredible value, each villa comes with a private pool, a simple
   kitchenette, and a semi-open living room. You can walk to the supermarket and
   lively streets—perfect for convenience. Check out the latest room comparisons
-  and tips to avoid pitfalls. It's your top budget pick for a 2026 Bali getaway!
+  and tips to avoid pitfalls. It's your top budget pick for a 2027 Bali getaway!
 pubDate: 2026-05-16T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 18
 category:
   - 住宿推薦

@@ -1,12 +1,12 @@
 ---
-title: 'Tirta Empul Temple 2026: Purification Ritual & Dress Code'
+title: 'Tirta Empul Temple 2027: Purification Ritual & Dress Code'
 slug: tirta-empul-temple-guide
 description: >-
   Tirta Empul is Bali's most sacred water temple, famous for its Melukat
   purification ritual. This guide covers the steps, sarong rental, and temple
   taboos.
 pubDate: 2026-01-18T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 美食景點活動

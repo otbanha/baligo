@@ -1,5 +1,5 @@
 ---
-title: Rekomendasi Penginapan Canggu 2026｜20+ Hotel & Resort Pilihan di Canggu
+title: Rekomendasi Penginapan Canggu 2027｜20+ Hotel & Resort Pilihan di Canggu
 slug: canggu-top-hotels-guide
 description: >-
   Rekomendasi Penginapan di Bali: Saat kamu menghabiskan liburan santai di
@@ -29,7 +29,7 @@ originalUrl: 'https://vocus.cc/article/651b8da8fd89780001974847'
 source: ''
 sourceUrl: ''
 contentUpdatedAt: '2026-10-11T22:31:43+08:00'
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/05/24
 lang: id
 _srcHash: 2ffc2aa8888183436ab243882de82e58

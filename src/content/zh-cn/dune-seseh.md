@@ -2,10 +2,10 @@
 title: Dune Seseh 坎古旁最新秘境美学公寓 极简野奢
 slug: dune-seseh
 description: >-
-  逃离坎古的喧嚣！2026 巴厘岛最新奢华焦点 Dune Seseh 坐落于宁静的色色海滩一线。这座融合 Wabi-Sabi
+  逃离坎古的喧嚣！2027 巴厘岛最新奢华焦点 Dune Seseh 坐落于宁静的色色海滩一线。这座融合 Wabi-Sabi
   侘寂美学与现代科技的高端海景公寓，下楼走几步就是黑沙滩，开窗即是稻田与印度洋。本文带您直击顶级复式房型、专属私人泳池与周边避雷交通指南，开启您的顶级海岛避世假期！
 pubDate: 2026-05-29T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 23
 category:
   - 住宿推薦

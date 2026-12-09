@@ -1,7 +1,7 @@
 ---
 slug: sanur-family-travel-guide-2
 title: >-
-  [2026 Bali Family Travel] Sanur Complete Guide: The Easiest Vacation Haven for
+  [2027 Bali Family Travel] Sanur Complete Guide: The Easiest Vacation Haven for
   Families During Summer & Winter Breaks
 description: >-
   Planning a family trip to Bali with kids? This guide covers everything about
@@ -10,7 +10,7 @@ description: >-
   kid-friendly restaurants, and family accommodation recommendations. Make your
   family trip safe, peaceful, and full of fun!
 pubDate: 2025-02-22T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 峇里島分區攻略
   - 住宿推薦

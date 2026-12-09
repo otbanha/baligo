@@ -2,7 +2,7 @@
 title: 【努沙杜瓦攻略】Nusa Dua/南湾终极自由行攻略地图：40+豪华度假村、水上活动防坑、顶级美食与避雷行程指南
 slug: nusa-dua-guide
 description: >-
-  极致奢华与水上天堂的完美结合！2026 巴厘岛努沙杜瓦（Nusa Dua）与南湾（Tanjung Benoa）最强自由行地图。一文打包 40
+  极致奢华与水上天堂的完美结合！2027 巴厘岛努沙杜瓦（Nusa Dua）与南湾（Tanjung Benoa）最强自由行地图。一文打包 40
   个顶级享乐提案：直击全新 Paradisus 奢华全包式度假村、南湾拖曳伞与飞鱼防坑攻略、惊艳的 Water Blow
   巨浪奇观，海豚乐园亲子同乐，以及隐密的海景极致 Spa。带您无痛规划最尊荣的顶级假期！
 pubDate: 2024-01-25T00:00:00.000Z
@@ -28,7 +28,7 @@ originalUrl: 'https://vocus.cc/article/65afb7bbfd897800017023b4'
 source: ''
 sourceUrl: ''
 contentUpdatedAt: '2026-10-11T14:31:56+08:00'
-updatedDate: 2026-10-11T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-cn
 _srcHash: 25bd76ea32b845bf739a99ad5d333576
 ---

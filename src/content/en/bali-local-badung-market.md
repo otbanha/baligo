@@ -4,7 +4,7 @@ title: >-
   Bali
 slug: bali-local-badung-market
 description: >-
-  Tired of Instagram-famous restaurants? The most authentic soul of Bali in 2026
+  Tired of Instagram-famous restaurants? The most authentic soul of Bali in 2027
   is actually hidden in the local traditional markets (Pasar)! This article
   takes you deep into classic markets like Ubud and Denpasar, experiencing the
   most awe-inspiring morning rituals, tasting traditional pastries and roast
@@ -14,7 +14,7 @@ pubHour: 22
 category:
   - 美食景點活動
 tags:
-  - 峇里島傳統市場推薦 2026
+  - 峇里島傳統市場推薦 2027
   - 烏布傳統市場 早上 菜市場
   - 登巴薩 Badung Market 體驗
   - 峇里島在地伴手禮哪裡買

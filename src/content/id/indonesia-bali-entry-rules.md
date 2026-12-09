@@ -5,7 +5,7 @@ description: >-
   Kategori Wisatawan Internasional yang Diizinkan Masuk ke Indonesia & Soal Visa
   on Arrival
 pubDate: '2023-06-20'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_359815666ee26bc75228c4c3b5e2b6d1.jpg'
 tags:
   - 入境印尼
@@ -50,4 +50,4 @@ Cek panduan yang udah kami siapkan
 
 👈 **Kembali ke Panduan Utama Liburan Mandiri ke Bali**
 
-Mau lihat paket lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan Mandiri ke Bali 2026」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.
+Mau lihat paket lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan Mandiri ke Bali 2027」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.

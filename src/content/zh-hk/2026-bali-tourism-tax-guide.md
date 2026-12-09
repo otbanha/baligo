@@ -1,23 +1,23 @@
 ---
 slug: 2026-bali-tourism-tax-guide
-title: 【2026 峇里島觀光稅懶人包】最新繳費教學、Love Bali 官網操作同跳島回島係咪要再俾錢全解析
+title: 【2027 峇里島觀光稅懶人包】最新繳費教學、Love Bali 官網操作同跳島回島係咪要再俾錢全解析
 description: >-
-  計劃去峇里島度假？2026 入境必備觀光稅（Tourism Tax）全攻略：深度解析 IDR 150,000 繳費流程、電子證明 QR Code
+  計劃去峇里島度假？2027 入境必備觀光稅（Tourism Tax）全攻略：深度解析 IDR 150,000 繳費流程、電子證明 QR Code
   領取方式同機場查驗重點。呢篇特別收錄「跳島行程（例如去龍目島、吉利群島）」嘅回島繳費規範，教你點樣一次搞掂手續，優雅咁開始海島之旅。
 pubDate: 2024-01-03T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 簽證通關
 tags:
-  - 2026 峇里島觀光稅繳費教學
+  - 2027 峇里島觀光稅繳費教學
   - Love Bali 官方網站
   - 峇里島旅遊稅跳島注意事項
   - Bali Tourism Tax QR Code 領取
-  - 峇里島入境最新規定 2026
-  - 巴厘岛旅游税多少钱 2026
+  - 峇里島入境最新規定 2027
+  - 巴厘岛旅游税多少钱 2027
   - 峇里島觀光稅免除申請
   - 峇里島機場觀光稅查驗點
-  - How to pay Bali Tourism Tax 2026
+  - How to pay Bali Tourism Tax 2027
   - Bali tourist levy for island hopping峇里島觀光税
   - 峇里島旅遊稅
   - 跳島
@@ -102,7 +102,7 @@ _srcHash: 0339ce7459e48d13048f78c0432ed7e9
 5. 外來人對當地習俗唔尊重引起不滿，當地政府對此好唔高興。
 6. 旅遊稅唔係第一次提出，其他地方都有類似先例，但峇里島省長相信咁樣有助改善環境同提升旅遊質素。
 
-> 延伸閱讀：除咗「觀光稅」仲要準備啲咩？請睇【[2026印尼峇里島入境1分鐘搞掂最新流程：落機→過海關→拎行李全攻略](/zh-hk/blog/bali-all-indonesia-arrival-guide/)】
+> 延伸閱讀：除咗「觀光稅」仲要準備啲咩？請睇【[2027印尼峇里島入境1分鐘搞掂最新流程：落機→過海關→拎行李全攻略](/zh-hk/blog/bali-all-indonesia-arrival-guide/)】
 
 {{block:klook}}
 

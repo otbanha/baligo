@@ -17,11 +17,11 @@ tags:
   - 巴厘岛 SOGO 百货攻略
   - 巴厘岛南湾伴手礼採購建議
   - Bali Collection 換匯與 ATM 資訊
-  - Bali Collection shopping guide 2026
+  - Bali Collection shopping guide 2027
   - Best places to eat in Nusa Dua Bali
 heroImage: 'https://images.gobaligo.id/vocus/vocus_ddd14d39231e5b7db312805242b99d65.jpg'
 originalUrl: 'https://vocus.cc/article/64db6b58fd897800013a8ea3'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-hk
 _srcHash: e4808d127c08c13864a7c2156ea21a7b
 ---

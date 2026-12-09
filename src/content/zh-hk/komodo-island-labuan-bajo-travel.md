@@ -1,5 +1,5 @@
 ---
-title: 【2026 科摩多島攻略】Labuan Bajo 自由行：睇科莫多龍、粉紅沙灘船宿體驗全解析
+title: 【2027 科摩多島攻略】Labuan Bajo 自由行：睇科莫多龍、粉紅沙灘船宿體驗全解析
 slug: komodo-island-labuan-bajo-travel
 description: >-
   探索印尼最後嘅秘境！呢篇詳盡整理科摩多島 (Komodo Island) 旅遊攻略，包括 Labuan Bajo 機場交通、三日兩夜船宿
@@ -20,7 +20,7 @@ contentUpdatedAt: '2026-11-14T11:22:16+08:00'
 originalUrl: 'https://vocus.cc/article/681601c6fd8978000139f8a3'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-11-14T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/05/24
 lang: zh-hk
 _srcHash: 07cd9d3c3e5e9ad0a4045ad208eb35b2

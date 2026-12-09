@@ -6,14 +6,14 @@ description: >-
   Bali? Nih, aku kasih beberapa tips hemat biar kamu bisa booking hotel di Bali
   tanpa bikin dompet jebol!
 pubDate: '2024-03-27'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_4f506d0706bfa570264f95bc4efc1a74.png'
 tags:
   - 峇里島省錢
   - 峇里島攻略
   - 峇里島訂房
   - 峇里島住宿
-  - 2026北藝嚴選
+  - 2027北藝嚴選
 originalUrl: 'https://vocus.cc/article/6604201efd89780001032e98'
 category:
   - 住宿推薦

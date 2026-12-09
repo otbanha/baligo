@@ -4,7 +4,7 @@ title: 巴厘岛水上活动大本营：南湾/Tanjung Benoa 一日游行程、�
 description: >-
   全家出游必看！探索巴厘岛最火的水上活动胜地。解析最适合小孩的海龟岛行程、刺激的海底漫步与水上摩托。提供南湾周边交通建议与防晒防汗攻略，让您的巴厘岛假期充满欢笑与惊险刺激。
 pubDate: 2025-08-13T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 美食景點活動
 tags:
@@ -16,7 +16,7 @@ tags:
   - 巴厘岛南湾水上运动攻略
   - 貝諾瓦水上活動防坑建議
   - 巴厘岛拖曳伞哪家好
-  - Tanjung Benoa water sports 2026
+  - Tanjung Benoa water sports 2027
   - Parasailing and Jet Ski Bali price
 heroImage: 'https://images.gobaligo.id/vocus/vocus_3300dc8a58bc532d7df11537b9bac64b.jpg'
 originalUrl: 'https://vocus.cc/article/689c185efd8978000170dbdc'

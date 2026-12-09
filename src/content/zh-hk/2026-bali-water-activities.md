@@ -1,5 +1,5 @@
 ---
-title: 【2026 峇里島水上活動指南】15 種必玩體驗：由初階衝浪、沉船潛水到激流泛舟
+title: 【2027 峇里島水上活動指南】15 種必玩體驗：由初階衝浪、沉船潛水到激流泛舟
 slug: 2026-bali-water-activities
 description: >-
   計劃去峇里島玩水？呢篇詳細整理咗15種必玩水上活動，包括衝浪教學、藍夢島浮潛、圖蘭奔沉船潛水同阿勇河泛舟。無論你係追求刺激嘅冒險家，定係帶住細路嘅親子家庭，呢份完整指南幫你搵到最啱嘅峇里島玩水行程！
@@ -23,7 +23,7 @@ heroImage: 'https://images.gobaligo.id/images/2026-11/1794882513561-15676.jpg'
 imageAlt: ''
 originalUrl: 'https://vocus.cc/article/694122b8fd89780001f514c9'
 contentUpdatedAt: '2026-11-17T10:32:50+08:00'
-updatedDate: 2026-11-17T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-hk
 _srcHash: ec08124e1249a16e7844cb0ace798f06
 ---

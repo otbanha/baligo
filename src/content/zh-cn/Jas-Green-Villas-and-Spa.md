@@ -3,9 +3,9 @@ title: Jas Green Villas and Spa｜水明漾性价比让人惊喜的Villa
 slug: Jas-Green-Villas-and-Spa
 description: >-
   想住水明漾私人Villa又怕预算超支？本文深度开箱Jas Green Villas and
-  Spa！这间别墅以惊人的性价比闻名，每栋别墅都拥有独立泳池、简易厨房与半开放式客厅。走路就能到超市与热闹街区，生活机能无敌。附上最新房型比较与避雷提醒，是您2026年巴厘岛自由行的省钱首选！
+  Spa！这间别墅以惊人的性价比闻名，每栋别墅都拥有独立泳池、简易厨房与半开放式客厅。走路就能到超市与热闹街区，生活机能无敌。附上最新房型比较与避雷提醒，是您2027年巴厘岛自由行的省钱首选！
 pubDate: 2026-05-16T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 18
 category:
   - 住宿推薦

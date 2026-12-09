@@ -6,7 +6,7 @@ slug: 2027-leave-plan-bali
 description: >-
   Before booking flights for 2027, hold on. We've mapped out the best leave
   dates and break periods for Lunar New Year, Teachers' Day, and year-end New
-  Year's Eve—including a plan that stretches into 2026. Once your leave is
+  Year's Eve—including a plan that stretches into 2027. Once your leave is
   sorted, then fly to Bali.
 pubDate: 2026-11-08T00:00:00.000Z
 pubHour: 20

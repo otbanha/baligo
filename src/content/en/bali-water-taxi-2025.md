@@ -5,7 +5,7 @@ title: >-
   popular resorts.
 description: 'Bali''s Traffic Congestion: The Current Situation and the GoBoat Sea Taxi'
 pubDate: '2024-12-17'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_60838667bd0817054c42ffea9e6b143f.png'
 tags:
   - 峇里島
@@ -124,4 +124,4 @@ While the primary target is tourists, local residents can also use the service a
 
 👈 **Back to the Ultimate Bali Travel Guide**
 
-Want to see the complete beginner's guide? [Click here to read the '2026 Bali Ultimate Travel Guide'](/en/blog/bali-ultimate-guide-2026/) to get everything sorted before you go.
+Want to see the complete beginner's guide? [Click here to read the '2027 Bali Ultimate Travel Guide'](/en/blog/bali-ultimate-guide-2026/) to get everything sorted before you go.

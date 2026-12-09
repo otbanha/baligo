@@ -4,9 +4,9 @@ slug: bali-tourism-tax-explained
 description: >-
   Pajak Wisata Bali 150,000 Rupiah (sekitar USD$5), aman aja kalo gak bayar? Yuk
   kenalan sama fungsi pajak ini, kondisi pengecekan sekarang, dan kenapa mending
-  bayar. Ada juga link panduan visa & imigrasi terbaru 2026.
+  bayar. Ada juga link panduan visa & imigrasi terbaru 2027.
 pubDate: 2024-05-28T00:00:00.000Z
-updatedDate: 2026-09-15T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 簽證通關
@@ -58,6 +58,6 @@ Karena cuma 70% turis yang beneran bayar pajak wisata, [Bali udah mulai ngadain 
 
 Baca juga: [Panduan Lengkap Pajak Turis/Travel Tax Bali: Aturan Baru 2024, Cara Bayar, Tips Antar Pulau Sekali Lihat](/id/blog/2026-bali-tourism-tax-guide/)
 
-> [【Versi 2026】Cara Masuk Indonesia via Bali Pakai Kartu Kedatangan 'All Indonesia'｜Pahami Proses Terbaru dalam 1 Menit: Turun Pesawat → Imigrasi → Ambil Bagasi Panduan Lengkap](https://gobaligo.id/id/blog/bali-all-indonesia-arrival-guide/)
+> [【Versi 2027】Cara Masuk Indonesia via Bali Pakai Kartu Kedatangan 'All Indonesia'｜Pahami Proses Terbaru dalam 1 Menit: Turun Pesawat → Imigrasi → Ambil Bagasi Panduan Lengkap](https://gobaligo.id/id/blog/bali-all-indonesia-arrival-guide/)
 
 {{block:一日團}}

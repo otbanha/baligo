@@ -1,7 +1,7 @@
 ---
 title: >-
   The Maya Seminyak Villas｜A Peaceful Private Pool Villa in the Heart of
-  Seminyak – 2026
+  Seminyak – 2027
 slug: the-maya-seminyak-villas
 description: >-
   One of Seminyak's most intimate boutique villas! Tucked away on Kayu Aya
@@ -10,7 +10,7 @@ description: >-
   look at the stay experience, room types, and Maya Sayang Spa—an excellent
   choice for a honeymoon villa in Seminyak.
 pubDate: 2026-04-16T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 16
 category:
   - 住宿推薦

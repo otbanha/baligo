@@ -21,7 +21,7 @@ tags:
   - 峇里島 包車 繞路 避雷防坑
 heroImage: 'https://images.gobaligo.id/images/2026-07/1784118570403-chinesedrivers.jpg'
 originalUrl: 'https://vocus.cc/article/65b75c45fd897800019130ff'
-updatedDate: 2026-07-15T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-cn
 _srcHash: 93f5ecc625efa5f4b4a4d88694922881
 ---
@@ -102,4 +102,4 @@ _srcHash: 93f5ecc625efa5f4b4a4d88694922881
 
 👈 **回到巴厘岛自由行终极指南**
 
-想看完整的新手懒人包？[点这里阅读「2026巴厘岛自由行终极指南」](/zh-cn/blog/bali-ultimate-guide-2026/)，一次搞懂出发前该做什么。
+想看完整的新手懒人包？[点这里阅读「2027巴厘岛自由行终极指南」](/zh-cn/blog/bali-ultimate-guide-2026/)，一次搞懂出发前该做什么。

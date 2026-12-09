@@ -9,9 +9,9 @@ description: >-
   cutting-edge eco-friendly design with 100% private butler service. Discover
   its unique waterfall pool, bamboo architecture, and high-tech room control
   system. With a prime yet tranquil location, it's your ultimate choice for
-  experiencing luxury island living in 2026.
+  experiencing luxury island living in 2027.
 pubDate: 2026-04-19T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 16
 category:
   - 住宿推薦
@@ -23,7 +23,7 @@ tags:
   - eqUILIBRIA 私人管家服務
   - 水明漾 (Seminyak) 蜜月別墅
   - 峇里島綠建築飯店
-  - 巴厘岛水明漾豪华别墅推荐 2026
+  - 巴厘岛水明漾豪华别墅推荐 2027
   - eqUILIBRIA Seminyak waterfall pool
   - Best sustainable luxury villa in Bali
 update: 2026/05/24

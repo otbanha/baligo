@@ -1,23 +1,23 @@
 ---
 title: >-
-  【2026 Bali Emergency Guide】Critical Numbers That Could Save Your Life – Key
+  【2027 Bali Emergency Guide】Critical Numbers That Could Save Your Life – Key
   Emergency Contacts, International Hospitals & Police Assistance, Save Them to
   Your Phone Before You Go
 slug: bali-emergency-guide
 description: >-
-  Better safe than sorry! Your must-read 2026 Bali emergency guide. This article
+  Better safe than sorry! Your must-read 2027 Bali emergency guide. This article
   covers all essential Indonesian emergency numbers for police, ambulance, and
   fire services, plus vital international hospitals (BIMC, Siloam) and foreign
   embassy contacts in Bali. Whether you face a car accident, acute
   gastroenteritis, or a lost passport, stay calm and refer to this lifesaving
   cheat sheet!
 pubDate: 2026-05-20T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 12
 category:
   - 旅遊專題
 tags:
-  - 峇里島緊急電話號碼 2026
+  - 峇里島緊急電話號碼 2027
   - 峇里島報警電話怎麼打
   - 峇里島國際醫院推薦 BIMC
   - 台灣駐印尼代表處電話
@@ -26,7 +26,7 @@ tags:
   - 峇里島護照遺失處理流程
   - 峇里島 Siloam 醫院地址
   - 印尼觀光警察求助熱線
-  - Bali Emergency Numbers 2026
+  - Bali Emergency Numbers 2027
 heroImage: ''
 originalUrl: ''
 private: false

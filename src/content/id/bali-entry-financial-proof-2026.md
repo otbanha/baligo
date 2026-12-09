@@ -1,8 +1,8 @@
 ---
 slug: bali-entry-financial-proof-2026
-title: 'Masuk Bali: Bukti Simpanan/Bukti Keuangan Mulai Berlaku Ketat Maret 2026 & FAQ'
+title: 'Masuk Bali: Bukti Simpanan/Bukti Keuangan Mulai Berlaku Ketat Maret 2027 & FAQ'
 description: >-
-  Analisis Kebijakan 'Wisata Berkualitas Tinggi' Bali 2026: Aturan Baru Bukti
+  Analisis Kebijakan 'Wisata Berkualitas Tinggi' Bali 2027: Aturan Baru Bukti
   Keuangan & Pemeriksaan Rute Perjalanan Mulai Maret
 
 

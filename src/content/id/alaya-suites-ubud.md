@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 Ubud Hotel Baru】Unboxing Alaya Suites Ubud: Suite Elegan Tersembunyi di
+  【2027 Ubud Hotel Baru】Unboxing Alaya Suites Ubud: Suite Elegan Tersembunyi di
   Tengah Kehijauan, Spot Baru Liburan Santai di Ubud
 slug: alaya-suites-ubud
 description: >-
@@ -9,15 +9,15 @@ description: >-
   dan tenang. Artikel ini mengulas secara detail lingkungan hotel, keunikan
   suite, dan atraksi sekitarnya, mengajak kamu merasakan spot berkualitas yang
   tersembunyi di tengah hamparan sawah hijau. Ini pilihan ideal untuk liburan
-  pelarianmu di Ubud, Bali tahun 2026.
+  pelarianmu di Ubud, Bali tahun 2027.
 pubDate: 2026-04-29T00:00:00.000Z
-updatedDate: 2026-07-20T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 21
 category:
   - 住宿推薦
 tags:
   - Alaya Suites Ubud 開箱
-  - 烏布最新開幕飯店 2026
+  - 烏布最新開幕飯店 2027
   - 峇里島烏布奢華套房推薦
   - Alaya Suites Ubud 房價
   - 烏布靜謐飯店首選

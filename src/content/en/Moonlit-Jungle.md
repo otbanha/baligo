@@ -11,12 +11,12 @@ description: >-
   It's the ultimate healing retreat for couples on their honeymoon or anyone
   seeking deep relaxation and total escape.
 pubDate: 2026-07-13T00:00:00.000Z
-updatedDate: 2026-07-20T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 18
 category:
   - 住宿推薦
 tags:
-  - Moonlit Jungle Ubud 2026
+  - Moonlit Jungle Ubud 2027
   - 烏布 叢林木屋 住宿 推薦
   - 峇里島 星光 泳池別墅 價格
   - 烏布 避世 隱密 Villa 評價
@@ -25,7 +25,7 @@ tags:
   - 烏布 蜜月 獨立泳池別墅 推薦
   - 峇里島 慢活 永續旅遊 飯店
   - 烏布 溪谷景觀 奢華度假
-  - Best jungle eco resort Ubud 2026
+  - Best jungle eco resort Ubud 2027
 heroImage: 'https://images.gobaligo.id/images/2026-07/1783942701322-index.jpg'
 originalUrl: ''
 private: false

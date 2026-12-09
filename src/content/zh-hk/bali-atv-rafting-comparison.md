@@ -3,7 +3,7 @@ title: 峇里島 ATV 越野車 vs 阿勇河泛舟懶人包：行程點排、必�
 slug: bali-atv-rafting-comparison
 description: >-
   唔使再煩惱行程點排！深度拆解峇里島烏布區最強冒險組合。整理 ATV
-  越野車路線（包括山洞、瀑布）同阿勇河泛舟（難度分級、適合年齡層）嘅詳細資訊。提供專業教練揀選建議、防曬防泥準備同包車接送規劃，令你嘅 2026
+  越野車路線（包括山洞、瀑布）同阿勇河泛舟（難度分級、適合年齡層）嘅詳細資訊。提供專業教練揀選建議、防曬防泥準備同包車接送規劃，令你嘅 2027
   峇里島假期充滿腎上腺素！
 pubDate: 2025-07-27T00:00:00.000Z
 pubHour: null
@@ -24,7 +24,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_bbae207c7b2357fcc9e3128889589708.jpg'
 imageAlt: ''
 originalUrl: 'https://vocus.cc/article/68861b2efd8978000104cf9b'
-updatedDate: 2026-11-25T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-25T11:49:09+08:00'
 source: ''
 sourceUrl: ''

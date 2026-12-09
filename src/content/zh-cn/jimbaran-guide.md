@@ -1,7 +1,7 @@
 ---
-title: 巴厘岛自由行金巴兰攻略：推荐30+ 玩乐景点全攻略  金巴兰海鲜推荐不踩雷｜2026旅游指南
+title: 巴厘岛自由行金巴兰攻略：推荐30+ 玩乐景点全攻略  金巴兰海鲜推荐不踩雷｜2027旅游指南
 slug: jimbaran-guide
-description: 这份2026年的旅游指南将助您探索巴厘岛金巴兰，提供最佳建议，确保您有个愉快难忘的旅程
+description: 这份2027年的旅游指南将助您探索巴厘岛金巴兰，提供最佳建议，确保您有个愉快难忘的旅程
 pubDate: 2023-11-09T00:00:00.000Z
 pubHour: null
 category:
@@ -19,7 +19,7 @@ originalUrl: 'https://vocus.cc/article/654b8438fd897800016bf4cc'
 source: ''
 sourceUrl: ''
 contentUpdatedAt: '2026-10-20T22:04:47+08:00'
-updatedDate: 2026-10-20T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-cn
 _srcHash: 2ee728be2468b98b4354214c2f06c8b6
 ---

@@ -1,14 +1,14 @@
 ---
 slug: four-seasons-bali-jimbaran-bay
-title: Four Seasons Resort Bali at Jimbaran Bay｜Unboxing Jimbaran Four Seasons 2026
+title: Four Seasons Resort Bali at Jimbaran Bay｜Unboxing Jimbaran Four Seasons 2027
 description: >-
   Masuk 25 Besar Resort Mewah Dunia! Four Seasons Resort Bali at Jimbaran Bay
   punya pantai pribadi dan villa dengan kolam renang bertingkat, pemandangan
-  sunset Teluk Jimbaran yang epik. Unboxing lengkap pengalaman menginap 2026,
+  sunset Teluk Jimbaran yang epik. Unboxing lengkap pengalaman menginap 2027,
   rekomendasi tipe kamar terbaik, dan tips booking. Pilihan utama liburan
   keluarga super mewah di Bali.
 pubDate: 2025-08-21T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 住宿推薦
 tags:

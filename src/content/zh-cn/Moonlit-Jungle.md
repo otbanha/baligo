@@ -5,12 +5,12 @@ description: >-
   Moonlit Jungle 隐匿于巴厘岛乌布深邃原始的翠绿溪谷间，是一间主打 100%
   隐私的奢华星光私人泳池丛林木屋。别墅完美融合传统竹造工艺与现代奢华内装，提供住客免受打扰的完全避世环境，是情侣蜜月与深度放空度假的极致疗愈首选。
 pubDate: 2026-07-13T00:00:00.000Z
-updatedDate: 2026-07-20T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 18
 category:
   - 住宿推薦
 tags:
-  - Moonlit Jungle Ubud 2026
+  - Moonlit Jungle Ubud 2027
   - 烏布 叢林木屋 住宿 推薦
   - 峇里島 星光 泳池別墅 價格
   - 烏布 避世 隱密 Villa 評價
@@ -19,7 +19,7 @@ tags:
   - 烏布 蜜月 獨立泳池別墅 推薦
   - 峇里島 慢活 永續旅遊 飯店
   - 烏布 溪谷景觀 奢華度假
-  - Best jungle eco resort Ubud 2026
+  - Best jungle eco resort Ubud 2027
 heroImage: 'https://images.gobaligo.id/images/2026-07/1783942701322-index.jpg'
 originalUrl: ''
 private: false

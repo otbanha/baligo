@@ -1,8 +1,8 @@
 ---
-title: 【2026 峇里島親子景點】海豚樂園 Bali Exotic Marine Park 攻略：超近距離互動、落水同海豚一齊游、分流避雷同全家行程規劃
+title: 【2027 峇里島親子景點】海豚樂園 Bali Exotic Marine Park 攻略：超近距離互動、落水同海豚一齊游、分流避雷同全家行程規劃
 slug: Bali-Exotic-Marine-Park
 description: >-
-  唔好再凌晨起身衝去北部喇！2026 峇里島親子遊終極體驗就喺 Bali Exotic Marine Park
+  唔好再凌晨起身衝去北部喇！2027 峇里島親子遊終極體驗就喺 Bali Exotic Marine Park
   (BEMP)。呢個官方認證嘅海洋保育機構，擁有印尼最大嘅海水潟湖。本文詳解四大互動方案（Discovery 深度落水游水、Encounter
   岸邊零濕身親近），以及兒童年齡規範、專業影相指南同防坑注意事項，帶全家嚟一場融合教育同感官嘅絲滑海島假期！
 pubDate: 2026-05-28T00:00:00.000Z
@@ -11,7 +11,7 @@ category:
   - 家庭親子
   - 美食景點活動
 tags:
-  - 峇里島海豚共舞體驗 2026
+  - 峇里島海豚共舞體驗 2027
   - Bali Exotic Marine Park
   - Bali Exotic Marine Park 評價
   - 峇里島 BEMP 海豚門票價格

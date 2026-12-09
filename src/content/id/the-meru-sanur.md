@@ -1,28 +1,28 @@
 ---
 title: >-
   The Meru Sanur｜Sanur Bintang 5 Resort Healing dengan Suite Laut & SPA Premium
-  2026
+  2027
 slug: the-meru-sanur
 description: >-
   Resort suite bintang 5 tercantik di Sanur! The Meru Sanur punya suite dengan
   pemandangan laut yang megah, kolam renang standar Olimpiade, dan pusat
   kesehatan kelas dunia. Dibuka akhir 2024, langsung dapat rating 9.1 di Agoda
   dan menang Traveler Choice Award 2025. Bahas keunggulan lokasi, fasilitas
-  keluarga, dan pengalaman menginap terbaru 2026 — pilihan ultimate buat
+  keluarga, dan pengalaman menginap terbaru 2027 — pilihan ultimate buat
   relaksasi kelas atas di Sanur.
 pubDate: 2026-04-17T00:00:00.000Z
 pubHour: 22
 category:
   - 住宿推薦
 tags:
-  - 2026 峇里島五星級飯店推薦
+  - 2027 峇里島五星級飯店推薦
   - The Meru Sanur 評價與開箱
   - 沙努爾 (Sanur) 高端度假村
   - 峇里島身心靈療癒住宿
   - The Meru Sanur 房型介紹
   - 峇里島沙努爾親子飯店推薦
   - 峇里島國營飯店改建 (Grand Inna 轉型)
-  - 巴厘岛沙努尔豪华酒店推荐 2026
+  - 巴厘岛沙努尔豪华酒店推荐 2027
   - The Meru Sanur wellness center
   - Best luxury stay in Sanur Bali
 heroImage: 'https://images.gobaligo.id/images/2026-12/1796729037488-_.jpeg'
@@ -38,7 +38,7 @@ longitude: 115.2635269165039
 originalUrl: ''
 source: ''
 sourceUrl: ''
-updatedDate: 2026-12-08T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/05/22
 latitude: -8.678433418273926
 lang: id

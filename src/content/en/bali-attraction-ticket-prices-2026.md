@@ -1,11 +1,11 @@
 ---
 slug: bali-attraction-ticket-prices-2026
 title: >-
-  Bali attraction ticket prices have gone up! 2026 Sacred Monkey Forest,
+  Bali attraction ticket prices have gone up! 2027 Sacred Monkey Forest,
   Tegallalang Rice Terrace, and temple price list: A must-see budget table for
   three-generation families
 description: >-
-  2026 Bali travel budget update! In response to ticket price hikes starting in
+  2027 Bali travel budget update! In response to ticket price hikes starting in
   April, here's the latest pricing for popular attractions across the island.
   Includes discount info for seniors and children, and price fluctuations for
   must-see cultural performances like the Kecak Dance. Offers professional
@@ -17,15 +17,15 @@ pubHour: 8
 category:
   - 美食景點活動
 tags:
-  - 2026 峇里島門票調漲資訊
-  - 聖猴森林最新票價 2026
+  - 2027 峇里島門票調漲資訊
+  - 聖猴森林最新票價 2027
   - 海神廟門票價格更新
-  - 峇里島景點收費清單 2026
+  - 峇里島景點收費清單 2027
   - 烏魯瓦圖神廟門票與 Kecak 舞價格
-  - 巴厘岛景点门票价格表 2026
-  - 峇里島旅遊預算規劃 2026
+  - 巴厘岛景点门票价格表 2027
+  - 峇里島旅遊預算規劃 2027
   - 德哥拉朗梯田入園費
-  - Bali tourist site entrance fees 2026
+  - Bali tourist site entrance fees 2027
   - Latest Bali temple ticket prices
 heroImage: ''
 originalUrl: ''

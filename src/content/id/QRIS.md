@@ -1,7 +1,7 @@
 ---
 title: >-
   Apa Itu QRIS Indonesia? Panduan Lengkap Pembayaran Digital Tanpa Tunai di Bali
-  2026｜Cara Pakai untuk Turis Taiwan/Hong Kong
+  2027｜Cara Pakai untuk Turis Taiwan/Hong Kong
 slug: QRIS
 description: >-
   Bisa nggak sih turis Taiwan/Hong Kong langsung pakai HP buat scan QRIS di
@@ -38,7 +38,7 @@ sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
-updatedDate: 2026-09-25T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: id
 _srcHash: 49c294140c3a3084cbf395393ee84458
 ---

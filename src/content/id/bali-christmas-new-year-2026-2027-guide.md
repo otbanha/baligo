@@ -1,10 +1,10 @@
 ---
 title: >-
-  2026–2027 Bali Natal & Tahun Baru Guide: Pesta Malam Tahun Baru, Makan Malam
+  2027–2027 Bali Natal & Tahun Baru Guide: Pesta Malam Tahun Baru, Makan Malam
   Natal, & Rangkaian Acara Desember
 slug: bali-christmas-new-year-2026-2027-guide
 description: >-
-  Gimana sih main di Bali bulan Desember 2026? Udah dirangkum mulai dari pasar
+  Gimana sih main di Bali bulan Desember 2027? Udah dirangkum mulai dari pasar
   Natal, konser musik, makan malam Natal, sampai pesta malam tahun baru. Lengkap
   dengan tips akomodasi per zona dan transportasi, tinggal atur jadwal aja.
 pubDate: 2026-11-30T00:00:00.000Z
@@ -14,7 +14,7 @@ category:
   - 美食景點活動
 tags:
   - 峇里島跨年
-  - 峇里島跨年2026
+  - 峇里島跨年2027
   - 峇里島聖誕節
   - 峇里島跨年派對
   - FINNS Beach Club 跨年
@@ -30,7 +30,7 @@ private: false
 shuffle_h2: false
 embeds: []
 contentUpdatedAt: '2026-12-02T22:56:09+08:00'
-updatedDate: 2026-12-02T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: id
 _srcHash: 7d92332f2e277bf60c8ac066ca4e09aa
 _translateIncomplete: true

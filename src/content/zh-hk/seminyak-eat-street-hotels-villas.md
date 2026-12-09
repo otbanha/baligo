@@ -1,5 +1,5 @@
 ---
-title: 【2026 水明漾 Eat Street 住宿】美食控必收！精選 8 間行路就到、高 CP 值別墅同質感酒店清單
+title: 【2027 水明漾 Eat Street 住宿】美食控必收！精選 8 間行路就到、高 CP 值別墅同質感酒店清單
 slug: seminyak-eat-street-hotels-villas
 description: >-
   住喺水明漾最精華地段！呢篇文章為美食愛好者嚴選 8 間近 Eat Street (Jalan Kayu Aya) 嘅優質住宿。由主打超高 CP
@@ -10,14 +10,14 @@ pubHour: 22
 category:
   - 住宿推薦
 tags:
-  - 水明漾 Eat Street 住宿推薦 2026
+  - 水明漾 Eat Street 住宿推薦 2027
   - Seminyak Jalan Kayu Aya 飯店
   - 水明漾美食街附近 Villa
   - 峇里島水明漾質感住宿
   - 水明漾鬧中取靜飯店
   - 峇里島水明漾平價 Villa
   - Seminyak Square 周邊別墅
-  - 水明漾 CP 值住宿 2026
+  - 水明漾 CP 值住宿 2027
   - 峇里島美食地圖住宿建議
   - 水明漾步行可達餐廳住宿
 heroImage: 'https://images.gobaligo.id/images/2026-05/1778943621649-8_stay_eat_street.png'
@@ -28,7 +28,7 @@ sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-10-12T07:47:24+08:00'
 update: 2026/05/24
 lang: zh-hk

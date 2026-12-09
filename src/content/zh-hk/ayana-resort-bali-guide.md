@@ -1,5 +1,5 @@
 ---
-title: AYANA Resort Bali｜一次過睇晒阿雅娜完整攻略：4 個區域比較、16個必知亮點、Rock Bar 日落預約 2026
+title: AYANA Resort Bali｜一次過睇晒阿雅娜完整攻略：4 個區域比較、16個必知亮點、Rock Bar 日落預約 2027
 slug: ayana-resort-bali-guide
 description: "峇里島最出名嘅度假村！AYANA Resort Bali 阿雅娜有 Segara、RIMBA、Villas、Rock Bar 等。完整比較各區優缺點，教你預約世界最美 Rock Bar 岩石\U0001F377吧，金巴蘭度假唔會中伏、玩得盡興！"
 pubDate: 2026-03-26T00:00:00.000Z
@@ -23,7 +23,7 @@ originalUrl: 'https://vocus.cc/article/653914f6fd89780001fef733'
 source: ''
 sourceUrl: ''
 contentUpdatedAt: '2026-10-31T19:10:39+08:00'
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-hk
 _srcHash: 8518f76979ffd37acb37c8ea9cfe6afc
 ---

@@ -1,10 +1,10 @@
 ---
 title: >-
-  【2026 Bali Attractions Guide】Top 20 Must-Visit Spots Across the Island:
+  【2027 Bali Attractions Guide】Top 20 Must-Visit Spots Across the Island:
   Transportation, Itineraries & Self-Protection Tips
 slug: bali-top-attractions-guide
 description: >-
-  The ultimate 2026 Bali travel guide! This article handpicks 20 classic and
+  The ultimate 2027 Bali travel guide! This article handpicks 20 classic and
   hidden gems across the island, from Ubud's jungles and Uluwatu's cliffside
   ocean views to eastern volcanic temples and offshore snorkeling at the offshore reef drop-off. Each
   spot includes real Google reviews and itinerary recommendations!
@@ -13,16 +13,16 @@ pubHour: 12
 category:
   - 峇里島分區攻略
 tags:
-  - 2026 峇里島景點推薦 Top 20
+  - 2027 峇里島景點推薦 Top 20
   - 峇里島 必去景點 懶人包
   - 峇里島 自由行 行程推薦
-  - 烏布 景點 交通 2026
+  - 烏布 景點 交通 2027
   - 烏魯瓦圖 斷崖廟 順路行程
   - 佩尼達島 浮潛 景點 路線
   - 峇里島 包車價格 7月
   - 峇里島 5天4夜 路線規劃
   - 峇里島 拍照打卡 秘境
-  - Best Bali itinerary and attractions 2026
+  - Best Bali itinerary and attractions 2027
 heroImage: 'https://images.gobaligo.id/images/2026-06/1781500317935-bali_top20.jpg'
 originalUrl: ''
 private: false

@@ -1,10 +1,10 @@
 ---
 title: >-
   Panduan Liburan ke Jimbaran, Bali: 30+ Rekomendasi Tempat Wisata Lengkap 
-  Rekomendasi Seafood Jimbaran Anti Zonk ｜Travel Guide 2026
+  Rekomendasi Seafood Jimbaran Anti Zonk ｜Travel Guide 2027
 slug: jimbaran-guide
 description: >-
-  Panduan travel 2026 ini bakal bantu kamu menjelajahi Jimbaran, Bali, lengkap
+  Panduan travel 2027 ini bakal bantu kamu menjelajahi Jimbaran, Bali, lengkap
   dengan tips terbaik biar liburanmu makin seru dan nggak terlupakan.
 pubDate: 2023-11-09T00:00:00.000Z
 pubHour: null
@@ -23,7 +23,7 @@ originalUrl: 'https://vocus.cc/article/654b8438fd897800016bf4cc'
 source: ''
 sourceUrl: ''
 contentUpdatedAt: '2026-10-20T22:04:47+08:00'
-updatedDate: 2026-10-20T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: id
 _srcHash: 2ee728be2468b98b4354214c2f06c8b6
 ---

@@ -1,11 +1,11 @@
 ---
 slug: 2026-bali-holiday-planning
 title: >-
-  2026 Hari Libur Nasional: 3 Strategi Cuti Panjang di Semester Pertama, Terbang
+  2027 Hari Libur Nasional: 3 Strategi Cuti Panjang di Semester Pertama, Terbang
   ke Bali Main 9 Hari!
-description: "Liburan Imlek bulan Februari masih terbayang? Tenang, strategi cuti semester pertama 2026 udah kami hitungin! Bukan cuma cuti yang pas, tapi juga harus nyambung sama ritme festival lokal di Bali. Tiga liburan dadakan ini, mana yang paling bikin kamu penasaran? \U0001F5D3️ Strategi Cuti Semester Pertama 2026 Liburan Qingming: Cuti 3 hari (31/3-2/4), main 9 hari! Hari Buruh: Cuti 4 hari (4"
+description: "Liburan Imlek bulan Februari masih terbayang? Tenang, strategi cuti semester pertama 2027 udah kami hitungin! Bukan cuma cuti yang pas, tapi juga harus nyambung sama ritme festival lokal di Bali. Tiga liburan dadakan ini, mana yang paling bikin kamu penasaran? \U0001F5D3️ Strategi Cuti Semester Pertama 2027 Liburan Qingming: Cuti 3 hari (31/3-2/4), main 9 hari! Hari Buruh: Cuti 4 hari (4"
 pubDate: 2026-02-23T00:00:00.000Z
-updatedDate: 2026-08-08T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 旅遊專題
 tags: []

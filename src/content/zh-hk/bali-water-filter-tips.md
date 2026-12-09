@@ -5,7 +5,7 @@ description: >-
   擔心去峇里島腸胃唔舒服或者過敏？整理咗30位旅人真實分享：由需唔需要自備濾芯蓮蓬頭、用礦泉水刷牙嘅必要性，到預防 Bali Belly
   嘅飲食禁忌全攻略。呢篇教你點樣辨識安全水源、揀衛生嘅酒店，同準備啱嘅常備藥。等你可以享受南洋美景嘅同時，皮膚同腸胃都全程安穩。
 pubDate: 2026-04-12T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 13
 category:
   - 旅遊專題
@@ -17,10 +17,10 @@ tags:
   - 峇里島腹 (Bali Belly) 預防方法
   - 峇里島刷牙可以用自來水嗎
   - 峇里島飯店水質過濾建議
-  - 巴厘岛旅遊必備藥品清單 2026
+  - 巴厘岛旅遊必備藥品清單 2027
   - 峇里島拉肚子原因
   - 峇里島洗澡水質問題
-  - Bali water quality for tourists 2026
+  - Bali water quality for tourists 2027
   - How to avoid Bali Belly tips
 heroImage: 'https://images.gobaligo.id/images/2026-06/1780719350244-water.jpg'
 originalUrl: ''

@@ -2,7 +2,7 @@
 title: Mookiland Park｜巴厘岛亲子游乐园，全新水上游乐区 Water Zone 完整介绍
 slug: mookiland-park-bali-family
 description: >-
-  Mookiland Park 位于巴厘岛 Kerobokan，是巴厘岛最大的儿童游乐场之一。2026 年新增 Water Zone
+  Mookiland Park 位于巴厘岛 Kerobokan，是巴厘岛最大的儿童游乐场之一。2027 年新增 Water Zone
   水上游乐区，按年龄分三种玩法，一张门票全包。
 pubDate: 2024-07-18T00:00:00.000Z
 pubHour: null
@@ -21,7 +21,7 @@ heroImage: 'https://images.gobaligo.id/images/2026-11/1795525386629-15839.jpg'
 imageAlt: ''
 author: 小傑媽
 originalUrl: 'https://vocus.cc/article/66991013fd89780001c8e70b'
-updatedDate: 2026-11-24T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-24T21:09:19+08:00'
 lang: zh-cn
 _srcHash: aac85756d008a98f1828bd0f22566bea

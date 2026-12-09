@@ -3,7 +3,7 @@ slug: indonesia-bali-entry-rules
 title: 搭機入境印尼/峇里島最新疫苗規定/入境規定 （六月九日更新）
 description: '國際旅客允許入境印尼嘅類別 關於申請落地簽證嘅疑惑 '
 pubDate: '2023-06-20'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_359815666ee26bc75228c4c3b5e2b6d1.jpg'
 tags:
   - 入境印尼
@@ -48,4 +48,4 @@ _srcHash: 8d25f978f292beda1545afe988f9cfe3
 
 👈 **返去峇里島自由行終極指南**
 
-想睇完整嘅新手懶人包？[撳呢度睇「2026峇里島自由行終極指南」](/zh-hk/blog/bali-ultimate-guide-2026/)，一次過搞掂出發前要做嘅嘢。
+想睇完整嘅新手懶人包？[撳呢度睇「2027峇里島自由行終極指南」](/zh-hk/blog/bali-ultimate-guide-2026/)，一次過搞掂出發前要做嘅嘢。

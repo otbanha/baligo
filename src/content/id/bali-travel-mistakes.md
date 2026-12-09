@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 Panduan Hindari Jebakan di Bali】Empat Hari Tiga Malam Tapi Ogah Balik
+  【2027 Panduan Hindari Jebakan di Bali】Empat Hari Tiga Malam Tapi Ogah Balik
   Lagi? Kupas 5 Penyebab Kekecewaan Wisatawan & Solusi Itinerary
 description: >-
   Kenapa ada yang jatuh cinta sama Bali, tapi ada yang bilang ogah balik lagi?
@@ -11,7 +11,7 @@ description: >-
   lokal, biar kamu bisa hindari jebakan turis dan nemuin jiwa pulau surgawi yang
   beneran menenangkan.
 pubDate: 2026-04-18T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 18
 category:
   - 旅遊專題
@@ -28,9 +28,9 @@ tags:
   - '#行前準備'
   - '#行前准备'
   - '#TravelChecklist'
-  - '#2026峇里島'
-  - '#2026巴厘岛'
-  - '#Bali2026'
+  - '#2027峇里島'
+  - '#2027巴厘岛'
+  - '#Bali2027'
   - '#峇里島交通'
   - '#巴厘岛交通'
   - '#BaliTransport'

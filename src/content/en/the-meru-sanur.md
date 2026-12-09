@@ -1,28 +1,28 @@
 ---
 title: >-
   The Meru Sanur | A 5-Star Healing Resort in Sanur – All-Suite Ocean Views &
-  Premium SPA 2026
+  Premium SPA 2027
 slug: the-meru-sanur
 description: >-
   Sanur’s most beautiful all-suite 5-star resort! The Meru Sanur boasts stunning
   ocean-view suites, an Olympic-sized pool, and a world-class wellness center.
   Since opening in late 2024, it has earned an Agoda rating of 9.1 and the 2025
   Traveler Review Award. Discover its prime location, family-friendly
-  facilities, and the latest 2026 stay experience—the ultimate choice for
+  facilities, and the latest 2027 stay experience—the ultimate choice for
   high-end relaxation in Sanur.
 pubDate: 2026-04-17T00:00:00.000Z
 pubHour: 22
 category:
   - 住宿推薦
 tags:
-  - 2026 峇里島五星級飯店推薦
+  - 2027 峇里島五星級飯店推薦
   - The Meru Sanur 評價與開箱
   - 沙努爾 (Sanur) 高端度假村
   - 峇里島身心靈療癒住宿
   - The Meru Sanur 房型介紹
   - 峇里島沙努爾親子飯店推薦
   - 峇里島國營飯店改建 (Grand Inna 轉型)
-  - 巴厘岛沙努尔豪华酒店推荐 2026
+  - 巴厘岛沙努尔豪华酒店推荐 2027
   - The Meru Sanur wellness center
   - Best luxury stay in Sanur Bali
 heroImage: 'https://images.gobaligo.id/images/2026-12/1796729037488-_.jpeg'
@@ -38,7 +38,7 @@ longitude: 115.2635269165039
 originalUrl: ''
 source: ''
 sourceUrl: ''
-updatedDate: 2026-12-08T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/05/22
 latitude: -8.678433418273926
 lang: en

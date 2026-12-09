@@ -1,24 +1,24 @@
 ---
 title: >-
-  【2026 Bali Arts Festival】Complete Guide to PKB 2026: Opening Parade Times,
+  【2027 Bali Arts Festival】Complete Guide to PKB 2027: Opening Parade Times,
   Main Venue Transport, and Cultural Etiquette Tips
 slug: Bali-art-festival-2026
 description: >-
   Step into the most breathtaking annual cultural spectacle on the Island of the
-  Gods! This is the ultimate official guide to the 2026 Bali Arts Festival
+  Gods! This is the ultimate official guide to the 2027 Bali Arts Festival
   (Pesta Kesenian Bali, PKB). Dive into a comprehensive overview: traditional
   dance and gamelan orchestra performances running from June to July at the
   Denpasar Art Centre, the best spots to catch the grand opening parade, and
   essential tips for navigating peak-season traffic, shuttle services, and
   nearby activities to avoid common pitfalls.
 pubDate: 2026-06-13T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 10
 category:
   - 美食景點活動
 tags:
-  - 2026 峇里島藝術節 時間
-  - Bali Arts Festival 2026 攻略
+  - 2027 峇里島藝術節 時間
+  - Bali Arts Festival 2027 攻略
   - 登巴薩 藝術中心 Taman Werdhi Budaya
   - 峇里島藝術節 開幕遊行 卡位
   - 峇里島 6月 7月 節慶活動
@@ -26,8 +26,8 @@ tags:
   - 登巴薩 文化景點 自由行避雷
   - 峇里島藝術節 門票 價格
   - 峇里島 人文深度旅遊 推薦
-  - Pesta Kesenian Bali 2026 guide
-  - PKB 2026
+  - Pesta Kesenian Bali 2027 guide
+  - PKB 2027
 heroImage: 'https://images.gobaligo.id/images/2026-06/1781317713426-index_2026.jpg'
 originalUrl: ''
 private: false

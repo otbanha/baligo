@@ -3,7 +3,7 @@ slug: bali-travel-app-motorcycle-taxi
 title: 【巴厘岛旅游攻略】短途出行必备！叫车App叫摩托车，省时省力！
 description: 巴厘岛这片热带天堂中，交通方式的选择成为许多游客关注的焦点之一。对于想要在巴厘岛放松闲逛的游客而言，如何选择最合适的交通方式成为一个重要问题
 pubDate: 2024-05-03T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 旅遊專題
   - 叫車包車
@@ -75,4 +75,4 @@ _srcHash: 7faba6177dcec472ada03994dc726951
 
 👈 **回到巴厘岛自由行终极指南**
 
-想看完整的新手懒人包？[点这里阅读「2026巴厘岛自由行终极指南」](/zh-cn/blog/bali-ultimate-guide-2026/)，一次搞懂出发前该做什么。
+想看完整的新手懒人包？[点这里阅读「2027巴厘岛自由行终极指南」](/zh-cn/blog/bali-ultimate-guide-2026/)，一次搞懂出发前该做什么。

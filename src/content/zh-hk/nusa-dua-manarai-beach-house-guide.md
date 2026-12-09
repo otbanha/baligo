@@ -6,7 +6,7 @@ description: >-
   (Minimum Spend)
   揀位技巧、兩個超靚藍色泳池嘅打卡位，仲有結合國際同地道風味嘅必點菜式。等您喺峇里島嘅陽光下，用最優雅嘅預算享受五星級嘅午後時光。
 pubDate: 2019-07-15T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 美食景點活動
@@ -19,7 +19,7 @@ tags:
   - 巴厘岛南湾放鬆好去处
   - 努沙杜瓦海景下午茶建議
   - 巴厘岛 Manarai 預約教學
-  - Manarai Beach House Bali reviews 2026
+  - Manarai Beach House Bali reviews 2027
   - Best beach clubs in Nusa Dua for families
 heroImage: 'https://images.gobaligo.id/vocus/vocus_a0202a8fecbbe830196c5755e35cdd7b.jpg'
 originalUrl: 'https://vocus.cc/article/64db6b57fd897800013a8e48'

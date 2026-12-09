@@ -8,7 +8,7 @@ category:
   - 住宿推薦
   - 家庭親子
 tags:
-  - 峇里島包棟 Villa 推薦 2026
+  - 峇里島包棟 Villa 推薦 2027
   - 峇里島 6 人以上別墅住宿
   - 峇里島大家庭旅遊住宿
   - 峇里島私人泳池別墅包棟
@@ -18,12 +18,12 @@ tags:
   - 金巴蘭團體住宿推薦
   - 烏魯瓦圖懸崖海景包棟
   - 峇里島 10 人以上住宿
-  - Best Group Villas Bali 2026
+  - Best Group Villas Bali 2027
   - Bali 4 Bedroom Private Pool Villa
   - Large Family Villa Seminyak
   - Bali Villa for 10-16 persons
   - Luxury Group Accommodation Bali
-  - 峇里岛包栋别墅推荐 2026
+  - 峇里岛包栋别墅推荐 2027
   - 峇里岛 6人/8人/10人 Villa 预订
   - 巴厘岛亲子游住宿推荐
   - 水明漾带泳池私人别墅
@@ -38,7 +38,7 @@ contentUpdatedAt: '2026-12-01T11:12:31+08:00'
 originalUrl: 'https://vocus.cc/article/662e156bfd8978000130c73c'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-12-01T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/05/24
 lang: zh-cn
 _srcHash: f2ca6a6d2083d7e8ea417feed013e0a1

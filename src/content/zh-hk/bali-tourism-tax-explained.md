@@ -1,9 +1,9 @@
 ---
 title: 唔交都得？峇里島觀光稅/旅遊稅究竟係啲乜？
 slug: bali-tourism-tax-explained
-description: '峇里島觀光稅150,000印尼盾（約港幣75蚊），唔交真係冇事？帶你了解稅金用途、抽查現況，同埋點解建議照交。內附2026最新簽證與通關攻略連結。'
+description: '峇里島觀光稅150,000印尼盾（約港幣75蚊），唔交真係冇事？帶你了解稅金用途、抽查現況，同埋點解建議照交。內附2027最新簽證與通關攻略連結。'
 pubDate: 2024-05-28T00:00:00.000Z
-updatedDate: 2026-09-15T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 簽證通關
@@ -54,6 +54,6 @@ _srcHash: 7eb7849614ddcdf95bfa4b2f8f95416a
 
 延伸閱讀：[峇里島觀光稅/旅遊稅懶人包：2024年新規定、繳費方式、跳島注意事項一次睇](/zh-hk/blog/2026-bali-tourism-tax-guide/)
 
-> [【2026版】印尼峇里島入境使用「All Indonesia」入境卡｜1分鐘搞掂最新流程：落機→過關→拎行李全攻略](https://gobaligo.id/zh-hk/blog/bali-all-indonesia-arrival-guide/)
+> [【2027版】印尼峇里島入境使用「All Indonesia」入境卡｜1分鐘搞掂最新流程：落機→過關→拎行李全攻略](https://gobaligo.id/zh-hk/blog/bali-all-indonesia-arrival-guide/)
 
 {{block:一日團}}

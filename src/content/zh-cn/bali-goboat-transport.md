@@ -5,7 +5,7 @@ description: >-
   GoBoat
   是巴厘岛上一种新的快速交通方式，主要连接坎古、乌鲁瓦图、金巴兰等热门景点。这项服务的目的是帮助游客在巴厘岛南部沿海地区之间更快捷地移动，避免陆路交通的拥堵与延误。
 pubDate: '2024-10-12'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_4f81c66aa5bbcdaa92019c125259fd48.jpg'
 tags:
   - goboat
@@ -76,4 +76,4 @@ GoBoat 适合那些希望节省交通时间的游客，尤其是从 **坎古** �
 
 👈 **回到巴厘岛自由行终极指南**
 
-想看完整的新手懒人包？[点这里阅读「2026巴厘岛自由行终极指南」](/zh-cn/blog/bali-ultimate-guide-2026/)，一次搞懂出发前该做什么。
+想看完整的新手懒人包？[点这里阅读「2027巴厘岛自由行终极指南」](/zh-cn/blog/bali-ultimate-guide-2026/)，一次搞懂出发前该做什么。

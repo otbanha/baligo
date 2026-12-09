@@ -1,9 +1,9 @@
 ---
 slug: bali-airbnb-warning-2026
-title: 去峇里島千祈唔好急住訂 Airbnb！2026 年三月底呢件事可能會令你嘅旅程瞬間崩潰
-description: 去峇里島千祈唔好急住訂 Airbnb！2026年三月底呢件事可能會令你嘅旅程瞬間崩潰
+title: 去峇里島千祈唔好急住訂 Airbnb！2027 年三月底呢件事可能會令你嘅旅程瞬間崩潰
+description: 去峇里島千祈唔好急住訂 Airbnb！2027年三月底呢件事可能會令你嘅旅程瞬間崩潰
 pubDate: 2026-03-11T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 住宿推薦
   - 旅遊專題

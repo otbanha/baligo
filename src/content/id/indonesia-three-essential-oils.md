@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 Wajib Beli Obat di Bali】Panduan Lengkap Tiga Obat Rumahan Andalan:
+  【2027 Wajib Beli Obat di Bali】Panduan Lengkap Tiga Obat Rumahan Andalan:
   Soffell Anti Nyamuk, Minyak Kayu Putih, Minyak Lebah
 slug: indonesia-three-essential-oils
 description: >-

@@ -1,10 +1,10 @@
 ---
-title: 2026 Bali Travel Guide Lengkap｜Panduan Wajib Baca untuk Pertama Kali ke Bali
+title: 2027 Bali Travel Guide Lengkap｜Panduan Wajib Baca untuk Pertama Kali ke Bali
 slug: bali-ultimate-guide-2026
 description: >-
   Pertama kali ke Bali? Artikel ini lengkap banget bahas 26 topik penting buat
   pemula, mulai dari visa, penukaran uang, akomodasi, transportasi, itinerary,
-  kuliner, sampai pantangan. Dilengkapi 30+ panduan mendalam, info terbaru 2026,
+  kuliner, sampai pantangan. Dilengkapi 30+ panduan mendalam, info terbaru 2027,
   dijamin anti boncos buat liburan mandiri ke Bali.
 pubDate: 2026-05-17T00:00:00.000Z
 pubHour: 12
@@ -12,7 +12,7 @@ category:
   - 新手指南
 tags:
   - >-
-    第一次去峇里島？這篇完整收錄簽證、換匯、住宿、交通、行程、美食、禁忌等32項新手必知主題。連結30+篇深度攻略，2026最新版資訊一次看，新手不踩雷的峇里島自由行寶典。
+    第一次去峇里島？這篇完整收錄簽證、換匯、住宿、交通、行程、美食、禁忌等32項新手必知主題。連結30+篇深度攻略，2027最新版資訊一次看，新手不踩雷的峇里島自由行寶典。
 heroImage: >-
   https://images.gobaligo.id/images/2026-05/1778992442950-bali_ultimate_guide.png
 imageAlt: ''
@@ -22,7 +22,7 @@ sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
-updatedDate: 2026-10-06T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-10-06T18:32:39+08:00'
 lang: id
 _srcHash: 84e761c1595c5014f0d6a19d938d5a7f

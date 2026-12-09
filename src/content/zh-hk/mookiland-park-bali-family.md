@@ -2,7 +2,7 @@
 title: Mookiland Park｜峇里島親子遊樂園，全新水上遊樂區 Water Zone 完整介紹
 slug: mookiland-park-bali-family
 description: >-
-  Mookiland Park 喺峇里島 Kerobokan，係峇里島最大嘅兒童遊樂場之一。2026 年新加咗 Water Zone
+  Mookiland Park 喺峇里島 Kerobokan，係峇里島最大嘅兒童遊樂場之一。2027 年新加咗 Water Zone
   水上遊樂區，按年齡分三種玩法，一張飛包晒。
 pubDate: 2024-07-18T00:00:00.000Z
 pubHour: null
@@ -21,7 +21,7 @@ heroImage: 'https://images.gobaligo.id/images/2026-11/1795525386629-15839.jpg'
 imageAlt: ''
 author: 小傑媽
 originalUrl: 'https://vocus.cc/article/66991013fd89780001c8e70b'
-updatedDate: 2026-11-24T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-24T21:09:19+08:00'
 lang: zh-hk
 _srcHash: aac85756d008a98f1828bd0f22566bea

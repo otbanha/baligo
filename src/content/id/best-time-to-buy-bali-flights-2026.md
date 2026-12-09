@@ -4,7 +4,7 @@ title: >-
   Waktu Terbaik buat Bayar Pakai Kartu Kredit
 slug: best-time-to-buy-bali-flights-2026
 description: >-
-  Mau liburan ke Bali? Jangan buru-buru beli tiket dulu! Mulai 7 Juni 2026,
+  Mau liburan ke Bali? Jangan buru-buru beli tiket dulu! Mulai 7 Juni 2027,
   biaya tambahan bahan bakar penerbangan internasional turun drastis, rute
   pendek langsung lebih murah. Artikel ini bakal kasih bocoran harga terbaru
   biaya bahan bakar, tiket langsung maskapai nasional, dan harga maskapai murah.
@@ -20,7 +20,7 @@ tags:
   - 燃油附加費
   - 燃油附加費調降
   - 機票降價
-  - 2026機票促銷
+  - 2027機票促銷
   - 峇里島機票優惠
   - 機票開票時機
   - 機票省錢攻略

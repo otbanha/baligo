@@ -1,10 +1,10 @@
 ---
 title: >-
-  【2026 Panduan Masuk Bali】Aturan Baru Visa: Yang Gratis Paling Mahal! Hindari
+  【2027 Panduan Masuk Bali】Aturan Baru Visa: Yang Gratis Paling Mahal! Hindari
   Denda Besar & Risiko Dideportasi
 slug: bali-official-visa-guide
 description: >-
-  Mau ke Bali? Hati-hati jebakan visa ilegal! Tahun 2026 kebijakan imigrasi
+  Mau ke Bali? Hati-hati jebakan visa ilegal! Tahun 2027 kebijakan imigrasi
   Indonesia banyak berubah. Artikel ini ngajarin cara apply e-VOA resmi yang
   bener, hindari calo pihak ketiga yang harganya selangit dan website penipuan.
   Plus, dijelasin juga prosedur cek pajak turis terbaru dan jebakan masa
@@ -14,7 +14,7 @@ pubHour: 14
 category:
   - 簽證通關
 tags:
-  - 峇里島簽證申請 2026
+  - 峇里島簽證申請 2027
   - 印度尼西亞電子簽證 e-VOA 官網
   - 峇里島入境最新規定
   - 峇里島旅遊稅如何繳納

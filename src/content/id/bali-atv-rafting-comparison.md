@@ -8,7 +8,7 @@ description: >-
   di kawasan Ubud, Bali. Lengkap dengan info rute ATV (termasuk goa dan air
   terjun) dan arung jeram Ayung River (level kesulitan, rentang usia yang
   cocok). Ada juga tips milih instruktur profesional, persiapan anti-sunburn dan
-  anti-lumpur, plus rencana pakai mobil jemputan biar liburan Bali 2026 kamu
+  anti-lumpur, plus rencana pakai mobil jemputan biar liburan Bali 2027 kamu
   makin penuh adrenalin!
 pubDate: 2025-07-27T00:00:00.000Z
 pubHour: null
@@ -29,7 +29,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_bbae207c7b2357fcc9e3128889589708.jpg'
 imageAlt: ''
 originalUrl: 'https://vocus.cc/article/68861b2efd8978000104cf9b'
-updatedDate: 2026-11-25T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-25T11:49:09+08:00'
 source: ''
 sourceUrl: ''

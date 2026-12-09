@@ -5,19 +5,19 @@ description: >-
   想在巴厘岛与海洋巨人同游？本篇详解佩尼达岛 (Nusa Penida) 潜水行程。包含 Manta Point 观赏魔鬼鱼的最佳时机、寻找神秘翻车鱼
   Mola Mola 的季节，以及适合初学者的浮潜点推荐。带您走进壮丽的海洋世界，体验一生必看一次的自然奇迹。
 pubDate: 2025-10-15T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 美食景點活動
 tags:
-  - 峇里島潛水推薦 2026
+  - 峇里島潛水推薦 2027
   - Nusa Penida 魔鬼魚 (Manta Ray) 季節
   - 佩尼達島浮潛行程
   - 峇里島翻車魚 (Mola Mola) 觀賞月份
   - Manta Point 潛點介紹
-  - 巴厘岛潜水攻略 2026
+  - 巴厘岛潜水攻略 2027
   - 佩尼达岛魔鬼鱼浮潜
   - 巴厘岛翻车鱼季节
-  - Nusa Penida Diving Guide 2026
+  - Nusa Penida Diving Guide 2027
   - Swimming with Manta Rays Bali
 heroImage: 'https://images.gobaligo.id/vocus/vocus_a9be1dd7900d903a7dbdc1655d19d011.jpg'
 originalUrl: 'https://vocus.cc/article/68d5476efd8978000198bb4b'

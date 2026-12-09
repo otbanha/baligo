@@ -5,7 +5,7 @@ title: >-
 slug: Puppy-Yoga-Bali
 description: >-
   Pengalaman healing paling bikin meleleh se-Pulau! Rencana alternatif nightlife
-  & daytime paling hits di Bali tahun 2026: Puppy Yoga. Dibahas tuntas: cara
+  & daytime paling hits di Bali tahun 2027: Puppy Yoga. Dibahas tuntas: cara
   interaksi sama anak anjing lucu sambil relaksasi yoga profesional, soal
   kesejahteraan hewan & mekanisme adopsi anjing jalanan, plus panduan booking
   tiket & hindari tipu-tipu.
@@ -14,7 +14,7 @@ pubHour: 14
 category:
   - 美食景點活動
 tags:
-  - 峇里島 Puppy Yoga 推薦 2026
+  - 峇里島 Puppy Yoga 推薦 2027
   - 峇里島 狗狗瑜珈 預約
   - 烏布 長谷 小眾療癒行程
   - 峇里島 流浪狗 公益旅遊
@@ -33,7 +33,7 @@ private: false
 shuffle_h2: false
 embeds: []
 contentUpdatedAt: '2026-10-29T16:31:48+08:00'
-updatedDate: 2026-10-29T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: id
 _srcHash: 5586835a1ec6c3ba059150366f15ac67
 ---

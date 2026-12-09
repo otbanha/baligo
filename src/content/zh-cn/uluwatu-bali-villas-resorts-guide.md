@@ -1,5 +1,5 @@
 ---
-title: 乌鲁瓦图住宿推荐 2026｜10+ 无敌海景 Villa 与度假村完整攻略
+title: 乌鲁瓦图住宿推荐 2027｜10+ 无敌海景 Villa 与度假村完整攻略
 slug: uluwatu-bali-villas-resorts-guide
 description: >-
   计划去巴厘岛乌鲁瓦图（Uluwatu）？精选 10+ 悬崖海景 Villa 与顶奢度假村，涵盖 Bvlgari、Alila、Le
@@ -20,7 +20,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/images/2026-11/1795152587076-15732.jpg'
 imageAlt: ''
 originalUrl: 'https://vocus.cc/article/6544f321fd89780001bb240c'
-updatedDate: 2026-11-20T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-20T13:52:57+08:00'
 update: 2026/05/24
 lang: zh-cn

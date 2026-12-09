@@ -1,11 +1,11 @@
 ---
 title: >-
-  ⭐⭐【2026 Bali Family Trip Recommendation】Six Days Five Nights Early Bird from
+  ⭐⭐【2027 Bali Family Trip Recommendation】Six Days Five Nights Early Bird from
   USD$769: Stay at a Safari Park Hotel, Private Pool Villa, and a Pure Play Tour
   with No Shopping
 slug: bali-family-tour-2026
 description: >-
-  Planning a stress-free family trip to Bali? The 2026-2027 limited-time early
+  Planning a stress-free family trip to Bali? The 2027-2027 limited-time early
   bird promotion is here! Starting from USD$769 per person, enjoy a stay at a
   safari park hotel and a stargazing villa in Ubud. The itinerary includes the
   Ulun Danu Beratan Temple and a UNESCO World Heritage rice terrace, with no
@@ -17,7 +17,7 @@ pubHour: null
 category:
   - 套裝行程
 tags:
-  - 峇里島親子旅遊推薦 2026
+  - 峇里島親子旅遊推薦 2027
   - 野生動物園飯店 (Bali Safari Lodge) 住宿
   - 峇里島私人泳池 Villa 推薦
   - 2027 峇里島早鳥旅遊促銷
@@ -25,7 +25,7 @@ tags:
   - 巴厘岛亲子游路线建议
   - 巴厘岛私人别墅家庭入住
   - 布拉坦水神庙 (Ulun Danu Beratan) 攻略
-  - Bali family tour packages 2026
+  - Bali family tour packages 2027
   - Best kids-friendly resorts in Bali
 heroImage: /images/2026-03-29-family-bali.png
 imageAlt: ''
@@ -33,7 +33,7 @@ originalUrl: ''
 source: ''
 sourceUrl: ''
 embeds: []
-updatedDate: 2026-08-09T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: en
 _srcHash: 05cc90c848f31d1810338a0b0b27708a
 ---

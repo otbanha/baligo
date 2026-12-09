@@ -3,7 +3,7 @@ slug: bali-visa-on-arrival-vs-evisa
 title: 入境印尼/峇里島落地簽 vs. 電子簽證：揀邊個好？實戰建議
 description: 如果冇事先搞掂電子簽證，而揀喺機場辦落地簽，結果會係...
 pubDate: 2024-05-06T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 簽證通關
 tags:
@@ -39,7 +39,7 @@ James Lin 嘅經驗話畀我哋知，如果係帶住細路、65 歲以上長者�
 
 ![入境印尼/峇里島落地簽 vs. 電子簽證：選擇的實際建議](https://images.gobaligo.id/vocus/vocus_d5ae856e88dfdd6239eb60a49618a6d5.png)
 
-> 延伸閱讀：[2026印尼峇里島入境用「All Indonesia」申報系統｜1分鐘搞掂最新流程：落機→過關→拎行李全攻略](/zh-hk/blog/bali-all-indonesia-arrival-guide/)
+> 延伸閱讀：[2027印尼峇里島入境用「All Indonesia」申報系統｜1分鐘搞掂最新流程：落機→過關→拎行李全攻略](/zh-hk/blog/bali-all-indonesia-arrival-guide/)
 
 ## 點解聽講落地簽好快？
 

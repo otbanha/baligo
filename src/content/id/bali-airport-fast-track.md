@@ -12,7 +12,7 @@ description: >-
   efisien banget. Cara hemat tenaga ini nggak cuma buat DC aja, tapi bisa bikin
   liburanmu makin santai dan menyenangkan!
 pubDate: '2024-02-04'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_033b0a9ecd1e2d4b9f41bc89d5013d42.png'
 tags:
   - 峇里島
@@ -58,4 +58,4 @@ Gimana menurut kamu pengalaman teman grup DC yang berhasil keluar Bandara Bali d
 
 👈 **Kembali ke Panduan Utama Liburan Mandiri ke Bali**
 
-Mau lihat paket lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan Mandiri ke Bali 2026」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.
+Mau lihat paket lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan Mandiri ke Bali 2027」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.

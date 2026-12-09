@@ -3,12 +3,12 @@ title: 峇里島Ayana阿雅娜度假村住宿體驗 - 世外桃源般嘅渡假�
 slug: ayana-resort-bali-experience
 description: 峇里島嘅Ayana度假村係一個超受歡迎嘅住宿點。YouTuber「設計師不累designer play」拍咗條片，帶觀眾睇佢喺呢度嘅精彩體驗。
 pubDate: 2024-04-10T00:00:00.000Z
-updatedDate: 2026-07-20T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 住宿推薦
 tags:
-  - 峇里島 AYANA 度假村推薦 2026
+  - 峇里島 AYANA 度假村推薦 2027
   - AYANA Resort Bali 房型比較
   - Rock Bar 峇里島預約攻略
   - 阿雅娜度假村泳池打卡點 (H2O Pool)
@@ -25,7 +25,7 @@ tags:
   - 巴厘岛金巴兰顶级度假村
   - AYANA 私人沙滩怎么去
   - 巴厘岛设计师酒店推荐
-  - AYANA Estate Bali review 2026
+  - AYANA Estate Bali review 2027
   - Rock Bar Bali sunset reservation
   - AYANA vs RIMBA vs Segara comparison
   - Most Instagrammable pools in AYANA Bali

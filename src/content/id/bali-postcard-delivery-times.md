@@ -5,7 +5,7 @@ title: >-
   nunggu berbulan-bulan itu wajar!
 description: >-
   Kirim kartu pos dari Bali itu benar-benar ujian kesabaran! Rangkuman
-  pengalaman traveler 2026: dari dua minggu sampai tiga bulan, yuk kita bedah
+  pengalaman traveler 2027: dari dua minggu sampai tiga bulan, yuk kita bedah
   misteri waktu tempuh Pos Indonesia. Panduan ini bakal kasih tahu cara nulis
   format internasional yang benar, di mana beli prangko, dan tips nitip ke hotel
   atau kirim langsung dari kantor pos. Biar salam khas Nusantara kamu sampai ke
@@ -16,15 +16,15 @@ category:
   - 旅遊專題
 tags:
   - 峇里島寄明信片時間
-  - 峇里島明信片郵資 2026
+  - 峇里島明信片郵資 2027
   - 印尼郵政 (Pos Indonesia) 寄台灣/香港
   - 峇里島飯店代寄可靠嗎
   - 峇里島明信片格式寫法
-  - 巴厘岛寄明信片攻略 2026
+  - 巴厘岛寄明信片攻略 2027
   - 峇里島機場郵局位置
   - 峇里島買郵票哪裡買
   - Postcard from Bali to Taiwan/HK/Singapore time
-  - Bali postal service review 2026
+  - Bali postal service review 2027
 heroImage: ''
 originalUrl: ''
 private: false

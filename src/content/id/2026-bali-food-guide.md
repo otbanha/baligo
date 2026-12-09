@@ -1,7 +1,7 @@
 ---
 slug: 2026-bali-food-guide
 title: >-
-  【2026 Bali Food Guide】10 Wajib Coba: Dari Babi Guling, Sate, sampai Bebek
+  【2027 Bali Food Guide】10 Wajib Coba: Dari Babi Guling, Sate, sampai Bebek
   Betutu
 description: >-
   Gak perlu bingung cari tempat makan lagi! Review mendalam 10 makanan wajib di
@@ -17,10 +17,10 @@ tags:
   - 印尼沙嗲 (Sate) 哪裡好吃
   - 峇里島髒鴨飯評價
   - 峇里島經典小吃懶人包
-  - 巴厘岛美食攻略 2026
+  - 巴厘岛美食攻略 2027
   - 巴厘岛必吃 10 大美食
   - 巴厘岛传统香料料理
-  - Best Bali local food 2026
+  - Best Bali local food 2027
   - Must eat food in Bali Indonesia
 heroImage: 'https://images.gobaligo.id/vocus/vocus_40beff859947516744ace348624bbaba.jpg'
 originalUrl: 'https://vocus.cc/article/693aaf9dfd897800013bfe3f'

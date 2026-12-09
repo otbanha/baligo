@@ -15,7 +15,7 @@ category:
   - 峇里島分區攻略
   - 美食景點活動
 tags:
-  - 烏布美食推薦 2026
+  - 烏布美食推薦 2027
   - 烏布髒鴨飯必吃
   - 烏布豬肋排推薦
   - 烏布稻田咖啡廳
@@ -31,7 +31,7 @@ originalUrl: 'https://vocus.cc/article/69809444fd897800019bddac'
 source: ''
 sourceUrl: ''
 contentUpdatedAt: '2026-10-15T10:26:08+08:00'
-updatedDate: 2026-10-15T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: en
 _srcHash: 01f09e4819ece81fd8cdd5cb8ef0ad3e
 ---

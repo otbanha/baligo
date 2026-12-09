@@ -1,10 +1,10 @@
 ---
 title: >-
-  【2026 Bali Aturan Baru Bandara】Proses Masuk Dirombak Total: Jalur Baru,
+  【2027 Bali Aturan Baru Bandara】Proses Masuk Dirombak Total: Jalur Baru,
   Autogate Bebas Antre – Panduan Lengkap
 slug: bali-airport-autogate-arrival-guide-2026
 description: >-
-  Jangan sampai antre kelamaan! Tahun 2026, bandara Bali akan merombak total
+  Jangan sampai antre kelamaan! Tahun 2027, bandara Bali akan merombak total
   jalur masuk internasional, membersihkan semua konter kacau di area tengah.
   Artikel ini jelasin proses 'cepat lolos imigrasi' terbaru: cara pakai e-VOA
   lewat gerbang Autogate, isi deklarasi bea cukai elektronik (e-CD) dan pajak
@@ -14,11 +14,11 @@ pubHour: 19
 category:
   - 簽證通關
 tags:
-  - 2026 峇里島機場入境流程
+  - 2027 峇里島機場入境流程
   - 峇里島自動通關 Autogate 條件
   - 峇里島機場大改造最新消息
   - e-VOA 峇里島機場快速通關
-  - 峇里島海關電子申報 e-CD 2026
+  - 峇里島海關電子申報 e-CD 2027
   - 峇里島入境排隊多久
   - 伍拉賴機場動線調整
   - 峇里島旅遊稅線上繳納

@@ -1,5 +1,5 @@
 ---
-title: 印尼QRIS是什么？2026巴厘岛无现金数字支付完全攻略｜台湾/香港人这样用
+title: 印尼QRIS是什么？2027巴厘岛无现金数字支付完全攻略｜台湾/香港人这样用
 slug: QRIS
 description: >-
   台湾/香港人到巴厘岛能直接用手机扫QRIS付款吗？本文完整说明印尼QRIS付款系统、跨境合作国家最新名单，以及GoPay、DANA、OVO储值教学与注意事项，让你轻松应付路边摊到高级餐厅的各种消费场景。
@@ -32,7 +32,7 @@ sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
-updatedDate: 2026-09-25T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-cn
 _srcHash: 49c294140c3a3084cbf395393ee84458
 ---

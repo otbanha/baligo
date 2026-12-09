@@ -2,10 +2,10 @@
 title: 峇里島萊佛士酒店 (Raffles Bali) 完整指南：超越五星嘅私密度假村同頂級餐廳開箱
 slug: raffles-bali-luxury-review
 description: >-
-  探索金巴蘭灣嘅世外桃源！2026 峇里島萊佛士酒店全攻略。解析 Rumari
+  探索金巴蘭灣嘅世外桃源！2027 峇里島萊佛士酒店全攻略。解析 Rumari
   點解被評選為頂級餐飲嘅原因，同埋點樣喺私人沙灘享受星空下嘅浪漫晚餐。內含各餐廳預約建議、酒店接送資訊同獨家隱藏體驗，帶你領略奢華酒店嘅極致細節。
 pubDate: 2025-09-05T00:00:00.000Z
-updatedDate: 2026-07-20T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 美食景點活動
@@ -15,10 +15,10 @@ tags:
   - Raffles Bali Rumari 食記
   - 峇里島奢華飯店下午茶
   - 金巴蘭私人沙灘晚餐
-  - 巴厘岛莱佛士酒店攻略 2026
+  - 巴厘岛莱佛士酒店攻略 2027
   - 金巴兰高级餐厅推荐
   - 巴厘岛蜜月酒店首选
-  - Raffles Bali Dining Review 2026
+  - Raffles Bali Dining Review 2027
   - Best fine dining in Jimbaran Bali
 heroImage: 'https://images.gobaligo.id/vocus/vocus_0b331a54ea34e5eb429807b8f9127732.jpg'
 originalUrl: 'https://vocus.cc/article/68ba99a2fd89780001052dd2'

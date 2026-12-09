@@ -1,20 +1,20 @@
 ---
-title: The Meru Sanur｜沙努爾五星療癒度假村 全套房海景＆頂級 SPA 2026
+title: The Meru Sanur｜沙努爾五星療癒度假村 全套房海景＆頂級 SPA 2027
 slug: the-meru-sanur
-description: 沙努爾最美五星全套房度假村！The Meru Sanur 擁有壯闊海景套房、奧運規格泳池與世界級養生中心，2024 年底開幕即獲 Agoda 評分 9.1 旅人鑑賞優勝。詳解位置優勢、家庭設施與 2026 最新入住體驗，沙努爾高端放鬆的終極選擇。
+description: 沙努爾最美五星全套房度假村！The Meru Sanur 擁有壯闊海景套房、奧運規格泳池與世界級養生中心，2024 年底開幕即獲 Agoda 評分 9.1 旅人鑑賞優勝。詳解位置優勢、家庭設施與 2027 最新入住體驗，沙努爾高端放鬆的終極選擇。
 pubDate: 2026-04-17
 pubHour: 22
 category:
   - 住宿推薦
 tags:
-  - 2026 峇里島五星級飯店推薦
+  - 2027 峇里島五星級飯店推薦
   - The Meru Sanur 評價與開箱
   - 沙努爾 (Sanur) 高端度假村
   - 峇里島身心靈療癒住宿
   - The Meru Sanur 房型介紹
   - 峇里島沙努爾親子飯店推薦
   - 峇里島國營飯店改建 (Grand Inna 轉型)
-  - 巴厘岛沙努尔豪华酒店推荐 2026
+  - 巴厘岛沙努尔豪华酒店推荐 2027
   - The Meru Sanur wellness center
   - Best luxury stay in Sanur Bali
 heroImage: https://images.gobaligo.id/images/2026-12/1796729037488-_.jpeg
@@ -30,7 +30,7 @@ longitude: 115.2635269165039
 originalUrl: ''
 source: ''
 sourceUrl: ''
-updatedDate: 2026-12-08
+updatedDate: 2026-12-09
 update: 2026/05/22
 latitude: -8.678433418273926
 ---

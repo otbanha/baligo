@@ -14,7 +14,7 @@ description: >-
   antarwilayah masih mengandalkan mobil sewaan/ojek online, sementara perjalanan
   pendek di pesisir bisa pakai GoBoat.
 pubDate: '2024-12-17'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_60838667bd0817054c42ffea9e6b143f.png'
 tags:
   - 峇里島
@@ -133,4 +133,4 @@ Meskipun target utamanya turis, warga lokal juga bisa pakai layanan ini, dan mun
 
 👈 **Kembali ke Panduan Utama Liburan Mandiri ke Bali**
 
-Mau lihat paket lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan Mandiri ke Bali 2026」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.
+Mau lihat paket lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan Mandiri ke Bali 2027」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.

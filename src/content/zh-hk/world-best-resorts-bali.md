@@ -1,17 +1,17 @@
 ---
-title: 全球最佳度假村2026｜Travel + Leisure評選：峇里島7間、印尼8間入選世界15強
+title: 全球最佳度假村2027｜Travel + Leisure評選：峇里島7間、印尼8間入選世界15強
 slug: world-best-resorts-bali
 description: >-
-  Travel + Leisure公布2026全球最佳度假村榜單，印尼總共有8間入選，其中7間喺峇里島，包括Capella Ubud、Raffles
+  Travel + Leisure公布2027全球最佳度假村榜單，印尼總共有8間入選，其中7間喺峇里島，包括Capella Ubud、Raffles
   Bali、The Mulia、Alila Villas Uluwatu等，一次整理晒世界級奢華度假村名單。
 pubDate: 2026-07-21T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 22
 category:
   - 住宿推薦
 tags:
   - 世界最佳度假村
-  - World's Best Resorts 2026
+  - World's Best Resorts 2027
   - Travel + Leisure World Best Awards
   - 烏布飯店推薦
   - 烏魯瓦圖飯店推薦

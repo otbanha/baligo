@@ -2,15 +2,15 @@
 title: 【峇里島美食推薦】Top 10 必食在地特色美食指南：由髒鴨飯、烤豬飯到網美餐廳防坑避雷
 slug: bali-top-10-foods
 description: >-
-  諸神之島嘅舌尖饗宴！2026 峇里島最新 Top 10 必食特色美食終極推薦指南。本文誠實打包：傳承百年嘅脆皮烤豬飯（Babi
+  諸神之島嘅舌尖饗宴！2027 峇里島最新 Top 10 必食特色美食終極推薦指南。本文誠實打包：傳承百年嘅脆皮烤豬飯（Babi
   Guling）、酥脆多汁嘅傳統髒鴨飯（Bebek Betutu）、金巴蘭炭烤海鮮，以及精選傳統市場小食同沙努爾、坎古人氣文青餐廳。
 pubDate: 2023-05-02T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 美食景點活動
 tags:
-  - 2026 峇里島美食推薦 Top 10
+  - 2027 峇里島美食推薦 Top 10
   - 峇里島 必吃 在地美食 懶人包
   - 峇里島 烤豬飯 髒鴨飯 推薦
   - 金巴蘭 海鮮燒烤 價格 避雷
@@ -19,7 +19,7 @@ tags:
   - 峇里島 網美 咖啡廳 早午餐
   - 峇里島 髒鴨餐 創始店 評價
   - 預防 峇里肚 飲食 注意事項
-  - Best local food in Bali 2026
+  - Best local food in Bali 2027
 heroImage: >-
   https://images.gobaligo.id/images/2026-06/1782197108428-mixcollage-23-jun-2026-01-44-pm-455.jpg
 originalUrl: 'https://vocus.cc/article/64db6b81fd897800013a98e3'

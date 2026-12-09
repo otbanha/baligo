@@ -1,10 +1,10 @@
 ---
 title: >-
-  2026–2027 Bali Christmas & New Year Guide: NYE Parties, Christmas Dinners, and
+  2027–2027 Bali Christmas & New Year Guide: NYE Parties, Christmas Dinners, and
   December Events Roundup
 slug: bali-christmas-new-year-2026-2027-guide
 description: >-
-  How to Make the Most of Bali in December 2026? A curated list of Christmas
+  How to Make the Most of Bali in December 2027? A curated list of Christmas
   markets, concerts, festive dinners, and New Year's Eve parties, paired with
   area-based accommodation and transport tips for seamless planning.
 pubDate: 2026-11-30T00:00:00.000Z
@@ -14,7 +14,7 @@ category:
   - 美食景點活動
 tags:
   - 峇里島跨年
-  - 峇里島跨年2026
+  - 峇里島跨年2027
   - 峇里島聖誕節
   - 峇里島跨年派對
   - FINNS Beach Club 跨年
@@ -30,7 +30,7 @@ private: false
 shuffle_h2: false
 embeds: []
 contentUpdatedAt: '2026-12-02T22:56:09+08:00'
-updatedDate: 2026-12-02T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: en
 _srcHash: 7d92332f2e277bf60c8ac066ca4e09aa
 ---

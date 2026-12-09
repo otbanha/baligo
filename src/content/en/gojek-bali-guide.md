@@ -6,7 +6,7 @@ description: >-
   absolute must-have app for your travels. Let's dive into this trendsetting
   convenience tool and how it can transform your journey.
 pubDate: '2023-08-20'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_015877549b862e625956b9ace10cf456.jpg'
 tags:
   - gojek
@@ -56,4 +56,4 @@ When traveling in Indonesia or Bali, Gojek is definitely your best companion. It
 
 👈 **Back to the Ultimate Bali Travel Guide**
 
-Looking for the complete beginner's guide? [Click here to read the '2026 Bali Ultimate Travel Guide'](/en/blog/bali-ultimate-guide-2026/) and get everything sorted before you go.
+Looking for the complete beginner's guide? [Click here to read the '2027 Bali Ultimate Travel Guide'](/en/blog/bali-ultimate-guide-2026/) and get everything sorted before you go.

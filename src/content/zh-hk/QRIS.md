@@ -1,5 +1,5 @@
 ---
-title: 印尼QRIS係咩嚟？2026峇里島無現金數碼支付完全攻略｜台灣/香港人咁樣用
+title: 印尼QRIS係咩嚟？2027峇里島無現金數碼支付完全攻略｜台灣/香港人咁樣用
 slug: QRIS
 description: >-
   台灣/香港人去到峇里島，可唔可以直接用手機掃QRIS俾錢？呢篇文章會完整講解印尼QRIS付款系統、跨境合作國家最新名單，同埋GoPay、DANA、OVO增值教學同注意事項，等你輕鬆應付路邊攤到高級餐廳嘅各種消費場景。
@@ -32,7 +32,7 @@ sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
-updatedDate: 2026-09-25T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-hk
 _srcHash: 49c294140c3a3084cbf395393ee84458
 ---

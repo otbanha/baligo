@@ -1,8 +1,8 @@
 ---
-title: 2026 全球50大美食旅游目的地公布！印尼勇夺全球第7，完整50国排名、印尼10大美食城市一次看
+title: 2027 全球50大美食旅游目的地公布！印尼勇夺全球第7，完整50国排名、印尼10大美食城市一次看
 slug: top-50-culinary-destinations-2026-indonesia
 description: >-
-  《Travel And Tour World》公布 2026
+  《Travel And Tour World》公布 2027
   全球50大美食旅游目的地，印尼勇夺全球第7，超越新加坡、马来西亚。本文整理完整50国排行榜、印尼10大美食城市、必吃料理，以及中国、台湾等亚洲国家的排名，带你规划下一趟美食旅行
 pubDate: 2026-07-25T00:00:00.000Z
 pubHour: 10
@@ -18,7 +18,7 @@ tags:
   - 亞洲美食
   - 巴東料理
   - 峇里島旅遊攻略
-  - 2026旅遊趨勢
+  - 2027旅遊趨勢
 heroImage: 'https://images.gobaligo.id/images/2026-07/1784948599690-index.jpg'
 imageAlt: ''
 originalUrl: ''

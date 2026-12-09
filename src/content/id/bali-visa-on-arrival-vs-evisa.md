@@ -5,7 +5,7 @@ description: >-
   Kalau kamu nggak urus e-visa dari rumah dan milih Visa on Arrival (VoA) di
   bandara, begini jadinya...
 pubDate: 2024-05-06T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 簽證通關
 tags:
@@ -41,7 +41,7 @@ Anggota lain, Huang Junjie, nambahin penjelasan begini:
 
 ![入境印尼/峇里島落地簽 vs. 電子簽證：選擇的實際建議](https://images.gobaligo.id/vocus/vocus_d5ae856e88dfdd6239eb60a49618a6d5.png)
 
-> Baca juga: [Panduan Masuk Bali 2026 Pakai Sistem 'All Indonesia' — 1 Menit Paham Proses Terbaru: Turun Pesawat → Imigrasi → Ambil Bagasi](/id/blog/bali-all-indonesia-arrival-guide/)
+> Baca juga: [Panduan Masuk Bali 2027 Pakai Sistem 'All Indonesia' — 1 Menit Paham Proses Terbaru: Turun Pesawat → Imigrasi → Ambil Bagasi](/id/blog/bali-all-indonesia-arrival-guide/)
 
 ## Kok katanya Visa on Arrival (VoA) cepat banget sih?
 

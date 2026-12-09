@@ -9,20 +9,20 @@ description: >-
   area seperti Nusa Dua, Sanur yang cocok buat keluarga. Biar seluruh keluarga
   tidur nyenyak, main puas, dan liburan tropis makin sempurna.
 pubDate: 2026-04-14T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 住宿推薦
   - 家庭親子
 tags:
-  - 2026 峇里島親子住宿推薦
+  - 2027 峇里島親子住宿推薦
   - 峇里島飯店四人房清單
   - 努沙杜瓦 (Nusa Dua) 親子度假村
   - 峇里島家庭房不加床飯店
   - 沙努爾 (Sanur) 親子住宿建議
-  - 巴厘岛适合一家四口的酒店 2026
+  - 巴厘岛适合一家四口的酒店 2027
   - 峇里島兩臥室家庭 Villa
   - 峇里島兒童俱樂部飯店評比
-  - Bali family-friendly resorts 4 persons 2026
+  - Bali family-friendly resorts 4 persons 2027
   - Best areas to stay in Bali for families
 update: 2026/05/22
 heroImage: ''

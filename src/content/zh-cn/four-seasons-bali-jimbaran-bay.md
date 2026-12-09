@@ -1,11 +1,11 @@
 ---
 slug: four-seasons-bali-jimbaran-bay
-title: Four Seasons Resort Bali at Jimbanan Bay｜金巴兰四季酒店开箱 2026
+title: Four Seasons Resort Bali at Jimbanan Bay｜金巴兰四季酒店开箱 2027
 description: >-
   全球前 25 名豪华度假酒店！Four Seasons Resort Bali at Jimbanan Bay
-  金巴兰四季酒店坐拥私人海滩与梯田式泳池别墅，俯瞰金巴兰湾日落美景。详细开箱 2026 住宿体验、最佳房型与预订建议，巴厘岛顶奢家庭度假首选。
+  金巴兰四季酒店坐拥私人海滩与梯田式泳池别墅，俯瞰金巴兰湾日落美景。详细开箱 2027 住宿体验、最佳房型与预订建议，巴厘岛顶奢家庭度假首选。
 pubDate: 2025-08-21T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 住宿推薦
 tags:

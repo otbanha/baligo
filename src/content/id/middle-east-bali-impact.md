@@ -1,13 +1,13 @@
 ---
 title: >-
-  【2026 Travel Warning】Gimana Situasi Timur Tengah Mempengaruhi Tiket Pesawat ke
+  【2027 Travel Warning】Gimana Situasi Timur Tengah Mempengaruhi Tiket Pesawat ke
   Bali? Analisis Lengkap Biaya Tambahan BBM & Perubahan Jadwal Penerbangan
 description: >-
-  Rencana ke Bali tahun 2026? Analisis mendalam dampak geopolitik Timur Tengah
+  Rencana ke Bali tahun 2027? Analisis mendalam dampak geopolitik Timur Tengah
   terhadap industri penerbangan, termasuk ekspektasi kenaikan harga tiket akibat
   fluktuasi harga avtur. Bahas waktu dan biaya tambahan dari rute jarak jauh
   yang menghindari wilayah udara tertentu, serta strategi booking cerdas sebelum
-  gelombang kenaikan April 2026, biar budget liburanmu nggak habis sama harga
+  gelombang kenaikan April 2027, biar budget liburanmu nggak habis sama harga
   minyak.
 pubDate: 2026-04-22T00:00:00.000Z
 pubHour: 17
@@ -21,9 +21,9 @@ tags:
   - 旅遊預算規劃
   - 旅游预算规划
   - TravelBudgetPlanning
-  - 2026峇里島旅遊
-  - 2026巴厘岛旅游
-  - Bali2026
+  - 2027峇里島旅遊
+  - 2027巴厘岛旅游
+  - Bali2027
   - 燃油附加費
   - 燃油附加费
   - FuelSurcharge

@@ -11,7 +11,7 @@ description: >-
   soal itinerary dan manajemen waktu dari Ubud ke Bandara Internasional Bali.
   Hari terakhirmu bakal tetap fleksibel dan gampang diatur.
 pubDate: 2024-10-28T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 旅遊專題
   - 新手指南
@@ -131,4 +131,4 @@ Jimbaran adalah surga pesisir di Bali yang terkenal banget sama suasana romantis
 
 👈 **Kembali ke Panduan Liburan Mandiri Bali**
 
-Mau lihat panduan lengkap untuk pemula? [Klik di sini buat baca «Panduan Liburan Mandiri Bali 2026»](/id/blog/bali-ultimate-guide-2026/), biar paham semua yang harus dilakukan sebelum berangkat.
+Mau lihat panduan lengkap untuk pemula? [Klik di sini buat baca «Panduan Liburan Mandiri Bali 2027»](/id/blog/bali-ultimate-guide-2026/), biar paham semua yang harus dilakukan sebelum berangkat.

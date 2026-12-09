@@ -4,7 +4,7 @@ title: >-
   How long does it take to send a postcard from Bali? Real experiences from
   netizens tell you: Waiting for months is normal!
 description: >-
-  Sending postcards from Bali is a test of patience! Compiled from 2026
+  Sending postcards from Bali is a test of patience! Compiled from 2027
   travelers' real experiences: From two weeks to three months, decoding the
   mysterious efficiency of Indonesia Post (Pos Indonesia). This article teaches
   you how to correctly fill out international formats, where to buy stamps, and
@@ -17,15 +17,15 @@ category:
   - 旅遊專題
 tags:
   - 峇里島寄明信片時間
-  - 峇里島明信片郵資 2026
+  - 峇里島明信片郵資 2027
   - 印尼郵政 (Pos Indonesia) 寄台灣/香港
   - 峇里島飯店代寄可靠嗎
   - 峇里島明信片格式寫法
-  - 巴厘岛寄明信片攻略 2026
+  - 巴厘岛寄明信片攻略 2027
   - 峇里島機場郵局位置
   - 峇里島買郵票哪裡買
   - Postcard from Bali to Taiwan/HK/Singapore time
-  - Bali postal service review 2026
+  - Bali postal service review 2027
 heroImage: ''
 originalUrl: ''
 private: false

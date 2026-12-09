@@ -5,7 +5,7 @@ title: >-
 slug: bali-custom-tour-planning
 description: >-
   Mau ke Bali tapi nggak sempat riset? Tim travel profesional siap bikin liburan
-  spesial kamu di 2026. Mau liburan keluarga, bulan madu romantis, atau trip
+  spesial kamu di 2027. Mau liburan keluarga, bulan madu romantis, atau trip
   kantor — kami kasih pengalaman murni tanpa toko oleh-oleh dan tanpa biaya
   tambahan paksa. Di sini kita bahas gimana caranya lewat layanan one-on-one,
   urus jemput bandara, booking restoran hits, dan spot rahasia — bikin kamu
@@ -30,7 +30,7 @@ imageAlt: ''
 originalUrl: 'https://vocus.cc/article/65d887c6fd89780001d86b41'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-09-15T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: id
 _srcHash: 50ab92dd28ec6a4fedb7b845e02296be
 ---

@@ -11,7 +11,7 @@ description: >-
   transportasi, akses toilet, dan makanan yang jadi perhatian utama orang tua.
   Dijamin liburan keluarga di Pulau Dewata ini bakal santai dan berkesan.
 pubDate: 2025-11-27T00:00:00.000Z
-updatedDate: 2026-07-25T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 美食景點活動
   - 旅遊專題
@@ -284,7 +284,7 @@ Kalau kamu jalan bareng lansia atau keluarga dengan anak kecil, dan ingin tempat
 
 **Referensi cepat:** [Rekomendasi 10 Restoran Seafood di Jimbaran Bali yang Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
 
-Ada tempat wisata lain di dekat sini? Cek [Panduan Jimbaran: 30 Tempat Wisata Lengkap｜Panduan Wisata 2026](/id/blog/jimbaran-guide/)
+Ada tempat wisata lain di dekat sini? Cek [Panduan Jimbaran: 30 Tempat Wisata Lengkap｜Panduan Wisata 2027](/id/blog/jimbaran-guide/)
 
 ### **Pantai Pandawa (Pandawa Beach)**
 

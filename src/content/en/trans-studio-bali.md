@@ -11,16 +11,16 @@ description: >-
   honest breakdown of ticket packages and tips to skip the lines. Don't let the
   scorching sun or sudden downpours ruin your vacation!
 pubDate: 2026-05-31T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 21
 category:
   - 家庭親子
   - 美食景點活動
 tags:
-  - Trans Studio Bali 門票價格 2026
+  - Trans Studio Bali 門票價格 2027
   - 峇里島室內主題樂園 推薦
   - Trans Studio Bali 必玩設施
-  - 峇里島雨天備案景點 2026
+  - 峇里島雨天備案景點 2027
   - 登巴薩 Trans Studio Mall 攻略
   - 峇里島室內雲霄飛車 刺激
   - Trans Studio Bali iFly 價格

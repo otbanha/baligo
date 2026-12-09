@@ -3,14 +3,14 @@ slug: bali-hotel-booking-tips
 title: 巴厘岛的七个订房省钱小技巧
 description: 如何在巴厘岛找到符合预算又舒适的住宿？这里分享几个省钱小技巧，让你在巴厘岛订房时轻松省下一笔钱！
 pubDate: '2024-03-27'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_4f506d0706bfa570264f95bc4efc1a74.png'
 tags:
   - 峇里島省錢
   - 峇里島攻略
   - 峇里島訂房
   - 峇里島住宿
-  - 2026北藝嚴選
+  - 2027北藝嚴選
 originalUrl: 'https://vocus.cc/article/6604201efd89780001032e98'
 category:
   - 住宿推薦

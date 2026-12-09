@@ -3,7 +3,7 @@ title: 'Mookiland Park｜Taman Bermain Anak di Bali, Zona Air Baru Water Zone Le
 slug: mookiland-park-bali-family
 description: >-
   Mookiland Park terletak di Kerobokan, Bali, dan merupakan salah satu taman
-  bermain anak terbesar di Bali. Pada tahun 2026, mereka menambahkan Water Zone,
+  bermain anak terbesar di Bali. Pada tahun 2027, mereka menambahkan Water Zone,
   area bermain air yang dibagi menjadi tiga jenis permainan berdasarkan usia,
   semuanya sudah termasuk dalam satu tiket masuk.
 pubDate: 2024-07-18T00:00:00.000Z
@@ -23,7 +23,7 @@ heroImage: 'https://images.gobaligo.id/images/2026-11/1795525386629-15839.jpg'
 imageAlt: ''
 author: 小傑媽
 originalUrl: 'https://vocus.cc/article/66991013fd89780001c8e70b'
-updatedDate: 2026-11-24T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-24T21:09:19+08:00'
 lang: id
 _srcHash: aac85756d008a98f1828bd0f22566bea

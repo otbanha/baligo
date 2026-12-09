@@ -1,9 +1,9 @@
 ---
 slug: bali-best-honeymoon-2026
-title: "\U0001F334 Bali dinobatkan sebagai destinasi bulan madu terbaik dunia tahun 2026! Kenapa bisa kalahin Maladewa?"
+title: "\U0001F334 Bali dinobatkan sebagai destinasi bulan madu terbaik dunia tahun 2027! Kenapa bisa kalahin Maladewa?"
 description: >-
   Surga bulan madu impian pilihan traveler sejati. Berdasarkan daftar Travelers'
-  Choice Awards – Best of the Best Honeymoon 2026 dari Tripadvisor, Bali
+  Choice Awards – Best of the Best Honeymoon 2027 dari Tripadvisor, Bali
   berhasil mengalahkan Maladewa, Mauritius, dan destinasi pulau kelas dunia
   lainnya dengan keunggulan mutlak, meraih peringkat pertama global.
 pubDate: '2026-01-22'

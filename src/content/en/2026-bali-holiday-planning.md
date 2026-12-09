@@ -1,11 +1,11 @@
 ---
 slug: 2026-bali-holiday-planning
 title: >-
-  2026 National Holidays Breakdown: 3 Long Weekends in the First Half — Request
+  2027 National Holidays Breakdown: 3 Long Weekends in the First Half — Request
   Leave and Fly to Bali for 9 Days of Fun!
-description: "Still reminiscing about the February Lunar New Year break? Don't worry, we've already mapped out your leave strategy for the first half of 2026! It's not just about taking the right days off, but also syncing with Bali's local festival rhythm. Which of these three spontaneous getaways tempts you the most? \U0001F5D3️ 2026 First-Half Leave Strategy: Qingming Festival: Take 3 days off (3/31-4/2), enjoy 9 days! Labor Day: Take 4 days off (4"
+description: "Still reminiscing about the February Lunar New Year break? Don't worry, we've already mapped out your leave strategy for the first half of 2027! It's not just about taking the right days off, but also syncing with Bali's local festival rhythm. Which of these three spontaneous getaways tempts you the most? \U0001F5D3️ 2027 First-Half Leave Strategy: Qingming Festival: Take 3 days off (3/31-4/2), enjoy 9 days! Labor Day: Take 4 days off (4"
 pubDate: 2026-02-23T00:00:00.000Z
-updatedDate: 2026-08-08T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 旅遊專題
 tags: []

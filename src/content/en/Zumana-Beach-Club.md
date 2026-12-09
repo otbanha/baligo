@@ -1,5 +1,5 @@
 ---
-title: Zumana Beach Club Kuta Nightclub Grand Opening | Savaya Group's New Venue 2026
+title: Zumana Beach Club Kuta Nightclub Grand Opening | Savaya Group's New Venue 2027
 slug: Zumana-Beach-Club
 description: >-
   Zumana Beach Club has officially opened in Kuta! Created by Asia's number one
@@ -18,7 +18,7 @@ tags:
   - 峇里島夜生活
   - 庫塔海灘
   - DJ派對
-  - 2026開幕
+  - 2027開幕
   - 峇里島新場館
 heroImage: 'https://images.gobaligo.id/images/2026-08/1787550002506-zumana.jpg'
 imageAlt: ''

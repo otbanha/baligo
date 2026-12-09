@@ -8,7 +8,7 @@ description: >-
   'Bali/Indonesia Eat, Play, Love' who have actually applied, to help you
   understand travel and visa requirements.
 pubDate: '2023-01-13'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_b2a7aeb91b6a056214a9a62881d9c182.jpg'
 tags:
   - evoa
@@ -34,4 +34,4 @@ Want the full visa application steps and tips? Check out: [Indonesia/Bali eVisa/
 
 👈 **Back to the Ultimate Bali Travel Guide**
 
-Looking for the complete beginner's guide? [Click here to read the '2026 Bali Ultimate Travel Guide'](/en/blog/bali-ultimate-guide-2026/) and get everything sorted before you go.
+Looking for the complete beginner's guide? [Click here to read the '2027 Bali Ultimate Travel Guide'](/en/blog/bali-ultimate-guide-2026/) and get everything sorted before you go.

@@ -10,7 +10,7 @@ description: >-
   buat foto-foto. Lengkap dengan tips sewa mobil, ajak kamu explore spot cantik
   yang nggak ada di Google Maps, siap bikin feed Instagram kamu makin aesthetic.
 pubDate: 2023-08-22T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 峇里島分區攻略
   - 美食景點活動
@@ -20,7 +20,7 @@ tags:
   - 峇里島潮汐表查詢教學
   - 烏魯瓦圖 (Uluwatu) 隱藏沙灘
   - 峇里島看夕陽不塞車景點
-  - 巴厘岛小众沙滩攻略 2026
+  - 巴厘岛小众沙滩攻略 2027
   - 峇里島自由行深度行程
   - 峇里島退潮限定景點
   - Bali secret beaches list

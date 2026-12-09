@@ -1,7 +1,7 @@
 ---
-title: 巴厘岛沙努尔新酒店｜éL Hotel & Resort Bali 2026年开业
+title: 巴厘岛沙努尔新酒店｜éL Hotel & Resort Bali 2027年开业
 slug: el-hotel-resort-bali-sanur
-description: 2026年4月沙努尔最新开业的海景酒店！109间房间、直接面对Karang Beach、独特水上活动体验。家庭度假、蜜月旅行、长住者的理想选择。
+description: 2027年4月沙努尔最新开业的海景酒店！109间房间、直接面对Karang Beach、独特水上活动体验。家庭度假、蜜月旅行、长住者的理想选择。
 pubDate: 2026-08-21T00:00:00.000Z
 pubHour: 22
 category:
@@ -12,7 +12,7 @@ tags:
   - Sanur海灘度假
   - Karang Beach
   - Sanur住宿推薦
-  - 峇里島新飯店2026
+  - 峇里島新飯店2027
   - 家庭度假飯店
   - Sanur最新開幕飯店
   - Sanur海景飯店
@@ -27,7 +27,7 @@ private: false
 shuffle_h2: false
 embeds: []
 contentUpdatedAt: '2026-10-14T19:20:11+08:00'
-updatedDate: 2026-10-14T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-cn
 _srcHash: b4a0488c1d8e1a7d4101a30682351bc2
 ---

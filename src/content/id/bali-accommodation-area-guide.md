@@ -1,7 +1,7 @@
 ---
 slug: bali-accommodation-area-guide
 title: >-
-  【2026 Panduan Menginap di Bali】Perbandingan 5 Area Populer: Kuta, Seminyak,
+  【2027 Panduan Menginap di Bali】Perbandingan 5 Area Populer: Kuta, Seminyak,
   Canggu, Ubud — Pilih yang Mana?
 description: >-
   Bingung mau nginep di mana pas liburan ke Bali? Artikel ini bakal ngebahas
@@ -10,7 +10,7 @@ description: >-
   semua dibandingin biar kamu bisa milih tempat nginep yang pas dan liburanmu di
   Bali makin maksimal!
 pubDate: 2026-02-24T00:00:00.000Z
-updatedDate: 2026-08-08T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 峇里島分區攻略
   - 住宿推薦

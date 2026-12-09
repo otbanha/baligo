@@ -2,15 +2,15 @@
 title: 【巴厘岛文化景点】Penglipuran 彭丽普兰村攻略：走进全岛最干净古老村庄与竹林秘境
 slug: penglipuran-village-bali-experience
 description: >-
-  探访巴厘岛保存最完整的传统聚落！2026
+  探访巴厘岛保存最完整的传统聚落！2027
   彭丽普兰村（Penglipuran）自由行指南。一文详解：全岛最干净村庄的独特苏巴克建筑美学、居民热情的家访文化、后方隐藏的神秘巨竹林，以及前往吉安雅山区的交通接驳避雷指南。
 pubDate: 2023-08-26T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 美食景點活動
 tags:
-  - Penglipuran 村莊 攻略 2026
+  - Penglipuran 村莊 攻略 2027
   - 彭麗普蘭村 門票 交通
   - 峇里島最乾淨的村莊
   - 峇里島傳統村落 推薦

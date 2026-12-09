@@ -1,14 +1,14 @@
 ---
-title: 2026峇里島完整烏布攻略：100種深入認識烏布嘅方式｜探索烏布嘅魅力
+title: 2027峇里島完整烏布攻略：100種深入認識烏布嘅方式｜探索烏布嘅魅力
 slug: ubud-guide
 description: >-
-  2026年最新烏布周邊完整攻略，帶你認識呢個令人著迷嘅目的地。從文化景點到美食探險，呢篇攻略會帶你認識100種全新嘅體驗方式。準備好探索峇里島心靈之旅嘅無盡可能性！
+  2027年最新烏布周邊完整攻略，帶你認識呢個令人著迷嘅目的地。從文化景點到美食探險，呢篇攻略會帶你認識100種全新嘅體驗方式。準備好探索峇里島心靈之旅嘅無盡可能性！
 pubDate: 2023-11-17T00:00:00.000Z
 pubHour: null
 category:
   - 峇里島分區攻略
 tags:
-  - 烏布自由行攻略 2026
+  - 烏布自由行攻略 2027
   - 峇里島烏布景點推薦
   - 烏布 100 種深度玩法
   - 烏布森林 Villa 推薦
@@ -16,7 +16,7 @@ tags:
   - 烏布 聖猴森林 梯田 門票
   - 烏布 傳統舞蹈 表演時間
   - 烏布 避世 療癒行程 推薦
-  - Ubud Bali complete guide 2026
+  - Ubud Bali complete guide 2027
   - 烏布 網美咖啡廳 逛街地圖
 heroImage: 'https://images.gobaligo.id/images/2026-06/1781334616518-index_new.jpg'
 imageAlt: ''
@@ -24,7 +24,7 @@ contentUpdatedAt: '2026-11-22T18:45:33+08:00'
 originalUrl: 'https://vocus.cc/article/655054b1fd897800011d4d2c'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-11-22T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/05/22
 lang: zh-hk
 _srcHash: 2dfd6f66082b684cf5324a0a211b2286

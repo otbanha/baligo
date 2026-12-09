@@ -12,10 +12,10 @@ tags:
   - 金巴蘭新開幕按摩店
   - 峇里島高 CP 值質感 SPA
   - 金巴蘭夕陽行程備案
-  - 巴厘岛金巴兰 SPA 预定 2026
+  - 巴厘岛金巴兰 SPA 预定 2027
   - 峇里島網美系按摩店
   - 峇里島室內避暑行程
-  - Best SPA in Jimbaran Bali 2026
+  - Best SPA in Jimbaran Bali 2027
   - ANN SPA Jimbaran price list
 heroImage: ''
 imageAlt: ''
@@ -25,7 +25,7 @@ sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
-updatedDate: 2026-08-02
+updatedDate: 2026-12-09
 contentUpdatedAt: '2026-08-02T12:17:03+08:00'
 ---
 

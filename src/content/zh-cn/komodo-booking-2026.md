@@ -1,7 +1,7 @@
 ---
-title: 【求救信】科摩多正式「限客」！2026 没预约直接被赶回岸上，说走就走已成历史！
+title: 【求救信】科摩多正式「限客」！2027 没预约直接被赶回岸上，说走就走已成历史！
 description: >-
-  计划去科摩多看龙？2026 最新政策：科摩多国家公园 (Komodo National Park)
+  计划去科摩多看龙？2027 最新政策：科摩多国家公园 (Komodo National Park)
   实施每日入园人数限制。本篇解析官方预约系统操作、受影响的热门岛屿（如 Padar Island、Pink Beach）以及船宿 (Liveaboard)
   提前订位建议。别让「说走就走」变成「门外等候」，教您如何在限额时代优雅完成梦幻跳岛行程。
 pubDate: 2026-04-17T00:00:00.000Z
@@ -9,16 +9,16 @@ pubHour: 12
 category:
   - 旅遊專題
 tags:
-  - 2026 科摩多國家公園限客政策
+  - 2027 科摩多國家公園限客政策
   - Komodo National Park booking system
   - 科摩多龍入園預約教學
   - 帕達爾島 (Padar Island) 每日限額
   - 科摩多跳島船宿預訂建議
-  - 2026 印尼旅遊新制
+  - 2027 印尼旅遊新制
   - 粉紅沙灘 (Pink Beach) 入場限制
-  - 巴厘岛前往科莫多交通 2026
+  - 巴厘岛前往科莫多交通 2027
   - Labuan Bajo 旅遊攻略
-  - Komodo island entry fee 2026
+  - Komodo island entry fee 2027
 heroImage: ''
 originalUrl: ''
 private: false

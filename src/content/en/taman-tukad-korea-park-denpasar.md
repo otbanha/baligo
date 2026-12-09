@@ -19,11 +19,11 @@ tags:
   - 登巴薩 (Denpasar) 旅遊必訪
   - 峇里島版清溪川
   - 峇里島親子免費景點
-  - 巴厘岛登巴萨一日游 2026
+  - 巴厘岛登巴萨一日游 2027
   - 峇里島網美打卡地圖
   - 登巴薩河濱公園噴泉時間
   - Taman Kumbasari Denpasar tips
-  - Best local spots in Bali 2026
+  - Best local spots in Bali 2027
 heroImage: 'https://images.gobaligo.id/vocus/vocus_45d03dea2e8b6ff67123cd56dd7ae419.jpg'
 originalUrl: 'https://vocus.cc/article/68770c9bfd8978000134067a'
 lang: en

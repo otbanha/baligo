@@ -1,11 +1,11 @@
 ---
 slug: bali-all-indonesia-arrival-guide
-title: 'All Indonesia Arrival Card 2026: Step-by-Step Guide'
+title: 'All Indonesia Arrival Card 2027: Step-by-Step Guide'
 description: >-
   Landing in Bali now means scanning a QR code before customs. This walkthrough
   covers the arrival card, tourist tax, and Visa on Arrival in minutes.
 pubDate: 2025-08-14T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 簽證通關
   - 新手指南

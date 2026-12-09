@@ -1,11 +1,11 @@
 ---
-title: 'Nuanu Creative City & LUNA Beach Club 2026: Full Guide'
+title: 'Nuanu Creative City & LUNA Beach Club 2027: Full Guide'
 slug: nuanu-creative-city-luna-guide
 description: >-
   Bali's newest creative district blends art, sustainability, and a beach club
   that's gone viral. Here's what to see, how to visit, and if it's worth it.
 pubDate: 2026-01-18T00:00:00.000Z
-updatedDate: 2026-10-07T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-10-07T16:15:11+08:00'
 pubHour: null
 category:

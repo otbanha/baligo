@@ -3,13 +3,13 @@ slug: bali-earthquake-risk-explained
 title: 巴厘岛会不会发生超大地震？这是解释
 description: 专家近日指出，巴厘岛可能面临发生「巨型逆冲断层」地震的潜在风险    巴厘岛南部正是位于这类板块交界的高
 pubDate: '2024-08-18'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_9677a34e34de3c0d4ddee09e18e3ce92.jpg'
 tags:
   - 峇里島地震
   - 峇里島發生地震
   - 峇里島大地震
-  - 2026北藝嚴選
+  - 2027北藝嚴選
   - 北藝嚴選
 originalUrl: 'https://vocus.cc/article/66c16fdefd897800015d7148'
 category:

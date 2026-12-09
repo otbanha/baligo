@@ -3,7 +3,7 @@ slug: bali-travel-app-motorcycle-taxi
 title: 【峇里島旅遊攻略】短途出行必備！叫車App叫電單車，慳時間慳力氣！
 description: 峇里島呢個熱帶天堂入面，交通方式嘅選擇係好多遊客關注嘅焦點之一。對於想喺峇里島放鬆吓、周圍行吓嘅遊客嚟講，點樣揀最啱嘅交通方式係一個重要問題。
 pubDate: 2024-05-03T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 旅遊專題
   - 叫車包車
@@ -75,4 +75,4 @@ _srcHash: 7faba6177dcec472ada03994dc726951
 
 👈 **返去峇里島自由行終極指南**
 
-想睇晒成個新手懶人包？[撳呢度睇「2026峇里島自由行終極指南」](/zh-hk/blog/bali-ultimate-guide-2026/)，一次過搞掂出發前要做嘅嘢。
+想睇晒成個新手懶人包？[撳呢度睇「2027峇里島自由行終極指南」](/zh-hk/blog/bali-ultimate-guide-2026/)，一次過搞掂出發前要做嘅嘢。
