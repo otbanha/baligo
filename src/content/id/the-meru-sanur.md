@@ -1,14 +1,14 @@
 ---
 title: >-
-  The Meru Sanur｜Resor Penyembuhan Bintang Lima di Sanur, Suite Tepi Laut & Spa
-  Kelas Atas 2026
+  The Meru Sanur｜Sanur Bintang 5 Resort Healing dengan Suite Laut & SPA Premium
+  2026
 slug: the-meru-sanur
 description: >-
-  Resor suite bintang lima tercantik di Sanur! The Meru Sanur menawarkan suite
-  dengan pemandangan laut yang megah, kolam renang berstandar Olimpiade, dan
-  pusat kesehatan kelas dunia. Dibuka pada akhir 2024, langsung meraih skor 9.1
-  di Agoda dan penghargaan Traveler Choice 2025. Simak keunggulan lokasi,
-  fasilitas keluarga, dan pengalaman menginap terbaru 2026 — pilihan utama untuk
+  Resort suite bintang 5 tercantik di Sanur! The Meru Sanur punya suite dengan
+  pemandangan laut yang megah, kolam renang standar Olimpiade, dan pusat
+  kesehatan kelas dunia. Dibuka akhir 2024, langsung dapat rating 9.1 di Agoda
+  dan menang Traveler Choice Award 2025. Bahas keunggulan lokasi, fasilitas
+  keluarga, dan pengalaman menginap terbaru 2026 — pilihan ultimate buat
   relaksasi kelas atas di Sanur.
 pubDate: 2026-04-17T00:00:00.000Z
 pubHour: 22
@@ -25,31 +25,31 @@ tags:
   - 巴厘岛沙努尔豪华酒店推荐 2026
   - The Meru Sanur wellness center
   - Best luxury stay in Sanur Bali
-heroImage: 'https://images.gobaligo.id/images/2026-04/1776438711480-549267171.jpg'
+heroImage: 'https://images.gobaligo.id/images/2026-12/1796729037488-_.jpeg'
 imageAlt: ''
-originalUrl: ''
-source: ''
-sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
-longitude: 115.2635269165039
-agoda_star_rating: 5
-agoda_hotel_name: 美魯薩努爾飯店
+contentUpdatedAt: '2026-12-08T19:25:42+08:00'
 agoda_hotel_id: 50081294
-updatedDate: 2026-12-05T00:00:00.000Z
-contentUpdatedAt: '2026-10-01T23:13:15+08:00'
+agoda_hotel_name: 美魯薩努爾飯店
+agoda_star_rating: 5
+longitude: 115.2635269165039
+originalUrl: ''
+source: ''
+sourceUrl: ''
+updatedDate: 2026-12-08T00:00:00.000Z
 update: 2026/05/22
 latitude: -8.678433418273926
 lang: id
-_srcHash: 79c4c2e1d8e52e2ebdd86beed6655de9
+_srcHash: 90cbf8eb40b9e24eacfcf7f38ed15459
 ---
 
-Kalau selama ini kesan kamu tentang Bali cuma sebatas hiruk-pikuk Kuta atau kehidupan malam Seminyak, The Meru Sanur mungkin bakal bikin kamu mendefinisikan ulang arti 'liburan di Bali'.
+Kalau bayangan kamu tentang Bali cuma sebatas hiruk-pikuk Kuta atau kehidupan malam Seminyak, The Meru Sanur mungkin bakal bikin kamu mendefinisikan ulang arti 'liburan di Bali'.
 
 ![The Meru Sanur｜沙努爾五星療癒度假村 全套房海景＆頂級 SPA 2026 - Go Bali Go](https://images.gobaligo.id/images/2026-04/1776438711480-549267171.jpg)
 
-Resor suite bintang lima ini baru buka di Sanur pada akhir 2024, dengan skor keseluruhan 9.1 di Agoda dan meraih 【Traveler Choice 2025】. Berlokasi di pesisir paling tenang di pantai timur Bali, tempat ini mengusung nuansa penyembuhan kelas atas — dari desain arsitektur, kuliner, hingga Spa, setiap detailnya terasa sengaja diperlambat. Dan itu nggak gampang dilakukan di Bali.
+Resort suite bintang 5 ini baru buka akhir 2024 di Sanur, rating Agoda 9.1, dan menang 【Traveler Choice Award 2025】. Letaknya di pesisir paling tenang di pantai timur Bali, dengan konsep healing kelas atas — dari desain arsitektur, makanan, sampai Spa, semuanya terasa sengaja dibuat pelan-pelan. Di Bali, ini nggak gampang lho.
 
 ***
 
@@ -57,47 +57,47 @@ Resor suite bintang lima ini baru buka di Sanur pada akhir 2024, dengan skor kes
 
 ![位置與周邊環境](https://images.gobaligo.id/images/2026-04/1776438777658-a654724c299c2c110131e3bcb1612476.webp)
 
-The Meru Sanur berada di ujung utara Sanur, tepat di tepi Pantai Pasir Putih. Cuma beberapa menit jalan kaki, kamu sudah sampai di Sanur Promenade yang terkenal. Jalur sepanjang 8 km ini jadi tempat favorit warga lokal untuk jogging, bersepeda, atau jalan santai. Saat matahari terbit, kamu bakal merasa kayak cuma ada angin laut dan cahaya di dunia ini.
+The Meru Sanur ada di ujung utara Sanur, persis di pinggir Pantai Pasir Putih. Tinggal jalan kaki beberapa menit aja udah sampai ke Sanur Promenade yang terkenal. Jalur sepanjang 8 km ini jadi tempat favorit warga lokal buat jogging, naik sepeda, atau jalan santai — apalagi pas sunrise, rasanya cuma ada kamu, angin laut, dan cahaya matahari.
 
-Area ini nggak serame Kuta, juga nggak setertutup Ubud — suasananya tenang banget, bikin betah sampai nggak tega pergi. Beberapa tempat di sekitar yang bisa kamu eksplor dengan mudah:
+Area ini nggak seramai Kuta, juga nggak setertutup Ubud — vibes-nya tuh 'tinggal beberapa hari aja udah ogah pulang'. Tempat-tempat di sekitar yang bisa kamu eksplor dengan mudah:
 
 {{block:sanur}}
 
-Yang juga patut dicatat, seluruh kawasan The Meru termasuk dalam 'Zona Ekonomi Khusus Kesehatan Sanur (Sanur SEZ)'. Di area yang sama ada Bali International Hospital dan kebun raya etnobotani pertama di Bali — jadi kalau kamu butuh layanan medis atau program kesehatan, pilih tempat ini tuh strategis banget.
+Yang juga worth mention, seluruh kawasan The Meru masuk dalam 'Sanur Special Economic Zone for Health (Sanur SEZ)'. Di area yang sama ada Bali International Hospital dan taman botani etnobotani pertama di Bali — jadi kalau kamu butuh fasilitas medis atau program kesehatan, pilih resort ini tuh strategis banget.
 
 ***
 
-## 🏨 Fasilitas
+## 🏨 Fasilitas Hotel
 
 ![設施介紹](https://images.gobaligo.id/images/2026-04/1776438822906-151d9dfd097595970022cdd4bf5833d3.webp)
 
-Kesan pertama pas masuk The Meru adalah 'lorong terowongan' — dari jalan masuk menuju lobi, kamu harus melewati lorong dengan marmer bertekstur kasar dan langit-langit cermin, diapit patung batu yang memainkan alat musik tradisional Bali. Begitu selesai melintasi lorong dan melangkah ke lobi yang menjulang, jujur, agak kaget juga.
+Kesan pertama pas masuk The Meru itu 'koridor terowongan' — dari jalan masuk sampai lobby, kamu harus lewat lorong yang pakai marmer kasar dan plafon kaca, di sampingnya ada patung batu yang main alat musik tradisional Bali. Pas udah selesai lewat lorong dan masuk ke lobby yang tinggi, jujur, agak kaget sih.
 
-Lobi luas dan terang, lantai marmer gelap dipadukan dinding anyaman rotan, suara gemericik air mengalir di seluruh ruangan — suasananya mewah tapi nggak kaku.
+Lobby-nya luas dan terang, lantai marmer gelap dipadu dinding anyaman bambu, suara air mancur mengisi seluruh ruangan, suasananya mewah tapi nggak kaku.
 
-### Sekilas Fasilitas Utama:
+### Rincian Fasilitas Utama:
 
-**Dua Kolam Renang** — satu kolam renang ukuran Olimpiade, satu lagi kolam khusus area tenang, cocok buat kamu yang nggak mau diganggu anak kecil.
+**Dua Kolam Renang** — satu kolam besar ukuran Olimpiade, satunya kolam khusus area tenang, cocok buat kamu yang nggak mau diganggu anak-anak.
 
 ![主要設施一覽：](https://images.gobaligo.id/images/2026-04/1776438855819-0267ab8bb759f1442ea29ba0efff2808.webp)
 
-**Svasana Spa** — perawatan andalan resort ini adalah 'Meru Signature Massage', pijat relaksasi dalam. Ada juga Sound Healing Therapy pakai mangkuk nyanyi (singing bowl), dipadukan dengan ritual tradisional Bali, vibes penyembuhannya terasa banget. Fasilitas Spa masih diperluas, nanti areanya bakal lebih gede.
+**Svasana Spa** — perawatan andalan resort ini adalah 'Meru Signature Massage', pijat relaksasi dalam, plus ada Sound Healing Therapy pakai mangkuk nyanyian, dipadukan ritual tradisional Bali, efek penyembuhannya terasa banget. Fasilitas Spa masih diperluas, nanti bakal lebih besar.
 
 [https://www.instagram.com/reel/C8MarZDPr-k/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==](https://www.instagram.com/reel/C8MarZDPr-k/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==)
 
-**Arunika Restaurant** — desain teras terbuka menghadap kolam renang. Pagi-pagi duduk di sini sambil ngopi dan lihat matahari terbit, ini momen yang sering disebut tamu sebagai highlight. Menunya modern dengan bahan lokal, es krim singkong (Cassava Ice Cream) jadi dessert favorit, Coral Trout Pepes (ikan kerapu karang kukus daun pisang) juga wajib coba. Sarapan prasmanan gratis, pilihannya banyak.
+**Arunika Restaurant** — desain teras terbuka, menghadap kolam renang. Pagi-pagi duduk sini minum kopi sambil lihat matahari terbit, ini momen favorit yang sering disebut tamu. Menunya modern dengan bahan lokal, Cassava Ice Cream jadi dessert favorit, Coral Trout Pepes (ikan kerapu kukus daun pisang) juga wajib coba. Sarapan prasmanan gratis, pilihannya banyak.
 
 ![主要設施一覽：](https://images.gobaligo.id/images/2026-04/1776438923066-15a21f702dde56fb3a63b2543690ebbf.webp)
 
-**Fasilitas Lain** — sepeda gratis, kelas yoga di pantai, kelas tinju, Kids Club, pusat kebugaran, layanan butler 24 jam, pusat bisnis. Resort ini punya empat bangunan yang dihubungkan jembatan, semuanya punya ventilasi alami, jalan-jalan nggak bakal gerah.
+**Fasilitas Lain** — sepeda gratis, kelas yoga di pantai, kelas tinju, Kids Club, pusat kebugaran, layanan butler 24 jam, pusat bisnis. Resort punya empat bangunan yang dihubungkan jembatan, semuanya punya ventilasi alami, jalan-jalan nggak bakal gerah.
 
 ![主要設施一覽：](https://images.gobaligo.id/images/2026-04/1776439126346-597219416.jpg)
 
 ***
 
-## 🛏️ Info Kamar
+## 🛏️ Pilihan Kamar
 
-The Meru Sanur adalah resort 'all-suite', 184 kamar semuanya berstandar Suite, nggak ada kamar standar. Kamar terkecil mulai dari **83 meter persegi**, suite presiden terbesar mencapai **209 meter persegi**.
+The Meru Sanur adalah resort 'all-suite' — semua 184 kamarnya berkelas Suite, nggak ada kamar standar biasa. Kamar terkecil mulai dari **83 meter persegi**, dan Presidential Suite terbesar mencapai **209 meter persegi**.
 
 ![房型介紹](https://images.gobaligo.id/images/2026-04/1776439080704-537982447.jpg)
 
@@ -119,47 +119,49 @@ The Meru Sanur adalah resort 'all-suite', 184 kamar semuanya berstandar Suite, n
 
 ![房型介紹](https://images.gobaligo.id/images/2026-04/1776439085041-516bd242209ffe8401ef7b4f9a354eef.webp)
 
-Tipe kamar utama:
+Pilihan kamar utama:
 
-- **Tropical Suite (83㎡)** — tipe entry-level, tetap luas, punya balkon atau teras pribadi, kamar mandi dengan shower hujan dan bathtub, beberapa bisa lihat taman
-- **Premier Tropical Suite (125㎡)** — ada kamar tidur terpisah dan ruang tamu, beberapa tipe lantai dasar punya taman pribadi, cocok buat kamu yang mau ruang outdoor lebih
-- **Meru Suite Ocean View (160㎡)** — pemandangan laut lebih mantap, bathtub langsung menghadap ke arah matahari terbit, jadi pagi-pagi sambil mandi busa bisa lihat sunrise beneran
-- **Presidential Suite（209㎡）** — gak usah banyak omong, ini yang paling gede dan paling oke
+- **Tropical Suite (83㎡)** — tipe entry-level, tapi tetap lega. Punya balkon atau teras pribadi, kamar mandi dengan rain shower dan bathtub, beberapa bisa lihat taman.
+- **Premier Tropical Suite (125㎡)** — ada kamar tidur terpisah dan ruang tamu. Beberapa kamar di lantai dasar punya taman pribadi, cocok buat kamu yang suka ruang outdoor.
+- **Meru Suite Ocean View (160㎡)** — pemandangan laut lebih maksimal. Bathtub langsung menghadap ke arah matahari terbit — jadi mandi busa sambil lihat sunrise beneran bisa terwujud.
+- **Presidential Suite (209㎡)** — nggak perlu dijelasin lagi, ini yang terbesar dan terbaik.
 
-Setiap suite punya walk-in closet, shower hujan, kamar mandi kering-basah terpisah, balkon atau teras pribadi, smart TV (bisa streaming), minibar, dan room service 24 jam.
+Setiap suite dilengkapi walk-in closet, rain shower, kamar mandi kering-basah terpisah, balkon atau teras pribadi, smart TV (bisa streaming), minibar, dan room service 24 jam.
 
-Buat yang pengen lihat pemandangan laut dan nikmatin sunrise Sanur, saran langsung ambil tipe Ocean View — worth it banget bayar lebih.
+Kalau kamu pengen lihat pemandangan laut dan nikmatin sunrise Sanur, langsung aja pilih tipe Ocean View — worth it banget buat upgrade.
 
 ***
 
-## 👥 Cocok buat Siapa
+## 👥 Cocok buat siapa
 
-**Pasutri bulan madu dan pasangan** paling cocok — Sanur tenang, sunrise cantik, Spa melimpah, plus suite-nya lega, gak bakal sesak. **Keluarga bawa anak** juga oke, Kids Club-nya lengkap, kolam renang ada area ramah anak. Selain itu, **tamu yang tinggal lama atau butuh perawatan kesehatan** bakal betah banget di The Meru yang ada di kawasan SEZ Sanur.
+**Paling cocok buat kamu yang lagi bulan madu atau pasangan** — Sanur tenang, pemandangan matahari terbitnya cantik, spa-nya melimpah, ditambah kamar suite-nya luas, nggak bakal merasa sumpek. **Keluarga yang bawa anak-anak** juga pas banget, Kids Club-nya lengkap, kolam renangnya ada area ramah anak. Selain itu, **tamu yang tinggal lama untuk penyembuhan** atau yang butuh perawatan medis dan kesehatan, menginap di The Meru yang ada di kawasan khusus Sanur SEZ bakal sangat praktis.
 
 ![適合族群](https://images.gobaligo.id/images/2026-04/1776439230848-2024-07-02.webp)
 
 ***
 
-## 🏅 Baru buka langsung menang penghargaan
+## 🏅 Baru buka langsung dapat penghargaan
 
-Tahun 2026, The Meru baru aja raih penghargaan tertinggi dari salah satu media travel paling berpengaruh di Asia, Tatler Asia, dalam ajang 'Indonesia Best New Hotel 2026', sekaligus masuk daftar '20 Hotel Terbaik Indonesia'.
+Tahun 2026 baru aja meraih penghargaan tertinggi dari salah satu media travel paling berpengaruh di Asia, Tatler Asia, dalam ajang 'Indonesia Best New Hotels 2026', sekaligus masuk dalam daftar '20 Hotel Terbaik di Indonesia'.
 
 https://www.instagram.com/p/DW8KozagCUI/?utm_source=ig_web_button_share_sheet
 
-Buat hotel baru yang baru buka, ini kayak langsung nyerbu masuk klub elit.
+Buat hotel baru yang baru buka, ini tuh kayak langsung nyerbu masuk klub elit, keren banget.
 
-## 💬 Review Nyata dari Tamu
+## 💬 Testimoni tamu asli
 
-Seorang tamu bilang, sarapan prasmanan di sini mantap banget, stafnya ramah, lokasi di ujung utara Sanur bikin rileks, dan akses ke toko-toko serta pantai gampang. (Sumber: Agoda ⭐ 9.1)
+Seorang tamu bilang, sarapan prasmanan di sini luar biasa, stafnya ramah, lokasi di ujung utara Sanur bikin rileks banget, dan akses ke tempat belanja serta pantai juga gampang. (Sumber: Agoda ⭐ 9.1)
 
-Seorang turis Eropa cerita, pas masuk resort rasanya kayak masuk museum — dari patung di koridor sampai air mancur di lobi, visualnya bikin terkesan. Pijat di Svasana Spa jadi momen paling berkesan selama perjalanan. (Sumber: Tripadvisor)
+Seorang turis Eropa mendeskripsikan pengalaman menginapnya, katanya begitu masuk resort rasanya seperti masuk museum, dari patung di koridor sampai air mancur di lobi, seluruh pengalaman visualnya bikin terkesan, dan pijat di Svasana Spa adalah salah satu momen paling berkesan selama perjalanan. (Sumber: Tripadvisor)
+
+https://www.instagram.com/reel/Db77-OBTrGK/?utm_source=ig_web_copy_link&bqrl=NTc4MTIwNjQ2YQ==
 
 ***
 
-## 📌 Info Pemesanan
+## 📌 Info Booking
 
-> Rating: Tripadvisor Highly Recommended | Agoda Guest Rating ⭐ 9.1 (2025 Traveler Choice Award)
-> [Klik di sini untuk cek harga & ketersediaan kamar terbaru The Meru Sanur di Agoda →](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=50081294) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-116694051/the-meru-sanur/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/Pb1nQOIo)
+> Rating: Tripadvisor Highly Recommended | Skor tamu Agoda ⭐ 9.1 (Pemenang Traveller Review 2025)
+> [Klik di sini untuk cek harga terbaru & ketersediaan kamar The Meru Sanur di Agoda →](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=50081294) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-116694051/the-meru-sanur/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/Pb1nQOIo)
 
 https://www.instagram.com/reel/Db77-OBTrGK/?utm_source=ig_web_copy_link&stkn=NTc4MTIwNjQ2YQ==
 
