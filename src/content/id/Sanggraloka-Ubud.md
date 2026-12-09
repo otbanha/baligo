@@ -1,31 +1,31 @@
 ---
 title: >-
-  【2026 Ubud Hotel Baru】Unboxing Sanggraloka Ubud: Dibuka Juni, Hutan Organik &
+  【2027 Ubud Hotel Baru】Unboxing Sanggraloka Ubud: Dibuka Juni, Hutan Organik &
   Vila Pelarian yang Tenang
 slug: Sanggraloka-Ubud
 description: >-
   Menyelinap ke surga hijau paling murni di Ubud Utara! Unboxing eksklusif
-  Sanggraloka Ubud yang baru dibuka Juni 2026. Artikel ini membahas tuntas: vila
+  Sanggraloka Ubud yang baru dibuka Juni 2027. Artikel ini membahas tuntas: vila
   pelarian yang memadukan pertanian organik dan metode irigasi Subak
   tradisional, estetika makanan nabati bebas racun dari ladang ke meja,
   pemandangan lembah sungai di pegunungan, serta tips aman dan cara menghindari
   penipuan saat memesan kamar di musim kemarau dan liburan sekolah.
 pubDate: 2026-06-15T00:00:00.000Z
-updatedDate: 2026-07-20T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 16
 category:
   - 住宿推薦
 tags:
-  - Sanggraloka Ubud 開箱 2026
+  - Sanggraloka Ubud 開箱 2027
   - 烏布 有機農場 飯店 推薦
-  - 2026 峇里島 新開幕 住宿
+  - 2027 峇里島 新開幕 住宿
   - 烏布 避世 泳池別墅 價格
   - 北烏布 鬧中取靜 精品度假村
   - 峇里島 產地到餐桌 有機餐廳
   - 烏布 綠色 永續旅遊 飯店
-  - Sanggraloka Bali 評價 2026
+  - Sanggraloka Bali 評價 2027
   - 峇里島 蜜月 叢林 Villa
-  - Best new resort in Ubud 2026
+  - Best new resort in Ubud 2027
 heroImage: 'https://images.gobaligo.id/images/2026-06/1781514355957-sanggraloka_ubud.jpg'
 originalUrl: ''
 private: false

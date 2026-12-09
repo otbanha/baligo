@@ -7,7 +7,7 @@ description: >-
   tapi juga bisa buang waktu dan uang. Nih, 18 kesalahan umum plus saran praktis
   biar liburanmu makin seru dan bebas drama.
 pubDate: 2024-10-20T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 旅遊專題
   - 新手指南
@@ -52,7 +52,7 @@ Spot hits pasti penuh sesak
 
 Selain datengin spot hits, coba eksplor hidden gems lokal. Misalnya bisa cek:
 
-«[2026 Panduan Wajib Kunjungi di Bali, 500 Spot Hits Terbaru Lengkap](/id/blog/bali-top-500-attractions/)»
+«[2027 Panduan Wajib Kunjungi di Bali, 500 Spot Hits Terbaru Lengkap](/id/blog/bali-top-500-attractions/)»
 
 Biar seimbang — dapet foto kece kayak influencer, tapi juga nikmatin liburan yang tenang dan autentik.
 
@@ -288,4 +288,4 @@ Bali adalah pulau yang penuh pesona, gak cuma punya pemandangan alam yang indah,
 
 👈 **Kembali ke Panduan Utama Liburan Mandiri ke Bali**
 
-Mau lihat paket lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan Mandiri ke Bali 2026」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.
+Mau lihat paket lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan Mandiri ke Bali 2027」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.

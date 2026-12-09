@@ -6,23 +6,23 @@ description: >-
   Belanja di Bali bisa lebih hemat! Yuk, simak panduan lengkap sistem
   pengembalian pajak (VAT Refund for Tourists) buat turis asing di Indonesia:
   mulai dari minimal belanja, logo toko resmi, prosedur di bandara, sampai
-  dokumen yang diperlukan. Ada juga info terbaru soal batas waktu refund 2026
+  dokumen yang diperlukan. Ada juga info terbaru soal batas waktu refund 2027
   dan cara ambil uangnya, biar kamu bisa klaim 11% pajak dengan mulus di Bandara
   Ngurah Rai dan makin puas belanja di pulau dewata.
 pubDate: 2026-04-16T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 旅遊專題
 tags:
-  - 2026 峇里島購物退稅教學
+  - 2027 峇里島購物退稅教學
   - 印尼 VAT Refund for Tourists 申請
   - 伍拉·賴機場 (DPS) 退稅櫃台位置
   - 峇里島退稅門檻與比例
   - 峇里島精品購物推薦
-  - 巴厘岛旅游退税流程 2026
+  - 巴厘岛旅游退税流程 2027
   - 印尼增值稅退稅商店標誌
   - 峇里島機場入關後退稅步驟
-  - Indonesia VAT refund requirements 2026
+  - Indonesia VAT refund requirements 2027
   - Bali airport tax refund counter location
 heroImage: ''
 originalUrl: ''

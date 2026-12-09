@@ -3,21 +3,21 @@ title: 麗晶峇里島坎古 Regent Bali Canggu 開箱體驗，IHG 頂級度假�
 slug: regent-bali-canggu
 description: >-
   坎古唔再淨係得衝浪同咖啡廳！Regent Bali Canggu 正式營運，為峇里島東海岸帶嚟極致奢華體驗。本文深入分析 Regent Bali
-  Canggu 嘅房型設計、無邊際泳池同頂級餐廳，話畀你知點解呢間 IHG 旗艦度假村係 2026
+  Canggu 嘅房型設計、無邊際泳池同頂級餐廳，話畀你知點解呢間 IHG 旗艦度假村係 2027
   年必住嘅奢華清單。即刻探索呢座結合現代美學同峇里島靈魂嘅最新地標！
 pubDate: 2026-04-28T00:00:00.000Z
-updatedDate: 2026-07-20T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 16
 category:
   - 住宿推薦
 tags:
   - Regent Bali Canggu 開箱
   - 峇里島麗晶酒店長谷
-  - 長谷奢華飯店推薦 2026
+  - 長谷奢華飯店推薦 2027
   - Regent Bali Canggu 房價
   - 峇里島 IHG 頂級度假村
   - Canggu 海景飯店首選
-  - 峇里島最新開幕飯店 2026
+  - 峇里島最新開幕飯店 2027
   - Regent Bali Canggu 餐廳介紹
   - 峇里島長谷渡假行程規劃
   - Regent Bali Canggu 交通與周邊

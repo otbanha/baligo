@@ -1,10 +1,10 @@
 ---
 title: >-
-  【2026 Panduan Wisata Bali】Hati-hati Dideportasi! 5 Pantangan yang Bikin Kamu
+  【2027 Panduan Wisata Bali】Hati-hati Dideportasi! 5 Pantangan yang Bikin Kamu
   Diusir, & 6 Tips Biar Disukai Lokal
 slug: bali-do-and-dont-2026
 description: >-
-  Wajib baca sebelum berangkat ke Bali! Tahun 2026, pemerintah Indonesia makin
+  Wajib baca sebelum berangkat ke Bali! Tahun 2027, pemerintah Indonesia makin
   ketat periksa perilaku turis. Tindakan apa aja yang bikin kamu langsung
   dideportasi? Artikel ini merangkum pantangan wisata terbaru, termasuk aturan
   di tempat suci, batasan pakaian, dan batas hukum. Sekalian kasih tahu cara
@@ -15,7 +15,7 @@ pubHour: 10
 category:
   - 旅遊專題
 tags:
-  - 峇里島旅遊禁忌 2026
+  - 峇里島旅遊禁忌 2027
   - 峇里島遣返原因盤點
   - 峇里島神廟穿著規定
   - 峇里島入境注意事項

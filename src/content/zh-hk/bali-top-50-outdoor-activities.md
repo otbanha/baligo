@@ -11,7 +11,7 @@ category:
   - 旅遊專題
   - 新手指南
 tags:
-  - 峇里島戶外活動推薦 2026
+  - 峇里島戶外活動推薦 2027
   - 峇里島泛舟 ATV 價格
   - 烏布阿勇河泛舟比較
   - 巴杜爾火山日出健行攻略
@@ -19,8 +19,8 @@ tags:
   - 峇里島滑翔傘體驗地點
   - 峇里島戶外防盜防水裝備
   - 峇里島親子戶外景點
-  - 峇里島小眾生態旅遊 2026
-  - Best Bali outdoor activities 2026
+  - 峇里島小眾生態旅遊 2027
+  - Best Bali outdoor activities 2027
 heroImage: >-
   https://images.gobaligo.id/images/2026-06/1780578711241-mixcollage-04-jun-2026-08-11-pm-8008.jpg
 imageAlt: ''
@@ -28,7 +28,7 @@ originalUrl: 'https://vocus.cc/article/67ecf440fd897800012cb31b'
 contentUpdatedAt: '2026-11-16T21:39:09+08:00'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-11-16T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-hk
 _srcHash: 4b9c8f7ac30a3c774924815b0c7306f7
 ---
@@ -463,7 +463,7 @@ https://youtube.com/shorts/v7NAvCARzKY?si=lR_9Rr8Hi7_AYL9d
 
 - 收尾最推薦嘅戶外行程：烏魯瓦圖斷崖廟、懸崖 Beach Club、南部海岸線，乾季日落時間穩定，係全島 CP 值最高嘅免費風景。
 
-> [【2026 峇里島日落攻略】7 大必去夕陽觀賞景點](/zh-hk/blog/bali-sunset-spots-guide/)
+> [【2027 峇里島日落攻略】7 大必去夕陽觀賞景點](/zh-hk/blog/bali-sunset-spots-guide/)
 
 > 唔想使大錢都想坐擁海景：[20 個免門票、無最低消費進場嘅海灘俱樂部](/zh-hk/blog/bali-beach-clubs-free-entry-list/)
 
@@ -522,6 +522,6 @@ https://youtube.com/shorts/v7NAvCARzKY?si=lR_9Rr8Hi7_AYL9d
 
 👈 **返去峇里島自由行終極指南**
 
-想睇晒成個新手懶人包？[撳呢度睇「2026峇里島自由行終極指南」](/zh-hk/blog/bali-ultimate-guide-2026/)，一次過搞掂出發前要做嘅嘢。
+想睇晒成個新手懶人包？[撳呢度睇「2027峇里島自由行終極指南」](/zh-hk/blog/bali-ultimate-guide-2026/)，一次過搞掂出發前要做嘅嘢。
 
 {{block:親子}}

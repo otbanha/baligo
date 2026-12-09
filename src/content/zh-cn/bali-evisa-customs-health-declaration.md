@@ -2,22 +2,22 @@
 slug: bali-evisa-customs-health-declaration
 title: 入境印尼/巴厘岛eVisa签证、eCD海关、SSHP健康声明必填 All Indonesia 常见问题 FAQ
 description: >-
-  计划去巴厘岛度假？2026 最新入境流程必看！深度整理印尼电子签证 (e-VoA)、必填 All Indonesia
+  计划去巴厘岛度假？2027 最新入境流程必看！深度整理印尼电子签证 (e-VoA)、必填 All Indonesia
   的申请教学与常见问题。本篇解析填写时机、官网正确链接与资料出错的补救办法。由在地旅游专家带路，教您如何秒速过关，开启完美的南洋假期。
 pubDate: 2025-08-14T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 簽證通關
 tags:
-  - 2026 峇里島入境流程
+  - 2027 峇里島入境流程
   - 印尼電子簽證 eVisa 申請 FAQ
   - 峇里島電子海關申報 eCD 教學
   - 入境卡 All Indonesia 填寫
   - 印尼入境 QR Code 領取
-  - 巴厘岛落地签 e-VoA 費用 2026
+  - 巴厘岛落地签 e-VoA 費用 2027
   - 印尼簽證資料填錯補救
   - 峇里島機場快速通關建議
-  - Bali entry requirements 2026
+  - Bali entry requirements 2027
   - Indonesia Customs Declaration FAQ
 heroImage: 'https://images.gobaligo.id/vocus/vocus_e369e6351905ce7e76db2352f23292c8.png'
 originalUrl: 'https://vocus.cc/article/689db40ffd89780001eb2f3e'

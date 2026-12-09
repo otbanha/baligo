@@ -1,11 +1,11 @@
 ---
 title: >-
-  【2026 Bali Jalan Arteri Utama】Ucapkan Selamat Tinggal pada Kemacetan! Kawasan
+  【2027 Bali Jalan Arteri Utama】Ucapkan Selamat Tinggal pada Kemacetan! Kawasan
   Kuta Dibenamkan: Trotoar Diperlebar, Parkir Tepi Jalan Dihapus Total, Ciptakan
   Surga Pejalan Kaki
 slug: 2026-kuta-upgrade
 description: >-
-  Kuta bakal cantik! Tahun 2026, pemerintah Bali meluncurkan proyek penataan
+  Kuta bakal cantik! Tahun 2027, pemerintah Bali meluncurkan proyek penataan
   kawasan Kuta. Lewat pelebaran trotoar dan penghapusan ketat parkir tepi jalan,
   mereka berusaha meredakan mimpi buruk kemacetan yang bertahun-tahun. Artikel
   ini akan membawa kamu melihat langsung aturan lalu lintas baru di dekat Kuta
@@ -13,12 +13,12 @@ description: >-
   meningkatkan kualitas liburanmu. Siap kembali ke pelukan Kuta? Baca dulu
   perubahan terbaru ini!
 pubDate: 2026-05-13T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 13
 category:
   - 峇里島分區攻略
 tags:
-  - 峇里島庫塔交通整頓 2026
+  - 峇里島庫塔交通整頓 2027
   - Kuta Beach 路邊停車規定
   - 庫塔人行道拓寬工程
   - 峇里島庫塔步行者天堂

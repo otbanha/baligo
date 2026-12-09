@@ -1,7 +1,7 @@
 ---
 title: >-
   The Maya Seminyak Villas｜Rekomendasi Villa Private Pool yang Tenang di Tengah
-  Keramaian Seminyak 2026
+  Keramaian Seminyak 2027
 slug: the-maya-seminyak-villas
 description: >-
   Villa butik paling privat di Seminyak! The Maya Seminyak Villas tersembunyi di
@@ -10,7 +10,7 @@ description: >-
   perbedaan tipe kamar, dan Maya Sayang Spa — pilihan villa bulan madu yang
   worth it di Seminyak.
 pubDate: 2026-04-16T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 16
 category:
   - 住宿推薦

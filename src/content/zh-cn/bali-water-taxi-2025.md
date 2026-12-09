@@ -3,7 +3,7 @@ slug: bali-water-taxi-2025
 title: 新海上出租车路线将于2025年初在巴厘岛最热门的度假村间启动
 description: 巴厘岛交通拥堵的现状  巴厘岛海上出租车 GoBoat
 pubDate: '2024-12-17'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_60838667bd0817054c42ffea9e6b143f.png'
 tags:
   - 峇里島
@@ -122,4 +122,4 @@ _srcHash: 3439626b271ad37991a71c8ca3e29b89
 
 👈 **回到巴厘岛自由行终极指南**
 
-想看完整的新手懒人包？[点这里阅读「2026巴厘岛自由行终极指南」](/zh-cn/blog/bali-ultimate-guide-2026/)，一次搞懂出发前该做什么。
+想看完整的新手懒人包？[点这里阅读「2027巴厘岛自由行终极指南」](/zh-cn/blog/bali-ultimate-guide-2026/)，一次搞懂出发前该做什么。

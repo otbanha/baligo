@@ -24,14 +24,14 @@ tags:
   - 巴厘岛充电插头规格攻略
   - 巴厘岛旅游必备电器清單
   - 五星級飯店插座配置建議
-  - Bali voltage and plug type guide 2026
+  - Bali voltage and plug type guide 2027
   - Do I need a power adapter for Bali?
 heroImage: 'https://images.gobaligo.id/images/2026-05/1778167260923-plug.png'
 imageAlt: ''
 originalUrl: 'https://vocus.cc/article/65686558fd89780001fef654'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-11-11T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-11T09:55:27+08:00'
 lang: id
 _srcHash: cea4b5843d1e7b22ce99cc34d5bf8b9b

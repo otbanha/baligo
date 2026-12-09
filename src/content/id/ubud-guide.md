@@ -1,10 +1,10 @@
 ---
 title: >-
-  2026 Bali Panduan Lengkap Ubud: 100 Cara Mendalami Ubud | Eksplorasi Pesona
+  2027 Bali Panduan Lengkap Ubud: 100 Cara Mendalami Ubud | Eksplorasi Pesona
   Ubud
 slug: ubud-guide
 description: >-
-  Panduan terbaru 2026 seputar Ubud, bikin kamu kenal lebih dalam destinasi yang
+  Panduan terbaru 2027 seputar Ubud, bikin kamu kenal lebih dalam destinasi yang
   bikin penasaran ini. Dari tempat budaya sampai petualangan kuliner, panduan
   ini bakal kasih kamu 100 cara baru buat eksplorasi. Siap-siap nemuin
   kemungkinan tak terbatas dari perjalanan jiwa di Bali!
@@ -13,7 +13,7 @@ pubHour: null
 category:
   - 峇里島分區攻略
 tags:
-  - 烏布自由行攻略 2026
+  - 烏布自由行攻略 2027
   - 峇里島烏布景點推薦
   - 烏布 100 種深度玩法
   - 烏布森林 Villa 推薦
@@ -21,7 +21,7 @@ tags:
   - 烏布 聖猴森林 梯田 門票
   - 烏布 傳統舞蹈 表演時間
   - 烏布 避世 療癒行程 推薦
-  - Ubud Bali complete guide 2026
+  - Ubud Bali complete guide 2027
   - 烏布 網美咖啡廳 逛街地圖
 heroImage: 'https://images.gobaligo.id/images/2026-06/1781334616518-index_new.jpg'
 imageAlt: ''
@@ -29,7 +29,7 @@ contentUpdatedAt: '2026-11-22T18:45:33+08:00'
 originalUrl: 'https://vocus.cc/article/655054b1fd897800011d4d2c'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-11-22T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/05/22
 lang: id
 _srcHash: 2dfd6f66082b684cf5324a0a211b2286

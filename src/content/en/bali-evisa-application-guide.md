@@ -1,12 +1,12 @@
 ---
 slug: bali-evisa-application-guide
-title: 'Bali Visa 2026: eVOA, Visa on Arrival & Extension Guide'
+title: 'Bali Visa 2027: eVOA, Visa on Arrival & Extension Guide'
 description: >-
-  Complete 2026 guide to Bali's eVOA and Visa on Arrival: application steps,
+  Complete 2027 guide to Bali's eVOA and Visa on Arrival: application steps,
   fees, extension timing, and the photo and scam mistakes to avoid before you
   fly.
 pubDate: '2024-02-06'
-updatedDate: 2026-07-25T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_3555f058ff83ba279333d5807215c754.png'
 tags:
   - 印尼簽證

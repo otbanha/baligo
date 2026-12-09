@@ -1,16 +1,16 @@
 ---
-title: 【2026 峇里島大堡礁郵輪】Bounty Cruise 佩尼達島一日遊評價：海上滑水道、無限次浮潛，比佩尼達島更震撼嘅漂浮遊艇樂園
+title: 【2027 峇里島大堡礁郵輪】Bounty Cruise 佩尼達島一日遊評價：海上滑水道、無限次浮潛，比佩尼達島更震撼嘅漂浮遊艇樂園
 slug: bounty-cruise-nusa-penida
 description: >-
-  拒絕趕鴨仔行程！2026 峇里島 Bounty Day Cruise
+  拒絕趕鴨仔行程！2027 峇里島 Bounty Day Cruise
   帶你直飛佩尼達島海上巨型浮台。本文完整開箱呢個「漂浮海上樂園」：44米超長滑水道、無限次浮潛、香蕉船同玻璃底船體驗。附上最新船飛價格、中肯優缺點點評同避雷指南，適合家庭親子同唔想勞累嘅度假者！
 pubDate: 2026-05-18T00:00:00.000Z
-updatedDate: 2026-07-18T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 22
 category:
   - 美食景點活動
 tags:
-  - Bounty Cruise Bali 評價 2026
+  - Bounty Cruise Bali 評價 2027
   - 峇里島佩尼達島一日遊船票
   - Bounty Day Cruise 價格與預約
   - 峇里島大堡礁遊輪推薦

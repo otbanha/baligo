@@ -1,11 +1,11 @@
 ---
-title: Cross Paasha Bali Seminyak｜水明漾艺术精品 Villa 完整评测 2026
+title: Cross Paasha Bali Seminyak｜水明漾艺术精品 Villa 完整评测 2027
 slug: cross-paasha-bali-seminyak
 description: >-
   水明漾最具艺术气息的精品 Villa！Cross Paasha Bali Seminyak
   以独特文化融合设计与无边泳池闻名，是摄影打卡与蜜月旅行的热门选择。详解入住体验、设施亮点与性价比分析，带你选对水明漾的理想住所。
 pubDate: 2026-04-15T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 16
 category:
   - 住宿推薦
@@ -17,7 +17,7 @@ tags:
   - Cross Paasha 24小時入住教學
   - 峇里島水明漾購物區住宿
   - 峇里島網美高空泳池飯店
-  - 巴厘岛水明漾酒店推荐 2026
+  - 巴厘岛水明漾酒店推荐 2027
   - Cross Paasha Seminyak breakfast anytime
   - Best design hotel in Seminyak Bali
 update: 2026/05/24

@@ -1,6 +1,6 @@
 ---
 slug: radisson-blu-bali-uluwatu
-title: Radisson Blu Bali Uluwatu｜Review Hotel Tebing Radisson Blu Uluwatu 2026
+title: Radisson Blu Bali Uluwatu｜Review Hotel Tebing Radisson Blu Uluwatu 2027
 description: >-
   Hotel Radisson Blu Bali Uluwatu! Radisson Blu Bali Uluwatu terletak di tepi
   tebing, menghadap pemandangan Samudra Hindia yang luar biasa, dan memenangkan
@@ -8,7 +8,7 @@ description: >-
   renang, dan waktu terbaik booking. Ini rekomendasi akomodasi tepi tebing
   dengan view laut yang worth it banget di Uluwatu.
 pubDate: '2025-01-20'
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/05/22
 heroImage: 'https://images.gobaligo.id/vocus/vocus_ba688b5c14513665cfb393da787c400a.jpg'
 tags:

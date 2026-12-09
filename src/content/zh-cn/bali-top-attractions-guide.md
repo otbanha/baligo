@@ -1,24 +1,24 @@
 ---
-title: 【2026 巴厘岛景点推荐】Top 20 全岛必去景点分区全攻略：交通接驳、行程与防坑自保指南
+title: 【2027 巴厘岛景点推荐】Top 20 全岛必去景点分区全攻略：交通接驳、行程与防坑自保指南
 slug: bali-top-attractions-guide
 description: >-
-  2026 巴厘岛自由行最强景点指南！本文严选全岛最值得去的 20
+  2027 巴厘岛自由行最强景点指南！本文严选全岛最值得去的 20
   个经典与隐藏版绝美秘境，横跨乌布丛林、乌鲁瓦图悬崖海景、东部火山圣庙与离岛断层浮潜。每点附上 Google 真实评论，行程推荐！
 pubDate: 2026-06-15T00:00:00.000Z
 pubHour: 12
 category:
   - 峇里島分區攻略
 tags:
-  - 2026 峇里島景點推薦 Top 20
+  - 2027 峇里島景點推薦 Top 20
   - 峇里島 必去景點 懶人包
   - 峇里島 自由行 行程推薦
-  - 烏布 景點 交通 2026
+  - 烏布 景點 交通 2027
   - 烏魯瓦圖 斷崖廟 順路行程
   - 佩尼達島 浮潛 景點 路線
   - 峇里島 包車價格 7月
   - 峇里島 5天4夜 路線規劃
   - 峇里島 拍照打卡 秘境
-  - Best Bali itinerary and attractions 2026
+  - Best Bali itinerary and attractions 2027
 heroImage: 'https://images.gobaligo.id/images/2026-06/1781500317935-bali_top20.jpg'
 originalUrl: ''
 private: false

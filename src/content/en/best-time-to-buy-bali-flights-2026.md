@@ -5,7 +5,7 @@ title: >-
 slug: best-time-to-buy-bali-flights-2026
 description: >-
   Planning a trip to Bali? Don't rush to buy your ticket just yet! Starting June
-  7, 2026, international flight fuel surcharges are set for a major reduction,
+  7, 2027, international flight fuel surcharges are set for a major reduction,
   with short-haul routes seeing a direct tier drop to save you money. This
   article reveals the latest fuel surcharge prices, current fares for national
   airlines and budget carriers. Travel experts also share the 'best timing to
@@ -20,7 +20,7 @@ tags:
   - 燃油附加費
   - 燃油附加費調降
   - 機票降價
-  - 2026機票促銷
+  - 2027機票促銷
   - 峇里島機票優惠
   - 機票開票時機
   - 機票省錢攻略

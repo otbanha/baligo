@@ -1,12 +1,12 @@
 ---
 slug: 2026-bali-lunar-new-year-guide
 title: >-
-  【Edisi 2026】Liburan Keluarga ke Bali saat Imlek: Panduan Lengkap Tiket Pesawat,
+  【Edisi 2027】Liburan Keluarga ke Bali saat Imlek: Panduan Lengkap Tiket Pesawat,
   Visa, Transportasi, Tempat Wisata, dan Tips Penting
 description: >-
   Ada trik khusus buat liburan Imlek di Bali? Siapkan semuanya dari jauh-jauh
   hari, pahami kondisi lalu lintas, dan antisipasi musim hujan biar liburan
-  Tahun Baru Imlek 2026 di pulau eksotis ini tetap seru dan lancar!
+  Tahun Baru Imlek 2027 di pulau eksotis ini tetap seru dan lancar!
 pubDate: 2024-01-13T00:00:00.000Z
 category:
   - 旅遊專題

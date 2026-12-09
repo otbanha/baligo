@@ -1,5 +1,5 @@
 ---
-title: 巴厘岛家具怎么运回台湾？2026 海运、空运、LCL 拼箱与货运公司推荐
+title: 巴厘岛家具怎么运回台湾？2027 海运、空运、LCL 拼箱与货运公司推荐
 slug: bali-furniture-shipping-guide
 description: >-
   从巴厘岛运送大型家具回国的方法包括空运、海运和集装箱运输。具体选择哪种方式，取决于您的预算和时间要求。在运送大型家具之前，您需要做好规划，例如寻找可靠的货运公司、打包家具和处理海关手续。以下是一些运送大型家具的注意事项
@@ -21,7 +21,7 @@ imageAlt: ''
 originalUrl: 'https://vocus.cc/article/65c33880fd897800010bca9e'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-09-27T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 updatedAt: '2026-09-27T12:07:35+08:00'
 lang: zh-cn
 _srcHash: 9b18d19be160fa06f95e70c9abcdaf28

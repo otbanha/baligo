@@ -7,7 +7,7 @@ description: >-
   Bingung pilih Visa on Arrival atau e-Visa buat liburan ke Bali? Biar gak
   bingung, simak perbandingannya di sini.
 pubDate: '2023-12-05'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_79599d72fb84641f21ed3a73914ae3fc.png'
 tags:
   - 印尼
@@ -72,4 +72,4 @@ VoA dan e-Visa punya kelebihan dan kekurangan masing-masing. Kamu bisa pilih ses
 
 👈 **Kembali ke Panduan Utama Liburan Mandiri ke Bali**
 
-Mau lihat paket lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan Mandiri ke Bali 2026」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.
+Mau lihat paket lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan Mandiri ke Bali 2027」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.

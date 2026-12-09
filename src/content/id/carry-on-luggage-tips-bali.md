@@ -11,11 +11,11 @@ description: >-
   nyaman di pesawat' khusus buat penerbangan jauh ke Bali, biar perjalananmu
   makin worth it.
 pubDate: 2026-01-30T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 旅遊專題
 tags:
-  - 登機箱尺寸規範 2026
+  - 登機箱尺寸規範 2027
   - 隨身行李重量限制
   - 空服員行李收納建議
   - 手提行李液體規定
@@ -23,7 +23,7 @@ tags:
   - 巴厘岛航班行李攻略
   - 登機箱品牌推薦與挑選
   - 手提行李不可攜帶物品
-  - Cabin baggage rules 2026
+  - Cabin baggage rules 2027
   - Flight attendant luggage tips
 heroImage: 'https://images.gobaligo.id/vocus/vocus_dc32299a9a4f860ee3f528879e12e632.jpg'
 originalUrl: 'https://vocus.cc/article/679aca0dfd89780001f4c434'

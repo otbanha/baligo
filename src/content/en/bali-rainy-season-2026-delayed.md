@@ -8,7 +8,7 @@ description: >-
   isn’t expected to start until December 11–20. The El Niño phenomenon has
   pushed back the season, with tips for travelers and flood precautions.
 pubDate: 2026-11-02T00:00:00.000Z
-updatedDate: 2026-11-02T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-02T13:34:49+08:00'
 pubHour: 12
 category:
@@ -18,7 +18,7 @@ tags:
   - 峇里島天氣
   - 峇里島11月
   - 峇里島12月
-  - 峇里島雨季2026
+  - 峇里島雨季2027
   - 聖嬰現象
   - 峇里島強降雨
   - 峇里島旅遊提醒

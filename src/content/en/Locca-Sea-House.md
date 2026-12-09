@@ -7,7 +7,7 @@ description: >-
   breathtaking sunsets. This article takes you inside this Beach Club that
   blends local art with modern design, detailing minimum spending requirements,
   must-try items, and the best photo spots. Whether it's a romantic date or
-  family fun, this is your secret getaway for a 2026 Bali vacation.
+  family fun, this is your secret getaway for a 2027 Bali vacation.
 pubDate: 2026-05-12T00:00:00.000Z
 pubHour: 18
 category:

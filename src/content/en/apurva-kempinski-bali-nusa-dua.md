@@ -1,14 +1,14 @@
 ---
-title: Apurva Kempinski Bali | Complete Guide to the Nusa Dua Luxury Resort 2026
+title: Apurva Kempinski Bali | Complete Guide to the Nusa Dua Luxury Resort 2027
 slug: apurva-kempinski-bali-nusa-dua
 description: >-
   Top-tier five-star hotel in Nusa Dua! Apurva Kempinski Bali blends traditional
   Balinese architecture with modern luxury, offering a private beach, infinity
   pool, and world-class spa. Detailed guide to the best room types, booking
-  tips, and stay experience for 2026—the ultimate choice for honeymooners and
+  tips, and stay experience for 2027—the ultimate choice for honeymooners and
   families in Bali.
 pubDate: 2026-03-07T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 住宿推薦

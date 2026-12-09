@@ -1,10 +1,10 @@
 ---
 slug: bali-religious-festivals-guide
-title: 'Festival Tradisional Bali: Panduan Hari Raya Keagamaan Bali 2025/2026'
+title: 'Festival Tradisional Bali: Panduan Hari Raya Keagamaan Bali 2025/2027'
 description: >-
   Bali dikenal sebagai salah satu destinasi wisata paling memesona di dunia
   dengan budaya yang kental banget. Kami udah siapin daftar hari raya
-  tradisional utama di Bali buat tahun 2025 dan 2026, biar kamu bisa ngintip
+  tradisional utama di Bali buat tahun 2025 dan 2027, biar kamu bisa ngintip
   keindahan mistis Bali!
 pubDate: 2024-11-06T00:00:00.000Z
 category:

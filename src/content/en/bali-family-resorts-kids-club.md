@@ -16,7 +16,7 @@ category:
   - 住宿推薦
   - 家庭親子
 tags:
-  - 峇里島親子飯店推薦 2026
+  - 峇里島親子飯店推薦 2027
   - 峇里島適合帶小孩的度假村
   - 峇里島兒童俱樂部飯店 (Kids Club)
   - 庫塔親子住宿推薦
@@ -32,7 +32,7 @@ tags:
   - 金巴兰亲子度假村
   - 峇里岛儿童俱乐部酒店
   - 峇里岛家庭套房推荐
-  - Best family resorts in Bali 2026
+  - Best family resorts in Bali 2027
   - Bali hotels with kids club and water slides
   - Best kids club in Jimbaran Bali
   - Family friendly accommodation Seminyak
@@ -44,7 +44,7 @@ heroImage: 'https://images.gobaligo.id/images/2026-11/1794748153400-15656.jpg'
 imageAlt: ''
 author: 小傑媽
 originalUrl: 'https://vocus.cc/article/66405077fd89780001f23b72'
-updatedDate: 2026-11-15T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-15T21:16:54+08:00'
 update: 2026/05/22
 lang: en

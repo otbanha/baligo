@@ -1,6 +1,6 @@
 ---
 slug: nusa-penida-transport-guide
-title: "Getting Around Nusa Penida 2026: Drivers, Gojek & Scooters"
+title: "Getting Around Nusa Penida 2027: Drivers, Gojek & Scooters"
 description: "Nusa Penida has no reliable Grab or Gojek past the port. Here's how private drivers, scooter rentals, and taxis work on the island, with prices for each."
 pubDate: 2024-01-16T00:00:00.000Z
 category:
@@ -97,4 +97,4 @@ So how do you find a private driver on Nusa Penida? Check out: [How to Choose a 
 
 👈 **Back to the Ultimate Bali Travel Guide**
 
-Want to see the full beginner's cheat sheet? [Click here to read the '2026 Bali Ultimate Travel Guide'](/en/blog/bali-ultimate-guide-2026/) and get everything sorted before you go.
+Want to see the full beginner's cheat sheet? [Click here to read the '2027 Bali Ultimate Travel Guide'](/en/blog/bali-ultimate-guide-2026/) and get everything sorted before you go.

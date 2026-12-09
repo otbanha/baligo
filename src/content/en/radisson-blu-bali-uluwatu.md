@@ -1,13 +1,13 @@
 ---
 slug: radisson-blu-bali-uluwatu
-title: Radisson Blu Bali Uluwatu｜Uluwatu Radisson Blu Cliff Hotel Review 2026
+title: Radisson Blu Bali Uluwatu｜Uluwatu Radisson Blu Cliff Hotel Review 2027
 description: >-
   Radisson Blu Bali Uluwatu! Perched on a cliff, this hotel overlooks the
   stunning Indian Ocean and has earned the Travelers' Choice award. We break
   down room options, pool facilities, and the best booking times—making it a
   top-value cliffside stay in Uluwatu.
 pubDate: '2025-01-20'
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/05/22
 heroImage: 'https://images.gobaligo.id/vocus/vocus_ba688b5c14513665cfb393da787c400a.jpg'
 tags:

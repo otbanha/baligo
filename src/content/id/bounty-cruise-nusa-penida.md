@@ -1,11 +1,11 @@
 ---
 title: >-
-  【2026 Bali Kapal Pesiar Great Barrier Reef】Review Bounty Cruise Nusa Penida:
+  【2027 Bali Kapal Pesiar Great Barrier Reef】Review Bounty Cruise Nusa Penida:
   Seluncuran Air Laut, Snorkeling Tak Terbatas, Taman Bermain Kapal Pesiar
   Mengambang yang Lebih Spektakuler dari Nusa Penida
 slug: bounty-cruise-nusa-penida
 description: >-
-  Skip itinerary yang terburu-buru! 2026 Bali Bounty Day Cruise langsung bawa
+  Skip itinerary yang terburu-buru! 2027 Bali Bounty Day Cruise langsung bawa
   kamu ke platform raksasa mengambang di laut Nusa Penida. Artikel ini mengulas
   lengkap 'taman bermain mengambang di laut' ini: seluncuran air super panjang
   44 meter, snorkeling tanpa batas, banana boat, dan pengalaman perahu berkaca.
@@ -13,12 +13,12 @@ description: >-
   panduan menghindari jebakan. Cocok untuk keluarga dengan anak-anak dan
   traveler yang ingin liburan santai!
 pubDate: 2026-05-18T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 22
 category:
   - 美食景點活動
 tags:
-  - Bounty Cruise Bali 評價 2026
+  - Bounty Cruise Bali 評價 2027
   - 峇里島佩尼達島一日遊船票
   - Bounty Day Cruise 價格與預約
   - 峇里島大堡礁遊輪推薦

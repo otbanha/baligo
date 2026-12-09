@@ -1,5 +1,5 @@
 ---
-title: 峇里島傢俬點樣運返台灣？2026 海運、空運、LCL 拼箱同貨運公司推介
+title: 峇里島傢俬點樣運返台灣？2027 海運、空運、LCL 拼箱同貨運公司推介
 slug: bali-furniture-shipping-guide
 description: >-
   由峇里島運大型傢俬返香港有幾種方法，包括空運、海運同集裝箱運輸。具體揀邊種方式，取決於你嘅預算同時間要求。喺運大型傢俬之前，你要做好規劃，例如搵可靠嘅貨運公司、包裝傢俬同處理海關手續。以下係一啲運大型傢俬嘅注意事項
@@ -21,7 +21,7 @@ imageAlt: ''
 originalUrl: 'https://vocus.cc/article/65c33880fd897800010bca9e'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-09-27T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 updatedAt: '2026-09-27T12:07:35+08:00'
 lang: zh-hk
 _srcHash: 9b18d19be160fa06f95e70c9abcdaf28

@@ -3,7 +3,7 @@ slug: gojek-bali-guide
 title: 在印尼/巴厘岛旅行，一定要下载的APP：Gojek全攻略
 description: 如果您正在计划前往巴厘岛，或者身处印尼，那么Gojek绝对是您旅行中不可或缺的APP。让我们一起探索这款引领潮流的便利工具，以及它为您旅程带来的改变。
 pubDate: '2023-08-20'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_015877549b862e625956b9ace10cf456.jpg'
 tags:
   - gojek
@@ -53,4 +53,4 @@ Gojek不仅仅是一款APP，更是一种简单便利的生活方式。它整合
 
 👈 **回到巴厘岛自由行终极指南**
 
-想看完整的新手懒人包？[点这里阅读「2026巴厘岛自由行终极指南」](/zh-cn/blog/bali-ultimate-guide-2026/)，一次搞懂出发前该做什么。
+想看完整的新手懒人包？[点这里阅读「2027巴厘岛自由行终极指南」](/zh-cn/blog/bali-ultimate-guide-2026/)，一次搞懂出发前该做什么。

@@ -1,11 +1,11 @@
 ---
 slug: bali-e-customs-declaration
-title: 'Bali E-Customs Declaration 2026: How to Fill It Out'
+title: 'Bali E-Customs Declaration 2027: How to Fill It Out'
 description: >-
   Every visitor now files an Electronic Customs Declaration before landing in
   Bali. This visual guide shows exactly what to enter and common mistakes.
 pubDate: '2025-06-23'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_24672d877372de2d4b1c95157ad5b40a.png'
 tags:
   - 印尼電子海關申報

@@ -4,7 +4,7 @@ title: >-
   bintang lima, pas hujan sore bisa santai di dalam ruangan
 slug: bali-rainy-season-five-star-afternoon-tea
 description: >-
-  Musim hujan Bali 2026 datang lebih telat dari biasanya, bagian selatan
+  Musim hujan Bali 2027 datang lebih telat dari biasanya, bagian selatan
   diperkirakan baru mulai pertengahan Desember, tapi begitu musim hujan tiba,
   curah hujannya bisa lebih terkonsentrasi. Ini dia rekomendasi afternoon tea di
   hotel bintang lima dan rencana cadangan saat hujan di Nusa Dua, Uluwatu,

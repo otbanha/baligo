@@ -1,6 +1,6 @@
 ---
 title: >-
-  Cara Kirim Furniture dari Bali ke Indonesia? 2026 Rekomendasi Angkutan Laut,
+  Cara Kirim Furniture dari Bali ke Indonesia? 2027 Rekomendasi Angkutan Laut,
   Udara, LCL, & Perusahaan Kargo
 slug: bali-furniture-shipping-guide
 description: >-
@@ -27,7 +27,7 @@ imageAlt: ''
 originalUrl: 'https://vocus.cc/article/65c33880fd897800010bca9e'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-09-27T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 updatedAt: '2026-09-27T12:07:35+08:00'
 lang: id
 _srcHash: 9b18d19be160fa06f95e70c9abcdaf28

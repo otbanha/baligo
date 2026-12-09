@@ -1,8 +1,8 @@
 ---
-title: World Travel Awards 巴厘岛拿下 6 项 2026 世界旅游奖，精品度假村、水上乐园到婚礼目的地都上榜
+title: World Travel Awards 巴厘岛拿下 6 项 2027 世界旅游奖，精品度假村、水上乐园到婚礼目的地都上榜
 slug: wta-2026-bali
 description: >-
-  2026 世界旅游奖（World Travel Award, 简称WTA）亚洲区，印尼拿下 8 项大奖，巴厘岛占 6
+  2027 世界旅游奖（World Travel Award, 简称WTA）亚洲区，印尼拿下 8 项大奖，巴厘岛占 6
   项，包含精品度假村、家庭别墅、绿色度假村、水上乐园与婚礼目的地。附获奖名单与住宿玩乐链接。
 pubDate: 2026-11-19T00:00:00.000Z
 pubHour: 20
@@ -11,7 +11,7 @@ category:
 tags:
   - 峇里島
   - 世界旅遊獎
-  - World Travel Awards 2026
+  - World Travel Awards 2027
   - 峇里島住宿推薦
   - Mandapa
   - Waterbom Bali

@@ -2,7 +2,7 @@
 title: 【巴厘岛亲子景点】沙努尔攻略 Sanur 终极地图：50+吃喝玩乐、Icon Bali 商场、顶级 Spa 与高性价比住宿避雷指南
 slug: sanur-guide
 description: >-
-  最适合带长辈、嫩婴的慢活天堂！2026 巴厘岛沙努尔（Sanur）自由行最强全攻略。一文打包 50 个在地人才知道的吃喝玩乐景点：直击全新 Icon
+  最适合带长辈、嫩婴的慢活天堂！2027 巴厘岛沙努尔（Sanur）自由行最强全攻略。一文打包 50 个在地人才知道的吃喝玩乐景点：直击全新 Icon
   Bali 漂浮市场商场、辛杜夜市地道沙嗲、老字号儿童咖啡馆与海滨单车看日出路线。附上 20+ 精选顶级与平价 Villa、高质感 Spa
   推荐，带全家享受最丝滑的海岛假期！
 pubDate: 2024-02-11T00:00:00.000Z
@@ -27,7 +27,7 @@ contentUpdatedAt: '2026-11-29T19:54:03+08:00'
 originalUrl: 'https://vocus.cc/article/65bf2f75fd89780001dbf162'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-11-29T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-cn
 _srcHash: 2f9042f549622e4f21171b24638c8eec
 ---

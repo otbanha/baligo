@@ -1,15 +1,15 @@
 ---
-title: 2026年12月巴厘岛活动总整理｜节日日期、圣诞跨年、雨季攻略
+title: 2027年12月巴厘岛活动总整理｜节日日期、圣诞跨年、雨季攻略
 slug: bali-events-december-2026
-description: 2026年12月去巴厘岛必看！整理巴厘历祭仪、圣诞节与跨年假期、Pandawa Beach Festival、学校假期、堵车与雨季提醒，帮你排好年末行程。
+description: 2027年12月去巴厘岛必看！整理巴厘历祭仪、圣诞节与跨年假期、Pandawa Beach Festival、学校假期、堵车与雨季提醒，帮你排好年末行程。
 pubDate: 2026-11-30T00:00:00.000Z
-updatedDate: 2026-11-29T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 16
 category:
   - 旅遊專題
 tags:
   - • 峇里島12月
-  - • 2026峇里島活動
+  - • 2027峇里島活動
   - • 峇里島節慶
   - • 峇里島聖誕節
   - • 峇里島跨年

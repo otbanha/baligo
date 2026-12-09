@@ -3,7 +3,7 @@ title: Lempuyang 天空之門深度攻略｜倒影係手機螢幕？六座廟點
 slug: lempuyang-temple-gate-of-heaven
 description: >-
   峇里島天空之門（Lempuyang
-  Temple）完整攻略：倒影照真相大揭秘、六座廟完整結構、2026費用表格、最佳到訪時間、三種交通方案比較、穿著禁忌同10題FAQ。繁體中文最齊全嘅天空之門指南。
+  Temple）完整攻略：倒影照真相大揭秘、六座廟完整結構、2027費用表格、最佳到訪時間、三種交通方案比較、穿著禁忌同10題FAQ。繁體中文最齊全嘅天空之門指南。
 pubDate: 2021-01-14T00:00:00.000Z
 pubHour: null
 category:
@@ -17,7 +17,7 @@ tags:
   - 阿貢火山
 heroImage: 'https://images.gobaligo.id/images/2026-05/1779102196901-lempuyang.png'
 originalUrl: 'https://vocus.cc/article/64db6b72fd897800013a9475'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-hk
 _srcHash: 16eec530daf0012f73705b6315826d7a
 ---

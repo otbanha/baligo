@@ -8,21 +8,21 @@ description: >-
   officially open, bringing an ultra-luxurious experience to Bali's east coast.
   This article dives deep into the room designs, infinity pool, and top-tier
   restaurants of Regent Bali Canggu, revealing why this IHG flagship resort is a
-  must-stay on your 2026 luxury list. Discover this latest landmark that blends
+  must-stay on your 2027 luxury list. Discover this latest landmark that blends
   modern aesthetics with the soul of Bali!
 pubDate: 2026-04-28T00:00:00.000Z
-updatedDate: 2026-07-20T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 16
 category:
   - 住宿推薦
 tags:
   - Regent Bali Canggu 開箱
   - 峇里島麗晶酒店長谷
-  - 長谷奢華飯店推薦 2026
+  - 長谷奢華飯店推薦 2027
   - Regent Bali Canggu 房價
   - 峇里島 IHG 頂級度假村
   - Canggu 海景飯店首選
-  - 峇里島最新開幕飯店 2026
+  - 峇里島最新開幕飯店 2027
   - Regent Bali Canggu 餐廳介紹
   - 峇里島長谷渡假行程規劃
   - Regent Bali Canggu 交通與周邊

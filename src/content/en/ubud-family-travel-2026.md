@@ -1,6 +1,6 @@
 ---
 title: >-
-  [2026 Ubud Family Travel] A Complete Guide to Taking Kids to Ubud During
+  [2027 Ubud Family Travel] A Complete Guide to Taking Kids to Ubud During
   School Breaks: Rice Terrace Hikes, Monkey Forest, and Traditional Craft
   Workshops
 slug: ubud-family-travel-2026
@@ -11,7 +11,7 @@ description: >-
   workshops. Take your children deep into the heart of Balinese culture and
   experience a slow-paced summer surrounded by nature!
 pubDate: 2025-02-16T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 峇里島分區攻略

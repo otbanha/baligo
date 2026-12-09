@@ -1,11 +1,11 @@
 ---
 slug: bali-weekend-markets-2026
 title: >-
-  【2026 Edition】Four Sunday Markets Still Running in Bali: The Most Authentic
+  【2027 Edition】Four Sunday Markets Still Running in Bali: The Most Authentic
   Shopping Experience
 description: Sunday Markets Still Running in 2024
 pubDate: '2024-02-25'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_189eda1ec3d044932cb95fbd6120cd77.png'
 tags:
   - 峇里島假日市集

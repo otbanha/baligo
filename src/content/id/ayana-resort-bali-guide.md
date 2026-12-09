@@ -1,7 +1,7 @@
 ---
 title: >-
   AYANA Resort Bali｜Panduan Lengkap Ayana: Perbandingan 4 Zona, 16 Highlight
-  Wajib Tahu, Reservasi Rock Bar Sunset 2026
+  Wajib Tahu, Reservasi Rock Bar Sunset 2027
 slug: ayana-resort-bali-guide
 description: >-
   Resort paling terkenal di Bali! AYANA Resort Bali punya Segara, RIMBA, Villas,
@@ -29,7 +29,7 @@ originalUrl: 'https://vocus.cc/article/653914f6fd89780001fef733'
 source: ''
 sourceUrl: ''
 contentUpdatedAt: '2026-10-31T19:10:39+08:00'
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: id
 _srcHash: 8518f76979ffd37acb37c8ea9cfe6afc
 ---

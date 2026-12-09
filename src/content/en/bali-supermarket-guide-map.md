@@ -1,11 +1,11 @@
 ---
 update: 2026/05/19
 title: >-
-  【2026 Bali Supermarket Guide】Map Guide to 30+ Large Supermarkets: Grand Lucky,
+  【2027 Bali Supermarket Guide】Map Guide to 30+ Large Supermarkets: Grand Lucky,
   Pepito, Bintang Fully Explained with Locals' Must-Buy List
 slug: bali-supermarket-guide-map
 description: >-
-  Your first stop for vacation! The complete 2026 Bali map guide to 30+ large
+  Your first stop for vacation! The complete 2027 Bali map guide to 30+ large
   supermarkets. In-depth analysis of upscale import store Grand Lucky, essential
   Pepito, budget-friendly Bintang, and locals' favorite large supermarkets.
   Includes a locals' secret list of must-buy snacks, instant noodles, souvenirs,
@@ -16,7 +16,7 @@ pubHour: 18
 category:
   - 峇里島分區攻略
 tags:
-  - 峇里島大型超市推薦 2026
+  - 峇里島大型超市推薦 2027
   - Grand Lucky Bali 必買
   - Pepito Supermarket 推薦分店
   - 峇里島伴手禮零食採購

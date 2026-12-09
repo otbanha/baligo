@@ -4,13 +4,13 @@ title: >-
   Kamu Coba
 slug: raffles-bali-luxury-review
 description: >-
-  Eksplorasi Hidden Gem di Teluk Jimbaran! Panduan Lengkap Raffles Bali 2026. Kupas
+  Eksplorasi Hidden Gem di Teluk Jimbaran! Panduan Lengkap Raffles Bali 2027. Kupas
   tuntas kenapa Rumari dinobatkan sebagai restoran terbaik, plus cara menikmati
   dinner romantis di bawah bintang-bintang di pantai pribadi. Lengkap dengan
   tips reservasi restoran, info antar-jemput hotel, dan pengalaman eksklusif
   rahasia yang bikin kamu makin jatuh cinta sama kemewahan resort ini.
 pubDate: 2025-09-05T00:00:00.000Z
-updatedDate: 2026-07-20T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 美食景點活動
@@ -20,10 +20,10 @@ tags:
   - Raffles Bali Rumari 食記
   - 峇里島奢華飯店下午茶
   - 金巴蘭私人沙灘晚餐
-  - 巴厘岛莱佛士酒店攻略 2026
+  - 巴厘岛莱佛士酒店攻略 2027
   - 金巴兰高级餐厅推荐
   - 巴厘岛蜜月酒店首选
-  - Raffles Bali Dining Review 2026
+  - Raffles Bali Dining Review 2027
   - Best fine dining in Jimbaran Bali
 heroImage: 'https://images.gobaligo.id/vocus/vocus_0b331a54ea34e5eb429807b8f9127732.jpg'
 originalUrl: 'https://vocus.cc/article/68ba99a2fd89780001052dd2'

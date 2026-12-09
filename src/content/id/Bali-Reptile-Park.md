@@ -4,20 +4,20 @@ title: >-
   Dekat, Interaksi dengan Ular Raksasa, Harga Tiket & Tips Hindari Masalah
 slug: Bali-Reptile-Park
 description: >-
-  Gak perlu terbang ke pulau lain! Panduan lengkap Bali Reptile Park 2026. Bawa
+  Gak perlu terbang ke pulau lain! Panduan lengkap Bali Reptile Park 2027. Bawa
   kamu langsung menyaksikan keagungan prasejarah 'Komodo' yang ikonik dari
   Indonesia, pengalaman interaktif menyentuh ular raksasa jinak dan bunglon.
   Lengkap dengan harga tiket terbaru, jadwal pertunjukan makan wajib tonton, ini
   dia alternatif liburan tersembunyi terbaik untuk liburan musim panas, anti
   panas, dan eksplorasi seru bersama anak!
 pubDate: 2026-06-03T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 7
 category:
   - 家庭親子
   - 美食景點活動
 tags:
-  - Bali Reptile Park 門票 2026
+  - Bali Reptile Park 門票 2027
   - 峇里島爬行動物公園 評價
   - 峇里島哪裡看科莫多龍
   - 峇里島鳥園 爬行動物公園 順遊

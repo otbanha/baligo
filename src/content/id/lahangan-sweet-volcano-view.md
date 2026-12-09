@@ -17,7 +17,7 @@ tags:
   - 峇里島 Lahangan Sweet 推薦
   - 阿貢火山 (Mount Agung) 最佳觀景點
   - Lahangan Sweet 日出拍攝攻略
-  - 峇里島東部網美景點 2026
+  - 峇里島東部網美景點 2027
   - Lahangan Sweet 門票與交通
   - 巴厘岛 Lahangan Sweet 攻略
   - 看阿贡火山最美的地方
@@ -27,7 +27,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_d9efa1e57e443a91110d9b3182390577.jpg'
 imageAlt: ''
 originalUrl: 'https://vocus.cc/article/6739669dfd89780001afcd67'
-updatedDate: 2026-11-08T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-08T21:26:44+08:00'
 lang: id
 _srcHash: 00e5f09d2ccab7e59e8f07d5d692f48a

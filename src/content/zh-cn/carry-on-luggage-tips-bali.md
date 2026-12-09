@@ -5,11 +5,11 @@ description: >-
   为什么你的登机箱总是被要求托运？跟着空服员 CiCi 优化您的飞行体验。深度解析随身行李的「重量 vs.
   体积」陷阱、不可不知的航空安全禁令，以及如何在狭窄机舱内快速安顿行李。内含专为巴厘岛长途飞行准备的「机上舒适小包」建议，让您的旅程舒适度加倍。
 pubDate: 2026-01-30T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 旅遊專題
 tags:
-  - 登機箱尺寸規範 2026
+  - 登機箱尺寸規範 2027
   - 隨身行李重量限制
   - 空服員行李收納建議
   - 手提行李液體規定
@@ -17,7 +17,7 @@ tags:
   - 巴厘岛航班行李攻略
   - 登機箱品牌推薦與挑選
   - 手提行李不可攜帶物品
-  - Cabin baggage rules 2026
+  - Cabin baggage rules 2027
   - Flight attendant luggage tips
 heroImage: 'https://images.gobaligo.id/vocus/vocus_dc32299a9a4f860ee3f528879e12e632.jpg'
 originalUrl: 'https://vocus.cc/article/679aca0dfd89780001f4c434'

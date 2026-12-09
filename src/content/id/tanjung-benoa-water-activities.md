@@ -10,7 +10,7 @@ description: >-
   transportasi sekitar Tanjung Benoa serta panduan anti-gosong dan anti-panas
   biar liburanmu di Bali makin seru dan penuh tawa.
 pubDate: 2025-08-13T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 美食景點活動
 tags:
@@ -22,7 +22,7 @@ tags:
   - 巴厘岛南湾水上运动攻略
   - 貝諾瓦水上活動防坑建議
   - 巴厘岛拖曳伞哪家好
-  - Tanjung Benoa water sports 2026
+  - Tanjung Benoa water sports 2027
   - Parasailing and Jet Ski Bali price
 heroImage: 'https://images.gobaligo.id/vocus/vocus_3300dc8a58bc532d7df11537b9bac64b.jpg'
 originalUrl: 'https://vocus.cc/article/689c185efd8978000170dbdc'

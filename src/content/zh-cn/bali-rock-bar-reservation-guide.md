@@ -1,12 +1,12 @@
 ---
-title: 【2026 金巴兰岩石酒吧】Rock Bar 预约攻略：非住客抢位秘诀、着装规定与日落卡位终极指南
+title: 【2027 金巴兰岩石酒吧】Rock Bar 预约攻略：非住客抢位秘诀、着装规定与日落卡位终极指南
 slug: bali-rock-bar-reservation-guide
 description: >-
   计划去世界级日落酒吧？本篇完整详解 AYANA Resort 旗下的 Rock Bar 预约制度：从住客优先权、非住客排队技巧到最新的最低消费
   (Minimum Spend) 标准。整理前往悬崖酒吧的缆车搭乘指南、穿着限制 (Dress Code)
   以及避开人潮的最佳抵达时间，让您的金巴兰夕阳之旅既优雅又顺畅。
 pubDate: 2025-11-03T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 美食景點活動
@@ -16,7 +16,7 @@ tags:
   - AYANA Resort Rock Bar 最低消費
   - Rock Bar 穿著規定 (Dress Code)
   - 著裝規定
-  - 峇里島 Rock Bar 預約 2026
+  - 峇里島 Rock Bar 預約 2027
   - Best sunset bar in Jimbaran Bali
   - 峇里島看日落最美酒吧推薦
   - 巴厘岛岩石酒吧攻略

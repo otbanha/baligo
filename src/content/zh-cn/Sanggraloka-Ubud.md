@@ -1,25 +1,25 @@
 ---
-title: 【2026 乌布新酒店】Sanggraloka Ubud 开箱：六月新开业、丛林有机农场与避世度假别墅指南
+title: 【2027 乌布新酒店】Sanggraloka Ubud 开箱：六月新开业、丛林有机农场与避世度假别墅指南
 slug: Sanggraloka-Ubud
 description: >-
-  隐入北乌布最纯净的绿色秘境！2026年6月全新开业的 Sanggraloka
+  隐入北乌布最纯净的绿色秘境！2027年6月全新开业的 Sanggraloka
   Ubud（乌布山格拉洛卡度假村）独家开箱。本文详解：完美融合有机农场与传统苏巴克农法的避世别墅、从农场到餐桌的无毒蔬食美学、山林溪谷景致，以及暑假干季旺季的合法自保与订房防坑策略。
 pubDate: 2026-06-15T00:00:00.000Z
-updatedDate: 2026-07-20T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 16
 category:
   - 住宿推薦
 tags:
-  - Sanggraloka Ubud 開箱 2026
+  - Sanggraloka Ubud 開箱 2027
   - 烏布 有機農場 飯店 推薦
-  - 2026 峇里島 新開幕 住宿
+  - 2027 峇里島 新開幕 住宿
   - 烏布 避世 泳池別墅 價格
   - 北烏布 鬧中取靜 精品度假村
   - 峇里島 產地到餐桌 有機餐廳
   - 烏布 綠色 永續旅遊 飯店
-  - Sanggraloka Bali 評價 2026
+  - Sanggraloka Bali 評價 2027
   - 峇里島 蜜月 叢林 Villa
-  - Best new resort in Ubud 2026
+  - Best new resort in Ubud 2027
 heroImage: 'https://images.gobaligo.id/images/2026-06/1781514355957-sanggraloka_ubud.jpg'
 originalUrl: ''
 private: false

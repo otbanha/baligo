@@ -5,7 +5,7 @@ title: >-
 slug: mt-ijen-shut-down
 description: >-
   Gunung Ijen (Kawah Ijen) menghentikan semua aktivitas wisata mulai 4 September
-  2026 karena kebakaran hutan, dan api masih dalam penanganan. Berikut info
+  2027 karena kebakaran hutan, dan api masih dalam penanganan. Berikut info
   resmi terbaru, penyebab penutupan, serta tips perjalanan ke Ijen dalam waktu
   dekat.
 pubDate: 2026-09-05T00:00:00.000Z

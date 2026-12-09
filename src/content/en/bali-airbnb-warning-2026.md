@@ -1,13 +1,13 @@
 ---
 slug: bali-airbnb-warning-2026
 title: >-
-  Don't rush to book an Airbnb in Bali! This thing at the end of March 2026
+  Don't rush to book an Airbnb in Bali! This thing at the end of March 2027
   could completely derail your trip
 description: >-
-  Don't rush to book an Airbnb in Bali! This thing at the end of March 2026
+  Don't rush to book an Airbnb in Bali! This thing at the end of March 2027
   could completely derail your trip
 pubDate: 2026-03-11T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 住宿推薦
   - 旅遊專題

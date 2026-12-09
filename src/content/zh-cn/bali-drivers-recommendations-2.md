@@ -1,7 +1,7 @@
 ---
 title: 巴厘岛包车司机推荐名单（第二页）｜社团真实分享
 slug: bali-drivers-recommendations-2
-description: 巴厘岛包车司机推荐名单第二页，每位司机底下的分享链接都能点开查证原始社团贴文。附 2026 包车行情与联系时该提供的信息。
+description: 巴厘岛包车司机推荐名单第二页，每位司机底下的分享链接都能点开查证原始社团贴文。附 2027 包车行情与联系时该提供的信息。
 pubDate: 2026-01-01T00:00:00.000Z
 pubHour: null
 category:
@@ -18,7 +18,7 @@ contentUpdatedAt: '2026-12-02T21:36:54+08:00'
 originalUrl: ''
 source: ''
 sourceUrl: ''
-updatedDate: 2026-12-02T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-cn
 _srcHash: 364366b689718dd7b9ceb7258b298398
 ---

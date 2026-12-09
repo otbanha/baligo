@@ -4,7 +4,7 @@ slug: bali-motorbike-rental-guide
 description: >-
   探讨巴厘岛旅行中租摩托车与包车的利弊，通过比较行程灵活性、价格、所需证件、安全性、警察盘查、天气适应、导游服务以及停车、迷路、行李管理等各方面，为游客提供全方位的选择参考
 pubDate: 2024-01-22T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 叫車包車
@@ -135,4 +135,4 @@ _srcHash: ea7f37be1a6b5be207b08ebfe75957d5
 
 👈 **回到巴厘岛自由行终极指南**
 
-想看完整的新手懒人包？[点这里阅读「2026巴厘岛自由行终极指南」](/zh-cn/blog/bali-ultimate-guide-2026/)，一次搞懂出发前该做什么。
+想看完整的新手懒人包？[点这里阅读「2027巴厘岛自由行终极指南」](/zh-cn/blog/bali-ultimate-guide-2026/)，一次搞懂出发前该做什么。

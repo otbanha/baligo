@@ -1,11 +1,11 @@
 ---
 slug: alila-villas-uluwatu-bali
-title: Alila Villas Uluwatu｜乌鲁瓦图悬崖无边泳池顶奢别墅 2026
+title: Alila Villas Uluwatu｜乌鲁瓦图悬崖无边泳池顶奢别墅 2027
 description: >-
   世界十大无边泳池之一！Alila Villas Uluwatu 矗立乌鲁瓦图悬崖顶端，以珊瑚石建筑与永续设计闻名，明星御用婚礼胜地。解析入住细节、婚礼场地与
-  2026 最新评鉴，乌鲁瓦图顶奢住宿的终极指南。
+  2027 最新评鉴，乌鲁瓦图顶奢住宿的终极指南。
 pubDate: 2025-10-19T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 住宿推薦
 tags:
@@ -30,7 +30,7 @@ lang: zh-cn
 _srcHash: db25f1e0405dceb1daab4e61a6d0e6c1
 ---
 
-![Alila Villas Uluwatu｜烏魯瓦圖懸崖無邊際泳池頂奢別墅 2026 - Go Bali Go](https://images.gobaligo.id/vocus/vocus_69325ed505e288e110803e6f0e1eccbd.jpg)
+![Alila Villas Uluwatu｜烏魯瓦圖懸崖無邊際泳池頂奢別墅 2027 - Go Bali Go](https://images.gobaligo.id/vocus/vocus_69325ed505e288e110803e6f0e1eccbd.jpg)
 
 ## ✨ **关于Alila Uluwatu：获奖无数的建筑奇迹**
 

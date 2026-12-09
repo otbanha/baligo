@@ -19,11 +19,11 @@ tags:
   - 峇里島 Icon Bali 必買品牌
   - 沙努爾 (Sanur) 避暑景點推薦
   - 峇里島最大免稅店 Icon Bali
-  - 巴厘岛购物中心 Icon Bali 2026
+  - 巴厘岛购物中心 Icon Bali 2027
   - 峇里島室內浮動市場教學
   - 峇里島雨天備案 Icon Bali
   - Icon Bali Mall Sanur opening hours
-  - Best shopping mall in Bali 2026
+  - Best shopping mall in Bali 2027
   - 峇里島 ICON BALI
   - ICON BALI 購物中心
   - 沙努爾購物中心
@@ -37,7 +37,7 @@ imageAlt: ''
 originalUrl: 'https://vocus.cc/article/666425e6fd8978000121dadc'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-10-13T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-10-13T10:34:06+08:00'
 lang: id
 _srcHash: 3ea05eeaec4211a762a5e3e34c2c4f1a

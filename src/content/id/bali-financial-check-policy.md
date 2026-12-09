@@ -4,7 +4,7 @@ title: >-
   Bali Bakal Periksa Keuangan Turis Asing | Hal yang Perlu Kamu Tahu Sebelum ke
   Bali
 description: >-
-  Baru masuk minggu kerja pertama tahun 2026, pemerintah provinsi Bali udah
+  Baru masuk minggu kerja pertama tahun 2027, pemerintah provinsi Bali udah
   ngeluarin kebijakan baru yang bisa berdampak ke turis global — bikin tahun ini
   beda dari biasanya. Selama ini, Bali fokus banget narik 'wisatawan
   berkualitas'. Baru-baru ini, Gubernur Bali Wayan Koster bilang ke depan bakal

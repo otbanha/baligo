@@ -6,13 +6,13 @@ description: >-
   'megathrust' earthquake, with the southern part of the island located in a
   high-risk zone along such plate boundaries.
 pubDate: '2024-08-18'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_9677a34e34de3c0d4ddee09e18e3ce92.jpg'
 tags:
   - 峇里島地震
   - 峇里島發生地震
   - 峇里島大地震
-  - 2026北藝嚴選
+  - 2027北藝嚴選
   - 北藝嚴選
 originalUrl: 'https://vocus.cc/article/66c16fdefd897800015d7148'
 category:

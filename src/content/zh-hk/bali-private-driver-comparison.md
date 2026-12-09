@@ -17,7 +17,7 @@ imageAlt: ''
 originalUrl: 'https://vocus.cc/article/65b332dbfd89780001708a23'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-09-23T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-hk
 _srcHash: e1cd5130b068926aa24f9b47214b874b
 ---
@@ -74,4 +74,4 @@ _srcHash: e1cd5130b068926aa24f9b47214b874b
 
 👈 **返去峇里島自由行終極指南**
 
-想睇晒完整嘅新手懶人包？[撳呢度睇「2026峇里島自由行終極指南」](/zh-hk/blog/bali-ultimate-guide-2026/)，一次過搞掂出發前要做嘅嘢。
+想睇晒完整嘅新手懶人包？[撳呢度睇「2027峇里島自由行終極指南」](/zh-hk/blog/bali-ultimate-guide-2026/)，一次過搞掂出發前要做嘅嘢。

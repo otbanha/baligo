@@ -1,13 +1,13 @@
 ---
 slug: 2026-bali-lunar-new-year-guide
 title: >-
-  【2026 Edition】Lunar New Year Bali Family Travel Guide: Comprehensive Tips for
+  【2027 Edition】Lunar New Year Bali Family Travel Guide: Comprehensive Tips for
   Flights, Visas, Transportation, Attractions, and Precautions
 description: >-
   What are the secrets to traveling in Bali during Lunar New Year? Prepare
   thoroughly in advance, understand the transportation situation, and be
   well-equipped for the rainy season to fully enjoy this enchanting holiday
-  island during the 2026 Lunar New Year!
+  island during the 2027 Lunar New Year!
 pubDate: 2024-01-13T00:00:00.000Z
 category:
   - 旅遊專題

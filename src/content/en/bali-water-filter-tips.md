@@ -13,7 +13,7 @@ description: >-
   prepare the right medications. Enjoy the tropical scenery while keeping your
   skin and stomach in check.
 pubDate: 2026-04-12T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 13
 category:
   - 旅遊專題
@@ -25,10 +25,10 @@ tags:
   - 峇里島腹 (Bali Belly) 預防方法
   - 峇里島刷牙可以用自來水嗎
   - 峇里島飯店水質過濾建議
-  - 巴厘岛旅遊必備藥品清單 2026
+  - 巴厘岛旅遊必備藥品清單 2027
   - 峇里島拉肚子原因
   - 峇里島洗澡水質問題
-  - Bali water quality for tourists 2026
+  - Bali water quality for tourists 2027
   - How to avoid Bali Belly tips
 heroImage: 'https://images.gobaligo.id/images/2026-06/1780719350244-water.jpg'
 originalUrl: ''

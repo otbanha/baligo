@@ -26,7 +26,7 @@ contentUpdatedAt: '2026-11-19T10:45:11+08:00'
 originalUrl: 'https://vocus.cc/article/660d4c83fd89780001ddf0ad'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-11-19T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/05/24
 lang: zh-hk
 _srcHash: fdda4d62fa2d06b9a751a5d747aa6f33
@@ -260,7 +260,7 @@ Emana Bambooscape以全新落成嘅優勢、獨特單間客房設計同完善設
 
 ### 延伸閱讀：
 
-1. [2026峇里島烏布完整攻略：100種深入認識烏布嘅方式｜探索烏布嘅魅力](/zh-hk/blog/ubud-guide/)
+1. [2027峇里島烏布完整攻略：100種深入認識烏布嘅方式｜探索烏布嘅魅力](/zh-hk/blog/ubud-guide/)
 2. [峇里島家庭親子旅遊活動精選攻略：烏布55項親子活動帶小朋友最輕鬆！](/zh-hk/blog/ubud-with-kids-guide/)
 3. [【峇里島烏布住宿】烏布30+家特色住宿，體驗峇里島山林美景中嘅奇幻之旅！](/zh-hk/blog/ubud-resorts-guide/)
 4. [【烏布住宿推薦】泳池別墅私密天堂：烏布20+令人驚艷嘅峇里島villa](/zh-hk/blog/ubud-villa-pool-guide/)

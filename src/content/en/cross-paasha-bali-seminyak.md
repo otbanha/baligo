@@ -1,7 +1,7 @@
 ---
 title: >-
   Cross Paasha Bali Seminyak | Complete Review of the Artistic Boutique Villa
-  2026
+  2027
 slug: cross-paasha-bali-seminyak
 description: >-
   The most artistically inclined boutique villa in Seminyak! Cross Paasha Bali
@@ -10,7 +10,7 @@ description: >-
   into a detailed review of the stay experience, facility highlights, and value
   analysis to help you pick the ideal accommodation in Seminyak.
 pubDate: 2026-04-15T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 16
 category:
   - 住宿推薦
@@ -22,7 +22,7 @@ tags:
   - Cross Paasha 24小時入住教學
   - 峇里島水明漾購物區住宿
   - 峇里島網美高空泳池飯店
-  - 巴厘岛水明漾酒店推荐 2026
+  - 巴厘岛水明漾酒店推荐 2027
   - Cross Paasha Seminyak breakfast anytime
   - Best design hotel in Seminyak Bali
 update: 2026/05/24

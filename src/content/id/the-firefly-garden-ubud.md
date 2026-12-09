@@ -1,11 +1,11 @@
 ---
 title: >-
-  【2026 Ubud Hidden Gem】The Firefly Garden: Panduan Malam ke Sawah Hijau
+  【2027 Ubud Hidden Gem】The Firefly Garden: Panduan Malam ke Sawah Hijau
   Bercahaya, Pengalaman Ekowisata & Tips Reservasi Biar Gak Kecewa
 slug: the-firefly-garden-ubud
 description: >-
   Nightlife romantis versi hidden gem di Ubud! The Firefly Garden (Taman
-  Kunang-Kunang) jadi sorotan sustainable tourism Bali 2026. Artikel ini bakal
+  Kunang-Kunang) jadi sorotan sustainable tourism Bali 2027. Artikel ini bakal
   ajak kamu menyusuri oasis ekologi yang jauh dari keramaian, di tengah sawah
   hijau tanpa polusi cahaya, saksikan ribuan kunang-kunang menari bak galaksi
   bintang. Lengkap dengan panduan tur pertanian organik, bulan terbaik buat
@@ -16,9 +16,9 @@ pubHour: null
 category:
   - 美食景點活動
 tags:
-  - The Firefly Garden Bali 評價 2026
+  - The Firefly Garden Bali 評價 2027
   - 烏布螢火蟲花園 預約門票
-  - 峇里島小眾秘境景點 2026
+  - 峇里島小眾秘境景點 2027
   - 烏布夜間生態導覽 推薦
   - 峇里島永續環保旅遊
   - 烏布看螢火蟲季節月份

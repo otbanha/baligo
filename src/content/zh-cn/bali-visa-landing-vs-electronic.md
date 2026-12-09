@@ -3,7 +3,7 @@ slug: bali-visa-landing-vs-electronic
 title: 巴厘岛旅游签证攻略：落地签 vs 电子签，哪种更适合你？
 description: 巴厘岛旅游该办落地签还是电子签？ 帮你做出明智的选择
 pubDate: '2023-12-05'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_79599d72fb84641f21ed3a73914ae3fc.png'
 tags:
   - 印尼
@@ -68,4 +68,4 @@ _srcHash: 55c07f352cb1b7d2d138b51366119ff1
 
 👈 **回到巴厘岛自由行终极指南**
 
-想看完整的新手懒人包？[点这里阅读「2026巴厘岛自由行终极指南」](/zh-cn/blog/bali-ultimate-guide-2026/)，一次搞懂出发前该做什么。
+想看完整的新手懒人包？[点这里阅读「2027巴厘岛自由行终极指南」](/zh-cn/blog/bali-ultimate-guide-2026/)，一次搞懂出发前该做什么。

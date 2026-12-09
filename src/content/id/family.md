@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 Liburan Sekolah di Bali】Panduan Liburan Bareng Anak & Orang Tua:
+  【2027 Liburan Sekolah di Bali】Panduan Liburan Bareng Anak & Orang Tua:
   Rekomendasi 4 Zona, Cuaca Musim Kemarau & Pilihan Penginapan
 slug: family
 description: >-
@@ -12,7 +12,7 @@ description: >-
   generasi sekalipun, semua bisa dengan mudah rencanain itinerary Bali yang
   cocok buat seluruh keluarga.
 pubDate: 2026-04-02T00:00:00.000Z
-updatedDate: 2026-12-07T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-12-07T21:33:44+08:00'
 pubHour: null
 category:

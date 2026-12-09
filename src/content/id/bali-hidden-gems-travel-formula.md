@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 Bali Tempat Wisata】Jangan Cari Daftar Wajib Kunjung! Buka Rumus
+  【2027 Bali Tempat Wisata】Jangan Cari Daftar Wajib Kunjung! Buka Rumus
   Itinerary Pribadi & Hidden Gem-mu
 slug: bali-hidden-gems-travel-formula
 description: >-
@@ -32,7 +32,7 @@ contentUpdatedAt: '2026-11-18T11:45:30+08:00'
 originalUrl: 'https://vocus.cc/article/68a00fc1fd89780001f621c5'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-11-18T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: id
 _srcHash: 32440a2831dffe54b21c913e5d6ffbb8
 ---

@@ -1,5 +1,5 @@
 ---
-title: 【2026 巴厘岛亲子游】100+ 亲子友好景点与活动大全：带小孩玩遍全岛最强攻略
+title: 【2027 巴厘岛亲子游】100+ 亲子友好景点与活动大全：带小孩玩遍全岛最强攻略
 slug: bali-family-travel-guide
 description: >-
   计划去巴厘岛家庭旅游？本篇完整收录超过100样适合亲子同乐的活动与景点！从野生动物园、水上乐园、海龟放生到各区亲子友好度假村与DIY工作坊。无论是婴幼儿还是青少年，这篇全方位指南让您的巴厘岛亲子假期轻松、安全又难忘。
@@ -19,12 +19,12 @@ tags:
   - 巴厘岛亲子游懒人包
   - 巴厘岛带孩子玩什么
   - 巴厘岛野生动物园攻略
-  - Bali family holidays guide 2026
+  - Bali family holidays guide 2027
   - Best kids activities in Bali
 heroImage: 'https://images.gobaligo.id/vocus/vocus_64fcba3d1a5b5e3b8f05490e85f8b080.jpg'
 imageAlt: ''
 originalUrl: 'https://vocus.cc/article/64db6b81fd897800013a98b4'
-updatedDate: 2026-11-27T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-27T18:39:48+08:00'
 update: 2026/05/22
 lang: zh-cn

@@ -8,15 +8,15 @@ pubHour: null
 category:
   - 美食景點活動
 tags:
-  - 峇里島攝影師推薦 2026
+  - 峇里島攝影師推薦 2027
   - 峇里島傳統服飾體驗 (Bali Traditional Dress)
   - 峇里島旅拍跟拍價格
   - 烏布攝影景點推薦
   - 峇里島寫真攝影工作室
-  - 巴厘岛旅拍攻略 2026
+  - 巴厘岛旅拍攻略 2027
   - 巴厘岛传统服饰拍照
   - 巴厘岛网红取景地大全
-  - Bali Photoshoot Locations 2026
+  - Bali Photoshoot Locations 2027
   - Professional photographer Bali review
 heroImage: >-
   https://images.gobaligo.id/images/2026-06/1782575521156-traditional_costume.jpg
@@ -24,7 +24,7 @@ imageAlt: ''
 originalUrl: 'https://vocus.cc/article/693f6a41fd89780001862bd4'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-08-09T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-cn
 _srcHash: de3d7faf07ceff77269cda187d55fc33
 ---

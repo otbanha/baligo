@@ -1,11 +1,11 @@
 ---
 slug: le-cliff-bali-uluwatu
-title: Le Cliff Bali｜烏魯瓦圖懸崖海景第一排 浪漫蜜月 Villa 推薦 2026
+title: Le Cliff Bali｜烏魯瓦圖懸崖海景第一排 浪漫蜜月 Villa 推薦 2027
 description: >-
   喺烏魯瓦圖懸崖邊聽住海浪聲瞓覺！Le Cliff Bali 以絕美懸崖海景、私人泳池同極致私隱聞名，係峇里島最浪漫嘅蜜月 Villa
   之一。詳解入住體驗、設施亮點同最佳預訂時機，烏魯瓦圖完美渡假規劃指南。
 pubDate: 2026-04-16T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 18
 category:
   - 住宿推薦
@@ -13,11 +13,11 @@ tags:
   - 峇里島海景飯店推薦
   - Le Cliff Bali 評價與房型
   - 烏魯瓦圖 (Uluwatu) 懸崖住宿
-  - 峇里島網美打卡住宿 2026
+  - 峇里島網美打卡住宿 2027
   - Padang Padang Beach 附近飯店
   - 峇里島聽海浪入睡的住宿
   - Le Cliff Bali 行李接送建議
-  - 巴厘岛乌鲁瓦图海景酒店 2026
+  - 巴厘岛乌鲁瓦图海景酒店 2027
   - Bali cliffside accommodation Uluwatu
   - Best sunset view stay in Bali
 update: 2026/05/22

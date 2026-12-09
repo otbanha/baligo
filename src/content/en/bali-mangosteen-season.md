@@ -1,5 +1,5 @@
 ---
-title: 'Mangosteen Season in Bali 2026: When, Where & Prices'
+title: 'Mangosteen Season in Bali 2027: When, Where & Prices'
 slug: bali-mangosteen-season
 description: >-
   Bali's mangosteen season peaks January-April, when prices drop to around Rp
@@ -20,7 +20,7 @@ imageAlt: ''
 originalUrl: 'https://vocus.cc/article/661943c7fd897800016eaf4a'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-10-01T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: en
 _srcHash: 3ece48be819e52fc627b748f58e715d5
 ---

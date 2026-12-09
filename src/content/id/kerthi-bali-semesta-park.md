@@ -7,10 +7,10 @@ description: >-
   Sebuah taman hiburan baru bakal hadir di Bali Barat — namanya Kerthi Bali
   Semesta Park. Dibangun sama Paramount Pictures, menggabungkan nuansa Hollywood
   dengan budaya Bali, plus didukung pembangunan jalan tol Gilimanuk-Mengwi.
-  Rencananya dibuka tahun 2026, bakal jadi ikon pariwisata berkelanjutan
+  Rencananya dibuka tahun 2027, bakal jadi ikon pariwisata berkelanjutan
   Indonesia.
 pubDate: 2025-11-02T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 美食景點活動
 tags: []

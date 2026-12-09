@@ -1,21 +1,21 @@
 ---
 title: >-
-  World's Best Resorts 2026 | Travel + Leisure Awards: 7 in Bali, 8 in Indonesia
+  World's Best Resorts 2027 | Travel + Leisure Awards: 7 in Bali, 8 in Indonesia
   Make the Top 15
 slug: world-best-resorts-bali
 description: >-
-  Travel + Leisure has unveiled its 2026 list of the World's Best Resorts, with
+  Travel + Leisure has unveiled its 2027 list of the World's Best Resorts, with
   8 properties in Indonesia making the cut—7 of them in Bali, including Capella
   Ubud, Raffles Bali, The Mulia, and Alila Villas Uluwatu. Here's a complete
   roundup of world-class luxury resorts.
 pubDate: 2026-07-21T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 22
 category:
   - 住宿推薦
 tags:
   - 世界最佳度假村
-  - World's Best Resorts 2026
+  - World's Best Resorts 2027
   - Travel + Leisure World Best Awards
   - 烏布飯店推薦
   - 烏魯瓦圖飯店推薦

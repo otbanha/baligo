@@ -7,7 +7,7 @@ description: >-
   Pemeriksaan Pajak Wisata Bali (Bali Levy) makin ketat! Pemerintah resmi
   memberlakukan mekanisme 'pintu kedua' — baik di bandara maupun tempat wisata
   favorit, kamu bisa diminta tunjukin bukti bayar. Artikel ini jelasin tuntas
-  cara bayar pajak wisata 2026 terbaru, lokasi pemeriksaan, dan pertanyaan umum.
+  cara bayar pajak wisata 2027 terbaru, lokasi pemeriksaan, dan pertanyaan umum.
   Ingat, bayar online dari rumah biar nggak kena denda atau tunda perjalanan.
 pubDate: 2026-04-27T00:00:00.000Z
 pubHour: 8
@@ -15,9 +15,9 @@ category:
   - 簽證通關
 tags:
   - 峇里島旅遊稅繳費教學
-  - Bali Levy 2026 最新政策
+  - Bali Levy 2027 最新政策
   - 峇里島旅遊稅查驗關卡
-  - 峇里島入境新規 2026
+  - 峇里島入境新規 2027
   - 峇里島旅遊稅哪裡繳
   - 峇里島旅遊稅不繳會怎樣
   - Love Bali 線上繳費

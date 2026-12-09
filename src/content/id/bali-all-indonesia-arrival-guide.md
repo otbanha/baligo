@@ -1,17 +1,17 @@
 ---
 slug: bali-all-indonesia-arrival-guide
 title: >-
-  【Edisi 2026】Bali Masuk Pakai Kartu Kedatangan "All Indonesia"｜1 Menit Paham Proses
+  【Edisi 2027】Bali Masuk Pakai Kartu Kedatangan "All Indonesia"｜1 Menit Paham Proses
   Terbaru: Turun Pesawat → Lewati Imigrasi → Ambil Bagasi
 description: >-
-  Rencana ke Bali tahun 2026? Simak penjelasan lengkap soal ECD (Electronic
+  Rencana ke Bali tahun 2027? Simak penjelasan lengkap soal ECD (Electronic
   Customs Declaration) terbaru dan sistem "All Indonesia". Panduan bergambar ini
   bakal ngajak kamu ngerti proses masuk Bandara Internasional Ngurah Rai (DPS)
   dari turun pesawat, scan QR Code, lewati imigrasi, sampai ambil bagasi. Plus
   update soal pembayaran pajak turis dan tips urus Visa on Arrival (VoA) biar
   makin cepet masuk, siap-siap liburan pulau yang kece abis.
 pubDate: 2025-08-14T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 簽證通關
   - 新手指南

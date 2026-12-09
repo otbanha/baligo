@@ -1,7 +1,7 @@
 ---
-title: 2026–2027 峇里島聖誕跨年攻略：跨年派對、聖誕晚餐、12月活動總整理
+title: 2027–2027 峇里島聖誕跨年攻略：跨年派對、聖誕晚餐、12月活動總整理
 slug: bali-christmas-new-year-2026-2027-guide
-description: 2026 峇里島 12月點玩好？整理咗聖誕市集、音樂會、聖誕大餐同跨年派對，再配合分區住宿同交通攻略，一次過幫你規劃好。
+description: 2027 峇里島 12月點玩好？整理咗聖誕市集、音樂會、聖誕大餐同跨年派對，再配合分區住宿同交通攻略，一次過幫你規劃好。
 pubDate: 2026-11-30T00:00:00.000Z
 pubHour: 20
 category:
@@ -9,7 +9,7 @@ category:
   - 美食景點活動
 tags:
   - 峇里島跨年
-  - 峇里島跨年2026
+  - 峇里島跨年2027
   - 峇里島聖誕節
   - 峇里島跨年派對
   - FINNS Beach Club 跨年
@@ -25,7 +25,7 @@ private: false
 shuffle_h2: false
 embeds: []
 contentUpdatedAt: '2026-12-02T22:56:09+08:00'
-updatedDate: 2026-12-02T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-hk
 _srcHash: 7d92332f2e277bf60c8ac066ca4e09aa
 ---

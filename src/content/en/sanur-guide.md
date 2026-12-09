@@ -5,7 +5,7 @@ title: >-
 slug: sanur-guide
 description: >-
   The perfect slow-living paradise for traveling with seniors and babies! The
-  ultimate 2026 Sanur, Bali travel guide. Packed with 50+ local-favorite spots:
+  ultimate 2027 Sanur, Bali travel guide. Packed with 50+ local-favorite spots:
   the new Icon Bali floating market mall, Sindhu Night Market satay, classic
   kid-friendly cafes, and sunrise cycling routes along the beach. Plus 20+
   handpicked luxury and budget villas, high-quality spas—enjoy the smoothest
@@ -32,7 +32,7 @@ contentUpdatedAt: '2026-11-29T19:54:03+08:00'
 originalUrl: 'https://vocus.cc/article/65bf2f75fd89780001dbf162'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-11-29T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: en
 _srcHash: 2f9042f549622e4f21171b24638c8eec
 ---

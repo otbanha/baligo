@@ -1,7 +1,7 @@
 ---
 title: 峇里島包車司機推薦名單（第二版）｜群組真實分享
 slug: bali-drivers-recommendations-2
-description: 峇里島包車司機推薦名單第二版，每個司機底下嘅分享連結都可以㩒開查證原始群組貼文。附2026包車行情同聯絡時要提供嘅資訊。
+description: 峇里島包車司機推薦名單第二版，每個司機底下嘅分享連結都可以㩒開查證原始群組貼文。附2027包車行情同聯絡時要提供嘅資訊。
 pubDate: 2026-01-01T00:00:00.000Z
 pubHour: null
 category:
@@ -18,7 +18,7 @@ contentUpdatedAt: '2026-12-02T21:36:54+08:00'
 originalUrl: ''
 source: ''
 sourceUrl: ''
-updatedDate: 2026-12-02T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-hk
 _srcHash: 364366b689718dd7b9ceb7258b298398
 ---

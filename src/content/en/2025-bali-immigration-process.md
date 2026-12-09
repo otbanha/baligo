@@ -75,4 +75,4 @@ After clearing customs, congratulations on completing the entry process! Now you
 
 👈 **Back to the Ultimate Bali Travel Guide**
 
-Want to read the complete beginner's guide? [Click here to read the "2026 Bali Ultimate Travel Guide"](/en/blog/bali-ultimate-guide-2026/) and get everything sorted before you go.
+Want to read the complete beginner's guide? [Click here to read the "2027 Bali Ultimate Travel Guide"](/en/blog/bali-ultimate-guide-2026/) and get everything sorted before you go.

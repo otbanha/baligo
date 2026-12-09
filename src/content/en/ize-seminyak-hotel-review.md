@@ -1,5 +1,5 @@
 ---
-title: IZE Seminyak｜In-Depth Review of a High-Value Boutique Hotel in Seminyak 2026
+title: IZE Seminyak｜In-Depth Review of a High-Value Boutique Hotel in Seminyak 2027
 slug: ize-seminyak-hotel-review
 description: >-
   One of the highest-value boutique design hotels in Seminyak! IZE Seminyak
@@ -8,7 +8,7 @@ description: >-
   room type differences, facility insights, and booking timing—a strong
   recommendation for first-time visitors to Seminyak.
 pubDate: 2026-04-18T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 16
 category:
   - 住宿推薦
@@ -20,7 +20,7 @@ tags:
   - LifestyleRetreats 飯店推薦
   - 水明漾美食街 (Eat Street) 住宿
   - IZE Seminyak Meja Restaurant
-  - 巴厘岛水明漾精品酒店推荐 2026
+  - 巴厘岛水明漾精品酒店推荐 2027
   - IZE Seminyak rooftop pool
   - Best value design hotel in Seminyak Bali
 update: 2026/05/22

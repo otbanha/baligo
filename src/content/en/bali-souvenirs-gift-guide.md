@@ -10,7 +10,7 @@ category:
   - 旅遊專題
   - 購物指南
 tags:
-  - 峇里島伴手禮推薦 2026
+  - 峇里島伴手禮推薦 2027
   - 巴里島 必買 清單 網友推薦
   - 峇里島 超市 伴手禮 零食
   - 峇里島 咖啡豆 貓屎咖啡 推薦
@@ -19,7 +19,7 @@ tags:
   - 峇里島 伴手禮 海關 沒收 避雷
   - 峇里島 蝦餅 泡麵 辣椒醬
   - Pepito GrandLucky 必買
-  - Best Bali souvenirs shop 2026
+  - Best Bali souvenirs shop 2027
 heroImage: >-
   https://images.gobaligo.id/images/2026-06/1781830647501-bali-souvenir-guide.jpg
 imageAlt: ''
@@ -27,7 +27,7 @@ originalUrl: 'https://vocus.cc/article/664dcf84fd8978000131e5f4'
 contentUpdatedAt: '2026-11-23T13:23:11+08:00'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-11-23T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: en
 _srcHash: e8391e3781a9588759fa4685e0324f94
 ---

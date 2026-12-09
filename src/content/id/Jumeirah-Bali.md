@@ -1,22 +1,22 @@
 ---
 title: >-
-  【2026 Hotel Mewah di Bali】Jumeirah Bali Uluwatu Unboxing: Istana Air Majapahit
+  【2027 Hotel Mewah di Bali】Jumeirah Bali Uluwatu Unboxing: Istana Air Majapahit
   yang Memukau, Panduan Kemewahan All-Villa yang Tersembunyi
 slug: Jumeirah-Bali
 description: >-
   Masuki istana air impian dari Zaman Keemasan Jawa! Unboxing terbaru Jumeirah
-  Bali, resor mewah kelas atas di Uluwatu tahun 2026. Artikel ini mengupas
+  Bali, resor mewah kelas atas di Uluwatu tahun 2027. Artikel ini mengupas
   tuntas: vila pribadi yang memadukan estetika Kerajaan Majapahit, akses
   eksklusif ke Pantai Dreamland, pemandangan laut dan sunset Samudra Hindia yang
   memesona, serta strategi pemesanan untuk bulan madu, liburan terpencil, dan
   menghindari jebakan bagi wisatawan kelas atas.
 pubDate: 2026-07-03T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 18
 category:
   - 住宿推薦
 tags:
-  - Jumeirah Bali 開箱 2026
+  - Jumeirah Bali 開箱 2027
   - 烏魯瓦圖 奢華飯店 推薦
   - 峇里島朱美拉度假村 評價
   - 滿者伯夷水上宮殿 飯店
@@ -25,7 +25,7 @@ tags:
   - 峇里島 蜜月 奢華 Villa
   - Dreamland Beach 附近住宿
   - 峇里島 卓美亞 飯店 烏魯瓦圖
-  - Best luxury resort in Uluwatu 2026
+  - Best luxury resort in Uluwatu 2027
 heroImage: 'https://images.gobaligo.id/images/2026-07/1783074995371-index.jpg'
 originalUrl: ''
 private: false

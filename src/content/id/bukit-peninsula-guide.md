@@ -1,7 +1,7 @@
 ---
 slug: bukit-peninsula-guide
 title: >-
-  【2026 Bali Selatan Panduan Lengkap】Rahasia Bukit Peninsula: Sunset Jimbaran,
+  【2027 Bali Selatan Panduan Lengkap】Rahasia Bukit Peninsula: Sunset Jimbaran,
   Tebing Uluwatu & Koleksi Pantai Tersembunyi
 description: >-
   Jelajahi garis pantai paling megah di Bali! Panduan ini mengupas tuntas tiga

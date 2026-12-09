@@ -1,6 +1,6 @@
 ---
 title: >-
-  Panduan Lengkap SIM Card / eSIM di Bali (Update 2026)｜Cara Beli di Bandara,
+  Panduan Lengkap SIM Card / eSIM di Bali (Update 2027)｜Cara Beli di Bandara,
   Perbandingan Brand, Tes Sinyal
 slug: bali-sim-card-esim-guide
 description: >-
@@ -37,7 +37,7 @@ tags:
   - 峇里島 SIM 卡哪裡買
   - 峇里島 SIM 卡推薦
   - 峇里島 eSIM 推薦
-  - 峇里島網路 2026
+  - 峇里島網路 2027
   - 峇里島 eSIM 安裝教學
   - 峇里島 APN 設定
   - 峇里島訊號實測
@@ -48,7 +48,7 @@ imageAlt: ''
 originalUrl: ''
 source: ''
 sourceUrl: ''
-updatedDate: 2026-10-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-10-21T07:16:25+08:00'
 lang: id
 _srcHash: e0317201db8ce1c37b2c0dbe1bf8d777

@@ -1,11 +1,11 @@
 ---
-title: 【2026 巴厘岛新地标】Nuanu Creative City 全攻略：LUNA 海滩俱乐部与光影艺术大收集
+title: 【2027 巴厘岛新地标】Nuanu Creative City 全攻略：LUNA 海滩俱乐部与光影艺术大收集
 slug: nuanu-creative-city-luna-guide
 description: >-
   探索巴厘岛最新创意永续之城 Nuanu！本篇详尽整理 Nuanu Creative City 必访景点，包含全球瞩目的 LUNA Beach
   Club、沉浸式光影艺术塔与海滨生态公园。带您走进这座融合科技、艺术与自然的未来之城，体验巴厘岛旅游的新高度。
 pubDate: 2026-01-18T00:00:00.000Z
-updatedDate: 2026-10-07T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-10-07T16:15:11+08:00'
 pubHour: null
 category:

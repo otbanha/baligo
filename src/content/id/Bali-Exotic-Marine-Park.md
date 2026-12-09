@@ -1,12 +1,12 @@
 ---
 title: >-
-  【2026 Tempat Wisata Keluarga di Bali】Panduan Bali Exotic Marine Park:
+  【2027 Tempat Wisata Keluarga di Bali】Panduan Bali Exotic Marine Park:
   Interaksi Super Dekat, Berenang Bareng Lumba-lumba, Tips Hindari Keramaian &
   Rencana Liburan Keluarga
 slug: Bali-Exotic-Marine-Park
 description: >-
   Gak usah lagi deh buru-buru subuh ke utara! Pengalaman liburan keluarga Bali
-  2026 yang paling maksimal ada di Bali Exotic Marine Park (BEMP). Tempat
+  2027 yang paling maksimal ada di Bali Exotic Marine Park (BEMP). Tempat
   konservasi laut bersertifikat resmi ini punya laguna air asin terbesar di
   Indonesia. Artikel ini bakal kupas tuntas empat paket interaksi (Discovery
   nyebur dalam, Encounter di pinggir tanpa basah), plus aturan usia anak,
@@ -18,7 +18,7 @@ category:
   - 家庭親子
   - 美食景點活動
 tags:
-  - 峇里島海豚共舞體驗 2026
+  - 峇里島海豚共舞體驗 2027
   - Bali Exotic Marine Park
   - Bali Exotic Marine Park 評價
   - 峇里島 BEMP 海豚門票價格

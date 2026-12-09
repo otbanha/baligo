@@ -1,16 +1,16 @@
 ---
-title: 游客注意！2026年9月27日巴厘岛及周边岛屿将进入"海洋宁静日"封锁状态！
+title: 游客注意！2027年9月27日巴厘岛及周边岛屿将进入"海洋宁静日"封锁状态！
 slug: nyepi-laut-2026
 description: >-
-  在2026年的9月27日，「海洋静寂日（Nyepi
+  在2027年的9月27日，「海洋静寂日（Nyepi
   Laut）」即将到来，这意味着计划前往巴厘岛、努沙佩尼达岛、金银岛和蓝梦岛的游客需要仔细检查他们的行程，以避免不必要的麻烦。
 pubDate: 2026-09-16T00:00:00.000Z
-updatedDate: 2026-09-16T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 20
 category:
   - 旅遊專題
 tags:
-  - Sea Silience Day 2026
+  - Sea Silience Day 2027
   - 海洋寧靜日
   - Nyepi Laut
   - 峇里島旅遊

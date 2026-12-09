@@ -1,6 +1,6 @@
 ---
 title: >-
-  How to Ship Furniture from Bali to Taiwan? 2026 Guide to Sea Freight, Air
+  How to Ship Furniture from Bali to Taiwan? 2027 Guide to Sea Freight, Air
   Freight, LCL Consolidation, and Recommended Freight Companies
 slug: bali-furniture-shipping-guide
 description: >-
@@ -28,7 +28,7 @@ imageAlt: ''
 originalUrl: 'https://vocus.cc/article/65c33880fd897800010bca9e'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-09-27T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 updatedAt: '2026-09-27T12:07:35+08:00'
 lang: en
 _srcHash: 9b18d19be160fa06f95e70c9abcdaf28

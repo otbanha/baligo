@@ -8,9 +8,9 @@ description: >-
   dan ruang tamu semi outdoor. Jalan kaki aja udah sampai supermarket dan pusat
   keramaian, fasilitasnya juara. Lengkap dengan perbandingan tipe kamar terbaru
   dan tips biar nggak zonk. Cocok banget jadi pilihan hemat buat liburan mandiri
-  ke Bali tahun 2026!
+  ke Bali tahun 2027!
 pubDate: 2026-05-16T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 18
 category:
   - 住宿推薦

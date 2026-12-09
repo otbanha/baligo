@@ -1,22 +1,22 @@
 ---
 slug: indonesia-dry-season-2026
-title: 'Musim Hujan Bali 2026–27: Bulan per Bulan dan Kapan Berakhir'
+title: 'Musim Hujan Bali 2027–27: Bulan per Bulan dan Kapan Berakhir'
 description: >-
   Musim hujan Bali berlangsung November hingga Maret, musim kemarau April hingga
   Oktober; Januari paling basah, Agustus paling kering. Ini curah hujan bulan
   per bulan, seberapa besar hujan benar-benar mengganggu liburan, kawasan mana
   yang lebih kering, dan prakiraan terbaru BMKG.
 pubDate: 2026-04-03T00:00:00.000Z
-updatedDate: 2026-08-09T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 旅遊專題
 tags:
   - 印尼雨季結束
-  - 2026 印尼氣候
+  - 2027 印尼氣候
   - 峇里島旱季
   - 爪哇島旅遊
   - BMKG 預測
-  - 2026 峇里島天氣預報
+  - 2027 峇里島天氣預報
   - 印尼換季時間
   - 爪哇島火山旅遊月份
   - 印尼 5 月旅遊建議

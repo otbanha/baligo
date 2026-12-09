@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 Bali Liburan Keluarga】100+ Tempat & Aktivitas Ramah Anak: Panduan
+  【2027 Bali Liburan Keluarga】100+ Tempat & Aktivitas Ramah Anak: Panduan
   Liburan Seru Bareng Si Kecil di Seluruh Pulau
 slug: bali-family-travel-guide
 description: >-
@@ -25,12 +25,12 @@ tags:
   - 巴厘岛亲子游懒人包
   - 巴厘岛带孩子玩什么
   - 巴厘岛野生动物园攻略
-  - Bali family holidays guide 2026
+  - Bali family holidays guide 2027
   - Best kids activities in Bali
 heroImage: 'https://images.gobaligo.id/vocus/vocus_64fcba3d1a5b5e3b8f05490e85f8b080.jpg'
 imageAlt: ''
 originalUrl: 'https://vocus.cc/article/64db6b81fd897800013a98b4'
-updatedDate: 2026-11-27T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-27T18:39:48+08:00'
 update: 2026/05/22
 lang: id

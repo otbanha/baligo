@@ -1,5 +1,5 @@
 ---
-title: "Seminyak Eat Street 2026: 50+ Restaurants Reviewed"
+title: "Seminyak Eat Street 2027: 50+ Restaurants Reviewed"
 slug: seminyak-eat-street-guide
 description: "Jalan Kayu Aya packs in over 50 cafes, brunch spots, and wine bars. This guide sorts Instagram-famous places from local favorites, with a map and route."
 pubDate: 2026-05-06T00:00:00.000Z

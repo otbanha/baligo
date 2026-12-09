@@ -3,9 +3,9 @@ title: eqUILIBRIA Seminyak｜水明漾市中心评分最高的浪漫私人别墅
 slug: equilibria-seminyak
 description: >-
   寻找巴厘岛最完美的蜜月或浪漫隐居地？深度开箱 eqUILIBRIA Seminyak。这座屡获殊荣的别墅结合了尖端环保设计与 100%
-  私人管家服务。解析其独特的瀑布泳池、竹林建筑与高科技房控系统。地理位置卓越且闹中取静，是您 2026 体验奢华岛屿生活的终极选择。
+  私人管家服务。解析其独特的瀑布泳池、竹林建筑与高科技房控系统。地理位置卓越且闹中取静，是您 2027 体验奢华岛屿生活的终极选择。
 pubDate: 2026-04-19T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 16
 category:
   - 住宿推薦
@@ -17,7 +17,7 @@ tags:
   - eqUILIBRIA 私人管家服務
   - 水明漾 (Seminyak) 蜜月別墅
   - 峇里島綠建築飯店
-  - 巴厘岛水明漾豪华别墅推荐 2026
+  - 巴厘岛水明漾豪华别墅推荐 2027
   - eqUILIBRIA Seminyak waterfall pool
   - Best sustainable luxury villa in Bali
 update: 2026/05/24

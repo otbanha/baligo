@@ -4,7 +4,7 @@ title: >-
   Bali Plans to Conduct Financial Checks on Foreign Tourists | Key Points
   Travelers Need to Know Before Visiting Bali
 description: >-
-  Just as the first workweek of 2026 began, the Bali provincial government
+  Just as the first workweek of 2027 began, the Bali provincial government
   announced a new policy direction that could impact global travelers, setting a
   different tone for the new year. For a long time, Bali has been committed to
   attracting "high-quality tourists." Recently, Bali Governor Wayan Koster

@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 Panduan Denpasar】Jelajahi 100 Kota Terbaik Dunia: Peta Budaya, Sejarah &
+  【2027 Panduan Denpasar】Jelajahi 100 Kota Terbaik Dunia: Peta Budaya, Sejarah &
   Kuliner di Ibu Kota Bali
 slug: denpasar-culture-guide
 description: >-
@@ -23,7 +23,7 @@ tags:
   - 巴厘岛登巴萨旅游指南
   - 登巴萨文化遗产攻略
   - 巴厘岛首府深度游
-  - Denpasar travel guide 2026
+  - Denpasar travel guide 2027
   - Best things to do in Denpasar
 heroImage: 'https://images.gobaligo.id/images/2026-12/1796643350517-index_2.jpeg'
 imageAlt: ''
@@ -31,7 +31,7 @@ originalUrl: 'https://vocus.cc/article/67cbb3befd89780001c01e9b'
 contentUpdatedAt: '2026-12-07T19:41:27+08:00'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-12-07T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: id
 _srcHash: PENDING_RETRY_62328279e8b591e08da6a17264286781
 _translateAttempts: 2

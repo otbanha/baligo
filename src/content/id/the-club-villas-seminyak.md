@@ -8,10 +8,10 @@ description: >-
   tepat di samping Eat Street yang terkenal, begitu keluar langsung nemu
   restoran hits, tutup pintu dapet kolam renang pribadi ala Bali tradisional.
   Bahas tuntas desain 1-2 kamar yang cocok buat keluarga, privasi maksimal, dan
-  pengalaman terbaru tahun 2026. Ajak kamu cari spot santai ala南洋 yang paling
+  pengalaman terbaru tahun 2027. Ajak kamu cari spot santai ala南洋 yang paling
   worth it di tengah keramaian.
 pubDate: 2026-04-20T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 16
 category:
   - 住宿推薦
@@ -23,7 +23,7 @@ tags:
   - 水明漾 (Seminyak) 家庭套裝行程住宿
   - 峇里島傳統風格別墅推薦
   - The Club Villas Seminyak 交通位置
-  - 巴厘岛水明漾独棟別墅 2026
+  - 巴厘岛水明漾独棟別墅 2027
   - Villa near Oberoi street Seminyak
   - Best group villa in central Seminyak Bali
 update: 2026/05/24

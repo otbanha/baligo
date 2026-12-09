@@ -5,16 +5,16 @@ description: >-
   热到爆、下大雨去哪里？巴厘岛最强室内主题乐园 Trans Studio Bali
   终极攻略！一文打包：独家室内过山车、全景i-Fly室内跳伞、世界级魔幻特技秀等必玩设施，并诚实拆解门票套票价格与分流免排队避雷指南。别让烈日和暴雨毁了您的假期！
 pubDate: 2026-05-31T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 21
 category:
   - 家庭親子
   - 美食景點活動
 tags:
-  - Trans Studio Bali 門票價格 2026
+  - Trans Studio Bali 門票價格 2027
   - 峇里島室內主題樂園 推薦
   - Trans Studio Bali 必玩設施
-  - 峇里島雨天備案景點 2026
+  - 峇里島雨天備案景點 2027
   - 登巴薩 Trans Studio Mall 攻略
   - 峇里島室內雲霄飛車 刺激
   - Trans Studio Bali iFly 價格

@@ -3,9 +3,9 @@ slug: kerthi-bali-semesta-park
 title: 印尼版迪士尼在巴厘岛诞生！主题乐园与高速公路将彻底改变西巴厘旅游格局
 description: >-
   巴厘岛西部即将诞生全新主题乐园——Kerthi Bali Semesta Park。由派拉蒙影业打造，融合好莱坞与巴厘文化，并结合
-  Gilimanuk-Mengwi 高速公路建设，预计 2026 年开幕，成为印尼可持续观光新地标。
+  Gilimanuk-Mengwi 高速公路建设，预计 2027 年开幕，成为印尼可持续观光新地标。
 pubDate: 2025-11-02T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 美食景點活動
 tags: []

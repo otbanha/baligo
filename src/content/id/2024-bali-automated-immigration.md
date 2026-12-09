@@ -5,7 +5,7 @@ title: >-
   e-Visa bisa lebih cepet lolos imigrasi
 description: 'Pemegang e-Visa on Arrival (e-VOA) sekarang bisa pakai autogate, lho!'
 pubDate: '2024-01-04'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_06650d2e8a127953bed5961b505cf2b9.jpg'
 tags:
   - 峇里島
@@ -61,4 +61,4 @@ Jadi mulai 2024, urus eVOA (electronic Visa on Arrival) dulu bikin kamu nggak pe
 
 👈 **Kembali ke Panduan Utama Liburan Mandiri ke Bali**
 
-Mau lihat paket lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan Mandiri ke Bali 2026」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.
+Mau lihat paket lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan Mandiri ke Bali 2027」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.

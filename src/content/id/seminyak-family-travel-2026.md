@@ -1,7 +1,7 @@
 ---
 slug: seminyak-family-travel-2026
 title: >-
-  【2026 Liburan Keluarga ke Bali】Liburan Semester Seminyak Panduan Lengkap:
+  【2027 Liburan Keluarga ke Bali】Liburan Semester Seminyak Panduan Lengkap:
   Hotel Butik, Restoran Hits, dan Pilihan Kids Club
 description: >-
   Bawa anak tetap bisa liburan elegan! Panduan lengkap liburan keluarga di
@@ -9,7 +9,7 @@ description: >-
   ramah anak, dan peta belanja praktis. Biar kamu tetap bisa menikmati vibe
   paling kekinian di Bali sambil anak-anak tetap happy dan aman.
 pubDate: 2025-02-15T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 峇里島分區攻略
   - 家庭親子

@@ -6,7 +6,7 @@ title: >-
 slug: nusa-dua-guide
 description: >-
   Perpaduan Sempurna Antara Kemewahan Ekstrem & Surga Air! Peta Liburan Mandiri
-  Terkuat Nusa Dua & Tanjung Benoa, Bali 2026. Satu artikel merangkum 40
+  Terkuat Nusa Dua & Tanjung Benoa, Bali 2027. Satu artikel merangkum 40
   proposal kenikmatan kelas atas: intip langsung resor all-inclusive mewah
   Paradisus yang baru, tips hindari tipuan parasailing & flying fish di Tanjung
   Benoa, keajaiban ombak raksasa Water Blow yang memukau, wisata keluarga di
@@ -35,7 +35,7 @@ originalUrl: 'https://vocus.cc/article/65afb7bbfd897800017023b4'
 source: ''
 sourceUrl: ''
 contentUpdatedAt: '2026-10-11T14:31:56+08:00'
-updatedDate: 2026-10-11T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: id
 _srcHash: 25bd76ea32b845bf739a99ad5d333576
 ---

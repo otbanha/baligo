@@ -1,11 +1,11 @@
 ---
 update: 2026/05/19
-title: 'Gojek vs Grab in Bali 2026: Prices & Airport Pickup Tips'
+title: 'Gojek vs Grab in Bali 2027: Prices & Airport Pickup Tips'
 description: >-
   Gojek or Grab: which is cheaper in Bali? We compare fares, no-pickup zones,
   airport rules, and app setup so you book your first ride without overpaying.
 pubDate: 2026-03-18T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 叫車包車
 tags: []

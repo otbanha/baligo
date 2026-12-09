@@ -3,7 +3,7 @@ slug: bali-visa-on-arrival-vs-evisa
 title: 入境印尼/巴厘岛落地签 vs. 电子签证：选择的实际建议
 description: 如果没有事先办理电子签证，而是选择在机场办理落地签，下场竟是...
 pubDate: 2024-05-06T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 簽證通關
 tags:
@@ -39,7 +39,7 @@ James Lin的经验说明，如果是带小孩、65岁以上长者或行动不便
 
 ![入境印尼/峇里島落地簽 vs. 電子簽證：選擇的實際建議](https://images.gobaligo.id/vocus/vocus_d5ae856e88dfdd6239eb60a49618a6d5.png)
 
-> 延伸阅读：[2026印尼巴厘岛入境使用「All Indonesia」申报系统｜1分钟搞懂最新流程：下飞机→过海关→领行李全攻略](/zh-cn/blog/bali-all-indonesia-arrival-guide/)
+> 延伸阅读：[2027印尼巴厘岛入境使用「All Indonesia」申报系统｜1分钟搞懂最新流程：下飞机→过海关→领行李全攻略](/zh-cn/blog/bali-all-indonesia-arrival-guide/)
 
 ## 怎么听说落地签很快？
 

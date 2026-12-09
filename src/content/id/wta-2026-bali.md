@@ -1,10 +1,10 @@
 ---
 title: >-
-  World Travel Awards Bali Raih 6 Penghargaan World Travel Awards 2026, dari
+  World Travel Awards Bali Raih 6 Penghargaan World Travel Awards 2027, dari
   Resor Mewah, Taman Air, hingga Destinasi Pernikahan
 slug: wta-2026-bali
 description: >-
-  World Travel Awards (WTA) 2026 untuk kawasan Asia, Indonesia membawa pulang 8
+  World Travel Awards (WTA) 2027 untuk kawasan Asia, Indonesia membawa pulang 8
   penghargaan besar, dan Bali menyabet 6 di antaranya, termasuk resor butik,
   vila keluarga, resor ramah lingkungan, taman air, dan destinasi pernikahan.
   Lengkap dengan daftar pemenang dan tautan akomodasi serta aktivitas seru.
@@ -15,7 +15,7 @@ category:
 tags:
   - 峇里島
   - 世界旅遊獎
-  - World Travel Awards 2026
+  - World Travel Awards 2027
   - 峇里島住宿推薦
   - Mandapa
   - Waterbom Bali

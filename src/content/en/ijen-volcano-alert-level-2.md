@@ -13,7 +13,7 @@ tags:
   - ijencrater
   - ijen
   - 伊真
-  - 2026北藝嚴選
+  - 2027北藝嚴選
 originalUrl: 'https://vocus.cc/article/66a8f541fd897800013efd61'
 category:
   - 美食景點活動

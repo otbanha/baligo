@@ -1,15 +1,15 @@
 ---
-title: 【2026 全球最佳旅遊地】BBC評選20大必去景點：科摩多群島榮譽上榜！粉紅沙灘與科摩多巨蜥 探險人間天堂
+title: 【2027 全球最佳旅遊地】BBC評選20大必去景點：科摩多群島榮譽上榜！粉紅沙灘與科摩多巨蜥 探險人間天堂
 slug: bbc-top-travel-destinations-komodo
 description: >-
-  科摩多群島榮登 BBC 評選 2026 年全球 20
+  科摩多群島榮登 BBC 評選 2027 年全球 20
   大最佳旅遊地，以世界罕見嘅浪漫粉紅沙灘同史前瀕危野生科摩多巨蜥生態聞名於世，係熱愛頂級潛水、跳島冒險同大自然探險嘅自由行旅客一生必去嘅島嶼天堂。
 pubDate: 2026-07-19T00:00:00.000Z
 pubHour: 10
 category:
   - 峇里島分區攻略
 tags:
-  - 2026 全球20大最佳旅遊地 BBC
+  - 2027 全球20大最佳旅遊地 BBC
   - 科摩多群島 自由行 攻略
   - 科摩多國家公園 門票 船票 價格
   - 粉紅沙灘 Pink Beach 拍照打卡
@@ -17,15 +17,15 @@ tags:
   - 印尼 避世秘境 跳島一日遊
   - 帕達爾島 Padar Island 徒步 健行
   - 科摩多 潛水 路線 推薦
-  - Komodo island travel guide 2026
-  - BBC best places to visit 2026 Komodo
+  - Komodo island travel guide 2027
+  - BBC best places to visit 2027 Komodo
 heroImage: 'https://images.gobaligo.id/images/2026-07/1784429881238-bbc.jpg'
 imageAlt: ''
 private: false
 shuffle_h2: false
 embeds: []
 originalUrl: ''
-updatedDate: 2026-11-14T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-14T11:45:29+08:00'
 source: BBC
 sourceUrl: >-

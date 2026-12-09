@@ -1,7 +1,7 @@
 ---
-title: 峇里島自由行金巴蘭攻略：推薦30＋ 玩樂景點全攻略  金巴蘭海鮮推薦唔中伏｜2026旅遊指南
+title: 峇里島自由行金巴蘭攻略：推薦30＋ 玩樂景點全攻略  金巴蘭海鮮推薦唔中伏｜2027旅遊指南
 slug: jimbaran-guide
-description: 呢份2026年嘅旅遊指南會幫你探索峇里島金巴蘭，提供最佳建議，確保你有個愉快難忘嘅旅程
+description: 呢份2027年嘅旅遊指南會幫你探索峇里島金巴蘭，提供最佳建議，確保你有個愉快難忘嘅旅程
 pubDate: 2023-11-09T00:00:00.000Z
 pubHour: null
 category:
@@ -19,7 +19,7 @@ originalUrl: 'https://vocus.cc/article/654b8438fd897800016bf4cc'
 source: ''
 sourceUrl: ''
 contentUpdatedAt: '2026-10-20T22:04:47+08:00'
-updatedDate: 2026-10-20T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-hk
 _srcHash: 2ee728be2468b98b4354214c2f06c8b6
 ---

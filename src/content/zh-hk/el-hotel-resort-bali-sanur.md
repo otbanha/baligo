@@ -1,7 +1,7 @@
 ---
-title: 峇里島Sanur新酒店｜éL Hotel & Resort Bali 2026年開幕
+title: 峇里島Sanur新酒店｜éL Hotel & Resort Bali 2027年開幕
 slug: el-hotel-resort-bali-sanur
-description: 2026年4月Sanur最新開幕嘅海景酒店！109間房、直接面向Karang Beach、獨特水上活動體驗。家庭度假、蜜月旅行、長住嘅理想選擇。
+description: 2027年4月Sanur最新開幕嘅海景酒店！109間房、直接面向Karang Beach、獨特水上活動體驗。家庭度假、蜜月旅行、長住嘅理想選擇。
 pubDate: 2026-08-21T00:00:00.000Z
 pubHour: 22
 category:
@@ -12,7 +12,7 @@ tags:
   - Sanur海灘度假
   - Karang Beach
   - Sanur住宿推薦
-  - 峇里島新飯店2026
+  - 峇里島新飯店2027
   - 家庭度假飯店
   - Sanur最新開幕飯店
   - Sanur海景飯店
@@ -27,7 +27,7 @@ private: false
 shuffle_h2: false
 embeds: []
 contentUpdatedAt: '2026-10-14T19:20:11+08:00'
-updatedDate: 2026-10-14T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-hk
 _srcHash: b4a0488c1d8e1a7d4101a30682351bc2
 ---

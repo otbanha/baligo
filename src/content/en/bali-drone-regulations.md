@@ -4,13 +4,13 @@ title: >-
   Process – Full Guide
 description: >-
   Planning to bring a drone to Bali to capture stunning cliff views? Here’s the
-  2026 Indonesia drone law cheat sheet: includes the 150-meter altitude limit,
+  2027 Indonesia drone law cheat sheet: includes the 150-meter altitude limit,
   illustrated no-fly zones around airports and temples, and a step-by-step guide
   for foreign travelers to register with the SIDOPI / Sidrone system. Avoid
   military zones and culturally sensitive areas to keep your aerial shots
   beautiful and worry-free.
 pubDate: 2026-04-20T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 13
 category:
   - 旅遊專題
@@ -24,9 +24,9 @@ tags:
   - 無人機禁飛區
   - 无人机禁飞区
   - NoFlyZoneBali
-  - 2026峇里島旅遊
-  - 2026巴厘岛旅游
-  - Bali2026
+  - 2027峇里島旅遊
+  - 2027巴厘岛旅游
+  - Bali2027
   - 空拍器材註冊
   - 无人机注册
   - DroneRegistrationIndonesia

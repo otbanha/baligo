@@ -1,12 +1,12 @@
 ---
 title: >-
-  Panduan Lengkap Hari Libur Nasional Indonesia & Festival Bali 2026: Jadwal
+  Panduan Lengkap Hari Libur Nasional Indonesia & Festival Bali 2027: Jadwal
   Acara Seru Sepanjang Tahun!
 slug: 2026-bali-festival-guide
 description: >-
   Bali, surga tropis yang memesona di Nusantara, akan menyambut setiap traveler
   yang mencari inspirasi dan kegembiraan dengan serangkaian festival budaya yang
-  penuh warna di tahun 2026. Mau menghindari keramaian atau ingin tenggelam
+  penuh warna di tahun 2027. Mau menghindari keramaian atau ingin tenggelam
   dalam perayaan lokal, panduan ini bakal menerangi jalanmu dan mengajakmu
   merasakan energi serta ritme unik Pulau Dewata. Yuk, mulai petualanganmu dan
   eksplorasi warna-warni semangat Bali yang hangat dan penuh gairah!  Buat kamu
@@ -21,7 +21,7 @@ imageAlt: ''
 originalUrl: 'https://vocus.cc/article/696a37c5fd89780001f0790b'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-08-03T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: id
 _srcHash: 2eb4428f50cab437ee920587c831ae0d
 ---

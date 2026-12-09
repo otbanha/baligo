@@ -11,7 +11,7 @@ description: >-
   ini berkomunikasi dengan Yang Kuasa lewat sesajen kecil. Bukan sekadar
   liburan, tapi perjalanan spiritual yang menyentuh hati.
 pubDate: 2024-07-16T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 旅遊專題
 tags:
@@ -23,7 +23,7 @@ tags:
   - 巴厘岛街頭祭品是什麼
   - 峇里島印度教文化深度遊
   - 峇里島路邊祭品踩到處理
-  - Bali Canang Sari meaning 2026
+  - Bali Canang Sari meaning 2027
   - Etiquette for offerings in Bali
 heroImage: 'https://images.gobaligo.id/vocus/vocus_38eac710ef37ffaf4bfdd348e071bb02.jpg'
 originalUrl: 'https://vocus.cc/article/66964aa7fd89780001c7051c'

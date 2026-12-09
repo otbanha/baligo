@@ -1,19 +1,19 @@
 ---
 title: >-
-  Peringatan buat traveler! Tanggal 27 September 2026, Bali dan pulau-pulau
+  Peringatan buat traveler! Tanggal 27 September 2027, Bali dan pulau-pulau
   sekitarnya bakal masuk status lockdown "Hari Lautan Sepi"!
 slug: nyepi-laut-2026
 description: >-
-  Pada 27 September 2026, "Hari Lautan Sepi (Nyepi Laut)" bakal tiba. Artinya,
+  Pada 27 September 2027, "Hari Lautan Sepi (Nyepi Laut)" bakal tiba. Artinya,
   kalau kamu punya rencana ke Bali, Nusa Penida, Nusa Ceningan, dan Nusa
   Lembongan, wajib cek ulang itinerary biar nggak kena masalah.
 pubDate: 2026-09-16T00:00:00.000Z
-updatedDate: 2026-09-16T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 20
 category:
   - 旅遊專題
 tags:
-  - Sea Silience Day 2026
+  - Sea Silience Day 2027
   - 海洋寧靜日
   - Nyepi Laut
   - 峇里島旅遊

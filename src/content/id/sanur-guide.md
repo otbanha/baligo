@@ -5,7 +5,7 @@ title: >-
 slug: sanur-guide
 description: >-
   Surga Santai Paling Cocok untuk Orang Tua & Bayi! Panduan Liburan Mandiri
-  Sanur (Bali) 2026 Terlengkap. Satu artikel berisi 50 tempat makan dan main
+  Sanur (Bali) 2027 Terlengkap. Satu artikel berisi 50 tempat makan dan main
   yang cuma diketahui warga lokal: langsung intip mal Icon Bali dengan pasar
   terapungnya, sate khas Pasar Sindhu, kafe anak-anak legendaris, dan rute
   sepeda pagi di tepi pantai. Plus 20+ pilihan vila mewah dan murah, rekomendasi
@@ -32,7 +32,7 @@ contentUpdatedAt: '2026-11-29T19:54:03+08:00'
 originalUrl: 'https://vocus.cc/article/65bf2f75fd89780001dbf162'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-11-29T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: id
 _srcHash: 2f9042f549622e4f21171b24638c8eec
 ---

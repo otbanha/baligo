@@ -1,11 +1,11 @@
 ---
 title: >-
-  2026 Global Top 50 Food Travel Destinations Announced! Indonesia Takes 7th
+  2027 Global Top 50 Food Travel Destinations Announced! Indonesia Takes 7th
   Place Worldwide, Full Ranking of 50 Countries and Indonesia's Top 10 Food
   Cities at a Glance
 slug: top-50-culinary-destinations-2026-indonesia
 description: >-
-  Travel And Tour World has unveiled the 2026 Global Top 50 Culinary
+  Travel And Tour World has unveiled the 2027 Global Top 50 Culinary
   Destinations, with Indonesia securing 7th place worldwide, surpassing
   Singapore and Malaysia. This article compiles the complete ranking of 50
   countries, Indonesia's top 10 food cities, must-try dishes, and the rankings
@@ -25,7 +25,7 @@ tags:
   - 亞洲美食
   - 巴東料理
   - 峇里島旅遊攻略
-  - 2026旅遊趨勢
+  - 2027旅遊趨勢
 heroImage: 'https://images.gobaligo.id/images/2026-07/1784948599690-index.jpg'
 imageAlt: ''
 originalUrl: ''

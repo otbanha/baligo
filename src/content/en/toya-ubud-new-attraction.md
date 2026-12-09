@@ -5,12 +5,12 @@ title: >-
   Inspiration
 description: 'A New Travel Highlight in Ubud, Bali'
 pubDate: 2025-02-21T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 美食景點活動
 tags:
   - 峇里島 Toya Ubud 推薦
-  - 烏布新景點 2026
+  - 烏布新景點 2027
   - Toya Ubud 建築設計解析
   - 峇里島網美打卡新地標
   - 烏布文創與下午茶推薦

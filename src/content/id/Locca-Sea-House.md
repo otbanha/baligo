@@ -8,7 +8,7 @@ description: >-
   Beach Club yang menggabungkan seni lokal dan desain kekinian ini. Lengkap
   dengan info minimum spend, menu wajib coba, dan spot foto terbaik. Mau kencan
   romantis atau main air sama keluarga, tempat ini wajib masuk bucket list
-  liburan Bali 2026 kamu.
+  liburan Bali 2027 kamu.
 pubDate: 2026-05-12T00:00:00.000Z
 pubHour: 18
 category:

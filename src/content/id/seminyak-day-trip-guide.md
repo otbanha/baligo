@@ -1,7 +1,7 @@
 ---
 slug: seminyak-day-trip-guide
 title: >-
-  【Seminyak Sehari 2026】Panduan Bali paling kece: dari brunch estetik, belanja barang
+  【Seminyak Sehari 2027】Panduan Bali paling kece: dari brunch estetik, belanja barang
   branded, sampai sunset mewah di pinggir laut
 description: >-
   Mau liburan ke Seminyak, Bali? Ini dia itinerary lengkap dari sunrise sampai
@@ -10,7 +10,7 @@ description: >-
   pura, dan nikmatin kuliner top buat bikin liburan Seminyak kamu makin
   berkesan.
 pubDate: 2024-07-20T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 峇里島分區攻略
   - 新手指南
@@ -34,7 +34,7 @@ _srcHash: a1c6c1c4d6ea8cea50f7db7812dba68b
 
 Terletak di pesisir selatan, cuma 30 menit dari bandara, Seminyak adalah pusat beach club cantik, kawasan belanja rame, dan deretan restoran kece. Di sini, vibe urban berpadu sama suasana pantai santai dan villa mewah — ini kota paling stylish, trendi, dan happening di pulau ini.
 
-![【2026 水明漾一日遊】峇里島最時髦城鎮攻略：從網美早午餐、精品購物到奢華海景夕陽](https://images.gobaligo.id/vocus/vocus_801e028b3cc35fdd2fdf8edbe6a9eb0d.jpg)
+![【2027 水明漾一日遊】峇里島最時髦城鎮攻略：從網美早午餐、精品購物到奢華海景夕陽](https://images.gobaligo.id/vocus/vocus_801e028b3cc35fdd2fdf8edbe6a9eb0d.jpg)
 
 Kalau Canggu menarik anak muda yang doyan makanan murah dan musik dansa mainstream, Seminyak lebih ke crowd yang suka gaya traveling refined. Area ini terkenal dengan standar tinggi dan style unik yang jauh di atas daerah lain di Bali. Minuman dari bartender profesional kualitasnya top. Club dan bar muterin musik dari elektronik, house, jazz, reggae, pop sampai rock klasik. Kamu bakal lihat orang jogging di dance floor, juga high-end crowd yang santai menikmati malam.
 
@@ -152,4 +152,4 @@ Kumpulan lengkap tempat wisata, kuliner, dan klub malam di Seminyak ada di sini:
 
 👈 **Kembali ke Panduan Utama Liburan Mandiri ke Bali**
 
-Mau lihat paket lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan Mandiri ke Bali 2026」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.
+Mau lihat paket lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan Mandiri ke Bali 2027」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.

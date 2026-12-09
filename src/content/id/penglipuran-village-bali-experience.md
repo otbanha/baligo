@@ -5,17 +5,17 @@ title: >-
 slug: penglipuran-village-bali-experience
 description: >-
   Jelajahi permukiman tradisional paling autentik di Bali! Panduan jalan-jalan
-  ke Penglipuran Village 2026. Bahas tuntas: estetika arsitektur Subak yang unik
+  ke Penglipuran Village 2027. Bahas tuntas: estetika arsitektur Subak yang unik
   di desa terbersih seantero Bali, budaya ramah tamah warga yang siap menerima
   kunjungan ke rumah, hutan bambu raksasa misterius di belakang desa, serta tips
   menghindari kesalahan transportasi menuju kawasan pegunungan Gianyar.
 pubDate: 2023-08-26T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 美食景點活動
 tags:
-  - Penglipuran 村莊 攻略 2026
+  - Penglipuran 村莊 攻略 2027
   - 彭麗普蘭村 門票 交通
   - 峇里島最乾淨的村莊
   - 峇里島傳統村落 推薦

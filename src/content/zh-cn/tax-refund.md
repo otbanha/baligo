@@ -2,21 +2,21 @@
 title: 巴厘岛（印尼）外国游客购物退税（VAT Refund for Tourists）完整指南
 description: >-
   在巴厘岛购物也能省钱！深度解析印尼外国游客购物退税（VAT Refund for
-  Tourists）制度：包含最低消费门槛、认可商店标志、机场办理流程与所需文件。本篇特别提醒2026最新退税时限与领取方式，教您如何在伍拉·赖机场优雅拿回11%税金，让您的海岛血拼更划算。
+  Tourists）制度：包含最低消费门槛、认可商店标志、机场办理流程与所需文件。本篇特别提醒2027最新退税时限与领取方式，教您如何在伍拉·赖机场优雅拿回11%税金，让您的海岛血拼更划算。
 pubDate: 2026-04-16T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 旅遊專題
 tags:
-  - 2026 峇里島購物退稅教學
+  - 2027 峇里島購物退稅教學
   - 印尼 VAT Refund for Tourists 申請
   - 伍拉·賴機場 (DPS) 退稅櫃台位置
   - 峇里島退稅門檻與比例
   - 峇里島精品購物推薦
-  - 巴厘岛旅游退税流程 2026
+  - 巴厘岛旅游退税流程 2027
   - 印尼增值稅退稅商店標誌
   - 峇里島機場入關後退稅步驟
-  - Indonesia VAT refund requirements 2026
+  - Indonesia VAT refund requirements 2027
   - Bali airport tax refund counter location
 heroImage: ''
 originalUrl: ''

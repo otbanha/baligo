@@ -12,7 +12,7 @@ description: >-
   dari pantai, tempat wisata, kuliner, sampai rekomendasi driver lokal yang kece
   abis.
 pubDate: '2022-02-01'
-updatedDate: 2026-05-26T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_23671e3d9f6b712fba4e15edab02a803.jpg'
 tags:
   - 峇里島
@@ -43,4 +43,4 @@ Klik video di bawah buat eksplor lebih dalam soal trip ke Bali, wisata Kuta, kul
 
 👈 **Kembali ke Panduan Lengkap Trip ke Bali**
 
-Mau baca panduan lengkap untuk pemula? [Klik di sini buat baca 'Panduan Lengkap Trip ke Bali 2026'](/id/blog/bali-ultimate-guide-2026/), biar semua persiapan sebelum berangkat beres dalam satu baca.
+Mau baca panduan lengkap untuk pemula? [Klik di sini buat baca 'Panduan Lengkap Trip ke Bali 2027'](/id/blog/bali-ultimate-guide-2026/), biar semua persiapan sebelum berangkat beres dalam satu baca.

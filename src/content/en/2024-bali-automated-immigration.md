@@ -7,7 +7,7 @@ description: >-
   Holders of electronic visa on arrival (e-VOA) can now use the automated
   clearance system!
 pubDate: '2024-01-04'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_06650d2e8a127953bed5961b505cf2b9.jpg'
 tags:
   - 峇里島
@@ -63,4 +63,4 @@ So starting in 2024, getting your e-Visa on Arrival in advance means you won't h
 
 👈 **Back to the Ultimate Bali Travel Guide**
 
-Want to see the complete beginner's guide? [Click here to read the '2026 Bali Ultimate Travel Guide'](/en/blog/bali-ultimate-guide-2026/) to get everything sorted before you go.
+Want to see the complete beginner's guide? [Click here to read the '2027 Bali Ultimate Travel Guide'](/en/blog/bali-ultimate-guide-2026/) to get everything sorted before you go.

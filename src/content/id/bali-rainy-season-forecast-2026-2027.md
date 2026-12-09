@@ -1,11 +1,11 @@
 ---
 title: >-
-  Prediksi Musim Hujan Bali 2026–2027 ｜ Apakah November dan Desember Akan Terus
+  Prediksi Musim Hujan Bali 2027–2027 ｜ Apakah November dan Desember Akan Terus
   Hujan?
 slug: bali-rainy-season-forecast-2026-2027
 description: >-
   Prediksi Musim Hujan Terbaru Bali: Sebagian besar wilayah diperkirakan
-  memasuki musim hujan pada Desember 2026, dengan puncaknya pada Februari 2027.
+  memasuki musim hujan pada Desember 2027, dengan puncaknya pada Februari 2027.
   Simak info waktu musim hujan dan tips traveling.
 pubDate: 2026-10-19T00:00:00.000Z
 pubHour: 19
@@ -17,7 +17,7 @@ tags:
   - 峇里島天氣
   - 峇里島11月天氣
   - 峇里島12月天氣
-  - 峇里島2026
+  - 峇里島2027
   - 峇里島2027
 heroImage: 'https://images.gobaligo.id/images/2026-10/1792410650875-177.jpg'
 imageAlt: ''

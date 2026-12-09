@@ -1,9 +1,9 @@
 ---
 title: 不交也可以？巴厘岛观光税/旅游税究竟是什么？
 slug: bali-tourism-tax-explained
-description: '巴厘岛观光税150,000印尼盾（约美金5元），没交真的没事吗？带你了解税金用途、抽查现状，以及为什么建议照交。内附2026最新签证与通关攻略链接。'
+description: '巴厘岛观光税150,000印尼盾（约美金5元），没交真的没事吗？带你了解税金用途、抽查现状，以及为什么建议照交。内附2027最新签证与通关攻略链接。'
 pubDate: 2024-05-28T00:00:00.000Z
-updatedDate: 2026-09-15T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 簽證通關
@@ -55,6 +55,6 @@ _srcHash: 7eb7849614ddcdf95bfa4b2f8f95416a
 
 延伸阅读：[巴厘岛观光税/旅游税懒人包：2024年新规定、缴费方式、跳岛注意事项一次看](/zh-cn/blog/2026-bali-tourism-tax-guide/)
 
-> [【2026版】印尼巴厘岛入境使用「All Indonesia」入境卡｜1分钟搞懂最新流程：下飞机→过海关→领行李全攻略](https://gobaligo.id/zh-cn/blog/bali-all-indonesia-arrival-guide/)
+> [【2027版】印尼巴厘岛入境使用「All Indonesia」入境卡｜1分钟搞懂最新流程：下飞机→过海关→领行李全攻略](https://gobaligo.id/zh-cn/blog/bali-all-indonesia-arrival-guide/)
 
 {{block:一日團}}

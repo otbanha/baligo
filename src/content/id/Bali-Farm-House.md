@@ -6,12 +6,12 @@ slug: Bali-Farm-House
 description: >-
   Gak perlu ke Eropa, di pulau tropis pun bisa dekat-dekat dengan alpaka!
   Panduan lengkap Bali Farm House, destinasi baru yang lagi hits di pegunungan
-  tengah-utara Bali tahun 2026. Bahas tuntas: arsitektur ala perkebunan Eropa
+  tengah-utara Bali tahun 2027. Bahas tuntas: arsitektur ala perkebunan Eropa
   Pegunungan Alpen, kasih makan alpaka dan kuda mini dari jarak dekat, info
   tiket terbaru dan voucher makanan di area, serta tips wajib bawa jaket dan
   hindari modus transportasi!
 pubDate: 2026-06-10T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 14
 category:
   - 家庭親子
@@ -21,12 +21,12 @@ tags:
   - Bali Farm House
   - 峇里島 草泥馬 農場
   - 峇里島 歐式莊園 景點
-  - Bedugul 景點 2026
+  - Bedugul 景點 2027
   - Bali Farm House 交通 包車
   - 峇里島 親子 餵動物 體驗
   - 峇里島 羊駝 互動 農場
   - 峇里島 中北部山區 避暑 行程
-  - Bali Farm House ticket price 2026
+  - Bali Farm House ticket price 2027
 heroImage: 'https://images.gobaligo.id/images/2026-06/1781074398642-index1.jpg'
 originalUrl: ''
 private: false

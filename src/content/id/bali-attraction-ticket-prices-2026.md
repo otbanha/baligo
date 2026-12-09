@@ -1,11 +1,11 @@
 ---
 slug: bali-attraction-ticket-prices-2026
 title: >-
-  Tiket tempat wisata di Bali naik! 2026 Harga terbaru Monkey Forest Ubud,
+  Tiket tempat wisata di Bali naik! 2027 Harga terbaru Monkey Forest Ubud,
   Tegallalang Rice Terrace & Pura: Wajib lihat tabel anggaran untuk keluarga
   tiga generasi
 description: >-
-  Update anggaran liburan Bali 2026! Menyusul kenaikan tiket mulai April, kami
+  Update anggaran liburan Bali 2027! Menyusul kenaikan tiket mulai April, kami
   rangkum harga terbaru destinasi populer se-pulau Bali. Termasuk info diskon
   tiket untuk lansia dan anak-anak, fluktuasi harga tiket pertunjukan budaya
   wajib tonton (misalnya Kecak Dance). Ada juga tips sewa mobil profesional,
@@ -16,15 +16,15 @@ pubHour: 8
 category:
   - 美食景點活動
 tags:
-  - 2026 峇里島門票調漲資訊
-  - 聖猴森林最新票價 2026
+  - 2027 峇里島門票調漲資訊
+  - 聖猴森林最新票價 2027
   - 海神廟門票價格更新
-  - 峇里島景點收費清單 2026
+  - 峇里島景點收費清單 2027
   - 烏魯瓦圖神廟門票與 Kecak 舞價格
-  - 巴厘岛景点门票价格表 2026
-  - 峇里島旅遊預算規劃 2026
+  - 巴厘岛景点门票价格表 2027
+  - 峇里島旅遊預算規劃 2027
   - 德哥拉朗梯田入園費
-  - Bali tourist site entrance fees 2026
+  - Bali tourist site entrance fees 2027
   - Latest Bali temple ticket prices
 heroImage: ''
 originalUrl: ''

@@ -4,25 +4,25 @@ title: >-
   Masuk Indonesia/Bali eVisa, eCD Bea Cukai, SSHP Deklarasi Kesehatan Wajib Isi
   All Indonesia FAQ
 description: >-
-  Mau liburan ke Bali? Wajib baca panduan masuk terbaru 2026! Lengkap banget
+  Mau liburan ke Bali? Wajib baca panduan masuk terbaru 2027! Lengkap banget
   cara daftar eVisa Indonesia (e-VoA), isi All Indonesia, dan FAQ. Artikel ini
   bahas kapan harus isi, link resmi yang benar, dan cara perbaiki data kalau
   salah. Dari ahlinya travel lokal, biar kamu bisa lewat imigrasi dengan cepat
   dan mulai liburan di Pulau Dewata dengan mulus.
 pubDate: 2025-08-14T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 簽證通關
 tags:
-  - 2026 峇里島入境流程
+  - 2027 峇里島入境流程
   - 印尼電子簽證 eVisa 申請 FAQ
   - 峇里島電子海關申報 eCD 教學
   - 入境卡 All Indonesia 填寫
   - 印尼入境 QR Code 領取
-  - 巴厘岛落地签 e-VoA 費用 2026
+  - 巴厘岛落地签 e-VoA 費用 2027
   - 印尼簽證資料填錯補救
   - 峇里島機場快速通關建議
-  - Bali entry requirements 2026
+  - Bali entry requirements 2027
   - Indonesia Customs Declaration FAQ
 heroImage: 'https://images.gobaligo.id/vocus/vocus_e369e6351905ce7e76db2352f23292c8.png'
 originalUrl: 'https://vocus.cc/article/689db40ffd89780001eb2f3e'

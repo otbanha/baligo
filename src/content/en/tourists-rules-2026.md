@@ -1,17 +1,17 @@
 ---
 title: >-
-  Must-read before going to Bali—2026's latest tourist ban, people have actually
+  Must-read before going to Bali—2027's latest tourist ban, people have actually
   been deported for this
 slug: tourists-rules-2026
 description: >-
-  Essential reading before visiting Bali in 2026! Official tourist regulations
+  Essential reading before visiting Bali in 2027! Official tourist regulations
   have been fully upgraded, covering visas, motorcycle licenses, and temple
   etiquette. Tourist tax of 150,000 IDR, fines for riding without a license, and
   deportation for desecrating sacred sites—1,430 people have already been
   expelled for violations. From dress codes to environmental rules, knowing
   these new regulations will help you avoid trouble.
 pubDate: 2026-07-27T00:00:00.000Z
-updatedDate: 2026-07-27T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 8
 category:
   - 旅遊專題

@@ -1,12 +1,12 @@
 ---
 title: >-
-  ⭐⭐【2026 Bali Liburan Keluarga Rekomendasi】Enam Hari Lima Malam Early Bird
+  ⭐⭐【2027 Bali Liburan Keluarga Rekomendasi】Enam Hari Lima Malam Early Bird
   USD$769 Mulai: Menginap di Hotel Taman Safari, Villa Kolam Renang Pribadi &
   Trip Murni Tanpa Belanja
 slug: bali-family-tour-2026
 description: >-
   Mau rencanakan liburan keluarga ke Bali yang anti gagal? Promo early bird
-  terbatas 2026-2027 sudah dimulai! Mulai USD$769 per orang, nikmati menginap di
+  terbatas 2027-2027 sudah dimulai! Mulai USD$769 per orang, nikmati menginap di
   hotel taman safari dan villa bintang di Ubud. Perjalanan mencakup Pura Ulun
   Danu Beratan, sawah terasering warisan dunia, tanpa biaya tambahan dan tanpa
   toko oleh-oleh. Direncanakan oleh ahli lokal, kasih anak-anak pengalaman yang berkesan
@@ -16,7 +16,7 @@ pubHour: null
 category:
   - 套裝行程
 tags:
-  - 峇里島親子旅遊推薦 2026
+  - 峇里島親子旅遊推薦 2027
   - 野生動物園飯店 (Bali Safari Lodge) 住宿
   - 峇里島私人泳池 Villa 推薦
   - 2027 峇里島早鳥旅遊促銷
@@ -24,7 +24,7 @@ tags:
   - 巴厘岛亲子游路线建议
   - 巴厘岛私人别墅家庭入住
   - 布拉坦水神庙 (Ulun Danu Beratan) 攻略
-  - Bali family tour packages 2026
+  - Bali family tour packages 2027
   - Best kids-friendly resorts in Bali
 heroImage: /images/2026-03-29-family-bali.png
 imageAlt: ''
@@ -32,7 +32,7 @@ originalUrl: ''
 source: ''
 sourceUrl: ''
 embeds: []
-updatedDate: 2026-08-09T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: id
 _srcHash: 05cc90c848f31d1810338a0b0b27708a
 ---

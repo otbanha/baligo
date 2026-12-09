@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 New Ubud Hotel】Alaya Suites Ubud Review: Serene, Stylish Suites Tucked
+  【2027 New Ubud Hotel】Alaya Suites Ubud Review: Serene, Stylish Suites Tucked
   in Greenery – A New Haven for Slow Living in Ubud
 slug: alaya-suites-ubud
 description: >-
@@ -9,15 +9,15 @@ description: >-
   and tranquil suite experience. This article provides a detailed look at the
   hotel's environment, suite features, and nearby attractions, guiding you
   through this stylish retreat hidden amidst lush rice fields—an ideal choice
-  for a secluded Bali escape in Ubud in 2026.
+  for a secluded Bali escape in Ubud in 2027.
 pubDate: 2026-04-29T00:00:00.000Z
-updatedDate: 2026-07-20T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 21
 category:
   - 住宿推薦
 tags:
   - Alaya Suites Ubud 開箱
-  - 烏布最新開幕飯店 2026
+  - 烏布最新開幕飯店 2027
   - 峇里島烏布奢華套房推薦
   - Alaya Suites Ubud 房價
   - 烏布靜謐飯店首選

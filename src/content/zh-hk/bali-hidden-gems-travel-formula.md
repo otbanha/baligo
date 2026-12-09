@@ -1,5 +1,5 @@
 ---
-title: 【2026 峇里島景點】唔好再搵必去清單！解鎖你嘅專屬行程公式同隱藏版祕境
+title: 【2027 峇里島景點】唔好再搵必去清單！解鎖你嘅專屬行程公式同隱藏版祕境
 slug: bali-hidden-gems-travel-formula
 description: >-
   峇里島真係有「必去」景點咩？其實最完美嘅旅行係冇必去清單！呢篇打破旅遊迷思，教你點樣根據個人喜好（例如：叢林冒險、沙灘放鬆、文化體驗）打造專屬行程。加碼分享得在地人先知道嘅私房景點，拒絕大眾打卡，玩出唔一樣嘅峇里島！
@@ -25,7 +25,7 @@ contentUpdatedAt: '2026-11-18T11:45:30+08:00'
 originalUrl: 'https://vocus.cc/article/68a00fc1fd89780001f621c5'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-11-18T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-hk
 _srcHash: 32440a2831dffe54b21c913e5d6ffbb8
 ---

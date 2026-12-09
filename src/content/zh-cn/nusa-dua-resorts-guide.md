@@ -1,5 +1,5 @@
 ---
-title: 努沙杜瓦住宿推荐 2026｜16 间 Nusa Dua 五星度假村完整攻略
+title: 努沙杜瓦住宿推荐 2027｜16 间 Nusa Dua 五星度假村完整攻略
 slug: nusa-dua-resorts-guide
 description: >-
   巴厘岛最顶级的五星酒店集中地！Nusa Dua 努沙杜瓦精选 16 间奢华度假村，涵盖 Apurva Kempinski、Grand
@@ -37,7 +37,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/images/2026-11/1795854276410-15948.jpg'
 imageAlt: ''
 originalUrl: 'https://vocus.cc/article/66a4562afd89780001d70329'
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-28T16:38:33+08:00'
 lang: zh-cn
 _srcHash: ba8f692964fb47accd84dde6c8f696ac

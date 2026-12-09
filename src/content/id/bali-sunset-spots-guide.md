@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 Bali Sunset Guide】7 Wajib Kunjung Spot Nikmatin Senja: Pilihan Tebing
+  【2027 Bali Sunset Guide】7 Wajib Kunjung Spot Nikmatin Senja: Pilihan Tebing
   Pura, Beach Club di Atas Tebing & Tips Hindari Waktu Kering yang Salah
 slug: bali-sunset-spots-guide
 description: >-
@@ -24,10 +24,10 @@ tags:
   - 峇里島幾點看落日
   - 峇里島看飛機起降日落
   - 海神廟夕陽最佳位置
-  - Best sunset spots in Bali 2026
+  - Best sunset spots in Bali 2027
 heroImage: 'https://images.gobaligo.id/images/2026-05/1780194419711-7_sunset_points.jpg'
 originalUrl: 'https://vocus.cc/article/668e837dfd89780001357d06'
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: id
 _srcHash: aba79f0f2863143f16b25a4e747e5503
 _translateIncomplete: true

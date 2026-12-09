@@ -1,5 +1,5 @@
 ---
-title: 'AYANA Bali Guide 2026: Which of the 4 Areas to Book'
+title: 'AYANA Bali Guide 2027: Which of the 4 Areas to Book'
 slug: ayana-resort-bali-guide
 description: >-
   AYANA Resort Bali spans four areas: Segara, RIMBA, Villas, and Rock Bar. We
@@ -25,7 +25,7 @@ originalUrl: 'https://vocus.cc/article/653914f6fd89780001fef733'
 source: ''
 sourceUrl: ''
 contentUpdatedAt: '2026-10-31T19:10:39+08:00'
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: en
 _srcHash: 8518f76979ffd37acb37c8ea9cfe6afc
 ---

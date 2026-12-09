@@ -1,5 +1,5 @@
 ---
-title: 【2026 印尼/巴厘岛必买药品】Soffell防蚊液、白树油、蜜蜂油三大居家常备良药完全指南
+title: 【2027 印尼/巴厘岛必买药品】Soffell防蚊液、白树油、蜜蜂油三大居家常备良药完全指南
 slug: indonesia-three-essential-oils
 description: >-
   巴厘岛必买的三大居家常备良药为印尼国民防蚊液 Soffell、防蚊御寒的白树油（Minyak Kayu Putih）与消肿万能神油蜜蜂油（Minyak

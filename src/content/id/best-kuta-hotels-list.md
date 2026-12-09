@@ -9,13 +9,13 @@ description: >-
   larut malam atau ingin belanja terakhir, paket ini bantu kamu pilih hotel Kuta
   yang paling cocok, lengkap dengan tips booking dan panduan transportasi!
 pubDate: 2026-04-26T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 10
 category:
   - 住宿推薦
 tags:
   - 峇里島庫塔住宿推薦
-  - 庫塔飯店懶人包 2026
+  - 庫塔飯店懶人包 2027
   - 峇里島機場附近飯店
   - 庫塔平價住宿
   - Kuta 飯店推薦

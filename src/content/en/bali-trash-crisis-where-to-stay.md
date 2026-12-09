@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 Bali Travel Alert】Is a Trash Crisis Brewing? Will It Ruin Your Vacation?
+  【2027 Bali Travel Alert】Is a Trash Crisis Brewing? Will It Ruin Your Vacation?
   On-the-Ground Report and Must-Know Tips Before You Go
 slug: bali-trash-crisis-where-to-stay
 description: >-
@@ -14,14 +14,14 @@ pubHour: 11
 category:
   - 峇里島分區攻略
 tags:
-  - 峇里島垃圾危機 2026
+  - 峇里島垃圾危機 2027
   - 峇里島旅遊警訊現況
   - 峇里島海灘垃圾問題
   - 庫塔水明漾街道衛生
   - 峇里島垃圾場關閉影響
-  - 峇里島旅遊避雷須知 2026
+  - 峇里島旅遊避雷須知 2027
   - 峇里肚預防與保險建議
-  - 峇里島減塑政策 2026
+  - 峇里島減塑政策 2027
   - 峇里島永續環保飯店推薦
   - Bali waste crisis tourism impact
 heroImage: 'https://images.gobaligo.id/images/2026-05/1779248319384-trash2.jpg'

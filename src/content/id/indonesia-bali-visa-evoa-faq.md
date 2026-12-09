@@ -8,7 +8,7 @@ description: >-
   '[Bali/Indonesia Travel Guide](https://www.facebook.com/groups/indonesia.travelguide/)'
   yang udah apply langsung — biar kamu makin paham soal perjalanan dan visa.
 pubDate: '2023-01-13'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_b2a7aeb91b6a056214a9a62881d9c182.jpg'
 tags:
   - evoa
@@ -34,4 +34,4 @@ Mau lihat langkah-langkah lengkap dan tips apply visa? Cek: [Panduan Lengkap eVi
 
 👈 **Kembali ke Panduan Ultimate Liburan ke Bali**
 
-Mau baca panduan lengkap buat pemula? [Klik di sini buat baca 'Panduan Ultimate Liburan ke Bali 2026'](/id/blog/bali-ultimate-guide-2026/) — langsung paham semua yang perlu disiapin sebelum berangkat.
+Mau baca panduan lengkap buat pemula? [Klik di sini buat baca 'Panduan Ultimate Liburan ke Bali 2027'](/id/blog/bali-ultimate-guide-2026/) — langsung paham semua yang perlu disiapin sebelum berangkat.

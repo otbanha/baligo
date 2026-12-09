@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 Panduan Olahraga Air Bali】15 Pengalaman Wajib Coba: Dari Surfing Pemula,
+  【2027 Panduan Olahraga Air Bali】15 Pengalaman Wajib Coba: Dari Surfing Pemula,
   Menyelam Kapal Karam, hingga Arung Jeram Deras
 slug: 2026-bali-water-activities
 description: >-
@@ -29,7 +29,7 @@ heroImage: 'https://images.gobaligo.id/images/2026-11/1794882513561-15676.jpg'
 imageAlt: ''
 originalUrl: 'https://vocus.cc/article/694122b8fd89780001f514c9'
 contentUpdatedAt: '2026-11-17T10:32:50+08:00'
-updatedDate: 2026-11-17T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: id
 _srcHash: ec08124e1249a16e7844cb0ace798f06
 ---

@@ -1,9 +1,9 @@
 ---
 slug: 2026-bali-lunar-new-year
-title: 2026峇里島慶祝農曆新年嘅活動資訊整理
-description: "2026 年係農曆「火馬年」，峇里島嘅農曆新年（印尼叫 Imlek）慶祝活動好豐富，主要集中喺 2 月 16 號（年卅晚）同 2 月 17 號（大年初一），部分慶典甚至持續到 3 月初嘅元宵節。以下係為你整理嘅峇里島農曆新年活動指南：\U0001F3EE 必睇民俗表演：舞獅同舞龍（Barongsai）舞獅"
+title: 2027峇里島慶祝農曆新年嘅活動資訊整理
+description: "2027 年係農曆「火馬年」，峇里島嘅農曆新年（印尼叫 Imlek）慶祝活動好豐富，主要集中喺 2 月 16 號（年卅晚）同 2 月 17 號（大年初一），部分慶典甚至持續到 3 月初嘅元宵節。以下係為你整理嘅峇里島農曆新年活動指南：\U0001F3EE 必睇民俗表演：舞獅同舞龍（Barongsai）舞獅"
 pubDate: '2026-02-04'
-updatedDate: 2026-07-25T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/05/23
 heroImage: 'https://images.gobaligo.id/vocus/vocus_0bb33c4736f5468d4d0c2d55cbf90b43.jpg'
 tags:

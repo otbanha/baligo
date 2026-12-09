@@ -6,7 +6,7 @@ slug: bali-drivers-recommendations-2
 description: >-
   Halaman kedua rekomendasi driver sewa mobil di Bali. Setiap driver punya link
   postingan asli dari grup Facebook yang bisa kamu klik buat cek sendiri.
-  Lengkap dengan harga sewa 2026 dan info yang perlu kamu kasih waktu kontak.
+  Lengkap dengan harga sewa 2027 dan info yang perlu kamu kasih waktu kontak.
 pubDate: 2026-01-01T00:00:00.000Z
 pubHour: null
 category:
@@ -23,7 +23,7 @@ contentUpdatedAt: '2026-12-02T21:36:54+08:00'
 originalUrl: ''
 source: ''
 sourceUrl: ''
-updatedDate: 2026-12-02T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: id
 _srcHash: 364366b689718dd7b9ceb7258b298398
 _translateIncomplete: true

@@ -2,10 +2,10 @@
 title: 【巴厘岛亲子景点】Bali Farm House 攻略：巴厘岛山区欧洲庄园、羊驼互动与门票避雷指南
 slug: Bali-Farm-House
 description: >-
-  不用飞欧洲，在热带岛屿也能亲近羊驼！2026 巴厘岛中北部山区爆红新景点 Bali Farm
+  不用飞欧洲，在热带岛屿也能亲近羊驼！2027 巴厘岛中北部山区爆红新景点 Bali Farm
   House（巴厘岛农家乐）完全攻略。一文详解：阿尔卑斯山欧式庄园建筑、零距离喂食羊驼与迷你马、最新门票与园区餐饮抵用券信息，以及高山防寒与交通包车防坑必看指南！
 pubDate: 2026-06-10T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 14
 category:
   - 家庭親子
@@ -15,12 +15,12 @@ tags:
   - Bali Farm House
   - 峇里島 草泥馬 農場
   - 峇里島 歐式莊園 景點
-  - Bedugul 景點 2026
+  - Bedugul 景點 2027
   - Bali Farm House 交通 包車
   - 峇里島 親子 餵動物 體驗
   - 峇里島 羊駝 互動 農場
   - 峇里島 中北部山區 避暑 行程
-  - Bali Farm House ticket price 2026
+  - Bali Farm House ticket price 2027
 heroImage: 'https://images.gobaligo.id/images/2026-06/1781074398642-index1.jpg'
 originalUrl: ''
 private: false

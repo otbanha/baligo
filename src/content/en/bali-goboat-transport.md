@@ -9,7 +9,7 @@ description: >-
   move more quickly between coastal areas in southern Bali, avoiding the
   gridlock and delays of road travel.
 pubDate: '2024-10-12'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_4f81c66aa5bbcdaa92019c125259fd48.jpg'
 tags:
   - goboat
@@ -80,4 +80,4 @@ You can easily sign up using your Google or Facebook account!
 
 👈 **Back to the Ultimate Bali Travel Guide**
 
-Want to see the complete beginner's guide? [Click here to read the '2026 Bali Ultimate Travel Guide'](/en/blog/bali-ultimate-guide-2026/) to get everything sorted before you go.
+Want to see the complete beginner's guide? [Click here to read the '2027 Bali Ultimate Travel Guide'](/en/blog/bali-ultimate-guide-2026/) to get everything sorted before you go.

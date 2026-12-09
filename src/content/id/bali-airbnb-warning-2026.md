@@ -1,13 +1,13 @@
 ---
 slug: bali-airbnb-warning-2026
 title: >-
-  Ke Bali jangan buru-buru booking Airbnb! Akhir Maret 2026, hal ini bisa bikin
+  Ke Bali jangan buru-buru booking Airbnb! Akhir Maret 2027, hal ini bisa bikin
   liburanmu berantakan
 description: >-
-  Ke Bali jangan buru-buru booking Airbnb! Akhir Maret 2026, hal ini bisa bikin
+  Ke Bali jangan buru-buru booking Airbnb! Akhir Maret 2027, hal ini bisa bikin
   liburanmu berantakan
 pubDate: 2026-03-11T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 住宿推薦
   - 旅遊專題

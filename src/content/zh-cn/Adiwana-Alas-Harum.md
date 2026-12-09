@@ -1,5 +1,5 @@
 ---
-title: 【2026 乌布新住宿】Adiwana Alas Harum 开箱：隐秘丛林泳池、德哥拉朗梯田美景与避世度假指南
+title: 【2027 乌布新住宿】Adiwana Alas Harum 开箱：隐秘丛林泳池、德哥拉朗梯田美景与避世度假指南
 slug: Adiwana-Alas-Harum
 description: >-
   Adiwana Alas Harum
@@ -27,7 +27,7 @@ sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
-updatedDate: 2026-10-13T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-10-13T16:05:09+08:00'
 lang: zh-cn
 _srcHash: 25f5d6868ad1713cca4ff6df222501ae

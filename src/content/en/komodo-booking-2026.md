@@ -1,9 +1,9 @@
 ---
 title: >-
-  [URGENT ALERT] Komodo Officially Limits Visitors! No Reservation in 2026 Means
+  [URGENT ALERT] Komodo Officially Limits Visitors! No Reservation in 2027 Means
   Getting Sent Back to Shore—Spontaneous Travel Is History!
 description: >-
-  Planning to see the Komodo dragons in 2026? Here's the latest policy: Komodo
+  Planning to see the Komodo dragons in 2027? Here's the latest policy: Komodo
   National Park is now enforcing a daily visitor cap. This article breaks down
   the official reservation system, affected hotspots (like Padar Island and Pink
   Beach), and tips for booking liveaboard trips in advance. Don't let 'go with
@@ -14,16 +14,16 @@ pubHour: 12
 category:
   - 旅遊專題
 tags:
-  - 2026 科摩多國家公園限客政策
+  - 2027 科摩多國家公園限客政策
   - Komodo National Park booking system
   - 科摩多龍入園預約教學
   - 帕達爾島 (Padar Island) 每日限額
   - 科摩多跳島船宿預訂建議
-  - 2026 印尼旅遊新制
+  - 2027 印尼旅遊新制
   - 粉紅沙灘 (Pink Beach) 入場限制
-  - 巴厘岛前往科莫多交通 2026
+  - 巴厘岛前往科莫多交通 2027
   - Labuan Bajo 旅遊攻略
-  - Komodo island entry fee 2026
+  - Komodo island entry fee 2027
 heroImage: ''
 originalUrl: ''
 private: false

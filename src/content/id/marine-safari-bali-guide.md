@@ -7,11 +7,11 @@ description: >-
   Marine Safari Bali Ocean Park: Baru Dibuka 2025, Surga Petualangan Laut
   Terbaru di Bali!
 pubDate: 2025-01-23T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 美食景點活動
 tags:
-  - 峇里島海洋野生動物園 2026
+  - 峇里島海洋野生動物園 2027
   - Marine Safari Bali 門票預訂
   - 峇里島新景點 Marine Safari
   - Varuna 水下餐廳預約
@@ -27,7 +27,7 @@ tags:
   - 峇里岛亲子游新去处
   - 峇里岛海洋馆门票
   - 印尼首座海洋生态公园
-  - Marine Safari Bali tickets 2026
+  - Marine Safari Bali tickets 2027
   - Varuna Underwater Dining Bali booking
   - Best aquarium in Bali Gianyar
   - Marine Safari Bali vs Bali Safari Zoo

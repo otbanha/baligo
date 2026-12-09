@@ -1,11 +1,11 @@
 ---
-title: The Maya Seminyak Villas｜水明漾闹中取静私人泳池 Villa 推荐 2026
+title: The Maya Seminyak Villas｜水明漾闹中取静私人泳池 Villa 推荐 2027
 slug: the-maya-seminyak-villas
 description: >-
   水明漾最具隐私感的精品 Villa！The Maya Seminyak Villas 藏身 Kayu Aya 街巷弄，11
   间全私人泳池别墅，步行可达顶级餐厅与购物中心。详解住宿体验、房型差异与 Maya Sayang Spa，水明漾蜜月 Villa 的绝佳选择。
 pubDate: 2026-04-16T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 16
 category:
   - 住宿推薦

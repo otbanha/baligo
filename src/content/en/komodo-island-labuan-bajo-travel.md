@@ -1,6 +1,6 @@
 ---
 title: >-
-  [2026 Komodo Island Guide] Labuan Bajo Travel: Complete Guide to Seeing Komodo
+  [2027 Komodo Island Guide] Labuan Bajo Travel: Complete Guide to Seeing Komodo
   Dragons, Pink Beach, and Liveaboard Experiences
 slug: komodo-island-labuan-bajo-travel
 description: >-
@@ -24,7 +24,7 @@ contentUpdatedAt: '2026-11-14T11:22:16+08:00'
 originalUrl: 'https://vocus.cc/article/681601c6fd8978000139f8a3'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-11-14T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/05/24
 lang: en
 _srcHash: 07cd9d3c3e5e9ad0a4045ad208eb35b2

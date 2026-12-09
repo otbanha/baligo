@@ -5,7 +5,7 @@ title: >-
   to Avoid Pitfalls
 slug: varuna-devdan-kecak-show-in-bali
 description: >-
-  Light up the magical nights of the Island of the Gods! The ultimate 2026 guide
+  Light up the magical nights of the Island of the Gods! The ultimate 2027 guide
   to Bali's four must-see spectacular shows. This article covers it all:
   Indonesia's first Varuna premium underwater magic show, the thrilling aerial
   acrobatics of the Devdan stage show, the hundred-person traditional Kecak fire
@@ -13,12 +13,12 @@ description: >-
   guides for effortless enjoyment with elderly family, energy-burning fun for
   kids, and peak-season ticket-buying tips to avoid scams!
 pubDate: 2026-06-17T00:00:00.000Z
-updatedDate: 2026-07-24T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 20
 category:
   - 美食景點活動
 tags:
-  - 峇里島表演推薦 2026
+  - 峇里島表演推薦 2027
   - 峇里島 三大必看神秀
   - Varuna 水下大秀 門票 價格
   - Devdan Show 舞台劇 攻略
@@ -27,7 +27,7 @@ tags:
   - 峇里島 帶長輩看表演
   - 峇里島 水族館 餐廳 秀
   - 峇里島傳統舞蹈
-  - Best cultural shows in Bali 2026
+  - Best cultural shows in Bali 2027
 heroImage: >-
   https://images.gobaligo.id/images/2026-06/1781757413399-mixcollage-18-jun-2026-11-35-am-1900.jpg
 imageAlt: ''

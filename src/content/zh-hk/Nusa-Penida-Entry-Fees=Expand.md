@@ -1,9 +1,9 @@
 ---
-title: 努沙佩尼達景點全面收費！2026海灘、觀景台門票同QRIS支付攻略
+title: 努沙佩尼達景點全面收費！2027海灘、觀景台門票同QRIS支付攻略
 slug: Nusa-Penida-Entry-Fees=Expand
-description: 2026年8月12號開始，努沙佩尼達熱門海灘同觀景台全面收門票。整理最新票價、收費景點、入島費分別同QRIS支付方式，出發前記得睇清楚！
+description: 2027年8月12號開始，努沙佩尼達熱門海灘同觀景台全面收門票。整理最新票價、收費景點、入島費分別同QRIS支付方式，出發前記得睇清楚！
 pubDate: 2026-08-12T00:00:00.000Z
-updatedDate: 2026-08-12T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 8
 category:
   - 美食景點活動

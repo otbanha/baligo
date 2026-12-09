@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2026 Canggu Stay】La Mewali Resort Review: Bali's First 'Modern Cave' Pool
+  【2027 Canggu Stay】La Mewali Resort Review: Bali's First 'Modern Cave' Pool
   Villas, Lagoon Views & Canggu Survival Guide
 slug: La-Mewali
 description: >-
@@ -10,12 +10,12 @@ description: >-
   access to a winding lagoon pool that encircles the entire resort, creating a
   serene, water-centric sanctuary amid the vibrant Canggu scene.
 pubDate: 2026-07-04T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 18
 category:
   - 住宿推薦
 tags:
-  - La Mewali Resort Spa Canggu 2026
+  - La Mewali Resort Spa Canggu 2027
   - 長谷 洞穴別墅 飯店 推薦
   - 峇里島 洞穴飯店 獨特住宿
   - 峇里島 Canggu Villa 評價
@@ -24,7 +24,7 @@ tags:
   - 長谷 避世 精品度假村 推薦
   - 峇里島 雙人 SPA 音療 長谷
   - 峇里島 蜜月 拍照打卡 飯店
-  - Best cave inspired resort Bali 2026
+  - Best cave inspired resort Bali 2027
 heroImage: 'https://images.gobaligo.id/images/2026-07/1783151742632-index.jpg'
 originalUrl: ''
 private: false

@@ -5,7 +5,7 @@ description: >-
   峇里島嘅 Canggu 區域充滿咗令人嘆為觀止嘅沙灘、美食同獨特嘅文化氛圍，係好多旅人心目中嘅必到之地。呢篇網誌會帶你探索 Canggu
   嘅精彩之處，由交通指南到必去景點，由美食體驗到沙灘生活，樣樣齊全
 pubDate: 2024-04-25T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 峇里島分區攻略
 tags:
@@ -154,7 +154,7 @@ Canggu 主要由一條交通繁忙嘅 Jl. Raya Canngu 橫越貫穿，呢條中�
 
 #### 延伸閱讀
 
-> [峇里島坎古完美探險地圖：100個坎古必遊景點｜2026指南](/zh-hk/blog/canggu-guide/)
+> [峇里島坎古完美探險地圖：100個坎古必遊景點｜2027指南](/zh-hk/blog/canggu-guide/)
 
 > [峇里島住宿推薦：坎古 Top 11 你不能錯過嘅住宿推薦](/zh-hk/blog/canggu-top-hotels-guide/)
 

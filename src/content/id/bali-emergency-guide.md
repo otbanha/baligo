@@ -1,23 +1,23 @@
 ---
 title: >-
-  【2026 Bali Darurat】Saat Genting Bisa Nyelametin! Panduan Nomor Darurat
+  【2027 Bali Darurat】Saat Genting Bisa Nyelametin! Panduan Nomor Darurat
   Penting, Rumah Sakit Internasional & Cara Minta Tolong, Simpan di HP Sebelum
   Berangkat
 slug: bali-emergency-guide
 description: >-
   Sedia payung sebelum hujan! Panduan darurat wajib lihat buat liburan ke Bali
-  tahun 2026. Lengkap banget, dari nomor telepon darurat Indonesia kayak polisi,
+  tahun 2027. Lengkap banget, dari nomor telepon darurat Indonesia kayak polisi,
   ambulans, pemadam kebakaran, sampai rumah sakit internasional (BIMC, Siloam)
   dan kontak perwakilan negara asing di Indonesia. Kalau kecelakaan, kena diare
   akut, atau kehilangan paspor, jangan panik — langsung cek panduan penyelamat
   ini!
 pubDate: 2026-05-20T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 12
 category:
   - 旅遊專題
 tags:
-  - 峇里島緊急電話號碼 2026
+  - 峇里島緊急電話號碼 2027
   - 峇里島報警電話怎麼打
   - 峇里島國際醫院推薦 BIMC
   - 台灣駐印尼代表處電話
@@ -26,7 +26,7 @@ tags:
   - 峇里島護照遺失處理流程
   - 峇里島 Siloam 醫院地址
   - 印尼觀光警察求助熱線
-  - Bali Emergency Numbers 2026
+  - Bali Emergency Numbers 2027
 heroImage: ''
 originalUrl: ''
 private: false

@@ -1,11 +1,11 @@
 ---
 slug: bali-all-indonesia-arrival-guide
-title: 【2026版】印尼巴厘岛入境使用「All Indonesia」入境卡｜1分钟搞懂最新流程：下飞机→过海关→领行李全攻略
+title: 【2027版】印尼巴厘岛入境使用「All Indonesia」入境卡｜1分钟搞懂最新流程：下飞机→过海关→领行李全攻略
 description: >-
-  计划 2026 年前往巴厘岛？最新电子入境海关申报（ECD）与「All Indonesia」系统全解析。本篇图解伍拉·赖国际机场 (DPS)
+  计划 2027 年前往巴厘岛？最新电子入境海关申报（ECD）与「All Indonesia」系统全解析。本篇图解伍拉·赖国际机场 (DPS)
   最新通关流程：从下飞机、扫描 QR Code、过海关到领行李。同步更新观光税支付与落地签 (VoA) 办理秘诀，助您快速入境，开启完美海岛假期。
 pubDate: 2025-08-14T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 簽證通關
   - 新手指南

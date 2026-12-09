@@ -1,28 +1,28 @@
 ---
 slug: 2026-bali-tourism-tax-guide
 title: >-
-  【2026 Panduan Lengkap Pajak Wisata Bali】 Tutorial Pembayaran Terbaru, Cara
+  【2027 Panduan Lengkap Pajak Wisata Bali】 Tutorial Pembayaran Terbaru, Cara
   Pakai Situs Love Bali, & Aturan Bayar Ulang Saat Island Hopping
 description: >-
-  Mau liburan ke Bali? Ini panduan lengkap Pajak Wisata (Tourism Tax) 2026 yang
+  Mau liburan ke Bali? Ini panduan lengkap Pajak Wisata (Tourism Tax) 2027 yang
   wajib kamu tahu: cara bayar IDR 150.000, ambil QR Code elektronik, dan
   pemeriksaan di bandara. Bonus: aturan khusus buat yang island hopping (misal
   ke Lombok, Gili Islands) pas balik ke Bali — biar urusannya beres sekali,
   liburan makin santuy.
 pubDate: 2024-01-03T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 簽證通關
 tags:
-  - 2026 峇里島觀光稅繳費教學
+  - 2027 峇里島觀光稅繳費教學
   - Love Bali 官方網站
   - 峇里島旅遊稅跳島注意事項
   - Bali Tourism Tax QR Code 領取
-  - 峇里島入境最新規定 2026
-  - 巴厘岛旅游税多少钱 2026
+  - 峇里島入境最新規定 2027
+  - 巴厘岛旅游税多少钱 2027
   - 峇里島觀光稅免除申請
   - 峇里島機場觀光稅查驗點
-  - How to pay Bali Tourism Tax 2026
+  - How to pay Bali Tourism Tax 2027
   - Bali tourist levy for island hopping峇里島觀光税
   - 峇里島旅遊稅
   - 跳島
@@ -107,7 +107,7 @@ Garis besar penerapan pajak wisatawan di Bali kali ini:
 5. Kurangnya rasa hormat pendatang terhadap adat setempat bikin warga gerah, pemerintah daerah juga nggak senang.
 6. Pajak wisatawan bukan ide baru, sudah ada di tempat lain, tapi Gubernur Bali yakin ini bakal bantu perbaiki lingkungan dan kualitas pariwisata.
 
-> Baca juga: Selain 'pajak wisatawan' apa lagi yang perlu disiapkan? Cek [【2026 Panduan Lengkap Masuk Bali Indonesia: Dari Turun Pesawat → Imigrasi → Ambil Bagasi dalam 1 Menit】](/id/blog/bali-all-indonesia-arrival-guide/)
+> Baca juga: Selain 'pajak wisatawan' apa lagi yang perlu disiapkan? Cek [【2027 Panduan Lengkap Masuk Bali Indonesia: Dari Turun Pesawat → Imigrasi → Ambil Bagasi dalam 1 Menit】](/id/blog/bali-all-indonesia-arrival-guide/)
 
 {{block:klook}}
 
@@ -115,4 +115,4 @@ Garis besar penerapan pajak wisatawan di Bali kali ini:
 
 👈 **Kembali ke Panduan Utama Liburan Mandiri ke Bali**
 
-Mau lihat paket lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan Mandiri ke Bali 2026」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.
+Mau lihat paket lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan Mandiri ke Bali 2027」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.

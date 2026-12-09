@@ -1,5 +1,5 @@
 ---
-title: Nusa Dua Accommodation Guide 2026｜16 Five-Star Resorts Complete Guide
+title: Nusa Dua Accommodation Guide 2027｜16 Five-Star Resorts Complete Guide
 slug: nusa-dua-resorts-guide
 description: >-
   Bali's most exclusive five-star hotel hub! A curated selection of 16 luxury
@@ -38,7 +38,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/images/2026-11/1795854276410-15948.jpg'
 imageAlt: ''
 originalUrl: 'https://vocus.cc/article/66a4562afd89780001d70329'
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-28T16:38:33+08:00'
 lang: en
 _srcHash: ba8f692964fb47accd84dde6c8f696ac

@@ -1,11 +1,11 @@
 ---
-title: 'Family Trip to Bali 2026: Best Areas, Weather & Hotels'
+title: 'Family Trip to Bali 2027: Best Areas, Weather & Hotels'
 slug: family
 description: >-
   Planning a family holiday to Bali? Compare the top 4 family-friendly areas,
   the dry season outlook, and tips for traveling with kids or grandparents.
 pubDate: 2026-04-02T00:00:00.000Z
-updatedDate: 2026-12-07T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-12-07T21:33:44+08:00'
 pubHour: null
 category:

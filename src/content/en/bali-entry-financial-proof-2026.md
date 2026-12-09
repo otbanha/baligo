@@ -2,9 +2,9 @@
 slug: bali-entry-financial-proof-2026
 title: >-
   Strict Implementation of Bali Entry Financial Proof Requirements Starting
-  March 2026 & FAQs
+  March 2027 & FAQs
 description: >-
-  Analysis of Bali's 'High-Quality Tourism' Policy for 2026: New Financial Proof
+  Analysis of Bali's 'High-Quality Tourism' Policy for 2027: New Financial Proof
   and Itinerary Verification System Starting March
 pubDate: 2026-02-27T00:00:00.000Z
 category:

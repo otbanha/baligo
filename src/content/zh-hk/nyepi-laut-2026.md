@@ -1,14 +1,14 @@
 ---
-title: 遊客注意！2026年9月27日峇里島同周邊島嶼會進入「海洋寧靜日」封鎖狀態！
+title: 遊客注意！2027年9月27日峇里島同周邊島嶼會進入「海洋寧靜日」封鎖狀態！
 slug: nyepi-laut-2026
-description: 喺2026年9月27日，「海洋靜寂日（Nyepi Laut）」就嚟到，即係話計劃去峇里島、努沙佩尼達島、金銀島同藍夢島嘅遊客要仔細檢查行程，避免麻煩。
+description: 喺2027年9月27日，「海洋靜寂日（Nyepi Laut）」就嚟到，即係話計劃去峇里島、努沙佩尼達島、金銀島同藍夢島嘅遊客要仔細檢查行程，避免麻煩。
 pubDate: 2026-09-16T00:00:00.000Z
-updatedDate: 2026-09-16T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 20
 category:
   - 旅遊專題
 tags:
-  - Sea Silience Day 2026
+  - Sea Silience Day 2027
   - 海洋寧靜日
   - Nyepi Laut
   - 峇里島旅遊

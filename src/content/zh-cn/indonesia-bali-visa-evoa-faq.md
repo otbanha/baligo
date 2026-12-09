@@ -4,7 +4,7 @@ title: 2025最新版印尼/巴厘岛入境签证&电子签证eVoA 填写相关 F
 description: >-
   要入境、旅行和进入印尼的国际旅客，目前仍有一些细节需要特别注意。以下我们整理统合了在脸书社团「巴厘岛/印尼吃喝玩乐」实际申请过的网友回报的申请常见问题，能帮助你了解旅行和签证的要求。
 pubDate: '2023-01-13'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_b2a7aeb91b6a056214a9a62881d9c182.jpg'
 tags:
   - evoa
@@ -30,4 +30,4 @@ _srcHash: b2e67ba14acf0ecaa57a5f1603fbd2c4
 
 👈 **回到巴厘岛自由行终极指南**
 
-想看完整的新手懒人包？[点这里阅读「2026巴厘岛自由行终极指南」](/zh-cn/blog/bali-ultimate-guide-2026/)，一次搞懂出发前该做什么。
+想看完整的新手懒人包？[点这里阅读「2027巴厘岛自由行终极指南」](/zh-cn/blog/bali-ultimate-guide-2026/)，一次搞懂出发前该做什么。

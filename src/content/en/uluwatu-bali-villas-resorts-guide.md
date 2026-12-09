@@ -1,6 +1,6 @@
 ---
 title: >-
-  Uluwatu Accommodation Guide 2026｜10+ Cliffside Villas & Resorts with
+  Uluwatu Accommodation Guide 2027｜10+ Cliffside Villas & Resorts with
   Breathtaking Ocean Views
 slug: uluwatu-bali-villas-resorts-guide
 description: >-
@@ -24,7 +24,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/images/2026-11/1795152587076-15732.jpg'
 imageAlt: ''
 originalUrl: 'https://vocus.cc/article/6544f321fd89780001bb240c'
-updatedDate: 2026-11-20T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-11-20T13:52:57+08:00'
 update: 2026/05/24
 lang: en

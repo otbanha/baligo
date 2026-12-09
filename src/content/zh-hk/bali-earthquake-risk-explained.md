@@ -3,13 +3,13 @@ slug: bali-earthquake-risk-explained
 title: 峇里島會唔會發生超大地震？呢個係解釋
 description: 專家最近指出，峇里島可能面臨發生「巨型逆衝斷層」地震嘅潛在風險。峇里島南部正正係位於呢類板塊交界嘅高危地帶
 pubDate: '2024-08-18'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_9677a34e34de3c0d4ddee09e18e3ce92.jpg'
 tags:
   - 峇里島地震
   - 峇里島發生地震
   - 峇里島大地震
-  - 2026北藝嚴選
+  - 2027北藝嚴選
   - 北藝嚴選
 originalUrl: 'https://vocus.cc/article/66c16fdefd897800015d7148'
 category:

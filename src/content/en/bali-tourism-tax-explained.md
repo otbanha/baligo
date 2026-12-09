@@ -5,9 +5,9 @@ description: >-
   Bali's tourism tax is 150,000 Indonesian rupiah (about USD$10). Is it really
   okay not to pay? Here's a breakdown of how the tax is used, current random
   checks, and why it's still recommended to pay. Plus, find links to the latest
-  2026 visa and customs guides.
+  2027 visa and customs guides.
 pubDate: 2024-05-28T00:00:00.000Z
-updatedDate: 2026-09-15T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 簽證通關
@@ -59,6 +59,6 @@ Since only about 70% of tourists actually pay the tax, [Bali started random chec
 
 Further reading: [Bali Tourism Tax Guide: 2024 New Regulations, Payment Methods, and Inter-Island Travel Tips](/en/blog/2026-bali-tourism-tax-guide/)
 
-> [【2026 Edition】Entering Bali, Indonesia with the 'All Indonesia' Arrival Card: Master the Latest Process in 1 Minute—From Landing to Customs to Baggage Claim](https://gobaligo.id/en/blog/bali-all-indonesia-arrival-guide/)
+> [【2027 Edition】Entering Bali, Indonesia with the 'All Indonesia' Arrival Card: Master the Latest Process in 1 Minute—From Landing to Customs to Baggage Claim](https://gobaligo.id/en/blog/bali-all-indonesia-arrival-guide/)
 
 {{block:一日團}}

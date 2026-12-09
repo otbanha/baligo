@@ -4,7 +4,7 @@ slug: bali-motorbike-rental-guide
 description: >-
   探討峇里島旅行中租電單車同包車嘅利弊，透過比較行程靈活性、價錢、所需證件、安全性、警察查牌、天氣適應、導遊服務同埋泊車、迷路、行李管理等各方面，為遊客提供全方位嘅選擇參考
 pubDate: 2024-01-22T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 叫車包車
@@ -135,4 +135,4 @@ _srcHash: ea7f37be1a6b5be207b08ebfe75957d5
 
 👈 **返去峇里島自由行終極指南**
 
-想睇完整嘅新手懶人包？[撳呢度閱讀「2026峇里島自由行終極指南」](/zh-hk/blog/bali-ultimate-guide-2026/)，一次過搞掂出發前要做嘅嘢。
+想睇完整嘅新手懶人包？[撳呢度閱讀「2027峇里島自由行終極指南」](/zh-hk/blog/bali-ultimate-guide-2026/)，一次過搞掂出發前要做嘅嘢。

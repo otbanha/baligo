@@ -1,5 +1,5 @@
 ---
-title: 【2026 巴厘岛水上活动指南】15 种必玩体验：从初阶冲浪、沉船潜水到激流泛舟
+title: 【2027 巴厘岛水上活动指南】15 种必玩体验：从初阶冲浪、沉船潜水到激流泛舟
 slug: 2026-bali-water-activities
 description: >-
   计划去巴厘岛玩水？本篇详细整理15种必玩水上活动，包含冲浪教学、蓝梦岛浮潜、图兰奔沉船潜水与阿勇河漂流。无论你是寻求刺激的冒险家，还是带小孩的亲子家庭，这份完整指南助你找到最适合的巴厘岛玩水行程！
@@ -23,7 +23,7 @@ heroImage: 'https://images.gobaligo.id/images/2026-11/1794882513561-15676.jpg'
 imageAlt: ''
 originalUrl: 'https://vocus.cc/article/694122b8fd89780001f514c9'
 contentUpdatedAt: '2026-11-17T10:32:50+08:00'
-updatedDate: 2026-11-17T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-cn
 _srcHash: ec08124e1249a16e7844cb0ace798f06
 ---

@@ -4,7 +4,7 @@ title: >-
   Mewah Minimalis & Alam Liar
 slug: dune-seseh
 description: >-
-  Kabur dari hiruk-pikuk Canggu! Fokus kemewahan terbaru Bali 2026, Dune Seseh,
+  Kabur dari hiruk-pikuk Canggu! Fokus kemewahan terbaru Bali 2027, Dune Seseh,
   terletak di tepi Pantai Seseh yang tenang. Apartemen mewah dengan pemandangan
   laut ini memadukan estetika Wabi-Sabi dengan teknologi modern. Tinggal jalan
   beberapa langkah ke bawah sudah sampai di pantai pasir hitam, buka jendela
@@ -13,7 +13,7 @@ description: >-
   panduan transportasi menghindari macet di sekitarnya. Siap memulai liburan
   eksklusifmu di pulau tropis!
 pubDate: 2026-05-29T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 23
 category:
   - 住宿推薦

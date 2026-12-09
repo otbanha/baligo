@@ -1,11 +1,11 @@
 ---
 title: >-
-  [2026 Bali Family Attractions] Bali Exotic Marine Park Guide: Ultra-Close
+  [2027 Bali Family Attractions] Bali Exotic Marine Park Guide: Ultra-Close
   Encounters, Swimming with Dolphins, Crowd Management Tips & Family Itinerary
   Planning
 slug: Bali-Exotic-Marine-Park
 description: >-
-  No more early morning drives north! The ultimate 2026 Bali family experience
+  No more early morning drives north! The ultimate 2027 Bali family experience
   awaits at Bali Exotic Marine Park (BEMP). This officially certified marine
   conservation facility boasts Indonesia's largest seawater lagoon. This guide
   breaks down four interactive packages (Discovery deep-water swimming,
@@ -18,7 +18,7 @@ category:
   - 家庭親子
   - 美食景點活動
 tags:
-  - 峇里島海豚共舞體驗 2026
+  - 峇里島海豚共舞體驗 2027
   - Bali Exotic Marine Park
   - Bali Exotic Marine Park 評價
   - 峇里島 BEMP 海豚門票價格

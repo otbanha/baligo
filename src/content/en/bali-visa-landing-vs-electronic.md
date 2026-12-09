@@ -5,7 +5,7 @@ description: >-
   Should you get a Visa on Arrival or an e-Visa for Bali? Let us help you make
   the right choice.
 pubDate: '2023-12-05'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_79599d72fb84641f21ed3a73914ae3fc.png'
 tags:
   - 印尼
@@ -70,4 +70,4 @@ Both visa-on-arrival and eVisa have their pros and cons, so travelers can choose
 
 👈 **Back to the Ultimate Bali Travel Guide**
 
-Want to see the complete beginner's guide? [Click here to read the '2026 Bali Ultimate Travel Guide'](/en/blog/bali-ultimate-guide-2026/) to get everything sorted before you go.
+Want to see the complete beginner's guide? [Click here to read the '2027 Bali Ultimate Travel Guide'](/en/blog/bali-ultimate-guide-2026/) to get everything sorted before you go.

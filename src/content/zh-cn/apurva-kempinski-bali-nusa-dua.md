@@ -1,11 +1,11 @@
 ---
-title: Apurva Kempinski Bali｜凯宾斯基 努沙杜瓦奢华度假村完整攻略 2026
+title: Apurva Kempinski Bali｜凯宾斯基 努沙杜瓦奢华度假村完整攻略 2027
 slug: apurva-kempinski-bali-nusa-dua
 description: >-
-  努沙杜瓦顶尖五星酒店！Apurva Kempinski Bali 凯宾斯基融合巴厘传统建筑与现代奢华，坐拥私人沙滩、无边泳池与世界级水疗中心。详解 2026
+  努沙杜瓦顶尖五星酒店！Apurva Kempinski Bali 凯宾斯基融合巴厘传统建筑与现代奢华，坐拥私人沙滩、无边泳池与世界级水疗中心。详解 2027
   最佳房型、订房技巧与入住体验，蜜月与家庭度假的巴厘岛顶选。
 pubDate: 2026-03-07T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 住宿推薦

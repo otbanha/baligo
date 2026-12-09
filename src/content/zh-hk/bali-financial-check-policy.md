@@ -1,7 +1,7 @@
 ---
 slug: bali-financial-check-policy
 title: 峇里島擬對外國旅客進行財力審查 | 旅客去峇里島前要知嘅重點一次過睇
-description: 2026年先啱啱踏入第一個工作週，峇里島省政府就拋出一項可能影響全球旅客嘅新政策方向，為新一年定下唔同以往嘅基調。
+description: 2027年先啱啱踏入第一個工作週，峇里島省政府就拋出一項可能影響全球旅客嘅新政策方向，為新一年定下唔同以往嘅基調。
 pubDate: '2026-01-06'
 heroImage: 'https://images.gobaligo.id/vocus/vocus_afd42cf139065e0e8a25ea218b299422.jpg'
 tags:

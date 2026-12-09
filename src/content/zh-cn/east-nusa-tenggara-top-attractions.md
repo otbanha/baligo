@@ -5,7 +5,7 @@ description: >-
   不只有科莫多龙！深度开箱印尼 NTT 省最震撼的自然奇观：从克里姆图 (Kelimutu) 变色火山湖、帕达尔岛 (Padar) 的三色海湾到比纳
   (Bena) 传统聚落。本篇提供最佳探险季节、跨岛交通衔接建议与专业摄影点，带您走进印尼东南最原始、最神秘的视觉盛宴。
 pubDate: 2024-09-29T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 美食景點活動
 tags:
@@ -17,7 +17,7 @@ tags:
   - 巴厘岛出发到拉布安巴佐 (Labuan Bajo)
   - 印尼 NTT 省十大必去景点
   - 弗洛勒斯島 (Flores) 跳岛行程建议
-  - Best places to visit in NTT Indonesia 2026
+  - Best places to visit in NTT Indonesia 2027
   - Komodo island tour from Bali guide
 heroImage: 'https://images.gobaligo.id/vocus/vocus_ffc777e5dd5ae6c10a448209f0dfb9cf.jpg'
 originalUrl: 'https://vocus.cc/article/66f8d419fd89780001458d42'

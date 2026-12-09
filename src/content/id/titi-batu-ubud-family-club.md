@@ -10,7 +10,7 @@ description: >-
   itinerary harian biar orang tua bisa nikmatin SPA & sauna sementara anak-anak
   happy main di lingkungan aman. Solusi liburan keluarga paling oke di Ubud!
 pubDate: 2025-09-05T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 category:
   - 家庭親子
   - 美食景點活動
@@ -18,7 +18,7 @@ tags:
   - 烏布 Titi Batu Ubud Club 評價
   - 峇里島親子俱樂部推薦
   - 烏布兒童游泳池與溜冰場
-  - Titi Batu 入場費用 2026
+  - Titi Batu 入場費用 2027
   - 烏布健身房與 SPA 推薦
   - 巴厘岛乌布亲子乐园
   - 乌布适合带小孩的 Club

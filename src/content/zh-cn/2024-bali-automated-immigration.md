@@ -3,7 +3,7 @@ slug: 2024-bali-automated-immigration
 title: 巴厘岛2024年启用人脸识别的自动通关系统：持电子签证者可加速通关
 description: 持有电子落地签签证者，将可使用自动通关系统啦！
 pubDate: '2024-01-04'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_06650d2e8a127953bed5961b505cf2b9.jpg'
 tags:
   - 峇里島
@@ -59,4 +59,4 @@ _srcHash: 550a32ad2d6ca08c313c11cc7548e45b
 
 👈 **回到巴厘岛自由行终极指南**
 
-想看完整的新手懒人包？[点这里阅读「2026巴厘岛自由行终极指南」](/zh-cn/blog/bali-ultimate-guide-2026/)，一次搞懂出发前该做什么。
+想看完整的新手懒人包？[点这里阅读「2027巴厘岛自由行终极指南」](/zh-cn/blog/bali-ultimate-guide-2026/)，一次搞懂出发前该做什么。

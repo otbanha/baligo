@@ -1,30 +1,30 @@
 ---
 title: >-
-  【2026 Bali Travel Warning】Airbnb yang Kamu Booking Bisa Hilang di Agustus?
+  【2027 Bali Travel Warning】Airbnb yang Kamu Booking Bisa Hilang di Agustus?
   Panduan Hindari Penggusuran Pemerintah Indonesia & Pilih Villa Hotel Legal
 slug: airbnb-alert-2026
 description: >-
   Wajib baca sebelum ke Bali! Ada kabar besar soal akomodasi di musim kemarau
-  2026. Pemerintah Indonesia beneran serius—mereka mulai razia besar-besaran
+  2027. Pemerintah Indonesia beneran serius—mereka mulai razia besar-besaran
   Airbnb ilegal dan villa pribadi. Banyak penginapan tanpa izin resmi terancam
   diputus listrik atau ditutup di Agustus. Artikel ini kasih tahu cara
   melindungi diri kamu.
 pubDate: 2026-06-04T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 15
 category:
   - 住宿推薦
 tags:
-  - 2026 峇里島 Airbnb 違法 拆遷
+  - 2027 峇里島 Airbnb 違法 拆遷
   - 峇里島民宿被封 8月 注意
   - 峇里島 Pondok Wisata 執照 怎麼查
   - 峇里島旅遊警訊 住宿安全
   - 長谷 非法別墅 斷水電
   - 峇里島合法包棟 Villa 推薦
-  - 2026 峇里島暑假訂房 避雷
+  - 2027 峇里島暑假訂房 避雷
   - 峇里島 Airbnb 退款 流程
   - 峇里島政府整治觀光亂象
-  - Bali illegal villa crackdown 2026
+  - Bali illegal villa crackdown 2027
 heroImage: >-
   https://images.gobaligo.id/images/2026-06/1780559374114-mixcollage-04-jun-2026-02-38-pm-5627.jpg
 originalUrl: ''

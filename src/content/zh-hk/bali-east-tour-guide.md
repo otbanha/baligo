@@ -1,11 +1,11 @@
 ---
-title: 【2026 峇里島東部攻略】天空之門、恆河聖泉花園、烏戎水宮：仙境景點打卡同交通全指南
+title: 【2027 峇里島東部攻略】天空之門、恆河聖泉花園、烏戎水宮：仙境景點打卡同交通全指南
 slug: bali-east-tour-guide
 description: >-
   想去峇里島最出名嘅天空之門？呢篇一次過收錄東部三大仙境：連普揚寺 (Lempuyang)、蒂爾塔岡加/恆河聖泉花園 (Tirta Gangga) 同烏戎水宮
   (Taman Ujung)。入面有最新排隊攻略、影相技巧、包車建議同行程編排，幫你輕鬆影到震撼視覺嘅人生靚相！
 pubDate: 2026-01-29T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 美食景點活動

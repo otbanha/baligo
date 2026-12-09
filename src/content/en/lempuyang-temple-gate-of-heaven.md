@@ -5,7 +5,7 @@ title: >-
 slug: lempuyang-temple-gate-of-heaven
 description: >-
   Complete Guide to Bali's Gate of Heaven (Lempuyang Temple): Truth Behind the
-  Reflection Photos, Full Structure of the Six Temples, 2026 Fee Table, Best
+  Reflection Photos, Full Structure of the Six Temples, 2027 Fee Table, Best
   Visiting Times, Three Transport Options Compared, Dress Code Taboos, and 10
   FAQ. The most comprehensive Gate of Heaven guide in Traditional Chinese.
 pubDate: 2021-01-14T00:00:00.000Z
@@ -21,7 +21,7 @@ tags:
   - 阿貢火山
 heroImage: 'https://images.gobaligo.id/images/2026-05/1779102196901-lempuyang.png'
 originalUrl: 'https://vocus.cc/article/64db6b72fd897800013a9475'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: en
 _srcHash: 16eec530daf0012f73705b6315826d7a
 ---

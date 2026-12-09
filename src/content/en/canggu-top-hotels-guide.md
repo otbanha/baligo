@@ -1,5 +1,5 @@
 ---
-title: Canggu Accommodation Guide 2026｜20+ Handpicked Hotels and Resorts in Canggu
+title: Canggu Accommodation Guide 2027｜20+ Handpicked Hotels and Resorts in Canggu
 slug: canggu-top-hotels-guide
 description: >-
   Bali Accommodation Guide: Choosing a stunning stay in Canggu is key to a
@@ -27,7 +27,7 @@ originalUrl: 'https://vocus.cc/article/651b8da8fd89780001974847'
 source: ''
 sourceUrl: ''
 contentUpdatedAt: '2026-10-11T22:31:43+08:00'
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/05/24
 lang: en
 _srcHash: 2ffc2aa8888183436ab243882de82e58

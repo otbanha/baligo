@@ -14,16 +14,16 @@ pubDate: 2026-04-02T00:00:00.000Z
 category:
   - 旅遊專題
 tags:
-  - 星宇航空峇里島直飛 2026
+  - 星宇航空峇里島直飛 2027
   - 星宇航空開航時間 JX765
   - 台北直飛峇里島航班表
   - 星宇 A321neo 峇里島體驗
-  - 峇里島機票價格比較 2026
+  - 峇里島機票價格比較 2027
   - 星宇航空機上餐點推薦
   - 巴厘岛直飞航线解析
   - 星宇商務艙預訂建議
   - STARLUX Bali flight schedule
-  - Best airlines for Bali travel 2026
+  - Best airlines for Bali travel 2027
 heroImage: ''
 originalUrl: ''
 private: false

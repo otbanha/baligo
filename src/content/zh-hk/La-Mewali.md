@@ -1,16 +1,16 @@
 ---
-title: 【2026 坎古住宿】La Mewali Resort 開箱：首創「現代洞穴風」泳池別墅、環景潟湖同坎古避雷指南
+title: 【2027 坎古住宿】La Mewali Resort 開箱：首創「現代洞穴風」泳池別墅、環景潟湖同坎古避雷指南
 slug: La-Mewali
 description: >-
   La Mewali Resort & Spa Canggu
   獨創融合傳統農法美學嘅「現代洞穴風」私人泳池別墅，客房有獨特岩穴紋理質感，仲可以直通環繞全島型精品度假村嘅流線潟湖泳池，係一間成功喺熱鬧坎古商圈入面為旅客打造靜謐避世感嘅水感療癒聖地。
 pubDate: 2026-07-04T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 18
 category:
   - 住宿推薦
 tags:
-  - La Mewali Resort Spa Canggu 2026
+  - La Mewali Resort Spa Canggu 2027
   - 長谷 洞穴別墅 飯店 推薦
   - 峇里島 洞穴飯店 獨特住宿
   - 峇里島 Canggu Villa 評價
@@ -19,7 +19,7 @@ tags:
   - 長谷 避世 精品度假村 推薦
   - 峇里島 雙人 SPA 音療 長谷
   - 峇里島 蜜月 拍照打卡 飯店
-  - Best cave inspired resort Bali 2026
+  - Best cave inspired resort Bali 2027
 heroImage: 'https://images.gobaligo.id/images/2026-07/1783151742632-index.jpg'
 originalUrl: ''
 private: false

@@ -11,7 +11,7 @@ description: >-
   Perhubungan Denpasar ini dirancang khusus untuk kawasan resor Sanur, berbeda
   dengan
 pubDate: '2025-08-07'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_a9c0bfa950e50bb8b1e57179cd7d6eeb.jpg'
 tags:
   - 巴里島
@@ -115,4 +115,4 @@ Sekarang masih terbatas di kawasan Sanur aja. Nanti bakal dilihat hasil uji coba
 
 👈 **Kembali ke Panduan Utama Liburan Mandiri ke Bali**
 
-Mau lihat paket lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan Mandiri ke Bali 2026」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.
+Mau lihat paket lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan Mandiri ke Bali 2027」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.

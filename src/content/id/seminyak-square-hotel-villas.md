@@ -1,7 +1,7 @@
 ---
 title: >-
   Seminyak Square Hotel and Villas｜Lokasi Super Strategis Tepat di Atas Seminyak
-  Shopping Center 2026
+  Shopping Center 2027
 slug: seminyak-square-hotel-villas
 description: >-
   Akomodasi paling nyaman di Bali! Seminyak Square Hotel and Villas terletak di
@@ -9,7 +9,7 @@ description: >-
   pantai. Bahas tuntas tipe kamar, fasilitas, cocok untuk siapa, dan tips
   booking — pilihan paling praktis buat first timer di Seminyak.
 pubDate: 2026-04-17T00:00:00.000Z
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 16
 category:
   - 住宿推薦
@@ -21,7 +21,7 @@ tags:
   - Seminyak Square Villas 隱私度
   - 水明漾市中心親子飯店
   - 峇里島超市旁住宿
-  - 巴厘岛水明漾广场酒店 2026
+  - 巴厘岛水明漾广场酒店 2027
   - Hotel above Seminyak Square Mall
   - Most convenient stay in Seminyak Bali
 heroImage: ''

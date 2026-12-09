@@ -5,7 +5,7 @@ title: >-
 slug: lempuyang-temple-gate-of-heaven
 description: >-
   Panduan Lengkap Pura Lempuyang (Gate of Heaven) Bali: Fakta di Balik Foto
-  Bayangan, Struktur Enam Pura, Tabel Biaya 2026, Waktu Terbaik Berkunjung,
+  Bayangan, Struktur Enam Pura, Tabel Biaya 2027, Waktu Terbaik Berkunjung,
   Perbandingan Tiga Opsi Transportasi, Aturan Berpakaian & 10 FAQ. Panduan
   paling lengkap soal Gate of Heaven dalam bahasa Mandarin.
 pubDate: 2021-01-14T00:00:00.000Z
@@ -21,7 +21,7 @@ tags:
   - 阿貢火山
 heroImage: 'https://images.gobaligo.id/images/2026-05/1779102196901-lempuyang.png'
 originalUrl: 'https://vocus.cc/article/64db6b72fd897800013a9475'
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: id
 _srcHash: 16eec530daf0012f73705b6315826d7a
 ---

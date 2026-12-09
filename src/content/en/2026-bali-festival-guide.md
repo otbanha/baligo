@@ -1,9 +1,9 @@
 ---
-title: 'Bali Festival Calendar 2026: Every Major Event & Date'
+title: 'Bali Festival Calendar 2027: Every Major Event & Date'
 slug: 2026-bali-festival-guide
 description: >-
   Bali's festival dates shift every year on the Balinese and Islamic calendars.
-  This 2026 guide lists exact dates to plan your trip around or into.
+  This 2027 guide lists exact dates to plan your trip around or into.
 pubDate: 2026-01-16T00:00:00.000Z
 pubHour: null
 category:
@@ -14,7 +14,7 @@ imageAlt: ''
 originalUrl: 'https://vocus.cc/article/696a37c5fd89780001f0790b'
 source: ''
 sourceUrl: ''
-updatedDate: 2026-08-03T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 lang: en
 _srcHash: 2eb4428f50cab437ee920587c831ae0d
 ---

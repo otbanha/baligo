@@ -5,7 +5,7 @@ title: >-
   Panas Vulkanik - Panduan Lengkap
 slug: batur-lake-volcano-guide
 description: >-
-  Bongkar misteri dataran tinggi vulkanik Kintamani! Panduan terbaru 2026 untuk
+  Bongkar misteri dataran tinggi vulkanik Kintamani! Panduan terbaru 2027 untuk
   liburan mandiri ke Gunung Batur dan Danau Batur (Lake Batur) di timur laut
   Bali. Satu artikel mencakup semuanya: pendakian matahari terbit Gunung Batur
   yang dimulai jam 2 pagi, ritual di Pura Ulun Danu Batur yang mengapung di
@@ -14,12 +14,12 @@ description: >-
   pemandian air panas vulkanik di pasir hitam alami — lengkap dengan rute mobil
   sewaan yang lancar dan panduan menghindari jebakan turis!
 pubDate: 2025-10-09T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
 category:
   - 峇里島分區攻略
 tags:
-  - 金塔瑪尼 巴杜爾火山 攻略 2026
+  - 金塔瑪尼 巴杜爾火山 攻略 2027
   - 巴杜爾火山 日出健行 預約
   - 巴杜爾水神廟 Pura Ulun Danu Batur
   - 金塔瑪尼 湖景咖啡廳 推薦

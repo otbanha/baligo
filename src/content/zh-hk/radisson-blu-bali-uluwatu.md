@@ -1,11 +1,11 @@
 ---
 slug: radisson-blu-bali-uluwatu
-title: Radisson Blu Bali Uluwatu｜烏魯瓦圖麗笙布魯懸崖酒店評測 2026
+title: Radisson Blu Bali Uluwatu｜烏魯瓦圖麗笙布魯懸崖酒店評測 2027
 description: >-
   峇里島烏魯瓦圖麗笙布魯酒店！Radisson Blu Bali Uluwatu 坐落喺懸崖邊，俯瞰無敵印度洋海景，攞咗 Travelers Choice
   大獎。分析房型選擇、泳池設施同訂房時機，係烏魯瓦圖 CP 值極高嘅懸崖海景住宿推薦。
 pubDate: '2025-01-20'
-updatedDate: 2026-12-05T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/05/22
 heroImage: 'https://images.gobaligo.id/vocus/vocus_ba688b5c14513665cfb393da787c400a.jpg'
 tags:

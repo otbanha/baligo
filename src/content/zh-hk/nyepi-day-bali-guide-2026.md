@@ -1,8 +1,8 @@
 ---
 slug: nyepi-day-bali-guide-2026
-title: 【寧靜日攻略】2026峇里島靜居日/寧靜日（Nyepi Day）｜妖怪大遊行須知
+title: 【寧靜日攻略】2027峇里島靜居日/寧靜日（Nyepi Day）｜妖怪大遊行須知
 description: >-
-  峇里島靜居日（Nyepi Day），呢個係峇里島最獨特、最神聖嘅節日之一，島上瞬間由超熱鬧變成「全世界最安靜嘅一日」，超有儀式感！ 2026
+  峇里島靜居日（Nyepi Day），呢個係峇里島最獨特、最神聖嘅節日之一，島上瞬間由超熱鬧變成「全世界最安靜嘅一日」，超有儀式感！ 2027
   峇里島靜居日（Nyepi）完整指南：從Ogoh-ogoh狂歡到24小時靜默 Nyepi（發音：涅皮）係峇里島印度教新年（Saka曆），又叫「寧靜日」或「安
 pubDate: '2026-02-13'
 heroImage: 'https://images.gobaligo.id/vocus/vocus_27e6182dbd9faa4d2d0017cfafc6510a.jpg'

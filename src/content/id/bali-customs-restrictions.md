@@ -1,32 +1,32 @@
 ---
 title: >-
-  2026 Panduan Barang Terlarang Bea Cukai Bali | Wajib Baca Buat Turis Taiwan,
+  2027 Panduan Barang Terlarang Bea Cukai Bali | Wajib Baca Buat Turis Taiwan,
   Hong Kong, Singapura, Malaysia ⚠️ Denda Maksimal Rp 100 Juta
 slug: bali-customs-restrictions
 description: >-
   Langkah pertama liburan, jangan sampai kena denda ratusan juta di bea cukai!
-  Aturan terbaru 2026 soal barang bawaan di bandara dan Bandara Ngurah Rai (DPS)
+  Aturan terbaru 2027 soal barang bawaan di bandara dan Bandara Ngurah Rai (DPS)
   kembali diperbarui. Satu artikel lengkap: aturan baru bagasi untuk earphone
   Bluetooth dan power bank, larangan bawa penghangat tangan (kairo) dan catokan
   rambut nirkabel di kabin, aturan mudah salah di berbagai negara, serta
   oleh-oleh khas Indonesia yang pasti disita saat pulang
   (daging/biji-bijian/bahan segar) — panduan aman biar nggak kena jebakan.
 pubDate: 2026-06-18T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 15
 category:
   - 旅遊專題
 tags:
-  - 2026 海關禁帶物品更新
+  - 2027 海關禁帶物品更新
   - 藍牙耳機 行動電源 託運 登機
-  - 峇里島 伍拉賴機場 海關申報 2026
+  - 峇里島 伍拉賴機場 海關申報 2027
   - 無線電棒捲 暖暖包 飛機 限制
   - 峇里島 伴手禮 回台 海關 沒收
   - 印尼 泡麵 肉鬆 帶回台灣 規定
   - 桃園機場 出境 違禁品 最高罰款
   - 空拍機 鋰電池 登機 規定 峇里島
   - 機場 安檢 踩雷 伴手禮
-  - Bali customs forbidden items 2026
+  - Bali customs forbidden items 2027
 heroImage: >-
   https://images.gobaligo.id/images/2026-06/1781766881404-mixcollage-18-jun-2026-02-14-pm-975.jpg
 originalUrl: ''
