@@ -93,6 +93,7 @@ type Strings = {
   hotels: (n: number) => string; rating: string; usd: (a: number, b?: number) => string;
   note: (d: string) => string;
   itemListName: string;
+  navH: string; navArea: string; navBudget: string; articles: (n: number) => string; backToNav: string; allInArea: string;
 };
 
 const usdFmt = (a: number, b?: number) =>
@@ -105,6 +106,7 @@ export const BROWSE_STR: Record<BrowseLang, Strings> = {
     areaH: '🗺️ 依區域找峇里島住宿', areaIntro: '每篇文章依收錄飯店所在位置歸類；橫跨多區的整理文放在最後。', multiArea: '跨區域整理',
     hotels: n => `${n} 間`, rating: '評分', usd: usdFmt,
     note: d => `價格來源：Agoda，查詢日 ${d}，每天變動，訂房前請確認。`, itemListName: '峇里島住宿推薦文章（依區域與預算）',
+    navH: '🧭 想看某一區的全部住宿推薦？直接點選', navArea: '依區域', navBudget: '依預算', articles: n => `${n} 篇`, backToNav: '↑ 回到區域選單', allInArea: '全部文章 ↓',
   },
   'zh-hk': {
     budgetH: '💵 按預算搵峇里島住宿', budgetIntro: '以每晚房價（美金）分組，只計入近 30 日內查詢過嘅 Agoda 價格；清單文以收錄酒店嘅中位數歸類。',
@@ -112,6 +114,7 @@ export const BROWSE_STR: Record<BrowseLang, Strings> = {
     areaH: '🗺️ 按區域搵峇里島住宿', areaIntro: '每篇文章按收錄酒店所在位置歸類；橫跨多區嘅整理文放喺最後。', multiArea: '跨區域整理',
     hotels: n => `${n} 間`, rating: '評分', usd: usdFmt,
     note: d => `價格來源：Agoda，查詢日 ${d}，每日變動，訂房前請確認。`, itemListName: '峇里島住宿推薦文章（按區域與預算）',
+    navH: '🧭 想睇某一區嘅全部住宿推薦？直接㩒', navArea: '按區域', navBudget: '按預算', articles: n => `${n} 篇`, backToNav: '↑ 返去區域選單', allInArea: '全部文章 ↓',
   },
   'zh-cn': {
     budgetH: '💵 按预算找巴厘岛住宿', budgetIntro: '以每晚房价（美元）分组，只计入近 30 天内查询过的 Agoda 价格；清单文以收录酒店的中位数归类。',
@@ -119,6 +122,7 @@ export const BROWSE_STR: Record<BrowseLang, Strings> = {
     areaH: '🗺️ 按区域找巴厘岛住宿', areaIntro: '每篇文章按收录酒店所在位置归类；横跨多区的整理文放在最后。', multiArea: '跨区域整理',
     hotels: n => `${n} 间`, rating: '评分', usd: usdFmt,
     note: d => `价格来源：Agoda，查询日 ${d}，每天变动，订房前请确认。`, itemListName: '巴厘岛住宿推荐文章（按区域与预算）',
+    navH: '🧭 想看某一区的全部住宿推荐？直接点选', navArea: '按区域', navBudget: '按预算', articles: n => `${n} 篇`, backToNav: '↑ 回到区域选单', allInArea: '全部文章 ↓',
   },
   'en': {
     budgetH: '💵 Bali Accommodation by Budget', budgetIntro: 'Grouped by nightly rate in USD, using only Agoda prices checked within the last 30 days. Roundup articles are placed by the median of the hotels they cover.',
@@ -126,6 +130,7 @@ export const BROWSE_STR: Record<BrowseLang, Strings> = {
     areaH: '🗺️ Bali Accommodation by Area', areaIntro: 'Each article is placed by where its hotels are located. Roundups that span several areas are listed last.', multiArea: 'Multi-area roundups',
     hotels: n => `${n} ${n === 1 ? 'hotel' : 'hotels'}`, rating: 'rating', usd: usdFmt,
     note: d => `Prices from Agoda, checked ${d}. Rates change daily, so confirm before booking.`, itemListName: 'Bali accommodation guides by area and budget',
+    navH: '🧭 Want every stay we recommend in one area? Jump straight to it', navArea: 'By area', navBudget: 'By budget', articles: n => `${n} ${n === 1 ? 'article' : 'articles'}`, backToNav: '↑ Back to area menu', allInArea: 'All articles ↓',
   },
   'id': {
     budgetH: '💵 Akomodasi Bali Menurut Anggaran', budgetIntro: 'Dikelompokkan menurut tarif per malam (USD), hanya memakai harga Agoda yang dicek dalam 30 hari terakhir. Artikel rangkuman ditempatkan menurut median hotel yang dibahas.',
@@ -133,6 +138,7 @@ export const BROWSE_STR: Record<BrowseLang, Strings> = {
     areaH: '🗺️ Akomodasi Bali Menurut Area', areaIntro: 'Setiap artikel ditempatkan menurut lokasi hotelnya. Rangkuman lintas area ada di bagian akhir.', multiArea: 'Rangkuman lintas area',
     hotels: n => `${n} hotel`, rating: 'skor', usd: usdFmt,
     note: d => `Harga dari Agoda, dicek ${d}. Tarif berubah setiap hari, konfirmasi sebelum memesan.`, itemListName: 'Panduan akomodasi Bali menurut area dan anggaran',
+    navH: '🧭 Ingin lihat semua rekomendasi di satu area? Langsung pilih', navArea: 'Menurut area', navBudget: 'Menurut anggaran', articles: n => `${n} artikel`, backToNav: '↑ Kembali ke menu area', allInArea: 'Semua artikel ↓',
   },
 };
 
@@ -150,3 +156,5 @@ export function buildBrowse(posts: { slug: string; title: string; body: string }
   }
   return { items, checked: newest ? new Date(newest).toISOString().slice(0, 10) : undefined };
 }
+
+export const areaAnchor = (a: string) => 'area-' + a.toLowerCase().replace(/\s+/g, '-');

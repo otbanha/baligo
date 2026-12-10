@@ -139,7 +139,7 @@ export const UI: Record<Lang, UI> = {
 export type RelatedItem = { path: string; label: string; desc: string };
 export type Faq = { q: string; a: string };
 export type Group = { emoji: string; name: string; slugs: string[] };
-export type AreaRow = { area: string; who: string; price: string; vibe: string; path: string };
+export type AreaRow = { area: string; who: string; price: string; vibe: string; path: string; anchor?: string };
 export type AreaTable = { caption: string; headers: string[]; rows: AreaRow[] };
 
 export type ResolvedConfig = {
@@ -180,6 +180,10 @@ const ACCOM_GROUP_SLUGS: { key: string; emoji: string; slugs: string[] }[] = [
   { key: 'booking', emoji: '📝', slugs: ['bali-accommodation-area-guide', 'bali-hotel-booking-tips', 'hotel-room-type-guide', 'airbnb-alert-2026', 'bali-airbnb-warning-2026'] },
 ];
 
+// 區域與預算分組改由 AccomBrowse 依飯店快取自動產生；這裡只保留主題式精選（親子、蜜月、奢華、Villa、訂房攻略）。
+// 沒被任何分組收錄、也不在自動分組裡的文章，仍會進「更多文章」，不會漏鏈。
+const ACCOM_AUTO_GROUP_KEYS = new Set(['seminyak', 'ubud', 'canggu', 'uluwatu', 'jimbaran', 'nusadua', 'sanur', 'kuta', 'islands', 'budget']);
+
 const ACCOM_FEATURED = [
   'bali-accommodation-area-guide', 'seminyak-beach-resorts-guide', 'ubud-resorts-guide',
   'canggu-top-hotels-guide', 'uluwatu-bali-villas-resorts-guide', 'nusa-dua-resorts-guide',
@@ -199,6 +203,8 @@ const ACCOM_GROUP_NAMES: Record<Lang, Record<string, string>> = {
 // ── 住宿推薦：區域比較表 ──────────────────────────────────────────────────────
 // 價位與連結各語言共用，只有文字本地化；順序必須與 ACCOM_AREA_TEXT.rows 一致。
 // 註：繁中（zh-tw）版另有一份 inline 在 src/pages/blog/category/[cat].astro，改動要兩處同步。
+const AREA_ANCHORS = ['area-seminyak', 'area-canggu', 'area-ubud', 'area-uluwatu', 'area-nusa-dua', 'area-jimbaran', 'area-sanur', 'area-kuta'];
+
 const AREA_PATHS = [
   'blog/seminyak-beach-resorts-guide/',
   'blog/canggu-top-hotels-guide/',
@@ -295,7 +301,7 @@ function accomAreaTable(lang: Lang): AreaTable {
   return {
     caption: t.caption,
     headers: t.headers,
-    rows: t.rows.map((r, i) => ({ ...r, price: AREA_PRICES[i], path: AREA_PATHS[i] })),
+    rows: t.rows.map((r, i) => ({ ...r, price: AREA_PRICES[i], path: AREA_PATHS[i], anchor: AREA_ANCHORS[i] })),
   };
 }
 
@@ -540,7 +546,7 @@ export function getCategoryConfig(lang: Lang, cat: string, count: number, allSlu
     const names = ACCOM_GROUP_NAMES[lang];
     return {
       ...s,
-      groups: ACCOM_GROUP_SLUGS.map(g => ({ emoji: g.emoji, name: names[g.key], slugs: g.slugs })),
+      groups: ACCOM_GROUP_SLUGS.filter(g => !ACCOM_AUTO_GROUP_KEYS.has(g.key)).map(g => ({ emoji: g.emoji, name: names[g.key], slugs: g.slugs })),
       featuredSlugs: ACCOM_FEATURED,
       areaTable: accomAreaTable(lang),
       isRich: true,
