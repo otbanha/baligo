@@ -22,9 +22,9 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_e369e6351905ce7e76db2352f23292c8.png'
 originalUrl: 'https://vocus.cc/article/689db40ffd89780001eb2f3e'
 lang: zh-cn
-_srcHash: ea86a885d448c471204ec5f3b8088f35
+_srcHash: 1b686a3a726b717ec66473891cb7d3d6
 ---
-**先讲结论**：2025 年 8 月 18 日起入境巴厘岛只需 3 步骤——① 办好电子签证 eVisa ② 出发前在 [All Indonesia](https://allindonesia.imigrasi.go.id/) 一次填完海关申报＋健康声明并截图 QR Code ③ 抵达后出示 QR Code 通关。非印尼护照旅客记得在网站选「外国访客」，首次使用建议预留 30 分钟操作。
+**先说结论**：2025 年 8 月 18 日起入境巴厘岛只需 3 步骤——① 办好电子签证 eVisa ② 出发前在 [All Indonesia](https://allindonesia.imigrasi.go.id/) 一次填完海关申报＋健康声明并截图 QR Code ③ 抵达后出示 QR Code 通关。非印尼护照旅客记得在网站选「外国访客」，首次使用建议预留 30 分钟操作。
 
 ### 印尼入境新措施🇮🇩 重要通知！2025/8/18起全面改用「All Indonesia」单一申报系统
 
@@ -32,7 +32,7 @@ _srcHash: ea86a885d448c471204ec5f3b8088f35
 
 ![非持有印尼護照的旅客請點選「外国访客」](https://images.gobaligo.id/vocus/vocus_3dcc46a95e9378e483d3c882f96e1ad9.png)
 
-非持有印尼护照的旅客请点选「外国访客」
+非持有印尼护照的旅客请点击「外国访客」
 
 👉**唯一官网链接**：<https://allindonesia.imigrasi.go.id/>
 
@@ -52,7 +52,7 @@ _srcHash: ea86a885d448c471204ec5f3b8088f35
 
 ***
 
-## **签证VISA相关常见问题：**
+## **签证VISA相关问题：**
 
 ### **❓ 我需要办理签证（VoA, Visa on Arrival）吗？**
 
@@ -87,15 +87,15 @@ _srcHash: ea86a885d448c471204ec5f3b8088f35
 
 根据社团团友的经验，使用gmail信箱，并在上班时间申请比较容易成功
 
-### **❓系统自己代入的名+姓跟护照上的格式不一样怎么办？**
+### **❓系统自动填入的名+姓跟护照上的格式不一样怎么办？**
 
-根据团友反馈，是可以顺利通关没有问题的。
+根据团友反馈是可以顺利通关没有问题的。
 
-如果系统没有自动代入，请自行手动输入。
+如果系统没有自动填入，请自行手动输入。
 
 ### **❓姓名格式问题：自己填入的姓名是输入名+姓吗？需要空格吗？**
 
-由于系统不接受名字中间有「-」或其他符号，若你的护照名字有「-」，可以用空格代替或直接删除「-」。如果护照上的名字是「Wang, Fa-Fa」，您可以手动填写为「Wang, Fa Fa」或「Wang, Fafa」。
+由于系统不接受名字中间有「-」或其他符号，若你的护照名字有「-」可以用空格代替或直接删除「-」。如果护照上的名字是「Wang, Fa-Fa」，您可以手动填写为「Wang, Fa Fa」或「Wang, Fafa」。
 
 ### **❓姓名顺序问题：到底是名在前，还是姓在前？**
 
@@ -103,7 +103,7 @@ _srcHash: ea86a885d448c471204ec5f3b8088f35
 
 ### **❓出生地与出生日期**
 
-Place of Birth（出生地）和 Date of Birth（出生日期）必须和护照一致。
+Place of Birth（出生地）和 Date of Birth（出生日期）必须和护照一致，
 
 ### **❓Issuing Country要填什么？**
 
@@ -136,30 +136,30 @@ Place of Birth（出生地）和 Date of Birth（出生日期）必须和护照�
 
 ### **❓ 注意日期！**
 
-一旦您的 eVOA 签证核发，您需在 **90 天内** 使用，也就是说，您必须在签证核发日（issue date）的 90 天内入境印尼。若超过此期限未入境，该签证将自动失效，无法使用。
+一旦您的 eVOA 签证核发，您需在 **90 天内** 使用，也就是说，您必须在签证核发日(issue date)的 90 天内入境印尼。若超过此期限未入境，该签证将自动失效，无法使用。
 
-若需要填写入境日期（arrival date），不要填错成离境日期。
+若需要填写入境日期（arrival date）不要填错成离境日期
 
-### **❓ Date of Issue 怎么自动变成申请日的日期？**
+### **❓ Date of Issue怎么自动变成申请日的日期?**
 
-出现在您电子签证上的 **Date of Issue 是申请 eVoA 的日期**，与护照上的 Date of Issue 没有关联。因此显示的是您申请 eVoA 的日期，这是正确的。
+出现在你电子签证上的**Date of Issue是申请eVoA的日期**, 跟护照上的Date of Issue没有关联。因此出现的是你申请eVoA的日期这是正确的。
 
-这个栏目如果填错了怎么办？这里的 Date of Issue 仅提供您参考电子签的申请/发照日，如果您有申请/缴费成功，那么您就会顺利过关！
+这个字段如果填错了怎么办？这里的Date of Issue仅提供你参考电子签的申请/发照日，如果你有申请/缴费成功，那么你就会顺利过关！
 
-### **❓** Date of Issue 和 Place of Birth 填错了怎么办？
+### **❓** Date of Issue和Place of Birth填错了怎么办？
 
 如果有发现填错了：
 
-- Date of Issue 只是提供您自己参考入境的日期，填错了也没有关系。
-- Place of Birth 根据网友的回报，填写 Taiwan 或是依照护照上的出生地，都是可以过自动通关的。
+- Date of Issue只是提供你自己参考入境的日期，填错了也没有关系。
+- Place of Birth根据网友的回报，填写Taiwan或是依照护照上的出生地，都是可以过自动通关的。
 
 ### **❓** 带小朋友也可以自动通关吗？
 
-年满 6 岁的儿童也可以使用机场的自动通关。请看[入境印尼/巴厘岛的小朋友签证/儿童签证攻略](/zh-cn/blog/bali-child-visa-guide/)
+年满6岁的儿童也可以使用机场的自助通关。请看[入境印尼/巴厘岛的儿童签证/儿童签证攻略](/zh-cn/blog/bali-child-visa-guide/)
 
-### **❓ 观光签证期限多久？逾期会怎么样？**
+### **❓ 旅游签证期限多久？逾期会怎么样？**
 
-观光签证入境后的有效期限为30天，可在当地移民局或[线上申请延长](/zh-cn/blog/2024-bali-visa-extension/)一次，最多居留60天。
+旅游签证入境后的有效期为30天，可在当地移民局或[在线申请延期](/zh-cn/blog/2024-bali-visa-extension/)一次，最多停留60天。
 
 若逾期每天罚款1,000,000印尼盾，并被视为非法居留，可能面临收押、驱逐出境、特定期限不能入境印尼等惩罚。
 
@@ -169,11 +169,11 @@ Place of Birth（出生地）和 Date of Birth（出生日期）必须和护照�
 
 ### **❓ 多久前才可以申请** [All Indonesia](https://allindonesia.imigrasi.go.id/) ？
 
-因为现在整合了健康声明，需要回报最新的状况，因此搭机前三天才可以填写。
+因为现在整合了健康声明，需要汇报最新的状况，因此登机前三天才可以填写。
 
 ### **❓ 入境那些机场可以使用** [All Indonesia](https://allindonesia.imigrasi.go.id/) ？
 
-雅加达苏卡诺哈达( Soekarno-Hatta )、泗水朱安达(Juanda)及巴厘岛伍拉赖(Ngurah Rai)等3处国际机场可以用「All Indonesia」一站申请，入境其他机场请分开填写**电子签证eVisa**、**报关eCD**、及**健康声明SSHP**（填写说明请看[链接](/zh-cn/blog/bali-entry-requirements/)）
+雅加达苏加诺哈达( Soekarno-Hatta )、泗水朱安达(Juanda)及巴厘岛伍拉赖(Ngurah Rai)等3处国际机场可以用「All Indonesia」一站申请，入境其他机场请分开填写**电子签证eVisa**、**报关eCD**、及**健康声明SSHP**（填写说明请看[链接](/zh-cn/blog/bali-entry-requirements/)）
 
 ### **❓ 如何查询我的申请状态？**
 
@@ -205,9 +205,9 @@ Place of Birth（出生地）和 Date of Birth（出生日期）必须和护照�
 
 再接着填写 [All Indonesia](https://allindonesia.imigrasi.go.id/) 即可。
 
-### **❓**没有整合旅游税吗？
+### **❓没有整合旅游税吗？**
 
-没有。因为旅游税只有巴厘岛收，并不适用于全国。旅游税仍须在不同的系统缴交。请看：[巴厘岛观光税/旅游税懒人包：2024年新规定、缴费方式、跳岛注意事项一次看](/zh-cn/blog/2026-bali-tourism-tax-guide/)
+没有。因为旅游税只有巴厘岛收，并不适用于全国。旅游税仍须在不同的系统缴纳。请看：[巴厘岛观光税/旅游税懒人包：2024年新规定、缴费方式、跳岛注意事项一次看](/zh-cn/blog/2026-bali-tourism-tax-guide/)
 
 ***
 
@@ -220,9 +220,9 @@ Place of Birth（出生地）和 Date of Birth（出生日期）必须和护照�
 
 ### **🔑 忘记密码？**
 
-点击登录页面的「忘记密码」，依指引通过注册邮件重设。
+点击登录页面的「忘记密码」，按指引通过注册邮件重设。
 
-### **📧 未收到移民署邮件（验证信、重置信等）？**
+### **📧 未收到移民署邮件（验证信、重设信等）？**
 
 1. 检查垃圾邮件箱
 2. 确认邮件地址无误

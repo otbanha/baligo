@@ -17,11 +17,11 @@ originalUrl: 'https://vocus.cc/article/64e1946ffd89780001740b90'
 category:
   - 簽證通關
 lang: zh-cn
-_srcHash: cd5f73a38db76dda66e1cfb7b5a70bf1
+_srcHash: 5e43dce6b671bfe3b228d737da5f421a
 ---
 ## 什么是e-CD？
 
-**先讲结论**：印尼电子报关单（e-CD）现已整合至「All Indonesia」**一站式在线申请系统**，填写完成后会收到含 QR Code 的确认信，**出机场前的海关申报关卡需主动出示 QR Code 扫描**；填表时护照有效期须在入境当日起算**至少 6 个月以上**。
+**先讲结论**：印尼电子报关单（e-CD）现已整合至「All Indonesia」**一站式线上申请系统**，填写完成后会收到含 QR Code 的确认信，**出机场前的海关申报关卡需主动出示 QR Code 扫描**；填表时护照有效期须在入境当日起算**至少 6 个月以上**。
 
 Indonesia Electronic Customs Declaration (e-CD)是一种在线填写的海关申报表，所有前往印尼的旅客都必须填写。你可以在网上访问电子表格，并输入所需的信息。一旦你输入完成e-CD，你会收到一封电子邮件，里面有完成的表格和QR Code。你必须在走出机场之前的最后一关「海关申报」，主动出示手机上或打印出来的QR Code进行扫描。
 

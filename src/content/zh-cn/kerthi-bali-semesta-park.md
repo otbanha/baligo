@@ -12,7 +12,7 @@ tags: []
 heroImage: 'https://images.gobaligo.id/vocus/vocus_213915c8980abeaf3106c8b0c9114d11.jpg'
 originalUrl: 'https://vocus.cc/article/68f9ad45fd897800017798ec'
 lang: zh-cn
-_srcHash: d337fe22811791c92cad4ae0773e5813
+_srcHash: ef0b85008ce2cdaafec7d54d3feaff78
 ---
 ## **派拉蒙影业进军巴厘岛｜Kerthi Bali Semesta Park 预计 2026 年开幕**
 
@@ -30,16 +30,16 @@ _srcHash: d337fe22811791c92cad4ae0773e5813
 
 Kerthi Bali Semesta Park 的设计分为两大主题区：
 
-- **国际影视娱乐区**：展示派拉蒙旗下的经典角色与品牌，如 **尼克儿童频道（Nickelodeon）** 的 **海绵宝宝**、**朵拉**、**忍者龟** 等，打造沉浸式体验与家庭友善设施。
+- **国际影视娱乐区**：展示派拉蒙旗下的经典角色与品牌，如 **尼克儿童频道（Nickelodeon）** 的 **海绵宝宝**、**朵拉**、**忍者龟** 等，打造沉浸式体验与家庭友好设施。
 - **巴厘神话与文化区**：以 **巴龙（Barong）与兰达（Rangda）** 等巴厘岛传说为灵感，运用科技与舞台表演，重现岛屿神话故事，让旅客同时感受好莱坞的刺激与巴厘文化的深度。
 
 此外，乐园将设立 **工艺与文化教育中心**，提供传统舞蹈、手工艺与音乐工作坊，让游客体验巴厘岛的文化精髓。
 
 ***
 
-## **可持续与生态设计：打造绿色旅游地标**
+## **永续与生态设计：打造绿色旅游地标**
 
-Kerthi Bali Semesta Park 将成为巴厘岛首座以「**可持续发展**」为核心理念打造的主题乐园。整体园区采用：
+Kerthi Bali Semesta Park 将成为巴厘岛首座以「**永续发展**」为核心理念打造的主题乐园。整体园区采用：
 
 - **太阳能发电系统**
 - **雨水回收与再利用技术**
@@ -48,7 +48,7 @@ Kerthi Bali Semesta Park 将成为巴厘岛首座以「**可持续发展**」为
 
 园区内部分区域将划为「**绿色保护区（Green Zones）**」，保留稀有动植物生态，打造娱乐与自然共存的环境。
 
-Jembrana 县长 **Kembang Hartawan** 表示：「Kerthi Bali Semesta Park 是结合传统与创新的新经济象征，我们希望 Jembrana 成为可持续发展的典范。」
+Jembrana 县长 **Kembang Hartawan** 表示：「Kerthi Bali Semesta Park 是结合传统与创新的新经济象征，我们希望 Jembrana 成为永续发展的典范。」
 
 ***
 
@@ -64,7 +64,7 @@ Jembrana 县长 **Kembang Hartawan** 表示：「Kerthi Bali Semesta Park 是结
 
 - **休息站与观景台**
 - **展示巴厘神话故事的主题亭（pavilion）**
-- **电动车充电站与再生能源设施**
+- **电动车充电站与可再生能源设施**
 
 此外，高速公路的建设也将促进 **Gilimanuk 港口升级改造**，打造全新海滨步道与码头，串联巴厘岛与爪哇，强化旅游与物流连接。
 
@@ -84,7 +84,7 @@ Jembrana 县长 **Kembang Hartawan** 表示：「Kerthi Bali Semesta Park 是结
 
 ***
 
-## **Jembrana 的新角色：巴厘岛永续观光的示范区**
+## **Jembrana 的新角色：巴厘岛可持续观光的示范区**
 
 Jembrana 长期以来被视为巴厘岛发展最慢的地区之一，但随着 **Kerthi Bali Semesta Park** 和 **Gilimanuk-Mengwi 高速公路** 的双轨推进，该地区将转型为 **文化、科技与生态共荣的旅游枢纽**。
 

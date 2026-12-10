@@ -23,7 +23,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: 333e97c76a431d07f3d0c61c9201bfeb
+_srcHash: 3a9a62a166f29a088f4bf4d32e1d0efd
 ---
 
 12月的巴厘岛，从月初的安静淡季，一路热闹到圣诞和跨年！海滩节、寺庙祭仪、印尼连假大多集中在下半月。想玩得顺，先把日期、人潮和天气看清楚。
@@ -70,25 +70,25 @@ _srcHash: 333e97c76a431d07f3d0c61c9201bfeb
 
 ## 交通：提早出门最重要
 
-12月20日到1月5日之间坐飞机，请比地图显示的时间提早很多出发。熟悉小路的包车司机，在这段时间特别有用。
+12/20 到 1/5 之间搭飞机，请比地图显示的时间提早很多出发。熟悉小路的包车司机，在这段期间特别好用。
 
-参考去年，警方在机场、巴士总站和港口（包括Benoa、Sanur）设置执勤站，并关闭Ngurah Rai绕道（Bypass）的回转道直到新年。今年的交通管制细节，出发前请留意最新公告。
+参考去年，警方在机场、巴士总站和港口（包括 Benoa、Sanur）设置勤务站，并关闭 Ngurah Rai 绕道（Bypass）的回转道直到新年。今年的交通管制细节，出发前请留意最新公告。
 
-找司机可以先看[巴厘岛包车司机名人榜](https://gobaligo.id/zh-cn/blog/bali-private-car-drivers-guide/)。费用方面，2026年7月1日起[包车价格有调整](https://gobaligo.id/zh-cn/blog/bali-car-charter-rates-2026/)：原车资不变，半天加收油费补贴50,000印尼盾，整天100,000印尼盾。
+找司机可以先看[巴厘岛包车司机名人榜](https://gobaligo.id/zh-cn/blog/bali-private-car-drivers-guide/)。费用方面，2026/7/1 起[包车价格有调整](https://gobaligo.id/zh-cn/blog/bali-car-charter-rates-2026/)：原车资不变，半天加收油费补贴 50,000 印尼盾，整天 100,000 印尼盾。
 
 {{block:包車}}
 
-## 12月天气与雨天备选方案
+## 12 月天气与雨天备案
 
-根据印尼气象局（BMKG）截至2026年10月13日的季节预测，巴厘岛大部分地区预计12月进入雨季，高峰可能落在2027年2月。完整说明请看[巴厘岛2026–2027雨季预测](https://gobaligo.id/zh-cn/blog/bali-rainy-season-forecast-2026-2027/)。
+根据印尼气象局（BMKG）截至 2026/10/13 的季节预测，巴厘岛大部分地区预计 12 月进入雨季，高峰可能落在 2027 年 2 月。完整说明请看[巴厘岛 2026–2027 雨季预测](https://gobaligo.id/zh-cn/blog/bali-rainy-season-forecast-2026-2027/)。
 
-年底出游照样能玩得很尽兴！我会建议这样安排：
+年底出游照样能玩得很尽兴！我会建议这样排：
 
-- 户外景点尽量放在上午，下午留给SPA、咖啡厅或室内行程。
+- 户外景点尽量放在上午，下午留给 SPA、咖啡厅或室内行程。
 - 前往努沙佩尼达（Nusa Penida）或吉利群岛（Gili）要搭快艇，海况不佳时最可能改期，行程记得留弹性。
 - 出发前一周和当天，再查一次天气与船班。
 
-> [【巴厘岛下雨/躲太阳行程备选方案】下雨躲太阳必看！60+个超强室内行程：从新开业购物中心、五星级下午茶到顶级手作体验](https://gobaligo.id/zh-cn/blog/2026-bali-indoor-activities/)
+> [【巴厘岛下雨/躲太阳行程备案】下雨躲太阳必看！60 +个超强室内行程：从新开幕购物中心、五星级下午茶到顶级手作体验](https://gobaligo.id/zh-cn/blog/2026-bali-indoor-activities/)
 
 ## 加码好消息：印尼国内线机票优惠
 

@@ -21,14 +21,13 @@ heroImage: >-
   https://images.gobaligo.id/images/2026-08/1787208537882-mixcollage-20-aug-2026-01-48-pm-8114.jpg
 imageAlt: ''
 originalUrl: ''
-newsCategory: ''
 source: ''
 sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: 60be932457fd62db15601db3eb18ac04
+_srcHash: 56a3294ad9010f3565d4ef00eb0dab29
 ---
 
 # 乌鲁瓦图基础设施大升级：南环路即将改写巴厘岛交通格局
@@ -53,7 +52,7 @@ _srcHash: 60be932457fd62db15601db3eb18ac04
 
 https://www.instagram.com/reel/DcN3r_4TWl9/?utm_source=ig_web_copy_link&igsi=NTc4MTIwNjQ2YQ==
 
-别以为大工程才是改变。从2026年6月1日开始，邦桂运输部门已推出一套新的交通管理方案，针对Ungasan和Pecatu最严重的六个十字路口进行改善。这是政府在大规模基础设施施工前的「提前布局」，先把最堵的地方疏通。
+别以为大工程才是改变。从2026年6月1日开始，邦桂运输部门已推出一套新的交通管理方案，针对Ungasan和Pecatu最严重的六个十字路口进行改善。这是政府在大规模基础设施施工前的“提前布局”，先把最堵的地方疏通。
 
 ## 道路拓宽：实质性的流量改善
 

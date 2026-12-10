@@ -26,22 +26,22 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_79df9229a3131a48507912ff8ed38f07.png'
 originalUrl: 'https://vocus.cc/article/689dcce7fd8978000125fc52'
 lang: en
-_srcHash: deac42b8f7f292545aee315be52726de
+_srcHash: 5df00f00a174b2ae79c4f15e8a164581
 ---
-**Bottom line first**: Starting August 18, 2025, Bali's entry process has been streamlined to **3 steps**—① Apply for an eVisa before departure ② Within 3 days of departure, complete both customs declaration and health statement on the [All Indonesia platform](https://allindonesia.imigrasi.go.id/) (AIAC) and screenshot the QR code ③ Upon arrival, follow the Arrival signs through immigration and collect your luggage. This cuts one step from the old four-step process—here's a full illustrated guide.
+**Bottom line first**: Starting August 18, 2025, the Bali entry process is streamlined into **3 steps**—① Apply for an eVisa before departure ② Within 3 days before departure, complete both customs declaration and health statement in one go on the [All Indonesia platform](https://allindonesia.imigrasi.go.id/) (AIAC), then screenshot the QR Code ③ Upon arrival, follow the Arrival signs through immigration and baggage claim. This saves one step compared to the old four-step process. Here's a full illustrated guide.
 
-### **📢 Important Update! Starting August 18, 2025, Indonesia fully launches the 'All Indonesia' arrival card system**
+### **📢 Important Update! Starting August 18, 2025, Indonesia fully launches the 'All Indonesia' Arrival Card System**
 
 From now on, **you no longer need to fill out** the customs declaration (e-CD) and health statement (SSHP) separately—both are integrated into the [**All Indonesia platform**](https://allindonesia.imigrasi.go.id/) (abbreviated as 'AIAC', All Indonesia Arrival Card), greatly simplifying entry procedures!
 
 ***
 
-## **🚀 Latest 2026 Bali Entry Process** (Deplane → Collect Luggage)
+## **🚀 Latest Bali Entry Process 2026** (Deplaning to Baggage Claim)
 
 ### **Must-Do Before Departure**:
 
 1. Be sure to apply for an eVisa first. Check [here](/en/blog/bali-evisa-application-guide/) for further instructions to avoid scam websites.
-2. Complete the AIAC arrival card within three days before departure and **screenshot the QR code** for inspection. See our [FAQ](/en/blog/bali-evisa-customs-health-declaration/) for common questions.
+2. Complete the AIAC arrival card within three days before departure, and **screenshot the QR Code** for inspection. See our [FAQ](/en/blog/bali-evisa-customs-health-declaration/) for common questions.
 
 ![行前必做：](https://images.gobaligo.id/vocus/vocus_47def0beb4f9737f8e70065afa8db58b.png)
 
@@ -51,43 +51,43 @@ From now on, **you no longer need to fill out** the customs declaration (e-CD) a
 
 ### **2️⃣ Apply for Visa on Arrival (VoA)**
 
-- **If you haven't applied for an eVisa**, queue at the 'Visa on Arrival' counter to pay (2025 fee: IDR 500,000, about USD$16).
-- Those with an eVisa/eVoA can skip this step.
+- **If you haven't applied for an eVisa in advance**, you need to queue at the 'Visa on Arrival' counter to pay (2025 fee: IDR 500,000, approximately USD$16).
+- Skip this step if you hold an eVisa or eVoA.
 
 ### **3️⃣ Immigration Inspection (Passport Stamping)**
 
-- **Counter Queue**: Visa-on-arrival holders must queue for inspection.
-- **Electronic Clearance**: Those who have pre-applied/paid for an eVisa can skip the manual stamping line and use the **automatic gates**.
+- **Counter Queue**: Those on Visa on Arrival need to queue for inspection.
+- **Electronic Clearance**: Those who have pre-applied/paid for eVisa can skip manual stamping and use the **Automatic Gate**.
 
-▶️ How to use automatic clearance? Check out the [Bali Automatic Customs Guide](/en/blog/2025-bali-automatic-customs/)
+▶️ How to use the automatic gate? Check out the [Bali Automatic Customs Guide](/en/blog/2025-bali-automatic-customs/)
 
 ### **4️⃣ Baggage Claim**
 
-- After passing immigration/automatic gates, proceed to the carousel for your flight to collect luggage.
-- 💡 **Tip**: Luggage can be slow, so attach a distinctive luggage tag to avoid mix-ups.
+- After passing immigration/automatic gates, proceed to the carousel according to your flight number to collect luggage.
+- 💡 **Tip**: Luggage can be slow, so attach a distinctive luggage tag to prevent mix-ups.
 
 ### **5️⃣ Health Declaration (Integrated into AIAC)**
 
-- **No need to fill out the old SSHP health declaration**! The new system already includes it—just show your QR Code for scanning.
+- **No need to fill out the old SSHP health declaration**! The new system already includes the health declaration; just show your QR Code for scanning.
 
-### **6️⃣ Customs Check (Integrated into AIAC)**
+### **6️⃣ Customs Inspection (Integrated into AIAC)**
 
-After collecting your luggage, walk through the customs checkpoint
+After collecting your luggage, proceed through the customs inspection point.
 
 - Simply present your AIAC QR Code.
-- **Prohibited items**: Meat, fruit, excess foreign currency (over IDR 100 million), etc. Violators face heavy fines.
+- **Prohibited items**: Meat, fruit, excess foreign currency (> IDR 100 million), etc. Violators face heavy fines.
 
-### **7️⃣ Pay the Bali Tourism Tax**
+### **7️⃣ Pay Bali Tourism Tax**
 
-- Fee: 150,000 IDR/person (approx. USD$10).
+- Fee: IDR 150,000/person (approx. USD$5).
 
-▶️ How to pay? See the [Tourism Tax Guide](/en/blog/2026-bali-tourism-tax-guide/)
+▶️ How to pay? Check the [Tourism Tax](/en/blog/2026-bali-tourism-tax-guide/) guide.
 
 👉**Additional Info:** [Visa Guide for Children Entering Indonesia/Bali](/en/blog/bali-child-visa-guide/)
 
 ## ⏰ How Far in Advance Should You Apply?
 
-A quick glance at the chart says it all
+The chart makes it clear at a glance.
 
 ![⏰ 多久前要辦理？](https://images.gobaligo.id/images/2026-04/1776906855235-chatgpt_image_2026_4_23_08_13_09.png)
 
@@ -96,33 +96,33 @@ A quick glance at the chart says it all
 ## **✅ Pre-Trip Checklist**
 
 1. **Passport** (valid for >6 months)
-2. **_E-Visa_ or _Cash/Card for Visa on Arrival_**
+2. **_E-Visa_ or _Cash/Credit Card for Visa on Arrival_**
 3. **All Indonesia QR Code** (replaces customs declaration and health statement)
-4. **Tourism Tax Payment Proof** (digital or printed)
-5. **Return flight ticket and hotel booking** (may be checked by immigration officers)
+4. **Tourist Tax Payment Receipt** (digital or printed)
+5. **Return flight ticket and accommodation booking** (may be checked by immigration officers)
 
 ***
 
 ## **💡 Common Issues When Applying for E-Visa/All Indonesia**
 
-Please refer to our [FAQ page](/en/blog/bali-evisa-customs-health-declaration/)
+Please refer to [our FAQ](/en/blog/bali-evisa-customs-health-declaration/)
 
 ***
 
-## **🌴 After clearing customs, congratulations—you've officially entered the country!**
+## **🌴 Congratulations, You've Officially Entered!**
 
-**Time to start enjoying your vacation!**
+**Time to enjoy your vacation!**
 
-After clearing customs, congratulations on completing the entry process! Now you can head to the arrival hall to meet your pre-booked driver, family, or friends, and kick off your wonderful journey!
+After clearing customs, you've completed the entry process! Now head to the arrival hall to meet your pre-booked driver, family, or friends, and start your wonderful journey!
 
 ![通過海關後，恭喜你正式入境！](https://images.gobaligo.id/vocus/vocus_4e41a1f6d506de9fed49c3228e4407a8.png)
 
-**📌 Share this with friends who are about to travel, so they don't get stuck!**
+**📌 Share this with friends who are traveling to avoid any hiccups!**
 
 {{block:klook}}
 
 ---
 
-👈 **Back to the Ultimate Bali Travel Guide**
+👈 **Back to the Ultimate Bali Self-Guided Tour Guide**
 
-Want to see the complete beginner's guide? [Click here to read the '2026 Bali Ultimate Travel Guide'](/en/blog/bali-ultimate-guide-2026/) to get everything sorted before you go.
+Want to see the complete beginner's guide? [Click here to read the '2026 Bali Ultimate Travel Guide'](/en/blog/bali-ultimate-guide-2026/) to get everything sorted before you depart.

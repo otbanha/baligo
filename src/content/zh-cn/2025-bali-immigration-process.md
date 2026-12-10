@@ -16,7 +16,7 @@ originalUrl: 'https://vocus.cc/article/65717449fd89780001fda950'
 category:
   - 簽證通關
 lang: zh-cn
-_srcHash: a85a546909c2bdb57b2c8f64756155cc
+_srcHash: 4213b929c1cc8815f5271ad154e7d45b
 ---
 
 ![一分鐘搞懂下飛機到出境的流程](https://images.gobaligo.id/vocus/vocus_1019ef9c6f5df198a383b2b7cd81d01c.png)
@@ -52,13 +52,13 @@ _srcHash: a85a546909c2bdb57b2c8f64756155cc
    最后一关，您需通过海关检查。请提前填妥电子报关单（e-CD）并出示给海关人员。务必遵守规定，切勿携带违禁物品入境，例如水果、植物或超额外币等。  
    ▶️ 报关单详细规定与填写教学：[电子报关单填写说明](/zh-cn/blog/bali-e-customs-declaration/)
 8. **观光税**  
-   2024/2/14起入境巴厘岛的国际旅客需事先缴交  
-   ▶️ 如何缴交？请看[观光税](/zh-cn/blog/2026-bali-tourism-tax-guide/)说明
+   2024/2/14起入境巴厘岛的国际旅客需事先缴纳  
+   ▶️ 如何缴纳？请看[观光税](/zh-cn/blog/2026-bali-tourism-tax-guide/)说明
 
 > 延伸阅读：[巴厘岛入境需要准备哪些文件？](/zh-cn/blog/indonesia-bali-visa-evoa-faq/)
 
 **开始享受你的假期！**  
-通过海关后，恭喜你完成入境流程！现在可以前往接机大厅，与预订的司机或家人朋友会合，开启美好旅程！
+通过海关后，恭喜您完成入境流程！现在可以前往接机大厅，与预订的司机或家人朋友会合，开启美好旅程！
 
 ➡️[更多巴厘岛超值优惠请点我](https://affiliate.klook.com/redirect?aid=116349&aff_adid=793296&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fcity%2F8-bali-things-to-do%2F%3Fspm%3DHome.ChangeDestination.Destination%26clickId%3Dc9bc21abca)⬅️
 

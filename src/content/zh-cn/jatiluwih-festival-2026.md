@@ -25,7 +25,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: b3cfe282e252b46f412d8c92b133dc0d
+_srcHash: 60b9b09d6f4283664e4a5a71c5a4a710
 ---
 
 今年夏天，有个巴厘岛活动值得关注：嘉蒂卢维节庆（Festival Jatiluwih）。这不是一般的景点观光，而是邀请游客进田里跟着农民一起收割稻米。在巴厘岛，这种体验还蛮少见的。

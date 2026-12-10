@@ -21,18 +21,18 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_05a9ca325c235fc34066e54b056498c7.png'
 originalUrl: 'https://vocus.cc/article/67061b07fd897800012f87b5'
 lang: zh-cn
-_srcHash: e34084e5b8331aa17b028cf83000633d
+_srcHash: 89527e3934b731975cecce583efd2ac9
 ---
 
 巴厘岛的「武吉半岛（Bukit Peninsula）」可能很多人没有听过，最简单的区分法就是只要是巴厘岛国际机场以南的这一块，都叫做武吉半岛。
 
-武吉半岛过去不太受重视，但是现在已经成为一个人气快速攀升的旅游热点，也是岛上发展最迅速的度假村所在地。这里最主要分为三区：金巴兰、乌鲁瓦图、和东岸的努沙杜瓦。这里不仅拥有丰富多样的景点，更有让人惊艳的度假胜地。无论是金巴兰的沙滩夕阳、努沙杜瓦的五星级酒店，还是乌鲁瓦图的世界级冲浪天堂，武吉半岛能满足各类游客的需求。
+武吉半岛过去不太受重视，但是现在已经成为一个快速崛起的旅游热点，也是岛上发展最迅速的度假村所在地。这里最主要大分为三区：金巴兰、乌鲁瓦图、和东岸的努沙杜瓦。这里不仅拥有丰富多样的景点，更有让人惊艳的度假胜地。无论是金巴兰的沙滩夕阳、努沙杜瓦的五星级饭店，还是乌鲁瓦图的世界级冲浪天堂，武吉半岛能满足各类游客的需求。
 
 ![機場以南的這個區域就是武吉半島](https://images.gobaligo.id/vocus/vocus_523299ccfa5907d72644967293d8df35.png)
 
 机场以南的这个区域就是武吉半岛
 
-武吉半岛有着无数值得探索的角落，游客甚至可以在这里度过整个假期。如果你对巴厘岛地图下方这颗小珍珠充满好奇，那么现在正是你了解这片区域所有热门景点的好时机。无论你是计划一场超值度假，还是想进行一次经济实惠的短期旅行，武吉半岛绝对是目前最受欢迎的旅游地点之一，等着你去发掘。
+武吉半岛有着无数值得探索的角落，游客甚至可以在这里度过整个假期。如果你对巴厘岛地图下方这颗小珍珠充满好奇，那么现在正是你了解这片区域所有热门景点的大好时机。无论你是计划一场超值度假，还是想进行一次经济实惠的短期旅行，武吉半岛绝对是目前最受欢迎的旅游地点之一，等着你去发掘。
 
 对于巴厘岛人民来说，武吉半岛一直具有重要的精神和文化意义。这里是岛上著名的乌鲁瓦图寺 (Pura Luhur Uluwatu) 的所在地，这座建于悬崖上的寺庙俯瞰着印度洋，风景壮丽。据说该寺庙建于11世纪，是巴厘岛六大方向性寺庙之一，对岛上的信仰生活具有深远影响。
 
@@ -92,7 +92,7 @@ Ayana Resort 是巴厘岛知名的豪华度假村，拥有壮丽的悬崖景观�
 
 https://youtu.be/JX6B-63zQn0
 
-其中，Padang Padang Beach是乌鲁瓦图最著名的海滩之一，今年旺季迎来了史上最多游客。这片海滩不仅以壮观的悬崖景致闻名，海浪也吸引着众多冲浪爱好者。除了Padang Padang Beach外，Thomas Beach、Uluwatu Beach、Bingin Beach和Suluban Beach等，还有南端的Pandawa Beach、Green Bowl Beach也都是人们来到乌鲁瓦图必访的景点。
+其中，Padang Padang Beach是乌鲁瓦图最著名的海滩之一，今年旺季迎来了史上最多游客。这片海滩不仅以壮观的悬崖景致闻名，海浪也吸引着众多冲浪爱好者。除了Padang Padang Beach外，Thomas Beach、Uluwatu Beach、Bingin Beach、和 Suluban Beach等，还有南端的Pandawa Beach、Green Bowl Beach也都是人们来到Uluwatu必访的景点。
 
 Padang Padang Beach管理经理I Wayan Wijana表示，自2024年初以来，平均每日接待约1000至1200名游客，而旺季期间可达1500至2000人。大多数游客来自澳洲以及亚洲各地，印尼国内游客则约占总人数的30%。
 
@@ -108,7 +108,7 @@ Padang Padang Beach管理经理I Wayan Wijana表示，自2024年初以来，平�
 
 >[【乌鲁瓦图攻略】乌鲁瓦图景点 吃喝玩乐推荐】](/zh-cn/blog/uluwatu-guide/)
 
-【[乌鲁瓦图 Uluwatu住宿推荐：12间无敌海景的私密别墅度假村](/zh-cn/blog/uluwatu-bali-villas-resorts-guide/)】
+>【[乌鲁瓦图 Uluwatu住宿推荐：12间无敌海景的私密别墅度假村](/zh-cn/blog/uluwatu-bali-villas-resorts-guide/)】
 
 ***
 
@@ -126,7 +126,7 @@ https://youtu.be/zxDZJ93EqA4
 
 https://youtu.be/3AqPucmnSLE
 
-Bali Collection 是努沙杜瓦的精品购物中心，拥有许多当地和国际品牌商店，还有手工艺品店和当地餐厅，让旅客轻松享受购物和美食。这里的环境舒适，是逛街购物和放松的好去处。
+Bali Collection是努沙杜瓦的精品购物中心，拥有许多当地和国际品牌商店，还有手工艺品店和当地餐厅，让旅客轻松享受购物和美食。这里的环境舒适，是逛街购物和放松的好去处。
 
 ### **南湾海滩（Tanjung Benoa Beach）水上活动**
 
@@ -164,7 +164,7 @@ Bali Collection 是努沙杜瓦的精品购物中心，拥有许多当地和国�
 
 午餐时间，建议您到海滩附近的咖啡馆或海景餐厅享用新鲜的当地海鲜，放松一下身心，为接下来的行程补充能量。
 
-上面视频的Suluban Beach我们有详细的攻略,请看[这里](/zh-cn/blog/suluban-beach-hidden-gem/)
+上面视频的Suluban Beach我们有详细的攻略，请看[这里](/zh-cn/blog/suluban-beach-hidden-gem/)
 
 ### **下午：SPA与海滩俱乐部的美好时光**
 
@@ -172,9 +172,9 @@ Bali Collection 是努沙杜瓦的精品购物中心，拥有许多当地和国�
 
 金巴兰一带的海滩俱乐部：
 
-[> Klook优惠券：
+> Klook优惠券：
 
-[> 金巴兰Azure Beach餐厅用餐体验](https://affiliate.klook.com/redirect?aid=116349&aff_adid=771410&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F95842-azure-beach-restaurant-dining-jimbaran-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D898878ddeb)
+> [金巴兰Azure Beach餐厅用餐体验](https://affiliate.klook.com/redirect?aid=116349&aff_adid=771410&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F95842-azure-beach-restaurant-dining-jimbaran-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D898878ddeb)
 > [金巴兰Locca Sea House用餐体验](https://affiliate.klook.com/redirect?aid=116349&aff_adid=771410&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F87791-locca-sea-house-jimbaran-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D96067884bf)
 
 乌鲁瓦图有名的几个海滩俱乐部：
@@ -239,11 +239,11 @@ Bali Collection 是努沙杜瓦的精品购物中心，拥有许多当地和国�
 
 ![下午：SPA放鬆](https://images.gobaligo.id/vocus/vocus_46d76bd229be43ff141a38c7465377ec.jpg)
 
-> [Batu Barak 蓝色公路最新介绍](/zh-cn/blog/pandawa-beach-traffic-policy/)
+[> Batu Barak 蓝色公路最新介绍](/zh-cn/blog/pandawa-beach-traffic-policy/)
 
 ### **傍晚：在金巴兰沙滩享用海鲜午餐**
 
-来到金巴兰，日落时分当然不能错过在沙滩上享用浪漫晚餐的机会。随着太阳慢慢沉入海平面，您可以在沙滩上的餐厅享受烛光海鲜晚餐，品尝当地最鲜美的龙虾、鱼类和贝类等。伴随着海浪声和日落的绚丽景色，这将是您在巴厘岛最难忘的晚餐之一。
+来到金巴兰，日落时分当然不能错过在沙滩上享受浪漫晚餐的机会。随着太阳慢慢沉入海平面，您可以在沙滩上的餐厅享受烛光海鲜晚餐，品尝当地最鲜美的龙虾、鱼类和贝类等。伴随着海浪声和日落的绚丽景色，这将是您在巴厘岛最难忘的晚餐之一。
 
 想要享受美食、美景、又要不踩雷、不被敲竹杠，可以看看我们的「[巴厘岛金巴兰11家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)」
 

@@ -1,16 +1,16 @@
 ---
 slug: bali-financial-check-policy
 title: >-
-  Bali Plans to Conduct Financial Checks on Foreign Tourists | Key Points
-  Travelers Need to Know Before Visiting Bali
+  Bali Plans Financial Screening for Foreign Tourists | Key Points to Know
+  Before Traveling to Bali
 description: >-
-  Just as the first workweek of 2027 began, the Bali provincial government
-  announced a new policy direction that could impact global travelers, setting a
-  different tone for the new year. For a long time, Bali has been committed to
-  attracting "high-quality tourists." Recently, Bali Governor Wayan Koster
-  publicly stated that stricter review mechanisms will be implemented in the
-  future to ensure that foreign tourists entering Bali have sufficient financial
-  means.
+  Just entering the first work week of 2027, the Bali provincial government has
+  introduced a new policy direction that could impact global travelers, setting
+  a different tone for the new year. For a long time, Bali has been committed to
+  attracting 'high-quality tourism clientele.' Recently, Bali Governor Wayan
+  Koster publicly stated that in the future, a more rigorous screening mechanism
+  will be implemented to ensure foreign tourists entering Bali have sufficient
+  financial means.
 pubDate: '2026-01-06'
 heroImage: 'https://images.gobaligo.id/vocus/vocus_afd42cf139065e0e8a25ea218b299422.jpg'
 tags:
@@ -23,105 +23,104 @@ originalUrl: 'https://vocus.cc/article/695d282afd89780001d7d607'
 category:
   - 旅遊專題
 lang: en
-_srcHash: 98d208d414f7cf798cbd21cd612a88f1
+_srcHash: dff6c8c8fcb6f43fb25918a00f25cf9f
 ---
+Just entering the first work week of 2026, the Bali provincial government has introduced a new policy direction that could impact global travelers, setting a different tone for the new year.
 
-Just as the first workweek of 2026 began, the Bali provincial government announced a new policy direction that could impact global travelers, setting a different tone for the new year.
+For a long time, Bali has been committed to attracting 'high-quality tourism clientele.' Recently, Bali Governor Wayan Koster publicly stated that in the future, a more rigorous screening mechanism will be implemented to ensure foreign tourists entering Bali have sufficient financial means and can also respect local culture and regulations.
 
-For a long time, Bali has been committed to attracting "high-quality tourists." Recently, Bali Governor Wayan Koster publicly stated that stricter review mechanisms will be implemented in the future to ensure that foreign tourists entering Bali have sufficient financial means while also respecting local culture and regulations.
-
-![Bali Plans to Conduct Financial Checks on Foreign Tourists K](https://images.gobaligo.id/vocus/vocus_c1dcd6e46a27f2e95283d42fa682ab0e.jpg)
-
----
-
-## Provincial Government Confirms Financial Checks on Foreign Tourists
-
-The Bali provincial government has confirmed that it is planning to conduct financial status checks (proof of financial capability) for all incoming foreigners, including not only long-term stayers but also short-term tourists and vacationers.
-
-At a press conference held in Ubud, Governor Koster stated: "One important indicator of high-quality tourists is their deposit status over the past three months."
+![峇里島擬對外國旅客進行財力審查 旅客赴巴里島前須知重點一次看](https://images.gobaligo.id/vocus/vocus_c1dcd6e46a27f2e95283d42fa682ab0e.jpg)
 
 ---
 
-## Not Just About Deposits – Travel Itineraries Will Also Be Reviewed
+## Provincial Government Confirms Financial Screening for Foreign Tourists
 
-In addition to proof of financial capability, the provincial government is also considering requiring tourists to provide clear travel itineraries and activity details.
+The Bali provincial government has confirmed that it is planning to conduct financial checks (proof of funds) for all foreign nationals entering the island, covering not only long-term stayers but also short-term sightseers and vacationers.
 
-Koster further explained: "This is to ensure that the overall situation can be effectively managed, just as Indonesians must comply with the regulations of other countries when traveling abroad."
-
-The policy direction has also gained support from Indonesia's Minister of Tourism, Widiyanti Wardhana. According to official data, Bali welcomed 7.05 million tourists in 2025, and the provincial government hopes to maintain or even surpass this number in 2026.
-
-![Not Just About Deposits – Travel Itineraries Will Also Be Re](https://images.gobaligo.id/vocus/vocus_77d1703ca43de56f00afd3828c760100.jpg)
+At a press conference held in Ubud, Governor Koster stated: 'One important indicator of a high-quality tourist is their savings status over the past three months.'
 
 ---
 
-## National Tourism Targets Yet to Be Announced, Growth Still Expected
+## Not Just Savings: Travel Itineraries Will Also Be Reviewed
 
-Indonesia's Ministry of Tourism has not yet announced the national tourism target for 2026, but it is widely expected that international tourist arrivals will exceed those of 2025.
+In addition to proof of funds, the provincial government is also considering requiring tourists to provide clear travel plans and activity details.
 
-In fact, during his first term, Governor Koster proposed several tourism control ideas, including minimum spending thresholds, tourist quotas, and financial screening systems. However, since immigration affairs fall under the jurisdiction of the central government, these policies were not fully implemented.
+Koster further explained: 'This is to ensure that the overall situation can be effectively managed, just as Indonesians must comply with the regulations of other countries when traveling abroad.'
+
+This policy direction has also received support from Indonesia's Minister of Tourism, Widiyanti Wardhana. According to official data, Bali welcomed 7.05 million tourists in 2025, and the provincial government aims to at least maintain or even surpass this number in 2026.
+
+![不只看存款 旅遊行程也將列入審核](https://images.gobaligo.id/vocus/vocus_77d1703ca43de56f00afd3828c760100.jpg)
+
+---
+
+## National Tourism Targets Not Yet Announced, Expected to Grow
+
+Indonesia's Ministry of Tourism has not yet announced the national tourism target for 2026, but it is widely expected that international visitor numbers will exceed those of 2025.
+
+In fact, during his first term, Koster proposed several tourism control ideas, including minimum spending thresholds, tourist quotas, and financial screening systems. However, since immigration matters fall under the central government's authority, these policies were not fully implemented.
 
 ---
 
 ## Local Legislation Not Impossible, Precedents Exist
 
-Although implementation is challenging, the Bali provincial government is not entirely without legislative space. The 'Bali Tourism Tax' officially implemented in 2024 proves that local governments can still influence tourism management through specific regulations.
+Despite the difficulty of implementation, the Bali provincial government is not entirely without legislative room. The 'Bali Tourism Tax,' which officially took effect in 2024, proves that local governments can still influence tourism management through specific regulations.
 
-Currently, the governor has not disclosed the specific amount that future tourists will need to prove.
+Currently, the governor has not yet disclosed the specific amount that future tourists will need to prove.
 
 ---
 
 ## Tourism Industry Worries About Impact on Travel Intentions
 
-However, the announcement of the policy has also raised concerns among some tourism industry players. They believe that prematurely signaling financial screening could reduce tourists' willingness to visit Bali, and even Indonesia as a whole.
+However, the news of the policy has also sparked concerns among some tourism industry players. They believe that prematurely signaling financial screening could reduce tourists' willingness to visit Bali, or even Indonesia as a whole.
 
 The industry has already noted that tourism data for the first quarter of 2026 may be lower than in previous years, due to multiple factors including traffic congestion in Bali, floods in Sumatra, and international instability.
 
 ---
 
-## Is the Root Cause Really 'Budget Travelers'?
+## Is the Real Problem Coming from "Low-Budget Travelers"?
 
-Some observers point out that while the policy's intent is reasonable and aligns with regulations faced by Indonesian citizens traveling abroad, Bali's current main issues may not stem from low-budget travelers.
+Some observers point out that while the policy is reasonable in intent and aligns with the regulations Indonesian citizens face when traveling abroad, the current issues in Bali may not necessarily stem from low-spending tourists.
 
-On the contrary, foreign investors with substantial funds are one of the key factors driving the rapid conversion of agricultural land into tourism and residential areas, causing long-term impacts on the local environment and social structure.
-
----
-
-## Governor Emphasizes Long-Term Planning, Focusing on 'High-Quality Tourism'
-
-In response, Governor Koster summarized: 'We are mobilizing efforts to attract people to Bali, and travelers are indeed enjoying it here. But long-term issues must be addressed—this isn't something that can be solved in a day or two; it requires patience.'
-
-He concluded by emphasizing that Bali will not merely pursue tourist numbers in the future but will focus on high-quality tourism development through regional regulations and comprehensive tourism governance.
-
-![Governor Emphasizes Long-Term Planning, Focusing on 'High-Qu](https://images.gobaligo.id/vocus/vocus_3502f8f803871789aef085601ff7fd99.jpg)
+On the contrary, foreign investors with substantial capital are one of the key factors driving the rapid conversion of agricultural land into tourism and residential developments, bringing long-term impacts on the local environment and social structure.
 
 ---
 
-## Frequently Asked Questions
+## Governor Emphasizes Long-Term Planning, Focusing on "High-Quality Tourism"
 
-### Q1: Will Bali Really Check Travelers' Bank Accounts?
+In response, Governor Koster summarized: "We are mobilizing all efforts to attract people to Bali, and travelers are indeed enjoying it here. But long-term issues must be addressed—this isn't something that can be done in a day or two; it requires patience."
 
-Yes. The Bali provincial government has publicly stated plans to review the financial status of all incoming foreign travelers, including short-term tourists. However, this remains in the policy planning stage and has not yet been formalized into law or fully implemented.
+He stressed that in the future, Bali will not just pursue tourist numbers but will truly implement a high-quality tourism development direction through regional regulations and sound tourism governance.
 
----
-
-### Q2: How Much Savings Do Travelers Need to Enter Bali?
-
-The official amount has not yet been announced. The governor only mentioned that they might consider travelers' 'bank account status over the past three months.' Any specific requirements will be announced in the future.
+![省長強調長期規劃 聚焦「高品質觀光」](https://images.gobaligo.id/vocus/vocus_3502f8f803871789aef085601ff7fd99.jpg)
 
 ---
 
-### Q3: Besides proof of funds, what other documents are required?
+## FAQ
 
-The provincial government is also considering requiring tourists to provide detailed travel itineraries and activity plans to ensure clear travel purposes and manageable behavior, similar to the entry review process for foreign visitors in most countries.
+### Q1: Is Bali Really Going to Check Travelers' Bank Balances?
+
+Yes. The Bali provincial government has publicly stated plans to review the financial status of all foreign visitors entering the island, including short-term tourists. However, this is still in the policy planning stage and has not yet been formally legislated or fully implemented.
+
+---
+
+### Q2: How Much Savings Do Travelers Need to Enter?
+
+Currently, the official amount has not been announced. The governor only mentioned that they may refer to the traveler's "savings status over the past three months." If a clear regulation is established, it will be announced separately.
+
+---
+
+### Q3: Besides proof of funds, what other documents are needed?
+
+The provincial government is also considering requiring travelers to provide a clear travel itinerary and activity plan to ensure the purpose of the trip is clear and behavior can be managed, similar to the entry screening processes of most countries for foreign visitors.
 
 ---
 
 ### Q4: When will this policy take effect?
 
-There is no specific timeline yet. Since immigration and entry review fall under the jurisdiction of the Indonesian central government, the related policies still require inter-ministerial coordination and legislative procedures, making it unlikely to be fully implemented abruptly in the short term.
+There is currently no specific timeline. Since immigration and entry screening fall under the authority of Indonesia's central government, the policy still requires cross-ministerial coordination and legislative procedures, making a sudden full-scale rollout unlikely in the short term.
 
 ---
 
-### Q5: Should I be concerned about traveling to Bali now?
+### Q5: Should I be worried about traveling to Bali now?
 
-Not for the time being. Under current regulations, tourists applying for Visa on Arrival (VOA) or Electronic Visa on Arrival (e-VOA) may already be asked to prove they have sufficient travel funds during random checks. As long as basic financial and itinerary documents are prepared, general travel should not be affected.
+Not for now. Under current regulations, travelers applying for a Visa on Arrival (VOA) or e-VOA may already be asked during random checks to prove sufficient funds. As long as you prepare basic financial and itinerary documents, regular tourism won't be affected.

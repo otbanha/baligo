@@ -25,7 +25,7 @@ sourceUrl: ''
 contentUpdatedAt: '2026-10-31T19:10:39+08:00'
 updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-cn
-_srcHash: 8518f76979ffd37acb37c8ea9cfe6afc
+_srcHash: fdd7f4660453cbe5634ec0d9bb83c030
 ---
 
 **先说结论**：Ayana Bali 占地 90 公顷，园内分为 **4 个不同奢华等级的酒店区域**（Ayana Resort、RIMBA、Villas 等），共 **19 家餐厅酒吧、14 个泳池、18 洞高尔夫球场**，招牌 **Rock Bar 岩石吧需提前预约**才能抢到最佳日落座位，适合安排 2-3 天在同一园区内玩满多种设施。
@@ -117,7 +117,7 @@ RIMBA by AYANA是Ayana Bali里头CP值最高的住宿，因为可以共用Ayana 
 
 ![Rock Bar](https://images.gobaligo.id/vocus/vocus_e33cd71a7fbf9ba40bb409f8a9b799d0.jpg)
 
-Rock Bar对外开放。所有客人都可以免费入场，但非Ayana住客不提供餐桌预约，只能现场排队，太晚去可能会没有位子哦！
+Rock Bar对外开放。所有客人都可以免费入场，但非Ayana住客不提供餐桌预约，只能现场排队，太晚去可能会没有位子喔！
 
 以下是一些预订Rock Bar的提示：
 
@@ -146,7 +146,7 @@ https://youtube.com/shorts/lyEWiV_EsKU
 
 ### 加分亮点3：18洞高尔夫球场
 
-Ayana 的高尔夫球场球场有 18 洞，全长 6,904 码， par 72。球场由世界著名高尔夫球场设计师 Greg Norman 设计，以其挑战性和美丽的景色而闻名。
+Ayana 的高尔夫球场有 18 洞，全长 6,904 码， par 72。球场由世界著名高尔夫球场设计师 Greg Norman 设计，以其挑战性和美丽的景色而闻名。
 
 ![Ayana Bali 的高爾夫球場](https://images.gobaligo.id/vocus/vocus_7ff185c1c9e3331d72a9f062efec91d1.jpg)
 
@@ -187,7 +187,7 @@ https://youtube.com/shorts/NAMjz-0M-bw
 
 位于巴厘岛 **Ayana Resort** 的 **Kisik Seafood and Grill** 是一间极具魅力的海鲜餐厅，以新鲜直送的海鲜、美味的炭烤料理及浪漫的海景氛围闻名。这里的海鲜烧烤火候掌握得宜，不会过焦，保留了食材的原汁原味，每一口都充满海洋的鲜甜。
 
-**Kisik Seafood and Grill** 的最大亮点之一，就是其无与伦比、与Rock Bar一模一样的日落美景。餐厅坐落于悬崖边，虽然不在沙滩上，但地面铺满细沙，营造出浓厚的度假氛围，让人仿佛置身于海边用餐。夕阳西下时，金色余晖洒落在海面上，搭配着精致的美食与细腻的服务，为旅客带来难忘的用餐体验。
+**Kisik Seafood and Grill** 的最大亮点之一，就是其无与伦比、与Rock Bar一模一样的日落美景。餐厅座落于悬崖边，虽然不在沙滩上，但地面铺满细沙，营造出浓厚的度假氛围，让人仿佛置身于海边用餐。夕阳西下时，金色余晖洒落在海面上，搭配着精致的美食与细腻的服务，为旅客带来难忘的用餐体验。
 
 此外，餐厅邻近 **Rock Bar**，这间知名的悬崖酒吧也是许多旅客必访的景点。如果时间允许，建议在 **Rock Bar** 先小酌一杯，欣赏壮丽的海景，再前往 **Kisik Seafood and Grill** 享用丰盛的海鲜大餐，让这趟巴厘岛之旅更加完美！
 
@@ -244,7 +244,7 @@ https://www.instagram.com/reel/DM9rhUqxnIg/?utm_source=ig_web_copy_link&igsh=NTc
 
 AYANA巴厘岛度假村的儿童游乐设施以全新面貌华丽回归！原本的AYANA Resort的儿童游乐区现已正式更名为「AYANA Ocean Adventure」，为住客带来更加精彩的海洋主题体验。自2025年8月4日起，AYANA的儿童水滑梯和儿童泳池已重新开放，每日上午9:00至下午6:00为小朋友们提供清凉畅快的水上乐趣和安全的游乐环境。
 
-AYANA Ocean Adventure的全新设施专为不同年龄层精心设计，包含室内和半户外区域。室内游戏区专为4至7岁儿童打造，设有互动活动墙、益智拼图区、攀爬挑战区以及溜滑梯球池等适龄游乐设施。半户外冒险区则适合12岁以下的孩子，配备互动沙池游乐区和迷你滑梯，让大一点的孩子尽情释放活力。值得注意的是，4岁以下的小朋友也欢迎在家长或保姆陪同下一起享受这个充满欢乐的海洋冒险乐园。
+AYANA Ocean Adventure的全新设施专为不同年龄层精心设计，包含室内和半户外区域。室内游戏区专为4至7岁儿童打造，设有互动活动墙、益智拼图区、攀爬挑战区以及溜滑梯球池等适龄游乐设施。半户外冒险区则适合12岁以下的孩子，配备互动沙池游乐区和迷你滑梯，让大一点的孩子尽情释放活力。值得注意的是，4岁以下的小朋友也欢迎在家长或保姆陪同下一同享受这个充满欢乐的海洋冒险乐园。
 
 ![位置在Ayana Resort主泳池面向大海的左手邊](https://images.gobaligo.id/vocus/vocus_6b5e499ffb3e059982b04c0f77215d6d.jpg)
 
@@ -270,7 +270,7 @@ Ayana Bali的铁板烧餐厅提供独特的日式用餐体验，结合精湛厨�
 
 整座水疗池设有 **12 个水疗按摩站**，包含逆流步道、喷射按摩、泡泡浴、水疗床及肩颈按摩等多种设施，可依照指引循环体验，享受从脚底到肩颈的全身放松。更棒的是，泳池面向壮阔的印度洋，泡在温暖海水中，一边欣赏无敌海景，傍晚还能欣赏迷人的巴厘岛夕阳，是阿雅娜最具代表性的疗愈体验之一。
 
-如果入住阿雅娜，建议预留约一小时好好享受这项设施，再搭配桑拿或蒸汽室，疗愈效果更加完整。想体验巴厘岛顶级度假氛围，Thalassotherapy 海水浴水疗池绝对值得列入必访清单。
+如果入住阿雅娜，建议预留约一小时好好享受这项设施，再搭配桑拿或蒸气室，疗愈效果更加完整。想体验巴厘岛顶级度假氛围，Thalassotherapy 海水浴水疗池绝对值得列入必访清单。
 
 ### 加分亮点15: 无现金（cashless）消费模式
 
@@ -288,13 +288,13 @@ Ayana Bali的铁板烧餐厅提供独特的日式用餐体验，结合精湛厨�
 
 虽然会员折扣无法完全抵消这些附加费用，但至少能替你省下一部分支出。如果这几天都打算待在园区，像是吃早餐以外的午、晚餐，或是去 Rock Bar、小酌几杯，累积下来省下来的金额其实相当有感。
 
-**建议大家在入住前就先完成会员注册，免费又没有损失，算是来 AYANA 必做的小功课之一。**
+**建议大家入住前就先完成会员注册，免费又没有损失，算是来 AYANA 必做的小功课之一。**
 
 > **快速参考：**金巴兰另外30个吃喝玩乐介绍，请看 [金巴兰攻略](/zh-cn/blog/jimbaran-guide/)
 
-## 手刀订起来！
+## 赶紧订起来！
 
-有没有很心动想来这里度假了呢？是时候开始预订啰！
+有没有很心动想来这里度假了呢？是时候开始预订啦！
 
 - Ayana Resort 房价与空房 ▶ [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=6504) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-711373/ayana-resort-and-spa-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking.com](https://booking.tpm.li/e67qwSXY)
 - Ayana Villa 房价与空房 ▶ [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=478524) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-1232235/the-villas-at-ayana-resort-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/9JyxFJPS)

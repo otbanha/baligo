@@ -1,7 +1,7 @@
 ---
-title: 峇里島包車司機推薦名單（第二版）｜群組真實分享
+title: 峇里島包車司機推薦名單（第二頁）｜社團真實分享
 slug: bali-drivers-recommendations-2
-description: 峇里島包車司機推薦名單第二版，每個司機底下嘅分享連結都可以㩒開查證原始群組貼文。附2027包車行情同聯絡時要提供嘅資訊。
+description: 峇里島包車司機推薦名單第二頁，每個司機下面嘅分享連結都可以㩒開睇返原始社團貼文。附 2027 包車行情同聯絡時要提供嘅資訊。
 pubDate: 2026-01-01T00:00:00.000Z
 pubHour: null
 category:
@@ -20,18 +20,18 @@ source: ''
 sourceUrl: ''
 updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-hk
-_srcHash: 364366b689718dd7b9ceb7258b298398
+_srcHash: 2c64d3ce314a5ce6ed782bbf6da594e7
 ---
 
-**呢版係乜嘢**：峇里島包車司機推薦名單嘅**第二版**，收錄20+**位司機、258 則團友喺Facebook群組自己出嘅文分享搭車經驗**。每個司機底下嗰排數字都係原始貼文連結，可以自己㩒開查證。
+**呢頁係咩**：峇里島包車司機推薦名單嘅**第二頁**，收錄咗 20+**位司機、258 則團友喺 Facebook 社團自己出嘅文分享搭車經驗**。每個司機下面嗰排數字都係原始貼文連結，可以自己㩒開查證。
 
-包車行情大約 **Rp 600,000–800,000／10 個鐘／五人車**（計車唔計人頭，烏布以南），2026年7月1號開始另加燃油補貼（半日 Rp 50,000、全日 Rp 100,000）。跨區加錢、超時費算法同預約流程，都整理咗喺[第一版](/zh-hk/blog/bali-private-car-drivers-guide/)。
+包車行情大約 **Rp 600,000–800,000／10 小時／五人座**（計車唔計人頭，烏布以南），2026 年 7 月 1 號起另加燃油補貼（半日 Rp 50,000、全日 Rp 100,000）。跨區加價、超時費算法同預約流程，都整理咗喺[第一頁](/zh-hk/blog/bali-private-car-drivers-guide/)。
 
-> 聯絡司機嗰陣請一次講清楚：**日期、日數、人數同行李、上落車地點、想去邊啲景點**，同問清楚包跨區加錢嘅總金額。⚠️ Line跨區冇辦法用ID加好友，要**掃QR Code**。
+> 聯絡司機嘅時候請一次講清楚：**日期、日數、人數同行李、上落車地點、想去邊啲景點**，仲要問清楚包跨區加價嘅總金額。⚠️ Line 跨區冇辦法用 ID 加好友，要**掃 QR Code**。
 
-**👉 第一版仲有另外24位司機（包括9位中文司機）：**[**峇里島包車司機推薦名單（第一版）**](/zh-hk/blog/bali-private-car-drivers-guide/)
+**👉 第一頁仲有另外 24 位司機（包括 9 位中文司機）：**[**峇里島包車司機推薦名單（第一頁）**](/zh-hk/blog/bali-private-car-drivers-guide/)
 
-## 呢版20+位司機一覽表
+## 呢頁 20+ 位司機一覽表
 
 順序**唔代表排名**，
 
@@ -143,7 +143,7 @@ _srcHash: 364366b689718dd7b9ceb7258b298398
 
 ![raw-image](https://images.gobaligo.id/images/2026-08/1787101679043-_2026-01-17_16.18.26.png)
 
-👍 **5 個網友實測分享**（㩒數字睇社團原貼文）：[1](https://www.facebook.com/share/p/1DKfhiZWRu/) [2](https://www.facebook.com/share/p/1G9hdFE9Up/) [3](https://www.facebook.com/share/p/18MAFMbc4m/) [4](https://www.facebook.com/share/p/1JgMwhqdGu/) [5](https://www.facebook.com/share/p/19G8jZNwM8/)
+👍 **5 個網友實測分享**（撳數字睇社團原貼文）：[1](https://www.facebook.com/share/p/1DKfhiZWRu/) [2](https://www.facebook.com/share/p/1G9hdFE9Up/) [3](https://www.facebook.com/share/p/18MAFMbc4m/) [4](https://www.facebook.com/share/p/1JgMwhqdGu/) [5](https://www.facebook.com/share/p/19G8jZNwM8/)
 
 {{block:klook}}
 

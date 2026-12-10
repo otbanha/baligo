@@ -1,17 +1,16 @@
 ---
 title: >-
-  【2027 Bali Kapal Pesiar Great Barrier Reef】Review Bounty Cruise Nusa Penida:
-  Seluncuran Air Laut, Snorkeling Tak Terbatas, Taman Bermain Kapal Pesiar
-  Mengambang yang Lebih Spektakuler dari Nusa Penida
+  【2027 Bali Bounty Cruise】Review One Day Trip ke Nusa Penida: Water Slide Laut,
+  Snorkeling Tak Terbatas, Taman Bermain Kapal Pesiar yang Lebih Spektakuler
+  dari Nusa Penida
 slug: bounty-cruise-nusa-penida
 description: >-
-  Skip itinerary yang terburu-buru! 2027 Bali Bounty Day Cruise langsung bawa
-  kamu ke platform raksasa mengambang di laut Nusa Penida. Artikel ini mengulas
-  lengkap 'taman bermain mengambang di laut' ini: seluncuran air super panjang
-  44 meter, snorkeling tanpa batas, banana boat, dan pengalaman perahu berkaca.
-  Dilengkapi harga tiket terbaru, ulasan jujur kelebihan & kekurangan, serta
-  panduan menghindari jebakan. Cocok untuk keluarga dengan anak-anak dan
-  traveler yang ingin liburan santai!
+  Gak mau行程 yang buru-buru? 2027 Bali Bounty Day Cruise bawa kamu langsung ke
+  platform raksasa di laut Nusa Penida. Artikel ini bakal ngebahas tuntas 'taman
+  bermain terapung' ini: water slide super panjang 44 meter, snorkeling tanpa
+  batas, banana boat, dan glass bottom boat. Lengkap dengan harga tiket terbaru,
+  review jujur plus minus, dan panduan menghindari jebakan. Cocok buat keluarga
+  dan traveler yang pengin santai!
 pubDate: 2026-05-18T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 22
@@ -34,67 +33,68 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: aa8cad5046cf38aa91fb587992579a5f
+_srcHash: PENDING_RETRY_8c32321699273cfeccb2c244d5416616
+_translateAttempts: 1
 ---
-**Kesimpulan Awal**: Bounty Cruise bukan tur lompat pulau biasa, melainkan **taman bermain platform raksasa mengambang** langsung di perairan Nusa Penida. Andalan utamanya adalah **seluncuran air super panjang 44 meter**, snorkeling tanpa batas, banana boat, dan pengalaman perahu berkaca. Sepanjang perjalanan, kamu nggak perlu naik-turun daratan atau naik tangga, cocok untuk bawa orang tua, anak kecil, atau keluarga yang ingin hari santai.
+**Kesimpulan Awal**: Bounty Cruise bukan trip lompat pulau biasa, tapi **taman bermain terapung raksasa** di perairan Nusa Penida, dengan **water slide 44 meter** yang super panjang, snorkeling tanpa batas, banana boat, dan glass bottom boat. Sepanjang perjalanan gak perlu turun naik jalan atau tangga, cocok buat bawa orang tua, anak kecil, atau keluarga yang pengin hari santai.
 
-Banyak orang pertama kali lihat nama tur 'Bounty Day Cruise Bali One Day Tour to Nusa Penida', reaksi pertama biasanya:
+Banyak orang pertama kali lihat nama 'Bounty Day Cruise Bali One Day Tour to Nusa Penida' pasti mikir:
 
-'Oh, tur sehari ke Nusa Penida lagi nih.'
+'Oh, ini trip sehari ke Nusa Penida lagi.'
 
-Tapi sejujurnya, tur ini benar-benar beda dari yang kamu bayangkan tentang tur Nusa Penida.
+Tapi jujur, trip ini beda banget dari yang kamu bayangin.
 
-Ini lebih mirip gabungan 'kapal pesiar mewah besar + klub laut + taman bermain air', bukan tur yang seharian ngejar spot foto, berfoto di Kelingking Beach tebing霸王龙, atau tur klasik lainnya.
+Ini lebih kayak 'kapal pesiar mewah besar + klub laut + taman bermain air' jadi satu, bukan trip yang seharian buru-buru ke spot foto, ngejar Kelingking Beach buat foto tebing naga.
 
 ![【2026 峇里島大堡礁郵輪】Bounty Cruise 佩尼達島一日遊評價：海上滑水道、無限次浮潛，比佩尼達島更震撼的](https://images.gobaligo.id/images/2026-05/1779116295637-paket-kapal-pesiar-nusa-lembongan-day-cruise.jpg)
 
-Setelah saya riset sendiri dan kumpulkan banyak ulasan asli dari internet, artikel ini akan bahas tuntas:
+Setelah riset sendiri dan kumpulin banyak review asli dari internet, di sini aku bakal bahas tuntas:
 
-- Bounty Cruise sebenarnya main apa?
-- Bedanya dengan tur Nusa Penida biasa?
+- Bounty Cruise itu main apa aja sih?
+- Bedanya sama trip Nusa Penida biasa apa?
 - Kelebihan dan kekurangan asli
 - Cocok untuk siapa?
-- Saran pribadi saya
+- Saran pribadiku
 
-Kalau kamu masih bingung mau pesan tur ini atau nggak, artikel ini seharusnya bisa bantu kamu cepat ambil keputusan. 😄
+Kalau kamu masih bingung mau booking tur ini atau nggak, artikel ini bakal bantu kamu ambil keputusan dengan cepat. 😄
 
-## Bounty Cruise itu apa sih?  
+## Bounty Cruise Itu Apa Sih?
 
-Bounty Cruises udah jadi perusahaan cruise legendaris di Bali, beroperasi dari 1999 sampai sekarang. Bisnisnya ada empat: Day Cruise, Dinner Cruise, aktivitas laut, dan sewa kapal.  
+Bounty Cruises udah jadi perusahaan cruise legendaris di Bali, beroperasi dari tahun 1999 sampai sekarang. Mereka punya empat jenis layanan: Day Cruise, Dinner Cruise, aktivitas laut, dan sewa kapal.
 
-Nah, yang mau kita bahas kali ini adalah "Day Cruise - Nusa Penida Floating Beach Club", salah satu produk paling laris mereka.  
+Nah, yang bakal kita bahas kali ini adalah **Day Cruise - Nusa Penida Floating Beach Club**, salah satu produk paling populer mereka.
 
-Gampangnya, itinerary-nya kayak gini:  
+Gampangnya, begini alur perjalanannya:
 
-Berangkat dari **Pelabuhan Benoa** naik kapal katamaran besar → meluncur ke **perairan Nusa Penida** → singgah di **platform apung** (Floating Beach Club) → main berbagai aktivitas air di sana → balik ke Bali sore hari.  
+Berangkat dari **Pelabuhan Benoa** naik katamaran besar → meluncur ke **perairan Nusa Penida** → singgah di **platform apung** (Floating Beach Club) → main berbagai aktivitas air di sana → balik ke Bali sore hari.
 
-Sepanjang hari fokusnya di "laut", hampir nggak naik ke darat.  
+Inti dari sehari penuh ini ada di **laut**, hampir nggak naik ke darat.
 
-## Bedanya sama tur Nusa Penida biasa? Ini penting banget  
+## Bedanya Sama Tur Nusa Penida Biasa? Ini yang Paling Penting
 
-Kayaknya ini yang paling sering disalahpahami orang, jadi aku jelasin dulu.  
+Menurutku ini yang paling sering disalahpahami orang, jadi kita bahas dulu.
 
-### Tur Nusa Penida biasa biasanya kayak gini  
+### Tur Nusa Penida Biasa Biasanya Kayak Gini
 
-Rute umumnya:
+Prosesnya biasanya:
 
-Dari Sanur naik speedboat → sampai pulau naik mobil → langsung lari ke spot-spot kayak Kelingking Beach, Broken Beach, Angel's Billabong, Diamond Beach.
+Naik speedboat dari Sanur → sampai pulau naik mobil → langsung lari ke spot-spot kayak Kelingking Beach, Broken Beach, Angel's Billabong, Diamond Beach.
 
-Intinya sih itinerary yang isinya 'foto tebing + check-in' doang, fokusnya di **lanskap pulau**.
+Intinya sih tur yang fokus ke **foto tebing + check-in**, yang diutamakan adalah **pemandangan daratan pulau**.
 
-### Tapi Bounty Cruise beda banget
+### Tapi Bounty Cruise Bukan Itu Sama Sekali
 
-Yang dijual itu pemandangan laut, main air, snorkeling, fasilitas laut, santai, vibes liburan.
+Yang dijual adalah pemandangan laut, main air, snorkeling, fasilitas di laut, santai, dan nuansa liburan.
 
-Biar gamblang, yang mereka tawarkan itu pengalaman 'club laut + waterpark terapung', bukan eksplorasi mendalam Pulau Penida.
+Biar gamblang, yang ditawarkan adalah pengalaman **club di laut + waterpark terapung**, bukan eksplorasi mendalam Pulau Nusa Penida.
 
-**Jadi kalau kamu berharap foto-foto aesthetic kayak di Kelingking, tur ini emang nggak cocok.**
+**Jadi kalau kamu berharap foto estetik kayak di Kelingking, tur ini beneran nggak cocok buat kamu.**
 
 ![但 Bounty Cruise 完全不是這回事](https://images.gobaligo.id/images/2026-05/1779116369907-seeingbali-bounty_catamaran_cruise-19.jpg)
 
-## Isi kegiatannya apa aja sih?
+## Isi Perjalanan Sebenarnya Apa Aja?
 
-Berdasarkan info dari Klook dan data resmi, isi paketnya kurang lebih begini:
+Berdasarkan Klook dan data resmi, isinya kira-kira begini:
 
 - Sarapan
 - Makan siang prasmanan (Buffet)
@@ -102,134 +102,134 @@ Berdasarkan info dari Klook dan data resmi, isi paketnya kurang lebih begini:
 - Banana boat
 - Kayak
 - Seluncuran air
-- Glass Bottom Boat (perahu dengan dasar kaca buat lihat pemandangan bawah laut)
-- Floating Beach Club platform
-- Antar jemput hotel di beberapa area
+- Glass Bottom Boat (Perahu dengan dasar kaca buat lihat pemandangan)
+- Platform Beach Club terapung
+- Beberapa area menyediakan antar-jemput hotel
 
-Kalau paket upgrade, bakal ditambah **Wibit Water Park** dan aktivitas air berbayar tambahan.
+Kalau ambil paket upgrade, bakal ditambah **Wibit Water Park** dan aktivitas air berbayar lainnya.
 
-Secara keseluruhan, vibes-nya bebas banget — "main apa aja yang kamu mau", nggak dikejar-kejar tour guide terus.
+Secara keseluruhan, vibes-nya bebas banget — 'mau main apa ya main aja', nggak dikejar-kejar tour guide.
 
-## Keunggulan Utama: Cruise Besar Bikin Jauh Lebih Nyaman
+## Keunggulan Utama: Cruise Besar Jauh Lebih Nyaman
 
 Jujur, ini mungkin alasan paling worth it buat ambil paket ini.
 
-Kamu yang pernah ke Nusa Penida pasti ngerti — speedboat biasa itu beneran goyang. Goyang banget, berisik, apalagi kalau ombak besar rasanya kayak naik roller coaster laut. Banyak orang udah pusing duluan sebelum sampai.
+Yang udah pernah ke Nusa Penida pasti paham — speedboat biasa itu beneran goyang. Goyang banget, berisik, pas ombak gede rasanya kayak naik roller coaster laut. Banyak orang udah mabuk duluan sebelum sampai.
 
-Apalagi pas musim hujan, kondisi laut jelek, atau jam keberangkatan pagi — bener-bener bisa bikin kamu mempertanyakan hidup. 😂
+Apalagi kalau musim hujan, kondisi laut jelek, atau naik kapal pagi-pagi, beneran bisa bikin kamu mempertanyakan hidup. 😂
 
-Tapi Bounty pakai **kapal katamaran besar (Catamaran)** yang badannya lebih stabil, ditambah sistem stabilizer, jadi pengalaman naiknya beda banget. Pihak resmi juga bilang mereka pakai standar keamanan Australia dan bisa muat ratusan orang.
+Tapi Bounty pakai **kapal katamaran besar (Catamaran)** yang badannya lebih stabil, ditambah sistem stabilizer, jadi pengalamannya beda banget. Pihak resmi juga bilang mereka pakai standar keamanan Australia dan bisa muat ratusan orang.
 
 Jadi paket ini cocok banget buat:
 
 - ✅ Orang tua
-- ✅ Anak kecil
+- ✅ Anak-anak
 - ✅ Orang yang gampang mabuk laut
-- ✅ Yang nggak suka speedboat kencang
+- ✅ Orang yang nggak suka speedboat yang ngebut-ngebut
 
-Dari faktor "kapalnya stabil" aja, udah bikin banyak orang rela bayar lebih.
+Dari segi "stabilnya kapal" aja, udah worth it buat beberapa orang bayar lebih. 😅
 
-## Pengalaman Snorkeling Gimana? Jujur, Tergantung Keberuntungan
+## Gimana pengalaman snorkelingnya? Jujur, tergantung hoki
 
-Spot snorkelingnya biasanya ada di perairan **Toya Pakeh**, yang termasuk salah satu titik snorkeling paling populer di sekitar Penida.
+Spot snorkelingnya biasanya di perairan **Toya Pakeh**, yang termasuk area snorkeling populer di dekat Nusa Penida.
 
-Kalau cuaca lagi bagus: airnya biru banget, visibilitas oke, dan ikannya juga banyak.
+Pas cuaca bagus: airnya biru banget, visibilitas oke, ikannya juga banyak.
 
-Tapi harus jujur — **kondisi laut di Nusa Penida itu benar-benar tergantung keberuntungan**. Arus di area ini memang kuat, jadi kadang indah, kadang ombak besar, kadang air keruh, bahkan bisa bikin mabuk laut.
+Tapi harus jujur — **kondisi laut di Nusa Penida itu bener-bergantung hoki**. Arus di sini emang kuat, jadi kadang indah, kadang ombak gede, kadang airnya keruh, bahkan bikin mabuk.
 
-Banyak turis di Reddit juga bilang gitu: seru nggaknya one day trip ke Penida itu sangat tergantung sama **cuaca, kondisi laut, dan jadwal kapal** di hari itu.
+Banyak turis di Reddit juga bilang gitu: seru nggaknya one day trip ke Penida, 80% ditentuin sama **cuaca, kondisi laut, dan jadwal kapal** hari itu.
 
-Jadi kalau kamu gampang mabuk laut, kurang bisa berenang, atau mudah panik, **jangan lupa minum obat anti mabuk**. Menurutku ini lebih penting daripada milih grup tur mana pun. 😅
+Jadi kalau kamu gampang mabuk laut, nggak jago renang, atau gampang panik, inget **minum obat anti mabuk dulu**. Menurutku ini lebih penting daripada milih grup mana. 😅
 
-## Cocok untuk keluarga? Menurutku lumayan cocok
+## Cocok buat keluarga? Menurutku sih lumayan cocok
 
 ![適合親子嗎？我覺得算滿適合的](https://images.gobaligo.id/images/2026-05/1779116418270-bounty-cruise-wibit-nusa-penida.webp)
 
-Dibanding tur Penida lainnya, Bounty Cruise menurutku **lebih ramah keluarga**, ada tiga alasannya:
+Dibanding tur Penida lain, Bounty Cruise menurutku **lebih cocok buat keluarga**, ada tiga alasan:
 
-**Pertama, ritmenya nggak terlalu berat.** Nggak perlu seharian naik mobil naik turun gunung, anak-anak nggak rewel, orang dewasa juga nggak kelelahan.
+**Pertama, ritmenya nggak terlalu keras.** Nggak perlu seharian naik mobil naik turun gunung, anak-anak nggak rewel, orang dewasa juga nggak kelelahan.
 
-**Kedua, aktivitasnya disukai anak-anak.** Water slide, banana boat, platform laut, kano — biasanya anak-anak main sampe nggak mau pulang.
+**Kedua, aktivitasnya disukai anak-anak.** Water slide, banana boat, platform laut, kayak — hal-hal ini biasanya bikin anak-anak betah banget sampai nggak mau pulang.
 
-**Ketiga, kapalnya lebih stabil.** Ini bener-bener beda banget. Banyak keluarga yang pertama kali bawa anak naik speedboat dari Sanur malah dapat trauma, jadi kapok mau ke Penida lagi. 😂
+**Ketiga, kapalnya lebih stabil.** Ini bener-bener beda banget. Banyak keluarga yang pertama kali bawa anak naik speedboat dari Sanur malah dapat trauma psikologis,下次 nggak mau lagi dekat-dekat Penida. 😂
 
-## Tapi kekurangannya juga jelas, harus dipikirkan dulu
+## Tapi kekurangannya juga jelas, harus dipikirin dulu
 
 ![但缺點也很明顯，要先想清楚](https://images.gobaligo.id/images/2026-05/1779116743335-fcaf7ed9-920c-463a-b2d0-336fbe75c193-1737435892472-3ebd596edf8f61fb7ab49bd4cc2bc9c2.webp)
 
-Udah bahas banyak kelebihan, kekurangannya juga harus jujur.
+Udah bilang banyak kelebihan, kekurangannya juga harus jujur.
 
-### 1. Kamu nggak bakal lihat spot ikonik di Nusa Penida
+### 1. Kamu nggak bakal lihat spot ikonik Penida
 
-Ini poin paling penting.
+Ini poin terpenting.
 
-Bukan tipe trip yang bakal bawa kamu ke Kelingking, Broken Beach, atau Diamond Beach. Kalau ini pertama kali kamu ke Bali dan Nusa Penida, tapi kamu kira trip ini adalah 'wisata Nusa Penida yang dalam' — kamu bakal kecewa.
+Ini bukan tur yang bakal bawa kamu ke Kelingking, Broken Beach, atau Diamond Beach. Kalau ini pertama kali kamu ke Bali dan pertama kali ke Penida, tapi kamu kira tur ini adalah "tur mendalam Penida" — kamu bakal kecewa.
 
-### 2. Harganya nggak murah
+### 2. Harganya lumayan mahal
 
-Harga sekarang sekitar **IDR 1,85 juta** (ada harga lokal buat pemegang KTP/KITAS Indonesia).
+Sekarang harganya sekitar **IDR 1,85 juta** (kalau pakai KTP/KITAS Indonesia ada harga lokal).
 
-Sebenernya lebih mahal dibanding paket 'speedboat + mobil sewaan di pulau' biasa. Bedanya — kamu bayar **kenyamanan**, bukan tempat wisata.
+Sebenernya lebih mahal dikit dibanding paket 'speedboat + tur keliling pulau' biasa. Bedanya—kamu bayar **kenyamanan**, bukan tempat wisata.
 
 ### 3. Orangnya lumayan banyak
 
-Apalagi pas musim ramai, turis Korea, China, keluarga Eropa-Amerika, sama turis domestik Indonesia juga nggak sedikit.
+Apalagi pas musim ramai, turis Korea, China, keluarga Barat, sama turis domestik Indonesia juga banyak.
 
-Bukan tipe 'pengalaman pulau yang tersembunyi dan eksklusif', lebih ke 'klub laut yang ramai dan meriah'. Jadi kalau kamu berharap suasana hening dan santai seperti acara pribadi, mungkin bakal kecewa.
+Ini bukan tipe 'pengalaman pulau eksklusif yang sepi', lebih ke 'klub laut yang rame'. Jadi kalau kamu berharap suasana tenang kayak private getaway, mungkin bakal beda ekspektasi.
 
-## Jadi, worth it nggak sih? Pendapat pribadiku
+## Jadi worth it nggak sih? Pendapat pribadi gue
 
-Aku bakal bagi begini:
+Gue bagi gini:
 
 ### Kalau kamu tipe traveler ini, cocok banget
 
 - ✅ Nggak mau repot bolak-balik
-- ✅ Nggak mau tersiksa jalan rusak di Penida
-- ✅ Mau santai dan lepas
+- ✅ 不想被佩尼達的爛路折磨
+- ✅  Mau santai-santai aja
 - ✅ Suka aktivitas laut
-- ✅ Bawa anak kecil atau orang tua
-- ✅ Mau foto pemandangan laut dengan mudah
+- ✅ Cocok banget kalau bawa anak kecil atau orang tua
+- ✅  Mau foto pemandangan laut dengan santai aja
 
-Maka Bounty Cruise sebenarnya pilihan yang oke.
+Sebenarnya Bounty Cruise itu pilihan yang lumayan oke sih.
 
-### Tapi kalau ini pertama kali ke Penida
+### Tapi kalau ini pertama kali kamu ke Nusa Penida
 
-Saran aku malah—**langsung aja nginep satu malam di pulau.**
+Aku malah saranin — **langsung nginep semalam di pulau aja**.
 
-Karena yang bikin Penida bener-bener memukau itu sebenarnya lanskap daratannya. Kelingking Beach, Diamond Beach, Atuh Beach—tebing curam dan pemandangan lautnya beda level banget sama yang dilihat dari cruise. 😄
+Karena yang bikin Penida beneran stunning itu sebenarnya lanskap di pulaunya. Kelingking Beach, Diamond Beach, Atuh Beach — tebing-tebing curam dan pemandangan lautnya tuh beda level banget sama pemandangan laut yang kamu lihat dari cruise. 😄
 
-## Saran terakhir: Anggap aja ini 'pengalaman liburan di laut' dan selesai.
+## Tips terakhir: Anggap aja ini 'pengalaman liburan di atas laut'
 
-Aku bakal saranin gini aja soal mindset—
+Saran gue sih, coba ubah mindset kamu —
 
 **Jangan** dianggap sebagai 'trip mendalam ke Nusa Penida' ❌
 
-**Anggap aja** sebagai 'hari seru di klub laut mewah' ✅
+**Penting** banget buat dianggap sebagai 'Club Laut Mewah Sehari Penuh' ✅
 
-Kalau mindset-nya udah bener, seharian bakal seru banget.
+Kalau mindset-nya udah bener, sepanjang perjalanan bakal seru banget.
 
 Kalau kebutuhan kamu cuma 'pengin santai main air, foto-foto, dan ngelamun', Bounty itu worth it sih.
 
-Tapi kalau ini pertama kali kamu ke Nusa Penida, aku tetap saranin—**beneran naik ke pulau** ya. Pemandangan tebing cliff-nya itu bikin merinding, nggak bisa digantiin sama platform terapung. 😂
+Tapi kalau ini pertama kali kamu ke Nusa Penida, gue tetap saranin — **beneran naik ke pulau** ya, pemandangan tebing cliff-nya itu bikin merinding, bukan main di platform apung. 😂
 
 {{block:penidaguide}}
 
 ![最後的建議：把它當成「海上度假體驗」就對了](https://images.gobaligo.id/images/2026-05/1779116461664-dji_20241120120125_0070_d.jpg.webp)
 
-[Harga promo Bounty Cruise Klook](https://affiliate.klook.com/redirect?aid=116349&aff_adid=816438&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F205637-bali-luxury-and-romantic-evening-dinner-cruise-with-entertainments%2F)
+[Harga promo Bounty Cruise di Klook](https://affiliate.klook.com/redirect?aid=116349&aff_adid=816438&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F205637-bali-luxury-and-romantic-evening-dinner-cruise-with-entertainments%2F)
 
 ## Baca Juga
 
-Nah, kalau kamu masih mau eksplor Nusa Penida lebih lanjut, beberapa topik ini wajib kamu pikirkan dulu:
+Kalau kamu masih mau riset soal Nusa Penida, beberapa topik ini wajib kamu pikirkan dulu:
 
-- Nusa Penida: nginep semalam atau nggak?
-- Cara milih speedboat di Bali?
-- Panduan transportasi Sanur ke Nusa Penida
-- Gampang mabuk laut? Ini solusinya
-- Trip Nusa Penida mana yang paling cocok buat keluarga?
+- Nusa Penida: perlu nginep semalam atau enggak?
+- Cara Pilih Fast Boat di Bali?
+- Panduan Transportasi Sanur ke Nusa Penida
+- Gimana Kalau Gampang Mabuk Laut?
+- Trip Nusa Penida Mana yang Cocok untuk Keluarga?
 
-Karena intinya, **'pengen main laut' sama 'pengen lihat pemandangan' itu dua jenis perjalanan yang beda banget**. Pikirin dulu kamu mau yang mana, baru deh tentuin mau ikut paket yang mana, biar nggak salah pilih. 🌴
+Karena intinya, **"main air" sama "liat pemandangan" itu dua jenis liburan yang beda banget**. Pikirin dulu mau yang mana, baru pesen paket yang pas, biar nggak zonk. 🌴
 
 {{block:penidaklook}}
 
-[Harga Promo Bounty Cruise di Klook](https://affiliate.klook.com/redirect?aid=116349&aff_adid=816438&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F205637-bali-luxury-and-romantic-evening-dinner-cruise-with-entertainments%2F)
+[Harga Promo Bounty Cruise Klook](https://affiliate.klook.com/redirect?aid=116349&aff_adid=816438&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F205637-bali-luxury-and-romantic-evening-dinner-cruise-with-entertainments%2F)

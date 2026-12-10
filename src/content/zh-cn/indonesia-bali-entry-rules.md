@@ -15,7 +15,7 @@ originalUrl: 'https://vocus.cc/article/64db6b81fd897800013a98ef'
 category:
   - 簽證通關
 lang: zh-cn
-_srcHash: 8d25f978f292beda1545afe988f9cfe3
+_srcHash: 15e75466c4bd842871d497877e30c217
 ---
 **先讲结论**：自 2023 年 6 月 9 日起，入境印尼/巴厘岛**不需要 COVID-19 疫苗证明、不需要检测报告、也不用下载任何健康追踪 APP**。没打疫苗也能入境。台湾、香港、中国、马来西亚等 80 余国旅客可办落地签（VoA）或线上 e-VOA 入境。
 

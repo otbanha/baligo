@@ -2,7 +2,7 @@
 title: World Travel Awards 巴厘岛拿下 6 项 2027 世界旅游奖，精品度假村、水上乐园到婚礼目的地都上榜
 slug: wta-2026-bali
 description: >-
-  2027 世界旅游奖（World Travel Award, 简称WTA）亚洲区，印尼拿下 8 项大奖，巴厘岛占 6
+  2027 世界旅游奖（World Travel Award，简称WTA）亚洲区，印尼拿下 8 项大奖，巴厘岛占 6
   项，包含精品度假村、家庭别墅、绿色度假村、水上乐园与婚礼目的地。附获奖名单与住宿玩乐链接。
 pubDate: 2026-11-19T00:00:00.000Z
 pubHour: 20
@@ -26,7 +26,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: 73bf6a65007c7d85ed913be5e996caf7
+_srcHash: a842cf7925c28d2da33296a7872f6788
 ---
 
 # 巴厘岛拿下 6 项 2026 世界旅游奖，精品度假村、水上乐园到婚礼目的地都上榜
@@ -54,9 +54,9 @@ _srcHash: 73bf6a65007c7d85ed913be5e996caf7
 
 > Sofitel Bali Nusa Dua有私人海滩与独栋别墅，馆内的Manarai Beach House也开放给非住客使用，更多努沙杜瓦的选择可以看[努沙杜瓦住宿指南](https://gobaligo.id/zh-cn/blog/nusa-dua-resorts-guide/)。
 
-> Ulaman Eco Luxury Resort是巴厘岛特色的bamboo villa，进一步的介绍请看[探索乌布10+令人叹为观止的树屋/竹屋别墅 tree house/bamboo villa](https://gobaligo.id/zh-cn/blog/ubud-treehouse-bamboo-villa-stays/)
+> Ulaman Eco Luxury Resor是巴厘岛特色的bamboo villa，进一步的介绍请看[探索乌布10+令人叹为观止的树屋/竹屋别墅 tree house/bamboo villa](https://gobaligo.id/zh-cn/blog/ubud-treehouse-bamboo-villa-stays/)
 
-> 带小孩的话，位在库塔的Waterbom Bali几乎是第一站，滑水道分级与购票方式整理在[Waterbom完整攻略](https://gobaligo.id/zh-cn/blog/waterbom-bali-water-park-guide/)
+> 带小孩的话，位于库塔的Waterbom Bali几乎是第一站，滑水道分级与购票方式整理在[Waterbom完整攻略](https://gobaligo.id/zh-cn/blog/waterbom-bali-water-park-guide/)
 
 > 想了解婚礼与蜜月，可以参考[巴厘岛蜜月婚礼相关报道](https://gobaligo.id/zh-cn/blog/bali-best-honeymoon-photo-spot/)。
 
@@ -64,9 +64,9 @@ _srcHash: 73bf6a65007c7d85ed913be5e996caf7
 
 乌布在2022年就获得了《Travel + Leisure》世界最佳奖项的肯定，巴厘岛在2026年Tripadvisor旅行者之选奖的热门目的地类别也排名第一，加上这次的WTA，国际上的肯定一路累积下来。
 
-Koster说明，巴厘岛的旅游政策以「Nangun Sat Kerthi Loka Bali」为愿景，重视文化、环境保护与居民福祉，并以Tri Hita Karana与Sad Kerthi的哲学为基础，制度上则有2020年第5号地方法规（文化旅游标准）与第28号省长规章（旅游治理）支撑。目标放在品质与永续，不追求游客人数，向外国旅客征收的费用也用于文化与环境保护。
+Koster说明，巴厘岛的旅游政策以「Nangun Sat Kerthi Loka Bali」为愿景，重视文化、环境保护与居民福祉，并以Tri Hita Karana与Sad Kerthi的哲学为基础，制度上则有2020年第5号地方法规（文化旅游标准）与第28号省长规章（旅游治理）支撑。目标放在品质与永续，不追求游客人数，向外國旅客征收的费用也用于文化与环境保护。
 
-> 编按：编按：巴厘岛在2019到2023年连续拿下亚洲最佳婚礼目的地，共5年。2024年由宿务夺冠，终结了巴厘岛连续5年的纪录。2025年巴厘岛重新夺回这个奖项。2026年再度获奖，8年内的第7次得奖。
+> 编按：巴厘岛在2019到2023年连续拿下亚洲最佳婚礼目的地，共5年。2024年由宿雾夺冠，终结了巴厘岛连续5年的纪录。2025年巴厘岛重新夺回这个奖项。2026年再度获奖，8年内的第7次得奖。
 
 ## 接下来的行程
 

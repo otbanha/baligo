@@ -1,8 +1,10 @@
 ---
-title: 【巴厘岛户外活动】50种必玩清单：漂流、ATV、浮潜、火山日出｜分龄适合度与预订避坑指南
+title: 【巴厘岛户外活动】50 种必玩清单：漂流、ATV、浮潜、火山日出｜分龄适合度与预订避坑指南
 slug: bali-top-50-outdoor-activities
 description: >-
-  巴厘岛户外活动怎么选？50种必玩体验按六大分类整理：阿勇河漂流、乌布ATV越野、佩尼达岛浮潜、巴杜尔火山日出、乌鲁瓦图滑翔伞。附「分龄适合度速查表」教你带小孩/长辈怎么挑，加上预订避坑9条、防水防盗装备建议与常见问题，出发前5分钟看完就能排出不踩雷的行程。
+  巴厘岛户外活动怎么选？50 种必玩体验依六大分类整理：阿勇河漂流、乌布 ATV
+  越野、佩尼达岛浮潜、巴杜尔火山日出、乌鲁瓦图滑翔伞。附「分龄适合度速查表」教你带小孩／长辈怎么挑，加上预订避坑 9 条、防水防盗装备建议与常见问题，出发前
+  5 分钟看完就能排出不踩雷的行程。
 pubDate: 2025-04-02T00:00:00.000Z
 pubHour: null
 category:
@@ -28,19 +30,19 @@ source: ''
 sourceUrl: ''
 updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-cn
-_srcHash: 4b9c8f7ac30a3c774924815b0c7306f7
+_srcHash: 05c6dead37ace5404d8ff64ad762c5e3
 ---
 
 Update: 2026/08/15
 
 ![【峇里島戶外活動】50種超人氣戶外體驗全攻略：泛舟、ATV、浮潛、水上活動與全家避雷裝備指南](https://images.gobaligo.id/vocus/vocus_eb57e77a7b3e161346b3b64e697d7f09.jpg)
 
-  **先讲结论**：巴厘岛户外活动按热门度排序——**水上活动**（冲浪、Waterbom水上乐园、南湾拖曳伞/水上摩托）、**河流探险**（阿勇河漂流）、**陆地越野**（乌布泥泞ATV）、**登山健行**（巴杜尔火山日出）、**海洋生态**（佩尼达岛魔鬼鱼浮潜）最受欢迎，共50种活动按六大分类整理。
-  **如果你只有5分钟**，先看下面这张分龄适合度速查表决定「能玩什么」，再往下挑活动；出发前记得回头看〈预订避坑〉与〈防水防盗装备〉两段，这两件事最常毁掉一趟户外行程。
+  **先讲结论**：巴厘岛户外活动依热门度排序——**水上活动**（冲浪、Waterbom 水上乐园、南湾拖曳伞/水上摩托）、**河川探险**（阿勇河漂流）、**陆地越野**（乌布泥泞 ATV）、**登山健行**（巴杜尔火山日出）、**海洋生态**（佩尼达岛魔鬼鱼浮潜）最受欢迎，共 50 种活动依六大分类整理。
+  **如果你只有 5 分钟**，先看下面这张分龄适合度速查表决定「能玩什么」，再往下挑活动；出发前记得回头看〈预订避坑〉与〈防水防盗装备〉两段，这两件事最常毁掉一趟户外行程。
 
-> 💰 **想先抓预算？** 漂流、ATV、巴杜尔火山健行、浮潜、滑翔伞、River Tubing、乌布秋千、Waterbom这些项目的**参考票价（印尼盾标价）都整理在这里**，并附Klook/Trip.com比价按钮：
+> 💰 **想先抓预算？** 漂流、ATV、巴杜尔火山健行、浮潜、滑翔伞、River Tubing、乌布秋千、Waterbom 这些项目的**参考票价（印尼盾标价）都整理在这里**，并附 Klook／Trip.com 比价按钮：
 > >
-> ▶ [巴厘岛门票票价总表：49个景点与活动即时参考价](/zh-cn/tickets/)（进去后点「🏄 冒险活动」就能只看户外项目）
+> ▶ [巴厘岛门票票价总表：49 个景点与活动即时参考价](/zh-cn/tickets/)（进去后点「🏄 冒险活动」就能只看户外项目）
 > >
 > 票价会随旺淡季与业者调整，本文不重复列数字，一律以该页为准。
 
@@ -50,23 +52,23 @@ Update: 2026/08/15
 
 先用这张表刷掉不适合的类别，再进去挑细项：
 
-| 活动类型 | 幼儿（0–5） | 儿童（6–11） | 青少年/成人 | 银发长辈 | 关键限制 |
+| 活动类型 | 幼儿（0–5） | 儿童（6–11） | 青少年／成人 | 银发长辈 | 关键限制 |
 | --- | --- | --- | --- | --- | --- |
 | 海滩戏水、浮潜 | ⚠️ 需全程贴身看顾 | ✅ 建议选近岸浅滩团 | ✅ | ✅ 挑无浪点 | 佩尼达岛一带浪与流较强，晕船体质先吃晕车药 |
 | 水上乐园（Waterbom） | ✅ 有儿童专区 | ✅ | ✅ | ✅ | 高速滑道多半设有身高门槛，现场看标示 |
-| 拖曳伞、水上摩托 | ❌ | ⚠️ 多数需成人陪同 | ✅ | ⚠️ 腰背不适者避开 | 业者通常有年龄/体重下限，订前先问 |
-| 漂流（阿勇河） | ❌ | ✅ 阿勇河属入门级 | ✅ | ⚠️ 上下船的阶梯是难点 | 阿勇河比Telaga Waja平缓，带小孩选阿勇河 |
-| 漂流河 River Tubing | ❌ | ✅ 「宝宝版漂流」 | ✅ | ✅ | 想体验河流但怕激流的首选 |
-| ATV越野车 | ❌ | ⚠️ 只能坐双人车后座 | ✅ | ⚠️ 颠簸剧烈 | 自驾通常有年龄下限，亲子请直接订双人车 |
-| 火山日出健行（巴杜尔） | ❌ | ⚠️ 需背得动的体力 | ✅ | ❌ 不建议 | 半夜2点出发、碎石陡坡，膝盖不好改搭吉普车 |
+| 拖曳伞、水上摩托 | ❌ | ⚠️ 多数需成人陪同 | ✅ | ⚠️ 腰背不适者避开 | 业者通常有年龄／体重下限，订前先问 |
+| 漂流（阿勇河） | ❌ | ✅ 阿勇河属入门级 | ✅ | ⚠️ 上下船的阶梯是难点 | 阿勇河比 Telaga Waja 平缓，带小孩选阿勇河 |
+| 漂流河 River Tubing | ❌ | ✅ 「宝宝版漂流」 | ✅ | ✅ | 想体验河川但怕激流的首选 |
+| ATV 越野车 | ❌ | ⚠️ 只能坐双人车后座 | ✅ | ⚠️ 颠簸剧烈 | 自驾通常有年龄下限，亲子请直接订双人车 |
+| 火山日出健行（巴杜尔） | ❌ | ⚠️ 需背得动的体力 | ✅ | ❌ 不建议 | 半夜 2 点出发、碎石陡坡，膝盖不好改搭吉普车 |
 | 火山吉普车日出 | ⚠️ | ✅ | ✅ | ✅ | 走不动又想看日出的替代方案 |
 | 丛林秋千、梯田散步 | ✅ | ✅ | ✅ | ✅ | 秋千有安全带，怕高可只拍鸟巢造景 |
 | 滑翔伞、热气球 | ❌ | ⚠️ 多需家长同意 | ✅ | ⚠️ 心血管疾病避开 | 风况不佳会临时取消，别排在回国前一天 |
-| 动物园、海洋公园 | ✅ | ✅ | ✅ | ✅ | 全天候，雨季备选首选 |
+| 动物园、海洋公园 | ✅ | ✅ | ✅ | ✅ | 全天候，雨季备案首选 |
 
-> **表格怎么用**：⚠️ 不等于不能玩，而是「订之前一定要跟业者确认条件」。巴厘岛各家业者的年龄、身高、体重门槛**不统一**，Klook/KKday商品页的「重要资讯」栏位会写，看到有疑虑就先私讯客服，不要到现场才问。
+> **表格怎么用**：⚠️ 不等于不能玩，而是「订之前一定要跟业者确认条件」。巴厘岛各家业者的年龄、身高、体重门槛**不统一**，Klook／KKday 商品页的「重要信息」栏位会写，看到有疑虑就先私讯客服，不要到现场才问。
 
-亲子行程还可以直接参考这两篇挑更细：[【2026 巴厘岛亲子游】100+ 亲子友好景点与活动大全](/zh-cn/blog/bali-family-travel-guide/)、[【乌布亲子旅游】精选 50+ 小朋友最爱活动](/zh-cn/blog/ubud-with-kids-guide/)。
+亲子行程还可以直接参考这两篇挑更细：[【2026 巴厘岛亲子游】100+ 亲子友善景点与活动大全](/zh-cn/blog/bali-family-travel-guide/)、[【乌布亲子旅游】精选 50+ 小朋友最爱活动](/zh-cn/blog/ubud-with-kids-guide/)。
 
 ## 预订避坑指南：9 条在地经验
 
@@ -75,7 +77,7 @@ Update: 2026/08/15
 1. **先查参考票价再谈价。** 不知道行情就没有议价基准，也分不出线上方案到底划不划算。出发前先把[门票票价总表](/zh-cn/tickets/)看过一遍，心里有底再去比 Klook／Trip 的方案。
 2. **一律线上先订，不要现场买。** 泛舟、水上活动这类项目，现场报价通常明显高于线上，议价空间也有限。详见[巴厘岛泛舟攻略](/zh-cn/blog/bali-rafting-ayung-telaga-waja/)里的实际状况说明。
 3. **确认付款方式。** 部分业者不收信用卡，现场只能付现（美金或印尼盾），临时找 ATM 很浪费时间。
-4. **选有保险的合法业者。** 多数正规泛舟／ATV 业者会提供基本保险。站上就有团友在 ATV 活动中受伤、由业者全额支付医疗费的实例——差别就在于有没有挑对业者。
+4. **选有保险的合法业者。** 多数正规泛舟／ATV 业者会提供基本保险。站上就有团友在 ATV 活动中受伤、由业者全额支付医疗费实例——差别就在有没有挑对业者。
 5. **旺季务必提前订。** 热门时段（暑假、农历年、连假）常常客满，临时订不到就得整天改行程。
 6. **看天吃饭的活动别排在最后一天。** 滑翔伞、热气球、火山日出遇到风雨会取消，排在行程中段才有补订机会。
 7. **雨季（11–3 月）以室内外并行的方式排。** 雨多半是午后短暂阵雨，把户外项目排早上、动物园／水上乐园当备案，就不会整天泡汤。可搭配[巴厘岛家族旅游全攻略：雨季怎么玩](/zh-cn/blog/bali-family-trip-guide/)。
@@ -90,7 +92,7 @@ Update: 2026/08/15
 - **防水手机袋**——爱边玩边拍的人必备，多半支持隔着袋子触控。
 - **干燥袋（Dry Bag）**——泛舟、ATV、整天在外的行程用。卷口密封，相机、GoPro、换洗衣物一次收。
 
-另外还有一个很多人没想到的做法：**把护照和大部分现金交给信任的包车司机保管**，尤其参加团体活动时特别实用。
+另外很多人没想到的做法：**把护照和大部分现金交给信任的包车司机保管**，尤其参加团体活动时特别实用。
 
 > 完整挑选方式、品牌与沙滩储物柜防偷技巧看这篇：[【巴厘岛户外防水攻略】海边玩水、浮潜、泛舟、玩 ATV 必备](/zh-cn/blog/bali-waterproof-safe-guide/)
 >   \*\*\*
@@ -121,9 +123,9 @@ https://youtube.com/shorts/y5HMPegD5Rk
 
 ![raw-image](https://images.gobaligo.id/images/2026-11/1794832418751-15674.jpg)
 
-巴厘岛丹戎贝诺瓦的水上超跑Jet Car，让你自己握方向盘，沿着海岸线巡航，想转弯就转弯，连高速转弯都能玩。活动开始前有合格教练做安全简报，穿上救生衣就能出发。方案可选水上超跑、水上摩托车或香蕉船，每种都是15分钟体验。费用包含安全装备、储物柜、淋浴设施与基本保险，玩完还能冲个澡。无论独旅、情侣或和朋友同行，都能在南湾玩出刺激感。
+巴厘岛丹戎贝诺瓦的水上超跑 Jet Car，让你自己握方向盘，沿着海岸线巡航，想转弯就转弯，连高速转弯都能玩。活动开始前有合格教练做安全简报，穿上救生衣就能出发。方案可选水上超跑、水上摩托车或香蕉船，每种都是 15 分钟体验。费用包含安全装备、储物柜、淋浴设施与基本保险，玩完还能冲个澡。无论独旅、情侣或和朋友同行，都能在南湾玩出刺激感。
 
-> 👉 [在Klook查看水上超跑Jet Car方案与最新价格](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1570345&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F233347-jet-car-watersport-experience-in-bali-with-optional-activities%2F)
+> 👉 [在 Klook 查看水上超跑 Jet Car 方案与最新价格](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1570345&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F233347-jet-car-watersport-experience-in-bali-with-optional-activities%2F)
 
 ### **3.浮潜：**
 
@@ -164,9 +166,9 @@ https://youtube.com/shorts/y5HMPegD5Rk
 - 在阿勇河上体验刺激的漂流之旅，欣赏沿途壮丽的峡谷和瀑布。
 - 与朋友或家人一同挑战湍急的河流，留下难忘的团队回忆。
 
-[> [巴厘岛漂流攻略（漂流常见问题FAQ）](/zh-cn/blog/bali-rafting-ayung-telaga-waja/)
+> [巴厘岛漂流攻略（漂流常见问题FAQ）](/zh-cn/blog/bali-rafting-ayung-telaga-waja/)
 
-[> 另一种比漂流更轻松，号称“宝宝版漂流”的漂流河，可以参考[这里的介绍](/zh-cn/blog/nukuwera-river-tubing-adventure/)
+> 另一种比漂流更轻松，号称「宝宝版漂流」的漂流河，可以参考[这里的介绍](/zh-cn/blog/nukuwera-river-tubing-adventure/)
 
 ### 7.丛林马力欧赛车：
 
@@ -174,7 +176,7 @@ https://youtube.com/shorts/v7NAvCARzKY?si=lR_9Rr8Hi7_AYL9d
 
 - 在丛林里赛车是个非常特别的体验，能够让你一边欣赏丛林风景一边享受刺激感。
 
-[> [巴厘岛乌布 Jungle Cart Bali](/zh-cn/blog/ubud-jungle-cart-adventure/)
+> [巴厘岛乌布 Jungle Cart Bali](/zh-cn/blog/ubud-jungle-cart-adventure/)
 
 ## **大自然的壮丽**
 
@@ -204,7 +206,7 @@ https://youtube.com/shorts/v7NAvCARzKY?si=lR_9Rr8Hi7_AYL9d
 
 ### **11.乌布丛林日出瑜伽＆冥想体验：**
 
-- 在乌布的丛林里一边欣赏日出，一边做瑜伽冥想，能够让身心都得到放松。
+- 在乌布的丛林里一边欣赏日出，一边做瑜伽冥想，能够让身心都达到放松。
 
 > [丛林日出瑜伽＆冥想体验](https://affiliate.klook.com/redirect?aid=116349&aff_adid=758487&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F73635-sunrise-yoga-experience-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Deb0510d372)
 
@@ -244,7 +246,7 @@ https://youtube.com/shorts/v7NAvCARzKY?si=lR_9Rr8Hi7_AYL9d
 
 ![17.待在villa內：享受私密和陽光：](https://images.gobaligo.id/vocus/vocus_83e375c72f9c2ff3f495a1ed4af60bbd.png)
 
-- 巴厘岛有很多豪华villa，找一间拥有私人泳池的villa，好好放松，享受属于自己的时光。
+- 巴厘岛有非常多的豪华villa，找一间拥有私人泳池的villa，好好的放松，享受属于自己的时光。
 
 > 享受私密和阳光[巴厘岛推荐villa大全](/zh-cn/blog/bali-private-villa-recommendations/)
 
@@ -252,11 +254,11 @@ https://youtube.com/shorts/v7NAvCARzKY?si=lR_9Rr8Hi7_AYL9d
 
 ![探索峇里島的景點/文化](https://images.gobaligo.id/vocus/vocus_e84b1acf30f6b03dde2682201c0822b8.jpg)
 
-### **18.500个最新巴厘岛人气景点一次搜全：**
+### **18.500个最新巴厘岛人气景点一次蒐全：**
 
 - 巴厘岛拥有丰富的文化遗产和自然景观，如海神庙、圣泉寺、德哥拉朗梯田等。您可以安排一日游或多日游，深入探索巴厘岛的文化和历史。
 
-> [500个最新巴厘岛人气景点一次搜全](/zh-cn/blog/bali-top-500-attractions/)
+> [500个最新巴厘岛人气景点一次蒐全](/zh-cn/blog/bali-top-500-attractions/)
 
 ## 更多推荐
 
@@ -286,7 +288,7 @@ https://youtube.com/shorts/v7NAvCARzKY?si=lR_9Rr8Hi7_AYL9d
 
 > [Cretya Sunset，巴厘岛乌布秘境：最梦幻的日落天堂](/zh-cn/blog/cretya-sunset-ubud-paradise/)
 
-[> [TUJU Tropic Club & Lounge 最近开业的一家日间俱乐部，拥有双层无边泳池](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1051935&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F138909-tuju-tropic-club-lounge-in-ubud-bali%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3D67ecf97825)
+> [TUJU Tropic Club & Lounge 最近开业的一家日间俱乐部，拥有双层无边泳池](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1051935&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F138909-tuju-tropic-club-lounge-in-ubud-bali%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3D67ecf97825)
 
 ### 24.**乌布热气球体验**
 
@@ -348,15 +350,15 @@ https://youtube.com/shorts/v7NAvCARzKY?si=lR_9Rr8Hi7_AYL9d
 
 ### 38.**Oneeighty Day Club**
 
-- 坐落于悬崖上的高空无边泳池，玻璃池底让人仿佛悬浮于海天之间，是高空控与网美的梦幻天堂！
+- 坐落于悬崖上的高空无边际泳池，玻璃池底让人仿佛悬浮于海天之间，是高空控与网美的梦幻天堂！
 
 > [探索Oneeighty Day Club：巴厘岛悬崖边的游泳池极致美景](/zh-cn/blog/oneeighty-dayclub-uluwatu-pool/)
 
-### 39.**金塔玛尼景观火山咖啡厅巡礼 🌄☕**
+### 39.**金塔马尼景观火山咖啡厅巡礼 🌄☕**
 
-- 喜欢山景与咖啡香的你绝对不能错过！金塔玛尼拥有12间以上的火山景观咖啡厅，可以一边品尝咖啡、一边欣赏巴图尔火山与湖泊美景。这些咖啡厅不但风景迷人，还超好拍！适合安排个追着晨曦或悠闲下午来杯手冲咖啡、看云起云落。
+- 喜欢山景与咖啡香的你绝对不能错过！金塔马尼拥有12间以上的火山景观咖啡厅，可以一边品尝咖啡、一边欣赏巴图尔火山与湖泊美景。这些咖啡厅不但风景迷人，还超好拍！适合安排个追着晨曦或悠闲下午来杯手冲咖啡、看云起云落。
 
-> [巴厘岛金塔玛尼12大景观火山咖啡厅推荐 🌄☕](/zh-cn/blog/kintamani-volcano-cafes-restaurants/)
+> [巴厘岛金塔马尼12大景观火山咖啡厅推荐 🌄☕](/zh-cn/blog/kintamani-volcano-cafes-restaurants/)
 
 ### 40.巴杜尔火山湖游船湖
 
@@ -374,7 +376,7 @@ https://youtube.com/shorts/v7NAvCARzKY?si=lR_9Rr8Hi7_AYL9d
 
 > [点击订巴杜尔湖游船](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1140524&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F155020-lake-batur-sightseeing-cruise-with-royal-songan-cruise-in-kintamani%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D102582f06c)
 
-### 41.金塔玛尼山林游乐场 The Grand Lagunas
+### 41.金塔马尼山林游乐场 The Grand Lagunas
 
 ![41.金塔瑪尼山林遊樂場 The Grand Lagunas](https://images.gobaligo.id/vocus/vocus_9a9a882fda8e0d1a069384ba95922dc4.png)
 
@@ -394,13 +396,13 @@ https://youtube.com/shorts/v7NAvCARzKY?si=lR_9Rr8Hi7_AYL9d
 
 ![42.溫泉、賞美景](https://images.gobaligo.id/vocus/vocus_4e239669b1787a60c45be7f558d30237.png)
 
-[> Toya Devasya 温泉门票](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1140524&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F24959-toya-devasya-hot-springs-ticket-bali%2F%3Fspm%3DActivity.SearchSuggest_LIST%26clickId%3De7714021bf)
+> [Toya Devasya 温泉门票](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1140524&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F24959-toya-devasya-hot-springs-ticket-bali%2F%3Fspm%3DActivity.SearchSuggest_LIST%26clickId%3De7714021bf)
 
 ### 43.水明漾海滩骑马
 
 ![43.水明漾海灘騎馬](https://images.gobaligo.id/vocus/vocus_ffcb0744d2b3309967f33941bc647514.jpg)
 
-大家去水明漾，不是冲酒吧就是冲夕阳—— 但有一件事，很多人去了三次巴厘岛都还没试过。
+大家去水明漾，不是冲酒吧就是冲夕阳——但有一件事，很多人去了三次巴厘岛都还没试过。
 
 在沙滩上骑着马，踩着浪前进 🌊 金色黄昏打在脸上，马蹄踏水的声音就在脚下 这画面，比任何酒店泳池照都更难忘 🌅
 
@@ -408,7 +410,7 @@ https://youtube.com/shorts/v7NAvCARzKY?si=lR_9Rr8Hi7_AYL9d
 
 完整体验信息和预订方式看下方链接👇
 
-[水明漾骑马体验](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1232614&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F110050-beach-horse-riding-experience-seminyak-beach-bali%2F)
+> [水明漾骑马体验](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1232614&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F110050-beach-horse-riding-experience-seminyak-beach-bali%2F)
 
 ### 44.沙努尔独木舟
 
@@ -438,7 +440,7 @@ https://youtube.com/shorts/v7NAvCARzKY?si=lR_9Rr8Hi7_AYL9d
 
 ### 47.Lempuyang 天空之门
 
-- 东部海拔最高的日出打卡点之一，阿贡火山正对山门。要走的台阶不少，建议清晨抵达避开排队人潮与正午高温。
+- 东部海拔最高的日出打卡点之一，阿贡火山正对山门。要走的阶梯不少，建议清晨抵达避开排队人潮与正午高温。
 
 > [Lempuyang 天空之门深度攻略：倒影是手机屏幕？六座庙怎么走？](/zh-cn/blog/lempuyang-temple-gate-of-heaven/)
 
@@ -481,23 +483,23 @@ https://youtube.com/shorts/v7NAvCARzKY?si=lR_9Rr8Hi7_AYL9d
 
 ### 巴厘岛户外活动大概要多少钱？
 
-各项目价差很大，从几万印尼盾的自然景点门票到滑翔伞这种百万盾级别的体验都有。与其看单篇文章里可能过时的数字，可以直接查[**巴厘岛门票票价总表**](/zh-cn/tickets/)——那里整理了50＋个景点与活动的参考票价（印尼盾标价），每一项都附Klook／Trip.com比价按钮，点「🏄 冒险活动」就能只看户外项目。
+各项目价差很大，从几万印尼盾的自然景点门票到滑翔伞这种百万盾等级的体验都有。与其看单篇文章里可能过时的数字，可以直接查[**巴厘岛门票票价总表**](/zh-cn/tickets/)——那里整理了50＋个景点与活动的参考票价（印尼盾标价），每一项都附Klook／Trip.com比价按钮，点「🏄 冒险活动」就能只看户外项目。
 
 ### 巴厘岛户外活动什么季节玩最好？
 
-干季（约5–9月）最稳定，海况好、日出云量少，适合浮潜、跳岛、火山徒步。雨季（11–3月）不是不能玩，午后短暂阵雨居多，把户外项目排在早上、下午留给水上乐园或动物园即可。
+干季（约5–9月）最稳定，海况好、日出云量少，适合浮潜、跳岛、火山健行。雨季（11–3月）不是不能玩，午后短暂阵雨居多，把户外项目排在早上、下午留给水上乐园或动物园即可。
 
 ### 带小孩可以玩哪些户外活动？
 
-水上乐园、漂流河River Tubing、丛林秋千、梯田散步、动物园与海洋公园都适合。漂流选平缓的**阿勇河**、ATV只坐双人车后座。火山徒步和滑翔伞则不建议。细节看上面的分龄适合度速查表。
+水上乐园、漂流河River Tubing、丛林秋千、梯田散步、动物园与海洋公园都适合。泛舟选平缓的**阿勇河**、ATV只坐双人车后座。火山健行和滑翔伞则不建议。细节看上面的分龄适合度速查表。
 
-### 漂流要选阿勇河还是Telaga Waja？
+### 泛舟要选阿勇河还是Telaga Waja？
 
-**阿勇河（Ayung）属入门级**，激流温和、沿途有峡谷石雕可看，适合亲子与第一次漂流的人；Telaga Waja落差大、刺激度高，适合想追求强度的人。两条河的完整比较看[巴厘岛漂流攻略](/zh-cn/blog/bali-rafting-ayung-telaga-waja/)。
+  **阿勇河（Ayung）属入门级**，激流温和、沿途有峡谷石雕可看，适合亲子与第一次泛舟的人；Telaga Waja落差大、刺激度高，适合想追求强度的人。两条河的完整比较看[巴厘岛泛舟攻略](/zh-cn/blog/bali-rafting-ayung-telaga-waja/)。
 
 ### 活动要在网上订还是到现场买？
 
-**建议线上先订。** 现场价格通常较高，旺季还可能客满；线上商品页也会清楚写明年龄/身高限制、是否含接送与保险，方便事先确认。
+  **建议线上先订。** 现场价格通常较高，旺季还可能客满；线上商品页也会清楚写出年龄/身高限制、是否含接送与保险，方便事先确认。
 
 ### 巴厘岛户外活动安全吗？
 

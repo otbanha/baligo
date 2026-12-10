@@ -1,13 +1,13 @@
 ---
 title: >-
-  Zumana Beach Club Kuta Beach Club Resmi Dibuka｜Venue Baru dari Savaya Group
-  2027
+  Zumana Beach Club Kuta Beach Club Resmi Dibuka｜Savaya Group Buka Tempat Baru
+  di 2027
 slug: Zumana-Beach-Club
 description: >-
-  Zumana Beach Club, beach club di Kuta resmi dibuka! Dibangun oleh Savaya
-  Group, yang dinobatkan sebagai klub nomor satu di Asia, grand opening pada
-  25-26 September. Ada patung setinggi sepuluh meter, lineup DJ internasional,
-  dan suasana pesta pantai. Jadi landmark baru kehidupan malam di Bali.
+  Zumana Beach Club, klub pantai di Kuta, resmi dibuka! Dibangun oleh Savaya
+  Group yang menduduki peringkat pertama di Asia, grand opening pada 25-26
+  September. Desain patung setinggi sepuluh meter, lineup DJ internasional,
+  suasana pesta pantai—ini landmark baru kehidupan malam Bali.
 pubDate: 2026-08-24T00:00:00.000Z
 pubHour: 22
 category:
@@ -25,46 +25,45 @@ tags:
 heroImage: 'https://images.gobaligo.id/images/2026-08/1787550002506-zumana.jpg'
 imageAlt: ''
 originalUrl: ''
-newsCategory: ''
 source: ''
 sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: 0438a59b2aa161a433cc0eef1b60ca77
+_srcHash: cc8f415a5727e0ffec93769b621187eb
 ---
 
-## Pantai Kuta Berubah Total! Zumana Dibuka, Kehidupan Malam Makin Seru
+## Pantai Kuta Berubah Total! Zumana Club Dibuka, Kehidupan Malam Makin Seru
 
-Beberapa tahun terakhir Kuta agak sepi, tapi sekarang ada angin segar lagi. Savaya Group — venue legendaris yang tiga tahun berturut-turut jadi nomor satu di Asia dan masuk lima besar dunia — memutuskan untuk melebarkan sayap ke Pantai Kuta dengan meluncurkan klub baru bernama "Zumana". Sudah soft opening sejak pertengahan Agustus, dan pada 25-26 September akan ada pesta grand opening yang meriah.
+Beberapa tahun terakhir, perkembangan Kuta agak sepi, tapi sekarang ada angin segar. Savaya Group—tempat legendaris yang tiga tahun berturut-turut jadi nomor satu di Asia dan masuk lima besar dunia—memutuskan untuk melebarkan sayap ke Pantai Kuta dengan meluncurkan klub baru bernama Zumana. Sudah mulai soft opening pertengahan Agustus, dan pada 25-26 September akan ada pesta grand opening yang meriah.
 
 ### Tim Desain Kelas Dunia, Patung Jadi Pusat Perhatian
 
-Luas venue Zumana cukup besar, 3.250 meter persegi, dirancang oleh tim desain ternama Rockwell Group — tim yang juga di balik venue Savaya di Uluwatu. Begitu masuk, yang paling mencuri perhatian adalah patung seni setinggi sepuluh meter bernama "Zenía", karya seniman Daniel Popper, dikelilingi panggung terbuka. Selain itu, ada kolam renang yang dirancang apik, bar dengan kursi santai, dan dance floor outdoor. Seluruh ruang didesain dengan sangat serius, bukan sekadar venue dadakan.
+Luas venue Zumana cukup besar, mencapai 3.250 meter persegi, dirancang oleh tim desain ternama Rockwell Group—tim yang juga di balik Savaya Uluwatu. Begitu masuk, yang paling mencuri perhatian adalah patung seni setinggi sepuluh meter bernama 'Zenía', karya seniman Daniel Popper, dikelilingi panggung terbuka. Selain itu, ada kolam renang yang dirancang rapi, bar dengan kursi santai, dan lantai dansa outdoor. Seluruh ruang didesain dengan sangat serius, bukan sekadar venue dadakan.
 
 https://www.instagram.com/p/DcLm4fmEqWU/?utm_source=ig_web_copy_link&igsi=MzRlODBiNWFlZA==
 
-### Jam Operasional & Aturan Masuk
+### Jam Operasional dan Aturan Masuk
 
-Kalau kamu mau jadi yang pertama lihat, bulan Agustus buka setiap hari, tapi jamnya fleksibel. Senin, Selasa, dan Minggu buka jam 3 sore sampai 10 malam; Rabu dan Kamis sampai jam 11 malam; Sabtu sampai tengah malam; Jumat — kabar gembira buat para night owl — buka sampai jam 3 pagi. Untuk grand opening dua hari di bulan September, buka jam 8 malam sampai jam 1 pagi.
+Kalau kamu mau jadi yang pertama datang, buka setiap hari di bulan Agustus, tapi jamnya fleksibel. Senin, Selasa, dan Minggu buka jam 3 sore sampai 10 malam; Rabu dan Kamis sampai jam 11 malam; Sabtu sampai tengah malam; Jumat—kabar baik buat yang suka begadang—buka sampai jam 3 pagi. Untuk grand opening dua hari di bulan September, buka jam 8 malam sampai jam 1 pagi.
 
-Beberapa hal yang perlu diperhatikan saat masuk: harus berusia 21 tahun ke atas, dan akan diperiksa identitas. Dress code-nya smart casual — intinya jangan pakai tank top bermerek bir, pakaian robek, atau pakaian olahraga. Tiket hanya dijual di [Megatix](https://megatix.co.id/), mayoritas tiket masuk umum. Kalau mau duduk santai, tempat duduk terbatas, first come first served.
+Ada beberapa aturan masuk: harus berusia 21 tahun ke atas, dan akan diperiksa identitas saat masuk. Dress code-nya smart casual—intinya jangan pakai rompi bermerek bir, pakaian robek, atau baju olahraga. Tiket hanya dijual di [Megatix](https://megatix.co.id/), sebagian besar tiket masuk umum. Kalau mau duduk, tempat duduk terbatas, siapa cepat dia dapat.
 
-### Pemesanan, Larangan, & Hal Penting yang Perlu Kamu Tahu
+### Reservasi, Larangan, dan Hal Penting yang Perlu Kamu Tahu
 
-Mau booking meja? Langsung aja isi formulir di website resmi mereka. Tapi ada beberapa barang yang nggak boleh dibawa masuk: makanan & minuman dari luar, kamera profesional, tripod, dan drone. Sebelum masuk, tas kamu akan diperiksa — ini demi keamanan sih, cukup wajar.
+Mau booking meja? Langsung aja isi formulir di website resmi mereka. Tapi ada beberapa barang yang nggak boleh dibawa masuk: makanan dan minuman dari luar, kamera profesional, tripod, dan drone semuanya dilarang. Sebelum masuk, bakal ada pemeriksaan tas — ini demi keamanan sih, cukup wajar.
 
 Pas akhir pekan grand opening, line-up DJ internasional-nya keren banget. Jumat ada Martinez Brothers, Sabtu giliran Satori yang manggung.
 
 ### Kekuatan Brand Savaya Group
 
-Alasan kenapa Zumana diprediksi bakal sukses besar, ya karena di belakangnya ada Savaya Group yang super solid. Di pemeringkatan DJ Mag Top 100 Clubs 2026 terbaru, Savaya menduduki peringkat #5 dunia, dan sudah tiga tahun berturut-turut jadi nomor 1 se-Asia — ini level puncak banget di industri. Savaya Group juga mengelola Desa Kitsuné di Canggu, hasil kolaborasi mereka dengan brand fashion Jepang-Prancis Maison Kitsuné, yang juga dapat sambutan positif.
+Gue optimis banget sama Zumana, terutama karena Savaya Group di belakangnya tuh benar-benar kuat. Di peringkat terbaru DJ Mag Top 100 Clubs 2026, Savaya menduduki posisi ke-5 dunia, dan sudah tiga tahun berturut-turut jadi nomor 1 di Asia — ini level puncak banget di industri. Savaya Group juga mengelola Desa Kitsuné di Canggu, yang merupakan proyek kolaborasi mereka dengan brand fashion Jepang-Prancis Maison Kitsuné, dan semuanya juga dapat sambutan positif.
 
-### Peluang Baru untuk Pantai Kuta
+### Peluang Baru di Pantai Kuta
 
-Jujur, timing pembukaan Zumana ini cukup menarik. Pantai Kuta memang agak menurun dalam beberapa tahun terakhir, mulai kehilangan daya tarik. Tapi pemerintah setempat baru saja meluncurkan program revitalisasi pantai — trotoar bakal diperlebar sampai 4 meter, parkir pinggir jalan dihilangkan, dan dibangun jalur tepi laut di sepanjang garis pantai. Meski masih harus menghadapi masalah abrasi sekitar 2 meter per tahun, dengan hadirnya venue sekelas Zumana, siapa tahu Kuta bisa bangkit lagi.
+Jujur, waktu pembukaan Zumana ini cukup menarik. Pantai Kuta beberapa tahun terakhir memang agak menurun, mulai kehilangan daya tarik, tapi pemerintah setempat baru-baru ini meluncurkan program revitalisasi pantai — trotoar bakal diperlebar sampai empat meter, parkir pinggir jalan dihilangkan, dan dibangun jalur pejalan kaki di sepanjang garis pantai. Meski masih harus menghadapi masalah abrasi pantai sekitar dua meter per tahun, tapi dengan hadirnya venue sekelas Zumana, siapa tahu Kuta bisa bangkit lagi.
 
-Kalau kamu pencinta nightlife atau penasaran sama tempat baru, Zumana wajib banget kamu datengin setelah grand opening-nya di bulan September. Setidaknya, cerita Pantai Kuta belum berakhir.
+Kalau kamu pecinta nightlife atau penasaran sama tempat baru, Zumana wajib banget kamu datengin setelah grand opening bulan September. Setidaknya, cerita Pantai Kuta belum berakhir.
 
 {{block:kuta}}

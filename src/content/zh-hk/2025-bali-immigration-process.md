@@ -1,8 +1,8 @@
 ---
 slug: 2025-bali-immigration-process
-title: 2025峇里島入境變革一分鐘搞掂：印尼/峇里島入境流程 - 落機/過海關/到拎行李嘅流程
+title: 2025峇里島入境變革一分鐘搞掂：印尼/峇里島入境流程 - 落機/過海關/拎行李嘅步驟
 description: >-
-  飛到峇里島之後，請跟住以下順序辦理入境，就可以快啲享受你嘅假期！eVoA電子簽、Tourist
+  飛到峇里島之後，請跟住以下順序辦理入境，咁就可以快啲享受你嘅假期！eVoA電子簽、Tourist
   Levy旅遊稅/觀光稅、eCD電子報關單、SSHP健康聲明...等填寫全攻略
 pubDate: '2023-12-07'
 heroImage: 'https://images.gobaligo.id/vocus/vocus_ff72032f128e7de039b616bf883b656c.png'
@@ -16,14 +16,14 @@ originalUrl: 'https://vocus.cc/article/65717449fd89780001fda950'
 category:
   - 簽證通關
 lang: zh-hk
-_srcHash: a85a546909c2bdb57b2c8f64756155cc
+_srcHash: 4213b929c1cc8815f5271ad154e7d45b
 ---
 
 ![一分鐘搞懂下飛機到出境的流程](https://images.gobaligo.id/vocus/vocus_1019ef9c6f5df198a383b2b7cd81d01c.png)
 
 一分鐘搞掂落機到出境嘅流程
 
-➡️[更多峇里島超值優惠請撳呢度](https://affiliate.klook.com/redirect?aid=116349&aff_adid=793296&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fcity%2F8-bali-things-to-do%2F%3Fspm%3DHome.ChangeDestination.Destination%26clickId%3Dc9bc21abca)⬅️
+➡️[更多峇里島超值優惠請撳我](https://affiliate.klook.com/redirect?aid=116349&aff_adid=793296&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fcity%2F8-bali-things-to-do%2F%3Fspm%3DHome.ChangeDestination.Destination%26clickId%3Dc9bc21abca)⬅️
 
 ➡️[搵峇里島住宿請睇呢度](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&city=17193)⬅️
 
@@ -34,14 +34,14 @@ _srcHash: a85a546909c2bdb57b2c8f64756155cc
 飛到印尼或峇里島之後，請跟住以下順序辦理入境，快啲享受你嘅假期：
 
 1. **落機**  
-   當你到達峇里島機場時，請跟住指示落機。
+   當你到達峇里島機場嘅時候，請跟住指示落機。
 2. **辦理/繳費落地簽**  
    如果你冇事先申請電子簽證，第一站你需要喺機場嘅Visa on Arrival（簡稱VoA）櫃檯排隊申請落地簽  
    ▶️ 落地簽好？電子簽好？請睇[印尼/峇里島電子簽證eVoa全攻略](/zh-hk/blog/bali-evisa-application-guide/)
 3. **填寫線上健康聲明表**  
    為咗防制各種傳染病好似猴痘、人類間質肺炎...等病毒嘅傳播，旅客需要填寫「健康聲明(SSHP)」。  
    ▶️ 點樣填？請睇SSHP填寫說明
-4. **排隊移民局-檢查簽證/護照蓋章**  
+4. **排隊移民局-檢查簽證/護照蓋印**  
    喺移民局櫃檯，你需要排隊等候查驗你嘅護照同簽證文件。請確保你嘅護照同簽證文件齊全。
 5. **電子通關服務**  
    若果持有電子簽者跳過第4步驟，直接行「自動通關閘門」，適用於雅加達國際機場同峇里島國際機場。  
@@ -51,14 +51,14 @@ _srcHash: a85a546909c2bdb57b2c8f64756155cc
 7. **過海關行李檢查**  
    最後一關，你需要通過海關檢查。請提前填妥電子報關單（e-CD）並出示俾海關人員。務必遵守規定，切勿攜帶違禁物品入境，例如生果、植物或超額外幣等。  
    ▶️ 報關單詳細規定同填寫教學：[電子報關單填寫說明](/zh-hk/blog/bali-e-customs-declaration/)
-8. **觀光税**  
+8. **觀光稅**  
    2024/2/14起入境峇里島嘅國際旅客需要事先繳交  
    ▶️ 點樣繳交？請睇[觀光稅](/zh-hk/blog/2026-bali-tourism-tax-guide/)說明
 
 > 延伸閱讀：[峇里島入境需要準備啲乜嘢文件？](/zh-hk/blog/indonesia-bali-visa-evoa-faq/)
 
 **開始享受你嘅假期！**  
-過咗海關之後，恭喜你完成入境手續！而家可以去接機大堂，同預約好嘅司機或者屋企人朋友會合，展開美好旅程！
+通過海關之後，恭喜你完成入境流程！而家可以去接機大堂，同預訂好嘅司機或家人朋友會合，開啟美好旅程！
 
 ➡️[更多峇里島超抵優惠請撳呢度](https://affiliate.klook.com/redirect?aid=116349&aff_adid=793296&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fcity%2F8-bali-things-to-do%2F%3Fspm%3DHome.ChangeDestination.Destination%26clickId%3Dc9bc21abca)⬅️
 
@@ -72,4 +72,4 @@ _srcHash: a85a546909c2bdb57b2c8f64756155cc
 
 👈 **返去峇里島自由行終極指南**
 
-想睇晒完整嘅新手懶人包？[撳呢度閱讀「2027峇里島自由行終極指南」](/zh-hk/blog/bali-ultimate-guide-2026/)，一次過搞掂出發前要做嘅嘢。
+想睇完整嘅新手懶人包？[㩒呢度閱讀「2027峇里島自由行終極指南」](/zh-hk/blog/bali-ultimate-guide-2026/)，一次過搞掂出發前要做嘅嘢。

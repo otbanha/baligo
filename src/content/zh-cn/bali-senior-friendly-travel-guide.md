@@ -22,7 +22,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_1fe96274e662eb94f29890119c8abcc0.jpg'
 originalUrl: 'https://vocus.cc/article/6746742bfd897800018d4906'
 lang: zh-cn
-_srcHash: 31c8b80f7c104213f2b5e68e3f45977e
+_srcHash: 6273a29e3f4eded1568742d27e00d095
 ---
 **先说结论**：带长辈选景点三大原则——**地形平坦好走**（避免攀爬与长时间步行）、**行程松紧适度**（预留休息时间，别排太赶）、**交通接送与饮食安全**优先考量。推荐地点包括免爬山的巴杜尔火山吉普车日出行程、步道平缓的海神庙、努沙杜瓦奢华下午茶。上一集必备物品与注意事项请见[带长辈去巴厘岛指南](/zh-cn/blog/bali-elderly-travel-guide/)。
 
@@ -84,7 +84,7 @@ _srcHash: 31c8b80f7c104213f2b5e68e3f45977e
 
 ▶乌布梯田的相关活动/体验请看[这里](https://affiliate.klook.com/redirect?aid=116349&aff_adid=956289&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3D%25E7%2583%258F%25E5%25B8%2583%25E6%25A2%25AF%25E7%2594%25B0%26spm%3DSearchResult.TopNavigation.SearchInput%26clickId%3D55b5e0726c)。
 
-### 特根努安瀑布（Tegenungan waterfall）
+### 特哥努恩安瀑布（Tegenungan waterfall）
 
 一般情况下，要走到瀑布前，通常都需要攀爬数百级的阶梯。然而，在乌布的特根努安瀑布（Tegenungan Waterfall），**Omma Dayclub** 帮你实现了「免爬楼梯直接到瀑布面前」的愿望！👇
 
@@ -124,7 +124,7 @@ https://youtube.com/shorts/MmqfkXw211k
 
 ![巴東寺廟（Batuan Temple）](https://images.gobaligo.id/vocus/vocus_bc4bf00488586e10c8d1c0e2175ad00e.jpg)
 
-这座11世纪的千年寺庙位于乌布与丹帕沙之间，是印度教建筑的经典代表。寺庙就在大马路旁，平坦的步行路线和美丽的雕刻让它成为适合年长者的文化景点。
+这座11世纪的千年寺庙位于乌布与登巴萨之间，是印度教建筑的经典代表。寺庙就在大马路旁，平坦的步行路线和美丽的雕刻让它成为适合年长者的文化景点。
 
 ### **Penglipuran传统村落**
 
@@ -152,15 +152,15 @@ https://youtube.com/shorts/MmqfkXw211k
 
 https://youtu.be/ysUVgnICbg0
 
-这座位于巴厘岛东部的水花园以其清澈的池塘和独特的水中石阵闻名。设施设计友好，适合老年人散步和拍照。
+这座位于巴厘东部的水花园以其清澈的池塘和独特的水中石阵闻名。设施设计友好，适合年长者散步和拍照。
 
 ### **乌戎水宫（Ujung Water Palace）**
 
 https://youtu.be/zePMt3KSwTo
 
-这座建筑融合了巴厘岛和欧洲风格，园区内有平坦的步道，适合老年人悠闲地探索。
+这座建筑融合了巴厘岛和欧洲风格，园区内有平坦的步道，适合年长者悠闲地探索。
 
-如果你对以上两个景点有兴趣，可以参加包含往返酒店接送服务的「[巴厘岛东部景点探索私人一日游](https://affiliate.klook.com/redirect?aid=116349&aff_adid=956417&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F21886-east-exploration-trip-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D9758ae5d5c)」。但是要提醒一点，东部的路途遥远，就算从乌布出发少说也要两个小时才到得了！最好考虑直接住在比较靠近的地方。
+如果你对以上两个景点有兴趣，可以参加包含往返酒店接送服务的「[巴厘岛东部景点探索私人一日游](https://affiliate.klook.com/redirect?aid=116349&aff_adid=956417&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F21886-east-exploration-trip-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D9758ae5d5c)」。但要提醒一点，东部的路途遥远，就算从乌布出发少说也要两个小时才到得了！最好考虑直接住在比较靠近的地方。
 
 ### 巴厘岛最震撼大型歌舞秀登场：《Bali Mystic》
 
@@ -203,13 +203,13 @@ https://www.instagram.com/reel/DDbHzDmy62G/?utm_source=ig_web_copy_link&igsh=NTc
 
 ![魔法花園（Magic Garden）](https://images.gobaligo.id/vocus/vocus_d14ee96448df6989769c7f7945ba593c.jpg)
 
-如果你计划带长辈到海神庙附近游玩，那么2024/11新开幕的 **Magic Garden（魔法花园）** 绝对是个值得一去的好地方！位于巴厘岛塔巴南县的新努阿努城，这座占地3600平方米的自然公园不仅风景优美，还融入了教育与自然保育的理念，非常适合喜欢自然景观的长辈漫步参观。
+如果你计划带长辈到海神庙附近游玩，那么2024/11新开幕的 **Magic Garden（魔法花园）** 绝对值得一去！位于巴厘岛塔巴南县（Tabanan）的 Nuanu City，这座占地3600平方米的自然公园不仅风景优美，还融入了教育与自然保育的理念，非常适合喜欢自然景观的长辈漫步参观。
 
 Magic Garden 最令人惊艳的是其多样化的植物群，包括来自印尼的超过400种珍稀植物及500多种兰花。这里的 **兰花园** 和 **蝴蝶园** 尤其受到游客喜爱，长辈们可以近距离观察蝴蝶的生态，了解它们对维持生态平衡的重要性。
 
 除了美丽的花园，园区内还设有 **植物博物馆** 和 **研究中心**，用来推广环境保护的意识，并提供学习与互动的机会。这里的设计以生态永续为核心，园区保留了70%的绿地，并使用宫胁自然造林法种植了超过1.5万棵树，让长辈们在参观的同时感受到自然的治愈力量。
 
-门票价格仅需 IDR 150,000（约USD$10），经济实惠又充满教育意义。如果长辈们体力允许，还可以顺道参观附近的 **Luna Beach Club** 或 The Dome 的多媒体展演，享受一场视觉与文化的盛宴。
+门票价格仅需 IDR 150,000（约10美元），经济实惠又充满教育意义。如果长辈们体力允许，还可以顺道参观附近的 **Luna Beach Club** 或 The Dome 的多媒体展演，享受一场视觉与文化的盛宴。
 
 带家人一同走进 Magic Garden，让长辈沉浸在自然与文化的美好中！ 🌿
 
@@ -269,9 +269,9 @@ Magic Garden 最令人惊艳的是其多样化的植物群，包括来自印尼�
 
 ![金巴蘭沙灘](https://images.gobaligo.id/vocus/vocus_aa25e6f8588e1243f56caa9f0e1993d9.jpg)
 
-说到适合年长者的海滩选择，我个人会把「金巴兰沙滩」放在非常前面的位置。它不像库塔或水明漾那样热闹喧哗，也没有过多刺激性的水上活动，整体氛围相对安静、节奏慢，非常符合长辈旅游想要的「放松感」。
+说到适合年长者的海滩选择，我个人会把「金巴兰沙滩」放在非常靠前的位置。它不像库塔或水明漾那样热闹喧哗，也没有过多刺激性的水上活动，整体氛围相对安静、节奏慢，非常符合长辈旅游想要的「放松感」。
 
-金巴兰沙滩最大的优点之一，就是海岸线平缓、沙质细致，走起来不费力，对膝盖或行动较慢的旅客相当友善。多数餐厅与饭店就紧邻沙滩，不需要长距离步行，就能轻松坐在海边欣赏海景。傍晚时分，这里的夕阳几乎是巴厘岛数一数二的等级，对不想长时间外出跑行程的年长者来说，坐着看日落本身就是一个完整又疗愈的行程。
+金巴兰沙滩最大的优点之一，就是海岸线平缓、沙质细腻，走起来不费力，对膝盖或行动较慢的旅客相当友好。多数餐厅与饭店就紧邻沙滩，不需要长距离步行，就能轻松坐在海边欣赏海景。傍晚时分，这里的夕阳几乎是巴厘岛数一数二的级别，对不想长时间外出跑行程的年长者来说，坐着看日落本身就是一个完整又疗愈的行程。
 
 如果是带长辈/亲子同行，想要安全、轻松又不无聊、全家聚在一起享用夕阳海鲜大餐，这里真的是一个相当稳定、几乎不会出错的选择。
 

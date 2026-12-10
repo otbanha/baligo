@@ -3,7 +3,7 @@ slug: 2025-bali-visa-update-faq
 title: 2025最新入境印尼巴厘岛签证改版 FAQ
 description: >-
   要入境印尼/巴厘岛申请电子签证吗？印尼移民总局近日将电子签证（EVOA）申请种类进行改版，原本的 B213
-  已经找不到，你知道要如何申请入境印尼或入境巴厘岛的签证吗？请看我们的最新资讯。
+  已经找不到，你知道要如何申请入境印尼或入境巴厘岛的签证吗？请看我们的最新信息。
 pubDate: '2024-01-17'
 heroImage: 'https://images.gobaligo.id/vocus/vocus_03adae6c17771475a5ae44c2f4d266e1.png'
 tags:
@@ -16,7 +16,7 @@ originalUrl: 'https://vocus.cc/article/65a7f34dfd897800010017db'
 category:
   - 簽證通關
 lang: zh-cn
-_srcHash: 06a9520bc5be4fc50f523fb9b101d817
+_srcHash: 3c8b3c1a49eeed095c3e79627ba00d8b
 ---
 
 印尼政府从2024年一月七日起，将签证类赋予新的编号，并引入了新的旅游和商务签证类型和停留期限。一共有八种签证类别，包含了投资签证和退休签证等。详细请看到最后。
@@ -27,7 +27,7 @@ _srcHash: 06a9520bc5be4fc50f523fb9b101d817
 
 要入境印尼/巴厘岛观光，并申请电子签证吗？印尼移民总局已将电子签证（EVOA）申请种类进行改版，原本的 B213 已经找不到，旅游的观光签证改为 **TOURISM SINGLE ENTRY VISITOR VISA-60DAYS** 与 **B1 - TOURISM(VISA ON ARRIVAL)-30DAYS** 两种。
 
-![观光签证](https://images.gobaligo.id/vocus/vocus_3b50f446bf85ff20e26f33059953c16c.png)
+![觀光簽證](https://images.gobaligo.id/vocus/vocus_3b50f446bf85ff20e26f33059953c16c.png)
 
 那么，一般旅游要申请哪一项呢？
 
@@ -39,7 +39,7 @@ _srcHash: 06a9520bc5be4fc50f523fb9b101d817
 
 以下是两种申请种类的比较：
 
-![观光签证](https://images.gobaligo.id/vocus/vocus_2f3ec80b73a526b4e7ca96f0c3b82a89.png)
+![觀光簽證](https://images.gobaligo.id/vocus/vocus_2f3ec80b73a526b4e7ca96f0c3b82a89.png)
 
 ➡️[找巴厘岛住宿请看这里](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&city=17193)⬅️  
 ➡️[更多巴厘岛超值优惠请点我](https://affiliate.klook.com/redirect?aid=116349&aff_adid=794001&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fcity%2F8-bali-things-to-do%2F%3Fspm%3DHome.TopDestination%3Aany%3A%3ATopDestination%3ACard_LIST%26clickId%3De180393a33)⬅️
@@ -85,7 +85,7 @@ B1 观光签证是单次入境签证，有效期为30天，仅限于观光、政
 
 ## 简要说明：
 
-![简要说明：](https://images.gobaligo.id/vocus/vocus_587d0faa86baaf1230364fe6675ef04f.png)
+![簡要說明：](https://images.gobaligo.id/vocus/vocus_587d0faa86baaf1230364fe6675ef04f.png)
 
 ➡️[找巴厘岛住宿请看这里](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&city=17193)⬅️  
 ➡️[更多巴厘岛超值优惠请点我](https://affiliate.klook.com/redirect?aid=116349&aff_adid=794001&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fcity%2F8-bali-things-to-do%2F%3Fspm%3DHome.TopDestination%3Aany%3A%3ATopDestination%3ACard_LIST%26clickId%3De180393a33)⬅️

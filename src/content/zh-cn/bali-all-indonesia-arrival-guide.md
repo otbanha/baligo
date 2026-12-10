@@ -26,7 +26,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_79df9229a3131a48507912ff8ed38f07.png'
 originalUrl: 'https://vocus.cc/article/689dcce7fd8978000125fc52'
 lang: zh-cn
-_srcHash: deac42b8f7f292545aee315be52726de
+_srcHash: 5df00f00a174b2ae79c4f15e8a164581
 ---
 **先讲结论**：2025 年 8 月 18 日起，巴厘岛入境流程正式简化为 **3 步骤**——① 出发前先办好电子签证 eVisa ② 出发前 3 天内在 [All Indonesia 平台](https://allindonesia.imigrasi.go.id/)（AIAC）一次填完海关申报＋健康声明并截图 QR Code ③ 抵达后跟着 Arrival 标志走完通关领行李。比旧制的四步骤省了一道手续，以下图解完整流程。
 
@@ -64,7 +64,7 @@ _srcHash: deac42b8f7f292545aee315be52726de
 ### **4️⃣ 领取行李**
 
 - 通过移民局/自动通关闸门后，依航班号至转盘领行李。
-- 💡 **小提醒**：行李较慢，建议挂明显行李牌防误拿。
+- 💡 **小提醒**：行李较慢，建议挂明显行李牌防误拿。
 
 ### **5️⃣ 健康声明（已整合至AIAC）**
 
@@ -77,11 +77,11 @@ _srcHash: deac42b8f7f292545aee315be52726de
 - 直接出示AIAC的QR Code。
 - **禁止携带**：肉类、水果、超额外币（＞1亿印尼盾）等，违者重罚。
 
-### **7️⃣ 缴交巴厘岛观光税**
+### **7️⃣ 缴纳巴厘岛观光税**
 
 - 费用：15万印尼盾/人（约USD$10）。
 
-▶️ 如何缴交？请看[观光税](/zh-cn/blog/2026-bali-tourism-tax-guide/)说明
+▶️ 如何缴纳？请看[观光税](/zh-cn/blog/2026-bali-tourism-tax-guide/)说明
 
 👉**额外说明:** [入境印尼/巴厘岛的小朋友签证/儿童签证攻略](/zh-cn/blog/bali-child-visa-guide/)
 

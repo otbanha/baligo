@@ -33,7 +33,7 @@ agoda_star_rating: 5
 latitude: -8.522534
 longitude: 115.26313
 lang: zh-cn
-_srcHash: f8522349f522a815fa133618b3335853
+_srcHash: 4c87a970b11c9d375d2b366d2f7bd32b
 ---
 
 Alaya Suites Ubud 是 Alaya Hotels & Resorts 旗下**最新开业**的物业，目前是整个集团最新的成员。坐落于 Pengosekan 区，定位比集团旗下老牌的 Alaya Resort 更安静、更私密。整体设计融合现代感与巴厘岛文化元素，提供 45 间套房与 6 间一卧室别墅，整栋走的是低调奢华路线——不是那种金碧辉煌的热带度假村，而是让人住进去就想放慢脚步的那种地方。**想抢在人潮涌入前体验全新物业，现在正是时机。**
@@ -122,9 +122,9 @@ Spa 部分沿用 Alaya 集团的招牌品牌 DaLa Spa，设有 6 间疗愈室，
 
 ***
 
-## 👥 适合人群
+## 👥 适合族群
 
-蜜月旅客首选——Villa 私人泡池与双人疗程的组合，加上 Carbón 精致晚餐，氛围到位。喜欢有设计感但又不想住在太吵景点旁边的旅客也很适合，Pengosekan 的位置让你兼顾便利与静谧。稍微不适合亲子家庭，因为酒店明确标示不提供婴儿床与加床服务。
+蜜月旅客首选——Villa 私人泡池与双人疗程的组合，加上 Carbón 精致晚餐，氛围到位。喜欢有设计感但又不想住在太吵景点旁边的旅客也很适合，Pengosekan 的位置让你兼顾便利与静谧。稍微不适合亲子家庭，因为饭店明确标示不提供婴儿床与加床服务。
 
 ***
 
@@ -140,7 +140,7 @@ Spa 部分沿用 Alaya 集团的招牌品牌 DaLa Spa，设有 6 间疗愈室，
 
 ### 📌 订房信息
 
-> ⭐ Agoda 评价9.1｜Tripadvisor 5⭐ 满分|
+> ⭐ Agoda评分9.1｜Tripadvisor 5⭐ 满分|
 > [订房链接](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=76588180) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-130201816/alaya-suites-ubud/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/frHafpgn)
 
 {{block:ubud}}

@@ -1,16 +1,17 @@
 ---
 title: >-
-  Bali Nusa Penida / Lembongan Pajak Tempat Wisata Lengkap｜Mulai September 2027
-  Setiap Tempat Wisata Dikenakan Biaya, Cara Bayar Digital?
+  Bali Nusa Penida / Lembongan Pungutan Tiket Masuk Tempat Wisata Terbaru｜Mulai
+  September 2027 Setiap Tempat Wisata Dikenakan Biaya  Bagaimana Cara Bayar
+  Pakai Digital?
 slug: nusa-penida-retribusi-dtw-2026
 description: >-
-  Mulai 1 September 2027, setiap tempat wisata di Nusa Penida / Lembongan akan
-  dikenakan biaya tambahan berupa pajak tempat wisata: dewasa Rp25.000,
-  anak-anak Rp15.000. Berikut ringkasan tarif, metode pembayaran digital,
-  pemasangan jaringan Starlink, dan aturan terbaru yang wajib kamu tahu sebelum
-  berangkat.
+  Mulai 1 September 2027, setiap tempat wisata di Nusa Penida dan Lembongan akan
+  dikenakan biaya tiket masuk tambahan, Rp25.000 untuk dewasa dan Rp15.000 untuk
+  anak-anak. Berikut ringkasan tarif, cara pembayaran digital, dan jaringan
+  Starlink yang wajib kamu tahu sebelum berangkat.
 pubDate: 2026-08-31T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
+contentUpdatedAt: '2026-08-31T14:39:40+08:00'
 pubHour: 12
 category:
   - 峇里島分區攻略
@@ -26,30 +27,29 @@ heroImage: >-
   https://images.gobaligo.id/images/2026-08/1788157092602-mixcollage-31-aug-2026-02-17-pm-3815.jpg
 imageAlt: ''
 originalUrl: ''
-newsCategory: ''
 source: ''
 sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: 2152dd874aeffbbcc054c53680239ab4
+_srcHash: 865c34311ed988075246f84061fecfcf
 ---
 
-# Besok Nusa Penida Mulai Kena 'Pajak Tempat Wisata'! Setiap Spot Bayar Sendiri, Wajib Tahu Sebelum Berangkat
+# Mulai Besok, Nusa Penida di Bali Terapkan 'Pajak Tempat Wisata'! Setiap Spot Bayar Sendiri, Wajib Tahu Sebelum Berangkat
 
-Kalau kamu lagi rencanain one day trip ke Nusa Penida, atau dalam beberapa bulan ke depan mau main ke Lembongan, Pink Beach, Angel's Billabong, dan sekitarnya — ada aturan baru yang wajib banget kamu tahu. Mulai **1 September 2026 (besok), setiap tempat wisata di Nusa Penida bakal dikenakan biaya tambahan 'pajak tempat wisata' (retribusi DTW). Bukan tiket masuk pulau, ya — tapi setiap spot bayar sendiri-sendiri.**
+Kalau kamu lagi merencanakan trip sehari ke Nusa Penida, atau dalam beberapa bulan ke depan mau main ke Lembongan, Pink Beach, Angel's Billabong, ada aturan baru yang wajib kamu tahu—**mulai 1 September 2026 (besok), setiap tempat wisata di Nusa Penida akan dikenakan biaya 'pajak tempat wisata' (retribusi DTW) secara terpisah. Bukan tiket masuk pulau, tapi per spot bayar sendiri-sendiri.**
 
-Beberapa tahun terakhir ini, berbagai biaya di Nusa Penida terus disesuaikan. Kali ini aturannya benar-benar mulai diterapkan. Udah aku rangkum biar kamu gak bingung.
+Beberapa tahun terakhir, berbagai biaya di Nusa Penida terus berubah, dan kali ini aturannya benar-benar diterapkan. Berikut rangkuman lengkapnya buat kamu.
 
-## Gimana Cara Bayarnya? Berapa Biayanya?
+## Gimana Cara Bayar dan Berapa Biayanya?
 
-Pemerintah Kabupaten Klungkung, berdasarkan Peraturan Daerah Nomor 4 Tahun 2026, resmi memberlakukan pajak tempat wisata untuk setiap spot wisata di Nusa Penida, Lembongan, dan Nusa Ceningan bagi turis asing:
+Pemerintah Kabupaten Klungkung, berdasarkan Peraturan Daerah Nomor 4 Tahun 2026, resmi memberlakukan pungutan tiket masuk tempat wisata untuk turis asing di setiap spot wisata di Nusa Penida, Nusa Lembongan, dan Nusa Ceningan:
 
-- **Dewasa: Rp25.000 (sekitar USD$1, nilai tukar bisa berubah)**
+- **Dewasa: Rp25.000 (sekitar USD$1, nilai tukar bisa berfluktuasi)**
 - **Anak-anak usia 4-13 tahun: Rp15.000**
 
-Yang penting: **setiap tempat wisata** kena biaya sendiri. Jadi kalau dalam sehari kamu mampir ke Kelingking, Broken Beach, Angel's Billabong, dan beberapa spot lainnya — setiap tempat bakal dipungut biaya lagi. Bedanya sama sistem lama yang cuma bayar sekali masuk pulau. Siap-siap budget ekstra ya pas bikin itinerary.
+Yang penting, **setiap tempat wisata** dikenakan biaya satu kali. Artinya, kalau dalam sehari kamu mampir ke Kelingking, Broken Beach, Angel's Billabong, dan beberapa spot lainnya, setiap tempat harus bayar lagi. Ini beda dengan sistem lama yang cuma bayar sekali masuk pulau. Jadi, siapkan budget ekstra saat merencanakan itinerary.
 
 **Daftar Tempat Wisata Berbayar di Nusa Penida:**
 
@@ -57,46 +57,46 @@ Yang penting: **setiap tempat wisata** kena biaya sendiri. Jadi kalau dalam seha
 - Angel's Billabong
 - Broken Beach
 - Crystal Bay
+- Bukit Teletubbies (Teletubbies Hill)
 - Bukit Teletubbies
-- Molenteng
+
+Molenteng
 
 **Nusa Lembongan / Nusa Ceningan:**
 
 Juga berlaku biaya kawasan, tapi sampai sekarang belum ada daftar resmi titik DTW yang dirilis satu per satu
 
-https://www.tiktok.com/@kabarbali.id/video/7672589680759557397?is_from_webapp=1&sender_device=pc
+## Katanya sih ini bukan buat cari duit, tapi biar pariwisata lebih terkelola
 
-## Pemerintah bilang ini bukan buat cari duit, tapi mau bikin manajemen pariwisata lebih rapi
+Kepala Dinas Pariwisata Kabupaten Klungkung, I Gusti Agung Gede Putra Mahajaya, bilang ke media kalau inti dari kebijakan ini sebenarnya **ketertiban pengelolaan kawasan wisata**, target pendapatan itu nomor dua. Dia juga bilang sistem pembayaran digital di lapangan udah siap lebih dari 80%, jadi peluncurannya cukup matang.
 
-Kepala Dinas Pariwisata Klungkung, I Gusti Agung Gede Putra Mahajaya, bilang ke media kalau inti kebijakan ini sebenarnya adalah **ketertiban manajemen kawasan wisata**, target pendapatan cuma nomor dua. Dia juga bilang persiapan sistem pembayaran digital di lapangan udah lebih dari 80%, jadi bisa dibilang cukup matang sebelum diluncurkan.
+Yang agak spesial, kali ini pembayarannya **sepenuhnya digital**, pakai sistem QR Code / barcode (tidak menerima pembayaran tunai), kamu bisa pilih:
 
-Yang agak unik, sistem pembayaran kali ini **full digital**, pakai QR Code / barcode (gak terima uang tunai). Wisatawan bisa pilih:
+- Sebelum berangkat, beli tiket online dulu
+- Bayar pakai scan kode QR di tempat aja pakai HP
 
-- Beli tiket online sebelum berangkat
-- Bayar pakai scan HP langsung di lokasi
+>  Yuk, paham cara pakai pembayaran digital di Indonesia: [Apa itu QRIS Indonesia? Panduan Lengkap Pembayaran Non-Tunai di Bali 2026 untuk Orang Taiwan/Hong Kong](https://gobaligo.id/id/blog/QRIS/)
 
-> Mau tahu cara pakai pembayaran digital di Indonesia: [Apa itu QRIS Indonesia? Panduan Lengkap Transaksi Non-Tunai di Bali 2026 untuk Turis Taiwan/Hong Kong](https://gobaligo.id/id/blog/QRIS/)
+Biar nggak macet antrean gara-gara sinyal internet di lokasi kurang stabil, pemerintah kabupaten sengaja pasang **Starlink (jaringan satelit)** di tiap objek wisata, biar sistem pembayarannya lancar jaya. Untuk pengawasan dan pelaksanaan di lapangan, nanti dibantu sama petugas desa adat setempat.
 
-Biar gak macet gara-gara sinyal jelek di lapangan, pemerintah kabupaten juga pasang **jaringan satelit Starlink** di tiap objek wisata, biar sistem pembayaran lancar jaya. Pengawasan dan eksekusi di lapangan bakal dibantu sama warga desa adat setempat.
+Pihak resmi juga jujur bilang, sistem baru ini pasti ada aja masalahnya di awal. Mereka encourage traveler kalau nemu kendala, langsung aja lapor ke petugas di lokasi, atau kasih feedback lewat media sosial Klungkung Tourism.
 
-Pemerintah juga jujur, sistem baru pasti ada kendala di awal. Mereka dorong wisatawan kalau nemu masalah, langsung aja lapor ke petugas di lapangan atau kasih masukan lewat media sosial Klungkung Tourism.
+## Kenapa ada kebijakan ini? Sebenarnya ada hubungannya dengan celah fiskal
 
-## Kenapa ada kebijakan ini? Sebenarnya ada kaitannya dengan defisit anggaran
+Kalau kita tarik sedikit latar belakangnya biar lebih jelas: target pendapatan dari retribusi pariwisata (akomodasi, sewa bangunan umum, dan biaya rekreasi) di Kabupaten Klungkung tahun ini mencapai **132 miliar IDR**, dan dari jumlah itu, biaya rekreasi aja udah nyumbang 131,8 miliar.
 
-Kalau kita lihat latar belakangnya lebih jelas: tahun ini target pendapatan dari retribusi pariwisata (akomodasi, sewa bangunan milik pemerintah, retribusi rekreasi) di Kabupaten Klungkung mencapai **132 miliar IDR**, dan dari retribusi rekreasi aja udah 131,8 miliar.
+Tapi sampai akhir Mei tahun ini, pendapatan retribusi yang benar-benar masuk **baru mencapai 7,04%**. Kepala Dinas Keuangan, I Nyoman Susanta, mengakui ada 'kebocoran besar' di sini — penyebab utamanya adalah banyak wisatawan yang berangkat dari Pelabuhan Sanur menuju Nusa Penida, tapi pihak pelabuhan Sanur tidak mengizinkan petugas retribusi dari Kabupaten Klungkung memungut biaya di sana. Akibatnya, titik pemungutan hanya bisa terkonsentrasi di Dermaga Banjar Nyuh di sisi Nusa Penida, menciptakan situasi 'hulu tidak bisa memungut, hilir tidak terkumpul semua'.
 
-Tapi sampai akhir Mei lalu, pendapatan retribusi yang tercatat **baru mencapai 7,04%**. Kepala Dinas Keuangan, I Nyoman Susanta, jujur bilang kalau di sini 'bocornya gede banget' — penyebab utamanya adalah banyak wisatawan yang berangkat dari Pelabuhan Sanur menuju Nusa Penida, tapi petugas pelabuhan di Sanur nggak ngizinin petugas retribusi dari Kabupaten Klungkung buat narik biaya di sana. Akibatnya, titik penarikan cuma bisa dipusatkan di Dermaga Banjar Nyuh di sisi Nusa Penida, jadinya 'di hulu nggak bisa narik, di hilir nggak bisa ngumpulin'.
-
-Sekarang sistem retribusi dibuat terpisah per tempat wisata, plus pakai sistem digital, agak-agak ini juga cara buat nutup celah pendapatan yang bocor itu.
+Sekarang sistem retribusi dibuat terpisah per destinasi wisata, ditambah dengan sistem digitalisasi, sampai batas tertentu ini juga bertujuan untuk menutup celah pendapatan tersebut.
 
 {{block:penidaguide}}
 
-## Buat kamu yang berencana ke Nusa Penida
+## Buat Kamu yang Berencana ke Nusa Penida
 
-Kalau jadwal kamu kebetulan jatuh setelah September, saran sih waktu rencanain budget, hitung juga biaya retribusi tempat wisata ini, apalagi kalau kamu rencana one day trip ke beberapa tempat, totalnya lumayan juga jadi pengeluaran kecil. Lagian karena sistemnya baru jalan, soal alur di lapangan, antrean, dan stabil nggaknya sistem pembayaran, pasti masih ada masa penyesuaian di awal. Lebih baik kasih waktu cadangan yang lebih longgar biar aman.
+Kalau jadwal perjalananmu kebetulan jatuh setelah September, saran aku sih masukkan biaya retribusi destinasi ini ke dalam anggaran, apalagi kalau itinerary-nya padat dengan beberapa destinasi dalam sehari — totalnya lumayan juga jadi pengeluaran tambahan. Selain itu, karena sistem ini baru berjalan, alur di lapangan, antrean, dan stabilitas sistem pembayaran mungkin masih dalam tahap penyesuaian di awal, jadi lebih aman kalau kasih waktu cadangan yang lebih longgar.
 
-**Sistem retribusinya dual-track**: pas masuk pulau bayar sekali 'retribusi kawasan' (khusus turis asing, Rp25.000/orang dewasa), terus pas masuk ke tempat-tempat wisata di atas bayar lagi 'retribusi DTW' (warga lokal dan turis asing sama-sama bayar). Artinya, turis asing cukup 'masuk pulau + ke satu tempat wisata' total bisa bayar **Rp50.000**
+**Pemungutan biaya pakai sistem dua jalur**: saat masuk pulau, bayar 'retribusi kawasan' (khusus wisatawan asing, Rp25.000/dewasa), lalu saat masuk ke destinasi-destinasi di atas, bayar lagi 'retribusi DTW' (berlaku untuk wisatawan lokal dan asing). Artinya, wisatawan asing untuk 'masuk pulau + satu destinasi' total bisa bayar **Rp50.000**
 
-Menurutku pribadi, selama retribusinya transparan dan uangnya beneran dipake buat perawatan tempat wisata dan ningkatin kualitas pariwisata, penyesuaian kayak gini sebenarnya wajar — soalnya Nusa Penida beberapa tahun terakhir pertumbuhan wisatawannya cepet banget, kalau infrastruktur dan pengelolaan nggak ngikut, yang kena dampak ya pengalaman wisatawannya sendiri.
+Menurutku pribadi, selama biayanya transparan dan uangnya benar-benar dipakai untuk perawatan destinasi serta meningkatkan kualitas pariwisata, penyesuaian seperti ini sebenarnya wajar — lagipula, jumlah wisatawan ke Nusa Penida dalam beberapa tahun terakhir tumbuh pesat, kalau infrastruktur dan pengelolaan tidak diikuti, yang terkena dampaknya ya pengalaman wisatawan itu sendiri.
 
 {{block:penidaklook}}

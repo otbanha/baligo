@@ -27,20 +27,20 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: b3fc98cba4cd3a7df86dd9c95e525a78
+_srcHash: 4c8d0a5fd9b9e9748c9fc6945b641a94
 ---
 
-巴厘岛的顶级度假村多如牛毛，但能把历史重量感与现代美学融合得这么优雅的，**Jumeirah Bali** 绝对是这几年最惊艳的一间。这间自 2022 年开业以来，已迅速成为「巴厘岛」最受瞩目的顶级豪华度假村之一。
+巴厘岛的顶级度假村多如牛毛，但能把历史重量感与现代美学融合得这么优雅的，**Jumeirah Bali** 绝对是这几年最惊艳的一间。这间自 2022 年开幕以来，已迅速成为「巴厘岛」最受瞩目的顶级豪华度假村之一。
 
 ![【2026 峇里島奢華飯店】Jumeirah Bali 烏魯瓦圖朱美拉開箱：絕美滿者伯夷水上宮殿、全別墅避世奢華指南](https://images.gobaligo.id/images/2026-05/1778724341529-1.jpg)
 
-这座五星级度假村坐落在 Uluwatu（乌鲁瓦图）的石灰岩悬崖边，设计灵感来自 14 世纪印尼最强盛的「满者伯夷帝国」（Majapahit Empire）。一踏进酒店，那种水上宫殿的宏伟感与现代极简线条交织，会让你觉得自己不是来住酒店，而是穿越回古代印尼王室的避暑胜地。对于追求极致隐私与空间感的旅人来说，这里真的会让人住到不想退房。
+这座五星级度假村坐落在 Uluwatu（乌鲁瓦图）的石灰岩悬崖边，设计灵感来自 14 世纪印尼最强盛的「满者伯夷帝国」（Majapahit Empire）。一踏进饭店，那种水上宫殿的宏伟感与现代极简线条交织，会让你觉得自己不是来住饭店，而是穿越回古代印尼王室的避暑胜地。对于追求极致隐私与空间感的旅人来说，这里真的会让人住到不想退房。
 
 ## 🏆 国际奖项荣誉 (2024–2026)
 
 ![國際獎項榮譽 (2024–2026)](https://images.gobaligo.id/images/2026-05/1778724437514-6.jpg)
 
-Jumeirah Bali 近期在多个国际旅游奖项中表现亮眼，这不仅是名声，更是对其软硬件实力的最高肯定：
+Jumeirah Bali 近期在多个国际旅游奖项中表现亮眼，这不仅只是名声，更是对其软硬体实力的最高肯定：
 
 - **世界旅游大奖 (World Travel Awards)**
     - **2025年：** 荣获「巴厘岛领先豪华度假村」(Bali's Leading Luxury Resort)。
@@ -61,7 +61,7 @@ Jumeirah Bali 近期在多个国际旅游奖项中表现亮眼，这不仅是名
 
 **周边步行或短程车程可达：**
 
-- **Uluwatu Temple (乌鲁瓦图天庙)：** 看悬崖上的夕阳与火舞（车程约 15-20 分钟）。
+- **Uluwatu Temple (乌鲁瓦图天庙)：** 看断崖上的夕阳与火舞（车程约 15-20 分钟）。
 - **Single Fin Bali：** 喜欢冲浪与日落酒吧氛围的必去之地。
 - **El Kabron Spanish Restaurant & Cliff Club：** 非常精致的海景泳池俱乐部。
 - **New Kuta Golf：** 高尔夫爱好者就在饭店旁边而已。
@@ -72,12 +72,12 @@ Jumeirah Bali 近期在多个国际旅游奖项中表现亮眼，这不仅是名
 
 ## 🏨 设施介绍
 
-这里的公共空间设计得非常大气，最亮点莫过于灵感来自传说中满者伯夷水库的 **Kolam Segaran** 主泳池，无边设计跟印度洋海平线连成一片，视觉张力极强。
+这里的公共空间设计得非常大气，最亮点莫过于灵感来自传说中满者伯夷水库的 **Kolam Segaran** 主泳池，无边设计将印度洋海平线连成一体，视觉张力极强。
 
 ![設施介紹](https://images.gobaligo.id/images/2026-05/1778724847461-pool2.jpg)
 
 - **Talise Spa：** 奖项特别肯定的设施之一，提供结合传统与现代的专业理疗课程，拥有巴厘岛唯一正宗的土耳其浴（Turkish Hammam）。
-- **AKASA 餐厅：** 位于悬崖边的高级餐厅，提供火烤风味料理，夕阳时分在那里喝杯调酒，浪漫程度绝对爆表。
+- **AKASA 餐厅：** 位于悬崖边的高级餐厅，提供火烤风味料理，夕阳时分在那里喝一杯调酒，浪漫程度绝对爆表。
 ![设施介绍](https://images.gobaligo.id/images/2026-05/1778725000902-4.jpg)
 - **特色空间：** 大厅中央的 **Trowulan** 区域，巨大的石柱与雕刻细节，处处体现了古典宫殿的优雅。
 ![设施介绍](https://images.gobaligo.id/images/2026-05/1778724393328-14.jpg)
@@ -88,7 +88,7 @@ Jumeirah Bali 近期在多个国际旅游奖项中表现亮眼，这不仅是名
 
 ![房型詳細介紹](https://images.gobaligo.id/images/2026-05/1778725040860-13.jpg)
 
-Jumeirah Bali 采取「全别墅（All-Villa）」设计，每间房型皆拥有至少 **210 m²（约 63 坪）** 的宽敞空间。别墅内均配备私人无边泳池、智慧家居系统、100 寸超大液晶电视及支撑力极佳的记忆泡棉床垫。卫浴空间极其宽广，独立大浴缸旁即是透明窗景，让旅人能边泡澡边享受美景。
+Jumeirah Bali 采取「全别墅（All-Villa）」设计，每间房型皆拥有至少 **210 m²（约 63 坪）** 的宽敞空间。别墅内均配备私人无边泳池、智能家居系统、100 寸超大液晶电视及支撑力极佳的记忆泡棉床垫。卫浴空间极其宽广，独立大浴缸旁即是透明窗景，让旅人能边泡澡边享受美景。
 
 ### **1. 基础入门首选**
 
@@ -230,7 +230,7 @@ Jumeirah Bali 采取「全别墅（All-Villa）」设计，每间房型皆拥有
 
 ## 👥 适合人群
 
-- **蜜月伴侣：** 私密性极高，服务人员的“细节控”程度会让你很有仪式感。
+- **蜜月伴侣：** 隐秘性极高，服务人员的「细节控」程度会让你很有仪式感。
 - **顶级避世者：** 想逃离都市压力、追求高品质放松的旅人。
 - **庆生/纪念日旅游：** 酒店的软硬件设施能确保活动的完美执行。
 
@@ -242,18 +242,18 @@ Jumeirah Bali 采取「全别墅（All-Villa）」设计，每间房型皆拥有
 
 > 「房间的细节处理得非常到位，空间宽敞且打扫得一尘不染，工作人员提供的服务是我在巴厘岛住过最好的之一。特别是早餐，水准极高。」（来源：Agoda ⭐ 9.3）
 
-> 「花园与别墅维护得非常漂亮，有一种皇室贵族的感觉。虽然价格不便宜，但酒店对细节的专注让这笔开销变得很值得。」（来源：Google）
+> 「花园与别墅维护得非常漂亮，有一种皇室贵族的即视感。虽然价格不便宜，但酒店对细节的专注让这笔开销变得很值得。」（来源：Google）
 
 [https://www.instagram.com/reel/CsQ6MvSpBta/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==](https://www.instagram.com/reel/CsQ6MvSpBta/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==)
 
 ***
 
-## 📌 订房信息
+## 📌 订房资讯
 
 - **评分：** Agoda 住客评分 9.3⭐ | Booking 评分 9.5⭐ ｜Trip 评分 9.4
 - **地址：** Kawasan Pecatu Indah Resort, Jl. Raya Uluwatu, Pecatu, South Kuta, Badung Regency, Bali 80361, Indonesia
 - **优点：** 获奖无数的建筑美学、全 Villa 私人泳池、服务细腻到会随时递上冰毛巾。
-- **缺点：** 饭店园区过大，出入依赖 Buggy (电动接驳车) 可能需要稍等；饭店前方的海滩为公共区域，洁净度受季节性洋流影响较大。
+- **缺点：** 酒店园区过大，出入依赖 Buggy (电动接驳车) 可能需要稍等；酒店前方的海滩为公共区域，洁净度受季节性洋流影响较大。
 
 👉 查看房价 & 订房： [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=40316042) | [Booking](https://www.booking.com/hotel/id/jumeirah-bali-bali.html) | [Trip](https://hk.trip.com/hotels/bali-hotel-detail-65267918/jumeirah-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
 

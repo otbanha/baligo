@@ -28,7 +28,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: ae7ee1420a51fe750c8110d73b3789b6
+_srcHash: b511179060f29b68c3b805ecc79af91e
 ---
 
 # 巴厘岛 GWK Penjor Festival 2026 免费登场！11月5日至8日欣赏传统竹饰、文化表演与在地市集
@@ -90,7 +90,7 @@ Penjor Festival 不只有文化展览，还有连续四天的音乐及舞蹈活�
 - Cressendo
 - Komunitas Seni Dana Swara
 
-根据公布的日程安排，音乐表演通常分为两个时段，傍晚先由音乐学校及社群团体登台，晚间则由巴厘岛音乐人带来演出。
+根据公布的日程安排，音乐表演通常分为两个时段，傍晚先由音乐学校及社区团体登台，晚间则由巴厘岛音乐人带来演出。
 
 ### 3. 巴厘岛在地美食与 UMKM 市集
 
@@ -117,7 +117,7 @@ Penjor Festival 不只有文化展览，还有连续四天的音乐及舞蹈活�
 
 ![raw-image](https://images.gobaligo.id/images/2026-11/1793864362029-15493.webp)
 
-目前公布的活动安排包括：
+目前公布的活動安排包括：
 
 - **11月5日：** Penjor 制作工作坊，15:00–17:00
 - **11月6日：** Batik 蜡染工作坊，16:00–17:00
@@ -126,13 +126,13 @@ Penjor Festival 不只有文化展览，还有连续四天的音乐及舞蹈活�
 - **每日傍晚：** 音乐学校及在地团体演出，约18:30
 - **每日晚间：** 巴厘岛音乐人演出，约20:00
 
-以上为目前公布的活动时段，实际安排仍可能调整，出发前建议查看 GWK Event 官方 Instagram：@gwkevent。
+以上为目前公布的活動时段，实际安排仍可能调整，出发前建议查看 GWK Event 官方 Instagram：@gwkevent。
 
 ## GWK Cultural Park 值得安排吗？
 
 GWK Cultural Park 位于巴厘岛南部的 Ungasan，是巴厘岛著名的文化旅游景点，以高达数十米的 Garuda Wisnu Kencana 巨型神像闻名。
 
-平常到 GWK，主要是参观巨型神像、欣赏文化表演及园区景观；而 Penjor Festival 则让这个文化公园多了一个不同的体验方式。
+平时到 GWK，主要是参观巨型神像、欣赏文化表演及园区景观；而 Penjor Festival 则让这个文化公园多了一种不同的体验方式。
 
 我认为，如果你已经去过巴厘岛几次，想寻找一些不只是海滩、SPA、Beach Club 的活动，这类文化节庆会是很不错的选择。
 

@@ -1,6 +1,6 @@
 ---
 slug: bali-water-taxi-2025
-title: 新海上出租车路线将于2025年初在巴厘岛最热门的度假村间启动
+title: 新海上出租车路线即将于2025年初在巴厘岛最热门的度假村间启动
 description: 巴厘岛交通拥堵的现状  巴厘岛海上出租车 GoBoat
 pubDate: '2024-12-17'
 updatedDate: 2026-12-09T00:00:00.000Z
@@ -15,7 +15,7 @@ originalUrl: 'https://vocus.cc/article/67617e4efd89780001d9e634'
 category:
   - 叫車包車
 lang: zh-cn
-_srcHash: 3439626b271ad37991a71c8ca3e29b89
+_srcHash: 06a45eee1a50cceabe3741a6e7d603ca
 ---
 **先说结论**：私人企业 **GoBoat** 目前已提供 **Canggu（坎古）↔ 金巴兰、Canggu ↔ 乌鲁瓦图**的海上出租车航线，可在 Klook 线上购票，是堵车热点之间的替代交通。巴厘岛政府主导的扩大版海上快速通道计划则预计 2025 年起陆续增开更多度假村间路线，用来分流陆路拥堵。目前跨区移动仍以陆路包车/叫车为主，短程沿海移动可考虑 GoBoat。
 

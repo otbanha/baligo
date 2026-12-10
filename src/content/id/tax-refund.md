@@ -1,14 +1,14 @@
 ---
 title: >-
-  Panduan Lengkap Belanja Bebas Pajak (VAT Refund for Tourists) di Bali,
+  Panduan Lengkap Refund Pajak Belanja (VAT Refund for Tourists) di Bali,
   Indonesia
 description: >-
-  Belanja di Bali bisa lebih hemat! Yuk, simak panduan lengkap sistem
-  pengembalian pajak (VAT Refund for Tourists) buat turis asing di Indonesia:
-  mulai dari minimal belanja, logo toko resmi, prosedur di bandara, sampai
-  dokumen yang diperlukan. Ada juga info terbaru soal batas waktu refund 2027
-  dan cara ambil uangnya, biar kamu bisa klaim 11% pajak dengan mulus di Bandara
-  Ngurah Rai dan makin puas belanja di pulau dewata.
+  Belanja di Bali bisa lebih hemat! Simak panduan lengkap sistem refund pajak
+  belanja (VAT Refund for Tourists) untuk turis asing di Indonesia: termasuk
+  batas minimal belanja, logo toko resmi, prosedur di bandara, dan dokumen yang
+  diperlukan. Ada info khusus soal batas waktu refund terbaru 2027 dan cara
+  pencairannya, biar kamu bisa klaim 11% pajak dengan mulus di Bandara Ngurah
+  Rai dan makin worth it belanjanya di pulau dewata.
 pubDate: 2026-04-16T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
 category:
@@ -30,70 +30,69 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: 70fced645d81bb385d349ea76fe1c2a1
+_srcHash: fca72645ecd6c09ce2f545bae66eb11a
 ---
-**Intinya**: Turis asing yang belanja di Bali bisa dapet refund **11-12% PPN (VAT)** — asal belanja di toko yang **ada stiker Tax Refund**, **pajak per faktur minimal Rp 50.000 (total pajak kumulatif minimal Rp 500.000)**, belanja dalam 1 bulan sebelum pulang, dan pas keluar tinggal tunjukin paspor sama faktur di konter refund Bandara Ngurah Rai. **Pajak turis Rp 150.000 yang dibayar pas masuk itu beda urusan, nggak bisa dikompensasi.**
+**Kesimpulan Awal**: Turis asing yang belanja di Bali bisa dapat refund **11-12% PPN (VAT)** — asal belanja di **toko yang ada stiker Tax Refund**, **total pajak di satu faktur minimal Rp 50.000 (akumulasi pajak Rp 500.000)**, waktu belanja **maksimal 1 bulan sebelum keberangkatan**, dan saat keluar tinggal tunjukin paspor & faktur di konter refund Bandara Ngurah Rai. **Pajak turis Rp 150.000 yang dibayar saat masuk itu beda urusan, nggak bisa dipotong atau ditukar dengan refund belanja.**
 
-Pemerintah Indonesia punya program 'Tax Refund for Tourists' yang ngasih kesempatan turis asing buat dapet refund PPN (VAT, sekitar 11-12%) dari barang yang dibeli. Ini aturan resmi terbaru (dari Direktorat Jenderal Pajak pajak.go.id, berlaku 2026), khususnya buat belanja di Bali.
+Pemerintah Indonesia punya program 'Tax Refund for Tourists' yang ngasih kesempatan turis asing buat dapatin refund PPN (VAT, saat ini sekitar 11-12%) dari barang yang dibeli. Ini aturan resmi terbaru (dari pajak.go.id, berlaku 2026) yang khusus buat belanja di Bali.
 
 ## 1. **Siapa yang berhak refund?**
 
 - Turis pemegang paspor asing (bukan WNI atau penduduk tetap).
 - Lama tinggal di Indonesia **maksimal 60 hari** (dihitung dari hari masuk).
 - Kru pesawat **nggak boleh** refund.
-- Barang harus **dibawa sebagai bagasi kabin** pas pulang (nggak boleh check-in atau dikirim).
-- Waktu belanja maksimal **1 bulan sebelum pulang**, dan barang harus dibawa keluar Indonesia dalam 1 bulan setelah dibeli.
+- Barang harus **dibawa sebagai bagasi kabin** saat keluar (nggak boleh dikirim atau masuk bagasi terdaftar).
+- Waktu belanja **maksimal 1 bulan sebelum keberangkatan**, dan barang harus dibawa keluar Indonesia dalam 1 bulan setelah dibeli.
 
-**Catatan**: Pajak turis asing Bali (IDR 150.000) itu pajak masuk, **nggak bisa direfund**, beda banget sama refund belanja.
+**Catatan penting**: Pajak Wisatawan Asing (IDR 150,000) di Bali adalah pajak masuk, **tidak bisa dikembalikan**, beda banget sama refund belanja.
 
-## 2. **Yang perlu diperhatikan pas belanja**
+## 2. **Apa yang harus diperhatikan saat belanja?**
 
 ![2. 購物時要注意什麼？](https://images.gobaligo.id/images/2026-04/1776321690797-untitled_design_24_.webp)
 
-- **Cuma** di toko yang ada stiker **'Tax Refund for Tourists'** atau **'VAT Refund for Tourists'** (biasanya di mal besar, toko brand, daerah Kuta, Seminyak, Ubud, dll).
-- Pas belanja **wajib tunjukin paspor**, bilang ke kasir mau VAT Refund, nanti toko bakal kasih **faktur pajak resmi** (valid tax invoice) lengkap dengan bukti bayar.
+- **Hanya** di toko yang tempel stiker **"Tax Refund for Tourists"** atau **"VAT Refund for Tourists"** (kebanyakan mall besar, brand store, Kuta, Seminyak, Ubud, dan area populer lainnya ada).
+- Waktu belanja **wajib tunjukin paspor**, bilang ke kasir kamu mau refund pajak (VAT Refund), nanti toko bakal kasih **faktur pajak resmi lengkap dengan bukti bayar** (valid tax invoice).
 - **Minimal belanja**:
-    - Pajak per faktur minimal Rp 50.000 (kira-kira total harga barang Rp 500.000).
-    - Total pajak dari semua faktur minimal Rp 500.000 baru bisa refund (faktur dari toko beda atau tanggal beda **bisa digabung**).
-- Simpan semua faktur, kemasan, dan barang dalam kondisi utuh (bakal diperiksa pas di bandara).
+    - Per faktur minimal pajak: Rp 50,000 (kira-kira total harga barang Rp 500,000).
+    - Total pajak dari semua faktur minimal Rp 500,000 baru bisa refund (faktur dari toko beda dan tanggal beda **bisa digabung**).
+- Simpan semua faktur, kemasan, dan barang dalam kondisi utuh (bakal diperiksa pas keluar negeri).
 
-**Tips**: Nggak semua toko punya stiker, tanya dulu ke kasir atau cek daftar toko peserta di website resmi [www.pajak.go.id](http://www.pajak.go.id).
+**Tips kecil**: Nggak semua toko punya stiker, tanya dulu ke kasir atau cek website resmi [www.pajak.go.id](http://www.pajak.go.id) buat lihat daftar toko yang ikut.
 
-## 3. **Proses Refund Pajak (Cara Paling Umum di Bali)**
+## 3. **Prosedur refund pajak (cara paling umum di Bali)**
 
-1. **Setelah Selesai Belanja**: Kumpulkan semua faktur pajak.
-2. **Hari Keberangkatan (Bandara Internasional I Gusti Ngurah Rai Bali DPS)**:
+1. **Setelah selesai belanja**: kumpulin semua faktur pajak.
 
-    - Minta aplikasi resmi dulu lewat HP atau komputer: Buka [**https://vatrefundapp.pajak.go.id/**](https://vatrefundapp.pajak.go.id/) login atau daftar → buat pengajuan refund baru → isi alamat, tanggal keberangkatan/kedatangan → pilih faktur yang mau direfund → pilih metode refund → foto barang → submit.
+    - Pertama, ajukan lewat aplikasi resmi di HP atau komputer: masuk ke [**https://vatrefundapp.pajak.go.id/**](https://vatrefundapp.pajak.go.id/) login atau daftar → buat permohonan refund baru → isi alamat, tanggal keluar/masuk → pilih invoice yang mau direfund → pilih metode refund → foto barang → submit.
+    - Mendingan apply dulu lewat aplikasi resmi pakai HP atau laptop: buka [**https://vatrefundapp.pajak.go.id/**](https://vatrefundapp.pajak.go.id/) login atau daftar → buat permohonan refund baru → isi alamat, tanggal berangkat/datang → pilih faktur yang mau direfund → pilih cara refund → foto barang → submit.
     - Langsung ke **Konter Tax Refund**: **Lokasi**: Terminal Internasional **Lantai 3** (dekat area keberangkatan).
-    - Siapkan: paspor, boarding pass, semua faktur pajak, barang fisik (untuk diperiksa).
-    - Setelah petugas bea cukai/pajak verifikasi, refund bisa diproses.
+    - Siapin: paspor, boarding pass, semua faktur pajak, barang fisik (buat diperiksa).
 
-**Saran**: Sisihkan minimal 30-60 menit untuk urus ini, sebaiknya setelah check-in dan sebelum pemeriksaan keamanan. Saat jam sibuk banyak orang, datang lebih awal ke bandara.
+Setelah dicek petugas bea cukai/pajak, refund bisa diproses.
 
-## 4. **Metode Refund & Batas Jumlah**
+**Saran**: siapin waktu minimal 30-60 menit buat ngurus, mending selesaiin setelah check-in tapi sebelum security check. Pas jam sibuk banyak orang, jadi datang lebih awal ke bandara.
 
-- **Refund Tunai** (Rupiah IDR): Kalau total refund **≤ Rp 5.000.000**, bisa langsung ambil tunai di bandara.
-- **Lebih dari Rp 5.000.000**: Harus transfer bank (siapkan nomor rekening luar negeri, nama pemilik, SWIFT Code, dll), masuk dalam 1 bulan; atau pilih ambil tunai Rp 5.000.000 aja, sisanya dianggap hangus.
-- Jumlah refund = bagian PPN di faktur (mungkin dikurangi sedikit biaya administrasi).
+- ## 4. **Cara Refund & Batas Jumlah**
+- **Refund tunai** (Rupiah IDR): kalau total refund **≤ Rp 5.000.000**, bisa langsung ambil tunai di bandara.
+- **Lebih dari Rp 5.000.000**: harus transfer bank (kasih nomor rekening luar negeri, nama pemilik, SWIFT Code, dll), masuk dalam 1 bulan; atau pilih ambil tunai Rp 5.000.000 aja, sisanya dianggap gugur.
 
-## 5. **Barang yang Biasa Dikecualikan**
+## 5. **Barang yang biasanya tidak bisa direfund**
 
-- Makanan, minuman, produk tembakau, senjata api, bahan peledak, barang yang dilarang dibawa ke pesawat.
-- Jasa (akomodasi, restoran, sewa mobil, tur guide, dll) tidak bisa direfund.
-- Toko tanpa logo, faktur tanpa mencantumkan paspor, atau barang fisik tidak dibawa keluar, semuanya tidak bisa direfund.
+- Makanan, minuman, produk tembakau, senjata api, bahan peledak, barang terlarang di pesawat.
+- Jasa (akomodasi, restoran, sewa mobil, tur guide, dll) tidak bisa refund pajak.
+- Toko tanpa logo, faktur tanpa menunjukkan paspor, dan barang fisik yang tidak dibawa keluar, semuanya tidak bisa refund pajak.
 
 {{block:klook}}
 
-## 6. **Tips Praktis (Wajib Tahu buat yang Belanja di Bali)**
+## 6. **Tips Praktis (wajib baca buat yang belanja di Bali)**
 
 ![6. 實用小Tips（峇里島購物族必看）](https://images.gobaligo.id/images/2026-04/1776321764381-vat_refund_11zon.jpeg)
 
-▲ Konter refund di bandara
+▲ Konter refund pajak di bandara
 
-- Zona toko bebas pajak populer: Kuta, Seminyak, Discovery Mall, Bali Collection, dll.
-- Konter refund pajak di bandara hanya ada di **terminal internasional**, transit domestik tidak bisa diproses.
-- Disarankan kumpulkan beberapa struk kecil hingga mencapai batas minimum, kalau berdua bisa pisah refund (masing-masing dihitung sendiri).
-- Info terbaru selalu cek situs resmi **pajak.go.id**, aturan bisa berubah sewaktu-waktu.
+- Area toko refund populer: Kuta, Seminyak, Discovery Mall, Bali Collection, dll.
+- Konter refund pajak di bandara cuma ada di **terminal internasional**, transit domestik nggak bisa diproses.
+- Disarankan kumpulin beberapa faktur kecil biar mencapai batas minimum, kalau lebih dari dua orang bisa refund terpisah (masing-masing dihitung sendiri).
+- Info terbaru cek di situs resmi **pajak.go.id**, aturannya bisa berubah sewaktu-waktu.
 
-Kalau ikuti langkah di atas, refund pajak ternyata gampang banget! Kalau kamu belanja banyak barang branded, oleh-oleh, atau suvenir di Bali, jangan lupa simpan struk dan foto barangnya, pas keluar negeri tinggal klaim aja. Selamat belanja dan semoga refund lancar! 🛍️
+Ikuti langkah-langkah di atas, urusan refund pajak jadi gampang banget! Kalau kamu belanja banyak barang branded, oleh-oleh, atau suvenir di Bali, jangan lupa simpan struk dan foto barangnya. Pas pulang nanti, refund pajak bisa kamu urus dengan mudah. Selamat belanja dan semoga refund pajaknya lancar! 🛍️

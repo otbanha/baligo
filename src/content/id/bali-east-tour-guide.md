@@ -1,13 +1,14 @@
 ---
 title: >-
-  【2027 Bali Timur Guide】Pintu Langit, Taman Suci Gangga, Istana Air Ujung:
-  Panduan Foto & Transportasi ke Spot Surgawi
+  【2027 Panduan Wisata Bali Timur】Pintu Surga, Taman Suci Gangga, Taman Air
+  Ujung: Panduan Foto & Transportasi ke Tempat Wisata Nan Indah
 slug: bali-east-tour-guide
 description: >-
-  Mau foto di Pintu Langit yang ikonik di Bali? Artikel ini merangkum tiga spot
-  surgawi di timur Bali: Pura Lempuyang, Tirta Gangga, dan Taman Ujung. Lengkap
-  dengan tips antrean terbaru, trik foto, saran sewa mobil, dan cara atur
-  itinerary biar kamu bisa dapetin foto epik yang bikin meleleh!
+  Mau foto di Pintu Surga yang paling ikonik di Bali? Artikel ini merangkum tiga
+  tempat wisata super cantik di timur Bali: Pura Lempuyang, Tirta Gangga, dan
+  Taman Ujung. Lengkap dengan tips antre terbaru, trik foto, saran sewa mobil,
+  dan cara atur itinerary biar kamu bisa dapetin foto keren yang bikin semua
+  orang terkesima!
 pubDate: 2026-01-29T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
@@ -28,43 +29,43 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_e09b7f7c232901f97b6715f51d555133.jpg'
 originalUrl: 'https://vocus.cc/article/65b79bfdfd89780001948d10'
 lang: id
-_srcHash: cc8355cc32fb7d41a0f1430c397756fc
+_srcHash: 964b8f37e877699129244ab0374bb26d
 ---
 ![在峇里島東部有三個相隔不遠的景點，是可以拍出仙氣美照的好地方喔！](https://images.gobaligo.id/vocus/vocus_f857899475fdab3ed10fd44672c1ba21.jpg)
 
-**Intinya** : Tiga spot wisata surgawi di timur Bali—**Pintu Langit (Pura Lempuyang, dengan latar Gunung Agung yang ikonik), Taman Suci Gangga (Tirta Gangga), dan Istana Air Ujung (Taman Ujung)**—jaraknya saling dekat, cocok dijadikan satu hari trip pakai mobil sewaan. Pintu Langit biasanya antre buat foto, jadi saranin datang pagi atau baca tips antrean di artikel ini.
+**Kesimpulan di depan**: Tiga tempat wisata super cantik di timur Bali—**Pintu Surga (Pura Lempuyang, dengan latar Gunung Agung yang ikonik), Taman Suci Gangga (Tirta Gangga), Taman Air Ujung (Taman Ujung)**—jaraknya saling berdekatan, cocok banget dijadikan satu hari itinerary wisata timur pakai mobil sewaan. Biasanya di Pintu Surga harus antre buat foto, jadi saran datang lebih pagi atau lihat tips antre di artikel ini.
 
-Di timur Bali ada tiga tempat yang jaraknya nggak jauh, cocok banget buat dapetin foto-foto estetik kayak di negeri dongeng!
+Di timur Bali ada tiga tempat yang jaraknya nggak jauh, cocok banget buat dapetin foto-foto cantik kayak di negeri dongeng!
 
-## Pintu Langit
+## Pintu Surga
 
-Tempat pertama adalah pura Hindu yang disebut 'Pintu Langit'. Pintu Langit di Bali jadi viral karena bisa dapetin foto super dreamy dengan latar belakang Gunung Agung, gunung suci Bali. Tempat ini juga jadi rekomendasi hits buat check-in wisatawan di Bali.
+Tempat pertama adalah pura Hindu yang disebut 'Pintu Surga'. Pintu Surga di Bali jadi terkenal banget karena bisa dapetin foto super dreamy dengan latar Gunung Agung, gunung suci Bali, dan jadi spot foto wajib yang hits di kalangan wisatawan.
 
-Cek vlog Jie di Pintu Langit:
+Cek vlog Jie di Pintu Surga:
 
 https://youtu.be/H-IocbLNpE4
 
-> Nggak mau antre 2-3 jam? Coba deh [Rekomendasi Tempat Wisata Bali: Lahangan Sweet — Spot Pemandangan Gunung Agung yang Kece 🌄](/id/blog/lahangan-sweet-volcano-view/)
+> Nggak mau antre dua-tiga jam? Coba deh [Rekomendasi Tempat Wisata Bali: Lahangan Sweet — Pemandangan Gunung Agung yang Ciamik 🌄](/id/blog/lahangan-sweet-volcano-view/)
 
 ## Taman Suci Gangga
 
-Destinasi kedua adalah 'Taman Suci Gangga' di kaki Pura Lempuyang. Tempat ini aslinya bernama 'Tirta Gangga', dalam bahasa Indonesia diterjemahkan sebagai 'Taman Suci Gangga', ada juga yang menyebutnya 'Istana Air Tirta Gangga' berdasarkan pelafalan. Dari 'Pintu Langit' (Pura Lempuyang) yang terkenal di Bali, jaraknya cuma sekitar 20 menit naik mobil.
+Destinasi kedua adalah "Taman Tirta Gangga" di kaki Pura Lempuyang (Gerbang Surga). Tempat ini aslinya bernama "Tirta Gangga", kalau diartikan ke bahasa Indonesia jadi "Taman Tirta Gangga", ada juga yang menyebutnya "Istana Air Tirta Gangga". Jaraknya cuma sekitar 20 menit naik mobil dari Pura Lempuyang yang terkenal itu.
 
-Ini tempat yang super kece buat foto-foto estetik. Bawa sedikit pakan ikan, nanti ikan koi besar bakal ngumpul di sekitarmu, hasil fotonya kayak kamu melayang di atas air — bener-bener vibe kayak bidadari!
+Ini tempat yang super kece buat foto-foto aesthetic. Bawa aja sedikit pakan ikan biar ikan koi besar pada ngumpul di sekitarmu, jadinya kamu kayak melayang di atas air. Hasil fotonya bener-bener kayak bidadari, lho!
 
-Cek video Jie berikut buat lihat review dan rekomendasi spot foto di sana:
+Cek video Jie berikut buat lihat penjelasan dan rekomendasi spot foto di sana:
 
 https://youtu.be/ysUVgnICbg0
 
 ## Istana Air Ujung
 
-Destinasi ketiga adalah istana air 'Ujung Water Palace' yang dibangun di timur Bali — kayak reruntuhan keraton kuno yang terisolasi dari dunia. Suasananya tenang, sepi, dan pemandangannya cantik banget. Setiap langkah adalah pemandangan unik. Cocok banget buat ambil foto-foto keren yang beda dari yang lain!
+Destinasi ketiga adalah istana air "Ujung Water Palace" yang dibangun di pesisir timur Bali. Tempat ini kayak peninggalan kerajaan kuno yang terisolasi dari dunia luar. Suasananya tenang, santai, sepi pengunjung, dan pemandangannya cantik banget. Setiap langkah di sini punya pesona tersendiri. Cocok banget buat dapetin foto-foto unik!
 
-Di video berikut, Jie kasih tahu kalian empat spot foto hits di sini. Ada juga cerita sejarah yang lebih detail di videonya:
+Di video berikut, Jie bakal kasih tahu empat spot foto aesthetic yang hits di sini. Ada juga penjelasan sejarah yang lebih detail:
 
 https://youtu.be/zePMt3KSwTo
 
-Dari pemandangan Gunung Agung yang megah di Pura Lempuyang, ke Taman Suci Gangga yang kayak surga, sampai reruntuhan keraton kuno di Ujung Water Palace — setiap tempat punya pesona dan nilai foto yang unik. Mau jalan-jalan santai, lihat bunga, atau cari spot foto kece, ketiga tempat ini pasti memenuhi kebutuhan liburanmu. Jangan lupa bawa kamera biar momen-momen indah ini jadi kenangan yang abadi.
+Mulai dari pemandangan Gunung Agung yang megah di Pura Lempuyang, keindahan istana air kayak surga di Tirta Gangga, sampai peninggalan kerajaan kuno di Ujung Water Palace — setiap tempat punya vibe dan nilai foto yang unik. Mau jalan-jalan santai, lihat bunga, atau cari spot foto kece, tiga destinasi ini pasti memenuhi kebutuhan liburanmu. Jangan lupa bawa kamera biar momen-momen indah ini jadi kenangan yang abadi.
 
 ![烏戎水宮](https://images.gobaligo.id/vocus/vocus_1b788d4b2052c6e67e9c475e88df1921.jpg)
 
