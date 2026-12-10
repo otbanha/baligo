@@ -1,0 +1,262 @@
+---
+/**
+ * 住宿推薦「單一區域」獨立頁（所有語言共用）。
+ * 內容：評分最高的飯店表 + 該區全部住宿文章清單 + 其他區域入口。資料來自飯店快取，靜態輸出。
+ */
+import BaseHead from './BaseHead.astro';
+import Header from './Header.astro';
+import TopStrip from './TopStrip.astro';
+import Footer from './Footer.astro';
+import ChatBot from './ChatBot.astro';
+import { LANG_META, HREFLANG_LANGS, categoryUrl, catLabel, lp, type Lang } from '../lib/categoryConfig';
+import { buildBrowse, areaLabel } from '../lib/accomBrowse';
+import {
+  ACCOM_CAT, AREA_STR, AREA_GUIDE, areaSlug, areaPagePath, areaPageUrl, areasWithPages, loadAccomPosts, type AreaStats,
+} from '../lib/accomAreaPages';
+import { hotelIdsFromBody, hotelsFor, offerValidUntil, checkedDate, baliAreaFor, type HotelEntry } from '../lib/hotelFacts';
+
+interface Props { lang: Lang; area: string; }
+const { lang, area } = Astro.props;
+const meta = LANG_META[lang];
+const t = AREA_STR[lang];
+const aLabel = areaLabel(lang, area);
+const slug = areaSlug(area);
+const blogBase = lp(lang, 'blog');
+const catLbl = catLabel(lang, ACCOM_CAT);
+
+const posts = await loadAccomPosts(lang);
+const { items } = buildBrowse(posts.map(p => ({ slug: p.slug, title: p.title, body: p.body })));
+const postBySlug = new Map(posts.map(p => [p.slug, p]));
+const areaItems = items
+  .filter(i => i.area === area)
+  .sort((x, y) => (y.rating ?? 0) - (x.rating ?? 0));
+const areaPosts = areaItems.map(i => ({ item: i, post: postBySlug.get(i.slug)! })).filter(x => x.post);
+
+// 該區的飯店（去重）：只收座標落在本區的飯店；每間記下第一篇收錄它的文章
+type Row = { h: HotelEntry; slug: string; articleTitle: string };
+const seen = new Map<string, Row>();
+for (const { item, post } of areaPosts) {
+  for (const h of hotelsFor(hotelIdsFromBody(post.body))) {
+    if (seen.has(h.id) || baliAreaFor(h.latitude, h.longitude) !== area) continue;
+    seen.set(h.id, { h, slug: item.slug, articleTitle: item.title });
+  }
+}
+const hotelRows = [...seen.values()]
+  .filter(r => (r.h.rating ?? 0) > 0)
+  .sort((x, y) => (y.h.rating ?? 0) - (x.h.rating ?? 0) || (y.h.reviews ?? 0) - (x.h.reviews ?? 0))
+  .slice(0, 25);
+
+const freshPrices = [...seen.values()].map(r => r.h).filter(h => offerValidUntil(h) && (h.currency ?? 'USD') === 'USD').map(h => h.lowestRate as number);
+const ratings = [...seen.values()].map(r => r.h.rating).filter((r): r is number => typeof r === 'number' && r > 0);
+const stats: AreaStats = {
+  articles: areaPosts.length,
+  hotels: seen.size,
+  priceMin: freshPrices.length ? Math.min(...freshPrices) : null,
+  priceMax: freshPrices.length ? Math.max(...freshPrices) : null,
+  rating: ratings.length ? ratings.reduce((s, r) => s + r, 0) / ratings.length : null,
+};
+const checkedDates = [...seen.values()].filter(r => offerValidUntil(r.h)).map(r => checkedDate(r.h)).filter(Boolean) as string[];
+const checked = checkedDates.sort().slice(-1)[0];
+
+const otherAreas = (await areasWithPages()).filter(a => a.slug !== slug);
+const guideSlug = AREA_GUIDE[area];
+const guidePost = guideSlug ? postBySlug.get(guideSlug) : undefined;
+
+const money = (h: HotelEntry) => `US$${Math.round(h.lowestRate as number)}`;
+const agodaUrl = (id: string) => `https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=${id}`;
+const metaLine = (i: typeof areaItems[number]) => {
+  const parts: string[] = [];
+  if (i.priceMin != null) parts.push(i.priceMax != null && Math.round(i.priceMax) !== Math.round(i.priceMin) ? `US$${Math.round(i.priceMin)}–${Math.round(i.priceMax)}` : `US$${Math.round(i.priceMin)}`);
+  if (i.rating != null) parts.push(`${i.rating.toFixed(1)}/10`);
+  return parts.join(' · ');
+};
+
+const canonicalUrl = areaPageUrl(lang, slug);
+const title = t.title(aLabel, areaPosts.length);
+const description = t.description(aLabel, stats);
+const hreflangs = [
+  { hreflang: 'x-default', href: areaPageUrl('zh-tw', slug) },
+  ...HREFLANG_LANGS.map(l => ({ hreflang: LANG_META[l].hreflang, href: areaPageUrl(l, slug) })),
+];
+const basePathMap: Record<string, string> = Object.fromEntries(
+  (['zh-tw', 'zh-hk', 'zh-cn', 'en', 'id'] as Lang[]).map(l => [l === 'zh-tw' ? 'blog' : l, areaPagePath(l, slug).replace(/^\//, '').replace(/^(?:zh-hk|zh-cn|en|id)\//, '').replace(/\/$/, '')]),
+);
+
+const collectionSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  '@id': `${canonicalUrl}#collection`,
+  name: t.collection(aLabel),
+  description,
+  url: canonicalUrl,
+  inLanguage: meta.htmlLang,
+  numberOfItems: areaPosts.length,
+  about: {
+    '@type': 'Place', name: area,
+    address: { '@type': 'PostalAddress', addressLocality: area, addressRegion: 'Bali', addressCountry: 'ID' },
+  },
+  publisher: { '@type': 'Organization', '@id': 'https://gobaligo.id/#organization' },
+};
+const itemListSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: t.collection(aLabel),
+  url: canonicalUrl,
+  numberOfItems: areaPosts.length,
+  itemListElement: areaPosts.map(({ item }, i) => ({
+    '@type': 'ListItem', position: i + 1, name: item.title, url: `https://gobaligo.id${blogBase}/${item.slug}/`,
+  })),
+};
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t.home, item: `https://gobaligo.id${lp(lang, 'blog/')}` },
+    { '@type': 'ListItem', position: 2, name: catLbl, item: categoryUrl(lang, ACCOM_CAT) },
+    { '@type': 'ListItem', position: 3, name: aLabel, item: canonicalUrl },
+  ],
+};
+---
+
+<!doctype html>
+<html lang={meta.htmlLang}>
+<head>
+  <BaseHead title={title} description={description} noSuffix={true} />
+  {hreflangs.map(({ hreflang, href }) => <link rel="alternate" hreflang={hreflang} href={href} />)}
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content={meta.ogLocale} />
+  <script type="application/ld+json" set:html={JSON.stringify(collectionSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(itemListSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+</head>
+<body>
+  <Header lang={lang} basePathMap={basePathMap} />
+  <TopStrip lang={lang} />
+
+  <div class="area-page">
+    <main>
+      <nav class="breadcrumb" aria-label="breadcrumb">
+        <a href={lp(lang, 'blog/')}>{t.home}</a><span class="sep">›</span>
+        <a href={categoryUrl(lang, ACCOM_CAT)}>{catLbl}</a><span class="sep">›</span>
+        <span>{aLabel}</span>
+      </nav>
+
+      <h1>{t.h1(aLabel, areaPosts.length)}</h1>
+      <p class="intro">{t.intro(aLabel, stats)}</p>
+
+      {guidePost && (
+        <a class="guide-card" href={`${blogBase}/${guidePost.slug}/`}>
+          <strong>{t.guide(aLabel)}</strong>
+          <span>{guidePost.title}</span>
+          <em>{t.guideDesc}</em>
+        </a>
+      )}
+
+      {hotelRows.length > 0 && (
+        <section>
+          <h2>{t.hotelsH(aLabel)}</h2>
+          <div class="tbl-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">{t.cols.hotel}</th><th scope="col">{t.cols.stars}</th>
+                  <th scope="col">{t.cols.rating}</th><th scope="col">{t.cols.price}</th>
+                  <th scope="col">{t.cols.article}</th><th scope="col">{t.cols.check}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {hotelRows.map(r => (
+                  <tr>
+                    <th scope="row">{r.h.name}</th>
+                    <td>{r.h.stars ? `${r.h.stars}★` : '—'}</td>
+                    <td>{r.h.rating}/10{r.h.reviews ? ` (${r.h.reviews.toLocaleString('en-US')} ${t.reviews})` : ''}</td>
+                    <td>{offerValidUntil(r.h) ? `${money(r.h)}${t.night}` : '—'}</td>
+                    <td><a href={`${blogBase}/${r.slug}/`}>{t.viewArticle}</a></td>
+                    <td><a href={agodaUrl(r.h.id)} rel="sponsored noopener" target="_blank">{t.checkRates}</a></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p class="note">{t.hotelsNote}{checked ? ` ${t.checked(checked)}` : ''}</p>
+        </section>
+      )}
+
+      <section>
+        <h2>{t.articlesH(aLabel)}</h2>
+        <ul class="art-list">
+          {areaPosts.map(({ item, post }) => (
+            <li>
+              <a class="art" href={`${blogBase}/${item.slug}/`}>
+                {post.image && <img src={post.image} alt={post.title} loading="lazy" />}
+                <span class="art-text">
+                  <span class="art-title">{post.title}</span>
+                  {post.description && <span class="art-desc">{post.description}</span>}
+                  <span class="art-meta">{metaLine(item)}</span>
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {otherAreas.length > 0 && (
+        <section>
+          <h2>{t.otherAreas}</h2>
+          <ul class="chips">
+            {otherAreas.map(a => (
+              <li><a href={areaPagePath(lang, a.slug)}>{areaLabel(lang, a.area)} <b>{a.count}</b></a></li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      <p class="back"><a href={categoryUrl(lang, ACCOM_CAT)}>{t.backCat}</a></p>
+    </main>
+  </div>
+
+  <ChatBot lang={lang} />
+  <Footer lang={lang} />
+</body>
+</html>
+
+<style>
+  .area-page { max-width: 860px; margin: 0 auto; padding: 1.5em 1.2em 3em; }
+  .breadcrumb { font-size: 0.85em; color: #888; margin-bottom: 1em; }
+  .breadcrumb a { color: var(--ocean, #0a3d6b); text-decoration: none; }
+  .breadcrumb a:hover { text-decoration: underline; }
+  .sep { margin: 0 0.4em; }
+  h1 { font-size: 1.8em; font-weight: 900; color: var(--ocean, #0a3d6b); margin: 0 0 0.6em; line-height: 1.25; border-left: 5px solid var(--gold, #c5a059); padding-left: 0.5em; }
+  .intro { font-size: 0.97em; line-height: 1.78; color: #3a4a5a; margin: 0 0 1.4em; }
+  h2 { font-size: 1.1em; font-weight: 700; color: var(--ocean, #0a3d6b); margin: 0 0 0.75em; padding-bottom: 0.4em; border-bottom: 2px solid rgba(197, 160, 89, 0.3); }
+  section { margin-bottom: 2.4em; }
+  .guide-card { display: flex; flex-direction: column; gap: 0.2em; margin: 0 0 2em; padding: 1em 1.2em; border-radius: 12px; text-decoration: none; background: linear-gradient(135deg, #e8f4f0 0%, #dceef8 100%); border: 1.5px solid rgba(32,120,100,0.18); }
+  .guide-card strong { color: #1a6b4a; font-size: 0.85em; }
+  .guide-card span { color: #0a1628; font-weight: 700; line-height: 1.4; }
+  .guide-card em { color: #3a4a5a; font-style: normal; font-size: 0.85em; }
+  .tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 10px; border: 1px solid rgba(10,61,107,0.12); }
+  table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 0.88em; background: #fff; }
+  th, td { padding: 0.65em 0.8em; text-align: left; border-bottom: 1px solid rgba(10,61,107,0.09); vertical-align: middle; }
+  thead th { background: var(--ocean, #0a3d6b); color: #fff; font-weight: 600; white-space: nowrap; }
+  tbody th { font-weight: 700; color: var(--ocean, #0a3d6b); }
+  tbody tr:nth-child(even) { background: rgba(10,61,107,0.025); }
+  tbody tr:last-child th, tbody tr:last-child td { border-bottom: none; }
+  td a { color: var(--ocean, #0a3d6b); font-weight: 600; text-decoration: none; white-space: nowrap; }
+  td a:hover { text-decoration: underline; }
+  .note { font-size: 0.78em; color: #888; margin: 0.6em 0 0; }
+  .art-list { list-style: none; margin: 0; padding: 0; }
+  .art { display: flex; align-items: center; gap: 0.8em; padding: 0.65em 0.5em; border-bottom: 1px solid rgba(197,160,89,0.12); text-decoration: none; border-radius: 4px; }
+  .art:hover { background: rgba(197,160,89,0.07); }
+  .art img { width: 72px; height: 54px; object-fit: cover; border-radius: 6px; flex-shrink: 0; }
+  .art-text { display: flex; flex-direction: column; gap: 0.2em; min-width: 0; }
+  .art-title { font-size: 0.92em; font-weight: 600; color: var(--ocean, #0a3d6b); line-height: 1.4; }
+  .art-desc { font-size: 0.8em; color: #666; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+  .art-meta { font-size: 0.76em; color: #b8860b; font-weight: 600; }
+  .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.45em; }
+  .chips a { display: inline-block; padding: 0.4em 0.85em; border-radius: 999px; background: #fff; border: 1px solid rgba(10,61,107,0.22); color: var(--ocean, #0a3d6b); font-size: 0.85em; font-weight: 600; text-decoration: none; }
+  .chips a:hover { background: var(--ocean, #0a3d6b); color: #fff; }
+  .chips b { margin-left: 0.25em; color: #b8860b; }
+  .back { text-align: center; margin-top: 2.5em; }
+  .back a { font-size: 0.9em; color: var(--ocean, #0a3d6b); text-decoration: none; border-bottom: 1px dashed rgba(10,61,107,0.3); padding-bottom: 2px; }
+  @media (max-width: 600px) { h1 { font-size: 1.4em; } .art img { width: 56px; height: 42px; } }
+</style>

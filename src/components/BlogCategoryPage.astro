@@ -7,7 +7,8 @@ import TopStrip from './TopStrip.astro';
 import Footer from './Footer.astro';
 import ChatBot from './ChatBot.astro';
 import AccomBrowse from './AccomBrowse.astro';
-import { buildBrowse } from '../lib/accomBrowse';
+import { buildBrowse, areaAnchor } from '../lib/accomBrowse';
+import { pageAreaMap } from '../lib/accomAreaPages';
 import { getCollection } from 'astro:content';
 import {
   type Lang, LANG_META, HREFLANG_LANGS, lp, categoryUrl, catLabel, catUrlSlug, UI, getCategoryConfig,
@@ -68,6 +69,8 @@ const areaTableAllLabel: Record<Lang, string> = {
 const browse = cat === '住宿推薦'
   ? buildBrowse(allPosts.map(p => ({ slug: p.data.slug || p.id, title: p.data.title, body: p.body ?? '' })))
   : { items: [], checked: undefined as string | undefined };
+const areaPages = pageAreaMap(lang, browse.items);
+const areaPageByAnchor: Record<string, string> = Object.fromEntries(Object.entries(areaPages).map(([a, u]) => [areaAnchor(a), u]));
 const browseUrl = (slug: string) => `https://gobaligo.id${lp(lang, 'blog')}/${slug}/`;
 
 // 富設定：把未被任一分組收錄的文章補進「更多文章」，確保每篇都保有內部連結
@@ -204,7 +207,7 @@ const basePathMap: Record<string, string> = {
         <p set:html={config.introHtml} />
       </div>
 
-      <AccomBrowse items={browse.items} lang={lang} blogBase={blogBase} checked={browse.checked} part="nav" />
+      <AccomBrowse items={browse.items} lang={lang} blogBase={blogBase} checked={browse.checked} areaPages={areaPages} part="nav" />
 
       {config.areaTable && (
         <section class="cat-area-table-wrap">
@@ -223,7 +226,7 @@ const basePathMap: Record<string, string> = {
                     <td>{r.vibe}</td>
                     <td>
                       <a href={lp(lang, r.path)} class="area-link">{areaTableViewLabel[lang]}</a>
-                      {browse.items.length > 0 && r.anchor && <a href={`#${r.anchor}`} class="area-link area-link-all">{areaTableAllLabel[lang]}</a>}
+                      {browse.items.length > 0 && r.anchor && <a href={areaPageByAnchor[r.anchor] ?? `#${r.anchor}`} class="area-link area-link-all">{areaTableAllLabel[lang]}</a>}
                     </td>
                   </tr>
                 ))}
@@ -233,7 +236,7 @@ const basePathMap: Record<string, string> = {
         </section>
       )}
 
-      <AccomBrowse items={browse.items} lang={lang} blogBase={blogBase} checked={browse.checked} part="lists" />
+      <AccomBrowse items={browse.items} lang={lang} blogBase={blogBase} checked={browse.checked} areaPages={areaPages} part="lists" />
 
       {displayGroups.map(group => {
         const groupPosts = group.slugs
