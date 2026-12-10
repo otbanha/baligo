@@ -59,6 +59,8 @@ export interface TimelineItem {
   /** kind = drive：這段是否落在尖峰 */
   peak?: boolean;
   note?: string;
+  /** 前面要提早到港口報到（佩尼達島船班） */
+  portEarly?: boolean;
 }
 
 export interface AccommodationLink {
@@ -119,6 +121,14 @@ export const REGION_INFO: Record<RegionId, RegionInfo> = {
 const OFFSHORE: Set<RegionId> = new Set(['nusa-penida', 'lembongan', 'komodo']);
 
 /** 跳島區由哪個碼頭出發、快艇時間 */
+/**
+ * 硬規則（站長 2026-12-10）：去佩尼達島一律提早 1 小時抵達港口報到。
+ * 適用：沙努爾碼頭出發的船、佩尼達一日遊（09:00 開船 → 08:00 前到碼頭）、從佩尼達回程的船。
+ */
+export const PORT_EARLY_MIN = 60;
+const portEarly = (r?: RegionId) => r === 'nusa-penida';
+const PORT_NOTE = '佩尼達島船班：須提早 1 小時到港口報到';
+
 const BOAT: Partial<Record<RegionId, { minutes: number; label: string }>> = {
   'nusa-penida': { minutes: 45, label: '沙努爾碼頭 → 佩尼達島快艇' },
   lembongan: { minutes: 35, label: '沙努爾碼頭 → 藍夢島快艇' },
@@ -820,8 +830,8 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
       if (lastNight !== tonight) {
         const d = drive(homeZone(lastNight!), 'sanur', t);
         items.push({ kind: 'drive', start: t, end: t + d.minutes, title: '退房，前往沙努爾碼頭', peak: d.peak });
-        t += d.minutes + 20;
-        items.push({ kind: 'boat', start: t, end: t + (boat?.minutes ?? 45), title: boat?.label ?? '搭快艇', note: '海況不好會延誤，快艇票建議買有接駁的套票' });
+        t += d.minutes + (portEarly(tonight) ? PORT_EARLY_MIN : 20);
+        items.push({ kind: 'boat', start: t, end: t + (boat?.minutes ?? 45), title: boat?.label ?? '搭快艇', note: portEarly(tonight) ? `${PORT_NOTE}。海況不好會延誤，快艇票建議買有接駁的套票` : '海況不好會延誤，快艇票建議買有接駁的套票', portEarly: portEarly(tonight) });
         t += (boat?.minutes ?? 45);
       } else {
         t = hm(8, 30);
@@ -845,7 +855,8 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
         let from: ZoneId = homeZone(lastNight);
         if (OFFSHORE.has(lastNight)) {
           const boat = BOAT[lastNight];
-          items.push({ kind: 'boat', start: t, end: t + (boat?.minutes ?? 45), title: `退房，搭快艇回沙努爾碼頭` });
+          if (portEarly(lastNight)) items.push({ kind: 'hotel', start: t - PORT_EARLY_MIN, end: t, title: '退房，到港口報到', zone: 'sanur', note: PORT_NOTE });
+          items.push({ kind: 'boat', start: t, end: t + (boat?.minutes ?? 45), title: portEarly(lastNight) ? '搭快艇回沙努爾碼頭' : `退房，搭快艇回沙努爾碼頭` });
           t += (boat?.minutes ?? 45) + 20;
           from = 'sanur';
         } else {
@@ -871,7 +882,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
           ? (input.mustSpotIds ?? []).map((id) => spotById[id]).find((s) => isIslandTour(s) && !ctx.used.has(s.id) && !nightRegion.includes(s!.region))
           : undefined;
         if (islandTour) {
-          items[items.length - 1] = { ...items[items.length - 1], ...EARLY_CHECKOUT };
+          items[items.length - 1] = { ...items[items.length - 1], ...earlyCheckout(islandTour) };
           items.push({ kind: 'spot', start: DAY_TOUR_START, end: DAY_TOUR_END, title: islandTour.name, spotId: islandTour.id, zone: 'sanur', blogUrl: islandTour.blogUrl, note: islandTour.notes });
           ctx.used.add(islandTour.id);
           t = DAY_TOUR_END;
@@ -1102,13 +1113,21 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
     }
     if (isDayTour(spotDef)) {
       // 一日遊：09:00 開始、16:00 結束；離島的從沙努爾碼頭集合
-      const lead = DAY_TOUR_START - (target === zone ? 0 : driveTime(zone, target).peak);
-      // 一日遊前沒有其他景點：準時 09:00 開始，需要的話提早出門
-      t = out.some((o) => o.kind === 'spot' || o.kind === 'meal') ? Math.max(t, lead) : lead;
+      const early = portEarly(spotDef!.region) ? PORT_EARLY_MIN : 0;
+      const arriveBy = DAY_TOUR_START - early;
+      // 先用尖峰估，再用那個出門時間的實際車程修正，到港口時間剛好
+      let lead = arriveBy - (target === zone ? 0 : driveTime(zone, target).peak);
+      if (target !== zone) {
+        const later = arriveBy - drive(zone, target, lead).minutes;
+        if (later + drive(zone, target, later).minutes <= arriveBy) lead = later;
+      }
+      // 一日遊前沒有其他景點：準時 09:00 開始（佩尼達 08:00 前到碼頭），需要的話提早出門
+      t = out.some((o) => o.kind !== 'drive') ? Math.max(t, lead) : lead;
       goTo(target, spotDef!.zone ? label : '前往沙努爾碼頭集合');
+      if (early && t > DAY_TOUR_START - early) alerts.push({ level: 'error', message: `${st.title}要在 ${formatClock(DAY_TOUR_START - early)} 前到沙努爾碼頭報到（提早 1 小時），現在 ${formatClock(t)} 才到。` });
       if (t > DAY_TOUR_START) alerts.push({ level: 'error', message: `${st.title}是 09:00–16:00 的一日遊，前面排了其他行程會趕不上，請把它排在空的一天。` });
       const start = Math.max(t, DAY_TOUR_START);
-      out.push({ ...st, zone: target, start, end: start + (DAY_TOUR_END - DAY_TOUR_START) });
+      out.push({ ...st, zone: target, start, end: start + (DAY_TOUR_END - DAY_TOUR_START), portEarly: !!early, note: early ? `${formatClock(DAY_TOUR_START - early)} 前到沙努爾碼頭報到，${formatClock(DAY_TOUR_START)} 開船。${st.note ?? ''}` : st.note });
       t = start + (DAY_TOUR_END - DAY_TOUR_START);
       return;
     }
@@ -1168,6 +1187,10 @@ export function canHostDayTour(day: PlannedDay, spot?: Spot): boolean {
   return day.type === 'move' && day.fromRegion === 'sanur' && isIslandTour(spot);
 }
 const EARLY_CHECKOUT = { start: hm(8, 15), end: hm(8, 45), note: '一早退房，行李寄放飯店或放包車上，從沙努爾碼頭出發' };
+/** 離島一日遊那天從沙努爾退房：佩尼達要提早 1 小時到碼頭，退房也跟著提早 */
+const earlyCheckout = (s?: Spot) => (s && portEarly(s.region)
+  ? { start: hm(7, 15), end: hm(7, 45), note: `一早退房，行李寄放飯店或放包車上。${PORT_NOTE}` }
+  : EARLY_CHECKOUT);
 
 /** 加入附近景點：插在最近那一站後面；離飯店最近就排在當天最後（回程日排在去機場前） */
 export function insertSpot(day: PlannedDay, near: NearbySpot): PlannedDay {
@@ -1180,7 +1203,7 @@ export function insertSpot(day: PlannedDay, near: NearbySpot): PlannedDay {
     item.end = DAY_TOUR_END;
     const keep = day.items
       .filter((i) => i.kind !== 'drive' && i.kind !== 'spot' && !(i.kind === 'meal' && i.title === '午餐'))
-      .map((i) => (day.type === 'move' && i.kind === 'hotel' && !i.title.startsWith('入住') ? { ...i, ...EARLY_CHECKOUT } : i));
+      .map((i) => (day.type === 'move' && i.kind === 'hotel' && !i.title.startsWith('入住') ? { ...i, ...earlyCheckout(s) } : i));
     const at = keep.findIndex((i) => i.kind !== 'hotel' || i.title.startsWith('入住') || (day.type !== 'move' && i.start >= DAY_TOUR_START));
     keep.splice(at < 0 ? keep.length : at, 0, item);
     return { ...day, items: keep };
