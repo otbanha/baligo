@@ -98,8 +98,6 @@ Ayana Villa di Ayana Resort benar-benar tempat yang bikin kamu lupa sama hiruk-p
 
 ![結語：奢華與大自然的完美結合](https://images.gobaligo.id/vocus/vocus_d8eb27fbf4574c019afed70c4bdf4193.png)
 
-> Harga & ketersediaan Ayana Villa ▶ [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=478524)
-
 ## Baca Juga:
 
 > [【Bali Ayana】Panduan Menginap Ayana Bali: Ayana Segara, RIMBA, Ayana Resort, Ayana Villa](/id/blog/ayana-resort-bali-guide/)

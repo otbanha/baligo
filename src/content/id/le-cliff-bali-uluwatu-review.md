@@ -118,8 +118,6 @@ Balik lagi lihat kamar bambu itu, jendela besar memantulkan sinar pagi, laut mas
 
 Uluwatu nggak cocok buat semua orang. Tapi kalau kamu kebetulan orang yang nggak takut repot, nggak takut ombak, nggak takut monyet nyuri kentang goreng, tempat ini bakal jadi mimpi paling worth it yang pernah kamu alami.
 
-> Harga & ketersediaan Le Cliff Bali ▶ [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=6383164)
-
 Detail akomodasi selengkapnya:
 
 > [【Akomodasi Uluwatu】Le Cliff Bali Panduan Lengkap: Pemandangan Laut Tebing Uluwatu Baris Depan, Tidur dengan Suara Ombak, Romantis Banget](/id/blog/le-cliff-bali/)
