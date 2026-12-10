@@ -34,13 +34,13 @@ lang: zh-cn
 _srcHash: 442e821b957c64018d98aa5760724490
 ---
 
-![Seminyak Square Hotel and Villas｜水明漾购物中心正上方绝佳位置 2026 - Go Ba](https://images.gobaligo.id/images/2026-04/1776240562733-438400134.jpg)
+![Seminyak Square Hotel and Villas｜水明漾購物中心正上方絕佳位置 2026 - Go Ba](https://images.gobaligo.id/images/2026-04/1776240562733-438400134.jpg)
 
 ▲Three Bedroom Apartment
 
 如果你去巴厘岛的目的是逛街、吃东西、玩夜生活，然后需要一个不贵又舒服的落脚点，Seminyak Square Hotel and Villas 的逻辑就说得通了。这间三星酒店位于 Jl. Kayu Aya 100 号，字面意义就是「开在商场楼上的酒店」——它就坐落在 Seminyak Square 购物中心的二楼以上，走出电梯就是 Eat Street，走下去就是超市、换钱所和餐厅。这种地点就是它最大的招牌，价格也比周边同地段的酒店实惠不少。
 
-![Seminyak Square Hotel and Villas｜水明漾购物中心正上方绝佳位置 2026 - Go Ba](https://images.gobaligo.id/images/2026-04/1776240484574-58568572.jpg)
+![Seminyak Square Hotel and Villas｜水明漾購物中心正上方絕佳位置 2026 - Go Ba](https://images.gobaligo.id/images/2026-04/1776240484574-58568572.jpg)
 
 ***
 
@@ -72,21 +72,21 @@ Seminyak Beach 步行大约五到十分钟就可以到，以 Seminyak 这个地�
 
 整体装潢走简约现代风，木色家具配白色墙面，不是那种特别有巴厘岛风情的设计，但干净利落。房间面积普遍偏大是住客一致的正面评价，Junior Suite以上的房型更是宽敞，两房公寓型有独立客厅、餐厅区和小厨房，适合家庭或多人同行。
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776240751481-00f4c269b62e50d004e02d814157c229.webp)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776240751481-00f4c269b62e50d004e02d814157c229.webp)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776240751979-1adfb9f1eabcfc08328de4cd9b53b3bf.webp)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776240751979-1adfb9f1eabcfc08328de4cd9b53b3bf.webp)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776240752382-7bc608309384bb816b84fb86c948dcce.webp)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776240752382-7bc608309384bb816b84fb86c948dcce.webp)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776240752823-400375_15081715350034430963.webp)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776240752823-400375_15081715350034430963.webp)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776240753236-58569594.jpg)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776240753236-58569594.jpg)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776240753955-438403233.jpg)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776240753955-438403233.jpg)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776240754463-438403401.jpg)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776240754463-438403401.jpg)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776240754935-f3876fdff4c1ac410acb13c104aa3d9e.webp)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776240754935-f3876fdff4c1ac410acb13c104aa3d9e.webp)
 
 ▲公寓型客房
 
@@ -94,29 +94,29 @@ Seminyak Beach 步行大约五到十分钟就可以到，以 Seminyak 这个地�
 
 选房建议：如果人数多或想要厨房设备，直接选两房公寓，以这个价位论空间比非常划算。Junior Suite附泳池景观，但要注意部分房型只有「看得到泳池」不代表「直接走出去就是泳池」，订房前可确认。
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776240891628-512518937.jpg)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776240891628-512518937.jpg)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776240892127-512518996.jpg)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776240892127-512518996.jpg)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776240892551-a467e5ccae872a810b2e4e02ac748a46.webp)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776240892551-a467e5ccae872a810b2e4e02ac748a46.webp)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776240893018-4d03d8705bdb6ac1f873ce6ecf4b0b80.webp)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776240893018-4d03d8705bdb6ac1f873ce6ecf4b0b80.webp)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776240893434-8f6fd3bc980f81509662019b35c06fad.webp)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776240893434-8f6fd3bc980f81509662019b35c06fad.webp)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776240894076-9bf920238dca73007f8bfcd68d575a46.webp)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776240894076-9bf920238dca73007f8bfcd68d575a46.webp)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776240894475-869ff3226a6ada5f9cb890a556f338ae.webp)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776240894475-869ff3226a6ada5f9cb890a556f338ae.webp)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776240895384-410411248.jpg)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776240895384-410411248.jpg)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776240895901-410411262.jpg)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776240895901-410411262.jpg)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776240896297-423603328.jpg)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776240896297-423603328.jpg)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776240896726-423603355.jpg)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776240896726-423603355.jpg)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776240897130-510820923.jpg)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776240897130-510820923.jpg)
 
 ▲Villa型住宿
 
@@ -127,7 +127,6 @@ Seminyak Beach 步行大约五到十分钟就可以到，以 Seminyak 这个地�
 简单说，同样在水明漾市中心的黄金地段，这里的Villa房型让你可以享受私人泳池的度假感，又不需要跑到远离市区的乡间——这种组合在水明漾的住宿选项里算是相当少见的。
 
 ***
-
 ## 👥 适合人群
 
 最适合**预算控制型的自助旅客**，特别是第一次去巴厘岛、行程以水明漾为主的人。地点优势极强，价格相对周边同地段明显有竞争力，住进来基本上不需要多花交通费就能逛完整个水明漾。家庭旅游选两房公寓型也很合理，空间够用、厨房可自煮。如果你在意设计感或度假村氛围，这间可能不符合期待，但如果只是要一个地点绝佳的干净住宿基地，性价比颇高。
@@ -140,10 +139,9 @@ Seminyak Beach 步行大约五到十分钟就可以到，以 Seminyak 这个地�
 
 另一位住客提到，这已经是他第三次住这家酒店，楼下Mega Mart超市非常方便，叫Grab去机场或骑Gojek去坎古、雷吉安都很顺，Junior Suite有小厨房可以自己煮东西，对长住的旅客来说特别实用。
 
-![住客真实评论](https://images.gobaligo.id/images/2026-04/1776241492784-52578723.jpg)
+![住客真實評論](https://images.gobaligo.id/images/2026-04/1776241492784-52578723.jpg)
 
 ***
-
 ## ⚠️ 缺点老实说
 
 几点要提醒。第一，酒店就在繁忙的商场和街道旁，靠街面的房间可能有交通和夜间音乐噪音，建议选高楼层或背街面的房间。第二，热水出水速度偏慢是多名住客提到的问题，要等一下才有热水。

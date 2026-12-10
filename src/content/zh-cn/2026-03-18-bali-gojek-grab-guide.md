@@ -20,7 +20,7 @@ _srcHash: 5e3f08565bc97dd8794b3c3617844502
 ---
 [🚗 想预估 Gojek 车资？请点击这里](/zh-cn/map/gojek-fare/)
 
-![【印尼/峇里岛必备APP】Gojek / Grab 叫车图文教学指南](https://images.gobaligo.id/vocus/vocus_70d52b7fe65657e1d3bcc26263bc2800.png)
+![【印尼/峇里島必備APP】Gojek / Grab 叫車圖文教學指南](https://images.gobaligo.id/vocus/vocus_70d52b7fe65657e1d3bcc26263bc2800.png)
 
 **先讲结论**：出发前**在台湾就先下载并用台湾手机号码注册**（避免落地后收不到 OTP 验证码卡关），到了巴厘岛绑定信用卡叫车最方便。两款 App 功能几乎一样——**Grab** 国际卡支持度高、有中文界面；**Gojek** 是印尼本土品牌，刷卡失败可到 Alfamart 超市充值 GoPay。以下是完整叫车图文教学。
 
@@ -96,7 +96,7 @@ https://youtu.be/ByGkcmys01g
 · 争议焦点：在巴杜尔湖 (Lake Batur)、松干村 (Songan Village) 周边，线上叫车被指压低了当地司机的报价，引发了当地旅游交通协会的强烈反对。
 · 近期政策：根据2025年初的报道，巴厘岛当局也推出了新规定，要求网约车司机必须持有巴厘岛身份证 (KTP) 和使用本地车牌，以保护本地司机的权益。
 
-![主要限制区域与情况](https://images.gobaligo.id/vocus/vocus_11b747be41152ceaf2c885a63ca4e272.jpg)
+![主要限制區域與情況](https://images.gobaligo.id/vocus/vocus_11b747be41152ceaf2c885a63ca4e272.jpg)
 
 ### 🚗 对游客的实际影响与建议
 
@@ -108,7 +108,6 @@ https://youtu.be/ByGkcmys01g
 4. 替代方案：对于一天的跨区域观光（例如从南部前往乌布或火山），预订包车是更普遍、舒适且无争议的选择，司机通常还能兼任向导。
 
 快速参考：[【巴厘岛包车须知懒人包】](/zh-cn/blog/bali-private-car-hire-guide/)
-
 ## ⚠️ 重要提醒
 
 {{video1}}
