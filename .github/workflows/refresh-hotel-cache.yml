@@ -1,0 +1,62 @@
+name: 更新飯店快取（Agoda）
+
+# 每月 1 號與 15 號台灣時間 04:17（UTC 20:17）更新 src/data/hotel-cache.json。
+# 網站只在價格抓取後 30 天內顯示價格；一個月跑兩次，價格最多 15 天舊，錯過一次也還有緩衝。
+# 腳本內建 7 天 TTL，只會重新查「超過 7 天沒更新」的飯店。
+on:
+  schedule:
+    - cron: '17 20 1,15 * *'
+  workflow_dispatch:
+    inputs:
+      days_ahead:
+        description: '入住日 = 今天 + N 天（預設 30；補抓 API 沒回傳的飯店可改 60 或 90，價格不會顯示，只補評分與地址）'
+        required: false
+        default: '30'
+
+# 避免兩次執行同時改同一個檔案
+concurrency:
+  group: refresh-hotel-cache
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: 設定 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      # 金鑰放在 GitHub Secrets（Settings → Secrets and variables → Actions → AGODA_API_KEY），
+      # 格式是完整的「站台ID:金鑰」。沒設的話腳本會直接停下，這個 job 會失敗（紅燈）。
+      - name: 抓取飯店資料
+        env:
+          AGODA_API_KEY: ${{ secrets.AGODA_API_KEY }}
+          AGODA_DAYS_AHEAD: ${{ github.event.inputs.days_ahead }}
+        run: node scripts/fetch-hotel-data.mjs
+
+      # 腳本每次都會順手重寫 sitemap-priorities.json，那不是這個排程要提交的東西
+      - name: 只提交飯店快取
+        run: |
+          git checkout -- src/data/sitemap-priorities.json || true
+          if git diff --quiet -- src/data/hotel-cache.json; then
+            echo "快取沒有變動，不需要提交"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/hotel-cache.json
+          git commit -m "chore: 更新飯店快取（Agoda）"
+          # 其他機器人（updatedDate、翻譯）也會推 main，推不上去就先接上最新再重試
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          echo "推送失敗" >&2
+          exit 1
