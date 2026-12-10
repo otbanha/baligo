@@ -9,6 +9,10 @@
  *
  * 設定 API Key（選擇一種）：
  *   AGODA_API_KEY=<你的 key> node scripts/fetch-hotel-data.mjs
+ *   （key 可貼完整的「站台ID:金鑰」或純金鑰）
+ *
+ * 補抓「API 沒回傳」的飯店（該日期無空房）：換個入住日再跑，只會查沒有新鮮快取的：
+ *   AGODA_DAYS_AHEAD=60 AGODA_API_KEY=<key> node scripts/fetch-hotel-data.mjs
  *   或在 .env.local 中設定後透過 dotenv 載入
  *
  * API Key 一律從環境變數讀，不寫進原始碼——這個 repo 是公開的。
@@ -26,6 +30,16 @@ import { join } from 'path';
 // API_KEY 是機密，只從環境變數讀，沒設就在真的要打 API 前中止（見 main）。
 const SITE_ID = process.env.AGODA_SITE_ID || '1961347';
 const API_KEY = process.env.AGODA_API_KEY?.trim();
+// 查詢的入住日 = 今天 + DAYS_AHEAD。此 API 只回傳該日有空房的飯店，
+// 預設 30 天沒回傳的飯店可改用 AGODA_DAYS_AHEAD=60 / 90 再跑一次（只會查沒有新鮮快取的）。
+const DAYS_AHEAD = (() => {
+  const n = Number(process.env.AGODA_DAYS_AHEAD || 30);
+  if (!Number.isInteger(n) || n < 1 || n > 330) {
+    console.error(`✗ AGODA_DAYS_AHEAD 必須是 1–330 的整數，收到：${process.env.AGODA_DAYS_AHEAD}`);
+    process.exit(1);
+  }
+  return n;
+})();
 // Agoda 後台給的常是完整的「站台ID:金鑰」。含冒號就直接當 Authorization 值，
 // 只有純金鑰（不含冒號）才用 SITE_ID 補上前綴。
 const AUTH_VALUE = API_KEY ? (API_KEY.includes(':') ? API_KEY : `${SITE_ID}:${API_KEY}`) : '';
@@ -103,8 +117,8 @@ function scanArticles() {
 // 注意：此 API 只回傳「查詢日期有空房」的飯店，客滿/歇業的不會出現在結果中。
 async function fetchHotelBatch(hids) {
   const url = 'https://affiliateapi7643.agoda.com/affiliateservice/lt_v1';
-  const checkIn = new Date(Date.now() + 30 * 86400000).toISOString().slice(0, 10);
-  const checkOut = new Date(Date.now() + 31 * 86400000).toISOString().slice(0, 10);
+  const checkIn = new Date(Date.now() + DAYS_AHEAD * 86400000).toISOString().slice(0, 10);
+  const checkOut = new Date(Date.now() + (DAYS_AHEAD + 1) * 86400000).toISOString().slice(0, 10);
 
   const res = await fetch(url, {
     method: 'POST',
@@ -171,7 +185,7 @@ async function main() {
     return;
   }
 
-  console.log(`\n共 ${allHids.length} 個飯店 ID，開始取得資料...`);
+  console.log(`\n共 ${allHids.length} 個飯店 ID，開始取得資料...（入住日 = 今天 + ${DAYS_AHEAD} 天）`);
   let fetched = 0, missing = 0, errors = 0;
   const staleHids = allHids.filter(hid => !isFresh(hid));
   const skipped = allHids.length - staleHids.length;
