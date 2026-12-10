@@ -4,10 +4,12 @@
  * 網址：<語言前綴>/blog/category/<住宿推薦分類 slug>/<區域>/，例如 /blog/category/住宿推薦/ubud/、
  * /en/blog/category/accommodation/ubud/。只替文章數 >= MIN_AREA_ARTICLES 的區域建頁，避免薄內容頁。
  * 文章歸區的規則與分類頁的「依區域」清單相同（accomBrowse.ts），資料來自飯店快取。
+ * 頁面文字來自 accomUi.ts（繁中原文 + 每日翻譯流程的譯文）；某語言還沒翻譯好就不建那個語言的頁面。
  */
 import { getCollection } from 'astro:content';
-import { LANG_META, catUrlSlug, lp, type Lang } from './categoryConfig';
-import { buildBrowse, areaLabel, type BrowseItem } from './accomBrowse';
+import { catUrlSlug, lp, type Lang } from './categoryConfig';
+import { buildBrowse, type BrowseItem } from './accomBrowse';
+import { fmt, loadUi, type Ui } from './accomUi';
 
 export const ACCOM_CAT = '住宿推薦';
 export const MIN_AREA_ARTICLES = 3;
@@ -51,7 +53,7 @@ export async function loadAccomPosts(lang: Lang): Promise<AccomPost[]> {
     .sort((a, b) => b.date.valueOf() - a.date.valueOf());
 }
 
-/** Area slugs that get their own page (area name by slug), in descending article count. */
+/** Areas that get their own page (area name, slug, article count), in descending article count. */
 export async function areasWithPages(): Promise<{ area: string; slug: string; count: number }[]> {
   const posts = await loadAccomPosts('zh-tw');
   const { items } = buildBrowse(posts.map(p => ({ slug: p.slug, title: p.title, body: p.body })));
@@ -63,8 +65,9 @@ export async function areasWithPages(): Promise<{ area: string; slug: string; co
     .map(([area, count]) => ({ area, slug: areaSlug(area), count }));
 }
 
-/** Pre-computed lookup used by the category page: area name → page URL (only areas that have a page). */
+/** Area name → page URL for the category page; empty when this language has no translated UI (so no area pages exist). */
 export function pageAreaMap(lang: Lang, items: BrowseItem[]): Record<string, string> {
+  if (!loadUi(lang)) return {};
   const counts = new Map<string, number>();
   for (const i of items) if (i.area) counts.set(i.area, (counts.get(i.area) ?? 0) + 1);
   const out: Record<string, string> = {};
@@ -79,10 +82,15 @@ export const AREA_GUIDE: Record<string, string> = {
   'Jimbaran': 'jimbaran-beachfront-hotels-guide', 'Sanur': 'sanur-luxury-budget-resorts', 'Kuta': 'best-kuta-hotels-list',
 };
 
-// ── 文案 ─────────────────────────────────────────────────────────────────────
+// ── 文案（全部來自 accomUi）─────────────────────────────────────────────────
 export type AreaStats = { articles: number; hotels: number; priceMin: number | null; priceMax: number | null; rating: number | null };
 
-type Strings = {
+const priceRange = (s: AreaStats) =>
+  s.priceMin != null ? (s.priceMax != null && Math.round(s.priceMax) !== Math.round(s.priceMin)
+    ? `US$${Math.round(s.priceMin)}–${Math.round(s.priceMax)}` : `US$${Math.round(s.priceMin)}`) : null;
+const rate = (s: AreaStats) => (s.rating != null ? s.rating.toFixed(1) : null);
+
+export type AreaText = {
   title: (a: string, n: number) => string;
   description: (a: string, s: AreaStats) => string;
   h1: (a: string, n: number) => string;
@@ -93,81 +101,36 @@ type Strings = {
   cols: { hotel: string; stars: string; rating: string; price: string; article: string; check: string };
   night: string; reviews: string; viewArticle: string; checkRates: string;
   guide: (a: string) => string; guideDesc: string;
-  otherAreas: string; allArea: string; backCat: string; home: string; checked: (d: string) => string;
+  otherAreas: string; backCat: string; home: string; checked: (d: string) => string;
   collection: (a: string) => string;
 };
 
-const priceRange = (s: AreaStats) =>
-  s.priceMin != null ? (s.priceMax != null && Math.round(s.priceMax) !== Math.round(s.priceMin)
-    ? `US$${Math.round(s.priceMin)}–${Math.round(s.priceMax)}` : `US$${Math.round(s.priceMin)}`) : null;
-const rate = (s: AreaStats) => (s.rating != null ? s.rating.toFixed(1) : null);
-
-export const AREA_STR: Record<Lang, Strings> = {
-  'zh-tw': {
-    title: (a, n) => `峇里島${a} 住宿推薦｜${n} 篇精選飯店與 Villa（價位評分一次看）- Go Bali Go`,
-    description: (a, s) => `${a} 住哪家好？整理 ${s.articles} 篇${a} 住宿評測、${s.hotels} 間飯店與 Villa${priceRange(s) ? `，每晚約 ${priceRange(s)}` : ''}${rate(s) ? `，平均住客評分 ${rate(s)}/10` : ''}。依評分排序並附 Agoda 查價。`,
-    h1: (a, n) => `峇里島${a} 住宿推薦｜${n} 篇精選`,
-    intro: (a, s) => `這一頁整理本站所有「${a}」住宿評測與清單文，共 ${s.articles} 篇、收錄 ${s.hotels} 間飯店與 Villa${priceRange(s) ? `，近期查到的每晚房價約 ${priceRange(s)}` : ''}${rate(s) ? `，平均住客評分 ${rate(s)}/10` : ''}。下方先列出評分最高的飯店，再依文章逐篇瀏覽。`,
-    articlesH: a => `📚 ${a} 住宿推薦文章`, hotelsH: a => `🏨 ${a} 評分最高的飯店與 Villa`,
-    hotelsNote: '評分與價格來自 Agoda 近期查詢，房價每天變動，訂房前請確認。',
-    cols: { hotel: '飯店', stars: '星級', rating: '住客評分', price: '參考價', article: '本站評測', check: '查價' },
-    night: '/晚', reviews: '則評論', viewArticle: '看評測', checkRates: 'Agoda 查價',
-    guide: a => `想先了解${a} 整體氛圍？`, guideDesc: '先讀區域總覽，再回來挑飯店',
-    otherAreas: '看其他區域', allArea: '回到全部住宿推薦', backCat: '← 峇里島住宿推薦總覽', home: '首頁',
-    checked: d => `資料來源：Agoda，查詢日 ${d}。`, collection: a => `峇里島${a} 住宿推薦`,
-  },
-  'zh-hk': {
-    title: (a, n) => `峇里島${a} 住宿推薦｜${n} 篇精選酒店同 Villa（價位評分一次睇）- Go Bali Go`,
-    description: (a, s) => `${a} 住邊間好？整理 ${s.articles} 篇${a} 住宿評測、${s.hotels} 間酒店同 Villa${priceRange(s) ? `，每晚約 ${priceRange(s)}` : ''}${rate(s) ? `，平均住客評分 ${rate(s)}/10` : ''}。按評分排序並附 Agoda 查價。`,
-    h1: (a, n) => `峇里島${a} 住宿推薦｜${n} 篇精選`,
-    intro: (a, s) => `呢頁整理本站所有「${a}」住宿評測同清單文，共 ${s.articles} 篇、收錄 ${s.hotels} 間酒店同 Villa${priceRange(s) ? `，近期查到每晚房價約 ${priceRange(s)}` : ''}${rate(s) ? `，平均住客評分 ${rate(s)}/10` : ''}。下面先列出評分最高嘅酒店，再按文章逐篇睇。`,
-    articlesH: a => `📚 ${a} 住宿推薦文章`, hotelsH: a => `🏨 ${a} 評分最高嘅酒店同 Villa`,
-    hotelsNote: '評分同價錢來自 Agoda 近期查詢，房價每日變動，訂房前請確認。',
-    cols: { hotel: '酒店', stars: '星級', rating: '住客評分', price: '參考價', article: '本站評測', check: '查價' },
-    night: '/晚', reviews: '則評論', viewArticle: '睇評測', checkRates: 'Agoda 查價',
-    guide: a => `想先了解${a} 整體氣氛？`, guideDesc: '先讀區域總覽，再返嚟揀酒店',
-    otherAreas: '睇其他區域', allArea: '返去全部住宿推薦', backCat: '← 峇里島住宿推薦總覽', home: '首頁',
-    checked: d => `資料來源：Agoda，查詢日 ${d}。`, collection: a => `峇里島${a} 住宿推薦`,
-  },
-  'zh-cn': {
-    title: (a, n) => `巴厘岛${a} 住宿推荐｜${n} 篇精选酒店与 Villa（价位评分一次看）- Go Bali Go`,
-    description: (a, s) => `${a} 住哪家好？整理 ${s.articles} 篇${a} 住宿评测、${s.hotels} 间酒店与 Villa${priceRange(s) ? `，每晚约 ${priceRange(s)}` : ''}${rate(s) ? `，平均住客评分 ${rate(s)}/10` : ''}。按评分排序并附 Agoda 查价。`,
-    h1: (a, n) => `巴厘岛${a} 住宿推荐｜${n} 篇精选`,
-    intro: (a, s) => `这一页整理本站所有「${a}」住宿评测与清单文，共 ${s.articles} 篇、收录 ${s.hotels} 间酒店与 Villa${priceRange(s) ? `，近期查到的每晚房价约 ${priceRange(s)}` : ''}${rate(s) ? `，平均住客评分 ${rate(s)}/10` : ''}。下方先列出评分最高的酒店，再按文章逐篇浏览。`,
-    articlesH: a => `📚 ${a} 住宿推荐文章`, hotelsH: a => `🏨 ${a}评分最高的酒店与 Villa`,
-    hotelsNote: '评分与价格来自 Agoda 近期查询，房价每天变动，订房前请确认。',
-    cols: { hotel: '酒店', stars: '星级', rating: '住客评分', price: '参考价', article: '本站评测', check: '查价' },
-    night: '/晚', reviews: '条评论', viewArticle: '看评测', checkRates: 'Agoda 查价',
-    guide: a => `想先了解${a} 整体氛围？`, guideDesc: '先读区域总览，再回来挑酒店',
-    otherAreas: '看其他区域', allArea: '回到全部住宿推荐', backCat: '← 巴厘岛住宿推荐总览', home: '首页',
-    checked: d => `数据来源：Agoda，查询日 ${d}。`, collection: a => `巴厘岛${a} 住宿推荐`,
-  },
-  'en': {
-    title: (a, n) => `Where to Stay in ${a}, Bali: ${n} Hotel & Villa Guides (Prices & Ratings) - Go Bali Go`,
-    description: (a, s) => `Where to stay in ${a}? ${s.articles} hotel and villa guides covering ${s.hotels} stays${priceRange(s) ? `, roughly ${priceRange(s)} per night` : ''}${rate(s) ? `, average guest rating ${rate(s)}/10` : ''}. Sorted by rating with Agoda rate checks.`,
-    h1: (a, n) => `Where to Stay in ${a}, Bali — ${n} Guides`,
-    intro: (a, s) => `Every ${a} stay we have reviewed or rounded up, in one place: ${s.articles} articles covering ${s.hotels} hotels and villas${priceRange(s) ? `, with recently checked rates of about ${priceRange(s)} per night` : ''}${rate(s) ? ` and an average guest rating of ${rate(s)}/10` : ''}. The top-rated stays come first, followed by each article.`,
-    articlesH: a => `📚 ${a} accommodation guides`, hotelsH: a => `🏨 Top-rated hotels and villas in ${a}`,
-    hotelsNote: 'Ratings and prices come from recent Agoda lookups. Rates change daily, so confirm before booking.',
-    cols: { hotel: 'Hotel', stars: 'Stars', rating: 'Guest rating', price: 'From', article: 'Our guide', check: 'Rates' },
-    night: '/night', reviews: 'reviews', viewArticle: 'Read guide', checkRates: 'Check on Agoda',
-    guide: a => `New to ${a}? Start with the area overview`, guideDesc: 'Get the feel of the area first, then pick a stay',
-    otherAreas: 'Other areas', allArea: 'All accommodation guides', backCat: '← Bali accommodation overview', home: 'Home',
-    checked: d => `Source: Agoda, checked ${d}.`, collection: a => `Bali ${a} accommodation`,
-  },
-  'id': {
-    title: (a, n) => `Tempat Menginap di ${a}, Bali: ${n} Panduan Hotel & Vila (Harga & Skor) - Go Bali Go`,
-    description: (a, s) => `Menginap di mana di ${a}? ${s.articles} panduan hotel dan vila, ${s.hotels} penginapan${priceRange(s) ? `, sekitar ${priceRange(s)} per malam` : ''}${rate(s) ? `, rata-rata skor tamu ${rate(s)}/10` : ''}. Diurutkan menurut skor, lengkap dengan cek harga Agoda.`,
-    h1: (a, n) => `Tempat Menginap di ${a}, Bali — ${n} Panduan`,
-    intro: (a, s) => `Semua penginapan di ${a} yang pernah kami ulas, dalam satu halaman: ${s.articles} artikel dengan ${s.hotels} hotel dan vila${priceRange(s) ? `, tarif yang dicek baru-baru ini sekitar ${priceRange(s)} per malam` : ''}${rate(s) ? ` dan rata-rata skor tamu ${rate(s)}/10` : ''}. Penginapan berskor tertinggi di atas, lalu artikel satu per satu.`,
-    articlesH: a => `📚 Panduan akomodasi ${a}`, hotelsH: a => `🏨 Hotel dan vila berskor tertinggi di ${a}`,
-    hotelsNote: 'Skor dan harga dari pengecekan Agoda terbaru. Tarif berubah setiap hari, konfirmasi sebelum memesan.',
-    cols: { hotel: 'Hotel', stars: 'Bintang', rating: 'Skor tamu', price: 'Mulai dari', article: 'Ulasan kami', check: 'Harga' },
-    night: '/malam', reviews: 'ulasan', viewArticle: 'Baca ulasan', checkRates: 'Cek di Agoda',
-    guide: a => `Baru di ${a}? Mulai dari gambaran area`, guideDesc: 'Kenali areanya dulu, lalu pilih penginapan',
-    otherAreas: 'Area lain', allArea: 'Semua panduan akomodasi', backCat: '← Ringkasan akomodasi Bali', home: 'Beranda',
-    checked: d => `Sumber: Agoda, dicek ${d}.`, collection: a => `Akomodasi ${a}, Bali`,
-  },
-};
-
-export { areaLabel, LANG_META };
+export function areaText(ui: Ui): AreaText {
+  const seg = (key: 'descPrice' | 'descRating' | 'introPrice' | 'introRating', s: AreaStats) => {
+    const v = key.endsWith('Price') ? priceRange(s) : rate(s);
+    if (v == null) return '';
+    return fmt(ui[`ar.${key}` as const], key.endsWith('Price') ? { price: v } : { rating: v });
+  };
+  return {
+    title: (a, n) => fmt(ui['ar.title'], { area: a, n }),
+    description: (a, s) => fmt(ui['ar.description'], {
+      area: a, articles: s.articles, hotels: s.hotels, price: seg('descPrice', s), rating: seg('descRating', s),
+    }),
+    h1: (a, n) => fmt(ui['ar.h1'], { area: a, n }),
+    intro: (a, s) => fmt(ui['ar.intro'], {
+      area: a, articles: s.articles, hotels: s.hotels, price: seg('introPrice', s), rating: seg('introRating', s),
+    }),
+    articlesH: a => fmt(ui['ar.articlesH'], { area: a }),
+    hotelsH: a => fmt(ui['ar.hotelsH'], { area: a }),
+    hotelsNote: ui['ar.hotelsNote'],
+    cols: {
+      hotel: ui['ar.colHotel'], stars: ui['ar.colStars'], rating: ui['ar.colRating'],
+      price: ui['ar.colPrice'], article: ui['ar.colArticle'], check: ui['ar.colCheck'],
+    },
+    night: ui['hf.night'], reviews: ui['hf.reviews'], viewArticle: ui['ar.viewArticle'], checkRates: ui['ar.checkRates'],
+    guide: a => fmt(ui['ar.guide'], { area: a }), guideDesc: ui['ar.guideDesc'],
+    otherAreas: ui['ar.otherAreas'], backCat: ui['ar.backCat'], home: ui['ar.home'],
+    checked: d => fmt(ui['hf.checked'], { d }),
+    collection: a => fmt(ui['ar.collection'], { area: a }),
+  };
+}

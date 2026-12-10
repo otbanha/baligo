@@ -6,6 +6,7 @@ import Footer from '../../../components/Footer.astro';
 import ChatBot from '../../../components/ChatBot.astro';
 import AccomBrowse from '../../../components/AccomBrowse.astro';
 import { buildBrowse, areaAnchor } from '../../../lib/accomBrowse';
+import { loadUi } from '../../../lib/accomUi';
 import { pageAreaMap } from '../../../lib/accomAreaPages';
 import { getCollection } from 'astro:content';
 import { catUrlSlug } from '../../../lib/categoryConfig';
@@ -423,6 +424,7 @@ const browse = cat === '住宿推薦'
   ? buildBrowse(allPosts.map(p => ({ slug: p.data.slug || p.id, title: p.data.title, body: p.body ?? '' })))
   : { items: [], checked: undefined as string | undefined };
 
+const accomUi = loadUi('zh-tw');
 const areaPages = pageAreaMap('zh-tw', browse.items);
 const areaPageByAnchor: Record<string, string> = Object.fromEntries(Object.entries(areaPages).map(([a, u]) => [areaAnchor(a), u]));
 
@@ -581,7 +583,7 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
       </div>
 
       <!-- 區域比較表（住宿推薦專屬：獨特內容＋長尾關鍵字） -->
-      <AccomBrowse items={browse.items} lang="zh-tw" blogBase="/blog" checked={browse.checked} areaPages={areaPages} part="nav" />
+      <AccomBrowse items={browse.items} ui={accomUi} blogBase="/blog" checked={browse.checked} areaPages={areaPages} part="nav" />
 
       {config.areaTable && (
         <section class="cat-area-table-wrap">
@@ -610,7 +612,7 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
         </section>
       )}
 
-      <AccomBrowse items={browse.items} lang="zh-tw" blogBase="/blog" checked={browse.checked} areaPages={areaPages} part="lists" />
+      <AccomBrowse items={browse.items} ui={accomUi} blogBase="/blog" checked={browse.checked} areaPages={areaPages} part="lists" />
 
       <!-- 編輯精選飯店（住宿推薦專屬）：把站上已有的 Agoda 快照與住宿評測接起來，
            讓這頁本身就點得出具名飯店，而不只是一份文章標題清單 -->

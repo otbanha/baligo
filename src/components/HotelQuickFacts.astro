@@ -12,6 +12,8 @@ import {
   hotelIdsFromBody, hotelsFor, offerValidUntil, checkedDate, baliAreaFor,
   type HotelEntry,
 } from '../lib/hotelFacts';
+import { loadUi, fmt, areaName } from '../lib/accomUi';
+import type { Lang } from '../lib/categoryConfig';
 
 interface Props {
   body?: string;
@@ -26,60 +28,15 @@ const hotels: HotelEntry[] = cats.includes('住宿推薦')
   ? hotelsFor(hotelIdsFromBody(body)).slice(0, MAX_ROWS)
   : [];
 
-type L = {
-  single: string; multi: (n: number) => string;
-  area: string; stars: string; rating: string; price: string; hotel: string; check: string;
-  reviews: string; night: string; checked: (d: string) => string; note: string;
-};
-const T: Record<string, L> = {
-  en: {
-    single: 'Quick facts', multi: n => `Hotels in this guide (${n})`,
-    area: 'Area', stars: 'Stars', rating: 'Guest rating', price: 'From', hotel: 'Hotel', check: 'Check rates',
-    reviews: 'reviews', night: '/night', checked: d => `Source: Agoda, checked ${d}.`,
-    note: 'Rates change daily: check current prices before booking.',
-  },
-  id: {
-    single: 'Fakta singkat', multi: n => `Hotel dalam panduan ini (${n})`,
-    area: 'Area', stars: 'Bintang', rating: 'Skor tamu', price: 'Mulai dari', hotel: 'Hotel', check: 'Cek harga',
-    reviews: 'ulasan', night: '/malam', checked: d => `Sumber: Agoda, dicek ${d}.`,
-    note: 'Harga berubah setiap hari: cek harga terbaru sebelum memesan.',
-  },
-  'zh-cn': {
-    single: '酒店速览', multi: n => `本文收录的住宿（${n} 间）`,
-    area: '区域', stars: '星级', rating: '住客评分', price: '参考价', hotel: '酒店', check: '查价',
-    reviews: '条评论', night: '/晚', checked: d => `资料来源：Agoda，查询日 ${d}。`,
-    note: '房价每天变动，订房前请确认最新价格。',
-  },
-  'zh-hk': {
-    single: '酒店速覽', multi: n => `本文收錄嘅住宿（${n} 間）`,
-    area: '區域', stars: '星級', rating: '住客評分', price: '參考價', hotel: '酒店', check: '查價',
-    reviews: '則評論', night: '/晚', checked: d => `資料來源：Agoda，查詢日期 ${d}。`,
-    note: '房價每日變動，訂房前請確認最新價格。',
-  },
-  'zh-tw': {
-    single: '飯店速覽', multi: n => `本文收錄的住宿（${n} 間）`,
-    area: '區域', stars: '星級', rating: '住客評分', price: '參考價', hotel: '飯店', check: '查價',
-    reviews: '則評論', night: '/晚', checked: d => `資料來源：Agoda，查詢日 ${d}。`,
-    note: '房價每天變動，訂房前請確認最新價格。',
-  },
-};
-const t = T[lang] ?? T['zh-tw'];
-
-// 區域名：中文版顯示「中文 English」，兩種說法都讓搜尋與 AI 對得上
-const AREA_ZH: Record<string, [string, string]> = {  // [繁體, 簡體]
-  'Ubud': ['烏布', '乌布'], 'Seminyak': ['水明漾', '水明漾'], 'Canggu': ['長谷', '长谷'],
-  'Kuta': ['庫塔', '库塔'], 'Jimbaran': ['金巴蘭', '金巴兰'], 'Uluwatu': ['烏魯瓦圖', '乌鲁瓦图'],
-  'Nusa Dua': ['努沙杜瓦', '努沙杜瓦'], 'Sanur': ['沙努爾', '沙努尔'],
-  'Nusa Penida': ['佩尼達島', '佩尼达岛'], 'Nusa Lembongan': ['藍夢島', '蓝梦岛'],
-};
-const areaLabel = (a: string | null): string | null => {
-  if (!a) return null;
-  if (lang === 'zh-tw' || lang === 'zh-hk' || lang === 'zh-cn') {
-    const z = AREA_ZH[a];
-    if (z) return `${lang === 'zh-cn' ? z[1] : z[0]} ${a}`;
-  }
-  return a;
-};
+// 介面文字全部來自翻譯流程（accomUi）；這個語言還沒有譯文就不顯示速覽區塊
+const ui = loadUi(lang as Lang);
+const t = ui ? {
+  single: ui['hf.single'], multi: (n: number) => fmt(ui['hf.multi'], { n }),
+  area: ui['hf.area'], stars: ui['hf.stars'], rating: ui['hf.rating'], price: ui['hf.price'],
+  hotel: ui['hf.hotel'], check: ui['hf.check'], reviews: ui['hf.reviews'], night: ui['hf.night'],
+  checked: (d: string) => fmt(ui['hf.checked'], { d }), note: ui['hf.note'],
+} : null;
+const areaLabel = (a: string | null): string | null => (a ? areaName(ui, a) : null);
 
 const money = (h: HotelEntry) => {
   const cur = h.currency ?? 'USD';
@@ -88,7 +45,7 @@ const money = (h: HotelEntry) => {
 };
 const agodaUrl = (id: string) => `https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=${id}`;
 
-const rows = hotels.map(h => ({
+const rows = !t ? [] : hotels.map(h => ({
   h,
   area: areaLabel(baliAreaFor(h.latitude, h.longitude)),
   stars: h.stars ? `${h.stars}★` : null,
@@ -98,7 +55,7 @@ const rows = hotels.map(h => ({
 const dates = hotels.map(h => checkedDate(h)).filter(Boolean) as string[];
 const checked = dates.sort().slice(-1)[0];
 const anyPrice = rows.some(r => r.price);
-const heading = rows.length === 1 ? t.single : t.multi(rows.length);
+const heading = !t ? "" : rows.length === 1 ? t.single : t.multi(rows.length);
 ---
 
 {rows.length > 0 && (
