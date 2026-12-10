@@ -10,6 +10,9 @@ const AREAS: { name: string; lat: number; lng: number; km?: number }[] = [
   { name: 'Seseh', lat: -8.615, lng: 115.095 },
   { name: 'Kuta', lat: -8.718, lng: 115.169 },
   { name: 'Jimbaran', lat: -8.790, lng: 115.165 },
+  // Bukit 半島南段（Karma Kandara、Umana、Bali Bio Villas 等），離 Jimbaran 中心 4–6 公里
+  { name: 'Ungasan', lat: -8.836, lng: 115.158, km: 2.2 },
+  { name: 'Ungasan', lat: -8.841, lng: 115.190, km: 2.5 }, // Pandawa／Kutuh 一帶
   { name: 'Uluwatu', lat: -8.829, lng: 115.088 },
   { name: 'Nusa Dua', lat: -8.801, lng: 115.231 },
   { name: 'Sanur', lat: -8.690, lng: 115.263 },

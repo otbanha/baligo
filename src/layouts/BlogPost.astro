@@ -2,6 +2,7 @@
 import type { CollectionEntry } from 'astro:content';
 import BaseHead from '../components/BaseHead.astro';
 import SEO from '../components/SEO.astro';
+import HotelQuickFacts from '../components/HotelQuickFacts.astro';
 import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import { getPublishTime } from '../lib/pubTime';
@@ -700,6 +701,8 @@ const spaFaqSchema = isSpaGuide ? {
               <p class="quick-answer-text">{quickAnswer}</p>
             </div>
           )}
+
+          <HotelQuickFacts body={body} category={category} lang={lang} />
 
           {showToc && (
             <nav class="toc" aria-label={i18n.tocLabel}>

@@ -19,13 +19,13 @@
  * scripts/fetch-hotel-data.mjs). Missing cache → hotel schema skipped.
  */
 
-import { readFileSync, existsSync } from 'fs';
 import { enhancedTitle, enhancedDescription, applyHkSubs } from '../utils/seo-keywords';
 import { getMapSlugByBlogUrl } from '../data/mapBlogMapping';
 import { authorOrgFor } from '../data/author';
 import { buildFaqItems } from '../lib/faqSchema';
 import { getPublishTime } from '../lib/pubTime';
 import { baliAreaFor } from '../lib/baliArea';
+import { hotelIdsFromBody, hotelsFor, offerValidUntil, type HotelEntry } from '../lib/hotelFacts';
 
 interface Props {
   title: string;
@@ -91,43 +91,9 @@ const h2s = headings.filter(
   h => h.depth === 2 && (!titleKey || normalizeHeading(h.text ?? '') !== titleKey),
 );
 
-// ── Hotel cache (build-time file read) ───────────────────────────────────────
-const CACHE_FILE = './src/data/hotel-cache.json';
-type HotelEntry = {
-  id: string; name: string; stars?: number | null;
-  rating?: number | null; reviews?: number | null;
-  city?: string; lowestRate?: number | null; currency?: string;
-  latitude?: number | null; longitude?: number | null;
-  /** 快取抓取時間（ms），由 hotelUpdatedAt 補上，不在 API 回傳內 */
-  fetchedAt?: number;
-  /** lowestRate 是抓取日 + daysAhead 天入住的價格；舊快取沒有此欄位，當時固定是 30 */
-  daysAhead?: number;
-};
-let hotelMap: Record<string, HotelEntry> = {};
-// 價格只在抓取後這段天數內才輸出 Offer；超過就省略，避免把過期價格當現價給搜尋引擎／AI
-const OFFER_MAX_AGE_DAYS = 30;
-// 價格對應的入住日離抓取日太遠（例如補抓用的 60／90 天後）就不當作現價，只保留評分與地址
-const OFFER_MAX_DAYS_AHEAD = 35;
-const DAY_MS = 86400000;
-if (existsSync(CACHE_FILE)) {
-  try {
-    const raw = JSON.parse(readFileSync(CACHE_FILE, 'utf-8'));
-    hotelMap = raw.hotels ?? {};
-    for (const [hid, t] of Object.entries(raw.updatedAt ?? {})) {
-      if (hotelMap[hid] && typeof t === 'number') hotelMap[hid].fetchedAt = t;
-    }
-  } catch { /* silently skip */ }
-}
-
+// ── Hotel data (shared with HotelQuickFacts) ─────────────────────────────────
 // Extract Agoda hotel IDs from article body (only for 住宿推薦)
-const hotelIds: string[] = [];
-if (cats.includes('住宿推薦')) {
-  const re = /agoda\.com[^)'"\s]*[?&]hid=(\d+)/g;
-  let m: RegExpExecArray | null;
-  while ((m = re.exec(body)) !== null) {
-    if (!hotelIds.includes(m[1])) hotelIds.push(m[1]);
-  }
-}
+const hotelIds: string[] = cats.includes('住宿推薦') ? hotelIdsFromBody(body) : [];
 
 // ── Base schemas (every article) ─────────────────────────────────────────────
 
@@ -178,14 +144,6 @@ const extraSchemas: object[] = [];
 // 不再包一層只有一項的 ItemList。多間飯店的清單文維持 ItemList。
 let articleAbout: { "@id": string } | undefined;
 
-// 抓取時間 + OFFER_MAX_AGE_DAYS 之前才算有效；沒有抓取時間或已過期就回傳 undefined（不輸出 Offer）
-const offerValidUntil = (h: HotelEntry): string | undefined => {
-  if (h.lowestRate == null || !h.fetchedAt) return undefined;
-  if ((h.daysAhead ?? 30) > OFFER_MAX_DAYS_AHEAD) return undefined;
-  const until = h.fetchedAt + OFFER_MAX_AGE_DAYS * DAY_MS;
-  return until > Date.now() ? new Date(until).toISOString().slice(0, 10) : undefined;
-};
-
 const buildHotel = (h: HotelEntry) => {
   const area = baliAreaFor(h.latitude, h.longitude);
   return {
@@ -230,7 +188,7 @@ const buildHotel = (h: HotelEntry) => {
 };
 
 if (cats.includes('住宿推薦')) {
-  const hotels = hotelIds.map(hid => hotelMap[hid]).filter(Boolean) as HotelEntry[];
+  const hotels = hotelsFor(hotelIds);
 
   if (hotels.length === 1) {
     const hotel = buildHotel(hotels[0]);
