@@ -184,6 +184,7 @@ async function main() {
   }
 
   const CHUNK = 50;
+  let authFailed = false;
   for (let i = 0; i < staleHids.length; i += CHUNK) {
     const chunk = staleHids.slice(i, i + CHUNK);
     try {
@@ -204,14 +205,38 @@ async function main() {
     } catch (e) {
       errors += chunk.length;
       console.log(`  ✗ 批次 ${i / CHUNK + 1}（${chunk.length} 筆）失敗: ${e.message}`);
+      // 401/403＝站台 ID 或金鑰錯誤，後面的批次必定一樣失敗，不用再打
+      if (/^HTTP (401|403)\b/.test(e.message)) {
+        authFailed = true;
+        errors += staleHids.length - (i + CHUNK);
+        break;
+      }
     }
     await new Promise(r => setTimeout(r, 1000)); // rate limiting
   }
   if (missing) console.log(`  ⚠ ${missing} 筆 API 未回傳（無空房或已下架），未寫入快取`);
 
-  writeFileSync(CACHE_FILE, JSON.stringify(cache, null, 2));
-  console.log(`\n✅ 完成：取得 ${fetched}，快取跳過 ${skipped}，錯誤 ${errors}`);
-  console.log(`   快取儲存至 ${CACHE_FILE}`);
+  if (authFailed) {
+    console.error(
+      '\n✗ API 回應 401/403：站台 ID 或金鑰無效，已中止剩餘批次。\n' +
+      '  檢查 AGODA_API_KEY（有無多餘空白、換行、引號）與 AGODA_SITE_ID 是否為此金鑰所屬帳號。'
+    );
+  }
+
+  // 一筆都沒取得就不寫快取、以非 0 結束，避免後面的 `&& git commit` 提交一份沒有實質變更的檔案
+  if (fetched === 0 && errors > 0) {
+    console.error(`\n✗ 失敗：取得 0，錯誤 ${errors}。未寫入 ${CACHE_FILE}。`);
+    process.exit(1);
+  }
+
+  if (fetched > 0) {
+    writeFileSync(CACHE_FILE, JSON.stringify(cache, null, 2));
+    console.log(`\n✅ 完成：取得 ${fetched}，快取跳過 ${skipped}，錯誤 ${errors}`);
+    console.log(`   快取儲存至 ${CACHE_FILE}`);
+  } else {
+    console.log(`\n✅ 沒有需要更新的飯店（快取跳過 ${skipped}，API 未回傳 ${missing}），未改動 ${CACHE_FILE}`);
+  }
+  if (errors > 0) console.error(`   ⚠ 有 ${errors} 筆失敗，可重跑補抓。`);
 }
 
 main().catch(e => { console.error('Fatal:', e.message); process.exit(1); });
