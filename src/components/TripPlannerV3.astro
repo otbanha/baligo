@@ -245,6 +245,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
 .tp3-steps button:focus-visible{outline:3px solid var(--sand)}
 .tp3-steps button span{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none}
 .tp3-steps li:not([aria-current]) button:hover{background:#fff}
+.tp3-added{margin:4px 0 0;font-size:14px;font-weight:700;color:#166534}
 .tp3-recap{display:grid;gap:8px;margin-bottom:16px}
 .tp3-recap:empty{display:none}
 .tp3-recap-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:14px}
@@ -773,7 +774,10 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
         <p class="tp3-muted" style="margin:0">${esc(info.blurb)}。適合：${esc(info.goodFor)}</p>
         ${must.length ? `<div class="meta"><b>你想去的景點在附近（${must.length}）</b></div><ul>${must.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>` : ''}
         ${m.length ? `<div class="meta"><b>符合你的興趣</b></div><ul>${m.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>` : ''}
-        <button type="button" class="tp3-btn ${used.has(r) ? 'tp3-btn-ghost' : 'tp3-btn-primary'}" data-action="add-region" data-region="${r}">${used.has(r) ? '再加一段' : '加入'}</button>
+        ${used.has(r)
+          ? `<p class="tp3-added">✓ 已加入，住 ${state.stays.filter((s) => s.region === r).reduce((n, s) => n + s.nights, 0)} 晚</p>
+             <button type="button" class="tp3-btn tp3-btn-ghost" data-action="more-night" data-region="${r}" aria-label="${esc(info.label)}多住一晚">＋ 多住一晚</button>`
+          : `<button type="button" class="tp3-btn tp3-btn-primary" data-action="add-region" data-region="${r}">加入</button>`}
         <div class="meta"><b>${esc(info.label)}住宿推薦</b></div>
         <div class="tp3-topics">${(topics.length ? topics.map((g) => ({ tag: g.tag, url: guideUrl(g) })) : [{ tag: '住宿攻略', url: acc.url }]).map((g) => `<a href="${esc(g.url)}">${esc(g.tag)}</a>`).join('')}</div>
       </article>`;
@@ -994,6 +998,15 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
     const a = el.dataset.action;
     const i = Number(el.dataset.i), d = Number(el.dataset.d), k = Number(el.dataset.k);
     switch (a) {
+      case 'more-night': {
+        // 已加入的區：多住一晚（加在最後一段同區的住宿上）
+        const r = el.dataset.region as RegionId;
+        const idx = state.stays.map((s) => s.region).lastIndexOf(r);
+        if (idx >= 0) state.stays[idx].nights += 1;
+        state.aiNote = undefined;
+        renderStep2();
+        break;
+      }
       case 'add-region': {
         const r = el.dataset.region as RegionId;
         const used = state.stays.reduce((n, s) => n + s.nights, 0);
