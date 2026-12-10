@@ -1,0 +1,108 @@
+---
+/**
+ * AccomBrowse — 住宿推薦分類頁的「依預算／依區域」自動分組。
+ * 資料來自飯店快取（src/lib/accomBrowse.ts），靜態輸出，爬蟲不需執行 JavaScript。
+ */
+import { BUDGET_BANDS, BROWSE_STR, areaLabel, bandOf, type BrowseItem, type BrowseLang } from '../lib/accomBrowse';
+
+interface Props { items: BrowseItem[]; lang: BrowseLang; blogBase: string; checked?: string; }
+const { items, lang, blogBase, checked } = Astro.props;
+const t = BROWSE_STR[lang];
+
+const byBand = BUDGET_BANDS.map(b => ({
+  key: b.key,
+  items: items
+    .filter(i => i.priceMid != null && bandOf(i.priceMid) === b.key)
+    .sort((x, y) => (x.priceMid as number) - (y.priceMid as number)),
+})).filter(g => g.items.length > 0);
+
+const areaMap = new Map<string, BrowseItem[]>();
+const multi: BrowseItem[] = [];
+for (const i of items) {
+  if (!i.area) { multi.push(i); continue; }
+  if (!areaMap.has(i.area)) areaMap.set(i.area, []);
+  areaMap.get(i.area)!.push(i);
+}
+const byArea = [...areaMap.entries()]
+  .sort((x, y) => y[1].length - x[1].length)
+  .map(([area, list]) => ({ area, items: list.sort((x, y) => (y.rating ?? 0) - (x.rating ?? 0)) }));
+multi.sort((x, y) => (y.rating ?? 0) - (x.rating ?? 0));
+
+const meta = (i: BrowseItem, withPrice: boolean) => {
+  const parts = [t.hotels(i.hotels)];
+  if (withPrice && i.priceMin != null) parts.push(t.usd(i.priceMin, i.priceMax ?? undefined));
+  if (i.rating != null) parts.push(`${t.rating} ${i.rating.toFixed(1)}`);
+  return parts.join(' · ');
+};
+---
+
+{items.length > 0 && (
+  <>
+    <section class="cat-browse" id="by-budget">
+      <h2 class="cat-group-title">{t.budgetH}</h2>
+      <p class="cat-browse-intro">{t.budgetIntro}</p>
+      {byBand.map(g => (
+        <div class="cat-browse-group">
+          <h3 class="cat-browse-h3">{t.bands[g.key]}</h3>
+          <ul class="cat-browse-list">
+            {g.items.map(i => (
+              <li>
+                <a href={`${blogBase}/${i.slug}/`}>{i.title}</a>
+                <span class="cat-browse-meta">{meta(i, true)}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+      {checked && <p class="cat-browse-note">{t.note(checked)}</p>}
+    </section>
+
+    <section class="cat-browse" id="by-area">
+      <h2 class="cat-group-title">{t.areaH}</h2>
+      <p class="cat-browse-intro">{t.areaIntro}</p>
+      {byArea.map(g => (
+        <div class="cat-browse-group">
+          <h3 class="cat-browse-h3">{areaLabel(lang, g.area)}</h3>
+          <ul class="cat-browse-list">
+            {g.items.map(i => (
+              <li>
+                <a href={`${blogBase}/${i.slug}/`}>{i.title}</a>
+                <span class="cat-browse-meta">{meta(i, i.priceMid != null)}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+      {multi.length > 0 && (
+        <div class="cat-browse-group">
+          <h3 class="cat-browse-h3">{t.multiArea}</h3>
+          <ul class="cat-browse-list">
+            {multi.map(i => (
+              <li>
+                <a href={`${blogBase}/${i.slug}/`}>{i.title}</a>
+                <span class="cat-browse-meta">{meta(i, i.priceMid != null)}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </section>
+  </>
+)}
+
+<style>
+  .cat-browse { margin-bottom: 2.4em; }
+  .cat-browse-intro { font-size: 0.85em; color: #666; line-height: 1.6; margin: 0 0 1em; }
+  .cat-browse-group { margin-bottom: 1.2em; }
+  .cat-browse-h3 { font-size: 0.95em; font-weight: 700; color: #b8860b; margin: 0 0 0.4em; }
+  .cat-browse-list { list-style: none; margin: 0; padding: 0; }
+  .cat-browse-list li {
+    display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+    gap: 0.2em 0.8em; padding: 0.5em 0.4em; border-bottom: 1px solid rgba(197, 160, 89, 0.12);
+  }
+  .cat-browse-list a { color: var(--ocean, #0a3d6b); font-size: 0.92em; font-weight: 600; text-decoration: none; line-height: 1.4; }
+  .cat-browse-list a:hover { text-decoration: underline; }
+  .cat-browse-meta { font-size: 0.78em; color: #777; white-space: nowrap; }
+  .cat-browse-note { font-size: 0.78em; color: #888; margin: 0.6em 0 0; }
+  @media (max-width: 600px) { .cat-browse-meta { white-space: normal; } }
+</style>

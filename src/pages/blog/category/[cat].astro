@@ -4,6 +4,8 @@ import Header from '../../../components/Header.astro';
 import TopStrip from '../../../components/TopStrip.astro';
 import Footer from '../../../components/Footer.astro';
 import ChatBot from '../../../components/ChatBot.astro';
+import AccomBrowse from '../../../components/AccomBrowse.astro';
+import { buildBrowse } from '../../../lib/accomBrowse';
 import { getCollection } from 'astro:content';
 import { catUrlSlug } from '../../../lib/categoryConfig';
 import { readFileSync, existsSync } from 'node:fs';
@@ -431,6 +433,11 @@ const top10Slugs = (config.featuredSlugs
 
 const canonicalUrl = `https://gobaligo.id/blog/category/${encodeURIComponent(cat)}/`;
 
+// 住宿推薦：依預算／區域自動分組（資料來自飯店快取）
+const browse = cat === '住宿推薦'
+  ? buildBrowse(allPosts.map(p => ({ slug: p.data.slug || p.id, title: p.data.title, body: p.body ?? '' })))
+  : { items: [], checked: undefined as string | undefined };
+
 // 語言切換器用：各語言分類頁各自的網址路徑（en / id 為各自語言的 slug，其餘沿用繁中分類值）
 const basePathMap: Record<string, string> = {
   blog: `blog/category/${encodeURIComponent(cat)}`,
@@ -445,8 +452,13 @@ const itemListSchema = {
   "@type": "ItemList",
   "name": `峇里島${cat}精選攻略`,
   "url": canonicalUrl,
-  "numberOfItems": Math.min(allPosts.length, 10),
-  "itemListElement": top10Slugs.map((slug, i) => {
+  "numberOfItems": browse.items.length > 0 ? browse.items.length : Math.min(allPosts.length, 10),
+  "itemListElement": browse.items.length > 0
+    ? browse.items.map((it, i) => ({
+        "@type": "ListItem", "position": i + 1, "name": it.title,
+        "url": `https://gobaligo.id/blog/${it.slug}/`,
+      }))
+    : top10Slugs.map((slug, i) => {
     const p = postMap.get(slug) || allPosts.find(p => p.id === slug);
     return {
       "@type": "ListItem",
@@ -582,6 +594,8 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
           </div>
         </section>
       )}
+
+      <AccomBrowse items={browse.items} lang="zh-tw" blogBase="/blog" checked={browse.checked} />
 
       <!-- 編輯精選飯店（住宿推薦專屬）：把站上已有的 Agoda 快照與住宿評測接起來，
            讓這頁本身就點得出具名飯店，而不只是一份文章標題清單 -->
