@@ -6,8 +6,8 @@
 import { BUDGET_BANDS, BROWSE_STR, areaLabel, areaAnchor, bandOf, type BrowseItem, type BrowseLang } from '../lib/accomBrowse';
 
 // part="nav"：頁面上方的區域／預算快速選單；part="lists"：完整分組清單
-interface Props { items: BrowseItem[]; lang: BrowseLang; blogBase: string; checked?: string; part?: 'nav' | 'lists'; }
-const { items, lang, blogBase, checked, part = 'lists' } = Astro.props;
+interface Props { items: BrowseItem[]; lang: BrowseLang; blogBase: string; checked?: string; part?: 'nav' | 'lists'; areaPages?: Record<string, string>; }
+const { items, lang, blogBase, checked, part = 'lists', areaPages = {} } = Astro.props;
 const t = BROWSE_STR[lang];
 
 const byBand = BUDGET_BANDS.map(b => ({
@@ -43,7 +43,7 @@ const meta = (i: BrowseItem, withPrice: boolean) => {
     <p class="cat-jump-label">{t.navArea}</p>
     <ul class="cat-jump-chips">
       {byArea.map(g => (
-        <li><a href={`#${areaAnchor(g.area)}`}>{areaLabel(lang, g.area)} <b>{g.items.length}</b></a></li>
+        <li><a href={areaPages[g.area] ?? `#${areaAnchor(g.area)}`}>{areaLabel(lang, g.area)} <b>{g.items.length}</b></a></li>
       ))}
       {multi.length > 0 && <li><a href="#area-multi">{t.multiArea} <b>{multi.length}</b></a></li>}
     </ul>
@@ -82,7 +82,7 @@ const meta = (i: BrowseItem, withPrice: boolean) => {
       <p class="cat-browse-intro">{t.areaIntro}</p>
       {byArea.map(g => (
         <div class="cat-browse-group" id={areaAnchor(g.area)}>
-          <h3 class="cat-browse-h3">{areaLabel(lang, g.area)} <span class="cat-browse-count">· {t.articles(g.items.length)}</span> <a class="cat-browse-top" href="#by-area-nav">{t.backToNav}</a></h3>
+          <h3 class="cat-browse-h3">{areaLabel(lang, g.area)} <span class="cat-browse-count">· {t.articles(g.items.length)}</span> {areaPages[g.area] && <a class="cat-browse-all" href={areaPages[g.area]}>{t.seeAll(g.items.length)}</a>}<a class="cat-browse-top" href="#by-area-nav">{t.backToNav}</a></h3>
           <ul class="cat-browse-list">
             {g.items.map(i => (
               <li>
@@ -121,6 +121,8 @@ const meta = (i: BrowseItem, withPrice: boolean) => {
   .cat-jump-chips a:hover b { color: #ffd98a; }
   .cat-browse-group { scroll-margin-top: 80px; }
   .cat-browse-count { font-weight: 500; color: #888; font-size: 0.9em; }
+  .cat-browse-all { margin-left: 0.8em; font-size: 0.8em; font-weight: 700; color: var(--ocean, #0a3d6b); text-decoration: none; }
+  .cat-browse-all:hover { text-decoration: underline; }
   .cat-browse-top { margin-left: 0.8em; font-size: 0.8em; font-weight: 500; color: #888; text-decoration: none; }
   .cat-browse-top:hover { text-decoration: underline; }
   .cat-browse { margin-bottom: 2.4em; }

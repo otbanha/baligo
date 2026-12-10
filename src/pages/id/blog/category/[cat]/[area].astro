@@ -1,0 +1,16 @@
+---
+export const prerender = true;
+import AccomAreaPage from '../../../../../components/AccomAreaPage.astro';
+import { areasWithPages } from '../../../../../lib/accomAreaPages';
+
+// 住宿推薦「單一區域」獨立頁；只替文章數足夠的區域建頁
+export async function getStaticPaths() {
+  return (await areasWithPages()).map(a => ({
+    params: { cat: 'akomodasi', area: a.slug },
+    props: { area: a.area },
+  }));
+}
+
+const { area } = Astro.props;
+---
+<AccomAreaPage lang="id" area={area} />
