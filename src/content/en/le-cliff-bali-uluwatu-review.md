@@ -117,6 +117,8 @@ I glanced back at that bamboo room one more time. The floor-to-ceiling windows r
 
 Uluwatu isn't for everyone. But if you happen to be someone who doesn't mind the hassle, the waves, or monkeys stealing your fries, this place will be the most worthwhile dream you've ever had.
 
+> Le Cliff Bali rates & availability ▶ [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=6383164)
+
 For more details on accommodation:
 
 > [【Uluwatu Accommodation】Le Cliff Bali Complete Guide: Front-Row Cliff Views of Uluwatu, the Ultimate Romance of Falling Asleep to the Sound of Waves](/en/blog/le-cliff-bali/)

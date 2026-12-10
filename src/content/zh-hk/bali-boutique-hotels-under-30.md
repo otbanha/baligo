@@ -40,9 +40,7 @@ Bali Bio Villa嘅空間幾大，別墅配有公共游泳池、瑜伽露台同有
 > 價格：USD $17起
 > 睇片
 
-```
-▶Agoda價格優惠 | Booking價格優惠
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=71736606)
 
 # Bliss Surfer Hotel
 
@@ -62,9 +60,7 @@ Bliss Surfer Hotel酒店位於繁忙嘅勒吉安（Legian），係欣賞壯觀�
 > 價格：USD $29起
 > 睇片
 
-```
-▶Agoda價格優惠 | Booking價格優惠
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=295931)
 
 # Cara Cara Inn
 
@@ -80,9 +76,7 @@ Bliss Surfer Hotel酒店位於繁忙嘅勒吉安（Legian），係欣賞壯觀�
 > 價格：USD $21起  
 > 睇片
 
-```
-▶Agoda價格優惠  | Booking價格優惠
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2816945)
 
 # Fashion Hotel
 
@@ -102,9 +96,7 @@ Fashion Hotel Legian Bali 沿住雷吉安（Legian）同水明漾（Seminyak）�
 > 價格：USD $17起  
 > 睇片
 
-```
-▶Agoda價格優惠  | Booking價格優惠
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=626469)
 
 # Grandmas Plus Hotel @ Seminyak
 
@@ -122,9 +114,7 @@ Fashion Hotel Legian Bali 沿住雷吉安（Legian）同水明漾（Seminyak）�
 > 價錢：USD $15起  
 > 睇片
 
-```
-▶Agoda價格優惠 | Booking價格優惠
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=22627043)
 
 # Ibis Bali Legian Street
 
@@ -140,9 +130,7 @@ Ibis Bali Legian Street嘅位置靠近購物街同附近嘅沙灘，呢個都係
 > 價格：USD $23起  
 > 睇片
 
-```
-▶Agoda價格優惠 | Booking價格優惠
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=399927)
 
 # Koa D’Surfer Hotel
 
@@ -160,9 +148,7 @@ Ibis Bali Legian Street嘅位置靠近購物街同附近嘅沙灘，呢個都係
 > 價格：USD $31起  
 > 睇片
 
-```
-▶Agoda價格優惠 | Booking價格優惠
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2972939)
 
 # Kubu Kutus Canggu
 
@@ -178,9 +164,7 @@ Ibis Bali Legian Street嘅位置靠近購物街同附近嘅沙灘，呢個都係
 > 價格：USD $25起  
 > 睇片
 
-```
-▶Agoda價格優惠 | Booking價格優惠
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2987341)
 
 # Liberta Hotel Seminyak
 
@@ -196,9 +180,7 @@ Ibis Bali Legian Street嘅位置靠近購物街同附近嘅沙灘，呢個都係
 > 價格：USD $31起  
 > 睇片
 
-```
-▶Agoda價格優惠 | Booking價格優惠
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=745970)
 
 # MaxOne Hotels at Bukit Jimbaran
 
@@ -214,9 +196,7 @@ Bukit Jimbaran嘅MaxOne Hotels向你承諾未來幾日嘅景觀。我嘅意思�
 > 價錢：USD $15起  
 > 睇片
 
-```
-▶Agoda價格優惠 | Booking價格優惠
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=442343)
 
 # **Tijili Hotel Seminyak**
 
@@ -232,8 +212,6 @@ Bukit Jimbaran嘅MaxOne Hotels向你承諾未來幾日嘅景觀。我嘅意思�
 > 價錢：USD $45  
 > 睇片
 
-```
-▶Agoda價格優惠
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=64486188)
 
 #

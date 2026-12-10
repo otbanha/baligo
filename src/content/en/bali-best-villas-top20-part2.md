@@ -50,10 +50,9 @@ Seminyak Sanctuary Villa is conveniently located just minutes from the famous sh
 > **Contact:** +62 851 0052 2558 / +62 361 764 809  
 > **Price:** Starting from USD $159
 
-```
-▶Agoda價格優惠 ｜Booking優惠價  
+[▶ Check Agoda rates](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=488600)
+
 More Pictures: Click Here
-```
 
 # Sun Island Suites
 
@@ -80,10 +79,9 @@ Finally, be sure to take advantage of the in-villa hot spring spa services for a
 > **Contact:** +62 361 849 8880  
 > **Price:** From USD $128
 
-```
-▶Agoda價格優惠  
+[▶ Check Agoda rates](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=680649)
+
 More Pictures: Click Here
-```
 
 # Sejuk Beach Villas
 
@@ -111,9 +109,7 @@ Sejuk means cool and breezy, and that's exactly what you can expect—a refreshi
 > **Price:** From USD $146  
 > **More Pictures:** Click Here
 
-```
-▶Agoda價格優惠｜Booking優惠價
-```
+[▶ Check Agoda rates](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=460274)
 
 # Rijasa Agung Resort & Villas
 
@@ -141,9 +137,7 @@ PS: If you're interested, they also offer a honeymoon package here, including a 
 > **Price:** From USD $186  
 > **More Pictures:** Click Here
 
-```
-▶Agoda價格優惠｜Booking優惠價
-```
+[▶ Check Agoda rates](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=665341)
 
 # Anahata Villas & Spa Resort
 
@@ -185,9 +179,7 @@ In addition to the resort's largest main swimming pool, there are plenty of acti
 > **Price:** Starting from USD $84  
 > **More Pictures:** Click Here
 
-```
-▶Agoda價格優惠｜Booking優惠價
-```
+[▶ Check Agoda rates](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=97589)
 
 # Jendela Di Bali
 
@@ -209,9 +201,7 @@ Additionally, the bedroom features a private jacuzzi, while the swimming pool an
 > **Price:** From USD $139  
 > **More Pictures:** Click Here
 
-```
-▶Agoda價格優惠｜Booking優惠價
-```
+[▶ Check Agoda rates](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=670685)
 
 # Ellora Villas
 
@@ -237,9 +227,7 @@ The property also offers an indoor lounge, a beachfront café, and a club. There
 > **Price:** From USD $128  
 > **More Pictures:** Click Here
 
-```
-▶Agoda價格優惠｜Booking優惠價
-```
+[▶ Check Agoda rates](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=267436)
 
 # Anusara Luxury Villas
 
@@ -261,9 +249,7 @@ All villas at Anusara boast luxurious indoor-outdoor bathrooms, allowing you to 
 > **Price:** USD $152起  
 > **More Pictures:** Click Here
 
-```
-▶Agoda價格優惠｜Booking優惠價
-```
+[▶ Check Agoda rates](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1155852)
 
 A special mention goes to Berry Amour Romantic Villas in Seminyak, as it's the newest luxury villa in the neighborhood, perfect for couples and honeymooners.
 
@@ -299,9 +285,7 @@ You should also know that Berry Amour Romantic Villas offers complimentary in-vi
 > **Price:** From USD $287  
 > **More Pictures:** Click Here
 
-```
-▶Agoda價格優惠｜Booking優惠價
-```
+[▶ Check Agoda rates](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=444466)
 
 Still haven't found the perfect stay? Don't forget the 10 villas recommended in the previous episode—click here for the link.
 

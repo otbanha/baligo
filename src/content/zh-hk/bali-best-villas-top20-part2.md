@@ -45,10 +45,9 @@ Seminyak Sanctuary Villa位置好方便，距離水明漾（Legian / Seminyak）
 > **Contact:** +62 851 0052 2558 / +62 361 764 809  
 > **Price:** USD $159起
 
-```
-▶Agoda價格優惠 ｜Booking優惠價  
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=488600)
+
 More Pictures: Click Here
-```
 
 # Sun Island Suites
 
@@ -75,10 +74,9 @@ Sun Island Suites以寬敞嘅一房套房帶嚟烏魯瓦圖最抵嘅豪華享受
 > **聯絡：** +62 361 849 8880  
 > **價格：** USD $128起
 
-```
-▶Agoda價格優惠  
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=680649)
+
 More Pictures: Click Here
-```
 
 # Sejuk Beach Villas
 
@@ -106,9 +104,7 @@ Sejuk嘅意思係清新有風，你可以確實期待——喺你嘅海濱別墅
 > **價錢：** USD $146起  
 > **更多相片：** 按此
 
-```
-▶Agoda價格優惠｜Booking優惠價
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=460274)
 
 # Rijasa Agung Resort & Villas
 
@@ -136,9 +132,7 @@ PS：如果你有興趣，呢度都可以提供蜜月套餐，包括花浴、燭
 > **價錢：** USD $186起  
 > **更多相片：** 撳呢度
 
-```
-▶Agoda價格優惠｜Booking優惠價
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=665341)
 
 # Anahata Villas & Spa Resort
 
@@ -180,9 +174,7 @@ Anahata嘅願景係為你嘅思想、身體同靈魂提供一個自然嘅休養�
 【價錢】USD $84起
 【更多相片】撳呢度
 
-```
-▶Agoda價格優惠｜Booking優惠價
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=97589)
 
 「呢個係一個你想像唔到嘅夢想空間。喺月光下嘅夜晚，冇嘢比躺喺優雅嘅特大床上更令人回味，喺叢林同高聳嘅棕櫚樹下面望向月球，一大片玻璃窗外有螢火蟲喺你眼前飛嚟飛去，呢個場景幾咁夢幻啊！」
 
@@ -204,9 +196,7 @@ Anahata嘅願景係為你嘅思想、身體同靈魂提供一個自然嘅休養�
 > **價錢：** USD $139起  
 > **更多相片：** 撳呢度
 
-```
-▶Agoda價格優惠｜Booking優惠價
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=670685)
 
 # Ellora Villas
 
@@ -232,9 +222,7 @@ Ellora Villas別墅位於悠閒/非繁忙嘅沙努爾（Sanur），距離海灘�
 > **價錢：** USD $128起  
 > **更多相片：** 撳呢度
 
-```
-▶Agoda價格優惠｜Booking優惠價
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=267436)
 
 # Anusara Luxury Villas
 
@@ -256,9 +244,7 @@ Anusara所有別墅都設有豪華嘅室內-室外浴室，令你喺保持絕對
 【價錢】USD $152起
 【更多相】㩒呢度
 
-```
-▶Agoda價格優惠｜Booking優惠價
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1155852)
 
 特別要提吓呢間水明漾嘅Berry Amour Romantic Villas，因為佢係呢區最新嘅高級Villa，特別適合情侶同蜜月旅行嘅人。
 
@@ -294,9 +280,7 @@ Anusara所有別墅都設有豪華嘅室內-室外浴室，令你喺保持絕對
 > **價格：** USD $287起  
 > **更多相片：** 按此
 
-```
-▶Agoda價格優惠｜Booking優惠價
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=444466)
 
 仲未見到心動嘅住宿？唔好唔記得仲有上一集推薦嘅10間villa，連結請按我
 
