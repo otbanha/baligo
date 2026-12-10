@@ -328,6 +328,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
 .tp3-drive.long{color:#9A3412;border-color:#FB923C}
 .tp3-drive time{width:44px;font-variant-numeric:tabular-nums}
 .tp3-peak{background:#FFEDD5;color:#9A3412;border-radius:6px;padding:1px 6px;font-size:12px;font-weight:700}
+.tp3-port{color:#9A3412!important;font-weight:700}
 .tp3-gap{margin-left:13px;padding:6px 0 6px 18px;border-left:2px dotted #94A3B8;font-size:13px;color:var(--muted)}
 .tp3-stop{display:flex;align-items:center;gap:10px;padding:10px;border-radius:14px;border:1px solid #E2E8F0;background:#F8FAFC;flex-wrap:wrap}
 .tp3-stop.edit{background:#fff;border-color:#D9ECF7}
@@ -853,7 +854,9 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
         prevEnd = it.end;
         continue;
       }
-      if (prevEnd !== null && it.start - prevEnd >= 45) {
+      if (prevEnd !== null && it.portEarly && it.start > prevEnd) {
+        rows.push(`<li class="tp3-gap tp3-port">${formatClock(prevEnd)} 到港口報到、等船 ${formatMinutes(it.start - prevEnd)}：佩尼達島船班須提早 1 小時到港口</li>`);
+      } else if (prevEnd !== null && it.start - prevEnd >= 45) {
         rows.push(`<li class="tp3-gap">${formatClock(prevEnd)} 空檔 ${formatMinutes(it.start - prevEnd)}：可回飯店休息或自由逛逛</li>`);
       }
       const src = island ? null : srcStops[si++];
