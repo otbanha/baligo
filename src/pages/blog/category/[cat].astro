@@ -11,6 +11,7 @@ import { pageAreaMap } from '../../../lib/accomAreaPages';
 import { getCollection } from 'astro:content';
 import { catUrlSlug } from '../../../lib/categoryConfig';
 import { readFileSync, existsSync } from 'node:fs';
+import { hotelAnchor } from '../../../lib/articleAnchors';
 
 export async function getStaticPaths() {
   // 為每個真實分類產生獨立 SSR 靜態頁面，讓爬蟲/AI 工具（NotebookLM、Gemini 等）
@@ -91,7 +92,7 @@ const lastUpdatedLabel = lastUpdatedIso.replace(/-/g, '/');
 // 離島（佩尼達、藍夢島）甚至芭達雅的飯店，硬分進八大區會是錯的。
 type HotelPick = {
   name: string; stars: number | null; rating: number; reviews: number;
-  rate: number; slug: string; title: string;
+  rate: number; slug: string; title: string; anchor: string | null;
 };
 type HotelPicks = { areas: { emoji: string; name: string; rows: HotelPick[] }[]; snapshot: string };
 
@@ -123,13 +124,22 @@ function buildHotelPicks(): HotelPicks {
     return { areas: [], snapshot: '' };
   }
 
-  // hid → 第一篇提到它的住宿文（分類頁本來就只載入本分類的文章）
-  const hidPost = new Map<string, { slug: string; title: string }>();
-  for (const p of allPosts) {
-    const re = /agoda\.com[^)'"\s]*[?&]hid=(\d+)/g;
-    let m: RegExpExecArray | null;
-    while ((m = re.exec(p.body ?? '')) !== null) {
-      if (!hidPost.has(m[1])) hidPost.set(m[1], { slug: p.data.slug || p.id, title: p.data.title });
+  // hid → 最適合連過去的住宿文：優先「只介紹這一間」的單篇評測；
+  // 只有集合式文章（一篇介紹多間）提到時，連到該飯店所在的段落，而不是文章開頭
+  const hidPost = new Map<string, { slug: string; title: string; anchor: string | null }>();
+  const hidRe = /agoda\.com[^)'"\s]*[?&]hid=(\d+)/g;
+  const idsOf = (body: string) => [...new Set([...body.matchAll(hidRe)].map(m => m[1]))];
+  for (const pass of ['single', 'multi'] as const) {
+    for (const p of allPosts) {
+      const ids = idsOf(p.body ?? '');
+      if ((pass === 'single') !== (ids.length === 1)) continue;
+      for (const id of ids) {
+        if (hidPost.has(id)) continue;
+        hidPost.set(id, {
+          slug: p.data.slug || p.id, title: p.data.title,
+          anchor: ids.length > 1 ? hotelAnchor(p.body ?? '', id) : null,
+        });
+      }
     }
   }
 
@@ -150,7 +160,7 @@ function buildHotelPicks(): HotelPicks {
     const list = byArea.get(best) ?? [];
     list.push({
       name: h.name, stars: h.stars ?? null, rating: h.rating, reviews: h.reviews,
-      rate: Math.round(h.lowestRate), slug: post.slug, title: post.title,
+      rate: Math.round(h.lowestRate), slug: post.slug, title: post.title, anchor: post.anchor,
     });
     byArea.set(best, list);
   }
@@ -641,12 +651,12 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
                     {area.rows.map(h => (
                       <tr>
                         <th scope="row" class="area-cell">
-                          <a href={`/blog/${h.slug}/`} class="hotel-name-link">{h.name}</a>
+                          <a href={`/blog/${h.slug}/${h.anchor ? "#" + h.anchor : ""}`} class="hotel-name-link">{h.name}</a>
                         </th>
                         <td data-label="星級">{h.stars ? `${h.stars}★` : '—'}</td>
                         <td class="rating-cell" data-label="房客評分">{h.rating}<span class="rating-max">/10</span>（{h.reviews.toLocaleString('en-US')} 則）</td>
                         <td class="price-cell" data-label="每晚參考價">{`US$${h.rate} 起`}</td>
-                        <td><a href={`/blog/${h.slug}/`} class="area-link" title={h.title}>看評測 →</a></td>
+                        <td><a href={`/blog/${h.slug}/${h.anchor ? "#" + h.anchor : ""}`} class="area-link" title={h.title}>看評測 →</a></td>
                       </tr>
                     ))}
                   </tbody>

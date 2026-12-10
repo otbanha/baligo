@@ -30,7 +30,7 @@ const publishTime = (p: any): Date => {
 };
 const firstImage = (body: string) => body?.match(/!\[.*?\]\((https?:\/\/[^)\s]+)\)/)?.[1] ?? '';
 
-export type AccomPost = { slug: string; title: string; description: string; image: string; body: string; date: Date };
+export type AccomPost = { slug: string; title: string; description: string; image: string; body: string; localBody: string; date: Date };
 
 export async function loadAccomPosts(lang: Lang): Promise<AccomPost[]> {
   const now = new Date();
@@ -47,6 +47,8 @@ export async function loadAccomPosts(lang: Lang): Promise<AccomPost[]> {
         description: t?.data?.description ?? p.data.description ?? '',
         image: p.data.heroImage || firstImage(p.body),
         body: p.body ?? '',
+        // 段落錨點要用該語言版本的標題算（翻譯後標題不同、id 也不同）；沒有譯文就是繁中原文
+        localBody: t?.body ?? p.body ?? '',
         date: publishTime(p),
       };
     })
