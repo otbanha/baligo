@@ -3,7 +3,7 @@
  * SEO.astro — Category-Aware SEO Engine
  *
  * Generates JSON-LD Schema.org markup based on article category:
- *   住宿推薦      → Article + ItemList[Hotel + AggregateRating]
+ *   住宿推薦      → Article + ItemList[Hotel + AggregateRating]（單間飯店評測文：Article.about → Hotel）
  *   峇里島分區攻略 → Article + TouristDestination
  *   簽證通關      → Article + HowTo (steps from H2 headings)
  *   新手指南
@@ -25,6 +25,7 @@ import { getMapSlugByBlogUrl } from '../data/mapBlogMapping';
 import { authorOrgFor } from '../data/author';
 import { buildFaqItems } from '../lib/faqSchema';
 import { getPublishTime } from '../lib/pubTime';
+import { baliAreaFor } from '../lib/baliArea';
 
 interface Props {
   title: string;
@@ -96,6 +97,7 @@ type HotelEntry = {
   id: string; name: string; stars?: number | null;
   rating?: number | null; reviews?: number | null;
   city?: string; lowestRate?: number | null; currency?: string;
+  latitude?: number | null; longitude?: number | null;
 };
 let hotelMap: Record<string, HotelEntry> = {};
 if (existsSync(CACHE_FILE)) {
@@ -160,10 +162,60 @@ const schemaBreadcrumb = {
 const extraSchemas: object[] = [];
 
 // ── [住宿推薦] Hotel + ItemList + AggregateRating ─────────────────────────────
+// 單間飯店的評測文（內文只有一間飯店）：Hotel 直接當頁面主體，Article.about 指向它，
+// 不再包一層只有一項的 ItemList。多間飯店的清單文維持 ItemList。
+let articleAbout: { "@id": string } | undefined;
+
+const buildHotel = (h: HotelEntry) => {
+  const area = baliAreaFor(h.latitude, h.longitude);
+  return {
+    "@type": "Hotel",
+    "@id": `${articleUrl}#hotel-${h.id}`,
+    "name": h.name,
+    "url": `${articleUrl}#hotel-${h.id}`,
+    ...(area ? {
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": area,
+        "addressRegion": "Bali",
+        "addressCountry": "ID",
+      },
+    } : {}),
+    ...(typeof h.latitude === 'number' && typeof h.longitude === 'number' && area ? {
+      "geo": { "@type": "GeoCoordinates", "latitude": h.latitude, "longitude": h.longitude },
+    } : {}),
+    // 快取裡 stars 為 0 代表沒有星級資料，不能輸出 ratingValue: 0
+    ...(h.stars ? {
+      "starRating": { "@type": "Rating", "ratingValue": h.stars },
+    } : {}),
+    ...(h.rating != null && h.reviews != null ? {
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": h.rating,
+        "reviewCount": h.reviews,
+        "bestRating": 10,
+        "worstRating": 1,
+      },
+    } : {}),
+    ...(h.lowestRate != null ? {
+      "offers": {
+        "@type": "Offer",
+        "price": h.lowestRate,
+        "priceCurrency": h.currency ?? "USD",
+        "availability": "https://schema.org/InStock",
+      },
+    } : {}),
+  };
+};
+
 if (cats.includes('住宿推薦')) {
   const hotels = hotelIds.map(hid => hotelMap[hid]).filter(Boolean) as HotelEntry[];
 
-  if (hotels.length > 0) {
+  if (hotels.length === 1) {
+    const hotel = buildHotel(hotels[0]);
+    articleAbout = { "@id": hotel["@id"] };
+    extraSchemas.push({ "@context": "https://schema.org", ...hotel });
+  } else if (hotels.length > 1) {
     extraSchemas.push({
       "@context": "https://schema.org",
       "@type": "ItemList",
@@ -174,36 +226,7 @@ if (cats.includes('住宿推薦')) {
       "itemListElement": hotels.map((h, i) => ({
         "@type": "ListItem",
         "position": i + 1,
-        "item": {
-          "@type": "Hotel",
-          "name": h.name,
-          "url": `https://gobaligo.id/${langPath}blog/${slug}/#hotel-${h.id}`,
-          "address": {
-            "@type": "PostalAddress",
-            "addressLocality": h.city ?? "Bali",
-            "addressCountry": "ID",
-          },
-          ...(h.stars != null ? {
-            "starRating": { "@type": "Rating", "ratingValue": h.stars },
-          } : {}),
-          ...(h.rating != null && h.reviews != null ? {
-            "aggregateRating": {
-              "@type": "AggregateRating",
-              "ratingValue": h.rating,
-              "reviewCount": h.reviews,
-              "bestRating": 10,
-              "worstRating": 1,
-            },
-          } : {}),
-          ...(h.lowestRate != null ? {
-            "offers": {
-              "@type": "Offer",
-              "price": h.lowestRate,
-              "priceCurrency": h.currency ?? "USD",
-              "availability": "https://schema.org/InStock",
-            },
-          } : {}),
-        },
+        "item": buildHotel(h),
       })),
     });
   }
@@ -403,7 +426,7 @@ if (cats.includes('美食景點活動') || cats.includes('美食景点活动')) 
   });
 }
 
-const allSchemas = [schemaArticle, schemaBreadcrumb, ...extraSchemas];
+const allSchemas = [articleAbout ? { ...schemaArticle, about: articleAbout } : schemaArticle, schemaBreadcrumb, ...extraSchemas];
 ---
 
 {allSchemas.map(schema => (
