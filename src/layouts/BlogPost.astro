@@ -591,6 +591,12 @@ const spaFaqSchema = isSpaGuide ? {
       <article {...(isPrivate ? { 'data-pagefind-ignore': true } : { 'data-pagefind-body': true })}>
         {!isPrivate && <span data-pagefind-filter={`lang:${lang ?? 'zh-tw'}`} hidden aria-hidden="true"></span>}
         <div class="prose">
+          {heroImage && heroImage !== extractFirstImage(body) && (
+            <div class="hero-image">
+              <img src={heroImage} alt={title} loading="eager" fetchpriority="high" />
+            </div>
+          )}
+
           <div class="title">
             {category && <span class="article-category" data-pagefind-meta="category">{getCatLabel(Array.isArray(category) ? category[0] : category)}</span>}
             {lang === 'en' && (
@@ -664,12 +670,6 @@ const spaFaqSchema = isSpaGuide ? {
             <button class="share-btn share-copy" data-action="copy">{i18nShare.copy}</button>
             <button class="share-btn share-bookmark" data-action="bookmark">🔖 {i18nShare.bookmark}</button>
           </div>
-
-          {heroImage && heroImage !== extractFirstImage(body) && (
-            <div class="hero-image">
-              <img src={heroImage} alt={title} loading="eager" fetchpriority="high" />
-            </div>
-          )}
 
           {quickAnswer && (
             <div class="quick-answer" role="note">
