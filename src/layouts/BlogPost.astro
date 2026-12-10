@@ -68,6 +68,29 @@ function extractFirstImage(text: string): string {
 }
 const ogImage = (typeof heroImage === 'string' && heroImage) ? heroImage : extractFirstImage(body);
 
+// 文章頁一律「hero 圖 → 標題」：封面若就是內文第一張圖，把內文那張移掉，改在最上方顯示
+let bodyHtml = await Astro.slots.render('default');
+let showHero = !!heroImage;
+if (heroImage && heroImage === extractFirstImage(body)) {
+  const normalizeUrl = (u: string) => {
+    const s = u.replace(/&(amp|#38|#x26);/gi, '&');
+    try { return decodeURI(s); } catch { return s; }
+  };
+  const heroTag = (bodyHtml.match(/<img\b[^>]*>/g) ?? []).find(
+    tag => normalizeUrl(tag.match(/\ssrc="([^"]*)"/)?.[1] ?? '') === normalizeUrl(heroImage)
+  );
+  // 只搬開頭（第一個小標之前）的圖；段落裡的配圖（例如司機照片）搬走會跟內容脫節
+  const firstHeading = bodyHtml.search(/<h[2-6]\b/);
+  if (heroTag && (firstHeading < 0 || bodyHtml.indexOf(heroTag) < firstHeading)) {
+    bodyHtml = bodyHtml
+      .replace(heroTag, () => '<!--hero-->')
+      .replace(/<a\b[^>]*>\s*<!--hero-->\s*<\/a>/, '<!--hero-->')
+      .replace(/<p>\s*<!--hero-->\s*<\/p>|<!--hero-->(<br\s*\/?>)?/, '');
+  } else {
+    showHero = false; // 其他情況維持原樣，避免同一張圖出現兩次
+  }
+}
+
 // Keyword-enhanced title & description for <meta> tags
 const cats = Array.isArray(category) ? category : (category ? [category] : []);
 const metaTitle = enhancedTitle(title, cats, lang ?? 'zh-tw');
@@ -591,7 +614,7 @@ const spaFaqSchema = isSpaGuide ? {
       <article {...(isPrivate ? { 'data-pagefind-ignore': true } : { 'data-pagefind-body': true })}>
         {!isPrivate && <span data-pagefind-filter={`lang:${lang ?? 'zh-tw'}`} hidden aria-hidden="true"></span>}
         <div class="prose">
-          {heroImage && heroImage !== extractFirstImage(body) && (
+          {showHero && (
             <div class="hero-image">
               <img src={heroImage} alt={title} loading="eager" fetchpriority="high" />
             </div>
@@ -695,9 +718,7 @@ const spaFaqSchema = isSpaGuide ? {
           )}
 
 
-          <div id="article-body" data-shuffle={shuffleH2 ? 'true' : 'false'} data-qr-guide={lineQrGuide ? 'true' : undefined}>
-            <slot />
-          </div>
+          <div id="article-body" data-shuffle={shuffleH2 ? 'true' : 'false'} data-qr-guide={lineQrGuide ? 'true' : undefined} set:html={bodyHtml} />
 
           <!-- StageBridge：白名單文章的下一步導流卡片 -->
           {bridgeData && slug && (
