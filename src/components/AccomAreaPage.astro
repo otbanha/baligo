@@ -11,15 +11,19 @@ import ChatBot from './ChatBot.astro';
 import { LANG_META, HREFLANG_LANGS, categoryUrl, catLabel, lp, type Lang } from '../lib/categoryConfig';
 import { buildBrowse, areaLabel } from '../lib/accomBrowse';
 import {
-  ACCOM_CAT, AREA_STR, AREA_GUIDE, areaSlug, areaPagePath, areaPageUrl, areasWithPages, loadAccomPosts, type AreaStats,
+  ACCOM_CAT, AREA_GUIDE, areaSlug, areaPagePath, areaPageUrl, areasWithPages, loadAccomPosts, areaText, type AreaStats,
 } from '../lib/accomAreaPages';
+import { loadUi } from '../lib/accomUi';
 import { hotelIdsFromBody, hotelsFor, offerValidUntil, checkedDate, baliAreaFor, type HotelEntry } from '../lib/hotelFacts';
 
 interface Props { lang: Lang; area: string; }
 const { lang, area } = Astro.props;
 const meta = LANG_META[lang];
-const t = AREA_STR[lang];
-const aLabel = areaLabel(lang, area);
+// 介面文字全部來自翻譯流程；這個語言沒有譯文就不該被建出來（見各語言 [area].astro 的 getStaticPaths）
+const ui = loadUi(lang);
+if (!ui) throw new Error(`accom-ui translation missing for ${lang}`);
+const t = areaText(ui);
+const aLabel = areaLabel(ui, area);
 const slug = areaSlug(area);
 const blogBase = lp(lang, 'blog');
 const catLbl = catLabel(lang, ACCOM_CAT);
@@ -76,7 +80,7 @@ const title = t.title(aLabel, areaPosts.length);
 const description = t.description(aLabel, stats);
 const hreflangs = [
   { hreflang: 'x-default', href: areaPageUrl('zh-tw', slug) },
-  ...HREFLANG_LANGS.map(l => ({ hreflang: LANG_META[l].hreflang, href: areaPageUrl(l, slug) })),
+  ...HREFLANG_LANGS.filter(l => loadUi(l)).map(l => ({ hreflang: LANG_META[l].hreflang, href: areaPageUrl(l, slug) })),
 ];
 const basePathMap: Record<string, string> = Object.fromEntries(
   (['zh-tw', 'zh-hk', 'zh-cn', 'en', 'id'] as Lang[]).map(l => [l === 'zh-tw' ? 'blog' : l, areaPagePath(l, slug).replace(/^\//, '').replace(/^(?:zh-hk|zh-cn|en|id)\//, '').replace(/\/$/, '')]),
@@ -205,7 +209,7 @@ const breadcrumbSchema = {
           <h2>{t.otherAreas}</h2>
           <ul class="chips">
             {otherAreas.map(a => (
-              <li><a href={areaPagePath(lang, a.slug)}>{areaLabel(lang, a.area)} <b>{a.count}</b></a></li>
+              <li><a href={areaPagePath(lang, a.slug)}>{areaLabel(ui, a.area)} <b>{a.count}</b></a></li>
             ))}
           </ul>
         </section>

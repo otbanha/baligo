@@ -1,10 +1,13 @@
 ---
 export const prerender = true;
 import AccomAreaPage from '../../../../../components/AccomAreaPage.astro';
+import { loadUi } from '../../../../../lib/accomUi';
 import { areasWithPages } from '../../../../../lib/accomAreaPages';
 
 // 住宿推薦「單一區域」獨立頁；只替文章數足夠的區域建頁
 export async function getStaticPaths() {
+  // 這個語言的介面文字（翻譯流程產生）還沒好就不建頁，等譯文進來後下次 build 自動出現
+  if (!loadUi('en')) return [];
   return (await areasWithPages()).map(a => ({
     params: { cat: 'accommodation', area: a.slug },
     props: { area: a.area },

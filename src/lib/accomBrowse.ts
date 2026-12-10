@@ -3,13 +3,12 @@
  *
  * 資料全部來自 hotel-cache.json（和文章頁的飯店速覽、JSON-LD 同一份），
  * 價格只採用 offerValidUntil() 認可的新鮮價格，過期或遠日期價格不參與預算分組。
- * 各語言共用，只有文字本地化。
+ * 介面文字來自 accomUi.ts（繁中原文 + 每日翻譯流程的譯文），這裡不手寫任何語言的文字。
  */
 import {
   hotelIdsFromBody, hotelsFor, offerValidUntil, baliAreaFor, type HotelEntry,
 } from './hotelFacts';
-
-export type BrowseLang = 'zh-tw' | 'zh-hk' | 'zh-cn' | 'en' | 'id';
+import { fmt, areaName, type Ui } from './accomUi';
 
 export type BrowseItem = {
   slug: string;
@@ -69,78 +68,37 @@ export function summarize(slug: string, title: string, body: string): BrowseItem
   };
 }
 
-const AREA_ZH: Record<string, [string, string]> = {
-  'Ubud': ['烏布', '乌布'], 'Seminyak': ['水明漾', '水明漾'], 'Canggu': ['長谷', '长谷'],
-  'Seseh': ['塞塞', '塞塞'], 'Kuta': ['庫塔', '库塔'], 'Jimbaran': ['金巴蘭', '金巴兰'],
-  'Ungasan': ['烏嘎桑', '乌嘎桑'], 'Uluwatu': ['烏魯瓦圖', '乌鲁瓦图'],
-  'Nusa Dua': ['努沙杜瓦', '努沙杜瓦'], 'Sanur': ['沙努爾', '沙努尔'],
-  'Nusa Penida': ['佩尼達島', '佩尼达岛'], 'Nusa Lembongan': ['藍夢島', '蓝梦岛'],
-  'Sidemen': ['錫德曼', '锡德曼'], 'Munduk': ['蒙杜克', '蒙杜克'],
-};
-
-export function areaLabel(lang: BrowseLang, a: string): string {
-  if (lang === 'zh-tw' || lang === 'zh-hk' || lang === 'zh-cn') {
-    const z = AREA_ZH[a];
-    if (z) return `${lang === 'zh-cn' ? z[1] : z[0]} ${a}`;
-  }
-  return a;
+/** 區域名稱（翻譯流程產生的 accom-ui 字串；沒有就用英文名） */
+export function areaLabel(ui: Ui | null, a: string): string {
+  return areaName(ui, a);
 }
 
-type Strings = {
+const usdFmt = (a: number, b?: number) =>
+  b != null && Math.round(b) !== Math.round(a) ? `US$${Math.round(a)}–${Math.round(b)}` : `US$${Math.round(a)}`;
+
+export type BrowseText = {
   budgetH: string; budgetIntro: string;
   bands: Record<BandKey, string>;
   areaH: string; areaIntro: string; multiArea: string;
   hotels: (n: number) => string; rating: string; usd: (a: number, b?: number) => string;
   note: (d: string) => string;
-  itemListName: string;
-  navH: string; navArea: string; navBudget: string; articles: (n: number) => string; backToNav: string; allInArea: string; seeAll: (n: number) => string;
+  navH: string; navArea: string; navBudget: string; articles: (n: number) => string;
+  backToNav: string; allInArea: string; seeAll: (n: number) => string;
 };
 
-const usdFmt = (a: number, b?: number) =>
-  b != null && Math.round(b) !== Math.round(a) ? `US$${Math.round(a)}–${Math.round(b)}` : `US$${Math.round(a)}`;
-
-export const BROWSE_STR: Record<BrowseLang, Strings> = {
-  'zh-tw': {
-    budgetH: '💵 依預算找峇里島住宿', budgetIntro: '以每晚房價（美金）分組，只計入近 30 天內查詢過的 Agoda 價格；清單文以收錄飯店的中位數歸類。',
-    bands: { b1: '每晚 US$60 以下（平價）', b2: '每晚 US$60–150（中價）', b3: '每晚 US$150–300（高價）', b4: '每晚 US$300 以上（奢華）' },
-    areaH: '🗺️ 依區域找峇里島住宿', areaIntro: '每篇文章依收錄飯店所在位置歸類；橫跨多區的整理文放在最後。', multiArea: '跨區域整理',
-    hotels: n => `${n} 間`, rating: '評分', usd: usdFmt,
-    note: d => `價格來源：Agoda，查詢日 ${d}，每天變動，訂房前請確認。`, itemListName: '峇里島住宿推薦文章（依區域與預算）',
-    navH: '🧭 想看某一區的全部住宿推薦？直接點選', navArea: '依區域', navBudget: '依預算', articles: n => `${n} 篇`, backToNav: '↑ 回到區域選單', allInArea: '全部文章 ↓', seeAll: n => `看全部 ${n} 篇 →`,
-  },
-  'zh-hk': {
-    budgetH: '💵 按預算搵峇里島住宿', budgetIntro: '以每晚房價（美金）分組，只計入近 30 日內查詢過嘅 Agoda 價格；清單文以收錄酒店嘅中位數歸類。',
-    bands: { b1: '每晚 US$60 以下（平價）', b2: '每晚 US$60–150（中價）', b3: '每晚 US$150–300（高價）', b4: '每晚 US$300 以上（奢華）' },
-    areaH: '🗺️ 按區域搵峇里島住宿', areaIntro: '每篇文章按收錄酒店所在位置歸類；橫跨多區嘅整理文放喺最後。', multiArea: '跨區域整理',
-    hotels: n => `${n} 間`, rating: '評分', usd: usdFmt,
-    note: d => `價格來源：Agoda，查詢日 ${d}，每日變動，訂房前請確認。`, itemListName: '峇里島住宿推薦文章（按區域與預算）',
-    navH: '🧭 想睇某一區嘅全部住宿推薦？直接㩒', navArea: '按區域', navBudget: '按預算', articles: n => `${n} 篇`, backToNav: '↑ 返去區域選單', allInArea: '全部文章 ↓', seeAll: n => `睇晒 ${n} 篇 →`,
-  },
-  'zh-cn': {
-    budgetH: '💵 按预算找巴厘岛住宿', budgetIntro: '以每晚房价（美元）分组，只计入近 30 天内查询过的 Agoda 价格；清单文以收录酒店的中位数归类。',
-    bands: { b1: '每晚 US$60 以下（平价）', b2: '每晚 US$60–150（中价）', b3: '每晚 US$150–300（高价）', b4: '每晚 US$300 以上（奢华）' },
-    areaH: '🗺️ 按区域找巴厘岛住宿', areaIntro: '每篇文章按收录酒店所在位置归类；横跨多区的整理文放在最后。', multiArea: '跨区域整理',
-    hotels: n => `${n} 间`, rating: '评分', usd: usdFmt,
-    note: d => `价格来源：Agoda，查询日 ${d}，每天变动，订房前请确认。`, itemListName: '巴厘岛住宿推荐文章（按区域与预算）',
-    navH: '🧭 想看某一区的全部住宿推荐？直接点选', navArea: '按区域', navBudget: '按预算', articles: n => `${n} 篇`, backToNav: '↑ 回到区域选单', allInArea: '全部文章 ↓', seeAll: n => `看全部 ${n} 篇 →`,
-  },
-  'en': {
-    budgetH: '💵 Bali Accommodation by Budget', budgetIntro: 'Grouped by nightly rate in USD, using only Agoda prices checked within the last 30 days. Roundup articles are placed by the median of the hotels they cover.',
-    bands: { b1: 'Under US$60 per night (budget)', b2: 'US$60–150 per night (mid-range)', b3: 'US$150–300 per night (upscale)', b4: 'US$300+ per night (luxury)' },
-    areaH: '🗺️ Bali Accommodation by Area', areaIntro: 'Each article is placed by where its hotels are located. Roundups that span several areas are listed last.', multiArea: 'Multi-area roundups',
-    hotels: n => `${n} ${n === 1 ? 'hotel' : 'hotels'}`, rating: 'rating', usd: usdFmt,
-    note: d => `Prices from Agoda, checked ${d}. Rates change daily, so confirm before booking.`, itemListName: 'Bali accommodation guides by area and budget',
-    navH: '🧭 Want every stay we recommend in one area? Jump straight to it', navArea: 'By area', navBudget: 'By budget', articles: n => `${n} ${n === 1 ? 'article' : 'articles'}`, backToNav: '↑ Back to area menu', allInArea: 'All articles ↓', seeAll: n => `See all ${n} →`,
-  },
-  'id': {
-    budgetH: '💵 Akomodasi Bali Menurut Anggaran', budgetIntro: 'Dikelompokkan menurut tarif per malam (USD), hanya memakai harga Agoda yang dicek dalam 30 hari terakhir. Artikel rangkuman ditempatkan menurut median hotel yang dibahas.',
-    bands: { b1: 'Di bawah US$60 per malam (hemat)', b2: 'US$60–150 per malam (menengah)', b3: 'US$150–300 per malam (atas)', b4: 'US$300+ per malam (mewah)' },
-    areaH: '🗺️ Akomodasi Bali Menurut Area', areaIntro: 'Setiap artikel ditempatkan menurut lokasi hotelnya. Rangkuman lintas area ada di bagian akhir.', multiArea: 'Rangkuman lintas area',
-    hotels: n => `${n} hotel`, rating: 'skor', usd: usdFmt,
-    note: d => `Harga dari Agoda, dicek ${d}. Tarif berubah setiap hari, konfirmasi sebelum memesan.`, itemListName: 'Panduan akomodasi Bali menurut area dan anggaran',
-    navH: '🧭 Ingin lihat semua rekomendasi di satu area? Langsung pilih', navArea: 'Menurut area', navBudget: 'Menurut anggaran', articles: n => `${n} artikel`, backToNav: '↑ Kembali ke menu area', allInArea: 'Semua artikel ↓', seeAll: n => `Lihat semua ${n} →`,
-  },
-};
+/** Page text for the budget/area browse blocks, built from the translated UI strings. */
+export function browseText(ui: Ui): BrowseText {
+  return {
+    budgetH: ui['br.budgetH'], budgetIntro: ui['br.budgetIntro'],
+    bands: { b1: ui['br.band1'], b2: ui['br.band2'], b3: ui['br.band3'], b4: ui['br.band4'] },
+    areaH: ui['br.areaH'], areaIntro: ui['br.areaIntro'], multiArea: ui['br.multiArea'],
+    hotels: n => fmt(ui['br.hotels'], { n }), rating: ui['br.rating'], usd: usdFmt,
+    note: d => fmt(ui['br.note'], { d }),
+    navH: ui['br.navH'], navArea: ui['br.navArea'], navBudget: ui['br.navBudget'],
+    articles: n => fmt(ui['br.articles'], { n }),
+    backToNav: ui['br.backToNav'], allInArea: ui['br.allInArea'], seeAll: n => fmt(ui['br.seeAll'], { n }),
+  };
+}
 
 /** Summaries for a list of posts plus the newest price-check date among their fresh prices. */
 export function buildBrowse(posts: { slug: string; title: string; body: string }[]): { items: BrowseItem[]; checked?: string } {

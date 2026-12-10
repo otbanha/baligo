@@ -8,6 +8,7 @@ import Footer from './Footer.astro';
 import ChatBot from './ChatBot.astro';
 import AccomBrowse from './AccomBrowse.astro';
 import { buildBrowse, areaAnchor } from '../lib/accomBrowse';
+import { loadUi } from '../lib/accomUi';
 import { pageAreaMap } from '../lib/accomAreaPages';
 import { getCollection } from 'astro:content';
 import {
@@ -60,10 +61,9 @@ const allSlugs = allPosts.map(p => p.data.slug || p.id);
 
 const config = getCategoryConfig(lang, cat, allPosts.length, allSlugs);
 
-const areaTableAllLabel: Record<Lang, string> = {
-  'zh-tw': '全部文章 ↓', 'zh-hk': '全部文章 ↓', 'zh-cn': '全部文章 ↓',
-  'en': 'All articles ↓', 'id': 'Semua artikel ↓',
-};
+// 區域比較表的「全部文章」連結文字、以及依預算／區域區塊，都來自翻譯流程（accomUi）；沒譯文就不顯示
+const accomUi = loadUi(lang);
+const areaTableAllLabel = accomUi?.["br.allInArea"] ?? "";
 
 // 住宿推薦：依預算／區域自動分組（資料來自飯店快取）；ItemList 也涵蓋這些全部文章
 const browse = cat === '住宿推薦'
@@ -207,7 +207,7 @@ const basePathMap: Record<string, string> = {
         <p set:html={config.introHtml} />
       </div>
 
-      <AccomBrowse items={browse.items} lang={lang} blogBase={blogBase} checked={browse.checked} areaPages={areaPages} part="nav" />
+      <AccomBrowse items={browse.items} ui={accomUi} blogBase={blogBase} checked={browse.checked} areaPages={areaPages} part="nav" />
 
       {config.areaTable && (
         <section class="cat-area-table-wrap">
@@ -226,7 +226,7 @@ const basePathMap: Record<string, string> = {
                     <td data-label={config.areaTable.headers[3]}>{r.vibe}</td>
                     <td>
                       <a href={lp(lang, r.path)} class="area-link">{areaTableViewLabel[lang]}</a>
-                      {browse.items.length > 0 && r.anchor && <a href={areaPageByAnchor[r.anchor] ?? `#${r.anchor}`} class="area-link area-link-all">{areaTableAllLabel[lang]}</a>}
+                      {browse.items.length > 0 && accomUi && r.anchor && <a href={areaPageByAnchor[r.anchor] ?? `#${r.anchor}`} class="area-link area-link-all">{areaTableAllLabel}</a>}
                     </td>
                   </tr>
                 ))}
@@ -236,7 +236,7 @@ const basePathMap: Record<string, string> = {
         </section>
       )}
 
-      <AccomBrowse items={browse.items} lang={lang} blogBase={blogBase} checked={browse.checked} areaPages={areaPages} part="lists" />
+      <AccomBrowse items={browse.items} ui={accomUi} blogBase={blogBase} checked={browse.checked} areaPages={areaPages} part="lists" />
 
       {displayGroups.map(group => {
         const groupPosts = group.slugs
