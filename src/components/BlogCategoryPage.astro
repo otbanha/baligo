@@ -6,6 +6,8 @@ import Header from './Header.astro';
 import TopStrip from './TopStrip.astro';
 import Footer from './Footer.astro';
 import ChatBot from './ChatBot.astro';
+import AccomBrowse from './AccomBrowse.astro';
+import { buildBrowse } from '../lib/accomBrowse';
 import { getCollection } from 'astro:content';
 import {
   type Lang, LANG_META, HREFLANG_LANGS, lp, categoryUrl, catLabel, catUrlSlug, UI, getCategoryConfig,
@@ -73,15 +75,25 @@ const areaTableViewLabel: Record<Lang, string> = {
   'en': 'View stays →', 'id': 'Lihat akomodasi →',
 };
 
-// ItemList schema（精選 10 篇）
+// 住宿推薦：依預算／區域自動分組（資料來自飯店快取）；ItemList 也涵蓋這些全部文章
+const browse = cat === '住宿推薦'
+  ? buildBrowse(allPosts.map(p => ({ slug: p.data.slug || p.id, title: p.data.title, body: p.body ?? '' })))
+  : { items: [], checked: undefined as string | undefined };
+const browseUrl = (slug: string) => `https://gobaligo.id${lp(lang, 'blog')}/${slug}/`;
+
+// ItemList schema（精選 10 篇；住宿推薦改列全部已分組的文章）
 const top10Slugs = (config.featuredSlugs ?? config.groups.flatMap(g => g.slugs)).slice(0, 10);
 const itemListSchema = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
   name: ui.itemListName(label),
   url: canonicalUrl,
-  numberOfItems: Math.min(allPosts.length, 10),
-  itemListElement: top10Slugs.map((slug, i) => {
+  numberOfItems: browse.items.length > 0 ? browse.items.length : Math.min(allPosts.length, 10),
+  itemListElement: browse.items.length > 0
+    ? browse.items.map((it, i) => ({
+        '@type': 'ListItem', position: i + 1, name: it.title, url: browseUrl(it.slug),
+      }))
+    : top10Slugs.map((slug, i) => {
     const p = postMap.get(slug) || allPosts.find(p => p.id === slug);
     return {
       '@type': 'ListItem',
@@ -210,6 +222,8 @@ const basePathMap: Record<string, string> = {
           </div>
         </section>
       )}
+
+      <AccomBrowse items={browse.items} lang={lang} blogBase={blogBase} checked={browse.checked} />
 
       {displayGroups.map(group => {
         const groupPosts = group.slugs
