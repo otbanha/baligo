@@ -98,12 +98,20 @@ type HotelEntry = {
   rating?: number | null; reviews?: number | null;
   city?: string; lowestRate?: number | null; currency?: string;
   latitude?: number | null; longitude?: number | null;
+  /** 快取抓取時間（ms），由 hotelUpdatedAt 補上，不在 API 回傳內 */
+  fetchedAt?: number;
 };
 let hotelMap: Record<string, HotelEntry> = {};
+// 價格只在抓取後這段天數內才輸出 Offer；超過就省略，避免把過期價格當現價給搜尋引擎／AI
+const OFFER_MAX_AGE_DAYS = 30;
+const DAY_MS = 86400000;
 if (existsSync(CACHE_FILE)) {
   try {
     const raw = JSON.parse(readFileSync(CACHE_FILE, 'utf-8'));
     hotelMap = raw.hotels ?? {};
+    for (const [hid, t] of Object.entries(raw.updatedAt ?? {})) {
+      if (hotelMap[hid] && typeof t === 'number') hotelMap[hid].fetchedAt = t;
+    }
   } catch { /* silently skip */ }
 }
 
@@ -166,6 +174,13 @@ const extraSchemas: object[] = [];
 // 不再包一層只有一項的 ItemList。多間飯店的清單文維持 ItemList。
 let articleAbout: { "@id": string } | undefined;
 
+// 抓取時間 + OFFER_MAX_AGE_DAYS 之前才算有效；沒有抓取時間或已過期就回傳 undefined（不輸出 Offer）
+const offerValidUntil = (h: HotelEntry): string | undefined => {
+  if (h.lowestRate == null || !h.fetchedAt) return undefined;
+  const until = h.fetchedAt + OFFER_MAX_AGE_DAYS * DAY_MS;
+  return until > Date.now() ? new Date(until).toISOString().slice(0, 10) : undefined;
+};
+
 const buildHotel = (h: HotelEntry) => {
   const area = baliAreaFor(h.latitude, h.longitude);
   return {
@@ -197,12 +212,13 @@ const buildHotel = (h: HotelEntry) => {
         "worstRating": 1,
       },
     } : {}),
-    ...(h.lowestRate != null ? {
+    ...(offerValidUntil(h) ? {
       "offers": {
         "@type": "Offer",
         "price": h.lowestRate,
         "priceCurrency": h.currency ?? "USD",
         "availability": "https://schema.org/InStock",
+        "priceValidUntil": offerValidUntil(h),
       },
     } : {}),
   };
