@@ -191,7 +191,7 @@ const CAT_CONFIG: Record<string, {
   areaTable?: {                                       // 住宿推薦：區域比較表（獨特內容＋長尾關鍵字）
     caption: string;
     headers: string[];
-    rows: { area: string; who: string; price: string; vibe: string; href: string }[];
+    rows: { area: string; who: string; price: string; vibe: string; href: string; anchor?: string }[];
   };
 }> = {
   '新手指南': {
@@ -252,14 +252,14 @@ const CAT_CONFIG: Record<string, {
       caption: '峇里島 8 大住宿區域比較——住哪一區最適合你？',
       headers: ['區域', '適合誰', '每晚價位', '氛圍・交通', '看住宿'],
       rows: [
-        { area: '水明漾 Seminyak', who: '首刷、購物美食控', price: 'US$40–200', vibe: '時尚好逛，餐廳酒吧最密集', href: '/blog/seminyak-beach-resorts-guide/' },
-        { area: '長谷 Canggu', who: '衝浪、數位游牧、文青', price: 'US$35–180', vibe: '海邊咖啡廳、潮流市集', href: '/blog/canggu-top-hotels-guide/' },
-        { area: '烏布 Ubud', who: '想療癒、看稻田叢林', price: 'US$40–300', vibe: '森林 SPA、無邊際泳池', href: '/blog/ubud-resorts-guide/' },
-        { area: '烏魯瓦圖 Uluwatu', who: '蜜月、拍海景', price: 'US$80–500', vibe: '懸崖海景，離市區較遠', href: '/blog/uluwatu-bali-villas-resorts-guide/' },
-        { area: '努沙杜瓦 Nusa Dua', who: '親子、長輩、想放鬆', price: 'US$70–400', vibe: '五星特區，沙灘平緩安全', href: '/blog/nusa-dua-resorts-guide/' },
-        { area: '金巴蘭 Jimbaran', who: '蜜月、海鮮夕陽控', price: 'US$60–500', vibe: '海灘夕陽，離機場近', href: '/blog/jimbaran-beachfront-hotels-guide/' },
-        { area: '沙努爾 Sanur', who: '親子、慢步調、跳離島', price: 'US$30–150', vibe: '日出海灘，氣氛悠閒', href: '/blog/sanur-luxury-budget-resorts/' },
-        { area: '庫塔 Kuta', who: '過境、預算有限', price: 'US$20–80', vibe: '最平價，近機場與購物', href: '/blog/best-kuta-hotels-list/' },
+        { area: '水明漾 Seminyak', who: '首刷、購物美食控', price: 'US$40–200', vibe: '時尚好逛，餐廳酒吧最密集', href: '/blog/seminyak-beach-resorts-guide/', anchor: 'area-seminyak' },
+        { area: '長谷 Canggu', who: '衝浪、數位游牧、文青', price: 'US$35–180', vibe: '海邊咖啡廳、潮流市集', href: '/blog/canggu-top-hotels-guide/', anchor: 'area-canggu' },
+        { area: '烏布 Ubud', who: '想療癒、看稻田叢林', price: 'US$40–300', vibe: '森林 SPA、無邊際泳池', href: '/blog/ubud-resorts-guide/', anchor: 'area-ubud' },
+        { area: '烏魯瓦圖 Uluwatu', who: '蜜月、拍海景', price: 'US$80–500', vibe: '懸崖海景，離市區較遠', href: '/blog/uluwatu-bali-villas-resorts-guide/', anchor: 'area-uluwatu' },
+        { area: '努沙杜瓦 Nusa Dua', who: '親子、長輩、想放鬆', price: 'US$70–400', vibe: '五星特區，沙灘平緩安全', href: '/blog/nusa-dua-resorts-guide/', anchor: 'area-nusa-dua' },
+        { area: '金巴蘭 Jimbaran', who: '蜜月、海鮮夕陽控', price: 'US$60–500', vibe: '海灘夕陽，離機場近', href: '/blog/jimbaran-beachfront-hotels-guide/', anchor: 'area-jimbaran' },
+        { area: '沙努爾 Sanur', who: '親子、慢步調、跳離島', price: 'US$30–150', vibe: '日出海灘，氣氛悠閒', href: '/blog/sanur-luxury-budget-resorts/', anchor: 'area-sanur' },
+        { area: '庫塔 Kuta', who: '過境、預算有限', price: 'US$20–80', vibe: '最平價，近機場與購物', href: '/blog/best-kuta-hotels-list/', anchor: 'area-kuta' },
       ],
     },
     featuredSlugs: [
@@ -417,13 +417,24 @@ const config = CAT_CONFIG[cat] ?? {
   ],
 };
 
+// 住宿推薦：依預算／區域自動分組（資料來自飯店快取）
+const browse = cat === '住宿推薦'
+  ? buildBrowse(allPosts.map(p => ({ slug: p.data.slug || p.id, title: p.data.title, body: p.body ?? '' })))
+  : { items: [], checked: undefined as string | undefined };
+
+// 住宿推薦的區域與預算分組已由 AccomBrowse 自動產生，這裡只保留主題式精選
+const AUTO_GROUP_EMOJI = new Set(['🏖️', '🌴', '🏄', '🌅', '🐟', '🏨', '🌊', '🛍️', '⛵', '💰']);
+const manualGroups = cat === '住宿推薦'
+  ? config.groups.filter(g => !AUTO_GROUP_EMOJI.has(g.emoji))
+  : config.groups;
+
 // 顯示用分組：先用設定好的精選分組，再把沒被任一分組收錄的文章補進「更多文章」，
 // 確保整個分類底下每篇文章都至少有一條內部連結（不漏鏈、不流失 SEO 權重）
-const groupedSlugs = new Set(config.groups.flatMap(g => g.slugs));
+const groupedSlugs = new Set([...manualGroups.flatMap(g => g.slugs), ...browse.items.map(i => i.slug)]);
 const leftoverPosts = allPosts.filter(p => !groupedSlugs.has(p.data.slug || p.id));
 const displayGroups = (CAT_CONFIG[cat] && leftoverPosts.length > 0)
-  ? [...config.groups, { emoji: '📚', name: `更多${cat}文章`, slugs: leftoverPosts.map(p => p.data.slug || p.id) }]
-  : config.groups;
+  ? [...manualGroups, { emoji: '📚', name: `更多${cat}文章`, slugs: leftoverPosts.map(p => p.data.slug || p.id) }]
+  : manualGroups;
 
 // ItemList schema（精選 10 篇）：優先用 featuredSlugs，否則取各分組前幾篇，最後退回最新文章
 const top10Slugs = (config.featuredSlugs
@@ -432,11 +443,6 @@ const top10Slugs = (config.featuredSlugs
 ).slice(0, 10);
 
 const canonicalUrl = `https://gobaligo.id/blog/category/${encodeURIComponent(cat)}/`;
-
-// 住宿推薦：依預算／區域自動分組（資料來自飯店快取）
-const browse = cat === '住宿推薦'
-  ? buildBrowse(allPosts.map(p => ({ slug: p.data.slug || p.id, title: p.data.title, body: p.body ?? '' })))
-  : { items: [], checked: undefined as string | undefined };
 
 // 語言切換器用：各語言分類頁各自的網址路徑（en / id 為各自語言的 slug，其餘沿用繁中分類值）
 const basePathMap: Record<string, string> = {
@@ -571,6 +577,8 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
       </div>
 
       <!-- 區域比較表（住宿推薦專屬：獨特內容＋長尾關鍵字） -->
+      <AccomBrowse items={browse.items} lang="zh-tw" blogBase="/blog" checked={browse.checked} part="nav" />
+
       {config.areaTable && (
         <section class="cat-area-table-wrap">
           <h2 class="cat-group-title">🗺️ {config.areaTable.caption}</h2>
@@ -586,7 +594,10 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
                     <td>{r.who}</td>
                     <td class="price-cell">{r.price}</td>
                     <td>{r.vibe}</td>
-                    <td><a href={r.href} class="area-link">看住宿 →</a></td>
+                    <td>
+                      <a href={r.href} class="area-link">看住宿 →</a>
+                      {browse.items.length > 0 && r.anchor && <a href={`#${r.anchor}`} class="area-link area-link-all">全部文章 ↓</a>}
+                    </td>
                   </tr>
                 ))}
               </tbody>
@@ -595,7 +606,7 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
         </section>
       )}
 
-      <AccomBrowse items={browse.items} lang="zh-tw" blogBase="/blog" checked={browse.checked} />
+      <AccomBrowse items={browse.items} lang="zh-tw" blogBase="/blog" checked={browse.checked} part="lists" />
 
       <!-- 編輯精選飯店（住宿推薦專屬）：把站上已有的 Agoda 快照與住宿評測接起來，
            讓這頁本身就點得出具名飯店，而不只是一份文章標題清單 -->
@@ -794,6 +805,7 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
   .cat-area-table .area-cell { background: transparent; font-weight: 700; color: var(--ocean, #0a3d6b); white-space: nowrap; }
   .cat-area-table .price-cell { white-space: nowrap; color: #b8860b; font-weight: 600; }
   .cat-area-table .area-link { color: var(--ocean, #0a3d6b); font-weight: 600; text-decoration: none; white-space: nowrap; }
+  .cat-area-table .area-link-all { display: block; margin-top: 0.3em; font-weight: 500; color: #b8860b; }
   .cat-area-table .area-link:hover { text-decoration: underline; }
 
   /* 更新時間 */

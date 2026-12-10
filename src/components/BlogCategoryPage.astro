@@ -59,8 +59,19 @@ const allSlugs = allPosts.map(p => p.data.slug || p.id);
 
 const config = getCategoryConfig(lang, cat, allPosts.length, allSlugs);
 
+const areaTableAllLabel: Record<Lang, string> = {
+  'zh-tw': '全部文章 ↓', 'zh-hk': '全部文章 ↓', 'zh-cn': '全部文章 ↓',
+  'en': 'All articles ↓', 'id': 'Semua artikel ↓',
+};
+
+// 住宿推薦：依預算／區域自動分組（資料來自飯店快取）；ItemList 也涵蓋這些全部文章
+const browse = cat === '住宿推薦'
+  ? buildBrowse(allPosts.map(p => ({ slug: p.data.slug || p.id, title: p.data.title, body: p.body ?? '' })))
+  : { items: [], checked: undefined as string | undefined };
+const browseUrl = (slug: string) => `https://gobaligo.id${lp(lang, 'blog')}/${slug}/`;
+
 // 富設定：把未被任一分組收錄的文章補進「更多文章」，確保每篇都保有內部連結
-const groupedSlugs = new Set(config.groups.flatMap(g => g.slugs));
+const groupedSlugs = new Set([...config.groups.flatMap(g => g.slugs), ...browse.items.map(i => i.slug)]);
 const leftoverPosts = allPosts.filter(p => !groupedSlugs.has(p.data.slug || p.id));
 const displayGroups = (config.isRich && leftoverPosts.length > 0)
   ? [...config.groups, { emoji: '📚', name: ui.more(label), slugs: leftoverPosts.map(p => p.data.slug || p.id) }]
@@ -74,12 +85,6 @@ const areaTableViewLabel: Record<Lang, string> = {
   'zh-tw': '看住宿 →', 'zh-hk': '睇住宿 →', 'zh-cn': '看住宿 →',
   'en': 'View stays →', 'id': 'Lihat akomodasi →',
 };
-
-// 住宿推薦：依預算／區域自動分組（資料來自飯店快取）；ItemList 也涵蓋這些全部文章
-const browse = cat === '住宿推薦'
-  ? buildBrowse(allPosts.map(p => ({ slug: p.data.slug || p.id, title: p.data.title, body: p.body ?? '' })))
-  : { items: [], checked: undefined as string | undefined };
-const browseUrl = (slug: string) => `https://gobaligo.id${lp(lang, 'blog')}/${slug}/`;
 
 // ItemList schema（精選 10 篇；住宿推薦改列全部已分組的文章）
 const top10Slugs = (config.featuredSlugs ?? config.groups.flatMap(g => g.slugs)).slice(0, 10);
@@ -199,6 +204,8 @@ const basePathMap: Record<string, string> = {
         <p set:html={config.introHtml} />
       </div>
 
+      <AccomBrowse items={browse.items} lang={lang} blogBase={blogBase} checked={browse.checked} part="nav" />
+
       {config.areaTable && (
         <section class="cat-area-table-wrap">
           <h2 class="cat-group-title">🗺️ {config.areaTable.caption}</h2>
@@ -214,7 +221,10 @@ const basePathMap: Record<string, string> = {
                     <td>{r.who}</td>
                     <td class="price-cell">{r.price}</td>
                     <td>{r.vibe}</td>
-                    <td><a href={lp(lang, r.path)} class="area-link">{areaTableViewLabel[lang]}</a></td>
+                    <td>
+                      <a href={lp(lang, r.path)} class="area-link">{areaTableViewLabel[lang]}</a>
+                      {browse.items.length > 0 && r.anchor && <a href={`#${r.anchor}`} class="area-link area-link-all">{areaTableAllLabel[lang]}</a>}
+                    </td>
                   </tr>
                 ))}
               </tbody>
@@ -223,7 +233,7 @@ const basePathMap: Record<string, string> = {
         </section>
       )}
 
-      <AccomBrowse items={browse.items} lang={lang} blogBase={blogBase} checked={browse.checked} />
+      <AccomBrowse items={browse.items} lang={lang} blogBase={blogBase} checked={browse.checked} part="lists" />
 
       {displayGroups.map(group => {
         const groupPosts = group.slugs
@@ -335,6 +345,7 @@ const basePathMap: Record<string, string> = {
   .cat-area-table .price-cell { white-space: nowrap; color: #b8860b; font-weight: 600; }
   .cat-area-table .area-link { color: var(--ocean, #0a3d6b); font-weight: 600; text-decoration: none; white-space: nowrap; }
   .cat-area-table .area-link:hover { text-decoration: underline; }
+  .cat-area-table .area-link-all { display: block; margin-top: 0.3em; font-weight: 500; color: #b8860b; }
 
   .cat-group { margin-bottom: 2.4em; }
   .cat-group-title {

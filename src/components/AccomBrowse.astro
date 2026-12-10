@@ -3,10 +3,11 @@
  * AccomBrowse — 住宿推薦分類頁的「依預算／依區域」自動分組。
  * 資料來自飯店快取（src/lib/accomBrowse.ts），靜態輸出，爬蟲不需執行 JavaScript。
  */
-import { BUDGET_BANDS, BROWSE_STR, areaLabel, bandOf, type BrowseItem, type BrowseLang } from '../lib/accomBrowse';
+import { BUDGET_BANDS, BROWSE_STR, areaLabel, areaAnchor, bandOf, type BrowseItem, type BrowseLang } from '../lib/accomBrowse';
 
-interface Props { items: BrowseItem[]; lang: BrowseLang; blogBase: string; checked?: string; }
-const { items, lang, blogBase, checked } = Astro.props;
+// part="nav"：頁面上方的區域／預算快速選單；part="lists"：完整分組清單
+interface Props { items: BrowseItem[]; lang: BrowseLang; blogBase: string; checked?: string; part?: 'nav' | 'lists'; }
+const { items, lang, blogBase, checked, part = 'lists' } = Astro.props;
 const t = BROWSE_STR[lang];
 
 const byBand = BUDGET_BANDS.map(b => ({
@@ -36,14 +37,33 @@ const meta = (i: BrowseItem, withPrice: boolean) => {
 };
 ---
 
-{items.length > 0 && (
+{items.length > 0 && part === 'nav' && (
+  <nav class="cat-jump" id="by-area-nav" aria-label={t.navH}>
+    <h2 class="cat-jump-title">{t.navH}</h2>
+    <p class="cat-jump-label">{t.navArea}</p>
+    <ul class="cat-jump-chips">
+      {byArea.map(g => (
+        <li><a href={`#${areaAnchor(g.area)}`}>{areaLabel(lang, g.area)} <b>{g.items.length}</b></a></li>
+      ))}
+      {multi.length > 0 && <li><a href="#area-multi">{t.multiArea} <b>{multi.length}</b></a></li>}
+    </ul>
+    <p class="cat-jump-label">{t.navBudget}</p>
+    <ul class="cat-jump-chips">
+      {byBand.map(g => (
+        <li><a href={`#budget-${g.key}`}>{t.bands[g.key]} <b>{g.items.length}</b></a></li>
+      ))}
+    </ul>
+  </nav>
+)}
+
+{items.length > 0 && part === 'lists' && (
   <>
     <section class="cat-browse" id="by-budget">
       <h2 class="cat-group-title">{t.budgetH}</h2>
       <p class="cat-browse-intro">{t.budgetIntro}</p>
       {byBand.map(g => (
-        <div class="cat-browse-group">
-          <h3 class="cat-browse-h3">{t.bands[g.key]}</h3>
+        <div class="cat-browse-group" id={`budget-${g.key}`}>
+          <h3 class="cat-browse-h3">{t.bands[g.key]} <span class="cat-browse-count">· {t.articles(g.items.length)}</span></h3>
           <ul class="cat-browse-list">
             {g.items.map(i => (
               <li>
@@ -61,8 +81,8 @@ const meta = (i: BrowseItem, withPrice: boolean) => {
       <h2 class="cat-group-title">{t.areaH}</h2>
       <p class="cat-browse-intro">{t.areaIntro}</p>
       {byArea.map(g => (
-        <div class="cat-browse-group">
-          <h3 class="cat-browse-h3">{areaLabel(lang, g.area)}</h3>
+        <div class="cat-browse-group" id={areaAnchor(g.area)}>
+          <h3 class="cat-browse-h3">{areaLabel(lang, g.area)} <span class="cat-browse-count">· {t.articles(g.items.length)}</span> <a class="cat-browse-top" href="#by-area-nav">{t.backToNav}</a></h3>
           <ul class="cat-browse-list">
             {g.items.map(i => (
               <li>
@@ -74,8 +94,8 @@ const meta = (i: BrowseItem, withPrice: boolean) => {
         </div>
       ))}
       {multi.length > 0 && (
-        <div class="cat-browse-group">
-          <h3 class="cat-browse-h3">{t.multiArea}</h3>
+        <div class="cat-browse-group" id="area-multi">
+          <h3 class="cat-browse-h3">{t.multiArea} <span class="cat-browse-count">· {t.articles(multi.length)}</span> <a class="cat-browse-top" href="#by-area-nav">{t.backToNav}</a></h3>
           <ul class="cat-browse-list">
             {multi.map(i => (
               <li>
@@ -91,6 +111,18 @@ const meta = (i: BrowseItem, withPrice: boolean) => {
 )}
 
 <style>
+  .cat-jump { margin: 0 0 2.2em; padding: 1.1em 1.3em; background: #fffaf0; border: 1.5px solid rgba(197, 160, 89, 0.4); border-radius: 12px; scroll-margin-top: 80px; }
+  .cat-jump-title { font-size: 1.02em; font-weight: 800; color: var(--ocean, #0a3d6b); margin: 0 0 0.7em; }
+  .cat-jump-label { font-size: 0.75em; font-weight: 700; letter-spacing: 0.06em; color: #b8860b; margin: 0.6em 0 0.35em; }
+  .cat-jump-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.45em; }
+  .cat-jump-chips a { display: inline-block; padding: 0.4em 0.85em; border-radius: 999px; background: #fff; border: 1px solid rgba(10,61,107,0.22); color: var(--ocean, #0a3d6b); font-size: 0.85em; font-weight: 600; text-decoration: none; }
+  .cat-jump-chips a:hover { background: var(--ocean, #0a3d6b); color: #fff; }
+  .cat-jump-chips b { margin-left: 0.25em; color: #b8860b; }
+  .cat-jump-chips a:hover b { color: #ffd98a; }
+  .cat-browse-group { scroll-margin-top: 80px; }
+  .cat-browse-count { font-weight: 500; color: #888; font-size: 0.9em; }
+  .cat-browse-top { margin-left: 0.8em; font-size: 0.8em; font-weight: 500; color: #888; text-decoration: none; }
+  .cat-browse-top:hover { text-decoration: underline; }
   .cat-browse { margin-bottom: 2.4em; }
   .cat-browse-intro { font-size: 0.85em; color: #666; line-height: 1.6; margin: 0 0 1em; }
   .cat-browse-group { margin-bottom: 1.2em; }
