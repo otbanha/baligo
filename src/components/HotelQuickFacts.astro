@@ -1,0 +1,205 @@
+---
+/**
+ * HotelQuickFacts — 住宿文開頭的「飯店速覽」。
+ *
+ * 單間飯店的文章：一張資訊卡（區域／星級／住客評分／參考價）。
+ * 多間飯店的清單文：一張「本文收錄的住宿」表。
+ * 資料來自 src/data/hotel-cache.json（Agoda），和 SEO.astro 的 Hotel JSON-LD 用同一份。
+ * 價格過期（> 30 天）或是補抓用的遠日期價格，會自動省略，只留區域、星級、評分。
+ * 靜態輸出，爬蟲不需要執行 JavaScript 就讀得到。
+ */
+import {
+  hotelIdsFromBody, hotelsFor, offerValidUntil, checkedDate, baliAreaFor,
+  type HotelEntry,
+} from '../lib/hotelFacts';
+
+interface Props {
+  body?: string;
+  category?: string | string[];
+  lang?: string;
+}
+const { body = '', category, lang = 'zh-tw' } = Astro.props;
+
+const cats = Array.isArray(category) ? category : (category ? [category] : []);
+const MAX_ROWS = 40;
+const hotels: HotelEntry[] = cats.includes('住宿推薦')
+  ? hotelsFor(hotelIdsFromBody(body)).slice(0, MAX_ROWS)
+  : [];
+
+type L = {
+  single: string; multi: (n: number) => string;
+  area: string; stars: string; rating: string; price: string; hotel: string; check: string;
+  reviews: string; night: string; checked: (d: string) => string; note: string;
+};
+const T: Record<string, L> = {
+  en: {
+    single: 'Quick facts', multi: n => `Hotels in this guide (${n})`,
+    area: 'Area', stars: 'Stars', rating: 'Guest rating', price: 'From', hotel: 'Hotel', check: 'Check rates',
+    reviews: 'reviews', night: '/night', checked: d => `Source: Agoda, checked ${d}.`,
+    note: 'Rates change daily: check current prices before booking.',
+  },
+  id: {
+    single: 'Fakta singkat', multi: n => `Hotel dalam panduan ini (${n})`,
+    area: 'Area', stars: 'Bintang', rating: 'Skor tamu', price: 'Mulai dari', hotel: 'Hotel', check: 'Cek harga',
+    reviews: 'ulasan', night: '/malam', checked: d => `Sumber: Agoda, dicek ${d}.`,
+    note: 'Harga berubah setiap hari: cek harga terbaru sebelum memesan.',
+  },
+  'zh-cn': {
+    single: '酒店速览', multi: n => `本文收录的住宿（${n} 间）`,
+    area: '区域', stars: '星级', rating: '住客评分', price: '参考价', hotel: '酒店', check: '查价',
+    reviews: '条评论', night: '/晚', checked: d => `资料来源：Agoda，查询日 ${d}。`,
+    note: '房价每天变动，订房前请确认最新价格。',
+  },
+  'zh-hk': {
+    single: '酒店速覽', multi: n => `本文收錄嘅住宿（${n} 間）`,
+    area: '區域', stars: '星級', rating: '住客評分', price: '參考價', hotel: '酒店', check: '查價',
+    reviews: '則評論', night: '/晚', checked: d => `資料來源：Agoda，查詢日期 ${d}。`,
+    note: '房價每日變動，訂房前請確認最新價格。',
+  },
+  'zh-tw': {
+    single: '飯店速覽', multi: n => `本文收錄的住宿（${n} 間）`,
+    area: '區域', stars: '星級', rating: '住客評分', price: '參考價', hotel: '飯店', check: '查價',
+    reviews: '則評論', night: '/晚', checked: d => `資料來源：Agoda，查詢日 ${d}。`,
+    note: '房價每天變動，訂房前請確認最新價格。',
+  },
+};
+const t = T[lang] ?? T['zh-tw'];
+
+// 區域名：中文版顯示「中文 English」，兩種說法都讓搜尋與 AI 對得上
+const AREA_ZH: Record<string, [string, string]> = {  // [繁體, 簡體]
+  'Ubud': ['烏布', '乌布'], 'Seminyak': ['水明漾', '水明漾'], 'Canggu': ['長谷', '长谷'],
+  'Kuta': ['庫塔', '库塔'], 'Jimbaran': ['金巴蘭', '金巴兰'], 'Uluwatu': ['烏魯瓦圖', '乌鲁瓦图'],
+  'Nusa Dua': ['努沙杜瓦', '努沙杜瓦'], 'Sanur': ['沙努爾', '沙努尔'],
+  'Nusa Penida': ['佩尼達島', '佩尼达岛'], 'Nusa Lembongan': ['藍夢島', '蓝梦岛'],
+};
+const areaLabel = (a: string | null): string | null => {
+  if (!a) return null;
+  if (lang === 'zh-tw' || lang === 'zh-hk' || lang === 'zh-cn') {
+    const z = AREA_ZH[a];
+    if (z) return `${lang === 'zh-cn' ? z[1] : z[0]} ${a}`;
+  }
+  return a;
+};
+
+const money = (h: HotelEntry) => {
+  const cur = h.currency ?? 'USD';
+  const n = Math.round(h.lowestRate as number);
+  return cur === 'USD' ? `US$${n}` : `${cur} ${n}`;
+};
+const agodaUrl = (id: string) => `https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=${id}`;
+
+const rows = hotels.map(h => ({
+  h,
+  area: areaLabel(baliAreaFor(h.latitude, h.longitude)),
+  stars: h.stars ? `${h.stars}★` : null,
+  rating: h.rating != null ? `${h.rating}/10${h.reviews ? ` (${h.reviews.toLocaleString('en-US')} ${t.reviews})` : ''}` : null,
+  price: offerValidUntil(h) ? `${money(h)}${t.night}` : null,
+}));
+const dates = hotels.map(h => checkedDate(h)).filter(Boolean) as string[];
+const checked = dates.sort().slice(-1)[0];
+const anyPrice = rows.some(r => r.price);
+const heading = rows.length === 1 ? t.single : t.multi(rows.length);
+---
+
+{rows.length > 0 && (
+  <section class="hotel-facts" aria-label={heading}>
+    <div class="hotel-facts-label">{heading}</div>
+
+    {rows.length === 1 ? (
+      <>
+        <p class="hotel-facts-name">{rows[0].h.name}</p>
+        <dl class="hotel-facts-list">
+          {rows[0].area && <div><dt>{t.area}</dt><dd>{rows[0].area}</dd></div>}
+          {rows[0].stars && <div><dt>{t.stars}</dt><dd>{rows[0].stars}</dd></div>}
+          {rows[0].rating && <div><dt>{t.rating}</dt><dd>{rows[0].rating}</dd></div>}
+          {rows[0].price && <div><dt>{t.price}</dt><dd>{rows[0].price}</dd></div>}
+        </dl>
+        <p class="hotel-facts-link">
+          <a href={agodaUrl(rows[0].h.id)} target="_blank" rel="sponsored noopener">{t.check} →</a>
+        </p>
+      </>
+    ) : (
+      <div class="hotel-facts-scroll">
+        <table class="hotel-facts-table">
+          <thead>
+            <tr>
+              <th scope="col">{t.hotel}</th>
+              <th scope="col">{t.area}</th>
+              <th scope="col">{t.stars}</th>
+              <th scope="col">{t.rating}</th>
+              {anyPrice && <th scope="col">{t.price}</th>}
+              <th scope="col"><span class="visually-hidden">{t.check}</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map(r => (
+              <tr>
+                <th scope="row">{r.h.name}</th>
+                <td>{r.area ?? '—'}</td>
+                <td>{r.stars ?? '—'}</td>
+                <td>{r.rating ?? '—'}</td>
+                {anyPrice && <td>{r.price ?? '—'}</td>}
+                <td><a href={agodaUrl(r.h.id)} target="_blank" rel="sponsored noopener">{t.check}</a></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )}
+
+    <p class="hotel-facts-note">{checked ? t.checked(checked) + ' ' : ''}{t.note}</p>
+  </section>
+)}
+
+<style>
+  .hotel-facts {
+    background: rgba(201, 168, 76, 0.07);
+    border: 1px solid rgba(201, 168, 76, 0.3);
+    border-left: 4px solid var(--gold);
+    border-radius: 10px;
+    padding: 0.9em 1.1em;
+    margin: 0 0 1.6em;
+    max-width: 100%;
+  }
+  .hotel-facts-label {
+    font-size: 0.8em;
+    font-weight: 700;
+    color: var(--ocean);
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5em;
+  }
+  .hotel-facts-name { margin: 0 0 0.5em; font-weight: 700; font-size: 1.05em; color: var(--text); }
+  .hotel-facts-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(9.5em, 1fr));
+    gap: 0.6em 1.2em;
+    margin: 0;
+  }
+  .hotel-facts-list > div { min-width: 0; }
+  .hotel-facts-list dt { font-size: 0.78em; color: var(--text-muted, #6b7280); margin: 0; }
+  .hotel-facts-list dd { margin: 0; font-weight: 600; color: var(--text); overflow-wrap: anywhere; }
+  .hotel-facts-link { margin: 0.7em 0 0; font-size: 0.92em; }
+  .hotel-facts-scroll { overflow-x: auto; }
+  .hotel-facts-table { border-collapse: collapse; width: 100%; font-size: 0.9em; min-width: 34em; }
+  .hotel-facts-table th,
+  .hotel-facts-table td {
+    text-align: left;
+    padding: 0.45em 0.6em;
+    border-bottom: 1px solid rgba(201, 168, 76, 0.25);
+    vertical-align: top;
+  }
+  .hotel-facts-table thead th { font-size: 0.8em; color: var(--ocean); white-space: nowrap; }
+  .hotel-facts-table tbody th { font-weight: 600; color: var(--text); }
+  .hotel-facts-table td:last-child { white-space: nowrap; }
+  .hotel-facts-note { margin: 0.7em 0 0; font-size: 0.78em; color: var(--text-muted, #6b7280); }
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    border: 0;
+  }
+</style>
