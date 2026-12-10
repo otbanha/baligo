@@ -42,7 +42,7 @@ Bajra Bali Villa 距离著名的 **Batu Belig 海滩** 和水明漾中心地区�
 
 每间别墅都带有 **私人泳池**，是您远离喧嚣的专属避风港。别墅设有独立的客厅、用餐区以及设备齐全的厨房，让您享受如家般的自在感。卧室配有空调、大型床铺、平面电视及迷你吧，浴室内更有浴缸和淋浴设施，满足您的一切需求。
 
-![私人別墅，奢華與舒適兼備](https://images.gobaligo.id/vocus/vocus_9ac12e2036d67af390c0cf78f18ec5f4.jpg)
+![私人别墅，奢华与舒适兼备](https://images.gobaligo.id/vocus/vocus_9ac12e2036d67af390c0cf78f18ec5f4.jpg)
 
 ### 🍳 **贴心设施，尽享便利**
 
@@ -73,19 +73,19 @@ Bajra Bali Villa 是一处令人着迷的避世天堂，适合所有想要放松
 
 ## 住客真实评价
 
-![住客真實評價](https://images.gobaligo.id/vocus/vocus_802752d940bc161a2952de7e1601b0ed.jpg)
+![住客真实评价](https://images.gobaligo.id/vocus/vocus_802752d940bc161a2952de7e1601b0ed.jpg)
 
 Bajra Bali Villa 的房间设计得非常舒适，从床铺到家具的布置，每一处细节都充满温馨感，让人感觉像在家里一样放松。此外，别墅内的泳池和浴室设施更是让人赞叹，不仅干净整洁，还带有奢华的氛围。尤其是私人泳池，简直就是放松身心的最佳场所！最值得一提的是，这里的服务人员非常热情，总是带着亲切的笑容，让我们感觉倍受关照。这次的住宿体验堪称完美，毫不犹豫地说，这是水明漾最棒的住宿选择！
 
 ***
 
-![住客真實評價](https://images.gobaligo.id/vocus/vocus_a42b89ff31d8b9c608ddf79bb47228ba.jpg)
+![住客真实评价](https://images.gobaligo.id/vocus/vocus_a42b89ff31d8b9c608ddf79bb47228ba.jpg)
 
 这次入住 Bajra Bali Villa 真是物超所值！别墅的性价比高到让人惊喜，服务也非常到位，每一位工作人员都细心且贴心。每日提供的早餐不仅丰盛，种类多到让人眼花缭乱，甚至量大到完全吃不完！别墅的位置也非常方便，门口出去就是繁华的大街，周边的餐厅和商店选择很多，逛街购物一点都不费力。此外，别墅本身的环境也很漂亮，从庭院到泳池，每一处都充满度假氛围，让人忍不住想多住几天！
 
 ***
 
-![住客真實評價](https://images.gobaligo.id/vocus/vocus_1ab7bf222c6d38b1bd7368431ddd1bc3.jpg)
+![住客真实评价](https://images.gobaligo.id/vocus/vocus_1ab7bf222c6d38b1bd7368431ddd1bc3.jpg)
 
 Bajra Bali Villa 的私人泳池简直就是梦幻中的场景，让人可以随时随地享受泳池的清凉与宁静。房间的空间非常宽敞，无论是睡觉还是放松都觉得无比舒适。而且房内还配有厨房，这对于喜欢自己动手做料理的旅客来说真是太加分了！在这里，既可以享受到高端的设施，又能拥有像家一样的自在感，是一次无可挑剔的住宿体验。
 

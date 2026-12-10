@@ -53,7 +53,7 @@ _srcHash: 00189c3fd4083afe634ab8a893a5b21e
 
 此外，Gerindra-PSI党团建议成立一个**独立监督机构**，负责税收的管理与分配，确保资金用得其所。
 
-![繳交旅遊/觀光稅，讓峇里島更美好！](https://images.gobaligo.id/vocus/vocus_cb71e8d6432669b0f1896a24d2eca293.png)
+![缴交旅游/观光税，让峇里岛更美好！](https://images.gobaligo.id/vocus/vocus_cb71e8d6432669b0f1896a24d2eca293.png)
 
 缴交旅游/观光税，让巴厘岛更美好！
 
@@ -71,7 +71,7 @@ _srcHash: 00189c3fd4083afe634ab8a893a5b21e
 
 目前游客可通过[**LoveBali网站**](https://lovebali.baliprov.go.id/)**或App缴费**，也可于抵达巴厘岛的机场现场支付。未来，当局也可能推出更多支付选项，以提高便捷度。
 
-![沒有線上繳交觀光税，下飛機後去這個櫃檯補繳 ](https://images.gobaligo.id/vocus/vocus_6882cf384a638e07d3a94449a4838d72.jpg)
+![没有线上缴交观光税，下飞机后去这个柜台补缴 ](https://images.gobaligo.id/vocus/vocus_6882cf384a638e07d3a94449a4838d72.jpg)
 
 没有在线缴纳观光税，下飞机后去这个柜台补缴
 

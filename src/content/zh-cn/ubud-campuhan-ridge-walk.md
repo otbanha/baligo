@@ -35,7 +35,7 @@ https://youtube.com/shorts/3PmPpoHI_6c
 
 这样远离尘嚣的地方，按理说应该离繁华的商业区很远才对！但出乎意料的是，坎普汉山脊步道（Campuhan Ridge Walk）距离[乌布水皇宫星巴克](https://youtu.be/hYkf6sjCtqg)只有640米，大约10分钟的步行路程。在走到步道入口之前，沿途会经过博物馆、很多小店的商业区，还会经过一段仿佛要穿越时空的神奇路段：
 
-![彷彿要穿越時空的神奇路段](https://images.gobaligo.id/vocus/vocus_e8a3cf38825b74aa9d5016a6eac57d6b.png)
+![仿佛要穿越时空的神奇路段](https://images.gobaligo.id/vocus/vocus_e8a3cf38825b74aa9d5016a6eac57d6b.png)
 
 仿佛要穿越时空的神奇路段
 
@@ -59,7 +59,7 @@ https://youtube.com/shorts/3PmPpoHI_6c
 
 我们不太建议在下午或晚上进行詹普汉山脊步道的旅程。白天很可能相当炎热且不太愉快，因为阳光下遮蔽较少。而晚上则没有照明，你会错过所有美景，而且会使步行变得更加困难。
 
-![烏布天空步道最佳造訪時段](https://images.gobaligo.id/vocus/vocus_ca019e5698041f7f563b3908fefb07b6.jpg)
+![乌布天空步道最佳造访时段](https://images.gobaligo.id/vocus/vocus_ca019e5698041f7f563b3908fefb07b6.jpg)
 
 ### 乌布天空步道要付门票吗？
 

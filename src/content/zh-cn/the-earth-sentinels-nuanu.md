@@ -19,7 +19,7 @@ category:
 lang: zh-cn
 _srcHash: f757e8fd2737f7f56c9faf823f1b6dc9
 ---
-![【長谷/Nuanu新景點】 峇里島最震撼的藝術地標：The Earth Sentinels 地球衛兵](https://images.gobaligo.id/vocus/vocus_f99e6c8463ebffb2d3f909bbd209ef22.jpg)
+![【长谷/Nuanu新景点】 峇里岛最震撼的艺术地标：The Earth Sentinels 地球卫兵](https://images.gobaligo.id/vocus/vocus_f99e6c8463ebffb2d3f909bbd209ef22.jpg)
 
 **先说结论**：The Earth Sentinels（地球卫兵）位于 Nuanu Creative City 入口，是南非艺术家 Daniel Popper 打造的两座 **高 14 米**巨型雕塑，白天可欣赏人形与自然交织的设计、夜间有投影光雕表演。**园区禁止外部车辆进入**，需停在外围 Parking 1 停车场再搭接驳车入园。
 
@@ -50,7 +50,7 @@ _srcHash: f757e8fd2737f7f56c9faf823f1b6dc9
 
 作为一位热爱巴厘岛文化的旅游博主，《The Earth Sentinels》不仅是一件艺术品，更是一座与自然对话的桥梁。站在这两座巨型雕塑前，感受到的不仅是视觉的震撼，更是对自然与生命的敬畏。无论是白天的壮丽景象，还是夜晚的光影变化，《The Earth Sentinels》都值得你亲自前来感受。
 
-![部落客觀點：必訪的藝術地標](https://images.gobaligo.id/vocus/vocus_936139a7a7beb6eea4320eb4498aa1d2.jpg)
+![部落客观点：必访的艺术地标](https://images.gobaligo.id/vocus/vocus_936139a7a7beb6eea4320eb4498aa1d2.jpg)
 
 ---
 
@@ -62,7 +62,7 @@ _srcHash: f757e8fd2737f7f56c9faf823f1b6dc9
 
 ## 更多Nuanu Creative City景点
 
-![更多Nuanu Creative City景點](https://images.gobaligo.id/vocus/vocus_d1b9756c666257aa52804cadea6bbadb.jpg)
+![更多Nuanu Creative City景点](https://images.gobaligo.id/vocus/vocus_d1b9756c666257aa52804cadea6bbadb.jpg)
 
 Nuanu Creative City是巴厘岛最新崛起的创意园区，并推动零碳排放，成为巴厘岛最新可持续旅游地标。现在已经开始吸引全球创意人士，成为下一个必访热点！
 

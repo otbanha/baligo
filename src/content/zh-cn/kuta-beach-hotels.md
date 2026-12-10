@@ -391,25 +391,25 @@ IHG 集团旗下，Tuban 区三公顷梯田式热带花园，亲子设施全面�
 
 ## Grand Inna Kuta（现名 Truntum Kuta）⭐⭐⭐⭐
 
-![Grand Inna Kuta（現名 Truntum Kuta）](https://images.gobaligo.id/images/2026-04/1776788509754-51c2be9d5517eeaa64f551a97539a57c.webp)
+![Grand Inna Kuta（现名 Truntum Kuta）](https://images.gobaligo.id/images/2026-04/1776788509754-51c2be9d5517eeaa64f551a97539a57c.webp)
 
-![Grand Inna Kuta（現名 Truntum Kuta）](https://images.gobaligo.id/images/2026-04/1776788510253-453dcc071b3471cd0cf6c66e52ceb871.webp)
+![Grand Inna Kuta（现名 Truntum Kuta）](https://images.gobaligo.id/images/2026-04/1776788510253-453dcc071b3471cd0cf6c66e52ceb871.webp)
 
-![Grand Inna Kuta（現名 Truntum Kuta）](https://images.gobaligo.id/images/2026-04/1776788510940-1822_14061913230019924832.webp)
+![Grand Inna Kuta（现名 Truntum Kuta）](https://images.gobaligo.id/images/2026-04/1776788510940-1822_14061913230019924832.webp)
 
-![Grand Inna Kuta（現名 Truntum Kuta）](https://images.gobaligo.id/images/2026-04/1776788511431-1822_16032911240041137651.webp)
+![Grand Inna Kuta（现名 Truntum Kuta）](https://images.gobaligo.id/images/2026-04/1776788511431-1822_16032911240041137651.webp)
 
-![Grand Inna Kuta（現名 Truntum Kuta）](https://images.gobaligo.id/images/2026-04/1776788511922-456527f6043772e76232e9f988c7d8b0.webp)
+![Grand Inna Kuta（现名 Truntum Kuta）](https://images.gobaligo.id/images/2026-04/1776788511922-456527f6043772e76232e9f988c7d8b0.webp)
 
-![Grand Inna Kuta（現名 Truntum Kuta）](https://images.gobaligo.id/images/2026-04/1776788512452-28520209.jpg)
+![Grand Inna Kuta（现名 Truntum Kuta）](https://images.gobaligo.id/images/2026-04/1776788512452-28520209.jpg)
 
-![Grand Inna Kuta（現名 Truntum Kuta）](https://images.gobaligo.id/images/2026-04/1776788512915-32808129.jpg)
+![Grand Inna Kuta（现名 Truntum Kuta）](https://images.gobaligo.id/images/2026-04/1776788512915-32808129.jpg)
 
-![Grand Inna Kuta（現名 Truntum Kuta）](https://images.gobaligo.id/images/2026-04/1776788513364-adc270d6abf080349356fa2cf14703ff.webp)
+![Grand Inna Kuta（现名 Truntum Kuta）](https://images.gobaligo.id/images/2026-04/1776788513364-adc270d6abf080349356fa2cf14703ff.webp)
 
-![Grand Inna Kuta（現名 Truntum Kuta）](https://images.gobaligo.id/images/2026-04/1776788513968-ae423b2fff726de3ff615a9a42896724.webp)
+![Grand Inna Kuta（现名 Truntum Kuta）](https://images.gobaligo.id/images/2026-04/1776788513968-ae423b2fff726de3ff615a9a42896724.webp)
 
-![Grand Inna Kuta（現名 Truntum Kuta）](https://images.gobaligo.id/images/2026-04/1776788514468-f293a0cd79882c9629dd3071c8c1cce5.jpg)
+![Grand Inna Kuta（现名 Truntum Kuta）](https://images.gobaligo.id/images/2026-04/1776788514468-f293a0cd79882c9629dd3071c8c1cce5.jpg)
 
 库塔最具历史感的海滩地标饭店，拥有库塔一带最长的海滩线之一，位置无可取代。
 

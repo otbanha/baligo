@@ -35,7 +35,7 @@ lang: zh-cn
 _srcHash: 892ff84c7874425b27152eab8466fa6a
 ---
 
-去巴厘岛，很多人第一反应是冲水明漾——但说真的，**水明漾（Seminyak）才是最難选的地方**。
+去巴厘岛，很多人第一反应是冲水明漾——但说真的，**水明漾（Seminyak）才是最难选的地方**。
 
 不是因为选择少，是因为选择太多。这里集中了全巴厘岛最密集的精品住宿，酒店、Villa、设计旅店，但是分散的程度却超乎你的想象！然而，有一条街上，让你住了就不想走——**Jalan Kayu Aya**，也就是大家口中的 **「Seminyak Eat Street」**。
 
@@ -53,7 +53,7 @@ Eat Street 上的住宿选择，从隐藏版小巷内的奢华Villa、自带泳�
 
 ## 🎨 Cross Paasha Bali Seminyak｜设计控 + 晚飞旅人首选
 
-![Cross Paasha Bali Seminyak｜設計控 + 晚飛旅人首選](https://images.gobaligo.id/images/2026-05/1778941822751-mixcollage-16-may-2026-09-29-pm-6151.jpg)
+![Cross Paasha Bali Seminyak｜设计控 + 晚飞旅人首选](https://images.gobaligo.id/images/2026-05/1778941822751-mixcollage-16-may-2026-09-29-pm-6151.jpg)
 
 如果你喜欢极简、有设计感，又常常遇到航班晚到、前一天早出发的问题，Cross Paasha 大概是水明漾最体贴的选择之一。
 
@@ -71,7 +71,7 @@ Eat Street 上的住宿选择，从隐藏版小巷内的奢华Villa、自带泳�
 
 ## 🌿 The Maya Seminyak Villas｜闹中取静，传统风格私人泳池
 
-![The Maya Seminyak Villas｜鬧中取靜，傳統風格私人泳池](https://images.gobaligo.id/images/2026-05/1778942029825-mixcollage-16-may-2026-09-33-pm-8216.jpg)
+![The Maya Seminyak Villas｜闹中取静，传统风格私人泳池](https://images.gobaligo.id/images/2026-05/1778942029825-mixcollage-16-may-2026-09-33-pm-8216.jpg)
 
 外面是水明漾最热闹的地段，走进去完全是另一个世界。
 
@@ -87,7 +87,7 @@ The Maya 就是那种「外表很低调、但里面让你惊艳」的住宿。�
 
 ## 🛍️ Seminyak Square Hotel & Villas｜懒人必住，下楼就是商场
 
-![Seminyak Square Hotel & Villas｜懶人必住，下樓就是商場](https://images.gobaligo.id/images/2026-05/1778942196560-mixcollage-16-may-2026-09-36-pm-6015.jpg)
+![Seminyak Square Hotel & Villas｜懒人必住，下楼就是商场](https://images.gobaligo.id/images/2026-05/1778942196560-mixcollage-16-may-2026-09-36-pm-6015.jpg)
 
 老实讲，这间的「位置」才是最大的卖点——它就坐落在水明漾广场（Seminyak Square）二楼，楼下是餐厅、超市、购物街，基本上你不想走远都可以。
 
@@ -103,7 +103,7 @@ The Maya 就是那种「外表很低调、但里面让你惊艳」的住宿。�
 
 ## 🎭 IZE Seminyak｜水明漾最潮设计酒店，泳池房直接通
 
-![IZE Seminyak｜水明漾最潮設計飯店，泳池房直接通](https://images.gobaligo.id/images/2026-05/1778942433329-mixcollage-16-may-2026-09-38-pm-8985.jpg)
+![IZE Seminyak｜水明漾最潮设计饭店，泳池房直接通](https://images.gobaligo.id/images/2026-05/1778942433329-mixcollage-16-may-2026-09-38-pm-8985.jpg)
 
 IZE 在水明漾算是风格鲜明的存在——设计感很强、有点艺术、带点年轻潮流的气质。
 
@@ -119,7 +119,7 @@ IZE 在水明漾算是风格鲜明的存在——设计感很强、有点艺术�
 
 ## 💑 eqUILIBRIA Seminyak｜蜜月首选，瀑布泳池 + 私人管家
 
-![eqUILIBRIA Seminyak｜蜜月首選，瀑布泳池 + 私人管家](https://images.gobaligo.id/images/2026-05/1778942610750-mixcollage-16-may-2026-09-42-pm-843.jpg)
+![eqUILIBRIA Seminyak｜蜜月首选，瀑布泳池 + 私人管家](https://images.gobaligo.id/images/2026-05/1778942610750-mixcollage-16-may-2026-09-42-pm-843.jpg)
 
 这间不用太多解释——它就是水明漾市中心评分最高的浪漫 Villa 之一。
 
@@ -137,7 +137,7 @@ IZE 在水明漾算是风格鲜明的存在——设计感很强、有点艺术�
 
 ## 🏡 The Club Villas Seminyak｜Eat Street 旁，家庭出游高性价比
 
-![The Club Villas Seminyak｜Eat Street 旁，家庭出遊高 CP 值](https://images.gobaligo.id/images/2026-05/1778942812881-mixcollage-16-may-2026-09-46-pm-7754.jpg)
+![The Club Villas Seminyak｜Eat Street 旁，家庭出游高 CP 值](https://images.gobaligo.id/images/2026-05/1778942812881-mixcollage-16-may-2026-09-46-pm-7754.jpg)
 
 如果你的旅伴是家人，特别是有小孩的家庭出游，The Club Villas 是水明漾很值得认真看的选项。
 
@@ -153,7 +153,7 @@ IZE 在水明漾算是风格鲜明的存在——设计感很强、有点艺术�
 
 ## 🌺 RC Villas & Spa Seminyak｜在地老字号，附设 SPA 与合法换汇
 
-![RC Villas & Spa Seminyak｜在地老字號，附設 SPA 與合法換匯](https://images.gobaligo.id/images/2026-05/1778943147560-mixcollage-16-may-2026-09-50-pm-4148.jpg)
+![RC Villas & Spa Seminyak｜在地老字号，附设 SPA 与合法换汇](https://images.gobaligo.id/images/2026-05/1778943147560-mixcollage-16-may-2026-09-50-pm-4148.jpg)
 
 这间比较少被讨论，但如果你想住得相对低调、实惠，又希望住宿本身功能够完整，RC Villas 是一个值得记起来的选项。
 
@@ -169,7 +169,7 @@ IZE 在水明漾算是风格鲜明的存在——设计感很强、有点艺术�
 
 ## 🌿 Jas Green Villas and Spa｜水明漾私人泳池villa，这个价格真的很难找
 
-![Jas Green Villas and Spa｜水明漾私人泳池villa，這個價格真的很難找](https://images.gobaligo.id/images/2026-05/1778943410925-mixcollage-16-may-2026-09-55-pm-1212.jpg)
+![Jas Green Villas and Spa｜水明漾私人泳池villa，这个价格真的很难找](https://images.gobaligo.id/images/2026-05/1778943410925-mixcollage-16-may-2026-09-55-pm-1212.jpg)
 
 水明漾住宿动辄一晚好几千，但 Jas Green Villas and Spa 藏在 Eat Street 的小巷里，每间都附私人泳池，价格却只要同区域的一半。出了巷口就是 Eat Street，几十间餐厅走路两分钟内全部搞定，Seminyak Square 十分钟也到。地段好、安静、有泳池，这三点在这个价位几乎不可能同时成立，但这里做到了。
 
@@ -204,13 +204,13 @@ villa 空间够用，一卧室款卧室直接开门就是私人泳池，私密�
 
 有一家在水明漾精华区知名的Hotel & Villa并没有入选我们「下楼/走出门就是eat street」的精选中，这家Amadea Resort & Villas Seminyak [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=263687) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-981554/amadea-resort-and-villas-seminyak-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/7BTCdKFz) 在地图上标注就在eat street (Jl. Kayu Aya) 上，但实际上我们住过，他们的酒店区离eat street还有200多米的距离。
 
-![遺珠之憾](https://images.gobaligo.id/images/2026-05/1778083135838-8efa40bf66fd7171bcb7ff3c20134382.jpeg)
+![遗珠之憾](https://images.gobaligo.id/images/2026-05/1778083135838-8efa40bf66fd7171bcb7ff3c20134382.jpeg)
 
-![遺珠之憾](https://images.gobaligo.id/images/2026-05/1778083136469-801f63752267ce23514c4b4041cd70b1.jpeg)
+![遗珠之憾](https://images.gobaligo.id/images/2026-05/1778083136469-801f63752267ce23514c4b4041cd70b1.jpeg)
 
-![遺珠之憾](https://images.gobaligo.id/images/2026-05/1778083137095-263687_15022009380025478201.jpeg)
+![遗珠之憾](https://images.gobaligo.id/images/2026-05/1778083137095-263687_15022009380025478201.jpeg)
 
-![遺珠之憾](https://images.gobaligo.id/images/2026-05/1778083137601-474594693_3927854494201340_7555717850509845703_n.jpg)
+![遗珠之憾](https://images.gobaligo.id/images/2026-05/1778083137601-474594693_3927854494201340_7555717850509845703_n.jpg)
 
 ## 地图位置
 

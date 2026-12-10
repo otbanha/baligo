@@ -21,7 +21,7 @@ _srcHash: cd994477e6f77d030ea4bfd82cdded0b
 
 如果你去巴厘岛，千万不要错过巴厘岛的卡恰火舞表演！这是个会让你终身难忘的精彩表演哦！
 
-![Kecak Fire Dance卡恰火舞秀 峇里島必看的震撼表演（附訂票資訊）](https://images.gobaligo.id/vocus/vocus_f8c6296d8f2f09b45c9843546731b432.jpg)
+![Kecak Fire Dance卡恰火舞秀 峇里岛必看的震撼表演（附订票资讯）](https://images.gobaligo.id/vocus/vocus_f8c6296d8f2f09b45c9843546731b432.jpg)
 
 ## 震撼人心的表演
 
@@ -37,7 +37,7 @@ _srcHash: cd994477e6f77d030ea4bfd82cdded0b
 
 ## 故事内容
 
-![故事內容](https://images.gobaligo.id/vocus/vocus_f2406be4ab4d6ea6026d450f8c08440e.jpg)
+![故事内容](https://images.gobaligo.id/vocus/vocus_f2406be4ab4d6ea6026d450f8c08440e.jpg)
 
 乌鲁瓦图的Kecak火舞表演其实是一场极具巴厘岛特色的传统舞剧，它的故事情节主要来自印度史诗《罗摩衍那》。这个表演的重点是在讲述英雄罗摩王子（Rama）拯救妻子悉多（Sita）的故事。
 

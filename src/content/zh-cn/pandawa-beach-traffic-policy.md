@@ -24,7 +24,7 @@ _srcHash: ba2f4f7b9b77979d930b36902f59d0dc
 
 巴厘岛最南端Uluwatu（乌鲁瓦图）的Pandawa海滩，有人叫这里是「蓝色公路」，因壮丽奇特的石灰岩悬崖和美丽的白沙滩，成为越来越多游客的必访之地。但随着近一年半来游客数量激增，当地决定调整进入方式，让行人和车辆的交通更顺畅、安全。
 
-![峇里島新景點 Tanah Barak](https://images.gobaligo.id/vocus/vocus_7bfc289c1a511e6bc49e67cf8c4bb07d.jpg)
+![峇里岛新景点 Tanah Barak](https://images.gobaligo.id/vocus/vocus_7bfc289c1a511e6bc49e67cf8c4bb07d.jpg)
 
 巴厘岛新景点 Tanah Barak
 
@@ -32,7 +32,7 @@ Pandawa海滩的Tanah Barak区是最受欢迎的入口，游客从停车场走�
 
 当地负责人Ni Luh Hepi Wiradani解释说，这项政策是根据游客的建议制定的。「很多游客都希望Tanah Barak这边可以更有秩序，车辆不要穿梭来影响大家的游玩，因此我们调整了交通方式，让大家玩得更轻松。」
 
-![Tanah Berak 一點不輸給日本著名景點「立山黑部」](https://images.gobaligo.id/vocus/vocus_8129df44716b2513f37dca46a64237cd.jpg)
+![Tanah Berak 一点不输给日本著名景点「立山黑部」](https://images.gobaligo.id/vocus/vocus_8129df44716b2513f37dca46a64237cd.jpg)
 
 Tanah Berak 一点不输给日本著名景点「立山黑部」
 
@@ -57,7 +57,7 @@ Tanah Barak和Pandawa海滩实际距离巴厘岛南部东岸的两个度假胜�
 
 ## Klook一日游：
 
-![Klook一日遊：](https://images.gobaligo.id/vocus/vocus_568255be692a8986469e07e8e88b5e4e.jpg)
+![Klook一日游：](https://images.gobaligo.id/vocus/vocus_568255be692a8986469e07e8e88b5e4e.jpg)
 
 乘坐VW敞篷车游览南巴厘岛！途中停留Padang Padang和Pandawa海滩，欣赏美景，抵达乌鲁瓦图寺观赏日落，享受金巴兰海鲜晚餐。套餐含接送、司机及燃料，无后顾之忧，尽情沉浸在巴厘岛的美好中！
 
@@ -71,7 +71,7 @@ Tanah Barak和Pandawa海滩实际距离巴厘岛南部东岸的两个度假胜�
 
 2023/06 Tanah Barak
 
-![同一天傍晚 White Sand Beach Club，大家都說很棒！](https://images.gobaligo.id/vocus/vocus_9d66509d6b7723d3c91bb1b148eb5452.jpg)
+![同一天傍晚 White Sand Beach Club，大家都说很棒！](https://images.gobaligo.id/vocus/vocus_9d66509d6b7723d3c91bb1b148eb5452.jpg)
 
 同一天傍晚 White Sand Beach Club，大家都说很棒！
 
@@ -85,7 +85,7 @@ Tanah Barak和Pandawa海滩实际距离巴厘岛南部东岸的两个度假胜�
 
 📩 **立即加入「巴厘岛旅游攻略」博客，成为巴厘岛旅游达人！**
 
-![註冊加入我們的網誌](https://images.gobaligo.id/vocus/vocus_42cc573e64bc77b3e507559a1dda5476.jpg)
+![注册加入我们的网志](https://images.gobaligo.id/vocus/vocus_42cc573e64bc77b3e507559a1dda5476.jpg)
 
 **通过免费订阅，你将获得：**
 

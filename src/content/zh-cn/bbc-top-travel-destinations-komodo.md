@@ -72,7 +72,7 @@ https://www.instagram.com/reel/Daxv3d5pHiG/?utm_source=ig_web_copy_link&igsh=NTc
 
 看完整份榜单，最让我有感的还是科莫多这次上了名单。印尼这几年操作旅游营销确实比以前有国际感，不只是丢风景照，开始把保育和永续放进故事里讲，这个方向我觉得是对的。如果你今年还在犹豫下一趟去哪，印尼可以放进口袋名单——巴厘岛玩够了，顺道飞一趟拉布安巴焦看科莫多龙，会是完全不一样的感觉。
 
-![你準備好展開一場史詩級探險了嗎？](https://images.gobaligo.id/vocus/vocus_5a16ff247d244e1682e7443541ba541b.jpg)
+![你准备好展开一场史诗级探险了吗？](https://images.gobaligo.id/vocus/vocus_5a16ff247d244e1682e7443541ba541b.jpg)
 
 > 更进一步的介绍、科摩多岛怎么去？怎么玩？请看：[科摩多岛攻略](/zh-cn/blog/komodo-island-labuan-bajo-travel/)
 

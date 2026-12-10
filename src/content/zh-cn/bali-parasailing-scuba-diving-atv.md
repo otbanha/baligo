@@ -37,27 +37,27 @@ update: 2026/05/26
 
 我自己先排了大致的行程，再请欧ㄟ帮我顺一下。他也很贴心地给了一些行程上的建议。到达巴厘岛后整趟旅程的沟通也是非常顺畅，他不仅能听懂我们的闲聊，还能和我们说笑，这真是请中文司机的好处！他还帮我们解决了一些突发问题，例如改餐厅时间、临时想按摩、陪我们砍价等。以下是我们参考了很多[小杰印尼](https://www.youtube.com/@j_indonesia)在YouTube上的指南后，所制定的行程计划：
 
-![行程規劃與溝通](https://images.gobaligo.id/images/2026-05/1779794607534-1.jpg)
+![行程规划与沟通](https://images.gobaligo.id/images/2026-05/1779794607534-1.jpg)
 
-![行程規劃與溝通](https://images.gobaligo.id/images/2026-05/1779794608102-2.jpg)
+![行程规划与沟通](https://images.gobaligo.id/images/2026-05/1779794608102-2.jpg)
 
-![行程規劃與溝通](https://images.gobaligo.id/images/2026-05/1779794608628-3.jpg)
+![行程规划与沟通](https://images.gobaligo.id/images/2026-05/1779794608628-3.jpg)
 
-![行程規劃與溝通](https://images.gobaligo.id/images/2026-05/1779794609481-4.jpg)
+![行程规划与沟通](https://images.gobaligo.id/images/2026-05/1779794609481-4.jpg)
 
-![行程規劃與溝通](https://images.gobaligo.id/images/2026-05/1779794610083-5.jpg)
+![行程规划与沟通](https://images.gobaligo.id/images/2026-05/1779794610083-5.jpg)
 
-![行程規劃與溝通](https://images.gobaligo.id/images/2026-05/1779794610572-6.jpg)
+![行程规划与沟通](https://images.gobaligo.id/images/2026-05/1779794610572-6.jpg)
 
-![行程規劃與溝通](https://images.gobaligo.id/images/2026-05/1779794611205-7.jpg)
+![行程规划与沟通](https://images.gobaligo.id/images/2026-05/1779794611205-7.jpg)
 
-![行程規劃與溝通](https://images.gobaligo.id/images/2026-05/1779794612128-8.jpg)
+![行程规划与沟通](https://images.gobaligo.id/images/2026-05/1779794612128-8.jpg)
 
-![行程規劃與溝通](https://images.gobaligo.id/images/2026-05/1779794613152-9.jpg)
+![行程规划与沟通](https://images.gobaligo.id/images/2026-05/1779794613152-9.jpg)
 
 所以，如果你们要带家人去巴厘岛，欢迎找欧ㄟ喔！他的Line ID是：mangloco94。对了，他虽然会讲中文，但看不懂也不会打中文，所以一开始可以先用英文跟他打招呼。如果英文不好也可以直接打给他，他说可以用翻译软件来帮助沟通。
 
-![行程規劃與溝通](https://images.gobaligo.id/vocus/vocus_bc0d1457f9ad845aaff9a109114ba614.png)
+![行程规划与沟通](https://images.gobaligo.id/vocus/vocus_bc0d1457f9ad845aaff9a109114ba614.png)
 
 > [巴厘岛旅游注意事项：第一次去巴厘岛必看的32项旅游攻略](/zh-cn/blog/bali-ultimate-guide-2026/)
 
@@ -71,7 +71,7 @@ update: 2026/05/26
 
 ### **多带换洗内衣裤**
 
-![多帶換洗內衣褲](https://images.gobaligo.id/vocus/vocus_b0f8826462eff2a98579a54724fb9ffa.png)
+![多带换洗内衣裤](https://images.gobaligo.id/vocus/vocus_b0f8826462eff2a98579a54724fb9ffa.png)
 
 巴厘岛的湿气非常重，如果有玩水的活动，一天通常需要换两套衣服。我原本以为可以把衣服洗一洗晾干，但实际上，由于湿气很重，衣服不容易完全干燥。建议多带一些快干材质的衣物，特别是内衣裤，这样可以保证每天都有干净舒适的衣物可穿。
 

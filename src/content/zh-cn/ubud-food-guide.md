@@ -36,7 +36,7 @@ _srcHash: 01f09e4819ece81fd8cdd5cb8ef0ad3e
 
 ## 仙女园 Taman Dedari (谷歌评价4.6⭐) 👉🏼地图：[乌布周边热门景点](/map/ubud/)
 
-![仙女園 Taman Dedari (谷歌評價4.6) 地圖：烏布周邊熱門景點](https://images.gobaligo.id/vocus/vocus_809bfed2477253b1d4a6dff5862b0b31.png)
+![仙女园 Taman Dedari (谷歌评价4.6) 地图：乌布周边热门景点](https://images.gobaligo.id/vocus/vocus_809bfed2477253b1d4a6dff5862b0b31.png)
 
 仙女园（Taman Dedari）是乌布的一个备受瞩目的景点，以其标志性的巨大仙女雕像而闻名。这里不仅提供美味的美食，更是一个融合了文化艺术的场所。在仙女的庇护下，品味当地美食，感受乌布特有的氛围，成为一场难忘的用餐体验。
 
@@ -48,7 +48,7 @@ _srcHash: 01f09e4819ece81fd8cdd5cb8ef0ad3e
 
 ## 在D'Tukad River Club (谷歌评价4.5⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)
 
-![在D'Tukad River Club (谷歌評價4.5) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_2a7ca5034237daeaba3bced65f823344.jpg)
+![在D'Tukad River Club (谷歌评价4.5) 地图：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_2a7ca5034237daeaba3bced65f823344.jpg)
 
 D'Tukad河畔俱乐部是位于Tegenungan瀑布顶部的一个日间俱乐部，融合了树屋概念与令人叹为观止的自然景观。在这里，你可以尽情享受令人惊艳的秋千和游泳池，沉浸在巴厘岛艺术的氛围中。D'Tukad拥有360度瀑布景观，让你在午餐时同时欣赏到瀑布流水的壮观和自然的宏伟。
 
@@ -64,7 +64,7 @@ https://youtube.com/shorts/WdPWlqgn_jY
 
 ## Omma Dayclub (谷歌评价4.7⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)
 
-![Omma Dayclub (谷歌評價4.7) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_c23bae83b3bdfa50d92f9c68fff396c5.jpg)
+![Omma Dayclub (谷歌评价4.7) 地图：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_c23bae83b3bdfa50d92f9c68fff396c5.jpg)
 
 Omma Dayclub 以其壮丽的瀑布景色而闻名。瀑布高约30米，游客可以从俱乐部的露台、盖在河流边的游泳池欣赏近在眼前的壮丽瀑布景色。
 
@@ -88,7 +88,7 @@ Wanna Jungle Pool & Bar是乌布的日间俱乐部，以其独特的三层无边
 
 ## Cretya Ubud (谷歌评价4.5⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)
 
-![Cretya Ubud (谷歌評價4.5) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_78a4fa73c96848474643868d81d1d4c5.jpg)
+![Cretya Ubud (谷歌评价4.5) 地图：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_78a4fa73c96848474643868d81d1d4c5.jpg)
 
 Cretya Ubud 是乌布区的一家豪华日间俱乐部，三层式的泳池极具特色。它位于上面介绍过的Alas Harum里面，面对郁郁葱葱的稻田，坐拥壮丽的景色。
 
@@ -100,7 +100,7 @@ Cretya Ubud 开放时间为每天上午8点至晚上9点。请继续参考「[Cr
 
 ## Bebek Bengil 脏鸭饭 (谷歌评价4.3⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)
 
-![Bebek Bengil 髒鴨飯 (谷歌評價4.3) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_a11ec7ea410bd2d05da624d72bdfc547.jpg)
+![Bebek Bengil 脏鸭饭 (谷歌评价4.3) 地图：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_a11ec7ea410bd2d05da624d72bdfc547.jpg)
 
 巴厘岛三大特色美食之中，不可错过的一道佳肴就是「脏鸭饭」，当地俗称Bebek Bengil。这道美食以其独特的烹调方式而闻名，外皮酥脆，内里多汁鲜嫩。在乌布的Bebek Bengil餐厅，你可以享受这道美味的脏鸭饭，同时感受当地的美食文化。
 
@@ -116,7 +116,7 @@ Cretya Ubud 开放时间为每天上午8点至晚上9点。请继续参考「[Cr
 
 ## The Sayan House (谷歌评价4.6⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![The Sayan House (谷歌評價4.6) 地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_a63e57cac7591a54734dbb073bffa5eb.jpg)
+![The Sayan House (谷歌评价4.6) 地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_a63e57cac7591a54734dbb073bffa5eb.jpg)
 
 居高临下俯瞰整个阿勇河溪谷，欣赏丛林日落，再加上享受美食，这是怎么样的体验？在Sayan地区的The Sayan House，这一切都成为可能。提供着融合日本、拉丁美洲和东南亚美食的独特口味。您可以在此享用美味的料理，同时欣赏到壮观的乌布峡谷景观。The Sayan House不仅提供美食，更是一场视觉和味觉的双重盛宴，将让您留下难忘的用餐回忆。
 
@@ -124,7 +124,7 @@ Cretya Ubud 开放时间为每天上午8点至晚上9点。请继续参考「[Cr
 
 ## 丽思卡尔顿度假村用餐 (谷歌评价4.7⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![麗思卡爾頓度假村用餐 (谷歌評價4.7) 地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_44d2c49ec964161c78a680a604d97c75.jpg)
+![丽思卡尔顿度假村用餐 (谷歌评价4.7) 地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_44d2c49ec964161c78a680a604d97c75.jpg)
 
 在乌布的五星度假村「丽思卡尔顿度假村」，享受一场精致的用餐体验！餐厅俯瞰美丽的稻田和热带森林，全天候供应美食。这里提供的菜肴凸显了巴厘岛美食、亚洲精致料理以及来自主厨有机花园的新鲜农产品，融合了农场至餐桌的理念。优雅浪漫的竹编形状用餐区提供法式菜单的多种选择。在Kubu，您可以感受热带微风和悠悠水声，享用地中海 - 欧洲美食，并可选择单点或品尝菜单。
 
@@ -132,7 +132,7 @@ Cretya Ubud 开放时间为每天上午8点至晚上9点。请继续参考「[Cr
 
 ## Bebek Tepi Sawah (谷歌评价4.6⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)
 
-![Bebek Tepi Sawah (谷歌評價4.6) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_291b7dabefee7864dcac47b291c373b6.jpg)
+![Bebek Tepi Sawah (谷歌评价4.6) 地图：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_291b7dabefee7864dcac47b291c373b6.jpg)
 
 Bebek Tepi Sawah 是一家位于乌布的知名餐厅，其名字意为「稻田边的鸭子」。这家餐厅以其特色菜鸭肉料理而闻名，提供多种风味丰富的印尼美食，尤其以其招牌菜鸭肉为佳。这里的餐点通常以当地传统烹饪方式制作，让您品尝到地道的印尼美食风味。
 
@@ -144,7 +144,7 @@ Bebek Tepi Sawah 是一家位于乌布的知名餐厅，其名字意为「稻田
 
 ## Boni Bali Restaurant (谷歌评价4.3⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)
 
-![Boni Bali Restaurant (谷歌評價4.3) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_5046f26f284c95d89a998876cafa9852.jpg)
+![Boni Bali Restaurant (谷歌评价4.3) 地图：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_5046f26f284c95d89a998876cafa9852.jpg)
 
 一边眺望德格拉郎梯田的美景，一边享用印尼传统美食，是巴厘岛旅游的一大乐趣。
 
@@ -156,7 +156,7 @@ Boni Bali Restaurant位于德格拉郎梯田的边上，提供印尼传统美食
 
 ## The Cafe Lotus Ubud (谷歌评价3.9⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)
 
-![The Cafe Lotus Ubud (谷歌評價3.9) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_7fd47ea0a9d53273ba30c43bd4cb8ebe.png)
+![The Cafe Lotus Ubud (谷歌评价3.9) 地图：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_7fd47ea0a9d53273ba30c43bd4cb8ebe.png)
 
 在乌布水皇宫的莲花池畔享受美食，以独特的漂浮式早餐体验开启您的一天！在迷人的乌布水宫旁享受一顿宁静的莲花池畔早餐体验，并在周围漫步。如果是选择在这里晚餐，还可以观赏精彩绝伦的传统巴厘舞蹈表演喔！
 
@@ -164,7 +164,7 @@ Boni Bali Restaurant位于德格拉郎梯田的边上，提供印尼传统美食
 
 ## The Jungle Club Ubud (谷歌评价4.9⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)
 
-![The Jungle Club Ubud (谷歌評價4.9) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_ac20347e0b49990e7a03ca914ba83df0.jpg)
+![The Jungle Club Ubud (谷歌评价4.9) 地图：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_ac20347e0b49990e7a03ca914ba83df0.jpg)
 
 Google评价4.9颗星。The Jungle Club Ubud 是巴厘岛最新的丛林乐园，集休闲与奢华于一身。位于乌布南部茂密的绿意中，这座**只限成人**的世外桃源重新定义了精品日间俱乐部的体验，结合了亲密、专属以及充满野性冒险的氛围。在这里，你可以品尝精致的美酒佳肴，同时欣赏壮丽的河景与四周环绕的丛林美景。随着丛林中节奏感十足的声音律动迷失自我，The Jungle Club Ubud 每周七天都有精心策划的娱乐活动和表演，为你的旅程增添无限乐趣。
 
@@ -172,7 +172,7 @@ Klook提供比票面价格还高的餐饮抵扣，[点这里](https://affiliate.
 
 ## Kenran Resort (谷歌评价4.3⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)  
 
-![Kenran Resort (谷歌評價4.3) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_3aaa84b1e68535e2fe8c12eabf926e27.png)
+![Kenran Resort (谷歌评价4.3) 地图：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_3aaa84b1e68535e2fe8c12eabf926e27.png)
 
 在巴厘岛乌布的 Grand Kenran Resort，您将体验到无与伦比的用餐享受。这座度假村坐落于宁静的稻田之间，周围是绿意盎然的丛林，并伴随着佩塔努河的潺潺流水声，让您彻底沉浸在大自然的怀抱中。无论是享用漂浮早餐、悠闲午餐、悠然下午茶，还是浪漫烛光晚餐，您都可以在 T'dung 餐厅一边品尝美食，一边欣赏乌布那如画的景致。这里四周环绕着生机勃勃的绿植，是放松身心、犒赏自己的理想之地。  
 
@@ -180,15 +180,15 @@ Klook提供比票面价格还高的餐饮抵扣，[点这里](https://affiliate.
 
 ## Birdhill (谷歌评价4.8⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)  
 
-![Birdhill (谷歌評價4.8) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_953a7fbf7ac0d4d69542877b6f3cf991.jpg)
+![Birdhill (谷歌评价4.8) 地图：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_953a7fbf7ac0d4d69542877b6f3cf991.jpg)
 
-在 Birdhill 餐厅享受非凡的美食体验，这里正宗的巴厘岛美食艺术与西方精致美食的精緻相得益彰。餐厅位于翠绿色的泳池旁，优雅地漂浮在风景如画的河谷之上，为客人提供令人难忘的用餐体验，环境令人叹为观止！  
+在 Birdhill 餐厅享受非凡的美食体验，这里正宗的巴厘岛美食艺术与西方精致美食的精致相得益彰。餐厅位于翠绿色的泳池旁，优雅地漂浮在风景如画的河谷之上，为客人提供令人难忘的用餐体验，环境令人叹为观止！  
 
 > [Birdhill餐厅用餐券](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935268&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F111543-bird-hill-restaurant-dining-voucher-in-ubud%2F)  
 
 ## Wedja Bali (谷歌评价4.8⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)  
 
-![Wedja Bali (谷歌評價4.8) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_60dd495f98d0b373ca455ac4f974d9d7.jpg)
+![Wedja Bali (谷歌评价4.8) 地图：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_60dd495f98d0b373ca455ac4f974d9d7.jpg)
 
 Google评价4.8颗星。Wedja 餐厅是乌布最适合拍照打卡的热门餐厅之一！餐厅四周环绕着迷人的荷花池，让您在美丽的自然景致中享受惬意的用餐时光。这里提供多种巴厘岛及印尼美食选择，满足您的味蕾。同时，Wedja 也拥有多处绝佳的拍照打卡点，是享用美食与捕捉美丽瞬间的完美结合地。  
 
@@ -196,7 +196,7 @@ Google评价4.8颗星。Wedja 餐厅是乌布最适合拍照打卡的热门餐�
 
 ## Sans Indian Cuisine (谷歌评价4.7⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)
 
-![餐廳在頂樓，一覽田園風光](https://images.gobaligo.id/vocus/vocus_5aab484d62dc379010831b1a7d94175e.png)
+![餐厅在顶楼，一览田园风光](https://images.gobaligo.id/vocus/vocus_5aab484d62dc379010831b1a7d94175e.png)
 
 餐厅在顶楼，一览田园风光
 
@@ -206,7 +206,7 @@ Google评价4.7颗星。Sans Indian Cuisine 餐厅是位于乌布的一家正宗
 
 ## Botanist by Blue Karma Secrets(谷歌评价4.6⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)
 
-![Botanist by Blue Karma Secrets(谷歌評價4.6) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_abb2a14f327e01b756e00abc4a5a9ead.jpg)
+![Botanist by Blue Karma Secrets(谷歌评价4.6) 地图：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_abb2a14f327e01b756e00abc4a5a9ead.jpg)
 
 在 Botanist Restaurant Ubud 尽享美味佳肴，无论是与亲朋好友共享的野餐午餐，还是浪漫的晚餐，这里都能满足您的需求。您还可以参加餐厅提供的烹饪课程，学习食物知识和烹饪技巧，增添假期的乐趣。在这里停留，定能让您的巴厘岛假期更上一层楼！
 
@@ -214,7 +214,7 @@ Google评价4.7颗星。Sans Indian Cuisine 餐厅是位于乌布的一家正宗
 
 ## Terracotta Restaurant(谷歌评价4.7⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)
 
-![Terracotta Restaurant(谷歌評價4.7) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_5f14ff93899b6d0ec4ad45063b1834ee.jpg)
+![Terracotta Restaurant(谷歌评价4.7) 地图：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_5f14ff93899b6d0ec4ad45063b1834ee.jpg)
 
 在 Terracotta 餐厅，访客可以逃离尘嚣，进入一个宁静浪漫的世界，欣赏壮丽的稻田美景，感受大自然带来的祥和氛围。与伴侣共享美味佳肴，同时沉浸于自然的美景中。这里还提供私人烹饪课程，让参加者踏上一段美食之旅，探索巴厘岛的浓郁风味。不仅能学习烹调美味的当地菜肴，还能将这些技巧和灵感带回家，在自己的厨房中重现巴厘岛的滋味。加入餐饮课程探索真正的天堂美味，并享受奢华的体验。有漂浮早餐、野餐午餐、浪漫晚餐、烹饪课程等选项。
 
@@ -222,7 +222,7 @@ Google评价4.7颗星。Sans Indian Cuisine 餐厅是位于乌布的一家正宗
 
 ## Cretya Sunset (谷歌评价4.8⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)
 
-![Cretya Sunset (谷歌評價4.8) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_ff6e8ddd6aa93c66985c70061af1de0b.jpg)
+![Cretya Sunset (谷歌评价4.8) 地图：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_ff6e8ddd6aa93c66985c70061af1de0b.jpg)
 
 在饱览德格拉朗梯田美景的 Cretya Ubub 大受欢迎后，Alas Harum集团推出全新力作——Cretya Sunset by Alas Harum, Ubud。这座位于乌布的日间俱乐部与餐厅，结合奢华、自然与娱乐，拥有无边泳池、时尚休闲区，以及融合现代与巴厘岛风格的设计，让您享受美食与鸡尾酒的同时，沉浸于绝美日落与梯田景致中。
 
@@ -232,7 +232,7 @@ Cretya Sunset 坐落于乌布郁郁葱葱的稻田中，面向西边的地理位
 
 ## 浪漫游船野餐 (谷歌评价4.6⭐)
 
-![浪漫遊船野餐 (谷歌評價4.6)](https://images.gobaligo.id/vocus/vocus_5b0556f47ff8e26625fbf54926703dbd.png)
+![浪漫游船野餐 (谷歌评价4.6)](https://images.gobaligo.id/vocus/vocus_5b0556f47ff8e26625fbf54926703dbd.png)
 
 想要在巴厘岛乌布的丛林中享受一段宁静又浪漫的时光吗？「乌布浪漫游船野餐」将带您和挚爱、朋友、同事或家人，搭乘精心装饰的木船，航行于乌布丛林环绕的静谧湖面上，度过难忘的一小时。这不仅是情侣共创美好回忆的完美选择，也是与亲友共享独特体验的绝佳机会！船上还提供精致野餐篮，内含美味的三明治、蔬菜鹰嘴豆泥蘸酱、新鲜水果、酸奶谷物，以及一瓶气泡酒，让您边赏景边享用美食。
 
@@ -242,7 +242,7 @@ Cretya Sunset 坐落于乌布郁郁葱葱的稻田中，面向西边的地理位
 
 ## Tuju Tropical Club (谷歌评价4.9⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)
 
-![Tuju Tropical Club (谷歌評價4.9) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_aa0ec09dc7b0ef531f313d8f5e414273.jpg)
+![Tuju Tropical Club (谷歌评价4.9) 地图：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_aa0ec09dc7b0ef531f313d8f5e414273.jpg)
 
 在乌布喧闹的街区背后，藏着一处静谧的热带绿洲——Tuju Tropical Club & Dining。这栋融合当代设计与巴厘传统元素的建筑，隐身于茂密绿植之间，开放式的空间让自然光与微风自由流动。
 
@@ -254,7 +254,7 @@ Cretya Sunset 坐落于乌布郁郁葱葱的稻田中，面向西边的地理位
 
 ## Sari Timbul/ST玻璃工厂 (谷歌评价4.5⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)
 
-![Sari Timbul/ST玻璃工廠 (谷歌評價4.5) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_e238001fbe0cdbd3b6a7710469c1ab47.jpg)
+![Sari Timbul/ST玻璃工厂 (谷歌评价4.5) 地图：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_e238001fbe0cdbd3b6a7710469c1ab47.jpg)
 
 这是位于巴厘岛德格拉朗（Tegallalang）的复合式景观餐厅，结合美食、艺术与自然体验，打造出如童话般的梦幻空间。餐厅被翠绿丛林与梯田环绕，提供印尼传统料理、西式、墨西哥及印度风味等多国菜系，摆盘精致且风味独特。园区内设有高空秋千、丛林泳池和玻璃艺术装置、梦幻干冰等打卡热点，门票已包含摄影服务，让游客轻松拍出绝美照片。
 
@@ -266,7 +266,7 @@ Cretya Sunset 坐落于乌布郁郁葱葱的稻田中，面向西边的地理位
 
 ## Kamandalu Ubud (谷歌评价4.5⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)
 
-![Kamandalu Ubud (谷歌評價4.5) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_3b322acf45856a93b3945c16a107c8ad.jpg)
+![Kamandalu Ubud (谷歌评价4.5) 地图：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_3b322acf45856a93b3945c16a107c8ad.jpg)
 
 在卡曼达鲁度假村的静谧锦鲤漂流河中央，与挚爱享受独一无二的船上用餐体验。两人乘坐在传统木船上，被翠绿热带花园环绕，色彩斑斓的锦鲤在清澈水波间悠游，创造出绝美的浪漫场景。度假村主厨特别设计丰盛的五星级双人套餐，精选当季新鲜食材，融合印尼传统风味与国际烹饪手法，搭配精选气泡酒与特色调饮，让味蕾与视觉同步享受。
 
@@ -276,7 +276,7 @@ Cretya Sunset 坐落于乌布郁郁葱葱的稻田中，面向西边的地理位
 
 ## D'Tukad Coffee Club (谷歌评价3.8⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)
 
-![D'Tukad Coffee Club (谷歌評價3.8) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_030de012eed182d27698f8168b019df1.jpg)
+![D'Tukad Coffee Club (谷歌评价3.8) 地图：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_030de012eed182d27698f8168b019df1.jpg)
 
 位于巴厘岛乌布的D'Tukad Coffee Club，以其面向德格拉朗梯田的绝佳位置闻名。游客可以一边享用美食，一边欣赏令人惊叹的层层稻田美景。俱乐部设有无边泳池，周围环绕舒适的日光浴床，让客人在热带氛围中尽情放松。这里提供丰富的国际美食和手工调制鸡尾酒，搭配专业友善的服务团队，营造出完美的用餐体验。
 
@@ -286,7 +286,7 @@ Cretya Sunset 坐落于乌布郁郁葱葱的稻田中，面向西边的地理位
 
 ## Titi Batu Ubud Club (谷歌评价4.3⭐) 👉🏼地图：[沉浸山水美景](/map/ubud/)
 
-![Titi Batu Ubud Club (谷歌評價4.3) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_a2bf4eb4a96fb28e441b16ba81c0c21e.jpg)
+![Titi Batu Ubud Club (谷歌评价4.3) 地图：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_a2bf4eb4a96fb28e441b16ba81c0c21e.jpg)
 
 Titi Batu Ubud Club 是一个结合健身、休闲与亲子娱乐的生活俱乐部。这里拥有健身房、篮球场、壁球场、滑板公园、游泳池、SPA、舞蹈教室、瑜伽教室、桑拿、餐厅与儿童游乐设施，无论想运动流汗、放松身心，或是带着小朋友一起玩水，都能在这里找到合适的空间。由于环境宽敞舒适，氛围带点乌布独有的自然气息，也吸引不少长居巴厘岛的外籍家庭，成为他们日常生活的一部分，是大人和小朋友的天堂。
 
@@ -306,7 +306,7 @@ https://www.instagram.com/reel/Dd0lJtuAr2k/?utm_source=ig_web_button_share_sheet
 
 ## 口袋名单：Folk Pool & Gardens (谷歌评价4.5⭐)
 
-![口袋名單：Folk Pool & Gardens (谷歌評價4.5)](https://images.gobaligo.id/vocus/vocus_2cc396ec6670466a36f49416c315f046.jpg)
+![口袋名单：Folk Pool & Gardens (谷歌评价4.5)](https://images.gobaligo.id/vocus/vocus_2cc396ec6670466a36f49416c315f046.jpg)
 
 在巴厘岛的乌布闹区，除了有数不完的商店、逛不完的特色艺品、好吃又健康的各国风味美食、舒展身心灵的Yoga和Spa... 之外，居然还隐藏了一个与世隔绝的世外桃源：Folk Pool & Garden
 
@@ -322,7 +322,7 @@ https://www.instagram.com/reel/Dd0lJtuAr2k/?utm_source=ig_web_button_share_sheet
 
 ## 乌布美食烹饪班
 
-![烏布美食烹飪班](https://images.gobaligo.id/vocus/vocus_521ad548041599b5da96c3537a2815fb.jpg)
+![乌布美食烹饪班](https://images.gobaligo.id/vocus/vocus_521ad548041599b5da96c3537a2815fb.jpg)
 
 乌布的烹饪班为您提供深入体验当地饮食文化的绝佳机会。活动流程包含市场采购、料理技巧学习、亲自动手烹饪和品尝成果。参与者将与导师一同前往市场，挑选新鲜食材，并学习巴厘岛特有的烹饪技巧。接着，在厨房中动手制作经典菜肴，最后坐下享用亲手烹制的美味大餐。这是一场充满文化魅力的美食之旅，将让您深深爱上巴厘岛的独特风味。
 
@@ -346,7 +346,7 @@ https://www.instagram.com/reel/Dd0lJtuAr2k/?utm_source=ig_web_button_share_sheet
 
 ### 品味美味且经济实惠的当地美食
 
-![品味美味且經濟實惠的當地美食](https://images.gobaligo.id/vocus/vocus_4182aca9b5cf1fe4d85278c159021273.jpg)
+![品味美味且经济实惠的当地美食](https://images.gobaligo.id/vocus/vocus_4182aca9b5cf1fe4d85278c159021273.jpg)
 
 来到巴厘岛当然要尝试看看当地美食！而巴厘岛有哪些当地美食呢？请看看我们介绍的「[巴厘岛十大当地美食](/zh-cn/blog/bali-travel-tips/)」，这将是一场美食的冒险之旅。
 

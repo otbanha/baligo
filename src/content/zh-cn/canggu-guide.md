@@ -33,7 +33,7 @@ _srcHash: e86719b0c53f7ad350bc14225723f3e9
 
 # 巴厘岛Canggu坎古旅游攻略
 
-![峇里島Canggu長谷/倉古旅遊攻略](https://images.gobaligo.id/vocus/vocus_f62143bd1a7a4f1f22631c0e674aa569.jpg)
+![峇里岛Canggu长谷/仓古旅游攻略](https://images.gobaligo.id/vocus/vocus_f62143bd1a7a4f1f22631c0e674aa569.jpg)
 
 巴厘岛Canggu是现在巴厘岛最热门的区域，没有之一！这个迷人的地方吸引着无数的游客，不论是想要沉浸在美丽的海滩风光中，还是寻找时尚的咖啡厅和餐厅，Canggu都能够满足各种不同的旅行爱好者。
 
@@ -45,7 +45,7 @@ _srcHash: e86719b0c53f7ad350bc14225723f3e9
 
 ## 巴图伯隆海滩 (Batu Bolong Beach) 冲浪（👉🏼地图：[坎古必访景点](https://www.google.com/maps/d/u/0/edit?mid=1BZB_5sqY7fAPbfZJkSKFuZI7ar1UTF8U&usp=sharing)）
 
-![巴圖伯隆海灘 (Batu Bolong Beach) 衝浪（地圖：長谷必訪景點）](https://images.gobaligo.id/vocus/vocus_746c8e4349c70e6b5b774f1bfdbbe125.jpg)
+![巴图伯隆海滩 (Batu Bolong Beach) 冲浪（地图：长谷必访景点）](https://images.gobaligo.id/vocus/vocus_746c8e4349c70e6b5b774f1bfdbbe125.jpg)
 
 巴图伯隆海滩是坎古区域最热门的海滩，这里虽然浪比较大一些，比较适合有冲浪经验的人，沙滩上还是有很多冲浪学校可以选择。这里不仅是一个放松心情的好地方，还是学习冲浪的理想场所。当您踏上柔软的沙滩，听着波浪拍打的声音，您将感受到一种无与伦比的海滩体验。
 
@@ -59,13 +59,13 @@ _srcHash: e86719b0c53f7ad350bc14225723f3e9
 
 ## **在夕阳沙滩享受美馔（👉🏼地图：**[坎古必访景点](https://www.google.com/maps/d/u/0/edit?mid=1BZB_5sqY7fAPbfZJkSKFuZI7ar1UTF8U&usp=sharing)**）**
 
-![在夕陽沙灘享受美饌（地圖：長谷必訪景點）](https://images.gobaligo.id/vocus/vocus_81ffd3b9fb1d01235e888d9ea583959a.jpg)
+![在夕阳沙滩享受美馔（地图：长谷必访景点）](https://images.gobaligo.id/vocus/vocus_81ffd3b9fb1d01235e888d9ea583959a.jpg)
 
 坎古的海滩区域提供了许多迷人的餐厅，特别是在夕阳时分。选择一家位于沙滩上的餐厅，享受美味的当地和国际美食，同时沐浴在夕阳的金黄光芒中。这种用餐体验绝对会为您的巴厘岛之旅增添浪漫色彩。
 
 ## **沉浸在海滩俱乐部的乐趣中（👉🏼地图：**[坎古必访景点](https://www.google.com/maps/d/u/0/edit?mid=1BZB_5sqY7fAPbfZJkSKFuZI7ar1UTF8U&usp=sharing)**）**
 
-![沉浸在海灘俱樂部的樂趣中（地圖：長谷必訪景點）](https://images.gobaligo.id/vocus/vocus_3a943928e41a400088025840e732cf37.jpg)
+![沉浸在海滩俱乐部的乐趣中（地图：长谷必访景点）](https://images.gobaligo.id/vocus/vocus_3a943928e41a400088025840e732cf37.jpg)
 
 坎古以其潮流和现代氛围的海滩俱乐部而闻名，这里的俱乐部结合了音乐、美食和泳池，营造出一个令人难以忘怀的环境。Atlas Beach Fest、Finns Beach Club、Cafe del Mar、和[被赞誉为巴厘岛最美餐厅的La Brisa](/zh-cn/blog/canggu-la-brisa-restaurant-guide/)等地方是您品味美酒、欣赏日落的理想场所，同时还能参与各种有趣的活动。
 
@@ -81,7 +81,7 @@ _srcHash: e86719b0c53f7ad350bc14225723f3e9
 
 ## **夜晚的欢乐时光（👉🏼地图：**[坎古必访景点](https://www.google.com/maps/d/u/0/edit?mid=1BZB_5sqY7fAPbfZJkSKFuZI7ar1UTF8U&usp=sharing)**）**
 
-![夜晚的歡樂時光（地圖：長谷必訪景點）](https://images.gobaligo.id/vocus/vocus_a177c09bc3d7bcaccf7bda112617a516.jpg)
+![夜晚的欢乐时光（地图：长谷必访景点）](https://images.gobaligo.id/vocus/vocus_a177c09bc3d7bcaccf7bda112617a516.jpg)
 
 坎古的夜生活同样充满活力，太阳落下之后，这个地方就变得更加热闹。夜店和酒吧散发着各种音乐风格，无论您喜欢放松的爵士乐还是激动人心的电子音乐，都能在这里找到适合自己的场所。
 
@@ -89,7 +89,7 @@ _srcHash: e86719b0c53f7ad350bc14225723f3e9
 
 ## **Canggu购物（👉🏼地图：**[坎古必访景点](https://www.google.com/maps/d/u/0/edit?mid=1BZB_5sqY7fAPbfZJkSKFuZI7ar1UTF8U&usp=sharing)**）**
 
-![Canggu購物（地圖：長谷必訪景點）](https://images.gobaligo.id/vocus/vocus_eb4b84e671cf94d87ca3f2397d58e42c.jpg)
+![Canggu购物（地图：长谷必访景点）](https://images.gobaligo.id/vocus/vocus_eb4b84e671cf94d87ca3f2397d58e42c.jpg)
 
 坎古区域是巴厘岛购物的热门地点之一，尤其是[Love Anchor](https://www.loveanchorcanggu.com/)、[Canggu Center](https://www.canggucenter.com/) 和 [Shocked Dog Market Canggu](https://shockeddogcanggu.com/)。这三个地方拥有多样性的商品，从当地手工艺品到时尚潮流，都能满足您的购物欲望。漫游于这些独特的商店中，您可能会找到一些独特的巴厘岛纪念品。
 
@@ -105,7 +105,7 @@ La Brisa的Sunday Market提供了一个独特的购物体验，让您在巴厘�
 
 ### 萨玛迪假日市集 Samadi Sunday Market (📌[地图](https://www.google.com/maps/d/u/0/edit?mid=1BZB_5sqY7fAPbfZJkSKFuZI7ar1UTF8U&usp=sharing))
 
-![薩瑪迪假日市集 Samadi Sunday Market (地圖)](https://images.gobaligo.id/vocus/vocus_89b4424ac71b1812936b12f6f58b9ec5.jpg)
+![萨玛迪假日市集 Samadi Sunday Market (地图)](https://images.gobaligo.id/vocus/vocus_89b4424ac71b1812936b12f6f58b9ec5.jpg)
 
 [Samadi Sunday Market](http://www.samadisupermarket.com/) 是坎古地区一个受欢迎的星期日市场。它位于靠近回声海滩（Echo Beach）的海滩。市场每周日上午8点至下午4点开放。
 
@@ -149,7 +149,7 @@ Berawa Sunset Market
 
 ## **参加瑜伽课程**
 
-![參加瑜伽課程](https://images.gobaligo.id/vocus/vocus_952c13aaddcff88cd46aaad083803bc2.jpg)
+![参加瑜伽课程](https://images.gobaligo.id/vocus/vocus_952c13aaddcff88cd46aaad083803bc2.jpg)
 
 坎古以其丰富的瑜伽场所而闻名，这里有各种各样的瑜伽工作室和中心。在清晨或傍晚，参加一堂海滩边的瑜伽课程，感受大自然的和谐，让身心得到平静和放松。
 
@@ -163,7 +163,7 @@ Berawa Sunset Market
 
 ## **动手学习烹饪的乐趣**
 
-![動手學習烹飪的樂趣](https://images.gobaligo.id/vocus/vocus_6a907aaabaa50f66e0abf3168adf01ae.jpg)
+![动手学习烹饪的乐趣](https://images.gobaligo.id/vocus/vocus_6a907aaabaa50f66e0abf3168adf01ae.jpg)
 
 坎古地区还提供烹饪课程，让您有机会深入了解当地的美食文化。在这里，您可以学习如何准备巴厘岛特色菜式，体验当地的饮食传统，同时也能与当地厨师建立深厚的交流。
 
@@ -189,7 +189,7 @@ Berawa Sunset Market
 
 ## **文化盛宴的用餐体验**
 
-![文化饗宴的用餐體驗](https://images.gobaligo.id/vocus/vocus_2c2ca051f028f10fefdad167d643fb3e.jpg)
+![文化飨宴的用餐体验](https://images.gobaligo.id/vocus/vocus_2c2ca051f028f10fefdad167d643fb3e.jpg)
 
 在坎古品尝美食不仅仅是味蕾的享受，还包含文化和艺术的盛宴。有些餐厅提供文化表演，如巴厘岛舞蹈和音乐，为用餐体验增添了独特的风采。
 
@@ -197,7 +197,7 @@ Berawa Sunset Market
 
 ## 参观海神庙（👉🏼地图：[坎古必访景点](https://www.google.com/maps/d/u/0/edit?mid=1BZB_5sqY7fAPbfZJkSKFuZI7ar1UTF8U&usp=sharing)）
 
-![參觀海神廟（地圖：長谷必訪景點）](https://images.gobaligo.id/vocus/vocus_27727cc971e3c80e5832f4bb4398567c.jpg)
+![参观海神庙（地图：长谷必访景点）](https://images.gobaligo.id/vocus/vocus_27727cc971e3c80e5832f4bb4398567c.jpg)
 
 在坎古以北不远处，您绝不能错过的一个古老而神圣的景点是「海神庙（Pura Tanah Lot」。这座寺庙建在海岸的巨大岩石上，是巴厘岛最著名的海滨寺庙之一。在日落时分，寺庙的景色特别壮观，太阳的金光照耀在庙宇上，形成一幅令人难以置信的风景。除了欣赏美景，您还可以感受到当地宗教文化的深厚底蕴，这绝对是一场充满灵性和历史意义的参观之旅。海神庙的详细介绍、拜访禁忌[请看这里](/zh-cn/blog/bali-tanah-lot-guide/)。
 
@@ -211,7 +211,7 @@ Berawa Sunset Market
 
 ## 沙滩上骑马（👉🏼地图：[坎古必访景点](https://www.google.com/maps/d/u/0/edit?mid=1BZB_5sqY7fAPbfZJkSKFuZI7ar1UTF8U&usp=sharing)）
 
-![沙灘上騎馬（地圖：長谷必訪景點）](https://images.gobaligo.id/vocus/vocus_e13018219f8210353afd1681c4276881.png)
+![沙滩上骑马（地图：长谷必访景点）](https://images.gobaligo.id/vocus/vocus_e13018219f8210353afd1681c4276881.png)
 
 在坎古北边的Pig Stone Beach，您将有机会参与令人难忘的沙滩骑马体验。这里的沙滩宽阔、平坦，沿着蔚蓝的海洋延伸，提供了绝佳的骑马场地。这是一个令人放松的活动，让您可以沉浸在海风拂面和悠然的马背之上，欣赏着日落或日出的美景。无论您是初学者还是经验丰富的骑手，这个活动都能带给您难忘的回忆。
 
@@ -219,7 +219,7 @@ Berawa Sunset Market
 
 ## 沙滩ATV
 
-![沙灘ATV](https://images.gobaligo.id/vocus/vocus_27db942cd662ee9234e50f4f6aa3e50e.png)
+![沙滩ATV](https://images.gobaligo.id/vocus/vocus_27db942cd662ee9234e50f4f6aa3e50e.png)
 
 一般巴厘岛的ATV冒险都是在丛林中进行，穿梭于茂密的热带植被和崎岖的地形之间，体验刺激与自然的结合。然而，巴厘岛的海滩ATV冒险却提供了截然不同的体验，让您能在沙滩上驰骋，同时欣赏令人惊叹的海岸景色。海浪拍打的声音、微风轻拂脸庞，以及海岸线的壮丽美景，为这场冒险增添了独特的魅力。这种海洋、沙滩和ATV冒险的独特结合，创造了一场难忘的视觉与感官盛宴。
 
@@ -229,17 +229,17 @@ Berawa Sunset Market
 
 ## **咖啡厅美食探险之旅（👉🏼地图：**[**坎古饮食/咖啡厅推荐Canggu** Cafe & Restaurants](https://www.google.com/maps/d/u/0/edit?mid=1BZB_5sqY7fAPbfZJkSKFuZI7ar1UTF8U&usp=sharing)**）**
 
-![咖啡廳美食探險之旅（地圖：長谷飲食/咖啡廳推薦Canggu Cafe & Restaurants）](https://images.gobaligo.id/vocus/vocus_fb14d08a33d5af623ce7a1edbcc7d450.jpg)
+![咖啡厅美食探险之旅（地图：长谷饮食/咖啡厅推荐Canggu Cafe & Restaurants）](https://images.gobaligo.id/vocus/vocus_fb14d08a33d5af623ce7a1edbcc7d450.jpg)
 
 坎古以其独特的咖啡文化而闻名，这里拥有各种风格各异的咖啡店。从古老的传统风格到现代潮流，您可以进行一场巴厘岛的咖啡店探险之旅，品味到丰富多样的咖啡口味和美食选项。
 
-![Canggu 攻略地圖](https://images.gobaligo.id/vocus/vocus_bf1ab12e7f5b71849c2a0a8aefd2a3ef.png)
+![Canggu 攻略地图](https://images.gobaligo.id/vocus/vocus_bf1ab12e7f5b71849c2a0a8aefd2a3ef.png)
 
 Canggu 攻略地图
 
 底下的「Canggu攻略地图」里头有超过50家的美食/咖啡厅介绍，吃货朋友不要错过喔～
 
-![我們介紹了50多家Canggu的美食餐廳，請點我！](https://images.gobaligo.id/vocus/vocus_36a3c4791af3343f16222c849dcbed08.jpg)
+![我们介绍了50多家Canggu的美食餐厅，请点我！](https://images.gobaligo.id/vocus/vocus_36a3c4791af3343f16222c849dcbed08.jpg)
 
 [我们介绍了50多家Canggu的美食餐厅，请点我！](/map/canggu/)
 
@@ -267,13 +267,13 @@ Canggu 攻略地图
 
 ### **品味美味且经济实惠的当地美食**
 
-![品味美味且經濟實惠的當地美食](https://images.gobaligo.id/vocus/vocus_47ffeccd5dfebdb63eca42f57f2f7695.jpg)
+![品味美味且经济实惠的当地美食](https://images.gobaligo.id/vocus/vocus_47ffeccd5dfebdb63eca42f57f2f7695.jpg)
 
 来到巴厘岛当然要尝试看看当地美食！而巴厘岛有哪些当地美食呢？请看看小杰介绍的「[巴厘岛十大当地美食](/zh-cn/blog/bali-travel-tips/)」，这将是一场美食的冒险之旅。
 
 ## The Wheel 摩天轮（👉🏼地图：[坎古必访景点](https://www.google.com/maps/d/u/0/edit?mid=1BZB_5sqY7fAPbfZJkSKFuZI7ar1UTF8U&usp=sharing)）
 
-![The Wheel 摩天輪（地圖：長谷必訪景點）](https://images.gobaligo.id/vocus/vocus_5cc13d1fa69600daaa8c19f4e6c13164.jpg)
+![The Wheel 摩天轮（地图：长谷必访景点）](https://images.gobaligo.id/vocus/vocus_5cc13d1fa69600daaa8c19f4e6c13164.jpg)
 
 在印尼巴厘岛海边的最高观景点，也就是位于坎古的标志性摩天轮上，从全新高度探索巴厘岛之美！从高于地面42.5米的高度，饱览巴厘岛最高建筑的壮丽景色：郁郁葱葱的景观，以及沙滩与大海和谐共存的田园诗般海岸线！
 
@@ -405,7 +405,7 @@ Le Bajo 是一间全新开幕的日间俱乐部，拥有独特的Labuan Bajo主�
 
 ## **享受豪华波西米亚风格的酒店**
 
-![享受豪華波西米亞風格的飯店](https://images.gobaligo.id/vocus/vocus_ca9b675b21d67d71df79f31c8982155b.jpg)
+![享受豪华波西米亚风格的饭店](https://images.gobaligo.id/vocus/vocus_ca9b675b21d67d71df79f31c8982155b.jpg)
 
 坎古地区的酒店种类繁多，其中以波西米亚风格的酒店最为独特。这些酒店以其独特的设计、精致的装饰和放松的氛围而闻名，提供给您一个别开生面的住宿体验。无论是怀旧风情还是现代时尚，您都能找到符合心意的波西米亚风格酒店。请看我们的「[Canggu 你不能错过的住宿推荐](/zh-cn/blog/canggu-top-hotels-guide/)」
 

@@ -34,11 +34,11 @@ _srcHash: d218a8e222e1267065ac4039e08b0f16
 
 Garuda Wisnu Kencana（简称GWK）神鹰文化公园位于巴厘岛南部的乌加山（Ungasan），是一处结合艺术、神话与自然景观的壮丽文化地标。这里矗立着世界最高之一的巨型雕像，也是探寻巴厘岛传统文化与神话故事的最佳地点之一。
 
-![峇里島 Garuda Wisnu Kencana 神鷹文化公園全攻略](https://images.gobaligo.id/vocus/vocus_e6945779e5302b390d3332824786b505.jpg)
+![峇里岛 Garuda Wisnu Kencana 神鹰文化公园全攻略](https://images.gobaligo.id/vocus/vocus_e6945779e5302b390d3332824786b505.jpg)
 
-![峇里島 Garuda Wisnu Kencana 神鷹文化公園全攻略](https://images.gobaligo.id/vocus/vocus_2f0afcf709a7704617d06a8a3a91c415.jpg)
+![峇里岛 Garuda Wisnu Kencana 神鹰文化公园全攻略](https://images.gobaligo.id/vocus/vocus_2f0afcf709a7704617d06a8a3a91c415.jpg)
 
-![峇里島 Garuda Wisnu Kencana 神鷹文化公園全攻略](https://images.gobaligo.id/vocus/vocus_4e9d7b03023308db8184ced2d37d0b49.jpg)
+![峇里岛 Garuda Wisnu Kencana 神鹰文化公园全攻略](https://images.gobaligo.id/vocus/vocus_4e9d7b03023308db8184ced2d37d0b49.jpg)
 
 ***
 
@@ -46,7 +46,7 @@ Garuda Wisnu Kencana（简称GWK）神鹰文化公园位于巴厘岛南部的乌
 
 在印度教神话中，Garuda 是一只神鸟，象征力量与忠诚，而 Wisnu（毗湿奴）则是印度教三大主神的守护之神。相传Garuda为拯救被魔神奴役的母亲，不惜与神魔交战，最终获得「生命之水（Amrita）」的秘密并将其献给Wisnu。Wisnu深受感动，允许Garuda成为其坐骑，从此两者便共同守护世界，象征正义与和平。
 
-![Garuda Wisnu的神話故事簡介](https://images.gobaligo.id/vocus/vocus_8d4e8695ec97e45be528a94384b90527.jpg)
+![Garuda Wisnu的神话故事简介](https://images.gobaligo.id/vocus/vocus_8d4e8695ec97e45be528a94384b90527.jpg)
 
 这座位于GWK文化公园的雕像正是Garuda承载着Wisnu的英勇姿态，象征巴厘人民对信仰与文化的敬仰与坚持。
 
@@ -58,9 +58,9 @@ Garuda Wisnu Kencana（简称GWK）神鹰文化公园位于巴厘岛南部的乌
 
 整个工程耗时近30年，总造价高达1亿美元。这不仅是印尼最高的雕像，世界排名第四高，更是全球最高的印度教神像，体现了艺术家对文化传承的无限热忱与毅力。
 
-![雕塑藝術家的偉大事蹟](https://images.gobaligo.id/vocus/vocus_52c866507205ddf9d281ab9f8ab81cb7.jpg)
+![雕塑艺术家的伟大事迹](https://images.gobaligo.id/vocus/vocus_52c866507205ddf9d281ab9f8ab81cb7.jpg)
 
-![雕塑藝術家的偉大事蹟](https://images.gobaligo.id/vocus/vocus_18620dfeba6d7c607c611b51c5ece1ae.jpg)
+![雕塑艺术家的伟大事迹](https://images.gobaligo.id/vocus/vocus_18620dfeba6d7c607c611b51c5ece1ae.jpg)
 
 ***
 
@@ -72,7 +72,7 @@ Garuda Wisnu Kencana（简称GWK）神鹰文化公园位于巴厘岛南部的乌
 - 参观艺术市集，购买当地手工艺
 - 在Jendela Bali餐厅享用山丘晚餐，俯瞰巴厘风光
 
-![為何必訪GWK神鷹文化公園？](https://images.gobaligo.id/vocus/vocus_1648571abea2beee5ba8319105663c9e.jpg)
+![为何必访GWK神鹰文化公园？](https://images.gobaligo.id/vocus/vocus_1648571abea2beee5ba8319105663c9e.jpg)
 
 ***
 
@@ -109,7 +109,7 @@ Garuda Wisnu Kencana（简称GWK）神鹰文化公园位于巴厘岛南部的乌
 
 车辆类型停车费用（IDR）摩托车5,000小型车10,000游览车20,000
 
-![交通方式與建議行程](https://images.gobaligo.id/vocus/vocus_12e2a54c4a7314731d744a9e7d1434b8.jpg)
+![交通方式与建议行程](https://images.gobaligo.id/vocus/vocus_12e2a54c4a7314731d744a9e7d1434b8.jpg)
 
 ## 免费公交
 
@@ -130,7 +130,7 @@ Trans Sarbagita 电动巴士开始试运营，至少一年免费搭乘。第一�
 1. **Plaza Wisnu**：公园最高处，俯瞰Garuda Wisnu雕像与晚霞
 2. **Jendela Bali (巴厘岛之窗)餐厅**：边吃边欣赏夕阳美景
 
-![夕陽拍攝最佳地點：](https://images.gobaligo.id/vocus/vocus_1bb883f0f590f32b7acc8721a45c68ed.jpg)
+![夕阳拍摄最佳地点：](https://images.gobaligo.id/vocus/vocus_1bb883f0f590f32b7acc8721a45c68ed.jpg)
 
 ***
 
@@ -142,7 +142,7 @@ Trans Sarbagita 电动巴士开始试运营，至少一年免费搭乘。第一�
 
 ### **Lotus Pond**：巨型户外广场，常有展演活动
 
-![Lotus Pond：巨型戶外廣場，常有展演活動](https://images.gobaligo.id/vocus/vocus_ff79df23a5cb21ac9df08d3b06441299.jpg)
+![Lotus Pond：巨型户外广场，常有展演活动](https://images.gobaligo.id/vocus/vocus_ff79df23a5cb21ac9df08d3b06441299.jpg)
 
 ### Kecak火舞表演：每日18:00于Lotus Pond
 
@@ -150,7 +150,7 @@ Trans Sarbagita 电动巴士开始试运营，至少一年免费搭乘。第一�
 
 ### 文化游行、传统舞蹈、巴厘乐器表演：每日不同时段随机登场
 
-![GWK的免費表演時刻表（僅供參考，以現場為準）](https://images.gobaligo.id/vocus/vocus_5734438937b9d21ddb507920a62c51da.png)
+![GWK的免费表演时刻表（仅供参考，以现场为准）](https://images.gobaligo.id/vocus/vocus_5734438937b9d21ddb507920a62c51da.png)
 
 GWK的免费表演时刻表（仅供参考，以现场为准）
 
@@ -185,7 +185,7 @@ GWK文化公园除了宏伟雕像外，还提供丰富的巴厘岛艺术文化�
 
 ### **Jendela Bali**：在高处的餐厅，提供正宗巴厘菜
 
-![Jendela Bali：在高處的餐廳，提供正宗峇里菜](https://images.gobaligo.id/vocus/vocus_fd890adbabac87a91647dbfa606e04e4.jpg)
+![Jendela Bali：在高处的餐厅，提供正宗峇里菜](https://images.gobaligo.id/vocus/vocus_fd890adbabac87a91647dbfa606e04e4.jpg)
 
 ### **GWK Food Court**
 
@@ -207,7 +207,7 @@ GWK文化公园除了宏伟雕像外，还提供丰富的巴厘岛艺术文化�
 
 ### 🚗 **Buggy（高尔夫球车/接驳车）**
 
-![Buggy（高爾夫球車／接駁車）](https://images.gobaligo.id/vocus/vocus_69559b1ca561b55470711daa2d4b4839.jpg)
+![Buggy（高尔夫球车／接驳车）](https://images.gobaligo.id/vocus/vocus_69559b1ca561b55470711daa2d4b4839.jpg)
 
 这是最多人选择的园区交通方式，适合家庭旅客、携带长辈或孩童的游客。Buggy 车会来回接送游客从**Plaza Bhagawan（购票区）到Garuda Wisnu主雕像区域**，途中可欣赏园区风光又省力。
 
@@ -218,7 +218,7 @@ GWK文化公园除了宏伟雕像外，还提供丰富的巴厘岛艺术文化�
 
 ### 🛴 **Segway /电动滑板车租借体验**
 
-![Segway /電動滑板車租借體驗](https://images.gobaligo.id/vocus/vocus_bc2eee52796e2a558a5efe73d57b4025.jpg)
+![Segway /电动滑板车租借体验](https://images.gobaligo.id/vocus/vocus_bc2eee52796e2a558a5efe73d57b4025.jpg)
 
 想来点不一样的方式探索GWK？那就尝试 Segway 滑行吧！这项活动主要集中在 **Lotus Pond 区域**，让你以更轻松有趣的方式游览这片宽广的广场与石灰岩地景。
 
@@ -237,7 +237,7 @@ GWK文化公园除了宏伟雕像外，还提供丰富的巴厘岛艺术文化�
 
 ### **游览路线**
 
-![園區地圖](https://images.gobaligo.id/vocus/vocus_31624c4a0f0c3b2778d3c5262ecb6b5f.jpg)
+![园区地图](https://images.gobaligo.id/vocus/vocus_31624c4a0f0c3b2778d3c5262ecb6b5f.jpg)
 
 园区地图
 
@@ -269,7 +269,7 @@ GWK文化公园除了宏伟雕像外，还提供丰富的巴厘岛艺术文化�
 
 ## **Kencana Souvenir GWK Bali**纪念品商店
 
-![Kencana Souvenir GWK Bali紀念品商店](https://images.gobaligo.id/vocus/vocus_3f660ab037d597a9f0e6585225003ecc.jpg)
+![Kencana Souvenir GWK Bali纪念品商店](https://images.gobaligo.id/vocus/vocus_3f660ab037d597a9f0e6585225003ecc.jpg)
 
 提供四大精选巴厘岛纪念品：
 

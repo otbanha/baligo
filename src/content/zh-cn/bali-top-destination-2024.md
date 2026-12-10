@@ -19,7 +19,7 @@ _srcHash: b1620b97db9664b4af60b8bf21a5c0b4
 
 ## **更新的观光数据显示：印尼旅游业迎来五年来最繁忙的一年**
 
-![全世界峇里島獨有的卡恰火舞（Kecak Fire Dance）](https://images.gobaligo.id/vocus/vocus_cae1487d05d120bae51cfd40c4da1a53.jpg)
+![全世界峇里岛独有的卡恰火舞（Kecak Fire Dance）](https://images.gobaligo.id/vocus/vocus_cae1487d05d120bae51cfd40c4da1a53.jpg)
 
 全世界巴厘岛独有的卡恰火舞（Kecak Fire Dance）
 
@@ -37,7 +37,7 @@ _srcHash: b1620b97db9664b4af60b8bf21a5c0b4
 
 佩玛云指出，**澳大利亚、印度和中国**的游客是2024年最主要的国际游客群体。他强调，2025年的目标是吸引650万名国际游客。他补充道：「我们期待的不仅仅是数字上的增长，更希望外国游客能停留更长时间、消费更多，并尊重当地文化和社会。」
 
-![平時人少悠閒的沙努爾海灘, 在聖誕-新年假期期間也擠滿人!](https://images.gobaligo.id/vocus/vocus_595cdf4d8c2a3b57b25aaeeb3f2572c2.jpg)
+![平时人少悠闲的沙努尔海滩, 在圣诞-新年假期期间也挤满人!](https://images.gobaligo.id/vocus/vocus_595cdf4d8c2a3b57b25aaeeb3f2572c2.jpg)
 
 平时人少悠闲的沙努尔海滩, 在圣诞-新年假期期间也挤满人!
 
@@ -53,7 +53,7 @@ _srcHash: b1620b97db9664b4af60b8bf21a5c0b4
 
 他进一步透露：「根据我们与印尼旅游与旅行协会（Asita）的交流，巴厘岛仍是最受欢迎的度假地。今年圣诞和新年假期的游客数量比以往增长了20%。」
 
-![極具特色的彭里普蘭村假期人潮](https://images.gobaligo.id/vocus/vocus_96c6ad63ede7e67428f86b9f4174ba04.jpg)
+![极具特色的彭里普兰村假期人潮](https://images.gobaligo.id/vocus/vocus_96c6ad63ede7e67428f86b9f4174ba04.jpg)
 
 极具特色的彭里普兰村假期人潮
 

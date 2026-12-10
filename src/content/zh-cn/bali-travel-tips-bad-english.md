@@ -22,7 +22,7 @@ _srcHash: 5659cee2422eb3a0853e8efffe93affc
 
 巴厘岛是印尼最受欢迎的旅游目的地之一，每年吸引来自世界各地的数百万游客。由于旅游业的发展，英语在巴厘岛逐渐成为一种通用语言。
 
-![峇里島有來自各個國家、不同人種/母語的外國人](https://images.gobaligo.id/vocus/vocus_af3cffb9f72b6ef11a499c8c3fa47d3f.jpg)
+![峇里岛有来自各个国家、不同人种/母语的外国人](https://images.gobaligo.id/vocus/vocus_af3cffb9f72b6ef11a499c8c3fa47d3f.jpg)
 
 巴厘岛有来自各个国家、不同人种/母语的外国人
 
@@ -34,7 +34,7 @@ _srcHash: 5659cee2422eb3a0853e8efffe93affc
 
 因此，在巴厘岛旅行时，即使您不会说印尼语，也通常可以用英语进行沟通。
 
-![不同國家的人都用英語相互溝通](https://images.gobaligo.id/vocus/vocus_644d16820cd46c89cdc3cbe52d131c61.png)
+![不同国家的人都用英语相互沟通](https://images.gobaligo.id/vocus/vocus_644d16820cd46c89cdc3cbe52d131c61.png)
 
 不同国家的人都用英语相互沟通
 
@@ -86,7 +86,7 @@ _srcHash: 5659cee2422eb3a0853e8efffe93affc
 
 ### 准备好使用手势和肢体语言
 
-![準備好使用手勢和肢體語言](https://images.gobaligo.id/vocus/vocus_0ff0cc36ce9dcbe84037c3d128775f67.jpg)
+![准备好使用手势和肢体语言](https://images.gobaligo.id/vocus/vocus_0ff0cc36ce9dcbe84037c3d128775f67.jpg)
 
 即使您不会说当地语言或英语，通过使用手势、表情和肢体语言，您仍然可以与当地人沟通。这些非语言沟通方式是跨文化交流的重要工具，可以帮助您表达自己并理解他人。
 

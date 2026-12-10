@@ -38,7 +38,7 @@ _srcHash: 9d29287c16de0c93fbb6bbe1ab07adb2
 
 Rock Bar曾被**CNN**评选为“世界十大最美日落观赏地”之一。这个位于巴厘岛金巴兰悬崖上的酒吧，因其独特的地理位置和壮丽的日落景观，吸引了无数游客前来享受梦幻般的海边黄昏时光。
 
-![為什麼你應該造訪Rock Bar？](https://images.gobaligo.id/vocus/vocus_f6a2aac5f35e04e5132f61773a4c19e3.jpg)
+![为什么你应该造访Rock Bar？](https://images.gobaligo.id/vocus/vocus_f6a2aac5f35e04e5132f61773a4c19e3.jpg)
 
 Rock Bar拥有迷人的视野与设计，不仅有无敌的海景日落，还融合了自然的岩石元素，让你在巴厘岛的度假生活中留下深刻印象。这里的开放式空间设计让人可以近距离欣赏海景，夕阳从海面缓缓降落，那画面仿佛是一幅绝美的艺术品。此外，这里的气氛非常时尚，无论是喝一杯精致的鸡尾酒还是和朋友小酌畅谈，都是理想的选择。
 
@@ -50,18 +50,18 @@ https://youtube.com/shorts/tHRxnJqxqbw
 
 由日本艺术家操刀设计的Rock Bar，占据海岸线长达270米，以极简风为主，结合了天然岩石和木制平台，环绕着中央酒吧区。整体设计干净利落，让人能在此尽情享受Ayana度假村的高雅氛围。特别是在日落时分，整个酒吧区的景色更显梦幻，让你仿佛置身于天堂之中。
 
-![Rock Bar 的設計魅力](https://images.gobaligo.id/vocus/vocus_178e5d235463083325b94206376fce44.jpg)
+![Rock Bar 的设计魅力](https://images.gobaligo.id/vocus/vocus_178e5d235463083325b94206376fce44.jpg)
 
 ***
 
 ## 必備攻略：如何優雅地享受Rock Bar
 
-![必備攻略：如何優雅地享受Rock Bar](https://images.gobaligo.id/vocus/vocus_f840ddbf6798af98977bcb17e4977cdc.jpg)
+![必备攻略：如何优雅地享受Rock Bar](https://images.gobaligo.id/vocus/vocus_f840ddbf6798af98977bcb17e4977cdc.jpg)
 
-1. **提前到達，避免排隊**：Rock Bar人氣非常高，建議早點到達，下午4點開門，最好3:45左右就抵達。如果不想擠在夕陽人潮中，也可以選擇日落後來享受夜晚的派對。
-2. **入住Ayana或RIMBA有優先進場權**：如果你住在Ayana Resort或阿雅那園區內的任何酒店，都可以享有優先進場的福利。
-3. **穿著要求**：請注意Rock Bar的著裝規範，AYANA Rock Bar 採 Smart Attire（時尚休閒） 穿著規定，建議穿著整潔、有質感的服裝，例如洋裝、襯衫、T 恤、長褲或休閒短褲皆可。避免穿著背心、衝浪褲，以及印有酒精品牌 Logo 的服飾。若是傍晚前往欣賞夕陽，建議稍微打扮一下，更符合 Rock Bar 的氛圍，也更容易拍出美照。
-4. **準備好遮陽用品**：由於日落時分的陽光可能強烈，雖然Rock Bar會提供遮陽傘，但自備墨鏡或防曬霜也是不錯的選擇。
+1. **提前到达，避免排队**：Rock Bar人气非常高，建议早点到达，下午4点开门，最好3:45左右就抵达。如果不想挤在夕阳人潮中，也可以选择日落后来享受夜晚的派对。
+2. **入住Ayana或RIMBA有优先进场权**：如果你住在Ayana Resort或阿雅那园区内的任何酒店，都可以享有优先进场的福利。
+3. **穿著要求**：请注意Rock Bar的著装规范，AYANA Rock Bar 采 Smart Attire（时尚休闲） 穿著规定，建议穿著整洁、有质感的服装，例如洋装、衬衫、T 恤、长裤或休闲短裤皆可。避免穿著背心、冲浪裤，以及印有酒精品牌 Logo 的服饰。若是傍晚前往欣赏夕阳，建议稍微打扮一下，更符合 Rock Bar 的氛围，也更容易拍出美照。
+4. **准备好遮阳用品**：由于日落时分的阳光可能强烈，虽然Rock Bar会提供遮阳伞，但自备墨镜或防晒霜也是不错的选择。
 
 https://youtube.com/shorts/lbDfKut2J7M
 
@@ -69,21 +69,21 @@ https://youtube.com/shorts/lbDfKut2J7M
 
 ## Rock Bar 的經典飲品與娛樂🎶
 
-Rock Bar的飲品單非常豐富，著名調酒師Bonnefoi設計了許多特調雞尾酒，融合了當地的草本植物和水果，讓人感受到巴厘島獨特的風味。入夜後，這裡的氣氛更為熱鬧，有現場樂隊表演與知名DJ的表演，偶爾還能聽到Ibiza俱樂部的來賓DJ助陣，讓你的夜晚充滿驚喜。
+Rock Bar的饮品单非常丰富，著名调酒师Bonnefoi设计了许多特调鸡尾酒，融合了当地的草本植物和水果，让人感受到巴厘岛独特的风味。入夜后，这里的气氛更为热闹，有现场乐队表演与知名DJ的表演，偶尔还能听到Ibiza俱乐部的来宾DJ助阵，让你的夜晚充满惊喜。
 
-![Rock Bar 的經典飲品與娛樂](https://images.gobaligo.id/vocus/vocus_22dd7744b4378f4b30816cde3a9fd1f0.jpg)
+![Rock Bar 的经典饮品与娱乐](https://images.gobaligo.id/vocus/vocus_22dd7744b4378f4b30816cde3a9fd1f0.jpg)
 
 ***
 
 ## 如何預約巴厘島Rock Bar的完美日落時光？☀️
 
-為了確保您的Rock Bar體驗更加順暢，這裡提供最新的預約政策與注意事項，讓您輕鬆享受這個美妙的日落與夜間時光。
+为了确保您的Rock Bar体验更加顺畅，这里提供最新的预约政策与注意事项，让您轻松享受这个美妙的日落与夜间时光。
 
 ### Rock Bar 日落時段預約政策 🌄
 
-**日落時段 (16:00 - 17:00) 預約：**
+**日落时段 (16:00 - 17:00) 预约：**
 
-這個時段的預約僅限於Ayana度假村內的**住客**，包括Ayana Resort Bali、Ayana Villas Bali、Ayana Segara Bali或RIMBA by Ayana Bali的住客。若您已入住這些酒店，可以利用度假村的App進行預訂（[Android](https://play.google.com/store/apps/details?id=com.ayanahospitality.app&pcampaignid=web_share) | [iOS](https://apps.apple.com/id/app/ayana-hotels-resorts/id6478279462?platform=iphone)）。
+这个时段的预约仅限于Ayana度假村内的**住客**，包括Ayana Resort Bali、Ayana Villas Bali、Ayana Segara Bali或RIMBA by Ayana Bali的住客。若您已入住这些酒店，可以利用度假村的App进行预订（[Android](https://play.google.com/store/apps/details?id=com.ayanahospitality.app&pcampaignid=web_share) | [iOS](https://apps.apple.com/id/app/ayana-hotels-resorts/id6478279462?platform=iphone)）。
 
 > Ayana住宿如何选择？请看[Ayana住宿懒人包](/zh-cn/blog/ayana-resort-bali-guide/)
 
@@ -110,9 +110,9 @@ Rock Bar的飲品單非常豐富，著名調酒師Bonnefoi設計了許多特調�
 
 ## 预约流程与注意事项📋
 
-![預約流程與注意事項](https://images.gobaligo.id/vocus/vocus_ca4a8c21021d64ec6450d217865e1c72.jpg)
+![预约流程与注意事项](https://images.gobaligo.id/vocus/vocus_ca4a8c21021d64ec6450d217865e1c72.jpg)
 
-![預約流程與注意事項](https://images.gobaligo.id/vocus/vocus_079073365a460e891ca233854ec1d384.jpg)
+![预约流程与注意事项](https://images.gobaligo.id/vocus/vocus_079073365a460e891ca233854ec1d384.jpg)
 
 1. **预订确认**：成功预约后，您将收到确认电子邮件。请务必查看邮件中的「重要须知」，了解Rock Bar的最新政策及入场注意事项。
 2. **天气与座位限制**：由于天候或座位满员情况，Rock Bar可能会临时关闭或停止接待顾客，无法提前通知。敬请见谅，并建议在出发前确认营业情况。

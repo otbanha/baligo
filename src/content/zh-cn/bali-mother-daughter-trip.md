@@ -26,7 +26,7 @@ _srcHash: 3dd012d068098580927815e47078af6a
 
 这次行程主要是综合社团网友的建议及我自己的亲身经历，为大家提供一个详细的反馈。此次旅行我们共入住了三家酒店，每家两晚，并包车三天，以及最后一天纯送机服务。下面就让我来分享这次旅行中的一些重点及心得。
 
-![【峇里島遊記】母女七天六夜峇里島自由行行程分享](https://images.gobaligo.id/vocus/vocus_31e20a9205edd79820f5422844919002.jpg)
+![【峇里岛游记】母女七天六夜峇里岛自由行行程分享](https://images.gobaligo.id/vocus/vocus_31e20a9205edd79820f5422844919002.jpg)
 
 ## 司机推荐
 
@@ -86,7 +86,7 @@ _srcHash: 3dd012d068098580927815e47078af6a
 
 我们在乌布攻略进行了两次令人愉快的Spa，第一次是抵达当晚司机带我们去离酒店2分钟的 Jaens Spa Ubud，这里的Spa品质非常好且价位适中。第二次是隔天跟酒店预约的。
 
-![張萍萍提供：Purana附近走路兩分鐘的優質jaens spa](https://images.gobaligo.id/vocus/vocus_22b2f40d3235b284f9cd44edc040c012.jpg)
+![张萍萍提供：Purana附近走路两分钟的优质jaens spa](https://images.gobaligo.id/vocus/vocus_22b2f40d3235b284f9cd44edc040c012.jpg)
 
 张萍萍提供：Purana附近走路两分钟的优质jaens spa ▶[Trip预定](https://hk.trip.com/things-to-do/detail/56375205?language=HK&locale=zh_hk&districtId=2141044&districtType=1&lasttraceid=00dace7d-7989-8289-5dc0-17836489a546&Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18580200)
 
@@ -94,7 +94,7 @@ _srcHash: 3dd012d068098580927815e47078af6a
 
 入住的第二天我们搭乘酒店的接驳车前往Coco超市，然后步行至圣猴森林。这里的猴子非常调皮，我们还遇到了一次被猴子抢劫的惊魂事件。之后，我们继续探索乌布集市，随意逛逛和品尝美食。尽管这天没有包车，但我们的司机Ketut仍然很关心我们，特地在前一晚发信息提醒我们购物时的注意事项，担心我们会被坑。
 
-![張萍萍提供：聖猴森林、椰子專賣店](https://images.gobaligo.id/vocus/vocus_cb95c8d7db7b619d7cedb47c7207d293.jpg)
+![张萍萍提供：圣猴森林、椰子专卖店](https://images.gobaligo.id/vocus/vocus_cb95c8d7db7b619d7cedb47c7207d293.jpg)
 
 张萍萍提供：圣猴森林、椰子专卖店
 
@@ -106,7 +106,7 @@ _srcHash: 3dd012d068098580927815e47078af6a
 
 今天的第一站是乌布的丛林秋千，这是Ketut推荐的一个场地，价格实惠且不需要排长队。这里的工作人员非常会拍照，也不会催促你，让你荡到心满意足为止。不过，我因为荡得太久，最后都感到有些不适，甚至吐了，所以忘记了店名，呵呵。(Fovix Ketut补充，这个地方的名字是: Rice Terrace Tegalalangrice)
 
-![張萍萍提供：長禮服是租的150k，可選擇要不要租](https://images.gobaligo.id/vocus/vocus_c2b393ae366c3df7c3a50fed5e9feb9d.jpg)
+![张萍萍提供：长礼服是租的150k，可选择要不要租](https://images.gobaligo.id/vocus/vocus_c2b393ae366c3df7c3a50fed5e9feb9d.jpg)
 
 张萍萍提供：长礼服是租的150k，可选择要不要租
 
@@ -118,7 +118,7 @@ _srcHash: 3dd012d068098580927815e47078af6a
 
 妈妈感到肚子饿，Ketut马上带我们去了一家服务很好且味道不错的餐厅，这里的景色很不错，也是拍照的好地方。(Fovix Ketut补充，这家餐厅的名字是: Bebek Tebasari Resto，这家餐厅最好先订位才有好位置)
 
-![張萍萍提供：Teba Sari Resto](https://images.gobaligo.id/vocus/vocus_6380695f84ac526abf6c13eff16e999b.jpg)
+![张萍萍提供：Teba Sari Resto](https://images.gobaligo.id/vocus/vocus_6380695f84ac526abf6c13eff16e999b.jpg)
 
 张萍萍提供：Teba Sari Resto
 
@@ -132,7 +132,7 @@ _srcHash: 3dd012d068098580927815e47078af6a
 
 之后，我们来到Tegenungan Waterfall瀑布，这里还有一个泳池俱乐部，但我们只是当观光客拍了些照片。Ketut全程陪同，虽然天气炎热，他依然耐心地帮我们拍照，真是辛苦他了。
 
-![張萍萍提供](https://images.gobaligo.id/vocus/vocus_828dbe14931a983d1d888abb84b43d6e.jpg)
+![张萍萍提供](https://images.gobaligo.id/vocus/vocus_828dbe14931a983d1d888abb84b43d6e.jpg)
 
 张萍萍提供
 
@@ -144,7 +144,7 @@ _srcHash: 3dd012d068098580927815e47078af6a
 
 Ketut还介绍了一家超棒的金巴兰Spa——The Calma Spa，我妈妈对这里赞不绝口。这里的服务和价格都非常好，让我们感到非常满意。结束后，我们饿得不行，Ketut马上带我们到一家非常地道的印尼餐厅用餐，价格便宜得让人感动，味道也非常棒。我们吃得很饱，气氛也非常欢乐。(Fovix Ketut补充，这家餐厅的名字是:Waroeng Kampoeng Jimbaran)
 
-![張萍萍提供](https://images.gobaligo.id/vocus/vocus_afb116d9cc25bd458bf2b5f4be9e106b.jpg)
+![张萍萍提供](https://images.gobaligo.id/vocus/vocus_afb116d9cc25bd458bf2b5f4be9e106b.jpg)
 
 张萍萍提供
 
@@ -156,7 +156,7 @@ Ketut还介绍了一家超棒的金巴兰Spa——The Calma Spa，我妈妈对�
 
 > ▶[The Apurva Kempinski Bali订房](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=5941544)
 
-![張萍萍提供：凱賓斯基的海底餐廳](https://images.gobaligo.id/vocus/vocus_7d49b289cc4e7edac7c9fa609b7aa117.jpg)
+![张萍萍提供：凯宾斯基的海底餐厅](https://images.gobaligo.id/vocus/vocus_7d49b289cc4e7edac7c9fa609b7aa117.jpg)
 
 张萍萍提供：凯宾斯基的海底餐厅
 
@@ -190,7 +190,7 @@ Ketut还介绍了一家超棒的金巴兰Spa——The Calma Spa，我妈妈对�
 
 今天的第一站是Tanah Barak，我并不是走唯美风格的拍照路线，所以Ketut在帮我拍照时，一直忍不住笑场。他一定在想，这位太太跳不起来还硬要跳拍，场面非常搞笑。
 
-![張萍萍提供](https://images.gobaligo.id/vocus/vocus_b51bafc145176d9154c7b43c3068cea4.jpg)
+![张萍萍提供](https://images.gobaligo.id/vocus/vocus_b51bafc145176d9154c7b43c3068cea4.jpg)
 
 张萍萍提供
 
@@ -206,7 +206,7 @@ Ketut还介绍了一家超棒的金巴兰Spa——The Calma Spa，我妈妈对�
 
 ### 买水果
 
-![張萍萍提供](https://images.gobaligo.id/vocus/vocus_68d4e911106eea2855ae9b63b329f382.jpg)
+![张萍萍提供](https://images.gobaligo.id/vocus/vocus_68d4e911106eea2855ae9b63b329f382.jpg)
 
 张萍萍提供
 
@@ -218,7 +218,7 @@ Ketut还介绍了一家超棒的金巴兰Spa——The Calma Spa，我妈妈对�
 
 晚上，Ketut带我们去了一家性价比超高的海鲜餐厅——Menega Cafe。这里可以欣赏美丽的夕阳景色。Ketut帮我们确认账单，确保没有被坑。妈妈点了龙虾和两只大螃蟹，还有一份套餐内包含龙虾和鱼，一共花费约美金100多。我们连司机三个人竟然吃不完，还打包了剩下的食物。餐厅人员看到我们都吃不下了，还很有良心地建议我们不要上妈妈点的活鱼，因为真的会吃不完。
 
-![張萍萍提供：Menega Cafe](https://images.gobaligo.id/vocus/vocus_406e9c484fa212a9c6525dbb3aa1d352.jpg)
+![张萍萍提供：Menega Cafe](https://images.gobaligo.id/vocus/vocus_406e9c484fa212a9c6525dbb3aa1d352.jpg)
 
 张萍萍提供：Menega Cafe
 

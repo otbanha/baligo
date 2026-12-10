@@ -209,7 +209,7 @@ https://youtu.be/JtxZHtijEkE
 
 最后特别要推荐的是我们通过脸书社团【[Go Bali Go 巴厘岛旅游](https://www.facebook.com/groups/baligo/)】在「[巴厘岛包车司机推荐名人榜](/zh-cn/blog/bali-private-car-drivers-guide/)」找到的专业包车团队和导游，让这趟首次前往巴厘岛的旅程无比安心舒适。
 
-![【旅程結語】](https://images.gobaligo.id/vocus/vocus_da313eec958216453bae20d6d64fe17c.jpg)
+![【旅程结语】](https://images.gobaligo.id/vocus/vocus_da313eec958216453bae20d6d64fe17c.jpg)
 
 ▲中文导游
 
@@ -227,7 +227,7 @@ https://youtu.be/JtxZHtijEkE
 
 您觉得Claire Chen他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程哦！
 
-![帶長輩同遊峇里島指南：](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
+![带长辈同游峇里岛指南：](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
 
 点击这里观看更多巴厘岛精彩游记
 

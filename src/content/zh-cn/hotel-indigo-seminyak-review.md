@@ -38,7 +38,7 @@ _srcHash: 39c58f08dcbfb6cd6b687248ff748e1c
 
 ✨ 这次要带大家开箱一间我近期非常喜欢的英迪格酒店：**Hotel Indigo Bali Seminyak Beach**！这里不只地点完美、设计魔幻，而且是**东南亚规模最大的 Indigo 度假村**，光是餐厅就有六间，怕你吃不饱也怕你吃不够！
 
-![【開箱住宿】Hotel Indigo Bali Seminyak Beach｜峇里島最魔幻的海灘渡假村，六家餐廳怕你餓到](https://images.gobaligo.id/vocus/vocus_c0ebccf8aefe36e1c091fb5231ba7909.jpg)
+![【开箱住宿】Hotel Indigo Bali Seminyak Beach｜峇里岛最魔幻的海滩渡假村，六家餐厅怕你饿到](https://images.gobaligo.id/vocus/vocus_c0ebccf8aefe36e1c091fb5231ba7909.jpg)
 
 从房型设计到泳池、公设、甚至清洁服务都让我惊艳连连，是我住过箱根、大直、阿里山与高雄英迪格之后，最满意的一次 Indigo 住宿体验。让我们从五个重点速读开始👇
 
@@ -70,7 +70,7 @@ _srcHash: 39c58f08dcbfb6cd6b687248ff748e1c
 
 Hotel Indigo 坐落在巴厘岛西南的 Seminyak（中文译作水明漾）海滩第一排，走出大门就是著名的 Seminyak Beach，看日落完全零距离。距离巴厘岛国际机场（Ngurah Rai Airport）约30分钟车程，酒店提供付费接送服务与免费停车场，非常适合搭机前后过渡或长住放空。
 
-![位置 Location｜黃金地段，離沙灘和熱鬧街區只需步行](https://images.gobaligo.id/vocus/vocus_5a54eb8ab9e2ea320a2e58e18da42988.jpg)
+![位置 Location｜黄金地段，离沙滩和热闹街区只需步行](https://images.gobaligo.id/vocus/vocus_5a54eb8ab9e2ea320a2e58e18da42988.jpg)
 
 附近就是水明漾最繁华的商圈，步行范围内有：
 
@@ -88,11 +88,11 @@ Hotel Indigo 坐落在巴厘岛西南的 Seminyak（中文译作水明漾）海�
 
 这间 Indigo 不只是漂亮，而是**认真给你放松与惊喜**，设施丰富到会怀疑是不是来住霍格沃茨！公共空间融合巴厘传统风格与现代时尚感，随便一个角落都能拍出杂志封面级的照片。
 
-![設施超強｜魔幻渡假村裡的六大餐廳與神奇公共空間](https://images.gobaligo.id/vocus/vocus_7fefcda4fe8cddbaea25c95c300f25c4.jpg)
+![设施超强｜魔幻渡假村里的六大餐厅与神奇公共空间](https://images.gobaligo.id/vocus/vocus_7fefcda4fe8cddbaea25c95c300f25c4.jpg)
 
-![設施超強｜魔幻渡假村裡的六大餐廳與神奇公共空間](https://images.gobaligo.id/vocus/vocus_2f6f38de106a8835c97b3a1d0c7e9bce.jpg)
+![设施超强｜魔幻渡假村里的六大餐厅与神奇公共空间](https://images.gobaligo.id/vocus/vocus_2f6f38de106a8835c97b3a1d0c7e9bce.jpg)
 
-![設施超強｜魔幻渡假村裡的六大餐廳與神奇公共空間](https://images.gobaligo.id/vocus/vocus_9cd2c7b8bf19661721272639bde75706.jpg)
+![设施超强｜魔幻渡假村里的六大餐厅与神奇公共空间](https://images.gobaligo.id/vocus/vocus_9cd2c7b8bf19661721272639bde75706.jpg)
 
 ### 🔹 娱乐与放松设施
 
@@ -111,7 +111,7 @@ Hotel Indigo 坐落在巴厘岛西南的 Seminyak（中文译作水明漾）海�
 
 **Sugarsand（晚餐 & 早餐单点）**
 
-![六大餐廳總整理（怕你餓到的飯店）](https://images.gobaligo.id/vocus/vocus_9da9bf2a98c9fd7b8be0ad61469c2aa2.jpg)
+![六大餐厅总整理（怕你饿到的饭店）](https://images.gobaligo.id/vocus/vocus_9da9bf2a98c9fd7b8be0ad61469c2aa2.jpg)
 
 海景 + DJ 音乐 + 造景超有氛围，提供日式Fusion料理。晚餐摆盘好拍、味道中规中矩，但**服务超强，还送免费生日蛋糕唱歌庆生**太感人。建议早餐选择单点模式，比自助式还厉害！特别推荐法式布里欧、印尼炒面、火龙果碗。
 
@@ -123,13 +123,13 @@ Hotel Indigo 坐落在巴厘岛西南的 Seminyak（中文译作水明漾）海�
 
 **Makase（早餐自助餐）**
 
-![六大餐廳總整理（怕你餓到的飯店）](https://images.gobaligo.id/vocus/vocus_d1fc6da0dfcaf4de33f79386df06c9d0.jpg)
+![六大餐厅总整理（怕你饿到的饭店）](https://images.gobaligo.id/vocus/vocus_d1fc6da0dfcaf4de33f79386df06c9d0.jpg)
 
 用餐环境极佳，有室内、半室外可供选择，餐厅布置超像霍格沃茨大厅！龙眼去皮、柚子剥好、甜点排排站，贴心到不行。
 
 **Cave Pool Lounge（池畔酒吧）**
 
-![六大餐廳總整理（怕你餓到的飯店）](https://images.gobaligo.id/vocus/vocus_a9b1adbe1fe9bcf62629fca58c15723e.jpg)
+![六大餐厅总整理（怕你饿到的饭店）](https://images.gobaligo.id/vocus/vocus_a9b1adbe1fe9bcf62629fca58c15723e.jpg)
 
 饮品价格超佛心，一大壶果茶只要8美元，调酒价格也很便宜，一样是8美元一杯。Happy Hour 买一送一，边泡水边喝饮料真的超爽。
 
@@ -150,7 +150,7 @@ Hotel Indigo 坐落在巴厘岛西南的 Seminyak（中文译作水明漾）海�
 
 Hotel Indigo 全馆共289间客房与别墅，每一间都带有阳台或露台，并巧妙融入巴厘岛风格元素，如木雕、织品、当地艺术品等。房内配备齐全，包括冷气、迷你吧、咖啡茶包、电影频道、吹风机与高级备品。
 
-![標準房](https://images.gobaligo.id/vocus/vocus_c048b6da1f066dfd156510994447ea65.jpg)
+![标准房](https://images.gobaligo.id/vocus/vocus_c048b6da1f066dfd156510994447ea65.jpg)
 
 标准房
 
@@ -158,7 +158,7 @@ Hotel Indigo 全馆共289间客房与别墅，每一间都带有阳台或露台�
 
 套房
 
-![獨棟泳池別墅](https://images.gobaligo.id/vocus/vocus_876b6555bf33efcbb38cbe563504c3e4.jpg)
+![独栋泳池别墅](https://images.gobaligo.id/vocus/vocus_876b6555bf33efcbb38cbe563504c3e4.jpg)
 
 独栋泳池别墅
 
@@ -200,7 +200,7 @@ Hotel Indigo 全馆共289间客房与别墅，每一间都带有阳台或露台�
 
 🛏 房间大、设计感强、打扫超仔细，我住三晚根本舍不得退房。
 
-![海邊日常 & 總結心得](https://images.gobaligo.id/vocus/vocus_e3c61c5d45a345e91c6902cbb291ce7b.png)
+![海边日常 & 总结心得](https://images.gobaligo.id/vocus/vocus_e3c61c5d45a345e91c6902cbb291ce7b.png)
 
 {{block:smk}}
 

@@ -22,7 +22,7 @@ _srcHash: 6fa5ee62c8a5e03cd439823a33ddd66b
 
 【巴厘岛游记】我们一家四口，两大两小，巴厘岛前两晚的住宿
 
-![「Let's Play and Eat 胡志明市」現場實拍](https://images.gobaligo.id/vocus/vocus_c480d143cffd8a97b905d13c1e97f32f.jpg)
+![「Let's Play and Eat 胡志明市」现场实拍](https://images.gobaligo.id/vocus/vocus_c480d143cffd8a97b905d13c1e97f32f.jpg)
 
 「Let's Play and Eat 胡志明市」现场实拍
 
@@ -48,7 +48,7 @@ _srcHash: 6fa5ee62c8a5e03cd439823a33ddd66b
 
 🔅「Aloft Kuta」酒店紧邻《Beachwalk购物中心》，👣走出酒店，一秒抵达购物中心，很适合懒人旅游👏👏👏。酒店的位置实在太方便了，不仅距离购物中心近，而且步行即可抵达海滩，再加上还有两大床的房型适合我们一家四口，真是一处理想的住宿地点。
 
-![Aloft Kuta的兩張雙人床房型，還有一個mini bar](https://images.gobaligo.id/vocus/vocus_6e359061036f79c2af412fafb79e2cb4.jpg)
+![Aloft Kuta的两张双人床房型，还有一个mini bar](https://images.gobaligo.id/vocus/vocus_6e359061036f79c2af412fafb79e2cb4.jpg)
 
 Aloft Kuta的两张双人床房型，还有一个mini bar
 
@@ -60,7 +60,7 @@ Aloft Kuta的两张双人床房型，还有一个mini bar
 
 座落在购物广场「Beachwalk Shopping Center」内，2022.04开幕的《Aloft Kuta》是万豪旗下的年轻品牌，设计风格简单舒适，价位相对亲民不少，保有万豪一定品质，服务亲切不说，整体设施新颖，感受就是好（爽），虽然临近购物中心，但出入皆需通关X光门，安全有保障。总楼层只有三层《Aloft Kuta》，每层楼房间数颇多，位于深处的房间，虽没有库塔海边大街的闹热，但相对安静不少，一夜好眠双床房的房型
 
-![「Let's Play and Eat 胡志明市」現場實拍](https://images.gobaligo.id/vocus/vocus_e310dd9b549bdb012b4b52ba5e812f36.jpg)
+![「Let's Play and Eat 胡志明市」现场实拍](https://images.gobaligo.id/vocus/vocus_e310dd9b549bdb012b4b52ba5e812f36.jpg)
 
 「Let's Play and Eat 胡志明市」现场实拍
 
@@ -78,13 +78,13 @@ Aloft Kuta的两张双人床房型，还有一个mini bar
 
 包车司机带我们换钱、办网卡 > 吃1美元干面
 
-![「Let's Play and Eat 胡志明市」現場實拍](https://images.gobaligo.id/vocus/vocus_a545704b3701a2bc9d85ab8e295be33f.jpg)
+![「Let's Play and Eat 胡志明市」现场实拍](https://images.gobaligo.id/vocus/vocus_a545704b3701a2bc9d85ab8e295be33f.jpg)
 
 「Let's Play and Eat 胡志明市」现场实拍
 
 check-in > Beachwalk shopping 3F 看夕阳 > 吃小杰介绍的烤猪饭Warung Babi Guling Bu Dayu Kencani
 
-![「Let's Play and Eat 胡志明市」現場實拍](https://images.gobaligo.id/vocus/vocus_ee38c53b15a098641e3fe13554b38a16.jpg)
+![「Let's Play and Eat 胡志明市」现场实拍](https://images.gobaligo.id/vocus/vocus_ee38c53b15a098641e3fe13554b38a16.jpg)
 
 「Let's Play and Eat 胡志明市」现场实拍
 
@@ -96,7 +96,7 @@ check-in > Beachwalk shopping 3F 看夕阳 > 吃小杰介绍的烤猪饭Warung B
 
 ✖️不想舟车劳顿前往金巴兰看夕阳，只要走到隔壁，🈯️ 跟着《Beachwalk Shopping》指标《✨sunset deck（夕阳观景台）✨》走，便可「免费」享用仙境般的巴厘岛夕阳🥳🥳🥳。这是一个旅行中意外的惊喜，可以在购物中心附近就欣赏到如此美丽的夕阳，真是让人心情愉悦。
 
-![「Let's Play and Eat 胡志明市」現場實拍](https://images.gobaligo.id/vocus/vocus_7442b03d0a7e21248397c17556f37d93.jpg)
+![「Let's Play and Eat 胡志明市」现场实拍](https://images.gobaligo.id/vocus/vocus_7442b03d0a7e21248397c17556f37d93.jpg)
 
 「Let's Play and Eat 胡志明市」现场实拍
 
@@ -110,7 +110,7 @@ check-in > Beachwalk shopping 3F 看夕阳 > 吃小杰介绍的烤猪饭Warung B
 
 🔹1F : 占地巨大的糖果天地🍭「Candylicious」，五颜六色、五彩缤纷，是传说中小人的天堂🫧（造访）。孩子们对于这个糖果天地可是爱不释手，他们在这里度过了一个快乐的时光，我也感受到了孩子们的快乐。
 
-![雜記&心得](https://images.gobaligo.id/vocus/vocus_c6082ea9e6e06a45c3157784ad9da261.jpg)
+![杂记&心得](https://images.gobaligo.id/vocus/vocus_c6082ea9e6e06a45c3157784ad9da261.jpg)
 
 🔹3F : 「MM Juice🍹」，网友推荐果汁好喝，但餐点难吃（无造访）。虽然听说这里的果汁很不错，但我们选择了其他的餐厅，可能下次有机会再来尝尝看。
 
@@ -120,11 +120,11 @@ check-in > Beachwalk shopping 3F 看夕阳 > 吃小杰介绍的烤猪饭Warung B
 
 🔹地下室超市Foodmart Supermarket : 可以轻松补给零食饮料🧃🍪和部分伴手礼（造访）。在这个超市里，我们买到了许多必需品和纪念品，让我们的旅程更加便利和丰富。
 
-![「Let's Play and Eat 胡志明市」現場實拍](https://images.gobaligo.id/vocus/vocus_28f00347d27fbaaa7ffd1e09685145a4.jpg)
+![「Let's Play and Eat 胡志明市」现场实拍](https://images.gobaligo.id/vocus/vocus_28f00347d27fbaaa7ffd1e09685145a4.jpg)
 
 「Let's Play and Eat 胡志明市」现场实拍
 
-![「Let's Play and Eat 胡志明市」購入的自用、伴手禮](https://images.gobaligo.id/vocus/vocus_2c2dc37662d3dabb2a8e154985df16ba.jpg)
+![「Let's Play and Eat 胡志明市」购入的自用、伴手礼](https://images.gobaligo.id/vocus/vocus_2c2dc37662d3dabb2a8e154985df16ba.jpg)
 
 「Let's Play and Eat 胡志明市」购入的自用、伴手礼
 
@@ -134,7 +134,7 @@ check-in > Beachwalk shopping 3F 看夕阳 > 吃小杰介绍的烤猪饭Warung B
 
 ### 
 
-![雜記&心得](https://images.gobaligo.id/vocus/vocus_21d540de87f478b39fd7f1dee26b368a.jpg)
+![杂记&心得](https://images.gobaligo.id/vocus/vocus_21d540de87f478b39fd7f1dee26b368a.jpg)
 
 想了解更多库塔攻略？[请点击这里](/zh-cn/blog/kuta-guide/)
 
@@ -146,7 +146,7 @@ check-in > Beachwalk shopping 3F 看夕阳 > 吃小杰介绍的烤猪饭Warung B
 
 🏡住在库塔KUTA附近的Gede，返回家乡工作之前，🇺🇸是在美国大型邮轮上服务，所以英文沟通完全没问题👍 👨‍👩‍👧‍👧加上Gede家有8、10岁女儿和6岁儿子，对待小孩极有耐心💗，对于家庭出游如我们，帮助良多🙇‍♀️
 
-![「Let's Play and Eat 胡志明市」臉書截圖](https://images.gobaligo.id/vocus/vocus_df99528177676662528333873376051e.png)
+![「Let's Play and Eat 胡志明市」脸书截图](https://images.gobaligo.id/vocus/vocus_df99528177676662528333873376051e.png)
 
 「Let's Play and Eat 胡志明市」脸书截图
 
@@ -182,7 +182,7 @@ check-in > Beachwalk shopping 3F 看夕阳 > 吃小杰介绍的烤猪饭Warung B
 
 **📍联系资料帮你放这边：**
 
-![峇里島包車司機推薦](https://images.gobaligo.id/vocus/vocus_cfd36517ed8ca2fc9f81c8f6f8a3ced5.png)
+![峇里岛包车司机推荐](https://images.gobaligo.id/vocus/vocus_cfd36517ed8ca2fc9f81c8f6f8a3ced5.png)
 
 🚘好司机带你上天堂，旅游没烦恼，巴厘岛GO🥳🥳🥳🥳
 
@@ -201,6 +201,6 @@ PS 🇮🇩印尼是个收小费的国家，请大家不吝啬多给一点小费
 
 您觉得越南台商小姐姐安排的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程喔！
 
-![點擊這裡觀看更多峇里島精彩遊記](https://images.gobaligo.id/vocus/vocus_b288678aaafbe1bb0e0fd2b1469999fb.jpg)
+![点击这里观看更多峇里岛精彩游记](https://images.gobaligo.id/vocus/vocus_b288678aaafbe1bb0e0fd2b1469999fb.jpg)
 
 点击这里查看更多巴厘岛精彩游记

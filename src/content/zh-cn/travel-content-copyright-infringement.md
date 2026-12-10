@@ -19,7 +19,7 @@ _srcHash: d7e140422ac56a01d501cab7c3cefad0
 
 最近，我们收到了许多团友的反馈，他们发现某些旅行社盗用了我们的[巴厘岛旅游攻略]网志中的内容。这对于我们来说是一个严重的问题，因为我们对于提供原创且有价值的内容感到自豪，而且这些内容是我们通过长时间的经验和研究积累而来的。
 
-!["Plagiarism"  "抄襲" 或者 "剽竊"](https://images.gobaligo.id/vocus/vocus_e6c8f4f228d941227a1ed1be5cc9c225.png)
+!["Plagiarism"  "抄袭" 或者 "剽窃"](https://images.gobaligo.id/vocus/vocus_e6c8f4f228d941227a1ed1be5cc9c225.png)
 
 "Plagiarism" "抄袭" 或者 "剽窃"
 

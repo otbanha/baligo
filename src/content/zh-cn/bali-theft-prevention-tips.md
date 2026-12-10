@@ -21,7 +21,7 @@ _srcHash: b0b4a3fbea5adfb15c2984aba5d6cfe6
 
 **游客在热门的巴厘岛海滩须谨慎保管个人物品**
 
-![峇里島警方發出提醒：海灘、餐廳、咖啡館請提高警覺！](https://images.gobaligo.id/vocus/vocus_576a4ec49c3bef2abbd893a23d4ca79c.png)
+![峇里岛警方发出提醒：海滩、餐厅、咖啡馆请提高警觉！](https://images.gobaligo.id/vocus/vocus_576a4ec49c3bef2abbd893a23d4ca79c.png)
 
 ## **巴厘岛警方迅速破案，提醒游客提高警惕**
 
@@ -29,7 +29,7 @@ _srcHash: b0b4a3fbea5adfb15c2984aba5d6cfe6
 
 **佩瑞瑞南海滩位于巴厘岛著名的坎古（Canggu）地区**，该地刚刚被《TimeOut》杂志评为 **2024 年全球最酷街区**。然而，尽管这里风景迷人，当地警方仍提醒游客提高安全意识，避免个人物品被盗。
 
-![峇里島警方迅速破案，提醒遊客提高警覺](https://images.gobaligo.id/vocus/vocus_fa6310b2330c70805eaf2135cc3228a7.jpg)
+![峇里岛警方迅速破案，提醒游客提高警觉](https://images.gobaligo.id/vocus/vocus_fa6310b2330c70805eaf2135cc3228a7.jpg)
 
 ---
 
@@ -86,7 +86,7 @@ GK 立即向 **孟威警察局（Mengwi Police Unit）** 报案，警方迅速�
 
 虽然发生这起盗窃案件，**佩瑞瑞南（Pererenan）依然是巴厘岛最受欢迎的旅游胜地之一**。
 
-![佩瑞瑞南海灘仍是 2024 年度最酷旅行勝地](https://images.gobaligo.id/vocus/vocus_2cdb04da2788cc31bb905d141d05d5b0.png)
+![佩瑞瑞南海滩仍是 2024 年度最酷旅行胜地](https://images.gobaligo.id/vocus/vocus_2cdb04da2788cc31bb905d141d05d5b0.png)
 
 此地位于 **坎古（Canggu）中心**，拥有壮丽的海景、悠闲的咖啡馆，以及多样化的购物选择，被评选为 **2024 年度全球最酷街区**。
 
@@ -100,7 +100,7 @@ GK 立即向 **孟威警察局（Mengwi Police Unit）** 报案，警方迅速�
 
 ## 更多坎古吃喝玩乐介绍
 
-![更多長谷吃喝玩樂介紹](https://images.gobaligo.id/vocus/vocus_3b47b6501ceec6425040cb1bda360b29.jpg)
+![更多长谷吃喝玩乐介绍](https://images.gobaligo.id/vocus/vocus_3b47b6501ceec6425040cb1bda360b29.jpg)
 
 [坎古攻略请点我！](/zh-cn/blog/canggu-guide/)
 
@@ -120,12 +120,12 @@ GK 立即向 **孟威警察局（Mengwi Police Unit）** 报案，警方迅速�
 
 ### **3. 哪些地方容易发生盗窃？**
 
-旅客應特別小心 **海灘、咖啡館、餐廳、夜店、沙灘俱樂部與市場**，這些地方容易成為小偷的目標。
+旅客应特别小心 **海滩、咖啡馆、餐厅、夜店、沙滩俱乐部与市场**，这些地方容易成为小偷的目标。
 
 ### 4. 什麼是「機會型小偷」？
 
-「機會型小偷」（英語：Opportunistic Thief）指的是沒有預先計畫犯罪，而是當下發現有偷竊機會便臨時起意行竊的小偷。這類小偷通常不會針對特定目標，而是隨機選擇粗心大意的受害者，趁對方不注意時迅速行竊。
+「机会型小偷」（英语：Opportunistic Thief）指的是没有预先计划犯罪，而是当下发现有偷窃机会便临时起意行窃的小偷。这类小偷通常不会针对特定目标，而是随机选择粗心大意的受害者，趁对方不注意时迅速行窃。
 
-![4. 什麼是「機會型小偷」？](https://images.gobaligo.id/vocus/vocus_3a66a8655835f15ac8c6a8903d09e534.png)
+![4. 什么是「机会型小偷」？](https://images.gobaligo.id/vocus/vocus_3a66a8655835f15ac8c6a8903d09e534.png)
 
 ###

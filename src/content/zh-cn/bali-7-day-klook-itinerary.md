@@ -39,25 +39,25 @@ https://youtu.be/SpcgZ4iK7qs
 
 我们入住的 Griya Santrian 是一间位于海滩第一排的度假村，从泳池走几步就能踩到沙滩，超适合喜欢泡水或海滩控的旅人。这里的建筑保有巴厘岛传统风格，花园景观悠然舒适。酒店还有提供SPA、瑜伽课与海景餐厅，非常适合想要享受「慢活沙努尔」魅力的旅人。
 
-![Day 1：抵達峇里島，放空模式啟動！](https://images.gobaligo.id/images/2026-05/1780016458746-465499230.jpg)
+![Day 1：抵达峇里岛，放空模式启动！](https://images.gobaligo.id/images/2026-05/1780016458746-465499230.jpg)
 
-![Day 1：抵達峇里島，放空模式啟動！](https://images.gobaligo.id/images/2026-05/1780016459384-465499684.jpg)
+![Day 1：抵达峇里岛，放空模式启动！](https://images.gobaligo.id/images/2026-05/1780016459384-465499684.jpg)
 
-![Day 1：抵達峇里島，放空模式啟動！](https://images.gobaligo.id/images/2026-05/1780016459954-465501520.jpg)
+![Day 1：抵达峇里岛，放空模式启动！](https://images.gobaligo.id/images/2026-05/1780016459954-465501520.jpg)
 
-![Day 1：抵達峇里島，放空模式啟動！](https://images.gobaligo.id/images/2026-05/1780016472294-31015540.jpg)
+![Day 1：抵达峇里岛，放空模式启动！](https://images.gobaligo.id/images/2026-05/1780016472294-31015540.jpg)
 
-![Day 1：抵達峇里島，放空模式啟動！](https://images.gobaligo.id/images/2026-05/1780016472800-31015802.jpg)
+![Day 1：抵达峇里岛，放空模式启动！](https://images.gobaligo.id/images/2026-05/1780016472800-31015802.jpg)
 
-![Day 1：抵達峇里島，放空模式啟動！](https://images.gobaligo.id/images/2026-05/1780016473503-31089846.jpg)
+![Day 1：抵达峇里岛，放空模式启动！](https://images.gobaligo.id/images/2026-05/1780016473503-31089846.jpg)
 
-![Day 1：抵達峇里島，放空模式啟動！](https://images.gobaligo.id/images/2026-05/1780016474013-31089847.jpg)
+![Day 1：抵达峇里岛，放空模式启动！](https://images.gobaligo.id/images/2026-05/1780016474013-31089847.jpg)
 
-![Day 1：抵達峇里島，放空模式啟動！](https://images.gobaligo.id/images/2026-05/1780016474638-187032805.jpg)
+![Day 1：抵达峇里岛，放空模式启动！](https://images.gobaligo.id/images/2026-05/1780016474638-187032805.jpg)
 
-![Day 1：抵達峇里島，放空模式啟動！](https://images.gobaligo.id/images/2026-05/1780016475139-187032965.jpg)
+![Day 1：抵达峇里岛，放空模式启动！](https://images.gobaligo.id/images/2026-05/1780016475139-187032965.jpg)
 
-![Day 1：抵達峇里島，放空模式啟動！](https://images.gobaligo.id/images/2026-05/1780016476225-465495528.jpg)
+![Day 1：抵达峇里岛，放空模式启动！](https://images.gobaligo.id/images/2026-05/1780016476225-465495528.jpg)
 
 > ➡️ [**Griya Santrian a Beach Resort 房价 & 空房查询**](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=10336) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685091/griya-santrian-a-beach-resort/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/PAFloKEn)
 
@@ -89,7 +89,7 @@ https://youtu.be/zePMt3KSwTo
 
 最后一站是我很喜欢的 **维珍海滩（Virgin Beach）**，这个秘境海滩远离喧嚣，水清沙白，当地人也不多，非常适合放空、晒太阳、喝椰子水🌞🥥。
 
-![Day 2：Klook「峇里島東部網紅打卡之旅」](https://images.gobaligo.id/vocus/vocus_696826291682eab27ccef9883b60882a.jpg)
+![Day 2：Klook「峇里岛东部网红打卡之旅」](https://images.gobaligo.id/vocus/vocus_696826291682eab27ccef9883b60882a.jpg)
 
 大约 17:30 回程，一整天行程丰富却不匆忙，完全不用自己找路、也不用担心交通问题，超级省心！
 
@@ -112,21 +112,21 @@ https://youtu.be/uFv_4Wr6YsI
 
 来到巴厘岛怎么能不享受一下villa！？我们住的 Ayuterra Resort 这是一间让我走不出泳池的VILLA🏞️。房间设计时尚又宽敞，户外私人无边泳池直接对着阿勇河峡谷，每一秒都像在拍明信片📸。晚上泡在池子里看星星、早上听着鸟鸣醒来，是我乌布旅程中最放松、最浪漫的一晚❤️。非常推荐给蜜月或庆祝特别日子的情侣！
 
-![Day 3：烏布半日自由行＋SPA時光](https://images.gobaligo.id/images/2026-05/1780016752353-94811283.jpeg)
+![Day 3：乌布半日自由行＋SPA时光](https://images.gobaligo.id/images/2026-05/1780016752353-94811283.jpeg)
 
-![Day 3：烏布半日自由行＋SPA時光](https://images.gobaligo.id/images/2026-05/1780016752966-158456810.jpeg)
+![Day 3：乌布半日自由行＋SPA时光](https://images.gobaligo.id/images/2026-05/1780016752966-158456810.jpeg)
 
-![Day 3：烏布半日自由行＋SPA時光](https://images.gobaligo.id/images/2026-05/1780016753882-158456815.jpeg)
+![Day 3：乌布半日自由行＋SPA时光](https://images.gobaligo.id/images/2026-05/1780016753882-158456815.jpeg)
 
-![Day 3：烏布半日自由行＋SPA時光](https://images.gobaligo.id/images/2026-05/1780016754420-165248513.jpeg)
+![Day 3：乌布半日自由行＋SPA时光](https://images.gobaligo.id/images/2026-05/1780016754420-165248513.jpeg)
 
-![Day 3：烏布半日自由行＋SPA時光](https://images.gobaligo.id/images/2026-05/1780016755011-165249780.jpeg)
+![Day 3：乌布半日自由行＋SPA时光](https://images.gobaligo.id/images/2026-05/1780016755011-165249780.jpeg)
 
-![Day 3：烏布半日自由行＋SPA時光](https://images.gobaligo.id/images/2026-05/1780016755582-165249794.jpeg)
+![Day 3：乌布半日自由行＋SPA时光](https://images.gobaligo.id/images/2026-05/1780016755582-165249794.jpeg)
 
-![Day 3：烏布半日自由行＋SPA時光](https://images.gobaligo.id/images/2026-05/1780016756442-165250377.jpeg)
+![Day 3：乌布半日自由行＋SPA时光](https://images.gobaligo.id/images/2026-05/1780016756442-165250377.jpeg)
 
-![Day 3：烏布半日自由行＋SPA時光](https://images.gobaligo.id/images/2026-05/1780016756957-165250385.jpeg)
+![Day 3：乌布半日自由行＋SPA时光](https://images.gobaligo.id/images/2026-05/1780016756957-165250385.jpeg)
 
 > 👉[**Ayuterra Resort 房价及空房查询**](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1637022) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-9056301/ayuterra-resort/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/0xcNRC9t)
 
@@ -138,11 +138,11 @@ https://youtu.be/uFv_4Wr6YsI
 
 我们早上 **08:30从酒店出发**，第一站来到世界文化遗产级的绝美稻田景点——**Tegallalang 梯田**。层层叠叠的稻田如同绿色波浪，景色真的超壮观，无论站在哪里拍照都像明信片一样梦幻！🌾📷
 
-![Day 4：Klook「烏布熱門景點私人一日遊」｜文化自然全包，一天解鎖烏布精華！](https://images.gobaligo.id/vocus/vocus_55c19053b01f715dbb5fe2d0dc3a3e72.jpg)
+![Day 4：Klook「乌布热门景点私人一日游」｜文化自然全包，一天解锁乌布精华！](https://images.gobaligo.id/vocus/vocus_55c19053b01f715dbb5fe2d0dc3a3e72.jpg)
 
 接着我们体验了乌布经典的 **空中秋千**，荡出去那一瞬间真的是又刺激又好玩，底下是茂密的热带雨林与山谷，瞬间觉得自己像在电影场景里飞翔！
 
-![Day 4：Klook「烏布熱門景點私人一日遊」｜文化自然全包，一天解鎖烏布精華！](https://images.gobaligo.id/vocus/vocus_81b50f6d3f97aacd54da321c458cacce.jpg)
+![Day 4：Klook「乌布热门景点私人一日游」｜文化自然全包，一天解锁乌布精华！](https://images.gobaligo.id/vocus/vocus_81b50f6d3f97aacd54da321c458cacce.jpg)
 
 第三站是 **乌布圣猴森林**，这里是巴厘长尾猴的自然栖息地，虽然猴子们非常活泼好奇，但别担心，只要不喂食或挑衅它们，基本上不会有危险～导游还有教我们怎么正确与猴子保持距离，是个特别又有趣的体验 🐒🌳
 
@@ -150,11 +150,11 @@ https://youtu.be/uFv_4Wr6YsI
 
 吃饱后我们来到 **Tirta Empul 圣泉寺**，这是我很期待的一个点。寺庙里的圣泉据说有净化心灵的能量，许多当地信徒与游客都会进入水池中一一接受灌顶洗礼。虽然我没下水，但静静坐在旁边欣赏这片虔诚的景象，内心也不自觉平静了下来 🙏💧
 
-![Day 4：Klook「烏布熱門景點私人一日遊」｜文化自然全包，一天解鎖烏布精華！](https://images.gobaligo.id/vocus/vocus_8b762a26998eb9109cd20d800e686b26.jpg)
+![Day 4：Klook「乌布热门景点私人一日游」｜文化自然全包，一天解锁乌布精华！](https://images.gobaligo.id/vocus/vocus_8b762a26998eb9109cd20d800e686b26.jpg)
 
 最后一站是乌布人气瀑布——**Tegenungan Waterfall**。这个瀑布非常壮观，水声轰隆，场面震撼，不过因为游客真的有点多，加上很多人在这里玩水、拍照，我自己感觉稍微商业化了些，也就没有待太久。这部分就看个人喜好啰～
 
-![Day 4：Klook「烏布熱門景點私人一日遊」｜文化自然全包，一天解鎖烏布精華！](https://images.gobaligo.id/vocus/vocus_99403f7db64395a7fa81d169116fa952.jpg)
+![Day 4：Klook「乌布热门景点私人一日游」｜文化自然全包，一天解锁乌布精华！](https://images.gobaligo.id/vocus/vocus_99403f7db64395a7fa81d169116fa952.jpg)
 
 大约 **17:00回到酒店**，这趟将近10小时的旅程，真的是充实又不疲惫。特别要感谢我们的司机 **Yogi**，他人超级Nice，不但行程规划妥当，还帮我们避开高峰人潮，真的值得大大推荐！
 
@@ -184,25 +184,25 @@ https://youtu.be/zxDZJ93EqA4
 
 我们在 Mulia Resort 享受下午茶时光，泡在泳池里一边看海一边喝咖啡吃甜点，顺便逛逛附近的购物商场。这天是属于「发呆日」，什么也不做就是最棒的行程！
 
-![Day 5：自由活動＋沙灘下午茶](https://images.gobaligo.id/images/2026-05/1780016932392-6532982_19052213430074651656_large.jpeg)
+![Day 5：自由活动＋沙滩下午茶](https://images.gobaligo.id/images/2026-05/1780016932392-6532982_19052213430074651656_large.jpeg)
 
-![Day 5：自由活動＋沙灘下午茶](https://images.gobaligo.id/images/2026-05/1780016933130-a6f2689a3b9e0bbc99243b017418e30d.jpg)
+![Day 5：自由活动＋沙滩下午茶](https://images.gobaligo.id/images/2026-05/1780016933130-a6f2689a3b9e0bbc99243b017418e30d.jpg)
 
-![Day 5：自由活動＋沙灘下午茶](https://images.gobaligo.id/images/2026-05/1780016933700-9d5cd0ab70caa0e4c39605cb63aedae2_large.jpeg)
+![Day 5：自由活动＋沙滩下午茶](https://images.gobaligo.id/images/2026-05/1780016933700-9d5cd0ab70caa0e4c39605cb63aedae2_large.jpeg)
 
-![Day 5：自由活動＋沙灘下午茶](https://images.gobaligo.id/images/2026-05/1780016934332-033c00f7f5a3cff31e603ba7005216e2_large.jpeg)
+![Day 5：自由活动＋沙滩下午茶](https://images.gobaligo.id/images/2026-05/1780016934332-033c00f7f5a3cff31e603ba7005216e2_large.jpeg)
 
-![Day 5：自由活動＋沙灘下午茶](https://images.gobaligo.id/images/2026-05/1780016968898-423587cf2a05b1a8d7e9585ac5aa9b51_large.jpeg)
+![Day 5：自由活动＋沙滩下午茶](https://images.gobaligo.id/images/2026-05/1780016968898-423587cf2a05b1a8d7e9585ac5aa9b51_large.jpeg)
 
-![Day 5：自由活動＋沙灘下午茶](https://images.gobaligo.id/images/2026-05/1780016969557-6532982_19013015410071862948_large.jpeg)
+![Day 5：自由活动＋沙滩下午茶](https://images.gobaligo.id/images/2026-05/1780016969557-6532982_19013015410071862948_large.jpeg)
 
-![Day 5：自由活動＋沙灘下午茶](https://images.gobaligo.id/images/2026-05/1780016970159-6532982_19013015410071862949_large.jpeg)
+![Day 5：自由活动＋沙滩下午茶](https://images.gobaligo.id/images/2026-05/1780016970159-6532982_19013015410071862949_large.jpeg)
 
-![Day 5：自由活動＋沙灘下午茶](https://images.gobaligo.id/images/2026-05/1780016970890-6532982_19013015410071862951_large.jpeg)
+![Day 5：自由活动＋沙滩下午茶](https://images.gobaligo.id/images/2026-05/1780016970890-6532982_19013015410071862951_large.jpeg)
 
-![Day 5：自由活動＋沙灘下午茶](https://images.gobaligo.id/images/2026-05/1780016971463-6532982_19013015410071862953_large.jpeg)
+![Day 5：自由活动＋沙滩下午茶](https://images.gobaligo.id/images/2026-05/1780016971463-6532982_19013015410071862953_large.jpeg)
 
-![Day 5：自由活動＋沙灘下午茶](https://images.gobaligo.id/images/2026-05/1780016971982-6532982_19022510000072495025_large.jpeg)
+![Day 5：自由活动＋沙滩下午茶](https://images.gobaligo.id/images/2026-05/1780016971982-6532982_19022510000072495025_large.jpeg)
 
 > 👉 [**Mulia Resort 详细介绍**](/zh-cn/blog/mulia-resort-bali-luxury/)
 
@@ -234,13 +234,13 @@ https://youtu.be/hQbBTktqEqY
 
 这座建于悬崖上的古老庙宇，不仅是巴厘岛六大圣庙之一，更是欣赏印度洋壮丽海景的绝佳位置。这里的猴子顽皮可爱，建议随身物品要收好（墨镜、帽子都要留意！）。在导游带领下我们了解了乌鲁瓦图寺的历史与宗教意涵，也更明白当地人对自然与神灵的尊敬。
 
-![16:30 烏魯瓦圖廟（Uluwatu Temple）](https://images.gobaligo.id/vocus/vocus_f221761e8c64cd4b7a6f2dcc5e6f1859.jpg)
+![16:30 乌鲁瓦图庙（Uluwatu Temple）](https://images.gobaligo.id/vocus/vocus_f221761e8c64cd4b7a6f2dcc5e6f1859.jpg)
 
 ### 🔥 18:00 卡恰火舞（Kecak Dance）表演（重点：**免排队入场！**）
 
 这场表演真的是我们此行的重头戏之一！卡恰舞不靠任何乐器，而是由数十位赤膊男声以「chak-chak-chak」的节奏声营造氛围，加上表演者火焰跳舞与互动桥段，把印度史诗《罗摩衍那》**的经典场景搬上舞台！表演在夕阳下开始，最后火光四射、群众欢呼，气氛超震撼🔥🔥🔥
 
-![18:00 卡恰火舞（Kecak Dance）表演（重點：免排隊入場！）](https://images.gobaligo.id/vocus/vocus_3ae76de3e2f7cbfb46b702bcaa7a626e.jpg)
+![18:00 卡恰火舞（Kecak Dance）表演（重点：免排队入场！）](https://images.gobaligo.id/vocus/vocus_3ae76de3e2f7cbfb46b702bcaa7a626e.jpg)
 
 （这个行程是**免排队**直接入场，真的省了超多等待时间，超推荐这点！）
 
@@ -250,7 +250,7 @@ https://youtu.be/hQbBTktqEqY
 
 结束视觉盛宴之后，来到海边享用烧烤海鲜晚餐。一边听着海浪声、一边大啖烤龙虾、烤虾与炸鱿鱼，这种浪漫的氛围真的只有在巴厘岛才能体会到💕
 
-![19:00 金巴蘭海灘晚餐（Jimbaran Beach）](https://images.gobaligo.id/vocus/vocus_0b8853265196d9f74c4f5461505927dc.jpg)
+![19:00 金巴兰海滩晚餐（Jimbaran Beach）](https://images.gobaligo.id/vocus/vocus_0b8853265196d9f74c4f5461505927dc.jpg)
 
 > [巴厘岛金巴兰11家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
 
@@ -329,7 +329,7 @@ A：Klook上有[超过100种的巴厘岛一日游](https://affiliate.klook.com/r
 
 您觉得他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程哦！
 
-![11.Q：有更多的一日遊可以選嗎?](https://images.gobaligo.id/vocus/vocus_46698f5af1760b1706d64aa484378402.jpg)
+![11.Q：有更多的一日游可以选吗?](https://images.gobaligo.id/vocus/vocus_46698f5af1760b1706d64aa484378402.jpg)
 
 点击这里观看更多巴厘岛精彩游记
 

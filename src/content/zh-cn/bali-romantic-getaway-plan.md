@@ -101,7 +101,7 @@ https://youtu.be/lbDfKut2J7M
 
 整场用餐是一种感官盛宴——除了料理精致可口，还搭配美丽的灯光秀与音乐，让人在洞穴里吃饭也能感受到时尚与浪漫的冲击，气氛真的无与伦比，推荐情侣一定要来体验一次❤️
 
-![燈光秀 (Johnny Wei提供)](https://images.gobaligo.id/vocus/vocus_e6b4b0d6f75f4ae60f0d41b4bb7115a7.jpg)
+![灯光秀 (Johnny Wei提供)](https://images.gobaligo.id/vocus/vocus_e6b4b0d6f75f4ae60f0d41b4bb7115a7.jpg)
 
 灯光秀 (Johnny Wei提供)
 
@@ -109,7 +109,7 @@ https://youtu.be/lbDfKut2J7M
 
 编者按：The Cave这边还有一个悬崖泳池的日间俱乐部，也是这一带的必游景点哦！
 
-![The Cave 洞穴餐廳，一生必體驗的夢幻晚餐](https://images.gobaligo.id/vocus/vocus_a41f7059b9d933b43ebc4cfd56684828.png)
+![The Cave 洞穴餐厅，一生必体验的梦幻晚餐](https://images.gobaligo.id/vocus/vocus_a41f7059b9d933b43ebc4cfd56684828.png)
 
 [探索Oneeighty Day Club：巴厘岛悬崖边的泳池极致美景](/zh-cn/blog/oneeighty-dayclub-uluwatu-pool/)
 

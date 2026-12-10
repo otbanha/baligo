@@ -23,7 +23,7 @@ _srcHash: 23c18fc059784548a17a78a34021463c
 
 Starlink，埃隆·马斯克旗下的卫星互联网服务，终于在印尼正式启动。这对于印尼的互联网市场来说是一个重大变革。作为一个基于卫星的互联网服务，Starlink 旨在提供高速度、低延迟和广泛覆盖，尤其是在传统互联网服务难以到达的地区。
 
-![Starlink進入印尼/峇里島｜一個月多少錢？如何訂？](https://images.gobaligo.id/vocus/vocus_d80b8733ea687ed1824f15698fdb22a7.jpg)
+![Starlink进入印尼/峇里岛｜一个月多少钱？如何订？](https://images.gobaligo.id/vocus/vocus_d80b8733ea687ed1824f15698fdb22a7.jpg)
 
 ## **Starlink 是什么？**
 
@@ -45,7 +45,7 @@ Starlink 承诺提供与地面光纤相媲美的网速，让用户无论身在�
 
 ## **Starlink 在印尼的三个套餐**
 
-![Starlink 在印尼的三個套餐](https://images.gobaligo.id/vocus/vocus_a1028050853b28dee096aa9f86ada818.png)
+![Starlink 在印尼的三个套餐](https://images.gobaligo.id/vocus/vocus_a1028050853b28dee096aa9f86ada818.png)
 
 ### Residensial 套餐
 
@@ -105,7 +105,7 @@ Kapal 套餐针对船只上的用户，提供全球范围内的连接服务，�
 
 ## **常见问题解答**
 
-![常見問題解答](https://images.gobaligo.id/vocus/vocus_4ab8901d91d52527524ab1a4f42631d7.png)
+![常见问题解答](https://images.gobaligo.id/vocus/vocus_4ab8901d91d52527524ab1a4f42631d7.png)
 
 1. **Starlink 的网速有多快？**
 2. - 平均下载速度可达 100-200 Mbps。打败印尼所有的电信公司网速！

@@ -33,7 +33,7 @@ Sanur位于巴厘岛的东南部，曾是岛上最早开发的地区之一。尽
 
 相较于库塔和水明漾这样的热门旅游区，Sanur更加宁静、深沉。这里的海滩宽阔平缓，适合漫步和放松。相较于那些充斥着派对和购物的地方，Sanur更多地关注家庭度假的度假村和自然之美。
 
-![Sanur與峇裡島其他區域氛圍的不同](https://images.gobaligo.id/vocus/vocus_073aa8625b9752317012e08a6c4b75d8.jpg)
+![Sanur与峇里岛其他区域氛围的不同](https://images.gobaligo.id/vocus/vocus_073aa8625b9752317012e08a6c4b75d8.jpg)
 
 {{block:klook}}
 
@@ -45,7 +45,7 @@ Sanur位于巴厘岛的东南部，曾是岛上最早开发的地区之一。尽
 
 对于喜欢活力与户外活动的旅行者来说，沙努尔的滨海自行车道将是一个绝佳的选择。您可以骑着自行车，沿着海岸线漫游，欣赏着湛蓝的大海和壮丽的日落。这是畅游沙努尔的绝佳方式，也能让您更深入地感受当地的风土人情。
 
-![Sanur擁有很長的濱海步道](https://images.gobaligo.id/vocus/vocus_0f9b2879971139c12a872fd9faa38a40.png)
+![Sanur拥有很长的滨海步道](https://images.gobaligo.id/vocus/vocus_0f9b2879971139c12a872fd9faa38a40.png)
 
 {{block:戶外}}
 

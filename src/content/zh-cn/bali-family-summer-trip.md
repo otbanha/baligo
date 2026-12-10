@@ -49,7 +49,7 @@ https://youtu.be/EotdDxXHFwE
 
 ## 威斯汀酒店的小海龟放生活动
 
-![Nusa Dua Westing Resort 巧遇小海龜放生活動（Fish Lee提供）](https://images.gobaligo.id/vocus/vocus_2175104aee5cc5897fe7a9d54310cf5c.jpg)
+![Nusa Dua Westing Resort 巧遇小海龟放生活动（Fish Lee提供）](https://images.gobaligo.id/vocus/vocus_2175104aee5cc5897fe7a9d54310cf5c.jpg)
 
 Nusa Dua Westing Resort 巧遇小海龟放生活动（Fish Lee提供）
 
@@ -63,7 +63,7 @@ Nusa Dua Westing Resort 巧遇小海龟放生活动（Fish Lee提供）
 
 Hard Rock酒店真的非常适合带小孩入住。有一天我们让孩子们参加了整天的Kids Club活动，而我们大人则去附近的百货公司逛街和享受SPA。这样不仅让我们的耳根清净了一天，孩子们也玩得非常开心。最后三天我们都住在库塔的Hard Rock酒店。Hard Rock的Kids Club非常受欢迎，建议大家提前预约。酒店有提供WhatsApp联系方式，也可以写邮件先预约。如果你行程确定，提前预约比较保险，因为他们在10点前可以取消。我是到酒店才去预约，很幸运刚好剩最后的名额。
 
-![Hard Rock 非常適合帶小孩（Fish Lee提供）](https://images.gobaligo.id/vocus/vocus_c245c475159c2539a6a0b75472e53436.jpg)
+![Hard Rock 非常适合带小孩（Fish Lee提供）](https://images.gobaligo.id/vocus/vocus_c245c475159c2539a6a0b75472e53436.jpg)
 
 Hard Rock 非常适合带小孩（Fish Lee提供）
 
@@ -109,7 +109,7 @@ https://youtube.com/shorts/MmqfkXw211k
 > [努沙杜瓦、南湾：巴厘岛豪华度假的首选之地40个住宿、美食、活动攻略地图 Nusa Dua/Tanjung Benoa](/zh-cn/blog/nusa-dua-guide/)
 > [巴厘岛乌布完整攻略：100种深入了解乌布的方式｜探索乌布的魅力](/zh-cn/blog/ubud-guide/)
 
-![我們去了不少地方（Fish Lee提供）](https://images.gobaligo.id/vocus/vocus_f7f0019c1de282e44c12abadee71c3a0.jpg)
+![我们去了不少地方（Fish Lee提供）](https://images.gobaligo.id/vocus/vocus_f7f0019c1de282e44c12abadee71c3a0.jpg)
 
 我们去了不少地方（Fish Lee提供）
 
@@ -123,7 +123,7 @@ https://youtube.com/shorts/MmqfkXw211k
 
 我们家是在库塔（Kuta）海边的 Jamie Oliver 餐厅这条路上编辫子的。这条街上有许多 Spa 店家，都提供编辫子的服务，还会在店门口摆放编辫子的样品展示。我原以为他们会用大量发胶来固定辫子，但实际上并没有。拆除辫子的时候，只需要剪掉假发的部分就可以了，还挺方便的。
 
-![綁兩隻辮子這種大概半小時左右（Fish Lee提供）](https://images.gobaligo.id/vocus/vocus_c158cc5020c65c5d71593f43d6549fb7.jpg)
+![绑两只辫子这种大概半小时左右（Fish Lee提供）](https://images.gobaligo.id/vocus/vocus_c158cc5020c65c5d71593f43d6549fb7.jpg)
 
 绑两条辫子这种大概半小时左右（Fish Lee提供）
 
@@ -139,7 +139,7 @@ https://youtube.com/shorts/MmqfkXw211k
 
 ## 推荐的包车司机和导游
 
-![Edy司機、我們這幾天搭乘的小巴（Fish Lee提供）](https://images.gobaligo.id/vocus/vocus_1e5914c0a425d9350a3837f9eea98fa3.jpg)
+![Edy司机、我们这几天搭乘的小巴（Fish Lee提供）](https://images.gobaligo.id/vocus/vocus_1e5914c0a425d9350a3837f9eea98fa3.jpg)
 
 Edy司机、我们这几天搭乘的小巴（Fish Lee提供）
 

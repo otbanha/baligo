@@ -25,7 +25,7 @@ lang: zh-cn
 _srcHash: 3d3a21b6b794247949dd2257f87889ab
 ---
 
-![探索峇里島的文化瑰寶：Balerung Stage 傳統表演體驗](https://images.gobaligo.id/vocus/vocus_fa001ec17be16c90af2ed5df4564bccc.jpg)
+![探索峇里岛的文化瑰宝：Balerung Stage 传统表演体验](https://images.gobaligo.id/vocus/vocus_fa001ec17be16c90af2ed5df4564bccc.jpg)
 
 如果你想深度体验巴厘岛的传统文化，那么 Balerung Stage 的表演绝对不容错过！这个位于乌布的传统舞台，每周上演经典的巴厘舞蹈和音乐，让观众有机会感受这座岛屿丰富的文化遗产。与商业化的旅游表演不同，Balerung Stage 以其真实性和纯粹的艺术表现著称，让你仿佛置身于巴厘的过去，沉浸在舞蹈和音乐的魅力之中。
 

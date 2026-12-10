@@ -125,7 +125,7 @@ https://youtube.com/shorts/-qvy0RZq1j8
 
 巴厘岛的酒吧和夜生活相当丰富，但昂贵的鸡尾酒可能会让你花费不少钱。不如选择当地的特色饮品，如椰子、果汁等，不仅经济实惠，还能体验当地文化。
 
-![不管什麼地方的雞尾酒都不是省錢的考量](https://images.gobaligo.id/vocus/vocus_0599bf740edf8c5d62416b1b0dd4b143.jpg)
+![不管什么地方的鸡尾酒都不是省钱的考量](https://images.gobaligo.id/vocus/vocus_0599bf740edf8c5d62416b1b0dd4b143.jpg)
 
 不管什么地方的鸡尾酒都不是省钱的考量
 
@@ -135,7 +135,7 @@ https://youtube.com/shorts/-qvy0RZq1j8
 
 巴厘岛的SPA是绝对不能错过的，但是如果没有事先做功课，可能会落入高价又不好的陷阱。可以参考底下我们准备的好评SPA，让大家既能好好地享受SPA，又能节省不少费用：
 
-![請點擊下方連結](https://images.gobaligo.id/vocus/vocus_6b11598404b85b1627cf7de75cb9d2d9.jpg)
+![请点击下方连结](https://images.gobaligo.id/vocus/vocus_6b11598404b85b1627cf7de75cb9d2d9.jpg)
 
 请点击下方链接
 

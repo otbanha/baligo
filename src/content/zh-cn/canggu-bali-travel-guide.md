@@ -39,7 +39,7 @@ Canggu 的道路看似复杂，第一次来的人并不容易理解。其实只�
 
 Canggu 主要由一条交通繁忙的 Jl. Raya Canngu 横越贯穿，这一条中文叫做「坎古大道」的马路。如果你来到 Canggu 这一区度假旅游，肯定会常常走这一条道路，因为向下延伸到各个不同海滩的道路几乎都是靠这一条马路连接。
 
-![掌握Canggu的方位/地圖](https://images.gobaligo.id/vocus/vocus_bcb115402d89cc7fbbb2a73787e279fc.png)
+![掌握Canggu的方位/地图](https://images.gobaligo.id/vocus/vocus_bcb115402d89cc7fbbb2a73787e279fc.png)
 
 从这条坎古大道要去到海滩，必须经由以下三条路：
 
@@ -53,7 +53,7 @@ Canggu 主要由一条交通繁忙的 Jl. Raya Canngu 横越贯穿，这一条�
 
 值得一提的是 Finns Beach Club 外面的公共沙滩，这个沙滩有什么特别的呢？一般我们在拍海滩夕阳的人像时，在距离相机/手机比较远的时候通常只能把人像拍成剪影。我们在没有带任何补光设备+手机拍照的情况下，在这个沙滩上拍到了这样一张清晰、人像光线充足、又有夕阳美景的照片。
 
-![Jl. Pantai Berawa（伯拉瓦海灘路）](https://images.gobaligo.id/vocus/vocus_2f1c4750ee129a41dac2aeb26089d470.jpg)
+![Jl. Pantai Berawa（伯拉瓦海滩路）](https://images.gobaligo.id/vocus/vocus_2f1c4750ee129a41dac2aeb26089d470.jpg)
 
 [坎古还能玩什么?](https://affiliate.klook.com/redirect?aid=116349&aff_adid=816438&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3Dcanggu%26spm%3DCity.TopNavigation.SearchInput%26clickId%3Dcdfbb0560e)
 
@@ -61,7 +61,7 @@ Canggu 主要由一条交通繁忙的 Jl. Raya Canngu 横越贯穿，这一条�
 
 离 Finns Beach Club 不远的 Panama Kitchen & Pool 是个适合拍照的好地方。
 
-![Jl. Pantai Berawa（伯拉瓦海灘路）](https://images.gobaligo.id/vocus/vocus_23dd7b71fb7b2d801ea8d76cd23e8dcb.jpg)
+![Jl. Pantai Berawa（伯拉瓦海滩路）](https://images.gobaligo.id/vocus/vocus_23dd7b71fb7b2d801ea8d76cd23e8dcb.jpg)
 
 [坎古还能玩什么?](https://affiliate.klook.com/redirect?aid=116349&aff_adid=816438&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3Dcanggu%26spm%3DCity.TopNavigation.SearchInput%26clickId%3Dcdfbb0560e)
 
@@ -73,7 +73,7 @@ Canggu 主要由一条交通繁忙的 Jl. Raya Canngu 横越贯穿，这一条�
 
 在这条路上有一个售卖精美手工艺品的「Love Anchor」，它是一个半露天的市场，东西很精美但是价格也不便宜。不过来这个地方的氛围很特别，有一种说不出的感觉。拍拍假掰照还不错哦！
 
-![Jl. Pantai Batu Bolong（巴圖伯隆海灘路）](https://images.gobaligo.id/vocus/vocus_3d86b5d411474b4ceddab20f8043ebe4.jpg)
+![Jl. Pantai Batu Bolong（巴图伯隆海滩路）](https://images.gobaligo.id/vocus/vocus_3d86b5d411474b4ceddab20f8043ebe4.jpg)
 
 [坎古还能玩什么?](https://affiliate.klook.com/redirect?aid=116349&aff_adid=816438&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3Dcanggu%26spm%3DCity.TopNavigation.SearchInput%26clickId%3Dcdfbb0560e)
 
@@ -81,7 +81,7 @@ Canggu 主要由一条交通繁忙的 Jl. Raya Canngu 横越贯穿，这一条�
 
 继续往海边走，Jl. Pantai Batu Bolong 这条路通往广受欢迎的 Old Man's Bar 和 Batu Bolong 海滩的日落观赏点。来到这里别忘了和可以作为坎古地标的 Oldman 的壁画和招牌来张合照哦！
 
-![Jl. Pantai Batu Bolong（巴圖伯隆海灘路）](https://images.gobaligo.id/vocus/vocus_4fd792a343a64ca8c0d7ed572e451f5a.jpg)
+![Jl. Pantai Batu Bolong（巴图伯隆海滩路）](https://images.gobaligo.id/vocus/vocus_4fd792a343a64ca8c0d7ed572e451f5a.jpg)
 
 [坎古还能玩什么?](https://affiliate.klook.com/redirect?aid=116349&aff_adid=816438&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3Dcanggu%26spm%3DCity.TopNavigation.SearchInput%26clickId%3Dcdfbb0560e)
 
@@ -91,7 +91,7 @@ Canggu 主要由一条交通繁忙的 Jl. Raya Canngu 横越贯穿，这一条�
 
 在刚介绍的这两条路之间，Jl. Pantai Berawa（伯拉瓦海滩路）和 Jl. Pantai Batu Bolong（巴图伯隆海滩路）还有一条秘密捷径相连喔！当地人就叫这条路为 Canggu Shortcut，它连接了 Batu Bolong 和 Batu Bewara 这两个区域，不用大老远回到几乎都在堵车的坎古大道绕一大圈才能到达另一个地方，能让这两条主要道路更快的通勤运输。Canggu Shortcut 给人们带来很大的方便，在 2017 年的 Canggu Shortcut 是这个样子的，一条小路穿越绿意盎然的大片稻田，那个感觉就好比是人间仙境一般，好开阔、好自在！
 
-![小傑Canggu攻略視頻截圖](https://images.gobaligo.id/vocus/vocus_36fc37858acc4c3c0e4c64442b683117.jpg)
+![小杰Canggu攻略视频截图](https://images.gobaligo.id/vocus/vocus_36fc37858acc4c3c0e4c64442b683117.jpg)
 
 [小杰Canggu攻略视频截图](https://www.youtube.com/watch?v=aglSSIW2vZg)
 
@@ -99,7 +99,7 @@ Canggu 主要由一条交通繁忙的 Jl. Raya Canngu 横越贯穿，这一条�
 
 2021 年底这条捷径有重新铺设改成柏油路，路好像也宽了一点，不过某些时段可能还是一样堵车。
 
-![小傑Canggu攻略視頻截圖](https://images.gobaligo.id/vocus/vocus_d7c5ea859ad40ffcf173f2a18aeedb2c.jpg)
+![小杰Canggu攻略视频截图](https://images.gobaligo.id/vocus/vocus_d7c5ea859ad40ffcf173f2a18aeedb2c.jpg)
 
 [小杰Canggu攻略视频截图](https://www.youtube.com/watch?v=aglSSIW2vZg)
 
@@ -110,9 +110,9 @@ Canggu 主要由一条交通繁忙的 Jl. Raya Canngu 横越贯穿，这一条�
 延伸阅读:
 [被誉为是「巴厘岛最漂亮的餐厅」：La Brisa在数以万计的美食餐厅之中如何脱瘾而出？](/zh-cn/blog/canggu-la-brisa-restaurant-guide/)
 
-![Jl. Padang Lingjong（巴當林瓊路）](https://images.gobaligo.id/vocus/vocus_ba0b7ff191ef1623871c136afd30e67a.jpg)
+![Jl. Padang Lingjong（巴当林琼路）](https://images.gobaligo.id/vocus/vocus_ba0b7ff191ef1623871c136afd30e67a.jpg)
 
-![Jl. Padang Lingjong（巴當林瓊路）](https://images.gobaligo.id/vocus/vocus_9325d7376edebec9e1b034f658cf5b36.jpg)
+![Jl. Padang Lingjong（巴当林琼路）](https://images.gobaligo.id/vocus/vocus_9325d7376edebec9e1b034f658cf5b36.jpg)
 
 [Canggu还能玩什么?](https://affiliate.klook.com/redirect?aid=116349&aff_adid=816438&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3Dcanggu%26spm%3DCity.TopNavigation.SearchInput%26clickId%3Dcdfbb0560e)
 
@@ -122,7 +122,7 @@ Canggu 主要由一条交通繁忙的 Jl. Raya Canngu 横越贯穿，这一条�
 
 ## 坎古美食
 
-![小傑Canggu攻略視頻截圖](https://images.gobaligo.id/vocus/vocus_0db4193a17249e9741aa3ef9c21cbd07.jpg)
+![小杰Canggu攻略视频截图](https://images.gobaligo.id/vocus/vocus_0db4193a17249e9741aa3ef9c21cbd07.jpg)
 
 [小杰坎古攻略视频截图](https://www.youtube.com/watch?v=aglSSIW2vZg)
 
@@ -132,7 +132,7 @@ Canggu 主要由一条交通繁忙的 Jl. Raya Canngu 横越贯穿，这一条�
 
 ## 坎古交通
 
-![小傑Canggu攻略視頻截圖](https://images.gobaligo.id/vocus/vocus_593492dd1250bf658dbf5e3cbd767052.jpg)
+![小杰Canggu攻略视频截图](https://images.gobaligo.id/vocus/vocus_593492dd1250bf658dbf5e3cbd767052.jpg)
 
 [小杰坎古攻略视频截图](https://www.youtube.com/watch?v=aglSSIW2vZg)
 
@@ -148,7 +148,7 @@ Canggu 主要由一条交通繁忙的 Jl. Raya Canngu 横越贯穿，这一条�
 
 准备好展开一场坎古的冒险之旅了吗？下面链接有巴厘岛坎古的精彩地图，不要忘了收藏起来，让您在巴厘岛的旅程更加充实丰盛！
 
-![Canggu吃喝玩樂攻略](https://images.gobaligo.id/vocus/vocus_c0262b12ea0d70b991550ffe89b65cd2.jpg)
+![Canggu吃喝玩乐攻略](https://images.gobaligo.id/vocus/vocus_c0262b12ea0d70b991550ffe89b65cd2.jpg)
 
 [坎古吃喝玩乐攻略](/zh-cn/blog/canggu-guide/)
 

@@ -22,7 +22,7 @@ _srcHash: eb29f999a8e07160295a25d4caa035aa
 
 这篇攻略将为你详细介绍暑假/寒假带孩子来沙努尔旅游的注意事项，并推荐这里最适合的亲子活动与景点。
 
-![【2026 峇里島親子旅遊】沙努爾 Sanur 全攻略：寒暑假帶小孩最輕鬆的度假避風港](https://images.gobaligo.id/vocus/vocus_ed9b72292a5f511d44ba07fbf94e878b.png)
+![【2026 峇里岛亲子旅游】沙努尔 Sanur 全攻略：寒暑假带小孩最轻松的度假避风港](https://images.gobaligo.id/vocus/vocus_ed9b72292a5f511d44ba07fbf94e878b.png)
 
 ## 暑假/寒假亲子游三大推荐区域
 
@@ -89,13 +89,13 @@ _srcHash: eb29f999a8e07160295a25d4caa035aa
 
 ### **1.沙努尔海滩的魅力**
 
-![1.沙努爾海灘的魅力](https://images.gobaligo.id/vocus/vocus_5e82dc6665e39c659dd66b7a031d7c99.jpg)
+![1.沙努尔海滩的魅力](https://images.gobaligo.id/vocus/vocus_5e82dc6665e39c659dd66b7a031d7c99.jpg)
 
 沙努尔海滩有着平静、浅浅的海水，非常适合孩子们在水中嬉戏和玩耍。家长们可以放心地让孩子在这里玩耍，因为海浪温和，海滩干净。此外，海滩旁的步道非常适合家庭散步、骑自行车或慢跑，沿途还有许多餐厅和咖啡馆供休息。
 
 ### 2.海上活动
 
-![2.海上活動](https://images.gobaligo.id/vocus/vocus_96eaf38d1524e5a6a49dd46a55480bf7.png)
+![2.海上活动](https://images.gobaligo.id/vocus/vocus_96eaf38d1524e5a6a49dd46a55480bf7.png)
 
 在沙努尔，排名第一的活动就是海上活动！在这里划独木舟（canoe）和立桨SUP（Stand-Up Paddleboarding）是两项最受欢迎的海上活动之一。您可以在风平浪静的海面上轻松地享受宁静的海洋氛围，或者挑战自己的平衡和力量。这片美丽的海域将为您带来乐趣和挑战，让您度过一段愉快的时光。
 
@@ -103,7 +103,7 @@ _srcHash: eb29f999a8e07160295a25d4caa035aa
 
 ### 3.海滩步道骑自行车/野餐
 
-![3.海灘步道騎腳踏車/野餐](https://images.gobaligo.id/vocus/vocus_0d4b00a6a1290b4b1dcef2ff8f035538.jpg)
+![3.海滩步道骑脚踏车/野餐](https://images.gobaligo.id/vocus/vocus_0d4b00a6a1290b4b1dcef2ff8f035538.jpg)
 
 说到沙努尔就不能不提到这里长达四公里以上的滨海步道！长长的滨海步道是沙努尔最具特色的一部分，可以沿着步道旁的商店逛逛，散步、慢跑或租辆自行车和孩子在平坦的步道上悠哉地骑行。而步道一侧的沙滩，凭借著沿途的长度和变化保证您会找到一片可以独享的沙滩，不只拥有大树和可爱的阴凉处，而且旁边没有抽烟的游客！您可以铺上垫子在这个你独享的区域放松身心。
 
@@ -125,7 +125,7 @@ AeroXSpace室内冒险乐园的开业为巴厘岛的家庭和游客带来了新�
 
 ### 6.Kidz Cafe Sanur （📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![6.Kidz Cafe Sanur （地圖）](https://images.gobaligo.id/vocus/vocus_ae0c3d10004d2e98248fbadf3ea8c449.jpg)
+![6.Kidz Cafe Sanur （地图）](https://images.gobaligo.id/vocus/vocus_ae0c3d10004d2e98248fbadf3ea8c449.jpg)
 
 Kidz Cafe Sanur是一家儿童友好型咖啡馆。这家咖啡馆专为家庭和儿童设计，提供了一个安全、舒适的环境，让孩子和家长可以一同享受美食和轻松的时光。
 
@@ -133,7 +133,7 @@ Kidz Cafe Sanur拥有丰富的儿童游乐设施，如室内游戏区、攀爬�
 
 ### 7.**Shotgun Social Bali** （📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![7.Shotgun Social Bali （地圖）](https://images.gobaligo.id/vocus/vocus_6d2e33ef463d4dc4b92c42d7fed81a0c.jpg)
+![7.Shotgun Social Bali （地图）](https://images.gobaligo.id/vocus/vocus_6d2e33ef463d4dc4b92c42d7fed81a0c.jpg)
 
 Shotgun Social Bali 是一个在沙努尔受欢迎的社交空间。它提供多种设施，包括国际餐厅、酒吧和咖啡厅，是寻找休闲用餐体验的理想场所。对于有孩子的家庭来说，室外游乐场是一个很棒的功能，让孩子们在父母享受美食的同时玩耍和娱乐。它的社交空间概念非常适合那些想要享受休闲舒适用餐体验的人，同时仍然可以品尝高质量的食物和饮料。
 
@@ -141,7 +141,7 @@ Shotgun Social Bali 是一个在沙努尔受欢迎的社交空间。它提供多
 
 ### 8.Byrd House Bali/Kids Club（📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![8.Byrd House Bali/Kids Club（地圖）](https://images.gobaligo.id/vocus/vocus_8cbe01b85a26f4c044bb6b5ac2fe351e.jpg)
+![8.Byrd House Bali/Kids Club（地图）](https://images.gobaligo.id/vocus/vocus_8cbe01b85a26f4c044bb6b5ac2fe351e.jpg)
 
 Byrd House Bali是一个家庭度假的理想选择。从清晨到黄昏，这里都充满着宁静的地中海风情，让您可以在主餐厅品尝美味佳肴，或在糕点店享用新鲜出炉的点心。专为小朋友打造的儿童俱乐部配备了游乐场和游泳池，让他们可以安全地玩耍，同时父母可以在一旁品尝精致的马提尼鸡尾酒，或在游泳池边放松身心，享受轻松愉快的度假时光。
 
@@ -153,7 +153,7 @@ Byrd House Bali是一个家庭度假的理想选择。从清晨到黄昏，这�
 
 ### 10.小海龟放生 （📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![10.小海龜放生 （地圖）](https://images.gobaligo.id/vocus/vocus_b24ecb325dc0b72ff903e05b73c5f49f.jpg)
+![10.小海龟放生 （地图）](https://images.gobaligo.id/vocus/vocus_b24ecb325dc0b72ff903e05b73c5f49f.jpg)
 
 在巴厘岛沙努尔有三处海龟保育中心，是非常有意义的地方，特别是带小朋友来参观。这里是海龟宝宝的家，它们在这里接受照顾和保护，直到成年。通过参观海龟保护区，小朋友不仅可以近距离观察和了解海龟的生活，还可以学习到保护海洋生物的重要性。这种宝贵的教育体验将有助于激发小朋友对环境保护和生物多样性的关注，同时也是一次难忘的家庭活动。
 
@@ -161,7 +161,7 @@ Byrd House Bali是一个家庭度假的理想选择。从清晨到黄昏，这�
 
 ### 加码：Sanur离岸浮潜体验
 
-![加碼：Sanur離岸浮潛體驗](https://images.gobaligo.id/vocus/vocus_2b63fa1a7c1a8b0c7cf46359930783e9.png)
+![加码：Sanur离岸浮潜体验](https://images.gobaligo.id/vocus/vocus_2b63fa1a7c1a8b0c7cf46359930783e9.png)
 
 探索巴厘岛Sanur海岸的水下世界！1.5小时的浮潜体验，搭船10分钟即可抵达浮潜地点，在清澈海水中与丰富海洋生物近距离接触。您将看到各种美丽鱼类、绚烂珊瑚礁，以及独特的水下传统巴厘岛石门。最精彩的喂鱼体验让成群热带鱼围绕身边，创造梦幻海底奇观。全程GoPro记录，让您带回珍贵的水下回忆。
 
@@ -175,13 +175,13 @@ Byrd House Bali是一个家庭度假的理想选择。从清晨到黄昏，这�
 
 ## 沙努尔的美食
 
-![沙努爾的美食](https://images.gobaligo.id/vocus/vocus_d2bb27d79fb2b1c6da979a27483ead23.jpg)
+![沙努尔的美食](https://images.gobaligo.id/vocus/vocus_d2bb27d79fb2b1c6da979a27483ead23.jpg)
 
 巴厘岛的沙努尔以其丰富多样的美食而闻名，我们一共推荐了24家餐厅和cafe提供各种口味和风格的美食。这些餐厅包括传统的印度尼西亚料理、新鲜的海鲜、国际美食以及当地特色小吃，满足了各种饮食偏好和口味需求。让我们一起探索这些引人入胜的美食场所吧！
 
 ### 沙努尔洲际酒店Pier Eight下午茶 （📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![沙努爾洲際酒店Pier Eight下午茶 （地圖）](https://images.gobaligo.id/vocus/vocus_9fa5a626ef5caf7ba54d29e86d351bfe.png)
+![沙努尔洲际酒店Pier Eight下午茶 （地图）](https://images.gobaligo.id/vocus/vocus_9fa5a626ef5caf7ba54d29e86d351bfe.png)
 
 沙努尔海景第一排五星酒店的下午茶优惠，让您能在优美的海景环境中品尝精致美食。您可以享用开心果玛德琳、草莓挞、覆盆子巧克力蛋糕、班兰烤饼、达达尔古隆、薄荷果仁糖、蔬菜乳蛋饼、鸡肉三明治等各式美味点心。此外，您还可以选择搭配一杯咖啡或茶，享受轻松愉悦的下午时光。
 
@@ -189,7 +189,7 @@ Byrd House Bali是一个家庭度假的理想选择。从清晨到黄昏，这�
 
 ### 沙努尔Naughty Nuri's Warung美食体验 （📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![沙努爾Naughty Nuri's Warung美食體驗 （地圖）](https://images.gobaligo.id/vocus/vocus_b10a1c8e093bdad1ab089a09f31f7f8f.png)
+![沙努尔Naughty Nuri's Warung美食体验 （地图）](https://images.gobaligo.id/vocus/vocus_b10a1c8e093bdad1ab089a09f31f7f8f.png)
 
 Naughty Nuri's Warung 是一家位于水明漾著名的猪肋排餐厅，现在在Sanur的交通要道上也有他们的分店啦。这家餐厅以其浓郁多汁的猪肋排闻名于世，吸引了众多食客前来品尝。其在Sanur的新分店不仅延续了原店的独特风格和美味菜品，更为当地居民和游客带来了新的美食体验。
 
@@ -197,7 +197,7 @@ Naughty Nuri's Warung 是一家位于水明漾著名的猪肋排餐厅，现在�
 
 ### Massimo Italian Restaurant （📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![Massimo Italian Restaurant （地圖）](https://images.gobaligo.id/vocus/vocus_8f108fdd76d4d1408592b1742d6ccf94.png)
+![Massimo Italian Restaurant （地图）](https://images.gobaligo.id/vocus/vocus_8f108fdd76d4d1408592b1742d6ccf94.png)
 
 沙努尔的意大利餐厅供应意大利美食和冰淇淋。他们的冰淇淋是手工制作的，使用来自意大利和印度尼西亚的天然成分。有48种口味可供选择，请看[小杰的视频](https://youtu.be/laRb_l8BdLM?si=pie6QIzYUNimI4vc&t=884)。
 
@@ -207,7 +207,7 @@ Naughty Nuri's Warung 是一家位于水明漾著名的猪肋排餐厅，现在�
 
 沙努尔的美食还有很多，各位可以参考我们提供的【[沙努尔家庭攻略地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)】，上面标注了各种强力推荐的当地餐厅、小吃摊和咖啡店，包括传统印尼料理、新鲜海鲜、国际美食和当地特色小吃，满足各种口味和喜好。欢迎大家一起来探索沙努尔的美食之旅喔！
 
-![其他沙努爾美食 （地圖）](https://images.gobaligo.id/vocus/vocus_f7afab619992133c3fa648e7d61de5fa.png)
+![其他沙努尔美食 （地图）](https://images.gobaligo.id/vocus/vocus_f7afab619992133c3fa648e7d61de5fa.png)
 
 [「沙努尔家庭攻略地图」有每个地点的详细指引](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)
 

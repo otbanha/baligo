@@ -39,7 +39,7 @@ _srcHash: 00edf4a720b1e6d266e4095de16e85e1
 
 [Kannie NG提供](https://www.facebook.com/share/p/16WBv2wkEA/)
 
-![南端的金巴蘭、烏魯瓦圖除了沒電，連網路都沒了～～](https://images.gobaligo.id/vocus/vocus_f726f7dd61da45d65e67f665604d868d.jpg)
+![南端的金巴兰、乌鲁瓦图除了没电，连网路都没了～～](https://images.gobaligo.id/vocus/vocus_f726f7dd61da45d65e67f665604d868d.jpg)
 
 南端的金巴兰、乌鲁瓦图除了没电，连网络都没了～～
 

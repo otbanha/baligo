@@ -30,7 +30,7 @@ _srcHash: 51e711828de69f7cba16bbdd8fe233fe
 
 如果您梦想中的地图清单包含那头史前巨兽「科摩多龙」或是如梦似幻的「粉红沙滩」，那么 2026 年的这则消息可能会打乱您的计划。为了守护这片脆弱的世外桃源，印尼政府正式对科摩多国家公园（Komodo National Park）实施严格的入园人数限制。过去那种抵达码头随叫随出发的「说走就走」，在 2026 年已成为历史。现在，每一场与巨龙的邂逅都需要精确的预约与提前规划。
 
-![【求救信】科摩多正式「限客」！2026 沒預約直接被趕回岸上，說走就走已成歷史！](https://images.gobaligo.id/images/2026-04/1776404929670-ce36926b346e8aceb01ef95b46509d3b.jpg)
+![【求救信】科摩多正式「限客」！2026 没预约直接被赶回岸上，说走就走已成历史！](https://images.gobaligo.id/images/2026-04/1776404929670-ce36926b346e8aceb01ef95b46509d3b.jpg)
 
 ## 每天只放 1,000 人进去
 
@@ -40,17 +40,17 @@ _srcHash: 51e711828de69f7cba16bbdd8fe233fe
 
 结果 2025 年，游客直接冲到 42 万多人，直接把上限打穿。
 
-![每天只放 1,000 人進去](https://images.gobaligo.id/images/2026-04/1776404897217-fdf1ae42c54b9b350a38e08a3ccc880d.jpg)
+![每天只放 1,000 人进去](https://images.gobaligo.id/images/2026-04/1776404897217-fdf1ae42c54b9b350a38e08a3ccc880d.jpg)
 
 ## 为什么现在才限？
 
-说实话，科摩多这几年的爆红速度有点吓人。它今年在 Time Out 的「全球最美景点」排名里拿下[两个第一名](/zh-cn/blog/komodo-national-park-global-award/)，而公园里的粉红沙滩（Pink Beach）更被 Forbes 点名為世界最美海滩第一名。
+说实话，科摩多这几年的爆红速度有点吓人。它今年在 Time Out 的「全球最美景点」排名里拿下[两个第一名](/zh-cn/blog/komodo-national-park-global-award/)，而公园里的粉红沙滩（Pink Beach）更被 Forbes 点名为世界最美海滩第一名。
 
 一个地方被这样连番报道，观光客不爆炸才奇怪。
 
 面对「过度旅游」的压力，园方决定直接参照当年的研究数据，正式启动限流机制。虽然有人批评说那份研究数据已经是八年前的了，但园方的立场很明确：数据是客观的，就照着走。
 
-![為什麼現在才限？](https://images.gobaligo.id/images/2026-04/1776404815417-5c0d85119e45987fda4141af473ccb12.jpg)
+![为什么现在才限？](https://images.gobaligo.id/images/2026-04/1776404815417-5c0d85119e45987fda4141af473ccb12.jpg)
 
 ## 限流怎么执行？
 
@@ -110,7 +110,7 @@ A：最常见的方式是从巴厘岛飞往拉布安巴霍（Labuan Bajo），�
 
 A：最可靠的方式是通过有在地资源的旅游业者预订包套行程，对方会在出发前提前取得入园名额，不需要你自己去抢。如果打算自助，建议至少提前1到2个月，通过有当地旅游资源的旅行社预订，旺季（7到9月）尤其要早。临时抵达拉布安巴霍才想现场碰运气，在旺季几乎是不可能的事。
 
-![常見問題 FAQ](https://images.gobaligo.id/vocus/vocus_6680c949bff873153e488598381a7ca6.png)
+![常见问题 FAQ](https://images.gobaligo.id/vocus/vocus_6680c949bff873153e488598381a7ca6.png)
 
 [⭐⭐巴厘岛+科莫多恐龙岛，四晚轻奢住宿/无购物/无自费/五日游⭐⭐](/zh-cn/blog/bali-komodo-luxury-tour-2026/)
 

@@ -25,7 +25,7 @@ _srcHash: 7d01956b971c83110a578e8f127cd7a8
 
 Amigoo Lux Bali 的商品来源多样，约70%的产品来自印尼本地，30%则来自中国。这些商品主要以日常生活用品为主，无论你是需要添置家庭必需品，还是想要升级厨房工具，这里都有众多选择，且价格相当实惠。
 
-![Amigoo Lux Bali 商品種類繁多](https://images.gobaligo.id/vocus/vocus_355bd217096fa8f28829b8839f90af6e.jpg)
+![Amigoo Lux Bali 商品种类繁多](https://images.gobaligo.id/vocus/vocus_355bd217096fa8f28829b8839f90af6e.jpg)
 
 Amigoo Lux Bali 商品种类繁多
 

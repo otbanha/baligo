@@ -23,7 +23,7 @@ _srcHash: 23527bf65894ea32bbff14595e056bfd
 
 TripAdvisor近日公布了「2024年最佳酒店」榜单，其中印尼酒店在「亚洲前25名酒店」中占据了五个席位。这些排名基于游客的评论和评分，由TripAdvisor的「旅行者之选」奖项选出。这份榜单于2024年5月2日发布，显示了印尼酒店在亚洲地区的卓越表现。
 
-![2024年TripAdvisor最佳酒店排行榜：印尼酒店展露頭角](https://images.gobaligo.id/vocus/vocus_a2aa5589dd5b39a5450058b7041dcde2.jpg)
+![2024年TripAdvisor最佳酒店排行榜：印尼酒店展露头角](https://images.gobaligo.id/vocus/vocus_a2aa5589dd5b39a5450058b7041dcde2.jpg)
 
 在「亚洲前25名酒店」中，印尼酒店分别排名第三、第六、第十四、第十七和第十八位。以下是入选的印尼酒店及其详细排名：
 

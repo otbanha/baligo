@@ -19,7 +19,7 @@ category:
 lang: zh-cn
 _srcHash: 04021aff749a30c423ec6e20a16d99db
 ---
-![峇里島換錢血淚史：團友親身經歷揭密，千萬別貪小便宜！](https://images.gobaligo.id/vocus/vocus_93ba80c66bbeb7d6d88fcee66ca33fac.png)
+![峇里岛换钱血泪史：团友亲身经历揭密，千万别贪小便宜！](https://images.gobaligo.id/vocus/vocus_93ba80c66bbeb7d6d88fcee66ca33fac.png)
 
 **先讲结论**：看到汇率明显高于行情（例如标示 16675，而当天正常行情约 16325）的路边换钱所要提高警觉——这正是诈骗手法的诱饵。实际案例中换 500 美金被抽走约 129 美金、换 1000 美金被抽走约 258 美金，手法是店员趁你专心点钞时「热心」帮忙叠钞，三秒内把部分钞票神不知鬼不觉抽走。**只在饭店推荐或有政府认证标志的换汇所交易**，且全程自己盯着点钞。
 
@@ -42,7 +42,7 @@ _srcHash: 04021aff749a30c423ec6e20a16d99db
 4. 就在这叠钱的一瞬间！钞票就这样神不知鬼不觉地被抽走了！
 5. 整个过程不到三秒，手法之快简直像在变魔术
 
-![魔術手法大揭密：團友的錢就是這樣被偷走的！](https://images.gobaligo.id/vocus/vocus_d5349e8eafe348b139cbac9a4ce74ddb.jpg)
+![魔术手法大揭密：团友的钱就是这样被偷走的！](https://images.gobaligo.id/vocus/vocus_d5349e8eafe348b139cbac9a4ce74ddb.jpg)
 
 ### **网友血泪经验谈：这不是单一事件！**
 
@@ -70,7 +70,7 @@ _srcHash: 04021aff749a30c423ec6e20a16d99db
 
 ## **巴厘岛换钱安全守则：这样做才能保护自己的血汗钱**
 
-![峇里島換錢安全守則：這樣做才能保護自己的血汗錢](https://images.gobaligo.id/vocus/vocus_790c4aaf4dab053d3e6bae094881f2f9.jpg)
+![峇里岛换钱安全守则：这样做才能保护自己的血汗钱](https://images.gobaligo.id/vocus/vocus_790c4aaf4dab053d3e6bae094881f2f9.jpg)
 
 综合网友们的建议，整理出以下安全守则：
 
@@ -118,7 +118,7 @@ _srcHash: 04021aff749a30c423ec6e20a16d99db
 
 团友这次虽然损失了钱财，但幸好及时发现，没有影响后续行程。他们也希望通过自己的经历提醒大家：那些标榜「汇率特别好」的店家，往往就是陷阱所在。与其为了多换几十万印尼盾而冒险，不如选择安全可靠的正规换钱所。毕竟，出国玩最重要的是开心和安心，不是吗？
 
-![有認證的換錢所 Authorized Money Changer門口玻璃上都會貼上綠色盾牌形狀 PVA Berizin (全名 Pedagang Valuta Asing Berizin) 的標示貼紙，代表經過認證、比較安全](https://images.gobaligo.id/vocus/vocus_757b4f4089a66559a6714f06a89a7ef7.jpg)
+![有认证的换钱所 Authorized Money Changer门口玻璃上都会贴上绿色盾牌形状 PVA Berizin (全名 Pedagang Valuta Asing Berizin) 的标示贴纸，代表经过认证、比较安全](https://images.gobaligo.id/vocus/vocus_757b4f4089a66559a6714f06a89a7ef7.jpg)
 
 有认证的换钱所 Authorized Money Changer门口玻璃上都会贴上绿色盾牌形状 PVA Berizin (全名 Pedagang Valuta Asing Berizin) 的标示贴纸，代表经过认证、比较安全
 

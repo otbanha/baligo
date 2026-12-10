@@ -20,7 +20,7 @@ _srcHash: 35f3fda7a6c8aa4736b07bf553cfb5b3
 ---
 ## **巴厘岛旅游，现金还是信用卡好？**
 
-![峇里島旅遊，現金還是信用卡好？](https://images.gobaligo.id/vocus/vocus_832db431875e09d43fff04ac9260f412.jpg)
+![峇里岛旅游，现金还是信用卡好？](https://images.gobaligo.id/vocus/vocus_832db431875e09d43fff04ac9260f412.jpg)
 
 **先讲结论**：巴厘岛**可以刷卡但要挑地方刷**——大型连锁店、国际品牌酒店安全性高；路边小店、夜市、非连锁餐厅与独立提款机是侧录盗刷高风险区，能避就避。若商家要求「手动输入卡号」或「拍照记录信用卡」应立即拒绝，改用现金或 GoPay 等行动支付更保险。
 
@@ -87,7 +87,7 @@ _srcHash: 35f3fda7a6c8aa4736b07bf553cfb5b3
 
 ---
 
-![三、商家額外收費與強制小費](https://images.gobaligo.id/vocus/vocus_5f0902c94005ab50560d815cb81e2471.png)
+![三、商家额外收费与强制小费](https://images.gobaligo.id/vocus/vocus_5f0902c94005ab50560d815cb81e2471.png)
 
 ## **四、预授权（Pre-authorization）风险**
 

@@ -23,7 +23,7 @@ _srcHash: a31853e7fbf79695326146585605d385
 
 巴厘岛电子海关申报表（eCD）是印尼政府规定所有入境旅客都必须填写的数字海关表格。这项制度取代了传统纸质版本，旅客需在抵达巴厘岛前，于在线填写并提交资料，以利快速通关。
 
-![什麼是峇里島電子海關申報表？](https://images.gobaligo.id/vocus/vocus_a91d6ead0d074002298ce1381182700c.png)
+![什么是峇里岛电子海关申报表？](https://images.gobaligo.id/vocus/vocus_a91d6ead0d074002298ce1381182700c.png)
 
 表格主要用途为搜集旅客个人信息、行程安排及是否携带需申报物品。无论是外国游客或印尼公民回国，都需完成此项申报。
 
@@ -47,7 +47,7 @@ _srcHash: a31853e7fbf79695326146585605d385
 
 在表格中，你需要填写以下信息：
 
-![第二頁：個人資料欄位](https://images.gobaligo.id/vocus/vocus_21d862589075e1a383688c90186a2d82.png)
+![第二页：个人资料栏位](https://images.gobaligo.id/vocus/vocus_21d862589075e1a383688c90186a2d82.png)
 
 - Passport Number 护照号码（务必与护照一致）
 - Date of Arrival 抵达日期
@@ -59,7 +59,7 @@ _srcHash: a31853e7fbf79695326146585605d385
 - Number of Baggage Arriving with you 总行李件数（包含托运、登机行李。随身背包可以不算）
 - Family Arriving with You 同行家人人数（不包含你自己，最多十人。如有同行亲属，需额外填写他们的护照与个资）
 
-![第二頁：個人資料欄位](https://images.gobaligo.id/vocus/vocus_f680fec20d1b6bf1f1cf3c81af7329d5.jpg)
+![第二页：个人资料栏位](https://images.gobaligo.id/vocus/vocus_f680fec20d1b6bf1f1cf3c81af7329d5.jpg)
 
 表格右下角的 [+Add] 按钮可以增加同行的旅伴，最多可以再加入10位旅伴
 
@@ -69,7 +69,7 @@ _srcHash: a31853e7fbf79695326146585605d385
 
 ### **IMEI登记**
 
-![IMEI登記](https://images.gobaligo.id/vocus/vocus_c76056591f440cfde9bebd9abb547364.png)
+![IMEI登记](https://images.gobaligo.id/vocus/vocus_c76056591f440cfde9bebd9abb547364.png)
 
 新版的eCD增加了一条「你是否打算使用在国外购买的手机、掌上电脑或平板，在抵达印尼后连接当地移动网」
 

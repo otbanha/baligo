@@ -49,7 +49,7 @@ _srcHash: 88496e2b0e04e204a40154253fbbc6f5
 
 ## 值得信赖的换钱店推荐
 
-![通常匯率特別好的店，100%是黑店！](https://images.gobaligo.id/vocus/vocus_68aecbc36db53f40c5ab03ec3f18b093.jpg)
+![通常汇率特别好的店，100%是黑店！](https://images.gobaligo.id/vocus/vocus_68aecbc36db53f40c5ab03ec3f18b093.jpg)
 
 通常汇率特别好的店，100%是黑店！
 
@@ -85,7 +85,7 @@ _srcHash: 88496e2b0e04e204a40154253fbbc6f5
 
 ***
 
-![有認證的換錢所 Authorized Money Changer門口玻璃上都會貼上綠色盾牌形狀 PVA Berizin (全名 Pedagang Valuta Asing Berizin) 的標示貼紙，代表經過認證、比較安全](https://images.gobaligo.id/vocus/vocus_b8dc3447286ce57713f0d144343d54a0.jpg)
+![有认证的换钱所 Authorized Money Changer门口玻璃上都会贴上绿色盾牌形状 PVA Berizin (全名 Pedagang Valuta Asing Berizin) 的标示贴纸，代表经过认证、比较安全](https://images.gobaligo.id/vocus/vocus_b8dc3447286ce57713f0d144343d54a0.jpg)
 
 有认证的换钱所 Authorized Money Changer 门口玻璃上都会贴上绿色盾牌形状 PVA Berizin (全名 Pedagang Valuta Asing Berizin) 的标示贴纸，代表经过认证、比较安全
 
@@ -217,7 +217,7 @@ https://youtu.be/KPGb6MmwfZw
 
 建议用有提供海外消费回馈、低或没有海外手续费的信用卡，在大型饭店或大餐厅消费使用，这样可能更划算。这样既能享受到美金换汇的好汇率，又保留了弹性！小提醒：有团友曾在**小超市使用信用卡就被盗刷**，信用卡请谨慎使用！
 
-![17.信用卡刷卡消費](https://images.gobaligo.id/vocus/vocus_2378c7ff4f1c9c76019a72c8491a8a65.png)
+![17.信用卡刷卡消费](https://images.gobaligo.id/vocus/vocus_2378c7ff4f1c9c76019a72c8491a8a65.png)
 
 **快速参考：**
 

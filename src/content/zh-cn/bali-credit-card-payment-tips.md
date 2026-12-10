@@ -17,7 +17,7 @@ category:
 lang: zh-cn
 _srcHash: 0c4ece6f07f77fc38e5eac5536d5b8c8
 ---
-![遊峇里島必知：提防刷卡結帳的陷阱](https://images.gobaligo.id/vocus/vocus_49bc8b6c7bfea6941ddd4b975868e7a0.png)
+![游峇里岛必知：提防刷卡结帐的陷阱](https://images.gobaligo.id/vocus/vocus_49bc8b6c7bfea6941ddd4b975868e7a0.png)
 
 预订、省钱就看这里：
 

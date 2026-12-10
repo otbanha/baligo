@@ -30,7 +30,7 @@ lang: zh-cn
 _srcHash: 5d330591a868f79f8f645693b1bfe6e6
 ---
 
-![峇里島住宿推薦：Canggu Top 18 你不能錯過的住宿推薦](https://images.gobaligo.id/vocus/vocus_70db4d4278079bda9256ae9b7375328c.jpg)
+![峇里岛住宿推荐：Canggu Top 18 你不能错过的住宿推荐](https://images.gobaligo.id/vocus/vocus_70db4d4278079bda9256ae9b7375328c.jpg)
 
 **先讲结论**：坎古（Canggu）位于巴厘岛西南部，以波希米亚氛围与咖啡文化闻名，本文精选 **20+住宿**涵盖奢华与平价选项，适合喜欢海滨漫步、异国小巷风情，同时想住在潮流生活圈内的旅客依预算挑选。
 
@@ -306,23 +306,23 @@ IHG旗下Regent品牌选在Batu Bolong海岸开幕，这是Regent进入印尼的
 
 ## 18. Dune Seseh 巴厘岛隐世精品小旅馆
 
-![18. Dune Seseh 峇里島隱世精品小旅館](https://images.gobaligo.id/images/2026-05/1780070675908-083c1734b8efd896da90a5d9bae535f9.webp)
+![18. Dune Seseh 峇里岛隐世精品小旅馆](https://images.gobaligo.id/images/2026-05/1780070675908-083c1734b8efd896da90a5d9bae535f9.webp)
 
-![18. Dune Seseh 峇里島隱世精品小旅館](https://images.gobaligo.id/images/2026-05/1780070676491-72e676c246fb57492dadc944bf5fd1fe.webp)
+![18. Dune Seseh 峇里岛隐世精品小旅馆](https://images.gobaligo.id/images/2026-05/1780070676491-72e676c246fb57492dadc944bf5fd1fe.webp)
 
-![18. Dune Seseh 峇里島隱世精品小旅館](https://images.gobaligo.id/images/2026-05/1780070677240-550072448.jpg)
+![18. Dune Seseh 峇里岛隐世精品小旅馆](https://images.gobaligo.id/images/2026-05/1780070677240-550072448.jpg)
 
-![18. Dune Seseh 峇里島隱世精品小旅館](https://images.gobaligo.id/images/2026-05/1780070677773-550071835.jpg)
+![18. Dune Seseh 峇里岛隐世精品小旅馆](https://images.gobaligo.id/images/2026-05/1780070677773-550071835.jpg)
 
-![18. Dune Seseh 峇里島隱世精品小旅館](https://images.gobaligo.id/images/2026-05/1780070678368-550072462.jpg)
+![18. Dune Seseh 峇里岛隐世精品小旅馆](https://images.gobaligo.id/images/2026-05/1780070678368-550072462.jpg)
 
-![18. Dune Seseh 峇里島隱世精品小旅館](https://images.gobaligo.id/images/2026-05/1780070679096-550072473.jpg)
+![18. Dune Seseh 峇里岛隐世精品小旅馆](https://images.gobaligo.id/images/2026-05/1780070679096-550072473.jpg)
 
-![18. Dune Seseh 峇里島隱世精品小旅館](https://images.gobaligo.id/images/2026-05/1780070681029-550072483.jpg)
+![18. Dune Seseh 峇里岛隐世精品小旅馆](https://images.gobaligo.id/images/2026-05/1780070681029-550072483.jpg)
 
-![18. Dune Seseh 峇里島隱世精品小旅館](https://images.gobaligo.id/images/2026-05/1780070682167-unnamed.webp)
+![18. Dune Seseh 峇里岛隐世精品小旅馆](https://images.gobaligo.id/images/2026-05/1780070682167-unnamed.webp)
 
-![18. Dune Seseh 峇里島隱世精品小旅館](https://images.gobaligo.id/images/2026-05/1780070682867-unnamed1.webp)
+![18. Dune Seseh 峇里岛隐世精品小旅馆](https://images.gobaligo.id/images/2026-05/1780070682867-unnamed1.webp)
 
 2024 年才开幕的 Dune Seseh，藏在坎古以北约 20 分钟的 Seseh 村，全馆只有 12 间客房，主打的就是那种「人不多、有设计感、离海近」的精品体验。
 

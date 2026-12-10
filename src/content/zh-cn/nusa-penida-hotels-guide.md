@@ -74,7 +74,7 @@ _srcHash: d03f36c8c14a9ff14099798b5f1b8c38
 
 佩尼达岛比巴厘岛略贵，但您仍然可以找到价格合理的住宿并且在当地餐厅便宜地吃饭。您可以找到每晚大约50美元的酒店，并且在当地餐厅以每人不超5或10美元的价格吃饭。
 
-![佩尼達島住宿貴嗎？](https://images.gobaligo.id/vocus/vocus_c3d15b269decda31dc9688b1aaf1611f.png)
+![佩尼达岛住宿贵吗？](https://images.gobaligo.id/vocus/vocus_c3d15b269decda31dc9688b1aaf1611f.png)
 
 {{block:penidaklook}}
 
@@ -114,13 +114,13 @@ _srcHash: d03f36c8c14a9ff14099798b5f1b8c38
 
 ## 佩尼达岛高级住宿
 
-![佩尼達島高級住宿](https://images.gobaligo.id/vocus/vocus_886edd873ea94f2c2a3d79fc875bfcd0.png)
+![佩尼达岛高级住宿](https://images.gobaligo.id/vocus/vocus_886edd873ea94f2c2a3d79fc875bfcd0.png)
 
 佩尼达岛的景观虽然比较原始，但是高级住宿的品质可一点都马虎喔！请参考我们推荐的八家高品质住宿：
 
 ### 【西】Adiwana Warnakali Resort：海岛蜜月度假首选 (📌[地图](https://www.google.com/maps/d/u/0/edit?mid=1Yf9zObBI_YnR6qMej7AUUiv9Lg_Cwtk&usp=sharing))
 
-![【西】Adiwana Warnakali Resort：海島蜜月度假首選 (地圖)](https://images.gobaligo.id/vocus/vocus_e336bf217c78a4f8b999439a97dc61c9.jpg)
+![【西】Adiwana Warnakali Resort：海岛蜜月度假首选 (地图)](https://images.gobaligo.id/vocus/vocus_e336bf217c78a4f8b999439a97dc61c9.jpg)
 
 佩尼达岛的 Adiwana Warnakali Resort，是情侣度假的理想选择。远离喧嚣，坐拥无敌海景，让您享受宁静浪漫的蜜月时光。
 
@@ -134,7 +134,7 @@ _srcHash: d03f36c8c14a9ff14099798b5f1b8c38
 
 ### 【西】Atalaya Villas Nusa Penida：蜜月天堂 (📌[地图](https://www.google.com/maps/d/u/0/edit?mid=1Yf9zObBI_YnR6qMej7AUUiv9Lg_Cwtk&usp=sharing))
 
-![【西】Atalaya Villas Nusa Penida：蜜月天堂 (地圖)](https://images.gobaligo.id/vocus/vocus_e5d135a2d4e5a69f9f9ec028ad7bc94b.jpg)
+![【西】Atalaya Villas Nusa Penida：蜜月天堂 (地图)](https://images.gobaligo.id/vocus/vocus_e5d135a2d4e5a69f9f9ec028ad7bc94b.jpg)
 
 佩尼达岛的 Atalaya Villas，是情侣度假的理想选择。独立别墅精致梦幻，让您远离尘嚣，享受浪漫时光。
 
@@ -146,7 +146,7 @@ _srcHash: d03f36c8c14a9ff14099798b5f1b8c38
 
 ### 【西】海景天际，宁静相伴：Sea La Vie Resort (📌[地图](https://www.google.com/maps/d/u/0/edit?mid=1Yf9zObBI_YnR6qMej7AUUiv9Lg_Cwtk&usp=sharing))
 
-![【西】海景天際，寧靜相伴：Sea La Vie Resort (地圖)](https://images.gobaligo.id/vocus/vocus_a2a72d4f55579af8a7830bd560804fe9.jpg)
+![【西】海景天际，宁静相伴：Sea La Vie Resort (地图)](https://images.gobaligo.id/vocus/vocus_a2a72d4f55579af8a7830bd560804fe9.jpg)
 
 渴望远离尘嚣，与伴侣或家人在努沙佩尼达岛享受恬静海景假期？坐落在私人海滨绿地上，四星级的 Sea La Vie Resort 便是您的理想选择。
 
@@ -162,7 +162,7 @@ _srcHash: d03f36c8c14a9ff14099798b5f1b8c38
 
 ### 【西】辽阔海景，悠然假期：Pramana Natura (📌[地图](https://www.google.com/maps/d/u/0/edit?mid=1Yf9zObBI_YnR6qMej7AUUiv9Lg_Cwtk&usp=sharing))
 
-![【西】遼闊海景，悠然假期：Pramana Natura (地圖)](https://images.gobaligo.id/vocus/vocus_357e187da8066c218200ec8426cb0fb2.jpg)
+![【西】辽阔海景，悠然假期：Pramana Natura (地图)](https://images.gobaligo.id/vocus/vocus_357e187da8066c218200ec8426cb0fb2.jpg)
 
 寻找努沙佩尼达岛上空间宽敞、海景优美、拥有无边泳池的酒店吗？ Pramana Natura 绝对是您的理想选择！
 
@@ -176,7 +176,7 @@ _srcHash: d03f36c8c14a9ff14099798b5f1b8c38
 
 ### 【西】海景度假，尽享惬意：MAUA Nusa Penida (📌[地图](https://www.google.com/maps/d/u/0/edit?mid=1Yf9zObBI_YnR6qMej7AUUiv9Lg_Cwtk&usp=sharing))
 
-![【西】海景度假，盡享愜意：MAUA Nusa Penida (地圖)](https://images.gobaligo.id/vocus/vocus_f25f685601c34b75417db7a039edf997.jpg)
+![【西】海景度假，尽享惬意：MAUA Nusa Penida (地图)](https://images.gobaligo.id/vocus/vocus_f25f685601c34b75417db7a039edf997.jpg)
 
 MAUA Nusa Penida 是一家位于佩尼达岛的4.5星级私人泳池滨海别墅，独享最私密的空间！共有四种私人别墅房型可供选择。
 
@@ -186,7 +186,7 @@ MAUA Nusa Penida 是一家位于佩尼达岛的4.5星级私人泳池滨海别墅
 
 ### 【东】探索无限，热血海岛假期: The Angkal Resort (📌[地图](https://www.google.com/maps/d/u/0/edit?mid=1Yf9zObBI_YnR6qMej7AUUiv9Lg_Cwtk&usp=sharing))
 
-![【東】探索無限，熱血海島假期: The Angkal Resort (地圖)](https://images.gobaligo.id/vocus/vocus_742bb986f70136be7aea1a1cabb43d13.jpg)
+![【东】探索无限，热血海岛假期: The Angkal Resort (地图)](https://images.gobaligo.id/vocus/vocus_742bb986f70136be7aea1a1cabb43d13.jpg)
 
 {{block:penidaklook}}
 
@@ -200,7 +200,7 @@ MAUA Nusa Penida 是一家位于佩尼达岛的4.5星级私人泳池滨海别墅
 
 ### 【北】海风轻拂，轻松海岛假期：Blue Harbor Beachfront Villas & Resto (📌[地图](https://www.google.com/maps/d/u/0/edit?mid=1Yf9zObBI_YnR6qMej7AUUiv9Lg_Cwtk&usp=sharing))
 
-![【北】海風輕拂，輕鬆海島假期：Blue Harbor Beachfront Villas & Resto (地圖)](https://images.gobaligo.id/vocus/vocus_960bd58e89c19062b0bed8d690d78ff1.jpg)
+![【北】海风轻拂，轻松海岛假期：Blue Harbor Beachfront Villas & Resto (地图)](https://images.gobaligo.id/vocus/vocus_960bd58e89c19062b0bed8d690d78ff1.jpg)
 
 寻求高性价比努沙佩尼达岛度假村？ 四星级的 Blue Harbor Beachfront Villas & Resto 是情侣和家庭的完美选择！
 
@@ -216,7 +216,7 @@ MAUA Nusa Penida 是一家位于佩尼达岛的4.5星级私人泳池滨海别墅
 
 ### 【北】品味海岛风情，曼妙度假时光：Mambo Beach Resort (📌[地图](https://www.google.com/maps/d/u/0/edit?mid=1Yf9zObBI_YnR6qMej7AUUiv9Lg_Cwtk&usp=sharing))
 
-![【北】品味海島風情，曼妙度假時光：Mambo Beach Resort (地圖)](https://images.gobaligo.id/vocus/vocus_bfa2271d7ada6c3390ed1dd316a443c3.jpg)
+![【北】品味海岛风情，曼妙度假时光：Mambo Beach Resort (地图)](https://images.gobaligo.id/vocus/vocus_bfa2271d7ada6c3390ed1dd316a443c3.jpg)
 
 踏入 Mambo Beach Resort，随处可见的盆栽绿意、精心布置的艺术品、乡村吊灯以及温馨画框，无一不体现着酒店对细节的用心，营造出舒适悠闲又不失时尚的氛围。
 
@@ -246,7 +246,7 @@ The Sebali Penida Beach Resort 位于蓝梦岛的海岸线上，是 2024 年开�
 
 ### 【东】努沙佩尼达岛的隐藏瑰宝：Kepaon Gari Inn (📌[地图](https://www.google.com/maps/d/u/0/edit?mid=1Yf9zObBI_YnR6qMej7AUUiv9Lg_Cwtk&usp=sharing))
 
-![【東】努沙佩尼達島的隱藏瑰寶：Kepaon Gari Inn (地圖)](https://images.gobaligo.id/vocus/vocus_1c2a5741def47124736cd28a426f9f5b.jpg)
+![【东】努沙佩尼达岛的隐藏瑰宝：Kepaon Gari Inn (地图)](https://images.gobaligo.id/vocus/vocus_1c2a5741def47124736cd28a426f9f5b.jpg)
 
 Kepaon Gari Inn 被誉为佩尼达岛最佳中档酒店之一，拥有众多好评且常年售罄。
 
@@ -262,7 +262,7 @@ Kepaon Gari Inn 的地理位置绝佳，步行即可到达千岛景观台，距�
 
 ### 【东】Jukung Cottage Beach Bar (📌[地图](https://www.google.com/maps/d/u/0/edit?mid=1Yf9zObBI_YnR6qMej7AUUiv9Lg_Cwtk&usp=sharing))
 
-![【東】Jukung Cottage Beach Bar (地圖)](https://images.gobaligo.id/vocus/vocus_e62c60bea137720bd3b21eeddb615593.jpg)
+![【东】Jukung Cottage Beach Bar (地图)](https://images.gobaligo.id/vocus/vocus_e62c60bea137720bd3b21eeddb615593.jpg)
 
 距离Sampalan Harbour 2.5 公里的 Jukung Cottage Beach Bar 是您努沙佩尼达岛东岸的理想落脚处。
 
@@ -280,7 +280,7 @@ Jukung Cottage Batununggul 为您提供舒适的海景住宿体验，让您在�
 
 ### 【西】椰林海风，家庭乐园：Coco Resort Penida (📌[地图](https://www.google.com/maps/d/u/0/edit?mid=1Yf9zObBI_YnR6qMej7AUUiv9Lg_Cwtk&usp=sharing))
 
-![【西】椰林海風，家庭樂園：Coco Resort Penida (地圖)](https://images.gobaligo.id/vocus/vocus_a2fd46d3f6278feff922193149df7aaa.jpg)
+![【西】椰林海风，家庭乐园：Coco Resort Penida (地图)](https://images.gobaligo.id/vocus/vocus_a2fd46d3f6278feff922193149df7aaa.jpg)
 
 寻求努沙佩尼达岛平价住宿？拥有户外泳池、烧烤设施和露台的Coco Resort是您的理想选择。
 
@@ -294,25 +294,25 @@ Coco Resort是您的全家乐园！户外泳池、水上运动设施和宽敞家
 
 ### 【西】Penida Sunset Ocean View Bungalows(📌[地图](https://www.google.com/maps/d/u/0/edit?mid=1Yf9zObBI_YnR6qMej7AUUiv9Lg_Cwtk&usp=sharing))
 
-![【西】Penida Sunset Ocean View Bungalows(地圖)](https://images.gobaligo.id/images/2026-03/1774424697346-434192446.jpg)
+![【西】Penida Sunset Ocean View Bungalows(地图)](https://images.gobaligo.id/images/2026-03/1774424697346-434192446.jpg)
 
-![【西】Penida Sunset Ocean View Bungalows(地圖)](https://images.gobaligo.id/images/2026-03/1774424698336-434192584.jpg)
+![【西】Penida Sunset Ocean View Bungalows(地图)](https://images.gobaligo.id/images/2026-03/1774424698336-434192584.jpg)
 
-![【西】Penida Sunset Ocean View Bungalows(地圖)](https://images.gobaligo.id/images/2026-03/1774424699180-434194289.jpg)
+![【西】Penida Sunset Ocean View Bungalows(地图)](https://images.gobaligo.id/images/2026-03/1774424699180-434194289.jpg)
 
-![【西】Penida Sunset Ocean View Bungalows(地圖)](https://images.gobaligo.id/images/2026-03/1774424701234-434194520.jpg)
+![【西】Penida Sunset Ocean View Bungalows(地图)](https://images.gobaligo.id/images/2026-03/1774424701234-434194520.jpg)
 
-![【西】Penida Sunset Ocean View Bungalows(地圖)](https://images.gobaligo.id/images/2026-03/1774424702912-430709981.jpg)
+![【西】Penida Sunset Ocean View Bungalows(地图)](https://images.gobaligo.id/images/2026-03/1774424702912-430709981.jpg)
 
-![【西】Penida Sunset Ocean View Bungalows(地圖)](https://images.gobaligo.id/images/2026-03/1774424704425-430709991.jpg)
+![【西】Penida Sunset Ocean View Bungalows(地图)](https://images.gobaligo.id/images/2026-03/1774424704425-430709991.jpg)
 
-![【西】Penida Sunset Ocean View Bungalows(地圖)](https://images.gobaligo.id/images/2026-03/1774424705535-430709993.jpg)
+![【西】Penida Sunset Ocean View Bungalows(地图)](https://images.gobaligo.id/images/2026-03/1774424705535-430709993.jpg)
 
-![【西】Penida Sunset Ocean View Bungalows(地圖)](https://images.gobaligo.id/images/2026-03/1774424707022-430710033.jpg)
+![【西】Penida Sunset Ocean View Bungalows(地图)](https://images.gobaligo.id/images/2026-03/1774424707022-430710033.jpg)
 
-![【西】Penida Sunset Ocean View Bungalows(地圖)](https://images.gobaligo.id/images/2026-03/1774424709325-430710062.jpg)
+![【西】Penida Sunset Ocean View Bungalows(地图)](https://images.gobaligo.id/images/2026-03/1774424709325-430710062.jpg)
 
-![【西】Penida Sunset Ocean View Bungalows(地圖)](https://images.gobaligo.id/images/2026-03/1774424710867-434192435.jpg)
+![【西】Penida Sunset Ocean View Bungalows(地图)](https://images.gobaligo.id/images/2026-03/1774424710867-434192435.jpg)
 
 Penida Sunset Ocean View Bungalows 仅有8间平房，营造出温馨私密的住宿氛围。
 
@@ -326,7 +326,7 @@ Penida Sunset Ocean View Bungalows 仅有8间平房，营造出温馨私密的�
 
 ### 【西】西北海景胜地，悠享假期：Semabu Hills Hotel (📌[地图](https://www.google.com/maps/d/u/0/edit?mid=1Yf9zObBI_YnR6qMej7AUUiv9Lg_Cwtk&usp=sharing))
 
-![【西】西北海景勝地，悠享假期：Semabu Hills Hotel (地圖)](https://images.gobaligo.id/vocus/vocus_32659631c9482c8308d98ad6ccd7b5b0.jpg)
+![【西】西北海景胜地，悠享假期：Semabu Hills Hotel (地图)](https://images.gobaligo.id/vocus/vocus_32659631c9482c8308d98ad6ccd7b5b0.jpg)
 
 Semabu Hills Hotel 位于努沙佩尼达岛西北部，以其超值价格和迷人景观深受旅客青睐。 酒店坐拥壮丽岛屿和海洋景观，让您沉浸于大自然的怀抱。
 
@@ -342,7 +342,7 @@ Semabu Hills Hotel 不仅适合情侣旅行，也非常适合团体旅游。多�
 
 ### 【中】山景环绕，悠闲住宿：Dayuh House
 
-![【中】山景環繞，悠閒住宿：Dayuh House](https://images.gobaligo.id/vocus/vocus_9fd4717dc4ab00ba3e84279e495bb791.jpg)
+![【中】山景环绕，悠闲住宿：Dayuh House](https://images.gobaligo.id/vocus/vocus_9fd4717dc4ab00ba3e84279e495bb791.jpg)
 
 位于努沙佩尼达岛中心地带的 Dayuh House 提供令人惊艳的客房，配备 Wi-Fi、空调、露台和令人赞叹的无边泳池，更有美丽的户外空间，让您沉浸于舒适享受。
 
@@ -354,7 +354,7 @@ Dayuh House 非常适合单人 or 双人入住。如果您独自旅行或与伴�
 
 > [Agoda空房查询&预订](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=8255701)
 
-![【中】山景環繞，悠閒住宿：Dayuh House](https://images.gobaligo.id/vocus/vocus_2870cdcafa2fb6e8c64f6c5d48849710.jpg)
+![【中】山景环绕，悠闲住宿：Dayuh House](https://images.gobaligo.id/vocus/vocus_2870cdcafa2fb6e8c64f6c5d48849710.jpg)
 
 ## 佩尼达岛全方位攻略：
 

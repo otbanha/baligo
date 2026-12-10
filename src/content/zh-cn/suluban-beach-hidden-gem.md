@@ -15,7 +15,7 @@ originalUrl: 'https://vocus.cc/article/673207e9fd897800018987e7'
 lang: zh-cn
 _srcHash: 5cb1bdc8a8feaa013d3b2a9c1ff9705d
 ---
-![峇里島 Suluban Beach 詳細攻略：探索秘境海灘之美](https://images.gobaligo.id/vocus/vocus_67d2227cd36ea55fc95a50075a79269e.jpg)
+![峇里岛 Suluban Beach 详细攻略：探索秘境海滩之美](https://images.gobaligo.id/vocus/vocus_67d2227cd36ea55fc95a50075a79269e.jpg)
 
 **先说结论**：Suluban Beach（蓝点沙滩）位于乌鲁瓦图武吉半岛，从水明漾/库塔车程约 1 小时以上、没有公共交通只能包车前往，抵达后还要步行约 10 分钟石阶下行。**最佳造访时间是干季（5-10月）上午**，浪况稳定又能避开午后人潮。适合想远离喧嚣、看海蚀洞奇景与冲浪的旅人。
 
@@ -40,7 +40,7 @@ Suluban Beach 位于武吉半岛的南部，距离水明漾（Seminyak）和库�
 
 抵达后，沿着石阶下行，需要步行大约10分钟才会抵达沙滩，经过一些商店和小摊，还有隧道般的岩石裂隙。这段路程充满了探险感，请穿着轻便舒适的鞋子。
 
-![一、如何到達 Suluban Beach](https://images.gobaligo.id/vocus/vocus_63c0e1a5864ec860eb6a163497554cb2.jpg)
+![一、如何到达 Suluban Beach](https://images.gobaligo.id/vocus/vocus_63c0e1a5864ec860eb6a163497554cb2.jpg)
 
 ***
 
@@ -48,7 +48,7 @@ Suluban Beach 位于武吉半岛的南部，距离水明漾（Seminyak）和库�
 
 Suluban Beach 最佳游玩时间为干季（5月至10月），此时阳光充足，浪况稳定，适合观赏美景和冲浪。此外建议在上午来访，可以避开午后沙滩上人满为患。
 
-![二、最佳遊玩時間](https://images.gobaligo.id/vocus/vocus_c69315ce69c0a6c8aeb911ea549cdd0a.jpg)
+![二、最佳游玩时间](https://images.gobaligo.id/vocus/vocus_c69315ce69c0a6c8aeb911ea549cdd0a.jpg)
 
 ## 三、主要活动
 
@@ -57,7 +57,7 @@ Suluban Beach 最佳游玩时间为干季（5月至10月），此时阳光充足
 3. **观赏日落**：Suluban Beach 的日落景色壮观，可以在附近的悬崖酒吧上享受美酒美食的同时欣赏日落。
 4. **享受悬崖酒吧**：Suluban Beach 附近有几家悬崖酒吧和咖啡厅，包括著名的Single Fin，这些酒吧提供壮观的海景，适合享受午餐或晚餐。旅客可以选择在这里观赏海浪拍打悬崖的壮观场景。
 
-![Single Fin 懸崖酒吧](https://images.gobaligo.id/vocus/vocus_cd8ef56a7223ee910193966a1cc79afc.jpg)
+![Single Fin 悬崖酒吧](https://images.gobaligo.id/vocus/vocus_cd8ef56a7223ee910193966a1cc79afc.jpg)
 
 Single Fin 悬崖酒吧
 
@@ -71,7 +71,7 @@ Single Fin 悬崖酒吧
 
 ## 五、周边景点推荐
 
-![五、周邊景點推薦](https://images.gobaligo.id/vocus/vocus_22c54e6ac54cee9b7bf8f153026a7785.png)
+![五、周边景点推荐](https://images.gobaligo.id/vocus/vocus_22c54e6ac54cee9b7bf8f153026a7785.png)
 
 Suluban Beach 所在的武吉半岛，周边有什么好玩的？有什么好吃的？请看[我们的攻略](/zh-cn/blog/bukit-peninsula-guide/)
 

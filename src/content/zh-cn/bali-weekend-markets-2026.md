@@ -17,7 +17,7 @@ category:
 lang: zh-cn
 _srcHash: f89221398160e24ab21e5b1efaff1b7d
 ---
-![【2026年版】還有在舉辦的峇里島四個假日市集：最接地氣的購物體驗](https://images.gobaligo.id/vocus/vocus_ac4148122f55882304ae14a57d853f86.jpg)
+![【2026年版】还有在举办的峇里岛四个假日市集：最接地气的购物体验](https://images.gobaligo.id/vocus/vocus_ac4148122f55882304ae14a57d853f86.jpg)
 
 **先讲结论**：2026年仍在举办的坎古假日市集有——**La Brisa Sunday Market**（每周日10:00-16:00，回收老渔船木材建筑、有机农产品）与 **Samadi Sunday Market**（每周日8:00-16:00，邻近Echo Beach，主打有机农产品与手工艺品），皆位于坎古区，适合安排周日上午的在地生活体验行程。
 
@@ -43,7 +43,7 @@ Samadi Sunday Market 是一个购买当地产品和支持当地企业的好地�
 
 ## 更多坎古吃喝玩乐介绍
 
-![長谷攻略請點我！](https://images.gobaligo.id/vocus/vocus_132830c86013e94b1bf531918a1748e6.jpg)
+![长谷攻略请点我！](https://images.gobaligo.id/vocus/vocus_132830c86013e94b1bf531918a1748e6.jpg)
 
 [坎古攻略请点这里！](/zh-cn/blog/canggu-guide/)
 
@@ -63,7 +63,7 @@ Samadi Sunday Market 是一个购买当地产品和支持当地企业的好地�
 
 ## 更多沙努尔吃喝玩乐介绍
 
-![家庭度假首選沙努爾攻略](https://images.gobaligo.id/vocus/vocus_b236ec1a8a19fcf31cc4b4417061013a.png)
+![家庭度假首选沙努尔攻略](https://images.gobaligo.id/vocus/vocus_b236ec1a8a19fcf31cc4b4417061013a.png)
 
 [家庭度假首选沙努尔攻略](/zh-cn/blog/sanur-guide/)
 
@@ -77,7 +77,7 @@ SUNDAZE ULUWATU MARKET 位于巴厘岛南端的 Hatch Bali Uluwatu，每逢星�
 
 ### 更多乌鲁瓦图吃喝玩乐介绍
 
-![更多烏魯瓦圖吃喝玩樂介紹](https://images.gobaligo.id/vocus/vocus_98288a2c42d31d67a6fe1c0547fdd79c.jpg)
+![更多乌鲁瓦图吃喝玩乐介绍](https://images.gobaligo.id/vocus/vocus_98288a2c42d31d67a6fe1c0547fdd79c.jpg)
 
 乌鲁瓦图是巴厘岛南部最受欢迎的地区之一，以壮丽的悬崖景观、迷人的海滩和绝佳的冲浪点闻名。这里充满热带度假的浪漫氛围，是享受日落美景与放松时光的完美选择。如果你也想住在乌鲁瓦图，可以参考下列我们精心整理的吃喝玩乐介绍，让你的旅程更加丰富有趣：[【乌鲁瓦图攻略】乌鲁瓦图景点 吃喝玩乐推荐](/zh-cn/blog/uluwatu-guide/)
 

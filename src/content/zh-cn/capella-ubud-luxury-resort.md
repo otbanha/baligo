@@ -29,11 +29,11 @@ lang: zh-cn
 _srcHash: 0c1b5ceda39f3f0c90eaa750da6aa371
 ---
 
-![「全球最佳酒店」榜首在峇里島：叢林中的隱藏奢華—嘉佩樂烏布 Capella Ubud](https://images.gobaligo.id/vocus/vocus_3193b4266786ada3df1779af8a323809.jpg)
+![「全球最佳酒店」榜首在峇里岛：丛林中的隐藏奢华—嘉佩乐乌布 Capella Ubud](https://images.gobaligo.id/vocus/vocus_3193b4266786ada3df1779af8a323809.jpg)
 
 距离乌布市中心仅 12 公里，车程大约 20 分钟，有一座隐匿于丛林深处的奢华度假村「嘉佩乐乌布」 —Capella Ubud。这座度假村凭借其与自然无缝融合的设计与卓越服务，吸引了无数想要沉浸于大自然的旅客。官网形容这里为那些寻求体验巴厘岛原始自然之美的理想之地。这里既是放松身心的避风港，又是激发创意灵感的圣地。
 
-![「全球最佳酒店」榜首在峇里島：叢林中的隱藏奢華—嘉佩樂烏布 Capella Ubud](https://images.gobaligo.id/vocus/vocus_4ba542c19c81758b756f762b6de5867a.jpg)
+![「全球最佳酒店」榜首在峇里岛：丛林中的隐藏奢华—嘉佩乐乌布 Capella Ubud](https://images.gobaligo.id/vocus/vocus_4ba542c19c81758b756f762b6de5867a.jpg)
 
 ## 设计大师 Bill Bensley 的惊人创作
 
@@ -41,15 +41,15 @@ Capella Ubud 的设计灵感来自于全球知名设计师 Bill Bensley，他融
 
 Bensley 将欧洲殖民风格融入设计，但并未走过于奢华的路线，而是通过低调的细节营造出优雅且神秘的氛围，让 Capella Ubud 在华丽与简朴之间找到了完美的平衡。
 
-![設計大師 Bill Bensley 的驚人創作](https://images.gobaligo.id/vocus/vocus_674f3b75d8de14e52e805348964d6ead.jpg)
+![设计大师 Bill Bensley 的惊人创作](https://images.gobaligo.id/vocus/vocus_674f3b75d8de14e52e805348964d6ead.jpg)
 
-![設計大師 Bill Bensley 的驚人創作](https://images.gobaligo.id/vocus/vocus_f4fcc7729150b79a25ec7286ccd41ae3.jpg)
+![设计大师 Bill Bensley 的惊人创作](https://images.gobaligo.id/vocus/vocus_f4fcc7729150b79a25ec7286ccd41ae3.jpg)
 
-![設計大師 Bill Bensley 的驚人創作](https://images.gobaligo.id/vocus/vocus_f4383df4ae05b566c0648ed8a23e02bf.jpg)
+![设计大师 Bill Bensley 的惊人创作](https://images.gobaligo.id/vocus/vocus_f4383df4ae05b566c0648ed8a23e02bf.jpg)
 
-![設計大師 Bill Bensley 的驚人創作](https://images.gobaligo.id/vocus/vocus_26aee527fc995003505958fb79feb51d.jpg)
+![设计大师 Bill Bensley 的惊人创作](https://images.gobaligo.id/vocus/vocus_26aee527fc995003505958fb79feb51d.jpg)
 
-![設計大師 Bill Bensley 的驚人創作](https://images.gobaligo.id/vocus/vocus_c853b7f575c5d171574eb93d04f9092e.jpg)
+![设计大师 Bill Bensley 的惊人创作](https://images.gobaligo.id/vocus/vocus_c853b7f575c5d171574eb93d04f9092e.jpg)
 
 ## 独特的「帐篷村」住宿体验
 
@@ -57,15 +57,15 @@ Capella Ubud 的一大特色是其「帐篷村」概念。度假村拥有 22 顶
 
 这些帐篷设计精致，不仅提供奢华的舒适体验，还让旅客能够感受到如同走入历史场景般的探索乐趣，每一次住宿都是一场独特的冒险。
 
-![獨特的「帳篷村」住宿體驗](https://images.gobaligo.id/vocus/vocus_108aed9e35fe13fff4b3fe68f79c529b.jpg)
+![独特的「帐篷村」住宿体验](https://images.gobaligo.id/vocus/vocus_108aed9e35fe13fff4b3fe68f79c529b.jpg)
 
-![獨特的「帳篷村」住宿體驗](https://images.gobaligo.id/vocus/vocus_58e16aa38efa87270a9b2c3c6d62d0e9.jpg)
+![独特的「帐篷村」住宿体验](https://images.gobaligo.id/vocus/vocus_58e16aa38efa87270a9b2c3c6d62d0e9.jpg)
 
-![獨特的「帳篷村」住宿體驗](https://images.gobaligo.id/vocus/vocus_0a19b9f0e473f93c4a2d9e153aa96ed7.jpg)
+![独特的「帐篷村」住宿体验](https://images.gobaligo.id/vocus/vocus_0a19b9f0e473f93c4a2d9e153aa96ed7.jpg)
 
-![獨特的「帳篷村」住宿體驗](https://images.gobaligo.id/vocus/vocus_02acef29c66adb220e2cbaa8caf6d5b8.jpg)
+![独特的「帐篷村」住宿体验](https://images.gobaligo.id/vocus/vocus_02acef29c66adb220e2cbaa8caf6d5b8.jpg)
 
-![獨特的「帳篷村」住宿體驗](https://images.gobaligo.id/vocus/vocus_a37716be11ca97b5e7fee67abf445607.jpg)
+![独特的「帐篷村」住宿体验](https://images.gobaligo.id/vocus/vocus_a37716be11ca97b5e7fee67abf445607.jpg)
 
 ## Capella Ubud 的国际殊荣
 
@@ -73,7 +73,7 @@ Capella Ubud 荣获《Travel + Leisure》2020 年度「全球最佳酒店」的�
 
 Capella Ubud 的成功不仅来自于 Bensley 大师的设计灵感，还来自于度假村的无微不至的个性化服务和对可持续发展的承诺。每一顶帐篷都充满了独特的风格与历史故事，让入住的宾客感受到非凡的住宿体验。这些卓越的特质，使 Capella Ubud 在《Travel + Leisure》的「全球最佳酒店」评选中脱颖而出，获得了世界各地旅客的高度评价。
 
-![Capella Ubud 的國際殊榮](https://images.gobaligo.id/vocus/vocus_c56cd12868494f4dbf0405c011c1ebb6.jpg)
+![Capella Ubud 的国际殊荣](https://images.gobaligo.id/vocus/vocus_c56cd12868494f4dbf0405c011c1ebb6.jpg)
 
 此次荣誉不仅彰显了 Capella Ubud 在全球豪华酒店中的领导地位，也再度肯定了其在创新设计、卓越服务以及可持续发展方面的持续努力。
 
@@ -85,11 +85,11 @@ Capella Ubud 不仅专注于提供奢华的体验，同时也致力于环境保�
 
 如果你寻求的是一个结合自然、文化、历史与奢华的完美度假体验，Capella Ubud 绝对是最佳选择。这里不仅是一个让你放松身心的地方，还是一个充满灵感与惊喜的天地。设计师 Bill Bensley 将探险精神与艺术创作巧妙结合，为每一位到访的旅客带来无与伦比的住宿体验。
 
-![為什麼選擇 Capella Ubud？](https://images.gobaligo.id/vocus/vocus_89aa223bb8eb2c1309d0ea4cfab3bc06.jpg)
+![为什么选择 Capella Ubud？](https://images.gobaligo.id/vocus/vocus_89aa223bb8eb2c1309d0ea4cfab3bc06.jpg)
 
-![為什麼選擇 Capella Ubud？](https://images.gobaligo.id/vocus/vocus_f557816503b30d433c4fc1aa774234fa.jpg)
+![为什么选择 Capella Ubud？](https://images.gobaligo.id/vocus/vocus_f557816503b30d433c4fc1aa774234fa.jpg)
 
-![為什麼選擇 Capella Ubud？](https://images.gobaligo.id/vocus/vocus_1f28366968d61aa39eabf25c98b921a5.jpg)
+![为什么选择 Capella Ubud？](https://images.gobaligo.id/vocus/vocus_1f28366968d61aa39eabf25c98b921a5.jpg)
 
 ## 总结
 
@@ -99,7 +99,7 @@ Capella Ubud 的魅力在于它无与伦比的自然景观、独特的设计与�
 
 ▶[Capella Ubud 房价 & 空房查询](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=5347453) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-21877118/capella-ubud-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/KEdbfmVg)
 
-![總結](https://images.gobaligo.id/vocus/vocus_0aff256da208300bcfc81788611a1174.jpg)
+![总结](https://images.gobaligo.id/vocus/vocus_0aff256da208300bcfc81788611a1174.jpg)
 
 想了解更多乌布攻略？[请点击这里](/zh-cn/blog/ubud-guide/)
 

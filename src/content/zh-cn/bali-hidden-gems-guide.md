@@ -30,15 +30,15 @@ _srcHash: 773a4e34841cde72981b68a7f7ac5fd3
 
 首先来到了热闹的水明漾，这里的繁华与现代感无疑是巴厘岛的象征之一。我选择入住了 **Indigo Seminyak** 酒店，这家酒店不仅地理位置绝佳，步行即可抵达知名的双六海滩（Double Six Beach）。每天黄昏时，点上一杯饮料，面朝海滩，静待夕阳落下的那一刻，内心有一种无比放松的平静。这样的惬意生活让人彻底忘记了日常的繁忙，宛如度假天堂。
 
-![水明漾的迷人氛圍](https://images.gobaligo.id/images/2026-06/1780835771159-118392087.jpeg)
+![水明漾的迷人氛围](https://images.gobaligo.id/images/2026-06/1780835771159-118392087.jpeg)
 
-![水明漾的迷人氛圍](https://images.gobaligo.id/images/2026-06/1780835771763-212202084.jpeg)
+![水明漾的迷人氛围](https://images.gobaligo.id/images/2026-06/1780835771763-212202084.jpeg)
 
-![水明漾的迷人氛圍](https://images.gobaligo.id/images/2026-06/1780835772181-373471619.jpeg)
+![水明漾的迷人氛围](https://images.gobaligo.id/images/2026-06/1780835772181-373471619.jpeg)
 
-![水明漾的迷人氛圍](https://images.gobaligo.id/images/2026-06/1780835772688-5c6f62c2e91e3690f2783aa9f8c60b8a.jpeg)
+![水明漾的迷人氛围](https://images.gobaligo.id/images/2026-06/1780835772688-5c6f62c2e91e3690f2783aa9f8c60b8a.jpeg)
 
-![水明漾的迷人氛圍](https://images.gobaligo.id/images/2026-06/1780835773221-44a9e8d668fba5907a6dc3e0cf5bb218.jpeg)
+![水明漾的迷人氛围](https://images.gobaligo.id/images/2026-06/1780835773221-44a9e8d668fba5907a6dc3e0cf5bb218.jpeg)
 
 > ▶Indigo Seminyak 订房优惠 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1220348) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-7599479/hotel-indigo-bali-seminyak-beach-by-ihg/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/Wod9awed)
 
@@ -78,7 +78,7 @@ Kebun Bistro（施念忻提供）
 
 德哥朗梯田（施念忻提供）
 
-![我們還去了Montana Del cafe。這間咖啡廳景在烏布很美很值得去。點我看「烏布攻略」](https://images.gobaligo.id/vocus/vocus_d3a11499461fd7f17140d3839b6f8672.jpg)
+![我们还去了Montana Del cafe。这间咖啡厅景在乌布很美很值得去。点我看「乌布攻略」](https://images.gobaligo.id/vocus/vocus_d3a11499461fd7f17140d3839b6f8672.jpg)
 
 [我们还去了Montana Del cafe。这间咖啡厅在乌布很美很值得去。点我看「乌布攻略」](/zh-cn/blog/ubud-guide/)
 

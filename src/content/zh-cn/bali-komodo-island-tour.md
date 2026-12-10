@@ -31,7 +31,7 @@ _srcHash: 25158696e47b1c76402187d9705a1372
 
 在此，我想要强力推荐巴厘岛的包车司机小吴。在巴厘岛的三天，我们得到了小吴的全程陪伴与照顾。小吴是Betty Pinky的老公，中文说得非常流利，所以我们在台湾时就已经开始与他讨论行程。他能够根据我们的需求安排住宿、活动，无论是上山下海的行程还是品尝当地小吃，他都驾轻就熟以最轻松的方式带我们深入体验巴厘岛的风情。
 
-![我們在峇里島本島的一些行程（Tyty Chow提供）](https://images.gobaligo.id/vocus/vocus_068d1f4b17fa355c6356a29d59238cf6.jpg)
+![我们在峇里岛本岛的一些行程（Tyty Chow提供）](https://images.gobaligo.id/vocus/vocus_068d1f4b17fa355c6356a29d59238cf6.jpg)
 
 我们在巴厘岛本岛的一些行程（Tyty Chow提供）
 
@@ -59,13 +59,13 @@ https://youtu.be/rVM2inxq8G4
 
 我们的科莫多岛两天一夜船宿行程堪称一次难忘的体验。船宿的舒适程度超乎我们的预期，海面平静，微微的海风让人感到非常惬意（但还是要以当时的气象为准）。船上的餐点虽然简单，但非常美味，其中烤鱼的味道更是让人难以忘怀。
 
-![科摩多島船宿及美景（Tyty Chow提供）](https://images.gobaligo.id/vocus/vocus_a615a173436b8ee9cd7ee4f0d691c0ea.jpg)
+![科摩多岛船宿及美景（Tyty Chow提供）](https://images.gobaligo.id/vocus/vocus_a615a173436b8ee9cd7ee4f0d691c0ea.jpg)
 
 科莫多岛船宿及美景（Tyty Chow提供）
 
 参加船宿最大的优势之一就是可以在帕达尔岛欣赏日出，而无需像参加快艇行程那样来回奔波。快艇行程通常无法安排日出观赏，而船宿则让我们有机会看到帕达尔的壮丽日出。此外，傍晚的夕阳与夜晚的星空也让我们流连忘返。
 
-![左：帕達爾日出/中：有成群蝙蝠飛過，可惜太暗沒拍出/右：蘭科洞穴游泳（Tyty Chow提供）](https://images.gobaligo.id/vocus/vocus_501ebd9a73e18b60967656df34adeb8f.jpg)
+![左：帕达尔日出/中：有成群蝙蝠飞过，可惜太暗没拍出/右：兰科洞穴游泳（Tyty Chow提供）](https://images.gobaligo.id/vocus/vocus_501ebd9a73e18b60967656df34adeb8f.jpg)
 
 左：帕达尔日出/中：有成群蝙蝠飞过，可惜太暗没拍出/右：兰科洞穴游泳（Tyty Chow提供）
 
@@ -87,7 +87,7 @@ https://youtu.be/LmPOP6UN4FA
 
 ## 专业行程点这里：
 
-![「峇里島+科摩多島」套裝行程](https://images.gobaligo.id/vocus/vocus_b44d6f245184aea60972fa03ca2e2331.png)
+![「峇里岛+科摩多岛」套装行程](https://images.gobaligo.id/vocus/vocus_b44d6f245184aea60972fa03ca2e2331.png)
 
 > [两人成行轻奢团](/zh-cn/blog/bali-komodo-luxury-tour-2026/)
 
@@ -95,7 +95,7 @@ https://youtu.be/LmPOP6UN4FA
 
 您觉得Tyty Chow他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程喔！
 
-![「峇里島+科摩多島」的套裝行程](https://images.gobaligo.id/vocus/vocus_4f3c9335329415b15de58f37454557bb.jpg)
+![「峇里岛+科摩多岛」的套装行程](https://images.gobaligo.id/vocus/vocus_4f3c9335329415b15de58f37454557bb.jpg)
 
 点击这里观看更多巴厘岛精彩游记
 

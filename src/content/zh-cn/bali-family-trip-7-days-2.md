@@ -63,19 +63,19 @@ The Dusun Villa的介绍已收录在「[水明漾20+ 令人惊艳的巴厘岛vil
 
 这里可以预约欣赏Kecak Dance，不用在人群中挤来挤去。住宿还附赠非常丰盛的下午茶和早餐，度假村的环境悠闲，服务人员亲切友好，特别对孩童非常友善。整个度假村坐落在稻田和荷花池中，景色美不胜收，让人感觉仿佛置身于世外桃源。
 
-![烏布住宿](https://images.gobaligo.id/images/2026-06/1780821737232-49706884.jpg)
+![乌布住宿](https://images.gobaligo.id/images/2026-06/1780821737232-49706884.jpg)
 
-![烏布住宿](https://images.gobaligo.id/images/2026-06/1780821737623-148960887.jpg)
+![乌布住宿](https://images.gobaligo.id/images/2026-06/1780821737623-148960887.jpg)
 
-![烏布住宿](https://images.gobaligo.id/images/2026-06/1780821738127-148964233.jpg)
+![乌布住宿](https://images.gobaligo.id/images/2026-06/1780821738127-148964233.jpg)
 
-![烏布住宿](https://images.gobaligo.id/images/2026-06/1780821738590-148964236.jpg)
+![乌布住宿](https://images.gobaligo.id/images/2026-06/1780821738590-148964236.jpg)
 
-![烏布住宿](https://images.gobaligo.id/images/2026-06/1780821739100-148967973.jpg)
+![乌布住宿](https://images.gobaligo.id/images/2026-06/1780821739100-148967973.jpg)
 
-![烏布住宿](https://images.gobaligo.id/images/2026-06/1780821739526-148970216.jpg)
+![乌布住宿](https://images.gobaligo.id/images/2026-06/1780821739526-148970216.jpg)
 
-![烏布住宿](https://images.gobaligo.id/images/2026-06/1780821740128-148970219.jpg)
+![乌布住宿](https://images.gobaligo.id/images/2026-06/1780821740128-148970219.jpg)
 
 ▶[查看Tanah Gajah空房、房型、房价](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=69555) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-987913/the-chedi-club-tanah-gajah-ubud-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/kFUdWN1A)
 
@@ -85,7 +85,7 @@ The Dusun Villa的介绍已收录在「[水明漾20+ 令人惊艳的巴厘岛vil
 
 ## **Day 1：**
 
-![金巴蘭（Ya-yun Chen提供）](https://images.gobaligo.id/vocus/vocus_93a92d62cee0cfc04cdeeadfa545bb24.jpg)
+![金巴兰（Ya-yun Chen提供）](https://images.gobaligo.id/vocus/vocus_93a92d62cee0cfc04cdeeadfa545bb24.jpg)
 
 金巴兰（Ya-yun Chen提供）
 
@@ -93,7 +93,7 @@ The Dusun Villa的介绍已收录在「[水明漾20+ 令人惊艳的巴厘岛vil
 
 ## **Day 2：**
 
-![住在有大泳池的villa特別適合帶小孩的家庭（Ya-yun Chen提供）](https://images.gobaligo.id/vocus/vocus_721c53131e7fb412075b33185bb4b468.jpg)
+![住在有大泳池的villa特别适合带小孩的家庭（Ya-yun Chen提供）](https://images.gobaligo.id/vocus/vocus_721c53131e7fb412075b33185bb4b468.jpg)
 
 住在有大泳池的villa特别适合带小孩的家庭（Ya-yun Chen提供）
 
@@ -101,7 +101,7 @@ The Dusun Villa的介绍已收录在「[水明漾20+ 令人惊艳的巴厘岛vil
 
 - 早上在Villa享用悠闲的早餐并游泳，然后前往iiga Warung享用美味的猪肋排午餐。这家餐厅的猪肋排香嫩多汁，让人食指大动。
 
-![GWK擁有全世界第四高的雕像建築](https://images.gobaligo.id/vocus/vocus_e50fd39f5aa92927dcdea4cf66420d13.jpg)
+![GWK拥有全世界第四高的雕像建筑](https://images.gobaligo.id/vocus/vocus_e50fd39f5aa92927dcdea4cf66420d13.jpg)
 
 GWK拥有全世界第四高的雕像建筑
 
@@ -117,7 +117,7 @@ GWK有定时整点的免费表演，随到随入场。如果不想额外花钱�
 
 > 这类景点的门票行情会随旺季调整，建议出发前到 **[巴厘岛门票票价总表](/zh-cn/tickets/)** 确认最新参考价。
 
-![海上獨木舟（Ya-yun Chen提供）](https://images.gobaligo.id/vocus/vocus_0b17715e85338d194dcaf80fe98912fc.jpg)
+![海上独木舟（Ya-yun Chen提供）](https://images.gobaligo.id/vocus/vocus_0b17715e85338d194dcaf80fe98912fc.jpg)
 
 海上独木舟（Ya-yun Chen提供）
 
@@ -153,7 +153,7 @@ Nusa Penida（Ya-yun Chen提供）
 
 ## **Day 4：**
 
-![包車一日遊（Ya-yun Chen提供）](https://images.gobaligo.id/vocus/vocus_f2a109172a9a3e812e741f773c5dcd9c.jpg)
+![包车一日游（Ya-yun Chen提供）](https://images.gobaligo.id/vocus/vocus_f2a109172a9a3e812e741f773c5dcd9c.jpg)
 
 包车一日游（Ya-yun Chen提供）
 
@@ -171,7 +171,7 @@ https://youtu.be/op78Dk8CjL4
 
 - 早上在Villa享用悠闲的早餐并游泳，之后参加了Jungle Cart Ubub的活动，费用是USD$25/人，活动时间约2-3小时。这是一项非常刺激的户外活动，孩子们在森林中驾驶卡丁车，玩得不亦乐乎。
 
-![Jungle Cart 請看小傑的介紹](https://images.gobaligo.id/vocus/vocus_67919aa2ca07a223f708bf11bc265a00.jpg)
+![Jungle Cart 请看小杰的介绍](https://images.gobaligo.id/vocus/vocus_67919aa2ca07a223f708bf11bc265a00.jpg)
 
 [Jungle Cart 请看小杰的介绍](/zh-cn/blog/ubud-jungle-cart-adventure/)
 
@@ -185,13 +185,13 @@ https://youtu.be/s16gdTOjonU
 
 - 晚上我们在Villa预约了19:00的Kecak Dance表演，这样在舒适的环境中欣赏舞蹈，非常享受。
 
-![飯店的火舞表演（Ya-yun Chen提供）](https://images.gobaligo.id/vocus/vocus_4ec3b4a0f2fe79cebc76e5fd56055f8f.jpg)
+![饭店的火舞表演（Ya-yun Chen提供）](https://images.gobaligo.id/vocus/vocus_4ec3b4a0f2fe79cebc76e5fd56055f8f.jpg)
 
 店的火舞表演（Ya-yun Chen提供）
 
 ## **Day 6：**
 
-![Day 6活動（Ya-yun Chen提供）](https://images.gobaligo.id/vocus/vocus_fbfcac1aac0e23c266b596e9dff68b1a.jpg)
+![Day 6活动（Ya-yun Chen提供）](https://images.gobaligo.id/vocus/vocus_fbfcac1aac0e23c266b596e9dff68b1a.jpg)
 
 Day 6活动（Ya-yun Chen提供）
 

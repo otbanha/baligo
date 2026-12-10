@@ -41,7 +41,7 @@ _srcHash: ba266615a8706b5849f4e8e90f5a9df6
 
 当地旅游局表示，缴纳旅游税的过程不会超过 23 秒，强烈建议游客提前支付。
 
-![2024/2/14 起，前往峇里島旅遊必須多支出折合台幣 $300 元](https://images.gobaligo.id/images/2026-04/1776095669943-mixcollage-13-apr-2026-10-53-pm-603.jpg)
+![2024/2/14 起，前往峇里岛旅游必须多支出折合台币 $300 元](https://images.gobaligo.id/images/2026-04/1776095669943-mixcollage-13-apr-2026-10-53-pm-603.jpg)
 
 ## 跳岛还要再缴一次？
 
@@ -49,13 +49,13 @@ _srcHash: ba266615a8706b5849f4e8e90f5a9df6
 
 {{block:戶外}}
 
-![觀光税/旅遊稅僅需繳交一次！](https://images.gobaligo.id/vocus/vocus_cd11301d42f66a0fb33d5f4affd1beab.png)
+![观光税/旅游税仅需缴交一次！](https://images.gobaligo.id/vocus/vocus_cd11301d42f66a0fb33d5f4affd1beab.png)
 
 观光税/旅游税仅需缴交一次！
 
 ## 可以现场缴纳吗？
 
-![沒有線上繳交觀光税，下飛機後去這個櫃檯補繳](https://images.gobaligo.id/vocus/vocus_afc7d27a7b348f233f38f42bcaf925a0.jpg)
+![没有线上缴交观光税，下飞机后去这个柜台补缴](https://images.gobaligo.id/vocus/vocus_afc7d27a7b348f233f38f42bcaf925a0.jpg)
 
 没有在线缴纳观光税，下飞机后去这个柜台补缴
 
@@ -74,7 +74,7 @@ _srcHash: ba266615a8706b5849f4e8e90f5a9df6
 
 共有七种签证类别免除支付这项税费，包括外交、官方、交通工具机组人员、学生签证、暂时或永久居留许可（KITAS和KITAP）持有人等。申请免除税款必须提前**至少一个月提交**，当地旅游当局将在最多五个工作日内许可。
 
-免除签证持有人必须**事先提交**申请并符合Love Bali系统的要求。如果获得批准，Love Bali系统将向外國游客发送一条通知和免税批准的证明（以QR码的形式）。
+免除签证持有人必须**事先提交**申请并符合Love Bali系统的要求。如果获得批准，Love Bali系统将向外国游客发送一条通知和免税批准的证明（以QR码的形式）。
 
 ## 观光税支付方式与检查信息：
 

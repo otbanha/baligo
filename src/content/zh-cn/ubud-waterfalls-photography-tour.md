@@ -29,7 +29,7 @@ _srcHash: ece753cd4187636cb1502ceec21bc580
 
 来到巴厘岛度假，我和我的旅伴希望能留下更多美好的回忆。在众多旅游选择中，我们决定预订一个特别的行程 - 「巴厘岛专业摄影师随行一日游」。这个套餐不仅提供景点导览，更重要的是有专业摄影师全程跟拍，使用相机和航拍机为我们记录每个珍贵时刻。对于想要拍出美美照片却又不想错过亲身体验的我们来说，这样的安排再完美不过了！
 
-![峇里島專業攝影師/空拍隨行一日遊 - 烏布與瀑布之旅](https://images.gobaligo.id/vocus/vocus_4e1717a9a6a869486f410bf4911f00e0.jpg)
+![峇里岛专业摄影师/空拍随行一日游 - 乌布与瀑布之旅](https://images.gobaligo.id/vocus/vocus_4e1717a9a6a869486f410bf4911f00e0.jpg)
 
 ## 出发前的准备
 
@@ -37,7 +37,7 @@ _srcHash: ece753cd4187636cb1502ceec21bc580
 
 ▶[**Sheraton Bali Kuta Resort 订房链接**](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=407502) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-987824/sheraton-bali-kuta-resort/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/q7Xyh0DQ)
 
-![出發前的準備](https://images.gobaligo.id/vocus/vocus_25c77ae3894da2cae177666ebed9781f.jpg)
+![出发前的准备](https://images.gobaligo.id/vocus/vocus_25c77ae3894da2cae177666ebed9781f.jpg)
 
 想了解更多库塔攻略？[请点击这里](/zh-cn/blog/kuta-guide/)
 
@@ -60,7 +60,7 @@ _srcHash: ece753cd4187636cb1502ceec21bc580
 
 > 想比价更多景点门票？可以到 [**巴厘岛门票票价总表**](/zh-cn/tickets/) 看看，49 个热门景点都附 Klook／Agoda／Trip.com 订票链接。
 
-![第一站：烏布聖猴森林保護區](https://images.gobaligo.id/vocus/vocus_cc3f496a03ce0af43e1dac90c9f6bda4.jpg)
+![第一站：乌布圣猴森林保护区](https://images.gobaligo.id/vocus/vocus_cc3f496a03ce0af43e1dac90c9f6bda4.jpg)
 
 在这里，调皮的猴子们成为了我们照片中的最佳配角。摄影师熟练地运用专业相机捕捉我们与猴子互动的珍贵瞬间。古老的寺庙建筑在绿荫的环绕下显得格外神秘，每一个角度都成为完美的拍摄背景。我们在这里待了快一个小时。
 
@@ -84,13 +84,13 @@ _srcHash: ece753cd4187636cb1502ceec21bc580
 
 这里离乌布有一点距离，也正因为如此可以享受人少景美的悠哉感。在车上打了一个盹，我们抵达停车场。我们的行程包含了所有景点的门票，所以我们只要跟着 Udin 走就是。沿着小径穿越茂密的热带雨林，瀑布的声音渐渐清晰。蒂布马纳瀑布仿佛银丝从天而降，洒落在碧绿潭水中。
 
-![第三站：蒂布馬納瀑布](https://images.gobaligo.id/vocus/vocus_0f90bb6512bf564843f7ec10f5422a89.jpg)
+![第三站：蒂布马纳瀑布](https://images.gobaligo.id/vocus/vocus_0f90bb6512bf564843f7ec10f5422a89.jpg)
 
-![第三站：蒂布馬納瀑布](https://images.gobaligo.id/vocus/vocus_cc0b6e8b9a4393a670407aa8edbc6aeb.jpg)
+![第三站：蒂布马纳瀑布](https://images.gobaligo.id/vocus/vocus_cc0b6e8b9a4393a670407aa8edbc6aeb.jpg)
 
 在这里摄影师充分发挥了无人机的优势，从上方拍摄瀑布的全貌，同时也用相机记录我们在瀑布前的各种姿态。清澈的池水倒映着我们开心的笑容，每一张照片都充满了生动的能量。
 
-![第三站：蒂布馬納瀑布](https://images.gobaligo.id/vocus/vocus_e4e3b5818941b29c25a2d591ec46a08d.jpg)
+![第三站：蒂布马纳瀑布](https://images.gobaligo.id/vocus/vocus_e4e3b5818941b29c25a2d591ec46a08d.jpg)
 
 想了解更多乌布攻略？[请点击这里](/zh-cn/blog/ubud-guide/)
 

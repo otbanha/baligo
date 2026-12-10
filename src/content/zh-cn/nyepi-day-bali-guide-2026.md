@@ -21,7 +21,7 @@ _srcHash: f4ec7794aa286a9e6a4d158d40203a19
 
 巴厘岛静居日（Nyepi Day），这可是巴厘岛最独特、最神圣的节日之一，岛上瞬间从超热闹变成「全世界最安静的一天」，超有仪式感！
 
-![【寧靜日攻略】2026峇里島靜居日/寧靜日（Nyepi Day）｜妖怪大遊行須知](https://images.gobaligo.id/vocus/vocus_feb933a483aca657236751e5a8e9ad93.jpg)
+![【宁静日攻略】2026峇里岛静居日/宁静日（Nyepi Day）｜妖怪大游行须知](https://images.gobaligo.id/vocus/vocus_feb933a483aca657236751e5a8e9ad93.jpg)
 
 ## 2026 巴厘岛静居日（Nyepi）完整指南：从Ogoh-ogoh狂欢到24小时静默
 
@@ -31,7 +31,7 @@ _srcHash: f4ec7794aa286a9e6a4d158d40203a19
 
 巴厘岛 Nyepi（静居日）2026 时间轴提醒
 
-![先搞懂時間軸（超重要！）](https://images.gobaligo.id/vocus/vocus_a59afd2356b35bfaf178bf55f2cce4f1.png)
+![先搞懂时间轴（超重要！）](https://images.gobaligo.id/vocus/vocus_a59afd2356b35bfaf178bf55f2cce4f1.png)
 
 ### 3/18 下午开始
 
@@ -76,7 +76,7 @@ _srcHash: f4ec7794aa286a9e6a4d158d40203a19
 4. **Ubud（乌布）Central / Ubud Palace 或 Monkey Forest附近** 更文化、更艺术风。游行相对优雅、戏剧性强，适合喜欢深度体验的人。Peliatan Royal Palace周边也很热闹。
 5. **其他chill地点：Sanur（靠近McDonald's）、Canggu（Batu Bolong & Berawa）、Kerobokan（Lio Square）** 如果你在这些区域住，走出饭店就能看到本地社区版，比较亲切、不那么挤。
 
-![最佳觀賞地點（從最盛大到chill一點的排序）：](https://images.gobaligo.id/vocus/vocus_973019ee2bd0d68dc174e5e569c030a0.png)
+![最佳观赏地点（从最盛大到chill一点的排序）：](https://images.gobaligo.id/vocus/vocus_973019ee2bd0d68dc174e5e569c030a0.png)
 
 **小提醒**：很多地方下午就开始封路，Grab或出租车可能进不去。建议提早包车或走路过去。游行后有些Ogoh-ogoh会烧掉，烟雾很大，戴口罩或避开下风处。
 

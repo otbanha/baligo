@@ -18,7 +18,7 @@ lang: zh-cn
 _srcHash: c0f09de00c15b637da6fc20e574299a2
 _translateIncomplete: true
 ---
-![峇里島同一個地方待四天能玩什麼？四天烏布之旅程紀錄](https://images.gobaligo.id/vocus/vocus_53ad30b22fb7ff7092abe536a294b524.jpg)
+![峇里岛同一个地方待四天能玩什么？四天乌布之旅程纪录](https://images.gobaligo.id/vocus/vocus_53ad30b22fb7ff7092abe536a294b524.jpg)
 
 **先讲结论**：乌布4天行程建议安排——素食餐厅Wild Fire（招牌Gado-Gado沙拉）、圣猴森林（**注意随身物品，猴子会偷背包内财物**，建议提前买门票避开现场排队）、以及天空步道（Campuhan Ridge Walk）周边乡间漫游，步调轻松、不用天天换酒店也能玩满4天。
 
@@ -76,13 +76,13 @@ _translateIncomplete: true
 
 > 【Ubud】[巴厘岛精选Instagram景点一日游](https://affiliate.klook.com/redirect?aid=116349&aff_adid=816438&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F23429-best-instagram-spots-photographer-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Df296c9cc4d)
 
-> 【Ubud】[峇里島聖泉寺淨身私人一日遊](https://affiliate.klook.com/redirect?aid=116349&aff_adid=816438&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F16083-eat-pray-love-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Df2f12be40c)
+> 【Ubud】[峇里岛圣泉寺净身私人一日游](https://affiliate.klook.com/redirect?aid=116349&aff_adid=816438&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F16083-eat-pray-love-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Df2f12be40c)
 
 ## 更多乌布景点介绍
 
 我们收集了超过100个景点/玩法的[[2026巴厘岛乌布完整攻略](/zh-cn/blog/ubud-guide/)]提供给乌布旅游者参考哦！
 
-![烏布完整攻略請按我](https://images.gobaligo.id/vocus/vocus_6669af373794716c6a95b23100cb5c11.png)
+![乌布完整攻略请按我](https://images.gobaligo.id/vocus/vocus_6669af373794716c6a95b23100cb5c11.png)
 
 [乌布完整攻略请点我](/zh-cn/blog/ubud-guide/)
 

@@ -39,7 +39,7 @@ ULTRAs 由全球知名的奢华旅游品牌 Ultratravel 主办，是年度最受
 
 ## **「最佳可持续酒店」的殊荣与意义**
 
-![「最佳永續飯店」的殊榮與意義](https://images.gobaligo.id/vocus/vocus_cfbbdb303c4d9cc59f6ee524f1fddcac.jpg)
+![「最佳永续饭店」的殊荣与意义](https://images.gobaligo.id/vocus/vocus_cfbbdb303c4d9cc59f6ee524f1fddcac.jpg)
 
 The Apurva Kempinski Bali 总经理 Vincent Guironnet 在接受荣誉时表示：
 
@@ -58,7 +58,7 @@ The Apurva Kempinski Bali 总经理 Vincent Guironnet 在接受荣誉时表示�
 
 ## **The Apurva Kempinski Bali 的可持续实践**
 
-![The Apurva Kempinski Bali 的永續實踐](https://images.gobaligo.id/vocus/vocus_eed3108b28cf3ca5fc3766481d9d747b.jpg)
+![The Apurva Kempinski Bali 的永续实践](https://images.gobaligo.id/vocus/vocus_eed3108b28cf3ca5fc3766481d9d747b.jpg)
 
 **1. 环境可持续：创新与绿色行动**
 
@@ -84,23 +84,23 @@ The Apurva Kempinski Bali 深信**支持当地社区是可持续发展的关键*
 
 ## **设计与文化的完美结合**
 
-![設計與文化的完美結合](https://images.gobaligo.id/vocus/vocus_7b344ee09db7f37785935fd0893cc7bc.jpg)
+![设计与文化的完美结合](https://images.gobaligo.id/vocus/vocus_7b344ee09db7f37785935fd0893cc7bc.jpg)
 
 除了环保与社会责任，The Apurva Kempinski Bali 更以其独特的设计与文化体验闻名。酒店的建筑灵感来自于 **印尼的玛札巴希特王朝（Majapahit）**，以现代方式呈现印尼的建筑传统与自然元素。
 
 此外，其年度营销活动「**Powerful Indonesia**」更是对印尼文化与遗产的礼赞。从艺术品展示到烹饪体验，酒店致力于将印尼的多元文化与宾客共享，为他们带来丰富且深具意义的旅游体验。
 
-![設計與文化的完美結合](https://images.gobaligo.id/vocus/vocus_8546b2ac73a2501a4cdcedee144940e3.jpg)
+![设计与文化的完美结合](https://images.gobaligo.id/vocus/vocus_8546b2ac73a2501a4cdcedee144940e3.jpg)
 
-![設計與文化的完美結合](https://images.gobaligo.id/vocus/vocus_044a418e90b90d6ef815ca9a53439e92.jpg)
+![设计与文化的完美结合](https://images.gobaligo.id/vocus/vocus_044a418e90b90d6ef815ca9a53439e92.jpg)
 
-![設計與文化的完美結合](https://images.gobaligo.id/vocus/vocus_9d8178559e78ae80c6ed16ebc8bf6b1c.jpg)
+![设计与文化的完美结合](https://images.gobaligo.id/vocus/vocus_9d8178559e78ae80c6ed16ebc8bf6b1c.jpg)
 
 ***
 
 ## **奢华与可持续的典范**
 
-![Koral Restaurant 讓你置身於海綿寶寶的海底世界](https://images.gobaligo.id/vocus/vocus_9f3b0b7324ddd242b0887bc6940f20d6.jpg)
+![Koral Restaurant 让你置身于海绵宝宝的海底世界](https://images.gobaligo.id/vocus/vocus_9f3b0b7324ddd242b0887bc6940f20d6.jpg)
 
 Koral Restaurant 让你置身于海绵宝宝的海底世界
 
@@ -116,6 +116,6 @@ The Apurva Kempinski Bali 荣获 ULTRAs 2024「最佳可持续酒店」的殊荣
 
 请看我们收集了40个住宿、美食、活动的[攻略地图](/zh-cn/blog/nusa-dua-guide/)
 
-![努沙杜瓦攻略地圖](https://images.gobaligo.id/vocus/vocus_63cd2daa53e7c8cb15724fdcda0ec1f9.png)
+![努沙杜瓦攻略地图](https://images.gobaligo.id/vocus/vocus_63cd2daa53e7c8cb15724fdcda0ec1f9.png)
 
 [努沙杜瓦攻略地图](/zh-cn/blog/nusa-dua-guide/)

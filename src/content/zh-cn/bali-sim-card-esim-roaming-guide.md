@@ -25,7 +25,7 @@ lang: zh-cn
 _srcHash: 82a8fd5b057bbe5070d967005a414433
 ---
 
-![峇里島網卡推薦：SIM卡、eSIM 與漫遊方案優缺點完全比較](https://images.gobaligo.id/vocus/vocus_db855d72e3a3f085829e4471ce055f11.jpg)
+![峇里岛网卡推荐：SIM卡、eSIM 与漫游方案优缺点完全比较](https://images.gobaligo.id/vocus/vocus_db855d72e3a3f085829e4471ce055f11.jpg)
 
 巴厘岛的旅馆虽然提供免费的Wi-Fi，但当你出门在外需要查资料、导航、打卡或上传照片时，移动网络仍然是必不可少的。
 
@@ -69,7 +69,7 @@ _srcHash: 82a8fd5b057bbe5070d967005a414433
 
 如果你的手机可以使用eSIM，信号最稳定、最推荐的eSIM套餐是[这个](/zh-cn/blog/bali-esim-travel-guide/)！
 
-![eSIM推薦](https://images.gobaligo.id/images/2026-03/1774795350035-d191a0b14c5f198b32ba296c4e0035b1.jpg)
+![eSIM推荐](https://images.gobaligo.id/images/2026-03/1774795350035-d191a0b14c5f198b32ba296c4e0035b1.jpg)
 
 {{block:klook}}
 

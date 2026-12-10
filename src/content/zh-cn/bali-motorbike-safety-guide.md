@@ -29,11 +29,11 @@ _srcHash: 21ab8f4bc09331b3d59b9839d71030d2
 
 近日，一名来自我们脸书社团的团友Poon分享了他去巴厘岛的旅游经历，强调了旅游安全的重要性，尤其是骑机车时的风险。他提醒其他旅客，在巴厘岛游玩时一定要特别注意安全。
 
-![峇里島機車事故自救指南：國際駕照規定、保險理賠漏洞與如何安全移動全攻略](https://images.gobaligo.id/vocus/vocus_b84e8bf33672e13070024de3c98fb7bc.jpg)
+![峇里岛机车事故自救指南：国际驾照规定、保险理赔漏洞与如何安全移动全攻略](https://images.gobaligo.id/vocus/vocus_b84e8bf33672e13070024de3c98fb7bc.jpg)
 
 Poon在返程时遇到了两位受伤的旅客，他们都是亚洲面孔，且都是年轻人。这两位受伤者与Poon同机返程。骑机车虽然方便，但在陌生的环境下，意外的发生率相当高。
 
-![峇里島機車事故自救指南：國際駕照規定、保險理賠漏洞與如何安全移動全攻略](https://images.gobaligo.id/vocus/vocus_1a17602d666ba618a75cd33abb72790a.png)
+![峇里岛机车事故自救指南：国际驾照规定、保险理赔漏洞与如何安全移动全攻略](https://images.gobaligo.id/vocus/vocus_1a17602d666ba618a75cd33abb72790a.png)
 
 ## 机车骑行便利与危险并存
 

@@ -21,7 +21,7 @@ _srcHash: 121555972c12bd3f8a856696cb72f773
 
 专家近日指出，巴厘岛可能面临发生「巨型逆冲断层」地震的潜在风险，这种地震的震源位于巴厘岛南部海域。印尼万隆理工学院地震学教授伊尔万·美拉诺解释说，巨型逆冲断层地震通常发生在板块交界处，并且规模往往超过8级。这些地震会造成地壳剧烈移动，从而引发海啸等严重灾害。
 
-![印尼的幾個可能發生超大地震的震點](https://images.gobaligo.id/vocus/vocus_07166b249c6efdf7ffb9ba46d68be6b1.jpg)
+![印尼的几个可能发生超大地震的震点](https://images.gobaligo.id/vocus/vocus_07166b249c6efdf7ffb9ba46d68be6b1.jpg)
 
 印尼的几个可能发生超大地震的震点
 
@@ -45,7 +45,7 @@ _srcHash: 121555972c12bd3f8a856696cb72f773
 
 ## 📩 **立即加入「巴厘岛旅游攻略」，成为巴厘岛旅游达人！**
 
-![立即加入「峇里島旅遊攻略」，成為峇里島旅遊達人！](https://images.gobaligo.id/vocus/vocus_42cc573e64bc77b3e507559a1dda5476.jpg)
+![立即加入「峇里岛旅游攻略」，成为峇里岛旅游达人！](https://images.gobaligo.id/vocus/vocus_42cc573e64bc77b3e507559a1dda5476.jpg)
 
 **通过免费订阅，你将获得：**
 

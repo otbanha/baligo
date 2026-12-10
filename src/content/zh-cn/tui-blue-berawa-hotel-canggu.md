@@ -25,7 +25,7 @@ _srcHash: d9b5c293b75f57c89925f245f05ea6ca
 ---
 ### TUI BLUE Berawa Hotel and Villas：巴厘岛坎古的奢华度假体验
 
-![TUI BLUE Berawa Hotel and Villas：峇里島倉古/長谷的奢華度假體驗](https://images.gobaligo.id/vocus/vocus_976ff3cb5c3a95b10db25df778f18265.jpg)
+![TUI BLUE Berawa Hotel and Villas：峇里岛仓古/长谷的奢华度假体验](https://images.gobaligo.id/vocus/vocus_976ff3cb5c3a95b10db25df778f18265.jpg)
 
 **先说结论**：TUI BLUE Berawa Hotel and Villas 是德国旅游巨头 TUI 于 **2024 年 12 月**在坎古开业的五星酒店，适合想体验国际连锁品牌服务品质、又想住在坎古潮流区域的旅客。
 
@@ -68,7 +68,7 @@ TUI BLUE Berawa Hotel and Villas位于坎古的贝拉瓦区，距离贝拉瓦海
 ![餐饮体验：美食与美景的双重享受](https://images.gobaligo.id/vocus/vocus_ab82630cb98d54352d56b2e7913ee901.jpg)
 ![餐饮体验：美食与美景的双重享受](https://images.gobaligo.id/vocus/vocus_9154b453ea4ba86c352f9fb01c4c28c1.jpg)
 
-![早餐真不錯😌 (盧彥廷提供)](https://images.gobaligo.id/vocus/vocus_9bd5864bdc1fa72ec63b71a39450bff5.jpg)
+![早餐真不错😌 (卢彦廷提供)](https://images.gobaligo.id/vocus/vocus_9bd5864bdc1fa72ec63b71a39450bff5.jpg)
 
 [早餐真不错😌 (卢彦廷提供)](https://www.facebook.com/share/p/1Fxa8Dm33o/)
 
@@ -88,15 +88,15 @@ TUI BLUE Berawa Hotel and Villas位于坎古的贝拉瓦区，距离贝拉瓦海
 
 ## 住客真实评论
 
-![住客真實評論](https://images.gobaligo.id/vocus/vocus_49dfaa5dd4d7e3308a661051f492e5c7.jpg)
+![住客真实评论](https://images.gobaligo.id/vocus/vocus_49dfaa5dd4d7e3308a661051f492e5c7.jpg)
 
 TUI BLUE Berawa Hotel and Villas 真是太棒了！酒店位置优越，几乎所有地方都在步行范围内，包括海滩、餐厅和咖啡厅。我们的房间非常舒适，所需的一切都应有尽有。感谢酒店让我们的旅程如此愉快和放松，真心推荐！💙
 
-![住客真實評論](https://images.gobaligo.id/vocus/vocus_2a03db169e5d2fdaff550fdc94aab6b3.jpg)
+![住客真实评论](https://images.gobaligo.id/vocus/vocus_2a03db169e5d2fdaff550fdc94aab6b3.jpg)
 
 我们12月31日入住这家酒店是为了方便参加FINN's跨年活动，结果体验真的超乎期待！酒店是全新的，刚开始连出租车司机都不太熟悉。酒店非常漂亮，尤其是屋顶酒吧，气氛超级放松，离周边的餐厅和便利设施也非常近。步行即可到达，减少了很多交通时间！推荐给想在坎古享受便利与美好住宿的人！🚶‍♂️🌴
 
-![住客真實評論](https://images.gobaligo.id/vocus/vocus_aae7e739eae711fc68d8d02d0339864c.jpg)
+![住客真实评论](https://images.gobaligo.id/vocus/vocus_aae7e739eae711fc68d8d02d0339864c.jpg)
 
 我们在TUI BLUE Berawa的住宿非常愉快！酒店员工亲切又乐于助人，让我们的体验变得特别美好。虽然酒店目前仍处于试运营阶段，有些小细节需要改进，但整体而言，我们感到非常满意，也深受照顾。非常感谢这次的用心服务，我们一定会再回来！😊
 
@@ -104,7 +104,7 @@ TUI BLUE Berawa Hotel and Villas 真是太棒了！酒店位置优越，几乎�
 
 ## 更多坎古住宿推荐
 
-![更多長谷住宿推薦](https://images.gobaligo.id/vocus/vocus_03fcc0f55bfdea2b573bb264af918028.png)
+![更多长谷住宿推荐](https://images.gobaligo.id/vocus/vocus_03fcc0f55bfdea2b573bb264af918028.png)
 
 坎古（Canggu）是巴厘岛近年来最受欢迎的旅游热点之一，以迷人的海滩、丰富的冲浪文化、时尚的咖啡厅和独特的波西米亚氛围闻名。无论是热爱运动的冲浪客、美食爱好者，还是追求放松氛围的旅人，坎古都能满足不同需求。
 

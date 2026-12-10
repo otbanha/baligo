@@ -19,7 +19,7 @@ category:
 lang: zh-cn
 _srcHash: a3c748c4b5fd23d96e33359ea26016e9
 ---
-![平價版馬爾地夫：印尼的天堂島嶼：馬魯古（Maluku ）介紹](https://images.gobaligo.id/vocus/vocus_17da9c41fcd163fd15b07a37a4a2e397.jpg)
+![平价版马尔地夫：印尼的天堂岛屿：马鲁古（Maluku ）介绍](https://images.gobaligo.id/vocus/vocus_17da9c41fcd163fd15b07a37a4a2e397.jpg)
 
 **先说结论**：马鲁古群岛（Maluku）被称为「平价版马尔代夫」，主要由塞兰岛（Seram）等岛屿组成，属热带雨林气候，全年温暖适合潜水与海上活动，位于苏拉威西岛以东、巴布亚以西，交通不如巴厘岛便利，适合想避开观光人潮、深度探索小众秘境海岛的旅客。
 
@@ -38,7 +38,7 @@ Maluku (马鲁古群岛)位于印度尼西亚东部地区，在地理位置上:
 
 马鲁古中部涵盖了多个岛屿，主要包括\*\*塞兰岛（Seram）\*\*以及周围的许多小型岛屿。这些岛屿被环绕在印度洋和太平洋交汇的海域，气候属于热带雨林气候，全年温暖湿润，非常适合潜水和海上活动。
 
-![1. 地理位置與氣候](https://images.gobaligo.id/vocus/vocus_57c6d073011f69505b098fcad7c34d6f.jpg)
+![1. 地理位置与气候](https://images.gobaligo.id/vocus/vocus_57c6d073011f69505b098fcad7c34d6f.jpg)
 
 ---
 
@@ -46,21 +46,21 @@ Maluku (马鲁古群岛)位于印度尼西亚东部地区，在地理位置上:
 
 马鲁古中部是自然爱好者的天堂，其原始的热带雨林和清澈见底的海洋吸引了无数冒险家。以下是一些不得不提的自然景点：
 
-![2. 自然景觀](https://images.gobaligo.id/vocus/vocus_ad1e695a7be1c5cad8bfce79b7be2668.jpg)
+![2. 自然景观](https://images.gobaligo.id/vocus/vocus_ad1e695a7be1c5cad8bfce79b7be2668.jpg)
 
 - **马努塞拉国家公园（Manusela National Park）**  
   马努塞拉国家公园是塞兰岛上的一个重要景点，拥有茂密的雨林和丰富的生物多样性，是热爱远足和观察野生动物者的梦幻之地。这里还是许多特有鸟类和植物的家园。
 - **奥拉海湾（Ora Beach）**  
   被誉为印尼版「马尔代夫」，奥拉海湾拥有纯净的白沙滩、平静的蓝色潟湖，以及适合浮潜的珊瑚礁，特别适合喜欢水上活动的游客。
 
-![2. 自然景觀](https://images.gobaligo.id/vocus/vocus_1cf25a9f62b17efd19365e6e7abf3564.jpg)
+![2. 自然景观](https://images.gobaligo.id/vocus/vocus_1cf25a9f62b17efd19365e6e7abf3564.jpg)
 
 - **内陆热带雨林**  
   塞兰岛上的雨林保留了其原始状态，适合远足、露营，以及观察许多只有在这片地区才看得到的动植物。
 - **Pantai Ngurtafur**  
   拥有一条延伸入海的白色沙洲，形状像条长长的白色丝带。沙洲长度可达2公里
 
-![2. 自然景觀](https://images.gobaligo.id/vocus/vocus_a7de8d6e803d45ae699dbe6b6fd12be9.jpg)
+![2. 自然景观](https://images.gobaligo.id/vocus/vocus_a7de8d6e803d45ae699dbe6b6fd12be9.jpg)
 
 ---
 
@@ -101,7 +101,7 @@ Maluku (马鲁古群岛)位于印度尼西亚东部地区，在地理位置上:
 
 ## 📩 **立即加入「巴厘岛旅游攻略」，成为巴厘岛旅游达人！**
 
-![立即加入「峇里島旅遊攻略」，成為峇里島旅遊達人！](https://images.gobaligo.id/vocus/vocus_42cc573e64bc77b3e507559a1dda5476.jpg)
+![立即加入「峇里岛旅游攻略」，成为峇里岛旅游达人！](https://images.gobaligo.id/vocus/vocus_42cc573e64bc77b3e507559a1dda5476.jpg)
 
 **通过免费订阅，你将获得：**
 

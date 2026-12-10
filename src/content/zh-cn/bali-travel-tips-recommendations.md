@@ -46,7 +46,7 @@ Peppers Seminyak 大推！(June Lin提供)
 
 ### 希尔顿酒店 Nusa Dua（2晚）
 
-![Hilton Nusa Dua, 五星的價格，不及格的硬體設施（June Lin 提供）](https://images.gobaligo.id/vocus/vocus_999f7ae586125ba8183e3108a025fce5.jpg)
+![Hilton Nusa Dua, 五星的价格，不及格的硬体设施（June Lin 提供）](https://images.gobaligo.id/vocus/vocus_999f7ae586125ba8183e3108a025fce5.jpg)
 
 Hilton Nusa Dua, 五星的价格，不及格的硬件设施（June Lin 提供）
 
@@ -60,7 +60,7 @@ Hilton Nusa Dua, 五星的价格，不及格的硬件设施（June Lin 提供）
 
 ### The Cave
 
-![The Cave餐廳（June Lin提供）](https://images.gobaligo.id/vocus/vocus_b691df9fca528e5219964aca698c0e60.jpg)
+![The Cave餐厅（June Lin提供）](https://images.gobaligo.id/vocus/vocus_b691df9fca528e5219964aca698c0e60.jpg)
 
 The Cave餐厅（June Lin提供）
 
@@ -122,7 +122,7 @@ Koral 是凯宾斯基酒店内的高级餐厅，我们因为人多，订了三�
 
 ## 总结
 
-![總結](https://images.gobaligo.id/vocus/vocus_3266a1005589ebc80036e11447500755.png)
+![总结](https://images.gobaligo.id/vocus/vocus_3266a1005589ebc80036e11447500755.png)
 
 这次巴厘岛之旅，无论是豪华住宿还是地道美食，都让我体会到这座岛屿的独特魅力。尽管过程中有一些小插曲，但也让整个旅程更加难忘。如果你计划前往巴厘岛，希望我的经验分享能为你提供一些实用的建议，让你的旅程更加顺利且充满乐趣。不论是追求奢华享受还是探索当地风情，巴厘岛都能为你带来一段难忘的回忆。
 

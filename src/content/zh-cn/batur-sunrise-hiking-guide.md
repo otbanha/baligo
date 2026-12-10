@@ -53,7 +53,7 @@ _srcHash: d64a89f6d93a5dd03360e824ff376cb4
 
 登山路线概述：从山脚到山顶，总共有三个主要的休息站。每个休息站都是一个放松和补充能量的好地方。
 
-![登山過程](https://images.gobaligo.id/vocus/vocus_943cfde45f0d5e4c8028776be7761d3b.png)
+![登山过程](https://images.gobaligo.id/vocus/vocus_943cfde45f0d5e4c8028776be7761d3b.png)
 
 ### **第一休息站**
 
@@ -67,7 +67,7 @@ _srcHash: d64a89f6d93a5dd03360e824ff376cb4
 
 终于，我们站在了巴杜尔山的山顶。从这里可以看到360度的全景视角，令人屏息的美景尽收眼底。三座壮丽的火山——阿贡山、阿邦山和巴杜尔山，构成了一幅完美的自然画卷。随着太阳缓缓升起，天空从黑暗逐渐变为橙红色，这一刻让人感受到大自然的无限魅力。
 
-![巴杜爾山巔的壯麗日出](https://images.gobaligo.id/vocus/vocus_040067c34db9397ea52aaa21df16c3bd.png)
+![巴杜尔山巅的壮丽日出](https://images.gobaligo.id/vocus/vocus_040067c34db9397ea52aaa21df16c3bd.png)
 
 ### **日出后的活动**
 
@@ -81,7 +81,7 @@ _srcHash: d64a89f6d93a5dd03360e824ff376cb4
 
 回到库塔的路上，我们在几家咖啡馆停留，这些咖啡馆都拥有绝美的山景，非常适合休息和回味这次的登山体验。回到酒店后，我感到无比满足，这次巴杜尔山之旅实现了我多年的心愿。
 
-![回到庫塔](https://images.gobaligo.id/vocus/vocus_eb64b843848cfe5be13410cb5bb851ac.png)
+![回到库塔](https://images.gobaligo.id/vocus/vocus_eb64b843848cfe5be13410cb5bb851ac.png)
 
 ### **总结**
 

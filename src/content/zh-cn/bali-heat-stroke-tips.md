@@ -15,7 +15,7 @@ originalUrl: 'https://vocus.cc/article/696c7229fd897800017d45da'
 lang: zh-cn
 _srcHash: c26da63f212d7f5186e9143e7dd45116
 ---
-![【峇里島生存指南】中暑了怎麼辦？當地人才知道的 3 大消暑神水與SPA、急救建議！](https://images.gobaligo.id/vocus/vocus_0d7db454b968029e4ed332b57c147411.jpg)
+![【峇里岛生存指南】中暑了怎么办？当地人才知道的 3 大消暑神水与SPA、急救建议！](https://images.gobaligo.id/vocus/vocus_0d7db454b968029e4ed332b57c147411.jpg)
 
 **先讲结论**：巴厘岛当地解暑首选是 **Loloh Cemcem（青草药汁）**——用 Cemcem 叶、椰糖、肉桂与罗望子调配，酸甜微咸，在乌布等地可找到；也可选**绿椰子水**（电解质高糖分低）或路边摊的**绿豆粥（Bubur Kacang Hijau）**帮助利尿排毒，比单纯喝水更有效缓解热衰竭症状。
 
@@ -53,7 +53,7 @@ _srcHash: c26da63f212d7f5186e9143e7dd45116
 
 ## 中暑后可以按摩或spa吗？
 
-![中暑後可以按摩或spa嗎？](https://images.gobaligo.id/vocus/vocus_1120e315e89abf9baad7f4e4f333bee6.png)
+![中暑后可以按摩或spa吗？](https://images.gobaligo.id/vocus/vocus_1120e315e89abf9baad7f4e4f333bee6.png)
 
 中暑之后是否可以按摩或进行 SPA，取决于你目前的**身体状况**与**疗程类型**。在巴厘岛这种热带气候下，错误的按摩可能会加重中暑症状，因此需要特别谨慎。
 

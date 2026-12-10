@@ -44,7 +44,7 @@ _srcHash: b8dcae89e136018059f20ed05eac5ab6
 
 ## **抵达巴厘岛后：**
 
-![抵達峇里島後：](https://images.gobaligo.id/vocus/vocus_e13870a67da8a8539a2df155af5a63e5.jpg)
+![抵达峇里岛后：](https://images.gobaligo.id/vocus/vocus_e13870a67da8a8539a2df155af5a63e5.jpg)
 
 1. 行程不用排得太满，毕竟匆匆一游就要离开，不如好好放慢步伐，以愉悦的心情感受当地慢活，漫无目的地闲逛，喝杯冰凉饮料，让心灵获得喘息。
 2. 目前巴厘岛可以享受较为宁静的环境，至少海滩的污染程度也好了不少。
@@ -59,7 +59,7 @@ _srcHash: b8dcae89e136018059f20ed05eac5ab6
 3. 他自己都是自助旅行，不住酒店，全程住Villa不换住处。10天Villa的费用，约当台湾5天4晚的酒店价格。自助行程更加弹性，无需拘泥于套装行程。
 4. 语言障碍问题其实可以不必过于担忧，友善的笑容往往就是最好的沟通方式。再者，也可使用手机作为翻译的好帮手。
 
-![住房與行程規劃建議：](https://images.gobaligo.id/vocus/vocus_4f7dd250215384c6cd1e0e21abaea3b3.jpg)
+![住房与行程规划建议：](https://images.gobaligo.id/vocus/vocus_4f7dd250215384c6cd1e0e21abaea3b3.jpg)
 
 {{block:住宿}}
 

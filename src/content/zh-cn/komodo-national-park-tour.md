@@ -36,7 +36,7 @@ _srcHash: b0dc55b8b97da3f0b99e1d87872300bb
 
 Komodo科莫多国家公园位于巴厘岛以东，距离约一小时的飞行路程。由于目前没有直飞航班，需先从巴厘岛DPS机场搭乘国内线飞至Labuan Bajo的LBJ机场，接着从Labuan Bajo港口搭船展开跳岛一日游。科莫多之所以闻名，除了是全球唯一栖息地的科莫多龙外，还有亚洲少数的粉红海滩——这些景点都令人大开眼界。
 
-![無修圖無濾鏡，真的六個點裡面的每個海灘都美翻，而且人不多不會擁擠。右圖：粉紅沙灘因為是珊瑚礁碎片跟細白沙結合，所以其實蠻刺的。現場看就是有點粉粉的，正中午會偏紅，網路上太粉的顏色應該都有修圖😉（Astrid Chang提供）](https://images.gobaligo.id/vocus/vocus_3ea87ed7b5c7a2b7e49a6ad9fb84a29a.jpg)
+![无修图无滤镜，真的六个点里面的每个海滩都美翻，而且人不多不会拥挤。右图：粉红沙滩因为是珊瑚礁碎片跟细白沙结合，所以其实蛮刺的。现场看就是有点粉粉的，正中午会偏红，网路上太粉的颜色应该都有修图😉（Astrid Chang提供）](https://images.gobaligo.id/vocus/vocus_3ea87ed7b5c7a2b7e49a6ad9fb84a29a.jpg)
 
 无修图无滤镜，真的六个点里面的每个海滩都美翻，而且人不多不会拥挤。右图：粉红沙滩因为是珊瑚礁碎片跟细白沙结合，所以其实蛮刺的。现场看就是有点粉粉的，正中午会偏红，网络上太粉的颜色应该都有修图😉（Astrid Chang提供）
 
@@ -93,7 +93,7 @@ https://youtu.be/czpeOwygHcE
 
 ## **游记体验：梦幻景色与人文风情**
 
-![晚霞的顏色一直在變化，讓我們驚呼連連（Astrid Chang提供）](https://images.gobaligo.id/vocus/vocus_40f0480ac46b1ba00e62103f7ad6647b.jpg)
+![晚霞的颜色一直在变化，让我们惊呼连连（Astrid Chang提供）](https://images.gobaligo.id/vocus/vocus_40f0480ac46b1ba00e62103f7ad6647b.jpg)
 
 晚霞的颜色一直在变化，让我们惊呼连连（Astrid Chang提供）
 
@@ -108,31 +108,31 @@ https://youtu.be/czpeOwygHcE
 
 ## 以下请看图说故事：
 
-![左：早上6:15就要在碼頭集合，現場所有出海的人都會在這裡。感覺旅行社有儘量把同語種的遊客放同一團。右：第一站，導遊建議爬到第五個點才是最美的，我們因為時間壓力只到第四個，有上去的旅伴說他覺得風景差不多。（Astrid Chang提供）](https://images.gobaligo.id/vocus/vocus_190e37bab8c11ceae7940856205b60ce.jpg)
+![左：早上6:15就要在码头集合，现场所有出海的人都会在这里。感觉旅行社有尽量把同语种的游客放同一团。右：第一站，导游建议爬到第五个点才是最美的，我们因为时间压力只到第四个，有上去的旅伴说他觉得风景差不多。（Astrid Chang提供）](https://images.gobaligo.id/vocus/vocus_190e37bab8c11ceae7940856205b60ce.jpg)
 
 左：早上6:15就要在码头集合，现场所有出海的人都会在这里。感觉旅行社有尽量把同语种的游客放同一团。右：第一站，导游建议爬到第五个点才是最美的，我们因为时间压力只到第四个，有上去的旅伴说他觉得风景差不多。（Astrid Chang提供）
 
-![左：全程有木棧道樓梯，不難爬，但有點喘。右：沒有修圖的顏色，早上粉一點，陽光強了之後會變紅。（Astrid Chang提供）](https://images.gobaligo.id/vocus/vocus_218caedbc8403bdd9ac93538e7da123a.jpg)
+![左：全程有木栈道楼梯，不难爬，但有点喘。右：没有修图的颜色，早上粉一点，阳光强了之后会变红。（Astrid Chang提供）](https://images.gobaligo.id/vocus/vocus_218caedbc8403bdd9ac93538e7da123a.jpg)
 
 左：全程有木栈道楼梯，不难爬，但有点喘。右：没有修图的颜色，早上粉一点，阳光强了之后会变红。（Astrid Chang提供）
 
-![左：所以地上其實滿刺的，我的泳衣布料就帶了很多非常細小的紅色珊瑚微粒回家。右：說明有誤，這邊是第三站了。這個行程若不想走路可以在外面等。（Astrid Chang提供）](https://images.gobaligo.id/vocus/vocus_f30ba1c1142ee24cc18e3db96cd24969.jpg)
+![左：所以地上其实满刺的，我的泳衣布料就带了很多非常细小的红色珊瑚微粒回家。右：说明有误，这边是第三站了。这个行程若不想走路可以在外面等。（Astrid Chang提供）](https://images.gobaligo.id/vocus/vocus_f30ba1c1142ee24cc18e3db96cd24969.jpg)
 
 左：所以地上其实满刺的，我的泳衣布料就带了很多非常细小的红色珊瑚微粒回家。右：说明有误，这边是第三站了。这个行程若不想走路可以在外面等。（Astrid Chang提供）
 
-![左：第四站：Taka Makasar月牙灣，不浮潛也可以走走就好。右：追manta!（Astrid Chang提供）](https://images.gobaligo.id/vocus/vocus_b0129e78edc113167689e367d815a0cb.jpg)
+![左：第四站：Taka Makasar月牙湾，不浮潜也可以走走就好。右：追manta!（Astrid Chang提供）](https://images.gobaligo.id/vocus/vocus_b0129e78edc113167689e367d815a0cb.jpg)
 
 左：第四站：Taka Makasar月牙湾，不浮潜也可以走走就好。右：追manta!（Astrid Chang提供）
 
-![右圖：第五站：追Manta 其實這裡比較危險，推薦給有潛水經驗的人，如果不諳水性真的不要勉強，我們有下去的朋友說浪很大+阻力很強。（Astrid Chang提供）](https://images.gobaligo.id/vocus/vocus_c6f69b360133e4a42b32fdc5e01d34aa.jpg)
+![右图：第五站：追Manta 其实这里比较危险，推荐给有潜水经验的人，如果不谙水性真的不要勉强，我们有下去的朋友说浪很大+阻力很强。（Astrid Chang提供）](https://images.gobaligo.id/vocus/vocus_c6f69b360133e4a42b32fdc5e01d34aa.jpg)
 
 右图：第五站：追Manta 其实这里比较危险，推荐给有潜水经验的人，如果不谙水性真的不要勉强，我们有下去的朋友说浪很大+阻力很强。（Astrid Chang提供）
 
-![左：最後一站：Kanawa Island 也是透明玻璃海，可以浮潛也可以散步走海灘。右：不可思議的美（Astrid Chang提供）](https://images.gobaligo.id/vocus/vocus_3c5ecd2aee99b54a84637847483ca237.jpg)
+![左：最后一站：Kanawa Island 也是透明玻璃海，可以浮潜也可以散步走海滩。右：不可思议的美（Astrid Chang提供）](https://images.gobaligo.id/vocus/vocus_3c5ecd2aee99b54a84637847483ca237.jpg)
 
 左：最后一站：Kanawa Island 也是透明玻璃海，可以浮潜也可以散步走海滩。右：不可思议的美（Astrid Chang提供）
 
-![左：Ayana Komodo整體來說我覺得服務不到五星，感覺是因為離島&比較新，所以整體細緻度還不是很到位，但飯店的設施是真的多，景也是真的美，但一定要住海景房不然我覺得不值得。右：謝謝 Asri Labuan Bajo的老闆Arda的安排與照顧🥰🙇🏻‍♀️（Astrid Chang提供）](https://images.gobaligo.id/vocus/vocus_ea3ce05de721e77f244cd4206436497e.jpg)
+![左：Ayana Komodo整体来说我觉得服务不到五星，感觉是因为离岛&比较新，所以整体细致度还不是很到位，但饭店的设施是真的多，景也是真的美，但一定要住海景房不然我觉得不值得。右：谢谢 Asri Labuan Bajo的老板Arda的安排与照顾🥰🙇🏻‍♀️（Astrid Chang提供）](https://images.gobaligo.id/vocus/vocus_ea3ce05de721e77f244cd4206436497e.jpg)
 
 左：Ayana Komodo整体来说我觉得服务不到五星，感觉是因为离岛&比较新，所以整体细致度还不是很到位，但饭店的设施是真的多，景也是真的美，但一定要住海景房不然我觉得不值得。右：谢谢Asri Labuan Bajo的老板Arda的安排与照顾🥰🙇🏻‍♀️（Astrid Chang提供）
 

@@ -53,7 +53,7 @@ https://youtu.be/zxDZJ93EqA4
 
 ## 努沙杜瓦/南湾美食
 
-![多加利用我們提供的優惠就可以在努沙杜瓦享受五星級美食！](https://images.gobaligo.id/vocus/vocus_fee0377dd4f03a20af7b48c903846011.png)
+![多加利用我们提供的优惠就可以在努沙杜瓦享受五星级美食！](https://images.gobaligo.id/vocus/vocus_fee0377dd4f03a20af7b48c903846011.png)
 
 多加利用我们提供的优惠就可以在努沙杜瓦享受五星级美食！
 
@@ -65,7 +65,7 @@ https://youtu.be/zxDZJ93EqA4
 
 ### Piasan Restaurant （📌 [位置地图](https://www.google.com/maps/d/u/0/edit?mid=1J7gQWKO_Xc6R04wSQZjxBDapEoTrSa0&usp=sharing)）
 
-![Piasan Restaurant （ 位置地圖）](https://images.gobaligo.id/vocus/vocus_ac29b7de42d95e43872828ca86401ec7.jpg)
+![Piasan Restaurant （ 位置地图）](https://images.gobaligo.id/vocus/vocus_ac29b7de42d95e43872828ca86401ec7.jpg)
 
 隐身在 Kayu Manis Nusa Dua（努沙杜瓦肉桂）里的 Piasan 餐厅是一家五星级的意大利餐厅，提供美味的意大利菜和独特的用餐体验。这家餐厅的氛围非常迷人，环境安静，充满魔法般的氛围，让你感受到意大利家庭用餐的真正精髓。餐厅的菜品精心制作，味道鲜美，每一口都令人难忘。餐厅使用最优质的产品，融合热带风味，为您带来不同的美食体验。如果您正在寻找一家高品质的餐厅，Piasan 餐厅是您的不二之选。
 
@@ -75,7 +75,7 @@ https://youtu.be/zxDZJ93EqA4
 
 ### 穆丽雅度假村美食体验（📌 [位置地图](https://www.google.com/maps/d/u/0/edit?mid=1J7gQWKO_Xc6R04wSQZjxBDapEoTrSa0&usp=sharing)）
 
-![穆麗雅度假村美食體驗（ 位置地圖）](https://images.gobaligo.id/vocus/vocus_546854596e721986c3454a1e8f8d769b.png)
+![穆丽雅度假村美食体验（ 位置地图）](https://images.gobaligo.id/vocus/vocus_546854596e721986c3454a1e8f8d769b.png)
 
 巴厘岛努沙杜瓦的穆丽雅度假村（MULIA RESORT）是印尼知名的豪华旅馆集团，以其一流的服务而闻名，曾被多家知名旅游杂志评为世界最佳度假村之一。度假村内拥有多家高档餐厅，包括 The Café、Table8 和 Cascade Lounge，即使未入住度假村，您也能在这些地方品味到尊贵的美食。在穆丽雅度假村，与您所爱的人共享美好时光，体验巴厘岛的奢华用餐魅力。
 
@@ -85,7 +85,7 @@ https://youtu.be/zxDZJ93EqA4
 
 ### 丽思卡尔顿酒店美食体验（📌 [位置地图](https://www.google.com/maps/d/u/0/edit?mid=1J7gQWKO_Xc6R04wSQZjxBDapEoTrSa0&usp=sharing)）
 
-![麗思卡爾頓酒店美食體驗（ 位置地圖）](https://images.gobaligo.id/vocus/vocus_a6b96e1124e2c1fb137ad50235c56c0c.jpg)
+![丽思卡尔顿酒店美食体验（ 位置地图）](https://images.gobaligo.id/vocus/vocus_a6b96e1124e2c1fb137ad50235c56c0c.jpg)
 
 该酒店集团在全球 90 多个国家和地区拥有超过 100 家酒店和度假村。酒店集团成立于 1983 年，是全球奢华酒店和度假村的领导品牌之一。巴厘岛丽思卡尔顿酒店（The Ritz-Carlton, Bali）提供豪华无比的住宿体验，瞄准金字塔顶端客源。
 
@@ -97,7 +97,7 @@ https://youtu.be/zxDZJ93EqA4
 
 ### Samabe海滩洞穴晚餐体验（📌 [位置地图](https://www.google.com/maps/d/u/0/edit?mid=1J7gQWKO_Xc6R04wSQZjxBDapEoTrSa0&usp=sharing)）
 
-![Samabe海灘洞穴晚餐體驗（ 位置地圖）](https://images.gobaligo.id/vocus/vocus_dfb9f299710048cf4319fec2e021b751.jpg)
+![Samabe海滩洞穴晚餐体验（ 位置地图）](https://images.gobaligo.id/vocus/vocus_dfb9f299710048cf4319fec2e021b751.jpg)
 
 Samabe Bali Suites & Villas属于Indonesia Tourism Development Corporation (ITDC)集团旗下的度假村品牌。ITDC集团是印尼政府全资国有的大型旅游和度假村开发及运营公司，总部设在印尼雅加达。ITDC旗下拥有多个顶级度假村品牌，如Hotel Indonesia Kempinski、The Apurva Kempinski、Grand Hyatt Bali等。Samabe Bali Suites & Villas是ITDC旗下代表性的奢华私密海滩度假村品牌之一。
 
@@ -109,7 +109,7 @@ Samabe Cave Dining是Samabe Bali Suites & Villas度假村内独特的用餐场�
 
 ### 阿普尔瓦凯宾斯基酒店 Koral 海底餐厅用餐体验（📌 [位置地图](https://www.google.com/maps/d/u/0/edit?mid=1J7gQWKO_Xc6R04wSQZjxBDapEoTrSa0&usp=sharing)）
 
-![阿普爾瓦凱賓斯基飯店 Koral 海底餐廳用餐體驗（ 位置地圖）](https://images.gobaligo.id/vocus/vocus_9fc04b75fe12f30118b914321d81bf86.jpg)
+![阿普尔瓦凯宾斯基饭店 Koral 海底餐厅用餐体验（ 位置地图）](https://images.gobaligo.id/vocus/vocus_9fc04b75fe12f30118b914321d81bf86.jpg)
 
 The Apurva Kempinski, Bali 是一家位于巴厘岛努沙杜瓦地区的五星级豪华度假村。度假村于2022年开业，是凯宾斯基酒店集团在巴厘岛的最新旗舰酒店。
 
@@ -127,7 +127,7 @@ Koral Restaurant非常适合与您的伴侣、家人或朋友浪漫约会。在�
 
 在凯宾斯基除了水族餐厅，还有无敌美景的下午茶餐厅 Selasar Deli
 
-![按我：Selasar Deli 下午茶體驗記](https://images.gobaligo.id/vocus/vocus_d1404fae059635c1384855f142381263.jpg)
+![按我：Selasar Deli 下午茶体验记](https://images.gobaligo.id/vocus/vocus_d1404fae059635c1384855f142381263.jpg)
 
 [按我：Selasar Deli 下午茶体验记](/zh-cn/blog/kempinski-selasar-deli-afternoon-tea/)
 
@@ -135,7 +135,7 @@ Koral Restaurant非常适合与您的伴侣、家人或朋友浪漫约会。在�
 
 ### Canna Bali的悬崖餐厅
 
-![Canna Bali的懸崖餐廳](https://images.gobaligo.id/vocus/vocus_5b49549c5f7cae80ec976c334737fb40.png)
+![Canna Bali的悬崖餐厅](https://images.gobaligo.id/vocus/vocus_5b49549c5f7cae80ec976c334737fb40.png)
 
 Cliff at Canna 致力于为宾客打造浪漫而精致的用餐体验，无论是午餐还是下午茶，都能让您沉浸在美食与美景的双重享受中。餐厅通过宽敞的落地窗，将努沙杜瓦的壮丽沙滩与湛蓝大海尽收眼底，让每一口美食都伴随着令人惊叹的自然风光，为您带来难忘的感官盛宴。
 
@@ -197,7 +197,7 @@ Manarai Beach House 是品尝美食、欣赏美景和享受休闲时光的好地
 
 ### Bebek Bengil 脏鸭饭 （📌 [位置地图](https://www.google.com/maps/d/u/0/edit?mid=1J7gQWKO_Xc6R04wSQZjxBDapEoTrSa0&usp=sharing)）
 
-![Bebek Bengil 髒鴨飯 （ 位置地圖）](https://images.gobaligo.id/vocus/vocus_03227d5ca04a23150a86bda0c7abaac6.jpg)
+![Bebek Bengil 脏鸭饭 （ 位置地图）](https://images.gobaligo.id/vocus/vocus_03227d5ca04a23150a86bda0c7abaac6.jpg)
 
 Bebek Bengil是巴厘岛上一家历史悠久而著名的烤鸭餐厅，被誉为“巴厘岛烤鸭之最”。
 
@@ -209,7 +209,7 @@ Bebek Bengil餐厅开业于1990年，位于巴厘岛艺术之都乌布，是巴�
 
 ### The Royal Kitchen Bali（📌 [位置地图](https://www.google.com/maps/d/u/0/edit?mid=1J7gQWKO_Xc6R04wSQZjxBDapEoTrSa0&usp=sharing)）
 
-![太好吃了，劉社長和嬌妻連吃了兩天](https://images.gobaligo.id/vocus/vocus_1787d383aa0ad80f287094ae48ef57ec.jpg)
+![太好吃了，刘社长和娇妻连吃了两天](https://images.gobaligo.id/vocus/vocus_1787d383aa0ad80f287094ae48ef57ec.jpg)
 
 太好吃了，刘社长和娇妻连吃了两天
 
@@ -217,7 +217,7 @@ The Royal Kitchen Bali是巴厘岛上享誉盛名的印度料理餐厅，被誉�
 
 ### The St. Regis Bali Resort 用餐体验（📌 [位置地图](https://www.google.com/maps/d/u/0/edit?mid=1J7gQWKO_Xc6R04wSQZjxBDapEoTrSa0&usp=sharing)）
 
-![The St. Regis Bali Resort 用餐體驗](https://images.gobaligo.id/vocus/vocus_9b585c6a17daa7175a500e9f16f4284c.png)
+![The St. Regis Bali Resort 用餐体验](https://images.gobaligo.id/vocus/vocus_9b585c6a17daa7175a500e9f16f4284c.png)
 
 巴厘岛瑞吉度假酒店（St. Regis Bali Resort）为您提供独特的用餐体验，是饕客的理想选择。Boneka餐厅以展示巴厘岛最好的五星级早餐、早午餐和自助晚餐而闻名，让您尽享丰盛美食。
 
@@ -261,7 +261,7 @@ https://www.instagram.com/reel/Db11yHTSiE0/?utm_source=ig_web_button_share_sheet
 
 ## 努沙杜瓦/南湾水上/陆上活动
 
-![努沙杜瓦/南灣水上活動是全峇里島最精彩的！](https://images.gobaligo.id/vocus/vocus_6187bcb04aa5ffae5567a3796249bd83.png)
+![努沙杜瓦/南湾水上活动是全峇里岛最精彩的！](https://images.gobaligo.id/vocus/vocus_6187bcb04aa5ffae5567a3796249bd83.png)
 
 努沙杜瓦/南湾水上活动是全巴厘岛最精彩的！
 
@@ -271,7 +271,7 @@ https://www.instagram.com/reel/Db11yHTSiE0/?utm_source=ig_web_button_share_sheet
 
 ### 努沙杜瓦海滩（Nusa Dua Beach）（📌 [位置地图](https://www.google.com/maps/d/u/0/edit?mid=1J7gQWKO_Xc6R04wSQZjxBDapEoTrSa0&usp=sharing)）
 
-![努沙杜瓦海灘（Nusa Dua Beach）（ 位置地圖）](https://images.gobaligo.id/vocus/vocus_acb04fe54ab144df2f9cfbfb9b7b0522.png)
+![努沙杜瓦海滩（Nusa Dua Beach）（ 位置地图）](https://images.gobaligo.id/vocus/vocus_acb04fe54ab144df2f9cfbfb9b7b0522.png)
 
 在努沙杜瓦海滩，您可以尽情体验一系列刺激的水上活动。首先，体验香蕉船带来的极速之旅，坐在轻快的充气船上，穿越湛蓝的海面，感受风的扑面。如果您渴望在天空中扬帆，拖曳伞绝对是不可错过的冒险，由专业教练引导，飞翔于蔚蓝天际，俯瞰美不胜收的海岸线。寻找速度和操控的乐趣？水上摩托在波涛中翻腾，体验速度与激情的绝妙结合。对于喜欢水下冒险的人，海底漫步提供了与海底世界亲密接触的机会，戴上水下头盔，欣赏珊瑚和海洋生物的缤纷景色。若您想挑战平衡感，飞行滑板是一个绝佳的选择，在海面上优雅地滑行。最后，如果想要一整天的水上冒险，不妨考虑水上活动组合套餐，让您在Nusa Dua海滩上度过充满刺激和乐趣的时光。在这片天堂般的海滩上，让水上活动成为您难以忘怀的巴厘岛之旅中的亮点。
 
@@ -279,7 +279,7 @@ https://www.instagram.com/reel/Db11yHTSiE0/?utm_source=ig_web_button_share_sheet
 
 ### 南湾（Tanjung Benoa）（📌 [位置地图](https://www.google.com/maps/d/u/0/edit?mid=1J7gQWKO_Xc6R04wSQZjxBDapEoTrSa0&usp=sharing)）
 
-![南灣（Tanjung Benoa）（ 位置地圖）](https://images.gobaligo.id/vocus/vocus_82d973b544b91c9f5f74aa5bdcf0d73f.png)
+![南湾（Tanjung Benoa）（ 位置地图）](https://images.gobaligo.id/vocus/vocus_82d973b544b91c9f5f74aa5bdcf0d73f.png)
 
 从努沙杜瓦北行一点就是Tanjung Benoa，俗称「南湾」，是整个巴厘岛水上活动的大本营。这里是极富活力的海域，提供各种令人兴奋的水上活动，给游客带来一场无与伦比的冒险之旅。摩托艇的疾速掠过湛蓝海水，让人感受到风的狂野，而滑翔伞冒险则带领您从高空俯瞰整片美丽的海景，将惊奇与蔚蓝融为一体。香蕉船和甜甜圈船则是提供快节奏乐趣的水上活动，适合家庭和朋友们一同享受。
 
@@ -303,7 +303,7 @@ https://youtu.be/QDIhGaAuwlU
 
 ### 高尔夫球（📌 [位置地图](https://www.google.com/maps/d/u/0/edit?mid=1J7gQWKO_Xc6R04wSQZjxBDapEoTrSa0&usp=sharing)）
 
-![高爾夫球（ 位置地圖）](https://images.gobaligo.id/vocus/vocus_ce8e073add04f7914d81b28a1da9d1c5.jpg)
+![高尔夫球（ 位置地图）](https://images.gobaligo.id/vocus/vocus_ce8e073add04f7914d81b28a1da9d1c5.jpg)
 
 来到巴厘岛，除了美丽的海滩和文化魅力，Bali National Golf Club Nusa Dua提供了一个极为独特的体验，让您在悠闲的度假氛围中尽情挑战高尔夫球技。这座位于努沙杜瓦的高尔夫球场拥有18洞，被誉为巴厘岛最顶尖的高尔夫球场之一。
 
@@ -313,7 +313,7 @@ Bali National Golf Club Nusa Dua融合了豪华度假村的优雅氛围和高尔
 
 ### Dapur Bali 烹饪课程（📌 [位置地图](https://www.google.com/maps/d/u/0/edit?mid=1J7gQWKO_Xc6R04wSQZjxBDapEoTrSa0&usp=sharing)）
 
-![Dapur Bali 烹飪課程（ 位置地圖）](https://images.gobaligo.id/vocus/vocus_637aebfbb06d66216cc833cda4f50395.png)
+![Dapur Bali 烹饪课程（ 位置地图）](https://images.gobaligo.id/vocus/vocus_637aebfbb06d66216cc833cda4f50395.png)
 
 Dapur Bali 烹饪课程位于肉桂私人别墅（Kayumanis Nusa Dua Private Villa）内，提供独特的巴厘岛美食体验。课程包括学习制作巴厘岛经典菜肴，深入了解美食历史，并带领学员探访当地市场，挑选食材。课后，您将品尝亲手制作的美味佳肴，与巴厘岛的自然美景相得益彰。这是一场结合烹饪技艺、文化和市场体验的难忘之旅。
 
@@ -331,7 +331,7 @@ Kekeb 于 2018 年开业，是 The Bay Bali 这个海滩餐饮娱乐复合区内
 
 ### Canna Beach Club（📌 [位置地图](https://www.google.com/maps/d/u/0/edit?mid=1J7gQWKO_Xc6R04wSQZjxBDapEoTrSa0&usp=sharing)）
 
-![Canna Beach Club（ 位置地圖）](https://images.gobaligo.id/vocus/vocus_e061b557bfab6d27160a4fb99829ea61.jpg)
+![Canna Beach Club（ 位置地图）](https://images.gobaligo.id/vocus/vocus_e061b557bfab6d27160a4fb99829ea61.jpg)
 
 除了我们上面介绍过的[Manarai Beach House](https://youtu.be/BUl5vPzVHGw)之外，努沙杜瓦的Canna Beach Club也是一个极具潮流与奢华感的沙滩俱乐部。这个令人心动的海滩圣地不仅拥有宽敞的阳光露台，让您尽情享受阳光沐浴，还提供令人赞叹的泳池和海滩设施。Canna Beach Club以其时尚的设计和轻松惬意的氛围而闻名，是放松和社交的理想场所。
 
@@ -341,7 +341,7 @@ Kekeb 于 2018 年开业，是 The Bay Bali 这个海滩餐饮娱乐复合区内
 
 ### 巴厘岛海上钓鱼
 
-![峇里島海上釣魚](https://images.gobaligo.id/vocus/vocus_5bb72d3f7207d29f6c6d6524074921bd.jpg)
+![峇里岛海上钓鱼](https://images.gobaligo.id/vocus/vocus_5bb72d3f7207d29f6c6d6524074921bd.jpg)
 
 巴厘岛的钓鱼活动从南湾（Tanjung Benoa）出发，为您呈现一场极富冒险精神的海上钓鱼之旅。您将有机会钓到多种令人垂涎的渔获，包括石斑鱼、鲷鱼、引金鱼等众多五光十色的热带鱼种。
 
@@ -351,7 +351,7 @@ Kekeb 于 2018 年开业，是 The Bay Bali 这个海滩餐饮娱乐复合区内
 
 ### 🎭 巴厘岛必看天坛秀 🎶
 
-![峇里島必看天壇秀](https://images.gobaligo.id/vocus/vocus_ab5ece28ded1d750897fc0c35de3d97e.jpg)
+![峇里岛必看天坛秀](https://images.gobaligo.id/vocus/vocus_ab5ece28ded1d750897fc0c35de3d97e.jpg)
 
 【Devdan 天坛秀】💫 高空杂技＋五大岛屿文化＋绚丽舞台一次看！
 
@@ -364,7 +364,7 @@ Kekeb 于 2018 年开业，是 The Bay Bali 这个海滩餐饮娱乐复合区内
 
 ### 海龟岛、玻璃底船、红树林巡航
 
-![海龜島、玻璃底船、紅樹林巡航](https://images.gobaligo.id/vocus/vocus_4cab4e18847962c033e94cf68f67b39e.png)
+![海龟岛、玻璃底船、红树林巡航](https://images.gobaligo.id/vocus/vocus_4cab4e18847962c033e94cf68f67b39e.png)
 
 从在海中浮潜喂鱼开始，感受与海洋生物零距离接触的乐趣，再乘坐小船缓缓驶入红树林，探索这片独特的滨海生态系统。接着搭乘玻璃底船前往海龟岛，透过清澈的船底欣赏丰富的水下世界。抵达海龟岛后，您将有机会亲身参与海龟保育活动，深入了解这些珍贵生物的生态；除了海龟之外，这里还能近距离观看甚至触摸到其他难得一见的动物，让人惊喜连连，绝对是整趟旅程中令人难忘的亮点。
 
@@ -402,7 +402,7 @@ Kekeb 于 2018 年开业，是 The Bay Bali 这个海滩餐饮娱乐复合区内
 
 ### 享受SPA（📌 [位置地图](https://www.google.com/maps/d/u/0/edit?mid=1J7gQWKO_Xc6R04wSQZjxBDapEoTrSa0&usp=sharing)）
 
-![享受SPA（ 位置地圖）](https://images.gobaligo.id/vocus/vocus_638b053ba68a83d4518818b74c044ecb.png)
+![享受SPA（ 位置地图）](https://images.gobaligo.id/vocus/vocus_638b053ba68a83d4518818b74c044ecb.png)
 
 如果您在努沙杜瓦/南湾的水上和陆地活动中度过了一段刺激而充实的时光，那么在活动结束后，不妨来体验一下巴厘岛举世闻名的SPA，为自己带来一场极致放松的体验。
 
@@ -436,7 +436,7 @@ Kekeb 于 2018 年开业，是 The Bay Bali 这个海滩餐饮娱乐复合区内
 
 ## 旅馆/度假村推荐（📌 [位置地图](https://www.google.com/maps/d/u/0/edit?mid=1J7gQWKO_Xc6R04wSQZjxBDapEoTrSa0&usp=sharing)）
 
-![旅館/渡假村推薦（ 位置地圖）](https://images.gobaligo.id/vocus/vocus_2e988c7792e47e20ef753233cdd7f5e4.jpg)
+![旅馆/渡假村推荐（ 位置地图）](https://images.gobaligo.id/vocus/vocus_2e988c7792e47e20ef753233cdd7f5e4.jpg)
 
 ### Top 16五星级旅馆/度假村
 

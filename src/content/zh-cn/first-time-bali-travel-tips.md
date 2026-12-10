@@ -33,7 +33,7 @@ _srcHash: d486901f1cb82a9c67bfa2d2f8ceb8c9
 
 ### 1.护照和签证：
 
-![1.護照和簽證：](https://images.gobaligo.id/vocus/vocus_b4636d492eccd4bbd66f297fe294aaee.jpg)
+![1.护照和签证：](https://images.gobaligo.id/vocus/vocus_b4636d492eccd4bbd66f297fe294aaee.jpg)
 
 确保你的护照还有六个月以上的有效期，并且检查你是否需要签证前往巴厘岛。根据你的国籍，可能需要提前办理签证。
 
@@ -55,7 +55,7 @@ _srcHash: d486901f1cb82a9c67bfa2d2f8ceb8c9
 
 ### 4.换汇：
 
-![4.換匯：](https://images.gobaligo.id/vocus/vocus_a272cc601fcba762d6af46ebde80bb20.png)
+![4.换汇：](https://images.gobaligo.id/vocus/vocus_a272cc601fcba762d6af46ebde80bb20.png)
 
 巴厘岛使用印尼盾（Rupiah, 代号IDR）作为市面上流通唯一货币。您需要在您的出发国先换好「美金」。为什么呢？请看下面换汇懒人包：
 
@@ -64,7 +64,7 @@ _srcHash: d486901f1cb82a9c67bfa2d2f8ceb8c9
 
 ### 5.要带什么行李？：
 
-![5.要帶什麼行李？：](https://images.gobaligo.id/vocus/vocus_91ec7922f1447500e4a3e09b3f71f767.jpg)
+![5.要带什么行李？：](https://images.gobaligo.id/vocus/vocus_91ec7922f1447500e4a3e09b3f71f767.jpg)
 
 根据你的旅行计划，准备好轻便且合适的行李。如果你计划参加水上活动或探索巴厘岛的自然景点，携带合适的服装和鞋子是很重要的。其他的提醒如防晒、是不是要带雨具、电压/插头...等细项请参考：[巴厘岛旅行要带什么？必备的21项物品](/zh-cn/blog/bali-travel-essentials/)
 
@@ -102,7 +102,7 @@ _srcHash: d486901f1cb82a9c67bfa2d2f8ceb8c9
 
 ### 9.简单认识各区域的特色：
 
-![9.簡單認識各區域的特色：](https://images.gobaligo.id/vocus/vocus_6356a43e38fd4c13798ef054dd542006.png)
+![9.简单认识各区域的特色：](https://images.gobaligo.id/vocus/vocus_6356a43e38fd4c13798ef054dd542006.png)
 
 巴厘岛虽然不大，但是每个区域都有很不一样的旅游特色。先认识巴厘岛各区的独特之处，才能找到适合不同旅行者喜好和度假需求的住宿选择。
 
@@ -112,7 +112,7 @@ _srcHash: d486901f1cb82a9c67bfa2d2f8ceb8c9
 
 ### 10.旅馆与交通：
 
-![10.旅館與交通：](https://images.gobaligo.id/vocus/vocus_be1215ff80c1c04f4739b07341c65c49.png)
+![10.旅馆与交通：](https://images.gobaligo.id/vocus/vocus_be1215ff80c1c04f4739b07341c65c49.png)
 
 巴厘岛是一个热门的旅游目的地，特别是在旺季，所以提前预订可以确保你有一个愉快的旅行体验。住宿的预订可以参考我们超过300家的巴厘岛住宿推荐，有按区域划分的住宿推荐，还有亲子、蜜月的主题。重点是这是一份保证不踩雷的住宿清单哦：「[巴厘岛住宿推荐指南](/blog?cat=%E4%BD%8F%E5%AE%BF%E6%8E%A8%E8%96%A6)」
 
@@ -120,7 +120,7 @@ _srcHash: d486901f1cb82a9c67bfa2d2f8ceb8c9
 
 {{block:包車}}
 
-![峇里島熱門旅遊區域地圖，歡迎取用，【點此下載】](https://images.gobaligo.id/vocus/vocus_8615c6dbd6e23ac442033f36746216bd.png)
+![峇里岛热门旅游区域地图，欢迎取用，【点此下载】](https://images.gobaligo.id/vocus/vocus_8615c6dbd6e23ac442033f36746216bd.png)
 
 [巴厘岛热门旅游区域地图，欢迎取用，【点此下载】](https://drive.google.com/file/d/1NchguMAfd03ZSr282FV2MGyluekboo0o/view?usp=sharing)
 
@@ -132,7 +132,7 @@ _srcHash: d486901f1cb82a9c67bfa2d2f8ceb8c9
 
 ### 12.了解特殊时节：
 
-![什麼時候去峇里島最好呢？](https://images.gobaligo.id/vocus/vocus_912efdee80aabb328a66ff15c2da1d65.png)
+![什么时候去峇里岛最好呢？](https://images.gobaligo.id/vocus/vocus_912efdee80aabb328a66ff15c2da1d65.png)
 
 什么时候去巴厘岛最好呢？
 
@@ -148,7 +148,7 @@ _srcHash: d486901f1cb82a9c67bfa2d2f8ceb8c9
 
 ### 14.认识印尼/巴厘岛的干季、雨季：
 
-![旅行遇到下雨怎麼辦？](https://images.gobaligo.id/vocus/vocus_7309b1a19afab428d426172b7b975129.png)
+![旅行遇到下雨怎么办？](https://images.gobaligo.id/vocus/vocus_7309b1a19afab428d426172b7b975129.png)
 
 旅行遇到下雨怎么办？
 
@@ -160,7 +160,7 @@ _srcHash: d486901f1cb82a9c67bfa2d2f8ceb8c9
 
 ### 15.巴厘岛景点介绍：
 
-![15.峇里島景點介紹：](https://images.gobaligo.id/vocus/vocus_8a91a2159ba5f4964ed4c3f662098f5d.png)
+![15.峇里岛景点介绍：](https://images.gobaligo.id/vocus/vocus_8a91a2159ba5f4964ed4c3f662098f5d.png)
 
 巴厘岛有「十大标志性景点」。这些景点集中展现了巴厘岛的文化、自然风光和特色魅力，让您在短时间内深入体验巴厘岛的独特魅力。同时这些地方也是拍照打卡/到此一游的热门景点。
 
@@ -181,13 +181,13 @@ https://youtube.com/shorts/lltGiElNWBA
 
 ### 17.巴厘岛旅游高手规划的行程
 
-![17.峇里島旅遊高手規劃的行程](https://images.gobaligo.id/vocus/vocus_8eeed2c49e4d80410fa6844fe5acfee8.png)
+![17.峇里岛旅游高手规划的行程](https://images.gobaligo.id/vocus/vocus_8eeed2c49e4d80410fa6844fe5acfee8.png)
 
 最具参考价值的行程安排参考指南，让你玩得轻松，还玩得比别人多，比别人充实！请看这里：[爽玩巴厘岛自由行攻略：交通、住宿、景点、美食、购物、SPA、夜生活，全方位规划](/zh-cn/blog/bali-free-travel-guide/)
 
 ### 18.关注巴厘岛新闻
 
-![18.關注峇里島新聞](https://images.gobaligo.id/vocus/vocus_00c25a545869e8e2c4c2172ed512f261.png)
+![18.关注峇里岛新闻](https://images.gobaligo.id/vocus/vocus_00c25a545869e8e2c4c2172ed512f261.png)
 
 关注巴厘岛新闻有几个重要原因:
 
@@ -215,7 +215,7 @@ https://youtu.be/H5N5_UuK7TI
 
 抵达巴厘岛是一段令人期待旅程的开始，但在抵达目的地之前，我们也需要关注一些重要的事项，以确保我们的旅程顺利开展。接下来，我们将探讨抵达巴厘岛时需要注意的一些重要事项：
 
-![峇里島的陽光、沙灘、比基尼等著你！](https://images.gobaligo.id/vocus/vocus_4471f3cc3f8bdbbb4c379dd21dd3fc81.png)
+![峇里岛的阳光、沙滩、比基尼等著你！](https://images.gobaligo.id/vocus/vocus_4471f3cc3f8bdbbb4c379dd21dd3fc81.png)
 
 巴厘岛的阳光、沙滩、比基尼等着你！
 
@@ -240,7 +240,7 @@ https://youtu.be/H5N5_UuK7TI
 
 第一次前往巴厘岛时，你有几种选择可以在机场安排接机服务，以便顺利抵达你的目的地。以下是几种常见的接机选项：
 
-![21. 機場接機：](https://images.gobaligo.id/vocus/vocus_af69234c1b871e47f94b6a3b032a1756.png)
+![21. 机场接机：](https://images.gobaligo.id/vocus/vocus_af69234c1b871e47f94b6a3b032a1756.png)
 
 1. **酒店接机服务：**
 2. - 部分巴厘岛的酒店提供接机服务，你可以在预订住宿时询问酒店是否提供这项服务。这是一种方便且放心的选择，酒店会派专车前来接你，让你在抵达后无需担心交通安排。
@@ -273,7 +273,7 @@ https://youtu.be/0fqEvAzAy9A
 
 有一个快速的换算方法就是去掉印尼盾后面三个零，再✖️ 2，就会得到差不多台币的金额。
 
-![小傑的換算教學請點這裡](https://images.gobaligo.id/vocus/vocus_81151c97d1f3a080bcda28c4b3b1cccd.png)
+![小杰的换算教学请点这里](https://images.gobaligo.id/vocus/vocus_81151c97d1f3a080bcda28c4b3b1cccd.png)
 
 [小杰的换算教学请点这里](https://youtu.be/I2jj6wNQ2qc?si=Xy-Na8-mjSux3fT6&t=285)
 
@@ -303,7 +303,7 @@ https://youtu.be/ByGkcmys01g
 
 我们只要学一句印尼文的「谢谢」就够了，这句话很多场合都用得到，你也会得到善意的回应喔！
 
-![點這裡聽聽小傑怎麼念](https://images.gobaligo.id/vocus/vocus_7b3436f1e7f2d60c62df2f69003691bd.png)
+![点这里听听小杰怎么念](https://images.gobaligo.id/vocus/vocus_7b3436f1e7f2d60c62df2f69003691bd.png)
 
 [点这里听听小杰怎么念](https://youtu.be/VuG8s-u_I0Q?si=z6fbl2hSV3ky10f9&t=27)
 
@@ -327,7 +327,7 @@ https://youtu.be/B_oT905RkQw
 
 巴厘岛的伴手礼和纪念品范围广泛，从传统的巴厘岛手工艺品到当地特色的饰品和服饰，都能找到。其中一个最受欢迎的纪念品是巴厘岛传统的手工艺品，如木雕、石雕、纺织品和陶器。这些精美的艺术品展示了当地工匠的技艺和传统。
 
-![峇里島有很多特色小零食是別的地方沒有的！](https://images.gobaligo.id/vocus/vocus_c9219f4794d59d8450c5801a5f845d22.png)
+![峇里岛有很多特色小零食是别的地方没有的！](https://images.gobaligo.id/vocus/vocus_c9219f4794d59d8450c5801a5f845d22.png)
 
 巴厘岛有很多特色小零食是别的地方没有的！
 
@@ -341,7 +341,7 @@ https://youtu.be/B_oT905RkQw
 
 如果你实在不想了解巴厘岛各个区域的不同风格，或者懒得去研究我们提供的五百多个[巴厘岛旅游景点](/zh-cn/blog/bali-top-500-attractions/)，比较偷懒的方式就是在当地参加一日或二日的小型包车旅游团。Klook提供了一系列数千人参与过，平均都有4.5颗星超高评价的一日游，有些还有中文导游，随便选一些就可以让你的巴厘岛旅程充满上山下海的美好回忆！
 
-![Klook提供了200多個不同類型的一日遊/活動可以參與](https://images.gobaligo.id/vocus/vocus_bd08bff1a39b43760e3bf638e642c126.png)
+![Klook提供了200多个不同类型的一日游/活动可以参与](https://images.gobaligo.id/vocus/vocus_bd08bff1a39b43760e3bf638e642c126.png)
 
 [Klook提供了200多个不同类型的一日游/活动可以参与](https://affiliate.klook.com/redirect?aid=116349&aff_adid=807836&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fcity%2F8-bali-things-to-do%2F%3Fpage%3D1%26sort%3Dparticipants%26frontend_id_list%3D9%2C10%2C14%2C29%2C13%2C127%2C162%2C163)
 
@@ -362,7 +362,7 @@ https://youtu.be/B_oT905RkQw
 
 > 出发前想先抓预算？**[巴厘岛门票票价总表](/zh-cn/tickets/)** 收录全站热门景点的即时参考票价，方便比较 Klook／Trip.com 的优惠。
 
-![30.不動腦一日遊推薦：](https://images.gobaligo.id/vocus/vocus_d7641c00180a7f9f6448bbc934ec19fa.png)
+![30.不动脑一日游推荐：](https://images.gobaligo.id/vocus/vocus_d7641c00180a7f9f6448bbc934ec19fa.png)
 
 对于第一次到访巴厘岛的旅客或是想轻松玩的游客，参加一至两个Klook一日游作为行程的一部分，可以在不增加规划压力的情况下，丰富你的巴厘岛体验！
 
@@ -384,13 +384,13 @@ https://youtu.be/B_oT905RkQw
 
 ### 31.避免18个常见的旅行者错误
 
-![31.避免18個常見的旅行者錯誤](https://images.gobaligo.id/vocus/vocus_7d8713436ffa82cf25fb5f537d208897.jpg)
+![31.避免18个常见的旅行者错误](https://images.gobaligo.id/vocus/vocus_7d8713436ffa82cf25fb5f537d208897.jpg)
 
 游客在巴厘岛旅游时，经常会犯一些错误，这些错误不仅会影响旅行体验，还可能浪费宝贵的时间与金钱。以下是18个常见的错误及对应的实用建议，让你可以享受一趟更加愉快、无忧的旅程。请看「[巴厘岛不踩雷攻略：18个常见错误与建议](/zh-cn/blog/bali-travel-mistakes-tips/)」.
 
 ### 32.最不麻烦的旅游方式-寻求专业旅行社：
 
-![32.最不麻煩的旅遊方式-尋求專業旅行社：](https://images.gobaligo.id/vocus/vocus_955e9a4b7d4291ec8f7a27a262e7e48d.png)
+![32.最不麻烦的旅游方式-寻求专业旅行社：](https://images.gobaligo.id/vocus/vocus_955e9a4b7d4291ec8f7a27a262e7e48d.png)
 
 虽然自行规划巴厘岛旅程有自己做功课的乐趣，但要真的比较了解巴厘岛，可不是一两天的研究就能搞定！很多团友要我们推荐旅行社，可以帮他们搞定所有的行程！只要列出旅行的预算、想去的景点，其他麻烦事都有专人帮你解决。在旅行的过程中还有熟门熟路的司机和中文导游，省心省力随心所欲地安排旅行时间、计划。
 

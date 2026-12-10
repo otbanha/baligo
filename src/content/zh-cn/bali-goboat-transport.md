@@ -26,7 +26,7 @@ _srcHash: 1acc2555732c12b21b73239388ee0113
 
 GoBoat 是巴厘岛上一种新的快速交通方式，主要连接坎古和乌鲁瓦图等热门景点。这项服务的目的是帮助游客在巴厘岛南部沿海地区之间更快捷地移动，避免陆路交通的拥堵与延误。
 
-![GoBoat 峇里島交通服務簡介](https://images.gobaligo.id/vocus/vocus_17f2b6da316c3e1c29777e9904784804.jpg)
+![GoBoat 峇里岛交通服务简介](https://images.gobaligo.id/vocus/vocus_17f2b6da316c3e1c29777e9904784804.jpg)
 
 ## 1. 主要路线与服务
 
@@ -56,7 +56,7 @@ GoBoat 适合那些希望节省交通时间的游客，尤其是从 **坎古** �
 
 📩 **立即加入「巴厘岛旅游攻略」博客，成为巴厘岛旅游达人！**
 
-![註冊加入我們的網誌](https://images.gobaligo.id/vocus/vocus_42cc573e64bc77b3e507559a1dda5476.jpg)
+![注册加入我们的网志](https://images.gobaligo.id/vocus/vocus_42cc573e64bc77b3e507559a1dda5476.jpg)
 
 **通过免费订阅，你将获得：**
 

@@ -34,7 +34,7 @@ _srcHash: 8aa599bc043d17a8f45b530819bc9a29
 
 ## InterContinental Bali Resort（巴厘岛洲际度假村）
 
-![金巴蘭洲際](https://images.gobaligo.id/vocus/vocus_3e8abbf45d46c68f9af439f21c38a400.jpg)
+![金巴兰洲际](https://images.gobaligo.id/vocus/vocus_3e8abbf45d46c68f9af439f21c38a400.jpg)
 
 InterContinental Bali Resort位于巴厘岛的绝佳位置，坐拥着壮丽的沙滩和蔚蓝的印度洋。这个五星级度假村提供一系列精心设计的客房和套房，每个都充满巴厘岛的当地魅力。您可以选择面向花园或海洋的住宿，享受宽敞的空间和现代设施。酒店坐落于15英亩绿树环抱的热带园林之中,共有417间各具特色的客房与套房。
 
@@ -46,7 +46,7 @@ InterContinental Bali Resort位于巴厘岛的绝佳位置，坐拥着壮丽的�
 
 ## Four Seasons Resort Bali at Jimbaran Bay（四季酒店金巴兰）
 
-![金巴蘭四季](https://images.gobaligo.id/vocus/vocus_98fbea0180c2fb451135c58469143043.jpg)
+![金巴兰四季](https://images.gobaligo.id/vocus/vocus_98fbea0180c2fb451135c58469143043.jpg)
 
 四季酒店金巴兰是一个奢华的度假村，坐落于充满张力的金巴兰海湾，毗邻著名的海鲜夕阳海滩。酒店共有69栋优雅的别墅，带有面朝大海的私人泳池。室内设计简约明亮，配以木制和石材家具，充分体现巴厘岛当地建筑风格。
 
@@ -74,7 +74,7 @@ Ayana Villas 是巴厘岛的顶级奢华度假村，是休闲度假、蜜月旅�
 
 ## Kayumanis Jimbaran Private Estate & Spa（金巴兰肉桂/桂香）
 
-![金巴蘭肉桂](https://images.gobaligo.id/vocus/vocus_4ae024134a03ed0f8aeb53a7bdd20a5a.jpg)
+![金巴兰肉桂](https://images.gobaligo.id/vocus/vocus_4ae024134a03ed0f8aeb53a7bdd20a5a.jpg)
 
 金巴兰肉桂是一个豪华的度假村，位于巴厘岛金巴兰海滩的沿海地带。度假村由17座独立庄园别墅组成，每座别墅都具有巴厘岛标志性的挑高屋顶和开放式布局，配有私人泳池和园林景观。这个度假村提供私密和宁静的住宿选择，每个客房和别墅都拥有自己的泳池，为游客提供极致的隐私和奢华。
 
@@ -86,7 +86,7 @@ Ayana Villas 是巴厘岛的顶级奢华度假村，是休闲度假、蜜月旅�
 
 ## Raffles Bali（巴厘岛莱佛士）
 
-![峇里島萊佛士](https://images.gobaligo.id/vocus/vocus_d0b1cc482f5f986d4a15c01bbbd8faa9.jpg)
+![峇里岛莱佛士](https://images.gobaligo.id/vocus/vocus_d0b1cc482f5f986d4a15c01bbbd8faa9.jpg)
 
 巴厘岛莱佛士是一个全新的奢华度假村，度假村坐落在茂密热带植物围绕的绝佳海滨位置，共有78间各具特色的套房和别墅。客房内可180度海景，配以宽大的私人阳台，室内设施一应俱全，提供最高水准的奢华和舒适。
 
@@ -98,7 +98,7 @@ Raffles Bali的餐厅提供多种美味的美食选择，包括印尼、亚洲�
 
 ## La Joya Biu Biu Resort（拉乔亚彪彪度假村）
 
-![拉喬亞彪彪](https://images.gobaligo.id/vocus/vocus_d00d0d5fdc3de1fdb0a72a241ff4d42e.jpg)
+![拉乔亚彪彪](https://images.gobaligo.id/vocus/vocus_d00d0d5fdc3de1fdb0a72a241ff4d42e.jpg)
 
 拉乔亚彪彪度假村是一个宁静的度假胜地，位于巴厘岛的Jimbaran地区，坐拥着壮观的海景。度假村提供各种各样的住宿选择，包括传统的竹制房屋和现代化的别墅。这里的每个住宿都充满巴厘岛的独特风情，并为游客提供私密和宁静的环境。
 

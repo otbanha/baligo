@@ -37,11 +37,11 @@ _srcHash: f70c2d1a426f569a724a0892746637b6
 
 巴厘岛乌鲁瓦图有很多面海的酒店，但能让你字面意义上「住在悬崖岸边」的，大概只有这一间。
 
-![Le Cliff Bali｜烏魯瓦圖懸崖海景第一排 浪漫蜜月 Villa 推薦 2026 - Go Bali Go](https://images.gobaligo.id/images/2026-04/1776336998991-d983334a9253e13b11b8294497cc9420.jpeg)
+![Le Cliff Bali｜乌鲁瓦图悬崖海景第一排 浪漫蜜月 Villa 推荐 2026 - Go Bali Go](https://images.gobaligo.id/images/2026-04/1776336998991-d983334a9253e13b11b8294497cc9420.jpeg)
 
 Le Cliff Bali 就嵌在乌鲁瓦图的峭壁岩石之间，面对 Padang Padang 的知名冲浪点，推开房门就是无边际海景，躺在床上能看到整片地平线。这不是那种「海景房要加价升级」的酒店，是每一间房本来就面海的地方。均价约 223 美金一晚，比巴厘岛平均住宿贵一点，但这个景色，是拿钱也买不到的稀缺体验。
 
-![Le Cliff Bali｜烏魯瓦圖懸崖海景第一排 浪漫蜜月 Villa 推薦 2026 - Go Bali Go](https://images.gobaligo.id/images/2026-04/1776337035647-88f735cf4f34df6313d11c091f41965f.webp)
+![Le Cliff Bali｜乌鲁瓦图悬崖海景第一排 浪漫蜜月 Villa 推荐 2026 - Go Bali Go](https://images.gobaligo.id/images/2026-04/1776337035647-88f735cf4f34df6313d11c091f41965f.webp)
 
 ***
 
@@ -61,7 +61,7 @@ https://youtube.com/shorts/isVxI2UEq6U
 
 从停车场走下那两百多阶石梯，你会开始怀疑自己在干嘛——但当整片印度洋出现在眼前，大概所有抱怨都会瞬间消失。
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776337278582-188944639.jpg)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776337278582-188944639.jpg)
 
 酒店规模不大，只有 10 间房，走精品小型住宿的路线。公共空间紧贴岩壁而建，有户外阳台和礁石上的绳床可以躺着看海。住客提到有一个绳索悬挂式的日光浴躺床，直接悬在海面上方，是这里最有记忆点的设计之一。
 
@@ -73,31 +73,31 @@ Wi-Fi 信号在悬崖底下比较弱，这不太意外，做好心理准备。�
 
 ## 🛏️ 房型介绍
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776337507275-6383164_19040413210073485988.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776337507275-6383164_19040413210073485988.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776337507692-258264712.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776337507692-258264712.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776337508130-259184111.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776337508130-259184111.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776337508527-298804791.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776337508527-298804791.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776337508981-351383905.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776337508981-351383905.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776337509441-351383906.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776337509441-351383906.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776337509907-351384124.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776337509907-351384124.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776337510619-351384126.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776337510619-351384126.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776337511221-351384128.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776337511221-351384128.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776337511739-399743495.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776337511739-399743495.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776337512066-c59be9da2326ca82aaaca4f85b9fd465.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776337512066-c59be9da2326ca82aaaca4f85b9fd465.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776337512495-3ade9d776ca1280f7de5fbef0da56e4d.jpeg)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776337512495-3ade9d776ca1280f7de5fbef0da56e4d.jpeg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776337512863-19ea088939e853d9e85d171946dc68f9.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776337512863-19ea088939e853d9e85d171946dc68f9.webp)
 
 房型分为几个等级：基本的 Deluxe Double Room、附阳台的 Deluxe Double with Balcony、以及有海景的海景房型。所有房间都是面海的配置，差别在阳台大小和景观角度。
 
@@ -119,7 +119,7 @@ Wi-Fi 信号在悬崖底下比较弱，这不太意外，做好心理准备。�
 
 「住进来之后完全舍不得离开，躺在床上就能看到整片地平线，夕阳从窗户直接打进来。就是要注意猴子，它们真的很大胆，把食物放在阳台很快就会被抢。」（来源：Agoda ⭐ 8.5）
 
-![住客真實評論](https://images.gobaligo.id/images/2026-04/1776337652862-188944707.jpg)
+![住客真实评论](https://images.gobaligo.id/images/2026-04/1776337652862-188944707.jpg)
 
 ***
 

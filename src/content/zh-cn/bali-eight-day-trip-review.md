@@ -88,7 +88,7 @@ https://youtube.com/shorts/oz_QUWvCK_8
 
 **餐厅推荐:ENDO Seminyak**
 
-![中午:水明漾廣場覓食與逛街](https://images.gobaligo.id/vocus/vocus_57caee0de0ee79e29675903fef6d5f69.jpg)
+![中午:水明漾广场觅食与逛街](https://images.gobaligo.id/vocus/vocus_57caee0de0ee79e29675903fef6d5f69.jpg)
 
 中午我们在水明漾广场旁的 ENDO Seminyak 用餐,这是一次意外的惊喜!原本只是随意选择的餐厅,没想到餐点品质出乎意料地好。强力推荐他们的脏鸭餐(Bebek Betutu)和炒面(Mie Goreng),脏鸭外皮酥脆、肉质软嫩,搭配的香料恰到好处;炒面则是地道的巴厘风味,配料丰富,分量十足。
 
@@ -172,7 +172,7 @@ https://youtube.com/shorts/oz_QUWvCK_8
 
 **景点推荐:Bali Reptile Park**
 
-![下午:Bali Reptile Park 爬蟲公園](https://images.gobaligo.id/vocus/vocus_be260f863fa3cf1d7f49877c02f31826.jpg)
+![下午:Bali Reptile Park 爬虫公园](https://images.gobaligo.id/vocus/vocus_be260f863fa3cf1d7f49877c02f31826.jpg)
 
 饭后我们前往 Bali Reptile Park，这对喜爱爬虫类动物的游客来说绝对是必访景点！门票包含了园区员工的全程英语导览，这是这个景点最大的特色之一。导览员非常专业且热情，详细介绍每一种爬虫类的习性与特征，讲解生动有趣，即使原本对爬虫类有些害怕的人，也会被他们的热情所感染。
 
@@ -215,7 +215,7 @@ https://youtube.com/shorts/oz_QUWvCK_8
 
 **景点与餐厅推荐:金塔玛尼 & Ritatkala Café**
 
-![上午:金塔瑪尼與 Ritatkala Café](https://images.gobaligo.id/vocus/vocus_3432f10b8a1acb758145140d33e88ac0.jpg)
+![上午:金塔玛尼与 Ritatkala Café](https://images.gobaligo.id/vocus/vocus_3432f10b8a1acb758145140d33e88ac0.jpg)
 
 今天我们驱车前往巴厘岛著名的火山景观区——金塔玛尼(Kintamani)。这里可以远眺巴杜尔火山(Mount Batur)与巴杜尔湖的壮丽景色，是巴厘岛必访的自然景点之一。
 
@@ -229,7 +229,7 @@ https://youtube.com/shorts/oz_QUWvCK_8
 
 **景点推荐:Penglipuran Village**
 
-![下午:Penglipuran Village 傳統村落](https://images.gobaligo.id/vocus/vocus_534f807ca0ff379512580af984f596cc.jpg)
+![下午:Penglipuran Village 传统村落](https://images.gobaligo.id/vocus/vocus_534f807ca0ff379512580af984f596cc.jpg)
 
 离开金塔玛尼后，我们前往Penglipuran Village，这是一座保存完好的巴厘传统村落。村落内的建筑风格统一，充分展现了巴厘岛的传统建筑美学与文化特色。这里最特别的是，游客可以进入民居内部参观，这对于一直好奇传统巴厘民宅内部构造的我来说，简直是梦想成真！
 
@@ -239,7 +239,7 @@ https://youtube.com/shorts/oz_QUWvCK_8
 
 ### 梯田秋千体验
 
-![梯田鞦韆體驗](https://images.gobaligo.id/vocus/vocus_36a252751643bc3058d7c23103032e53.jpg)
+![梯田秋千体验](https://images.gobaligo.id/vocus/vocus_36a252751643bc3058d7c23103032e53.jpg)
 
 结束村落参观后，我们前往附近的梯田秋千景点。在层层叠叠的绿色梯田前荡秋千，是近年来巴厘岛最热门的体验活动之一。荡起秋千的那一刻，眼前是一片翠绿的稻田与远方的丛林，仿佛飞翔在大自然之中，那种自由与美好的感觉，成为这趟旅程中最难忘的回忆之一。
 
@@ -257,7 +257,7 @@ https://youtube.com/shorts/oz_QUWvCK_8
 
 ### 中午退房后:乌鲁瓦图断崖公路
 
-![中午退房後:烏魯瓦圖斷崖公路](https://images.gobaligo.id/vocus/vocus_a123f697405c668b110a8f2b12af913f.jpg)
+![中午退房后:乌鲁瓦图断崖公路](https://images.gobaligo.id/vocus/vocus_a123f697405c668b110a8f2b12af913f.jpg)
 
 退房后,我们驱车前往巴厘岛南部的乌鲁瓦图(Uluwatu)区域。沿着海岸线的断崖公路奔驰,一侧是蔚蓝的印度洋,一侧是峻峭的石灰岩悬崖,壮阔的景色让人心胸开阔。这段公路被誉为巴厘岛最美的海岸线之一,沿途有多个观景点可以停车拍照,千万别错过。
 
@@ -271,7 +271,7 @@ https://youtube.com/shorts/oz_QUWvCK_8
 
 **景点推荐:乌鲁瓦图神庙 ⚠️注意猴子!**
 
-![傍晚:烏魯瓦圖神廟](https://images.gobaligo.id/vocus/vocus_65cdfff2716506cd7615d0c7611c9c66.jpg)
+![傍晚:乌鲁瓦图神庙](https://images.gobaligo.id/vocus/vocus_65cdfff2716506cd7615d0c7611c9c66.jpg)
 
 傍晚时分,我们前往乌鲁瓦图神庙(Uluwatu Temple),这座建于悬崖边的寺庙是巴厘岛最重要的宗教圣地之一,也是欣赏日落的最佳地点之一。寺庙矗立在高70公尺的悬崖峭壁上,面对着一望无际的印度洋,气势磅礴。
 
@@ -404,7 +404,7 @@ https://youtube.com/shorts/tpPWsvsH-Eo
 
 在药局，我向药师描述了先生的症状。药师非常专业地推荐了两种药物（照片中的药品），并详细说明了服用方式与注意事项。我赶紧买了药回到饭店让先生服用。
 
-![別輕忽峇里島腹瀉(Bali Belly)!——我們的親身慘痛經歷](https://images.gobaligo.id/vocus/vocus_12d5b905724f2858e8e51a33065eb6c8.jpg)
+![别轻忽峇里岛腹泻(Bali Belly)!——我们的亲身惨痛经历](https://images.gobaligo.id/vocus/vocus_12d5b905724f2858e8e51a33065eb6c8.jpg)
 
 下午时分，我带着孩子去 Krisna 采购伴手礼，一方面是让孩子转移注意力，不要太担心爸爸；另一方面也是不想浪费难得的旅游时间。回到饭店后，看到先生的精神状态有稍微好转，我们才稍微放下心中的大石。
 

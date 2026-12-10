@@ -24,7 +24,7 @@ _srcHash: e954040bcaf7036f3997fd4ef69bf6c1
 
 如果你正在计划一场充满乐趣和教育意义的亲子旅行，巴厘岛 Nauru Creative City 的 **Pacha Alpaca 羊驼互动体验**绝对是家庭出游的完美选择！这个位于 Nuanu 自然保护区（坎古以北）的景点，不仅能让孩子们与可爱的羊驼亲密接触，还能让全家人在大自然的怀抱中享受一段宁静而难忘的时光。
 
-![【峇里島親子遊景點 Pacha Alpaca】與羊駝互動野餐：孩子們的自然課堂](https://images.gobaligo.id/vocus/vocus_b0733faef6a839d24e8ba590e6c489d3.jpg)
+![【峇里岛亲子游景点 Pacha Alpaca】与羊驼互动野餐：孩子们的自然课堂](https://images.gobaligo.id/vocus/vocus_b0733faef6a839d24e8ba590e6c489d3.jpg)
 
 ### 孩子们的动物朋友：认识独特的羊驼
 
@@ -38,19 +38,19 @@ _srcHash: e954040bcaf7036f3997fd4ef69bf6c1
 
 Pacha Alpaca 所在的努阿努地区，拥有广阔的绿地和清新的空气，是一个让全家人都能放松身心的好地方。孩子们可以在草地上奔跑、探索自然，而家长则可以在这里享受片刻的宁静。周围的雕像艺术和自然景观更是为这里增添了几分独特的魅力，让整个体验更加丰富多彩。
 
-![在大自然中放鬆身心](https://images.gobaligo.id/vocus/vocus_57b0fc13655e435fcff7aee43164fa2d.jpg)
+![在大自然中放松身心](https://images.gobaligo.id/vocus/vocus_57b0fc13655e435fcff7aee43164fa2d.jpg)
 
 ### 适合全家人的疗愈之旅
 
 无论是孩子还是大人，Pacha Alpaca 都能为你带来一场心灵的疗愈之旅。孩子们可以在与羊驼的互动中感受到快乐与满足，而家长则可以在这片宁静的环境中暂时远离日常的压力。这里的每一刻都充满了温馨与和谐，让全家人都能感受到与自然和动物之间的美好连结。
 
-![適合全家人的療癒之旅](https://images.gobaligo.id/vocus/vocus_a37e3ac68566d2f10a1a0ce1b7806426.png)
+![适合全家人的疗愈之旅](https://images.gobaligo.id/vocus/vocus_a37e3ac68566d2f10a1a0ce1b7806426.png)
 
 **快来预订你的家庭冒险吧！**
 
 Pacha Alpaca 的体验名额有限，特别是在旅游旺季，建议提前预订以确保你的家庭能够参与这场独特的冒险。无论是想要让孩子们接触大自然，还是希望全家一起创造美好回忆，这里都将为你们带来一场无与伦比的旅程。
 
-![適合全家人的療癒之旅](https://images.gobaligo.id/vocus/vocus_b305c2b98b26ed137d40352c871ed6db.jpg)
+![适合全家人的疗愈之旅](https://images.gobaligo.id/vocus/vocus_b305c2b98b26ed137d40352c871ed6db.jpg)
 
 准备好与孩子们一起探索这个充满欢笑与惊喜的羊驼乐园了吗？来 Pacha Alpaca，让这段亲子时光成为你们家庭旅行中最难忘的一部分吧！入场名额有限，采预约制。立即预订，开启属于你们的独特冒险！
 
@@ -80,7 +80,7 @@ Pacha Alpaca 的体验名额有限，特别是在旅游旺季，建议提前预�
 
 ## 更多Nuanu Creative City景点
 
-![更多Nuanu Creative City景點](https://images.gobaligo.id/vocus/vocus_31cecbba0116d5f4271add50f6d956b8.jpg)
+![更多Nuanu Creative City景点](https://images.gobaligo.id/vocus/vocus_31cecbba0116d5f4271add50f6d956b8.jpg)
 
 Nuanu Creative City是巴厘岛最新崛起的创意园区，并推动零碳排放，成为巴厘岛最新可持续旅游地标。现在已经吸引全球创意人士，成为下一个必访热点！
 

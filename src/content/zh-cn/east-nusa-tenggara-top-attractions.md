@@ -26,7 +26,7 @@ _srcHash: 61e2f15cdfc21b9d2b85a9fd4e2a908f
 ---
 **东努沙登加拉 (NTT) 的十大绝美旅游景点：探索印尼东南的自然奇观**
 
-![【科莫多以外的驚喜】東努沙登加拉 (NTT) 十大必去地景：三色火山湖、粉紅沙灘與海上石林](https://images.gobaligo.id/vocus/vocus_d533378734952d93925747e329aad969.jpg)
+![【科莫多以外的惊喜】东努沙登加拉 (NTT) 十大必去地景：三色火山湖、粉红沙滩与海上石林](https://images.gobaligo.id/vocus/vocus_d533378734952d93925747e329aad969.jpg)
 
 **先讲结论**：东努沙登加拉（NTT）除了科莫多龙，还有克里姆图三色变色火山湖、帕达尔岛三色海湾、粉红沙滩等自然奇观。科莫多国家公园于 **1980 年**设立、**1991 年**列入联合国教科文组织世界遗产，通常需从巴厘岛转机或搭船前往拉布安巴佐（Labuan Bajo）再跳岛游览，适合安排 3-5 天的延伸行程。
 
@@ -136,7 +136,7 @@ Alor Island
 
 以上的所有详细地点，请参考我们准备的Google地图。请点击[这里](https://www.google.com/maps/d/u/0/edit?mid=1yez9rhVYwAPXJbLL5LS7d_xEOy4eM9Q&usp=sharing)
 
-![景點地圖](https://images.gobaligo.id/vocus/vocus_8b8da8fc080d7b575e99856a701148b8.png)
+![景点地图](https://images.gobaligo.id/vocus/vocus_8b8da8fc080d7b575e99856a701148b8.png)
 
 ## **总结**
 

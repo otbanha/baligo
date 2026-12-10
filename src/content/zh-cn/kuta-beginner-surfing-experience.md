@@ -17,7 +17,7 @@ category:
 lang: zh-cn
 _srcHash: f3851418dd780518f6ca160c4a44e6ea
 ---
-![峇里島庫塔衝浪推薦｜Bali Kuta Surfing for Beginner｜小傑的巴里島衝浪初體驗｜內有沖浪優惠券](https://images.gobaligo.id/vocus/vocus_7c237f65b50ad4d7ef93af48af7f45b0.jpg)
+![峇里岛库塔冲浪推荐｜Bali Kuta Surfing for Beginner｜小杰的巴里岛冲浪初体验｜内有冲浪优惠券](https://images.gobaligo.id/vocus/vocus_7c237f65b50ad4d7ef93af48af7f45b0.jpg)
 
 **先说结论**：第一次学冲浪，**库塔海滩（Kuta Beach）是巴厘岛最适合初学者的地点**——浪高适中、形状平稳、沙底安全，配上专业教练带你抓浪点和起身时机，半天就能体会站板的乐趣。文中的冲浪学校（Nana Banana Surf Guide）提供读者八折优惠，折扣券领取方式见视频说明。
 

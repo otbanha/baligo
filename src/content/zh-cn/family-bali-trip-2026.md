@@ -87,7 +87,7 @@ _srcHash: 34691ba57188fb648338cd674b343aab
 
 这次行程通过社团推荐，非常幸运遇到Betty Pingky。从出发前的行程规划建议、酒店推荐，到旅途中的专业导览与贴心陪伴，都让人感到安心又温暖。
 
-![※ 包車導遊心得](https://images.gobaligo.id/vocus/vocus_36d1ca9ccd350f82b4fc77b4c476186e.jpg)
+![※ 包车导游心得](https://images.gobaligo.id/vocus/vocus_36d1ca9ccd350f82b4fc77b4c476186e.jpg)
 
 有时候，她甚至“一人接待、两人服务”，有两天行程还有她先生小吴一起陪同，整趟旅程充满笑声。
 
@@ -97,7 +97,7 @@ _srcHash: 34691ba57188fb648338cd674b343aab
 
 ## ※ 行程概览与游记
 
-![※ 行程概覽與遊記](https://images.gobaligo.id/vocus/vocus_1ddc462d2d0248effc0fb73f6691b047.png)
+![※ 行程概览与游记](https://images.gobaligo.id/vocus/vocus_1ddc462d2d0248effc0fb73f6691b047.png)
 
 ### **Day 1：抵达巴厘岛 → 金巴兰海滩落日与海鲜晚餐**
 
@@ -107,7 +107,7 @@ _srcHash: 34691ba57188fb648338cd674b343aab
 
 抵达巴厘岛后，Betty 已举牌在机场等候，亲切的笑容瞬间消解了长途飞行的疲惫。我们先前往别墅放行李，接着直奔 **金巴兰海滩**。23年过去，金巴兰的日落依然壮丽如画，沙滩上整齐排列的海鲜烧烤摊飘来阵阵香气。晚餐在 **malafi cafe jimbaran** 享用新鲜海鲜，搭配现场乐队演奏，全家围坐在沙滩上，脚踩细沙，眼前是橘红色的日落海景，幸福感满满。
 
-![Day 1：抵達峇里島 → 金巴蘭海灘落日與海鮮晚餐](https://images.gobaligo.id/vocus/vocus_3e474fcc7e6a5290032324cbaa76ba48.png)
+![Day 1：抵达峇里岛 → 金巴兰海滩落日与海鲜晚餐](https://images.gobaligo.id/vocus/vocus_3e474fcc7e6a5290032324cbaa76ba48.png)
 
 前两晚我们的住宿别墅提供一房～4房的选项，有需要的朋友可以参考 [Lumbini Luxury Villas and Spa](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=432952) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-684981/lumbini-luxury-villas-and-spa-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/F9KK4zi1)
 
@@ -121,7 +121,7 @@ _srcHash: 34691ba57188fb648338cd674b343aab
 - **餐饮**：午餐 WARUNG LAOTA、晚餐在饭店附近的市集解决
 - **住宿**：[Lumbini Luxury Villas and Spa](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=432952) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-684981/lumbini-luxury-villas-and-spa-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/F9KK4zi1)
 
-![Day 2：藍色斷崖公路 → 烏魯瓦圖廟 → 舒壓 Spa](https://images.gobaligo.id/vocus/vocus_f24fff8b05526923028a41d85303f88f.jpg)
+![Day 2：蓝色断崖公路 → 乌鲁瓦图庙 → 舒压 Spa](https://images.gobaligo.id/vocus/vocus_f24fff8b05526923028a41d85303f88f.jpg)
 
 Betty 带我们沿着 **蓝色断崖公路** 前行，湛蓝的海水与陡峭的悬崖形成强烈对比，沿途不少新人正在拍婚纱，画面浪漫。接着参观 **乌鲁瓦图庙**，古老的印度教建筑与精致的石雕令人赞叹。下午安排 **Sakar Jepun Spa**，全家六口一起享受传统巴厘岛按摩，消除疲劳，为接下来的行程充电。
 
@@ -137,7 +137,7 @@ Betty 带我们沿着 **蓝色断崖公路** 前行，湛蓝的海水与陡峭�
 - **餐饮**：午餐 Joni田园餐厅脏鸭饭、晚餐 Freddies Resort & Villas
 - **住宿**：[Freddies Resort & Villas Ubud by Kanaya Hospitality](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=23125492) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-24141779/freddies-resort-villas-ubud/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/Fma46mCo)
 
-![Day 3：野生動物園 → 田園晚餐](https://images.gobaligo.id/vocus/vocus_4a04261efc67f7ef8c6413d589e1ae9c.jpg)
+![Day 3：野生动物园 → 田园晚餐](https://images.gobaligo.id/vocus/vocus_4a04261efc67f7ef8c6413d589e1ae9c.jpg)
 
 **Taman Safari Bali**是孩子们的最爱，可以近距离观赏大象、老虎等动物，还能搭乘游园车进入野生区，体验非洲草原般的辽阔感。晚餐在**Freddies Resort & Villas**享用，环境清幽，餐点精致。
 
@@ -151,7 +151,7 @@ Betty 带我们沿着 **蓝色断崖公路** 前行，湛蓝的海水与陡峭�
 - **餐饮**：午餐漂流包餐、晚餐 iiga warung（碳烤猪肋排）
 - **住宿**：[Freddies Resort & Villas Ubud by Kanaya Hospitality](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=23125492) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-24141779/freddies-resort-villas-ubud/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/Fma46mCo)
 
-![Day 4：烏布泛舟 → 藝術村落 → 梯田鞦韆 → 碳烤豬肋排](https://images.gobaligo.id/vocus/vocus_9896437fb78834627a8728b3cc73f5b5.jpg)
+![Day 4：乌布泛舟 → 艺术村落 → 梯田秋千 → 碳烤猪肋排](https://images.gobaligo.id/vocus/vocus_9896437fb78834627a8728b3cc73f5b5.jpg)
 
 早上前往**阿勇河漂流**，沿途热带雨林景色优美，水流平缓适合全家同乐，甚至还能跳下水游泳！接着走访**彭里普兰村**，这里是巴厘岛传统艺术村落，富有文化气息。**德哥拉朗梯田**的丛林秋千是网红必拍景点，我们全家也忍不住排队体验，在高空中俯瞰整片翠绿梯田，刺激又壮观。晚餐在**iiga warung**大啖碳烤猪肋排，酱汁香甜入味，至今回味无穷。
 
@@ -167,7 +167,7 @@ Betty 带我们沿着 **蓝色断崖公路** 前行，湛蓝的海水与陡峭�
 
 ### **Day 5：水明漾逛街 → Beachwalk购物中心 → 最后的 Spa**
 
-![Day 5：水明漾逛街 → Beachwalk購物中心 → 最後的 Spa](https://images.gobaligo.id/vocus/vocus_c6935750f850b8396f64672ffab4392f.jpg)
+![Day 5：水明漾逛街 → Beachwalk购物中心 → 最后的 Spa](https://images.gobaligo.id/vocus/vocus_c6935750f850b8396f64672ffab4392f.jpg)
 
 - **景点行程**：Bali Handara Cafe、水明漾大街、Beachwalk Shopping Center、SPA
 - **餐饮**：午餐 Secret Garden 餐厅、晚餐在 Beachwalk shopping center 解决
@@ -189,7 +189,7 @@ https://youtu.be/IReL1ztxL7c
 
 早上在 **库塔海滩** 散步，感受巴厘岛最后的海风与阳光。随后前往 **Mal Bali Galeria** 做最后采购，午餐后 Betty 贴心送我们到机场，一路陪伴至出境大厅，真诚道别。
 
-![Day 6：庫塔海灘漫遊 → 機場送機](https://images.gobaligo.id/vocus/vocus_409ecb0e626c9e5a6ade93ac2775018f.jpg)
+![Day 6：库塔海滩漫游 → 机场送机](https://images.gobaligo.id/vocus/vocus_409ecb0e626c9e5a6ade93ac2775018f.jpg)
 
 ***
 
@@ -209,7 +209,7 @@ https://youtu.be/IReL1ztxL7c
 
 **行程规划：自由行 + 包车导游**
 
-![非常感謝社團朋友們的熱心分享與協助，為我們推薦了一位非常棒的導遊 Betty Pingky](https://images.gobaligo.id/vocus/vocus_1c7cd1bf0912112ad2aecb4b624112f2.jpg)
+![非常感谢社团朋友们的热心分享与协助，为我们推荐了一位非常棒的导游 Betty Pingky](https://images.gobaligo.id/vocus/vocus_1c7cd1bf0912112ad2aecb4b624112f2.jpg)
 
 非常感谢社团朋友们的热心分享与协助，为我们推荐了一位非常棒的导游 Betty Pingky
 

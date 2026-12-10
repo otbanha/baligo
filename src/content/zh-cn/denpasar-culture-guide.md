@@ -49,13 +49,13 @@ update：2026/05/20
 
 ### **巴东市场（Badung Market）**
 
-![巴東市場（Badung Market）](https://images.gobaligo.id/images/2026-03/1774614720760-badung_market.jpg)
+![巴东市场（Badung Market）](https://images.gobaligo.id/images/2026-03/1774614720760-badung_market.jpg)
 
 位于市中心的巴东市场是巴厘岛最大且最古老的传统市场之一。这里不仅是当地人日常购物的地方，也是旅客体验巴厘岛市井文化的绝佳场所。市场对面的Pura Desa寺庙更是巴厘岛最重要的印度教寺庙之一。
 
 ### **Kumbasari艺术市场**
 
-![Kumbasari藝術市場](https://images.gobaligo.id/images/2026-03/1774614765807-kumbasari.jpg)
+![Kumbasari艺术市场](https://images.gobaligo.id/images/2026-03/1774614765807-kumbasari.jpg)
 
 与巴东市场仅一街之隔的Kumbasari市场，是购买巴厘岛传统手工艺品和纪念品的最佳地点。这里也是当地人购买宗教仪式用品的地方，充满了浓厚的文化氛围。
 
@@ -67,13 +67,13 @@ update：2026/05/20
 
 博物馆内收藏了大量巴厘岛的历史文物、传统服饰和古代手稿，是了解巴厘岛文化与历史的绝佳场所。
 
-![峇里博物館（Museum Bali）](https://images.gobaligo.id/vocus/vocus_f66647194cd9d3240f658a876a9ce7b7.jpg)
+![峇里博物馆（Museum Bali）](https://images.gobaligo.id/vocus/vocus_f66647194cd9d3240f658a876a9ce7b7.jpg)
 
 ### **Pura Jagatnatha寺庙**
 
 这是登巴萨最重要的印度教寺庙，供奉巴厘岛印度教的至高神Sang Hyang Widhi Wasa。寺庙的建筑风格独特，充满宗教氛围。
 
-![Pura Jagatnatha寺廟](https://images.gobaligo.id/vocus/vocus_36179fe2bb08dd9d6f7150e83ae45bc8.jpg)
+![Pura Jagatnatha寺庙](https://images.gobaligo.id/vocus/vocus_36179fe2bb08dd9d6f7150e83ae45bc8.jpg)
 
 ### **Taman Tukad Korea 河滨公园**
 
@@ -168,7 +168,7 @@ Kaneshiro Resto 是登巴萨知名的日式放题火锅餐厅（All You Can Eat�
 
 ## 巴厘岛艺术节
 
-![峇里島藝術節](https://images.gobaligo.id/vocus/vocus_e2ab81ce50be7b72a8e74be0512b7aef.png)
+![峇里岛艺术节](https://images.gobaligo.id/vocus/vocus_e2ab81ce50be7b72a8e74be0512b7aef.png)
 
 每年6月中旬至7月中旬举行的巴厘岛艺术节是登巴萨最重要的文化盛事之一。艺术节以盛大的开幕游行闻名，数千名舞者和表演者参与其中，展现巴厘岛的传统艺术、音乐和舞蹈。艺术节的主场地Taman Werdhi Budaya艺术中心位于登巴萨市中心，是旅客不可错过的文化体验。
 

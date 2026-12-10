@@ -17,7 +17,7 @@ category:
 lang: zh-cn
 _srcHash: 4508aed5889f951186df1c79d4683c55
 ---
-![【深入巴里島】峇里島夜市街頭小吃｜巴里島夜市 Pasar Kreneng 是峇里島最大的夜市｜有什麼是巴厘岛夜市美食必吃](https://images.gobaligo.id/vocus/vocus_994e1b38fe9e5ae02d04c9e178525e3b.jpg)
+![【深入巴里岛】峇里岛夜市街头小吃｜巴里岛夜市 Pasar Kreneng 是峇里岛最大的夜市｜有什么是巴厘岛夜市美食必吃](https://images.gobaligo.id/vocus/vocus_994e1b38fe9e5ae02d04c9e178525e3b.jpg)
 
 **先讲结论**：Pasar Kreneng 是巴厘岛最大夜市，位于登巴萨市中心，**开放时间为每天下午 5 点到晚上 10 点**，可品尝当地烧烤、热炒、糕点与水果，价格实惠，适合想体验在地生活与庶民美食的旅客，附近 15 分钟车程还可顺游 Taman Tukad Korea 韩国河滨公园。
 

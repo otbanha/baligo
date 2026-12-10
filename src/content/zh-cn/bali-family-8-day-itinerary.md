@@ -141,7 +141,7 @@ Mei Chen提供，从左至右：Pantai Batu Barak/Pandawa Beach/Oneeighty
 
 ### 乌鲁瓦图庙/火舞表演
 
-![Mei Chen提供：烏魯瓦圖廟和卡洽火舞表演](https://images.gobaligo.id/vocus/vocus_9fa7169092dff9f357a2a5ebfed8f6d6.jpg)
+![Mei Chen提供：乌鲁瓦图庙和卡洽火舞表演](https://images.gobaligo.id/vocus/vocus_9fa7169092dff9f357a2a5ebfed8f6d6.jpg)
 
 Mei Chen提供：乌鲁瓦图庙和卡恰火舞表演
 
@@ -155,7 +155,7 @@ Mei Chen提供：乌鲁瓦图庙和卡恰火舞表演
 
 **乌鲁瓦图VW敞篷车观光之旅**
 
-![編輯推薦](https://images.gobaligo.id/images/2026-04/1775996096488-vw.jpeg)
+![编辑推荐](https://images.gobaligo.id/images/2026-04/1775996096488-vw.jpeg)
 
 乘坐VW敞篷车游览南巴厘岛！途中停留Padang-Padang和Pandawa海滩，欣赏美景，抵达乌鲁瓦图寺观赏日落，享受金巴兰海鲜晚餐。套餐含接送、司机及燃料，无后顾之忧，尽情沉浸在巴厘岛的美好中！
 
@@ -195,7 +195,7 @@ Mei Chen提供：乌鲁瓦图庙和卡恰火舞表演
 
 我们今天分成两组行动：
 
-![Mei Chen提供：藍夢島浮潛](https://images.gobaligo.id/vocus/vocus_38be435f57f96f8f4e2f2e0915a6c236.jpg)
+![Mei Chen提供：蓝梦岛浮潜](https://images.gobaligo.id/vocus/vocus_38be435f57f96f8f4e2f2e0915a6c236.jpg)
 
 Mei Chen提供：蓝梦岛浮潜
 
@@ -250,7 +250,7 @@ https://youtu.be/FphhiUzB7gM
 
 ## 5月21日 星期二 DAY 4 探索乌布
 
-![Mei Chen提供。由左至右：Tegenungan瀑布/Penglipuran村/百沙基母廟](https://images.gobaligo.id/vocus/vocus_4592f154b99afdb70a8a7ec6ed72678d.jpg)
+![Mei Chen提供。由左至右：Tegenungan瀑布/Penglipuran村/百沙基母庙](https://images.gobaligo.id/vocus/vocus_4592f154b99afdb70a8a7ec6ed72678d.jpg)
 
 Mei Chen提供。由左至右：Tegenungan瀑布/Penglipuran村/百沙基母庙
 
@@ -302,7 +302,7 @@ https://youtube.com/shorts/sVxycGvyT9w
 
 今晚我们住在Batur view Homestay，这里的房间阳台是山景第一排，景色超美。由于这是一间民宿，所以房间的设备相对基础，每间房价约 USD$32。如果你对酒店设备有较高的要求，可以考虑Oculus Bali，但据说那里的阳台景观没有这么漂亮，需要到楼顶才能看到。
 
-![Oculus Bali 的 view 也不錯啊！](https://images.gobaligo.id/vocus/vocus_0ec49bc00a52aa3cae7c5b4bf4a9bb21.png)
+![Oculus Bali 的 view 也不错啊！](https://images.gobaligo.id/vocus/vocus_0ec49bc00a52aa3cae7c5b4bf4a9bb21.png)
 
 Oculus Bali 的 view 也不错啊！
 
@@ -312,7 +312,7 @@ Oculus Bali 的 view 也不错啊！
 
 ### 巴杜尔火山日出
 
-![Mei Chen提供：民宿的雲海](https://images.gobaligo.id/vocus/vocus_306755b27e346d34805e3a4972f5c538.jpg)
+![Mei Chen提供：民宿的云海](https://images.gobaligo.id/vocus/vocus_306755b27e346d34805e3a4972f5c538.jpg)
 
 Mei Chen提供：民宿的云海
 
@@ -448,7 +448,7 @@ https://youtu.be/JtxZHtijEkE
 
 今天的早餐在CLV Hotel享用，是以buffet形式供应的。这或许是这家饭店唯一还可以的地方了……
 
-![Mei Chen提供。左：布拉坦水神廟；右：海神廟](https://images.gobaligo.id/vocus/vocus_a81faba5c271d98cc3e68e89b483eb22.jpg)
+![Mei Chen提供。左：布拉坦水神庙；右：海神庙](https://images.gobaligo.id/vocus/vocus_a81faba5c271d98cc3e68e89b483eb22.jpg)
 
 Mei Chen提供。左：布拉坦水神庙；右：海神庙
 
@@ -511,7 +511,7 @@ Mei Chen提供
 
 离开巴厘岛的最后一天，我们选择搭乘Grab前往机场。我们叫了两台车，每台等待时间约为10分钟。下午12点半左右出发，大约1点40分左右到达机场，路上交通不算太拥挤，两台车的总费用还不到13美元。相比之下，Klook的价格与包车前往金巴兰的价格相当。
 
-![Mei Chen提供，水明漾沙灘的父子倆](https://images.gobaligo.id/vocus/vocus_d85b6fe42e11ab0550715b7817cd1e94.jpg)
+![Mei Chen提供，水明漾沙滩的父子俩](https://images.gobaligo.id/vocus/vocus_d85b6fe42e11ab0550715b7817cd1e94.jpg)
 
 Mei Chen提供，水明漾沙滩的父子俩
 
@@ -533,7 +533,7 @@ Mei Chen提供，水明漾沙滩的父子俩
 
 最后补上一张我们去过的景点地图：
 
-![Mei Chen 提供的景點地圖](https://images.gobaligo.id/vocus/vocus_99c54e60fb93d0e6a3dc9b989881ed30.jpg)
+![Mei Chen 提供的景点地图](https://images.gobaligo.id/vocus/vocus_99c54e60fb93d0e6a3dc9b989881ed30.jpg)
 
 {{block:親子}}
 

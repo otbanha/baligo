@@ -77,7 +77,7 @@ _srcHash: e437628dfc150534ba9ad69399a80c28
 
 **📍 地址：** 紧邻 Taman Safari Bali，Gianyar
 
-![3. Marine Safari Bali｜就在 Taman Safari 旁！海洋奇境兩日聯票超值玩法](https://images.gobaligo.id/images/2026-05/1780205183105-website-banner-scaled.webp)
+![3. Marine Safari Bali｜就在 Taman Safari 旁！海洋奇境两日联票超值玩法](https://images.gobaligo.id/images/2026-05/1780205183105-website-banner-scaled.webp)
 
 许多游客不知道的是，就在 Taman Safari Bali 旁边，还藏着一座以海洋生态为主题的专属乐园——**Marine Safari Bali**。两座园区相距极近，官方特别推出**两日联票**方案：第一天畅玩非洲草原的 Taman Safari，第二天换上海洋视角探索 Marine Safari，一趟旅程解锁陆地与海洋的双重惊喜，预算也比分开购票划算许多。
 
@@ -97,7 +97,7 @@ Marine Safari Bali 以丰富的海洋生物展示为核心，设有多个沉浸�
 
 **📍 地址：** Jl. Elephant Park, Taro, Tegallalang, Gianyar
 
-![4. Mason Elephant Park｜與大象共浴的感動時刻](https://images.gobaligo.id/images/2026-05/1780205293049-elephant.jpeg)
+![4. Mason Elephant Park｜与大象共浴的感动时刻](https://images.gobaligo.id/images/2026-05/1780205293049-elephant.jpeg)
 
 在乌布北方的宁静村落 Taro，有一片守护着巴厘岛稀有苏门答腊象的绿色圣地——Mason Elephant Park。这里不只是观光景点，更是一个承担动物保育责任的庇护所，收容了数十头来自苏门答腊的大象，并为它们提供自由活动的广阔栖地。
 
@@ -135,7 +135,7 @@ Marine Safari Bali 以丰富的海洋生物展示为核心，设有多个沉浸�
 
 **📍 地址：** 紧邻 Bali Bird Park，Singapadu, Gianyar
 
-![6. Bali Reptile Park｜蛇纏頸、巨蜥現身——勇敢者的爬蟲奇境](https://images.gobaligo.id/images/2026-05/1780206204799-_2026-05-31_12.42.57.png)
+![6. Bali Reptile Park｜蛇缠颈、巨蜥现身——勇敢者的爬虫奇境](https://images.gobaligo.id/images/2026-05/1780206204799-_2026-05-31_12.42.57.png)
 
 紧邻 Bali Bird Park 的 Bali Reptile Park，是另一个让孩子又害怕又着迷的奇特世界。园区收藏了巴厘岛最齐全的爬行类动物，包括各类蟒蛇、眼镜蛇、监蜥（科莫多近亲）、各色壁虎与陆龟，光是靠近展示缸就已让胆小者心跳加速。
 
@@ -173,7 +173,7 @@ Marine Safari Bali 以丰富的海洋生物展示为核心，设有多个沉浸�
 
 **📍 地址：** Jl. Raya Singapadu, Sukawati, Gianyar
 
-![8. Bali Zoo｜闔家同樂的叢林動物王國](https://images.gobaligo.id/images/2026-05/1780206729226-_2026-05-31_12.51.52.png)
+![8. Bali Zoo｜阖家同乐的丛林动物王国](https://images.gobaligo.id/images/2026-05/1780206729226-_2026-05-31_12.51.52.png)
 
 Bali Zoo 是巴厘岛最具规模的综合性动物园，也是许多当地家庭周末出游的首选。园区内栖居着超过 500 只动物，涵盖苏门答腊虎、红毛猩猩、长颈鹿、斑马等明星物种，以郁郁葱葱的热带植栽为背景，打造出兼具教育与娱乐的自然环境。
 
@@ -254,7 +254,7 @@ https://youtube.com/shorts/POSTtRPKK5c
 
 _本文景点信息以撰写时为准，实际票价与开放时间请以官方网站或订票平台为准。_
 
-![規劃親子峇里島行程的實用建議](https://images.gobaligo.id/images/2026-05/1780210997008-689d437ba3e141dc624b514a766ad8d9.jpg)
+![规划亲子峇里岛行程的实用建议](https://images.gobaligo.id/images/2026-05/1780210997008-689d437ba3e141dc624b514a766ad8d9.jpg)
 
 > [【乌布亲子旅游】精选 50+ 小朋友最爱活动：动物园、丛林冒险与传统手作 DIY 全攻略](/zh-cn/blog/ubud-with-kids-guide/)
 

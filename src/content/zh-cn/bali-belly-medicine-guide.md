@@ -22,7 +22,7 @@ lang: zh-cn
 _srcHash: a4b4aa2ce151003b9162f3908e4f754d
 ---
 
-![Bali Belly 峇里島腹瀉/腸胃炎/髒水病如何自救?Bali Belly 紓解成藥攻略](https://images.gobaligo.id/vocus/vocus_4d4eba54aefdb7fa2355dfd2cba7bd0b.png)
+![Bali Belly 峇里岛腹泻/肠胃炎/脏水病如何自救?Bali Belly 纾解成药攻略](https://images.gobaligo.id/vocus/vocus_4d4eba54aefdb7fa2355dfd2cba7bd0b.png)
 
 **先说结论**：Bali Belly（巴厘岛腹泻）发作时**优先补水而非止泻**——当地药店可买 **口服补液盐 ORS**（品牌 Oralit、Hydralyte，治疗核心，比单纯止泻更重要），轻度症状再搭配吸附型止泻药（Norit、Entrostop）。运动饮料无法完全取代 ORS。以下整理完整自救药品清单与何时该就医的判断。
 
@@ -47,7 +47,7 @@ https://youtu.be/GivvqCXp11A
 
 ### 1. 口服补液盐 (ORS) – 治疗核心
 
-![1. 口服補液鹽 (ORS) – 治療核心](https://images.gobaligo.id/vocus/vocus_a81dcdb7ad41f0217c48c227f3d2376a.jpg)
+![1. 口服补液盐 (ORS) – 治疗核心](https://images.gobaligo.id/vocus/vocus_a81dcdb7ad41f0217c48c227f3d2376a.jpg)
 
 · 作用：预防和纠正腹泻引起的脱水，这比单纯止泻更重要。
 
@@ -57,7 +57,7 @@ https://youtu.be/GivvqCXp11A
 
 ### 2. 止泻药 (吸附剂) – 用于轻度腹泻
 
-![2. 止瀉藥 (吸附劑) – 用於輕度腹瀉](https://images.gobaligo.id/vocus/vocus_29f49f8dcdb2f01829087cc9573e464d.jpg)
+![2. 止泻药 (吸附剂) – 用于轻度腹泻](https://images.gobaligo.id/vocus/vocus_29f49f8dcdb2f01829087cc9573e464d.jpg)
 
 · 作用：吸附肠道内的细菌、毒素，缓解症状，不作为主要治疗。
 
@@ -67,7 +67,7 @@ https://youtu.be/GivvqCXp11A
 
 ### 3. Norit（碳锭 / Activated Carbon Tablet）
 
-![Norit 碳錠](https://medias.watsons.co.id/publishing/WTCID-10461-front-zoom.jpg?version=1728540848)
+![Norit 碳锭](https://medias.watsons.co.id/publishing/WTCID-10461-front-zoom.jpg?version=1728540848)
 
 它在印尼当地非常普遍，许多旅客或当地人遇到巴厘岛肚子痛、腹泻（俗称 Bali Belly）时，常会到药局或超市买它来应急。
 
@@ -87,7 +87,7 @@ https://youtu.be/GivvqCXp11A
 
 ### 4. 止泻药 (抗蠕动剂) – 应急使用
 
-![4. 止瀉藥 (抗蠕動劑) – 應急使用](https://images.gobaligo.id/vocus/vocus_f236c2f98d598a09ea38642c11f57cad.jpg)
+![4. 止泻药 (抗蠕动剂) – 应急使用](https://images.gobaligo.id/vocus/vocus_f236c2f98d598a09ea38642c11f57cad.jpg)
 
 · 作用：强效控制腹泻频率，仅供短期应急（如长途交通）。
 
@@ -97,7 +97,7 @@ https://youtu.be/GivvqCXp11A
 
 ### 5. 止痛/退烧药
 
-![5. 止痛/退燒藥](https://images.gobaligo.id/vocus/vocus_a30fbcb9351a7bd327b8c2e225f94572.jpg)
+![5. 止痛/退烧药](https://images.gobaligo.id/vocus/vocus_a30fbcb9351a7bd327b8c2e225f94572.jpg)
 
 · 作用：缓解腹痛、发烧。
 
@@ -107,7 +107,7 @@ https://youtu.be/GivvqCXp11A
 
 ### 6. 肠胃解痉
 
-![6. 腸胃解痙](https://images.gobaligo.id/vocus/vocus_f1999375de63a55c0537c176c31bd193.jpg)
+![6. 肠胃解痉](https://images.gobaligo.id/vocus/vocus_f1999375de63a55c0537c176c31bd193.jpg)
 
 ·Scopma Plu (hyoscine）→ 直接放松肠胃平滑肌, 减缓绞痛
 

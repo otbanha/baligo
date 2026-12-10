@@ -47,7 +47,7 @@ _srcHash: f83bfa1d80b23a725a5eedf113fbeea4
 
 在 **isBali**，我们不仅为您规划行程，还提供全程专业的陪同服务。我们的一车一名司机+一名中文导游将全程陪同您，为您解说当地文化和历史，确保您的旅行安全又愉快。
 
-![無論什麼樣的行程 isBali 都能提供安排](https://images.gobaligo.id/vocus/vocus_b9c71d285514f75c75b7eea0dfdc57cd.png)
+![无论什么样的行程 isBali 都能提供安排](https://images.gobaligo.id/vocus/vocus_b9c71d285514f75c75b7eea0dfdc57cd.png)
 
 无论什么样的行程 isBali 都能提供安排
 
@@ -61,7 +61,7 @@ isBali 是一家在巴厘岛当地由台湾人开设的旅行社，已经有超�
 
 现在我们联名推出了**「733专案优惠」**，原价为833元的规划费用，但只需在联络Line客服时说明你是看到「733专案」，即可享受733元的优惠价格订购。
 
-![關於 isBali](https://images.gobaligo.id/vocus/vocus_8205a503e78323f253c7bcd74bf75fac.jpg)
+![关于 isBali](https://images.gobaligo.id/vocus/vocus_8205a503e78323f253c7bcd74bf75fac.jpg)
 
 ## 立即行动
 
@@ -71,7 +71,7 @@ isBali 是一家在巴厘岛当地由台湾人开设的旅行社，已经有超�
 - **专业策划**：团队熟悉巴厘岛各处，提供专业规划。
 - **无忧体验**：专业导游全程陪同，确保旅途安全又愉快。
 
-![立即行動](https://images.gobaligo.id/vocus/vocus_653ee94e379ace13490cab96a08c77a6.jpg)
+![立即行动](https://images.gobaligo.id/vocus/vocus_653ee94e379ace13490cab96a08c77a6.jpg)
 
 ## 获取优惠方法：
 

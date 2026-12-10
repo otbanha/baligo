@@ -52,7 +52,7 @@ Pondok Pekak由Laurie Billington和Made Sumendra于1992年创立。Laurie Billin
 - **儿童友好**：Pondok Pekak非常欢迎家庭参与，许多课程特别设计为适合儿童的版本，让孩子们在轻松的氛围中学习。
 - **家长参与**：家长可以和孩子一起参加课程，共同体验巴厘岛文化，这不仅增进亲子关系，还能让全家一起创造独特的回忆。
 
-![3. 適合家庭的環境](https://images.gobaligo.id/vocus/vocus_5e70603124eb382fb685c77a92b992b6.jpg)
+![3. 适合家庭的环境](https://images.gobaligo.id/vocus/vocus_5e70603124eb382fb685c77a92b992b6.jpg)
 
 ***
 
@@ -74,23 +74,23 @@ Pondok Pekak提供的艺术课程不仅价格实惠，而且极具吸引力，�
 
 - **巴厘岛甘美兰（Gamelan）**：在一小时的课程中，学员可以学习演奏巴厘岛古典管弦乐器，如Gangsa和Bamboo Rindik。团体研讨会每人100,000印尼盾，私人课程则为200,000印尼盾。
 
-![豐富多彩的藝術課程](https://images.gobaligo.id/vocus/vocus_0ec956a9b6f516ecd6d5aff7d188d94b.png)
+![丰富多彩的艺术课程](https://images.gobaligo.id/vocus/vocus_0ec956a9b6f516ecd6d5aff7d188d94b.png)
 
 - **巴厘岛舞蹈**：由Ibu Ketut指导，她从9岁起就开始跳舞，对巴厘岛舞蹈有着深厚的了解。工作坊价格为100,000印尼盾，私人课程为200,000印尼盾。
 
-![豐富多彩的藝術課程](https://images.gobaligo.id/vocus/vocus_9a187d5fc0b52357d4f53a9b39c61bae.png)
+![丰富多彩的艺术课程](https://images.gobaligo.id/vocus/vocus_9a187d5fc0b52357d4f53a9b39c61bae.png)
 
 - **木雕**：为期3小时的课程，学员可以在大师级工匠Pak Nyoman Setiawan的指导下自由创作。工作坊费用为175,000印尼盾，私人课程为350,000印尼盾。
 
-![豐富多彩的藝術課程](https://images.gobaligo.id/vocus/vocus_9c074a521c04fe9831f691634396e211.png)
+![丰富多彩的艺术课程](https://images.gobaligo.id/vocus/vocus_9c074a521c04fe9831f691634396e211.png)
 
 - **银饰制作**：在3小时的课程中，客人可以与当地银匠一起制作自己设计的项链吊坠或戒指，这是一个制作有意义纪念品的绝佳方式。
 
-![豐富多彩的藝術課程](https://images.gobaligo.id/vocus/vocus_b89e67619cdd7ae69ce05af2a214b220.png)
+![丰富多彩的艺术课程](https://images.gobaligo.id/vocus/vocus_b89e67619cdd7ae69ce05af2a214b220.png)
 
 - **水果雕刻**：将西瓜变成美丽的花朵！这就是我们的水果雕刻课程。完成后，您不仅可以展示自己的作品，还可以与朋友分享多汁的西瓜。
 
-![豐富多彩的藝術課程](https://images.gobaligo.id/vocus/vocus_3d5b24e37128cae428d7f4c23da9cd73.png)
+![丰富多彩的艺术课程](https://images.gobaligo.id/vocus/vocus_3d5b24e37128cae428d7f4c23da9cd73.png)
 
 {{block:親子}}
 

@@ -25,7 +25,7 @@ _srcHash: b3e10dccd5d8da920a8a19896bd6b550
 
 ### 印尼/巴厘岛雨季和旱季是什么时候?请看:[巴厘岛最佳旅游时间？深入了解干季、雨季/优缺点解析](/zh-cn/blog/bali-best-time-to-visit/)
 
-![搞清楚印尼/峇里島節假日，安排旅遊更輕鬆！](https://images.gobaligo.id/vocus/vocus_a595ce6f3dc7c049d85259e8931f2612.png)
+![搞清楚印尼/峇里岛节假日，安排旅游更轻松！](https://images.gobaligo.id/vocus/vocus_a595ce6f3dc7c049d85259e8931f2612.png)
 
 搞清楚印尼/巴厘岛节假，安排旅游更轻松！
 
@@ -33,7 +33,7 @@ _srcHash: b3e10dccd5d8da920a8a19896bd6b550
 
 （以下文长，按下「开启目录」的图示可快速导览）
 
-![找到此按鈕按下去「開啟目錄」，可快速導覽](https://images.gobaligo.id/vocus/vocus_dcec1461efa630da0427281259570d2c.jpg)
+![找到此按钮按下去「开启目录」，可快速导览](https://images.gobaligo.id/vocus/vocus_dcec1461efa630da0427281259570d2c.jpg)
 
 找到此按钮按下去「开启目录」，可快速导览
 
@@ -45,7 +45,7 @@ _srcHash: b3e10dccd5d8da920a8a19896bd6b550
 
 - 1月日元旦几乎是全世界公定的国定假日，包括印尼/巴厘岛在内，通常在12/31的跨年庆祝达到高潮。印尼人在此时段会有一个~~自发性的~~「Nataru」假期，请看12月最下方的节庆介绍。
 
-![跨年倒數是每年元旦的高潮！在峇里島也有很多地方舉辦倒數派對喔！](https://images.gobaligo.id/vocus/vocus_90f97b1bd0d4353fa00d0518a9fab011.png)
+![跨年倒数是每年元旦的高潮！在峇里岛也有很多地方举办倒数派对喔！](https://images.gobaligo.id/vocus/vocus_90f97b1bd0d4353fa00d0518a9fab011.png)
 
 跨年倒数是每年元旦的高潮！在巴厘岛也有很多地方举办倒数派对喔！
 
@@ -62,7 +62,7 @@ _srcHash: b3e10dccd5d8da920a8a19896bd6b550
 - 2024年的2月8日是伊斯兰先知穆罕默德升天日，是印尼的国定假日。这是一个重要的伊斯兰教节日，纪念先知穆罕默德的升天。在这一天，穆斯林会聚集在清真寺，进行祈祷和崇拜。
 - 2月9日到15日就是我们的农历新年啦！印尼把正月初一（2024/02/10）定为国定假日，但今年正好遇到2/8也是国定假日（先知穆罕默德升天日），因此夹在中间的2/9定为弹性放假，所以在印尼的朋友可以在农历新年期间放假四天哦（2/11星期天）！中国农历新年假期的一个礼拜假期看起来跟印尼巴厘岛没什么关系，但这也是很多中国、香港、台湾的游客放长假出游的时机，因此也是一个巴厘岛旅游的旺季哦！
 
-![農曆新年假期大人放長假、小孩放寒假、還可以帶著家中長輩來峇里島避寒喔～](https://images.gobaligo.id/vocus/vocus_641795a1061cfdbbdd2df651788f4be8.png)
+![农历新年假期大人放长假、小孩放寒假、还可以带著家中长辈来峇里岛避寒喔～](https://images.gobaligo.id/vocus/vocus_641795a1061cfdbbdd2df651788f4be8.png)
 
 农历新年假期大人放长假、小孩放寒假、还可以带着家中长辈来巴厘岛避寒哦～
 
@@ -88,7 +88,7 @@ _srcHash: b3e10dccd5d8da920a8a19896bd6b550
 
 - 2024年3月1日至3日，[Joyland Festival Bali](https://joylandfest.com/)将在巴厘岛的努沙杜瓦举行。Joyland Festival Bali是一个音乐和艺术节，每年在巴厘岛举行。活动展示了三天的现场音乐、喜剧、电影、 workshops 和活动等。
 
-![「歡樂島節」是一場音樂盛會](https://images.gobaligo.id/vocus/vocus_584ed99b762b92e18975861f3f61908e.png)
+![「欢乐岛节」是一场音乐盛会](https://images.gobaligo.id/vocus/vocus_584ed99b762b92e18975861f3f61908e.png)
 
 「欢乐岛节」是一场音乐盛会
 
@@ -103,7 +103,7 @@ _srcHash: b3e10dccd5d8da920a8a19896bd6b550
 - 3/12 亲亲节。当其他地区的印尼穆斯林正在开始进行禁食，巴厘岛在2024年的同一天刚好是「Omed Omedan」。这是巴厘岛最令人兴奋的节日之一。 在这一天，大批未婚年轻人聚集在一起，参加大规模的接吻活动。在活动中男女两组人站在对面， 然后开始拥抱和亲吻。 旁观者为他们加油时，会向他们泼水。这项活动欢迎外国游客观看。 但是应该避免参与其中。
 - 3月25日星期一是2024年的洒红节（Holi），是印度教的一个节日。洒红节是一个庆祝春天和爱的节日，也被称为色彩节。在这一天，人们会互相泼洒彩色粉末，并分享食物和甜点。
 
-![峇里島大齋節](https://images.gobaligo.id/vocus/vocus_a65853fdb55b1a6325d3fbb07b6b433f.jpg)
+![峇里岛大斋节](https://images.gobaligo.id/vocus/vocus_a65853fdb55b1a6325d3fbb07b6b433f.jpg)
 
 巴厘岛洒红节
 
@@ -119,7 +119,7 @@ _srcHash: b3e10dccd5d8da920a8a19896bd6b550
     
   2024年的印尼开斋节连假将于4月8日（星期五）开始，连假持续到4月15日为止。开斋节是印尼最重要的假日，虽然该假日庆祝的是穆斯林斋戒月的结束（4/10），但是也是让印尼人民与家人和朋友共度时光的假期，意义等同于我们中国农历新年。通常巴厘岛在4月5日左右就会开始涌入各地的印尼当地人，到处挤满印尼人，是巴厘岛五大旺季之中的第一旺季，这是一个建议你要避开，不要去巴厘岛的假期！
 
-![往年的開齋節在峇里島的盛況](https://images.gobaligo.id/vocus/vocus_15c74932f5ca8515da23ac3257643fb2.png)
+![往年的开斋节在峇里岛的盛况](https://images.gobaligo.id/vocus/vocus_15c74932f5ca8515da23ac3257643fb2.png)
 
 往年的开斋节在巴厘岛的盛况
 
@@ -167,7 +167,7 @@ _srcHash: b3e10dccd5d8da920a8a19896bd6b550
 - 6/1 ～ 6/7 [Bali International Film Festival](https://www.balinale.com/) 这是一个国际电影节，展示来自印尼和世界各地的独立和获奖电影，包括小说、纪录片、特色电影和短片。2024年已经来到第17届。请关注节日的官方网站以获取更多信息。
 - 6/15一直到7/13 会有一个Bali Arts Festival，这是印尼巴厘岛最大的文化盛会，旨在庆祝、保护和发展的巴厘岛的艺术和文化。 这个节日于每年6月第二个星期六开始，持续一个月，从1979年就开始举办，是印尼历史最悠久的艺术节之一 。Bali Arts Festival的活动包括各种展览、表演和艺术相关活动，旨在展示巴厘岛的文化和艺术。 在节日期间，许多城镇都会装饰上传统的竹子和椰子，以庆祝这个节日。 许多户外舞台和亭子被建立起来，以便在整个巴厘岛上观看各种才艺表演。 在这些舞台上，您将欣赏到舞蹈、木偶和音乐表演。 节庆通常以Denpasar的游行开始，接着是传统音乐，然后是对公众开放的绘画、雕塑和摄影展览， 还有手工艺品展览和供应巴厘岛美食的小吃摊。[2023年的Bali Art Festival介绍链接](https://www.instagram.com/p/CtLMpdJh9d7/?utm_source=ig_web_button_share_sheet&igshid=ZDNlZDc0MzIxNw==)
 
-![Bali Art Festival精彩一整個月！](https://images.gobaligo.id/vocus/vocus_715273ddc6d318d9c2753d723a4ec022.jpg)
+![Bali Art Festival精彩一整个月！](https://images.gobaligo.id/vocus/vocus_715273ddc6d318d9c2753d723a4ec022.jpg)
 
 Bali Art Festival精彩一整个月！
 
@@ -198,13 +198,13 @@ Bali Art Festival精彩一整个月！
 
 > 💰 想知道更多景点的参考票价吗？**[巴厘岛门票票价总表](/zh-cn/tickets/)** 整理了 49 个热门景点的实时参考价，并附 Klook／Trip.com 比价链接。
 
-![峇里島風箏節是一個在國際知名的風箏比賽](https://images.gobaligo.id/vocus/vocus_0c7908b1a570ffe0ca5c733dd4a73de2.jpg)
+![峇里岛风筝节是一个在国际知名的风筝比赛](https://images.gobaligo.id/vocus/vocus_0c7908b1a570ffe0ca5c733dd4a73de2.jpg)
 
 巴厘岛风筝节是一个在国际知名的风筝比赛
 
 - [Sanur Village Festival](https://sanurvillagefestival.com/) 是一个每年举行的活动，位于沿海村庄Sanur（延伸阅读：Sanur有什么好玩的吗？请看小杰的[Sanur游记攻略](https://youtu.be/laRb_l8BdLM)）。这个活动庆祝艺术、食品、文化、时尚、瑜伽和环境。会有许多大型活动与节日同时举行，例如网球、传统船只比赛、海洋水上运动、冲浪比赛、摄影比赛和展览、风筝飞行节、村庄自行车之旅、集市、珊瑚种植、小海龟释放、美食节、音乐和文化表演、瑜伽、公开高尔夫球锦标赛和巴厘岛国际三项铁人赛等等。
 
-![Sanur Village Festival 是一個大型的年度活動](https://images.gobaligo.id/vocus/vocus_7690fa8fdf2cf3a53c13daa55cd1ff66.png)
+![Sanur Village Festival 是一个大型的年度活动](https://images.gobaligo.id/vocus/vocus_7690fa8fdf2cf3a53c13daa55cd1ff66.png)
 
 Sanur Village Festival 是一个大型的年度活动
 
@@ -268,7 +268,7 @@ Sanur Village Festival 是一个大型的年度活动
 
 - 12月25日是圣诞节，也是印尼的国定假日。对基督徒来说，圣诞节是个重要的节日，而整个印尼平均有接近10%的基督徒。由于圣诞节和元旦相隔不远，许多印尼人会想方设法请假，将两个假期连为一个长假。这让他们有机会与家人和朋友一起度过更长的假期，并前往其他城市或国家旅行。印尼人甚至发明了一个词叫做「Nataru」，意思是「圣诞 - 新年假期」，由Natal（圣诞节）和tahun baru（新年）两个词组成。
 
-![很多印尼其他地方的人利用聖誕假期前往峇里島](https://images.gobaligo.id/vocus/vocus_dd26cafc26c31e5ff15af4579fe543db.png)
+![很多印尼其他地方的人利用圣诞假期前往峇里岛](https://images.gobaligo.id/vocus/vocus_dd26cafc26c31e5ff15af4579fe543db.png)
 
 很多印尼其他地方的人利用圣诞假期前往巴厘岛
 
@@ -282,6 +282,6 @@ Sanur Village Festival 是一个大型的年度活动
 
 赶快收藏这份[2025年节庆与假日指南](/zh-cn/blog/bali-indonesia-holidays-2025/)，为你的巴厘岛之旅做好最佳规划！
 
-![避開旺季+參與節慶，你的假期特精彩！](https://images.gobaligo.id/vocus/vocus_1c20a805817a5c93c551193cfe80f25a.png)
+![避开旺季+参与节庆，你的假期特精彩！](https://images.gobaligo.id/vocus/vocus_1c20a805817a5c93c551193cfe80f25a.png)
 
 避开旺季+参与节庆，你的假期特精彩！

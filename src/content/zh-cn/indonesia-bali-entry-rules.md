@@ -24,7 +24,7 @@ _srcHash: 15e75466c4bd842871d497877e30c217
 根据最新航空法规：  
 从 2023 年 6 月 9 日起，根据SE 工作组 COVID-19 2023 年第 1 号 ：**入境印尼或巴厘岛时不再需要提供 COVID-19 疫苗接种证明或任何 COVID-19 检测结果**。
 
-![搭機入境印尼/峇里島最新疫苗規定/入境規定 （六月九日更新）](https://images.gobaligo.id/vocus/vocus_1be8b2445ff165a0588e10ac1ae9ad1e.jpg)
+![搭机入境印尼/峇里岛最新疫苗规定/入境规定 （六月九日更新）](https://images.gobaligo.id/vocus/vocus_1be8b2445ff165a0588e10ac1ae9ad1e.jpg)
 
 # 国际旅客允许入境印尼的类别
 

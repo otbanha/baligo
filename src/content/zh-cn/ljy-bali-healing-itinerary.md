@@ -183,7 +183,7 @@ https://youtube.com/shorts/Rd0qfDV72bM
 
 白天安排去了现在话题度很高的 Atlas Beach Club。
 
-![Atlas Beach Club｜傳說中的全球最大 Beach Club](https://images.gobaligo.id/images/2026-06/1781014745875-atlas2.jpg)
+![Atlas Beach Club｜传说中的全球最大 Beach Club](https://images.gobaligo.id/images/2026-06/1781014745875-atlas2.jpg)
 
 Atlas Beach Club 赖佳莹提供
 
@@ -202,7 +202,7 @@ Atlas Beach Club 赖佳莹提供
 
 下午跑到努沙杜瓦的凯宾斯基吃下午茶。
 
-![Nusa Dua 凱賓斯基下午茶｜海景真的加很多分](https://images.gobaligo.id/images/2026-06/1781014825527-kemp1.jpg)
+![Nusa Dua 凯宾斯基下午茶｜海景真的加很多分](https://images.gobaligo.id/images/2026-06/1781014825527-kemp1.jpg)
 
 The Apurva Kempinski Bali 赖佳莹提供
 
@@ -241,7 +241,7 @@ Bali Life Foundation 赖佳莹提供
 但同时，他们又不是苦闷的。
 反而会一直笑、一直聊天，甚至还主动帮忙招呼大家。
 
-![Bali Life Foundation｜這趟旅程最深刻的一站](https://images.gobaligo.id/images/2026-06/1781014986137-bali_life_foundation2.jpg)
+![Bali Life Foundation｜这趟旅程最深刻的一站](https://images.gobaligo.id/images/2026-06/1781014986137-bali_life_foundation2.jpg)
 
 赖佳莹提供
 
@@ -298,7 +298,7 @@ Bali Life Foundation 赖佳莹提供
 
 放完行李后，我们又跑去逛Icon Bali Mall。
 
-![Icon Bali Mall｜最近很紅的海景商場](https://images.gobaligo.id/images/2026-06/1781015028030-icom.jpg)
+![Icon Bali Mall｜最近很红的海景商场](https://images.gobaligo.id/images/2026-06/1781015028030-icom.jpg)
 
 ICON Bali Mall 赖佳莹提供
 
@@ -307,7 +307,7 @@ ICON Bali Mall 赖佳莹提供
 
 很多位置都能直接看到海，加上整体空间蛮新、冷气也够强（笑），现在已经变成不少人来到沙努尔会顺便安排的地方。
 
-![Icon Bali Mall｜最近很紅的海景商場](https://images.gobaligo.id/images/2026-06/1781015168659-secret_garden.jpg)
+![Icon Bali Mall｜最近很红的海景商场](https://images.gobaligo.id/images/2026-06/1781015168659-secret_garden.jpg)
 
 这次还顺手买了Secret Garden的香氛。赖佳莹提供
 印尼其实很多香氛品牌价格都不错，有些味道也很有热带感，很适合带回家当伴手礼。
@@ -317,7 +317,7 @@ ICON Bali Mall 赖佳莹提供
 第三天完全没有硬排行程。
 睡到自然醒后，决定把整天都留给沙努尔。
 
-![Day 3｜在沙努爾慢下來的一天，溫柔到讓人捨不得離開](https://images.gobaligo.id/images/2026-06/1781015212224-sanur1.jpg)
+![Day 3｜在沙努尔慢下来的一天，温柔到让人舍不得离开](https://images.gobaligo.id/images/2026-06/1781015212224-sanur1.jpg)
 
 赖佳莹提供
 
@@ -349,7 +349,7 @@ ICON Bali Mall 赖佳莹提供
 
 这间「微笑商店」其实是由巴厘岛微笑基金会运营的二手义卖店。
 
-![微笑商店｜比購物更有意義的一站](https://images.gobaligo.id/images/2026-06/1781015250988-smile_shop.jpg)
+![微笑商店｜比购物更有意义的一站](https://images.gobaligo.id/images/2026-06/1781015250988-smile_shop.jpg)
 
 Yayasan Senyum Bali 赖佳莹提供
 
@@ -369,7 +369,7 @@ Yayasan Senyum Bali 赖佳莹提供
 
 来自不同国家的人聚在一起，一针一线地钩织「义乳」。
 
-![一場很溫暖的跨國鉤針聚會](https://images.gobaligo.id/images/2026-06/1781015375794-lady_bumps.jpg)
+![一场很温暖的跨国钩针聚会](https://images.gobaligo.id/images/2026-06/1781015375794-lady_bumps.jpg)
 
 赖佳莹提供
 
@@ -389,7 +389,7 @@ Yayasan Senyum Bali 赖佳莹提供
 
 这次一样去了我几乎每次来都会回访的 The Nest Boutique Spa。
 
-![‍ 每次來沙努爾幾乎都會按的 Spa](https://images.gobaligo.id/images/2026-06/1781015307241-spa.jpg)
+![‍ 每次来沙努尔几乎都会按的 Spa](https://images.gobaligo.id/images/2026-06/1781015307241-spa.jpg)
 
 The Nest Boutique Spa 赖佳莹提供
 
@@ -407,7 +407,7 @@ The Nest Boutique Spa 赖佳莹提供
 
 按摩结束后，整个人通体舒畅，直接又跑去商场继续购物🤣
 
-![按完直接開啟補貨模式](https://images.gobaligo.id/images/2026-06/1781015463514-icon.jpg)
+![按完直接开启补货模式](https://images.gobaligo.id/images/2026-06/1781015463514-icon.jpg)
 
 赖佳莹提供
 
@@ -448,7 +448,7 @@ The Nest Boutique Spa 赖佳莹提供
 
 第一站直接冲圣泉寺。
 
-![聖泉寺｜一大早來真的差很多](https://images.gobaligo.id/images/2026-06/1781015518073-tirta_empul_3.jpg)
+![圣泉寺｜一大早来真的差很多](https://images.gobaligo.id/images/2026-06/1781015518073-tirta_empul_3.jpg)
 
 Tirta Empul Temple 赖佳莹提供
 
@@ -478,7 +478,7 @@ Tirta Empul Temple 赖佳莹提供
 
 接着继续往北骑，来到彭利普兰村。
 
-![彭利普蘭村｜很有生活感的傳統村莊](https://images.gobaligo.id/images/2026-06/1781015614405-pengli1.jpg)
+![彭利普兰村｜很有生活感的传统村庄](https://images.gobaligo.id/images/2026-06/1781015614405-pengli1.jpg)
 
 Penglipuran Village 赖佳莹提供
 
@@ -501,7 +501,7 @@ Penglipuran Village 赖佳莹提供
 
 离开村庄后，沿着山路一路往德哥拉朗梯田方向骑。这次直接冲大家超爱拍照的 TIS Cafe。
 
-![德哥拉朗梯田｜TIS Cafe 看景真的很誇張](https://images.gobaligo.id/images/2026-06/1781015660578-tis_3.jpg)
+![德哥拉朗梯田｜TIS Cafe 看景真的很夸张](https://images.gobaligo.id/images/2026-06/1781015660578-tis_3.jpg)
 
 TIS Cafe 赖佳莹提供
 
@@ -520,7 +520,7 @@ TIS Cafe 赖佳莹提供
 
 中午直接冲去吃乌布超经典的脏鸭饭。
 
-![烏布經典午餐｜Bebek Tepi Sawah 髒鴨飯](https://images.gobaligo.id/images/2026-06/1781015721087-bebek.jpg)
+![乌布经典午餐｜Bebek Tepi Sawah 脏鸭饭](https://images.gobaligo.id/images/2026-06/1781015721087-bebek.jpg)
 
 Bebek Tepi Sawah 赖佳莹提供
 
@@ -529,7 +529,7 @@ Bebek Tepi Sawah 赖佳莹提供
 
 再搭配印尼辣酱一起吃，真的很邪恶。
 
-![烏布經典午餐｜Bebek Tepi Sawah 髒鴨飯](https://images.gobaligo.id/images/2026-06/1781015694382-bebek_4.jpg)
+![乌布经典午餐｜Bebek Tepi Sawah 脏鸭饭](https://images.gobaligo.id/images/2026-06/1781015694382-bebek_4.jpg)
 
 赖佳莹提供
 
@@ -570,7 +570,7 @@ https://youtube.com/shorts/MmqfkXw211k
 
 这次跑去买 Massimo 冰淇淋。
 
-![Massimo 冰淇淋｜永遠都在排隊](https://images.gobaligo.id/images/2026-06/1781016426600-mismo.jpg)
+![Massimo 冰淇淋｜永远都在排队](https://images.gobaligo.id/images/2026-06/1781016426600-mismo.jpg)
 
 Massimo Italian Restaurant 赖佳莹提供
 
@@ -672,7 +672,7 @@ https://youtu.be/XRR7ddLAiV4
 
 从姜茶、香草茶，到各种调味咖啡都有。
 
-![山裡的咖啡公園｜回程中的休息站](https://images.gobaligo.id/images/2026-06/1781016873612-luwak3.jpg)
+![山里的咖啡公园｜回程中的休息站](https://images.gobaligo.id/images/2026-06/1781016873612-luwak3.jpg)
 
 赖佳莹提供
 
@@ -741,7 +741,7 @@ https://youtube.com/shorts/sVxycGvyT9w
 
 今晚的压轴晚餐，是我几乎每次来巴厘岛都会想再回访的Cuca。
 
-![Cuca｜每次來峇里島都還是會驚艷](https://images.gobaligo.id/images/2026-06/1781016745897-cuca1.jpg)
+![Cuca｜每次来峇里岛都还是会惊艳](https://images.gobaligo.id/images/2026-06/1781016745897-cuca1.jpg)
 
 Cuca Restaurant Bali 赖佳莹提供
 
@@ -788,7 +788,7 @@ Cuca Restaurant Bali 赖佳莹提供
 
 第一站来到近年相当受欢迎的净化圣地——Taman Beji Griya Waterfall。
 
-![‍ Taman Beji Griya Waterfall｜五階段聖水淨化儀式](https://images.gobaligo.id/images/2026-06/1781016977848-beji.jpg)
+![‍ Taman Beji Griya Waterfall｜五阶段圣水净化仪式](https://images.gobaligo.id/images/2026-06/1781016977848-beji.jpg)
 
 Taman Beji Griya Waterfall 赖佳莹提供
 
@@ -814,7 +814,7 @@ Taman Beji Griya Waterfall 赖佳莹提供
 
 中午安排在贾蒂卢维梯田附近的景观餐厅 Catavaca 用餐。
 
-![Catavaca Jatiluwih｜世界文化遺產梯田中的午餐](https://images.gobaligo.id/images/2026-06/1781016946446-jatiluwih.jpg)
+![Catavaca Jatiluwih｜世界文化遗产梯田中的午餐](https://images.gobaligo.id/images/2026-06/1781016946446-jatiluwih.jpg)
 
 Catavaca Jatiluwih 赖佳莹提供
 
@@ -872,7 +872,7 @@ Jatiluwih Rice Terraces
 
 晚餐前，先到库塔吃一家在地老店的鱼汤。
 
-![庫塔老字號魚湯｜樸實卻令人難忘](https://images.gobaligo.id/images/2026-06/1781017149714-709863826_17952267135159785_5884357276073212035_n.jpg)
+![库塔老字号鱼汤｜朴实却令人难忘](https://images.gobaligo.id/images/2026-06/1781017149714-709863826_17952267135159785_5884357276073212035_n.jpg)
 
 赖佳莹提供
 
@@ -892,7 +892,7 @@ Jatiluwih Rice Terraces
 
 趁着回到库塔，赶紧到熟悉的店家补货。
 
-![最後衝刺｜伴手禮補貨時間](https://images.gobaligo.id/images/2026-06/1781017192760-709578614_17952267126159785_222582433305496374_n.jpg)
+![最后冲刺｜伴手礼补货时间](https://images.gobaligo.id/images/2026-06/1781017192760-709578614_17952267126159785_222582433305496374_n.jpg)
 
 赖佳莹提供
 
@@ -912,7 +912,7 @@ Jimbaran Bay Beach Resort & Spa by Prabhu
 
 原本只是很平常地办理入住。
 
-![生日驚喜｜免費升等超大正海景房](https://images.gobaligo.id/images/2026-06/1781017265904-709707450_17952267105159785_2782423296135553890_n.jpg)
+![生日惊喜｜免费升等超大正海景房](https://images.gobaligo.id/images/2026-06/1781017265904-709707450_17952267105159785_2782423296135553890_n.jpg)
 
 赖佳莹提供
 
@@ -974,7 +974,7 @@ Jimbaran Bay Beach Resort & Spa by Prabhu
 
 这一天几乎都待在金巴兰，让自己彻底进入度假模式。
 
-![Day 7｜什麼都不趕的金巴蘭放空日](https://images.gobaligo.id/images/2026-06/1781017310221-709755031_17952267267159785_2854568791993111431_n.jpg)
+![Day 7｜什么都不赶的金巴兰放空日](https://images.gobaligo.id/images/2026-06/1781017310221-709755031_17952267267159785_2854568791993111431_n.jpg)
 
 赖佳莹提供
 
@@ -986,7 +986,7 @@ Jimbaran Bay Beach Resort & Spa by Prabhu
 
 回酒店后一边享用早餐、一边欣赏海景，难得什么都不想，只想慢慢放空。
 
-![海灘散步 ＆ 海景早餐](https://images.gobaligo.id/images/2026-06/1781017353975-hotel.jpg)
+![海滩散步 ＆ 海景早餐](https://images.gobaligo.id/images/2026-06/1781017353975-hotel.jpg)
 
 赖佳莹提供
 
@@ -1026,7 +1026,7 @@ Jimbaran Bay Beach Resort & Spa by Prabhu
 
 一边看着金巴兰的夕阳，一边继续观察飞机起降。
 
-![頂樓看夕陽與飛機](https://images.gobaligo.id/images/2026-06/1781017390408-sunset.jpg)
+![顶楼看夕阳与飞机](https://images.gobaligo.id/images/2026-06/1781017390408-sunset.jpg)
 
 赖佳莹提供
 
@@ -1083,7 +1083,7 @@ https://youtu.be/tAU6seMhMUA
 
 比起前几天的奔波与探索，今天更像是一场缓慢的告别。
 
-![Day 8｜帶著滿滿的溫暖，準備回家](https://images.gobaligo.id/images/2026-06/1781018347318-714084897_17952467418159785_6469494201020115694_n.webp)
+![Day 8｜带著满满的温暖，准备回家](https://images.gobaligo.id/images/2026-06/1781018347318-714084897_17952467418159785_6469494201020115694_n.webp)
 
 赖佳莹提供
 
@@ -1119,7 +1119,7 @@ https://youtu.be/tAU6seMhMUA
 
 看着这些衣物未来能转化成在地的支持与帮助，心里有种说不出的踏实感。
 
-![一杯咖啡，一份溫暖的延續](https://images.gobaligo.id/images/2026-06/1781018538958-713644445_17952467292159785_4041356232763675411_n.jpeg)
+![一杯咖啡，一份温暖的延续](https://images.gobaligo.id/images/2026-06/1781018538958-713644445_17952467292159785_4041356232763675411_n.jpeg)
 
 赖佳莹提供
 
@@ -1171,7 +1171,7 @@ https://youtu.be/zYqmBggP_Lk
 
 还有那些被善意接住的瞬间。
 
-![8 天生日盲盒旅行後記](https://images.gobaligo.id/images/2026-06/1781018772429-713524159_17952467349159785_3829794102158038383_n.webp)
+![8 天生日盲盒旅行后记](https://images.gobaligo.id/images/2026-06/1781018772429-713524159_17952467349159785_3829794102158038383_n.webp)
 
 赖佳莹提供
 

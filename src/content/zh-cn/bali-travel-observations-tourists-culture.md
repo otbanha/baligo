@@ -126,7 +126,7 @@ https://youtu.be/H5N5_UuK7TI?si=wMuiLQQFIGy8Tsel
 
 我们能做的，是把观光税缴好，也尽量把自己的资源回收分类好。岛上近年来已经开始推动资源回收了，这也是一个让人期待的改变。
 
-> [峇里島住宿推薦](/zh-cn/blog/category/住宿推薦/)
+> [峇里岛住宿推荐](/zh-cn/blog/category/住宿推薦/)
 
 ## 结语
 

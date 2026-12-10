@@ -56,7 +56,7 @@ _srcHash: bbec90fd8c5ec4ae84ab74da686ed245
 
 这里有设有宽敞家庭房的酒店，每个转角都有价格合理的餐厅，很多适合家庭亲子同乐的旅游景点。
 
-![烏布53項親子活動帶小朋友最輕鬆](https://images.gobaligo.id/vocus/vocus_fd4811a3c20b2c2754363f063e388449.png)
+![乌布53项亲子活动带小朋友最轻松](https://images.gobaligo.id/vocus/vocus_fd4811a3c20b2c2754363f063e388449.png)
 
 [乌布55项亲子活动带小朋友最轻松](/zh-cn/blog/ubud-with-kids-guide/)
 
@@ -82,7 +82,7 @@ _srcHash: bbec90fd8c5ec4ae84ab74da686ed245
 
 ## 隐身在雨林中的静谧居所：The Kayon Jungle Resort
 
-![隱身雨林的靜謐居所：The Kayon Jungle Resort](https://images.gobaligo.id/vocus/vocus_4981dd2dd06665126fad41dc7c1a5b8a.jpg)
+![隐身雨林的静谧居所：The Kayon Jungle Resort](https://images.gobaligo.id/vocus/vocus_4981dd2dd06665126fad41dc7c1a5b8a.jpg)
 
 The Kayon Jungle Resort坐落于巴厘岛乌布的热带雨林之中，四周环绕着潺潺河流，散发着静谧幽雅的氛围。度假村的客房和套房均采用传统巴厘岛建筑风格，配备私人泳池或露台，让您在私密空间中尽享自然美景。
 
@@ -96,7 +96,7 @@ The Kayon Jungle Resort是您逃离城市喧嚣、放松身心的理想选择。
 
 ## 巴厘岛雨林秘境：**Aksari Resort Ubud**
 
-![峇里島雨林祕境：Aksari Resort Ubud](https://images.gobaligo.id/vocus/vocus_aed929ee9dba24b82eece871e7c38f61.jpg)
+![峇里岛雨林秘境：Aksari Resort Ubud](https://images.gobaligo.id/vocus/vocus_aed929ee9dba24b82eece871e7c38f61.jpg)
 
 渴望文化之旅？ 就不能错过巴厘岛的艺术中心乌布！ 无论是初次造访还是多次重游，阿克萨里度假村都能让您在雨林间拥抱全新体验。
 
@@ -112,7 +112,7 @@ The Kayon Jungle Resort是您逃离城市喧嚣、放松身心的理想选择。
 
 ## 阿勇河畔的静心之所：Fivelements Bali Retreat
 
-![阿勇河畔的靜心之所：Fivelements Bali Retreat](https://images.gobaligo.id/vocus/vocus_3cf4a48303612e718c38be30a94bcb72.jpg)
+![阿勇河畔的静心之所：Fivelements Bali Retreat](https://images.gobaligo.id/vocus/vocus_3cf4a48303612e718c38be30a94bcb72.jpg)
 
 隐身于神圣阿勇河畔，Fivelements Bali Retreat以顶级瑜伽、按摩和冥想设施闻名，是巴厘岛首屈一指的身心精神疗养胜地。 阿勇河在当地被视为圣河，常用于净化心灵，而度假村别墅和套房均面向河畔，清晨便能被悠然水景唤醒，开启静谧美好的一天。
 
@@ -124,7 +124,7 @@ Fivelements Bali Retreat是您寻求身心平衡，重启活力的理想选择�
 
 ## 巴厘田园秘境：Maya Ubud
 
-![峇里田園祕境：Maya Ubud](https://images.gobaligo.id/vocus/vocus_009902a2e1b438f7cc688b351b11cafa.jpg)
+![峇里田园秘境：Maya Ubud](https://images.gobaligo.id/vocus/vocus_009902a2e1b438f7cc688b351b11cafa.jpg)
 
 隐身在宁静的乌布和佩塔努河畔，Maya Ubud宛如天然绿洲，占地10公顷，坐落在设计精美的私人泳池别墅和豪华客房中。
 
@@ -138,7 +138,7 @@ Maya Ubud 是您感受巴厘岛田园风光、体验身心放松的理想选择�
 
 ## 巴厘日式秘境：隐身丛林的**Hoshinoya Bali**
 
-![峇里日式祕境：隱身叢林的Hoshinoya Bali](https://images.gobaligo.id/vocus/vocus_529d6f1035b1646318c27215a2340060.jpg)
+![峇里日式秘境：隐身丛林的Hoshinoya Bali](https://images.gobaligo.id/vocus/vocus_529d6f1035b1646318c27215a2340060.jpg)
 
 踏入Hoshinoya Bali（虹夕诺雅），仿佛瞬间穿越时空，来到日式建筑风格环绕，神圣河流蜿蜒其下的郁郁葱葱之中。
 
@@ -154,7 +154,7 @@ Maya Ubud 是您感受巴厘岛田园风光、体验身心放松的理想选择�
 
 ## 巴厘岛世外桃源：**Natya Resort**
 
-![峇里島世外桃源：Natya Resort](https://images.gobaligo.id/vocus/vocus_51c91f9878bd2d4e544ee3503c042f00.jpg)
+![峇里岛世外桃源：Natya Resort](https://images.gobaligo.id/vocus/vocus_51c91f9878bd2d4e544ee3503c042f00.jpg)
 
 娜塔度假村隐身于翠绿热带雨林之中，阳光洒落泳池，露台躺椅慵懒闲置，芳香疗法SPA呵护身心，健身中心活力充沛，餐厅飘香四溢，更有烧烤吧台增添欢乐气息。置身其中，您将流连忘返，尽情享受巴厘岛顶级度假体验。
 
@@ -166,7 +166,7 @@ Maya Ubud 是您感受巴厘岛田园风光、体验身心放松的理想选择�
 
 ## 巴厘岛秘境绿意：ADIWANA BISMA
 
-![峇里島秘境綠意：ADIWANA BISMA](https://images.gobaligo.id/vocus/vocus_4b3a07f8695a63e8af4fa8a484eb388f.jpg)
+![峇里岛秘境绿意：ADIWANA BISMA](https://images.gobaligo.id/vocus/vocus_4b3a07f8695a63e8af4fa8a484eb388f.jpg)
 
 坐拥浪漫氛围与传统特色，俯瞰丛林与稻田美景，ADIWANA BISMA是乌布最令人难忘的住宿之一。泳池、酒吧、花园环绕，每日晨间伴随欧陆早餐开启活力一天，更有滑水道点缀屋顶泳池的悠闲时光。
 
@@ -180,7 +180,7 @@ Maya Ubud 是您感受巴厘岛田园风光、体验身心放松的理想选择�
 
 ## 现代奢华与身心疗愈之旅：COMO Uma Ubud：
 
-![現代奢華與身心療癒之旅：COMO Uma Ubud：](https://images.gobaligo.id/vocus/vocus_28db3409a019a24ff52a8b865746945e.jpg)
+![现代奢华与身心疗愈之旅：COMO Uma Ubud：](https://images.gobaligo.id/vocus/vocus_28db3409a019a24ff52a8b865746945e.jpg)
 
 COMO Uma Ubud 隐身乌布中心，以46间现代亚洲风格客房、套房和别墅，为您打造奢华惬意的巴厘岛体验。阳光洒落空间，让您身心放松。
 
@@ -192,7 +192,7 @@ COMO Uma Ubud坐拥Campuhan山谷美景，提供免费区域接驳服务、晨�
 
 ## 热带丛林中的瑰宝：The Udaya Resort and Spa
 
-![熱帶叢林中的瑰寶：The Udaya Resort and Spa](https://images.gobaligo.id/vocus/vocus_daa4c20f4cb743acd2d7105c21264d7c.jpg)
+![热带丛林中的瑰宝：The Udaya Resort and Spa](https://images.gobaligo.id/vocus/vocus_daa4c20f4cb743acd2d7105c21264d7c.jpg)
 
 The Udaya Resort and Spa 犹如隐藏在巴厘岛热门景点间的瑰宝，以奢华氛围和顶级设施而闻名。 屡获殊荣的 Spa 水疗、私人泳池别墅、宽敞套房以及屋顶瑜伽小屋，打造全方位心灵放松体验。
 
@@ -206,7 +206,7 @@ The Udaya Resort and Spa 的奢华享受，等待您来探索！
 
 ## 巴厘艺术秘境：TANAH MERAH ART RESORT
 
-![峇里藝術秘境：TANAH MERAH ART RESORT](https://images.gobaligo.id/vocus/vocus_7206454ea934ad9a9e2b1e2dd2df6a0c.jpg)
+![峇里艺术秘境：TANAH MERAH ART RESORT](https://images.gobaligo.id/vocus/vocus_7206454ea934ad9a9e2b1e2dd2df6a0c.jpg)
 
 倚傍佩塔努河峡谷，以梦幻木造建筑闻名，TANAH MERAH ART RESORT是乌布最令人惊艳的住宿之一。度假村内充满热带风情摆设，展示着当地艺术和纺织品，更设有健身中心、spa和两个泳池，让您身心彻底放松。
 
@@ -220,7 +220,7 @@ The Udaya Resort and Spa 的奢华享受，等待您来探索！
 
 ## 巴厘岛乌布浪漫之旅：Kamandalu Ubud Resort
 
-![峇里島烏布浪漫之旅：Kamandalu Ubud Resort](https://images.gobaligo.id/vocus/vocus_08838e5eee8c9061c34fd2dbba966889.jpg)
+![峇里岛乌布浪漫之旅：Kamandalu Ubud Resort](https://images.gobaligo.id/vocus/vocus_08838e5eee8c9061c34fd2dbba966889.jpg)
 
 想在乌布度过奢华浪漫假期吗？这间五星级豪华度假村隐匿于乌布青翠山麓，完美融合传统与现代风格。 宁静氛围让您仿若置身于真正的巴厘深山村落，却又倍添奢华体验。
 
@@ -234,7 +234,7 @@ The Udaya Resort and Spa 的奢华享受，等待您来探索！
 
 ## 隐逸奢华的丛林绿洲：Viceroy Bali
 
-![隱逸奢華的叢林綠洲：Viceroy Bali](https://images.gobaligo.id/vocus/vocus_4f02523603bdfa6964c8f677af256da3.jpg)
+![隐逸奢华的丛林绿洲：Viceroy Bali](https://images.gobaligo.id/vocus/vocus_4f02523603bdfa6964c8f677af256da3.jpg)
 
 Viceroy Bali 不仅是一间酒店，更是一栋由家族悉心经营的世外桃源，距离乌布中心仅五分钟车程。 40 栋奢华私人泳池别墅环绕于郁郁葱葱的热带丛林，推开阳台门扉，绿意美景立即拥抱您的身心，洗去旅途疲惫。
 
@@ -246,7 +246,7 @@ Viceroy 巴厘岛是远离都市喧嚣、沉浸自然美景的理想选择，无
 
 ## 巴厘稻田秘境：CAHAYA INDAH VILLAS
 
-![峇里稻田祕境：CAHAYA INDAH VILLAS](https://images.gobaligo.id/vocus/vocus_f492fbb588a78f89d51e3e16a69eee1c.jpg)
+![峇里稻田秘境：CAHAYA INDAH VILLAS](https://images.gobaligo.id/vocus/vocus_f492fbb588a78f89d51e3e16a69eee1c.jpg)
 
 隐身稻田与森林之间，CAHAYA INDAH VILLAS以开放式空间设计和热带风情闻名，是乌布最迷人的住宿选择之一。 别墅配备宽敞的花园露台和私人泳池，完美融合传统巴厘文化和现代奢华。
 
@@ -260,7 +260,7 @@ Viceroy 巴厘岛是远离都市喧嚣、沉浸自然美景的理想选择，无
 
 ## 巴厘岛乌布秘境：Kastara Resort
 
-![峇里島烏布秘境：Kastara Resort](https://images.gobaligo.id/vocus/vocus_f828dc5d662cd9ac286c25883526aa36.jpg)
+![峇里岛乌布秘境：Kastara Resort](https://images.gobaligo.id/vocus/vocus_f828dc5d662cd9ac286c25883526aa36.jpg)
 
 隐身乌布的Kastara Resort，以40间客房迎接宾客，每间客房皆拥抱壮丽丛林美景，晨曦洒落，更是令人赞叹。
 
@@ -272,7 +272,7 @@ Kastara Resort是您探索乌布文化与自然美景的理想居所，让身心
 
 ## 巴厘岛秘境：Padma Resort Ubud 拥抱宁静与奢华
 
-![峇里島秘境： Padma Resort Ubud 擁抱寧靜與奢華](https://images.gobaligo.id/vocus/vocus_f38028688f83a980a0c35657d91d0fca.jpg)
+![峇里岛秘境： Padma Resort Ubud 拥抱宁静与奢华](https://images.gobaligo.id/vocus/vocus_f38028688f83a980a0c35657d91d0fca.jpg)
 
 隐身于原始河谷，俯瞰迷人原始森林，拥有149间客房的Padma Resort Ubud，是辽阔宁静的奢华度假胜地。每间客房或套房均可饱览醉人景致，秉承Padma品牌的卓越服务，提供一流Spa水疗、令人惊叹的89米无边际泳池和全景视野、特色世界级餐厅以及现代化活动场地。
 
@@ -282,7 +282,7 @@ Padma Resort Ubud犹如世外桃源，是放松身心、探索巴厘岛北部和
 
 ## 巴厘山林精品秘境：Chapung Sebali
 
-![峇里山林精品祕境：Chapung Sebali](https://images.gobaligo.id/vocus/vocus_99b29d93bbf098d447152250498a706d.jpg)
+![峇里山林精品秘境：Chapung Sebali](https://images.gobaligo.id/vocus/vocus_99b29d93bbf098d447152250498a706d.jpg)
 
 隐身翠绿山丘，距离乌布中心仅 10 分钟车程的 Chapung Sebali，犹如秘境般藏身于蓊郁原野和梯田之间，是您逃离尘嚣、拥抱自然的理想居所。
 
@@ -296,7 +296,7 @@ Padma Resort Ubud犹如世外桃源，是放松身心、探索巴厘岛北部和
 
 ## 巴厘岛的宁静圣殿：Mandapa, A Ritz-Carlton Reserve
 
-![峇里島的寧靜聖殿：Mandapa, A Ritz-Carlton Reserve](https://images.gobaligo.id/vocus/vocus_8e1ba599ed57179fd62e67e057a5cedd.jpg)
+![峇里岛的宁静圣殿：Mandapa, A Ritz-Carlton Reserve](https://images.gobaligo.id/vocus/vocus_8e1ba599ed57179fd62e67e057a5cedd.jpg)
 
 宛如一座庇护身心安宁的奢华圣殿，曼达帕丽思卡尔顿酒店以梵文「寺庙」之意命名，位于巴厘岛文化中心乌布，阿勇河静静流淌一旁。每间别墅和套房均融合了传统巴厘岛建筑风格和现代舒适设施，配备宽敞的起居室、私人露台或泳池，以及可欣赏河流或梯田的壮丽景色。
 
@@ -310,7 +310,7 @@ Padma Resort Ubud犹如世外桃源，是放松身心、探索巴厘岛北部和
 
 ## 乌布中心的浪漫蜜月度假村：Kaamala Resort Ubud
 
-![烏布中心的浪漫蜜月度假村：Kaamala Resort Ubud](https://images.gobaligo.id/vocus/vocus_8a51b441496df32cd0411552a8602e7a.jpg)
+![乌布中心的浪漫蜜月度假村：Kaamala Resort Ubud](https://images.gobaligo.id/vocus/vocus_8a51b441496df32cd0411552a8602e7a.jpg)
 
 Kaamala Resort Ubud 位于乌布中心，交通便利，可轻松前往主要景点。度假村提供舒适而时尚的客房，配备免费 WiFi、空调、平板电视和私人浴室。度假村还设有室外游泳池、水疗中心、餐厅和酒吧。
 
@@ -322,7 +322,7 @@ Kaamala Resort Ubud 的客房融合了现代风格和传统巴厘岛元素，营
 
 ## 融入自然风光的奢华享受：Blue Karma Dijiwa Ubud
 
-![融入自然風光的奢華享受：Blue Karma Dijiwa Ubud](https://images.gobaligo.id/vocus/vocus_1d7b198e167d2a6515bbc60dc274bd3d.jpg)
+![融入自然风光的奢华享受：Blue Karma Dijiwa Ubud](https://images.gobaligo.id/vocus/vocus_1d7b198e167d2a6515bbc60dc274bd3d.jpg)
 
 Blue Karma Dijiwa Ubud 以爪哇木打造出充满民族风情的 Joglo 式套房，让您感受独特的奢华体验。每间套房皆拥有不同的景观，可欣赏热带雨林、翠绿梯田和令人惊叹的无边泳池。
 
@@ -334,7 +334,7 @@ Blue Karma Dijiwa Ubud 让您沉浸在乌布的自然风光中，感受宁静祥
 
 ## 乌布的宁静疗愈之旅：Adiwana Resort Jembawan
 
-![烏布的寧靜療癒之旅：Adiwana Resort Jembawan](https://images.gobaligo.id/vocus/vocus_420952e1b770bc85f60adad5f3e98ff5.jpg)
+![乌布的宁静疗愈之旅：Adiwana Resort Jembawan](https://images.gobaligo.id/vocus/vocus_420952e1b770bc85f60adad5f3e98ff5.jpg)
 
 隐身于乌布中心，Adiwana Resort Jembawan 不仅仅是旅舍，更是一处专注身心复苏的精品健康静修之所。 度假村拥有一支经验丰富的团队，包括阿育吠陀医生、瑜伽导师、营养师和生活方式顾问，可根据您的个人需求量身定制生活方式方案，帮助您重拾身心平衡。
 
@@ -348,7 +348,7 @@ Adiwana Resort Jembawan 邻近乌布皇宫、圣猴森林公园和传统手工�
 
 ## 奢华丛林中的浪漫邂逅：Capella Ubud
 
-![奢華叢林中的浪漫邂逅：Capella Ubud](https://images.gobaligo.id/vocus/vocus_e8029d1375646a90b5cba56b3f998772.jpg)
+![奢华丛林中的浪漫邂逅：Capella Ubud](https://images.gobaligo.id/vocus/vocus_e8029d1375646a90b5cba56b3f998772.jpg)
 
 曾荣获国际旅游杂志评选为**「世界百大旅馆」第一名**的Capella Ubud，坐落于巴厘岛乌布的热带雨林中，是极度奢华与浪漫的完美结合。
 
@@ -392,25 +392,25 @@ Rijasa Agung Resort 的客房融合了现代化与古典风格，铺有大理石
 
 ## 感受明星般的奢华住宿体验 Soulshine Bali
 
-![感受明星般的奢華住宿體驗 Soulshine Bali](https://images.gobaligo.id/images/2026-03/1774540170557-201679127.jpg)
+![感受明星般的奢华住宿体验 Soulshine Bali](https://images.gobaligo.id/images/2026-03/1774540170557-201679127.jpg)
 
-![感受明星般的奢華住宿體驗 Soulshine Bali](https://images.gobaligo.id/images/2026-03/1774540171132-201780130.jpg)
+![感受明星般的奢华住宿体验 Soulshine Bali](https://images.gobaligo.id/images/2026-03/1774540171132-201780130.jpg)
 
-![感受明星般的奢華住宿體驗 Soulshine Bali](https://images.gobaligo.id/images/2026-03/1774540171527-394535033.jpg)
+![感受明星般的奢华住宿体验 Soulshine Bali](https://images.gobaligo.id/images/2026-03/1774540171527-394535033.jpg)
 
-![感受明星般的奢華住宿體驗 Soulshine Bali](https://images.gobaligo.id/images/2026-03/1774540171895-409156505.jpg)
+![感受明星般的奢华住宿体验 Soulshine Bali](https://images.gobaligo.id/images/2026-03/1774540171895-409156505.jpg)
 
-![感受明星般的奢華住宿體驗 Soulshine Bali](https://images.gobaligo.id/images/2026-03/1774540172475-409516149.jpg)
+![感受明星般的奢华住宿体验 Soulshine Bali](https://images.gobaligo.id/images/2026-03/1774540172475-409516149.jpg)
 
-![感受明星般的奢華住宿體驗 Soulshine Bali](https://images.gobaligo.id/images/2026-03/1774540172943-409516170.jpg)
+![感受明星般的奢华住宿体验 Soulshine Bali](https://images.gobaligo.id/images/2026-03/1774540172943-409516170.jpg)
 
-![感受明星般的奢華住宿體驗 Soulshine Bali](https://images.gobaligo.id/images/2026-03/1774540173492-409519257.jpg)
+![感受明星般的奢华住宿体验 Soulshine Bali](https://images.gobaligo.id/images/2026-03/1774540173492-409519257.jpg)
 
-![感受明星般的奢華住宿體驗 Soulshine Bali](https://images.gobaligo.id/images/2026-03/1774540173891-416032895.jpg)
+![感受明星般的奢华住宿体验 Soulshine Bali](https://images.gobaligo.id/images/2026-03/1774540173891-416032895.jpg)
 
-![感受明星般的奢華住宿體驗 Soulshine Bali](https://images.gobaligo.id/images/2026-03/1774540174293-480127600.jpg)
+![感受明星般的奢华住宿体验 Soulshine Bali](https://images.gobaligo.id/images/2026-03/1774540174293-480127600.jpg)
 
-![感受明星般的奢華住宿體驗 Soulshine Bali](https://images.gobaligo.id/images/2026-03/1774540174706-148375661.jpg)
+![感受明星般的奢华住宿体验 Soulshine Bali](https://images.gobaligo.id/images/2026-03/1774540174706-148375661.jpg)
 
 **位置**｜Soulshine Bali位于乌布，周围环绕着美丽的花园，并提供免费私人停车位。这间度假村拥有悠闲的氛围和优美的自然景观，非常适合寻求宁静与放松的旅客。
 
@@ -424,25 +424,25 @@ Rijasa Agung Resort 的客房融合了现代化与古典风格，铺有大理石
 
 ## 乌布市中心的奢华绿洲 Komaneka at Rasa Sayang
 
-![烏布市中心的奢華綠洲 Komaneka at Rasa Sayang](https://images.gobaligo.id/images/2026-03/1774540235749-41962612.jpg)
+![乌布市中心的奢华绿洲 Komaneka at Rasa Sayang](https://images.gobaligo.id/images/2026-03/1774540235749-41962612.jpg)
 
-![烏布市中心的奢華綠洲 Komaneka at Rasa Sayang](https://images.gobaligo.id/images/2026-03/1774540236113-65851106.jpg)
+![乌布市中心的奢华绿洲 Komaneka at Rasa Sayang](https://images.gobaligo.id/images/2026-03/1774540236113-65851106.jpg)
 
-![烏布市中心的奢華綠洲 Komaneka at Rasa Sayang](https://images.gobaligo.id/images/2026-03/1774540236532-73659685.jpg)
+![乌布市中心的奢华绿洲 Komaneka at Rasa Sayang](https://images.gobaligo.id/images/2026-03/1774540236532-73659685.jpg)
 
-![烏布市中心的奢華綠洲 Komaneka at Rasa Sayang](https://images.gobaligo.id/images/2026-03/1774540236944-77405319.jpg)
+![乌布市中心的奢华绿洲 Komaneka at Rasa Sayang](https://images.gobaligo.id/images/2026-03/1774540236944-77405319.jpg)
 
-![烏布市中心的奢華綠洲 Komaneka at Rasa Sayang](https://images.gobaligo.id/images/2026-03/1774540237368-123036078.jpg)
+![乌布市中心的奢华绿洲 Komaneka at Rasa Sayang](https://images.gobaligo.id/images/2026-03/1774540237368-123036078.jpg)
 
-![烏布市中心的奢華綠洲 Komaneka at Rasa Sayang](https://images.gobaligo.id/images/2026-03/1774540237688-225377465.jpg)
+![乌布市中心的奢华绿洲 Komaneka at Rasa Sayang](https://images.gobaligo.id/images/2026-03/1774540237688-225377465.jpg)
 
-![烏布市中心的奢華綠洲 Komaneka at Rasa Sayang](https://images.gobaligo.id/images/2026-03/1774540238090-309262633.jpg)
+![乌布市中心的奢华绿洲 Komaneka at Rasa Sayang](https://images.gobaligo.id/images/2026-03/1774540238090-309262633.jpg)
 
-![烏布市中心的奢華綠洲 Komaneka at Rasa Sayang](https://images.gobaligo.id/images/2026-03/1774540238486-5906331.jpg)
+![乌布市中心的奢华绿洲 Komaneka at Rasa Sayang](https://images.gobaligo.id/images/2026-03/1774540238486-5906331.jpg)
 
-![烏布市中心的奢華綠洲 Komaneka at Rasa Sayang](https://images.gobaligo.id/images/2026-03/1774540238892-5906377.jpg)
+![乌布市中心的奢华绿洲 Komaneka at Rasa Sayang](https://images.gobaligo.id/images/2026-03/1774540238892-5906377.jpg)
 
-![烏布市中心的奢華綠洲 Komaneka at Rasa Sayang](https://images.gobaligo.id/images/2026-03/1774540239209-33964023.jpg)
+![乌布市中心的奢华绿洲 Komaneka at Rasa Sayang](https://images.gobaligo.id/images/2026-03/1774540239209-33964023.jpg)
 
 **位置**｜Komaneka at Rasa Sayang 度假村位于乌布市中心，地处热闹的圣猴森林路（Monkey Forest Road），步行约5分钟即可抵达乌布集市（Ubud Market）。这个理想的位置让您能够轻松探索乌布的魅力，无论是美食、购物还是文化体验，都近在咫尺。
 
@@ -456,25 +456,25 @@ Rijasa Agung Resort 的客房融合了现代化与古典风格，铺有大理石
 
 ## 世界顶级的服务 Adiwana Suweta
 
-![世界頂級的服務 Adiwana Suweta](https://images.gobaligo.id/images/2026-03/1774540281530-287594869.jpg)
+![世界顶级的服务 Adiwana Suweta](https://images.gobaligo.id/images/2026-03/1774540281530-287594869.jpg)
 
-![世界頂級的服務 Adiwana Suweta](https://images.gobaligo.id/images/2026-03/1774540282734-293729686.jpg)
+![世界顶级的服务 Adiwana Suweta](https://images.gobaligo.id/images/2026-03/1774540282734-293729686.jpg)
 
-![世界頂級的服務 Adiwana Suweta](https://images.gobaligo.id/images/2026-03/1774540283356-306215810.jpg)
+![世界顶级的服务 Adiwana Suweta](https://images.gobaligo.id/images/2026-03/1774540283356-306215810.jpg)
 
-![世界頂級的服務 Adiwana Suweta](https://images.gobaligo.id/images/2026-03/1774540283930-306219185.jpg)
+![世界顶级的服务 Adiwana Suweta](https://images.gobaligo.id/images/2026-03/1774540283930-306219185.jpg)
 
-![世界頂級的服務 Adiwana Suweta](https://images.gobaligo.id/images/2026-03/1774540284598-322118154.jpg)
+![世界顶级的服务 Adiwana Suweta](https://images.gobaligo.id/images/2026-03/1774540284598-322118154.jpg)
 
-![世界頂級的服務 Adiwana Suweta](https://images.gobaligo.id/images/2026-03/1774540285202-322118171.jpg)
+![世界顶级的服务 Adiwana Suweta](https://images.gobaligo.id/images/2026-03/1774540285202-322118171.jpg)
 
-![世界頂級的服務 Adiwana Suweta](https://images.gobaligo.id/images/2026-03/1774540285985-324929256.jpg)
+![世界顶级的服务 Adiwana Suweta](https://images.gobaligo.id/images/2026-03/1774540285985-324929256.jpg)
 
-![世界頂級的服務 Adiwana Suweta](https://images.gobaligo.id/images/2026-03/1774540286736-324929343.jpg)
+![世界顶级的服务 Adiwana Suweta](https://images.gobaligo.id/images/2026-03/1774540286736-324929343.jpg)
 
-![世界頂級的服務 Adiwana Suweta](https://images.gobaligo.id/images/2026-03/1774540287243-432766801.jpg)
+![世界顶级的服务 Adiwana Suweta](https://images.gobaligo.id/images/2026-03/1774540287243-432766801.jpg)
 
-![世界頂級的服務 Adiwana Suweta](https://images.gobaligo.id/images/2026-03/1774540287809-536098818.jpg)
+![世界顶级的服务 Adiwana Suweta](https://images.gobaligo.id/images/2026-03/1774540287809-536098818.jpg)
 
 「2024年最佳酒店」榜单，在[「全亚洲前25名酒店」排名第三](/zh-cn/blog/top-bali-hotels-asia-rankings/)！
 
@@ -490,17 +490,17 @@ Rijasa Agung Resort 的客房融合了现代化与古典风格，铺有大理石
 
 ## 2024新开幕五星酒店 Anantara Ubud Bali Resort
 
-![2024新開幕五星酒店 Anantara Ubud Bali Resort](https://images.gobaligo.id/images/2026-03/1774540320301-2b34b0dc6727962b47c87de0497dc01e_large.jpeg)
+![2024新开幕五星酒店 Anantara Ubud Bali Resort](https://images.gobaligo.id/images/2026-03/1774540320301-2b34b0dc6727962b47c87de0497dc01e_large.jpeg)
 
-![2024新開幕五星酒店 Anantara Ubud Bali Resort](https://images.gobaligo.id/images/2026-03/1774540321404-10b1c7c3e8731e224e11707a74bc5810_large.jpeg)
+![2024新开幕五星酒店 Anantara Ubud Bali Resort](https://images.gobaligo.id/images/2026-03/1774540321404-10b1c7c3e8731e224e11707a74bc5810_large.jpeg)
 
-![2024新開幕五星酒店 Anantara Ubud Bali Resort](https://images.gobaligo.id/images/2026-03/1774540322522-31c9379f443d45c20d49e0d0809ca71a_large.jpeg)
+![2024新开幕五星酒店 Anantara Ubud Bali Resort](https://images.gobaligo.id/images/2026-03/1774540322522-31c9379f443d45c20d49e0d0809ca71a_large.jpeg)
 
-![2024新開幕五星酒店 Anantara Ubud Bali Resort](https://images.gobaligo.id/images/2026-03/1774540323609-9212cd660b8d31b2fd1d7dee05166755_large.jpeg)
+![2024新开幕五星酒店 Anantara Ubud Bali Resort](https://images.gobaligo.id/images/2026-03/1774540323609-9212cd660b8d31b2fd1d7dee05166755_large.jpeg)
 
-![2024新開幕五星酒店 Anantara Ubud Bali Resort](https://images.gobaligo.id/images/2026-03/1774540324369-419804782.jpg)
+![2024新开幕五星酒店 Anantara Ubud Bali Resort](https://images.gobaligo.id/images/2026-03/1774540324369-419804782.jpg)
 
-![2024新開幕五星酒店 Anantara Ubud Bali Resort](https://images.gobaligo.id/images/2026-03/1774540325205-553027720.jpg)
+![2024新开幕五星酒店 Anantara Ubud Bali Resort](https://images.gobaligo.id/images/2026-03/1774540325205-553027720.jpg)
 
 **位置**｜Anantara这个奢华级别的旅宿集团旗下在巴厘岛的第四间高级住宿 - Anantara Ubud Bali Resort 座落于巴厘岛乌布地区的 Payangan 村，隐秘于热带雨林与绿意盎然的稻田间，提供无与伦比的宁静与隐私。从这里出发，距离乌布市中心和金塔马尼 (Kintamani) 仅约 20 分钟车程。这个度假村位置较为偏僻，能让旅客享受 360 度无遮蔽的热带森林景观。
 
@@ -514,25 +514,25 @@ Rijasa Agung Resort 的客房融合了现代化与古典风格，铺有大理石
 
 ## 乌布闹区间的宁静绿洲 Plataran Ubud Hotel & Spa
 
-![烏布鬧區間的寧靜綠洲 Plataran Ubud Hotel & Spa](https://images.gobaligo.id/images/2026-03/1774540640396-8925d7643bde18e69beeabb5fe6eb521.webp)
+![乌布闹区间的宁静绿洲 Plataran Ubud Hotel & Spa](https://images.gobaligo.id/images/2026-03/1774540640396-8925d7643bde18e69beeabb5fe6eb521.webp)
 
-![烏布鬧區間的寧靜綠洲 Plataran Ubud Hotel & Spa](https://images.gobaligo.id/images/2026-03/1774540640852-489880_17022014250051126256.webp)
+![乌布闹区间的宁静绿洲 Plataran Ubud Hotel & Spa](https://images.gobaligo.id/images/2026-03/1774540640852-489880_17022014250051126256.webp)
 
-![烏布鬧區間的寧靜綠洲 Plataran Ubud Hotel & Spa](https://images.gobaligo.id/images/2026-03/1774540641235-489880_17022014370051126583.webp)
+![乌布闹区间的宁静绿洲 Plataran Ubud Hotel & Spa](https://images.gobaligo.id/images/2026-03/1774540641235-489880_17022014370051126583.webp)
 
-![烏布鬧區間的寧靜綠洲 Plataran Ubud Hotel & Spa](https://images.gobaligo.id/images/2026-03/1774540641644-489880_17022014390051126654.webp)
+![乌布闹区间的宁静绿洲 Plataran Ubud Hotel & Spa](https://images.gobaligo.id/images/2026-03/1774540641644-489880_17022014390051126654.webp)
 
-![烏布鬧區間的寧靜綠洲 Plataran Ubud Hotel & Spa](https://images.gobaligo.id/images/2026-03/1774540642063-489880_17022108550051144034.webp)
+![乌布闹区间的宁静绿洲 Plataran Ubud Hotel & Spa](https://images.gobaligo.id/images/2026-03/1774540642063-489880_17022108550051144034.webp)
 
-![烏布鬧區間的寧靜綠洲 Plataran Ubud Hotel & Spa](https://images.gobaligo.id/images/2026-03/1774540642444-489880_17071810210054510876.webp)
+![乌布闹区间的宁静绿洲 Plataran Ubud Hotel & Spa](https://images.gobaligo.id/images/2026-03/1774540642444-489880_17071810210054510876.webp)
 
-![烏布鬧區間的寧靜綠洲 Plataran Ubud Hotel & Spa](https://images.gobaligo.id/images/2026-03/1774540642897-38586847.jpg)
+![乌布闹区间的宁静绿洲 Plataran Ubud Hotel & Spa](https://images.gobaligo.id/images/2026-03/1774540642897-38586847.jpg)
 
-![烏布鬧區間的寧靜綠洲 Plataran Ubud Hotel & Spa](https://images.gobaligo.id/images/2026-03/1774540643274-89601994.jpg)
+![乌布闹区间的宁静绿洲 Plataran Ubud Hotel & Spa](https://images.gobaligo.id/images/2026-03/1774540643274-89601994.jpg)
 
-![烏布鬧區間的寧靜綠洲 Plataran Ubud Hotel & Spa](https://images.gobaligo.id/images/2026-03/1774540643741-460827383.jpg)
+![乌布闹区间的宁静绿洲 Plataran Ubud Hotel & Spa](https://images.gobaligo.id/images/2026-03/1774540643741-460827383.jpg)
 
-![烏布鬧區間的寧靜綠洲 Plataran Ubud Hotel & Spa](https://images.gobaligo.id/images/2026-03/1774540644199-461665298.jpg)
+![乌布闹区间的宁静绿洲 Plataran Ubud Hotel & Spa](https://images.gobaligo.id/images/2026-03/1774540644199-461665298.jpg)
 
   **位置** Plataran Ubud Hotel & Spa 位于乌布市中心旁的小巷内，步行至热闹的乌布市区仅需约 3 分钟，却能享受稻田环绕的宁静氛围。这里完美结合了闹中取静的地理优势，是放松身心、远离喧嚣的理想住宿地点。
   **设施** 酒店内设有丰富设施，包括：
@@ -563,27 +563,27 @@ Plataran Ubud Hotel & Spa 是乌布地区结合自然与现代奢华的完美住
 
 ## 乌布梯田中的五星级隐世天堂 The Garcia Ubud
 
-![烏布梯田中的五星級隱世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540697666-390304260.jpg)
+![乌布梯田中的五星级隐世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540697666-390304260.jpg)
 
-![烏布梯田中的五星級隱世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540698104-5ea6bf57fd6de61fcfea7c64d46d3735.jpeg)
+![乌布梯田中的五星级隐世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540698104-5ea6bf57fd6de61fcfea7c64d46d3735.jpeg)
 
-![烏布梯田中的五星級隱世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540698468-30a1dedd43aaae131a75a676c6fbc2f7.jpeg)
+![乌布梯田中的五星级隐世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540698468-30a1dedd43aaae131a75a676c6fbc2f7.jpeg)
 
-![烏布梯田中的五星級隱世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540698789-69bc041104d66ab3b2f484f56bdeb206.jpeg)
+![乌布梯田中的五星级隐世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540698789-69bc041104d66ab3b2f484f56bdeb206.jpeg)
 
-![烏布梯田中的五星級隱世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540699193-840c0a1e4bea2c5304781f9796109326.jpeg)
+![乌布梯田中的五星级隐世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540699193-840c0a1e4bea2c5304781f9796109326.jpeg)
 
-![烏布梯田中的五星級隱世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540699630-4335a6541bb8acc4128063e8b8ab1378.jpeg)
+![乌布梯田中的五星级隐世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540699630-4335a6541bb8acc4128063e8b8ab1378.jpeg)
 
-![烏布梯田中的五星級隱世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540699966-244533532.jpg)
+![乌布梯田中的五星级隐世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540699966-244533532.jpg)
 
-![烏布梯田中的五星級隱世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540700269-244558525.jpg)
+![乌布梯田中的五星级隐世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540700269-244558525.jpg)
 
-![烏布梯田中的五星級隱世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540700590-244558820.jpg)
+![乌布梯田中的五星级隐世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540700590-244558820.jpg)
 
-![烏布梯田中的五星級隱世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540700927-244559070.jpg)
+![乌布梯田中的五星级隐世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540700927-244559070.jpg)
 
-![烏布梯田中的五星級隱世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540701345-295876106.jpg)
+![乌布梯田中的五星级隐世天堂 The Garcia Ubud](https://images.gobaligo.id/images/2026-03/1774540701345-295876106.jpg)
 
   **位置** 乌布文化心脏，静谧与便利兼具
 
@@ -613,37 +613,37 @@ Plataran Ubud Hotel & Spa 是乌布地区结合自然与现代奢华的完美住
 
 ## 2026万豪集团新作 Hiliwatu, Bali Ubud
 
-![2026萬豪集團新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540785083-788133697.jpg)
+![2026万豪集团新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540785083-788133697.jpg)
 
-![2026萬豪集團新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540786049-788133744.jpg)
+![2026万豪集团新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540786049-788133744.jpg)
 
-![2026萬豪集團新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540786556-788133773.jpg)
+![2026万豪集团新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540786556-788133773.jpg)
 
-![2026萬豪集團新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540786958-789987751.jpg)
+![2026万豪集团新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540786958-789987751.jpg)
 
-![2026萬豪集團新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540787354-794333962.jpg)
+![2026万豪集团新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540787354-794333962.jpg)
 
-![2026萬豪集團新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540787767-794333979.jpg)
+![2026万豪集团新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540787767-794333979.jpg)
 
-![2026萬豪集團新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540788110-794333984.jpg)
+![2026万豪集团新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540788110-794333984.jpg)
 
-![2026萬豪集團新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540788487-l.jpg)
+![2026万豪集团新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540788487-l.jpg)
 
-![2026萬豪集團新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540788884-l2.jpg)
+![2026万豪集团新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540788884-l2.jpg)
 
-![2026萬豪集團新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540789243-l3.jpg)
+![2026万豪集团新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540789243-l3.jpg)
 
-![2026萬豪集團新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540789715-s.jpg)
+![2026万豪集团新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540789715-s.jpg)
 
-![2026萬豪集團新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540790207-1.jpg)
+![2026万豪集团新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540790207-1.jpg)
 
-![2026萬豪集團新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540790639-787397547.jpg)
+![2026万豪集团新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540790639-787397547.jpg)
 
-![2026萬豪集團新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540791032-788133426.jpg)
+![2026万豪集团新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540791032-788133426.jpg)
 
-![2026萬豪集團新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540791336-788133611.jpg)
+![2026万豪集团新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540791336-788133611.jpg)
 
-![2026萬豪集團新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540791630-788133656.jpg)
+![2026万豪集团新作 Hiliwatu, Bali Ubud](https://images.gobaligo.id/images/2026-03/1774540791630-788133656.jpg)
 
 2026年1月15日，万豪旅享家 Tribute Portfolio 系列在巴厘岛乌布推出全新度假村 Hiliwatu。HiliWatu 象征与大地的深刻连结。度假村占地2.6万平方米，仅设38间客房单元，包括套房及别墅选择，并设有直升机停机坪与24米挑高大堂等独特设计。
 
@@ -662,25 +662,25 @@ Plataran Ubud Hotel & Spa 是乌布地区结合自然与现代奢华的完美住
 
 想在乌布住到「真正的丛林里」，Sthala 大概是最接近这个梦想的选择之一。这间隶属 Marriott 旗下 Tribute Portfolio 系列的五星精品酒店，坐落在 Lodtunduh 村的山丘上，紧邻 Wos River，143间客房几乎都对着河谷与雨林，一出阳台就是一片绿。
 
-![烏布叢林河景秘境 — Sthala, a Tribute Portfolio Hotel, Ubud Bali](https://images.gobaligo.id/images/2026-04/1775730802238-unnamed_2_.webp)
+![乌布丛林河景秘境 — Sthala, a Tribute Portfolio Hotel, Ubud Bali](https://images.gobaligo.id/images/2026-04/1775730802238-unnamed_2_.webp)
 
-![烏布叢林河景秘境 — Sthala, a Tribute Portfolio Hotel, Ubud Bali](https://images.gobaligo.id/images/2026-04/1775730803119-unnamed_3_.webp)
+![乌布丛林河景秘境 — Sthala, a Tribute Portfolio Hotel, Ubud Bali](https://images.gobaligo.id/images/2026-04/1775730803119-unnamed_3_.webp)
 
-![烏布叢林河景秘境 — Sthala, a Tribute Portfolio Hotel, Ubud Bali](https://images.gobaligo.id/images/2026-04/1775730803541-unnamed.webp)
+![乌布丛林河景秘境 — Sthala, a Tribute Portfolio Hotel, Ubud Bali](https://images.gobaligo.id/images/2026-04/1775730803541-unnamed.webp)
 
-![烏布叢林河景秘境 — Sthala, a Tribute Portfolio Hotel, Ubud Bali](https://images.gobaligo.id/images/2026-04/1775730803870-2026-03-07_1_.webp)
+![乌布丛林河景秘境 — Sthala, a Tribute Portfolio Hotel, Ubud Bali](https://images.gobaligo.id/images/2026-04/1775730803870-2026-03-07_1_.webp)
 
-![烏布叢林河景秘境 — Sthala, a Tribute Portfolio Hotel, Ubud Bali](https://images.gobaligo.id/images/2026-04/1775730804255-2026-03-07_2_.webp)
+![乌布丛林河景秘境 — Sthala, a Tribute Portfolio Hotel, Ubud Bali](https://images.gobaligo.id/images/2026-04/1775730804255-2026-03-07_2_.webp)
 
-![烏布叢林河景秘境 — Sthala, a Tribute Portfolio Hotel, Ubud Bali](https://images.gobaligo.id/images/2026-04/1775730804622-2026-03-07_3_.webp)
+![乌布丛林河景秘境 — Sthala, a Tribute Portfolio Hotel, Ubud Bali](https://images.gobaligo.id/images/2026-04/1775730804622-2026-03-07_3_.webp)
 
-![烏布叢林河景秘境 — Sthala, a Tribute Portfolio Hotel, Ubud Bali](https://images.gobaligo.id/images/2026-04/1775730804989-2026-03-07_4_.webp)
+![乌布丛林河景秘境 — Sthala, a Tribute Portfolio Hotel, Ubud Bali](https://images.gobaligo.id/images/2026-04/1775730804989-2026-03-07_4_.webp)
 
-![烏布叢林河景秘境 — Sthala, a Tribute Portfolio Hotel, Ubud Bali](https://images.gobaligo.id/images/2026-04/1775730805363-2026-03-07_5_.webp)
+![乌布丛林河景秘境 — Sthala, a Tribute Portfolio Hotel, Ubud Bali](https://images.gobaligo.id/images/2026-04/1775730805363-2026-03-07_5_.webp)
 
-![烏布叢林河景秘境 — Sthala, a Tribute Portfolio Hotel, Ubud Bali](https://images.gobaligo.id/images/2026-04/1775730805730-2026-03-07.webp)
+![乌布丛林河景秘境 — Sthala, a Tribute Portfolio Hotel, Ubud Bali](https://images.gobaligo.id/images/2026-04/1775730805730-2026-03-07.webp)
 
-![烏布叢林河景秘境 — Sthala, a Tribute Portfolio Hotel, Ubud Bali](https://images.gobaligo.id/images/2026-04/1775730806136-unnamed_1_.webp)
+![乌布丛林河景秘境 — Sthala, a Tribute Portfolio Hotel, Ubud Bali](https://images.gobaligo.id/images/2026-04/1775730806136-unnamed_1_.webp)
 
 **📍 位置**｜酒店距离乌布市中心车程约15分钟，不算在市区核心，但酒店每天提供免费接驳车往返乌布市中心，这点很贴心。Ubud Monkey Forest 约10分钟车程，Bali Zoo、Bali Bird Park 都在3公里内，想玩不难安排。缺点是如果你计划同时玩南巴厘（Seminyak、Canggu、Uluwatu），每天来回会有点累，这间比较适合专攻乌布行程的旅客。
 
@@ -696,25 +696,25 @@ Plataran Ubud Hotel & Spa 是乌布地区结合自然与现代奢华的完美住
 
 ## 丛林静谧疗愈系 - Ubud Nyuh Bali Resort & Spa
 
-![叢林靜謐療癒系 - Ubud Nyuh Bali Resort & Spa](https://images.gobaligo.id/images/2026-05/1779504901746-1mc3f12000rfbxdjc9ee5_w_1280_853_r5.webp)
+![丛林静谧疗愈系 - Ubud Nyuh Bali Resort & Spa](https://images.gobaligo.id/images/2026-05/1779504901746-1mc3f12000rfbxdjc9ee5_w_1280_853_r5.webp)
 
-![叢林靜謐療癒系 - Ubud Nyuh Bali Resort & Spa](https://images.gobaligo.id/images/2026-05/1779504902783-1mc5f12000rfclp3316f2_w_1280_853_r5.webp)
+![丛林静谧疗愈系 - Ubud Nyuh Bali Resort & Spa](https://images.gobaligo.id/images/2026-05/1779504902783-1mc5f12000rfclp3316f2_w_1280_853_r5.webp)
 
-![叢林靜謐療癒系 - Ubud Nyuh Bali Resort & Spa](https://images.gobaligo.id/images/2026-05/1779504903294-1mc5h12000rfbiamb5259_w_1280_853_r5.webp)
+![丛林静谧疗愈系 - Ubud Nyuh Bali Resort & Spa](https://images.gobaligo.id/images/2026-05/1779504903294-1mc5h12000rfbiamb5259_w_1280_853_r5.webp)
 
-![叢林靜謐療癒系 - Ubud Nyuh Bali Resort & Spa](https://images.gobaligo.id/images/2026-05/1779504903801-1mc5n12000rf9dvreef6b_w_1280_853_r5.webp)
+![丛林静谧疗愈系 - Ubud Nyuh Bali Resort & Spa](https://images.gobaligo.id/images/2026-05/1779504903801-1mc5n12000rf9dvreef6b_w_1280_853_r5.webp)
 
-![叢林靜謐療癒系 - Ubud Nyuh Bali Resort & Spa](https://images.gobaligo.id/images/2026-05/1779504904399-0220m12000ri8p5xg684c_w_1280_853_r5.webp)
+![丛林静谧疗愈系 - Ubud Nyuh Bali Resort & Spa](https://images.gobaligo.id/images/2026-05/1779504904399-0220m12000ri8p5xg684c_w_1280_853_r5.webp)
 
-![叢林靜謐療癒系 - Ubud Nyuh Bali Resort & Spa](https://images.gobaligo.id/images/2026-05/1779504904907-0221912000l0qwtc66c31_w_1280_853_r5.webp)
+![丛林静谧疗愈系 - Ubud Nyuh Bali Resort & Spa](https://images.gobaligo.id/images/2026-05/1779504904907-0221912000l0qwtc66c31_w_1280_853_r5.webp)
 
-![叢林靜謐療癒系 - Ubud Nyuh Bali Resort & Spa](https://images.gobaligo.id/images/2026-05/1779504905434-0222412000sb09gw62f9e_w_1280_853_r5.webp)
+![丛林静谧疗愈系 - Ubud Nyuh Bali Resort & Spa](https://images.gobaligo.id/images/2026-05/1779504905434-0222412000sb09gw62f9e_w_1280_853_r5.webp)
 
-![叢林靜謐療癒系 - Ubud Nyuh Bali Resort & Spa](https://images.gobaligo.id/images/2026-05/1779504905964-0224412000l0qwoi61c9f_w_1280_853_r5.webp)
+![丛林静谧疗愈系 - Ubud Nyuh Bali Resort & Spa](https://images.gobaligo.id/images/2026-05/1779504905964-0224412000l0qwoi61c9f_w_1280_853_r5.webp)
 
-![叢林靜謐療癒系 - Ubud Nyuh Bali Resort & Spa](https://images.gobaligo.id/images/2026-05/1779504906525-1mc0m12000rf983196ec5_w_1280_853_r5.webp)
+![丛林静谧疗愈系 - Ubud Nyuh Bali Resort & Spa](https://images.gobaligo.id/images/2026-05/1779504906525-1mc0m12000rf983196ec5_w_1280_853_r5.webp)
 
-![叢林靜謐療癒系 - Ubud Nyuh Bali Resort & Spa](https://images.gobaligo.id/images/2026-05/1779504907037-1mc1r12000rf9es6kdfc7_w_1280_853_r5.webp)
+![丛林静谧疗愈系 - Ubud Nyuh Bali Resort & Spa](https://images.gobaligo.id/images/2026-05/1779504907037-1mc1r12000rf9es6kdfc7_w_1280_853_r5.webp)
 
 藏在乌布南边 Lodtunduh 村的五星 villa 度假村，远离乌布老街的吵杂，整个园区被稻田跟热带花园包围。走的是 holistic retreat 路线，瑜伽、冥想、Spa 一条龙，很适合来巴厘岛是想真的放空、不是来打卡的人。
 
@@ -735,25 +735,25 @@ Plataran Ubud Hotel & Spa 是乌布地区结合自然与现代奢华的完美住
 
 ## Sanggraloka Ubud - 2026新开幕
 
-![Sanggraloka Ubud - 2026新開幕](https://images.gobaligo.id/images/2026-06/1781513260709-1mc0812000p1vcdvd6973_w_1280_853_r5.webp)
+![Sanggraloka Ubud - 2026新开幕](https://images.gobaligo.id/images/2026-06/1781513260709-1mc0812000p1vcdvd6973_w_1280_853_r5.webp)
 
-![Sanggraloka Ubud - 2026新開幕](https://images.gobaligo.id/images/2026-06/1781513338926-0226612000oy42u9o5345_w_1280_853_r5.webp)
+![Sanggraloka Ubud - 2026新开幕](https://images.gobaligo.id/images/2026-06/1781513338926-0226612000oy42u9o5345_w_1280_853_r5.webp)
 
-![Sanggraloka Ubud - 2026新開幕](https://images.gobaligo.id/images/2026-06/1781513559571-1mc4e12000p6jzw3z9944_w_1280_853_r5.webp)
+![Sanggraloka Ubud - 2026新开幕](https://images.gobaligo.id/images/2026-06/1781513559571-1mc4e12000p6jzw3z9944_w_1280_853_r5.webp)
 
-![Sanggraloka Ubud - 2026新開幕](https://images.gobaligo.id/images/2026-06/1781513562113-1mc1z12000p6kh64d03bc_w_1280_853_r5.webp)
+![Sanggraloka Ubud - 2026新开幕](https://images.gobaligo.id/images/2026-06/1781513562113-1mc1z12000p6kh64d03bc_w_1280_853_r5.webp)
 
-![Sanggraloka Ubud - 2026新開幕](https://images.gobaligo.id/images/2026-06/1781513562490-1mc2n12000p6kh2o77c18_w_1280_853_r5.webp)
+![Sanggraloka Ubud - 2026新开幕](https://images.gobaligo.id/images/2026-06/1781513562490-1mc2n12000p6kh2o77c18_w_1280_853_r5.webp)
 
-![Sanggraloka Ubud - 2026新開幕](https://images.gobaligo.id/images/2026-06/1781513633878-unnamed_1_.webp)
+![Sanggraloka Ubud - 2026新开幕](https://images.gobaligo.id/images/2026-06/1781513633878-unnamed_1_.webp)
 
-![Sanggraloka Ubud - 2026新開幕](https://images.gobaligo.id/images/2026-06/1781513635848-1mc3112000s0w5l6he366_w_1280_853_r5.webp)
+![Sanggraloka Ubud - 2026新开幕](https://images.gobaligo.id/images/2026-06/1781513635848-1mc3112000s0w5l6he366_w_1280_853_r5.webp)
 
-![Sanggraloka Ubud - 2026新開幕](https://images.gobaligo.id/images/2026-06/1781513637123-unnamed.webp)
+![Sanggraloka Ubud - 2026新开幕](https://images.gobaligo.id/images/2026-06/1781513637123-unnamed.webp)
 
-![Sanggraloka Ubud - 2026新開幕](https://images.gobaligo.id/images/2026-06/1781513405660-0221s12000p80y955ef27_w_1280_853_r5.webp)
+![Sanggraloka Ubud - 2026新开幕](https://images.gobaligo.id/images/2026-06/1781513405660-0221s12000p80y955ef27_w_1280_853_r5.webp)
 
-![Sanggraloka Ubud - 2026新開幕](https://images.gobaligo.id/images/2026-06/1781513428141-1mc0512000p1v4wqs8d67_w_1280_853_r5.webp)
+![Sanggraloka Ubud - 2026新开幕](https://images.gobaligo.id/images/2026-06/1781513428141-1mc0512000p1v4wqs8d67_w_1280_853_r5.webp)
 
 📍 **位置**｜Sanggraloka Ubud 坐落于乌布北部高地 Payangan 的 Bresela 村，四周被热带丛林与溪谷环抱，距离乌布市中心约15分钟车程。周边景点丰富，Tegallalang Rice Terrace 梯田与 Jungle Swing 均在16分钟车程内，是偏好远离喧嚣、深入山林的旅客首选。
 
@@ -761,7 +761,7 @@ Plataran Ubud Hotel & Spa 是乌布地区结合自然与现代奢华的完美住
 
 🛏️ **房型**｜房型选择丰富多元，从 Deluxe Room、Premiere Suite，到 Deluxe Private Pool Villa、Premiere Private Pool Villa（双层楼设计含私人泳池），以及一房与两房的 Presidential Pool Villa，一应俱全。各房型均附有谷地景观阳台，Premiere Suite 约87平方米，Deluxe Private Pool Villa 约137平方米，顶级的 Premiere Private Pool Villa 同样约137平方米但采双层楼格局，空间层次更为丰富。所有房型均配备免费迷你冰箱、保险箱及高速 Wi-Fi。
 
-💬 **评价**｜「身处丛林正中央，房间舒适、服务五星，餐厅的印尼料理与国际料理都令人印象深刻，唯一的问题就是不捨得离开！」
+💬 **评价**｜「身处丛林正中央，房间舒适、服务五星，餐厅的印尼料理与国际料理都令人印象深刻，唯一的问题就是不舍得离开！」
 「真正的乌布隐藏宝石，天然建材装潢、床铺舒适、工作人员从入住到退房始终亲切友善。」（来源：Tripadvisor）
 
 详细介绍：[【2026 乌布新酒店】Sanggraloka Ubud 开箱：六月新开幕、丛林有机农场与避世度假别墅指南](/zh-cn/blog/Sanggraloka-Ubud/)
@@ -850,7 +850,7 @@ Plataran Ubud Hotel & Spa 是乌布地区结合自然与现代奢华的完美住
 
 如果是家庭亲子旅游，您想找一间小朋友会喜欢的住宿，请参考【[巴厘岛家庭亲子旅游活动精选攻略](/zh-cn/blog/ubud-with-kids-guide/)】，里面有55个亲子游景点/活动，还有介绍十家全世界旅行者评选出来的乌布最佳亲子住宿。
 
-![100種深入認識烏布的方式｜探索烏布的魅力](https://images.gobaligo.id/vocus/vocus_ea533e1649d072068698827355e60224.jpg)
+![100种深入认识乌布的方式｜探索乌布的魅力](https://images.gobaligo.id/vocus/vocus_ea533e1649d072068698827355e60224.jpg)
 
 如果没有小朋友跟着，您想要好好体会乌布，这里有【[2027巴厘岛乌布完整攻略：100种深入认识乌布的方式｜探索乌布的魅力](/zh-cn/blog/ubud-guide/)】，可以让你更认识乌布喔！
 

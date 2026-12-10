@@ -31,7 +31,7 @@ _srcHash: 245b88cbbfa3ab6922f5d359d4a218bf
 
 随着2026年4月的到来，印尼气象局（BMKG）已经捎来了雨季即将结束的消息。对于喜爱深度探索的旅人来说，现在正是规划「双岛跨海旅行」的最佳时机。一边是拥有深厚文化底蕴与壮阔火山的**爪哇岛**，另一边则是展现极致岛屿风情的**巴厘岛**。这两座仅一水之隔的岛屿，性格却迥然不同。
 
-![2026 印尼雨季何時結束？BMKG 最新預測：峇里島、爪哇島旱季旅遊攻略](https://images.gobaligo.id/images/2026-04/1775175561478-mixcollage-30-may-2025-09-36-pm-8249.jpg)
+![2026 印尼雨季何时结束？BMKG 最新预测：峇里岛、爪哇岛旱季旅游攻略](https://images.gobaligo.id/images/2026-04/1775175561478-mixcollage-30-may-2025-09-36-pm-8249.jpg)
 
 ***
 
@@ -83,7 +83,7 @@ _srcHash: 245b88cbbfa3ab6922f5d359d4a218bf
 - **最佳时机：** 4 月中下旬是极佳的转折点，此时雨量减少，但植被依然翠绿，拍照时色彩最为饱满。
 - **跨岛交通：** 建议可以先从日惹向东玩到外南梦（Banyuwangi），再搭乘渡轮进入**巴厘岛**，体验一场从「火山公路」切换到「海景沙滩」的浪漫视觉变化。
 
-![2026 季節轉換旅遊貼士](https://images.gobaligo.id/images/2026-04/1775175669285-reddit.jpeg)
+![2026 季节转换旅游贴士](https://images.gobaligo.id/images/2026-04/1775175669285-reddit.jpeg)
 
 > 2026上半年还有几个「[请假4天连休九天的假期](/zh-cn/blog/2026-bali-holiday-planning/)」，赶快安排起来！
 
@@ -157,6 +157,6 @@ A： 1.  防晒与补水： 随着旱季接近，紫外线会显著增强，务�
 
 {{block:klook}}
 
-![Q6：這段時間去旅遊需要注意什麼？](https://images.gobaligo.id/vocus/vocus_97dd578dfb813e3b6110fcd782d9053f.jpg)
+![Q6：这段时间去旅游需要注意什么？](https://images.gobaligo.id/vocus/vocus_97dd578dfb813e3b6110fcd782d9053f.jpg)
 
 [⭐⭐ 【世界级奇景】巴厘岛 × 日惹婆罗浮屠 × 天堂之光 × 蓝色火焰 七日深度游](/zh-cn/blog/bali-java-seven-day-tour/)

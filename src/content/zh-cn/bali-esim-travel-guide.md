@@ -27,7 +27,7 @@ _srcHash: 4074c53d9b2a7a80753f95bf97892108
 
 无论是落地巴厘岛后立即打开地图找路，还是传讯息、分享照片，甚至使用串流影音，都完全无需担心连线品质。Telkomsel 是印尼最大电信商之一，网络覆盖率极广，连在偏远地区都能稳定连线。
 
-![峇里島旅遊怎能少了 eSIM？](https://images.gobaligo.id/vocus/vocus_5b66848dd0a737c6bd8672f358869385.png)
+![峇里岛旅游怎能少了 eSIM？](https://images.gobaligo.id/vocus/vocus_5b66848dd0a737c6bd8672f358869385.png)
 
 ---
 
@@ -74,7 +74,7 @@ Klook 提供多种弹性选项，满足不同旅客的需求：
 
 ---
 
-![總結：旅遊峇里島的最佳上網選擇](https://images.gobaligo.id/vocus/vocus_77042eb24a47229837fe9c33aaf452aa.png)
+![总结：旅游峇里岛的最佳上网选择](https://images.gobaligo.id/vocus/vocus_77042eb24a47229837fe9c33aaf452aa.png)
 
 ## **❓FAQ 常见问题解答**
 

@@ -93,7 +93,7 @@ _srcHash: cc33fcb319f4cba724686058bb9b898f
 
 ## （中文导游）Ani Si Febri 安妮
 
-![（中文導遊）Ani Si Febri 安妮](https://images.gobaligo.id/vocus/vocus_da313eec958216453bae20d6d64fe17c.jpg)
+![（中文导游）Ani Si Febri 安妮](https://images.gobaligo.id/vocus/vocus_da313eec958216453bae20d6d64fe17c.jpg)
 
 👍🏼[网友推荐1](https://www.facebook.com/groups/baligo/permalink/1575099593037280/) 👍🏼[网友推荐2](https://www.facebook.com/groups/baligo/permalink/1566915673855672/) 👍🏼[网友推荐3](https://www.facebook.com/groups/baligo/permalink/1492057241341516/) 👍🏼[网友推荐4](https://www.facebook.com/groups/baligo/permalink/1567883643758875/) 👍🏼[网友推荐5](https://www.facebook.com/groups/baligo/permalink/1560802997800273/) 👍🏼[网友推荐6](https://www.facebook.com/groups/baligo/permalink/1542004513013455/) 👍🏼[网友推荐7](https://www.facebook.com/share/p/Gc81dBW8jdwMmmra/) 👍🏼[网友推荐8](https://www.facebook.com/share/p/uRRLhTrkTgEjeVrE/) 👍🏼[网友推荐9](https://www.facebook.com/share/p/GgaSMJFvfpv7HKxC/) 👍🏼[网友推荐10](https://www.facebook.com/share/p/LzzZRmh3FSe9RXAY/) 👍🏼[网友推荐11](https://www.facebook.com/share/p/j46dv9mvGxAnZoh7/) 👍🏼[网友推荐12](https://www.facebook.com/share/p/15hEbWiEqV/) 👍🏼[网友推荐13](https://www.facebook.com/share/p/183gQBZ1dC/) 👍🏼[网友推荐14](https://www.facebook.com/share/p/1A5ikGcciD/) 👍🏼[网友推荐15](https://www.facebook.com/share/p/1AAS7saeGk/) 👍🏼[网友推荐16](https://www.facebook.com/share/p/19xLkRvvDA/) 👍🏼[网友推荐17](https://www.facebook.com/share/p/1U2hSkcDiT/) 👍🏼[网友推荐18](https://www.facebook.com/share/p/1A92VHjU1G/) 👍🏼[网友推荐19](https://www.facebook.com/share/p/18hQwdPnw5/) 👍🏼[网友推荐20](https://www.facebook.com/share/p/1Fd5YbFNkp/) 👍🏼[网友推荐21](https://www.facebook.com/share/p/1ABN6UeXcz/) 👍🏼[网友推荐22](https://www.facebook.com/share/p/1ArjMD6xDD/) 👍🏼[网友推荐23](https://www.facebook.com/share/p/1B6TxHz4Hs/) 👍🏼[网友推荐24](https://www.facebook.com/share/p/19KKDTFsys/) 👍🏼[网友推荐25](https://www.facebook.com/share/p/19EiKnk7Wj/) 👍🏼[网友推荐26](https://www.facebook.com/share/p/1EBf9P6VGA/) 👍🏼[网友推荐27](https://www.facebook.com/share/p/19mrC6ZkZd/) 👍🏼[网友推荐28](https://www.facebook.com/share/p/14LJ5KULPXf/) 👍🏼[网友推荐29](https://www.facebook.com/share/p/1BqPpJbg7F/) 👍🏼[网友推荐30](https://www.facebook.com/share/p/1DPjCRKYX9/) 👍🏼[网友推荐31](https://www.facebook.com/share/p/1Bv18A6Kvf/) 👍🏼[网友推荐32 ](https://www.facebook.com/share/p/1CaaS9w67x/)👍🏼[网友推荐33](https://www.facebook.com/share/p/17pyM47NNV/) 👍🏼[网友推荐34](https://www.facebook.com/share/p/1JExhvPyXT/) 👍🏼[网友推荐35 ](https://www.facebook.com/share/p/1LwiNciHf9/)👍🏼[网友推荐36](https://www.facebook.com/share/p/1DBSAN6sys/)
 
@@ -171,7 +171,7 @@ _srcHash: cc33fcb319f4cba724686058bb9b898f
 
 ## （中文司机）Made Sunarta
 
-![（中文司機）Made Sunarta](https://images.gobaligo.id/vocus/vocus_a24e795fb0b230eb5cb09aee55766010.png)
+![（中文司机）Made Sunarta](https://images.gobaligo.id/vocus/vocus_a24e795fb0b230eb5cb09aee55766010.png)
 
 👍🏼[网友推荐1](https://www.facebook.com/share/p/169qG3rdzf/) 👍🏼[网友推荐2](https://www.facebook.com/share/p/15zwX8TNkJ/) 👍🏼[网友推荐3](https://www.facebook.com/share/p/1F8h9Skd2K/) 👍🏼[网友推荐4](https://www.facebook.com/share/p/164mDwst9h/) 👍🏼[网友推荐5](https://www.facebook.com/share/p/1MZxGrhkxp/) 👍🏼[网友推荐6](https://www.facebook.com/share/p/1DX4KrbFe5/) 👍🏼[网友推荐7](https://www.facebook.com/share/p/17FNcu4QhC/) 👍🏼[网友推荐8](https://www.facebook.com/share/p/1H1B4F3jFi/) 👍🏼[网友推荐9](https://www.facebook.com/share/p/19FiPy95Td/) 👍🏼[网友推荐10](https://www.facebook.com/share/p/1HgQ2iv9vh/) 👍🏼[网友推荐11](https://www.facebook.com/share/p/18zLDjQ9Nw/) 👍🏼[网友推荐12](https://www.facebook.com/share/p/1HVQCnG5ro/)
 
@@ -179,7 +179,7 @@ _srcHash: cc33fcb319f4cba724686058bb9b898f
 
 ## **（中文司机）Nyoman Karta 凯哥**
 
-![（中文司機）Nyoman Karta 凱哥](https://images.gobaligo.id/vocus/vocus_6008dd61e108d2ad6cb150fbd1c09590.png)
+![（中文司机）Nyoman Karta 凯哥](https://images.gobaligo.id/vocus/vocus_6008dd61e108d2ad6cb150fbd1c09590.png)
 
 👍🏼[网友推荐1](https://www.facebook.com/share/p/181hLj5S1D/) 👍🏼[网友推荐2](https://www.facebook.com/share/p/1Um35HgTzf/) 👍🏼[网友推荐3](https://www.facebook.com/share/p/1GhXeTKEJi/) 👍🏼[网友推荐4](https://www.facebook.com/share/p/1KMpJYvEZK/) 👍🏼[网友推荐5](https://www.facebook.com/share/p/1BSJtfkgfq/)
 
@@ -187,7 +187,7 @@ _srcHash: cc33fcb319f4cba724686058bb9b898f
 
 ## **（中文司机）Adi Wang 阿弘**
 
-![（中文司機）Adi Wang 阿弘](https://images.gobaligo.id/images/2026-06/1781187434282-_2026-06-11_21.15.46.png)
+![（中文司机）Adi Wang 阿弘](https://images.gobaligo.id/images/2026-06/1781187434282-_2026-06-11_21.15.46.png)
 
 👍🏼[网友推荐1](https://www.facebook.com/share/p/Cvqq2n427oB9oHeh/) 👍🏼[网友推荐2](https://www.facebook.com/share/p/FF2GnBbXJwGgfHUu/) 👍🏼[网友推荐3](https://www.facebook.com/share/p/UTmwgoSFWbk5Du5F/) 👍🏼[网友推荐4](https://www.facebook.com/share/p/15dZEeu1fd/) 👍🏼[网友推荐5](https://www.facebook.com/share/p/1CBA9FJQmj/) 👍🏼[网友推荐6](https://www.facebook.com/share/p/1Cgc9bvyut/) 👍🏼[网友推荐7](https://www.facebook.com/share/p/1BP23fTwFA/) 👍🏼[网友推荐8](https://www.facebook.com/share/p/14XuPRuYQ8r/) 👍🏼[网友推荐9](https://www.facebook.com/share/p/1Gg1tfgYQr/) 👍🏼[网友推荐10](https://www.facebook.com/share/p/1CGp9yXvui/) 👍🏼[网友推荐11](https://www.facebook.com/share/p/1AK18NcVBd/) [网友推荐12](https://www.facebook.com/share/p/18bDyrvUb1/) 👍🏼[网友推荐13](https://www.facebook.com/share/p/18UE4WEMDN/) 👍🏼[网友推荐14](https://www.facebook.com/share/p/1EDHp97dEx/) 👍🏼[网友推荐15](https://www.facebook.com/share/p/1Fd7k6QidQ/) 👍🏼[网友推荐16](https://www.facebook.com/share/p/1DMKvhbLWw/) 👍🏼[网友推荐17](https://www.facebook.com/share/p/1YhxwiVt9B/)
 

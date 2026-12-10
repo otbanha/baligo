@@ -31,7 +31,7 @@ _srcHash: d112cf0dec8e925c4ca87da2eabda4ed
 
 （以下文长，按下「开启目录」的图示可快速导览）
 
-![按「開啟目錄」按鈕快速導覽](https://images.gobaligo.id/vocus/vocus_fdc922a4179ade2a2c23c6a5f54130c1.jpg)
+![按「开启目录」按钮快速导览](https://images.gobaligo.id/vocus/vocus_fdc922a4179ade2a2c23c6a5f54130c1.jpg)
 
 按「开启目录」按钮快速导览
   ---
@@ -115,7 +115,7 @@ _srcHash: d112cf0dec8e925c4ca87da2eabda4ed
 全国放假十天左右。开斋节是印尼最重要的假日，虽然该假日庆祝的是穆斯林斋戒月的结束，但是也是让印尼人民与家人和朋友共度时光的假期，意义等同我们中国农历新年。
 预计巴厘岛在3/13开始就会开始涌入各地的印尼当地人，到处塞满印尼人，持续约两个礼拜。这是巴厘岛五大旺季之中的第一旺季，这是一个建议你要避开，不要去巴厘岛的假期！
 
-![往年的開齋節假期在峇里島的盛況](https://images.gobaligo.id/vocus/vocus_f3a789be6961d56dd62ec22568e70d10.png)
+![往年的开斋节假期在峇里岛的盛况](https://images.gobaligo.id/vocus/vocus_f3a789be6961d56dd62ec22568e70d10.png)
 
 往年的开斋节假期在巴厘岛的盛况
 

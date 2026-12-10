@@ -14,7 +14,7 @@ originalUrl: 'https://vocus.cc/article/67c6dce0fd8978000195cf12'
 lang: zh-cn
 _srcHash: 9db0a63f2a2293be00c57d4084a4a1a2
 ---
-![帶寶寶去峇里島：攜帶含豬肉、雞肉副食品的注意事項](https://images.gobaligo.id/vocus/vocus_a59ccd132da7a87eaa0ea98af1f573a0.png)
+![带宝宝去峇里岛：携带含猪肉、鸡肉副食品的注意事项](https://images.gobaligo.id/vocus/vocus_a59ccd132da7a87eaa0ea98af1f573a0.png)
 
 **先讲结论**：**不建议**携带含猪肉或鸡肉的宝宝辅食入境印尼，这类肉类制品面临被没收的风险；改带**纯蔬菜或水果辅食**最保险。若必须携带，务必在入境卡上如实申报、走**红色申报通道**主动告知海关，并保留原包装与清楚成分标示（英文或印尼文），未申报被查获可能面临罚款或没收。
 
@@ -88,7 +88,7 @@ _srcHash: 9db0a63f2a2293be00c57d4084a4a1a2
 2. **航空公司规范**：部分航空公司对携带婴幼儿食品有特别政策，出发前请向航空公司确认可携带的品项与数量。
 3. **善用网购服务**：若担心当地找不到适合的副食品，您也可以通过印尼本地电商平台（如**Tokopedia**、**Shopee Indonesia**）提前购买，送到您的酒店。
 
-![四、額外貼心提醒](https://images.gobaligo.id/vocus/vocus_8872bc854565fd2d359000082644bfa4.png)
+![四、额外贴心提醒](https://images.gobaligo.id/vocus/vocus_8872bc854565fd2d359000082644bfa4.png)
 
 ***
 

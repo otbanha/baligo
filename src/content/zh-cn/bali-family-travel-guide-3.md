@@ -50,7 +50,7 @@ _srcHash: 570dbfd082967773cf5b7e48c3dfd06f
 
 这次的巴厘岛之旅，原本计划是去澳洲，但在三月份和家人沟通后，决定改为巴厘岛。当时查找过年期间的机票时，意外发现长荣航空飞巴厘岛的商务舱来回票价只要三万五千多台币（约 USD$1,129），而经济舱的价格已经接近两万台币（约 USD$645）。相比之下，商务舱的价格显得格外划算，尤其是考虑到飞往巴厘岛的航程将近五个小时，舒适度提升的同时，价格却没有想象中那么高不可攀。
 
-![商務艙餐點](https://images.gobaligo.id/vocus/vocus_16155ef770c4685fa256b6b9b8bb9413.jpg)
+![商务舱餐点](https://images.gobaligo.id/vocus/vocus_16155ef770c4685fa256b6b9b8bb9413.jpg)
 
 商务舱餐点
 
@@ -86,7 +86,7 @@ _srcHash: 570dbfd082967773cf5b7e48c3dfd06f
 
 长辈一旦放松，家族旅行就成功了一大半，所以我个人非常推荐这对夫妻。如果你们计划去巴厘岛，不妨考虑他们。（文末附上联系方式）
 
-![包車體驗](https://images.gobaligo.id/vocus/vocus_cd6bb25d8811027023b8a4df960278b0.png)
+![包车体验](https://images.gobaligo.id/vocus/vocus_cd6bb25d8811027023b8a4df960278b0.png)
 
 ### **出租车与交通状况**
 
@@ -154,11 +154,11 @@ _srcHash: 570dbfd082967773cf5b7e48c3dfd06f
 
 ### 蔬果与水果
 
-![圖左：包車司機帶我們水果攤買山竹 / 圖右：蛇皮果-像有甜味的荸薺](https://images.gobaligo.id/vocus/vocus_c97117d9698f0823e888efbab1fabe66.jpg)
+![图左：包车司机带我们水果摊买山竹 / 图右：蛇皮果-像有甜味的荸荠](https://images.gobaligo.id/vocus/vocus_c97117d9698f0823e888efbab1fabe66.jpg)
 
 图左：包车司机带我们水果摊买山竹 / 图右：蛇皮果-像有甜味的荸荠
 
-巴厘岛的山區这几年开始种植不少外来蔬果，比如高丽菜和节瓜，品质相当不错。我们家就买了三次节瓜回来自己炒着吃，高丽菜也很脆甜。此外，一月是当地山竹的盛产季节，品质非常好，我们也买了两次来品尝。
+巴厘岛的山区这几年开始种植不少外来蔬果，比如高丽菜和节瓜，品质相当不错。我们家就买了三次节瓜回来自己炒着吃，高丽菜也很脆甜。此外，一月是当地山竹的盛产季节，品质非常好，我们也买了两次来品尝。
 
 > [热带水果女王-印尼/巴厘岛山竹的产季是几月](/zh-cn/blog/bali-mangosteen-season/)？
 
@@ -172,7 +172,7 @@ _srcHash: 570dbfd082967773cf5b7e48c3dfd06f
 
 ### 海鲜
 
-![龍蝦先生的海鮮大餐當年夜飯](https://images.gobaligo.id/vocus/vocus_e3a8ab8760ff025c219ecbf92dc7c849.jpg)
+![龙虾先生的海鲜大餐当年夜饭](https://images.gobaligo.id/vocus/vocus_e3a8ab8760ff025c219ecbf92dc7c849.jpg)
 
 龙虾先生的海鲜大餐当年夜饭
 
@@ -190,11 +190,11 @@ _srcHash: 570dbfd082967773cf5b7e48c3dfd06f
 
 在安排行程时，尽量将同一个地区的景点排在一起，避免异想天开地想要一天内穿越超过四十公里的距离！因为巴厘岛路小又适逢农历新年是巴厘岛[全年的第三旺季](/zh-cn/blog/bali-peak-season-travel-tips/)，不到四十公里的路程走两小时是家常便饭。**不要因为地图上看起来距离不远，就想把行程排得满满的**，这样只会让你塞车塞到欲哭无泪，完全失去旅行的乐趣。
 
-![適合長輩的景點參考，請點這裡](https://images.gobaligo.id/vocus/vocus_aed0dd9ef1952475718465e8e2f805a8.jpg)
+![适合长辈的景点参考，请点这里](https://images.gobaligo.id/vocus/vocus_aed0dd9ef1952475718465e8e2f805a8.jpg)
 
 [适合长辈的景点参考，请点这里](/zh-cn/blog/bali-senior-friendly-travel-guide/)
 
-![適合長輩的景點參考，請點這裡](https://images.gobaligo.id/vocus/vocus_c9d90c6b640576cf0c0e74c35643534f.jpg)
+![适合长辈的景点参考，请点这里](https://images.gobaligo.id/vocus/vocus_c9d90c6b640576cf0c0e74c35643534f.jpg)
 
 [适合长辈的景点参考，请点这里](/zh-cn/blog/bali-senior-friendly-travel-guide/)
 
@@ -216,7 +216,7 @@ _srcHash: 570dbfd082967773cf5b7e48c3dfd06f
 
 ### 惊喜发现：Hot Bamboo SPA
 
-![驚喜發現：Hot Bamboo SPA](https://images.gobaligo.id/vocus/vocus_c72ed5775df8b39abb816fd5c7abd11d.jpg)
+![惊喜发现：Hot Bamboo SPA](https://images.gobaligo.id/vocus/vocus_c72ed5775df8b39abb816fd5c7abd11d.jpg)
 
 到了坎古后，我开始搜索附近的按摩店，无意间发现了这间「Hot Bamboo SPA」。看了评论后，立刻被它的独特之处吸引。它有一款按摩是使用温热的竹子进行，因此取名为「Hot Bamboo」。评论中对它的赞誉非常多，尤其是力道方面，号称是巴厘岛力道最够的按摩。
 
@@ -266,7 +266,7 @@ Ani不仅对巴厘岛了如指掌，还能从台湾人的角度推荐适合的�
 
 ### Ani联系方式：
 
-![Ani聯絡方式：](https://images.gobaligo.id/vocus/vocus_bd53e832ee785ea764ee8e285404bdf0.jpg)
+![Ani联络方式：](https://images.gobaligo.id/vocus/vocus_bd53e832ee785ea764ee8e285404bdf0.jpg)
 
 Line: agussolihin72
 

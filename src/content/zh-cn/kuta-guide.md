@@ -31,7 +31,7 @@ _srcHash: 497408f93f2b27c15a049358ce334c4f
 
 库塔是巴厘岛最受欢迎的旅游目的地之一，以其美丽的海滩、热闹的夜生活和丰富的文化而闻名。库塔是一个适合所有人群的多元化目的地。无论您是喜欢冲浪、购物、夜生活还是文化体验，库塔都能为您提供完美的假期。
 
-![峇里島庫塔攻略玩樂指南：從衝浪、購物到 SPA，解鎖 50 個必訪熱點與旅遊秘訣](https://images.gobaligo.id/vocus/vocus_2a2097e62eb2d4b14366f830216a7e72.jpg)
+![峇里岛库塔攻略玩乐指南：从冲浪、购物到 SPA，解锁 50 个必访热点与旅游秘诀](https://images.gobaligo.id/vocus/vocus_2a2097e62eb2d4b14366f830216a7e72.jpg)
 
 本攻略将为您详细介绍巴厘岛库塔的各种景点、活动、餐厅、SPA推荐、住宿选择，帮助您规划一场难忘的假期**。**希望本攻略能帮助您在库塔度过一段愉快的时光。
 
@@ -43,7 +43,7 @@ _srcHash: 497408f93f2b27c15a049358ce334c4f
 
 ### 库塔海滩 （👉🏼地图：[库塔景点](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）
 
-![庫塔金黃色的平緩沙灘](https://images.gobaligo.id/vocus/vocus_aa9f3e1ab00c36fa2578110740762604.png)
+![库塔金黄色的平缓沙滩](https://images.gobaligo.id/vocus/vocus_aa9f3e1ab00c36fa2578110740762604.png)
 
 库塔海滩是巴厘岛最受欢迎的海滩之一，也是全世界知名的冲浪胜地之一。库塔海滩的海浪平稳，适合初学者练习冲浪。库塔海滩的海浪是因为其独特的地理位置而形成的。库塔海滩海浪比较稳定，也比较温和，初学者也能轻松掌握。
 
@@ -51,7 +51,7 @@ _srcHash: 497408f93f2b27c15a049358ce334c4f
 
 ### 库塔广场（👉🏼地图：[库塔景点](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）
 
-![庫塔廣場國際知名品牌林立](https://images.gobaligo.id/vocus/vocus_2b447d35d682aa77a7260d48d00769d1.jpg)
+![库塔广场国际知名品牌林立](https://images.gobaligo.id/vocus/vocus_2b447d35d682aa77a7260d48d00769d1.jpg)
 
 库塔广场（Kuta Square）曾经是一个著名的购物区，这里有许多商店、餐厅和咖啡馆，是一个购物和休闲的好去处。曾经这里是巴厘岛最热闹的地标，日夜都挤满观光客。但最近访问巴厘岛时，我发现库塔广场竟然冷冷清清……
 
@@ -75,7 +75,7 @@ _srcHash: 497408f93f2b27c15a049358ce334c4f
 
 ### Poppies Lane 罂粟巷 （👉🏼地图：[库塔景点](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）
 
-![Poppies Lane 入夜之後非常熱鬧](https://images.gobaligo.id/vocus/vocus_63c913fd52e9cdd709077d380c5652df.png)
+![Poppies Lane 入夜之后非常热闹](https://images.gobaligo.id/vocus/vocus_63c913fd52e9cdd709077d380c5652df.png)
 
 Poppies Lane 是库塔的一个小巷，位于库塔海滩附近。Poppies Lane 以其众多餐厅、商店、背包客栈而闻名，是游客和当地人聚集的热门场所。
 
@@ -83,7 +83,7 @@ Poppies Lane 是库塔的一个小巷，位于库塔海滩附近。Poppies Lane 
 
 ### 炸弹纪念碑 Ground Zero （👉🏼地图：[库塔景点](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）
 
-![炸彈紀念碑 Ground Zero （地圖：庫塔景點）](https://images.gobaligo.id/vocus/vocus_2417808c365cfa38079d72716ff00a89.jpg)
+![炸弹纪念碑 Ground Zero （地图：库塔景点）](https://images.gobaligo.id/vocus/vocus_2417808c365cfa38079d72716ff00a89.jpg)
 
 巴厘岛的 Ground zero 炸弹纪念碑位于库塔海滩附近的 Legian 街上。纪念碑建于 2003 年，以纪念 2002 年 10 月 12 日发生在库塔的恐怖袭击事件。纪念碑由一块巨大的黑色花岗岩组成，上面刻有 202 名遇难者的名字。纪念碑周围环绕着一圈白色的花岗岩，象征着和平。
 
@@ -103,7 +103,7 @@ Vihara Dharmayana Kuta 是巴厘岛佛教徒的重要朝圣地。每年都会有
 
 ### Satria Gatotkaca雕像纪念碑 （👉🏼地图：[库塔景点](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）
 
-![Satria Gatotkaca雕像紀念碑 （地圖：庫塔景點）](https://images.gobaligo.id/vocus/vocus_4a34a7bc7e9f177495c8ec4bd6bf99e6.jpg)
+![Satria Gatotkaca雕像纪念碑 （地图：库塔景点）](https://images.gobaligo.id/vocus/vocus_4a34a7bc7e9f177495c8ec4bd6bf99e6.jpg)
 
 这个令人惊叹的雕像描绘了印度教神话中两位引人入胜的英雄之间的战斗。卡尔纳王子和加多特卡卡以如此精细的细节呈现，你可能会发现很难移开视线。
 
@@ -111,13 +111,13 @@ Vihara Dharmayana Kuta 是巴厘岛佛教徒的重要朝圣地。每年都会有
 
 ### 库塔海龟保育中心 （👉🏼地图：[库塔景点](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）
 
-![海龜保育中心前面的巨大海龜雕像](https://images.gobaligo.id/vocus/vocus_39eaedd158590fad5bcfe2aee533bd25.jpg)
+![海龟保育中心前面的巨大海龟雕像](https://images.gobaligo.id/vocus/vocus_39eaedd158590fad5bcfe2aee533bd25.jpg)
 
 如果您带着小朋友一起前往库塔海龟保护中心，这将是一个难得的机会，让他们了解海龟的生活习性和保护海洋生物的重要性。在这里，您可以参与释放经过拯救的海龟，让他们回到自然栖息地，并观察可爱的小海龟摇摇晃晃地回到大海并开始新的生活。您还可以拍照留念，以纪念这次难忘的体验。🐢🌊
 
 ### 逛逛库塔夜市 （👉🏼地图：[库塔景点](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）
 
-![到峇里島夜市體驗不一樣的在地風情](https://images.gobaligo.id/vocus/vocus_fe85d63fbaf5d19878ba5df0ecacc440.png)
+![到峇里岛夜市体验不一样的在地风情](https://images.gobaligo.id/vocus/vocus_fe85d63fbaf5d19878ba5df0ecacc440.png)
 
 到巴厘岛夜市体验不一样的在地风情
 
@@ -145,7 +145,7 @@ https://youtu.be/gECdNvG16ww?si=LUaO1vD2ugaZ_90i
 
 ### Waterbom水上乐园 （👉🏼地图：[库塔活动](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）
 
-![全亞洲第一名的水上樂園就在庫塔](https://images.gobaligo.id/vocus/vocus_44cd70c53946ef39643f06c4e5edca2f.jpg)
+![全亚洲第一名的水上乐园就在库塔](https://images.gobaligo.id/vocus/vocus_44cd70c53946ef39643f06c4e5edca2f.jpg)
 
 Waterbom Bali 是位于巴厘岛库塔的一座水上乐园，是亚洲最受欢迎的水上乐园之一。Waterbom占地3.8公顷，拥有许多精心设计的滑水道和其他设施，为游客提供了一整天的娱乐和乐趣。Waterbom Bali的滑水道数量多达26个，包括许多不同的类型，从充满刺激的滑水道到更放松的河流漂流。
 
@@ -157,7 +157,7 @@ Waterbom Bali 是位于巴厘岛库塔的一座水上乐园，是亚洲最受欢
 
 ### Circus Waterpark （👉🏼地图：[库塔活动](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）
 
-![Circus Waterpark更適合年紀比較小的小朋友](https://images.gobaligo.id/vocus/vocus_a67155551f7afe2af7b3524285baf81d.jpg)
+![Circus Waterpark更适合年纪比较小的小朋友](https://images.gobaligo.id/vocus/vocus_a67155551f7afe2af7b3524285baf81d.jpg)
 
 Circus Waterpark 是巴厘岛的一家家庭友好水上乐园，拥有 6 个专为儿童设计的游乐设施。因此，您的孩子一定会喜欢。
 
@@ -177,13 +177,13 @@ Trans Studio Bali有七大主题区，拥有23个游乐设施和景点，玩一�
 
 ### Upside Down World Bali （👉🏼地图：[库塔活动](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）
 
-![在峇里島顛倒屋拍出令人驚異的照片](https://images.gobaligo.id/vocus/vocus_67f1ffba2e8b9d4de0492adff1931a6f.jpg)
+![在峇里岛颠倒屋拍出令人惊异的照片](https://images.gobaligo.id/vocus/vocus_67f1ffba2e8b9d4de0492adff1931a6f.jpg)
 
 Upside Down World Bali是巴厘岛上一个有趣的景点。这个景点有7个特别设计的房间，装修和家具都是颠倒的。您可以和家人朋友一起来这里度过愉快的一天，拍摄许多有趣的照片。翻转照片后，您会发现原本被工作人员指导姿势时很挫，拍出来的照片却在做着不可思议的事！
 
 ### 🎮 ZONE OUT Bali：库塔最酷的室内VR冒险基地！（👉🏼地图：[库塔活动](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）
 
-![ZONE OUT Bali：庫塔最酷的室內VR冒險基地！（地圖：庫塔活動）](https://images.gobaligo.id/vocus/vocus_2efc3cfbdb6de23ddf26fa21be1be152.jpg)
+![ZONE OUT Bali：库塔最酷的室内VR冒险基地！（地图：库塔活动）](https://images.gobaligo.id/vocus/vocus_2efc3cfbdb6de23ddf26fa21be1be152.jpg)
 
 想在巴厘岛找个不怕晒、不怕下雨，又超好玩的活动吗？位于库塔雷吉安的ZONE OUT Bali绝对是您的不二选择！这家高科技室内乐园主打VR虚拟现实体验，让您化身赛车手、太空探险家、甚至丧尸猎人，在超逼真的场景中尽情冒险。
 
@@ -195,7 +195,7 @@ Upside Down World Bali是巴厘岛上一个有趣的景点。这个景点有7个
 
 ### 库塔海滩运动 （👉🏼地图：[库塔活动](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）
 
-![庫塔海灘上的沙灘排球](https://images.gobaligo.id/vocus/vocus_81e2dd07aeade4dde374ee514270de57.png)
+![库塔海滩上的沙滩排球](https://images.gobaligo.id/vocus/vocus_81e2dd07aeade4dde374ee514270de57.png)
 
 巴厘岛的库塔海滩是个热闹的海滩度假胜地，拥有绵延的金黄沙滩、湛蓝的海水和平静的海浪。除了冲浪等水上活动之外，库塔海滩也提供了多种陆上运动哦！
 
@@ -209,7 +209,7 @@ Upside Down World Bali是巴厘岛上一个有趣的景点。这个景点有7个
 
 ### 5GX 反转弹弓椅 （👉🏼地图：[库塔活动](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）
 
-![驚險刺激的活動，但也吸引不少家庭前來一起體驗](https://images.gobaligo.id/vocus/vocus_1ddaf51686b28adff31ef672f32c07a8.jpg)
+![惊险刺激的活动，但也吸引不少家庭前来一起体验](https://images.gobaligo.id/vocus/vocus_1ddaf51686b28adff31ef672f32c07a8.jpg)
 
 5GX Bali Reverse Bungy 是位于巴厘岛库塔的一个极限运动景点，提供反向蹦极的体验。对于那些喜欢刺激肾上腺素的游戏或游乐设施的人，那么你必须尝试5GX，你将被弹射到离地面35米高的地方！
 
@@ -217,7 +217,7 @@ Upside Down World Bali是巴厘岛上一个有趣的景点。这个景点有7个
 
 ### 冰刀溜冰场
 
-![冰刀溜冰場](https://images.gobaligo.id/vocus/vocus_0111bfa3c96ed5d2634fb5dead3e2a57.png)
+![冰刀溜冰场](https://images.gobaligo.id/vocus/vocus_0111bfa3c96ed5d2634fb5dead3e2a57.png)
 
 想在巴厘岛炎热的天气或是下雨的日子中寻找不一样的消暑方式吗？来到库塔的MAL BALI GALERIA，西翼3楼「Bali Ice Skating Arena」，享受溜冰的乐趣吧！这里的冰场让你感觉自己像是溜冰高手，展示你的滑行技巧，自由地在冰面上漂移。
 
@@ -241,7 +241,7 @@ Upside Down World Bali是巴厘岛上一个有趣的景点。这个景点有7个
 
 ### Azul Beach Club下午茶 （👉🏼地图：[库塔活动](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）
 
-![Azul Beach Club的景觀極為迷人](https://images.gobaligo.id/vocus/vocus_82275509f5fdf8b2706911b6a7b56f3a.jpg)
+![Azul Beach Club的景观极为迷人](https://images.gobaligo.id/vocus/vocus_82275509f5fdf8b2706911b6a7b56f3a.jpg)
 
 Azul Beach Club位于库塔海滩上，拥有令人屏息的海洋景色。您可以在宽敞而舒适的室内区域或露天座位上享用下午茶，让微风轻轻吹拂您的脸庞，让您感受到巴厘岛的独特魅力。
 
@@ -251,7 +251,7 @@ Azul Beach Club还提供一系列休闲娱乐设施，让您在享受下午茶�
 
 ### The Boardwalk at Bali Garden （👉🏼地图：[库塔活动](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）
 
-![藍天碧海沙灘泳池，這裡用餐的氣氛極佳](https://images.gobaligo.id/vocus/vocus_89fa54bf0678a054495ef9fb7ea885ef.jpg)
+![蓝天碧海沙滩泳池，这里用餐的气氛极佳](https://images.gobaligo.id/vocus/vocus_89fa54bf0678a054495ef9fb7ea885ef.jpg)
 
 在落日时分，夕阳将天空染成红色、橙色和黄色，映照在海面上，形成一幅美丽的画卷。这个时候The Boardwalk at Bali Garden 的氛围非常浪漫。许多情侣会选择在这个时候来餐厅，享受一个浪漫的夜晚。
 
@@ -259,7 +259,7 @@ The Boardwalk at Bali Garden是位于巴厘岛库塔的一个海滩餐厅。这�
 
 ### 啤酒巴士（ Google 5星评价）
 
-![啤酒巴士是庫塔的熱門活動](https://images.gobaligo.id/vocus/vocus_9c0cc215f07184f0f1e33d8a51c7706a.jpg)
+![啤酒巴士是库塔的热门活动](https://images.gobaligo.id/vocus/vocus_9c0cc215f07184f0f1e33d8a51c7706a.jpg)
 
 源自阿姆斯特丹的啤酒自走车，已经在库塔重现光辉！坐上啤酒巴士，您可以一边在库塔和雷吉安一带一边游大街，一边畅饮冰镇啤酒，与您的队友共度美好时光！
 
@@ -271,7 +271,7 @@ The Boardwalk at Bali Garden是位于巴厘岛库塔的一个海滩餐厅。这�
 
 ### 夜店狂欢 Sky Garden （👉🏼地图：[库塔活动](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）
 
-![在Sky Garden與來自世界各國的朋友狂歡](https://images.gobaligo.id/vocus/vocus_4a5deae97fc71ed9bf10ab4ecc7e5eac.jpg)
+![在Sky Garden与来自世界各国的朋友狂欢](https://images.gobaligo.id/vocus/vocus_4a5deae97fc71ed9bf10ab4ecc7e5eac.jpg)
 
 在Sky Garden与来自世界各国的朋友狂欢
 
@@ -326,7 +326,7 @@ https://youtu.be/4EzO1rpSMic?si=IAzM-6sjqQlBARjm
 
 ### Hard Rock Cafe （👉🏼地图：[库塔美食推荐](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)） Google 4.5颗星
 
-![Hard Rock Cafe （地圖：庫塔美食推薦） Google 4.5顆星](https://images.gobaligo.id/vocus/vocus_cef2bf31c62d309a0fcf8b91d524ec04.png)
+![Hard Rock Cafe （地图：库塔美食推荐） Google 4.5颗星](https://images.gobaligo.id/vocus/vocus_cef2bf31c62d309a0fcf8b91d524ec04.png)
 
 位于库塔最热闹的地段，五星级饭店旗下的餐厅，供应美式汉堡、炸鸡、现场音乐，是聚会与家庭用餐的好去处。
 
@@ -334,7 +334,7 @@ https://youtu.be/4EzO1rpSMic?si=IAzM-6sjqQlBARjm
 
 ### Bene Italian Kitchen（👉🏼地图：[库塔美食推荐](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）**Google 4.4颗星**
 
-![Bene Italian Kitchen（地圖：庫塔美食推薦）Google 4.4顆星](https://images.gobaligo.id/vocus/vocus_415a4cde11b2829957ea6a297a03d9a3.jpg)
+![Bene Italian Kitchen（地图：库塔美食推荐）Google 4.4颗星](https://images.gobaligo.id/vocus/vocus_415a4cde11b2829957ea6a297a03d9a3.jpg)
 
 在巴厘岛库塔喜来登度假村 Bene 意式餐厅，享受精致的 二道式或三道式午餐／晚餐套餐。餐厅位于二楼，可一览壮丽的印度洋海景，结合舒适悠闲的氛围与现代时尚的装潢，带来视觉与味觉的双重享受。挑选您喜爱的套餐组合，尽情品尝多样化的料理选择，从地道的印尼风味、经典意式佳肴，到国际融合料理，应有尽有。
 
@@ -344,7 +344,7 @@ https://youtu.be/4EzO1rpSMic?si=IAzM-6sjqQlBARjm
 
 ### Fat Chow（👉🏼地图：[库塔美食推荐](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）**Google 4.5颗星**
 
-![Fat Chow（地圖：庫塔美食推薦）Google 4.5顆星](https://images.gobaligo.id/vocus/vocus_74113999e2827362991de78cd4034269.jpg)
+![Fat Chow（地图：库塔美食推荐）Google 4.5颗星](https://images.gobaligo.id/vocus/vocus_74113999e2827362991de78cd4034269.jpg)
 
 主打亚洲料理，融合泰式、印尼及中华料理元素，气氛热闹，非常适合与朋友共享。价格实惠，食材新鲜。
 
@@ -360,7 +360,7 @@ https://youtu.be/4EzO1rpSMic?si=IAzM-6sjqQlBARjm
 
 ### Bebek Tepi Sawah（👉🏼地图：[库塔美食推荐](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）**Google 4.2颗星**
 
-![Bebek Tepi Sawah（地圖：庫塔美食推薦）Google 4.2顆星](https://images.gobaligo.id/vocus/vocus_2f3301a4d7a8a086cad0b718dc0d5c2c.jpg)
+![Bebek Tepi Sawah（地图：库塔美食推荐）Google 4.2颗星](https://images.gobaligo.id/vocus/vocus_2f3301a4d7a8a086cad0b718dc0d5c2c.jpg)
 
 位于Beackwalk购物中心的二楼，可以欣赏海景
 
@@ -370,9 +370,9 @@ https://youtu.be/4EzO1rpSMic?si=IAzM-6sjqQlBARjm
 
 ### Wanaku Seafood & Chinese Restaurant （👉🏼地图：[库塔美食推荐](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）**Google 4.6颗星**
 
-![Wanaku Seafood & Chinese Restaurant （地圖：庫塔美食推薦）Google 4.6顆星](https://images.gobaligo.id/vocus/vocus_8823abed672e8ec188672c7521548806.jpg)
+![Wanaku Seafood & Chinese Restaurant （地图：库塔美食推荐）Google 4.6颗星](https://images.gobaligo.id/vocus/vocus_8823abed672e8ec188672c7521548806.jpg)
 
-Wanaku Seafood & Chinese Restaurant 是一家中式海鲜餐厅。与其他当地餐厅不同的是，这里被池塘、流水和郁郁葱葱的花园环绕，让您在整個用餐过程中都感到平和安宁！当您享用正宗的中式美食时，一边还有现代表演和传统活动可以让您的用餐体验更加美好！而且它离机场非常近喔！
+Wanaku Seafood & Chinese Restaurant 是一家中式海鲜餐厅。与其他当地餐厅不同的是，这里被池塘、流水和郁郁葱葱的花园环绕，让您在整个用餐过程中都感到平和安宁！当您享用正宗的中式美食时，一边还有现代表演和传统活动可以让您的用餐体验更加美好！而且它离机场非常近喔！
 
 详细介绍在[这里](/zh-cn/blog/wanaku-seafood-airport-bali/)
 
@@ -380,7 +380,7 @@ Wanaku Seafood & Chinese Restaurant 是一家中式海鲜餐厅。与其他当�
 
 ### Warung Babi Guling & Kuah Balung Bu Dayu（👉🏼地图：[库塔美食推荐](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）**Google 4.5颗星**
 
-![Warung Babi Guling & Kuah Balung Bu Dayu（地圖：庫塔美食推薦）Google 4.](https://images.gobaligo.id/vocus/vocus_1c22a06c54cfee8aac557508896365d4.jpg)
+![Warung Babi Guling & Kuah Balung Bu Dayu（地图：库塔美食推荐）Google 4.](https://images.gobaligo.id/vocus/vocus_1c22a06c54cfee8aac557508896365d4.jpg)
 
 ▲小杰的[库塔一日游](https://youtu.be/B54RKCiqphM?si=63AsxUPqMPZOB-vo)介绍过这家餐厅
 
@@ -388,7 +388,7 @@ Wanaku Seafood & Chinese Restaurant 是一家中式海鲜餐厅。与其他当�
 
 ### Sate Babi Bawah Pohon（👉🏼地图：[库塔美食推荐](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）**Google 4.5颗星**
 
-![Sate Babi Bawah Pohon（地圖：庫塔美食推薦）Google 4.5顆星](https://images.gobaligo.id/vocus/vocus_59f8a296ae17fc26c808573e926cd1dc.jpg)
+![Sate Babi Bawah Pohon（地图：库塔美食推荐）Google 4.5颗星](https://images.gobaligo.id/vocus/vocus_59f8a296ae17fc26c808573e926cd1dc.jpg)
 
 本来是路边摊，后来开了好几家分店餐厅
 
@@ -396,15 +396,15 @@ Wanaku Seafood & Chinese Restaurant 是一家中式海鲜餐厅。与其他当�
 
 ### Kuta Social Club（👉🏼地图：[库塔美食推荐](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）**Google 4.6颗星**
 
-![Kuta Social Club（地圖：庫塔美食推薦）Google 4.6顆星](https://images.gobaligo.id/images/2026-03/1774606513864-kuta_social_club.jpg)
+![Kuta Social Club（地图：库塔美食推荐）Google 4.6颗星](https://images.gobaligo.id/images/2026-03/1774606513864-kuta_social_club.jpg)
 
-![Kuta Social Club（地圖：庫塔美食推薦）Google 4.6顆星](https://images.gobaligo.id/images/2026-03/1774606514221-kuta_social_club2.jpg)
+![Kuta Social Club（地图：库塔美食推荐）Google 4.6颗星](https://images.gobaligo.id/images/2026-03/1774606514221-kuta_social_club2.jpg)
 
-![Kuta Social Club（地圖：庫塔美食推薦）Google 4.6顆星](https://images.gobaligo.id/images/2026-03/1774606514991-kuta_social_club3.jpg)
+![Kuta Social Club（地图：库塔美食推荐）Google 4.6颗星](https://images.gobaligo.id/images/2026-03/1774606514991-kuta_social_club3.jpg)
 
-![Kuta Social Club（地圖：庫塔美食推薦）Google 4.6顆星](https://images.gobaligo.id/images/2026-03/1774606515422-kuta_social_club4.jpg)
+![Kuta Social Club（地图：库塔美食推荐）Google 4.6颗星](https://images.gobaligo.id/images/2026-03/1774606515422-kuta_social_club4.jpg)
 
-![Kuta Social Club（地圖：庫塔美食推薦）Google 4.6顆星](https://images.gobaligo.id/images/2026-03/1774606515870-kuta_social_club5.jpg)
+![Kuta Social Club（地图：库塔美食推荐）Google 4.6颗星](https://images.gobaligo.id/images/2026-03/1774606515870-kuta_social_club5.jpg)
 
 Kuta Social Club是一家位于库塔海滩的高级泳池俱乐部，荣获Tripadvisor 2023年的「Travelors' Choice」奖项。提供美食、饮料和独特的泳池趴俱乐部体验。它位于Mamaka by Ovolo酒店的顶层，设有一个宽敞的露台，可以俯瞰库塔海滩的美景。
 
@@ -412,7 +412,7 @@ Kuta Social Club是一家位于库塔海滩的高级泳池俱乐部，荣获Trip
 
 ### Jamie Oliver Kitchen（👉🏼地图：[库塔美食推荐](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）**Google 4.5颗星**
 
-![Jamie Oliver Kitchen（地圖：庫塔美食推薦）Google 4.5顆星](https://images.gobaligo.id/vocus/vocus_91862017fc7bb936a696c158e73645e4.png)
+![Jamie Oliver Kitchen（地图：库塔美食推荐）Google 4.5颗星](https://images.gobaligo.id/vocus/vocus_91862017fc7bb936a696c158e73645e4.png)
 
 离库塔海滩入口只有几步的距离
 
@@ -422,7 +422,7 @@ Kuta Social Club是一家位于库塔海滩的高级泳池俱乐部，荣获Trip
 
 ### Rosso Vivo（👉🏼地图：[库塔美食推荐](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）**Google 4.3颗星**
 
-![Rosso Vivo（地圖：庫塔美食推薦）Google 4.3顆星](https://images.gobaligo.id/vocus/vocus_071c0e4f94d02a7b9207723546c96e6f.jpg)
+![Rosso Vivo（地图：库塔美食推荐）Google 4.3颗星](https://images.gobaligo.id/vocus/vocus_071c0e4f94d02a7b9207723546c96e6f.jpg)
 
 Rosso Vivo就在库塔海滩路上，面对着库塔海滩
 
@@ -432,7 +432,7 @@ Rosso Vivo就在库塔海滩路上，面对着库塔海滩
 
 ### Mevui Vietnam kitchen Bali（👉🏼地图：[库塔美食推荐](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）**Google 4.5颗星**
 
-![Mevui Vietnam kitchen Bali（地圖：庫塔美食推薦）Google 4.5顆星](https://images.gobaligo.id/vocus/vocus_d2730c354ce55c01ab5d3153e708f603.jpg)
+![Mevui Vietnam kitchen Bali（地图：库塔美食推荐）Google 4.5颗星](https://images.gobaligo.id/vocus/vocus_d2730c354ce55c01ab5d3153e708f603.jpg)
 
 近几年在库塔、水明漾、坎古出现了蛮多家的越南餐厅。小杰在巴厘岛吃过三次越南餐厅了
 
@@ -440,7 +440,7 @@ Rosso Vivo就在库塔海滩路上，面对着库塔海滩
 
 ### Temple by Ginger Moon （👉🏼地图：[库塔美食推荐](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）**Google 4.8颗星**
 
-![Temple by Ginger Moon （地圖：庫塔美食推薦）Google 4.8顆星](https://images.gobaligo.id/vocus/vocus_c3402300cffbebf695e4cf15413d6a38.jpg)
+![Temple by Ginger Moon （地图：库塔美食推荐）Google 4.8颗星](https://images.gobaligo.id/vocus/vocus_c3402300cffbebf695e4cf15413d6a38.jpg)
 
 Google评价4.8颗星！位于库塔的 Temple by Ginger Moon 为食客们带来全新的诱人用餐体验，餐厅隐藏于壮丽的寺庙花园中，完美融合了传统与现代的元素。这里不仅仅是一个用餐场所，更是探索巴厘岛文化的最佳方式之一。Temple by Ginger Moon 团队竭诚为每一位游客提供原汁原味的巴厘岛美食与体验。不论是朋友聚餐，还是与爱人共度浪漫时光，这里宽敞的空间都能容纳各种团体规模。
 
@@ -448,7 +448,7 @@ Google评价4.8颗星！位于库塔的 Temple by Ginger Moon 为食客们带来
 
 ### **TAKE 正宗日本料理（👉🏼地图：**[**库塔美食推荐**](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)**）_Google 4.5颗星_**
 
-![TAKE 正宗日本料理（地圖：庫塔美食推薦）Google 4.5顆星](https://images.gobaligo.id/vocus/vocus_88dc4064c6fb7570a170e7f0793a90be.png)
+![TAKE 正宗日本料理（地图：库塔美食推荐）Google 4.5颗星](https://images.gobaligo.id/vocus/vocus_88dc4064c6fb7570a170e7f0793a90be.png)
 
 库塔的 **TAKE 正宗日本料理**，在这里尽情享用多样化的日式美食！餐厅充满 **经典的日式氛围**，环境静谧雅致，让您在轻松舒适的空间中享受用餐时光。🍱🍣
 
@@ -468,7 +468,7 @@ https://youtu.be/mxnU1BxJCcM
 
 ## 库塔区SPA推荐
 
-![好評SPA看我們的推薦不會錯！](https://images.gobaligo.id/vocus/vocus_2bddbb0c28cf4885fd4b5cc6459ed55e.jpg)
+![好评SPA看我们的推荐不会错！](https://images.gobaligo.id/vocus/vocus_2bddbb0c28cf4885fd4b5cc6459ed55e.jpg)
 
 好评SPA看我们的推荐不会错！
 
@@ -478,7 +478,7 @@ https://youtu.be/mxnU1BxJCcM
 
 ## 库塔区住宿推荐
 
-![庫塔住宿的選擇繁多](https://images.gobaligo.id/vocus/vocus_2ec89192cc3afffc945013e87d47b4f5.jpg)
+![库塔住宿的选择繁多](https://images.gobaligo.id/vocus/vocus_2ec89192cc3afffc945013e87d47b4f5.jpg)
 
 库塔住宿的选择繁多
 

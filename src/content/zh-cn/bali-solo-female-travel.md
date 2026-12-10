@@ -29,7 +29,7 @@ _srcHash: abcd1bb0c953c99ce4dea72a7a22c6a6
 
 取之于社团想来回馈一下，三月份我独自前往巴厘岛旅行了8天。由于网络上比较少看到女子独旅巴厘岛的相关信息，这次特别来与大家分享一下我的独旅行程与心得。
 
-![獨自闖蕩峇里島8天 - 女子獨旅體驗分享](https://images.gobaligo.id/vocus/vocus_6152213cb48cec104b8463302a71617d.jpg)
+![独自闯荡峇里岛8天 - 女子独旅体验分享](https://images.gobaligo.id/vocus/vocus_6152213cb48cec104b8463302a71617d.jpg)
 
 其实在巴厘岛可以看到不少外国女生也是一个人在旅行，根据我的体验，只要保持一些基本的防范意识，像是不要随意上陌生人的车、避免与路边恶意骚扰女性的人对视交谈，大多数当地人其实都是热情友善且很安全的。
 
@@ -252,7 +252,7 @@ https://youtube.com/shorts/w-gzis-G6OI
 
 ![3月23日 星期五](https://images.gobaligo.id/images/2026-04/1775486157534-resize_6_.jpeg)
 
-![訂房優惠請按我](https://images.gobaligo.id/vocus/vocus_f7010c765684fab833955dda6b4e5836.jpg)
+![订房优惠请按我](https://images.gobaligo.id/vocus/vocus_f7010c765684fab833955dda6b4e5836.jpg)
 
 [订房优惠请点我](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=35658913)
 
@@ -290,13 +290,13 @@ https://youtube.com/shorts/w-gzis-G6OI
 
 之后诗茜会在个人instagram分享更细节的景点介绍以及独旅拍照教学。欢迎大家关注[她的账号动态](https://www.instagram.com/leo880817/)
 
-![林詩茜IG帳號](https://images.gobaligo.id/vocus/vocus_501ece70128814aa55de979abc45dff2.jpg)
+![林诗茜IG帐号](https://images.gobaligo.id/vocus/vocus_501ece70128814aa55de979abc45dff2.jpg)
 
 [林诗茜IG账号](https://www.instagram.com/leo880817/)
 
 您觉得诗茜的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程哦！
 
-![點擊這裡觀看更多峇里島精彩遊記](https://images.gobaligo.id/vocus/vocus_13a3c255ae4b5392f8fe7cba1a1b2a6d.jpg)
+![点击这里观看更多峇里岛精彩游记](https://images.gobaligo.id/vocus/vocus_13a3c255ae4b5392f8fe7cba1a1b2a6d.jpg)
 
 点击这里观看更多巴厘岛精彩游记
 

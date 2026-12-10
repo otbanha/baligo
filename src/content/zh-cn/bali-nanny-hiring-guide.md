@@ -29,7 +29,7 @@ _srcHash: 397ba2b6bc4d7cf77ab4eec1b143c1e1
 
 到巴厘岛度假，特别是亲子旅行，许多家庭会考虑聘请保姆来减轻照顾小孩的负担，让旅行更轻松愉快。但在异地雇佣保姆，无论是短期的度假需求还是长期的帮助，确实会遇到一些挑战与疑问。这篇指南将介绍找保姆的渠道、巴厘岛保姆的服务项目、价格范围，以及在雇佣保姆时的礼仪与小贴士，让您在旅行中能够享受更多休闲时光。
 
-![峇里島找保母指南：如何找到適合的保母及費用概況](https://images.gobaligo.id/vocus/vocus_1dcdfc7456643fad272dc5b80065caff.png)
+![峇里岛找保母指南：如何找到适合的保母及费用概况](https://images.gobaligo.id/vocus/vocus_1dcdfc7456643fad272dc5b80065caff.png)
 
 ## 一、巴厘岛为什么适合考虑聘请保姆？
 
@@ -118,7 +118,7 @@ _srcHash: 397ba2b6bc4d7cf77ab4eec1b143c1e1
 
 但请先确认保姆究竟是住宿方的正式员工、长期合作人员，还是住宿方代为联系的外部服务者。不同安排在责任归属、费用、取消政策与临时替代人选方面，可能有很大差异。
 
-![尋找保母的方式](https://images.gobaligo.id/vocus/vocus_a70a13d0ea212f669ce3b73d13e25e5f.png)
+![寻找保母的方式](https://images.gobaligo.id/vocus/vocus_a70a13d0ea212f669ce3b73d13e25e5f.png)
 
 ## 三、巴厘岛保姆费用多少？
 
@@ -192,7 +192,7 @@ _srcHash: 397ba2b6bc4d7cf77ab4eec1b143c1e1
 
 ## 五、注意事项及挑战
 
-![注意事項及挑戰](https://images.gobaligo.id/vocus/vocus_e8e947a01f275561c3d1d6020719d0fc.png)
+![注意事项及挑战](https://images.gobaligo.id/vocus/vocus_e8e947a01f275561c3d1d6020719d0fc.png)
 
 ### 泳池安全要摆在第一位
 

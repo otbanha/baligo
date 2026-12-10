@@ -23,7 +23,7 @@ _srcHash: 1c7bf4c433d1e6b4c6ca2ba1b8f791ee
 
 作为印尼17,000岛屿中最璀璨的明珠，巴厘岛不仅有绝美海景，更藏着令人惊艳的美食宇宙。这里的料理大胆运用姜黄、香茅、辣椒等数十种香料，搭配独特的慢烤工法，创造出层次丰富的南洋滋味。跟着这份美食地图，开启你的味觉冒险吧！
 
-![峇里島必嚐10大印尼美食指南：從髒鴨餐到烤乳豬，舌尖上的南洋風情](https://images.gobaligo.id/vocus/vocus_cc5e43f9b9126b6589178e4ba6533000.png)
+![峇里岛必尝10大印尼美食指南：从脏鸭餐到烤乳猪，舌尖上的南洋风情](https://images.gobaligo.id/vocus/vocus_cc5e43f9b9126b6589178e4ba6533000.png)
 
 ---
 
@@ -42,13 +42,13 @@ _srcHash: 1c7bf4c433d1e6b4c6ca2ba1b8f791ee
 
 ### 1.  **Nasi Campur（综合饭）**
 
-![1. Nasi Campur（綜合飯）](https://images.gobaligo.id/vocus/vocus_ba61bd1cca025325f216cead628b0be6.jpg)
+![1. Nasi Campur（综合饭）](https://images.gobaligo.id/vocus/vocus_ba61bd1cca025325f216cead628b0be6.jpg)
 
 巴厘岛的「自助餐」概念！自选白/红/黄米饭，搭配数十种小菜：辣炒蛋、咖喱鱼头、甜酱炖鸡、炸天贝（Tempeh）等，每间Warung（小吃摊）都有独门组合。**必配 Sambal 辣椒酱**，敢吃辣记得挑战「Sambal Matah」生辣椒酱！
 
 ### 2.  **Babi Guling（烤乳猪）**
 
-![2. Babi Guling（烤乳豬）](https://images.gobaligo.id/vocus/vocus_8c8b1c1ab0f2a6f07b153fbf717d6fa1.jpg)
+![2. Babi Guling（烤乳猪）](https://images.gobaligo.id/vocus/vocus_8c8b1c1ab0f2a6f07b153fbf717d6fa1.jpg)
 
 巴厘岛限定！（印尼多数地区伊斯兰教禁猪肉）小乳猪填入香料慢烤，脆皮如玻璃般晶亮，内脏会做成血肠（Urutan）。推荐到专卖店品尝。
 
@@ -56,7 +56,7 @@ _srcHash: 1c7bf4c433d1e6b4c6ca2ba1b8f791ee
 
 ### 3.  **Bebek Betutu（香料焖鸭）—— 巴厘岛的24小时慢火仪式**
 
-![3. Bebek Betutu（香料燜鸭）—— 峇里島的24小時慢火儀式](https://images.gobaligo.id/vocus/vocus_424d54a38db06d3ba8596b74b05187fa.png)
+![3. Bebek Betutu（香料焖鸭）—— 峇里岛的24小时慢火仪式](https://images.gobaligo.id/vocus/vocus_424d54a38db06d3ba8596b74b05187fa.png)
 
 在巴厘岛美食殿堂里，**Bebek Betutu**绝对是「功夫菜」的代名词！这道需要耗时一整天制作的传统料理，堪称印尼版的「叫化鸭」，但风味层次却复杂十倍——
 
@@ -88,7 +88,7 @@ _srcHash: 1c7bf4c433d1e6b4c6ca2ba1b8f791ee
 
 巴厘岛的街头，总飘着一股诱人的炭烤香气——那绝对是**Sate**（沙嗲）正在火上跳舞！这不只是烤肉串，更是印尼的「国民社交美食」，从路边摊到婚宴都少不了它。
 
-![高級版沙爹 Sate Lilit](https://images.gobaligo.id/vocus/vocus_ad43250bb9775984fb58c3e834abd564.jpg)
+![高级版沙爹 Sate Lilit](https://images.gobaligo.id/vocus/vocus_ad43250bb9775984fb58c3e834abd564.jpg)
 
 高级版沙爹 Sate Lilit
 
@@ -117,7 +117,7 @@ _srcHash: 1c7bf4c433d1e6b4c6ca2ba1b8f791ee
 
 ### 5. **Iga Babi Panggang（蜜汁烤猪肋排）—— 巴厘岛的罪恶快乐**
 
-![5. Iga Babi Panggang（蜜汁烤豬肋排）—— 峇里島的罪惡快樂](https://images.gobaligo.id/vocus/vocus_4ee77298a14e6cba766ff1f7336a0f17.jpg)
+![5. Iga Babi Panggang（蜜汁烤猪肋排）—— 峇里岛的罪恶快乐](https://images.gobaligo.id/vocus/vocus_4ee77298a14e6cba766ff1f7336a0f17.jpg)
 
 如果你觉得烤乳猪（Babi Guling）太传统，**Iga Babi Panggang** （英文 pork ribs）就是巴厘岛版的「美式BBQ肋排」——但更甜、更香、更多层次！
 
@@ -136,7 +136,7 @@ _srcHash: 1c7bf4c433d1e6b4c6ca2ba1b8f791ee
 
 ### 6. **Nasi Goreng 巴厘岛「国民炒饭」**
 
-![6. Nasi Goreng 峇里島「國民炒飯」](https://images.gobaligo.id/vocus/vocus_1285e1be061d17bb96ecb35f176c3aec.jpg)
+![6. Nasi Goreng 峇里岛「国民炒饭」](https://images.gobaligo.id/vocus/vocus_1285e1be061d17bb96ecb35f176c3aec.jpg)
 
 怎么能忘记印尼的灵魂料理——**Nasi Goreng（印尼炒饭）**！这可不是普通的炒饭，而是用 **甜酱油（Kecap Manis）** 和 **参巴酱（Sambal）** 爆炒的「暗黑系」美味，锅气直逼澳门镬仔饭！
 
@@ -157,7 +157,7 @@ _srcHash: 1c7bf4c433d1e6b4c6ca2ba1b8f791ee
 
 ### **7.Mie Goreng（印尼炒面）—— 平民宵夜之王**
 
-![7.Mie Goreng（印尼炒麵）—— 平民宵夜之王](https://images.gobaligo.id/vocus/vocus_f312682b08f56f3ab8dd0284244c584e.jpg)
+![7.Mie Goreng（印尼炒面）—— 平民宵夜之王](https://images.gobaligo.id/vocus/vocus_f312682b08f56f3ab8dd0284244c584e.jpg)
 
 如果说Nasi Goreng是印尼炒饭的代表，那么**Mie Goreng**就是它的「面条版兄弟」，同样是巴厘岛人日常最爱的街头美食！
 
@@ -178,7 +178,7 @@ _srcHash: 1c7bf4c433d1e6b4c6ca2ba1b8f791ee
 
 ### 8. **Bebek Bengil（脏鸭餐）—— 巴厘岛最传奇的田园飨宴**
 
-![8. Bebek Bengil（髒鴨餐）—— 峇里島最傳奇的田園饗宴](https://images.gobaligo.id/vocus/vocus_6c3ebab1d089d9493682b46c684d8502.jpg)
+![8. Bebek Bengil（脏鸭餐）—— 峇里岛最传奇的田园飨宴](https://images.gobaligo.id/vocus/vocus_6c3ebab1d089d9493682b46c684d8502.jpg)
 
 在乌布翠绿的梯田环抱中，藏着一道让无数食客魂牵梦萦的传奇料理——**Bebek Bengil**（英文 Dirty Duck，直译"肮脏的鸭子"）。这道被CNN评为「巴厘岛必吃」的经典，绝不只是名字噱头，而是一场美味的仪式！
 
@@ -210,7 +210,7 @@ _srcHash: 1c7bf4c433d1e6b4c6ca2ba1b8f791ee
 
 ### **9.Sop Buntut（印尼牛尾汤）**
 
-![9.Sop Buntut（印尼牛尾湯）](https://images.gobaligo.id/vocus/vocus_4627aa4329d41d2364576f0df857fb02.jpg)
+![9.Sop Buntut（印尼牛尾汤）](https://images.gobaligo.id/vocus/vocus_4627aa4329d41d2364576f0df857fb02.jpg)
 
 当巴厘岛的热带暴雨突然来袭，或是你被辛辣料理刺激到需要缓和时，一碗冒着蒸汽的**Sop Buntut**就是上天赐予的救赎！这道源自爪哇宫廷的浓郁汤品，完美融合了「炭烤香、香料魂、胶质甜」，连骨头都能吸出骨髓精华～
 
@@ -230,7 +230,7 @@ _srcHash: 1c7bf4c433d1e6b4c6ca2ba1b8f791ee
 
 牛尾汤据信是从爪哇岛传至巴厘岛的，但是两者的口味却有些许不同：
 
-![9.Sop Buntut（印尼牛尾湯）](https://images.gobaligo.id/vocus/vocus_820beff0195c26060788b20dd33dbebb.png)
+![9.Sop Buntut（印尼牛尾汤）](https://images.gobaligo.id/vocus/vocus_820beff0195c26060788b20dd33dbebb.png)
 
 ### **10.Bubur Injin（黑米布丁）**
 

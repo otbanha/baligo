@@ -14,7 +14,7 @@ originalUrl: 'https://vocus.cc/article/65647143fd897800014b96f1'
 lang: zh-cn
 _srcHash: 1f9edb6cb9b16833e7d2a69efd108533
 ---
-![峇里島烏布的瀑布酒吧 OMMA Dayclub：感受chill氛圍，陽光下的愜意時光](https://images.gobaligo.id/vocus/vocus_c17bf195fd6ecbe15f62352549f17db8.jpg)
+![峇里岛乌布的瀑布酒吧 OMMA Dayclub：感受chill氛围，阳光下的惬意时光](https://images.gobaligo.id/vocus/vocus_c17bf195fd6ecbe15f62352549f17db8.jpg)
 
 ➡️[更多巴厘岛超值优惠请点我](https://affiliate.klook.com/redirect?aid=116349&aff_adid=793296&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fcity%2F8-bali-things-to-do%2F%3Fspm%3DHome.ChangeDestination.Destination%26clickId%3Dc9bc21abca)⬅️
 

@@ -30,7 +30,7 @@ _srcHash: 2196cfaf93cbd705abe3d9a86504d8dc
 
 在实际消费中，了解这种格式的重要性不容小觑。这将帮助您更准确地评估和掌握自己的开支，避免因价格格式不熟悉而产生误解。
 
-![印尼盾紙鈔的面額](https://images.gobaligo.id/vocus/vocus_eec5d5a6a18c4a9c707d0482ca0badaa.jpg)
+![印尼盾纸钞的面额](https://images.gobaligo.id/vocus/vocus_eec5d5a6a18c4a9c707d0482ca0badaa.jpg)
 
 印尼盾纸钞的面额
 

@@ -23,7 +23,7 @@ _srcHash: 98eaa3250ebb9a086088e88841971d97
 
 ## **行前准备**
 
-![行前準備](https://images.gobaligo.id/vocus/vocus_77d2a3cab5d6865647f5e4179987a87c.jpg)
+![行前准备](https://images.gobaligo.id/vocus/vocus_77d2a3cab5d6865647f5e4179987a87c.jpg)
 
 ### 签证/电子申报单/缴纳观光税:
 
@@ -45,7 +45,7 @@ _srcHash: 98eaa3250ebb9a086088e88841971d97
 
 建议购买海外旅游保险，保障自身及家人权益。
 
-![本表僅供參考，實際保障內容以各保險公司商品為主](https://images.gobaligo.id/vocus/vocus_9ca24acf53daac137bbe25fab121cf3d.jpg)
+![本表仅供参考，实际保障内容以各保险公司商品为主](https://images.gobaligo.id/vocus/vocus_9ca24acf53daac137bbe25fab121cf3d.jpg)
 
 本表仅供参考，实际保障内容以各保险公司商品为主
 
@@ -157,7 +157,7 @@ _srcHash: 98eaa3250ebb9a086088e88841971d97
 
 ## **旅游安全**
 
-![旅遊安全](https://images.gobaligo.id/vocus/vocus_544de9041650a95c389aa81a7ae9a10a.png)
+![旅游安全](https://images.gobaligo.id/vocus/vocus_544de9041650a95c389aa81a7ae9a10a.png)
 
 ### 餐饮：
 

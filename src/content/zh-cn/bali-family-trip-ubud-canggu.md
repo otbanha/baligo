@@ -39,7 +39,7 @@ _srcHash: f7ea8ecb32f42b8fcff4499fd59c2295
 
 他非常亲切，英文沟通毫无障碍，而且他的车辆是一辆辨识度超高的粉红色车子，无论走到哪里都很容易辨认。上车后，我们先请他带我们去换汇，接着前往乌布。在途中，我们先造访了一个美丽的瀑布（Tegenungan Waterfall），随后还去了超市购买零食和饮用水。
 
-![Tegenungan Waterfall. （趙康康提供）](https://images.gobaligo.id/vocus/vocus_93cf373216ca514f25ed00d63b138733.jpg)
+![Tegenungan Waterfall. （赵康康提供）](https://images.gobaligo.id/vocus/vocus_93cf373216ca514f25ed00d63b138733.jpg)
 
 Tegenungan Waterfall. （赵康康提供）
 
@@ -61,7 +61,7 @@ https://youtu.be/ZEkv46_-_mM
 
 **快速参考：**[巴厘岛洞穴漂流河探险记：Nukuwera River Tubing的亲子冒险之旅](/zh-cn/blog/nukuwera-river-tubing-adventure/)
 
-![叢林鞦韆。（趙康康提供）](https://images.gobaligo.id/vocus/vocus_86291fefaa0646e19596de72aa7330bd.jpg)
+![丛林秋千。（赵康康提供）](https://images.gobaligo.id/vocus/vocus_86291fefaa0646e19596de72aa7330bd.jpg)
 
 丛林秋千。（赵康康提供）
 
@@ -75,7 +75,7 @@ https://youtu.be/ZEkv46_-_mM
 
 ## **Day 3：Safari动物园与夜市体验**
 
-![Safari Zoo. （趙康康提供）](https://images.gobaligo.id/vocus/vocus_d58684925c87a20eb4035406378406a1.jpg)
+![Safari Zoo. （赵康康提供）](https://images.gobaligo.id/vocus/vocus_d58684925c87a20eb4035406378406a1.jpg)
 
 Safari Zoo. （赵康康提供）
 
@@ -87,7 +87,7 @@ Safari Zoo. （赵康康提供）
 
 晚上，我们请Awan带我们去当地的夜市体验。在夜市里，我们先绕了一圈，请他帮忙介绍各种食物，之后再由他帮我们向店家点餐（因为有些店家不会说英文）。我们享用了烤猪饭、鸡肉丸子面、鸡肉沙嗲、猪肉沙嗲等美食，还买了一堆当地的甜点回住宿享用，这一切花费竟然不超过10美元，真是非常划算又充满趣味的体验！
 
-![在夜市大快朵頤，又買了一堆甜點，這樣兩大一小的食量不超過台幣300（趙康康提供）](https://images.gobaligo.id/vocus/vocus_f864205bbf5c06b918b9be00f12ca9d2.jpg)
+![在夜市大快朵颐，又买了一堆甜点，这样两大一小的食量不超过台币300（赵康康提供）](https://images.gobaligo.id/vocus/vocus_f864205bbf5c06b918b9be00f12ca9d2.jpg)
 
 在夜市大快朵颐，又买了一堆甜点，这样两大一小的食量不超过10美元（赵康康提供）
 
@@ -99,7 +99,7 @@ https://youtu.be/FphhiUzB7gM
 
 第四天，我们参观了著名的海神庙。幸运的是，这天恰逢退潮，我们得以下到海边漫步。天气非常好，随便一拍都是美景，完全可以当作电脑桌布。
 
-![海神廟（趙康康提供）](https://images.gobaligo.id/vocus/vocus_5af7bceb17915318e93173bfc2bc2052.jpg)
+![海神庙（赵康康提供）](https://images.gobaligo.id/vocus/vocus_5af7bceb17915318e93173bfc2bc2052.jpg)
 
 海神庙（赵康康提供）
 
@@ -113,7 +113,7 @@ https://youtu.be/FphhiUzB7gM
 
 第五天，我们整天都待在Atlas海滩俱乐部。
 
-![Atlas（趙康康提供）](https://images.gobaligo.id/vocus/vocus_27217d256133aaf6efab3d64131dcdff.jpg)
+![Atlas（赵康康提供）](https://images.gobaligo.id/vocus/vocus_27217d256133aaf6efab3d64131dcdff.jpg)
 
 Atlas（赵康康提供）
 
@@ -131,7 +131,7 @@ Atlas（赵康康提供）
 
 最后一天，Awan应我们的要求，带我们去了当地一家超大型的类似免税店的购物场所（Krisna Toko Oleh Oleh Kas Bali）。虽然这里的商品谈不上精致，但应有尽有，从食物、服饰到家饰、首饰样样俱全。这一站，我们把未购买的伴手礼都买齐了，满满一车的战利品让我们很满意地结束了这趟旅行。
 
-![我們的戰利品（趙康康提供）](https://images.gobaligo.id/vocus/vocus_6da6ad309b85087a2074fa2e43f4d3e4.jpg)
+![我们的战利品（赵康康提供）](https://images.gobaligo.id/vocus/vocus_6da6ad309b85087a2074fa2e43f4d3e4.jpg)
 
 我们的战利品（赵康康提供）
 
@@ -143,7 +143,7 @@ Atlas（赵康康提供）
 
 最后，我要再度推荐这次的包车司机——Bali Holiday的Awan。从第一天见面起，我们就感受到了他的亲切和热心。尽管我出发前已经给他准备了一份行程表，但有时因为疲倦或时间的关系，我们临时更改行程，他也都很灵活地帮我们调整，并给出适当的建议，例如哪条路线较顺、哪些景点的停留时间需要多长等。
 
-![我們很滿意的包車司機（趙康康提供）](https://images.gobaligo.id/vocus/vocus_ad7a43d71b2ee96f978fe92dfbedcb54.jpg)
+![我们很满意的包车司机（赵康康提供）](https://images.gobaligo.id/vocus/vocus_ad7a43d71b2ee96f978fe92dfbedcb54.jpg)
 
 我们很满意的包车司机（赵康康提供）
 
@@ -153,7 +153,7 @@ Awan的联系方式收录在[巴厘岛包车司机名人榜](/zh-cn/blog/bali-pr
 
 您觉得赵康康他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程喔！
 
-![推薦司機Bali Holiday Awan](https://images.gobaligo.id/vocus/vocus_5a1e2aa439de59150271c058d384f2c2.jpg)
+![推荐司机Bali Holiday Awan](https://images.gobaligo.id/vocus/vocus_5a1e2aa439de59150271c058d384f2c2.jpg)
 
 点击这里观看更多巴厘岛精彩游记
 

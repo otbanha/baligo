@@ -132,7 +132,7 @@ Mal Bali Galeria 西翼 3 楼还有溜冰场 Bali Ice Skating Arena，需要事�
 
 - [巴厘岛下雨躲太阳行程备案：60 个以上室内行程](https://gobaligo.id/zh-cn/blog/2026-bali-indoor-activities/)
 - [巴厘岛库塔攻略玩乐指南](https://gobaligo.id/zh-cn/blog/kuta-guide/)
-- [Mal Bali Galeria 冰刀溜冰場 ](https://gobaligo.id/zh-cn/blog/kuta-guide/#%E5%86%B0%E5%88%80%E6%BA%9C%E5%86%B0%E5%A0%B4)
+- [Mal Bali Galeria 冰刀溜冰场 ](https://gobaligo.id/zh-cn/blog/kuta-guide/#%E5%86%B0%E5%88%80%E6%BA%9C%E5%86%B0%E5%A0%B4)
 - [Trans Studio Bali 室内主题乐园攻略](https://gobaligo.id/zh-cn/blog/trans-studio-bali/)
 - [Denpasar 的 Milky Verse 室内游乐场](https://gobaligo.id/zh-cn/blog/bali-milky-verse-denpasar/)
 - [Sanur 的 AeroXSpace 室内游乐场](https://gobaligo.id/zh-cn/blog/aeroxspace-sanur-indoor-playground/)

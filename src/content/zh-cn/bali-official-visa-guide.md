@@ -65,7 +65,7 @@ _srcHash: 4ffc10d99b15635dd93361bb1050c467
 * 投资签证 (Investment Visa)
 * 艺术家与表演者签证 (Artists and Performers Visa)
 
-![3. 如何選擇正確的簽證？](https://images.gobaligo.id/images/2026-05/1778570595314-image_1778570565623.jpg)
+![3. 如何选择正确的签证？](https://images.gobaligo.id/images/2026-05/1778570595314-image_1778570565623.jpg)
 
 {{block:戶外}}
 

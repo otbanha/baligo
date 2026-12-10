@@ -47,7 +47,7 @@ _srcHash: 24521447a8fde828141711e9c07312dd
 
 ### Bebek Tepi Sawah（👉🏼地图：[库塔美食推荐](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）**Google 4.2颗星**
 
-![位於Beackwalk購物中心的二樓，可以欣賞海景](https://images.gobaligo.id/vocus/vocus_2f3301a4d7a8a086cad0b718dc0d5c2c.jpg)
+![位于Beackwalk购物中心的二楼，可以欣赏海景](https://images.gobaligo.id/vocus/vocus_2f3301a4d7a8a086cad0b718dc0d5c2c.jpg)
 
 位于Beackwalk购物中心的二楼，可以欣赏海景
 
@@ -55,11 +55,11 @@ _srcHash: 24521447a8fde828141711e9c07312dd
 
 ### Wanaku Seafood & Chinese Restaurant （👉🏼地图：[库塔美食推荐](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）**Google 4.6颗星**
 
-![Wanaku的用餐環境一流](https://images.gobaligo.id/vocus/vocus_8823abed672e8ec188672c7521548806.jpg)
+![Wanaku的用餐环境一流](https://images.gobaligo.id/vocus/vocus_8823abed672e8ec188672c7521548806.jpg)
 
 Wanaku的用餐环境一流
 
-Wanaku Seafood & Chinese Restaurant 是一家中式海鲜餐厅。与其他当地餐厅不同的是，这里被池塘、流水和郁郁葱葱的花园环绕，让您在整個用餐过程中都感到平和安宁！当您享用正宗的中式美食时，一边还有现代表演和传统活动可以让您的用餐体验更加美好！而且它离机场非常近哦！
+Wanaku Seafood & Chinese Restaurant 是一家中式海鲜餐厅。与其他当地餐厅不同的是，这里被池塘、流水和郁郁葱葱的花园环绕，让您在整个用餐过程中都感到平和安宁！当您享用正宗的中式美食时，一边还有现代表演和传统活动可以让您的用餐体验更加美好！而且它离机场非常近哦！
 
 详细介绍在[这里](/zh-cn/blog/wanaku-seafood-airport-bali/)
 
@@ -75,7 +75,7 @@ Wanaku Seafood & Chinese Restaurant 是一家中式海鲜餐厅。与其他当�
 
 ### Sate Babi Bawah Pohon（👉🏼地图：[库塔美食推荐](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）**Google 4.5颗星**
 
-![本來是路邊攤，後來開了好幾家分店餐廳](https://images.gobaligo.id/vocus/vocus_59f8a296ae17fc26c808573e926cd1dc.jpg)
+![本来是路边摊，后来开了好几家分店餐厅](https://images.gobaligo.id/vocus/vocus_59f8a296ae17fc26c808573e926cd1dc.jpg)
 
 本来是路边摊，后来开了好几家分店餐厅
 
@@ -91,7 +91,7 @@ Kuta Social Club是一家位于库塔海滩的高级泳池俱乐部，荣获Trip
 
 ### Jamie Oliver Kitchen（👉🏼地图：[库塔美食推荐](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）**Google 4.5颗星**
 
-![離庫塔海灘入口只有幾步的距離](https://images.gobaligo.id/vocus/vocus_91862017fc7bb936a696c158e73645e4.png)
+![离库塔海滩入口只有几步的距离](https://images.gobaligo.id/vocus/vocus_91862017fc7bb936a696c158e73645e4.png)
 
 离库塔海滩入口只有几步的距离
 
@@ -99,7 +99,7 @@ Kuta Social Club是一家位于库塔海滩的高级泳池俱乐部，荣获Trip
 
 ### Rosso Vivo（👉🏼地图：[库塔美食推荐](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）**Google 4.3颗星**
 
-![Rosso Vivo就在庫塔海灘路上，面對著庫塔海灘](https://images.gobaligo.id/vocus/vocus_071c0e4f94d02a7b9207723546c96e6f.jpg)
+![Rosso Vivo就在库塔海滩路上，面对著库塔海滩](https://images.gobaligo.id/vocus/vocus_071c0e4f94d02a7b9207723546c96e6f.jpg)
 
 Rosso Vivo就在库塔海滩路上，面对着库塔海滩
 
@@ -107,7 +107,7 @@ Rosso Vivo就在库塔海滩路上，面对着库塔海滩
 
 ### Mevui Vietnam kitchen Bali（👉🏼地图：[库塔美食推荐](https://www.google.com/maps/d/u/0/edit?mid=1iyUL6UK2P8pYYNZVqHenF7tkAzASszHz&usp=sharing)）**Google 4.5颗星**
 
-![近幾年在庫塔、水明漾、倉古出現了蠻多家的越南餐廳。小傑在峇里島吃過三次越南餐廳了](https://images.gobaligo.id/vocus/vocus_d2730c354ce55c01ab5d3153e708f603.jpg)
+![近几年在库塔、水明漾、仓古出现了蛮多家的越南餐厅。小杰在峇里岛吃过三次越南餐厅了](https://images.gobaligo.id/vocus/vocus_d2730c354ce55c01ab5d3153e708f603.jpg)
 
 近几在库塔、水明漾、坎古出现了蛮多家的越南餐厅。小杰在巴厘岛吃过三次越南餐厅了
 

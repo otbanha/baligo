@@ -71,7 +71,7 @@ _srcHash: 07438c0c7d58cbfe090df348ddc811f3
 
 ### Telkomsel（覆盖最广，旅客首选）
 
-![Telkomsel（覆蓋最廣，旅客首選）](https://images.gobaligo.id/images/2026-05/1779239732579-af57c619fd217399aaa52c62626b953e.jpg)
+![Telkomsel（覆盖最广，旅客首选）](https://images.gobaligo.id/images/2026-05/1779239732579-af57c619fd217399aaa52c62626b953e.jpg)
 
 印尼最大电信商，市占率约 55%。在巴厘岛各区，包含 Amed、Munduk、Sidemen 这类山区村落，Telkomsel 的 4G 信号都是三家中最稳定的。
 
@@ -117,7 +117,7 @@ _srcHash: 07438c0c7d58cbfe090df348ddc811f3
 
 ### 各品牌适合情境
 
-![各品牌適合情境](https://images.gobaligo.id/images/2026-05/1779239791356-1301665_720.jpg)
+![各品牌适合情境](https://images.gobaligo.id/images/2026-05/1779239791356-1301665_720.jpg)
 
 **Klook eSIM** — 最推荐第一次买 eSIM 的旅客。台湾官网购买、繁中介面、客服中文，出问题可以直接沟通。流量方案弹性，5 天 3GB 大约 USD$8–11 左右，CP 值不输 Airalo。📎 [Klook 巴厘岛 SIM/eSIM](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1280819&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3Dbali%2520sim)
 
@@ -139,7 +139,7 @@ _srcHash: 07438c0c7d58cbfe090df348ddc811f3
 
 ## 实体SIM卡哪里买——完整攻略
 
-![實體 SIM 卡哪裡買——完整攻略](https://images.gobaligo.id/images/2026-05/1779240020594-e5c025ea6a97e3839ab39d4ff832db68.jpg)
+![实体 SIM 卡哪里买——完整攻略](https://images.gobaligo.id/images/2026-05/1779240020594-e5c025ea6a97e3839ab39d4ff832db68.jpg)
 
 ### 1. 巴厘岛机场（DPS）购买
 
@@ -208,7 +208,7 @@ Gobaligo 整理了巴厘岛各区 Telkomsel、Indosat、XL 的**官方直营门�
 
 ## 安装完整教程
 
-![安裝完整教學](https://images.gobaligo.id/images/2026-05/1779240073782-069909000_1519793545-where-to-buy-sim-card-in-ho-chi-minh.webp)
+![安装完整教学](https://images.gobaligo.id/images/2026-05/1779240073782-069909000_1519793545-where-to-buy-sim-card-in-ho-chi-minh.webp)
 
 ### iPhone eSIM 安装
 
@@ -272,7 +272,7 @@ Gobaligo 整理了巴厘岛各区 Telkomsel、Indosat、XL 的**官方直营门�
 
 ## 费用对照表（2026 年 5 月）
 
-![費用對照表（2026 年 5 月）](https://images.gobaligo.id/images/2026-05/1779240159646-16b26247f129650058de3f56b7be640d.jpg)
+![费用对照表（2026 年 5 月）](https://images.gobaligo.id/images/2026-05/1779240159646-16b26247f129650058de3f56b7be640d.jpg)
 
 以下为各方案实际费用比较：
 

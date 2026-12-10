@@ -50,7 +50,7 @@ _srcHash: 574a00d054d6807a451aa7b2ca1b34d5
 
 另外，巴厘岛也有提供婴幼儿设备租赁服务（可在Klook预订），包括汽车安全座椅、婴儿车、婴儿床、游泳背心和泳池围栏。如果不想拖着大件行李上飞机，到了当地直接租是很划算的选择。可以参考这篇的[巴厘岛亲子度假旅馆推荐](/zh-cn/blog/bali-family-travel-guide/)
 
-![峇里島親子住宿推薦](https://images.gobaligo.id/vocus/vocus_ded3431198378280b186990e0cda284a.jpg)
+![峇里岛亲子住宿推荐](https://images.gobaligo.id/vocus/vocus_ded3431198378280b186990e0cda284a.jpg)
 
 [巴厘岛亲子住宿推荐](/zh-cn/blog/bali-family-travel-guide/)
 
@@ -125,7 +125,7 @@ _srcHash: 574a00d054d6807a451aa7b2ca1b34d5
 
 ### 保姆资源：不一定要自己撑
 
-![保母資源：不一定要自己撐](https://images.gobaligo.id/vocus/vocus_7f570b4b0f39515ecb5982207e21e909.png)
+![保母资源：不一定要自己撑](https://images.gobaligo.id/vocus/vocus_7f570b4b0f39515ecb5982207e21e909.png)
 
 很多台湾家长不知道，巴厘岛有相当成熟的保姆产业，许多外籍家庭和旅客都有在使用。如果你想偶尔让自己喘息一下，或需要在大人有行程的时候有人照顾孩子，巴厘岛保姆其实比你想像的好找。要如何找到保姆？有什么注意事项？费用如何？请看这里的专题「[巴厘岛找保姆指南：如何找到适合的保姆及费用概况](/zh-cn/blog/bali-nanny-hiring-guide/)」
 

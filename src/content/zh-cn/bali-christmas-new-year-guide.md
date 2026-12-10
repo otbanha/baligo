@@ -17,7 +17,7 @@ _srcHash: 9dd6724fdcbde25c1f7ff413cea144ad
 
 圣诞节不一定要在雪地中度过！在巴厘岛这座充满热带气息的岛屿上，阳光、沙滩与浓浓的节庆氛围正等着你。这里不仅气候宜人，还有丰富的活动、美味的圣诞大餐与无数适合家庭的住宿选择。
 
-![在峇里島過聖誕節/跨年狂歡：一家人的熱帶島嶼聖誕-新年假期全攻略](https://images.gobaligo.id/vocus/vocus_11ffbe9dcaf563fad4940c2f7e5fa268.jpg)
+![在峇里岛过圣诞节/跨年狂欢：一家人的热带岛屿圣诞-新年假期全攻略](https://images.gobaligo.id/vocus/vocus_11ffbe9dcaf563fad4940c2f7e5fa268.jpg)
 
 ## **巴厘岛圣诞节会下雨吗？**
 
@@ -38,7 +38,7 @@ _srcHash: 9dd6724fdcbde25c1f7ff413cea144ad
 
 若想过安静又具文化气息的假期，**乌布（Ubud）**是不错的选择。喜欢宁静氛围又想住海边的可以选择**沙努尔（Sanur）或努沙杜瓦（Nusa Dua）**。还可以请私人厨师到别墅内为你烹调丰盛的圣诞大餐。
 
-![文化與寧靜兼具的地區](https://images.gobaligo.id/vocus/vocus_45dd2d1531eeed43e5e6776b3205d148.jpg)
+![文化与宁静兼具的地区](https://images.gobaligo.id/vocus/vocus_45dd2d1531eeed43e5e6776b3205d148.jpg)
 
 - [乌布探索的100个方式](/zh-cn/blog/ubud-guide/)
 - [沙努尔50项吃喝玩乐攻略](/zh-cn/blog/sanur-guide/)
@@ -61,7 +61,7 @@ _srcHash: 9dd6724fdcbde25c1f7ff413cea144ad
 
   **（家庭与情侣皆适合的用餐地点）**
 
-![2025 年峇里島聖誕節大餐推薦懶人包](https://images.gobaligo.id/vocus/vocus_850f61c951612c37d0a45ff66bced1ae.png)
+![2025 年峇里岛圣诞节大餐推荐懒人包](https://images.gobaligo.id/vocus/vocus_850f61c951612c37d0a45ff66bced1ae.png)
 
 ## **南巴厘岛**
 
@@ -209,7 +209,7 @@ _srcHash: 9dd6724fdcbde25c1f7ff413cea144ad
 
 ## 🎅 **2025 年巴厘岛家庭必玩圣诞活动推荐**
 
-![2025 年峇里島家庭必玩聖誕活動推薦](https://images.gobaligo.id/vocus/vocus_2e15f0308eb39c585ce14134b728b87e.png)
+![2025 年峇里岛家庭必玩圣诞活动推荐](https://images.gobaligo.id/vocus/vocus_2e15f0308eb39c585ce14134b728b87e.png)
 
 无论你是第一次在巴厘岛过圣诞，还是每年都固定前来度假，2025年的圣诞节活动将会更加缤纷热闹。岛上各大度假村、购物中心与海滩俱乐部都早早开始筹备节庆活动，特别是适合亲子的互动体验与圣诞市集。
 
@@ -223,7 +223,7 @@ _srcHash: 9dd6724fdcbde25c1f7ff413cea144ad
 
 ### **3️⃣ The Devdan Show 圣诞特别场（努沙杜瓦）**
 
-![3⃣ The Devdan Show 聖誕特別場（Nusa Dua）](https://images.gobaligo.id/vocus/vocus_4942bb2f258729509d2c8f3e4d4d2001.jpg)
+![3⃣ The Devdan Show 圣诞特别场（Nusa Dua）](https://images.gobaligo.id/vocus/vocus_4942bb2f258729509d2c8f3e4d4d2001.jpg)
 
 📅 **时间：2025年12月24日与26日晚上7点**
 
@@ -265,13 +265,13 @@ _srcHash: 9dd6724fdcbde25c1f7ff413cea144ad
 
 ## 跨年烟火秀
 
-![跨年煙火秀](https://images.gobaligo.id/vocus/vocus_bbdf8ffd9786b923efa25ec0c6d6af2b.png)
+![跨年烟火秀](https://images.gobaligo.id/vocus/vocus_bbdf8ffd9786b923efa25ec0c6d6af2b.png)
 
 大部分的海滩俱乐部在2025年的跨年倒计时时（12月31日晚上）都会燃放烟花。像是在库塔海滩、水明漾海滩、坎古海滩等著名海滩区，只要在海滩边就能免费观赏烟火秀，一边倒计时一边欣赏夜空中的火花，氛围非常热烈且值得推荐。
 
 ### GWK神鹰文化广场烟火与音乐盛宴
 
-![GWK神鷹文化廣場煙火與音樂饗宴](https://images.gobaligo.id/vocus/vocus_c629cf7be55dd5d7bc55b961c4b14c2c.jpg)
+![GWK神鹰文化广场烟火与音乐飨宴](https://images.gobaligo.id/vocus/vocus_c629cf7be55dd5d7bc55b961c4b14c2c.jpg)
 
 金巴兰的GWK神鹰文化广场将于12月31日至1月1日跨年夜燃放12,000发烟花，从三个发射点同时点燃，在五分钟内环绕观众席。舞台演出阵容包括MALIQ & D'Essentials、Lomba Sihir、Lolot、Navicula等当地知名艺人，由Duo Giga担任主持。12月26日至1月3日期间将举办MyMelali x Pasar Keliling市集，汇集数百家在地UMKM摊商，并有Sunar Sanggita音乐学校（由视障教师授课）的特别演出。现场还贩售限量版GWK 2026纪念币，持有2025和2026年纪念币的收藏者可参加抽奖。门票分为普通票和限量VIP票，VIP票包含舞台前排区域、发光配件、礼品袋、饮料券及买二送二优惠。Jendela Bali餐厅另提供跨年晚宴套餐，含三道式菜单、鸡尾酒及VIP观赏区门票。GWK官网：[www.gwkbali.com](https://www.gwkbali.com/)
 
@@ -300,7 +300,7 @@ _srcHash: 9dd6724fdcbde25c1f7ff413cea144ad
 
 - **White Rock Beach Club**
 
-![烏魯瓦圖（Uluwatu）](https://images.gobaligo.id/vocus/vocus_ab580ea147d393d5850d15099096cff9.png)
+![乌鲁瓦图（Uluwatu）](https://images.gobaligo.id/vocus/vocus_ab580ea147d393d5850d15099096cff9.png)
 
 - 从日落到深夜，不停歇的精彩娱乐，让你尽情舞动。
 - 派对体验（脸部彩绘、喷枪纹身、趣味游戏及刺激奖品）。
@@ -316,7 +316,7 @@ _srcHash: 9dd6724fdcbde25c1f7ff413cea144ad
 
 - **Atlas Beach Club 2025跨年夜Swae Lee演出**
 
-![長谷（Canggu）](https://images.gobaligo.id/vocus/vocus_7102eab05ee780825f2d22decc95df64.jpg)
+![长谷（Canggu）](https://images.gobaligo.id/vocus/vocus_7102eab05ee780825f2d22decc95df64.jpg)
 
 - 在巴厘岛最大的海滩俱乐部Atlas Beach Fest欢庆节日，跨年狂欢！
 

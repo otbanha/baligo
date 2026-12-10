@@ -73,7 +73,7 @@ _srcHash: c294fd45f1c9632df40353ceeb57311e
 
 ***
 
-![儲存航空公司與訂票平台聯繫方式](https://images.gobaligo.id/vocus/vocus_3296188a90670c29043b2d367e9bef2e.jpg)
+![储存航空公司与订票平台联系方式](https://images.gobaligo.id/vocus/vocus_3296188a90670c29043b2d367e9bef2e.jpg)
 
 ## 情境二：航空公司安排候补，但最后候补不到
 

@@ -17,7 +17,7 @@ category:
 lang: zh-cn
 _srcHash: 084a597bc867f18443cd0e89527b0427
 ---
-![峇里島新景點｜Taman Tukad Korea 韓國河濱公園｜청계천｜Taman Kumbasari in Denpa](https://images.gobaligo.id/vocus/vocus_498ee7f36925a8e9d53a0b9cf326a3cc.jpg)
+![峇里岛新景点｜Taman Tukad Korea 韩国河滨公园｜청계천｜Taman Kumbasari in Denpa](https://images.gobaligo.id/vocus/vocus_498ee7f36925a8e9d53a0b9cf326a3cc.jpg)
 
 探索巴厘岛美景，「韩国清溪川河滨公园」怎么搬到了巴厘岛的Denpasar了？！
 

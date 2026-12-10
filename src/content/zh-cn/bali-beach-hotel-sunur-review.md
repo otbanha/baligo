@@ -28,17 +28,17 @@ _srcHash: ed0b820b5e0318fd027dcfb80ea527e0
 
 沙努尔新开幕的五星级饭店「Bali Beach Hotel」入住体验！没想到只需129美元左右（淡季价格），就能住到真正的沙努尔海滩第一排海景房，更重要的是地点极具战略性，无论是观光还是医疗需求都能完美满足！
 
-![台幣4000元住無敵海景第一排！Bali Beach Hotel 地點完美、安心旅遊首選](https://images.gobaligo.id/vocus/vocus_0ae1a0cf484e76a83b84689923c3127a.jpg)
+![台币4000元住无敌海景第一排！Bali Beach Hotel 地点完美、安心旅游首选](https://images.gobaligo.id/vocus/vocus_0ae1a0cf484e76a83b84689923c3127a.jpg)
 
 ## **绝佳地理位置：观光医疗两相宜的黄金地段**
 
 Bali Beach Hotel 坐落在沙努尔的这个地段，不仅是度假天堂，更是安心旅游的保证。
 
-![絕佳地理位置：觀光醫療兩相宜的黃金地段](https://images.gobaligo.id/vocus/vocus_d2093d81fe41a5c3894b1230e714ccfd.jpg)
+![绝佳地理位置：观光医疗两相宜的黄金地段](https://images.gobaligo.id/vocus/vocus_d2093d81fe41a5c3894b1230e714ccfd.jpg)
 
-![絕佳地理位置：觀光醫療兩相宜的黃金地段](https://images.gobaligo.id/vocus/vocus_5c204627e861dce5d4e64356ca27b5ea.jpg)
+![绝佳地理位置：观光医疗两相宜的黄金地段](https://images.gobaligo.id/vocus/vocus_5c204627e861dce5d4e64356ca27b5ea.jpg)
 
-![絕佳地理位置：觀光醫療兩相宜的黃金地段](https://images.gobaligo.id/vocus/vocus_68ec455cc77b49aa6b95ae997337ffd1.jpg)
+![绝佳地理位置：观光医疗两相宜的黄金地段](https://images.gobaligo.id/vocus/vocus_68ec455cc77b49aa6b95ae997337ffd1.jpg)
 
 - **医疗保障就在身边**：饭店距离正在兴建中的巴厘岛大型医疗项目「Bali International Hospital」仅有500米！这个由印尼政府与美国约翰霍普金斯医院合作的国际医疗中心，将为旅客提供最完善的医疗保障。对于年长者、有慢性病史的旅客，或是带小孩的家庭来说，这绝对是选择住宿时的一大加分项。
 - **跳岛游最佳基地**：对于计划前往蓝梦岛、佩尼达岛的旅客来说，这里简直是完美选择！从饭店往北步行到Sanur Harbour不到10分钟，早上可以悠闲地吃完早餐再散步去码头，完全不用匆忙赶船。跳岛游结束后，也能快速回到饭店休息，省去长途车程的疲惫。
@@ -86,13 +86,13 @@ Bali Beach Hotel 坐落在沙努尔的这个地段，不仅是度假天堂，更
 - **水上活动**：提供独木舟等设备，直接从沙滩就能下水。
 - **免费Wi-Fi**：信号稳定，随时上传美照没问题。
 
-![養護超乾淨的私人沙灘](https://images.gobaligo.id/vocus/vocus_790f96bc754d492ea6ac3263c77d7d27.jpg)
+![养护超干净的私人沙滩](https://images.gobaligo.id/vocus/vocus_790f96bc754d492ea6ac3263c77d7d27.jpg)
 
 养护超干净的私人沙滩
 
 ## **餐饮与服务**
 
-![餐飲與服務](https://images.gobaligo.id/vocus/vocus_66cc11f851548537055ba149665df287.jpg)
+![餐饮与服务](https://images.gobaligo.id/vocus/vocus_66cc11f851548537055ba149665df287.jpg)
 
 早餐种类丰富，从亚洲当地美食到西式早餐应有尽有，面包种类多元且品质不错。虽然芝士和冷盘选择较少，但整体来说非常满意。
 
@@ -103,7 +103,7 @@ Bali Beach Hotel 坐落在沙努尔的这个地段，不仅是度假天堂，更
 
 ## **整体评价**
 
-![泳池畔的沙灘日出](https://images.gobaligo.id/vocus/vocus_ff5af407440b6ca2835a47d365c55878.jpg)
+![泳池畔的沙滩日出](https://images.gobaligo.id/vocus/vocus_ff5af407440b6ca2835a47d365c55878.jpg)
 
 泳池畔的沙滩日出
 
@@ -112,7 +112,7 @@ Bali Beach Hotel 彻底颠覆了我对高性价比酒店的想象！不仅价格
 
 ## 更多沙努尔吃喝玩乐介绍
 
-![更多沙努爾吃喝玩樂介紹](https://images.gobaligo.id/vocus/vocus_00f6924b515570372d32f1481eaf40ff.png)
+![更多沙努尔吃喝玩乐介绍](https://images.gobaligo.id/vocus/vocus_00f6924b515570372d32f1481eaf40ff.png)
 
 [家庭度假首选沙努尔攻略](/zh-cn/blog/sanur-guide/)
 

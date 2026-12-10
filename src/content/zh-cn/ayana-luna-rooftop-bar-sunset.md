@@ -22,7 +22,7 @@ _srcHash: bebb1413f8e3b327ce1c3f0389339e19
 
 位于巴厘岛 AYANA Segara 的屋顶上有一个 Luna Rooftop Bar，以其夕阳美景和多变的氛围，成为享受放松的一个隐藏版去处。在这里高处俯瞰，日落的余晖与大海的壮阔交织，成为拍照爱好者的绝佳背景。在 Luna，享受的不仅仅是美食和饮品，更是难忘的回忆。
 
-![比Rock Bar更chill! 峇里島阿雅娜 Luna Rooftop Bar的360度夕陽美景體驗](https://images.gobaligo.id/vocus/vocus_bdd57f5319e4fb3e4f7b0462ca1a4ef3.jpg)
+![比Rock Bar更chill! 峇里岛阿雅娜 Luna Rooftop Bar的360度夕阳美景体验](https://images.gobaligo.id/vocus/vocus_bdd57f5319e4fb3e4f7b0462ca1a4ef3.jpg)
 
 ## Luna Rooftop Bar 的位置与景观
 
@@ -32,13 +32,13 @@ Luna Rooftop Bar 位于 AYANA 度假村内的最高点之一，让游客能一�
 
 这里的日落景观特别迷人，是许多游客为之倾心的原因。建议傍晚时分到达，以享受最佳的光线和氛围。温暖的日落余晖为您带来一份浪漫且悠然的感觉，非常适合与挚爱共享。
 
-![享受美妙的日落體驗](https://images.gobaligo.id/vocus/vocus_53f629d119501685a9ae4da166c9a0a7.jpg)
+![享受美妙的日落体验](https://images.gobaligo.id/vocus/vocus_53f629d119501685a9ae4da166c9a0a7.jpg)
 
-![享受美妙的日落體驗](https://images.gobaligo.id/vocus/vocus_4233d5300544088ef3e713f58c905c2a.jpg)
+![享受美妙的日落体验](https://images.gobaligo.id/vocus/vocus_4233d5300544088ef3e713f58c905c2a.jpg)
 
-![享受美妙的日落體驗](https://images.gobaligo.id/vocus/vocus_10e65b350f77448a9df09ffab1a40f25.jpg)
+![享受美妙的日落体验](https://images.gobaligo.id/vocus/vocus_10e65b350f77448a9df09ffab1a40f25.jpg)
 
-![享受美妙的日落體驗](https://images.gobaligo.id/vocus/vocus_83809eb6100d3bff72790c195ae6da41.jpg)
+![享受美妙的日落体验](https://images.gobaligo.id/vocus/vocus_83809eb6100d3bff72790c195ae6da41.jpg)
 
 ## 多样化的饮料与鸡尾酒选择
 
@@ -56,9 +56,9 @@ Luna 的 Tapas 选择丰富，适合多人共享。无论是烤虾、香料鸡�
 
 Luna 还提供特别的漂浮早餐体验，让您能在泳池中享用精致餐点。这种个性化服务非常适合庆祝特殊时刻，能带给顾客更私密和浪漫的体验。
 
-![漂浮早餐的奢華體驗](https://images.gobaligo.id/vocus/vocus_e16dc5f8231bc5902149d09263b71961.jpg)
+![漂浮早餐的奢华体验](https://images.gobaligo.id/vocus/vocus_e16dc5f8231bc5902149d09263b71961.jpg)
 
-![漂浮早餐的奢華體驗](https://images.gobaligo.id/vocus/vocus_282275d75dea817107793d72f8484856.jpg)
+![漂浮早餐的奢华体验](https://images.gobaligo.id/vocus/vocus_282275d75dea817107793d72f8484856.jpg)
 
 ## 服务质素与客户体验
 
@@ -78,9 +78,9 @@ Luna 提供适合举办私密活动的场地，如求婚、庆祝生日或纪念
 
 Luna Rooftop Bar 是一个隐秘的打卡点，其无敌的海景夕阳和独特的设计，使其成为拍照分享的理想场景。
 
-![網紅打卡的秘境](https://images.gobaligo.id/vocus/vocus_cf9cdee49c2e0cdbf8f58107e107271e.jpg)
+![网红打卡的秘境](https://images.gobaligo.id/vocus/vocus_cf9cdee49c2e0cdbf8f58107e107271e.jpg)
 
-![網紅打卡的秘境](https://images.gobaligo.id/vocus/vocus_8c8697add989ee9443c0ab7df4d5fdfd.jpg)
+![网红打卡的秘境](https://images.gobaligo.id/vocus/vocus_8c8697add989ee9443c0ab7df4d5fdfd.jpg)
 
 ## 我该去Rock Bar 还是 Luna Rooftop Bar?
 

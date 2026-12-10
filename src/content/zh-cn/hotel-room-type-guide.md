@@ -19,7 +19,7 @@ originalUrl: 'https://vocus.cc/article/67239706fd89780001749b01'
 lang: zh-cn
 _srcHash: ab6d3d62adc205aad403abdbba081257
 ---
-![「Double bed room」竟然不是「雙床房」！訂房千萬別鬧笑話！](https://images.gobaligo.id/vocus/vocus_4987be535ea54598e53f32ecf38facc4.jpg)
+![「Double bed room」竟然不是「双床房」！订房千万别闹笑话！](https://images.gobaligo.id/vocus/vocus_4987be535ea54598e53f32ecf38facc4.jpg)
 
 **先讲结论**：订房常见误区——**「Double Bed Room」是「一张双人床」的房型，不是「两张床」**；想要两张分开的床要选 **「Twin Bed Room」**。订房前务必看清楚房型英文名称的实际定义，避免抵达后才发现床型不符期待。
 
@@ -27,7 +27,7 @@ _srcHash: ab6d3d62adc205aad403abdbba081257
 
 ## 1. Double Bed Room ≠ 双床房
 
-![2024剛開幕 Holiday Inn Resort Bali Canggu 的 double room, 收錄於「Canggu Top 11 你不能錯過的住宿推薦」](https://images.gobaligo.id/vocus/vocus_c202fe1efa750793438b4dc51b3ef8cd.jpg)
+![2024刚开幕 Holiday Inn Resort Bali Canggu 的 double room, 收录于「Canggu Top 11 你不能错过的住宿推荐」](https://images.gobaligo.id/vocus/vocus_c202fe1efa750793438b4dc51b3ef8cd.jpg)
 
 [2024刚开业 Holiday Inn Resort Bali Canggu 的 double room, 收录于「Canggu Top 11 你不能错过的住宿推荐」](/zh-cn/blog/canggu-top-hotels-guide/)
 
@@ -35,7 +35,7 @@ _srcHash: ab6d3d62adc205aad403abdbba081257
 
 ## 2. Twin Bed Room
 
-![Mövenpick Resort & Spa Jimbaran 的 Twin Bed Room 收錄於「推薦峇里島13家庭親子度假村」](https://images.gobaligo.id/vocus/vocus_309bc96bfe45ee523bbce147e1724e8b.jpg)
+![Mövenpick Resort & Spa Jimbaran 的 Twin Bed Room 收录于「推荐峇里岛13家庭亲子度假村」](https://images.gobaligo.id/vocus/vocus_309bc96bfe45ee523bbce147e1724e8b.jpg)
 
 [Mövenpick Resort & Spa Jimbaran 的 Twin Bed Room 收录于「推荐巴厘岛13家庭亲子度假村」](/zh-cn/blog/bali-family-resorts-kids-club/)
 
@@ -43,7 +43,7 @@ _srcHash: ab6d3d62adc205aad403abdbba081257
 
 ## 3. Queen Room 与 King Room
 
-![Ayana Villas 裡的 king size 床，收錄於「金巴蘭住宿推薦」](https://images.gobaligo.id/vocus/vocus_b05e8ba8add16887fd7b682631c5ca21.jpg)
+![Ayana Villas 里的 king size 床，收录于「金巴兰住宿推荐」](https://images.gobaligo.id/vocus/vocus_b05e8ba8add16887fd7b682631c5ca21.jpg)
 
 [Ayana Villas 里的 king size 床，收录于「金巴兰住宿推荐」](/zh-cn/blog/jimbaran-beachfront-hotels-guide/)
 
@@ -63,7 +63,7 @@ _srcHash: ab6d3d62adc205aad403abdbba081257
 
 ## 4. Suite（套房）
 
-![FuramaXclusive Ocean Beach Seminyak 的雙人suite。收錄於「水明漾的濱海精緻主題住宿指南」](https://images.gobaligo.id/vocus/vocus_461c02f27551ed0d744434a10c1b9b21.jpg)
+![FuramaXclusive Ocean Beach Seminyak 的双人suite。收录于「水明漾的滨海精致主题住宿指南」](https://images.gobaligo.id/vocus/vocus_461c02f27551ed0d744434a10c1b9b21.jpg)
 
 [FuramaXclusive Ocean Beach Seminyak 的双人suite。收录于「水明漾的滨海精致主题住宿指南」](/zh-cn/blog/seminyak-beach-resorts-guide/)
 
@@ -71,7 +71,7 @@ _srcHash: ab6d3d62adc205aad403abdbba081257
 
 ## 5. Studio（开放式客房）
 
-![The River Studio ，收錄於「Canggu 16間私人泳池別墅推薦」](https://images.gobaligo.id/vocus/vocus_a71d09b55969fb57a332768ae1fbce57.jpg)
+![The River Studio ，收录于「Canggu 16间私人泳池别墅推荐」](https://images.gobaligo.id/vocus/vocus_a71d09b55969fb57a332768ae1fbce57.jpg)
 
 [The River Studio ，收录于「坎古16间私人泳池别墅推荐」](/zh-cn/blog/canggu-villas-guide/)
 
@@ -79,7 +79,7 @@ _srcHash: ab6d3d62adc205aad403abdbba081257
 
 ## 6. Family Room（家庭房）
 
-![Hard Rock Bali 家庭房，收錄在「峇里島親子樂園：十五家擁有滑水道溜滑梯的親子渡假村」](https://images.gobaligo.id/vocus/vocus_59bf19edf13be74385d34d2e11c0abd4.png)
+![Hard Rock Bali 家庭房，收录在「峇里岛亲子乐园：十五家拥有滑水道溜滑梯的亲子渡假村」](https://images.gobaligo.id/vocus/vocus_59bf19edf13be74385d34d2e11c0abd4.png)
 
 [Hard Rock Bali 家庭房，收录在「巴厘岛亲子乐园：十五家拥有滑水道溜滑梯的亲子度假村」](/zh-cn/blog/bali-family-resorts-water-slides/)
 
@@ -87,7 +87,7 @@ _srcHash: ab6d3d62adc205aad403abdbba081257
 
 ## 7. Connecting Room/Adjoining Rooms（连通房）
 
-![Maison Aurelia 連通房。 收錄在「Sanur沙努爾21家住宿推薦」](https://images.gobaligo.id/vocus/vocus_de51fe89c909a2df0afc19bb8dfcf376.jpg)
+![Maison Aurelia 连通房。 收录在「Sanur沙努尔21家住宿推荐」](https://images.gobaligo.id/vocus/vocus_de51fe89c909a2df0afc19bb8dfcf376.jpg)
 
 [Maison Aurelia 连通房。 收录在「沙努尔21家住宿推荐」](/zh-cn/blog/sanur-luxury-budget-resorts/)
 
@@ -95,7 +95,7 @@ _srcHash: ab6d3d62adc205aad403abdbba081257
 
 ## 8. Deluxe Room（豪华房）与 Superior Room（高级房）
 
-![The Udaya Resort and Spa 豪華房，收錄在「烏布26家特色住宿」](https://images.gobaligo.id/vocus/vocus_69d11bbbfbcce39e4b628e19da372766.jpg)
+![The Udaya Resort and Spa 豪华房，收录在「乌布26家特色住宿」](https://images.gobaligo.id/vocus/vocus_69d11bbbfbcce39e4b628e19da372766.jpg)
 
 [The Udaya Resort and Spa 豪华房，收录在「乌布26家特色住宿」](/zh-cn/blog/ubud-resorts-guide/)
 
@@ -103,7 +103,7 @@ _srcHash: ab6d3d62adc205aad403abdbba081257
 
 ## 9. Ocean View Room / Garden View Room（海景房/园景房）
 
-![2023開幕Anantara Uluwatu Bali Resort海景套房，收錄在「烏魯瓦圖 Uluwatu 12間無敵海景的住宿推薦」](https://images.gobaligo.id/vocus/vocus_d419164ddf0dff8c8df0280c8be0eda2.jpg)
+![2023开幕Anantara Uluwatu Bali Resort海景套房，收录在「乌鲁瓦图 Uluwatu 12间无敌海景的住宿推荐」](https://images.gobaligo.id/vocus/vocus_d419164ddf0dff8c8df0280c8be0eda2.jpg)
 
 [2023开幕Anantara Uluwatu Bali Resort海景套房，收录在「乌鲁瓦图 Uluwatu 12间无敌海景的住宿推荐」](/zh-cn/blog/uluwatu-bali-villas-resorts-guide/)
 
@@ -111,7 +111,7 @@ _srcHash: ab6d3d62adc205aad403abdbba081257
 
 ## 10. Villa（别墅）
 
-![烏布 The Purist Villas & Spa，收錄在「峇里島推薦villa大全」](https://images.gobaligo.id/vocus/vocus_c101363a13237407d6e2bda528bfc4b8.jpg)
+![乌布 The Purist Villas & Spa，收录在「峇里岛推荐villa大全」](https://images.gobaligo.id/vocus/vocus_c101363a13237407d6e2bda528bfc4b8.jpg)
 
 [乌布 The Purist Villas & Spa，收录在「巴厘岛推荐villa大全」](/zh-cn/blog/bali-private-villa-recommendations/)
 
@@ -121,7 +121,7 @@ _srcHash: ab6d3d62adc205aad403abdbba081257
 
 ## 11. Bamboo Villa（竹屋别墅）
 
-![峇里島很多有特色的bamboo villas，請看「9家令人嘆為觀止竹屋別墅」](https://images.gobaligo.id/vocus/vocus_9e29ac8b042c3e76181cc5143fbc4bcc.jpg)
+![峇里岛很多有特色的bamboo villas，请看「9家令人叹为观止竹屋别墅」](https://images.gobaligo.id/vocus/vocus_9e29ac8b042c3e76181cc5143fbc4bcc.jpg)
 
 [巴厘岛很多有特色的bamboo villas，请看「9家令人叹为观止竹屋别墅」](/zh-cn/blog/ubud-treehouse-bamboo-villa-stays/)
 
@@ -129,7 +129,7 @@ _srcHash: ab6d3d62adc205aad403abdbba081257
 
 ## 12. Family Villa（家庭别墅）
 
-![Amarin Seminyak 最多有四間房，收錄在「三房/四房以上的家庭別墅住宿推薦」](https://images.gobaligo.id/vocus/vocus_11c2a1c4adfc9e2a7779e39b3930a500.jpg)
+![Amarin Seminyak 最多有四间房，收录在「三房/四房以上的家庭别墅住宿推荐」](https://images.gobaligo.id/vocus/vocus_11c2a1c4adfc9e2a7779e39b3930a500.jpg)
 
 [Amarin Seminyak 最多有四间房，收录在「三房/四房以上的家庭别墅住宿推荐」](/zh-cn/blog/bali-group-villa-stay/)
 

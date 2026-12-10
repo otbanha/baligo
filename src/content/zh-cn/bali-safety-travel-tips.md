@@ -32,7 +32,7 @@ _srcHash: 7265972afb27dde608349ed681257eee
 
 印尼拥有众多活火山，其中许多都是冒险爱好者热爱的登山胜地。然而，这些登山活动存在相当风险，特别是对于体能准备不足的游客。最近在林贾尼火山发生的游客死亡事故提醒我们，即使是热门路线也可能对低估挑战性的游客造成危险。
 
-![火山與登山活動的風險](https://images.gobaligo.id/vocus/vocus_10d1e80e41f46cec5b7c5eba8ef445cc.png)
+![火山与登山活动的风险](https://images.gobaligo.id/vocus/vocus_10d1e80e41f46cec5b7c5eba8ef445cc.png)
 
 **登山前必须注意：**
 
@@ -56,7 +56,7 @@ _srcHash: 7265972afb27dde608349ed681257eee
 
 巴厘岛的海滩以清澈的海水吸引游客，但海洋可能极其危险。强劲的海流和不可预测的海浪，特别是在干季（7-8月）期间，对游客构成威胁。许多巴厘岛海滩，包括库塔、乌鲁瓦图和水明漾等热门冲浪点，都没有救生员驻守，增加了游泳和冲浪的风险。
 
-![海域安全須知](https://images.gobaligo.id/vocus/vocus_76626bc1ae78dd16e22babc6fb96f8f1.png)
+![海域安全须知](https://images.gobaligo.id/vocus/vocus_76626bc1ae78dd16e22babc6fb96f8f1.png)
 
 **重要提醒：**
 

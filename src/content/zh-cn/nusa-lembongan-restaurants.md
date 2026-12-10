@@ -34,43 +34,43 @@ _srcHash: 2429d8310889c11da08b6562fbd891e8
 
 ### 1.Thai Pantry（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![1.Thai Pantry（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_3396bcd7fb375be2e42c3163938c0f3b.jpg)
+![1.Thai Pantry（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_3396bcd7fb375be2e42c3163938c0f3b.jpg)
 
 如果你喜欢泰式料理和美味的鸡尾酒，这里绝对不容错过。这家餐厅的泰式菜肴非常正宗，调酒也很出色！这里的氛围非常放松，是朋友聚餐或浪漫晚餐的绝佳选择。
 
 ### 2.Kayu Lembongan（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![2.Kayu Lembongan（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_a0e3265965d5557c3a12710fbb60a9b5.png)
+![2.Kayu Lembongan（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_a0e3265965d5557c3a12710fbb60a9b5.png)
 
 Kayu 是一家食物美味且以冷冻玛格丽塔（Frozen Margarita）闻名的餐厅。菜单选择丰富，从当地特色到国际美食应有尽有，特别适合在结束一整天的探险后，前来放松并享用晚餐。
 
 ### 3.Cloudland（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![3.Cloudland（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_b723e761ad9f105a43748468984140cd.jpg)
+![3.Cloudland（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_b723e761ad9f105a43748468984140cd.jpg)
 
 这是一个看夕阳的理想地点，提供价格实惠的鸡尾酒。黄昏时分，坐在这里欣赏落日，感受海风吹拂，绝对是一场视觉与味觉的双重享受。
 
 ### 4.Tigerlillys Beach Shack（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![4.Tigerlillys Beach Shack（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_02abe71b39d40cf449e9cfe8bef6df43.jpg)
+![4.Tigerlillys Beach Shack（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_02abe71b39d40cf449e9cfe8bef6df43.jpg)
 
 Tigerlillys Beach Shack 是一家位于沙滩上的家庭友好型餐厅，白天提供美味的早餐，晚上则有着热闹的日落氛围。这里是看夕阳的绝佳场所，尤其推荐配上一杯 Aperol Spritz 或冰镇啤酒，感受斑斓的天际线与海风吹拂。周末更有 Happy Hour、现场音乐和电影之夜，为你带来轻松愉快的夜晚。
 
 ### 5.The Deck（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![5.The Deck（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_e8986e02267a3ab18d94277f8ced41a0.jpg)
+![5.The Deck（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_e8986e02267a3ab18d94277f8ced41a0.jpg)
 
 就位于 Thai Pantry 隔壁的 The Deck，是另一个用餐与享受鸡尾酒的好地方。这里提供各种创意料理与饮品，不论是聚会或约会，都非常适合。
 
 ### 6.Curry Traders（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![6.Curry Traders（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_baadfa00828e8fadc5638879b70a7c99.jpg)
+![6.Curry Traders（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_baadfa00828e8fadc5638879b70a7c99.jpg)
 
 如果你想要品味一场香料盛宴，那么 Curry Traders 绝对是个不能错过的选择。这家餐厅融合了印度、斯里兰卡和东南亚风味，从入口的开放厨房就可以感受到浓郁的香气。招牌菜如奶油鸡、斯里兰卡风味的素食豆泥以及加入菠萝的孟加拉风味虾咖喱都是不可错过的佳肴，搭配精心调制的鸡尾酒，更加提升了用餐的愉悦感。
 
 ### 7.Hai Bar & Grill（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![7.Hai Bar & Grill（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_59e2488ca558f8067df0b4f824052ee3.jpg)
+![7.Hai Bar & Grill（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_59e2488ca558f8067df0b4f824052ee3.jpg)
 
 🍽️ 2024 年 Travelers' Choice 得主，蓝梦岛最棒的海边餐厅
 
@@ -92,19 +92,19 @@ Lago 是一个独特的漂浮酒吧，坐落于蓝梦岛的海洋之上，采用
 
 ### 10.The Coconut Hut（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![10.The Coconut Hut（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_7f6d154219950b848b4ab6efe45116bf.jpg)
+![10.The Coconut Hut（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_7f6d154219950b848b4ab6efe45116bf.jpg)
 
 The Coconut Hut 结合了餐厅、酒吧和迷你高尔夫的概念，为游客带来独特的娱乐体验。你可以在这里一边享用 Pina Colada，一边进行迷你高尔夫挑战，还有热狗、意大利面等美食伴随着轻快的音乐氛围。夜晚灯光点缀的高尔夫球场，搭配上几杯鸡尾酒，让这里成为游玩与放松的完美场所。
 
 ### 11.Nusa Bodega（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![11.Nusa Bodega（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_f90877c21bf4e189ba83b709de8963d5.jpg)
+![11.Nusa Bodega（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_f90877c21bf4e189ba83b709de8963d5.jpg)
 
 如果你喜欢西班牙风味的小吃和葡萄酒，那么 Nusa Bodega 是你不可错过的去处。这家小型餐吧专注于提供西班牙风味的各式 tapas，搭配着精选的优质葡萄酒，让你在远离岛上沙滩氛围的同时，感受到来自西班牙的浓郁风情。无论是与朋友共度夜晚，还是来此享受一顿浪漫的晚餐，Nusa Bodega 都是一个绝佳的选择。
 
 ### 12.Ginger & Jamu（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![12.Ginger & Jamu（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_e197c5eb1b1194d670f82451daa1517a.png)
+![12.Ginger & Jamu（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_e197c5eb1b1194d670f82451daa1517a.png)
 
 Ginger & Jamu 是位于蓝梦 Jungutbatu 海滩中心的餐厅，专注于健康意识与当地采购的全食材。这里的每一道菜都充满纤维和营养，提供从早上的冰沙碗和丰富的蔬菜早餐，到墨西哥卷饼、三明治和五颜六色的沙拉碗等多种选择。个人最爱的则是丰富的鹰嘴豆球碗，口感和味道都令人满意。
 
@@ -112,7 +112,7 @@ Ginger & Jamu 是位于蓝梦 Jungutbatu 海滩中心的餐厅，专注于健康
 
 ### 13.La Bianca（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![13.La Bianca（ 官網&地圖位置）](https://images.gobaligo.id/images/2026-03/1774877991302-la_bianca.jpg)
+![13.La Bianca（ 官网&地图位置）](https://images.gobaligo.id/images/2026-03/1774877991302-la_bianca.jpg)
 
 La Bianca 是蓝梦岛上最迷人的餐厅之一。白天，你可以欣赏到180度的海洋美景，而在夜晚，这个浪漫的地方则被悬挂的灯光和摇曳的蜡烛所映照，散发出温暖的光辉。
 
@@ -120,37 +120,37 @@ La Bianca 是蓝梦岛上最迷人的餐厅之一。白天，你可以欣赏到1
 
 ### 14.Soka Warung（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![14.Soka Warung（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_faac031e3a73966604c5bbe2056d243c.png)
+![14.Soka Warung（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_faac031e3a73966604c5bbe2056d243c.png)
 
 Soka Warung 是蓝梦岛蘑菇海滩旁有超高评价、物美价廉的小食堂。这里的印尼炒饭、香蕉煎饼、玉米饼等料理丰盛美味，很多游客都说是他们吃过最好吃的印尼菜！鸡肉炒面和鸡肉面汤特别有家常风味，巴厘岛咖喱鸡也非常推荐。餐厅位置极佳，傍晚可边欣赏夕阳边享用晚餐，氛围温馨放松，是一顿难忘的美食体验。
 
 ### 15.Warung Tumpang Sari Lembongan（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![15.Warung Tumpang Sari Lembongan（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_ec50abc0a61fade2fbdbb8ac34f5ba97.png)
+![15.Warung Tumpang Sari Lembongan（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_ec50abc0a61fade2fbdbb8ac34f5ba97.png)
 
 Warung Tumpang Sari 是一家温馨的家庭经营餐厅，以美味的家常料理和实惠的价格而闻名。餐点的品质令人惊艳！推荐品尝他们的 tuna katsu curry 金枪鱼炸猪排咖喱、嫩滑多汁的金枪鱼 pepes，以及搭配浓郁花生酱的 gado-gado，口感极佳。香蕉煎饼则是完美的甜点收尾。请有耐心等待，因为一切都是现点现做，保证新鲜。
 
 ### 16.Tropical Juice Corner & Foods（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![16.Tropical Juice Corner & Foods（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_a33335de6b9d6901039892784695731e.png)
+![16.Tropical Juice Corner & Foods（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_a33335de6b9d6901039892784695731e.png)
 
 一家隐藏的美食小角落，以新鲜缤纷的热带果昔碗闻名，非常适合享用早午餐、午餐或晚餐。我们无意间发现了这里，很快就成为我们在岛上最爱的用餐地点。除了美味的果昔碗，这里的巴厘风味鲜鱼料理和丰盛的海鲜拼盘也让人惊艳，每一道菜都充满新鲜风味且价格亲民。虽然早餐选项较少，但午餐和晚餐的菜色丰富，而且咖啡更是香醇可口。店主的热情款待更增添了餐厅的吸引力，是喜爱地道巴厘美食的旅人绝不能错过的好去处。
 
 ### 17.Cookies Coffee Shop and Warung（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![17.Cookies Coffee Shop and Warung（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_573c79acf22a1fc909679946ce5dd274.png)
+![17.Cookies Coffee Shop and Warung（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_573c79acf22a1fc909679946ce5dd274.png)
 
 Cookies Coffee Shop and Warung 提供宽敞的用餐空间，是蓝梦岛上既可爱又亲切的小店。许多游客每天都来这里用餐，并对店内的菜色赞不绝口。这里的早餐特别出色，果昔碗和咖啡更是每日必点的美味选择，价格也非常实惠。此外，餐厅也提供美味的当地料理，像是鸡肉串、墨鱼饭、鸡肉牛油果沙拉、蒜香面包等丰富菜品。值得一提的是，这里的 WiFi 速度很快，方便远程工作，是个完美的工作与用餐结合的场所。不论是想体验当地美食还是寻找舒适的工作环境，这里都是理想的选择。
 
 ### 18.D Tari Warung（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![18.D Tari Warung（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_1d03d25fd3501c11676b2d609e976121.png)
+![18.D Tari Warung（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_1d03d25fd3501c11676b2d609e976121.png)
 
 这是一家备受欢迎的在地小餐馆，由一对待客如亲的夫妇经营，以其美味的印尼料理和温馨的服务闻名。餐厅的招牌菜品包括以极具竞争力的价格（60,000 印尼盾，约 4 美元）提供的整条现烤红鲷鱼，被誉为巴厘岛最佳烤鱼，还有鸡蛋炒面、鲜嫩多汁的手打牛肉汉堡、鸡肉沙嗲、烤虾、春卷、炸鸡，以及被顾客评价为"一生中吃过最好吃"的炸香蕉，同时也供应岛上最大最新鲜的椰子。这家餐厅以实惠的价格、丰盛的份量、新鲜的食材、地道的口味和亲切的服务著称，让许多游客都表示这是他们在巴厘岛享用过最美味的一餐，甚至有客人在短短六天的旅程中天天光顾，一天造访两次。餐厅的美味程度让客人经常点选相同的餐点，因为他们找到了最爱的口味就不愿再尝试其他选择。D Tari Warung 不仅是一家餐厅，更是体验在地美食文化和热情好客的完美场所，是到访蓝梦岛不容错过的美食景点。
 
 ### 19.Warung Makan Kevin（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![19.Warung Makan Kevin（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_f9d9ca291af745bdaef4685abc6b5044.png)
+![19.Warung Makan Kevin（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_f9d9ca291af745bdaef4685abc6b5044.png)
 
 Warung Makan Kevin是蓝梦岛上一家备受欢迎的在地小餐馆，由一个热情友善的家庭经营。这家餐厅以其地道的印尼美食闻名，特别是他们的招牌菜香蕉叶包烤鱼(Ikan Pepes)和鸡肉汤面(Soto Ayam)，每道料理都展现了主厨精湛的烹饪功夫。他们的炒饭份量十足，里面加入大量新鲜的海鲜，成为许多游客心中最佳的印尼炒饭。烤海鲜系列同样出色，尤其是香烤鱿鱼，获得众多食客的赞赏。
 
@@ -184,7 +184,7 @@ https://youtube.com/shorts/_-PGilx6H_s
 
 ### 1.Seabreeze Ceningan（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![1.Seabreeze Ceningan（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_2ae7e8d96e43f10c5bb8025c3d593323.jpg)
+![1.Seabreeze Ceningan（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_2ae7e8d96e43f10c5bb8025c3d593323.jpg)
 
 这家餐厅以其美丽的景观著称，但服务速度较慢，因此建议你留足够的时间来享受这里的美景与餐点。坐在这里欣赏湛蓝的海水，真的是一场视觉盛宴。
 
@@ -192,19 +192,19 @@ https://www.instagram.com/reel/Dcxn58syIXe/?utm_source=ig_web_copy_link&stkn=NTc
 
 ### 2.KLYF Club（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![2.KLYF Club（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_8389c6bab22f04c8039d0d1098b2929c.jpg)
+![2.KLYF Club（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_8389c6bab22f04c8039d0d1098b2929c.jpg)
 
 坐落在壮丽的蓝色潟湖（Blue Lagoon）旁，KLYF Club 提供绝美的景观和美味的食物与鸡尾酒。这里的氛围极具度假风情，是享受片刻宁静与美食的好地方。
 
 ### 3.The Dungki Bendega Resto（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![3.The Dungki Bendega Resto（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_1d5d5314ed93c7d3a9623b60df79fee9.jpg)
+![3.The Dungki Bendega Resto（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_1d5d5314ed93c7d3a9623b60df79fee9.jpg)
 
 The Dungki Bendega Resto 是由经验丰富的主厨 I Kadek Astawa 打造的餐厅，这位主厨拥有 15 年五星级酒店的烹饪经验，并以当地新鲜健康的食材为基础，提供极具美味的佳肴。推荐菜肴：香脆鸡肉汉堡、猪肋排、牛肉仁当（crispy chicken burger, pork ribs, and beef rendang）
 
 ### 4.MyBeach Ceningan（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![4.MyBeach Ceningan（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_7861fe084f1ec3a41f2d7054cde0597c.jpg)
+![4.MyBeach Ceningan（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_7861fe084f1ec3a41f2d7054cde0597c.jpg)
 
 MyBeach Ceningan 是一个适合全家放松的好地方，特别适合午后享用午餐或在阳光下小酌。这里有一个俯瞰大海的泳池，小朋友们也可以在海中的秋千上玩耍。餐点价格合理，推荐海鲜咖喱，让人回味无穷。这里的鸡肉串烧和招牌炸鱼薯条也深受游客喜爱，适合全家共享。
 
@@ -212,7 +212,7 @@ MyBeach Ceningan 是一个适合全家放松的好地方，特别适合午后享
 
 ### 5.Mangrove Restaurant（🗺️ [官网&地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![5.Mangrove Restaurant（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_77cc621dd9cad7736bee41ac682162db.jpg)
+![5.Mangrove Restaurant（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_77cc621dd9cad7736bee41ac682162db.jpg)
 
 Mangrove Restaurant 是一家幽静舒适的小餐厅，以多样化的美味料理而闻名。餐厅主厨Bu Illuh不仅拥有烹饪才华，对于有饮食禁忌的客人更是特别贴心，会细心介绍菜单选项，让每位客人都能安心用餐。餐点选择丰富，从印尼地道美食到汉堡、咖喱，甚至还提供乌克兰饺子和意大利面，适合各种口味的需求。
 
@@ -226,7 +226,7 @@ Mangrove Restaurant的食物份量十足，且价格合理。餐厅除了提供�
 
 🏝️ **奢华与慵懒岛屿生活的完美结合**
 
-![1.Ohana's Beach Club（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_0818393dd76712be34aed51bb82f68d6.jpg)
+![1.Ohana's Beach Club（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_0818393dd76712be34aed51bb82f68d6.jpg)
 
 Ohana's 海滩俱乐部为蓝梦岛带来了一股时尚潮流。这里融合了高端奢华与岛屿的悠闲氛围，是放松的最佳去处。享受新鲜的海鲜大餐、健康沙拉以及多汁牛排，所有美食都在明亮的白色日光浴床旁提供，周围是清凉的泳池与海滩伞。建议提早到达以抢占阳光下的最佳位置，夜晚更可以在楼上的甲板上享受星空下的浪漫晚餐。
 
@@ -236,7 +236,7 @@ https://youtube.com/shorts/C1JJL-eyDRU?si=OI-gvbWXjjWrrWmO
 
 🌅 **来蓝梦岛必访的海滩俱乐部之一**
 
-![2.Sandy Bay Beach Club（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_378a10dfdb8a9a70542a68c5402ec708.jpg)
+![2.Sandy Bay Beach Club（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_378a10dfdb8a9a70542a68c5402ec708.jpg)
 
 Sandy Bay Beach Club 的魅力无法抗拒，许多游客甚至专程为了它而来到蓝梦岛。它位于壮丽的海湾，设有开放式的露天休息区，脚下是柔软的沙滩，伴随着海浪声。这里是品尝美味海鲜和享受热带鸡尾酒的绝佳地点。建议先试试「小食拼盘」，再享用新鲜的虎虾或传统的印尼牛肉仁当。无论是血腥玛丽还是玛格丽特鸡尾酒，都非常推荐！别忘了在日落时分，欣赏美丽的晚霞。
 
@@ -244,7 +244,7 @@ Sandy Bay Beach Club 的魅力无法抗拒，许多游客甚至专程为了它�
 
 🍹 **努沙金银岛上的天堂角落**
 
-![3.Suku Beach Club（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_2acb0c969ad35b6675da2c2663d93b7f.jpg)
+![3.Suku Beach Club（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_2acb0c969ad35b6675da2c2663d93b7f.jpg)
 
 Suku Beach Club 位于努沙金银岛，俯瞰着这片洁白的沙滩与著名的冲浪点。这个阶梯式的泳池休息区提供了餐厅与酒吧，让你可以在泳池畔悠闲度日，手中握着清凉的椰子，或是在舒适的日光床上享用轻食。而这里的招牌鸡尾酒也不可错过，特别推荐他们的辣味 Aga 鸡尾酒，这款以龙舌兰、君度酒、西瓜与龙舌兰蜜调制的鸡尾酒，为经典玛格丽特增添了热带风情。
 
@@ -252,7 +252,7 @@ Suku Beach Club 位于努沙金银岛，俯瞰着这片洁白的沙滩与著名�
 
 🌴 **金银岛的简约精品海滩俱乐部**
 
-![4.Le Pirate Beach Club（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_f0da17ee287571e58427e613849d63c3.jpg)
+![4.Le Pirate Beach Club（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_f0da17ee287571e58427e613849d63c3.jpg)
 
 Le Pirate 位于金银岛的水边，环境轻松愉快，充满热带气息。这里的设计简约而富有品味，非常适合穿着泳装、头发还沾着海水和沙子的你来到这里，随意地靠在竹制吧台旁，点上一杯热带鸡尾酒，悠闲地躺在条纹躺椅上，俯瞰碧蓝的潟湖。如果舍不得离开，也可以入住他们的沙滩小木屋，体验简朴的岛屿生活。
 
@@ -260,7 +260,7 @@ Le Pirate 位于金银岛的水边，环境轻松愉快，充满热带气息。�
 
 🌊 **金银岛懒洋洋的海滩俱乐部**
 
-![5.The Sand Ceningan（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_24e0a3c88eee644eb713888ef74488a1.jpg)
+![5.The Sand Ceningan（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_24e0a3c88eee644eb713888ef74488a1.jpg)
 
 The Sand 是一间位于金银岛海边的简单海滩酒吧，提供强力鸡尾酒和轻松的沙滩美食，最适合享受阳光的你。这里有着绝佳的观景位置，还有一个悬挂在水面上的 Instagram 摆拍秋千，非常适合拍照。带上你的比基尼，准备在这里度过愉快的一天吧！
 
@@ -268,7 +268,7 @@ The Sand 是一间位于金银岛海边的简单海滩酒吧，提供强力鸡�
 
 🌅 **当地人的最爱，享受日落的最佳地点**
 
-![6.Agung Beach Club（ 官網&地圖位置）](https://images.gobaligo.id/vocus/vocus_7ce7cea258b5dcde446e41199097ad3f.jpg)
+![6.Agung Beach Club（ 官网&地图位置）](https://images.gobaligo.id/vocus/vocus_7ce7cea258b5dcde446e41199097ad3f.jpg)
 
 Agung Beach Club 是蓝梦岛上一个无拘无束的海滩俱乐部，当地人和外籍游客都很喜爱这里。这里较为安静和小巧，但拥有其独特的魅力。你可以在海滩边的漂浮小屋里享用餐点，或者在木制的小海滩小屋里休息，还有沙滩秋千让你尽情放松。特别推荐在黄昏时分来这里，这里正对着夕阳，可以远眺阿贡火山，是欣赏落日的理想之地。
 
@@ -290,7 +290,7 @@ Agung Beach Club 是蓝梦岛上一个无拘无束的海滩俱乐部，当地人
 
 到这两个天堂海岛度假、享乐的朋友，一定不能错过我们详细标示各大景点、美食餐厅的「蓝梦岛/伦邦岸岛攻略地图」，建议[点击这里](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)放大并保存在你的手机哦！
 
-![藍夢島/倫邦岸島、金銀島攻略地圖](https://images.gobaligo.id/vocus/vocus_e8431a8560be5a1371f7e62df1f2efe9.png)
+![蓝梦岛/伦邦岸岛、金银岛攻略地图](https://images.gobaligo.id/vocus/vocus_e8431a8560be5a1371f7e62df1f2efe9.png)
 
 [蓝梦岛/伦邦岸岛、金银岛攻略地图](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)
 

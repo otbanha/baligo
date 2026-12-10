@@ -17,7 +17,7 @@ category:
 lang: zh-cn
 _srcHash: 408fde3aec1c0177099f1e28f9744f8c
 ---
-![預算中享受奢華：Cretya Ubud 泳池俱樂部與 Alas Harum 消費指南](https://images.gobaligo.id/vocus/vocus_99e3337f8aad55a08c019c50bfec06e8.jpg)
+![预算中享受奢华：Cretya Ubud 泳池俱乐部与 Alas Harum 消费指南](https://images.gobaligo.id/vocus/vocus_99e3337f8aad55a08c019c50bfec06e8.jpg)
 
 **先说结论**：Alas Harum入场费约3.5美元，内部Cretya Ubud泳池俱乐部的小屋/日床/VIP区低消为130-260美元；但只要**早到选底层游泳池旁、正对置物架与更衣室的座位**，就能免低消入场，全天花费仅约20美元（含餐饮），是预算有限也能玩到奢华泳池俱乐部的关键诀窍。
 
@@ -41,7 +41,7 @@ Alas Harum入场费门票约为3.50美元，这样你就能进入Alas Harum的�
 
 首先确保你早早到达，这样就可以先选最好的座位！而这个最好的座位就在底层游泳池正对着置物架和更衣室的位置，这里就是最佳的宝位——有遮荫和直接进入泳池的便利，无需在烈日下花费超过 200 美元租用日床。这里的位子是没有低消的，意思就是你不需要额外花费哦！
 
-![沒有低消的寶位](https://images.gobaligo.id/vocus/vocus_f8889b967b28fa0d9513bd64ed1eb5f2.png)
+![没有低消的宝位](https://images.gobaligo.id/vocus/vocus_f8889b967b28fa0d9513bd64ed1eb5f2.png)
 
 没有低消的宝位
 
@@ -60,7 +60,7 @@ Alas Harum入场费门票约为3.50美元，这样你就能进入Alas Harum的�
 
 在泳池区域，游客不再需要携带护照。然而，仍可能进行身份验证检查。所以，记得携带一些形式的身份证明，特别是如果你认为自己看起来过于年轻的话。如果你打算在早上 7 点预订漂浮早餐，要有心理准备那泳池水非常冷！即使在正午阳光下，水仍然非常冰凉。还有，这里没有可上锁的储物柜，仅有有限的开放式架子。所以，建议不要携带任何贵重物品。同时，记得在高峰时段架子可能会拥挤。
 
-![這裡的架子不能上鎖！](https://images.gobaligo.id/vocus/vocus_0fa9d08d437bc2af4c9bb9a6a0de25c3.png)
+![这里的架子不能上锁！](https://images.gobaligo.id/vocus/vocus_0fa9d08d437bc2af4c9bb9a6a0de25c3.png)
 
 这里的架子不能上锁！
 
@@ -92,7 +92,7 @@ Cretya Ubud每天都是中午到傍晚人最多
 
 乌布的旅游业由全面的住宿设施支撑，从便宜的旅馆到豪华的度假村一应俱全。无论你的预算如何，都能在乌布找到合适的住宿。可以参考下面的乌布住宿推荐：
 
-![烏布的住宿選擇](https://images.gobaligo.id/vocus/vocus_02093589e6f9903498b1c3ef6c792e6f.jpg)
+![乌布的住宿选择](https://images.gobaligo.id/vocus/vocus_02093589e6f9903498b1c3ef6c792e6f.jpg)
 
 - [【巴厘岛乌布住宿】乌布28家特色住宿，体验巴厘岛山林美景中的奇幻之旅！](/zh-cn/blog/ubud-resorts-guide/)
 - [探索乌布9家令人叹为观止的树屋/竹屋别墅 tree house/bamboo villa](/zh-cn/blog/ubud-treehouse-bamboo-villa-stays/)

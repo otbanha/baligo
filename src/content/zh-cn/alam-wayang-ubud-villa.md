@@ -31,9 +31,9 @@ _srcHash: 74a0ec27ff85395c70e971dfed9d3138
 
 当繁华的乌布市区遇上宁静的潘尼斯坦南村，一处结合巴厘岛传统建筑与现代奢华设计的度假天堂——**Alam Wayang Ubud**，为您带来与众不同的假期体验！🌴
 
-![烏布隱世天堂：Alam Wayang Ubud](https://images.gobaligo.id/vocus/vocus_3316d15192525f4ad4fe4977ff2f16cf.jpg)
+![乌布隐世天堂：Alam Wayang Ubud](https://images.gobaligo.id/vocus/vocus_3316d15192525f4ad4fe4977ff2f16cf.jpg)
 
-![烏布隱世天堂：Alam Wayang Ubud](https://images.gobaligo.id/vocus/vocus_4891668523695164eaf2c1c85bf74cd6.jpg)
+![乌布隐世天堂：Alam Wayang Ubud](https://images.gobaligo.id/vocus/vocus_4891668523695164eaf2c1c85bf74cd6.jpg)
 
 ### **绝佳位置：便利与宁静的完美平衡**
 
@@ -57,11 +57,11 @@ Alam Wayang Ubud 拥有 13 间精致客房与多款私人泳池别墅选择，�
 
 👨‍👩‍👧‍👦 **1-3 卧室选择**，适合蜜月、家庭旅行或团体聚会
 
-![奢華住宿體驗：傳統與現代的交融](https://images.gobaligo.id/vocus/vocus_c23482890a130c2b37f90bf4e9188c60.jpg)
+![奢华住宿体验：传统与现代的交融](https://images.gobaligo.id/vocus/vocus_c23482890a130c2b37f90bf4e9188c60.jpg)
 
-![奢華住宿體驗：傳統與現代的交融](https://images.gobaligo.id/vocus/vocus_6d3aa95c0dc16ea32654441e180c5ab9.jpg)
+![奢华住宿体验：传统与现代的交融](https://images.gobaligo.id/vocus/vocus_6d3aa95c0dc16ea32654441e180c5ab9.jpg)
 
-![奢華住宿體驗：傳統與現代的交融](https://images.gobaligo.id/vocus/vocus_e2957d7a762e86206096a0cc38a6e244.jpg)
+![奢华住宿体验：传统与现代的交融](https://images.gobaligo.id/vocus/vocus_e2957d7a762e86206096a0cc38a6e244.jpg)
 
 ### **顶级设施：沉浸于宁静与奢华之中**
 
@@ -71,7 +71,7 @@ Alam Wayang Ubud 为旅人提供了全面而精致的设施，让每位访客都
 
 🌿 热带花园环绕，让人放松身心💁‍♀️ 24 小时贴心服务，满足您的各种需求🍳 餐厅提供多国料理，包括素食选择
 
-![頂級設施：沉浸於寧靜與奢華中](https://images.gobaligo.id/vocus/vocus_0f706426a233006736bcac38239011fe.jpg)
+![顶级设施：沉浸于宁静与奢华中](https://images.gobaligo.id/vocus/vocus_0f706426a233006736bcac38239011fe.jpg)
 
 ### **专属服务：让您的旅程无忧无虑**
 
@@ -89,9 +89,9 @@ Alam Wayang Ubud 为旅人提供了全面而精致的设施，让每位访客都
 
 💆‍♀️ **私人泳池的放松时光**：在专属空间里尽情享受度假乐趣
 
-![特色體驗：感受烏布的靈魂](https://images.gobaligo.id/vocus/vocus_301f6bcb747fa852085f316a425dc613.jpg)
+![特色体验：感受乌布的灵魂](https://images.gobaligo.id/vocus/vocus_301f6bcb747fa852085f316a425dc613.jpg)
 
-![特色體驗：感受烏布的靈魂](https://images.gobaligo.id/vocus/vocus_44fedf3d6bf672d36ccd829ce3e7aeba.jpg)
+![特色体验：感受乌布的灵魂](https://images.gobaligo.id/vocus/vocus_44fedf3d6bf672d36ccd829ce3e7aeba.jpg)
 
 ***
 
@@ -101,19 +101,19 @@ Alam Wayang Ubud 为旅人提供了全面而精致的设施，让每位访客都
 
 ## 住客真实评价
 
-![住客真實評價](https://images.gobaligo.id/vocus/vocus_0312e9bdd2ee4c44fa549c11049af57f.jpg)
+![住客真实评价](https://images.gobaligo.id/vocus/vocus_0312e9bdd2ee4c44fa549c11049af57f.jpg)
 
 这是一场如同走进丛林秘境的住宿体验！🌿 我们在这里度过了一个非常美好的假期，让人深感放松且难以忘怀。不仅环境优美，早餐更是令人惊艳，所有餐点都是现做的，食材新鲜、口味绝佳，每一天都能带来完美的开始。🌞 此外，工作人员的亲切与热情更是为整趟旅程加分，他们总是面带笑容，乐于提供协助，让人感受到满满的暖意。这样的住宿让人流连忘返，绝对还会再来一次！❤️ 推荐给所有寻求宁静与美好的旅人！
 
 ***
 
-![住客真實評價](https://images.gobaligo.id/vocus/vocus_e4574d6fc251ce695b113edbf99d10d6.jpg)
+![住客真实评价](https://images.gobaligo.id/vocus/vocus_e4574d6fc251ce695b113edbf99d10d6.jpg)
 
 这是一家非常值得入住的酒店！房间的设计充满了大自然的气息，特别是户外设计的浴室，仿佛与周围的环境融为一体，带来非常特别的感受。🌳 虽然难免会有些小昆虫出现，但这也是沉浸于自然中的一部分，为旅程增添了一丝冒险感。✨ 整体装修风格结合了自然元素与当地文化，让人每一刻都感觉新鲜有趣。如果您想要体验与众不同的住宿方式，这里绝对是个值得尝试的选择！
 
 ***
 
-![住客真實評價](https://images.gobaligo.id/vocus/vocus_bf27d0f3004d179e20020285610e5d8e.jpg)
+![住客真实评价](https://images.gobaligo.id/vocus/vocus_bf27d0f3004d179e20020285610e5d8e.jpg)
 
 我们在这家酒店住了两晚，体验超出预期！房间是带有独立院子的设计，私密性极高，特别是那半开放式的厕所，让人可以一边感受自然，一边享受现代化的设施。虽然一开始会担心有太多昆虫，但入住后才发现完全多虑了！期间只见到几只小飞虫，房间的卫生清理得非常及时，让人住得既安心又舒适。💡
 
@@ -123,7 +123,7 @@ Alam Wayang Ubud 为旅人提供了全面而精致的设施，让每位访客都
 
 ## 更多乌布villa介绍
 
-![更多烏布villa介紹](https://images.gobaligo.id/vocus/vocus_a30b2c12d987f7f2f04e8d47f429fb9d.png)
+![更多乌布villa介绍](https://images.gobaligo.id/vocus/vocus_a30b2c12d987f7f2f04e8d47f429fb9d.png)
 
 想要体验梦幻般的度假时光吗？🌴 乌布泳池别墅将带给你极致的奢华与放松！私人泳池、绝美风景、顶级设施，一切只为让你享受最完美的假期。立即点击[这里](/zh-cn/blog/ubud-villa-pool-guide/)，探索更多间我们推荐的乌布泳池别墅独特魅力，开启你的专属度假之旅！✨
 

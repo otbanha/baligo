@@ -38,7 +38,7 @@ _srcHash: 26214f507c7e7c275f331bcc556922ea
 
 坐落于巴厘岛的东岸沙努尔，以其宁静的海滩、令人心旷神怡的沿海步道、适合家庭亲子度假的氛围而闻名。如果你想与家人一起放松身心，寻找一种热带海岛度假，平静且高级的气氛，沙努尔是最好的选择。
 
-![沙努爾位於峇里島的東南部，距離峇里島國際機場約30分鐘車程，交通十分便利。 峇里島熱門旅遊區域地圖，歡迎取用，【點此下載】](https://images.gobaligo.id/vocus/vocus_eeb2c1d64a34ea1d9d3aa70d0ec47d78.png)
+![沙努尔位于峇里岛的东南部，距离峇里岛国际机场约30分钟车程，交通十分便利。 峇里岛热门旅游区域地图，欢迎取用，【点此下载】](https://images.gobaligo.id/vocus/vocus_eeb2c1d64a34ea1d9d3aa70d0ec47d78.png)
 
 [沙努尔位于巴厘岛的东南部，距离巴厘岛国际机场约30分钟车程，交通十分便利。 巴厘岛热门旅游区域地图，欢迎取用，【点此下载】](https://drive.google.com/file/d/1NchguMAfd03ZSr282FV2MGyluekboo0o/view?usp=sharing)
 
@@ -74,11 +74,11 @@ https://youtu.be/Xp5gyMslrVE?si=mPledHphy4xTtRUO
 
 独木舟和立桨都可以在沙滩上找到出租的商家，比较集中在 Pantai Karang 这一带，同时地图标示的这个位置有很多当地小贩在卖泳衣、游泳浮具、水枪、水上玩具、挖沙工具等（📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）。独木舟和立桨2023价位皆为一小时25K，约1美元。
 
-![Bopel Beach 免費的沙灘遊樂場](https://images.gobaligo.id/vocus/vocus_2d0f7048e37c3a787f43c41df39ade22.jpg)
+![Bopel Beach 免费的沙滩游乐场](https://images.gobaligo.id/vocus/vocus_2d0f7048e37c3a787f43c41df39ade22.jpg)
 
 Bopel Beach 也是沙努尔亲子友善的一区（📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)），这里有沙滩上的游乐场，可租用遮阳伞与躺椅。也有公共洗手间与更衣间。
 
-![Mertasari Beach 退潮的時候露出的沙灘有數百公尺！](https://images.gobaligo.id/vocus/vocus_629c7393918cd56ab168b8a899176d9a.jpg)
+![Mertasari Beach 退潮的时候露出的沙滩有数百公尺！](https://images.gobaligo.id/vocus/vocus_629c7393918cd56ab168b8a899176d9a.jpg)
 
 Mertasari Beach 退潮的时候露出的沙滩有数百米！
 
@@ -86,7 +86,7 @@ Mertasari Beach 退潮的时候露出的沙滩有数百米！
 
 ### 海滩步道
 
-![海灘步道](https://images.gobaligo.id/vocus/vocus_d124800f990b3fd545451b4c77015a4f.jpg)
+![海滩步道](https://images.gobaligo.id/vocus/vocus_d124800f990b3fd545451b4c77015a4f.jpg)
 
 说到Sanur就不能不提到这里长达四公里以上的滨海步道！长长的滨海步道是沙努尔最具特色的一部分，可以沿着步道旁的商店逛逛，散步、慢跑或租辆自行车和孩子在平坦的步道上悠哉地骑行。而步道一侧的沙滩，凭借着一路的长度和变化保证您会找到一片可以独享的沙滩，拥有巨大的树木和可爱的阴凉处，而且旁边没有抽烟的游客！您可以铺上垫子在这个你独享的区域放松身心。
 
@@ -94,7 +94,7 @@ Mertasari Beach 退潮的时候露出的沙滩有数百米！
 
 ### 海滩日出自行车
 
-![海灘日出自行車](https://images.gobaligo.id/vocus/vocus_8f65ced337e0f7409ee7a617c4d85b04.png)
+![海滩日出自行车](https://images.gobaligo.id/vocus/vocus_8f65ced337e0f7409ee7a617c4d85b04.png)
 
 如果要排名巴厘岛上最震撼人心的日出，第一名首推的无庸置疑是「[巴杜尔火山日出](/zh-cn/blog/ubud-guide/)」！但是沙努尔因为在东岸，这里的日出景观也特别迷人喔！沿着滨海步道四处都可以亲眼目睹太阳冉冉升起的壮丽景象。
 
@@ -104,7 +104,7 @@ Mertasari Beach 退潮的时候露出的沙滩有数百米！
 
 ### 沙努尔乡村电动自行车之旅
 
-![沙努爾鄉村電動自行車之旅](https://images.gobaligo.id/vocus/vocus_0cbe4eaf60ff45aa191d2966875f15fc.png)
+![沙努尔乡村电动自行车之旅](https://images.gobaligo.id/vocus/vocus_0cbe4eaf60ff45aa191d2966875f15fc.png)
 
 参加「沙努尔乡村电动自行车之旅」穿过红树林，感受大自然的静谧；穿越青翠的稻田，享受风景的美丽。
 
@@ -117,7 +117,7 @@ Mertasari Beach 退潮的时候露出的沙滩有数百米！
 
 ### Segara Playland（📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![Segara Playland（地圖）](https://images.gobaligo.id/vocus/vocus_dd7a1a4960aafe8141c839ef82061102.jpg)
+![Segara Playland（地图）](https://images.gobaligo.id/vocus/vocus_dd7a1a4960aafe8141c839ef82061102.jpg)
 
 Segara Playland的主要特色是其丰富多样的游乐设施，包括让小孩四处攀爬、玩沙、滑滑梯、小戏水池等等。这些设施不仅让孩子们尽情玩耍，还能激发他们的想象力和活力。而对于父母来说，他们可以在Segara Playland放心地观察孩子们玩耍，或者一同参与这些有趣的游戏活动，共同度过美好的时光。
 
@@ -127,7 +127,7 @@ Segara Playland的主要特色是其丰富多样的游乐设施，包括让小�
 
 ### **Shotgun Social Bali** （📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![Shotgun Social Bali （地圖）](https://images.gobaligo.id/vocus/vocus_fc79a480eaeded04dda0b68ee5bc2965.jpg)
+![Shotgun Social Bali （地图）](https://images.gobaligo.id/vocus/vocus_fc79a480eaeded04dda0b68ee5bc2965.jpg)
 
 Shotgun Social Bali 是一个在沙努尔受欢迎的社交空间。它提供多种设施，包括国际餐厅、酒吧和咖啡厅，是寻找休闲用餐体验的理想场所。对于有孩子的家庭来说，室外游乐场是一个很棒的功能，让孩子们在父母享受美食的同时玩耍和娱乐。它的社交空间概念非常适合那些想要享受休闲舒适用餐体验的人，同时仍然可以品尝高质量的食物和饮料。
 
@@ -135,7 +135,7 @@ Shotgun Social Bali 是一个在沙努尔受欢迎的社交空间。它提供多
 
 ### Kids SoHo Playground（📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![Kids SoHo Playground（地圖）](https://images.gobaligo.id/vocus/vocus_aab29c9021f09388405829b6f37926dc.jpg)
+![Kids SoHo Playground（地图）](https://images.gobaligo.id/vocus/vocus_aab29c9021f09388405829b6f37926dc.jpg)
 
 Kids SoHo Playground是位于沙努尔的一个受欢迎的儿童游乐场，为家庭游客提供了一个极具娱乐性和安全性的场所。这个游乐场设施齐全，设有各种设备，让孩子们尽情玩耍，同时提供了舒适的环境给父母和监护人观察。
 
@@ -147,13 +147,13 @@ Kids SoHo Playground的主要特色之一是其现代化的游戏设施，旨在
 
 ### Byrd House Bali/Kids Club（📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![Byrd House Bali/Kids Club（地圖）](https://images.gobaligo.id/vocus/vocus_3dc24c72e8b6843f128d8166c906a9b8.jpg)
+![Byrd House Bali/Kids Club（地图）](https://images.gobaligo.id/vocus/vocus_3dc24c72e8b6843f128d8166c906a9b8.jpg)
 
 Byrd House Bali是一个家庭度假的理想选择。从清晨到黄昏，这里都充满着宁静的地中海风情，让您可以在主餐厅品尝美味佳肴，或在糕点店享用新鲜出炉的点心。专为小朋友打造的儿童俱乐部配备了游乐场和游泳池，让他们可以安全地玩耍，同时父母可以在一旁品尝精致的马提尼鸡尾酒，或在游泳池边放松身心，享受轻松愉快的度假时光。
 
 ### Lamis Resto（📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![Lamis Resto（地圖）](https://images.gobaligo.id/vocus/vocus_2453c147ea0d93e61521ed542f155fa1.jpg)
+![Lamis Resto（地图）](https://images.gobaligo.id/vocus/vocus_2453c147ea0d93e61521ed542f155fa1.jpg)
 
 Lamis Resto整家餐厅就是一个中型游乐场！有很多让小朋友放电的游乐设施和大草坪。带着小朋友的家长可以来这里用餐，顺便让小孩子奔跑发泄精力！
 
@@ -165,7 +165,7 @@ Lamis Resto整家餐厅就是一个中型游乐场！有很多让小朋友放电
 
 ### Kidz Cafe Sanur （📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![Kidz Cafe Sanur （地圖）](https://images.gobaligo.id/vocus/vocus_81613c8557312ce60dcb220dc7140ae1.jpg)
+![Kidz Cafe Sanur （地图）](https://images.gobaligo.id/vocus/vocus_81613c8557312ce60dcb220dc7140ae1.jpg)
 
 Kidz Cafe Sanur是一家儿童友好型咖啡馆。这家咖啡馆专为家庭和儿童设计，提供了一个安全、舒适的环境，让孩子和家长可以一同享受美食和轻松的时光。
 
@@ -173,7 +173,7 @@ Kidz Cafe Sanur拥有丰富的儿童游乐设施，如室内游戏区、攀爬�
 
 ### Big Garden Corner bali（📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![Big Garden Corner bali（地圖）](https://images.gobaligo.id/vocus/vocus_f5c6c33583294ef0cad5a9447c3f4614.jpg)
+![Big Garden Corner bali（地图）](https://images.gobaligo.id/vocus/vocus_f5c6c33583294ef0cad5a9447c3f4614.jpg)
 
 Big Garden Corner 是位于沙努尔的一个迷人景点，对于小朋友来说，这里有儿童游乐场和儿童水上乐园，提供了一个充满乐趣和活力的空间。此外，Big Garden Corner 还有许多适合摆拍美照的景点，如佛像石雕、婆罗浮屠寺庙、树屋等造景，让游客可以在这里创造出美好的回忆和独特的照片。这个景点是一个适合家庭和朋友一同探索和享受的地方，绝对值得一游。
 
@@ -183,13 +183,13 @@ Big Garden Corner 是位于沙努尔的一个迷人景点，对于小朋友来�
 
 ### Arta Sedana 超市（📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![Arta Sedana 超市（地圖）](https://images.gobaligo.id/vocus/vocus_fbb6d8bec2c7fbb502200a543dda4216.jpg)
+![Arta Sedana 超市（地图）](https://images.gobaligo.id/vocus/vocus_fbb6d8bec2c7fbb502200a543dda4216.jpg)
 
 沙努尔区最大的Arta Sedana 超市是一家知名的零售商店，提供各种生活必需品和商品。这家超市拥有宽敞舒适的购物环境，提供新鲜的食品、家庭用品、日常必需品以及二楼卖各种服饰纪念品，满足顾客的各种需求。
 
 ### Padang Galak （📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![Padang Galak （地圖）](https://images.gobaligo.id/vocus/vocus_ae9781a4eff3864182d1922b152c4c55.jpg)
+![Padang Galak （地图）](https://images.gobaligo.id/vocus/vocus_ae9781a4eff3864182d1922b152c4c55.jpg)
 
 在平常的时候，Padang Galak并不是一个观光海滩，但每年的七月到九月之间，这里却变得热闹非凡。这段时间，Padang Galak成为了巴厘岛一个独特的活动场地，吸引着来自世界各地的游客和当地居民前来参加 Bali Kite Festival（巴厘岛风筝节）。无论是观赏还是参与比赛，你都会看到天空中飞舞着各种形状、大小和颜色的风筝，让这片海滩充满了欢乐和热情。这个活动起源于对神祇感恩的彩色盛会，现在已成为巴厘岛最具吸引力的节日之一。
 
@@ -199,7 +199,7 @@ Big Garden Corner 是位于沙努尔的一个迷人景点，对于小朋友来�
 
 ### Massimo Italian Restaurant （📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![Massimo Italian Restaurant （地圖）](https://images.gobaligo.id/vocus/vocus_30924183c91352405729850acdc10976.png)
+![Massimo Italian Restaurant （地图）](https://images.gobaligo.id/vocus/vocus_30924183c91352405729850acdc10976.png)
 
 另外一家有名的冰淇淋店是沙努尔的意大利餐厅，供应意大利美食和冰淇淋。他们的冰淇淋是手工制作的，使用来自意大利和印度尼西亚的天然成分。有48种口味可供选择，请看[小杰的视频](https://youtu.be/laRb_l8BdLM?si=pie6QIzYUNimI4vc&t=884)。
 
@@ -207,7 +207,7 @@ Big Garden Corner 是位于沙努尔的一个迷人景点，对于小朋友来�
 
 ### Sea Turtle Village（📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![Sea Turtle Village（地圖）](https://images.gobaligo.id/vocus/vocus_c6cbeffb30f59766d3516e1d19d63b26.jpg)
+![Sea Turtle Village（地图）](https://images.gobaligo.id/vocus/vocus_c6cbeffb30f59766d3516e1d19d63b26.jpg)
 
 📍 **地点**：Sindhu Beach, Sanur
 
@@ -219,7 +219,7 @@ Big Garden Corner 是位于沙努尔的一个迷人景点，对于小朋友来�
 
 ### Sindu Dwarawati Turtle Conservation Center（📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![Sindu Dwarawati Turtle Conservation Center（地圖）](https://images.gobaligo.id/vocus/vocus_566f468bcb5d32905907b5061d09834d.jpg)
+![Sindu Dwarawati Turtle Conservation Center（地图）](https://images.gobaligo.id/vocus/vocus_566f468bcb5d32905907b5061d09834d.jpg)
 
 📍 **地点**：Sindhu Beach, Sanur
 
@@ -233,7 +233,7 @@ https://youtu.be/9EeW2YH0iY0?si=QB33KX6XY-p3KexG
 
 ### Serangan Island Turtle Conservation & Education Center（📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![Serangan Island Turtle Conservation & Education Center（地圖）](https://images.gobaligo.id/vocus/vocus_1fd0fa4a64f5f552cf0c246e66892d4e.jpg)
+![Serangan Island Turtle Conservation & Education Center（地图）](https://images.gobaligo.id/vocus/vocus_1fd0fa4a64f5f552cf0c246e66892d4e.jpg)
 
 📍 **地点**：Serangan Island（沙努尔外海）
 
@@ -271,13 +271,13 @@ https://youtube.com/shorts/yebdtkV5tX0
 
 ### Genius Cafe Sanur （📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![Genius Cafe Sanur （地圖）](https://images.gobaligo.id/vocus/vocus_fd40539b9efb68f841c3cea6871ac043.jpg)
+![Genius Cafe Sanur （地图）](https://images.gobaligo.id/vocus/vocus_fd40539b9efb68f841c3cea6871ac043.jpg)
 
 沙努尔的Genius Cafe是一个非常亲子的地方。这里有舒适的用餐环境，提供各种美味的健康食品和饮料，非常适合一家人一同享用。此外，Genius Cafe的位置非常优越，位于海边，可以欣赏到美丽的海景，让小朋友和家长们都能够在用餐的同时享受到海滨的乐趣。他们提供 kids menu 和婴儿高脚椅。如果你爱健康饮食、素食、好咖啡、好smoothie bowl，那你就不能错过这家在沙滩上的cafe!
 
 ### Cheeky Monkeys （📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![Cheeky Monkeys （地圖）](https://images.gobaligo.id/vocus/vocus_83f82b96bea58efb79337bff0e11edbd.jpg)
+![Cheeky Monkeys （地图）](https://images.gobaligo.id/vocus/vocus_83f82b96bea58efb79337bff0e11edbd.jpg)
 
 Cheeky Monkeys是一家专为儿童和家庭提供的学习中心。它提供各种课程和活动，旨在帮助儿童在玩乐的同时学习。中心内设有大型室内游乐区、室外游乐场、教室和图书馆。
 
@@ -285,7 +285,7 @@ Cheeky Monkeys提供的各种课程和活动，包括：早教课程、艺术和
 
 ### Museum Le Mayeur （📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![Museum Le Mayeur （地圖）](https://images.gobaligo.id/vocus/vocus_a7eadec18bd85e377d455169550dbd25.jpg)
+![Museum Le Mayeur （地图）](https://images.gobaligo.id/vocus/vocus_a7eadec18bd85e377d455169550dbd25.jpg)
 
 勒迈耶博物馆（Museum Le Mayeur）位于比利时画家Adrien-Jean Le Mayeur与其巴厘岛妻子Ni Pollok的故居，这对夫妻的故事让这里充满了浪漫与历史的氛围。博物馆位于沙努尔海滩的北端，是一座迷人的小型博物馆，展示了Le Mayeur笔下的多幅画作，这些作品生动再现了巴厘岛在大众旅游业尚未兴起时的风貌与生活。尽管近年来博物馆的维护状况备受争议，但对于喜爱巴厘岛艺术与文化的访客来说，这里依然是一个充满魅力的打卡景点。漫步在这座故居里，您不仅可以欣赏到Le Mayeur对巴厘岛的深厚情感与艺术诠释，也能感受到那段属于沙努尔的历史时光。
 
@@ -305,7 +305,7 @@ Le Mayeur后来将自己的住宅及艺术收藏捐赠给印尼政府，这栋�
 
 ### Sanur Harbour （📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![Sanur Harbour （地圖）](https://images.gobaligo.id/vocus/vocus_56a1b3475081bf70455d322015f3bcee.jpg)
+![Sanur Harbour （地图）](https://images.gobaligo.id/vocus/vocus_56a1b3475081bf70455d322015f3bcee.jpg)
 
 Sanur Harbour是巴厘岛上位于沙努尔的一个重要港口。这个港口提供了往来于巴厘岛和东部离岛之间的船只服务，是前往东部离岛最方便的港口。
 
@@ -316,7 +316,7 @@ Sanur Harbour是巴厘岛上位于沙努尔的一个重要港口。这个港口�
 
 ### Icon Bali （📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![Icon Bali （地圖）](https://images.gobaligo.id/vocus/vocus_7a22c365ba0af5a991d81f41d0cf9fdc.jpg)
+![Icon Bali （地图）](https://images.gobaligo.id/vocus/vocus_7a22c365ba0af5a991d81f41d0cf9fdc.jpg)
 
 Icon Bali是一个在2024年6月7日开幕的购物中心，它是一个沿海的购物中心，有两个主要入口，分别从Danau Tamblingan街和Sanur海滩。Icon Bali 将拥有多个独特的景点，包括最大的室内水上市场、室内文化舞台、垂直森林、海滨餐厅、海滩日落水幕秀、海滩画廊、蝴蝶公园和可食用花园...等。
 
@@ -324,7 +324,7 @@ https://youtu.be/hdIKOX5wghU?si=_9o-EEDW6YYSivzj
 
 ### 沙努尔假日市集 Sunday Market Sanur (📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing))
 
-![沙努爾假日市集 Sunday Market Sanur (地圖)](https://images.gobaligo.id/vocus/vocus_6b92283c8ba5447559940806117f0c1d.jpg)
+![沙努尔假日市集 Sunday Market Sanur (地图)](https://images.gobaligo.id/vocus/vocus_6b92283c8ba5447559940806117f0c1d.jpg)
 
 沙努尔美居度假村（Mercure Resort Sanur）过去举办的「每月最后一个周日市集（Sanur Sunday Market）」**目前已非常态性的定期活动**。该市集在几年前非常活跃，但随后调整为不定期或特定主题的快闪活动（Pop-up Market），若要前往建议事先通过饭店官方社群确认最新公告。
 
@@ -335,13 +335,13 @@ https://youtu.be/hdIKOX5wghU?si=_9o-EEDW6YYSivzj
 
 ### 兴都夜市 (📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing))
 
-![興都夜市 (地圖)](https://images.gobaligo.id/vocus/vocus_43ae5cf722c32ccca2d75c2ffe135672.jpg)
+![兴都夜市 (地图)](https://images.gobaligo.id/vocus/vocus_43ae5cf722c32ccca2d75c2ffe135672.jpg)
 
 Sindhu夜市位于Sanur北部，是一处热闹非凡的当地美食天堂，让您以亲民的价格享受多样的巴厘岛风味。无论是Nasi Campur、沙爹还是Nasi Goreng，这里应有尽有，满足您的味蕾。这个夜市不仅深受当地人喜爱，也吸引了大量游客前来体验地道的巴厘岛美食。此外，Sindhu夜市还是购买新鲜水果、蔬菜和各式果汁的理想地点，甚至还能品尝到独具魅力的榴莲。尽管市场的官方营业时间是下午6点至晚上11点，但许多摊位通常会提早营业，并热闹至深夜，是您夜晚探访Sanur的绝佳选择。
 
 ### 出海钓鱼
 
-![出海釣魚](https://images.gobaligo.id/vocus/vocus_e5a751129b55192d84a6e6780bfca72e.jpg)
+![出海钓鱼](https://images.gobaligo.id/vocus/vocus_e5a751129b55192d84a6e6780bfca72e.jpg)
 
 这个钓鱼活动从沙努尔出发，为您呈现一场极富冒险精神的海上钓鱼之旅。您将有机会钓到多种令人垂涎的渔获，包括石斑鱼、鲷鱼、引金鱼等众多五光十色的热带鱼种。
 
@@ -351,7 +351,7 @@ Sindhu夜市位于Sanur北部，是一处热闹非凡的当地美食天堂，让
 
 ### 沙努尔离岸浮潜体验
 
-![Sanur離岸浮潛體驗](https://images.gobaligo.id/vocus/vocus_15a2c8eecada6b4cdeb2eed7d2474a5b.png)
+![Sanur离岸浮潜体验](https://images.gobaligo.id/vocus/vocus_15a2c8eecada6b4cdeb2eed7d2474a5b.png)
 
 探索巴厘岛沙努尔海岸的水下世界！1.5小时的浮潜体验，搭船10分钟即可抵达浮潜地点，在清澈海水中与丰富海洋生物近距离接触。您将看到各种美丽鱼类、绚烂珊瑚礁，以及独特的水下传统巴厘岛石门。最精彩的喂鱼体验让成群热带鱼围绕身边，创造梦幻海底奇观。全程提供GoPro记录，让您带回珍贵的水下回忆。
 
@@ -363,7 +363,7 @@ Sindhu夜市位于Sanur北部，是一处热闹非凡的当地美食天堂，让
 
 ### 南湾水上活动 （📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![南灣水上活動 （地圖）](https://images.gobaligo.id/vocus/vocus_5704c6a04122fc501a0c2b8e65672e36.jpg)
+![南湾水上活动 （地图）](https://images.gobaligo.id/vocus/vocus_5704c6a04122fc501a0c2b8e65672e36.jpg)
 
 若您觉得沙努尔的水上活动不够刺激。你可以从沙努尔南行半个小时车程抵达 Tanjung Benoa，俗称「南湾」，是整个巴厘岛水上活动的大本营。这里是极富活力的海域，提供各种令人兴奋的水上活动，给游客带来一场无与伦比的冒险之旅。摩托艇的疾速掠过湛蓝海水，让人感受到风的狂野，而滑翔伞冒险则带领您从高空俯瞰整片美丽的海景，将惊奇与蔚蓝融为一体。香蕉船和甜甜圈船则是提供快节奏乐趣的水上活动，适合家庭和朋友们一同享受。
 
@@ -383,7 +383,7 @@ AeroXSpace室内冒险乐园的开业为巴厘岛的家庭和游客带来了新�
 
 ### Clip'n Climb 室内攀岩（📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing) ）
 
-![Clip 'n Climb 室內攀岩](https://images.gobaligo.id/vocus/vocus_299767d0544b5a5db93ddce11b528cb4.jpg)
+![Clip 'n Climb 室内攀岩](https://images.gobaligo.id/vocus/vocus_299767d0544b5a5db93ddce11b528cb4.jpg)
 
 Clip 'n Climb Bali结合运动与娱乐，是巴厘岛新兴的室内冒险景点，无论初学者或高手都能找到乐趣！详细的介绍、入场规定在[这里](/zh-cn/blog/clip-n-climb-sanur-bali/)。
 
@@ -411,7 +411,7 @@ https://www.instagram.com/reel/DbzUYihj8e0/
 
 **巴厘岛高尔夫室内球场：适合所有人的欢乐聚聚地**
 
-来到巴厘岛，除了沙滩和美食，巴厘岛国际高尔夫球场的VVIP包厢是个意外好玩的活動。无论你是高尔夫爱好者还是初学者，这项运动的魅力在于它的包容性。初学者开心地挥杆失误，经验丰富的玩家展现球技，每一杆都能引发笑声和友善的竞争。
+来到巴厘岛，除了沙滩和美食，巴厘岛国际高尔夫球场的VVIP包厢是个意外好玩的活动。无论你是高尔夫爱好者还是初学者，这项运动的魅力在于它的包容性。初学者开心地挥杆失误，经验丰富的玩家展现球技，每一杆都能引发笑声和友善的竞争。
 
 VVIP包厢的设计贴心实用。客人拥有独立私人空间，各式饮品和餐点可直接送到包厢内享用。朋友和家人可以轮流比试，这些互动往往成了最难忘的回忆。
 
@@ -451,13 +451,13 @@ https://www.instagram.com/reel/DFAaomuza_i/?utm_source=ig_web_copy_link&obrf=MzR
 
 ## 沙努尔的美食
 
-![沙努爾的美食](https://images.gobaligo.id/vocus/vocus_37bc5de638c92dd66ae48ac85fb4cfd2.jpg)
+![沙努尔的美食](https://images.gobaligo.id/vocus/vocus_37bc5de638c92dd66ae48ac85fb4cfd2.jpg)
 
 巴厘岛的沙努尔以其丰富多样的美食而闻名，我们一共推荐超过30家餐厅和cafe提供各种口味和风格的美食。这些餐厅包括传统的印度尼西亚料理、新鲜的海鲜、国际美食以及当地特色小吃，满足了各种饮食偏好和口味需求。让我们一起来探索这些引人入胜的美食场所吧！
 
 ### 沙努尔洲际酒店Pier Eight下午茶 （Google 4.6颗星 📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![沙努爾洲際酒店Pier Eight下午茶 （Google 4.6顆星 地圖）](https://images.gobaligo.id/vocus/vocus_2154f66f40eb10cf3dd9e43f9569795e.png)
+![沙努尔洲际酒店Pier Eight下午茶 （Google 4.6颗星 地图）](https://images.gobaligo.id/vocus/vocus_2154f66f40eb10cf3dd9e43f9569795e.png)
 
 沙努尔海景第一排五星酒店的下午茶优惠，让您能在优美的海景环境中品尝精致美食。您可以享用开心果玛德琳、草莓挞、覆盆子巧克力蛋糕、班兰烤饼、达达尔古隆、薄荷果仁糖、蔬菜乳蛋饼、鸡肉三明治等各式美味点心。此外，您还可以选择搭配一杯咖啡或茶，享受轻松愉悦的下午时光。
 
@@ -465,7 +465,7 @@ https://www.instagram.com/reel/DFAaomuza_i/?utm_source=ig_web_copy_link&obrf=MzR
 
 ### 沙努尔Naughty Nuri's Warung美食体验 （Google 4.8颗星 📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-![沙努爾Naughty Nuri's Warung美食體驗 （Google 4.8顆星 地圖）](https://images.gobaligo.id/vocus/vocus_c30b3be26b7b1ea8d571bb2c3778cccb.png)
+![沙努尔Naughty Nuri's Warung美食体验 （Google 4.8颗星 地图）](https://images.gobaligo.id/vocus/vocus_c30b3be26b7b1ea8d571bb2c3778cccb.png)
 
 Naughty Nuri's Warung 是一家位于水明漾著名的猪肋排餐厅，现在在Sanur的交通要道上也有他们的分店啦。这家餐厅以其浓郁多汁的猪肋排闻名于世，吸引了众多食客前来品尝。其在Sanur的新分店不仅延续了原店的独特风格和美味菜品，更为当地居民和游客带来了新的美食体验。
 
@@ -473,7 +473,7 @@ Naughty Nuri's Warung 是一家位于水明漾著名的猪肋排餐厅，现在�
 
 ### Tsune 日式料理（Google 4.9颗星 📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing) ）
 
-![Tsune 日式料理（Google 4.9顆星 地圖 ）](https://images.gobaligo.id/vocus/vocus_37ec052e3c3ba0fce8ed72cd57cf05b1.png)
+![Tsune 日式料理（Google 4.9颗星 地图 ）](https://images.gobaligo.id/vocus/vocus_37ec052e3c3ba0fce8ed72cd57cf05b1.png)
 
 Tsune Bali是一家地道的日式餐厅，以精致摆盘带来味觉与视觉的双重享受。餐厅坐落于风景如画的沙努尔海岸，享有迷人海景，为您提供真正丰富的用餐体验。
 
@@ -485,7 +485,7 @@ Tsune Bali结合了日式料理的精髓与巴厘岛的热带风情，是您巴�
 
 ### Paed Thai Sanur 泰式餐厅（Google 4.8颗星 📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing) ）
 
-![Paed Thai Sanur 泰式餐廳（Google 4.8顆星 地圖 ）](https://images.gobaligo.id/vocus/vocus_8346bac0d3b03af79df1d1512afe1286.png)
+![Paed Thai Sanur 泰式餐厅（Google 4.8颗星 地图 ）](https://images.gobaligo.id/vocus/vocus_8346bac0d3b03af79df1d1512afe1286.png)
 
 喜欢泰式酸甜好滋味的朋友有福啦！Google超高评价的泰式料理餐厅 Paed Thai Sanur，供应正宗泰式美食，将甜、咸、辣、酸完美平衡，营造出身临其境、鲜美多汁的泰国美食体验。餐厅采用时尚的城市风格设计，在热带微风的吹拂下，完美融合了岛屿生活方式的悠闲氛围。在这里品尝美味泰国料理，既能享受视觉美感，更能感受到异国风情的独特魅力。
 
@@ -495,7 +495,7 @@ Paed Thai 提供富有创意的舒适料理，每道菜都适合分享且味道�
 
 ### The Village Cucina 意大利餐厅（Google 4.4颗星 📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing) ）
 
-![The Village Cucina 意大利餐廳（Google 4.4顆星 地圖 ）](https://images.gobaligo.id/vocus/vocus_9b11e794b7d674e83d3f1ddac526993f.png)
+![The Village Cucina 意大利餐厅（Google 4.4颗星 地图 ）](https://images.gobaligo.id/vocus/vocus_9b11e794b7d674e83d3f1ddac526993f.png)
 
 The Village Cucina是沙努尔高人气的标志性意大利餐厅，位于沙努尔大街星巴克隔壁，地理位置绝佳。这里汇聚众多宾客，共享美味意大利美食与美酒佳酿，是畅谈交流的绝佳场所。
 
@@ -547,7 +547,7 @@ https://www.instagram.com/reel/Dd_Nq_0tAQD/?utm_source=ig_web_copy_link&cplk=NTc
 
 ### 沙努尔海景咖啡厅
 
-![沙努爾海景咖啡廳](https://images.gobaligo.id/vocus/vocus_dec525d7171bd1501b6db42fd4ccc185.jpg)
+![沙努尔海景咖啡厅](https://images.gobaligo.id/vocus/vocus_dec525d7171bd1501b6db42fd4ccc185.jpg)
 
 我们收集了6家最新、最火的海景咖啡厅，详细介绍请看[这里](/zh-cn/blog/sanur-beach-cafes-guide/)
 
@@ -561,7 +561,7 @@ Sanur的美食还有很多，各位可以参考我们提供的【[沙努尔家�
 
 ## Sanur 的接驳专车
 
-![Sanur 的接駁專車](https://images.gobaligo.id/vocus/vocus_f9725710c3d0c3d75eeb1eacb77c99a6.jpg)
+![Sanur 的接驳专车](https://images.gobaligo.id/vocus/vocus_f9725710c3d0c3d75eeb1eacb77c99a6.jpg)
 
 2025/08起沙努尔提供接驳巴士将专门在沙努尔区域内行驶，提供游客「随上随下」的自由行动模式。
 
@@ -599,7 +599,7 @@ Sanur的美食还有很多，各位可以参考我们提供的【[沙努尔家�
 
 我们收集了超过20家包括奢华的沙努尔度假村、靠近沙努尔码头（沙努尔港）的旅馆、villa推荐、还有平价旅馆的「[Sanur沙努尔20+从奢华到平价的度假村/villa收集](/zh-cn/blog/sanur-luxury-budget-resorts/)」不要错过喔！
 
-![Sanur沙努爾21家從奢華到平價的渡假村/villa收集](https://images.gobaligo.id/vocus/vocus_c9b555d1a2f729dc2eec89a632d5ffe1.jpg)
+![Sanur沙努尔21家从奢华到平价的渡假村/villa收集](https://images.gobaligo.id/vocus/vocus_c9b555d1a2f729dc2eec89a632d5ffe1.jpg)
 
 [Sanur沙努尔20+从奢华到平价的度假村/villa收集](/zh-cn/blog/sanur-luxury-budget-resorts/)
 

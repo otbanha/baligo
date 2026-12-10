@@ -24,7 +24,7 @@ _srcHash: 4390f3fd428f4bc34e3b81540efbdef8
 
 从德格拉朗梯田的晨光，到咖啡庄园里麝香猫困倦的哈欠；从暴雨中仓皇躲进的火舞祭典，到市集里和摊主为了藤编包价格的攻防战...这24小时的乌布浓缩体验，会让你忘记「度假」的陈腔滥调，反而像闯入一部活着的南洋民俗志。
 
-![烏布一日深度遊｜貓屎咖啡體驗×絕美梯田打卡×震撼火舞秀｜避雷攻略＆私房路線全分享！](https://images.gobaligo.id/vocus/vocus_d693c25162de8db5b286a47a13d6fad7.jpg)
+![乌布一日深度游｜猫屎咖啡体验×绝美梯田打卡×震撼火舞秀｜避雷攻略＆私房路线全分享！](https://images.gobaligo.id/vocus/vocus_d693c25162de8db5b286a47a13d6fad7.jpg)
 
 ### **行前小提醒：**
 
@@ -58,7 +58,7 @@ GoBike/GrabBike 是什么？请看 [短途出行必备！叫车App叫机车，�
 
 **▎麝香猫咖啡的奇幻体验**
 
-![第二站：佩圖魯咖啡莊園 Petulu Coffee Plantation](https://images.gobaligo.id/vocus/vocus_66cb0b79b7f354b35295114a25cbfcc2.jpg)
+![第二站：佩图鲁咖啡庄园 Petulu Coffee Plantation](https://images.gobaligo.id/vocus/vocus_66cb0b79b7f354b35295114a25cbfcc2.jpg)
 
 来到巴厘岛怎能不朝圣传说中的「咖啡界爱马仕」——猫屎咖啡(Kopi Luwak)！这个隐藏在乌布山区的有机庄园，带你从咖啡树一路见证到杯中香醇的完整旅程～
 
@@ -108,7 +108,7 @@ GoBike/GrabBike 是什么？请看 [短途出行必备！叫车App叫机车，�
 
 ## **压轴行程：乌布战利品扫货指南**
 
-![壓軸行程：烏布戰利品掃貨指南](https://images.gobaligo.id/vocus/vocus_d5d65f40169a93df954cecfc9b9c6207.jpg)
+![压轴行程：乌布战利品扫货指南](https://images.gobaligo.id/vocus/vocus_d5d65f40169a93df954cecfc9b9c6207.jpg)
 
 **▎手作控的天堂地图**
 
@@ -177,7 +177,7 @@ GoBike/GrabBike 是什么？请看 [短途出行必备！叫车App叫机车，�
 
 您觉得 Chen Cheng 他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程哦！
 
-![後記：烏布24小時的魔幻與真實](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
+![后记：乌布24小时的魔幻与真实](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
 
 点击这里观看更多巴厘岛精彩游记
 

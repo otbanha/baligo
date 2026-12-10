@@ -89,7 +89,7 @@ _srcHash: 5df00f00a174b2ae79c4f15e8a164581
 
 看图一目了然
 
-![⏰ 多久前要辦理？](https://images.gobaligo.id/images/2026-04/1776906855235-chatgpt_image_2026_4_23_08_13_09.png)
+![⏰ 多久前要办理？](https://images.gobaligo.id/images/2026-04/1776906855235-chatgpt_image_2026_4_23_08_13_09.png)
 
 ***
 
@@ -115,7 +115,7 @@ _srcHash: 5df00f00a174b2ae79c4f15e8a164581
 
 通过海关后，恭喜您完成入境流程！现在可以前往接机大厅，与预订的司机或家人朋友会合，开启美好旅程！
 
-![通過海關後，恭喜你正式入境！](https://images.gobaligo.id/vocus/vocus_4e41a1f6d506de9fed49c3228e4407a8.png)
+![通过海关后，恭喜你正式入境！](https://images.gobaligo.id/vocus/vocus_4e41a1f6d506de9fed49c3228e4407a8.png)
 
 **📌 分享给即将旅行的朋友，避免卡关！**
 

@@ -28,7 +28,7 @@ _srcHash: 49235e735f645376e7d9b583c65f3aea
 
 ### 金巴兰海滩夕阳海鲜大餐
 
-![金巴蘭海鮮（葉庭瑜提供）](https://images.gobaligo.id/vocus/vocus_37baf48952137cd3a9cb784f0511bf09.jpg)
+![金巴兰海鲜（叶庭瑜提供）](https://images.gobaligo.id/vocus/vocus_37baf48952137cd3a9cb784f0511bf09.jpg)
 
 金巴兰海鲜（叶庭瑜提供）
 
@@ -48,7 +48,7 @@ https://www.instagram.com/reel/C6_hnL-J86g/?utm_source=ig_web_button_share_sheet
 
 ### 金巴兰GWK神鹰文化公园
 
-![神鷹廣場（葉庭瑜提供）](https://images.gobaligo.id/vocus/vocus_c27b44be953aec6137d489e2f5b0efa3.jpg)
+![神鹰广场（叶庭瑜提供）](https://images.gobaligo.id/vocus/vocus_c27b44be953aec6137d489e2f5b0efa3.jpg)
 
 神鹰广场（叶庭瑜提供）
 
@@ -91,7 +91,7 @@ https://www.instagram.com/reel/C7oyY74JU3L/?utm_source=ig_web_button_share_sheet
 
 ### 乌鲁瓦图Oneeighty Club悬崖酒吧
 
-![Oneeighty Day Club（葉庭瑜提供）](https://images.gobaligo.id/vocus/vocus_3895f7963249a801fbac88cd56bf66a4.jpg)
+![Oneeighty Day Club（叶庭瑜提供）](https://images.gobaligo.id/vocus/vocus_3895f7963249a801fbac88cd56bf66a4.jpg)
 
 Oneeighty Day Club（叶庭瑜提供）
 
@@ -115,7 +115,7 @@ https://www.instagram.com/reel/C7MW0hVpkiz/?utm_source=ig_web_button_share_sheet
 
 ### 乌布圣猴森林
 
-![Monkey Forest（葉庭瑜提供）](https://images.gobaligo.id/vocus/vocus_861edde63ee2d4e8aebd1aed3d0f8a43.jpg)
+![Monkey Forest（叶庭瑜提供）](https://images.gobaligo.id/vocus/vocus_861edde63ee2d4e8aebd1aed3d0f8a43.jpg)
 
 Monkey Forest（叶庭瑜提供）
 
@@ -135,7 +135,7 @@ https://www.instagram.com/reel/C7bvX6NpmfO/?utm_source=ig_web_button_share_sheet
 
 ### 乌布彭里普兰村庄
 
-![彭里普蘭村莊（葉庭瑜提供）](https://images.gobaligo.id/vocus/vocus_3be9f1e248a2509af6c7a87483488ba1.jpg)
+![彭里普兰村庄（叶庭瑜提供）](https://images.gobaligo.id/vocus/vocus_3be9f1e248a2509af6c7a87483488ba1.jpg)
 
 彭里普兰村庄（叶庭瑜提供）
 
@@ -163,7 +163,7 @@ https://www.instagram.com/reel/C7WlLcIJ5XA/?utm_source=ig_web_button_share_sheet
 
 ### 乌布德格拉朗梯田
 
-![Tegallalang Rice Field（葉庭瑜提供）](https://images.gobaligo.id/vocus/vocus_273e9bca32d9e28d429843236d543aab.jpg)
+![Tegallalang Rice Field（叶庭瑜提供）](https://images.gobaligo.id/vocus/vocus_273e9bca32d9e28d429843236d543aab.jpg)
 
 Tegallalang Rice Field（叶庭瑜提供）
 

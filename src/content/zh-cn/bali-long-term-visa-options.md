@@ -17,7 +17,7 @@ category:
 lang: zh-cn
 _srcHash: 4f5c9c737667b639fa436ac0dd646e10
 ---
-![在印尼/峇里島長期居住/移民的簽證選項](https://images.gobaligo.id/vocus/vocus_fe9cede54dcbc6979f0382bbc3d2c50f.png)
+![在印尼/峇里岛长期居住/移民的签证选项](https://images.gobaligo.id/vocus/vocus_fe9cede54dcbc6979f0382bbc3d2c50f.png)
 
 **先说结论**：想在巴厘岛长住，最实际的两个选项是——① **单次入境签证（Sosial Budaya）**：一次最长住6个月、可重复申请延长，数字游民最常用，但**不能在印尼工作**；② **居留许可证 ITAS/KITAS**：需工作许可，适合真正在印尼公司任职者。想长期定居/移民则要走投资型的黄金签证。三种签证**不能同时持有**，申请新签证时旧签证会自动失效。
 
@@ -58,7 +58,7 @@ _srcHash: 4f5c9c737667b639fa436ac0dd646e10
 
 ## 使用居留许可证（ITAS/KITAS）在巴厘岛长期居住
 
-![使用居留許可證（ITAS/KITAS）在峇里島長期居住](https://images.gobaligo.id/vocus/vocus_8193a453448706bb3e740d33a35153d0.png)
+![使用居留许可证（ITAS/KITAS）在峇里岛长期居住](https://images.gobaligo.id/vocus/vocus_8193a453448706bb3e740d33a35153d0.png)
 
 居留许可证（ITAS/KITAS）是决定在巴厘岛长期居住几年的外国人最佳选择。居留许可证的有效期可长达两年（取决于许可证类型），并允许在国内延长。此外，持有居留许可证者可获得多次再入境许可，允许他们自由进出印尼而不影响居留许可证的有效性。
 
@@ -79,7 +79,7 @@ _srcHash: 4f5c9c737667b639fa436ac0dd646e10
 
 📩 **立即加入「巴厘岛旅游攻略」博客，成为巴厘岛旅游达人！**
 
-![註冊加入我們的網誌](https://images.gobaligo.id/vocus/vocus_42cc573e64bc77b3e507559a1dda5476.jpg)
+![注册加入我们的网志](https://images.gobaligo.id/vocus/vocus_42cc573e64bc77b3e507559a1dda5476.jpg)
 
 **通过免费订阅，你将获得：**
 

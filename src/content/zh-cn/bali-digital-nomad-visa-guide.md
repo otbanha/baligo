@@ -27,7 +27,7 @@ _srcHash: da8acba642a50f441eaf74dd0fa664bd
 
 巴厘岛，这个拥有美丽海滩、浓厚文化和宁静氛围的热门旅游胜地，吸引着无数的游客。然而，随着远程工作的兴起，越来越多人希望能在这一片天堂般的地方同时度假和工作。幸运的是，巴厘岛提供了一些选项，让您可以在此度过美好时光，同时保持工作效率。
 
-![如何在峇里島取得簽證邊度假邊工作？峇里島數位遊牧指南](https://images.gobaligo.id/vocus/vocus_beba0e96207beec2a351c2993fe72da6.jpg)
+![如何在峇里岛取得签证边度假边工作？峇里岛数位游牧指南](https://images.gobaligo.id/vocus/vocus_beba0e96207beec2a351c2993fe72da6.jpg)
 
 ## **确认签证和法律要求**
 
@@ -37,7 +37,7 @@ _srcHash: da8acba642a50f441eaf74dd0fa664bd
 
 > [最新入境印尼巴厘岛签证改版 FAQ](/zh-cn/blog/2025-bali-visa-update-faq/)
 
-![確認簽證和法律要求](https://images.gobaligo.id/vocus/vocus_dd41d77001052cf97d5e040eff2b57b5.jpg)
+![确认签证和法律要求](https://images.gobaligo.id/vocus/vocus_dd41d77001052cf97d5e040eff2b57b5.jpg)
 
 ## 新推出的 E33G 远程工作者签证
 
@@ -91,7 +91,7 @@ E33G 是目前最贴近「数字游民签证」的选项，属于 KITAS 居留�
 - 水明漾
 - 沙努尔
 
-![選擇合適的住宿](https://images.gobaligo.id/vocus/vocus_4920ade4b3b92b2a77f89046451fee93.png)
+![选择合适的住宿](https://images.gobaligo.id/vocus/vocus_4920ade4b3b92b2a77f89046451fee93.png)
 
 ## **寻找共享办公空间**
 
@@ -125,7 +125,7 @@ E33G 是目前最贴近「数字游民签证」的选项，属于 KITAS 居留�
 
 ## **探索当地文化和娱乐**
 
-![探索當地文化和娛樂](https://images.gobaligo.id/vocus/vocus_b31a6d3832e85513687585716bfcace1.png)
+![探索当地文化和娱乐](https://images.gobaligo.id/vocus/vocus_b31a6d3832e85513687585716bfcace1.png)
 
 在工作之余，别忘了探索巴厘岛的当地文化和娱乐活动。巴厘岛拥有丰富多彩的文化活动、美食和自然景观，您可以利用休息时间欣赏和体验。
 

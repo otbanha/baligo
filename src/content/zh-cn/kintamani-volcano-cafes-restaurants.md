@@ -20,7 +20,7 @@ category:
 lang: zh-cn
 _srcHash: 3b78c1f4243e03886e444f086447b19c
 ---
-![峇里島金塔瑪尼13大景觀火山咖啡廳/餐廳推薦](https://images.gobaligo.id/vocus/vocus_ab1c8d7414065034efc9da1640b4bd60.jpg)
+![峇里岛金塔玛尼13大景观火山咖啡厅/餐厅推荐](https://images.gobaligo.id/vocus/vocus_ab1c8d7414065034efc9da1640b4bd60.jpg)
 
 **先说结论**：金塔马尼首选景观咖啡厅是 **Paperhills**（06:00-20:00，人均消费约 Rp100,000，招牌 Mujair Nyat Nyat 巴厘传统鱼料理），全白色建筑正对巴杜尔火山与湖景，是拍照打卡热点；本文共精选 13 家火山景观咖啡厅供比较。
 
@@ -210,7 +210,7 @@ Oculus Bali 提供金塔马尼少见的视觉盛宴与美味套餐，建议提�
 
 ## 13.Grand Puncak Sari餐厅自助午餐
 
-![13.Grand Puncak Sari餐廳自助午餐](https://images.gobaligo.id/vocus/vocus_549ceb75893adec2b584d1b1a6322ce5.png)
+![13.Grand Puncak Sari餐厅自助午餐](https://images.gobaligo.id/vocus/vocus_549ceb75893adec2b584d1b1a6322ce5.png)
 
 📍 地址：Jl. Raya Penelokan, Kintamani, Batur Tengah, Kec. Bangli, Kabupaten Bangli, Bali 80652 +💲 平均消费：Rp 153,500/人
 
@@ -228,7 +228,7 @@ Grand Puncak Sari餐厅位于金塔马尼的巴杜尔火山景区，提供物超
 
 金塔马尼的这些咖啡馆位于乌布以北的巴杜尔湖畔（Danau Batur），开车大约需要一个小时的时间。这里是欣赏壮丽火山和湖泊景观的绝佳地点，不仅适合悠闲地享受美食，也非常适合喜欢拍照的旅客。
 
-![烏布完整攻略](https://images.gobaligo.id/vocus/vocus_2f3da2d64fc90baf0c820118847c5f28.jpg)
+![乌布完整攻略](https://images.gobaligo.id/vocus/vocus_2f3da2d64fc90baf0c820118847c5f28.jpg)
 
 [乌布完整攻略](/zh-cn/blog/ubud-guide/)
 

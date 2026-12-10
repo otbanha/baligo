@@ -51,25 +51,25 @@ _srcHash: beb00be3ffb74248c681432bcd0d1d0b
 - 成人：20,000 IDR（约USD$1）
 - 儿童：10,000 IDR（约USD$1）
 
-![《Bali峇里島/Tegenungan Waterfall》- 瀑布旁的極致享受《Omma Bali》](https://images.gobaligo.id/images/2026-04/1776693570532-298409674_610679783748372_770772631143593741_n.jpg)
+![《Bali峇里岛/Tegenungan Waterfall》- 瀑布旁的极致享受《Omma Bali》](https://images.gobaligo.id/images/2026-04/1776693570532-298409674_610679783748372_770772631143593741_n.jpg)
 
-![《Bali峇里島/Tegenungan Waterfall》- 瀑布旁的極致享受《Omma Bali》](https://images.gobaligo.id/images/2026-04/1776693571500-298466714_610681513748199_7898461963983180871_n.jpg)
+![《Bali峇里岛/Tegenungan Waterfall》- 瀑布旁的极致享受《Omma Bali》](https://images.gobaligo.id/images/2026-04/1776693571500-298466714_610681513748199_7898461963983180871_n.jpg)
 
-![《Bali峇里島/Tegenungan Waterfall》- 瀑布旁的極致享受《Omma Bali》](https://images.gobaligo.id/images/2026-04/1776693573244-298469685_610683930414624_7528159715781778182_n.jpg)
+![《Bali峇里岛/Tegenungan Waterfall》- 瀑布旁的极致享受《Omma Bali》](https://images.gobaligo.id/images/2026-04/1776693573244-298469685_610683930414624_7528159715781778182_n.jpg)
 
-![《Bali峇里島/Tegenungan Waterfall》- 瀑布旁的極致享受《Omma Bali》](https://images.gobaligo.id/images/2026-04/1776693573830-298551228_610680700414947_8408526504992424837_n.jpg)
+![《Bali峇里岛/Tegenungan Waterfall》- 瀑布旁的极致享受《Omma Bali》](https://images.gobaligo.id/images/2026-04/1776693573830-298551228_610680700414947_8408526504992424837_n.jpg)
 
-![《Bali峇里島/Tegenungan Waterfall》- 瀑布旁的極致享受《Omma Bali》](https://images.gobaligo.id/images/2026-04/1776693574553-298569083_610689280414089_3487395401663673383_n.jpg)
+![《Bali峇里岛/Tegenungan Waterfall》- 瀑布旁的极致享受《Omma Bali》](https://images.gobaligo.id/images/2026-04/1776693574553-298569083_610689280414089_3487395401663673383_n.jpg)
 
-![《Bali峇里島/Tegenungan Waterfall》- 瀑布旁的極致享受《Omma Bali》](https://images.gobaligo.id/images/2026-04/1776693575383-298592970_610683377081346_7163787255856056906_n.jpg)
+![《Bali峇里岛/Tegenungan Waterfall》- 瀑布旁的极致享受《Omma Bali》](https://images.gobaligo.id/images/2026-04/1776693575383-298592970_610683377081346_7163787255856056906_n.jpg)
 
-![《Bali峇里島/Tegenungan Waterfall》- 瀑布旁的極致享受《Omma Bali》](https://images.gobaligo.id/images/2026-04/1776693575894-298658925_610689873747363_7869823521869603045_n.jpg)
+![《Bali峇里岛/Tegenungan Waterfall》- 瀑布旁的极致享受《Omma Bali》](https://images.gobaligo.id/images/2026-04/1776693575894-298658925_610689873747363_7869823521869603045_n.jpg)
 
-![《Bali峇里島/Tegenungan Waterfall》- 瀑布旁的極致享受《Omma Bali》](https://images.gobaligo.id/images/2026-04/1776693576344-299378817_610681337081550_7349213228993713534_n.jpg)
+![《Bali峇里岛/Tegenungan Waterfall》- 瀑布旁的极致享受《Omma Bali》](https://images.gobaligo.id/images/2026-04/1776693576344-299378817_610681337081550_7349213228993713534_n.jpg)
 
-![《Bali峇里島/Tegenungan Waterfall》- 瀑布旁的極致享受《Omma Bali》](https://images.gobaligo.id/images/2026-04/1776693577023-298337106_610682737081410_1596294841377991803_n.jpg)
+![《Bali峇里岛/Tegenungan Waterfall》- 瀑布旁的极致享受《Omma Bali》](https://images.gobaligo.id/images/2026-04/1776693577023-298337106_610682737081410_1596294841377991803_n.jpg)
 
-![《Bali峇里島/Tegenungan Waterfall》- 瀑布旁的極致享受《Omma Bali》](https://images.gobaligo.id/images/2026-04/1776693577500-298364797_610679527081731_1875804861559435486_n.jpg)
+![《Bali峇里岛/Tegenungan Waterfall》- 瀑布旁的极致享受《Omma Bali》](https://images.gobaligo.id/images/2026-04/1776693577500-298364797_610679527081731_1875804861559435486_n.jpg)
 
 🏞️ **为什么选《Omma Bali》？**
 
@@ -96,25 +96,25 @@ https://youtu.be/MmqfkXw211k?si=lRF-nUKK6GXJ-wKm
 
 如果你在乌布（Ubud）找寻一处既能品味经典巴厘岛美食、又能远离人潮的静谧餐厅，那么《Laka Leke Restaurant》绝对是你的不二选择。这里有着低调的门面，却藏着宽敞的巴厘岛庭园，提供舒适的用餐环境以及令人垂涎欲滴的招牌脆皮鸭。
 
-![峇里島庭園餐廳 悠悠品味脆皮鴨 《Laka Leke Restaurant》](https://images.gobaligo.id/images/2026-04/1776693671363-298772165_612239383592412_8414755404080700716_n.jpg)
+![峇里岛庭园餐厅 悠悠品味脆皮鸭 《Laka Leke Restaurant》](https://images.gobaligo.id/images/2026-04/1776693671363-298772165_612239383592412_8414755404080700716_n.jpg)
 
-![峇里島庭園餐廳 悠悠品味脆皮鴨 《Laka Leke Restaurant》](https://images.gobaligo.id/images/2026-04/1776693672016-298792929_612241276925556_3957545974746085207_n.jpg)
+![峇里岛庭园餐厅 悠悠品味脆皮鸭 《Laka Leke Restaurant》](https://images.gobaligo.id/images/2026-04/1776693672016-298792929_612241276925556_3957545974746085207_n.jpg)
 
-![峇里島庭園餐廳 悠悠品味脆皮鴨 《Laka Leke Restaurant》](https://images.gobaligo.id/images/2026-04/1776693672527-298804542_612242166925467_1513263831116796676_n.jpg)
+![峇里岛庭园餐厅 悠悠品味脆皮鸭 《Laka Leke Restaurant》](https://images.gobaligo.id/images/2026-04/1776693672527-298804542_612242166925467_1513263831116796676_n.jpg)
 
-![峇里島庭園餐廳 悠悠品味脆皮鴨 《Laka Leke Restaurant》](https://images.gobaligo.id/images/2026-04/1776693673224-298829990_612243600258657_5366604930682570320_n.jpg)
+![峇里岛庭园餐厅 悠悠品味脆皮鸭 《Laka Leke Restaurant》](https://images.gobaligo.id/images/2026-04/1776693673224-298829990_612243600258657_5366604930682570320_n.jpg)
 
-![峇里島庭園餐廳 悠悠品味脆皮鴨 《Laka Leke Restaurant》](https://images.gobaligo.id/images/2026-04/1776693673713-298882339_612240546925629_1658659311711894139_n.jpg)
+![峇里岛庭园餐厅 悠悠品味脆皮鸭 《Laka Leke Restaurant》](https://images.gobaligo.id/images/2026-04/1776693673713-298882339_612240546925629_1658659311711894139_n.jpg)
 
-![峇里島庭園餐廳 悠悠品味脆皮鴨 《Laka Leke Restaurant》](https://images.gobaligo.id/images/2026-04/1776693674380-299388147_612239763592374_7520404600727849996_n.jpg)
+![峇里岛庭园餐厅 悠悠品味脆皮鸭 《Laka Leke Restaurant》](https://images.gobaligo.id/images/2026-04/1776693674380-299388147_612239763592374_7520404600727849996_n.jpg)
 
-![峇里島庭園餐廳 悠悠品味脆皮鴨 《Laka Leke Restaurant》](https://images.gobaligo.id/images/2026-04/1776693674895-299433907_612239506925733_4468380037143605256_n.jpg)
+![峇里岛庭园餐厅 悠悠品味脆皮鸭 《Laka Leke Restaurant》](https://images.gobaligo.id/images/2026-04/1776693674895-299433907_612239506925733_4468380037143605256_n.jpg)
 
-![峇里島庭園餐廳 悠悠品味脆皮鴨 《Laka Leke Restaurant》](https://images.gobaligo.id/images/2026-04/1776693675522-299499952_612239860259031_3561932945402829927_n.jpg)
+![峇里岛庭园餐厅 悠悠品味脆皮鸭 《Laka Leke Restaurant》](https://images.gobaligo.id/images/2026-04/1776693675522-299499952_612239860259031_3561932945402829927_n.jpg)
 
-![峇里島庭園餐廳 悠悠品味脆皮鴨 《Laka Leke Restaurant》](https://images.gobaligo.id/images/2026-04/1776693676017-299640655_612240916925592_1141177874997377301_n.jpg)
+![峇里岛庭园餐厅 悠悠品味脆皮鸭 《Laka Leke Restaurant》](https://images.gobaligo.id/images/2026-04/1776693676017-299640655_612240916925592_1141177874997377301_n.jpg)
 
-![峇里島庭園餐廳 悠悠品味脆皮鴨 《Laka Leke Restaurant》](https://images.gobaligo.id/images/2026-04/1776693676630-299656022_612239943592356_6524207959937672702_n.jpg)
+![峇里岛庭园餐厅 悠悠品味脆皮鸭 《Laka Leke Restaurant》](https://images.gobaligo.id/images/2026-04/1776693676630-299656022_612239943592356_6524207959937672702_n.jpg)
 
 这间庭园餐厅位于我们住宿的 **「Bali Bohemia Huts」** 附近，步行约 100 米即可抵达。若你刚好参观了猴子森林（Monkey Forest），可以从 Gate 3 出口前往餐厅，路程非常方便。
 
@@ -171,25 +171,25 @@ https://youtu.be/MmqfkXw211k?si=lRF-nUKK6GXJ-wKm
 
 **《Bali Bohemia Huts》亮点：**
 
-![第三天住宿推薦：《Bali Bohemia Huts》——熱鬧與寧靜兼具的小資天堂](https://images.gobaligo.id/images/2026-04/1776693746795-298922978_611495897000094_6257530579137944156_n.jpg)
+![第三天住宿推荐：《Bali Bohemia Huts》——热闹与宁静兼具的小资天堂](https://images.gobaligo.id/images/2026-04/1776693746795-298922978_611495897000094_6257530579137944156_n.jpg)
 
-![第三天住宿推薦：《Bali Bohemia Huts》——熱鬧與寧靜兼具的小資天堂](https://images.gobaligo.id/images/2026-04/1776693747373-298968227_611496143666736_2739100666829317753_n.jpg)
+![第三天住宿推荐：《Bali Bohemia Huts》——热闹与宁静兼具的小资天堂](https://images.gobaligo.id/images/2026-04/1776693747373-298968227_611496143666736_2739100666829317753_n.jpg)
 
-![第三天住宿推薦：《Bali Bohemia Huts》——熱鬧與寧靜兼具的小資天堂](https://images.gobaligo.id/images/2026-04/1776693747891-299128291_611505590332458_100813833765255129_n.jpg)
+![第三天住宿推荐：《Bali Bohemia Huts》——热闹与宁静兼具的小资天堂](https://images.gobaligo.id/images/2026-04/1776693747891-299128291_611505590332458_100813833765255129_n.jpg)
 
-![第三天住宿推薦：《Bali Bohemia Huts》——熱鬧與寧靜兼具的小資天堂](https://images.gobaligo.id/images/2026-04/1776693748612-299314411_611499983666352_1383895072959400252_n.jpg)
+![第三天住宿推荐：《Bali Bohemia Huts》——热闹与宁静兼具的小资天堂](https://images.gobaligo.id/images/2026-04/1776693748612-299314411_611499983666352_1383895072959400252_n.jpg)
 
-![第三天住宿推薦：《Bali Bohemia Huts》——熱鬧與寧靜兼具的小資天堂](https://images.gobaligo.id/images/2026-04/1776693749208-281873117_611496600333357_8815108657136949564_n.jpg)
+![第三天住宿推荐：《Bali Bohemia Huts》——热闹与宁静兼具的小资天堂](https://images.gobaligo.id/images/2026-04/1776693749208-281873117_611496600333357_8815108657136949564_n.jpg)
 
-![第三天住宿推薦：《Bali Bohemia Huts》——熱鬧與寧靜兼具的小資天堂](https://images.gobaligo.id/images/2026-04/1776693749734-298464643_611499226999761_1965089404799819452_n.jpg)
+![第三天住宿推荐：《Bali Bohemia Huts》——热闹与宁静兼具的小资天堂](https://images.gobaligo.id/images/2026-04/1776693749734-298464643_611499226999761_1965089404799819452_n.jpg)
 
-![第三天住宿推薦：《Bali Bohemia Huts》——熱鬧與寧靜兼具的小資天堂](https://images.gobaligo.id/images/2026-04/1776693750455-298499798_611506380332379_98591576675706401_n.jpg)
+![第三天住宿推荐：《Bali Bohemia Huts》——热闹与宁静兼具的小资天堂](https://images.gobaligo.id/images/2026-04/1776693750455-298499798_611506380332379_98591576675706401_n.jpg)
 
-![第三天住宿推薦：《Bali Bohemia Huts》——熱鬧與寧靜兼具的小資天堂](https://images.gobaligo.id/images/2026-04/1776693751133-298506084_611496817000002_793204294060786972_n.jpg)
+![第三天住宿推荐：《Bali Bohemia Huts》——热闹与宁静兼具的小资天堂](https://images.gobaligo.id/images/2026-04/1776693751133-298506084_611496817000002_793204294060786972_n.jpg)
 
-![第三天住宿推薦：《Bali Bohemia Huts》——熱鬧與寧靜兼具的小資天堂](https://images.gobaligo.id/images/2026-04/1776693751757-298579058_611498196999864_3203167567934231096_n.jpg)
+![第三天住宿推荐：《Bali Bohemia Huts》——热闹与宁静兼具的小资天堂](https://images.gobaligo.id/images/2026-04/1776693751757-298579058_611498196999864_3203167567934231096_n.jpg)
 
-![第三天住宿推薦：《Bali Bohemia Huts》——熱鬧與寧靜兼具的小資天堂](https://images.gobaligo.id/images/2026-04/1776693752326-298840732_611499150333102_4838958671659319336_n.jpg)
+![第三天住宿推荐：《Bali Bohemia Huts》——热闹与宁静兼具的小资天堂](https://images.gobaligo.id/images/2026-04/1776693752326-298840732_611499150333102_4838958671659319336_n.jpg)
 
 - 🛏 **房型推荐：** Deluxe Mezzanine Room with Balcony。
 - 💵 **房价：** 每晚 690,000 IDR（约 45 美元），不含早餐。
@@ -246,25 +246,25 @@ https://youtu.be/MmqfkXw211k?si=lRF-nUKK6GXJ-wKm
 - 成人：80,000 IDR（约5美元）
 - 儿童：60,000 IDR（约4美元）
 
-![《Bali峇里島/Ubud 烏布》- 與猴子自拍趣《Sacred Monkey Forest Sanctuary 猴子森](https://images.gobaligo.id/images/2026-04/1776693804409-298700981_611944463621904_5418019092753314827_n.jpg)
+![《Bali峇里岛/Ubud 乌布》- 与猴子自拍趣《Sacred Monkey Forest Sanctuary 猴子森](https://images.gobaligo.id/images/2026-04/1776693804409-298700981_611944463621904_5418019092753314827_n.jpg)
 
-![《Bali峇里島/Ubud 烏布》- 與猴子自拍趣《Sacred Monkey Forest Sanctuary 猴子森](https://images.gobaligo.id/images/2026-04/1776693804853-298737387_611945983621752_4847325920082816575_n.jpg)
+![《Bali峇里岛/Ubud 乌布》- 与猴子自拍趣《Sacred Monkey Forest Sanctuary 猴子森](https://images.gobaligo.id/images/2026-04/1776693804853-298737387_611945983621752_4847325920082816575_n.jpg)
 
-![《Bali峇里島/Ubud 烏布》- 與猴子自拍趣《Sacred Monkey Forest Sanctuary 猴子森](https://images.gobaligo.id/images/2026-04/1776693805726-298782778_611948063621544_3050516091272709705_n.jpg)
+![《Bali峇里岛/Ubud 乌布》- 与猴子自拍趣《Sacred Monkey Forest Sanctuary 猴子森](https://images.gobaligo.id/images/2026-04/1776693805726-298782778_611948063621544_3050516091272709705_n.jpg)
 
-![《Bali峇里島/Ubud 烏布》- 與猴子自拍趣《Sacred Monkey Forest Sanctuary 猴子森](https://images.gobaligo.id/images/2026-04/1776693806613-298792263_611946696955014_3720622060863094414_n.jpg)
+![《Bali峇里岛/Ubud 乌布》- 与猴子自拍趣《Sacred Monkey Forest Sanctuary 猴子森](https://images.gobaligo.id/images/2026-04/1776693806613-298792263_611946696955014_3720622060863094414_n.jpg)
 
-![《Bali峇里島/Ubud 烏布》- 與猴子自拍趣《Sacred Monkey Forest Sanctuary 猴子森](https://images.gobaligo.id/images/2026-04/1776693807122-299225901_611948793621471_7524421782699110086_n.jpg)
+![《Bali峇里岛/Ubud 乌布》- 与猴子自拍趣《Sacred Monkey Forest Sanctuary 猴子森](https://images.gobaligo.id/images/2026-04/1776693807122-299225901_611948793621471_7524421782699110086_n.jpg)
 
-![《Bali峇里島/Ubud 烏布》- 與猴子自拍趣《Sacred Monkey Forest Sanctuary 猴子森](https://images.gobaligo.id/images/2026-04/1776693807661-299227060_611944860288531_7318793230923838232_n.jpg)
+![《Bali峇里岛/Ubud 乌布》- 与猴子自拍趣《Sacred Monkey Forest Sanctuary 猴子森](https://images.gobaligo.id/images/2026-04/1776693807661-299227060_611944860288531_7318793230923838232_n.jpg)
 
-![《Bali峇里島/Ubud 烏布》- 與猴子自拍趣《Sacred Monkey Forest Sanctuary 猴子森](https://images.gobaligo.id/images/2026-04/1776693808165-299773187_611946933621657_5760565662090985760_n.jpg)
+![《Bali峇里岛/Ubud 乌布》- 与猴子自拍趣《Sacred Monkey Forest Sanctuary 猴子森](https://images.gobaligo.id/images/2026-04/1776693808165-299773187_611946933621657_5760565662090985760_n.jpg)
 
-![《Bali峇里島/Ubud 烏布》- 與猴子自拍趣《Sacred Monkey Forest Sanctuary 猴子森](https://images.gobaligo.id/images/2026-04/1776693808674-299845158_611946593621691_2524178553229215355_n.jpg)
+![《Bali峇里岛/Ubud 乌布》- 与猴子自拍趣《Sacred Monkey Forest Sanctuary 猴子森](https://images.gobaligo.id/images/2026-04/1776693808674-299845158_611946593621691_2524178553229215355_n.jpg)
 
-![《Bali峇里島/Ubud 烏布》- 與猴子自拍趣《Sacred Monkey Forest Sanctuary 猴子森](https://images.gobaligo.id/images/2026-04/1776693809314-298455125_611948280288189_5297093307358757399_n.jpg)
+![《Bali峇里岛/Ubud 乌布》- 与猴子自拍趣《Sacred Monkey Forest Sanctuary 猴子森](https://images.gobaligo.id/images/2026-04/1776693809314-298455125_611948280288189_5297093307358757399_n.jpg)
 
-![《Bali峇里島/Ubud 烏布》- 與猴子自拍趣《Sacred Monkey Forest Sanctuary 猴子森](https://images.gobaligo.id/images/2026-04/1776693809800-298559853_611948730288144_1072167431885588765_n.jpg)
+![《Bali峇里岛/Ubud 乌布》- 与猴子自拍趣《Sacred Monkey Forest Sanctuary 猴子森](https://images.gobaligo.id/images/2026-04/1776693809800-298559853_611948730288144_1072167431885588765_n.jpg)
 
 ❗**注意事项**：入场后可领取多语种的纸质导览图（含中文），园区步行一圈约需30-60分钟，早上人潮少，猴子多，非常适合清晨参观。
 
@@ -293,25 +293,25 @@ https://youtu.be/MmqfkXw211k?si=lRF-nUKK6GXJ-wKm
 
 「德哥拉朗梯田」是乌布周边不可错过的景点之一，壮丽的层层梯田与荡秋千的刺激体验，是许多游客的首选，但也因商业化程度较高，让旅程多了些「行动提款机」的感觉。💸
 
-![《TIS Cafe》德哥拉朗梯田 Telaga Waja Rice Terrace——超值景觀咖啡廳推薦](https://images.gobaligo.id/images/2026-04/1776694045486-298573484_612851943531156_8450296040605444790_n.jpg)
+![《TIS Cafe》德哥拉朗梯田 Telaga Waja Rice Terrace——超值景观咖啡厅推荐](https://images.gobaligo.id/images/2026-04/1776694045486-298573484_612851943531156_8450296040605444790_n.jpg)
 
-![《TIS Cafe》德哥拉朗梯田 Telaga Waja Rice Terrace——超值景觀咖啡廳推薦](https://images.gobaligo.id/images/2026-04/1776694045972-298800839_612852523531098_418390666301448920_n.jpg)
+![《TIS Cafe》德哥拉朗梯田 Telaga Waja Rice Terrace——超值景观咖啡厅推荐](https://images.gobaligo.id/images/2026-04/1776694045972-298800839_612852523531098_418390666301448920_n.jpg)
 
-![《TIS Cafe》德哥拉朗梯田 Telaga Waja Rice Terrace——超值景觀咖啡廳推薦](https://images.gobaligo.id/images/2026-04/1776694046392-298834277_612851013531249_7503329601076938841_n.jpg)
+![《TIS Cafe》德哥拉朗梯田 Telaga Waja Rice Terrace——超值景观咖啡厅推荐](https://images.gobaligo.id/images/2026-04/1776694046392-298834277_612851013531249_7503329601076938841_n.jpg)
 
-![《TIS Cafe》德哥拉朗梯田 Telaga Waja Rice Terrace——超值景觀咖啡廳推薦](https://images.gobaligo.id/images/2026-04/1776694046962-299113124_612852660197751_6778116690130998629_n.jpg)
+![《TIS Cafe》德哥拉朗梯田 Telaga Waja Rice Terrace——超值景观咖啡厅推荐](https://images.gobaligo.id/images/2026-04/1776694046962-299113124_612852660197751_6778116690130998629_n.jpg)
 
-![《TIS Cafe》德哥拉朗梯田 Telaga Waja Rice Terrace——超值景觀咖啡廳推薦](https://images.gobaligo.id/images/2026-04/1776694047500-299186741_612851663531184_858663631789018478_n.jpg)
+![《TIS Cafe》德哥拉朗梯田 Telaga Waja Rice Terrace——超值景观咖啡厅推荐](https://images.gobaligo.id/images/2026-04/1776694047500-299186741_612851663531184_858663631789018478_n.jpg)
 
-![《TIS Cafe》德哥拉朗梯田 Telaga Waja Rice Terrace——超值景觀咖啡廳推薦](https://images.gobaligo.id/images/2026-04/1776694048503-299192649_612852763531074_2594938254209481272_n.jpg)
+![《TIS Cafe》德哥拉朗梯田 Telaga Waja Rice Terrace——超值景观咖啡厅推荐](https://images.gobaligo.id/images/2026-04/1776694048503-299192649_612852763531074_2594938254209481272_n.jpg)
 
-![《TIS Cafe》德哥拉朗梯田 Telaga Waja Rice Terrace——超值景觀咖啡廳推薦](https://images.gobaligo.id/images/2026-04/1776694049114-299205954_612850860197931_542398085133298504_n.jpg)
+![《TIS Cafe》德哥拉朗梯田 Telaga Waja Rice Terrace——超值景观咖啡厅推荐](https://images.gobaligo.id/images/2026-04/1776694049114-299205954_612850860197931_542398085133298504_n.jpg)
 
-![《TIS Cafe》德哥拉朗梯田 Telaga Waja Rice Terrace——超值景觀咖啡廳推薦](https://images.gobaligo.id/images/2026-04/1776694049637-299227692_612854733530877_7978746944314107963_n.jpg)
+![《TIS Cafe》德哥拉朗梯田 Telaga Waja Rice Terrace——超值景观咖啡厅推荐](https://images.gobaligo.id/images/2026-04/1776694049637-299227692_612854733530877_7978746944314107963_n.jpg)
 
-![《TIS Cafe》德哥拉朗梯田 Telaga Waja Rice Terrace——超值景觀咖啡廳推薦](https://images.gobaligo.id/images/2026-04/1776694050120-299648984_612854496864234_8285550564923168923_n.jpg)
+![《TIS Cafe》德哥拉朗梯田 Telaga Waja Rice Terrace——超值景观咖啡厅推荐](https://images.gobaligo.id/images/2026-04/1776694050120-299648984_612854496864234_8285550564923168923_n.jpg)
 
-![《TIS Cafe》德哥拉朗梯田 Telaga Waja Rice Terrace——超值景觀咖啡廳推薦](https://images.gobaligo.id/images/2026-04/1776694050668-299653259_612851480197869_2183461741274349301_n.jpg)
+![《TIS Cafe》德哥拉朗梯田 Telaga Waja Rice Terrace——超值景观咖啡厅推荐](https://images.gobaligo.id/images/2026-04/1776694050668-299653259_612851480197869_2183461741274349301_n.jpg)
 
 **梯田收费情况：**
 
@@ -339,25 +339,25 @@ https://youtu.be/MmqfkXw211k?si=lRF-nUKK6GXJ-wKm
 
 想体验地道的巴厘岛风味？离我们住宿仅200米的《Van Sheva Waroeng》不仅便宜又美味，更让你在辽阔的稻田景色中用餐，宛如置身当地人的日常生活。
 
-![Local風味餐廳《Van Sheva Waroeng》](https://images.gobaligo.id/images/2026-04/1776694109439-298799470_614174913398859_4711273031592294543_n.jpg)
+![Local风味餐厅《Van Sheva Waroeng》](https://images.gobaligo.id/images/2026-04/1776694109439-298799470_614174913398859_4711273031592294543_n.jpg)
 
-![Local風味餐廳《Van Sheva Waroeng》](https://images.gobaligo.id/images/2026-04/1776694109933-298901598_614181176731566_6950555660574229939_n.jpg)
+![Local风味餐厅《Van Sheva Waroeng》](https://images.gobaligo.id/images/2026-04/1776694109933-298901598_614181176731566_6950555660574229939_n.jpg)
 
-![Local風味餐廳《Van Sheva Waroeng》](https://images.gobaligo.id/images/2026-04/1776694110449-298941720_614175320065485_7759447038606656624_n.jpg)
+![Local风味餐厅《Van Sheva Waroeng》](https://images.gobaligo.id/images/2026-04/1776694110449-298941720_614175320065485_7759447038606656624_n.jpg)
 
-![Local風味餐廳《Van Sheva Waroeng》](https://images.gobaligo.id/images/2026-04/1776694111139-299022092_614178613398489_1204980298350778325_n.jpg)
+![Local风味餐厅《Van Sheva Waroeng》](https://images.gobaligo.id/images/2026-04/1776694111139-299022092_614178613398489_1204980298350778325_n.jpg)
 
-![Local風味餐廳《Van Sheva Waroeng》](https://images.gobaligo.id/images/2026-04/1776694111986-299180116_614177266731957_8554461242264541238_n.jpg)
+![Local风味餐厅《Van Sheva Waroeng》](https://images.gobaligo.id/images/2026-04/1776694111986-299180116_614177266731957_8554461242264541238_n.jpg)
 
-![Local風味餐廳《Van Sheva Waroeng》](https://images.gobaligo.id/images/2026-04/1776694112418-299285311_614176136732070_8380135901636744583_n.jpg)
+![Local风味餐厅《Van Sheva Waroeng》](https://images.gobaligo.id/images/2026-04/1776694112418-299285311_614176136732070_8380135901636744583_n.jpg)
 
-![Local風味餐廳《Van Sheva Waroeng》](https://images.gobaligo.id/images/2026-04/1776694113316-299749626_614178263398524_6922114563024238311_n.jpg)
+![Local风味餐厅《Van Sheva Waroeng》](https://images.gobaligo.id/images/2026-04/1776694113316-299749626_614178263398524_6922114563024238311_n.jpg)
 
-![Local風味餐廳《Van Sheva Waroeng》](https://images.gobaligo.id/images/2026-04/1776694113721-299830611_614177750065242_9127736943337638719_n.jpg)
+![Local风味餐厅《Van Sheva Waroeng》](https://images.gobaligo.id/images/2026-04/1776694113721-299830611_614177750065242_9127736943337638719_n.jpg)
 
-![Local風味餐廳《Van Sheva Waroeng》](https://images.gobaligo.id/images/2026-04/1776694114232-300227801_614176036732080_6571049487561721469_n.jpg)
+![Local风味餐厅《Van Sheva Waroeng》](https://images.gobaligo.id/images/2026-04/1776694114232-300227801_614176036732080_6571049487561721469_n.jpg)
 
-![Local風味餐廳《Van Sheva Waroeng》](https://images.gobaligo.id/images/2026-04/1776694114765-300383176_614183043398046_540984758012209425_n.jpg)
+![Local风味餐厅《Van Sheva Waroeng》](https://images.gobaligo.id/images/2026-04/1776694114765-300383176_614183043398046_540984758012209425_n.jpg)
 
 **🍴餐厅亮点**
 
@@ -386,25 +386,25 @@ https://youtu.be/MmqfkXw211k?si=lRF-nUKK6GXJ-wKm
 
 想要远离尘嚣、沉浸于梯田的宁静美景，《Madani Antique Private Pool Villas》会是你的梦幻住宿选择！🌿 位于乌布这片绿意盎然的土地上，这间私人泳池Villa不仅价格亲民，还能让你真正放松身心，享受完全不被打扰的假期。
 
-![《第四天住宿推薦》 - 與梯田比鄰而居 享受無限的寧靜平和 《Madani Antique Private Pool V](https://images.gobaligo.id/images/2026-04/1776694182686-299919089_613473876802296_550726569359159188_n.jpg)
+![《第四天住宿推荐》 - 与梯田比邻而居 享受无限的宁静平和 《Madani Antique Private Pool V](https://images.gobaligo.id/images/2026-04/1776694182686-299919089_613473876802296_550726569359159188_n.jpg)
 
-![《第四天住宿推薦》 - 與梯田比鄰而居 享受無限的寧靜平和 《Madani Antique Private Pool V](https://images.gobaligo.id/images/2026-04/1776694183201-299979813_613476100135407_5910226216559192556_n.jpg)
+![《第四天住宿推荐》 - 与梯田比邻而居 享受无限的宁静平和 《Madani Antique Private Pool V](https://images.gobaligo.id/images/2026-04/1776694183201-299979813_613476100135407_5910226216559192556_n.jpg)
 
-![《第四天住宿推薦》 - 與梯田比鄰而居 享受無限的寧靜平和 《Madani Antique Private Pool V](https://images.gobaligo.id/images/2026-04/1776694183633-300178987_613474500135567_3677038454085746071_n.jpg)
+![《第四天住宿推荐》 - 与梯田比邻而居 享受无限的宁静平和 《Madani Antique Private Pool V](https://images.gobaligo.id/images/2026-04/1776694183633-300178987_613474500135567_3677038454085746071_n.jpg)
 
-![《第四天住宿推薦》 - 與梯田比鄰而居 享受無限的寧靜平和 《Madani Antique Private Pool V](https://images.gobaligo.id/images/2026-04/1776694184081-298713776_613475446802139_7461691179114101755_n.jpg)
+![《第四天住宿推荐》 - 与梯田比邻而居 享受无限的宁静平和 《Madani Antique Private Pool V](https://images.gobaligo.id/images/2026-04/1776694184081-298713776_613475446802139_7461691179114101755_n.jpg)
 
-![《第四天住宿推薦》 - 與梯田比鄰而居 享受無限的寧靜平和 《Madani Antique Private Pool V](https://images.gobaligo.id/images/2026-04/1776694184799-298903549_613475683468782_8381132211306348889_n.jpg)
+![《第四天住宿推荐》 - 与梯田比邻而居 享受无限的宁静平和 《Madani Antique Private Pool V](https://images.gobaligo.id/images/2026-04/1776694184799-298903549_613475683468782_8381132211306348889_n.jpg)
 
-![《第四天住宿推薦》 - 與梯田比鄰而居 享受無限的寧靜平和 《Madani Antique Private Pool V](https://images.gobaligo.id/images/2026-04/1776694185410-299232105_613475926802091_1895451882487329617_n.jpg)
+![《第四天住宿推荐》 - 与梯田比邻而居 享受无限的宁静平和 《Madani Antique Private Pool V](https://images.gobaligo.id/images/2026-04/1776694185410-299232105_613475926802091_1895451882487329617_n.jpg)
 
-![《第四天住宿推薦》 - 與梯田比鄰而居 享受無限的寧靜平和 《Madani Antique Private Pool V](https://images.gobaligo.id/images/2026-04/1776694185813-299431433_613474003468950_7474909395290689596_n.jpg)
+![《第四天住宿推荐》 - 与梯田比邻而居 享受无限的宁静平和 《Madani Antique Private Pool V](https://images.gobaligo.id/images/2026-04/1776694185813-299431433_613474003468950_7474909395290689596_n.jpg)
 
-![《第四天住宿推薦》 - 與梯田比鄰而居 享受無限的寧靜平和 《Madani Antique Private Pool V](https://images.gobaligo.id/images/2026-04/1776694186335-299476140_613475763468774_8623014861845919889_n.jpg)
+![《第四天住宿推荐》 - 与梯田比邻而居 享受无限的宁静平和 《Madani Antique Private Pool V](https://images.gobaligo.id/images/2026-04/1776694186335-299476140_613475763468774_8623014861845919889_n.jpg)
 
-![《第四天住宿推薦》 - 與梯田比鄰而居 享受無限的寧靜平和 《Madani Antique Private Pool V](https://images.gobaligo.id/images/2026-04/1776694186781-299797472_613476220135395_1497085115134404690_n.jpg)
+![《第四天住宿推荐》 - 与梯田比邻而居 享受无限的宁静平和 《Madani Antique Private Pool V](https://images.gobaligo.id/images/2026-04/1776694186781-299797472_613476220135395_1497085115134404690_n.jpg)
 
-![《第四天住宿推薦》 - 與梯田比鄰而居 享受無限的寧靜平和 《Madani Antique Private Pool V](https://images.gobaligo.id/images/2026-04/1776694187150-299911692_613473756802308_4297417417021388540_n.jpg)
+![《第四天住宿推荐》 - 与梯田比邻而居 享受无限的宁静平和 《Madani Antique Private Pool V](https://images.gobaligo.id/images/2026-04/1776694187150-299911692_613473756802308_4297417417021388540_n.jpg)
 
 **💰惊喜价格**
 
@@ -453,25 +453,25 @@ https://youtu.be/MmqfkXw211k?si=lRF-nUKK6GXJ-wKm
 
 第五天的行程我们造访了 **圣泉寺（Pura Tirta Empul）**，这座以神圣泉水而闻名的寺庙，是巴厘岛宗教与文化的重要象征。穿过翠绿的椰林小道，映入眼帘的是古老的石制建筑与清澈涌出的泉水，让人仿佛走进时光的长河。这里的圣泉被当地人视为净化心灵的圣地，千百年来吸引无数信徒前来进行祈福与心灵的洗礼。
 
-![聖泉寺 Pura Tirta Empul – 心靈沐浴的神聖體驗](https://images.gobaligo.id/images/2026-04/1776694240116-300376254_615096553306695_8235781790348974718_n.jpg)
+![圣泉寺 Pura Tirta Empul – 心灵沐浴的神圣体验](https://images.gobaligo.id/images/2026-04/1776694240116-300376254_615096553306695_8235781790348974718_n.jpg)
 
-![聖泉寺 Pura Tirta Empul – 心靈沐浴的神聖體驗](https://images.gobaligo.id/images/2026-04/1776694240659-298712171_615097003306650_293407296346854978_n.jpg)
+![圣泉寺 Pura Tirta Empul – 心灵沐浴的神圣体验](https://images.gobaligo.id/images/2026-04/1776694240659-298712171_615097003306650_293407296346854978_n.jpg)
 
-![聖泉寺 Pura Tirta Empul – 心靈沐浴的神聖體驗](https://images.gobaligo.id/images/2026-04/1776694241230-299131431_615109809972036_3491652424924123135_n.jpg)
+![圣泉寺 Pura Tirta Empul – 心灵沐浴的神圣体验](https://images.gobaligo.id/images/2026-04/1776694241230-299131431_615109809972036_3491652424924123135_n.jpg)
 
-![聖泉寺 Pura Tirta Empul – 心靈沐浴的神聖體驗](https://images.gobaligo.id/images/2026-04/1776694242247-299361201_615107823305568_8132110176294030885_n.jpg)
+![圣泉寺 Pura Tirta Empul – 心灵沐浴的神圣体验](https://images.gobaligo.id/images/2026-04/1776694242247-299361201_615107823305568_8132110176294030885_n.jpg)
 
-![聖泉寺 Pura Tirta Empul – 心靈沐浴的神聖體驗](https://images.gobaligo.id/images/2026-04/1776694242751-299515065_615103799972637_8475934531424892759_n.jpg)
+![圣泉寺 Pura Tirta Empul – 心灵沐浴的神圣体验](https://images.gobaligo.id/images/2026-04/1776694242751-299515065_615103799972637_8475934531424892759_n.jpg)
 
-![聖泉寺 Pura Tirta Empul – 心靈沐浴的神聖體驗](https://images.gobaligo.id/images/2026-04/1776694243285-299605725_615109423305408_5897222957469574299_n.jpg)
+![圣泉寺 Pura Tirta Empul – 心灵沐浴的神圣体验](https://images.gobaligo.id/images/2026-04/1776694243285-299605725_615109423305408_5897222957469574299_n.jpg)
 
-![聖泉寺 Pura Tirta Empul – 心靈沐浴的神聖體驗](https://images.gobaligo.id/images/2026-04/1776694243786-299656987_615100476639636_7692365840215572231_n.jpg)
+![圣泉寺 Pura Tirta Empul – 心灵沐浴的神圣体验](https://images.gobaligo.id/images/2026-04/1776694243786-299656987_615100476639636_7692365840215572231_n.jpg)
 
-![聖泉寺 Pura Tirta Empul – 心靈沐浴的神聖體驗](https://images.gobaligo.id/images/2026-04/1776694244261-299934557_615098733306477_1348279925454512382_n.jpg)
+![圣泉寺 Pura Tirta Empul – 心灵沐浴的神圣体验](https://images.gobaligo.id/images/2026-04/1776694244261-299934557_615098733306477_1348279925454512382_n.jpg)
 
-![聖泉寺 Pura Tirta Empul – 心靈沐浴的神聖體驗](https://images.gobaligo.id/images/2026-04/1776694244681-300040601_615104863305864_2150140291621995919_n.jpg)
+![圣泉寺 Pura Tirta Empul – 心灵沐浴的神圣体验](https://images.gobaligo.id/images/2026-04/1776694244681-300040601_615104863305864_2150140291621995919_n.jpg)
 
-![聖泉寺 Pura Tirta Empul – 心靈沐浴的神聖體驗](https://images.gobaligo.id/images/2026-04/1776694245545-300351188_615109116638772_3636812258707032200_n.jpg)
+![圣泉寺 Pura Tirta Empul – 心灵沐浴的神圣体验](https://images.gobaligo.id/images/2026-04/1776694245545-300351188_615109116638772_3636812258707032200_n.jpg)
 
 **圣泉庙简介：神圣的泉水与古老的信仰**
 
@@ -489,7 +489,7 @@ https://youtu.be/MmqfkXw211k?si=lRF-nUKK6GXJ-wKm
 - 绿色沙龙租用费：10,000印尼盾（约USD$1）
 - 储物柜租金：15,000印尼盾（约USD$1）
 
-这些小額费用不仅实惠，还能让你深入体验这项独特的传统文化。
+这些小额费用不仅实惠，还能让你深入体验这项独特的传统文化。
 
 **如何参与圣泉净化仪式？**
 
@@ -532,25 +532,25 @@ https://youtu.be/MmqfkXw211k?si=lRF-nUKK6GXJ-wKm
 
 在乌布的旅途中，我们踏上了一场「麝香猫咖啡」（Kopi Luwak）的探索之旅。这种被誉为全球最昂贵的咖啡，因其独特的制程与风味，成为巴厘岛旅行不可错过的体验之一。此行我们选择参观位于巴厘岛的 **Satria Agrowisata** 农场，亲身见证这杯传奇咖啡的诞生过程。
 
-![全球最昂貴的咖啡之旅：品味人生第一杯麝香貓咖啡](https://images.gobaligo.id/images/2026-04/1776694308230-299973082_615597813256569_7604480419000190401_n.jpg)
+![全球最昂贵的咖啡之旅：品味人生第一杯麝香猫咖啡](https://images.gobaligo.id/images/2026-04/1776694308230-299973082_615597813256569_7604480419000190401_n.jpg)
 
-![全球最昂貴的咖啡之旅：品味人生第一杯麝香貓咖啡](https://images.gobaligo.id/images/2026-04/1776694308676-299999152_615597926589891_8715494880908041300_n.jpg)
+![全球最昂贵的咖啡之旅：品味人生第一杯麝香猫咖啡](https://images.gobaligo.id/images/2026-04/1776694308676-299999152_615597926589891_8715494880908041300_n.jpg)
 
-![全球最昂貴的咖啡之旅：品味人生第一杯麝香貓咖啡](https://images.gobaligo.id/images/2026-04/1776694309225-300000397_615599653256385_181409469064050088_n.jpg)
+![全球最昂贵的咖啡之旅：品味人生第一杯麝香猫咖啡](https://images.gobaligo.id/images/2026-04/1776694309225-300000397_615599653256385_181409469064050088_n.jpg)
 
-![全球最昂貴的咖啡之旅：品味人生第一杯麝香貓咖啡](https://images.gobaligo.id/images/2026-04/1776694309917-300403995_615600266589657_8278194637292763456_n.jpg)
+![全球最昂贵的咖啡之旅：品味人生第一杯麝香猫咖啡](https://images.gobaligo.id/images/2026-04/1776694309917-300403995_615600266589657_8278194637292763456_n.jpg)
 
-![全球最昂貴的咖啡之旅：品味人生第一杯麝香貓咖啡](https://images.gobaligo.id/images/2026-04/1776694310404-298915325_615598443256506_4540067509624814521_n.jpg)
+![全球最昂贵的咖啡之旅：品味人生第一杯麝香猫咖啡](https://images.gobaligo.id/images/2026-04/1776694310404-298915325_615598443256506_4540067509624814521_n.jpg)
 
-![全球最昂貴的咖啡之旅：品味人生第一杯麝香貓咖啡](https://images.gobaligo.id/images/2026-04/1776694311066-299209003_615600023256348_8935762400555371634_n.jpg)
+![全球最昂贵的咖啡之旅：品味人生第一杯麝香猫咖啡](https://images.gobaligo.id/images/2026-04/1776694311066-299209003_615600023256348_8935762400555371634_n.jpg)
 
-![全球最昂貴的咖啡之旅：品味人生第一杯麝香貓咖啡](https://images.gobaligo.id/images/2026-04/1776694311565-299325084_615597649923252_62809578602749830_n.jpg)
+![全球最昂贵的咖啡之旅：品味人生第一杯麝香猫咖啡](https://images.gobaligo.id/images/2026-04/1776694311565-299325084_615597649923252_62809578602749830_n.jpg)
 
-![全球最昂貴的咖啡之旅：品味人生第一杯麝香貓咖啡](https://images.gobaligo.id/images/2026-04/1776694312097-299332022_615598756589808_3272871798566592782_n.jpg)
+![全球最昂贵的咖啡之旅：品味人生第一杯麝香猫咖啡](https://images.gobaligo.id/images/2026-04/1776694312097-299332022_615598756589808_3272871798566592782_n.jpg)
 
-![全球最昂貴的咖啡之旅：品味人生第一杯麝香貓咖啡](https://images.gobaligo.id/images/2026-04/1776694312490-299796971_615600686589615_963286020100953945_n.jpg)
+![全球最昂贵的咖啡之旅：品味人生第一杯麝香猫咖啡](https://images.gobaligo.id/images/2026-04/1776694312490-299796971_615600686589615_963286020100953945_n.jpg)
 
-![全球最昂貴的咖啡之旅：品味人生第一杯麝香貓咖啡](https://images.gobaligo.id/images/2026-04/1776694312920-299817931_615599046589779_3352458998028699330_n.jpg)
+![全球最昂贵的咖啡之旅：品味人生第一杯麝香猫咖啡](https://images.gobaligo.id/images/2026-04/1776694312920-299817931_615599046589779_3352458998028699330_n.jpg)
 
 **麝香猫咖啡的背景故事**
 
@@ -594,25 +594,25 @@ https://youtu.be/MmqfkXw211k?si=lRF-nUKK6GXJ-wKm
 
 ✖️ 我们放弃了两大热门温泉园区，选择了一间仅有 **4间房** 的温馨民宿 **《The Lava Bali and Hot Spring》**，这里的氛围简单而惬意，充满了一种让人想静静停留的悠然💕。
 
-![第五天住宿： 火山旁只有 4 間房的溫泉民宿 《The Lava Bali and Hot Spring》](https://images.gobaligo.id/images/2026-04/1776694374540-301009583_616145276535156_903526056195682687_n.jpg)
+![第五天住宿： 火山旁只有 4 间房的温泉民宿 《The Lava Bali and Hot Spring》](https://images.gobaligo.id/images/2026-04/1776694374540-301009583_616145276535156_903526056195682687_n.jpg)
 
-![第五天住宿： 火山旁只有 4 間房的溫泉民宿 《The Lava Bali and Hot Spring》](https://images.gobaligo.id/images/2026-04/1776694375267-298964368_616144553201895_6489802884394116528_n.jpg)
+![第五天住宿： 火山旁只有 4 间房的温泉民宿 《The Lava Bali and Hot Spring》](https://images.gobaligo.id/images/2026-04/1776694375267-298964368_616144553201895_6489802884394116528_n.jpg)
 
-![第五天住宿： 火山旁只有 4 間房的溫泉民宿 《The Lava Bali and Hot Spring》](https://images.gobaligo.id/images/2026-04/1776694375773-299189946_616149196534764_1707237124414032289_n.jpg)
+![第五天住宿： 火山旁只有 4 间房的温泉民宿 《The Lava Bali and Hot Spring》](https://images.gobaligo.id/images/2026-04/1776694375773-299189946_616149196534764_1707237124414032289_n.jpg)
 
-![第五天住宿： 火山旁只有 4 間房的溫泉民宿 《The Lava Bali and Hot Spring》](https://images.gobaligo.id/images/2026-04/1776694376272-299280393_616145689868448_7688654860185979011_n.jpg)
+![第五天住宿： 火山旁只有 4 间房的温泉民宿 《The Lava Bali and Hot Spring》](https://images.gobaligo.id/images/2026-04/1776694376272-299280393_616145689868448_7688654860185979011_n.jpg)
 
-![第五天住宿： 火山旁只有 4 間房的溫泉民宿 《The Lava Bali and Hot Spring》](https://images.gobaligo.id/images/2026-04/1776694376674-299322760_616147379868279_4254900227975664257_n.jpg)
+![第五天住宿： 火山旁只有 4 间房的温泉民宿 《The Lava Bali and Hot Spring》](https://images.gobaligo.id/images/2026-04/1776694376674-299322760_616147379868279_4254900227975664257_n.jpg)
 
-![第五天住宿： 火山旁只有 4 間房的溫泉民宿 《The Lava Bali and Hot Spring》](https://images.gobaligo.id/images/2026-04/1776694377792-299350981_616145936535090_1346566671302373722_n.jpg)
+![第五天住宿： 火山旁只有 4 间房的温泉民宿 《The Lava Bali and Hot Spring》](https://images.gobaligo.id/images/2026-04/1776694377792-299350981_616145936535090_1346566671302373722_n.jpg)
 
-![第五天住宿： 火山旁只有 4 間房的溫泉民宿 《The Lava Bali and Hot Spring》](https://images.gobaligo.id/images/2026-04/1776694378335-299355239_616147139868303_4775568389060300023_n.jpg)
+![第五天住宿： 火山旁只有 4 间房的温泉民宿 《The Lava Bali and Hot Spring》](https://images.gobaligo.id/images/2026-04/1776694378335-299355239_616147139868303_4775568389060300023_n.jpg)
 
-![第五天住宿： 火山旁只有 4 間房的溫泉民宿 《The Lava Bali and Hot Spring》](https://images.gobaligo.id/images/2026-04/1776694379147-299676687_616145429868474_393160499220795864_n.jpg)
+![第五天住宿： 火山旁只有 4 间房的温泉民宿 《The Lava Bali and Hot Spring》](https://images.gobaligo.id/images/2026-04/1776694379147-299676687_616145429868474_393160499220795864_n.jpg)
 
-![第五天住宿： 火山旁只有 4 間房的溫泉民宿 《The Lava Bali and Hot Spring》](https://images.gobaligo.id/images/2026-04/1776694379656-300042335_616144156535268_8271483608227273702_n.jpg)
+![第五天住宿： 火山旁只有 4 间房的温泉民宿 《The Lava Bali and Hot Spring》](https://images.gobaligo.id/images/2026-04/1776694379656-300042335_616144156535268_8271483608227273702_n.jpg)
 
-![第五天住宿： 火山旁只有 4 間房的溫泉民宿 《The Lava Bali and Hot Spring》](https://images.gobaligo.id/images/2026-04/1776694380585-300570958_616147889868228_8824639950336020904_n.jpg)
+![第五天住宿： 火山旁只有 4 间房的温泉民宿 《The Lava Bali and Hot Spring》](https://images.gobaligo.id/images/2026-04/1776694380585-300570958_616147889868228_8824639950336020904_n.jpg)
 
 ⬆️ 坐在民宿房门口发呆，放空脑袋，惬意感瞬间爆棚😊；踏上阶梯，走到民宿高点的温泉泳池区👣，浸泡在温暖的泉水中，眼前是壮丽的巴杜火山全景，美得令人屏息✨。
 
@@ -672,25 +672,25 @@ https://youtu.be/MmqfkXw211k?si=lRF-nUKK6GXJ-wKm
 - 拜访湖中庙《Pura Segara Ulun Danu Batur》🙏
 - **10:00** 返回住宿点🏡
 
-![《Bali峇里島/Kintamani金塔馬尼》火山之旅](https://images.gobaligo.id/images/2026-04/1776694429772-301089915_616587369824280_4014730414452593818_n.jpg)
+![《Bali峇里岛/Kintamani金塔马尼》火山之旅](https://images.gobaligo.id/images/2026-04/1776694429772-301089915_616587369824280_4014730414452593818_n.jpg)
 
-![《Bali峇里島/Kintamani金塔馬尼》火山之旅](https://images.gobaligo.id/images/2026-04/1776694430250-299629515_616587563157594_3896555538320708525_n.jpg)
+![《Bali峇里岛/Kintamani金塔马尼》火山之旅](https://images.gobaligo.id/images/2026-04/1776694430250-299629515_616587563157594_3896555538320708525_n.jpg)
 
-![《Bali峇里島/Kintamani金塔馬尼》火山之旅](https://images.gobaligo.id/images/2026-04/1776694430683-299653004_616590383157312_4633124295830391867_n.jpg)
+![《Bali峇里岛/Kintamani金塔马尼》火山之旅](https://images.gobaligo.id/images/2026-04/1776694430683-299653004_616590383157312_4633124295830391867_n.jpg)
 
-![《Bali峇里島/Kintamani金塔馬尼》火山之旅](https://images.gobaligo.id/images/2026-04/1776694431578-299670436_616589766490707_1810814971220767821_n.jpg)
+![《Bali峇里岛/Kintamani金塔马尼》火山之旅](https://images.gobaligo.id/images/2026-04/1776694431578-299670436_616589766490707_1810814971220767821_n.jpg)
 
-![《Bali峇里島/Kintamani金塔馬尼》火山之旅](https://images.gobaligo.id/images/2026-04/1776694432088-300000603_616585446491139_1489457710914450654_n.jpg)
+![《Bali峇里岛/Kintamani金塔马尼》火山之旅](https://images.gobaligo.id/images/2026-04/1776694432088-300000603_616585446491139_1489457710914450654_n.jpg)
 
-![《Bali峇里島/Kintamani金塔馬尼》火山之旅](https://images.gobaligo.id/images/2026-04/1776694432592-300213130_616587199824297_5281643465327632742_n.jpg)
+![《Bali峇里岛/Kintamani金塔马尼》火山之旅](https://images.gobaligo.id/images/2026-04/1776694432592-300213130_616587199824297_5281643465327632742_n.jpg)
 
-![《Bali峇里島/Kintamani金塔馬尼》火山之旅](https://images.gobaligo.id/images/2026-04/1776694433220-300387192_616591499823867_8292423515973974467_n.jpg)
+![《Bali峇里岛/Kintamani金塔马尼》火山之旅](https://images.gobaligo.id/images/2026-04/1776694433220-300387192_616591499823867_8292423515973974467_n.jpg)
 
-![《Bali峇里島/Kintamani金塔馬尼》火山之旅](https://images.gobaligo.id/images/2026-04/1776694433929-300643257_616587073157643_87960158572801316_n.jpg)
+![《Bali峇里岛/Kintamani金塔马尼》火山之旅](https://images.gobaligo.id/images/2026-04/1776694433929-300643257_616587073157643_87960158572801316_n.jpg)
 
-![《Bali峇里島/Kintamani金塔馬尼》火山之旅](https://images.gobaligo.id/images/2026-04/1776694434541-300661956_616593816490302_2801018106897816007_n.jpg)
+![《Bali峇里岛/Kintamani金塔马尼》火山之旅](https://images.gobaligo.id/images/2026-04/1776694434541-300661956_616593816490302_2801018106897816007_n.jpg)
 
-![《Bali峇里島/Kintamani金塔馬尼》火山之旅](https://images.gobaligo.id/images/2026-04/1776694435060-300794608_616588519824165_8376344951813746036_n.jpg)
+![《Bali峇里岛/Kintamani金塔马尼》火山之旅](https://images.gobaligo.id/images/2026-04/1776694435060-300794608_616588519824165_8376344951813746036_n.jpg)
 
 🛻 **吉普车之旅亮点**
 
@@ -725,21 +725,21 @@ https://youtu.be/MmqfkXw211k?si=lRF-nUKK6GXJ-wKm
 
 🌟 **私心推荐：《Akasa Kintamani Coffee》**
 
-![金塔馬尼咖啡廳探秘：浪漫的火山景觀餐廳](https://images.gobaligo.id/images/2026-04/1776694517636-299902128_616996306450053_5237196238726407165_n.jpg)
+![金塔马尼咖啡厅探秘：浪漫的火山景观餐厅](https://images.gobaligo.id/images/2026-04/1776694517636-299902128_616996306450053_5237196238726407165_n.jpg)
 
-![金塔馬尼咖啡廳探秘：浪漫的火山景觀餐廳](https://images.gobaligo.id/images/2026-04/1776694518086-299977944_616995246450159_6476396137323995264_n.jpg)
+![金塔马尼咖啡厅探秘：浪漫的火山景观餐厅](https://images.gobaligo.id/images/2026-04/1776694518086-299977944_616995246450159_6476396137323995264_n.jpg)
 
-![金塔馬尼咖啡廳探秘：浪漫的火山景觀餐廳](https://images.gobaligo.id/images/2026-04/1776694518555-299996980_616998169783200_505265722711658485_n.jpg)
+![金塔马尼咖啡厅探秘：浪漫的火山景观餐厅](https://images.gobaligo.id/images/2026-04/1776694518555-299996980_616998169783200_505265722711658485_n.jpg)
 
-![金塔馬尼咖啡廳探秘：浪漫的火山景觀餐廳](https://images.gobaligo.id/images/2026-04/1776694519498-300216342_616998849783132_1624655231078055146_n.jpg)
+![金塔马尼咖啡厅探秘：浪漫的火山景观餐厅](https://images.gobaligo.id/images/2026-04/1776694519498-300216342_616998849783132_1624655231078055146_n.jpg)
 
-![金塔馬尼咖啡廳探秘：浪漫的火山景觀餐廳](https://images.gobaligo.id/images/2026-04/1776694519968-300365305_616997336449950_5389052504735929535_n.jpg)
+![金塔马尼咖啡厅探秘：浪漫的火山景观餐厅](https://images.gobaligo.id/images/2026-04/1776694519968-300365305_616997336449950_5389052504735929535_n.jpg)
 
-![金塔馬尼咖啡廳探秘：浪漫的火山景觀餐廳](https://images.gobaligo.id/images/2026-04/1776694520625-300371255_616996163116734_5773398780777002453_n.jpg)
+![金塔马尼咖啡厅探秘：浪漫的火山景观餐厅](https://images.gobaligo.id/images/2026-04/1776694520625-300371255_616996163116734_5773398780777002453_n.jpg)
 
-![金塔馬尼咖啡廳探秘：浪漫的火山景觀餐廳](https://images.gobaligo.id/images/2026-04/1776694521168-300384378_616996116450072_4379230647266340353_n.jpg)
+![金塔马尼咖啡厅探秘：浪漫的火山景观餐厅](https://images.gobaligo.id/images/2026-04/1776694521168-300384378_616996116450072_4379230647266340353_n.jpg)
 
-![金塔馬尼咖啡廳探秘：浪漫的火山景觀餐廳](https://images.gobaligo.id/images/2026-04/1776694521737-300507570_616995679783449_8623213883880201880_n.jpg)
+![金塔马尼咖啡厅探秘：浪漫的火山景观餐厅](https://images.gobaligo.id/images/2026-04/1776694521737-300507570_616995679783449_8623213883880201880_n.jpg)
 
 - **180度无死角火山美景：**
   每个座位都能直接欣赏巴杜火山的全景，美到让人屏息，根本不想离开💯。
@@ -760,25 +760,25 @@ https://youtu.be/MmqfkXw211k?si=lRF-nUKK6GXJ-wKm
 
 「Sebatu村庄」，位于乌布北方，这里远离人群与喧嚣，仿佛隐藏在地图之外的秘密基地。当其他旅人停留在乌布的私人泳池Villa时，我们选择走得更远，住进了树梢间的奢华竹编树屋——**一场与大自然亲密接触的冒险之旅！**
 
-![第六天住宿推薦《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/images/2026-04/1776694560182-298255889_609332360549781_1268412654775479789_n.jpg)
+![第六天住宿推荐《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/images/2026-04/1776694560182-298255889_609332360549781_1268412654775479789_n.jpg)
 
-![第六天住宿推薦《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/images/2026-04/1776694560727-298288496_609334533882897_2644321618949918375_n.jpg)
+![第六天住宿推荐《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/images/2026-04/1776694560727-298288496_609334533882897_2644321618949918375_n.jpg)
 
-![第六天住宿推薦《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/images/2026-04/1776694561442-298394767_609333007216383_6941368034664531489_n.jpg)
+![第六天住宿推荐《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/images/2026-04/1776694561442-298394767_609333007216383_6941368034664531489_n.jpg)
 
-![第六天住宿推薦《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/images/2026-04/1776694562038-298400204_609334870549530_497849704155467125_n.jpg)
+![第六天住宿推荐《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/images/2026-04/1776694562038-298400204_609334870549530_497849704155467125_n.jpg)
 
-![第六天住宿推薦《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/images/2026-04/1776694562645-298411590_609336307216053_7305530392903380058_n.jpg)
+![第六天住宿推荐《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/images/2026-04/1776694562645-298411590_609336307216053_7305530392903380058_n.jpg)
 
-![第六天住宿推薦《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/images/2026-04/1776694563790-298588415_609339397215744_8642528289106555521_n.jpg)
+![第六天住宿推荐《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/images/2026-04/1776694563790-298588415_609339397215744_8642528289106555521_n.jpg)
 
-![第六天住宿推薦《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/images/2026-04/1776694564397-298735760_609335520549465_1979672484736525676_n.jpg)
+![第六天住宿推荐《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/images/2026-04/1776694564397-298735760_609335520549465_1979672484736525676_n.jpg)
 
-![第六天住宿推薦《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/images/2026-04/1776694564910-298994173_609337127215971_5590014833968830680_n.jpg)
+![第六天住宿推荐《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/images/2026-04/1776694564910-298994173_609337127215971_5590014833968830680_n.jpg)
 
-![第六天住宿推薦《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/images/2026-04/1776694565430-299029934_609337343882616_1028131341141026577_n.jpg)
+![第六天住宿推荐《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/images/2026-04/1776694565430-299029934_609337343882616_1028131341141026577_n.jpg)
 
-![第六天住宿推薦《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/images/2026-04/1776694565888-299032805_609336023882748_8399785905067922649_n.jpg)
+![第六天住宿推荐《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/images/2026-04/1776694565888-299032805_609336023882748_8399785905067922649_n.jpg)
 
 🏡 **树屋初印象：自然与奢华的完美结合**
 
@@ -847,7 +847,7 @@ Sebatu Sanctuary Eco-resort 是一个让人完全放松、回归自然的地方�
 
 如果你也向往一场与丛林的亲密接触，那就赶紧预订吧！🌲💚
 
-![第六天住宿推薦《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/vocus/vocus_b80d9684405aba0db01f6d3e125e98b5.jpg)
+![第六天住宿推荐《Sebatu Sanctuary Eco-resort》](https://images.gobaligo.id/vocus/vocus_b80d9684405aba0db01f6d3e125e98b5.jpg)
 
 ▶[**看看另外9家令人叹为观止的竹屋别墅 bamboo villa**](/zh-cn/blog/ubud-treehouse-bamboo-villa-stays/)
 
@@ -859,7 +859,7 @@ Sebatu Sanctuary Eco-resort 是一个让人完全放松、回归自然的地方�
 
 🌙 夜宿《Mara River Safari Lodge》，住进 Kifaru 家庭房，享受双卧室舒适空间，并可近距离喂食斑马、遇见大象，甚至在餐厅与狮子共进早餐！
 
-![《夜宿野生動物園》 - 與斑馬、大象、獅子的零距離接觸！](https://images.gobaligo.id/vocus/vocus_d4b372474f21819999f8a11e41ec4ee7.jpg)
+![《夜宿野生动物园》 - 与斑马、大象、狮子的零距离接触！](https://images.gobaligo.id/vocus/vocus_d4b372474f21819999f8a11e41ec4ee7.jpg)
 
 ✨ **亮点：**
 
@@ -879,7 +879,7 @@ Sebatu Sanctuary Eco-resort 是一个让人完全放松、回归自然的地方�
 
 如果你在巴厘岛旅游，强烈推荐你使用Gede的包车服务！Gede是一位非常专业且有耐心的司机，无论是家庭旅游还是一般观光，他都能提供贴心的服务。
 
-![我們大力推薦的包車服務](https://images.gobaligo.id/vocus/vocus_44fc7398e88b59cba7815abcb689d3a4.jpg)
+![我们大力推荐的包车服务](https://images.gobaligo.id/vocus/vocus_44fc7398e88b59cba7815abcb689d3a4.jpg)
 
 📋 **服务亮点：**
 
@@ -900,7 +900,7 @@ Sebatu Sanctuary Eco-resort 是一个让人完全放松、回归自然的地方�
 
 📍 **联系方式：**
 
-![我們大力推薦的包車服務](https://images.gobaligo.id/vocus/vocus_fad9b3df1b2d1b227dff2547bdf7c751.jpg)
+![我们大力推荐的包车服务](https://images.gobaligo.id/vocus/vocus_fad9b3df1b2d1b227dff2547bdf7c751.jpg)
 
 - LINE ID : Bopeas29
 - WhatsApp : +62 8786 2004 094
@@ -927,7 +927,7 @@ PS 印尼是个收小费的国家，请大家不吝啬多给一点小费，因�
 
 您觉得 [Let's Play and Eat 胡志明市](https://www.facebook.com/profile.php?id=100068951930592) 他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程哦！
 
-![完整遊記分享：](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
+![完整游记分享：](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
 
 点击这里观看更多巴厘岛精彩游记
 

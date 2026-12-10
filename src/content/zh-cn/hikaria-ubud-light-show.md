@@ -13,7 +13,7 @@ originalUrl: 'https://vocus.cc/article/69113993fd897800015bfa87'
 lang: zh-cn
 _srcHash: 7efe1076fba9a115d0fe89366f5e7c63
 ---
-![夜幕下的幻光雨林：峇里島烏布Hikaria沉浸式光影藝術體驗](https://images.gobaligo.id/vocus/vocus_513b249c4e9a87d33d49c0e009653ed8.jpg)
+![夜幕下的幻光雨林：峇里岛乌布Hikaria沉浸式光影艺术体验](https://images.gobaligo.id/vocus/vocus_513b249c4e9a87d33d49c0e009653ed8.jpg)
 
 **先说结论**：Hikaria 位于乌布 Greenkubu Restaurant and Swing 森林内，是**全长约 1 公里**的沉浸式夜间光影步道，以巴厘岛神话（光之神 Sanjara 与影之神 Wisaka）为叙事主题，日落后开放，适合安排傍晚到夜间的独特体验行程，老少皆宜。
 
@@ -27,9 +27,9 @@ Hikaria不仅是一场灯光秀，更是传统叙事与尖端技术的完美融�
 
 Hikaria以巴厘岛传统神话为灵感，讲述光之神Sanjara与影之神Wisaka的传说。沿着全长约1公里的步道漫步，游客将亲身经历一场**沉浸式夜行光影艺术体验**。先进的投影映射技术与自然环境完美结合，创造出既宁静又梦幻的氛围，让人仿佛步入童话世界。
 
-![走進峇里島神話的光影敘事](https://images.gobaligo.id/vocus/vocus_68a1930e4635d2ab71c3554c09582037.png)
+![走进峇里岛神话的光影叙事](https://images.gobaligo.id/vocus/vocus_68a1930e4635d2ab71c3554c09582037.png)
 
-![走進峇里島神話的光影敘事](https://images.gobaligo.id/vocus/vocus_2ad9af9756ee9fbfaf5b9ff3f7639238.jpg)
+![走进峇里岛神话的光影叙事](https://images.gobaligo.id/vocus/vocus_2ad9af9756ee9fbfaf5b9ff3f7639238.jpg)
 
 许多访客都赞叹这里的灯光装置和音乐与周围的自然环境和谐共存，营造出令人忘却尘嚣的奇幻空间。整个园区维护良好，便于游客四处走动探索，而亲切友善的工作人员总是在需要时提供协助，确保每位游客都能享受这段神奇旅程。
 
@@ -37,19 +37,19 @@ Hikaria以巴厘岛传统神话为灵感，讲述光之神Sanjara与影之神Wis
 
 Hikaria最令人称道的特色之一，就是处处都是绝佳的拍照点。从引人注目的灯光装置到标志性的巨型月亮，每个转角都能捕捉夜晚的魔幻时刻。特别值得一提的是，这里提供**专业的免费摄影服务**，在最佳拍摄点有摄影师为游客留下美好回忆。
 
-![絕美拍照聖地與難忘體驗](https://images.gobaligo.id/vocus/vocus_ebd7298ffdf5d655290876b9de03c786.png)
+![绝美拍照圣地与难忘体验](https://images.gobaligo.id/vocus/vocus_ebd7298ffdf5d655290876b9de03c786.png)
 
-![絕美拍照聖地與難忘體驗](https://images.gobaligo.id/vocus/vocus_399947f4c176edbcc3b2f21dbb98d60a.jpg)
+![绝美拍照圣地与难忘体验](https://images.gobaligo.id/vocus/vocus_399947f4c176edbcc3b2f21dbb98d60a.jpg)
 
-![絕美拍照聖地與難忘體驗](https://images.gobaligo.id/vocus/vocus_c31af6bee0eb13d66274b0f0e627f998.jpg)
+![绝美拍照圣地与难忘体验](https://images.gobaligo.id/vocus/vocus_c31af6bee0eb13d66274b0f0e627f998.jpg)
 
-![絕美拍照聖地與難忘體驗](https://images.gobaligo.id/vocus/vocus_259279cde4722b281168b2133f65f2cc.png)
+![绝美拍照圣地与难忘体验](https://images.gobaligo.id/vocus/vocus_259279cde4722b281168b2133f65f2cc.png)
 
 「这里的每个角落都非常适合拍照打卡，」一位摄影爱好者分享道：「来之前请确保准备好适合低光条件的相机，这样您的照片才能完美呈现这里的魔法。」
 
 除了拍照，Hikaria还提供**服装租借服务**，游客可以选择日本浴衣、巴厘岛传统服装或各式连衣裙，让自己完全融入这个光影童话中，提升整体体验感。
 
-![絕美拍照聖地與難忘體驗](https://images.gobaligo.id/vocus/vocus_31e8c69bd8a6a27fb15fbf7a59bde81a.png)
+![绝美拍照圣地与难忘体验](https://images.gobaligo.id/vocus/vocus_31e8c69bd8a6a27fb15fbf7a59bde81a.png)
 
 ## 实用参观信息
 

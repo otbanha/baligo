@@ -34,7 +34,7 @@ originalUrl: 'https://vocus.cc/article/67451f5afd89780001f002f2'
 lang: zh-cn
 _srcHash: aa616bae71259b1b6d09f3c244092d63
 ---
-![峇里島烏布瑜伽住宿推薦：10間結合瑜珈課程與心靈放鬆的夢幻選擇](https://images.gobaligo.id/vocus/vocus_7c732b073f5ce52b19b42925c798cc9d.jpg)
+![峇里岛乌布瑜伽住宿推荐：10间结合瑜珈课程与心灵放松的梦幻选择](https://images.gobaligo.id/vocus/vocus_7c732b073f5ce52b19b42925c798cc9d.jpg)
 
 **先讲结论**：乌布瑜伽住宿精选 **10 间**，结合稻田景观、阿育吠陀疗程与静心冥想课程，适合瑜伽初学者到经验丰富的修行者，想在度假同时兼顾身心灵调养的旅客可依环境风格与课程内容挑选。
 

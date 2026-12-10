@@ -28,7 +28,7 @@ _srcHash: 37321ba9912fd9c2aeb885e1c25b1208
 
 其中，eSIM技术的普及被视为一项正面的进步，但SIM卡数量限制的新政策，可能使外国人在印尼使用手机变得更加复杂。
 
-![印尼行動通訊新政策：eSIM與SIM卡限額即將實施！](https://images.gobaligo.id/vocus/vocus_c092bff8309cf706ba1895ecc3468d9d.jpg)
+![印尼行动通讯新政策：eSIM与SIM卡限额即将实施！](https://images.gobaligo.id/vocus/vocus_c092bff8309cf706ba1895ecc3468d9d.jpg)
 
 ## 🔍 eSIM技术成为印尼移动通信新趋势
 

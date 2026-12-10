@@ -27,7 +27,7 @@ _srcHash: 95b3dc2815de4bc06579e380b6efa98b
 
 这次嘉年华的亮点之一便是来自千里之外的特立尼达和多巴哥(Trinidad & Tobago )的风味。活动期间将举办八个主题活动，并有一场展现多元文化的街头游行。此外，还将安排一系列巴厘岛的观光行程，让您在欣赏巴厘岛自然美景的同时，感受加勒比文化的独特魅力。
 
-![示意圖](https://images.gobaligo.id/vocus/vocus_9838526bad370670d5f3181a4b7bf73b.png)
+![示意图](https://images.gobaligo.id/vocus/vocus_9838526bad370670d5f3181a4b7bf73b.png)
 
 示意图
 
@@ -37,7 +37,7 @@ _srcHash: 95b3dc2815de4bc06579e380b6efa98b
 
 这场嘉年华的诞生得益于Caribbean Vybez的创始人伊森·奥古斯特（Ethan Auguste）。奥古斯特于2019年首次来到巴厘岛，并决定将这里打造成特立尼达和多巴哥文化在东南亚的新家。他早在2009年便将加勒比文化带入阿联酋，如今又将特立尼达和多巴哥的Soca音乐与嘉年华文化带到了巴厘岛。
 
-![示意圖](https://images.gobaligo.id/vocus/vocus_54d9e6b6c41c3e7fab4a5c959e61313c.png)
+![示意图](https://images.gobaligo.id/vocus/vocus_54d9e6b6c41c3e7fab4a5c959e61313c.png)
 
 示意图
 
@@ -49,11 +49,11 @@ _srcHash: 95b3dc2815de4bc06579e380b6efa98b
 
 次日，巴厘岛色彩节将在海滩上举行特别的J'ouvert活动，紧随其后的是加勒比灵魂音乐会，这场音乐会将汇聚来自加勒比地区的顶尖艺人，为嘉年华画上完美句点。
 
-![示意圖](https://images.gobaligo.id/vocus/vocus_9fe3a94fac8dbb2d1217b97978cfd46e.png)
+![示意图](https://images.gobaligo.id/vocus/vocus_9fe3a94fac8dbb2d1217b97978cfd46e.png)
 
 示意图
 
-![2024 活動表](https://images.gobaligo.id/vocus/vocus_47eaad955a694aadb425fcec8c2c4128.png)
+![2024 活动表](https://images.gobaligo.id/vocus/vocus_47eaad955a694aadb425fcec8c2c4128.png)
 
 2024 活动表
 

@@ -31,7 +31,7 @@ Dewa Alit补充说：「关于商贩的安置等问题，我们将在会议中�
 
 截至目前，火灾原因仍在调查中。据悉，火源可能来自地下室的摩托车停车场。
 
-![來自地下室的火源](https://images.gobaligo.id/vocus/vocus_6ac95f10017f4b0d0ac67ff54450d72b.png)
+![来自地下室的火源](https://images.gobaligo.id/vocus/vocus_6ac95f10017f4b0d0ac67ff54450d72b.png)
 
 来自地下室的火源
 

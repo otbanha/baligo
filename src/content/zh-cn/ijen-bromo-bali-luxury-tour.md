@@ -28,9 +28,9 @@ lang: zh-cn
 _srcHash: 84e842eeccd52f074ce5496f36fda1eb
 ---
 
-![【伊真火山+峇里島】夢幻藍火+賽武瀑布+布羅莫日出｜輕奢五日遊全包](https://images.gobaligo.id/vocus/vocus_95d91a1539287683737d3e0a04d1e1c8.jpg)
+![【伊真火山+峇里岛】梦幻蓝火+赛武瀑布+布罗莫日出｜轻奢五日游全包](https://images.gobaligo.id/vocus/vocus_95d91a1539287683737d3e0a04d1e1c8.jpg)
 
-![【伊真火山+峇里島】夢幻藍火+賽武瀑布+布羅莫日出｜輕奢五日遊全包](https://images.gobaligo.id/vocus/vocus_b4fa1582dee57d138f6c28b896f04869.jpg)
+![【伊真火山+峇里岛】梦幻蓝火+赛武瀑布+布罗莫日出｜轻奢五日游全包](https://images.gobaligo.id/vocus/vocus_b4fa1582dee57d138f6c28b896f04869.jpg)
 
 **先讲结论**：这是结合巴厘岛与爪哇岛的轻奢五日全包行程，主打**伊真火山蓝火 + 布罗莫火山日出云海 + 赛武瀑布**三大奇观，全程 VIP 包车、入住私人泳池 Villa、无自费无购物站，并安排罗威纳海岸与野生海豚共游，适合想同时体验探险与度假质感的旅客。
 
@@ -42,17 +42,17 @@ _srcHash: 84e842eeccd52f074ce5496f36fda1eb
 - **魔幻体验**：罗威纳海岸与野生海豚共游
 - **纯玩保证**：无自费、无购物站，全程VIP包车服务
 
-![行程亮點](https://images.gobaligo.id/images/2026-04/1775404200123-5-5.jpg)
+![行程亮点](https://images.gobaligo.id/images/2026-04/1775404200123-5-5.jpg)
 
-![行程亮點](https://images.gobaligo.id/images/2026-04/1775404200628-006376400_1707282570-ijen.jpeg)
+![行程亮点](https://images.gobaligo.id/images/2026-04/1775404200628-006376400_1707282570-ijen.jpeg)
 
-![行程亮點](https://images.gobaligo.id/images/2026-04/1775404201229-bromo-sunrise_800x533-jpg.jpeg)
+![行程亮点](https://images.gobaligo.id/images/2026-04/1775404201229-bromo-sunrise_800x533-jpg.jpeg)
 
-![行程亮點](https://images.gobaligo.id/images/2026-04/1775404201631-486356507_2592775824255286_8287552600759979543_n.jpg)
+![行程亮点](https://images.gobaligo.id/images/2026-04/1775404201631-486356507_2592775824255286_8287552600759979543_n.jpg)
 
-![行程亮點](https://images.gobaligo.id/images/2026-04/1775404202357-67.jpg)
+![行程亮点](https://images.gobaligo.id/images/2026-04/1775404202357-67.jpg)
 
-![行程亮點](https://images.gobaligo.id/images/2026-04/1775404202716-tumpak-sewu-best-waterfall-indonesia-java-foot-1920x1281.jpg)
+![行程亮点](https://images.gobaligo.id/images/2026-04/1775404202716-tumpak-sewu-best-waterfall-indonesia-java-foot-1920x1281.jpg)
 
 ***
 
@@ -84,7 +84,7 @@ _srcHash: 84e842eeccd52f074ce5496f36fda1eb
 
 ## 🌟 特色说明
 
-![行程內容，還有更多等你來洽詢！](https://images.gobaligo.id/vocus/vocus_5feb64fbff7a18ccf5950b6effdf37ca.jpg)
+![行程内容，还有更多等你来洽询！](https://images.gobaligo.id/vocus/vocus_5feb64fbff7a18ccf5950b6effdf37ca.jpg)
 
 行程内容，还有更多等你来咨询！
 

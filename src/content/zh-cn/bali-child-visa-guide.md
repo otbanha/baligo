@@ -19,7 +19,7 @@ _srcHash: e1c8a539d3bf039044840f42e7b9542b
 
 带着孩子前往巴厘岛度假是许多家庭的梦想行程。不过在出发前，关于签证的问题总是让家长们伤透脑筋，尤其是「两岁小孩该办什么签证？」、「全家人要一起排队落地签吗？」这类问题。这篇文章将为你解答所有疑惑，让你的家族旅行从入境就顺畅无阻！
 
-![峇里島家族旅遊：兒童簽證完整攻略](https://images.gobaligo.id/vocus/vocus_9b12e310451ce513776f9b8ae272b6ee.png)
+![峇里岛家族旅游：儿童签证完整攻略](https://images.gobaligo.id/vocus/vocus_9b12e310451ce513776f9b8ae272b6ee.png)
 
 ## 两岁孩童可以办电子签证吗？
 
@@ -58,7 +58,7 @@ _srcHash: e1c8a539d3bf039044840f42e7b9542b
 
 ## 巴厘岛机场入境实战经验分享
 
-![峇里島機場入境實戰經驗分享](https://images.gobaligo.id/vocus/vocus_bf7e7e7e9e394b75fc46a3b7bffd0242.png)
+![峇里岛机场入境实战经验分享](https://images.gobaligo.id/vocus/vocus_bf7e7e7e9e394b75fc46a3b7bffd0242.png)
 
 根据社团网友的实际经验，巴厘岛机场的入境流程已经非常现代化和人性化。以下是带着孩子入境的实际状况：
 
@@ -83,7 +83,7 @@ _srcHash: e1c8a539d3bf039044840f42e7b9542b
 
 ## 申请电子签证的步骤
 
-![未滿6歲的孩童怎麼辦？](https://images.gobaligo.id/vocus/vocus_76c9b5544365f93581cd66180920e6d7.png)
+![未满6岁的孩童怎么办？](https://images.gobaligo.id/vocus/vocus_76c9b5544365f93581cd66180920e6d7.png)
 
 1. **上网申请**：前往[印尼移民局官方电子签证网站](https://evisa.imigrasi.go.id/)
 2. **填写资料**：包括所有家庭成员的护照信息
@@ -93,9 +93,9 @@ _srcHash: e1c8a539d3bf039044840f42e7b9542b
 
 **延伸阅读:** [印尼巴厘岛入境使用「All Indonesia」入境卡｜1分钟搞懂最新流程：下飞机→过海关→领行李全攻略](/zh-cn/blog/bali-all-indonesia-arrival-guide/)
 
-![申請電子簽證的步驟](https://images.gobaligo.id/vocus/vocus_a0603b99fe6343a76c317f76555a027a.png)
+![申请电子签证的步骤](https://images.gobaligo.id/vocus/vocus_a0603b99fe6343a76c317f76555a027a.png)
 
-**延伸閱讀:** [印尼峇里島入境使用「All Indonesia」入境卡｜1分鐘搞懂最新流程：下飛機→過海關→領行李全攻略](/zh-cn/blog/bali-all-indonesia-arrival-guide/)
+**延伸阅读:** [印尼峇里岛入境使用「All Indonesia」入境卡｜1分钟搞懂最新流程：下飞机→过海关→领行李全攻略](/zh-cn/blog/bali-all-indonesia-arrival-guide/)
 
 ### **行前必做**：
 
@@ -118,7 +118,7 @@ _srcHash: e1c8a539d3bf039044840f42e7b9542b
 ✅ **善用自动通关** - 6岁以上成员快速入境，未满6岁有专属通道
 ✅ **不要担心** - 机场人员友善专业，会协助带孩子的家庭
 
-![總結建議](https://images.gobaligo.id/vocus/vocus_73f1a040162a13ae8da89393c144d3ba.png)
+![总结建议](https://images.gobaligo.id/vocus/vocus_73f1a040162a13ae8da89393c144d3ba.png)
 
 巴厘岛的入境系统已经非常完善和人性化，只要事前做好准备，带着孩子入境也能轻松又顺利。带小朋友的家庭别忘了参考我们的家庭亲子专栏哦！祝你们有个美好的家庭假期！
 

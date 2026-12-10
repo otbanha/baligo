@@ -20,7 +20,7 @@ _srcHash: 190ff0385ebf88833740366068f62e7e
 ---
 （以下图文内容由团友[Chuang Ling Chun](https://www.facebook.com/groups/131689774044943/user/100002621353548/) 提供，并同意我们重新编排)
 
-![圖：Chuang Ling Chun提供](https://images.gobaligo.id/vocus/vocus_89c0e442af141e0918d02b83f0abe2f0.jpg)
+![图：Chuang Ling Chun提供](https://images.gobaligo.id/vocus/vocus_89c0e442af141e0918d02b83f0abe2f0.jpg)
 
 图：Chuang Ling Chun提供
 
@@ -45,7 +45,7 @@ _srcHash: 190ff0385ebf88833740366068f62e7e
 
 **包车导游**： 我帮妈妈他们安排的包车导游是 Ani 和她的老公。在网上社群中，有人推荐了一种包车服务的形式是导游+司机的形式，我觉得这样的安排非常不错。很幸运地，我订到了 Ani，她和她的丈夫是我们的导游和司机。
 
-![最左 Ani，最右她老公。圖：Chuang Ling Chun提供](https://images.gobaligo.id/vocus/vocus_3a8cb05588a1f7b6f9c62d9e201b3b36.jpg)
+![最左 Ani，最右她老公。图：Chuang Ling Chun提供](https://images.gobaligo.id/vocus/vocus_3a8cb05588a1f7b6f9c62d9e201b3b36.jpg)
 
 最左 Ani，最右她老公。图：Chuang Ling Chun提供
 
@@ -57,7 +57,7 @@ _srcHash: 190ff0385ebf88833740366068f62e7e
 
 妈妈他们的巴厘岛探险从乌鲁瓦图神庙开始。尽管天气不理想，没有看到夕阳有点可惜，但他们依然感受到了这座神圣寺庙的神秘魅力。本来想要现场购买火舞票的，不幸是已经全部卖完了，所以没有看到巴厘岛上最震撼的火舞秀。
 
-![烏魯瓦圖火舞秀示意圖](https://images.gobaligo.id/vocus/vocus_9f459e59e9ac9162a1728c28ce509b13.png)
+![乌鲁瓦图火舞秀示意图](https://images.gobaligo.id/vocus/vocus_9f459e59e9ac9162a1728c28ce509b13.png)
 
 乌鲁瓦图火舞秀示意图
 
@@ -73,7 +73,7 @@ PinkCoco Uluwatu
 
 ## 第二天：乌布的仙境之旅
 
-![圖：Chuang Ling Chun提供](https://images.gobaligo.id/vocus/vocus_c866025d6c35db35dc6e898935c8ca44.jpg)
+![图：Chuang Ling Chun提供](https://images.gobaligo.id/vocus/vocus_c866025d6c35db35dc6e898935c8ca44.jpg)
 
 图：Chuang Ling Chun提供
 
@@ -83,7 +83,7 @@ Ani知道我妈妈爱拍照，于是推荐了一个荡秋千的行程，每人40
 
 > [Ubud Swing 乌布玩秋千：巴厘岛最美的8个秋千拍照胜地｜乌布秋千/租礼服攻略](/zh-cn/blog/ubud-jungle-swings-photo-guide/)
 
-![圖：Chuang Ling Chun提供 + 網路截圖](https://images.gobaligo.id/vocus/vocus_a3fd5654938f7fafc790509041021cf0.jpg)
+![图：Chuang Ling Chun提供 + 网路截图](https://images.gobaligo.id/vocus/vocus_a3fd5654938f7fafc790509041021cf0.jpg)
 
 图：Chuang Ling Chun提供 + 网络截图
 
@@ -99,7 +99,7 @@ Ani知道我妈妈爱拍照，于是推荐了一个荡秋千的行程，每人40
 
 ## 第三天：攀登巴杜尔火山
 
-![圖：Chuang Ling Chun提供 + 網路截圖](https://images.gobaligo.id/vocus/vocus_548cf67773348b69fd7b603da034b58a.jpg)
+![图：Chuang Ling Chun提供 + 网路截图](https://images.gobaligo.id/vocus/vocus_548cf67773348b69fd7b603da034b58a.jpg)
 
 图：Chuang Ling Chun提供 + 网络截图
 
@@ -117,7 +117,7 @@ Oculus Bali
 
 ## 第四天：探索水神庙及Jatiluwih梯田
 
-![水神廟及Jatiluwih梯田網路圖](https://images.gobaligo.id/vocus/vocus_1a182bc44c2a99ce30e258a6eb4250b6.jpg)
+![水神庙及Jatiluwih梯田网路图](https://images.gobaligo.id/vocus/vocus_1a182bc44c2a99ce30e258a6eb4250b6.jpg)
 
 水神庙及Jatiluwih梯田网络图
 
@@ -147,7 +147,7 @@ Grün Canggu Garden
 
 因为最后一晚我安排他们去住别墅，我们希望能早早进入房间。当天请导游 Ani 简单带他们去海神庙参观，并且买了一些土特产。
 
-![海神廟 圖：Chuang Ling Chun提供](https://images.gobaligo.id/vocus/vocus_4669fa0d741e4314cf6f919fd1e28860.jpg)
+![海神庙 图：Chuang Ling Chun提供](https://images.gobaligo.id/vocus/vocus_4669fa0d741e4314cf6f919fd1e28860.jpg)
 
 海神庙 图：Chuang Ling Chun提供
 
@@ -193,7 +193,7 @@ New Pondok Sara Villas
 
 您觉得Ling Chun帮妈妈安排的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程喔！
 
-![點擊這裡觀看更多峇里島精彩遊記](https://images.gobaligo.id/vocus/vocus_2cae3f946daa57d0d52cc5ffe15c7bc8.jpg)
+![点击这里观看更多峇里岛精彩游记](https://images.gobaligo.id/vocus/vocus_2cae3f946daa57d0d52cc5ffe15c7bc8.jpg)
 
 点击这里观看更多巴厘岛精彩游记
 

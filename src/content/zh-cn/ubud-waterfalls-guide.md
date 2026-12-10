@@ -25,7 +25,7 @@ _srcHash: 93df6223cf88fff835fdbd6a25c15464
 
 ## **Tegenungan瀑布：宏伟而宁静的瀑布**
 
-![Tegenungan瀑布：宏偉而寧靜的瀑布](https://images.gobaligo.id/vocus/vocus_6a9db9041f0434772c136e35c8293b08.jpg)
+![Tegenungan瀑布：宏伟而宁静的瀑布](https://images.gobaligo.id/vocus/vocus_6a9db9041f0434772c136e35c8293b08.jpg)
 
 **▶地点和进入方式**
 
@@ -73,7 +73,7 @@ https://youtu.be/-0KOzA9nPGY
 
 ## **Tukad Cepung瀑布：迷人的隐藏宝藏**
 
-![Tukad Cepung瀑布：迷人的隱藏寶藏](https://images.gobaligo.id/vocus/vocus_83d5c4a6079fa0ee5aa98ce68a90fe06.jpg)
+![Tukad Cepung瀑布：迷人的隐藏宝藏](https://images.gobaligo.id/vocus/vocus_83d5c4a6079fa0ee5aa98ce68a90fe06.jpg)
 
 **▶隐藏的仙境**
 
@@ -95,7 +95,7 @@ https://youtu.be/Z7yPLNwrOrQ
 
 ### **这三个瀑布的位置图，请看「乌布攻略地图」：**
 
-![烏布攻略地圖按我](https://images.gobaligo.id/vocus/vocus_22b5db6bbf1dec3f61bce1cd11d7a188.png)
+![乌布攻略地图按我](https://images.gobaligo.id/vocus/vocus_22b5db6bbf1dec3f61bce1cd11d7a188.png)
 
 [乌布攻略地图按我](https://www.google.com/maps/d/u/0/edit?mid=1jrOaKVOZ4jpcB_kprr67w3ltg3WPbf4&usp=sharing)
 

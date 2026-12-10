@@ -45,7 +45,7 @@ Beachwalk Residence
 
 清晨，我们前往南湾进行令人兴奋的水上活动，下午去乌鲁瓦图寺庙，并观赏了震撼的火舞表演。
 
-![圖：烏魯瓦圖，Serena提供](https://images.gobaligo.id/vocus/vocus_7ea981bc8d71577a55817effc59b080a.jpg)
+![图：乌鲁瓦图，Serena提供](https://images.gobaligo.id/vocus/vocus_7ea981bc8d71577a55817effc59b080a.jpg)
 
 图：乌鲁瓦图，Serena提供
 
@@ -71,7 +71,7 @@ Hilton bali resort
 
 我们继续探索巴厘岛的美景，早上参观了乌布皇宫并逛了市集。下午，我们前往乌布秋千体验，并欣赏了附近的瀑布景色。
 
-![圖：烏布，Serena提供](https://images.gobaligo.id/vocus/vocus_40e7a2906141b454a41f642ac3543259.jpg)
+![图：乌布，Serena提供](https://images.gobaligo.id/vocus/vocus_40e7a2906141b454a41f642ac3543259.jpg)
 
 图：乌布，Serena提供
 
@@ -89,7 +89,7 @@ Amarin Seminyak
 
 早上，我们驾车沿着蓝色公路欣赏两旁高耸岩壁的壮丽景色，下午则参观了神鹰广场，并在酒店附近逛街购物。
 
-![圖：神鷹廣場/藍色公路，Serena提供](https://images.gobaligo.id/vocus/vocus_48f30b409636c83a4c8d0dfa404070cd.jpg)
+![图：神鹰广场/蓝色公路，Serena提供](https://images.gobaligo.id/vocus/vocus_48f30b409636c83a4c8d0dfa404070cd.jpg)
 
 图：神鹰广场/蓝色公路，Serena提供
 
@@ -101,11 +101,11 @@ Amarin Seminyak
 
 我们的巴厘岛之旅来到尾声，早上前往海神庙参拜和被赞誉为【巴厘岛最美夕阳餐厅】的 La Brisa，今天刚好有一个Sunday Market，卖的东西多属文创类，且商品都是不能砍价的。
 
-![圖：海神廟，Serena提供](https://images.gobaligo.id/vocus/vocus_d218d5a06aea6129c79cf14d22919513.jpg)
+![图：海神庙，Serena提供](https://images.gobaligo.id/vocus/vocus_d218d5a06aea6129c79cf14d22919513.jpg)
 
 图：海神庙，Serena提供
 
-![圖：La Brisa，Serena提供](https://images.gobaligo.id/vocus/vocus_c87da2aec3db8cdc173544b68f59b997.jpg)
+![图：La Brisa，Serena提供](https://images.gobaligo.id/vocus/vocus_c87da2aec3db8cdc173544b68f59b997.jpg)
 
 图：La Brisa，Serena提供
 
@@ -134,7 +134,7 @@ Amarin Seminyak
 3. **乌鲁瓦图的岩壁公路**：这里景色迷人，非常适合拍照留念。建议早上前往，人流相对较少。
 4. **乌鲁瓦图庙、海神庙、神鹰广场**：这几个地方都值得一游。乌鲁瓦图庙和海神庙景色优美，拍照效果绝佳。至于神鹰广场，如果预算充足，建议搭乘接驳车前往雕像区，避免中暑。
 5. **乌布秋千**：这里有各种娱乐设施，包括溜索和天空自行车等。另外，附近还有一家超好吃的猪肋排炒面餐厅，但地点稍微隐秘，建议请我的包车司机带路。
-6. **La Brisa**：如果要进到最里面的酒吧消费，记得不要带水下車，餐厅会要求水要全部倒掉。
+6. **La Brisa**：如果要进到最里面的酒吧消费，记得不要带水下车，餐厅会要求水要全部倒掉。
 7. **Beachwalk Residence**：如果家庭出游，建议考虑住宿在[Beachwalk Residence](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=25918345) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-78158227/hai-tan-man-bu-gong-yu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/Smp4FEqy)。这里提供家庭式整层公寓房型，步行即可抵达购物商场，距离海滩也相当近，整体性价比非常高。
 8. **春节期间蛮塞车的**，车程都比司机原先用Google地图计算的预计时间多30分钟至1个半小时。尤其是到乌布距离比较远，抵达的时间更是跟预计的时间差更多！另外皇宫附近路比较小条，因此塞车情况非常严重。
 9. **雨季的应变**：因为每年农历春节期间都还算巴厘岛雨季的高峰，怕会碰到下雨的朋友这一篇收藏起来：[巴厘岛雨季：旅游巴厘岛碰到下雨天怎么办？巴厘岛下雨天的60个备案攻略](/zh-cn/blog/2026-bali-indoor-activities/)

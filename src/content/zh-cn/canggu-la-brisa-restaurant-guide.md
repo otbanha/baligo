@@ -34,7 +34,7 @@ La Brisa坐落在巴厘岛现在最热门观光点的坎古 Echo海滩的前滩�
 
 La Brisa 不只是一个餐厅，也是一个海滩俱乐部。它的概念就写在名字里--La Brisa，意思是海风狂野、迷人而又令人愉快的舒缓。 La Brisa Bali使用500多艘旧渔船上的回收木材建造，并进行了专业的手工装饰，今天的La Brisa是巴厘岛上最时尚，最环保回收利用的场所之一，散发着真正的巴厘岛特色，提供一些令人咂舌的美味食品和鸡尾酒。
 
-![La Brisa景觀 + 本人照騙](https://images.gobaligo.id/vocus/vocus_11aec55b3776eca04aea8a96c7fc8fb1.png)
+![La Brisa景观 + 本人照骗](https://images.gobaligo.id/vocus/vocus_11aec55b3776eca04aea8a96c7fc8fb1.png)
 
 La Brisa景观 + 本人照骗
 

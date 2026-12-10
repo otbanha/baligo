@@ -28,11 +28,11 @@ update: 2026/07/03
 
 /Jungle Ca/rt 提供一场特别的赛车冒险！让您穿越神圣的巴厘岛丛林、稻田、寺庙和巴厘岛传统村庄。这不仅是一场速度与欢笑的旅程，更是一次感受当地自然和文化之美的契机。
 
-![準備好迎接叢林裡的冒險吧！](https://images.gobaligo.id/vocus/vocus_a0cb8ab68e4f45ea3ddcc113fbc65860.jpg)
+![准备好迎接丛林里的冒险吧！](https://images.gobaligo.id/vocus/vocus_a0cb8ab68e4f45ea3ddcc113fbc65860.jpg)
 
 新兴的活动 Jungle Cart Bali 一天只有上午、中午和下午三场，每一场最多的参与人数为17人。那么，Jungle Cart Bali好玩吗？值得体验吗？以下是小杰的游玩体验，让我们一起来看看他的亲身经历。
 
-![小傑一行人共11人](https://images.gobaligo.id/vocus/vocus_399553dc32043f9eff1b2326f35b6ea4.jpg)
+![小杰一行人共11人](https://images.gobaligo.id/vocus/vocus_399553dc32043f9eff1b2326f35b6ea4.jpg)
 
 小杰一行人共11人
 
@@ -46,11 +46,11 @@ update: 2026/07/03
 
 抵达赛车场后，工作人员会帮您佩戴护肘及安全帽。待大家都着装完毕后，就进入讲解环节。这段时间，教练会详细说明赛车的操作方法和安全注意事项，确保每位参与者都能够安全且尽兴地享受这场丛林赛车冒险。
 
-![抵達賽車場](https://images.gobaligo.id/vocus/vocus_894219efac8b6d017c1fc0d5e1759e3a.jpg)
+![抵达赛车场](https://images.gobaligo.id/vocus/vocus_894219efac8b6d017c1fc0d5e1759e3a.jpg)
 
 您将接受专业教练的指导，学习如何安全操作 Jungle Cart。教练会详细讲解赛道的注意事项和驾驶技巧，帮助您快速掌握驾车要领。
 
-![教練講解](https://images.gobaligo.id/vocus/vocus_834a15eba1c14631a15b263a07d7bdc2.png)
+![教练讲解](https://images.gobaligo.id/vocus/vocus_834a15eba1c14631a15b263a07d7bdc2.png)
 
 教练讲解
 
@@ -60,7 +60,7 @@ update: 2026/07/03
 
 选好座车后，在教练的带领下，并有另一位教练在车队最后押阵，我们开始了一段大约5分钟的试驾。这段试驾让我们熟悉车辆操作及赛道环境，为接下来的正式赛车做足准备。
 
-![試駕成功來到第一個checkpoint，工作人員會幫每個人拍照](https://images.gobaligo.id/vocus/vocus_38e7d4ac7c5d00a3e72dbf3e86f0d258.jpg)
+![试驾成功来到第一个checkpoint，工作人员会帮每个人拍照](https://images.gobaligo.id/vocus/vocus_38e7d4ac7c5d00a3e72dbf3e86f0d258.jpg)
 
 试驾成功来到第一个checkpoint，工作人员会帮每个人拍照
 
@@ -90,7 +90,7 @@ Jungle Cart Bali的全长有4.5公里，如果你有去过新加坡圣淘沙玩�
 
 ## 常见问题
 
-![常見問題](https://images.gobaligo.id/vocus/vocus_1bb3377773813896348c09834529b16c.jpg)
+![常见问题](https://images.gobaligo.id/vocus/vocus_1bb3377773813896348c09834529b16c.jpg)
 
 **包含哪些服务？**
 
@@ -129,7 +129,7 @@ Jungle Cart Bali的全长有4.5公里，如果你有去过新加坡圣淘沙玩�
 
 ## 更多乌布吃喝玩乐介绍
 
-![更多烏布吃喝玩樂介紹](https://images.gobaligo.id/vocus/vocus_fd111e3e7cdcc264415ab156ab6988dd.jpg)
+![更多乌布吃喝玩乐介绍](https://images.gobaligo.id/vocus/vocus_fd111e3e7cdcc264415ab156ab6988dd.jpg)
 
 [乌布完整攻略请点我！](/zh-cn/blog/ubud-guide/)
 

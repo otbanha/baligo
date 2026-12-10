@@ -30,7 +30,7 @@ _srcHash: e79fe7652eba368a3b9c31a86be26340
 
 巴厘岛，一个充满魔力与浪漫的岛屿，总是能让人卸下心防，沉醉在它的热情与静谧之中。而这次，我要带你探访一处隐藏在乌鲁瓦图悬崖上的奢华秘境——**巴厘岛乌鲁瓦图丽笙布鲁酒店（Radisson Blu Bali Uluwatu）**。这里不仅能将印度洋的壮丽景色尽收眼底，更能体验到独一无二的度假风情。
 
-![峇里島烏魯瓦圖麗笙布魯飯店：懸崖上的奢華秘境，擁抱印度洋的絕美風光，榮獲「2023 Travelers' Choice」](https://images.gobaligo.id/vocus/vocus_416a3af2ff507987dfe8597329db1895.jpg)
+![峇里岛乌鲁瓦图丽笙布鲁饭店：悬崖上的奢华秘境，拥抱印度洋的绝美风光，荣获「2023 Travelers' Choice」](https://images.gobaligo.id/vocus/vocus_416a3af2ff507987dfe8597329db1895.jpg)
 
 ### **悬崖之上的绝美风光**
 
@@ -40,21 +40,21 @@ _srcHash: e79fe7652eba368a3b9c31a86be26340
 
 酒店拥有 **125 间宽敞的客房和套房**，每间客房都经过精心设计，融合了现代风格和巴厘岛传统元素。房间内配备了顶级设施，包括舒适的床品、豪华的浴室以及私人阳台或露台，让你在享受奢华的同时，也能感受到家的温馨。
 
-![奢華與舒適並存的住宿體驗](https://images.gobaligo.id/vocus/vocus_11868cee5e6ee2bafe5781b633ecc6ec.jpg)
+![奢华与舒适并存的住宿体验](https://images.gobaligo.id/vocus/vocus_11868cee5e6ee2bafe5781b633ecc6ec.jpg)
 
-![奢華與舒適並存的住宿體驗](https://images.gobaligo.id/vocus/vocus_72533a901ee147de6b4b45ae1c868864.jpg)
+![奢华与舒适并存的住宿体验](https://images.gobaligo.id/vocus/vocus_72533a901ee147de6b4b45ae1c868864.jpg)
 
-![奢華與舒適並存的住宿體驗](https://images.gobaligo.id/vocus/vocus_d91f79361aa3977bf1688e98a7909089.jpg)
+![奢华与舒适并存的住宿体验](https://images.gobaligo.id/vocus/vocus_d91f79361aa3977bf1688e98a7909089.jpg)
 
-![奢華與舒適並存的住宿體驗](https://images.gobaligo.id/vocus/vocus_c1372659b891f8684f5c30a2cb9324f1.jpg)
+![奢华与舒适并存的住宿体验](https://images.gobaligo.id/vocus/vocus_c1372659b891f8684f5c30a2cb9324f1.jpg)
 
 ## **丰富的餐饮选择**
 
 巴厘岛乌鲁瓦图丽笙布鲁酒店提供多样化的餐饮设施，让您在巴厘岛的住宿期间享受美食盛宴。酒店内设有一家餐厅，供应各式各样的美食，包括当地特色菜肴和国际美食。您可以在这里品尝到新鲜的海鲜、精致的烧烤、口感丰富的热带水果和美味的甜点。餐厅的舒适环境和友善的服务人员将为您带来一个愉快的用餐体验。
 
-![豐富的餐飲選擇](https://images.gobaligo.id/vocus/vocus_4fec34b2e314e6e9ad40df90b3dbb425.jpg)
+![丰富的餐饮选择](https://images.gobaligo.id/vocus/vocus_4fec34b2e314e6e9ad40df90b3dbb425.jpg)
 
-![豐富的餐飲選擇](https://images.gobaligo.id/vocus/vocus_8a6f9a20d4214b1e8e02ee8ae0c2b7aa.jpg)
+![丰富的餐饮选择](https://images.gobaligo.id/vocus/vocus_8a6f9a20d4214b1e8e02ee8ae0c2b7aa.jpg)
 
 此外，酒店还提供 **24 小时客房服务**，让您随时享用美味的餐点。无论您是在酒店的客房内还是在户外休息区，只需一个电话，您就能品尝到各种精心准备的美食。早餐自助餐提供各种选择，包括丰盛的热食、新鲜的水果和各种饮品，让您在早晨享受美味的开始。
 
@@ -67,11 +67,11 @@ _srcHash: e79fe7652eba368a3b9c31a86be26340
 - **Radisson Blu Spa**：提供各种巴厘岛传统按摩和护理疗程，让你彻底放松身心，焕发活力。
 - **儿童俱乐部**：专为小朋友设计的游乐空间，让家长们可以安心享受二人世界。
 
-![豐富的休閒娛樂設施](https://images.gobaligo.id/vocus/vocus_f0bd1858ecb39441f93087d756016688.jpg)
+![丰富的休闲娱乐设施](https://images.gobaligo.id/vocus/vocus_f0bd1858ecb39441f93087d756016688.jpg)
 
-![豐富的休閒娛樂設施](https://images.gobaligo.id/vocus/vocus_b9204bed20c379ce9c3cd0a354375996.jpg)
+![丰富的休闲娱乐设施](https://images.gobaligo.id/vocus/vocus_b9204bed20c379ce9c3cd0a354375996.jpg)
 
-![豐富的休閒娛樂設施](https://images.gobaligo.id/vocus/vocus_f33d3ff86e3cdab78b9bd97c97b5d8ad.jpg)
+![丰富的休闲娱乐设施](https://images.gobaligo.id/vocus/vocus_f33d3ff86e3cdab78b9bd97c97b5d8ad.jpg)
 
 ## **便利的交通与周边景点**
 
@@ -91,7 +91,7 @@ _srcHash: e79fe7652eba368a3b9c31a86be26340
 
 ## 住客真实评论
 
-![住客真實評論](https://images.gobaligo.id/vocus/vocus_2fa6fb6348939c287abd85b2d698b2c2.jpg)
+![住客真实评论](https://images.gobaligo.id/vocus/vocus_2fa6fb6348939c287abd85b2d698b2c2.jpg)
 
 Radisson Blu Bali Uluwatu真是个太棒的度假村，仿佛回到了家一般温馨！
 
@@ -99,7 +99,7 @@ Radisson Blu Bali Uluwatu真是个太棒的度假村，仿佛回到了家一般�
 
 ---
 
-![住客真實評論](https://images.gobaligo.id/vocus/vocus_fc135a93fd7c945ba5814689ec680905.jpg)
+![住客真实评论](https://images.gobaligo.id/vocus/vocus_fc135a93fd7c945ba5814689ec680905.jpg)
 
 这家酒店的设施非常棒，员工也很友善且乐于助人。房间宽敞干净，床铺舒适到让人一夜好眠。
 
@@ -107,7 +107,7 @@ Radisson Blu Bali Uluwatu真是个太棒的度假村，仿佛回到了家一般�
 
 ---
 
-![住客真實評論](https://images.gobaligo.id/vocus/vocus_41f652f2e01a2b8acec9bc956487e304.jpg)
+![住客真实评论](https://images.gobaligo.id/vocus/vocus_41f652f2e01a2b8acec9bc956487e304.jpg)
 
 这间酒店的建筑设计令人惊艳，现代感十足，与周围的自然景观完美融合。
 
@@ -119,7 +119,7 @@ Radisson Blu Bali Uluwatu真是个太棒的度假村，仿佛回到了家一般�
 
 ## 更多乌鲁瓦图吃喝玩乐介绍
 
-![烏魯瓦圖吃喝玩樂推薦](https://images.gobaligo.id/vocus/vocus_b87d214b48bfe1cb8c5a45f688955404.jpg)
+![乌鲁瓦图吃喝玩乐推荐](https://images.gobaligo.id/vocus/vocus_b87d214b48bfe1cb8c5a45f688955404.jpg)
 
 [乌鲁瓦图吃喝玩乐推荐](/zh-cn/blog/uluwatu-guide/)
 

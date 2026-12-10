@@ -46,7 +46,7 @@ _srcHash: c3f4c28f6e3a55c890e576444d03d2cd
 
 **结果：1 台币 ≈ 529 印尼盾**
 
-![2025/08/13匯率](https://images.gobaligo.id/vocus/vocus_9c0a43971a1d8eeb5148d6d517e5b279.jpg)
+![2025/08/13汇率](https://images.gobaligo.id/vocus/vocus_9c0a43971a1d8eeb5148d6d517e5b279.jpg)
 
 2025/08/13汇率
 

@@ -30,7 +30,7 @@ lang: zh-cn
 _srcHash: 2eab031dba9a039d3b0a2815ade7af31
 ---
 
-![連接藍夢島 - 金銀島的 Yellow Bridge](https://images.gobaligo.id/vocus/vocus_488625e06cb2ee581533bcb166d2b842.jpg)
+![连接蓝梦岛 - 金银岛的 Yellow Bridge](https://images.gobaligo.id/vocus/vocus_488625e06cb2ee581533bcb166d2b842.jpg)
 
 连接蓝梦岛 - 金银岛的 Yellow Bridge
 
@@ -47,7 +47,7 @@ _srcHash: 2eab031dba9a039d3b0a2815ade7af31
 - [【蓝梦岛攻略二】美食推荐篇](/zh-cn/blog/nusa-lembongan-restaurants/)
 - [【蓝梦岛攻略三】最佳住宿篇](/zh-cn/blog/nusa-lembongan-ceningan-accommodation-guide/)
 
-![藍夢島/金銀島六大住宿區域](https://images.gobaligo.id/vocus/vocus_98e5ac2df0cf847a9ace93ee013d74e4.jpg)
+![蓝梦岛/金银岛六大住宿区域](https://images.gobaligo.id/vocus/vocus_98e5ac2df0cf847a9ace93ee013d74e4.jpg)
 
 蓝梦岛/金银岛六大住宿区域
 
@@ -65,7 +65,7 @@ Jungut Batu Beach
 
 向南骑行，会发现一些有趣的海滩，如Sandy Bay、Devil's Tear和Dream Beach。Sandy Bay是观赏日落的最佳地点，建议将它留到最后再去。
 
-![Sandy Bay有個beach club](https://images.gobaligo.id/vocus/vocus_60e81c23058acdc6be657d2a801fb230.jpg)
+![Sandy Bay有个beach club](https://images.gobaligo.id/vocus/vocus_60e81c23058acdc6be657d2a801fb230.jpg)
 
 Sandy Bay有个beach club
 
@@ -75,11 +75,11 @@ https://youtube.com/shorts/exdiGPLkVjw?si=sbLmSwieLvWyJ2uL
 
 Dream Beach是岛上主要区域之外的人气海滩，也稍显拥挤。早晨的访问会更令人愉快。漫步至岩石区域，你可以找到有趣的拍照点，如岩石结构或小洞穴。此外，这里还有一个悬崖跳水点，但最好询问当地导游，确保跳水的安全性。
 
-![海灘探索](https://images.gobaligo.id/images/2026-03/1774856395255-ee223d94-0ff6-4945-b4f9-1ae8dc763676.jpg)
+![海滩探索](https://images.gobaligo.id/images/2026-03/1774856395255-ee223d94-0ff6-4945-b4f9-1ae8dc763676.jpg)
 
 Dream Beach
 
-![懸崖跳水](https://images.gobaligo.id/vocus/vocus_728878d53bd75eb36df11f8c676f6d51.jpg)
+![悬崖跳水](https://images.gobaligo.id/vocus/vocus_728878d53bd75eb36df11f8c676f6d51.jpg)
 
 悬崖跳水
 
@@ -101,7 +101,7 @@ https://youtube.com/shorts/yerwXithouw?si=nDV7gK4eyEVeKb16
 
 在Jungut Batu或Mushroom Bay地区的海滩餐厅度过一个悠闲的下午最为舒适。这里有许多价格合理的海边餐厅。由于这里也是到达和离开的主要点，港口就在这两个地方，你可以观察到白天人来人往的景象。
 
-![悠閒的一天](https://images.gobaligo.id/vocus/vocus_a1f56eb2c4193e81b53d33fffa1b1f7c.jpg)
+![悠闲的一天](https://images.gobaligo.id/vocus/vocus_a1f56eb2c4193e81b53d33fffa1b1f7c.jpg)
 
 日落时分，Jungut Batu是观赏日落的好去处。如果你整个下午都待在这里，从繁忙的活动过渡到完全宁静的景象，会是一种简单而纯粹的愉悦体验。
 
@@ -137,7 +137,7 @@ https://youtube.com/shorts/a4mL69nASLY?si=UciZXsalBlU3fOjo
 
 除了潜水与浮潜，蓝梦岛还提供多种水上活动，满足各种爱好者的需求。你可以尝试滑水、立桨冲浪（SUP）、香蕉船，甚至是有著不一样感觉的海底漫步（Seawalker）。此外，也可以参加环岛游船，从不同角度欣赏岛屿的壮丽美景，并享受与水亲密接触的乐趣，感受海洋的魅力。
 
-![水上活動與冒險](https://images.gobaligo.id/vocus/vocus_09d594070b2f07c9219129b07ab8f49d.png)
+![水上活动与冒险](https://images.gobaligo.id/vocus/vocus_09d594070b2f07c9219129b07ab8f49d.png)
 
 ## 佩尼达岛的壮观景点
 
@@ -147,11 +147,11 @@ https://youtube.com/shorts/a4mL69nASLY?si=UciZXsalBlU3fOjo
 
 ## 岛上美食与夜生活
 
-![島上美食與夜生活](https://images.gobaligo.id/vocus/vocus_d17c2f51c9aeff110410081b920e48f1.png)
+![岛上美食与夜生活](https://images.gobaligo.id/vocus/vocus_d17c2f51c9aeff110410081b920e48f1.png)
 
 蓝梦岛的餐厅和海滩俱乐部提供了多样化的美食选择，从当地的印尼料理到国际风味的菜肴应有尽有。在Jungut Batu和Mushroom Bay，你可以找到许多临海的餐厅和酒吧，享受美食和美景的双重盛宴。夜幕降临后，岛上的夜生活也开始热闹起来，许多酒吧和海滩俱乐部会举行现场音乐表演和派对，让你尽情放松和享受。
 
-![島上美食與夜生活](https://images.gobaligo.id/vocus/vocus_4658ef6acc04406ea26445d61ca062df.jpg)
+![岛上美食与夜生活](https://images.gobaligo.id/vocus/vocus_4658ef6acc04406ea26445d61ca062df.jpg)
 
 这里有30家蓝梦岛/金银岛美食餐厅、酒吧、海滩俱乐部推荐喔：[【蓝梦岛攻略二】餐厅美食篇](/zh-cn/blog/nusa-lembongan-restaurants/)
 
@@ -159,7 +159,7 @@ https://youtube.com/shorts/a4mL69nASLY?si=UciZXsalBlU3fOjo
 
 在蓝梦岛和金银岛上，最理想的探索方式是骑自行车或租用摩托车。这两个岛屿和佩尼达岛一样，并未开放Gojek或Grab等叫车服务平台。若你不想骑车，岛上另一个独特的交通选择是当地特色的「改装货卡车接驳服务」（Pick-up truck）。
 
-![當地的 pick-up truck](https://images.gobaligo.id/vocus/vocus_38697b346c428fcbc1d2bff17b0e777d.jpg)
+![当地的 pick-up truck](https://images.gobaligo.id/vocus/vocus_38697b346c428fcbc1d2bff17b0e777d.jpg)
 
 当地的 pick-up truck
 
@@ -173,7 +173,7 @@ https://youtube.com/shorts/a4mL69nASLY?si=UciZXsalBlU3fOjo
 
 **温馨提醒**：租摩托车时请务必确认车况良好，并记得索取收据。如选择皮卡车接驳，建议提前询问价格并与司机确认目的地，以避免沟通误会。
 
-![這裡交通不像峇里島那麼恐怖，騎摩托車是四處探索的好選擇。純騎乘時間約30-40分鐘就能環繞藍夢島一圈](https://images.gobaligo.id/vocus/vocus_5d4bc5b06046393fe881971d6814767a.png)
+![这里交通不像峇里岛那么恐怖，骑摩托车是四处探索的好选择。纯骑乘时间约30-40分钟就能环绕蓝梦岛一圈](https://images.gobaligo.id/vocus/vocus_5d4bc5b06046393fe881971d6814767a.png)
 
 这里的交通不像巴厘岛那么恐怖，骑摩托车是四处探索的好选择。纯骑行时间约30-40分钟就能环绕蓝梦岛一圈。
 
@@ -211,7 +211,7 @@ https://youtube.com/shorts/D6ZFGWE74cE?si=MZirFtJ63sUvQG12
 
 ### 1. **蓝梦岛值得一游吗？**
 
-绝对值得！蓝梦岛以其宁静的氛围深受游客喜爱，比起巴厘岛，这里较为清幽，而且有很多值得探索的景点。如果加上蓝梦岛附近的金银岛（Nusa Ceningan）和佩尼达岛（Nusa Penida），你可以轻松地安排一周的行程。蓝梦岛拥有壮观的海洋活动，如与曼塔魟共泳和跳崖等。岛上也有许多美丽的沙滩可供享受。
+绝对值得！蓝梦岛以其宁静的氛围深受游客喜爱，比起巴厘岛，这里较为清幽，而且有很多值得探索的景点。如果加上蓝梦岛附近的金银岛（Nusa Ceningan）和佩尼达岛（Nusa Penida），你可以轻松地安排一周的行程。蓝梦岛拥有壮观的海洋活动，如与曼塔𫚉共泳和跳崖等。岛上也有许多美丽的沙滩可供享受。
 
 ### 2. **蓝梦岛以什么闻名？**
 

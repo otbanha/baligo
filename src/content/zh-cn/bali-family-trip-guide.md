@@ -28,7 +28,7 @@ _srcHash: c6bea049337138d509d08fe92d561451
 
 **先说结论**：雨季（1月）带全家去巴厘岛7天6夜仍可顺利成行，关键是**乌布包栋Villa当雨天备用基地**、事先请包车司机规划避开堵车路线，并准备好防蚊液与肠胃药（预防巴厘腹泻），行程仍可安排圣泉寺文化体验与ATV越野车等户外活动。
 
-![AI示意圖](https://images.gobaligo.id/vocus/vocus_7cf012da5e2c34b2db53b2dea11d89b7.jpg)
+![AI示意图](https://images.gobaligo.id/vocus/vocus_7cf012da5e2c34b2db53b2dea11d89b7.jpg)
 
 AI示意图
 
@@ -36,7 +36,7 @@ AI示意图
 
 首先，关于大家最关心的**堵车问题**，我的结论是：**比想象中好很多！** 我们一行人数较多，选择包下一辆14人座的小巴士。整个旅程中，只有在进入观光客密集的市区时，遇到了一次约两小时的缓慢车流，其余时间几乎都可畅通无阻地移动。这让我体会到，在巴厘岛旅行，**选择包车并妥善规划行程动线**，确实能有效避开多数交通噩梦。
 
-![暴雨來襲，趕快開車離開海邊！！經過一些低窪地區，路面都變成河流](https://images.gobaligo.id/vocus/vocus_f4f9f96d6c813ec68ba40960047d0ffa.jpg)
+![暴雨来袭，赶快开车离开海边！！经过一些低洼地区，路面都变成河流](https://images.gobaligo.id/vocus/vocus_f4f9f96d6c813ec68ba40960047d0ffa.jpg)
 
 暴雨来袭，赶快开车离开海边！！经过一些低洼地区，路面都变成河流
 
@@ -52,11 +52,11 @@ AI示意图
 
 经过长途飞行，我们顺利降落在巴厘岛。通关流程比预期中更为迅速，领完行李后，便与事先预约的包车司机会合。车子驶离机场的喧嚣，沿途的景致逐渐由现代建筑转为葱茏的田野与精致的神龛，提醒我们已真正踏入这座「诸神之岛」。
 
-![第一天：抵達烏布，入住 Villa 的悠閒序幕](https://images.gobaligo.id/vocus/vocus_872fd38d85050291bdc0602b42d36dd9.jpg)
+![第一天：抵达乌布，入住 Villa 的悠闲序幕](https://images.gobaligo.id/vocus/vocus_872fd38d85050291bdc0602b42d36dd9.jpg)
 
 抵达乌布（Ubud）预订的 **Villa** 时，旅途的疲惫瞬间被眼前的景色洗去。Villa 隐身于一片绿意之中，拥有私人泳池和开阔的发呆亭。孩子们一看到泳池便欢呼起来，大人们则忙着卸下行李，迫不及待地泡壶茶，坐在凉亭里感受乌布特有的宁静空气。夜晚，在虫鸣蛙叫的天然交响乐中，我们结束了轻松惬意的第一天，为接下来的旅程养精蓄锐。
 
-![第一天：抵達烏布，入住 Villa 的悠閒序幕](https://images.gobaligo.id/vocus/vocus_fc948ca985ea8069ac9dd4b23dbc3d0e.jpg)
+![第一天：抵达乌布，入住 Villa 的悠闲序幕](https://images.gobaligo.id/vocus/vocus_fc948ca985ea8069ac9dd4b23dbc3d0e.jpg)
 
 > **快速参考：**[巴厘岛团体自由行旅游：包栋villa 三房/四房/五房/六房以上的家庭别墅住宿推荐](/zh-cn/blog/bali-group-villa-stay/)
 
@@ -66,7 +66,7 @@ AI示意图
 
 - **圣泉寺 (Tirta Empul)：** 清晨，我们来到著名的圣泉寺。虽然游客不少，但寺内庄严肃穆的氛围依然浓厚。看着当地信众与各国旅客在泉池中依序进行沐浴祈福，神情专注而虔诚，内心也感到一股平静。孩子们对这个「在水里排队」的仪式充满好奇，我们则在旁解释其宗教意义，是一次很好的文化体验。
 
-![第二天：聖泉洗禮、火山遠眺與味覺探索之旅](https://images.gobaligo.id/vocus/vocus_b60719f084e134a94fa7186d3e2c18f7.jpg)
+![第二天：圣泉洗礼、火山远眺与味觉探索之旅](https://images.gobaligo.id/vocus/vocus_b60719f084e134a94fa7186d3e2c18f7.jpg)
 
 > **快速参考：**[【2026】Tirta Empul 圣泉寺完整指南：巴厘岛最神圣的净化水庙体验](/zh-cn/blog/tirta-empul-temple-guide/)
 
@@ -74,13 +74,13 @@ AI示意图
 
 - **金塔马尼火山 (Kintamani)：** 接着，车子蜿蜒上山，前往金塔马尼。当\*\*巴杜尔火山 (Mount Batur)\*\* 与其脚下的火山湖全景豁然展现于眼前时，车内响起一片赞叹。我们在观景餐厅享用午餐，一边品尝当地风味，一边欣赏这幅壮丽的自然画卷。云雾时而飘过，让火山景色瞬息万变，充满诗意。
 
-![第二天：聖泉洗禮、火山遠眺與味覺探索之旅](https://images.gobaligo.id/vocus/vocus_8de97539719cb37d06c510346db2230d.jpg)
+![第二天：圣泉洗礼、火山远眺与味觉探索之旅](https://images.gobaligo.id/vocus/vocus_8de97539719cb37d06c510346db2230d.jpg)
 
 > **快速参考：**[巴厘岛金塔马尼13大景观火山咖啡厅/餐厅推荐 🌄☕](/zh-cn/blog/kintamani-volcano-cafes-restaurants/)
 
 - **普兰村 (Penglipurang)：** 饭后我们造访了普兰村。这里相较于热门景点更为宁静，能感受到巴厘传统村落的生活节奏。漫步其中，可以看到村民专注于手工艺或闲话家常，时间的流速仿佛也慢了下来。
 
-![第二天：聖泉洗禮、火山遠眺與味覺探索之旅](https://images.gobaligo.id/vocus/vocus_3638ed5e8a2500e413dca3df549ac608.jpg)
+![第二天：圣泉洗礼、火山远眺与味觉探索之旅](https://images.gobaligo.id/vocus/vocus_3638ed5e8a2500e413dca3df549ac608.jpg)
 
 > **快速参考：**[穿越时空的 Penglipuran 村庄：体验巴厘古老的魅力](/zh-cn/blog/penglipuran-village-bali-experience/)
 
@@ -104,21 +104,21 @@ AI示意图
 
 > 这类景点的门票行情会随旺季调整，建议出发前到 **[巴厘岛门票票价总表](/zh-cn/tickets/)** 确认最新参考价。
 
-![第三天：穿梭於自然靈性與市井喧囂之間](https://images.gobaligo.id/vocus/vocus_51bb260e63986ad1a2b199d4be1babee.jpg)
+![第三天：穿梭于自然灵性与市井喧嚣之间](https://images.gobaligo.id/vocus/vocus_51bb260e63986ad1a2b199d4be1babee.jpg)
 
 - **Jatiluwih 梯田：** 接着驱车前往被列为世界文化遗产的Jatiluwih梯田。广阔的绿色阶梯沿着山势铺展，景色开阔而宁静。或许是因为天气或季节关系，整体景观 **「感觉普普」**，没有预期中那般震撼，但仍不失为一个呼吸新鲜空气、感受巴厘岛农业文明的宁静去处。
 
-![第三天：穿梭於自然靈性與市井喧囂之間](https://images.gobaligo.id/vocus/vocus_a804dbb47152b6d827a07473286d114f.jpg)
+![第三天：穿梭于自然灵性与市井喧嚣之间](https://images.gobaligo.id/vocus/vocus_a804dbb47152b6d827a07473286d114f.jpg)
 
 > **快速参考：**[巴厘岛Tegalalang德格拉朗、Jatiluwih贾提鲁维两大梯田区拜访攻略｜入场门票多少钱？最佳拜访时间/季节？](/zh-cn/blog/bali-rice-terraces-comparison/)
 
 - **Wisata Kayu Putih 神木：** 相比之下，神木景点给了我们极大的惊喜！这棵巨大的白木树（Kayu Putih）庄严肃穆，充满灵性能量。站在巨树之下，人类显得格外渺小。周遭森林步道清幽，空气中仿佛弥漫着一股宁静的力量，**让人内心瞬间沉淀下来，是当天最棒的亮点**，非常推荐给喜欢自然与静谧氛围的旅人。
 
-![第三天：穿梭於自然靈性與市井喧囂之間](https://images.gobaligo.id/vocus/vocus_751dc0dccc323e14cebcee8cc564bbe0.jpg)
+![第三天：穿梭于自然灵性与市井喧嚣之间](https://images.gobaligo.id/vocus/vocus_751dc0dccc323e14cebcee8cc564bbe0.jpg)
 
 - **乌布皇宫 (Ubud Palace) 与乌布市集 (Ubud Market)：** 下午回到乌布市中心。乌布皇宫规模不大，但建筑雕刻精致，透露出传统王朝的气息。紧邻的乌布市集则是活力十足，从手工艺品、编织包到沙龙布应有尽有。在这里可以体验砍价的乐趣（记得从三折开始出价！），为家人朋友挑选特色纪念品。
 
-![第三天：穿梭於自然靈性與市井喧囂之間](https://images.gobaligo.id/vocus/vocus_d83da6954901731170a3f42382dc19f8.jpg)
+![第三天：穿梭于自然灵性与市井喧嚣之间](https://images.gobaligo.id/vocus/vocus_d83da6954901731170a3f42382dc19f8.jpg)
 
 > **快速参考：**[【乌布必访景点】乌布皇宫：巴厘岛文化历史的瑰宝｜开放时间、门票、表演时间、周边景点、一日游推荐](/zh-cn/blog/ubud-royal-palace-tour-guide/)
 
@@ -130,9 +130,9 @@ AI示意图
 - **晚餐：Taman Dedari 仙女园**
   这是一家环境极为优美的景观餐厅。我们抱着期待点了著名的脏鸭餐，但口感略显普通，**不算特别推荐**。然而，这里的**咖啡与饮品水准不错**，更重要的是，在傍晚时分于庭园中找个好位置坐下，伴随着凉风与暮色，整个乌布河谷的景色尽收眼底，绝对是「喝咖啡、赏风景」的绝佳地点。
 
-![第三天：穿梭於自然靈性與市井喧囂之間](https://images.gobaligo.id/vocus/vocus_e6567ad4ac82156d8ce30a9c60feb578.jpg)
+![第三天：穿梭于自然灵性与市井喧嚣之间](https://images.gobaligo.id/vocus/vocus_e6567ad4ac82156d8ce30a9c60feb578.jpg)
 
-![第三天：穿梭於自然靈性與市井喧囂之間](https://images.gobaligo.id/vocus/vocus_37891f30f3e1e93406a35d99756c09cd.jpg)
+![第三天：穿梭于自然灵性与市井喧嚣之间](https://images.gobaligo.id/vocus/vocus_37891f30f3e1e93406a35d99756c09cd.jpg)
 
 > **快速参考：**[【乌布美食+美景推荐】Taman Dedari 仙女公园](/zh-cn/blog/taman-dedari-ubud-food-scenery/)
 
@@ -169,7 +169,7 @@ https://youtu.be/ysUVgnICbg0
 
 - **ATV越野车体验：** 这是当天的高潮！我们来到ATV越野场地，在教练简短指导后，便骑着车闯入山林、田野与泥泞小径之中。穿越溪流、爬坡俯冲，沿途的自然景观非常原始美丽。**对于喜欢刺激与冒险的年轻人来说，这绝对是「超级推荐」的活动！** 虽然全身可能会沾满泥土，但那种畅快奔驰、放声大笑的感觉，成了旅程中最鲜明的记忆之一。
 
-![ATV 我覺得老人和7歲以下不適合，太刺激怕會掉下來😄](https://images.gobaligo.id/vocus/vocus_973a672d78fcbcb6be2264e4ea356f11.jpg)
+![ATV 我觉得老人和7岁以下不适合，太刺激怕会掉下来😄](https://images.gobaligo.id/vocus/vocus_973a672d78fcbcb6be2264e4ea356f11.jpg)
 
 ATV 我觉得老人和7岁以下不适合，太刺激怕会掉下来😄
 
@@ -185,25 +185,25 @@ ATV 我觉得老人和7岁以下不适合，太刺激怕会掉下来😄
 
 今天要从文化中心的乌布转移到热闹的库塔海滨。
 
-![第六天：告別烏布，擁抱庫塔的海岸風情](https://images.gobaligo.id/images/2026-03/1774780206389-49112982.jpg)
+![第六天：告别乌布，拥抱库塔的海岸风情](https://images.gobaligo.id/images/2026-03/1774780206389-49112982.jpg)
 
-![第六天：告別烏布，擁抱庫塔的海岸風情](https://images.gobaligo.id/images/2026-03/1774780207164-115642639.jpg)
+![第六天：告别乌布，拥抱库塔的海岸风情](https://images.gobaligo.id/images/2026-03/1774780207164-115642639.jpg)
 
-![第六天：告別烏布，擁抱庫塔的海岸風情](https://images.gobaligo.id/images/2026-03/1774780207536-115681714.jpg)
+![第六天：告别乌布，拥抱库塔的海岸风情](https://images.gobaligo.id/images/2026-03/1774780207536-115681714.jpg)
 
-![第六天：告別烏布，擁抱庫塔的海岸風情](https://images.gobaligo.id/images/2026-03/1774780207954-116841359.jpg)
+![第六天：告别乌布，拥抱库塔的海岸风情](https://images.gobaligo.id/images/2026-03/1774780207954-116841359.jpg)
 
-![第六天：告別烏布，擁抱庫塔的海岸風情](https://images.gobaligo.id/images/2026-03/1774780208361-120634515.jpg)
+![第六天：告别乌布，拥抱库塔的海岸风情](https://images.gobaligo.id/images/2026-03/1774780208361-120634515.jpg)
 
-![第六天：告別烏布，擁抱庫塔的海岸風情](https://images.gobaligo.id/images/2026-03/1774780208721-195261402.jpg)
+![第六天：告别乌布，拥抱库塔的海岸风情](https://images.gobaligo.id/images/2026-03/1774780208721-195261402.jpg)
 
-![第六天：告別烏布，擁抱庫塔的海岸風情](https://images.gobaligo.id/images/2026-03/1774780209040-195261448.jpg)
+![第六天：告别乌布，拥抱库塔的海岸风情](https://images.gobaligo.id/images/2026-03/1774780209040-195261448.jpg)
 
-![第六天：告別烏布，擁抱庫塔的海岸風情](https://images.gobaligo.id/images/2026-03/1774780209486-195404224.jpg)
+![第六天：告别乌布，拥抱库塔的海岸风情](https://images.gobaligo.id/images/2026-03/1774780209486-195404224.jpg)
 
-![第六天：告別烏布，擁抱庫塔的海岸風情](https://images.gobaligo.id/images/2026-03/1774780209848-195404320.jpg)
+![第六天：告别乌布，拥抱库塔的海岸风情](https://images.gobaligo.id/images/2026-03/1774780209848-195404320.jpg)
 
-![第六天：告別烏布，擁抱庫塔的海岸風情](https://images.gobaligo.id/images/2026-03/1774780210178-574173017.jpg)
+![第六天：告别乌布，拥抱库塔的海岸风情](https://images.gobaligo.id/images/2026-03/1774780210178-574173017.jpg)
 
 我们入住【2025 Agoda旅人鉴赏优胜】的库塔酒店 Amnaya Resort
 
@@ -239,7 +239,7 @@ ATV 我觉得老人和7岁以下不适合，太刺激怕会掉下来😄
 
 ## **旅程备忘录与实用建议**
 
-![旅程備忘錄與實用建議](https://images.gobaligo.id/vocus/vocus_2a859b507a199d6500bc5d3d47023c43.png)
+![旅程备忘录与实用建议](https://images.gobaligo.id/vocus/vocus_2a859b507a199d6500bc5d3d47023c43.png)
 
 根据这次的亲身体验，我们总结了以下几点小诀窍，供未来计划前往的朋友参考：
 
@@ -274,9 +274,9 @@ https://youtu.be/mx2zwlUovew
 
 回顾一切，这趟巴厘岛家族之旅，堪称一次**完美而充满温馨回忆**的假期。它再次证明，只要带着开放的心态与适度的准备，即使在雨季，也能拥抱巴厘岛最动人的阳光与微笑。
 
-您觉得[林恐龍](https://www.facebook.com/share/p/1DMYqVwzhq/)他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程哦！
+您觉得[林恐龙](https://www.facebook.com/share/p/1DMYqVwzhq/)他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程哦！
 
-![雨季旅遊心得](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
+![雨季旅游心得](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
 
 点击这里观看更多巴厘岛精彩游记
 

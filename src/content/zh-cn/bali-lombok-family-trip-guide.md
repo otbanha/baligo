@@ -92,17 +92,17 @@ Libra Li提供
 
 距离海滩步行约15分钟，是性价比非常高的住宿选择。
 
-![8月4日（日）抵達峇里島：機車租借與晚餐](https://images.gobaligo.id/images/2026-06/1780840649186-580705156.jpg)
+![8月4日（日）抵达峇里岛：机车租借与晚餐](https://images.gobaligo.id/images/2026-06/1780840649186-580705156.jpg)
 
-![8月4日（日）抵達峇里島：機車租借與晚餐](https://images.gobaligo.id/images/2026-06/1780840649662-580705490.jpg)
+![8月4日（日）抵达峇里岛：机车租借与晚餐](https://images.gobaligo.id/images/2026-06/1780840649662-580705490.jpg)
 
-![8月4日（日）抵達峇里島：機車租借與晚餐](https://images.gobaligo.id/images/2026-06/1780840650157-587688827.jpg)
+![8月4日（日）抵达峇里岛：机车租借与晚餐](https://images.gobaligo.id/images/2026-06/1780840650157-587688827.jpg)
 
-![8月4日（日）抵達峇里島：機車租借與晚餐](https://images.gobaligo.id/images/2026-06/1780840650560-580703456.jpg)
+![8月4日（日）抵达峇里岛：机车租借与晚餐](https://images.gobaligo.id/images/2026-06/1780840650560-580703456.jpg)
 
-![8月4日（日）抵達峇里島：機車租借與晚餐](https://images.gobaligo.id/images/2026-06/1780840651087-580704177.jpg)
+![8月4日（日）抵达峇里岛：机车租借与晚餐](https://images.gobaligo.id/images/2026-06/1780840651087-580704177.jpg)
 
-![8月4日（日）抵達峇里島：機車租借與晚餐](https://images.gobaligo.id/images/2026-06/1780840651588-580704246.jpg)
+![8月4日（日）抵达峇里岛：机车租借与晚餐](https://images.gobaligo.id/images/2026-06/1780840651588-580704246.jpg)
 
 > ▶Sara Residence订房链接 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=186649) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685291/sara-residence-by-nakula-management/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/TxX6cCEc)
 
@@ -120,7 +120,7 @@ Libra Li提供
 2. **Turtle Conservation and Education Center**
 这个保育中心非常适合亲子游，尤其是孩子们可以亲眼看到刚出生的小海龟！这里不仅提供了与海龟互动的机会，还有教育性质，能让孩子们学习到关于海洋生态的知识。强烈推荐给有小朋友的家庭。
 
-![這個真的非常推薦帶小孩去，還有海龜放生活動（要預約付費）！](https://images.gobaligo.id/vocus/vocus_d92ac0bbf87f9c83ee3ffc125a67a551.jpg)
+![这个真的非常推荐带小孩去，还有海龟放生活动（要预约付费）！](https://images.gobaligo.id/vocus/vocus_d92ac0bbf87f9c83ee3ffc125a67a551.jpg)
 
 这个真的非常推荐带小孩去，还有海龟放生活动（要预约付费）！
 
@@ -142,7 +142,7 @@ https://youtube.com/shorts/arOR8IvtHbc
 
 今天的行程非常轻松，我们选择入住著名的 **Hard Rock Hotel**，这里拥有浓厚的摇滚氛围以及丰富的娱乐设施。对于带小孩的家庭来说，Hard Rock Hotel 真的是个不错的选择，尤其是酒店内的大型泳池、儿童俱乐部等，孩子们玩得非常开心。这里还有许多适合全家一起享受的设施与活动，让我们整天都充满了欢笑与乐趣。🌞
 
-![Hard Rock Bali送的迎賓飲料，晚上的酒吧現場表演更精彩，Hard Rock跟Kuta海灘用走的很近，而且還有送拍照，拍照會準備很多道具。](https://images.gobaligo.id/vocus/vocus_6dc57f5b89f2f0d4a3acf847e66cdaa3.jpg)
+![Hard Rock Bali送的迎宾饮料，晚上的酒吧现场表演更精彩，Hard Rock跟Kuta海滩用走的很近，而且还有送拍照，拍照会准备很多道具。](https://images.gobaligo.id/vocus/vocus_6dc57f5b89f2f0d4a3acf847e66cdaa3.jpg)
 
 Hard Rock Bali送的迎宾饮料，晚上的酒吧现场表演更精彩，Hard Rock跟Kuta海滩用走的很近，而且还有送拍照，拍照会准备很多道具。
 
@@ -150,7 +150,7 @@ Hard Rock Bali送的迎宾饮料，晚上的酒吧现场表演更精彩，Hard R
 
 下午，我们漫步到了 **库塔海滩**，这里是巴厘岛最热闹的海滩之一，以金色的沙滩和完美的冲浪条件闻名。虽然我们不会冲浪，但依然在沙滩上度过了一个愉快的午后。孩子们玩沙堆，挖洞，边上的日落美景让这一天变得更加完美。
 
-![庫塔海灘](https://images.gobaligo.id/vocus/vocus_5780abf0a190d19c3382ca0b9cf2d132.jpg)
+![库塔海滩](https://images.gobaligo.id/vocus/vocus_5780abf0a190d19c3382ca0b9cf2d132.jpg)
 
 库塔海滩
 
@@ -162,7 +162,7 @@ Hard Rock Bali送的迎宾饮料，晚上的酒吧现场表演更精彩，Hard R
 
 今天我们来到了 **Movenpick Resort & Spa Jimbaran Bali**，这家度假村以其豪华设施和亲子友好环境而闻名。入住后，我们享受了一整天的度假村生活，这里有儿童俱乐部和宽敞的泳池区，让孩子们玩得不亦乐乎。我们也借此机会好好放松，感受这个静谧的度假胜地。🌴
 
-![Movepick Resort Jimbaran，Kid's Club體驗當地服飾的活動](https://images.gobaligo.id/vocus/vocus_e4b3179abfd6e01a4f1a1843de62fac5.png)
+![Movepick Resort Jimbaran，Kid's Club体验当地服饰的活动](https://images.gobaligo.id/vocus/vocus_e4b3179abfd6e01a4f1a1843de62fac5.png)
 
 Movepick Resort Jimbaran，Kid's Club体验当地服饰的活动
 
@@ -170,13 +170,13 @@ Movepick Resort Jimbaran，Kid's Club体验当地服饰的活动
 
 下午四点，酒店还提供了非常受小朋友喜爱的 **免费Candy Bar**，各种糖果和点心让孩子们兴奋不已，这项服务我极力推荐，特别适合带小孩的家庭。此外，即使我们在退房后，酒店依然允许我们继续使用设施，让孩子们能够继续玩耍和享受酒店的泳池和其他设施。
 
-![8月7日（三）Movenpick Resort & Spa Jimbaran Bali + 金巴蘭海灘](https://images.gobaligo.id/images/2026-06/1780841023008-264423318.jpeg)
+![8月7日（三）Movenpick Resort & Spa Jimbaran Bali + 金巴兰海滩](https://images.gobaligo.id/images/2026-06/1780841023008-264423318.jpeg)
 
-![8月7日（三）Movenpick Resort & Spa Jimbaran Bali + 金巴蘭海灘](https://images.gobaligo.id/images/2026-06/1780841023521-287058610.jpeg)
+![8月7日（三）Movenpick Resort & Spa Jimbaran Bali + 金巴兰海滩](https://images.gobaligo.id/images/2026-06/1780841023521-287058610.jpeg)
 
-![8月7日（三）Movenpick Resort & Spa Jimbaran Bali + 金巴蘭海灘](https://images.gobaligo.id/images/2026-06/1780841024033-435107955.jpeg)
+![8月7日（三）Movenpick Resort & Spa Jimbaran Bali + 金巴兰海滩](https://images.gobaligo.id/images/2026-06/1780841024033-435107955.jpeg)
 
-![8月7日（三）Movenpick Resort & Spa Jimbaran Bali + 金巴蘭海灘](https://images.gobaligo.id/images/2026-06/1780841024445-movenpick-resort-spa-jimbaran-bali-5.jpeg)
+![8月7日（三）Movenpick Resort & Spa Jimbaran Bali + 金巴兰海滩](https://images.gobaligo.id/images/2026-06/1780841024445-movenpick-resort-spa-jimbaran-bali-5.jpeg)
 
 > ▶Movenpick Resort Jimbaran订房链接 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1615522) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-6373265/movenpick-resort-and-spa-jimbaran-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/JMjDzQtC)
 
@@ -204,13 +204,13 @@ https://youtu.be/UoGlRyAdyB8
 
 今晚我们入住了 **Puri Padma Hotel**，这是一家位于乌布较为安静区域的酒店，环境非常舒适，适合让我们好好休息，迎接接下来的探索之旅。
 
-![8月8日（四）Movenpick Resort放鬆 + 前往烏布](https://images.gobaligo.id/images/2026-06/1780841256175-58899769.jpg)
+![8月8日（四）Movenpick Resort放松 + 前往乌布](https://images.gobaligo.id/images/2026-06/1780841256175-58899769.jpg)
 
-![8月8日（四）Movenpick Resort放鬆 + 前往烏布](https://images.gobaligo.id/images/2026-06/1780841256534-58899605.jpg)
+![8月8日（四）Movenpick Resort放松 + 前往乌布](https://images.gobaligo.id/images/2026-06/1780841256534-58899605.jpg)
 
-![8月8日（四）Movenpick Resort放鬆 + 前往烏布](https://images.gobaligo.id/images/2026-06/1780841256980-58899150.jpg)
+![8月8日（四）Movenpick Resort放松 + 前往乌布](https://images.gobaligo.id/images/2026-06/1780841256980-58899150.jpg)
 
-![8月8日（四）Movenpick Resort放鬆 + 前往烏布](https://images.gobaligo.id/images/2026-06/1780841257386-207279886.jpg)
+![8月8日（四）Movenpick Resort放松 + 前往乌布](https://images.gobaligo.id/images/2026-06/1780841257386-207279886.jpg)
 
 > ▶Puri Padma Hotel订房链接 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=624030) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-1826711/puri-padma-hotel/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
 
@@ -234,7 +234,7 @@ https://youtu.be/UoGlRyAdyB8
 
 午餐时间我们选择了在 **Cretya** 用餐，这里有美丽的梯田景观，餐点也非常丰富。不仅食物美味，餐厅的环境还能让我们享受宁静的氛围，这真是一次视觉与味觉的双重享受。
 
-![預算中享受奢華：Cretya Ubud 泳池俱樂部與 Alas Harum 消費指南](https://images.gobaligo.id/vocus/vocus_fac2fc209557ede84fb4b81503ec6df3.jpg)
+![预算中享受奢华：Cretya Ubud 泳池俱乐部与 Alas Harum 消费指南](https://images.gobaligo.id/vocus/vocus_fac2fc209557ede84fb4b81503ec6df3.jpg)
 
 [预算中享受奢华：Cretya Ubud 泳池俱乐部与 Alas Harum 消费指南](/zh-cn/blog/cretya-ubud-alas-harum-budget-guide/)
 
@@ -262,7 +262,7 @@ https://youtube.com/shorts/tpPWsvsH-Eo
 
 中午时分，我们参加了 **Ketut's Bali Cooking Class**，这是一次非常有趣的体验。这堂烹饪课不仅让我们学会了几道传统的巴厘料理，还能让两个小孩一起参与，并且不需额外付费。整个过程非常互动且富有教育意义，让孩子们对烹饪产生了兴趣，我们也从中学到了不少烹饪技巧。这堂课让全家人都感觉非常值得。
 
-![8月11日（日）聖猴森林 + 烹飪課 + Campuhan Ridge Walk](https://images.gobaligo.id/vocus/vocus_6675b91e8be6f47759b14da4dcaf7419.jpg)
+![8月11日（日）圣猴森林 + 烹饪课 + Campuhan Ridge Walk](https://images.gobaligo.id/vocus/vocus_6675b91e8be6f47759b14da4dcaf7419.jpg)
 
 ▶[**在Klook预定 Ketut's Bali Cooking Class**](https://affiliate.klook.com/redirect?aid=116349&aff_adid=928391&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F23861-cooking-class-ketut-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D15b1727648)
 
@@ -314,7 +314,7 @@ Libra Li提供
 
 早上9点，我们搭乘了快艇前往吉利T岛，船程约两个小时。
 
-![在前往 Padangbai 登船的過程中，我建議可以提前一天住在附近，因為無論是從南部還是從烏布前往 Padangbai，車況都相當難以掌握，容易出現延誤。這個碼頭的環境非常混亂，人潮洶湧，讓人有些無所適從。  在碼頭附近，會有許多當地人主動幫忙提行李，但這些人有時會強取行李並要求小費。我在這裡也遇到了類似的情況，行李一瞬間就被人拿走，出於無奈只好給小費以免引起不必要的麻煩。每個人通常會要求 5萬印尼盾 的小費，我則選擇只給了 1萬印尼盾，不想被拉扯太久。其實他們大多數時候是急著去幫其他旅客搬行李，所以不會爭執太久，這樣也算是避免了一些困擾](https://images.gobaligo.id/vocus/vocus_d12f346a443fcfae0be12bcdafb858ee.jpg)
+![在前往 Padangbai 登船的过程中，我建议可以提前一天住在附近，因为无论是从南部还是从乌布前往 Padangbai，车况都相当难以掌握，容易出现延误。这个码头的环境非常混乱，人潮汹涌，让人有些无所适从。  在码头附近，会有许多当地人主动帮忙提行李，但这些人有时会强取行李并要求小费。我在这里也遇到了类似的情况，行李一瞬间就被人拿走，出于无奈只好给小费以免引起不必要的麻烦。每个人通常会要求 5万印尼盾 的小费，我则选择只给了 1万印尼盾，不想被拉扯太久。其实他们大多数时候是急著去帮其他旅客搬行李，所以不会争执太久，这样也算是避免了一些困扰](https://images.gobaligo.id/vocus/vocus_d12f346a443fcfae0be12bcdafb858ee.jpg)
 
 在前往 Padangbai 登船的过程中，我建议可以提前一天住在附近，因为无论是从南部还是从乌布前往 Padangbai，车况都相当难以掌握，容易出现延误。这个码头的环境非常混乱，人潮汹涌，让人有些无所适从。 在码头附近，会有许多当地人主动帮忙提行李，但这些人有时会强取行李并要求小费。我在这里也遇到了类似的情况，行李一瞬间就被人拿走，出于无奈只好给小费以免引起不必要的麻烦。每个人通常会要求 5万印尼盾 的小费，我则选择只给了 1万印尼盾，不想被拉扯太久。其实他们大多数时候是急着去帮其他旅客搬行李，所以不会争执太久，这样也算是避免了一些困扰
 
@@ -322,15 +322,15 @@ Libra Li提供
 
 到达 **Gili T** 后，我们租了自行车，开始了惬意的环岛之旅。吉利T没有汽车，只有自行车和马车作为主要交通工具，这让我们的骑行更加轻松悠闲。沿途风景非常美丽，孩子们骑着车笑得非常开心，我们找了一家叫 **Lazy Coco** 的海滩餐厅，点了一些饮料和小吃，坐在这里一边欣赏日落，一边遥望远处的火山，感觉非常惬意。
 
-![從GiliT看向峇里島](https://images.gobaligo.id/vocus/vocus_9990876c60062c35b95d1a6cbb3c4e2a.jpg)
+![从GiliT看向峇里岛](https://images.gobaligo.id/vocus/vocus_9990876c60062c35b95d1a6cbb3c4e2a.jpg)
 
 从GiliT看向巴厘岛
 
-![傍晚時分待在Gili T 的Lazy CoCo價格合理好吃](https://images.gobaligo.id/vocus/vocus_da06504610ca3cf78a133dc8ac84f260.jpg)
+![傍晚时分待在Gili T 的Lazy CoCo价格合理好吃](https://images.gobaligo.id/vocus/vocus_da06504610ca3cf78a133dc8ac84f260.jpg)
 
 傍晚时分待在Gili T的Lazy CoCo价格合理好吃
 
-![Gili T的Lazy Coconut，傍晚到可以看日落，旁邊有一些給小孩玩的玩具，所以小孩可以玩很久，調酒都有打折，比峇里島便宜](https://images.gobaligo.id/vocus/vocus_c9f8a85f6edd89a1b96d876a2d77e68e.jpg)
+![Gili T的Lazy Coconut，傍晚到可以看日落，旁边有一些给小孩玩的玩具，所以小孩可以玩很久，调酒都有打折，比峇里岛便宜](https://images.gobaligo.id/vocus/vocus_c9f8a85f6edd89a1b96d876a2d77e68e.jpg)
 
 Gili T的Lazy Coconut，傍晚到可以看日落，旁边有一些给小孩玩的玩具，所以小孩可以玩很久，调酒都有打折，比巴厘岛便宜
 
@@ -346,13 +346,13 @@ Warna Beach Hotel可入住两大两小的园景房，每晚$19美金起。
 
 今天的行程非常精彩！我们参加了吉利T岛的 **三岛浮潜之旅**，这个行程让我们探索了吉利群岛中的三座岛屿：**Gili Trawangan、Gili Meno** 和 **Gili Air**。浮潜时，我们见到了许多五颜六色的热带鱼和美丽的珊瑚礁，甚至还有机会看到海龟！孩子们对这次的水下探险感到特别兴奋，这是一个非常值得的体验。
 
-![Gili T 跳島看到的海龜](https://images.gobaligo.id/vocus/vocus_8ae2ce34b5f04e8f721628d9bcfe53e0.jpg)
+![Gili T 跳岛看到的海龟](https://images.gobaligo.id/vocus/vocus_8ae2ce34b5f04e8f721628d9bcfe53e0.jpg)
 
 Gili T 跳岛看到的海龟
 
 晚上，我们前往了 **Gili T 夜市**，这里的摊贩提供各式各样的当地小吃，让我们能够品尝到多种巴厘岛风味的美食。夜市的气氛热闹，人很多，食物的选择非常丰富，价格好像不是很实惠。
 
-![8月15日（四）浮潛跳島 + Gili T 夜市 + 按摩](https://images.gobaligo.id/vocus/vocus_1585db25c8a2397fdbff20cb10b84586.jpg)
+![8月15日（四）浮潜跳岛 + Gili T 夜市 + 按摩](https://images.gobaligo.id/vocus/vocus_1585db25c8a2397fdbff20cb10b84586.jpg)
 
 结束了满足的晚餐后，我们选择了一家当地的按摩店，享受了一次放松的按摩。这一天的行程结束时，我们都觉得身心都得到了很好的充电，为接下来的旅程做好了准备。
 
@@ -368,7 +368,7 @@ Gili T搭公交船到Bangsal
 
 今晚我们入住了位于 Senggigi 的 **Holiday Resort Lombok**。这家酒店令人印象深刻，宽敞的房间、优美的园区景观以及宁静的海滩让我们全家都感到非常满意。酒店的设施也相当齐全，有泳池、餐厅以及适合家庭活动的空间，整体的性价比非常高。对于想要放松度假的旅客来说，这里绝对是一个不错的选择。
 
-![Holiday Resort Lombok，假日入住才NTD2500，房間寬敞，泳池很大，還有海灘](https://images.gobaligo.id/vocus/vocus_c92c2715b085716bed4b796546593e04.jpg)
+![Holiday Resort Lombok，假日入住才NTD2500，房间宽敞，泳池很大，还有海滩](https://images.gobaligo.id/vocus/vocus_c92c2715b085716bed4b796546593e04.jpg)
 
 Holiday Resort Lombok，假日入住才USD$81，房间宽敞，泳池很大，还有海滩
 
@@ -382,7 +382,7 @@ Holiday Resort Lombok的Pool Bar，Happy hour有5折，而且好喝
 
 今天正好是印尼的 **国家独立纪念日（国庆日）**，我们有幸参加了 **Holiday Resort Lombok** 为庆祝这一天所举办的特别活动。酒店内充满了节日的气氛，有许多适合孩子们参加的游戏与活动，还有传统音乐和舞蹈表演，让我们感受到印尼丰富的文化氛围。
 
-![非常推薦的Holiday resort Lombok，因為獨立紀念日拿到騎Pony小馬的招待券還有館內Spa體驗券](https://images.gobaligo.id/vocus/vocus_bee72fc13f9ffa6646413c606133c62e.jpg)
+![非常推荐的Holiday resort Lombok，因为独立纪念日拿到骑Pony小马的招待券还有馆内Spa体验券](https://images.gobaligo.id/vocus/vocus_bee72fc13f9ffa6646413c606133c62e.jpg)
 
 非常推荐的Holiday resort Lombok，因为独立纪念日拿到骑Pony小马的招待券还有馆内Spa体验券
 
@@ -392,17 +392,17 @@ https://youtu.be/2zlyuSQXR3w
 
 我们一家人也参加了几个游戏，孩子们玩得不亦乐乎。这种充满当地特色的庆典活动非常特别，不仅能让游客感受节日的喜悦，也让我们对印尼的历史和文化有了更多的了解。
 
-![8月17日（六）Holiday Resort Lombok 國家獨立紀念日特別活動](https://images.gobaligo.id/images/2026-06/1780842123714-187402078.jpg)
+![8月17日（六）Holiday Resort Lombok 国家独立纪念日特别活动](https://images.gobaligo.id/images/2026-06/1780842123714-187402078.jpg)
 
-![8月17日（六）Holiday Resort Lombok 國家獨立紀念日特別活動](https://images.gobaligo.id/images/2026-06/1780842124125-187402091.jpg)
+![8月17日（六）Holiday Resort Lombok 国家独立纪念日特别活动](https://images.gobaligo.id/images/2026-06/1780842124125-187402091.jpg)
 
-![8月17日（六）Holiday Resort Lombok 國家獨立紀念日特別活動](https://images.gobaligo.id/images/2026-06/1780842124573-187408558.jpg)
+![8月17日（六）Holiday Resort Lombok 国家独立纪念日特别活动](https://images.gobaligo.id/images/2026-06/1780842124573-187408558.jpg)
 
-![8月17日（六）Holiday Resort Lombok 國家獨立紀念日特別活動](https://images.gobaligo.id/images/2026-06/1780842125141-187408701.jpg)
+![8月17日（六）Holiday Resort Lombok 国家独立纪念日特别活动](https://images.gobaligo.id/images/2026-06/1780842125141-187408701.jpg)
 
-![8月17日（六）Holiday Resort Lombok 國家獨立紀念日特別活動](https://images.gobaligo.id/images/2026-06/1780842125523-187903022.jpg)
+![8月17日（六）Holiday Resort Lombok 国家独立纪念日特别活动](https://images.gobaligo.id/images/2026-06/1780842125523-187903022.jpg)
 
-![8月17日（六）Holiday Resort Lombok 國家獨立紀念日特別活動](https://images.gobaligo.id/images/2026-06/1780842126063-187903423.jpg)
+![8月17日（六）Holiday Resort Lombok 国家独立纪念日特别活动](https://images.gobaligo.id/images/2026-06/1780842126063-187903423.jpg)
 
 > ▶[Holiday Resort Lombok 订房链接](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=10371)
 
@@ -412,21 +412,21 @@ https://youtu.be/2zlyuSQXR3w
 
 今天我们从 **Holiday Resort Lombok** 前往龙目岛的首府 **Mataram**，开始了一天的市区探索之旅。为了方便移动，我们在当地租了一辆摩托车，这是探索龙目岛市区的最佳方式。
 
-![Martaram的在地人私房景點Ampenan，不想走觀光客路線可以去](https://images.gobaligo.id/vocus/vocus_36bdfe66f35b639d7df50e5ae500f296.jpg)
+![Martaram的在地人私房景点Ampenan，不想走观光客路线可以去](https://images.gobaligo.id/vocus/vocus_36bdfe66f35b639d7df50e5ae500f296.jpg)
 
 Mataram的当地人私房景点Ampenan，不想走游客路线可以去
 
-![Ampenan，在地人的海景餐廳，終於找到真正印尼人物價了，超級便宜](https://images.gobaligo.id/vocus/vocus_6df38f6932bb6fb0ec931ba3257a4b05.jpg)
+![Ampenan，在地人的海景餐厅，终于找到真正印尼人物价了，超级便宜](https://images.gobaligo.id/vocus/vocus_6df38f6932bb6fb0ec931ba3257a4b05.jpg)
 
 Ampenan，当地人的海景餐厅，终于找到真正印尼人的物价了，超级便宜
 
-![Ampenan，新鮮果汁加印尼餐點，NTD100有找](https://images.gobaligo.id/vocus/vocus_ec18e31eca8829b67344637c91fc020a.jpg)
+![Ampenan，新鲜果汁加印尼餐点，NTD100有找](https://images.gobaligo.id/vocus/vocus_ec18e31eca8829b67344637c91fc020a.jpg)
 
 Ampenan，新鲜果汁加印尼餐点，USD$3有找
 
 我们首先来到了 **Kota Tua Ampenan**，这里曾经是龙目岛的重要港口，如今成为了一个充满怀旧气息的历史老城区。这里还有许多当地人经营的海景餐厅，非常有特色，让我们在享受美食的同时，也能欣赏海景。
 
-![Kota Tua Ampenan 老城區](https://images.gobaligo.id/vocus/vocus_0d65476c93774b9810f448d9138adf48.jpg)
+![Kota Tua Ampenan 老城区](https://images.gobaligo.id/vocus/vocus_0d65476c93774b9810f448d9138adf48.jpg)
 
 Kota Tua Ampenan 老城区
 
@@ -440,13 +440,13 @@ Islamic Center Mosque
 
 今晚我们入住了 **Lombok Raya Hotel**，这是一家位于 Mataram 市中心的舒适酒店，房间宽敞且干净，周边生活机能便利，是探索 Mataram 的理想下榻地点。
 
-![8月18日（日）Mataram 市區探索 + 住宿 Lombok Raya Hotel](https://images.gobaligo.id/images/2026-06/1780842249382-38029347.jpg)
+![8月18日（日）Mataram 市区探索 + 住宿 Lombok Raya Hotel](https://images.gobaligo.id/images/2026-06/1780842249382-38029347.jpg)
 
-![8月18日（日）Mataram 市區探索 + 住宿 Lombok Raya Hotel](https://images.gobaligo.id/images/2026-06/1780842250083-183599889.jpg)
+![8月18日（日）Mataram 市区探索 + 住宿 Lombok Raya Hotel](https://images.gobaligo.id/images/2026-06/1780842250083-183599889.jpg)
 
-![8月18日（日）Mataram 市區探索 + 住宿 Lombok Raya Hotel](https://images.gobaligo.id/images/2026-06/1780842251212-189718798.jpg)
+![8月18日（日）Mataram 市区探索 + 住宿 Lombok Raya Hotel](https://images.gobaligo.id/images/2026-06/1780842251212-189718798.jpg)
 
-![8月18日（日）Mataram 市區探索 + 住宿 Lombok Raya Hotel](https://images.gobaligo.id/images/2026-06/1780842251606-569580149.jpg)
+![8月18日（日）Mataram 市区探索 + 住宿 Lombok Raya Hotel](https://images.gobaligo.id/images/2026-06/1780842251606-569580149.jpg)
 
 ▶[Lombok Raya Hotel订房链接](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=97579)
 
@@ -476,11 +476,11 @@ Benang Stokel & Kelambu Waterfall
 
 下午，我们挑战了传说中难以抵达的 **Batuidung 小山丘**。这里路途较为艰辛，需经过蜿蜒的山路才能到达，但当我们站在山顶时，眼前的景色让一切的辛苦都变得值得。这个隐秘的小山丘拥有令人惊叹的美丽风光，视野极佳，能俯瞰整片大自然的壮丽景色。这里的宁静和美景，为我们这一天的行程画上了完美的句点。
 
-![Batuidung，非常難到達的小山丘，google導不到要問在地村莊的人才知道，但爬上去景色很美](https://images.gobaligo.id/vocus/vocus_5d996aca6ecb50262a1fd75642fdd10f.jpg)
+![Batuidung，非常难到达的小山丘，google导不到要问在地村庄的人才知道，但爬上去景色很美](https://images.gobaligo.id/vocus/vocus_5d996aca6ecb50262a1fd75642fdd10f.jpg)
 
 Batuidung，非常难到达的小山丘，google导不到要问在地村庄的人才知道，但爬上去景色很美
 
-![Batuidung，非常難到達的小山丘，但是上去後可以看到整個龍目島的山跟海，搭配日落超美](https://images.gobaligo.id/vocus/vocus_b1fb6551e41727795ba2044cacdee1da.jpg)
+![Batuidung，非常难到达的小山丘，但是上去后可以看到整个龙目岛的山跟海，搭配日落超美](https://images.gobaligo.id/vocus/vocus_b1fb6551e41727795ba2044cacdee1da.jpg)
 
 Batuidung，非常难到达的小山丘，但是上去后可以看到整个龙目岛的山跟海，搭配日落超美
 
@@ -492,27 +492,27 @@ Batuidung，非常难到达的小山丘，但是上去后可以看到整个龙�
 
 原定的行程因为航班取消，我们决定多住一晚，在 **Novotel Lombok Resort** 度过了四天三夜的假期。这家度假村不仅风景优美，还有各种有趣的活动供住客参加。我们每天早上和傍晚都参加了日出和日落健行活动，还尝试了手作体验和烹饪课程，孩子们玩得非常开心。
 
-![Novetel resort Kid's cooking class，一人才NTD100，可以讓孩子體驗英文料理課，非常值得](https://images.gobaligo.id/vocus/vocus_bc53ca8d58ec7e4810501b6ee236ef97.jpg)
+![Novetel resort Kid's cooking class，一人才NTD100，可以让孩子体验英文料理课，非常值得](https://images.gobaligo.id/vocus/vocus_bc53ca8d58ec7e4810501b6ee236ef97.jpg)
 
 Novetel resort Kid's cooking class，一人只要3美元，可以让孩子体验英文料理课，非常值得
 
-![左：Novetel resort lombok的日落健行，有專人帶我們去 / 右：潮間帶尋寶](https://images.gobaligo.id/vocus/vocus_27c246f359f9450cffa45b890ef161e8.jpg)
+![左：Novetel resort lombok的日落健行，有专人带我们去 / 右：潮间带寻宝](https://images.gobaligo.id/vocus/vocus_27c246f359f9450cffa45b890ef161e8.jpg)
 
 左：Novetel resort lombok的日落健行，有专人带我们去 / 右：潮间带寻宝
 
 最让我们印象深刻的是饭店附近的 **潮间带** 探索活动。每天退潮时，我们都带着孩子一起去观察潮间带里的生物，发现了许多有趣的海洋生物，像是海星、螃蟹和各种小鱼，这次探索让孩子们对自然生态产生了浓厚的兴趣，整个家庭都享受了这段与自然亲密接触的时光。
 
-![8月21日（三）至 8月24日（六）Novotel Lombok Resort 的悠閒度假時光](https://images.gobaligo.id/images/2026-06/1780842474766-251656487.jpg)
+![8月21日（三）至 8月24日（六）Novotel Lombok Resort 的悠闲度假时光](https://images.gobaligo.id/images/2026-06/1780842474766-251656487.jpg)
 
-![8月21日（三）至 8月24日（六）Novotel Lombok Resort 的悠閒度假時光](https://images.gobaligo.id/images/2026-06/1780842475251-251656488.jpg)
+![8月21日（三）至 8月24日（六）Novotel Lombok Resort 的悠闲度假时光](https://images.gobaligo.id/images/2026-06/1780842475251-251656488.jpg)
 
-![8月21日（三）至 8月24日（六）Novotel Lombok Resort 的悠閒度假時光](https://images.gobaligo.id/images/2026-06/1780842475759-251656490.jpg)
+![8月21日（三）至 8月24日（六）Novotel Lombok Resort 的悠闲度假时光](https://images.gobaligo.id/images/2026-06/1780842475759-251656490.jpg)
 
-![8月21日（三）至 8月24日（六）Novotel Lombok Resort 的悠閒度假時光](https://images.gobaligo.id/images/2026-06/1780842476141-251656496.jpg)
+![8月21日（三）至 8月24日（六）Novotel Lombok Resort 的悠闲度假时光](https://images.gobaligo.id/images/2026-06/1780842476141-251656496.jpg)
 
-![8月21日（三）至 8月24日（六）Novotel Lombok Resort 的悠閒度假時光](https://images.gobaligo.id/images/2026-06/1780842476539-251656510.jpg)
+![8月21日（三）至 8月24日（六）Novotel Lombok Resort 的悠闲度假时光](https://images.gobaligo.id/images/2026-06/1780842476539-251656510.jpg)
 
-![8月21日（三）至 8月24日（六）Novotel Lombok Resort 的悠閒度假時光](https://images.gobaligo.id/images/2026-06/1780842476873-377035202.jpg)
+![8月21日（三）至 8月24日（六）Novotel Lombok Resort 的悠闲度假时光](https://images.gobaligo.id/images/2026-06/1780842476873-377035202.jpg)
 
 ▶[Novotel Lombok Resort订房链接](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=10372)
 
@@ -520,7 +520,7 @@ Novetol Resort Lombok 是龙目岛萨萨克风格的建筑特色，很值得体�
 
 Novetel Resort 还有一个 Kid's Club，虽然小小的，但是可以托育小孩不用另外再付费，看到很多外国人会寄放小孩在那里玩，每天都有不同活动。
 
-![8月21日（三）至 8月24日（六）Novotel Lombok Resort 的悠閒度假時光](https://images.gobaligo.id/vocus/vocus_2ae1ab0d7586cddcf82115d28ca18e4a.jpg)
+![8月21日（三）至 8月24日（六）Novotel Lombok Resort 的悠闲度假时光](https://images.gobaligo.id/vocus/vocus_2ae1ab0d7586cddcf82115d28ca18e4a.jpg)
 
 ***
 

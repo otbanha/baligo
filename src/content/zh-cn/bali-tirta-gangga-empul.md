@@ -23,15 +23,15 @@ _srcHash: d39aa660bd7ef0b74a0b12b47ffcfef5
 
 如果您想更深入了解巴厘岛的文化和精神遗产，不妨花时间探索两处著名的水上宫殿和寺庙——**Tirta Gangga**和**Pura Tirta Empul**。让我们一起来看看这两个神圣之地的独特魅力。
 
-![探索峇里島的聖泉:從Tirta Gangga到Tirta Empul](https://images.gobaligo.id/vocus/vocus_daa2c7b876bb63a589fcdb9e5d85154d.jpg)
+![探索峇里岛的圣泉:从Tirta Gangga到Tirta Empul](https://images.gobaligo.id/vocus/vocus_daa2c7b876bb63a589fcdb9e5d85154d.jpg)
 
 ## Tirta Gangga：宁静的水上宫殿
 
 Tirta Gangga（翻译为：**蒂尔塔冈加水上宫殿**或**恒河圣泉花园**）坐落在巴厘岛东部郁郁葱葱的山丘上，是一座迷人的水上宫殿。这座占地1.2公顷的遗址由Karangasem最后一位国王于1946年建造，融合了巴厘岛和中国的建筑风格。
 
-![Tirta Gangga:寧靜的水上宮殿](https://images.gobaligo.id/vocus/vocus_366be6165bbc016df666dfe1b6176fbe.jpg)
+![Tirta Gangga:宁静的水上宫殿](https://images.gobaligo.id/vocus/vocus_366be6165bbc016df666dfe1b6176fbe.jpg)
 
-![Tirta Gangga:寧靜的水上宮殿](https://images.gobaligo.id/vocus/vocus_8634a1b05ac12f9b0f0f63ba42b0e2f7.jpg)
+![Tirta Gangga:宁静的水上宫殿](https://images.gobaligo.id/vocus/vocus_8634a1b05ac12f9b0f0f63ba42b0e2f7.jpg)
 
 宫殿分为三层，每层都提供独特的体验：
 
@@ -74,7 +74,7 @@ Tirta Empul最引人注目的体验是参加「Melukat净化仪式」。净化�
 
 **进一步的攻略请参考：**[**Tirta Empul 完整指南**](/zh-cn/blog/tirta-empul-temple-guide/)
 
-![2016年小傑在聖泉寺](https://images.gobaligo.id/vocus/vocus_4f009e23b2961e9bbeaefb0a4ee8b71e.jpg)
+![2016年小杰在圣泉寺](https://images.gobaligo.id/vocus/vocus_4f009e23b2961e9bbeaefb0a4ee8b71e.jpg)
 
 2016年小杰在圣泉寺
 

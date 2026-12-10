@@ -19,7 +19,7 @@ originalUrl: 'https://vocus.cc/article/66c895c1fd89780001455e7f'
 lang: zh-cn
 _srcHash: f16b30a840bcf146e9f6f87048460a1c
 ---
-![峇里島北部的景點很多](https://images.gobaligo.id/vocus/vocus_c5014c7dd6e7f3a6956cca2695bde122.png)
+![峇里岛北部的景点很多](https://images.gobaligo.id/vocus/vocus_c5014c7dd6e7f3a6956cca2695bde122.png)
 
 **先讲结论**：巴厘岛北部距离机场较远、游客较少，适合想避开南部人潮、深度探索自然与文化的旅人。出发前必查**北部旅游官网 Visit North Bali**（有英文版景点信息）、备妥交通工具（建议包车或租车，公共交通不便）、预留较长车程时间。必玩亮点是**罗威纳观豚**（可通过 Klook 订优惠行程）。以下完整列出 15 个实用小贴士。
 
@@ -31,7 +31,7 @@ _srcHash: f16b30a840bcf146e9f6f87048460a1c
 
 在开始旅程之前，最重要的是先做好功课。巴厘岛北部的官方旅游网站「[Visit North Bali](https://visitnorthbali.bulelengkab.go.id/)」是一个理想的起点。该网站有英文版，提供了全面的旅游信息，从景点介绍到住宿推荐，甚至还有当地餐厅和交通信息。无论你是想寻找隐秘的瀑布，还是体验当地的文化活动，这个网站都能帮助你规划出一个充实的行程。
 
-![Visit North Bali 網站有豐富的峇里島北部旅遊資訊](https://images.gobaligo.id/vocus/vocus_939fbd74f776b488d1e3c5136fd3b19b.png)
+![Visit North Bali 网站有丰富的峇里岛北部旅游资讯](https://images.gobaligo.id/vocus/vocus_939fbd74f776b488d1e3c5136fd3b19b.png)
 
 [Visit North Bali 网站有丰富的巴厘岛北部旅游信息](https://visitnorthbali.bulelengkab.go.id/)
 
@@ -91,7 +91,7 @@ Spice Beach Club
 
 作为一名负责任的旅客，环保旅行已成为全球旅游趋势。在巴厘岛北部，保持环境的可持续性尤为重要。你可以通过减少使用塑料制品、支持当地的环保项目，以及选择环保认证的住宿来减少你的旅游足迹。这不仅有助于保护北部的自然资源，也能让你成为一名更具意识的旅行者。
 
-![12. 峇里島北部的環保旅行提示](https://images.gobaligo.id/vocus/vocus_e5760beb38d06bcff1d783e39230828b.png)
+![12. 峇里岛北部的环保旅行提示](https://images.gobaligo.id/vocus/vocus_e5760beb38d06bcff1d783e39230828b.png)
 
 ### 13. 巴厘岛北部的未来旅游发展
 

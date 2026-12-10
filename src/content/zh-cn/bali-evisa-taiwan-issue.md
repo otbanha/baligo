@@ -40,7 +40,7 @@ _srcHash: cbbf9af5a47af0dfa5a10a9935adfd5b
 
 结果就看到了这一幕...
 
-![尋找的過程](https://images.gobaligo.id/vocus/vocus_7a0749e55a6adfe7ad66dfd5d10f8945.jpg)
+![寻找的过程](https://images.gobaligo.id/vocus/vocus_7a0749e55a6adfe7ad66dfd5d10f8945.jpg)
 
 ## 被「和谐」的结果
 

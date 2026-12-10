@@ -17,7 +17,7 @@ category:
 lang: zh-cn
 _srcHash: 7241be79233f6c2cf9b26d796a8b66ba
 ---
-![【現在去最好！？】峇里島幾月去最舒適？](https://images.gobaligo.id/vocus/vocus_627a552e98d467b4caa36da0295751e2.png)
+![【现在去最好！？】峇里岛几月去最舒适？](https://images.gobaligo.id/vocus/vocus_627a552e98d467b4caa36da0295751e2.png)
 
 **先讲结论**：巴厘岛最佳造访月份是 **5-10 月干季**（气温 24-30°C，适合浮潜/冲浪等户外活动），其中 **7-8 月**天气最好但也是旅游旺季人潮多；想避开人潮又保有舒适气候可选 **11 月**（雨量尚未达高峰、游客较少、价格较低）。**12-3 月雨季**降雨频繁较不建议。
 
@@ -32,7 +32,7 @@ _srcHash: 7241be79233f6c2cf9b26d796a8b66ba
 
 ## 较不适合旅游的月份：
 
-![較不適合旅遊的月份：](https://images.gobaligo.id/vocus/vocus_46b1a5a9acc6fba7b99b110ac1aff8ee.png)
+![较不适合旅游的月份：](https://images.gobaligo.id/vocus/vocus_46b1a5a9acc6fba7b99b110ac1aff8ee.png)
 
 **十二月到三月**：
 
@@ -42,7 +42,7 @@ _srcHash: 7241be79233f6c2cf9b26d796a8b66ba
 
 延伸阅读：[巴厘岛雨季月份/降雨概率/降雨天数/平均气温/适合旅游指数...大解析](/zh-cn/blog/bali-rainy-season-travel-guide/)
 
-![較不適合旅遊的月份：](https://images.gobaligo.id/vocus/vocus_bc7919a88322f5be4a88faea86280d81.png)
+![较不适合旅游的月份：](https://images.gobaligo.id/vocus/vocus_bc7919a88322f5be4a88faea86280d81.png)
 
 ## 旅游旺季
 

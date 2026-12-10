@@ -70,7 +70,7 @@ https://youtu.be/C6zqIkgAAug
 
 ## 海神庙的奇遇
 
-在海神庙（Pura Tanah Lot）的游览中，我们遇到了许多野生猕猴。Ketut在分享猕猴故事的同时，会主动帮我们驱赶来犯的猴子，这些猴子会偷走游客身上的物品，如帽子、拖鞋、眼镜等。当Ketut刚说完这些猴子的故事时，一只猕猴突然出现在石头路上，试图偷拿一位白人游客的拖鞋，幸好没有得逞。这既是无奈又有些惊恐的猕猴趣事，增添了我們旅程的趣味性。
+在海神庙（Pura Tanah Lot）的游览中，我们遇到了许多野生猕猴。Ketut在分享猕猴故事的同时，会主动帮我们驱赶来犯的猴子，这些猴子会偷走游客身上的物品，如帽子、拖鞋、眼镜等。当Ketut刚说完这些猴子的故事时，一只猕猴突然出现在石头路上，试图偷拿一位白人游客的拖鞋，幸好没有得逞。这既是无奈又有些惊恐的猕猴趣事，增添了我们旅程的趣味性。
 
 https://youtu.be/oc0133x2FOU
 
@@ -92,7 +92,7 @@ https://youtu.be/oc0133x2FOU
 
 ### 司机联系方式：
 
-![司機聯絡資訊：](https://images.gobaligo.id/vocus/vocus_f1744a892b82fbb9e71172be7468b200.png)
+![司机联络资讯：](https://images.gobaligo.id/vocus/vocus_f1744a892b82fbb9e71172be7468b200.png)
 
 - Facebook - Fovix Ketut
 - Instagram - ketutfovik

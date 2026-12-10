@@ -21,7 +21,7 @@ _srcHash: bb7b35125c8bb5b1193a1c54e3f244d0
 
 巴厘岛坎古的新景点——**Aurora Media Park Bali**，是一个结合自然与多媒体互动技术的全新地标。这个位于塔巴南县Nuanu创意区的景点，提供了一个约1公里长的开放式森林体验，充满了光影与声音的互动游戏，并运用人工智能（AI）技术打造出沉浸式的多媒体环境。游客可以在这片约5,000平方米的自然森林中，感受到视觉与听觉的双重震撼，同时也能体验到心灵上的启发，仿佛进入了一个全新的维度。
 
-![【長谷新景點】Aurora Media Park Bali｜AI技術打造出沉浸式的開放式森林體驗](https://images.gobaligo.id/vocus/vocus_88cd83cae8c36c0bc84450428436accd.jpg)
+![【长谷新景点】Aurora Media Park Bali｜AI技术打造出沉浸式的开放式森林体验](https://images.gobaligo.id/vocus/vocus_88cd83cae8c36c0bc84450428436accd.jpg)
 
 ### 
 
@@ -31,9 +31,9 @@ Aurora Park已于2024年8月正式对外开放，根据Nuanu创办人Sergey Solo
 
 ## 游览亮点：
 
-![遊覽亮點：](https://images.gobaligo.id/vocus/vocus_2f6b9f1ed04ebe13792fc027236c8aa7.jpg)
+![游览亮点：](https://images.gobaligo.id/vocus/vocus_2f6b9f1ed04ebe13792fc027236c8aa7.jpg)
 
-![遊覽亮點：](https://images.gobaligo.id/vocus/vocus_ce51f823edc67e709dae2893a15016af.jpg)
+![游览亮点：](https://images.gobaligo.id/vocus/vocus_ce51f823edc67e709dae2893a15016af.jpg)
 
 **Gate（入口）**
 
@@ -48,9 +48,9 @@ Aurora Park已于2024年8月正式对外开放，根据Nuanu创办人Sergey Solo
 **Bahasa Pillar（语言柱）**  
 柱子上刻有印尼语诗句，并以梵文字母投影，描绘光之旅程。
 
-![遊覽亮點：](https://images.gobaligo.id/vocus/vocus_275dbabd119cc403f9187c9efb4a4cc7.jpg)
+![游览亮点：](https://images.gobaligo.id/vocus/vocus_275dbabd119cc403f9187c9efb4a4cc7.jpg)
 
-![遊覽亮點：](https://images.gobaligo.id/vocus/vocus_c07920553a497852b4f6ff5cb0c903e0.jpg)
+![游览亮点：](https://images.gobaligo.id/vocus/vocus_c07920553a497852b4f6ff5cb0c903e0.jpg)
 
 **Cone（锥形装置）**  
 位于河中央的椭圆形镜面装置，由不锈钢制成。互动光影投射在河面上，形成动态的涟漪效果，当游客走过前方的桥梁时，感应技术会启动装置。
@@ -64,7 +64,7 @@ Aurora Park已于2024年8月正式对外开放，根据Nuanu创办人Sergey Solo
 **Crystal Oasis（水晶绿洲）**  
 这个装置展示了发光的钟乳石与水晶，形似大地之母的手掌。当游客站在前方时，水晶与周围区域会开始闪烁多彩的光芒，创造出魔幻的互动体验。
 
-![遊覽亮點：](https://images.gobaligo.id/vocus/vocus_33925bc9e4116dcf8e86a59d86482b25.jpg)
+![游览亮点：](https://images.gobaligo.id/vocus/vocus_33925bc9e4116dcf8e86a59d86482b25.jpg)
 
 Aurora Park Bali不仅是一个夜间游览的景点，更是一个结合艺术、自然与科技的沉浸式体验空间，适合喜爱探索与冒险的游客前来感受这独特的魅力。
 
@@ -80,7 +80,7 @@ Aurora Media Park每日开放，从晚上7:00开始，邀请游客探索其灯�
 
 ## 更多Nuanu Creative City景点
 
-![更多Nuanu Creative City景點](https://images.gobaligo.id/vocus/vocus_cc7e8fc3aec43f2f1eff30c6e85caa52.jpg)
+![更多Nuanu Creative City景点](https://images.gobaligo.id/vocus/vocus_cc7e8fc3aec43f2f1eff30c6e85caa52.jpg)
 
 Nuanu Creative City是巴厘岛最新崛起的创意园区，并推动零碳排，成为巴厘岛最新永续旅游地标。现在已经开始吸引全球创意人士，成为下一个必访热点！
 

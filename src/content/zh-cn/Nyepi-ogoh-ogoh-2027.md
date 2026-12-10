@@ -92,7 +92,7 @@ https://www.youtube.com/watch?v=ZAGQPxwfs4s
 4. **Ubud（乌布）Central / Ubud Palace 或 Monkey Forest附近** 更文化、更艺术风。游行相对优雅、戏剧性强，适合喜欢深度体验的人。Peliatan Royal Palace周边也很热闹。
 5. **其他chill地点：Sanur（靠近McDonald's）、Canggu（Batu Bolong & Berawa）、Kerobokan（Lio Square）** 如果你在这些区域住，走出酒店就能看到本地社区版，比较亲切、不那么挤。
 
-![最佳觀賞地點（從最盛大到chill一點的排序）：](https://images.gobaligo.id/vocus/vocus_973019ee2bd0d68dc174e5e569c030a0.png)
+![最佳观赏地点（从最盛大到chill一点的排序）：](https://images.gobaligo.id/vocus/vocus_973019ee2bd0d68dc174e5e569c030a0.png)
 
 **小提醒**：很多地方下午就开始封路，Grab或出租车可能进不去。建议提早包车或走路过去。游行后有些Ogoh-ogoh会烧掉，烟雾很大，戴口罩或避开下风处。
 
@@ -123,7 +123,7 @@ Nyepi 期间哪都不能去，所以「选对度假村」这件事比平常重�
 
 ### 🏆 AYANA Bali（Jimbaran）——最完整的 Nyepi 全体验
 
-![AYANA Bali（Jimbaran）——最完整的 Nyepi 全體驗](https://images.gobaligo.id/images/2026-05/1780156879456-rock-bar-bali-3-1024x1024_large.jpeg)
+![AYANA Bali（Jimbaran）——最完整的 Nyepi 全体验](https://images.gobaligo.id/images/2026-05/1780156879456-rock-bar-bali-3-1024x1024_large.jpeg)
 
 最推荐的选择没有之一。AYANA 的 Nyepi 规划是三天完整套装——3/8 当晚举办自家招牌 Ogoh-ogoh 大游行，两座巨型神像代表毁灭与更新，仪式感超强。进入静默日之后，日出瑜伽、水中普拉提、气功、音频治疗、钵声浴、正念冥想轮番上阵，几乎排满一整天。
 
@@ -141,7 +141,7 @@ Nyepi 期间哪都不能去，所以「选对度假村」这件事比平常重�
 
 翻译3
 
-![Four Seasons Bali（Jimbaran Bay）——文化與家庭兼顧](https://images.gobaligo.id/images/2026-05/1780157440412-445066142_858533772982574_1049567968307874559_n.jpeg)
+![Four Seasons Bali（Jimbaran Bay）——文化与家庭兼顾](https://images.gobaligo.id/images/2026-05/1780157440412-445066142_858533772982574_1049567968307874559_n.jpeg)
 
 翻译4
 
@@ -153,7 +153,7 @@ Nyepi 期间哪都不能去，所以「选对度假村」这件事比平常重�
 
 ### 🤫 The Apurva Kempinski Bali（努沙杜瓦）——最有深度的静心主题
 
-![The Apurva Kempinski Bali（Nusa Dua）——最有深度的靜心主題](https://images.gobaligo.id/images/2026-05/1780158026812-543684014.jpg)
+![The Apurva Kempinski Bali（Nusa Dua）——最有深度的静心主题](https://images.gobaligo.id/images/2026-05/1780158026812-543684014.jpg)
 
 如果你把 Nyepi 当作一次真正的心灵退修而不只是「困在酒店」，Apurva Kempinski 的「MAUNA：寂静的艺术」主题计划就是为你设计的。围绕正念、运动、饮食、睡眠四大核心，从神圣仪式、冥想到睡眠工作坊，三天下来像完整做了一次身心排毒。加上面向印度洋的壮观建筑，气场无与伦比。
 

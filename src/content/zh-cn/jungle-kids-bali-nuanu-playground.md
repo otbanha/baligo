@@ -20,7 +20,7 @@ category:
 lang: zh-cn
 _srcHash: bbbb31ab80851b48a39896e3e5f19cae
 ---
-![【峇里島親子景點】Jungle Kids Bali Nuanu 的 Kids Club：最適合孩子的遊樂與學習空間](https://images.gobaligo.id/vocus/vocus_4d890c56008750b221724ab34dc371a1.png)
+![【峇里岛亲子景点】Jungle Kids Bali Nuanu 的 Kids Club：最适合孩子的游乐与学习空间](https://images.gobaligo.id/vocus/vocus_4d890c56008750b221724ab34dc371a1.png)
 
 **先讲结论**：Jungle Kids 位于 Nuanu Creative City，设有**户外绳索公园/泵道**与**室内空气曲棍球、电子游戏**等双重游乐空间，加上每日艺术与陶艺工作坊，不受天气影响皆可玩乐，适合安排半天到一天让孩子探索学习的亲子行程。
 
@@ -123,7 +123,7 @@ Jungle Kids 的收费模式相对弹性，分为 **全天体验** 和 **短时�
 
 ## 更多Nuanu Creative City景点
 
-![更多Nuanu Creative City景點](https://images.gobaligo.id/vocus/vocus_bb0d733b3270a1b16dd953918caac13d.jpg)
+![更多Nuanu Creative City景点](https://images.gobaligo.id/vocus/vocus_bb0d733b3270a1b16dd953918caac13d.jpg)
 
 Nuanu Creative City是巴厘岛最新崛起的创意园区，并推动零碳排放，成为巴厘岛最新可持续旅游地标。现在已经开始吸引全球创意人士，成为下一个必访热点！
 

@@ -27,7 +27,7 @@ _srcHash: d895f88e3542df689ee89a417b86f6b7
 
 现在，就让我们一起来看看，印尼签证申请最常见的错误以及如何避免这些问题。
 
-![如何避免印尼簽證申請中的常見錯誤？](https://images.gobaligo.id/vocus/vocus_fa817dcbf8920a031cce812823af7cc3.jpg)
+![如何避免印尼签证申请中的常见错误？](https://images.gobaligo.id/vocus/vocus_fa817dcbf8920a031cce812823af7cc3.jpg)
 
 ---
 
@@ -111,7 +111,7 @@ _srcHash: d895f88e3542df689ee89a417b86f6b7
 
 ## **🛂 如何申请印尼电子落地签（eVisa on Arrival）？**
 
-![如何申請印尼電子落地簽（eVisa on Arrival）？](https://images.gobaligo.id/vocus/vocus_70703b99831da726cd9eeac97e780116.png)
+![如何申请印尼电子落地签（eVisa on Arrival）？](https://images.gobaligo.id/vocus/vocus_70703b99831da726cd9eeac97e780116.png)
 
 ✅ **申请时间：** 最早可在 **入境前 90 天** 申请
 
@@ -153,7 +153,7 @@ _srcHash: d895f88e3542df689ee89a417b86f6b7
 
 ## 📩 **立即加入「巴厘岛旅游攻略」，成为巴厘岛旅游达人！**
 
-![立即加入「峇里島旅遊攻略」，成為峇里島旅遊達人！](https://images.gobaligo.id/vocus/vocus_42cc573e64bc77b3e507559a1dda5476.jpg)
+![立即加入「峇里岛旅游攻略」，成为峇里岛旅游达人！](https://images.gobaligo.id/vocus/vocus_42cc573e64bc77b3e507559a1dda5476.jpg)
 
 **通过免费订阅，你将获得：**
 

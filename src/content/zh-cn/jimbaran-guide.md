@@ -40,13 +40,13 @@ https://youtu.be/2rvFv04KpAA
 
 ## 金巴兰的美丽海滩 （👉🏼地图：[金巴兰必访景点](https://www.google.com/maps/d/u/0/edit?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&usp=sharing)）
 
-![金巴蘭的美麗海灘 （地圖：金巴蘭必訪景點）](https://images.gobaligo.id/vocus/vocus_0bdc3d1ef8702189f170e20bc619a2a3.jpg)
+![金巴兰的美丽海滩 （地图：金巴兰必访景点）](https://images.gobaligo.id/vocus/vocus_0bdc3d1ef8702189f170e20bc619a2a3.jpg)
 
 金巴兰最令人着迷的地方就是它的美丽海滩。金巴兰的海滩是一个绝对的胜地，绵延的柔软金沙，温暖的清澈海水，和壮观的海景。无论您是想放松沐浴阳光，散步在沙滩上，还是在海中戏水，这里都能满足您的需求。金巴兰的日落景观更是闻名全世界！每当太阳西下时，整个海滩都被橘红色的霞光所包围，带来一种迷人的浪漫氛围。
 
 ## 品味美味的海鲜（👉🏼地图：[海鲜料理夕阳餐厅](https://www.google.com/maps/d/u/0/edit?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&usp=sharing)）
 
-![品味美味的海鮮（地圖：海鮮料理夕陽餐廳）](https://images.gobaligo.id/vocus/vocus_f95206ce600cf65cd22d6a6a27db0448.jpg)
+![品味美味的海鲜（地图：海鲜料理夕阳餐厅）](https://images.gobaligo.id/vocus/vocus_f95206ce600cf65cd22d6a6a27db0448.jpg)
 
 金巴兰以其美味的海鲜而闻名，您绝不能错过这里的特色料理。海滩上有许多海鲜餐厅，以其新鲜的海鲜和出色的烹饪技巧而著名。无论您是喜欢烤鱼、龙虾还是各种美味的调味料，金巴兰的海鲜餐厅一定能满足您的味蕾。此外，大多数餐厅都坐拥美丽的海景，让您在品味美食的同时，也能欣赏到壮观的海洋风光。想要享受美食、美景、又要不踩雷、不被敲竹杠，可以看看我们的「[巴厘岛金巴兰11家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)」
 
@@ -70,7 +70,7 @@ https://youtu.be/qZKnpUnqu3Y
 
 ## GWK Culture Park：巴厘岛的文化宝库（👉🏼地图：[金巴兰必访景点](https://www.google.com/maps/d/u/0/edit?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&usp=sharing)）
 
-![GWK Culture Park：峇里島的文化寶庫（地圖：金巴蘭必訪景點）](https://images.gobaligo.id/vocus/vocus_b7bbdc8f5e366d675157e3db28abb0c6.jpg)
+![GWK Culture Park：峇里岛的文化宝库（地图：金巴兰必访景点）](https://images.gobaligo.id/vocus/vocus_b7bbdc8f5e366d675157e3db28abb0c6.jpg)
 
 GWK Culture Park（神鹰广场/神鹰文化公园）是巴厘岛上一个引人注目的景点，位于金巴兰附近。这个文化公园以其宏伟的雕塑、壮观的建筑和巴厘文化的融合而闻名。当您步入这个文化公园时，您将被一系列壮观的雕塑和建筑所包围，它们展现了巴厘文化的深厚底蕴。公园中最著名的雕塑是高达121米的巨大印度教湿婆神和印尼神鹰Garuda融合的雕像，它是世界上排名第四高的巨型雕塑。在水明漾、坎古的海边看到的高塔状建筑物就是这个雕像喔！
 
@@ -88,7 +88,7 @@ https://youtu.be/hQbBTktqEqY
 
 ## 在海滩俱乐部度过一天（👉🏼地图：[金巴兰必访景点](https://www.google.com/maps/d/u/0/edit?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&usp=sharing)）
 
-![在海灘俱樂部度過一天（地圖：金巴蘭必訪景點）](https://images.gobaligo.id/vocus/vocus_fb5828757cb51bb97da7adae4e92beac.jpg)
+![在海滩俱乐部度过一天（地图：金巴兰必访景点）](https://images.gobaligo.id/vocus/vocus_fb5828757cb51bb97da7adae4e92beac.jpg)
 
 金巴兰一带的海滩俱乐部提供一系列水上和陆上娱乐活动。这些俱乐部提供游泳池、水疗中心、沙滩活动、以及各种适合全家人的活动。您可以在这里放松、享受阳光，也可以参加水上运动，如帆船、独木舟和划独木舟。这一带的海滩俱乐部是完美的度假场所，让您尽情放松和娱乐。
 
@@ -108,7 +108,7 @@ Locca Sea House 提供多种座位与套餐方案，像是双人 Chill Pass、�
 
 ## 在Rock Bar享受美味的晚餐（👉🏼地图：[金巴兰必访景点](https://www.google.com/maps/d/u/0/edit?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&usp=sharing)）
 
-![在Rock Bar享受美味的晚餐（地圖：金巴蘭必訪景點）](https://images.gobaligo.id/vocus/vocus_c5d73fcafda88280f1c041c3ca7a606f.jpg)
+![在Rock Bar享受美味的晚餐（地图：金巴兰必访景点）](https://images.gobaligo.id/vocus/vocus_c5d73fcafda88280f1c041c3ca7a606f.jpg)
 
 Rock Bar是金巴兰一个著名的餐厅和酒吧，坐拥壮观的海景。这个地方以其独特的岩石位置而闻名，位于悬崖边缘，环绕着大海。在这里，您可以享受美味的国际和印尼美食，同时欣赏日落时大海变换的美丽景色。Rock Bar也是一个流行的夜生活场所，提供各种美味的鸡尾酒和音乐表演，为您的夜晚增添乐趣。
 
@@ -116,7 +116,7 @@ Rock Bar是金巴兰一个著名的餐厅和酒吧，坐拥壮观的海景。这
 
 ## 骑骆驼看海景，享受悠闲时光（👉🏼地图：[金巴兰必访景点](https://www.google.com/maps/d/u/0/edit?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&usp=sharing)）
 
-![騎駱駝看海景，享受悠閒時光（地圖：金巴蘭必訪景點）](https://images.gobaligo.id/vocus/vocus_1fa3bd493c898afe802b800d39ad3818.jpg)
+![骑骆驼看海景，享受悠闲时光（地图：金巴兰必访景点）](https://images.gobaligo.id/vocus/vocus_1fa3bd493c898afe802b800d39ad3818.jpg)
 
 想体验一次难忘的冒险吗？金巴兰的Kelan Beach为你带来独一无二的骆驼骑行体验！在美丽的白沙滩上，伴随着温柔的海浪声，你将有机会骑着骆驼漫步，仿佛置身于梦幻的异国世界。别忘了带上你的手机或相机，与这些温驯的骆驼拍摄最具纪念价值的美照，捕捉凯兰海滩无与伦比的美景。无论是大人还是小孩，这项活动都非常安全，专业的活动组织方将全程保护你的安全，还会提供简单易懂的骆驼骑行指导。准备好迎接这场奇妙的海滩探险，享受一段独特又充满乐趣的回忆吧！
 
@@ -144,7 +144,7 @@ Rock Bar是金巴兰一个著名的餐厅和酒吧，坐拥壮观的海景。这
 
 ## **乌鲁瓦图庙夕阳＆卡恰火舞之旅**（👉🏼地图：[金巴兰必访景点](https://www.google.com/maps/d/u/0/edit?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&usp=sharing)）
 
-![烏魯瓦圖廟夕陽＆卡恰火舞之旅（地圖：金巴蘭必訪景點）](https://images.gobaligo.id/vocus/vocus_217afb04c28455f43d3135b503b3c6cd.jpg)
+![乌鲁瓦图庙夕阳＆卡恰火舞之旅（地图：金巴兰必访景点）](https://images.gobaligo.id/vocus/vocus_217afb04c28455f43d3135b503b3c6cd.jpg)
 
 巴厘岛的宗教遗产和文化活动在乌鲁瓦图庙（Uluwatu Temple）和卡恰火舞（Kecak Dance）之旅中达到高潮。乌鲁瓦图庙是巴厘岛上最壮观的寺庙之一，坐落在悬崖上，俯瞰着壮观的印度洋。这个寺庙是一个重要的宗教场所，也是一个绝佳的观赏夕阳的地点。当太阳西下，乌鲁瓦图庙的轮廓映衬在火红的夕阳下，营造出一幅壮观的景色。
 
@@ -188,7 +188,7 @@ Wanaku 中式料理，餐厅气氛温馨，灵感来自中国居家美食，点�
 
 ## 享受豪华的度假村 （👉🏼地图：[金巴兰住宿推荐](https://www.google.com/maps/d/u/0/edit?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&usp=sharing)）
 
-![享受豪華的度假村 （地圖：金巴蘭住宿推薦）](https://images.gobaligo.id/vocus/vocus_9d8dd71616fd2e54cba7e488087cd293.jpg)
+![享受豪华的度假村 （地图：金巴兰住宿推荐）](https://images.gobaligo.id/vocus/vocus_9d8dd71616fd2e54cba7e488087cd293.jpg)
 
 金巴兰地区拥有一些顶级的度假村，为游客提供无与伦比的豪华体验。您可以选择入住一家海滨度假村，每天早晨醒来就可以欣赏壮观的海景。这些度假村通常提供豪华的客房、私人游泳池、水疗中心、世界一流的餐厅以及各种娱乐设施。无论您是想度过一个浪漫的情侣度假还是举办一个家庭度假，金巴兰的度假村都能满足您的需求。
 
@@ -196,7 +196,7 @@ Wanaku 中式料理，餐厅气氛温馨，灵感来自中国居家美食，点�
 
 想找一家拥有无敌海景的住宿吗？不要错过我们精心挑选的「[金巴兰推荐住宿](/zh-cn/blog/jimbaran-beachfront-hotels-guide/)」
 
-![享受豪華的度假村 （地圖：金巴蘭住宿推薦）](https://images.gobaligo.id/vocus/vocus_8b544b02ff49fd0c221cb43b0dba1357.png)
+![享受豪华的度假村 （地图：金巴兰住宿推荐）](https://images.gobaligo.id/vocus/vocus_8b544b02ff49fd0c221cb43b0dba1357.png)
 
 ## 租借大型浮床拍美照
 

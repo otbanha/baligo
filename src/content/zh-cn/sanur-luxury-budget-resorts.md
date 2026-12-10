@@ -48,7 +48,7 @@ _srcHash: 0ae151652f4a14decbbda87d9b0fbe9a
 
 大多数沙努尔酒店位于热闹的市中心附近或沙努尔长达8公里的美丽海滩上。安静、悠闲的小镇、实惠的酒店价格以及优秀的海滩使沙努尔成为巴厘岛上最适合家庭和经济型旅行者的住宿选择之一。
 
-![【沙努爾住宿推薦】20+ Sanur 度假村與 Villa 全攻略：奢華海景、平價舒適、親子避雷指南](https://images.gobaligo.id/vocus/vocus_b0ec323650ca5195ad2c4c714b78fa99.jpg)
+![【沙努尔住宿推荐】20+ Sanur 度假村与 Villa 全攻略：奢华海景、平价舒适、亲子避雷指南](https://images.gobaligo.id/vocus/vocus_b0ec323650ca5195ad2c4c714b78fa99.jpg)
 
 沙努尔镇拥有悠闲放松的氛围，并且保持着浓厚的巴厘文化。除了商店、酒吧和餐厅外，沙努尔还有Le Mayeur艺术博物馆和各种水上运动可供选择。你可以在沙努尔的酒店享受积极的旅行或完全放松的住宿体验，一切取决于你自己。
 
@@ -66,25 +66,25 @@ https://youtu.be/SpcgZ4iK7qs
 
 ### Maya Sanur Resort＆Spa - 豪华海滨度假村的首选
 
-![Maya Sanur Resort＆Spa - 豪華海濱度假村的首選](https://images.gobaligo.id/images/2026-03/1774446873665-282099320.jpg)
+![Maya Sanur Resort＆Spa - 豪华海滨度假村的首选](https://images.gobaligo.id/images/2026-03/1774446873665-282099320.jpg)
 
-![Maya Sanur Resort＆Spa - 豪華海濱度假村的首選](https://images.gobaligo.id/images/2026-03/1774446876315-282099436.jpg)
+![Maya Sanur Resort＆Spa - 豪华海滨度假村的首选](https://images.gobaligo.id/images/2026-03/1774446876315-282099436.jpg)
 
-![Maya Sanur Resort＆Spa - 豪華海濱度假村的首選](https://images.gobaligo.id/images/2026-03/1774446876887-282099451.jpg)
+![Maya Sanur Resort＆Spa - 豪华海滨度假村的首选](https://images.gobaligo.id/images/2026-03/1774446876887-282099451.jpg)
 
-![Maya Sanur Resort＆Spa - 豪華海濱度假村的首選](https://images.gobaligo.id/images/2026-03/1774446877389-282099478.jpg)
+![Maya Sanur Resort＆Spa - 豪华海滨度假村的首选](https://images.gobaligo.id/images/2026-03/1774446877389-282099478.jpg)
 
-![Maya Sanur Resort＆Spa - 豪華海濱度假村的首選](https://images.gobaligo.id/images/2026-03/1774446878272-282100287.jpg)
+![Maya Sanur Resort＆Spa - 豪华海滨度假村的首选](https://images.gobaligo.id/images/2026-03/1774446878272-282100287.jpg)
 
-![Maya Sanur Resort＆Spa - 豪華海濱度假村的首選](https://images.gobaligo.id/images/2026-03/1774446879912-377471174.jpg)
+![Maya Sanur Resort＆Spa - 豪华海滨度假村的首选](https://images.gobaligo.id/images/2026-03/1774446879912-377471174.jpg)
 
-![Maya Sanur Resort＆Spa - 豪華海濱度假村的首選](https://images.gobaligo.id/images/2026-03/1774446880523-377471194.jpg)
+![Maya Sanur Resort＆Spa - 豪华海滨度假村的首选](https://images.gobaligo.id/images/2026-03/1774446880523-377471194.jpg)
 
-![Maya Sanur Resort＆Spa - 豪華海濱度假村的首選](https://images.gobaligo.id/images/2026-03/1774446881042-388152399.jpg)
+![Maya Sanur Resort＆Spa - 豪华海滨度假村的首选](https://images.gobaligo.id/images/2026-03/1774446881042-388152399.jpg)
 
-![Maya Sanur Resort＆Spa - 豪華海濱度假村的首選](https://images.gobaligo.id/images/2026-03/1774446881547-282095419.jpg)
+![Maya Sanur Resort＆Spa - 豪华海滨度假村的首选](https://images.gobaligo.id/images/2026-03/1774446881547-282095419.jpg)
 
-![Maya Sanur Resort＆Spa - 豪華海濱度假村的首選](https://images.gobaligo.id/images/2026-03/1774446881987-282097212.jpg)
+![Maya Sanur Resort＆Spa - 豪华海滨度假村的首选](https://images.gobaligo.id/images/2026-03/1774446881987-282097212.jpg)
 
 Maya Sanur Resort＆Spa 是一个现代化的海滨度假胜地，位于沙努尔，拥有优越的地理位置和丰富的设施，为旅客提供完美的度假体验。度假村设有一个户外游泳池以及四个餐厅和酒吧，让客人在度假期间享受多样化的餐饮选择。免费WiFi和免费停车场进一步增加了住宿的便利性。
 
@@ -100,25 +100,25 @@ Maya Sanur Resort＆Spa 是一个现代化的海滨度假胜地，位于沙努�
 
 ### **Seascape Resort Sanur By Ini Vie Hospitality – 豪华蜜月的理想选择**
 
-![Seascape Resort Sanur By Ini Vie Hospitality – 豪華蜜月的理想選擇](https://images.gobaligo.id/images/2026-03/1774446961355-568284582.jpg)
+![Seascape Resort Sanur By Ini Vie Hospitality – 豪华蜜月的理想选择](https://images.gobaligo.id/images/2026-03/1774446961355-568284582.jpg)
 
-![Seascape Resort Sanur By Ini Vie Hospitality – 豪華蜜月的理想選擇](https://images.gobaligo.id/images/2026-03/1774446962194-558108294.jpg)
+![Seascape Resort Sanur By Ini Vie Hospitality – 豪华蜜月的理想选择](https://images.gobaligo.id/images/2026-03/1774446962194-558108294.jpg)
 
-![Seascape Resort Sanur By Ini Vie Hospitality – 豪華蜜月的理想選擇](https://images.gobaligo.id/images/2026-03/1774446962545-558108511.jpg)
+![Seascape Resort Sanur By Ini Vie Hospitality – 豪华蜜月的理想选择](https://images.gobaligo.id/images/2026-03/1774446962545-558108511.jpg)
 
-![Seascape Resort Sanur By Ini Vie Hospitality – 豪華蜜月的理想選擇](https://images.gobaligo.id/images/2026-03/1774446962953-558108572.jpg)
+![Seascape Resort Sanur By Ini Vie Hospitality – 豪华蜜月的理想选择](https://images.gobaligo.id/images/2026-03/1774446962953-558108572.jpg)
 
-![Seascape Resort Sanur By Ini Vie Hospitality – 豪華蜜月的理想選擇](https://images.gobaligo.id/images/2026-03/1774446963378-558109599.jpg)
+![Seascape Resort Sanur By Ini Vie Hospitality – 豪华蜜月的理想选择](https://images.gobaligo.id/images/2026-03/1774446963378-558109599.jpg)
 
-![Seascape Resort Sanur By Ini Vie Hospitality – 豪華蜜月的理想選擇](https://images.gobaligo.id/images/2026-03/1774446963770-558110951.jpg)
+![Seascape Resort Sanur By Ini Vie Hospitality – 豪华蜜月的理想选择](https://images.gobaligo.id/images/2026-03/1774446963770-558110951.jpg)
 
-![Seascape Resort Sanur By Ini Vie Hospitality – 豪華蜜月的理想選擇](https://images.gobaligo.id/images/2026-03/1774446964182-558111237.jpg)
+![Seascape Resort Sanur By Ini Vie Hospitality – 豪华蜜月的理想选择](https://images.gobaligo.id/images/2026-03/1774446964182-558111237.jpg)
 
-![Seascape Resort Sanur By Ini Vie Hospitality – 豪華蜜月的理想選擇](https://images.gobaligo.id/images/2026-03/1774446964697-558111531.jpg)
+![Seascape Resort Sanur By Ini Vie Hospitality – 豪华蜜月的理想选择](https://images.gobaligo.id/images/2026-03/1774446964697-558111531.jpg)
 
-![Seascape Resort Sanur By Ini Vie Hospitality – 豪華蜜月的理想選擇](https://images.gobaligo.id/images/2026-03/1774446965104-565872665.jpg)
+![Seascape Resort Sanur By Ini Vie Hospitality – 豪华蜜月的理想选择](https://images.gobaligo.id/images/2026-03/1774446965104-565872665.jpg)
 
-![Seascape Resort Sanur By Ini Vie Hospitality – 豪華蜜月的理想選擇](https://images.gobaligo.id/images/2026-03/1774446965511-568284443.jpg)
+![Seascape Resort Sanur By Ini Vie Hospitality – 豪华蜜月的理想选择](https://images.gobaligo.id/images/2026-03/1774446965511-568284443.jpg)
 
 **位置**｜Seascape Resort位于沙努尔的郊区，提供便利的交通前往沙努尔最好的海滩。距离Sindhu海滩1.2公里，距离Padang Galak海滩仅6分钟车程，让您随时都能享受阳光、沙滩与海洋。
 
@@ -132,25 +132,25 @@ Maya Sanur Resort＆Spa 是一个现代化的海滨度假胜地，位于沙努�
 
 ### **Hyatt Regency Bali – 最适合家庭入住的豪华Sanur旅馆之一**
 
-![Hyatt Regency Bali – 最適合家庭入住的豪華Sanur旅館之一](https://images.gobaligo.id/images/2026-03/1774447077410-214614428.jpg)
+![Hyatt Regency Bali – 最适合家庭入住的豪华Sanur旅馆之一](https://images.gobaligo.id/images/2026-03/1774447077410-214614428.jpg)
 
-![Hyatt Regency Bali – 最適合家庭入住的豪華Sanur旅館之一](https://images.gobaligo.id/images/2026-03/1774447078083-214614756.jpg)
+![Hyatt Regency Bali – 最适合家庭入住的豪华Sanur旅馆之一](https://images.gobaligo.id/images/2026-03/1774447078083-214614756.jpg)
 
-![Hyatt Regency Bali – 最適合家庭入住的豪華Sanur旅館之一](https://images.gobaligo.id/images/2026-03/1774447078459-214614768.jpg)
+![Hyatt Regency Bali – 最适合家庭入住的豪华Sanur旅馆之一](https://images.gobaligo.id/images/2026-03/1774447078459-214614768.jpg)
 
-![Hyatt Regency Bali – 最適合家庭入住的豪華Sanur旅館之一](https://images.gobaligo.id/images/2026-03/1774447078766-214614778.jpg)
+![Hyatt Regency Bali – 最适合家庭入住的豪华Sanur旅馆之一](https://images.gobaligo.id/images/2026-03/1774447078766-214614778.jpg)
 
-![Hyatt Regency Bali – 最適合家庭入住的豪華Sanur旅館之一](https://images.gobaligo.id/images/2026-03/1774447079123-214614812.jpg)
+![Hyatt Regency Bali – 最适合家庭入住的豪华Sanur旅馆之一](https://images.gobaligo.id/images/2026-03/1774447079123-214614812.jpg)
 
-![Hyatt Regency Bali – 最適合家庭入住的豪華Sanur旅館之一](https://images.gobaligo.id/images/2026-03/1774447079480-214614816.jpg)
+![Hyatt Regency Bali – 最适合家庭入住的豪华Sanur旅馆之一](https://images.gobaligo.id/images/2026-03/1774447079480-214614816.jpg)
 
-![Hyatt Regency Bali – 最適合家庭入住的豪華Sanur旅館之一](https://images.gobaligo.id/images/2026-03/1774447079899-217944378.jpg)
+![Hyatt Regency Bali – 最适合家庭入住的豪华Sanur旅馆之一](https://images.gobaligo.id/images/2026-03/1774447079899-217944378.jpg)
 
-![Hyatt Regency Bali – 最適合家庭入住的豪華Sanur旅館之一](https://images.gobaligo.id/images/2026-03/1774447080413-160819699.jpg)
+![Hyatt Regency Bali – 最适合家庭入住的豪华Sanur旅馆之一](https://images.gobaligo.id/images/2026-03/1774447080413-160819699.jpg)
 
-![Hyatt Regency Bali – 最適合家庭入住的豪華Sanur旅館之一](https://images.gobaligo.id/images/2026-03/1774447080818-214614384.jpg)
+![Hyatt Regency Bali – 最适合家庭入住的豪华Sanur旅馆之一](https://images.gobaligo.id/images/2026-03/1774447080818-214614384.jpg)
 
-![Hyatt Regency Bali – 最適合家庭入住的豪華Sanur旅館之一](https://images.gobaligo.id/images/2026-03/1774447081234-214614427.jpg)
+![Hyatt Regency Bali – 最适合家庭入住的豪华Sanur旅馆之一](https://images.gobaligo.id/images/2026-03/1774447081234-214614427.jpg)
 
 **位置**｜Hyatt Regency位于Sanur海滩，周围有许多咖啡馆、餐厅和酒吧，步行即可到达。
 
@@ -164,25 +164,25 @@ Maya Sanur Resort＆Spa 是一个现代化的海滨度假胜地，位于沙努�
 
 ### **Andaz Bali – a Concept by Hyatt – Sanur最奢华的五星级酒店之一**
 
-![Andaz Bali – a Concept by Hyatt – Sanur最奢華的五星級酒店之一](https://images.gobaligo.id/images/2026-03/1774447149768-540266088.jpg)
+![Andaz Bali – a Concept by Hyatt – Sanur最奢华的五星级酒店之一](https://images.gobaligo.id/images/2026-03/1774447149768-540266088.jpg)
 
-![Andaz Bali – a Concept by Hyatt – Sanur最奢華的五星級酒店之一](https://images.gobaligo.id/images/2026-03/1774447150694-540266091.jpg)
+![Andaz Bali – a Concept by Hyatt – Sanur最奢华的五星级酒店之一](https://images.gobaligo.id/images/2026-03/1774447150694-540266091.jpg)
 
-![Andaz Bali – a Concept by Hyatt – Sanur最奢華的五星級酒店之一](https://images.gobaligo.id/images/2026-03/1774447151272-540266092.jpg)
+![Andaz Bali – a Concept by Hyatt – Sanur最奢华的五星级酒店之一](https://images.gobaligo.id/images/2026-03/1774447151272-540266092.jpg)
 
-![Andaz Bali – a Concept by Hyatt – Sanur最奢華的五星級酒店之一](https://images.gobaligo.id/images/2026-03/1774447151700-540266099.jpg)
+![Andaz Bali – a Concept by Hyatt – Sanur最奢华的五星级酒店之一](https://images.gobaligo.id/images/2026-03/1774447151700-540266099.jpg)
 
-![Andaz Bali – a Concept by Hyatt – Sanur最奢華的五星級酒店之一](https://images.gobaligo.id/images/2026-03/1774447152203-540266101.jpg)
+![Andaz Bali – a Concept by Hyatt – Sanur最奢华的五星级酒店之一](https://images.gobaligo.id/images/2026-03/1774447152203-540266101.jpg)
 
-![Andaz Bali – a Concept by Hyatt – Sanur最奢華的五星級酒店之一](https://images.gobaligo.id/images/2026-03/1774447152596-540266131.jpg)
+![Andaz Bali – a Concept by Hyatt – Sanur最奢华的五星级酒店之一](https://images.gobaligo.id/images/2026-03/1774447152596-540266131.jpg)
 
-![Andaz Bali – a Concept by Hyatt – Sanur最奢華的五星級酒店之一](https://images.gobaligo.id/images/2026-03/1774447153022-540266161.jpg)
+![Andaz Bali – a Concept by Hyatt – Sanur最奢华的五星级酒店之一](https://images.gobaligo.id/images/2026-03/1774447153022-540266161.jpg)
 
-![Andaz Bali – a Concept by Hyatt – Sanur最奢華的五星級酒店之一](https://images.gobaligo.id/images/2026-03/1774447153528-540266167.jpg)
+![Andaz Bali – a Concept by Hyatt – Sanur最奢华的五星级酒店之一](https://images.gobaligo.id/images/2026-03/1774447153528-540266167.jpg)
 
-![Andaz Bali – a Concept by Hyatt – Sanur最奢華的五星級酒店之一](https://images.gobaligo.id/images/2026-03/1774447154038-540266178.jpg)
+![Andaz Bali – a Concept by Hyatt – Sanur最奢华的五星级酒店之一](https://images.gobaligo.id/images/2026-03/1774447154038-540266178.jpg)
 
-![Andaz Bali – a Concept by Hyatt – Sanur最奢華的五星級酒店之一](https://images.gobaligo.id/images/2026-03/1774447154420-540266087.jpg)
+![Andaz Bali – a Concept by Hyatt – Sanur最奢华的五星级酒店之一](https://images.gobaligo.id/images/2026-03/1774447154420-540266087.jpg)
 
 **位置**｜这家适合家庭入住的海滨五星级酒店距离Sanur热闹的地区不远，闹中取静。离Ngurah Rai国际机场15公里。
 
@@ -196,25 +196,25 @@ Maya Sanur Resort＆Spa 是一个现代化的海滨度假胜地，位于沙努�
 
 ### **Griya Santrian a Beach Resort – Sanur最好的海滩酒店之一**
 
-![Griya Santrian a Beach Resort – Sanur最好的海灘酒店之一](https://images.gobaligo.id/images/2026-03/1774447243465-465495528.jpg)
+![Griya Santrian a Beach Resort – Sanur最好的海滩酒店之一](https://images.gobaligo.id/images/2026-03/1774447243465-465495528.jpg)
 
-![Griya Santrian a Beach Resort – Sanur最好的海灘酒店之一](https://images.gobaligo.id/images/2026-03/1774447244394-465499230.jpg)
+![Griya Santrian a Beach Resort – Sanur最好的海滩酒店之一](https://images.gobaligo.id/images/2026-03/1774447244394-465499230.jpg)
 
-![Griya Santrian a Beach Resort – Sanur最好的海灘酒店之一](https://images.gobaligo.id/images/2026-03/1774447244744-465499684.jpg)
+![Griya Santrian a Beach Resort – Sanur最好的海滩酒店之一](https://images.gobaligo.id/images/2026-03/1774447244744-465499684.jpg)
 
-![Griya Santrian a Beach Resort – Sanur最好的海灘酒店之一](https://images.gobaligo.id/images/2026-03/1774447245252-465501520.jpg)
+![Griya Santrian a Beach Resort – Sanur最好的海滩酒店之一](https://images.gobaligo.id/images/2026-03/1774447245252-465501520.jpg)
 
-![Griya Santrian a Beach Resort – Sanur最好的海灘酒店之一](https://images.gobaligo.id/images/2026-03/1774447245726-31015540.jpg)
+![Griya Santrian a Beach Resort – Sanur最好的海滩酒店之一](https://images.gobaligo.id/images/2026-03/1774447245726-31015540.jpg)
 
-![Griya Santrian a Beach Resort – Sanur最好的海灘酒店之一](https://images.gobaligo.id/images/2026-03/1774447246072-31015802.jpg)
+![Griya Santrian a Beach Resort – Sanur最好的海滩酒店之一](https://images.gobaligo.id/images/2026-03/1774447246072-31015802.jpg)
 
-![Griya Santrian a Beach Resort – Sanur最好的海灘酒店之一](https://images.gobaligo.id/images/2026-03/1774447246406-31089846.jpg)
+![Griya Santrian a Beach Resort – Sanur最好的海滩酒店之一](https://images.gobaligo.id/images/2026-03/1774447246406-31089846.jpg)
 
-![Griya Santrian a Beach Resort – Sanur最好的海灘酒店之一](https://images.gobaligo.id/images/2026-03/1774447246893-31089847.jpg)
+![Griya Santrian a Beach Resort – Sanur最好的海滩酒店之一](https://images.gobaligo.id/images/2026-03/1774447246893-31089847.jpg)
 
-![Griya Santrian a Beach Resort – Sanur最好的海灘酒店之一](https://images.gobaligo.id/images/2026-03/1774447247518-187032805.jpg)
+![Griya Santrian a Beach Resort – Sanur最好的海滩酒店之一](https://images.gobaligo.id/images/2026-03/1774447247518-187032805.jpg)
 
-![Griya Santrian a Beach Resort – Sanur最好的海灘酒店之一](https://images.gobaligo.id/images/2026-03/1774447247962-187032965.jpg)
+![Griya Santrian a Beach Resort – Sanur最好的海滩酒店之一](https://images.gobaligo.id/images/2026-03/1774447247962-187032965.jpg)
 
 **位置**｜Griya Santrian直接坐落于海滩上，是Sanur海滩上最好的酒店之一。酒店设在美丽的园林中。
 
@@ -228,25 +228,25 @@ Maya Sanur Resort＆Spa 是一个现代化的海滨度假胜地，位于沙努�
 
 ### **The Pavilions Bali – Sanur提供私人泳池的豪华别墅**
 
-![The Pavilions Bali – Sanur提供私人泳池的豪華別墅](https://images.gobaligo.id/images/2026-03/1774447304389-149715765.jpg)
+![The Pavilions Bali – Sanur提供私人泳池的豪华别墅](https://images.gobaligo.id/images/2026-03/1774447304389-149715765.jpg)
 
-![The Pavilions Bali – Sanur提供私人泳池的豪華別墅](https://images.gobaligo.id/images/2026-03/1774447304794-149717022.jpg)
+![The Pavilions Bali – Sanur提供私人泳池的豪华别墅](https://images.gobaligo.id/images/2026-03/1774447304794-149717022.jpg)
 
-![The Pavilions Bali – Sanur提供私人泳池的豪華別墅](https://images.gobaligo.id/images/2026-03/1774447305193-236537655.jpg)
+![The Pavilions Bali – Sanur提供私人泳池的豪华别墅](https://images.gobaligo.id/images/2026-03/1774447305193-236537655.jpg)
 
-![The Pavilions Bali – Sanur提供私人泳池的豪華別墅](https://images.gobaligo.id/images/2026-03/1774447305512-236537661.jpg)
+![The Pavilions Bali – Sanur提供私人泳池的豪华别墅](https://images.gobaligo.id/images/2026-03/1774447305512-236537661.jpg)
 
-![The Pavilions Bali – Sanur提供私人泳池的豪華別墅](https://images.gobaligo.id/images/2026-03/1774447305896-239601443.jpg)
+![The Pavilions Bali – Sanur提供私人泳池的豪华别墅](https://images.gobaligo.id/images/2026-03/1774447305896-239601443.jpg)
 
-![The Pavilions Bali – Sanur提供私人泳池的豪華別墅](https://images.gobaligo.id/images/2026-03/1774447306305-239602196.jpg)
+![The Pavilions Bali – Sanur提供私人泳池的豪华别墅](https://images.gobaligo.id/images/2026-03/1774447306305-239602196.jpg)
 
-![The Pavilions Bali – Sanur提供私人泳池的豪華別墅](https://images.gobaligo.id/images/2026-03/1774447306718-239602892.jpg)
+![The Pavilions Bali – Sanur提供私人泳池的豪华别墅](https://images.gobaligo.id/images/2026-03/1774447306718-239602892.jpg)
 
-![The Pavilions Bali – Sanur提供私人泳池的豪華別墅](https://images.gobaligo.id/images/2026-03/1774447307148-239603203.jpg)
+![The Pavilions Bali – Sanur提供私人泳池的豪华别墅](https://images.gobaligo.id/images/2026-03/1774447307148-239603203.jpg)
 
-![The Pavilions Bali – Sanur提供私人泳池的豪華別墅](https://images.gobaligo.id/images/2026-03/1774447307528-239603228.jpg)
+![The Pavilions Bali – Sanur提供私人泳池的豪华别墅](https://images.gobaligo.id/images/2026-03/1774447307528-239603228.jpg)
 
-![The Pavilions Bali – Sanur提供私人泳池的豪華別墅](https://images.gobaligo.id/images/2026-03/1774447307834-239603238.jpg)
+![The Pavilions Bali – Sanur提供私人泳池的豪华别墅](https://images.gobaligo.id/images/2026-03/1774447307834-239603238.jpg)
 
 **位置**｜这家酒店位于精华的Sindhu海滩附近。
 
@@ -260,25 +260,25 @@ Maya Sanur Resort＆Spa 是一个现代化的海滨度假胜地，位于沙努�
 
 ### Sudamala Suites & Villas **– 最具巴厘风格的酒店**
 
-![Sudamala Suites & Villas – 最具峇里風格的酒店](https://images.gobaligo.id/images/2026-03/1774447397326-328449347.jpg)
+![Sudamala Suites & Villas – 最具峇里风格的酒店](https://images.gobaligo.id/images/2026-03/1774447397326-328449347.jpg)
 
-![Sudamala Suites & Villas – 最具峇里風格的酒店](https://images.gobaligo.id/images/2026-03/1774447398178-410501789.jpg)
+![Sudamala Suites & Villas – 最具峇里风格的酒店](https://images.gobaligo.id/images/2026-03/1774447398178-410501789.jpg)
 
-![Sudamala Suites & Villas – 最具峇里風格的酒店](https://images.gobaligo.id/images/2026-03/1774447398667-455573146.jpg)
+![Sudamala Suites & Villas – 最具峇里风格的酒店](https://images.gobaligo.id/images/2026-03/1774447398667-455573146.jpg)
 
-![Sudamala Suites & Villas – 最具峇里風格的酒店](https://images.gobaligo.id/images/2026-03/1774447399081-469546393.jpg)
+![Sudamala Suites & Villas – 最具峇里风格的酒店](https://images.gobaligo.id/images/2026-03/1774447399081-469546393.jpg)
 
-![Sudamala Suites & Villas – 最具峇里風格的酒店](https://images.gobaligo.id/images/2026-03/1774447399398-496488253.jpg)
+![Sudamala Suites & Villas – 最具峇里风格的酒店](https://images.gobaligo.id/images/2026-03/1774447399398-496488253.jpg)
 
-![Sudamala Suites & Villas – 最具峇里風格的酒店](https://images.gobaligo.id/images/2026-03/1774447399802-83958890.jpg)
+![Sudamala Suites & Villas – 最具峇里风格的酒店](https://images.gobaligo.id/images/2026-03/1774447399802-83958890.jpg)
 
-![Sudamala Suites & Villas – 最具峇里風格的酒店](https://images.gobaligo.id/images/2026-03/1774447400209-328446907.jpg)
+![Sudamala Suites & Villas – 最具峇里风格的酒店](https://images.gobaligo.id/images/2026-03/1774447400209-328446907.jpg)
 
-![Sudamala Suites & Villas – 最具峇里風格的酒店](https://images.gobaligo.id/images/2026-03/1774447400528-328447341.jpg)
+![Sudamala Suites & Villas – 最具峇里风格的酒店](https://images.gobaligo.id/images/2026-03/1774447400528-328447341.jpg)
 
-![Sudamala Suites & Villas – 最具峇里風格的酒店](https://images.gobaligo.id/images/2026-03/1774447400909-328448062.jpg)
+![Sudamala Suites & Villas – 最具峇里风格的酒店](https://images.gobaligo.id/images/2026-03/1774447400909-328448062.jpg)
 
-![Sudamala Suites & Villas – 最具峇里風格的酒店](https://images.gobaligo.id/images/2026-03/1774447401350-328448273.jpg)
+![Sudamala Suites & Villas – 最具峇里风格的酒店](https://images.gobaligo.id/images/2026-03/1774447401350-328448273.jpg)
 
 **位置**｜这家美丽的度假村位于一条安静的小路上，距离Sanur海滩仅5分钟步行路程。距离Ngurah Rai机场和库塔有30分钟车程。Sudamala的中心位置意味着附近有很多餐饮选择。
 
@@ -292,29 +292,29 @@ Maya Sanur Resort＆Spa 是一个现代化的海滨度假胜地，位于沙努�
 
 ### Bali Beach Hotel - 沙努尔超高CP值五星级亲子天堂
 
-![Bali Beach Hotel - 沙努爾超高CP值五星級親子天堂](https://images.gobaligo.id/images/2026-03/1774448113545-2024-07-02.jpeg)
+![Bali Beach Hotel - 沙努尔超高CP值五星级亲子天堂](https://images.gobaligo.id/images/2026-03/1774448113545-2024-07-02.jpeg)
 
-![Bali Beach Hotel - 沙努爾超高CP值五星級親子天堂](https://images.gobaligo.id/images/2026-03/1774448113931-2025-01-09.jpeg)
+![Bali Beach Hotel - 沙努尔超高CP值五星级亲子天堂](https://images.gobaligo.id/images/2026-03/1774448113931-2025-01-09.jpeg)
 
-![Bali Beach Hotel - 沙努爾超高CP值五星級親子天堂](https://images.gobaligo.id/images/2026-03/1774448115723-5386d1f3fa4af6baadc16c127cd00b7f.jpeg)
+![Bali Beach Hotel - 沙努尔超高CP值五星级亲子天堂](https://images.gobaligo.id/images/2026-03/1774448115723-5386d1f3fa4af6baadc16c127cd00b7f.jpeg)
 
-![Bali Beach Hotel - 沙努爾超高CP值五星級親子天堂](https://images.gobaligo.id/images/2026-03/1774448116096-572115132.jpg)
+![Bali Beach Hotel - 沙努尔超高CP值五星级亲子天堂](https://images.gobaligo.id/images/2026-03/1774448116096-572115132.jpg)
 
-![Bali Beach Hotel - 沙努爾超高CP值五星級親子天堂](https://images.gobaligo.id/images/2026-03/1774448116434-597216766.jpg)
+![Bali Beach Hotel - 沙努尔超高CP值五星级亲子天堂](https://images.gobaligo.id/images/2026-03/1774448116434-597216766.jpg)
 
-![Bali Beach Hotel - 沙努爾超高CP值五星級親子天堂](https://images.gobaligo.id/images/2026-03/1774448116950-699408025.jpg)
+![Bali Beach Hotel - 沙努尔超高CP值五星级亲子天堂](https://images.gobaligo.id/images/2026-03/1774448116950-699408025.jpg)
 
-![Bali Beach Hotel - 沙努爾超高CP值五星級親子天堂](https://images.gobaligo.id/images/2026-03/1774448117374-ac8f24c25e043f1bdf1649d9684f3111.jpeg)
+![Bali Beach Hotel - 沙努尔超高CP值五星级亲子天堂](https://images.gobaligo.id/images/2026-03/1774448117374-ac8f24c25e043f1bdf1649d9684f3111.jpeg)
 
-![Bali Beach Hotel - 沙努爾超高CP值五星級親子天堂](https://images.gobaligo.id/images/2026-03/1774448117799-c84a96d8442b157a0939204702a13343.jpeg)
+![Bali Beach Hotel - 沙努尔超高CP值五星级亲子天堂](https://images.gobaligo.id/images/2026-03/1774448117799-c84a96d8442b157a0939204702a13343.jpeg)
 
-![Bali Beach Hotel - 沙努爾超高CP值五星級親子天堂](https://images.gobaligo.id/images/2026-03/1774448118292-caption_1_.jpg)
+![Bali Beach Hotel - 沙努尔超高CP值五星级亲子天堂](https://images.gobaligo.id/images/2026-03/1774448118292-caption_1_.jpg)
 
-![Bali Beach Hotel - 沙努爾超高CP值五星級親子天堂](https://images.gobaligo.id/images/2026-03/1774448118697-434c81694b21c11cbdbafe57ab13085e.jpeg)
+![Bali Beach Hotel - 沙努尔超高CP值五星级亲子天堂](https://images.gobaligo.id/images/2026-03/1774448118697-434c81694b21c11cbdbafe57ab13085e.jpeg)
 
-![Bali Beach Hotel - 沙努爾超高CP值五星級親子天堂](https://images.gobaligo.id/images/2026-03/1774448119157-526902560.jpg)
+![Bali Beach Hotel - 沙努尔超高CP值五星级亲子天堂](https://images.gobaligo.id/images/2026-03/1774448119157-526902560.jpg)
 
-![Bali Beach Hotel - 沙努爾超高CP值五星級親子天堂](https://images.gobaligo.id/images/2026-03/1774448119493-unnamed.jpeg)
+![Bali Beach Hotel - 沙努尔超高CP值五星级亲子天堂](https://images.gobaligo.id/images/2026-03/1774448119493-unnamed.jpeg)
 
 沙努尔的Bali Beach Hotel，以其惊人的性价比重新定义了五星级度假体验。只需USD$129起，就能入住海景第一排客房，更难得的是打造了真正适合亲子同乐的完美环境，从专业的儿童俱乐部到贴心的家庭设施，处处展现对旅客的用心。
 
@@ -330,25 +330,25 @@ Maya Sanur Resort＆Spa 是一个现代化的海滨度假胜地，位于沙努�
 
 ### 沙努尔最美五星疗愈度假村 — The Meru Sanur
 
-![沙努爾最美五星療癒度假村 — The Meru Sanur](https://images.gobaligo.id/images/2026-05/1780211240355-2024-07-02.jpeg)
+![沙努尔最美五星疗愈度假村 — The Meru Sanur](https://images.gobaligo.id/images/2026-05/1780211240355-2024-07-02.jpeg)
 
-![沙努爾最美五星療癒度假村 — The Meru Sanur](https://images.gobaligo.id/images/2026-05/1780211241125-549267171.jpg)
+![沙努尔最美五星疗愈度假村 — The Meru Sanur](https://images.gobaligo.id/images/2026-05/1780211241125-549267171.jpg)
 
-![沙努爾最美五星療癒度假村 — The Meru Sanur](https://images.gobaligo.id/images/2026-05/1780211241929-597219416.jpg)
+![沙努尔最美五星疗愈度假村 — The Meru Sanur](https://images.gobaligo.id/images/2026-05/1780211241929-597219416.jpg)
 
-![沙努爾最美五星療癒度假村 — The Meru Sanur](https://images.gobaligo.id/images/2026-05/1780211242489-a654724c299c2c110131e3bcb1612476.webp)
+![沙努尔最美五星疗愈度假村 — The Meru Sanur](https://images.gobaligo.id/images/2026-05/1780211242489-a654724c299c2c110131e3bcb1612476.webp)
 
-![沙努爾最美五星療癒度假村 — The Meru Sanur](https://images.gobaligo.id/images/2026-05/1780211243061-537982534.jpg)
+![沙努尔最美五星疗愈度假村 — The Meru Sanur](https://images.gobaligo.id/images/2026-05/1780211243061-537982534.jpg)
 
-![沙努爾最美五星療癒度假村 — The Meru Sanur](https://images.gobaligo.id/images/2026-05/1780211243462-537983614.jpg)
+![沙努尔最美五星疗愈度假村 — The Meru Sanur](https://images.gobaligo.id/images/2026-05/1780211243462-537983614.jpg)
 
-![沙努爾最美五星療癒度假村 — The Meru Sanur](https://images.gobaligo.id/images/2026-05/1780211243969-575293685.jpg)
+![沙努尔最美五星疗愈度假村 — The Meru Sanur](https://images.gobaligo.id/images/2026-05/1780211243969-575293685.jpg)
 
-![沙努爾最美五星療癒度假村 — The Meru Sanur](https://images.gobaligo.id/images/2026-05/1780211244555-a9144c28a802b8643d969866520aa8ad.webp)
+![沙努尔最美五星疗愈度假村 — The Meru Sanur](https://images.gobaligo.id/images/2026-05/1780211244555-a9144c28a802b8643d969866520aa8ad.webp)
 
-![沙努爾最美五星療癒度假村 — The Meru Sanur](https://images.gobaligo.id/images/2026-05/1780211245048-c53d3d8855e7461478a4b778ad054e9a.webp)
+![沙努尔最美五星疗愈度假村 — The Meru Sanur](https://images.gobaligo.id/images/2026-05/1780211245048-c53d3d8855e7461478a4b778ad054e9a.webp)
 
-![沙努爾最美五星療癒度假村 — The Meru Sanur](https://images.gobaligo.id/images/2026-05/1780211245452-2ce8751393783e79ec077dd2adf4dc61.webp)
+![沙努尔最美五星疗愈度假村 — The Meru Sanur](https://images.gobaligo.id/images/2026-05/1780211245452-2ce8751393783e79ec077dd2adf4dc61.webp)
 
 2024 年开业，Agoda 评分 9.1，荣获 2025 旅人鉴赏优胜，一出场就直接站稳沙努尔顶级住宿的位置。
 
@@ -426,27 +426,27 @@ https://www.instagram.com/reel/Ddp7IQLSgEf/?utm_source=ig_web_copy_link&stkn=NTc
 
 ### Maison Aurelia Sanur – 情侣套房的最佳选择
 
-![Maison Aurelia Sanur – 情侶套房的最佳選擇](https://images.gobaligo.id/images/2026-03/1774448226233-524375767.jpg)
+![Maison Aurelia Sanur – 情侣套房的最佳选择](https://images.gobaligo.id/images/2026-03/1774448226233-524375767.jpg)
 
-![Maison Aurelia Sanur – 情侶套房的最佳選擇](https://images.gobaligo.id/images/2026-03/1774448226589-524375768.jpg)
+![Maison Aurelia Sanur – 情侣套房的最佳选择](https://images.gobaligo.id/images/2026-03/1774448226589-524375768.jpg)
 
-![Maison Aurelia Sanur – 情侶套房的最佳選擇](https://images.gobaligo.id/images/2026-03/1774448227010-524375771.jpg)
+![Maison Aurelia Sanur – 情侣套房的最佳选择](https://images.gobaligo.id/images/2026-03/1774448227010-524375771.jpg)
 
-![Maison Aurelia Sanur – 情侶套房的最佳選擇](https://images.gobaligo.id/images/2026-03/1774448227509-524375772.jpg)
+![Maison Aurelia Sanur – 情侣套房的最佳选择](https://images.gobaligo.id/images/2026-03/1774448227509-524375772.jpg)
 
-![Maison Aurelia Sanur – 情侶套房的最佳選擇](https://images.gobaligo.id/images/2026-03/1774448227903-524386598.jpg)
+![Maison Aurelia Sanur – 情侣套房的最佳选择](https://images.gobaligo.id/images/2026-03/1774448227903-524386598.jpg)
 
-![Maison Aurelia Sanur – 情侶套房的最佳選擇](https://images.gobaligo.id/images/2026-03/1774448228331-524386644.jpg)
+![Maison Aurelia Sanur – 情侣套房的最佳选择](https://images.gobaligo.id/images/2026-03/1774448228331-524386644.jpg)
 
-![Maison Aurelia Sanur – 情侶套房的最佳選擇](https://images.gobaligo.id/images/2026-03/1774448228763-524387959.jpg)
+![Maison Aurelia Sanur – 情侣套房的最佳选择](https://images.gobaligo.id/images/2026-03/1774448228763-524387959.jpg)
 
-![Maison Aurelia Sanur – 情侶套房的最佳選擇](https://images.gobaligo.id/images/2026-03/1774448229270-524375164.jpg)
+![Maison Aurelia Sanur – 情侣套房的最佳选择](https://images.gobaligo.id/images/2026-03/1774448229270-524375164.jpg)
 
-![Maison Aurelia Sanur – 情侶套房的最佳選擇](https://images.gobaligo.id/images/2026-03/1774448229674-524375166.jpg)
+![Maison Aurelia Sanur – 情侣套房的最佳选择](https://images.gobaligo.id/images/2026-03/1774448229674-524375166.jpg)
 
-![Maison Aurelia Sanur – 情侶套房的最佳選擇](https://images.gobaligo.id/images/2026-03/1774448230070-524375710.jpg)
+![Maison Aurelia Sanur – 情侣套房的最佳选择](https://images.gobaligo.id/images/2026-03/1774448230070-524375710.jpg)
 
-![Maison Aurelia Sanur – 情侶套房的最佳選擇](https://images.gobaligo.id/images/2026-03/1774448230474-524375752.jpg)
+![Maison Aurelia Sanur – 情侣套房的最佳选择](https://images.gobaligo.id/images/2026-03/1774448230474-524375752.jpg)
 
 **位置** | Maison Aurelia位于Sanur的中心地带，距离海滩仅不远。我们特别喜爱这个区域，因为附近有众多餐厅和咖啡馆供您选择。此外，附近还有一间大型超市，您可以在那里补充酒精饮料和零食。
 
@@ -460,25 +460,25 @@ https://www.instagram.com/reel/Ddp7IQLSgEf/?utm_source=ig_web_copy_link&stkn=NTc
 
 ### Akaya Bali – 适合长期住宿的沙努尔住宿选择
 
-![Akaya Bali – 適合長期住宿的Sanur住宿選擇](https://images.gobaligo.id/images/2026-03/1774448291150-203226786.jpg)
+![Akaya Bali – 适合长期住宿的Sanur住宿选择](https://images.gobaligo.id/images/2026-03/1774448291150-203226786.jpg)
 
-![Akaya Bali – 適合長期住宿的Sanur住宿選擇](https://images.gobaligo.id/images/2026-03/1774448291543-203226890.jpg)
+![Akaya Bali – 适合长期住宿的Sanur住宿选择](https://images.gobaligo.id/images/2026-03/1774448291543-203226890.jpg)
 
-![Akaya Bali – 適合長期住宿的Sanur住宿選擇](https://images.gobaligo.id/images/2026-03/1774448292055-203229358.jpg)
+![Akaya Bali – 适合长期住宿的Sanur住宿选择](https://images.gobaligo.id/images/2026-03/1774448292055-203229358.jpg)
 
-![Akaya Bali – 適合長期住宿的Sanur住宿選擇](https://images.gobaligo.id/images/2026-03/1774448292452-204583153.jpg)
+![Akaya Bali – 适合长期住宿的Sanur住宿选择](https://images.gobaligo.id/images/2026-03/1774448292452-204583153.jpg)
 
-![Akaya Bali – 適合長期住宿的Sanur住宿選擇](https://images.gobaligo.id/images/2026-03/1774448292893-216924402.jpg)
+![Akaya Bali – 适合长期住宿的Sanur住宿选择](https://images.gobaligo.id/images/2026-03/1774448292893-216924402.jpg)
 
-![Akaya Bali – 適合長期住宿的Sanur住宿選擇](https://images.gobaligo.id/images/2026-03/1774448293197-227536004.jpg)
+![Akaya Bali – 适合长期住宿的Sanur住宿选择](https://images.gobaligo.id/images/2026-03/1774448293197-227536004.jpg)
 
-![Akaya Bali – 適合長期住宿的Sanur住宿選擇](https://images.gobaligo.id/images/2026-03/1774448293554-227536016.jpg)
+![Akaya Bali – 适合长期住宿的Sanur住宿选择](https://images.gobaligo.id/images/2026-03/1774448293554-227536016.jpg)
 
-![Akaya Bali – 適合長期住宿的Sanur住宿選擇](https://images.gobaligo.id/images/2026-03/1774448293924-227536029.jpg)
+![Akaya Bali – 适合长期住宿的Sanur住宿选择](https://images.gobaligo.id/images/2026-03/1774448293924-227536029.jpg)
 
-![Akaya Bali – 適合長期住宿的Sanur住宿選擇](https://images.gobaligo.id/images/2026-03/1774448294264-227536038.jpg)
+![Akaya Bali – 适合长期住宿的Sanur住宿选择](https://images.gobaligo.id/images/2026-03/1774448294264-227536038.jpg)
 
-![Akaya Bali – 適合長期住宿的Sanur住宿選擇](https://images.gobaligo.id/images/2026-03/1774448294688-228042295.jpg)
+![Akaya Bali – 适合长期住宿的Sanur住宿选择](https://images.gobaligo.id/images/2026-03/1774448294688-228042295.jpg)
 
 **位置** | Akaya Bali距离Segara海滩步行约10分钟，Karang和沙努尔海滩以及众多餐饮选择都在步行范围内。
 
@@ -490,25 +490,25 @@ https://www.instagram.com/reel/Ddp7IQLSgEf/?utm_source=ig_web_copy_link&stkn=NTc
 
 ### Bebek Cottages – 具有巴厘岛风情的最佳中价位住宿选择
 
-![Bebek Cottages – 具有峇里島風情的最佳中價位住宿選擇](https://images.gobaligo.id/images/2026-03/1774448356816-296499891.jpg)
+![Bebek Cottages – 具有峇里岛风情的最佳中价位住宿选择](https://images.gobaligo.id/images/2026-03/1774448356816-296499891.jpg)
 
-![Bebek Cottages – 具有峇里島風情的最佳中價位住宿選擇](https://images.gobaligo.id/images/2026-03/1774448357269-296499923.jpg)
+![Bebek Cottages – 具有峇里岛风情的最佳中价位住宿选择](https://images.gobaligo.id/images/2026-03/1774448357269-296499923.jpg)
 
-![Bebek Cottages – 具有峇里島風情的最佳中價位住宿選擇](https://images.gobaligo.id/images/2026-03/1774448357673-296499924.jpg)
+![Bebek Cottages – 具有峇里岛风情的最佳中价位住宿选择](https://images.gobaligo.id/images/2026-03/1774448357673-296499924.jpg)
 
-![Bebek Cottages – 具有峇里島風情的最佳中價位住宿選擇](https://images.gobaligo.id/images/2026-03/1774448358074-296499925.jpg)
+![Bebek Cottages – 具有峇里岛风情的最佳中价位住宿选择](https://images.gobaligo.id/images/2026-03/1774448358074-296499925.jpg)
 
-![Bebek Cottages – 具有峇里島風情的最佳中價位住宿選擇](https://images.gobaligo.id/images/2026-03/1774448358397-296499929.jpg)
+![Bebek Cottages – 具有峇里岛风情的最佳中价位住宿选择](https://images.gobaligo.id/images/2026-03/1774448358397-296499929.jpg)
 
-![Bebek Cottages – 具有峇里島風情的最佳中價位住宿選擇](https://images.gobaligo.id/images/2026-03/1774448358789-296499942.jpg)
+![Bebek Cottages – 具有峇里岛风情的最佳中价位住宿选择](https://images.gobaligo.id/images/2026-03/1774448358789-296499942.jpg)
 
-![Bebek Cottages – 具有峇里島風情的最佳中價位住宿選擇](https://images.gobaligo.id/images/2026-03/1774448359073-296499950.jpg)
+![Bebek Cottages – 具有峇里岛风情的最佳中价位住宿选择](https://images.gobaligo.id/images/2026-03/1774448359073-296499950.jpg)
 
-![Bebek Cottages – 具有峇里島風情的最佳中價位住宿選擇](https://images.gobaligo.id/images/2026-03/1774448359403-296499954.jpg)
+![Bebek Cottages – 具有峇里岛风情的最佳中价位住宿选择](https://images.gobaligo.id/images/2026-03/1774448359403-296499954.jpg)
 
-![Bebek Cottages – 具有峇里島風情的最佳中價位住宿選擇](https://images.gobaligo.id/images/2026-03/1774448359742-296499964.jpg)
+![Bebek Cottages – 具有峇里岛风情的最佳中价位住宿选择](https://images.gobaligo.id/images/2026-03/1774448359742-296499964.jpg)
 
-![Bebek Cottages – 具有峇里島風情的最佳中價位住宿選擇](https://images.gobaligo.id/images/2026-03/1774448360123-348842016.jpg)
+![Bebek Cottages – 具有峇里岛风情的最佳中价位住宿选择](https://images.gobaligo.id/images/2026-03/1774448360123-348842016.jpg)
 
 **位置** | Bebek Cottages是远离沙努尔中心喧嚣，体验传统巴厘岛风情的理想选择。这家酒店距离Mertasari海滩仅几步之遥，是喜爱风筝冲浪和风帆冲浪的游客的理想选择。此外，Pengembak海滩、Semawang海滩和多家餐厅和咖啡馆也在步行范围内。
 
@@ -522,25 +522,25 @@ https://www.instagram.com/reel/Ddp7IQLSgEf/?utm_source=ig_web_copy_link&stkn=NTc
 
 ### Natah Bale Villas – 最适合无车旅客的沙努尔住宿选择
 
-![Natah Bale Villas – 最適合無車旅客的Sanur住宿選擇](https://images.gobaligo.id/images/2026-03/1774448473722-26246929.jpg)
+![Natah Bale Villas – 最适合无车旅客的Sanur住宿选择](https://images.gobaligo.id/images/2026-03/1774448473722-26246929.jpg)
 
-![Natah Bale Villas – 最適合無車旅客的Sanur住宿選擇](https://images.gobaligo.id/images/2026-03/1774448474855-49762995.jpg)
+![Natah Bale Villas – 最适合无车旅客的Sanur住宿选择](https://images.gobaligo.id/images/2026-03/1774448474855-49762995.jpg)
 
-![Natah Bale Villas – 最適合無車旅客的Sanur住宿選擇](https://images.gobaligo.id/images/2026-03/1774448475868-346904979.jpg)
+![Natah Bale Villas – 最适合无车旅客的Sanur住宿选择](https://images.gobaligo.id/images/2026-03/1774448475868-346904979.jpg)
 
-![Natah Bale Villas – 最適合無車旅客的Sanur住宿選擇](https://images.gobaligo.id/images/2026-03/1774448476675-346905055.jpg)
+![Natah Bale Villas – 最适合无车旅客的Sanur住宿选择](https://images.gobaligo.id/images/2026-03/1774448476675-346905055.jpg)
 
-![Natah Bale Villas – 最適合無車旅客的Sanur住宿選擇](https://images.gobaligo.id/images/2026-03/1774448477205-346905093.jpg)
+![Natah Bale Villas – 最适合无车旅客的Sanur住宿选择](https://images.gobaligo.id/images/2026-03/1774448477205-346905093.jpg)
 
-![Natah Bale Villas – 最適合無車旅客的Sanur住宿選擇](https://images.gobaligo.id/images/2026-03/1774448477952-346905395.jpg)
+![Natah Bale Villas – 最适合无车旅客的Sanur住宿选择](https://images.gobaligo.id/images/2026-03/1774448477952-346905395.jpg)
 
-![Natah Bale Villas – 最適合無車旅客的Sanur住宿選擇](https://images.gobaligo.id/images/2026-03/1774448479132-26246321.jpg)
+![Natah Bale Villas – 最适合无车旅客的Sanur住宿选择](https://images.gobaligo.id/images/2026-03/1774448479132-26246321.jpg)
 
-![Natah Bale Villas – 最適合無車旅客的Sanur住宿選擇](https://images.gobaligo.id/images/2026-03/1774448479865-26246644.jpg)
+![Natah Bale Villas – 最适合无车旅客的Sanur住宿选择](https://images.gobaligo.id/images/2026-03/1774448479865-26246644.jpg)
 
-![Natah Bale Villas – 最適合無車旅客的Sanur住宿選擇](https://images.gobaligo.id/images/2026-03/1774448480552-26246684.jpg)
+![Natah Bale Villas – 最适合无车旅客的Sanur住宿选择](https://images.gobaligo.id/images/2026-03/1774448480552-26246684.jpg)
 
-![Natah Bale Villas – 最適合無車旅客的Sanur住宿選擇](https://images.gobaligo.id/images/2026-03/1774448481103-26246729.jpg)
+![Natah Bale Villas – 最适合无车旅客的Sanur住宿选择](https://images.gobaligo.id/images/2026-03/1774448481103-26246729.jpg)
 
 **位置** | Natah Bale Villas距离沙努尔海滩仅需步行五分钟。
 
@@ -554,25 +554,25 @@ https://www.instagram.com/reel/Ddp7IQLSgEf/?utm_source=ig_web_copy_link&stkn=NTc
 
 ### The Samata by LifestyleRetreats – 最适合静修的精品度假村
 
-![The Samata by LifestyleRetreats – 最適合靜修的精品度假村](https://images.gobaligo.id/images/2026-03/1774448559956-65710330.jpg)
+![The Samata by LifestyleRetreats – 最适合静修的精品度假村](https://images.gobaligo.id/images/2026-03/1774448559956-65710330.jpg)
 
-![The Samata by LifestyleRetreats – 最適合靜修的精品度假村](https://images.gobaligo.id/images/2026-03/1774448560338-65710339.jpg)
+![The Samata by LifestyleRetreats – 最适合静修的精品度假村](https://images.gobaligo.id/images/2026-03/1774448560338-65710339.jpg)
 
-![The Samata by LifestyleRetreats – 最適合靜修的精品度假村](https://images.gobaligo.id/images/2026-03/1774448560723-65710343.jpg)
+![The Samata by LifestyleRetreats – 最适合静修的精品度假村](https://images.gobaligo.id/images/2026-03/1774448560723-65710343.jpg)
 
-![The Samata by LifestyleRetreats – 最適合靜修的精品度假村](https://images.gobaligo.id/images/2026-03/1774448561049-65710535.jpg)
+![The Samata by LifestyleRetreats – 最适合静修的精品度假村](https://images.gobaligo.id/images/2026-03/1774448561049-65710535.jpg)
 
-![The Samata by LifestyleRetreats – 最適合靜修的精品度假村](https://images.gobaligo.id/images/2026-03/1774448561407-65710665.jpg)
+![The Samata by LifestyleRetreats – 最适合静修的精品度假村](https://images.gobaligo.id/images/2026-03/1774448561407-65710665.jpg)
 
-![The Samata by LifestyleRetreats – 最適合靜修的精品度假村](https://images.gobaligo.id/images/2026-03/1774448561764-200734180.jpg)
+![The Samata by LifestyleRetreats – 最适合静修的精品度假村](https://images.gobaligo.id/images/2026-03/1774448561764-200734180.jpg)
 
-![The Samata by LifestyleRetreats – 最適合靜修的精品度假村](https://images.gobaligo.id/images/2026-03/1774448562155-65710152.jpg)
+![The Samata by LifestyleRetreats – 最适合静修的精品度假村](https://images.gobaligo.id/images/2026-03/1774448562155-65710152.jpg)
 
-![The Samata by LifestyleRetreats – 最適合靜修的精品度假村](https://images.gobaligo.id/images/2026-03/1774448562559-65710187.jpg)
+![The Samata by LifestyleRetreats – 最适合静修的精品度假村](https://images.gobaligo.id/images/2026-03/1774448562559-65710187.jpg)
 
-![The Samata by LifestyleRetreats – 最適合靜修的精品度假村](https://images.gobaligo.id/images/2026-03/1774448562971-65710210.jpg)
+![The Samata by LifestyleRetreats – 最适合静修的精品度假村](https://images.gobaligo.id/images/2026-03/1774448562971-65710210.jpg)
 
-![The Samata by LifestyleRetreats – 最適合靜修的精品度假村](https://images.gobaligo.id/images/2026-03/1774448563389-65710249.jpg)
+![The Samata by LifestyleRetreats – 最适合静修的精品度假村](https://images.gobaligo.id/images/2026-03/1774448563389-65710249.jpg)
 
 **位置** | The Samata位于沙努尔的北部，周围环绕着稻田，位置相对偏僻。虽然附近有几个僻静的海滩可以步行到达，但这些海滩不如主沙努尔海滩那么干净。
 
@@ -586,25 +586,25 @@ https://www.instagram.com/reel/Ddp7IQLSgEf/?utm_source=ig_web_copy_link&stkn=NTc
 
 ### Holiday Inn Bali Sanur – 适合家庭与长期住宿
 
-![Holiday Inn Bali Sanur – 適合家庭與長期住宿](https://images.gobaligo.id/images/2026-03/1774448645691-320740606.jpg)
+![Holiday Inn Bali Sanur – 适合家庭与长期住宿](https://images.gobaligo.id/images/2026-03/1774448645691-320740606.jpg)
 
-![Holiday Inn Bali Sanur – 適合家庭與長期住宿](https://images.gobaligo.id/images/2026-03/1774448646203-320740862.jpg)
+![Holiday Inn Bali Sanur – 适合家庭与长期住宿](https://images.gobaligo.id/images/2026-03/1774448646203-320740862.jpg)
 
-![Holiday Inn Bali Sanur – 適合家庭與長期住宿](https://images.gobaligo.id/images/2026-03/1774448647200-377710552.jpg)
+![Holiday Inn Bali Sanur – 适合家庭与长期住宿](https://images.gobaligo.id/images/2026-03/1774448647200-377710552.jpg)
 
-![Holiday Inn Bali Sanur – 適合家庭與長期住宿](https://images.gobaligo.id/images/2026-03/1774448647797-379416804.jpg)
+![Holiday Inn Bali Sanur – 适合家庭与长期住宿](https://images.gobaligo.id/images/2026-03/1774448647797-379416804.jpg)
 
-![Holiday Inn Bali Sanur – 適合家庭與長期住宿](https://images.gobaligo.id/images/2026-03/1774448648492-428942822.jpg)
+![Holiday Inn Bali Sanur – 适合家庭与长期住宿](https://images.gobaligo.id/images/2026-03/1774448648492-428942822.jpg)
 
-![Holiday Inn Bali Sanur – 適合家庭與長期住宿](https://images.gobaligo.id/images/2026-03/1774448649090-428942833.jpg)
+![Holiday Inn Bali Sanur – 适合家庭与长期住宿](https://images.gobaligo.id/images/2026-03/1774448649090-428942833.jpg)
 
-![Holiday Inn Bali Sanur – 適合家庭與長期住宿](https://images.gobaligo.id/images/2026-03/1774448649692-428942836.jpg)
+![Holiday Inn Bali Sanur – 适合家庭与长期住宿](https://images.gobaligo.id/images/2026-03/1774448649692-428942836.jpg)
 
-![Holiday Inn Bali Sanur – 適合家庭與長期住宿](https://images.gobaligo.id/images/2026-03/1774448650292-435814389.jpg)
+![Holiday Inn Bali Sanur – 适合家庭与长期住宿](https://images.gobaligo.id/images/2026-03/1774448650292-435814389.jpg)
 
-![Holiday Inn Bali Sanur – 適合家庭與長期住宿](https://images.gobaligo.id/images/2026-03/1774448650749-435816153.jpg)
+![Holiday Inn Bali Sanur – 适合家庭与长期住宿](https://images.gobaligo.id/images/2026-03/1774448650749-435816153.jpg)
 
-![Holiday Inn Bali Sanur – 適合家庭與長期住宿](https://images.gobaligo.id/images/2026-03/1774448651492-435819354.jpg)
+![Holiday Inn Bali Sanur – 适合家庭与长期住宿](https://images.gobaligo.id/images/2026-03/1774448651492-435819354.jpg)
 
 **地点** | 这家酒店位于Sanur海滩前方，步行即可到达当地的餐厅与商店。
 
@@ -618,25 +618,25 @@ https://www.instagram.com/reel/Ddp7IQLSgEf/?utm_source=ig_web_copy_link&stkn=NTc
 
 ### ARTOTEL Sanur Bali – 艺术爱好者的天堂
 
-![ARTOTEL Sanur Bali – 藝術愛好者的天堂](https://images.gobaligo.id/images/2026-03/1774448749552-235812462.jpg)
+![ARTOTEL Sanur Bali – 艺术爱好者的天堂](https://images.gobaligo.id/images/2026-03/1774448749552-235812462.jpg)
 
-![ARTOTEL Sanur Bali – 藝術愛好者的天堂](https://images.gobaligo.id/images/2026-03/1774448750465-235812534.jpg)
+![ARTOTEL Sanur Bali – 艺术爱好者的天堂](https://images.gobaligo.id/images/2026-03/1774448750465-235812534.jpg)
 
-![ARTOTEL Sanur Bali – 藝術愛好者的天堂](https://images.gobaligo.id/images/2026-03/1774448750870-533650590.jpg)
+![ARTOTEL Sanur Bali – 艺术爱好者的天堂](https://images.gobaligo.id/images/2026-03/1774448750870-533650590.jpg)
 
-![ARTOTEL Sanur Bali – 藝術愛好者的天堂](https://images.gobaligo.id/images/2026-03/1774448751495-533650810.jpg)
+![ARTOTEL Sanur Bali – 艺术爱好者的天堂](https://images.gobaligo.id/images/2026-03/1774448751495-533650810.jpg)
 
-![ARTOTEL Sanur Bali – 藝術愛好者的天堂](https://images.gobaligo.id/images/2026-03/1774448751791-533650811.jpg)
+![ARTOTEL Sanur Bali – 艺术爱好者的天堂](https://images.gobaligo.id/images/2026-03/1774448751791-533650811.jpg)
 
-![ARTOTEL Sanur Bali – 藝術愛好者的天堂](https://images.gobaligo.id/images/2026-03/1774448752205-533650852.jpg)
+![ARTOTEL Sanur Bali – 艺术爱好者的天堂](https://images.gobaligo.id/images/2026-03/1774448752205-533650852.jpg)
 
-![ARTOTEL Sanur Bali – 藝術愛好者的天堂](https://images.gobaligo.id/images/2026-03/1774448752535-533650859.jpg)
+![ARTOTEL Sanur Bali – 艺术爱好者的天堂](https://images.gobaligo.id/images/2026-03/1774448752535-533650859.jpg)
 
-![ARTOTEL Sanur Bali – 藝術愛好者的天堂](https://images.gobaligo.id/images/2026-03/1774448752901-533654001.jpg)
+![ARTOTEL Sanur Bali – 艺术爱好者的天堂](https://images.gobaligo.id/images/2026-03/1774448752901-533654001.jpg)
 
-![ARTOTEL Sanur Bali – 藝術愛好者的天堂](https://images.gobaligo.id/images/2026-03/1774448753239-67218094.jpg)
+![ARTOTEL Sanur Bali – 艺术爱好者的天堂](https://images.gobaligo.id/images/2026-03/1774448753239-67218094.jpg)
 
-![ARTOTEL Sanur Bali – 藝術愛好者的天堂](https://images.gobaligo.id/images/2026-03/1774448753540-235812382.jpg)
+![ARTOTEL Sanur Bali – 艺术爱好者的天堂](https://images.gobaligo.id/images/2026-03/1774448753540-235812382.jpg)
 
 **地点** | ARTOTEL Sanur Bali位于沙努尔的热闹地带，距离沙努尔海滩仅有步行距离，周围有多家餐厅和咖啡馆，非常适合喜爱都市生活的旅客。
 
@@ -650,25 +650,25 @@ https://www.instagram.com/reel/Ddp7IQLSgEf/?utm_source=ig_web_copy_link&stkn=NTc
 
 ### Prime Plaza Hotel Sanur 跳岛旅客首选
 
-![Prime Plaza Hotel Sanur 跳島旅客首選](https://images.gobaligo.id/images/2026-03/1774448843585-295294271.jpg)
+![Prime Plaza Hotel Sanur 跳岛旅客首选](https://images.gobaligo.id/images/2026-03/1774448843585-295294271.jpg)
 
-![Prime Plaza Hotel Sanur 跳島旅客首選](https://images.gobaligo.id/images/2026-03/1774448844188-319052857.jpg)
+![Prime Plaza Hotel Sanur 跳岛旅客首选](https://images.gobaligo.id/images/2026-03/1774448844188-319052857.jpg)
 
-![Prime Plaza Hotel Sanur 跳島旅客首選](https://images.gobaligo.id/images/2026-03/1774448844597-374898980.jpg)
+![Prime Plaza Hotel Sanur 跳岛旅客首选](https://images.gobaligo.id/images/2026-03/1774448844597-374898980.jpg)
 
-![Prime Plaza Hotel Sanur 跳島旅客首選](https://images.gobaligo.id/images/2026-03/1774448844986-374899972.jpg)
+![Prime Plaza Hotel Sanur 跳岛旅客首选](https://images.gobaligo.id/images/2026-03/1774448844986-374899972.jpg)
 
-![Prime Plaza Hotel Sanur 跳島旅客首選](https://images.gobaligo.id/images/2026-03/1774448845417-589707837.jpg)
+![Prime Plaza Hotel Sanur 跳岛旅客首选](https://images.gobaligo.id/images/2026-03/1774448845417-589707837.jpg)
 
-![Prime Plaza Hotel Sanur 跳島旅客首選](https://images.gobaligo.id/images/2026-03/1774448845818-58642116.jpg)
+![Prime Plaza Hotel Sanur 跳岛旅客首选](https://images.gobaligo.id/images/2026-03/1774448845818-58642116.jpg)
 
-![Prime Plaza Hotel Sanur 跳島旅客首選](https://images.gobaligo.id/images/2026-03/1774448846418-60088489.jpg)
+![Prime Plaza Hotel Sanur 跳岛旅客首选](https://images.gobaligo.id/images/2026-03/1774448846418-60088489.jpg)
 
-![Prime Plaza Hotel Sanur 跳島旅客首選](https://images.gobaligo.id/images/2026-03/1774448846827-60088664.jpg)
+![Prime Plaza Hotel Sanur 跳岛旅客首选](https://images.gobaligo.id/images/2026-03/1774448846827-60088664.jpg)
 
-![Prime Plaza Hotel Sanur 跳島旅客首選](https://images.gobaligo.id/images/2026-03/1774448847162-60088847.jpg)
+![Prime Plaza Hotel Sanur 跳岛旅客首选](https://images.gobaligo.id/images/2026-03/1774448847162-60088847.jpg)
 
-![Prime Plaza Hotel Sanur 跳島旅客首選](https://images.gobaligo.id/images/2026-03/1774448847654-60089070.jpg)
+![Prime Plaza Hotel Sanur 跳岛旅客首选](https://images.gobaligo.id/images/2026-03/1774448847654-60089070.jpg)
 
 **位置**｜Prime Plaza Hotel Sanur－Bali 酒店坐落于热带花园中，距离沙努尔港（Sanur Port）步行仅需 10 分钟。方便往返佩尼达岛、蓝梦岛
 
@@ -794,25 +794,25 @@ https://www.instagram.com/reel/DgFICOzhUmA/?utm_source=ig_web_copy_link&lqvp=MzR
 
 ### Abian Harmony Resort Hotel and Spa - 休闲度假的理想选择
 
-![Abian Harmony Resort Hotel and Spa - 休閒度假的理想選擇](https://images.gobaligo.id/images/2026-03/1774448909657-66640251.jpg)
+![Abian Harmony Resort Hotel and Spa - 休闲度假的理想选择](https://images.gobaligo.id/images/2026-03/1774448909657-66640251.jpg)
 
-![Abian Harmony Resort Hotel and Spa - 休閒度假的理想選擇](https://images.gobaligo.id/images/2026-03/1774448910007-235186248.jpg)
+![Abian Harmony Resort Hotel and Spa - 休闲度假的理想选择](https://images.gobaligo.id/images/2026-03/1774448910007-235186248.jpg)
 
-![Abian Harmony Resort Hotel and Spa - 休閒度假的理想選擇](https://images.gobaligo.id/images/2026-03/1774448910339-411008911.jpg)
+![Abian Harmony Resort Hotel and Spa - 休闲度假的理想选择](https://images.gobaligo.id/images/2026-03/1774448910339-411008911.jpg)
 
-![Abian Harmony Resort Hotel and Spa - 休閒度假的理想選擇](https://images.gobaligo.id/images/2026-03/1774448910752-411008996.jpg)
+![Abian Harmony Resort Hotel and Spa - 休闲度假的理想选择](https://images.gobaligo.id/images/2026-03/1774448910752-411008996.jpg)
 
-![Abian Harmony Resort Hotel and Spa - 休閒度假的理想選擇](https://images.gobaligo.id/images/2026-03/1774448911133-411010052.jpg)
+![Abian Harmony Resort Hotel and Spa - 休闲度假的理想选择](https://images.gobaligo.id/images/2026-03/1774448911133-411010052.jpg)
 
-![Abian Harmony Resort Hotel and Spa - 休閒度假的理想選擇](https://images.gobaligo.id/images/2026-03/1774448911534-411010302.jpg)
+![Abian Harmony Resort Hotel and Spa - 休闲度假的理想选择](https://images.gobaligo.id/images/2026-03/1774448911534-411010302.jpg)
 
-![Abian Harmony Resort Hotel and Spa - 休閒度假的理想選擇](https://images.gobaligo.id/images/2026-03/1774448911817-411010522.jpg)
+![Abian Harmony Resort Hotel and Spa - 休闲度假的理想选择](https://images.gobaligo.id/images/2026-03/1774448911817-411010522.jpg)
 
-![Abian Harmony Resort Hotel and Spa - 休閒度假的理想選擇](https://images.gobaligo.id/images/2026-03/1774448912162-411010641.jpg)
+![Abian Harmony Resort Hotel and Spa - 休闲度假的理想选择](https://images.gobaligo.id/images/2026-03/1774448912162-411010641.jpg)
 
-![Abian Harmony Resort Hotel and Spa - 休閒度假的理想選擇](https://images.gobaligo.id/images/2026-03/1774448912471-456352132.jpg)
+![Abian Harmony Resort Hotel and Spa - 休闲度假的理想选择](https://images.gobaligo.id/images/2026-03/1774448912471-456352132.jpg)
 
-![Abian Harmony Resort Hotel and Spa - 休閒度假的理想選擇](https://images.gobaligo.id/images/2026-03/1774448912781-456352159.jpg)
+![Abian Harmony Resort Hotel and Spa - 休闲度假的理想选择](https://images.gobaligo.id/images/2026-03/1774448912781-456352159.jpg)
 
 **位置 |** Abian Harmony Resort Hotel and Spa 位于沙努尔的繁华区域，步行5～10 分钟即可到达沙努尔海滩。附近还有知名的意大利Gelato和非常多的餐厅聚集。
 
@@ -826,25 +826,25 @@ https://www.instagram.com/reel/DgFICOzhUmA/?utm_source=ig_web_copy_link&lqvp=MzR
 
 ### Sanur Lodge – 最具性价比的住宿选择
 
-![Sanur Lodge – 最具性價比的住宿選擇](https://images.gobaligo.id/images/2026-03/1774448987218-503842357.jpg)
+![Sanur Lodge – 最具性价比的住宿选择](https://images.gobaligo.id/images/2026-03/1774448987218-503842357.jpg)
 
-![Sanur Lodge – 最具性價比的住宿選擇](https://images.gobaligo.id/images/2026-03/1774448987633-503842368.jpg)
+![Sanur Lodge – 最具性价比的住宿选择](https://images.gobaligo.id/images/2026-03/1774448987633-503842368.jpg)
 
-![Sanur Lodge – 最具性價比的住宿選擇](https://images.gobaligo.id/images/2026-03/1774448988079-503842370.jpg)
+![Sanur Lodge – 最具性价比的住宿选择](https://images.gobaligo.id/images/2026-03/1774448988079-503842370.jpg)
 
-![Sanur Lodge – 最具性價比的住宿選擇](https://images.gobaligo.id/images/2026-03/1774448988442-503842532.jpg)
+![Sanur Lodge – 最具性价比的住宿选择](https://images.gobaligo.id/images/2026-03/1774448988442-503842532.jpg)
 
-![Sanur Lodge – 最具性價比的住宿選擇](https://images.gobaligo.id/images/2026-03/1774448988880-503842983.jpg)
+![Sanur Lodge – 最具性价比的住宿选择](https://images.gobaligo.id/images/2026-03/1774448988880-503842983.jpg)
 
-![Sanur Lodge – 最具性價比的住宿選擇](https://images.gobaligo.id/images/2026-03/1774448989233-505191313.jpg)
+![Sanur Lodge – 最具性价比的住宿选择](https://images.gobaligo.id/images/2026-03/1774448989233-505191313.jpg)
 
-![Sanur Lodge – 最具性價比的住宿選擇](https://images.gobaligo.id/images/2026-03/1774448989604-505197854.jpg)
+![Sanur Lodge – 最具性价比的住宿选择](https://images.gobaligo.id/images/2026-03/1774448989604-505197854.jpg)
 
-![Sanur Lodge – 最具性價比的住宿選擇](https://images.gobaligo.id/images/2026-03/1774448989960-505198005.jpg)
+![Sanur Lodge – 最具性价比的住宿选择](https://images.gobaligo.id/images/2026-03/1774448989960-505198005.jpg)
 
-![Sanur Lodge – 最具性價比的住宿選擇](https://images.gobaligo.id/images/2026-03/1774448990289-414996643.jpg)
+![Sanur Lodge – 最具性价比的住宿选择](https://images.gobaligo.id/images/2026-03/1774448990289-414996643.jpg)
 
-![Sanur Lodge – 最具性價比的住宿選擇](https://images.gobaligo.id/images/2026-03/1774448990726-493428192.jpg)
+![Sanur Lodge – 最具性价比的住宿选择](https://images.gobaligo.id/images/2026-03/1774448990726-493428192.jpg)
 
 **位置** | Sanur Lodge距离海岸稍远，步行到海滩大约需要20分钟。虽然不在Sanur的餐饮区中心，但我们发现了几家令人惊喜的餐厅。
 
@@ -858,19 +858,19 @@ https://www.instagram.com/reel/DgFICOzhUmA/?utm_source=ig_web_copy_link&lqvp=MzR
 
 ### Villa Griya Harum – 适合大家庭的灵活住宿选择
 
-![Villa Griya Harum – 適合大家庭的靈活住宿選擇](https://images.gobaligo.id/images/2026-03/1774449077479-159823802.jpg)
+![Villa Griya Harum – 适合大家庭的灵活住宿选择](https://images.gobaligo.id/images/2026-03/1774449077479-159823802.jpg)
 
-![Villa Griya Harum – 適合大家庭的靈活住宿選擇](https://images.gobaligo.id/images/2026-03/1774449077853-159823804.jpg)
+![Villa Griya Harum – 适合大家庭的灵活住宿选择](https://images.gobaligo.id/images/2026-03/1774449077853-159823804.jpg)
 
-![Villa Griya Harum – 適合大家庭的靈活住宿選擇](https://images.gobaligo.id/images/2026-03/1774449078273-162968882.jpg)
+![Villa Griya Harum – 适合大家庭的灵活住宿选择](https://images.gobaligo.id/images/2026-03/1774449078273-162968882.jpg)
 
-![Villa Griya Harum – 適合大家庭的靈活住宿選擇](https://images.gobaligo.id/images/2026-03/1774449078595-162969578.jpg)
+![Villa Griya Harum – 适合大家庭的灵活住宿选择](https://images.gobaligo.id/images/2026-03/1774449078595-162969578.jpg)
 
-![Villa Griya Harum – 適合大家庭的靈活住宿選擇](https://images.gobaligo.id/images/2026-03/1774449078977-226192411.jpg)
+![Villa Griya Harum – 适合大家庭的灵活住宿选择](https://images.gobaligo.id/images/2026-03/1774449078977-226192411.jpg)
 
-![Villa Griya Harum – 適合大家庭的靈活住宿選擇](https://images.gobaligo.id/images/2026-03/1774449079306-226192412.jpg)
+![Villa Griya Harum – 适合大家庭的灵活住宿选择](https://images.gobaligo.id/images/2026-03/1774449079306-226192412.jpg)
 
-![Villa Griya Harum – 適合大家庭的靈活住宿選擇](https://images.gobaligo.id/images/2026-03/1774449079791-159823774.jpg)
+![Villa Griya Harum – 适合大家庭的灵活住宿选择](https://images.gobaligo.id/images/2026-03/1774449079791-159823774.jpg)
 
 **位置** | Villa Griya Harum位于沙努尔偏南端一个安静的位置，距离Semawang海滩约2公里，距离Sanur海滩不到3公里。步行范围内有几家酒吧、餐厅和超市。
 
@@ -884,21 +884,21 @@ https://www.instagram.com/reel/DgFICOzhUmA/?utm_source=ig_web_copy_link&lqvp=MzR
 
 ### Bali Komang Guest House – 超值实惠且充满贴心设施
 
-![Bali Komang Guest House – 超值實惠且充滿貼心設施](https://images.gobaligo.id/images/2026-03/1774449154419-230393438.jpg)
+![Bali Komang Guest House – 超值实惠且充满贴心设施](https://images.gobaligo.id/images/2026-03/1774449154419-230393438.jpg)
 
-![Bali Komang Guest House – 超值實惠且充滿貼心設施](https://images.gobaligo.id/images/2026-03/1774449154853-230393442.jpg)
+![Bali Komang Guest House – 超值实惠且充满贴心设施](https://images.gobaligo.id/images/2026-03/1774449154853-230393442.jpg)
 
-![Bali Komang Guest House – 超值實惠且充滿貼心設施](https://images.gobaligo.id/images/2026-03/1774449155186-285763674.jpg)
+![Bali Komang Guest House – 超值实惠且充满贴心设施](https://images.gobaligo.id/images/2026-03/1774449155186-285763674.jpg)
 
-![Bali Komang Guest House – 超值實惠且充滿貼心設施](https://images.gobaligo.id/images/2026-03/1774449155493-285763693.jpg)
+![Bali Komang Guest House – 超值实惠且充满贴心设施](https://images.gobaligo.id/images/2026-03/1774449155493-285763693.jpg)
 
-![Bali Komang Guest House – 超值實惠且充滿貼心設施](https://images.gobaligo.id/images/2026-03/1774449155810-285764027.jpg)
+![Bali Komang Guest House – 超值实惠且充满贴心设施](https://images.gobaligo.id/images/2026-03/1774449155810-285764027.jpg)
 
-![Bali Komang Guest House – 超值實惠且充滿貼心設施](https://images.gobaligo.id/images/2026-03/1774449156135-285764033.jpg)
+![Bali Komang Guest House – 超值实惠且充满贴心设施](https://images.gobaligo.id/images/2026-03/1774449156135-285764033.jpg)
 
-![Bali Komang Guest House – 超值實惠且充滿貼心設施](https://images.gobaligo.id/images/2026-03/1774449156483-285764131.jpg)
+![Bali Komang Guest House – 超值实惠且充满贴心设施](https://images.gobaligo.id/images/2026-03/1774449156483-285764131.jpg)
 
-![Bali Komang Guest House – 超值實惠且充滿貼心設施](https://images.gobaligo.id/images/2026-03/1774449156776-285764141.jpg)
+![Bali Komang Guest House – 超值实惠且充满贴心设施](https://images.gobaligo.id/images/2026-03/1774449156776-285764141.jpg)
 
 **位置** | Bali Komang Guest House距离沙努尔海滩约3公里。
 
@@ -912,21 +912,21 @@ https://www.instagram.com/reel/DgFICOzhUmA/?utm_source=ig_web_copy_link&lqvp=MzR
 
 ### Duyung Homestay – 最便捷的民宿选择
 
-![Duyung Homestay – 最便捷的民宿選擇](https://images.gobaligo.id/images/2026-03/1774449238105-82280538.jpg)
+![Duyung Homestay – 最便捷的民宿选择](https://images.gobaligo.id/images/2026-03/1774449238105-82280538.jpg)
 
-![Duyung Homestay – 最便捷的民宿選擇](https://images.gobaligo.id/images/2026-03/1774449238437-82280539.jpg)
+![Duyung Homestay – 最便捷的民宿选择](https://images.gobaligo.id/images/2026-03/1774449238437-82280539.jpg)
 
-![Duyung Homestay – 最便捷的民宿選擇](https://images.gobaligo.id/images/2026-03/1774449238738-82280544.jpg)
+![Duyung Homestay – 最便捷的民宿选择](https://images.gobaligo.id/images/2026-03/1774449238738-82280544.jpg)
 
-![Duyung Homestay – 最便捷的民宿選擇](https://images.gobaligo.id/images/2026-03/1774449239057-121125105.jpg)
+![Duyung Homestay – 最便捷的民宿选择](https://images.gobaligo.id/images/2026-03/1774449239057-121125105.jpg)
 
-![Duyung Homestay – 最便捷的民宿選擇](https://images.gobaligo.id/images/2026-03/1774449239930-121125157.jpg)
+![Duyung Homestay – 最便捷的民宿选择](https://images.gobaligo.id/images/2026-03/1774449239930-121125157.jpg)
 
-![Duyung Homestay – 最便捷的民宿選擇](https://images.gobaligo.id/images/2026-03/1774449240489-121125519.jpg)
+![Duyung Homestay – 最便捷的民宿选择](https://images.gobaligo.id/images/2026-03/1774449240489-121125519.jpg)
 
-![Duyung Homestay – 最便捷的民宿選擇](https://images.gobaligo.id/images/2026-03/1774449241299-122669920.jpg)
+![Duyung Homestay – 最便捷的民宿选择](https://images.gobaligo.id/images/2026-03/1774449241299-122669920.jpg)
 
-![Duyung Homestay – 最便捷的民宿選擇](https://images.gobaligo.id/images/2026-03/1774449241882-122669933.jpg)
+![Duyung Homestay – 最便捷的民宿选择](https://images.gobaligo.id/images/2026-03/1774449241882-122669933.jpg)
 
 **位置** | 这是沙努尔最便宜的酒店之一，位于繁华的沙努尔中心，周围有咖啡馆、酒吧和餐厅。步行5分钟即可到达海滩。
 
@@ -940,21 +940,21 @@ https://www.instagram.com/reel/DgFICOzhUmA/?utm_source=ig_web_copy_link&lqvp=MzR
 
 ### Agus Villa – Sanur经济型住宿的极佳选择
 
-![Agus Villa – Sanur經濟型住宿的極佳選擇](https://images.gobaligo.id/images/2026-03/1774449286335-153495866.jpg)
+![Agus Villa – Sanur经济型住宿的极佳选择](https://images.gobaligo.id/images/2026-03/1774449286335-153495866.jpg)
 
-![Agus Villa – Sanur經濟型住宿的極佳選擇](https://images.gobaligo.id/images/2026-03/1774449286711-191769625.jpg)
+![Agus Villa – Sanur经济型住宿的极佳选择](https://images.gobaligo.id/images/2026-03/1774449286711-191769625.jpg)
 
-![Agus Villa – Sanur經濟型住宿的極佳選擇](https://images.gobaligo.id/images/2026-03/1774449287098-199393693.jpg)
+![Agus Villa – Sanur经济型住宿的极佳选择](https://images.gobaligo.id/images/2026-03/1774449287098-199393693.jpg)
 
-![Agus Villa – Sanur經濟型住宿的極佳選擇](https://images.gobaligo.id/images/2026-03/1774449287522-200965116.jpg)
+![Agus Villa – Sanur经济型住宿的极佳选择](https://images.gobaligo.id/images/2026-03/1774449287522-200965116.jpg)
 
-![Agus Villa – Sanur經濟型住宿的極佳選擇](https://images.gobaligo.id/images/2026-03/1774449287938-200970158.jpg)
+![Agus Villa – Sanur经济型住宿的极佳选择](https://images.gobaligo.id/images/2026-03/1774449287938-200970158.jpg)
 
-![Agus Villa – Sanur經濟型住宿的極佳選擇](https://images.gobaligo.id/images/2026-03/1774449288275-201188127.jpg)
+![Agus Villa – Sanur经济型住宿的极佳选择](https://images.gobaligo.id/images/2026-03/1774449288275-201188127.jpg)
 
-![Agus Villa – Sanur經濟型住宿的極佳選擇](https://images.gobaligo.id/images/2026-03/1774449288691-201189533.jpg)
+![Agus Villa – Sanur经济型住宿的极佳选择](https://images.gobaligo.id/images/2026-03/1774449288691-201189533.jpg)
 
-![Agus Villa – Sanur經濟型住宿的極佳選擇](https://images.gobaligo.id/images/2026-03/1774449289094-201189566.jpg)
+![Agus Villa – Sanur经济型住宿的极佳选择](https://images.gobaligo.id/images/2026-03/1774449289094-201189566.jpg)
 
 **位置** | Agus Villa距离Karang海滩仅500米。它位于一个安静的区域，但步行几分钟内可到达商店、咖啡馆和超市。
 
@@ -988,7 +988,7 @@ https://www.instagram.com/reel/DgFICOzhUmA/?utm_source=ig_web_copy_link&lqvp=MzR
 
 我们已经把所有旅馆/villa的相关位置都标示在[这份地图](/map/sanur/)，大家可以把它保存起来！
 
-![請看我們的「沙努爾家庭親子攻略地圖」](https://images.gobaligo.id/vocus/vocus_91e2cc2338270b8c6dacc10d6f57eaf1.png)
+![请看我们的「沙努尔家庭亲子攻略地图」](https://images.gobaligo.id/vocus/vocus_91e2cc2338270b8c6dacc10d6f57eaf1.png)
 
 [请看我们的「沙努尔家庭亲子攻略地图」](/map/sanur/)
 

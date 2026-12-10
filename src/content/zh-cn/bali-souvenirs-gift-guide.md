@@ -34,7 +34,7 @@ _srcHash: e8391e3781a9588759fa4685e0324f94
 
 异国旅行买些伴手礼纪念品，是让这段宝贵回忆永存的方式。当你来到美丽的巴厘岛，不仅可以享受绝美的海滩和独特的文化，还能带回各式各样的伴手礼，与家人朋友分享这趟难忘的旅程。
 
-![【網友推薦】六大種類，超過20項必買推薦、峇里島伴手禮推薦指南：留住珍貴回憶的絕佳選擇](https://images.gobaligo.id/vocus/vocus_79d1a781d16cd7fb599863b075b592a4.png)
+![【网友推荐】六大种类，超过20项必买推荐、峇里岛伴手礼推荐指南：留住珍贵回忆的绝佳选择](https://images.gobaligo.id/vocus/vocus_79d1a781d16cd7fb599863b075b592a4.png)
 
 # 巴厘岛文化手工艺品
 
@@ -52,7 +52,7 @@ _srcHash: e8391e3781a9588759fa4685e0324f94
 - **线香**：把巴厘岛的味道带回家。详细的介绍请看[这里](/zh-cn/blog/bali-art-souvenirs-guide/)。
 - 👜 **巴厘岛藤编包**
 
-![峇里島文化手工藝品](https://images.gobaligo.id/vocus/vocus_0da8524d97ec3c0a0ab9714a64bb7364.png)
+![峇里岛文化手工艺品](https://images.gobaligo.id/vocus/vocus_0da8524d97ec3c0a0ab9714a64bb7364.png)
 
 这些手工制作的藤编包以简约自然又富设计感著称，无论是小巧随身包或大容量包款都非常实用。价格从 **Rp 50,000 起跳，基本款约 Rp 150,000，尺寸较大或设计复杂的款式甚至高达 Rp 500,000**，是送礼自用两相宜的热门选择。
 
@@ -60,7 +60,7 @@ _srcHash: e8391e3781a9588759fa4685e0324f94
 
 # 美食特产
 
-![美食特產](https://images.gobaligo.id/vocus/vocus_08d17f1959db86dd24612c06e5c7ebca.png)
+![美食特产](https://images.gobaligo.id/vocus/vocus_08d17f1959db86dd24612c06e5c7ebca.png)
 
 如果你是美食爱好者，那么巴厘岛的特产食品一定不容错过。带些当地的美食回家，不仅能延续旅途的美好滋味，还能与亲友分享这份愉悦。
 
@@ -148,7 +148,7 @@ ELLIPS 护发精油、发膜在各大超市都有贩售。
 
 ## Bali Banana 香蕉蛋糕（专卖店购买）
 
-![Bali Banana 香蕉蛋糕（專賣店購買）](https://images.gobaligo.id/vocus/vocus_89fb934188f4958e5800573a89e936ff.jpg)
+![Bali Banana 香蕉蛋糕（专卖店购买）](https://images.gobaligo.id/vocus/vocus_89fb934188f4958e5800573a89e936ff.jpg)
 
 【小K漫漫提供】在印尼，传统糕点的美味众所周知，而最近在小红书上，有人强烈推荐一款特别的糕点——巴厘岛香蕉蛋糕（Bali Banana）。这款蛋糕以其独特的口味和绝佳的口感，迅速成为游客和当地居民心中的最爱。
 
@@ -165,7 +165,7 @@ Bali Banana 的蛋糕松软滑顺，带有天然的香气，让人一口接一�
 
 ## Mr. P 花生与腰果（部分超市/便利店有售）
 
-![Mr. P 花生與腰果（部分超市/便利商店有售）](https://images.gobaligo.id/vocus/vocus_d5b3b4d5e809662c9120afbbea300bd0.png)
+![Mr. P 花生与腰果（部分超市/便利商店有售）](https://images.gobaligo.id/vocus/vocus_d5b3b4d5e809662c9120afbbea300bd0.png)
 
 【陈劲维提供】在巴厘岛旅游时，找寻一款既美味又健康的伴手礼，Mr. P 的花生与腰果绝对是最佳选择。这款坚果不仅香脆可口，还富含营养，让你在享受美味的同时，也能摄取到丰富的蛋白质和健康脂肪。
 
@@ -175,7 +175,7 @@ Mr. P 的花生和腰果有多种口味可供选择，每一种都经过精心�
 
 ## 巴厘岛鱿鱼片（特产店有卖）
 
-![峇里島魷魚片（土產店有賣）](https://images.gobaligo.id/vocus/vocus_22a2a695179a67fabbc80b19b7bc18c7.png)
+![峇里岛鱿鱼片（土产店有卖）](https://images.gobaligo.id/vocus/vocus_22a2a695179a67fabbc80b19b7bc18c7.png)
 
 由100%印尼优质鱿鱼干制成的零食，味道香、咸、微辣，老少皆宜。这款巴厘岛手工鱿鱼片使用100%印尼当地优质鱿鱼制作而成，经过特殊香料的调味，呈现出独特的香气、适中的咸味，并带有一丝辣味，老少咸宜都能品尝其中的美味。
 
@@ -185,7 +185,7 @@ Mr. P 的花生和腰果有多种口味可供选择，每一种都经过精心�
 
 ## 鸡蛋花精油与熏香（精油专卖店aromatic shop）
 
-![雞蛋花精油與薰香（精油專賣店aromatic shop）](https://images.gobaligo.id/vocus/vocus_412e9454759f3ebaf088889a796837d2.png)
+![鸡蛋花精油与薰香（精油专卖店aromatic shop）](https://images.gobaligo.id/vocus/vocus_412e9454759f3ebaf088889a796837d2.png)
 
 【Nancy Huang提供】在巴厘岛的众多伴手礼中，精油和熏香产品一直深受游客喜爱。其中，鸡蛋花精油与熏香以其独特的香气和疗愈效果，成为不可错过的选择。
 
@@ -193,7 +193,7 @@ Mr. P 的花生和腰果有多种口味可供选择，每一种都经过精心�
 
 ## YAVA granola Bites 雅瓦坚果（大部分超市有售）
 
-![YAVA granola Bites 雅瓦堅果（部分超市有售）](https://images.gobaligo.id/vocus/vocus_62b228e0bd53fc256553b843a5546ecd.png)
+![YAVA granola Bites 雅瓦坚果（部分超市有售）](https://images.gobaligo.id/vocus/vocus_62b228e0bd53fc256553b843a5546ecd.png)
 
 【黄草提供】YAVA Granola Bites 以巴厘岛当地的天然成分和丰富的营养价值制作，深受健康爱好者的喜爱。主要成分包括富含膳食纤维的燕麦，提供丰富蛋白质和健康脂肪的坚果，以及天然甜味的干果，让你每一口都能享受健康美味。这款零食提供多种美味口味，如浓郁的巧克力、酸甜的莓果和带有南洋风情的热带水果，满足不同的味蕾需求。包装小巧方便携带，是旅途中理想的零食选择。
 
@@ -205,13 +205,13 @@ Mr. P 的花生和腰果有多种口味可供选择，每一种都经过精心�
 
 ## Pie Susu (各大超市/伴手礼店/机场免税店都有)
 
-![Pie Susu (各大超市/伴手禮店/機場免稅店都有)](https://images.gobaligo.id/vocus/vocus_1c6b88644bba81996a248f6f65acc80d.jpg)
+![Pie Susu (各大超市/伴手礼店/机场免税店都有)](https://images.gobaligo.id/vocus/vocus_1c6b88644bba81996a248f6f65acc80d.jpg)
 
 【[李秋雄提供](https://www.facebook.com/share/p/19S3z548yv/)】说到巴厘岛的伴手礼，怎么能不提**Pie Susu（牛奶派）**！这款外观看似简单的小塔，可是深受本地人与观光客喜爱的经典甜点。酥脆的塔皮搭配浓郁顺滑的牛奶内馅，每一口都是幸福的滋味。不论是逛超市还是机场免税店，都能找到各种品牌的 Pie Susu。有些品牌还推出巧克力、抹茶、芝士、榴莲等创新口味，让人一吃就上瘾！
 
 ## JungleGold Bali 顶级手工巧克力（专卖店/国际机场有卖）
 
-![JungleGold Bali 頂級手工巧克力（專賣店/國際機場有賣）](https://images.gobaligo.id/vocus/vocus_adddc5f428830e68d505fa2604dbc74a.png)
+![JungleGold Bali 顶级手工巧克力（专卖店/国际机场有卖）](https://images.gobaligo.id/vocus/vocus_adddc5f428830e68d505fa2604dbc74a.png)
 
 【杜嘉嘉提供】在巴厘岛寻找顶级巧克力，Jungle Gold Bali 是不容错过的选择。这款巧克力采用当地种植的可可豆，经手工制作，保证了卓越品质和独特风味。Jungle Gold Bali 的巧克力以浓郁的可可香气和丝滑的口感著称，无论是纯黑巧克力还是混合坚果、果干等配料的口味，都能满足不同需求。此外，Jungle Gold Bali 注重可持续发展和公平交易，确保生产过程对环境和当地社区友好。包装精美，展现巴厘岛的自然之美和文化特色，是自用或送礼的理想选择。
 
@@ -227,7 +227,7 @@ https://youtu.be/g-0YevTkxgI
 
 ## Falala 巧克力（乌布、库塔、沙努尔三间分店）
 
-![Falala 巧克力（Ubud、Kuta、Denpasar三間分店）](https://images.gobaligo.id/vocus/vocus_80d2ab2244f30e138da44fce1f5e7718.png)
+![Falala 巧克力（Ubud、Kuta、Denpasar三间分店）](https://images.gobaligo.id/vocus/vocus_80d2ab2244f30e138da44fce1f5e7718.png)
 
 【Sam Liu】推荐超好吃的Falala 巧克力是巴厘岛的特色伴手礼之一，于 2020 年 4 月 10 日由一对来自乌布的年轻情侣创立。为了寻找到最优质的原料，创始团队花了一年的时间进行严格的研究和筛选。经过多次尝试，Falala 巧克力终于在 2020 年 4 月正式上市。
 
@@ -243,7 +243,7 @@ Guribee 是一款受欢迎的零食，尤其是在印尼的年轻人中。它是
 
 ## 蛇皮果 Salak （大超市/水果摊有卖）
 
-![蛇皮果 Salak （大超市/水果攤有賣）](https://images.gobaligo.id/vocus/vocus_5246f0141cf9c98d5f703e5b8a69248c.png)
+![蛇皮果 Salak （大超市/水果摊有卖）](https://images.gobaligo.id/vocus/vocus_5246f0141cf9c98d5f703e5b8a69248c.png)
 
 【Lam Tak Wai】带了很多回香港！在巴厘岛的众多特色伴手礼中，蛇皮果（印尼文发音：Salak）绝对是一款独特且不容错过的选择。蛇皮果因其外皮如蛇鳞般的纹理而得名，果肉脆甜多汁，深受游客和当地居民的喜爱。
 
@@ -257,7 +257,7 @@ Guribee 是一款受欢迎的零食，尤其是在印尼的年轻人中。它是
 
 ## **Bali Prawn Roll 巴厘岛虾卷（机场免税店或路边小店）**
 
-![左圖：國際機場免稅店購入；右圖：一般市面上的包裝](https://images.gobaligo.id/vocus/vocus_e0757a52b3124d5feb27bfb33aeed06d.png)
+![左图：国际机场免税店购入；右图：一般市面上的包装](https://images.gobaligo.id/vocus/vocus_e0757a52b3124d5feb27bfb33aeed06d.png)
 
 左图：国际机场免税店购入；右图：一般市面上的包装
 
@@ -269,7 +269,7 @@ Bali Prawn Roll 的主要原料是新鲜的虾肉，这些虾肉经过细心处�
 
 ## Pia Agung 阿贡派 （机场附近、坎古的专卖店）
 
-![Pia Agung 阿貢派 （機場附近、Canggu的專賣店）](https://images.gobaligo.id/vocus/vocus_3917493dbcbee0bb3a0c799f6c1a57ae.png)
+![Pia Agung 阿贡派 （机场附近、Canggu的专卖店）](https://images.gobaligo.id/vocus/vocus_3917493dbcbee0bb3a0c799f6c1a57ae.png)
 
 【Anna Wei提供】Pia Agung 是一种巴厘岛糕点，起源于中国广东地区的月饼，经过多年的演变和当地风味的融合，成为了今天在巴厘岛广受欢迎的甜点。Pia Agung 深受当地人和游客的喜爱，不仅是节庆期间的必备美食，更是游客们购买伴手礼的选择之一。
 
@@ -289,7 +289,7 @@ Soffell 防蚊液有擦的（Soffell Lotion）和喷的（Soffell Spray）两种
 
 ## 巴厘岛伴手礼推荐：凤梨酥的惊喜体验 🍍
 
-![峇里島伴手禮推薦：鳳梨酥的驚喜體驗](https://images.gobaligo.id/vocus/vocus_9b3262d82cb0c29c57e5f025ff413a14.jpg)
+![峇里岛伴手礼推荐：凤梨酥的惊喜体验](https://images.gobaligo.id/vocus/vocus_9b3262d82cb0c29c57e5f025ff413a14.jpg)
 
 【Sannie Lin提供】 巴厘岛也有凤梨酥这款深受大家喜爱的甜点！在我这次的旅程中，我特意去了一家名叫**the Balinese**的店，听说他们家的凤梨酥相当特别。然而，我去的时候，店里刚好没现货，他们告诉我需要先预订，过几天再来拿。
 
@@ -342,7 +342,7 @@ Herborist佰草集是一个源自印尼的本土护肤品牌，以巴厘岛传�
 
 ## Secret Garden 鸡蛋花扩香
 
-![Secret Garden 雞蛋花擴香](https://images.gobaligo.id/vocus/vocus_353e90e5e76b5c5848ae6bbe6318da29.jpg)
+![Secret Garden 鸡蛋花扩香](https://images.gobaligo.id/vocus/vocus_353e90e5e76b5c5848ae6bbe6318da29.jpg)
 
 这款由 Secret Garden 打造的 **Frangipani Bali** 扩香是**巴厘岛**最经典的香氛记忆，它巧妙地将鸡蛋花的清香、浓郁的奶油椰子与优雅的白花香融合在一起，营造出一种让人仿佛置身于乌鲁瓦图悬崖边放空、冥想的疗愈氛围，在 2026 年的精致旅游圈中大受好评，是追求生活质感的旅人必备的舒压圣品。【团友[刘欣谕](https://www.facebook.com/share/p/18CDb2wzvZ/)提供】
 

@@ -30,14 +30,14 @@ _srcHash: 6cbb6fb17955925cfbabfb3cc97c98ad
 
 在巴厘岛南端的武吉半岛，乌鲁瓦图（Uluwatu）以壮丽的断崖与日落闻名，而其中隐身在 Balangan 海滩附近的 **La Cabane Bali**，则是许多旅人心中理想的「秘密基地」。这里融合了自然氛围与法式浪漫，规模虽小，却因为设计精致、环境私密，每间房都几乎一房难求。
 
-![峇里島烏魯瓦圖住宿推薦：La Cabane Bali 的夢幻小天堂](https://images.gobaligo.id/vocus/vocus_9036268dd9f2a94a513b236b0a39a4cd.jpg)
+![峇里岛乌鲁瓦图住宿推荐：La Cabane Bali 的梦幻小天堂](https://images.gobaligo.id/vocus/vocus_9036268dd9f2a94a513b236b0a39a4cd.jpg)
 
 
 ## La Cabane 的位置与氛围
 
 La Cabane Bali 静静坐落在金巴兰/乌鲁瓦图 Balangan Beach 附近，走几分钟就能抵达沙滩。主人 Céline 是来自法国的女士，起初仅有两间竹屋，如今已发展成五间生态友善小屋，以及一栋三房带私人泳池的别墅。这里不像度假村般喧闹，而是让人真正能听见海风、闻到花草气息的疗愈角落。
 
-![La Cabane 的位置與氛圍](https://images.gobaligo.id/vocus/vocus_94c34e5e9e8220356f7b90bdc60cf4d5.jpg)
+![La Cabane 的位置与氛围](https://images.gobaligo.id/vocus/vocus_94c34e5e9e8220356f7b90bdc60cf4d5.jpg)
 
 
 ## 房型选择：每一间都有故事
@@ -74,7 +74,7 @@ La Cabane 虽然房间数量不多，但每一间都经过巧思设计，带来�
 
 ## 太热门，难以预订
 
-![太熱門，難以預訂](https://images.gobaligo.id/vocus/vocus_9a7fad39fd768dd0fe98ce735fb73a22.jpg)
+![太热门，难以预订](https://images.gobaligo.id/vocus/vocus_9a7fad39fd768dd0fe98ce735fb73a22.jpg)
 
 [**▶La Cabane空房与房价查询**](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=822795) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-10627469/la-cabane/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/wKgXBxsN)
 
@@ -91,7 +91,7 @@ La Cabane 虽然房间数量不多，但每一间都经过巧思设计，带来�
 
 ### 更多乌鲁瓦图吃喝玩乐介绍
 
-![更多烏魯瓦圖吃喝玩樂介紹](https://images.gobaligo.id/vocus/vocus_98288a2c42d31d67a6fe1c0547fdd79c.jpg)
+![更多乌鲁瓦图吃喝玩乐介绍](https://images.gobaligo.id/vocus/vocus_98288a2c42d31d67a6fe1c0547fdd79c.jpg)
 
 乌鲁瓦图是巴厘岛南部最受欢迎的地区之一，以壮丽的悬崖景观、迷人的海滩和绝佳的冲浪点闻名。这里充满热带度假的浪漫氛围，是享受日落美景与放松时光的完美选择。如果你也想住在乌鲁瓦图，可以参考下列我们精心整理的吃喝玩乐介绍，让你的旅程更加丰富有趣：[【乌鲁瓦图攻略】乌鲁瓦图景点 吃喝玩乐推荐](/zh-cn/blog/uluwatu-guide/)
 
@@ -102,7 +102,7 @@ La Cabane 虽然房间数量不多，但每一间都经过巧思设计，带来�
 * **价格**：平均每晚约 241 美金，价格略高，但以私密性与体验来说相当值得。
 * **交通**：距离机场约 30 分钟，建议提前安排接送。
 
-![小提醒與資訊](https://images.gobaligo.id/vocus/vocus_251f3c5625de9563344a31e68821f4fa.jpg)
+![小提醒与资讯](https://images.gobaligo.id/vocus/vocus_251f3c5625de9563344a31e68821f4fa.jpg)
 
 ## 结语
 

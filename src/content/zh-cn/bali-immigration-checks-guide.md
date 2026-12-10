@@ -21,7 +21,7 @@ _srcHash: 155e3c989f5db6893b33e2a670f54deb
 
 ## **很多人都在问：需要打印吗？**
 
-![很多人都在問：需要列印嗎？](https://images.gobaligo.id/vocus/vocus_1ff5703b8036ffd6acb543380c8cc3dc.png)
+![很多人都在问：需要列印吗？](https://images.gobaligo.id/vocus/vocus_1ff5703b8036ffd6acb543380c8cc3dc.png)
 
 前往巴厘岛旅游时，必备文件包括：
 
@@ -109,7 +109,7 @@ _srcHash: 155e3c989f5db6893b33e2a670f54deb
 
 ## 📩 **「巴厘岛旅游攻略」首页说明**
 
-![「峇里島旅遊攻略」首頁說明](https://images.gobaligo.id/vocus/vocus_1799457d4c578f617a268ad8535c73ec.jpg)
+![「峇里岛旅游攻略」首页说明](https://images.gobaligo.id/vocus/vocus_1799457d4c578f617a268ad8535c73ec.jpg)
 
 **通过免费订阅，你将获得：**
 

@@ -22,7 +22,7 @@ _srcHash: 467570268a34cade8fc2624591d1d4bc
 
 巴厘岛作为印尼的旅游胜地，长期以来受到大量国内外游客的青睐。然而，随着旅游业的蓬勃发展，巴厘岛的交通压力也逐年增加。为了解决这一问题，巴厘岛政府决定启动轻轨交通（LRT）项目，并计划于2024年9月正式开始施工。
 
-![現行在雅加達的輕軌](https://images.gobaligo.id/vocus/vocus_2c1ac5c75a01d19c537e5b530337adc2.jpg)
+![现行在雅加达的轻轨](https://images.gobaligo.id/vocus/vocus_2c1ac5c75a01d19c537e5b530337adc2.jpg)
 
 现存在雅加达的轻轨
 
@@ -32,7 +32,7 @@ _srcHash: 467570268a34cade8fc2624591d1d4bc
 
 ## 项目阶段
 
-![項目階段](https://images.gobaligo.id/vocus/vocus_c2b672737b7461372de346e8ee4c0706.jpg)
+![项目阶段](https://images.gobaligo.id/vocus/vocus_c2b672737b7461372de346e8ee4c0706.jpg)
 
 ### 第一阶段：机场至库塔
 

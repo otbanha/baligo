@@ -27,7 +27,7 @@ _srcHash: 07951c420358b869c686cdaf30aa4bdd
 
 ## **巴厘岛成为浪漫目的地之冠：超越多国竞争者**
 
-![峇里島成為浪漫目的地之冠：超越多國競爭者](https://images.gobaligo.id/vocus/vocus_af426de64cc37e8302ca86645a9ec988.png)
+![峇里岛成为浪漫目的地之冠：超越多国竞争者](https://images.gobaligo.id/vocus/vocus_af426de64cc37e8302ca86645a9ec988.png)
 
 在2024年的「世界旅游大奖」（World Travel Awards）中，巴厘岛击败了众多世界知名旅游地，包括智利的阿塔卡马沙漠（Atacama Desert）、圣卢西亚（St Lucia）、塞舌尔群岛（Seychelles）、巴哈马（The Bahamas）以及特克斯（Turks）与凯科斯群岛（Caicos），成为全球最浪漫的旅游目的地。
 
@@ -39,7 +39,7 @@ _srcHash: 07951c420358b869c686cdaf30aa4bdd
 
 ### **乌鲁瓦图的壮丽悬崖与日落美景**
 
-![「烏魯瓦圖攻略」點我](https://images.gobaligo.id/vocus/vocus_243351590f43aa1d22bedb1c643866c0.jpg)
+![「乌鲁瓦图攻略」点我](https://images.gobaligo.id/vocus/vocus_243351590f43aa1d22bedb1c643866c0.jpg)
 
 [「乌鲁瓦图攻略」点我](/zh-cn/blog/uluwatu-guide/)
 
@@ -47,7 +47,7 @@ _srcHash: 07951c420358b869c686cdaf30aa4bdd
 
 ### **乌布的静谧田园与文化深度**
 
-![「烏布攻略」點我](https://images.gobaligo.id/vocus/vocus_fb67e6538b904e372bb5cc023239468e.jpg)
+![「乌布攻略」点我](https://images.gobaligo.id/vocus/vocus_fb67e6538b904e372bb5cc023239468e.jpg)
 
 [「乌布攻略」点我](/zh-cn/blog/ubud-guide/)
 
@@ -57,7 +57,7 @@ _srcHash: 07951c420358b869c686cdaf30aa4bdd
 
 ### **坎古的波西米亚风情与宁静海滩**
 
-![「Canggu攻略」點我](https://images.gobaligo.id/vocus/vocus_9e38a3ae92fbbd703b24a157364b2380.jpg)
+![「Canggu攻略」点我](https://images.gobaligo.id/vocus/vocus_9e38a3ae92fbbd703b24a157364b2380.jpg)
 
 [「Canggu攻略」点我](/zh-cn/blog/canggu-guide/)
 
@@ -65,7 +65,7 @@ _srcHash: 07951c420358b869c686cdaf30aa4bdd
 
 ### **金巴兰的浪漫海湾与顶级餐饮**
 
-![「金巴蘭攻略」點我](https://images.gobaligo.id/vocus/vocus_2439a1dd7478d5ed6b3661cd65410ab3.jpg)
+![「金巴兰攻略」点我](https://images.gobaligo.id/vocus/vocus_2439a1dd7478d5ed6b3661cd65410ab3.jpg)
 
 [「金巴兰攻略」点我](/zh-cn/blog/jimbaran-guide/)
 
@@ -92,7 +92,7 @@ _srcHash: 07951c420358b869c686cdaf30aa4bdd
 
 ### **蓝梦岛（Nusa Lembongan）**
 
-![「藍夢島攻略」點我](https://images.gobaligo.id/vocus/vocus_6ce3bfe714aa0a73ab4701ed7421ca83.jpg)
+![「蓝梦岛攻略」点我](https://images.gobaligo.id/vocus/vocus_6ce3bfe714aa0a73ab4701ed7421ca83.jpg)
 
 [「蓝梦岛攻略」点我](/zh-cn/blog/nusa-lembongan-ceningan-guide/)
 
@@ -100,7 +100,7 @@ _srcHash: 07951c420358b869c686cdaf30aa4bdd
 
 ### **传统的Melukat净化仪式**
 
-![「烏布攻略」點我](https://images.gobaligo.id/vocus/vocus_cc198c91d024660bc6cc110912c1aa13.jpg)
+![「乌布攻略」点我](https://images.gobaligo.id/vocus/vocus_cc198c91d024660bc6cc110912c1aa13.jpg)
 
 [「乌布攻略」点我](/zh-cn/blog/ubud-guide/)
 
@@ -108,7 +108,7 @@ _srcHash: 07951c420358b869c686cdaf30aa4bdd
 
 ### **乌布森林秘境的浪漫花瓣浴**
 
-![「烏布提供花浴的住宿」點我](https://images.gobaligo.id/vocus/vocus_b8386fc6fe646729320b36ae859d600b.jpg)
+![「乌布提供花浴的住宿」点我](https://images.gobaligo.id/vocus/vocus_b8386fc6fe646729320b36ae859d600b.jpg)
 
 [「乌布提供花浴的住宿」点我](/zh-cn/blog/ubud-resorts-guide/)
 
@@ -118,7 +118,7 @@ _srcHash: 07951c420358b869c686cdaf30aa4bdd
 
 ### **东部卡朗阿森（Karangasem）的水上宫殿**
 
-![「峇里島東部三大景點」點我](https://images.gobaligo.id/vocus/vocus_dfcc16b23b9023568c0f9108cfc4101a.jpg)
+![「峇里岛东部三大景点」点我](https://images.gobaligo.id/vocus/vocus_dfcc16b23b9023568c0f9108cfc4101a.jpg)
 
 [「巴厘岛东部三大景点」点我](/zh-cn/blog/bali-east-tour-guide/)
 

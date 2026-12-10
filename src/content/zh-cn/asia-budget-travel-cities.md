@@ -21,7 +21,7 @@ _srcHash: 9dff616114e0ded6232193ee384cc299
 
 ### **《Backpacker Index 2025》**列出了亚洲31个城市的日均旅游开销排名，涵盖住宿、餐饮、交通、景点和娱乐费用。今天我们将完整介绍这些城市，并特别分析 **雅加达**、**库塔**、**台北**、**香港** 和 **新加坡** 等地的特色。
 
-![峇里島美景](https://images.gobaligo.id/vocus/vocus_c27ccfc2c02264e95682c5e996359452.jpg)
+![峇里岛美景](https://images.gobaligo.id/vocus/vocus_c27ccfc2c02264e95682c5e996359452.jpg)
 
 巴厘岛美景
 
@@ -47,7 +47,7 @@ _srcHash: 9dff616114e0ded6232193ee384cc299
 **11.雅加达，印尼 🇮🇩**  
 日均开销：US$24.38
 
-![雅加達的新唐人街，點擊看小傑的介紹](https://images.gobaligo.id/vocus/vocus_ce829d0e5f98763fbb3b0e80d3b399c2.jpg)
+![雅加达的新唐人街，点击看小杰的介绍](https://images.gobaligo.id/vocus/vocus_ce829d0e5f98763fbb3b0e80d3b399c2.jpg)
 
 [雅加达的新唐人街，点击看小杰的介绍](https://youtu.be/ysPHXeyCXV4)
 
@@ -61,7 +61,7 @@ _srcHash: 9dff616114e0ded6232193ee384cc299
 **14.库塔，巴厘岛 🇮🇩**  
 日均开销：US$28.23
 
-![庫塔必訪50個景點攻略 》請點我](https://images.gobaligo.id/vocus/vocus_f2bb96f43b2afe6befd4cd536d9724f4.jpg)
+![库塔必访50个景点攻略 》请点我](https://images.gobaligo.id/vocus/vocus_f2bb96f43b2afe6befd4cd536d9724f4.jpg)
 
 [库塔必访50个景点攻略 》请点我](/zh-cn/blog/kuta-guide/)
 
@@ -121,7 +121,7 @@ _srcHash: 9dff616114e0ded6232193ee384cc299
 **31.新加坡 🇸🇬**  
 日均开销：US$79.40
 
-![高價位城市（21-31）：](https://images.gobaligo.id/vocus/vocus_17fc1009e3a69c8af92bc8d5c09fdbd2.jpg)
+![高价位城市（21-31）：](https://images.gobaligo.id/vocus/vocus_17fc1009e3a69c8af92bc8d5c09fdbd2.jpg)
 
 - **亮点**：亚洲最现代化的城市之一，干净有序、交通便捷，但消费相对较高。
 - **必访景点**：环球影城、滨海湾花园，以及鱼尾狮公园。

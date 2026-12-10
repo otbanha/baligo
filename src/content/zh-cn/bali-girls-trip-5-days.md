@@ -25,7 +25,7 @@ Clairejenjen视频截图
 
 第二天一大早，他们登上了巴杜尔火山，准备目睹巴厘岛独特的日出景色。攀登的路程并不轻松，但当他们抵达山腰休息站时，眼前的壮丽景色和清新空气让他们感到无比兴奋。穿过曲折的山路，他们终于来到了山顶，在朝霞中欣赏着太阳缓缓升起的美景，这一刻，他们的心情如同那初升的阳光一般明亮。
 
-![Clairejenjen視頻截圖](https://images.gobaligo.id/vocus/vocus_6e47af0c58c90e28616fa726ba79252f.jpg)
+![Clairejenjen视频截图](https://images.gobaligo.id/vocus/vocus_6e47af0c58c90e28616fa726ba79252f.jpg)
 
 Clairejenjen视频截图
 
@@ -41,13 +41,13 @@ Clairejenjen视频截图
 
 > [【巴厘岛乌布住宿】乌布32家特色住宿，体验巴厘岛山林美景中的奇幻之旅！](/zh-cn/blog/ubud-resorts-guide/)
 
-![Clairejenjen視頻截圖](https://images.gobaligo.id/vocus/vocus_dcba359c585b69b719edfb486213c9cb.jpg)
+![Clairejenjen视频截图](https://images.gobaligo.id/vocus/vocus_dcba359c585b69b719edfb486213c9cb.jpg)
 
 Clairejenjen视频截图
 
 接着，他们搭船到佩尼达岛投入了浮潜的乐趣，穿上潜水装备，探索着大海中的神秘世界。初次尝试的紧张和兴奋交织在一起，当他们沉入海底，看到五颜六色的珊瑚和缤纷的鱼群时，心中的惊喜无以言表。即使有些恐惧，但他们勇敢地克服了，享受着海洋带来的无尽乐趣与奇妙体验。
 
-![Clairejenjen視頻截圖](https://images.gobaligo.id/vocus/vocus_f608f8be7f0f3f83eeb58f72b40eb5b5.jpg)
+![Clairejenjen视频截图](https://images.gobaligo.id/vocus/vocus_f608f8be7f0f3f83eeb58f72b40eb5b5.jpg)
 
 Clairejenjen视频截图
 
@@ -55,7 +55,7 @@ Clairejenjen视频截图
 
 最后，他们在乌布的丛林中进行了深度的瑜伽体验，沉浸在大自然的怀抱中，感受着身心的平静与宁静。
 
-![Clairejenjen視頻截圖](https://images.gobaligo.id/vocus/vocus_2a80ca4d93b200cfe244a056fb99a788.jpg)
+![Clairejenjen视频截图](https://images.gobaligo.id/vocus/vocus_2a80ca4d93b200cfe244a056fb99a788.jpg)
 
 Clairejenjen视频截图
 
@@ -85,7 +85,7 @@ https://www.youtube.com/watch?v=faJH5pOjzpo
 
 您觉得他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程喔！
 
-![觀看完整視頻](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
+![观看完整视频](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
 
 点击这里观看更多巴厘岛精彩游记
 

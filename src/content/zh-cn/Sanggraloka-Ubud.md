@@ -31,7 +31,7 @@ _srcHash: 07b961b476e0ad06c3caa1ba1c679600
 
 ## 🆕 2026年6月 新开业｜乌布丛林有机农场奢华秘境 - Sanggraloka Ubud
 
-![2026年6月 新開幕｜烏布叢林有機農場奢華秘境 - Sanggraloka Ubud](https://images.gobaligo.id/images/2026-06/1781513260709-1mc0812000p1vcdvd6973_w_1280_853_r5.webp)
+![2026年6月 新开幕｜乌布丛林有机农场奢华秘境 - Sanggraloka Ubud](https://images.gobaligo.id/images/2026-06/1781513260709-1mc0812000p1vcdvd6973_w_1280_853_r5.webp)
 
 乌布北部的高地 Payangan，向来以比乌布市区更深邃的热带丛林氛围闻名。2026年5月，一座将「豪华住宿」与「有机农场生活」融为一体的全新度假村在此诞生——**Sanggraloka Ubud** 于2026年5月31日盛大开业，是目前巴厘岛最新的五星级度假村之一。这座度假村以可持续农场为核心，结合 farm-to-table 餐饮哲学与巴厘岛在地文化，提供兼顾疗愈与自然的沉浸式住宿体验。
 
@@ -39,7 +39,7 @@ _srcHash: 07b961b476e0ad06c3caa1ba1c679600
 
 ### 📍 位置与周边环境
 
-![位置與周邊環境](https://images.gobaligo.id/images/2026-06/1781513338926-0226612000oy42u9o5345_w_1280_853_r5.webp)
+![位置与周边环境](https://images.gobaligo.id/images/2026-06/1781513338926-0226612000oy42u9o5345_w_1280_853_r5.webp)
 
 Sanggraloka Ubud 坐落于 Payangan 的 Jl. Raya Bresela，周边景点有 Jungle Swing（车程约16分钟）与知名的 Tegallalang Rice Terrace 梯田（车程约16分钟），也可前往 Aloha Ubud Swing（约17分钟）。此地距离乌布市中心约15分钟车程，虽然位置较为幽静，但前往市中心的交通依旧便利。Payangan 一带林荫茂密、溪谷纵横，是偏好深山秘境旅客的首选区域。
 
@@ -49,15 +49,15 @@ Sanggraloka Ubud 坐落于 Payangan 的 Jl. Raya Bresela，周边景点有 Jungl
 
 Sanggraloka Ubud 将自身定位为「奢华、文化与有机农场生活」的融合场域，无论是追求放松、冒险，还是深度巴厘岛文化体验的旅客，都能在此找到属于自己的节奏。
 
-![設施介紹](https://images.gobaligo.id/images/2026-06/1781513373760-1mc2l12000poe3l392156_w_1280_853_r5.webp)
+![设施介绍](https://images.gobaligo.id/images/2026-06/1781513373760-1mc2l12000poe3l392156_w_1280_853_r5.webp)
 
 度假村拥有两座泳池，热带庭园环绕四周，住客可在巴厘岛阳光下悠闲漫游；屋顶露台则可俯瞰 Payangan 山谷景色，同时享用精调鸡尾酒。Spa 设施提供热石按摩、身体裹敷等疗程，让身心在丛林之中彻底放松。
 
-![設施介紹](https://images.gobaligo.id/images/2026-06/1781513405660-0221s12000p80y955ef27_w_1280_853_r5.webp)
+![设施介绍](https://images.gobaligo.id/images/2026-06/1781513405660-0221s12000p80y955ef27_w_1280_853_r5.webp)
 
 度假村的农场是一大特色：设有有机果园、蔬菜生态农园，以及一座小型蝴蝶花园，展现巴厘岛在地生态的面貌。农场采收的食材直接供应给度假村的餐厅，打造真正的 farm-to-table 体验。餐饮场所共有两间餐厅及一间咖啡馆，菜单涵盖印尼料理与国际料理，餐点评价甚高。
 
-![設施介紹](https://images.gobaligo.id/images/2026-06/1781513428141-1mc0512000p1v4wqs8d67_w_1280_853_r5.webp)
+![设施介绍](https://images.gobaligo.id/images/2026-06/1781513428141-1mc0512000p1v4wqs8d67_w_1280_853_r5.webp)
 
 夜晚的文化体验同样是亮点。度假村定期举办巴厘岛传统舞蹈表演与甘美兰音乐演出，让旅客不必出门便能在丛林氛围中感受乌布的文化灵魂。此外，烹饪课程也是度假村的特色活动之一，适合想带回一份巴厘岛味道的旅客。
 

@@ -21,7 +21,7 @@ _srcHash: 31f76c43f3cb098bb6f033b943eeb891
 
 印尼是一个对毒品问题采取极端严厉态度的国家，而巴厘岛作为其著名的旅游胜地也不例外。毒品在这里被视为极大的社会问题，印尼政府采取了严格的法律措施来打击毒品犯罪活动。
 
-![千萬不要受到慫恿就以身試法！](https://images.gobaligo.id/vocus/vocus_c7954fea1e5b26c360e0b2a224059d36.png)
+![千万不要受到怂恿就以身试法！](https://images.gobaligo.id/vocus/vocus_c7954fea1e5b26c360e0b2a224059d36.png)
 
 千万不要受到怂恿就以身试法！
 

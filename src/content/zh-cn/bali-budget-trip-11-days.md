@@ -63,7 +63,7 @@ _srcHash: 125280f871126e9e78f9f878aecd791a
 
 上午，我们驾驶着 ATV 越野车，穿越丛林、稻田和小溪。沿途风景壮丽，教练耐心地进行安全指导，即使是新手也能快速上手。接着，我们前往河流进行漂流，全程约 2 小时。建议穿轻便衣物或直接着泳衣，因为肯定会湿身！漂流途中，湛蓝河水两岸的热带雨林景观让人目不暇接，甚至偶尔还能见到猴子在树上跳跃，令人惊喜。
 
-![ATV / 漂流泛舟不會翻船](https://images.gobaligo.id/vocus/vocus_5b276745d6b4365ff3e9815a15d51e70.jpg)
+![ATV / 漂流泛舟不会翻船](https://images.gobaligo.id/vocus/vocus_5b276745d6b4365ff3e9815a15d51e70.jpg)
 
 ATV / 漂流泛舟不会翻船
 
@@ -86,7 +86,7 @@ ATV / 漂流泛舟不会翻船
 
 火山看日出 / 黑色火山熔岩
 
-![巴杜爾火山日出吉普車](https://images.gobaligo.id/vocus/vocus_068e3f341e55646489c9b84c8f8b19f9.jpg)
+![巴杜尔火山日出吉普车](https://images.gobaligo.id/vocus/vocus_068e3f341e55646489c9b84c8f8b19f9.jpg)
 
   **小建议**：记得穿长袖外套，山顶的清晨气温相当低。我们当时只穿短袖短裤，冷到直发抖，但这段经历却成了我们的难忘回忆。
 
@@ -94,7 +94,7 @@ ATV / 漂流泛舟不会翻船
 
 ## **第四天（1月4日，六）— 乌布文化与市集探索**
 
-![聖猴公園](https://images.gobaligo.id/vocus/vocus_a5d878122e2993e138a29dc7b0cc9935.jpg)
+![圣猴公园](https://images.gobaligo.id/vocus/vocus_a5d878122e2993e138a29dc7b0cc9935.jpg)
 
 圣猴公园
 
@@ -131,7 +131,7 @@ https://youtube.com/shorts/tpPWsvsH-Eo
   **门票费用**：每人 98 美元（刷卡支付）
   **行程时间**：早上 9 点出发，下午 4 点返回
 
-![野生動物園](https://images.gobaligo.id/vocus/vocus_67233c741fc10e5b047c021c1c9298ee.jpg)
+![野生动物园](https://images.gobaligo.id/vocus/vocus_67233c741fc10e5b047c021c1c9298ee.jpg)
 
 野生动物园
 
@@ -143,9 +143,9 @@ https://youtube.com/shorts/tpPWsvsH-Eo
 
 > 编按：在巴厘岛野生动物园隔壁，有一个2025新开幕的海洋公园，详细介绍请看[这里](/zh-cn/blog/marine-safari-bali-guide/)
 
-![遊客可以近距離觸摸鯊魚和魟魚。除此之外還有企鵝、食人魚、水豚君...等，看看我們的介紹喔！](https://images.gobaligo.id/vocus/vocus_d1f018ab990e090d0f3afd49608a82a8.png)
+![游客可以近距离触摸鲨鱼和𫚉鱼。除此之外还有企鹅、食人鱼、水豚君...等，看看我们的介绍喔！](https://images.gobaligo.id/vocus/vocus_d1f018ab990e090d0f3afd49608a82a8.png)
 
-[游客可以近距离触摸鲨鱼和魟鱼。除此之外还有企鹅、食人鱼、水豚君...等，看看我们的介绍喔！](/zh-cn/blog/marine-safari-bali-guide/)
+[游客可以近距离触摸鲨鱼和𫚉鱼。除此之外还有企鹅、食人鱼、水豚君...等，看看我们的介绍喔！](/zh-cn/blog/marine-safari-bali-guide/)
 
 ## **第六天（1 月 6 日，一）— 自然与文化之旅：水神庙、圣泉寺与德哥拉朗梯田**
 
@@ -154,7 +154,7 @@ https://youtube.com/shorts/tpPWsvsH-Eo
   **门票费用**：150,000 印尼盾
   **行车时间**：从乌布酒店开车约 1 小时 30 分钟
 
-![水神廟 / 超軟超可愛的麝香貓](https://images.gobaligo.id/vocus/vocus_677e8fafd966063cdb53b173ed3256d0.jpg)
+![水神庙 / 超软超可爱的麝香猫](https://images.gobaligo.id/vocus/vocus_677e8fafd966063cdb53b173ed3256d0.jpg)
 
 水神庙 / 超软超可爱的麝香猫
 
@@ -199,7 +199,7 @@ https://youtube.com/shorts/tpPWsvsH-Eo
 
   **门票费用**：150,000 印尼盾
 
-![海神廟](https://images.gobaligo.id/vocus/vocus_f7365ccab1629758df838b22b7d55cb3.jpg)
+![海神庙](https://images.gobaligo.id/vocus/vocus_f7365ccab1629758df838b22b7d55cb3.jpg)
 
 早上，我们提早出发以避开交通堵塞，顺利抵达海神庙。这座建筑位于海中岩石上，涨潮时整个寺庙被海水包围，景观非常壮丽，独一无二，是巴厘岛不可错过的地标景点。我们拍了许多照片，感受到了自然与宗教的结合之美。
 
@@ -241,7 +241,7 @@ https://youtube.com/shorts/tHRxnJqxqbw
 
 这段公路两侧是高耸的岩壁，景色壮丽无比，是巴厘岛最美的景点之一，令人叹为观止。
 
-![藍色公路](https://images.gobaligo.id/vocus/vocus_dfb4281a0aa43733669ec08ef1cb4e0b.jpg)
+![蓝色公路](https://images.gobaligo.id/vocus/vocus_dfb4281a0aa43733669ec08ef1cb4e0b.jpg)
 
 > 🏖️🪨🌊探索蓝色公路悬崖之美，劈开的壮丽景观，随手一拍就是 Instagram 打卡胜地！▶[Klook优惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=988904&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F114124-tanah-barak-cliff-garuda-wisnu-kencana-malini-sunset-tour-in-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D8aad5d46e9)
 
@@ -249,7 +249,7 @@ https://youtube.com/shorts/tHRxnJqxqbw
 
   **门票费用**：乌鲁瓦图庙 100,000 印尼盾，火舞表演 300,000 印尼盾
 
-![火舞 . 日落邊看火舞就看到18點那場](https://images.gobaligo.id/vocus/vocus_9bd2836f520a45219a95bab95482d778.jpg)
+![火舞 . 日落边看火舞就看到18点那场](https://images.gobaligo.id/vocus/vocus_9bd2836f520a45219a95bab95482d778.jpg)
 
 火舞 . 日落边看火舞就看到18点那场
 
@@ -287,7 +287,7 @@ https://youtu.be/hdIKOX5wghU
 
 - **包车服务**：推荐使用包车司机，可根据个人喜好规划行程，司机会提供最佳路线建议。我们的司机Ok Bali非常专业，中文流利，还会讲解巴厘岛的历史和文化，让我们对这个地方有了更深的了解。
 
-![右手邊是我們這幾天的司機，他的名字就叫「Ok」. 體貼.細心.不飆車.不抽煙.守時的Ok司機-其實超多優點](https://images.gobaligo.id/vocus/vocus_4bbde5ad00d0b70f52c5c26a63e888c9.jpg)
+![右手边是我们这几天的司机，他的名字就叫「Ok」. 体贴.细心.不飙车.不抽烟.守时的Ok司机-其实超多优点](https://images.gobaligo.id/vocus/vocus_4bbde5ad00d0b70f52c5c26a63e888c9.jpg)
 
 {{block:戶外}}
 
@@ -301,7 +301,7 @@ https://youtu.be/hdIKOX5wghU
 
 您觉得高荣繁他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程喔！
 
-![結語](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
+![结语](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
 
 点击这里观看更多巴厘岛精彩游记
 

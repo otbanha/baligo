@@ -21,7 +21,7 @@ _srcHash: 64aeeab56442ee62673814dd6f5c3511
 
 巴厘岛一直是亲子旅游的热门目的地，而乌布更是其中一个充满文化与自然魅力的区域。乌布以其宁静的稻田风光、传统艺术和丰富的亲子活动闻名，非常适合全家大小一起探索。这篇攻略将为你详细介绍暑假/寒假带孩子来乌布旅游的注意事项，并推荐最适合的亲子活动与景点。
 
-![【2026 烏布親子旅遊】寒暑假帶小孩去烏布：梯田健行、猴子森林與傳統工藝手作全攻略](https://images.gobaligo.id/vocus/vocus_fa7d646b093b338f4b1f347324225ade.png)
+![【2026 乌布亲子旅游】寒暑假带小孩去乌布：梯田健行、猴子森林与传统工艺手作全攻略](https://images.gobaligo.id/vocus/vocus_fa7d646b093b338f4b1f347324225ade.png)
 
 ### 暑假亲子游四大推荐区域
 
@@ -47,7 +47,7 @@ _srcHash: 64aeeab56442ee62673814dd6f5c3511
 
 如果计划前往周边山区（如巴杜尔火山、金塔玛尼火山），早晚温差较大，需准备薄外套或御寒衣物。有需要的朋友请参考 [巴杜尔徒步登山日出攻略](/zh-cn/blog/batur-sunrise-hiking-guide/)
 
-![1. 氣候與穿著](https://images.gobaligo.id/vocus/vocus_351c6775dde8c47b62b05190d216ba54.png)
+![1. 气候与穿著](https://images.gobaligo.id/vocus/vocus_351c6775dde8c47b62b05190d216ba54.png)
 
 ***
 
@@ -68,7 +68,7 @@ _srcHash: 64aeeab56442ee62673814dd6f5c3511
 - [巴厘岛包车自由行全攻略 - 费用、预订方式、优势分析](/zh-cn/blog/bali-private-car-hire-guide/)
 - [2025巴厘岛景点推荐攻略 ｜500个最新巴厘岛人气景点一次搜全](/zh-cn/blog/bali-top-500-attractions/)
 
-![3. 交通與移動](https://images.gobaligo.id/vocus/vocus_42e21a087b9c9ec368e4430460776e17.png)
+![3. 交通与移动](https://images.gobaligo.id/vocus/vocus_42e21a087b9c9ec368e4430460776e17.png)
 
 ***
 
@@ -119,7 +119,7 @@ _srcHash: 64aeeab56442ee62673814dd6f5c3511
 
 ### **1.乌布猴子森林（Ubud Monkey Forest）**
 
-![1.烏布猴子森林（Ubud Monkey Forest）](https://images.gobaligo.id/vocus/vocus_af30d0f747853d90c8a36fb6bd7ff8a3.jpg)
+![1.乌布猴子森林（Ubud Monkey Forest）](https://images.gobaligo.id/vocus/vocus_af30d0f747853d90c8a36fb6bd7ff8a3.jpg)
 
 1. - 孩子可以近距离观察猴子，感受自然的奇妙。提醒家长注意不要携带食物或贵重物品，以免被猴子抢走。
 
@@ -137,7 +137,7 @@ _srcHash: 64aeeab56442ee62673814dd6f5c3511
 
 ### **3.巴厘岛野生动物园（Bali Safari Park）**
 
-![3.峇里島野生動物園（Bali Safari Park）](https://images.gobaligo.id/vocus/vocus_6e1e1e300c9375e42280870218b8c85b.jpg)
+![3.峇里岛野生动物园（Bali Safari Park）](https://images.gobaligo.id/vocus/vocus_6e1e1e300c9375e42280870218b8c85b.jpg)
 
 1. - 位于乌布附近，拥有丰富的动物种类，提供互动体验，如动物喂食、大象骑行和夜间野生动物探险。
 
@@ -147,7 +147,7 @@ _srcHash: 64aeeab56442ee62673814dd6f5c3511
 
 ### **4.巴厘岛海洋公园（Bali Marine Park）**
 
-![4.峇里島海洋公園（Bali Marine Park）](https://images.gobaligo.id/vocus/vocus_b3cd4744040dcb2d73b4454d3dc08578.jpg)
+![4.峇里岛海洋公园（Bali Marine Park）](https://images.gobaligo.id/vocus/vocus_b3cd4744040dcb2d73b4454d3dc08578.jpg)
 
 1. - 巴厘岛野生动物园另一侧的海洋公园，是2025新开幕的亲子景点。在这里孩子可以近距离观察海洋生物，喂食卡皮巴拉或观赏有趣的动物表演等活动，适合喜欢海洋的家庭。
 
@@ -157,7 +157,7 @@ _srcHash: 64aeeab56442ee62673814dd6f5c3511
 
 ### **5.手工工艺工作坊**
 
-![5.手工藝工作坊](https://images.gobaligo.id/vocus/vocus_4eda109f17b48989ae2086ca7124eeb3.jpg)
+![5.手工艺工作坊](https://images.gobaligo.id/vocus/vocus_4eda109f17b48989ae2086ca7124eeb3.jpg)
 
 1. - 乌布有许多传统手工工艺工作坊，如蜡染、木雕和银饰制作，让孩子发挥创意，带回独一无二的纪念品。
 
@@ -168,7 +168,7 @@ _srcHash: 64aeeab56442ee62673814dd6f5c3511
 
 ### **6.骑ATV**
 
-![6.騎ATV](https://images.gobaligo.id/vocus/vocus_339662603b42e081cf5267c2a2fbc03a.jpg)
+![6.骑ATV](https://images.gobaligo.id/vocus/vocus_339662603b42e081cf5267c2a2fbc03a.jpg)
 
 1. - 适合年龄较大的孩子和家长一起体验刺激的ATV越野活动，穿越稻田、丛林和乡村小路，感受冒险乐趣。
 
@@ -182,7 +182,7 @@ _srcHash: 64aeeab56442ee62673814dd6f5c3511
 
 ### **8.乌布马力欧赛车（Jungle Cart）**
 
-![8.烏布馬力歐賽車（Jungle Cart）](https://images.gobaligo.id/vocus/vocus_895ae420ddaa68109e64502fe66fa68e.jpg)
+![8.乌布马力欧赛车（Jungle Cart）](https://images.gobaligo.id/vocus/vocus_895ae420ddaa68109e64502fe66fa68e.jpg)
 
 1. - 这是一种结合滑坡车和自然探险的活动，适合全家一起体验，穿越丛林和乡村，感受速度与激情。
 2. - [巴厘岛乌布丛林马力欧赛车 Jungle Cart Bali](/zh-cn/blog/ubud-jungle-cart-adventure/) 详细介绍与参加网址
@@ -191,7 +191,7 @@ https://youtube.com/shorts/v7NAvCARzKY
 
 ### **9.巴厘岛鸟园（Bali Bird Park）**
 
-![9.峇里島鳥園（Bali Bird Park）](https://images.gobaligo.id/vocus/vocus_f1b4f38368e5f007da7a50db9f4a6508.jpg)
+![9.峇里岛鸟园（Bali Bird Park）](https://images.gobaligo.id/vocus/vocus_f1b4f38368e5f007da7a50db9f4a6508.jpg)
 
 1. - 拥有超过1000种鸟类，孩子可以近距离观察并与鸟类互动，参加喂食活动，学习自然知识。
 
@@ -206,7 +206,7 @@ https://youtube.com/shorts/v7NAvCARzKY
 
 ### 11. 巴厘岛海豚乐园 Bali Exotic Marine Park — 亲子必访海洋乐园
 
-![11. 峇里島海豚樂園 Bali Exotic Marine Park — 親子必訪海洋樂園](https://images.gobaligo.id/images/2026-05/1779866556839-_2026-05-27_14.22.19.png)
+![11. 峇里岛海豚乐园 Bali Exotic Marine Park — 亲子必访海洋乐园](https://images.gobaligo.id/images/2026-05/1779866556839-_2026-05-27_14.22.19.png)
 
 让孩子与海豚亲密互动，是巴厘岛海豚乐园最大特色。位于乌布附近，这座专为家庭设计的海洋公园，集结丰富的海洋生物展示、教育课程与互动体验，是亲子游的完美选择。
 
@@ -266,7 +266,7 @@ Maya Ubud的儿童俱乐部为4至12岁的孩子提供室内和室外游乐区�
 
 ## 更多乌布吃喝玩乐介绍
 
-![更多烏布吃喝玩樂介紹](https://images.gobaligo.id/vocus/vocus_fd111e3e7cdcc264415ab156ab6988dd.jpg)
+![更多乌布吃喝玩乐介绍](https://images.gobaligo.id/vocus/vocus_fd111e3e7cdcc264415ab156ab6988dd.jpg)
 
 [乌布完整攻略请点我！](/zh-cn/blog/ubud-guide/)
 

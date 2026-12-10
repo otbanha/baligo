@@ -32,7 +32,7 @@ _srcHash: 759d6b50b98c92dc9e34a47cabd6316e
 
 2026年1月15日，巴厘岛乌布迎来了一个令人瞩目的新地标——**Hiliwatu, Bali Ubud**，这是万豪国际集团旗下 Tribute Portfolio 系列在印尼的最新力作。坐落于乌布北部约9公里的 Bresela 村，这家酒店以其独特的建筑设计、深厚的文化连结，以及对永续经营的承诺，为巴厘岛的精品酒店版图增添了全新的篇章。
 
-![烏布新地標開幕：Hiliwatu 萬豪精選酒店打造峇里島奢華新體驗](https://images.gobaligo.id/vocus/vocus_b650a19390bad70b88c0d6c9c06bd150.jpg)
+![乌布新地标开幕：Hiliwatu 万豪精选酒店打造峇里岛奢华新体验](https://images.gobaligo.id/vocus/vocus_b650a19390bad70b88c0d6c9c06bd150.jpg)
 
 ## 名字背后的故事
 
@@ -48,9 +48,9 @@ _srcHash: 759d6b50b98c92dc9e34a47cabd6316e
 
 步入酒店，首先映入眼帘的是\*\*高达24米的壮观大厅\*\*。这个空间采用雕塑般的建筑语汇，搭配层叠式的水景设计，光影在水面上流转，营造出既宁静又震撼的氛围。设计师巧妙地将现代建筑美学与巴厘岛传统元素融合，让每一位访客都能感受到空间的灵性与力量。
 
-![24米高的挑高大廳](https://images.gobaligo.id/vocus/vocus_8e8d87b283a1457b4ea57c3ff9bf92e9.jpg)
+![24米高的挑高大厅](https://images.gobaligo.id/vocus/vocus_8e8d87b283a1457b4ea57c3ff9bf92e9.jpg)
 
-![24米高的挑高大廳](https://images.gobaligo.id/vocus/vocus_3327f8f080c3540d745eba743144671e.jpg)
+![24米高的挑高大厅](https://images.gobaligo.id/vocus/vocus_3327f8f080c3540d745eba743144671e.jpg)
 
 ### The Pavilion 开放式礼拜堂
 
@@ -85,7 +85,7 @@ Hiliwatu 的餐饮选择充分展现了对在地食材的尊重与对烹饪艺�
 
 俯瞰着绵延的梯田景观，在这里啜饮一杯特调鸡尾酒，时间仿佛都慢了下来。
 
-![美食饗宴：從峇里島到地中海](https://images.gobaligo.id/vocus/vocus_815310cb578a55d3a12c773c5e5ed205.jpg)
+![美食飨宴：从峇里岛到地中海](https://images.gobaligo.id/vocus/vocus_815310cb578a55d3a12c773c5e5ed205.jpg)
 
 **身心灵的疗愈之旅：Samya Wellness**
 
@@ -139,7 +139,7 @@ Hiliwatu, Bali Ubud 的开幕，为巴厘岛的精品酒店市场注入了新的
 
 如果是家庭亲子旅游，您想找一间小朋友会喜欢的住宿，请参考【[巴厘岛家庭亲子旅游活动精选攻略](/zh-cn/blog/ubud-with-kids-guide/)】，里面有55个亲子游景点/活动，还有介绍十家全世界旅行者评选出来的乌布最佳亲子住宿。
 
-![100種深入認識烏布的方式｜探索烏布的魅力](https://images.gobaligo.id/vocus/vocus_ea533e1649d072068698827355e60224.jpg)
+![100种深入认识乌布的方式｜探索乌布的魅力](https://images.gobaligo.id/vocus/vocus_ea533e1649d072068698827355e60224.jpg)
 
 [100种深入了解乌布的方式｜探索乌布的魅力](/zh-cn/blog/ubud-guide/)
 

@@ -26,7 +26,7 @@ _srcHash: e0ca6dd09fdbdbe196a4d602942da456
 
 巴厘岛因过度旅游问题持续受到关注，特别是在南巴厘岛地区，由于游客过多而过度拥挤。自2023年以来，巴厘岛被世界旅行与旅游理事会列为过度旅游的热门目的地，与雅典、巴黎和普吉岛齐名。
 
-![峇里島南部已經過度旅遊（overtourism）了！](https://images.gobaligo.id/vocus/vocus_fe05333dc536a7417e3945911d0ae12b.png)
+![峇里岛南部已经过度旅游（overtourism）了！](https://images.gobaligo.id/vocus/vocus_fe05333dc536a7417e3945911d0ae12b.png)
 
 巴厘岛南部已经过度旅游（overtourism）了！
 
@@ -34,7 +34,7 @@ _srcHash: e0ca6dd09fdbdbe196a4d602942da456
 
 > 延伸阅读：[巴厘岛居然有五个旅游旺季！如何避开旺季聪明旅游？](/zh-cn/blog/bali-peak-season-travel-tips/)
 
-![峇里島南部包含西岸的長谷、水明漾、庫塔、金巴蘭、烏魯瓦圖；和東岸的努沙杜瓦、沙努爾。](https://images.gobaligo.id/vocus/vocus_116100a5cd534e0ae2d1707ef11bbe1f.png)
+![峇里岛南部包含西岸的长谷、水明漾、库塔、金巴兰、乌鲁瓦图；和东岸的努沙杜瓦、沙努尔。](https://images.gobaligo.id/vocus/vocus_116100a5cd534e0ae2d1707ef11bbe1f.png)
 
 巴厘岛南部包含西岸的坎古、水明漾、库塔、金巴兰、乌鲁瓦图；和东岸的努沙杜瓦、沙努尔。
 

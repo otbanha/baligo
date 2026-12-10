@@ -25,7 +25,7 @@ _srcHash: af9b47376737d3ab815e2da3ef15273b
 ---
 > 来自网络分享
 
-![峇里島海鮮餐廳【龍蝦先生】海鮮饗宴：多樣選擇，味蕾的極致享受](https://images.gobaligo.id/vocus/vocus_990d4c5e2869e66cd2014b805fca6160.jpg)
+![峇里岛海鲜餐厅【龙虾先生】海鲜飨宴：多样选择，味蕾的极致享受](https://images.gobaligo.id/vocus/vocus_990d4c5e2869e66cd2014b805fca6160.jpg)
 
 **先讲结论**：龙虾先生海鲜价格实惠——**龙虾 2 只+螃蟹 2 只+泰国虾 600 克约美金 32-65 元**，招牌龙虾粥外送到府或机场现吃只要**美金 5 元**；笋壳鱼价格约台湾的一半，是想吃新鲜海鲜又不想被观光价坑的实惠选择。
 
@@ -59,7 +59,7 @@ https://youtube.com/shorts/0pk0syQh5sw
 
 ## 顾客C：老板亲自热情接待
 
-![顧客C：老闆親自熱情接待](https://images.gobaligo.id/vocus/vocus_70793e8257b18b6ad0ebe8b35fa45423.jpg)
+![顾客C：老板亲自热情接待](https://images.gobaligo.id/vocus/vocus_70793e8257b18b6ad0ebe8b35fa45423.jpg)
 
 非常感谢龙虾老板昨天的热情接待。真心感受到台湾人照顾台湾人的那份大心与温暖。
 
@@ -71,7 +71,7 @@ https://youtube.com/shorts/0pk0syQh5sw
 
 Facebook: [许炳辉](https://www.facebook.com/hsu.dick.7)
 
-![許老闆的賴QRcode，敬請提前預約！](https://images.gobaligo.id/vocus/vocus_cd236c800a4309ab571166785c34d0d1.jpg)
+![许老板的赖QRcode，敬请提前预约！](https://images.gobaligo.id/vocus/vocus_cd236c800a4309ab571166785c34d0d1.jpg)
 
 许老板的赖QRcode，敬请提前预约！
 
@@ -83,7 +83,7 @@ Facebook: [许炳辉](https://www.facebook.com/hsu.dick.7)
 
 ### Mr Lobster 南湾店（2025/9开业）
 
-![Mr Lobster 南灣店（2025/9開幕）](https://images.gobaligo.id/images/2026-04/1775972820703-_2026-04-12_12.46.41.png)
+![Mr Lobster 南湾店（2025/9开幕）](https://images.gobaligo.id/images/2026-04/1775972820703-_2026-04-12_12.46.41.png)
 
 地址：Jl. Pratama No.83, tanjung, Benoa, Kec. Kuta Sel., Kabupaten Badung, Bali 80361
 

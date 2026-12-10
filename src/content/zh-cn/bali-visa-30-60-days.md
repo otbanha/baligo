@@ -18,7 +18,7 @@ category:
 lang: zh-cn
 _srcHash: 088af520a3c16708dd32cf735238b889
 ---
-![峇里島簽證申請必讀：30天 vs. 60天，一次搞懂！](https://images.gobaligo.id/vocus/vocus_674269d54ebfc7ede1f3a11443914ba7.png)
+![峇里岛签证申请必读：30天 vs. 60天，一次搞懂！](https://images.gobaligo.id/vocus/vocus_674269d54ebfc7ede1f3a11443914ba7.png)
 
 **先讲结论**：**30 天 B1 电子签证**申请、付款后通常能立即获批；**60 天签证**审核则需 **5-7 个工作日**、甚至更久，且需财力证明。建议：不确定能否等这么久的旅客，先申请 30 天签证入境，届期前再在线延长，避免像本文案例一样「入境前签证还没审完」的窘境。
 
@@ -28,13 +28,13 @@ _srcHash: 088af520a3c16708dd32cf735238b889
 
 这位旅行者因为疏忽，没有注意到申请超过60天的签证需要等待较长的处理时间，并需要提供财力证明。她在27号完成了申请并付款，但在29号要入境时却发现审核尚未完成，面对这一窘境，她虽然在巴厘岛机场出示了付款收据，但现场移民官无法立即处理，仍须等候审核。移民官告诉她，如果在3个月内再次前来，可以使用之前申请成功的签证。
 
-![峇里島簽證申請必讀：30天 vs. 60天，一次搞懂！](https://images.gobaligo.id/vocus/vocus_4eff791ff802d92ca4edfab546001a72.png)
+![峇里岛签证申请必读：30天 vs. 60天，一次搞懂！](https://images.gobaligo.id/vocus/vocus_4eff791ff802d92ca4edfab546001a72.png)
 
-![峇里島簽證申請必讀：30天 vs. 60天，一次搞懂！](https://images.gobaligo.id/vocus/vocus_5a57f7219abcf2a9037e8348cbf294b6.png)
+![峇里岛签证申请必读：30天 vs. 60天，一次搞懂！](https://images.gobaligo.id/vocus/vocus_5a57f7219abcf2a9037e8348cbf294b6.png)
 
 因此，她最后还是现场再次申请了签证，并再次付款。这个故事提醒了我们，在申请签证时一定要仔细阅读相关条款，以免遇到不必要的麻烦。希望这位旅行者的经验故事能够为其他人提供一些参考，使他们的旅行更加顺利愉快。
 
-![峇里島簽證申請必讀：30天 vs. 60天，一次搞懂！](https://images.gobaligo.id/vocus/vocus_efc81c47d5b097135559dfd30b494018.png)
+![峇里岛签证申请必读：30天 vs. 60天，一次搞懂！](https://images.gobaligo.id/vocus/vocus_efc81c47d5b097135559dfd30b494018.png)
 
 在阅读我们的**「巴厘岛自由行究极旅行攻略」**之前，我们诚挚地邀请您先订阅我们更多视觉体验分享的YouTube频道**「小杰 印尼」**。[点击这里](https://bit.ly/youtube-jason)，立即订阅
 

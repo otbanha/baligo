@@ -22,7 +22,7 @@ _srcHash: ef8bc6b9ae7ef389072c7d6d77936692
 
 想去巴厘岛度假，或即将踏上印尼的旅游旅程？别忘了除了订好机票和住宿，还有几份**重要的入境文件**需要提前准备。这些文件若未事先完成，不仅可能耽误登机，也可能在入境时面临困难。
 
-![印尼/峇里島旅遊入境必備！簽證、報關、觀光稅與健康聲明一次看懂](https://images.gobaligo.id/vocus/vocus_2775fee2fe386d7041bb19dfab0cd31a.png)
+![印尼/峇里岛旅游入境必备！签证、报关、观光税与健康声明一次看懂](https://images.gobaligo.id/vocus/vocus_2775fee2fe386d7041bb19dfab0cd31a.png)
 
 为了让你顺利通关，以下整理出目前最新的四大入境文件，包含申办时间、有效期限与注意事项，一次看懂、轻松准备！
 
@@ -78,7 +78,7 @@ eCD（Electronic Customs Declaration）是[印尼官方的线上海关报关表]
 
 ## 四大文件办理时程一览表
 
-![健康聲明SSHP已改為只能在抵達前3天申請/填寫](https://images.gobaligo.id/vocus/vocus_b7b209cc4f0886632f1d785544aa1bc4.png)
+![健康声明SSHP已改为只能在抵达前3天申请/填写](https://images.gobaligo.id/vocus/vocus_b7b209cc4f0886632f1d785544aa1bc4.png)
 
 健康声明SSHP已改为只能在抵达前3天申请/填写
 

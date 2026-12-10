@@ -61,7 +61,7 @@ Ayana Resort的公共设施丰富多样，包括9间餐厅、4座泳池、水疗
 
 ## Ayana Villas
 
-![The Ayana Villa 別墅](https://images.gobaligo.id/vocus/vocus_eb7b1abce923ec9bf22ba310ad2dc061.png)
+![The Ayana Villa 别墅](https://images.gobaligo.id/vocus/vocus_eb7b1abce923ec9bf22ba310ad2dc061.png)
 
 The Ayana Villa 别墅
 
@@ -131,7 +131,7 @@ Rock Bar 的详细介绍在这里: [金巴兰岩石酒吧 Rock Bar 如何预约�
 
 Kubu Beach Club是Ayana Bali度假村的专属海滩俱乐部，位于金巴兰湾的一个隐蔽的金色沙滩上。俱乐部以其传统的巴厘岛建筑和壮丽的海景而闻名。这个海滩俱乐部和Kubu海滩仅对AYANA巴厘岛的住宿客人开放，是巴厘岛上最尊荣享受的一个海滩俱乐部和海滩。
 
-![Kubu海灘俱樂部](https://images.gobaligo.id/vocus/vocus_9e6da2b481a222ef6d68cd810a99a4b3.jpg)
+![Kubu海滩俱乐部](https://images.gobaligo.id/vocus/vocus_9e6da2b481a222ef6d68cd810a99a4b3.jpg)
 
 Kubu海滩俱乐部
 
@@ -148,7 +148,7 @@ https://youtube.com/shorts/lyEWiV_EsKU
 
 Ayana 的高尔夫球场有 18 洞，全长 6,904 码， par 72。球场由世界著名高尔夫球场设计师 Greg Norman 设计，以其挑战性和美丽的景色而闻名。
 
-![Ayana Bali 的高爾夫球場](https://images.gobaligo.id/vocus/vocus_7ff185c1c9e3331d72a9f062efec91d1.jpg)
+![Ayana Bali 的高尔夫球场](https://images.gobaligo.id/vocus/vocus_7ff185c1c9e3331d72a9f062efec91d1.jpg)
 
 Ayana Bali 的高尔夫球场
 
@@ -162,7 +162,7 @@ https://youtube.com/shorts/NAMjz-0M-bw
 
 阿雅娜度假园区除了拥有美丽的自然风光与顶级的服务之外，现在更增添了一处文化瑰宝！2024全新开幕的萨卡博物馆 (SAKA Museum) 是一个以巴厘岛丰富文化为主题的博物馆，通过各种展品与互动设施，让游客深入了解巴厘岛的历史、传统与艺术。
 
-![加分亮點5: SAKA Museum](https://images.gobaligo.id/vocus/vocus_3d01909c96a70fef9e0966181009f5d4.jpg)
+![加分亮点5: SAKA Museum](https://images.gobaligo.id/vocus/vocus_3d01909c96a70fef9e0966181009f5d4.jpg)
 
 **博物馆特色**
 
@@ -183,7 +183,7 @@ https://youtube.com/shorts/NAMjz-0M-bw
 
 ### 加分亮点6：Kisik Seafood and Grill
 
-![加分亮點6：Kisik Seafood and Grill](https://images.gobaligo.id/vocus/vocus_9ab04c004d2ebae2b2b108dba26c53fc.jpg)
+![加分亮点6：Kisik Seafood and Grill](https://images.gobaligo.id/vocus/vocus_9ab04c004d2ebae2b2b108dba26c53fc.jpg)
 
 位于巴厘岛 **Ayana Resort** 的 **Kisik Seafood and Grill** 是一间极具魅力的海鲜餐厅，以新鲜直送的海鲜、美味的炭烤料理及浪漫的海景氛围闻名。这里的海鲜烧烤火候掌握得宜，不会过焦，保留了食材的原汁原味，每一口都充满海洋的鲜甜。
 
@@ -193,7 +193,7 @@ https://youtube.com/shorts/NAMjz-0M-bw
 
 ### 加分亮点7: 免费接驳服务
 
-![加分亮點7: 免費接駁服務](https://images.gobaligo.id/vocus/vocus_fe3daa5789618f3b68ef1bc12a1e5cb2.jpg)
+![加分亮点7: 免费接驳服务](https://images.gobaligo.id/vocus/vocus_fe3daa5789618f3b68ef1bc12a1e5cb2.jpg)
 
 在广大的 Ayana Resort and Spa Bali 度假村园区内，贴心提供免费 Shuttle Bus 接驳服务，穿梭于 Ayana Resort、RIMBA by Ayana、AYANA Segara Bali，以及热门景点如 Rock Bar 和私家海滩 Kubu Beach 等地。这项服务每日定时运行，方便住客无需步行穿越园区即可轻松抵达各大设施。不论是前往海景无边泳池、餐厅还是水疗中心，搭乘 Shuttle Bus 都是最轻松的选择，非常适合带小孩或长辈同行的旅客。⛱️🚌
 
@@ -218,7 +218,7 @@ https://youtube.com/shorts/NAMjz-0M-bw
 
 ### 加分亮点9: Kampoeng Bali Dinner & Show
 
-![加分亮點9: Kampoeng Bali Dinner & Show](https://images.gobaligo.id/vocus/vocus_01d96bac813801210cc4fc56e348901c.jpg)
+![加分亮点9: Kampoeng Bali Dinner & Show](https://images.gobaligo.id/vocus/vocus_01d96bac813801210cc4fc56e348901c.jpg)
 
 在Ayana Bali，**Kampoeng Bali Dinner & Show**无疑是令人惊艳的加分亮点 🌟。每逢星期一、三、五的傍晚，这里摇身一变成为一个充满魔幻氛围的传统村落舞台。你可以一边品尝地道印尼风味自助餐，一边观赏巴厘岛的经典传统舞蹈，包括火舞与震撼人心的Kecak合唱舞。
 
@@ -226,7 +226,7 @@ https://youtube.com/shorts/NAMjz-0M-bw
 
 ### 加分亮点10: AYANA Farm
 
-![加分亮點10: AYANA Farm](https://images.gobaligo.id/vocus/vocus_fee64b57760a4dc9fdd108913e530a19.jpg)
+![加分亮点10: AYANA Farm](https://images.gobaligo.id/vocus/vocus_fee64b57760a4dc9fdd108913e530a19.jpg)
 
 你知道Ayana每天buffet早餐的蔬果是哪里来的吗？答案是 **AYANA Farm** 🍃，一座占地2公顷的可持续有机农场，完美结合自然教育与绿色生活。无论是大人还是小孩，都可以参加导览行程，由专业导览员带领，深入了解印尼传统农耕智慧，并沿途品尝新鲜可食植物，从互动中激发对土地的好奇与尊重。
 
@@ -246,7 +246,7 @@ AYANA巴厘岛度假村的儿童游乐设施以全新面貌华丽回归！原本
 
 AYANA Ocean Adventure的全新设施专为不同年龄层精心设计，包含室内和半户外区域。室内游戏区专为4至7岁儿童打造，设有互动活动墙、益智拼图区、攀爬挑战区以及溜滑梯球池等适龄游乐设施。半户外冒险区则适合12岁以下的孩子，配备互动沙池游乐区和迷你滑梯，让大一点的孩子尽情释放活力。值得注意的是，4岁以下的小朋友也欢迎在家长或保姆陪同下一同享受这个充满欢乐的海洋冒险乐园。
 
-![位置在Ayana Resort主泳池面向大海的左手邊](https://images.gobaligo.id/vocus/vocus_6b5e499ffb3e059982b04c0f77215d6d.jpg)
+![位置在Ayana Resort主泳池面向大海的左手边](https://images.gobaligo.id/vocus/vocus_6b5e499ffb3e059982b04c0f77215d6d.jpg)
 
 位置在Ayana Resort主泳池面向大海的左手边
 
@@ -305,6 +305,6 @@ Ayana Bali的铁板烧餐厅提供独特的日式用餐体验，结合精湛厨�
 
 ## 四个旅馆区位置图
 
-![四個旅館區位置圖](https://images.gobaligo.id/vocus/vocus_02fdbf9b74ce7ce8486b6fc4f3aa6f4b.png)
+![四个旅馆区位置图](https://images.gobaligo.id/vocus/vocus_02fdbf9b74ce7ce8486b6fc4f3aa6f4b.png)
 
 {{block:jim}}

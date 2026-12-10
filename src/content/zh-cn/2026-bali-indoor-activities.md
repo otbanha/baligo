@@ -37,7 +37,7 @@ _srcHash: 48cbf920e7d15c72fdb8505fd52953f7
 
 出门前先看一眼[巴厘岛即时天气](/zh-cn/weather/)，确认今天是真的要备案，还是只是午后一小时的阵雨。
 
-![【2027 峇里島下雨/躲太陽行程備案】下雨躲太陽必看！60 個超強室內行程：從新開幕購物中心、五星級下午茶到頂級手作體](https://images.gobaligo.id/images/2026-04/1775523399587-mixcollage-07-apr-2026-07-56-am-5133.jpg)
+![【2027 峇里岛下雨/躲太阳行程备案】下雨躲太阳必看！60 个超强室内行程：从新开幕购物中心、五星级下午茶到顶级手作体](https://images.gobaligo.id/images/2026-04/1775523399587-mixcollage-07-apr-2026-07-56-am-5133.jpg)
 
 巴厘岛下雨天/躲太阳的备案攻略
 
@@ -72,7 +72,7 @@ Trans Studio Bali本身就是一个大型购物中心，而位在顶楼的超大
 
 ### Upside Down World Bali
 
-![在峇里島顛倒屋拍出令人驚異的照片](https://images.gobaligo.id/vocus/vocus_80ed988eca4472540b1a905c96e4468a.jpg)
+![在峇里岛颠倒屋拍出令人惊异的照片](https://images.gobaligo.id/vocus/vocus_80ed988eca4472540b1a905c96e4468a.jpg)
 
 在巴厘岛颠倒屋拍出令人惊异的照片
 
@@ -82,7 +82,7 @@ Upside Down World Bali是巴厘岛上一个有趣的景点。 这个景点有7�
 
 ### 冰刀溜冰场
 
-![冰刀溜冰場](https://images.gobaligo.id/vocus/vocus_ed02bd7b74729a4efdb65c31a67a5cbf.png)
+![冰刀溜冰场](https://images.gobaligo.id/vocus/vocus_ed02bd7b74729a4efdb65c31a67a5cbf.png)
 
 想在巴厘岛炎热的天气或是下雨的日子中寻找不一样的消暑方式吗？来到库塔的MAL BALI GALERIA，西翼 3 楼 **Bali Ice Skating Arena**，享受溜冰的乐趣吧！这里的冰场让你感觉自己像是溜冰高手，展示你的滑行技巧，自由地在冰面上漂移。
 
@@ -102,7 +102,7 @@ Upside Down World Bali是巴厘岛上一个有趣的景点。 这个景点有7�
 
 ### 🎮 ZONE OUT Bali：库塔最酷的室内VR冒险基地！
 
-![ZONE OUT Bali：庫塔最酷的室內VR冒險基地！](https://images.gobaligo.id/vocus/vocus_2f635515f259943ac474f59a6751779c.jpg)
+![ZONE OUT Bali：库塔最酷的室内VR冒险基地！](https://images.gobaligo.id/vocus/vocus_2f635515f259943ac474f59a6751779c.jpg)
 
 想在巴厘岛找个不怕晒、不怕下雨，又超好玩的活动吗？位于库塔雷吉安的 ZONE OUT Bali 绝对是你的不二选择！这家高科技室内乐园主打 VR虚拟现实体验，让你化身赛车手、太空探险家、甚至丧尸猎人，在超逼真的场景中尽情冒险。
 
@@ -142,7 +142,7 @@ Upside Down World Bali是巴厘岛上一个有趣的景点。 这个景点有7�
 
 ### Purpa Fine Art Gallery
 
-![藝廊的經理Ari Purpa(右)還是個美女喔](https://images.gobaligo.id/vocus/vocus_3db1a26720214b9348cc5617b0479d74.jpg)
+![艺廊的经理Ari Purpa(右)还是个美女喔](https://images.gobaligo.id/vocus/vocus_3db1a26720214b9348cc5617b0479d74.jpg)
 
 艺廊的经理Ari Purpa(右)还是个美女喔
 
@@ -165,7 +165,7 @@ SHOOTERS 是位于热闹的Jalan Petitenget街上一家与众不同的运动酒�
 
 ### 购物
 
-![購物](https://images.gobaligo.id/vocus/vocus_21b20c72ddb3adc1f8b85870c9b75792.jpg)
+![购物](https://images.gobaligo.id/vocus/vocus_21b20c72ddb3adc1f8b85870c9b75792.jpg)
 
 如果遇到下雨天，可以来到 Seminyak Village，一座充满现代感的玻璃与光影结合的建筑，这里是巴厘岛时尚的购物和美食天堂。位于Seminyak的中心地带，这座生活商场为亚洲各大海滩度假村常见的购物场景增添了新的维度。不仅如此，旁边就是 Seminyak Square，让您在雨天也能享受舒适的购物与餐饮体验。
 
@@ -211,7 +211,7 @@ SHOOTERS 是位于热闹的Jalan Petitenget街上一家与众不同的运动酒�
 
 ### 运动健身
 
-![運動健身](https://images.gobaligo.id/vocus/vocus_321421d5b6c376f44537b4ea57e6f539.jpg)
+![运动健身](https://images.gobaligo.id/vocus/vocus_321421d5b6c376f44537b4ea57e6f539.jpg)
 
 如果在Canggu的雨天不知道去哪里，Canggu这个地方是健身爱好者的天堂，拥有20到30家健身房。你可以在这里利用下雨的时间锻炼强健的体魄，让自己保持活力。比较有名的健身房有**CrossFit Wanderlust、Body Factory Bali、Zenfit、Reload、Avenue Fitness、以及最新/最大的Hoywings Wellness Club**等，不论你是想进行力量训练、还是有氧运动，都能找到适合你的运动方式，雨天也能过得充实而健康！
 
@@ -219,13 +219,13 @@ SHOOTERS 是位于热闹的Jalan Petitenget街上一家与众不同的运动酒�
 
 ### 攀岩乐趣
 
-![攀岩樂趣](https://images.gobaligo.id/vocus/vocus_38f97362bae8b91ae23e97debe1fb670.jpg)
+![攀岩乐趣](https://images.gobaligo.id/vocus/vocus_38f97362bae8b91ae23e97debe1fb670.jpg)
 
 位于坎古的**Bali Climbing**，这是一家半露天攀岩健身房，距离海滩只有几步之遥。在这里，你不仅可以强身健体，还能享受乐趣并结交新朋友。我们提供各种攀岩路线，无论是初学者还是专业攀岩者都能找到适合的挑战。**Bali Climbing**还为儿童和成人提供攀岩课程、静修活动、攀岩之旅，并设有举办活动的场地。他们的目标是让每个人都感受到这个充满热情的大家庭的一部分！即使在雨天，也能在这里度过一个充满活力的日子。
 
 ### 玩保龄球
 
-![玩保齡球](https://images.gobaligo.id/vocus/vocus_92693933716c5496982c2f770ef67351.jpg)
+![玩保龄球](https://images.gobaligo.id/vocus/vocus_92693933716c5496982c2f770ef67351.jpg)
 
 来到**Strike Bowling Bali**，在下雨天也可以享受一个充满欢笑的保龄球时光！无论是家庭出游，还是和朋友、同事聚会，保龄球都是一个既有趣又能增进感情的好方式。Strike 提供巴厘岛最现代化的十瓶保龄球体验，拥有6条自动球道，并配有电脑计分系统。为了照顾小朋友（或其他任何人！），他们还设有防护栏，防止球滚进边沟。
 
@@ -235,7 +235,7 @@ Strike 内设有空调的餐厅和酒吧区，供应美食与饮品，让你在�
 
 ### 参加手作坊体验
 
-![參加手作坊體驗](https://images.gobaligo.id/vocus/vocus_a9e14939d0a0d7cd0ddfbe64ece1edb3.png)
+![参加手作坊体验](https://images.gobaligo.id/vocus/vocus_a9e14939d0a0d7cd0ddfbe64ece1edb3.png)
 
 如果在坎古遇到下雨天，也有许多有趣的手作体验等着你来探索！其中，银饰制作工作坊是个绝佳选择。你可以在这里学习如何将纯银打造成精美的饰品，无论是戒指、耳环还是吊坠，都能亲手设计和制作出专属于你的作品。这是一个结合创意与手工技艺的体验，不仅能带回一份独特的纪念品，也让你沉浸在制作过程的满足感中。
 
@@ -273,7 +273,7 @@ Strike 内设有空调的餐厅和酒吧区，供应美食与饮品，让你在�
 
 ### **在坎古购物**
 
-![在Love Anchor & Canggu Center購物](https://images.gobaligo.id/vocus/vocus_10ec4a262314307c49bf7f9ef148359f.jpg)
+![在Love Anchor & Canggu Center购物](https://images.gobaligo.id/vocus/vocus_10ec4a262314307c49bf7f9ef148359f.jpg)
 
 即使在巴厘岛遇到雨天，也能在坎古找到乐趣！前往Love Anchor、Tropicalife Canggu、Lestari Thrift Shop与Canggu Center，不仅能避开坏天气，还能享受独特的购物与淘宝体验。
 
@@ -287,7 +287,7 @@ Strike 内设有空调的餐厅和酒吧区，供应美食与饮品，让你在�
 
 ### 参加手作坊体验
 
-![參加手作坊體驗](https://images.gobaligo.id/vocus/vocus_d6581c6040ade12c3dcdb42b1a7bc04c.jpg)
+![参加手作坊体验](https://images.gobaligo.id/vocus/vocus_d6581c6040ade12c3dcdb42b1a7bc04c.jpg)
 
 乌布不仅是自然之美的宝库，还是艺术与手工艺的摇篮。参加蜡染、木雕、陶艺、银饰、巧克力等手作坊，是一次丰富的文化体验。这些工作坊不仅提供专业导师指导，还能让你亲手制作出具有巴厘岛风格的手工艺品，将当地艺术带回家，成为独特的纪念品。
 
@@ -305,7 +305,7 @@ Strike 内设有空调的餐厅和酒吧区，供应美食与饮品，让你在�
 
 ### 乌布美食烹饪班
 
-![烏布美食烹飪班](https://images.gobaligo.id/vocus/vocus_a06a0bd308129f244507a2130d8ea06e.jpg)
+![乌布美食烹饪班](https://images.gobaligo.id/vocus/vocus_a06a0bd308129f244507a2130d8ea06e.jpg)
 
 乌布的烹饪班为您提供深入体验当地饮食文化的绝佳机会。活动流程包含市场采购、料理技巧学习、亲自动手烹饪和品尝成果。参与者将与导师一同前往市场，挑选新鲜食材，并学习巴厘岛特有的烹饪技巧。接着，在厨房中动手制作经典菜肴，最后坐下享用亲手烹制的美味大餐。这是一场充满文化魅力的美食之旅，将让您深深爱上巴厘岛的独特风味。
 
@@ -319,7 +319,7 @@ Strike 内设有空调的餐厅和酒吧区，供应美食与饮品，让你在�
 
 ### 瑜伽课程
 
-![瑜珈課程](https://images.gobaligo.id/vocus/vocus_281074552386a45c6fc694f724dccfbe.jpg)
+![瑜珈课程](https://images.gobaligo.id/vocus/vocus_281074552386a45c6fc694f724dccfbe.jpg)
 
 在乌布的宁静环境中，参加一堂瑜伽课程是放松身心的极佳方式。在翠绿的稻田间，或者是位于度假村的露天瑜伽空间，你可以跟随瑜伽导师的引导，感受身体的拉伸和呼吸的平静。这不仅是对身体的养生，更是对心灵的沉潜与平衡。
 
@@ -331,7 +331,7 @@ Strike 内设有空调的餐厅和酒吧区，供应美食与饮品，让你在�
 
 ### 陶艺工厂 Serayu Pot
 
-![陶藝工廠 Serayu Pot](https://images.gobaligo.id/vocus/vocus_ebebcc7f1c233b8b49f2afdb5ceb44b7.png)
+![陶艺工厂 Serayu Pot](https://images.gobaligo.id/vocus/vocus_ebebcc7f1c233b8b49f2afdb5ceb44b7.png)
 
 Serayu Pot位于乌布的心脏地带，是一处制陶工作室和画廊。这个独特的场所不仅展示了传统陶艺的精湛工艺，还提供了一个与艺术家互动的机会。游客可以亲自参与陶艺工作坊，了解制陶的过程，从泥土到精美的陶器，让您亲身感受艺术的魅力。在Serayu Pot，您可以寻找独特的陶艺品，同时欣赏当地艺术家的精彩创作。这里是品味乌布文化艺术的极佳场所，让您身临其境感受陶艺的魅力。此外您还可以在这里参加陶艺制作课程哦！
 
@@ -339,7 +339,7 @@ Serayu Pot位于乌布的心脏地带，是一处制陶工作室和画廊。这�
 
 ### 参观博物馆/美术馆
 
-![參觀博物館/美術館](https://images.gobaligo.id/vocus/vocus_02e79fb63f43cff44aff4a8392dc635b.jpg)
+![参观博物馆/美术馆](https://images.gobaligo.id/vocus/vocus_02e79fb63f43cff44aff4a8392dc635b.jpg)
 
 巴厘岛的雨季带来阵阵骤雨，但大多不会持续太久。在下雨天的时候，不妨来安排体验巴厘岛独特的文化艺术。
 
@@ -351,7 +351,7 @@ Serayu Pot位于乌布的心脏地带，是一处制陶工作室和画廊。这�
 
 ### 乌布雨天购物攻略：Sukawati Art Market & Ubud Art Market
 
-![烏布雨天購物攻略：Sukawati Art Market & Ubud Art Market](https://images.gobaligo.id/vocus/vocus_13fc70b14f3fd6fbd65046b37141bdb3.jpg)
+![乌布雨天购物攻略：Sukawati Art Market & Ubud Art Market](https://images.gobaligo.id/vocus/vocus_13fc70b14f3fd6fbd65046b37141bdb3.jpg)
 
 在乌布的雨天，不妨前往当地最具代表性的两个艺术市场——Sukawati Art Market和全新的Ubud Art Market，享受独特的购物乐趣。
 
@@ -371,7 +371,7 @@ Bali Purma Art & Workshop 提供多种互动式体验，从蜡染绘制、纯银
 
 > Bali Purma Art & Workshop [官网](https://linktr.ee/balipurmaartworkshop?utm_source=ig&utm_medium=social&utm_content=link_in_bio)
 
-![在峇里島雨天還是可以精彩、有意義喔！](https://images.gobaligo.id/vocus/vocus_4675ee467901a748f9f8e52da585d36c.png)
+![在峇里岛雨天还是可以精彩、有意义喔！](https://images.gobaligo.id/vocus/vocus_4675ee467901a748f9f8e52da585d36c.png)
 
 在巴厘岛雨天还是可以精彩、有意义的！
 
@@ -415,13 +415,13 @@ https://youtu.be/hdIKOX5wghU?si=zYumVpVgDcfsNrXF
 
 ### Kids Soho Playground室内游乐场
 
-![Kids Soho Playground室內遊樂場](https://images.gobaligo.id/vocus/vocus_3e193d4e94c5a18949169d2bf072d25b.png)
+![Kids Soho Playground室内游乐场](https://images.gobaligo.id/vocus/vocus_3e193d4e94c5a18949169d2bf072d25b.png)
 
 如果下雨天不知道该去哪里，想要一个安全又充满关爱的环境，让孩子可以社交、玩乐和学习，那么可以选择来Kids Soho Sanur。这里专注于通过游戏和不同年龄层的同侪互动，为孩子们提供正向的早期学习体验。
 
 ### 银饰制作
 
-![銀飾製作](https://images.gobaligo.id/vocus/vocus_8871ae2398624f68aab635e42892888f.png)
+![银饰制作](https://images.gobaligo.id/vocus/vocus_8871ae2398624f68aab635e42892888f.png)
 
 在下雨天，不妨来到沙努尔，与经验丰富的银匠一起亲手打造属于你的银饰吧！在这里，你将学习到金工的基础知识，包括如何安全地使用一些基本工具和简单的技术。你可以利用银丝和银板，为自己或心爱的人设计并制作一件独一无二的珠宝。每个参与者都会使用5克纯银，创作出个人化的艺术作品，这不仅是一个学习新技能的机会，也是一个雨天里充满创意与乐趣的体验。
 
@@ -429,7 +429,7 @@ https://youtu.be/hdIKOX5wghU?si=zYumVpVgDcfsNrXF
 
 ### Clip 'n Climb 室内攀岩
 
-![Clip 'n Climb 室內攀岩](https://images.gobaligo.id/vocus/vocus_b8939e59e7c9c142707627c653fa9d12.jpg)
+![Clip 'n Climb 室内攀岩](https://images.gobaligo.id/vocus/vocus_b8939e59e7c9c142707627c653fa9d12.jpg)
 
 Clip 'n Climb Bali结合运动与娱乐，是巴厘岛新兴的室内冒险景点，无论初学者或高手都能找到乐趣！详细的介绍、入场规定在[这里](/zh-cn/blog/clip-n-climb-sanur-bali/)。
 
@@ -567,7 +567,7 @@ PEEK A BOO REBORN 就是很好用的选择。全场有空调，户外另有遮�
 
 ### 室内拍摄巴厘岛艺术写真
 
-![室內拍攝峇里島藝術寫真](https://images.gobaligo.id/vocus/vocus_35b0a39a8078b481c31d12454f96572e.jpg)
+![室内拍摄峇里岛艺术写真](https://images.gobaligo.id/vocus/vocus_35b0a39a8078b481c31d12454f96572e.jpg)
 
 巴厘岛传统服饰融合宗教、美学与手工工艺。穿上沙龙、腰布与头饰后，整体氛围瞬间转换，极具文化深度。这类摄影不只是拍照，更是一场艺术与文化的体验。
 
@@ -598,7 +598,7 @@ PEEK A BOO REBORN 就是很好用的选择。全场有空调，户外另有遮�
 
 ### 颂钵音疗
 
-![頌缽音療](https://images.gobaligo.id/images/2026-04/1775522389141-d8d933ec-c361-46e3-819c-10e161969091.jpg)
+![颂钵音疗](https://images.gobaligo.id/images/2026-04/1775522389141-d8d933ec-c361-46e3-819c-10e161969091.jpg)
 
 如果说乌布是巴厘岛的灵魂，那么颂钵音疗就是这座岛屿最温暖的呼吸。很多人担心英文不好不敢参加，但其实音频的治愈力是跨越国界的，你只需要放空自己，让那些悠扬的钵声带领你进入梦幻的意识边界，彻底释放深埋在身体里的疲惫。这次特别精选了几处在 Google 评论上维持满分奇迹的神级场域，结合了绝美的热带雨林景观与专业的音疗引导，让你即使是第一次尝试也能快速进入状况，在 2026 年的淡季旅行中，这绝对是最高 CP 值的自我投资！
 

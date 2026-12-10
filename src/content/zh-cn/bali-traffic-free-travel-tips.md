@@ -29,7 +29,7 @@ _srcHash: a283242dddf3a593d2f9c889efa10e91
 
 ## **避开混乱的交通：最佳度假地点**
 
-![避開混亂的交通：最佳渡假地點](https://images.gobaligo.id/vocus/vocus_1488ccb642d8606ee135d2f3a8b13875.png)
+![避开混乱的交通：最佳渡假地点](https://images.gobaligo.id/vocus/vocus_1488ccb642d8606ee135d2f3a8b13875.png)
 
 巴厘岛的交通问题主要集中在机场以北的地区，如库塔（Kuta）和水明漾（Seminyak）。因为是巴厘岛最受欢迎的旅游区，但也因此成为交通最为拥堵的地区之一。
 
@@ -41,7 +41,7 @@ https://youtu.be/2rvFv04KpAA?si=Lklb9bSDTWE6u8Cw
 
 金巴兰位于巴厘岛国际机场以南，以其较为宁静的环境和美丽的海滩闻名。这里是许多追求放松和享受自然风光的游客的首选。金巴兰拥有一系列高品质的海鲜餐厅，您可以在沙滩上享用新鲜的海鲜，边欣赏夕阳西下的美景。除此之外，金巴兰海滩的水质清澈，是游泳和玩水的理想地点。金巴兰的气氛相对宁静，适合家庭和情侣前来度假。
 
-![Jimbaran（金巴蘭）的魅力](https://images.gobaligo.id/vocus/vocus_0b08e5b845958481bef9a02c0814d1c6.png)
+![Jimbaran（金巴兰）的魅力](https://images.gobaligo.id/vocus/vocus_0b08e5b845958481bef9a02c0814d1c6.png)
 
 {{block:jim}}
 
@@ -51,7 +51,7 @@ https://youtu.be/JX6B-63zQn0?si=3pTJSxc85p9aSPno
 
 乌鲁瓦图以其壮观的悬崖和日落景色而闻名。这里的乌鲁瓦图寺（Pura Luhur Uluwatu）是巴厘岛最神圣的海边寺庙之一，坐落在高耸的悬崖上，俯瞰印度洋，景色壮丽。在黄昏时分，您可以在这里观赏到无与伦比的日落美景。此外，乌鲁瓦图也是冲浪爱好者的天堂，拥有世界级的冲浪点。这里的氛围比起库塔和水明漾更加悠闲，是追求自然美景和户外活动的游客的不二选择。
 
-![Uluwatu（烏魯瓦圖）的壯觀景色](https://images.gobaligo.id/vocus/vocus_eb8e47da76e2a55442d0b8aaaac0778a.jpg)
+![Uluwatu（乌鲁瓦图）的壮观景色](https://images.gobaligo.id/vocus/vocus_eb8e47da76e2a55442d0b8aaaac0778a.jpg)
 
 {{block:uluwatu}}
 
@@ -71,13 +71,13 @@ https://youtu.be/SpcgZ4iK7qs?si=mnYmAIlTlqRZcQME
 
 沙努尔则是另一个适合家庭和追求悠闲氛围的游客的度假胜地。这里拥有长达五公里的沙滩步道，适合早晨散步和骑自行车。沙努尔的海滩相比库塔和水明漾更加宁静，适合游泳和享受阳光。沙努尔的码头也是前往努沙佩尼达等离岛的便捷起点，让您可以轻松展开离岛探险之旅。此外，沙努尔拥有众多的餐厅和咖啡馆，您可以在这里品尝到当地美食和国际料理，享受悠闲的假期时光。
 
-![Sanur（沙努爾）的休閒魅力](https://images.gobaligo.id/vocus/vocus_ec44f971bdf023bb1dfac84d9a4aa698.png)
+![Sanur（沙努尔）的休闲魅力](https://images.gobaligo.id/vocus/vocus_ec44f971bdf023bb1dfac84d9a4aa698.png)
 
 {{block:sanur}}
 
 ## **Sanur的码头与离岛旅游**
 
-![Sanur的碼頭與離島旅遊](https://images.gobaligo.id/vocus/vocus_6d090748d499c69a3fede3740b99c6d5.jpg)
+![Sanur的码头与离岛旅游](https://images.gobaligo.id/vocus/vocus_6d090748d499c69a3fede3740b99c6d5.jpg)
 
 沙努尔拥有前往离岛的便利码头。从这里可以轻松前往佩尼达岛（Nusa Penida）和蓝梦岛等其他离岛。这些离岛拥有美丽的自然景观和丰富的海洋活动，而且不会堵车，是游客们不可错过的景点。
 

@@ -21,7 +21,7 @@ _srcHash: 5db663de950d3b6986cdd0e272b0d553
 
 最近，努沙佩尼达悬崖上新的182米玻璃电梯项目引起了广泛关注。这个项目不仅改变了当地的风景，也在当地社区和游客中引发了热烈讨论。这篇文章将全面介绍这一争议性项目的背景、设计、经济影响和环境忧虑。
 
-![佩尼達島懸崖電梯開始動工了！](https://images.gobaligo.id/vocus/vocus_505b89f8f349d60e5f1110515d942a6d.jpg)
+![佩尼达岛悬崖电梯开始动工了！](https://images.gobaligo.id/vocus/vocus_505b89f8f349d60e5f1110515d942a6d.jpg)
 
 ## 努沙佩尼达悬崖电梯项目背景
 
@@ -63,7 +63,7 @@ _srcHash: 5db663de950d3b6986cdd0e272b0d553
 
 最近在乌鲁瓦图的Pemutih Peactu海滩发生的建设滑坡事件，引发了对努沙佩尼达悬崖电梯项目可能带来类似问题的担忧。
 
-![近年來的環境災害案例](https://images.gobaligo.id/vocus/vocus_4d35f44916ca506e943964111b19c803.png)
+![近年来的环境灾害案例](https://images.gobaligo.id/vocus/vocus_4d35f44916ca506e943964111b19c803.png)
 
 ## 项目开工与未来发展
 
@@ -115,7 +115,7 @@ PT BNP强调与当地社区的合作，并承诺在施工过程中遵循严格�
 
 该住宅区的建设许可于2019年首次提交，目前已经进行了土地清理和初步景观美化工作，准备在未来几周内开始奠基。
 
-![發展許可與土地利用](https://images.gobaligo.id/vocus/vocus_38f5ba2458d5fa1a83c47e5e7b6acca0.jpg)
+![发展许可与土地利用](https://images.gobaligo.id/vocus/vocus_38f5ba2458d5fa1a83c47e5e7b6acca0.jpg)
 
 ## 总结
 

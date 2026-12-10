@@ -40,7 +40,7 @@ _srcHash: 251e87220aa05f3322c8faac27ad66a7
 
 ## **坎古与水明漾：年轻潮流中的素食惊喜**
 
-![Canggu素食友善餐廳 Grazing on the Green](https://images.gobaligo.id/vocus/vocus_a9b0e202a87c8322e52dec7725ee82c7.jpg)
+![Canggu素食友善餐厅 Grazing on the Green](https://images.gobaligo.id/vocus/vocus_a9b0e202a87c8322e52dec7725ee82c7.jpg)
 
 Canggu素食友好餐厅 Grazing on the Green
 
@@ -55,7 +55,7 @@ Canggu素食友好餐厅 Grazing on the Green
 
 ## **乌布：文化与健康饮食的结合**
 
-![烏布素食友善餐廳 Herb Library](https://images.gobaligo.id/vocus/vocus_fc12d4bc20f7b2df26654a4d2fefbe5b.jpg)
+![乌布素食友善餐厅 Herb Library](https://images.gobaligo.id/vocus/vocus_fc12d4bc20f7b2df26654a4d2fefbe5b.jpg)
 
 乌布素食友好餐厅 Herb Library
 
@@ -70,7 +70,7 @@ Canggu素食友好餐厅 Grazing on the Green
 
 ## **努沙杜瓦：高端度假村中的素食选择**
 
-![努沙杜瓦素食友善餐廳 Pala Restaurant](https://images.gobaligo.id/vocus/vocus_142c4b430976e325000276b274930199.jpg)
+![努沙杜瓦素食友善餐厅 Pala Restaurant](https://images.gobaligo.id/vocus/vocus_142c4b430976e325000276b274930199.jpg)
 
 努沙杜瓦素食友善餐厅 Pala Restaurant
 
@@ -92,7 +92,7 @@ Canggu素食友好餐厅 Grazing on the Green
 
 巴厘岛的素食餐厅遍布各个旅游热点，从坎古到水明漾，从乌布到努沙杜瓦，每一处都有独具特色的素食选择。如果你想在旅途中保持健康饮食，或者简单地想要尝试不同风味的素食料理，这里的餐厅绝对能满足你的需求。无论你是素食主义者还是想要尝试健康饮食的人，都可以在巴厘岛找到属于你的美食乐园。
 
-![峇里島Top 36 素食友善餐廳](https://images.gobaligo.id/vocus/vocus_a5d5b1f2d35fd1fdb7bd8882f8b50f94.png)
+![峇里岛Top 36 素食友善餐厅](https://images.gobaligo.id/vocus/vocus_a5d5b1f2d35fd1fdb7bd8882f8b50f94.png)
 
 这30+家餐厅的位置和详细介绍请[点击地图链接](/map/vegetarian/)，让我们一起探索巴厘岛素食友好餐厅的无限魅力！
 

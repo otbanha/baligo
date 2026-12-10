@@ -21,7 +21,7 @@ _srcHash: d6f0c0129017e22f5169492c9f9bd32f
 
 巴厘岛一直被视为澳洲人的「后花园」，距离近、机票便宜、气候宜人，是无数澳洲人假期首选的度假胜地。无论是寻找阳光海滩、享受瑜伽静心、还是体验巴厘传统文化与美食，这座热带岛屿总有无穷魅力。然而，随着旅游人数回升，巴厘岛在风险管理方面的议题也逐渐浮上台面。
 
-![前往峇里島前必讀：海岸風險、簽證須知與飲品陷阱](https://images.gobaligo.id/vocus/vocus_a8482d650034dd649a7101c96aa6b294.jpg)
+![前往峇里岛前必读：海岸风险、签证须知与饮品陷阱](https://images.gobaligo.id/vocus/vocus_a8482d650034dd649a7101c96aa6b294.jpg)
 
 为了让每位旅客都能安心出游，澳洲政府的 SmartTraveller 旅游建议整理了最新的巴厘岛旅游资讯，包括海岸安全、火山动态、入境规定与饮品风险。无论是第一次前往，还是回访多次的老朋友，这篇实用指南都能帮助你做好准备、尽兴又平安地探索巴厘岛。以下几项最新的旅游资讯与安全提醒，不可忽略:
 
@@ -31,7 +31,7 @@ _srcHash: d6f0c0129017e22f5169492c9f9bd32f
 
 近期有多起澳洲旅客在巴厘岛或印尼其他地区不幸溺水的事件，主要发生在知名海滩如坎古、乌鲁瓦图与水明漾。
 
-![海灘風險：強烈海流與高浪警告](https://images.gobaligo.id/vocus/vocus_5eff44ed33e1986993b8af3c27e0cef4.jpg)
+![海滩风险：强烈海流与高浪警告](https://images.gobaligo.id/vocus/vocus_5eff44ed33e1986993b8af3c27e0cef4.jpg)
 
 ### **风险重点：**
 
@@ -56,7 +56,7 @@ _srcHash: d6f0c0129017e22f5169492c9f9bd32f
 - 自入境日起至少有效 6 个月以上。
 - 无破损、水渍、页面撕裂或其他明显损毁。
 
-![護照應符合以下條件：](https://images.gobaligo.id/vocus/vocus_1f7cd67badfa231d12a134cace300513.jpg)
+![护照应符合以下条件：](https://images.gobaligo.id/vocus/vocus_1f7cd67badfa231d12a134cace300513.jpg)
 
 如有疑虑，出发前应更新护照，以免入境受阻，甚至必须即刻返国。
 
@@ -70,7 +70,7 @@ _srcHash: d6f0c0129017e22f5169492c9f9bd32f
 - 切勿攀爬或对神圣建筑不当拍照。
 - 避免在公共场合饮酒过量或行为失序。
 
-![尊重當地文化與法律](https://images.gobaligo.id/vocus/vocus_58494b23c4192b1671ed180bc044af9d.jpg)
+![尊重当地文化与法律](https://images.gobaligo.id/vocus/vocus_58494b23c4192b1671ed180bc044af9d.jpg)
 
 当局近年来加强执法，若有违反，可能面临罚款、遣返甚至刑责。
 
@@ -78,7 +78,7 @@ _srcHash: d6f0c0129017e22f5169492c9f9bd32f
 
 ## **火山活动：航班可能受影响**
 
-![火山活動：航班恐受影響](https://images.gobaligo.id/vocus/vocus_d2f54d7d9872520bf06d8114c5e590a7.jpg)
+![火山活动：航班恐受影响](https://images.gobaligo.id/vocus/vocus_d2f54d7d9872520bf06d8114c5e590a7.jpg)
 
 近期 Mt Lewotobi Laki-Laki 火山出现活动，虽不在巴厘本岛，但火山灰可能影响航班。
 
@@ -94,7 +94,7 @@ _srcHash: d6f0c0129017e22f5169492c9f9bd32f
 
 巴厘岛曾发生饮品中遭掺毒或含非法甲醇（methanol）导致中毒的案例，部分甚至导致死亡。
 
-![酒精風險：防止酒品被摻毒或含甲醇](https://images.gobaligo.id/vocus/vocus_d366969754755a10908c9de7fd921078.jpg)
+![酒精风险：防止酒品被掺毒或含甲醇](https://images.gobaligo.id/vocus/vocus_d366969754755a10908c9de7fd921078.jpg)
 
 ### **预防方法：**
 

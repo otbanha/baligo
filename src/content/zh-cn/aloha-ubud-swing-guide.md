@@ -23,7 +23,7 @@ _srcHash: 99b085e6b66e29c9e34c9567cb996d66
 
 Aloha Ubud Swing 是巴厘岛上一个独特而受欢迎的旅游景点，位于 Gianyar 县的德格拉朗地区。这里不仅拥有令人惊叹的自然风光，还提供多种不同高度和类型的秋千供游客选择，成为拍摄美丽照片的理想地点。
 
-![烏布的盪鞦韆 Aloha Ubud Swing](https://images.gobaligo.id/vocus/vocus_b0009d10d4a49c1dd25cfb6722a31391.jpg)
+![乌布的荡秋千 Aloha Ubud Swing](https://images.gobaligo.id/vocus/vocus_b0009d10d4a49c1dd25cfb6722a31391.jpg)
 
 ## **Aloha Ubud Swing 的吸引力**
 
@@ -39,7 +39,7 @@ Aloha Ubud Swing 是巴厘岛上一个独特而受欢迎的旅游景点，位于
 
 双人秋千则特别适合与家人、朋友或伴侣一起享受的游客。它比单人秋千更大，可以同时容纳两个人，让你们一起在空中翱翔。
 
-![天秤鞦韆](https://images.gobaligo.id/vocus/vocus_e6d9aa5503cc960b1a8422832dfa338d.jpg)
+![天秤秋千](https://images.gobaligo.id/vocus/vocus_e6d9aa5503cc960b1a8422832dfa338d.jpg)
 
 天平秋千
 

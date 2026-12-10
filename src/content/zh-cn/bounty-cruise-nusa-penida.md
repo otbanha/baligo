@@ -38,7 +38,7 @@ _srcHash: 8c32321699273cfeccb2c244d5416616
 
 它比较像是「大型豪华游船 ＋ 海上俱乐部 ＋ 玩水乐园」的综合体，而不是那种一整天冲景点、追着 Kelingking Beach 拍霸王龙悬崖的经典行程。
 
-![【2026 峇里島大堡礁郵輪】Bounty Cruise 佩尼達島一日遊評價：海上滑水道、無限次浮潛，比佩尼達島更震撼的](https://images.gobaligo.id/images/2026-05/1779116295637-paket-kapal-pesiar-nusa-lembongan-day-cruise.jpg)
+![【2026 峇里岛大堡礁邮轮】Bounty Cruise 佩尼达岛一日游评价：海上滑水道、无限次浮潜，比佩尼达岛更震撼的](https://images.gobaligo.id/images/2026-05/1779116295637-paket-kapal-pesiar-nusa-lembongan-day-cruise.jpg)
 
 我自己研究了一轮，也整理了不少网络上的真实评价，这篇就来完整聊聊：
 
@@ -82,7 +82,7 @@ Bounty Cruises 在巴厘岛算是老牌的 cruise 公司了，从 1999 年营运
 
 **所以如果你期待的是拍 Kelingking 那种网红照，这团真的不适合你。**
 
-![但 Bounty Cruise 完全不是這回事](https://images.gobaligo.id/images/2026-05/1779116369907-seeingbali-bounty_catamaran_cruise-19.jpg)
+![但 Bounty Cruise 完全不是这回事](https://images.gobaligo.id/images/2026-05/1779116369907-seeingbali-bounty_catamaran_cruise-19.jpg)
 
 ## 行程内容到底有什么？
 
@@ -135,7 +135,7 @@ Reddit 上很多旅客都提过类似的心得：佩尼达一日游到底好不�
 
 ## 适合亲子吗？我觉得算挺适合的
 
-![適合親子嗎？我覺得算滿適合的](https://images.gobaligo.id/images/2026-05/1779116418270-bounty-cruise-wibit-nusa-penida.webp)
+![适合亲子吗？我觉得算满适合的](https://images.gobaligo.id/images/2026-05/1779116418270-bounty-cruise-wibit-nusa-penida.webp)
 
 比起其他佩尼达团，Bounty Cruise 我会觉得它**比较适合家庭**，原因有三个：
 
@@ -147,7 +147,7 @@ Reddit 上很多旅客都提过类似的心得：佩尼达一日游到底好不�
 
 ## 但缺点也很明显，要先想清楚
 
-![但缺點也很明顯，要先想清楚](https://images.gobaligo.id/images/2026-05/1779116743335-fcaf7ed9-920c-463a-b2d0-336fbe75c193-1737435892472-3ebd596edf8f61fb7ab49bd4cc2bc9c2.webp)
+![但缺点也很明显，要先想清楚](https://images.gobaligo.id/images/2026-05/1779116743335-fcaf7ed9-920c-463a-b2d0-336fbe75c193-1737435892472-3ebd596edf8f61fb7ab49bd4cc2bc9c2.webp)
 
 讲了那么多优点，缺点也得诚实讲。
 
@@ -206,7 +206,7 @@ Reddit 上很多旅客都提过类似的心得：佩尼达一日游到底好不�
 
 {{block:penidaguide}}
 
-![最後的建議：把它當成「海上度假體驗」就對了](https://images.gobaligo.id/images/2026-05/1779116461664-dji_20241120120125_0070_d.jpg.webp)
+![最后的建议：把它当成「海上度假体验」就对了](https://images.gobaligo.id/images/2026-05/1779116461664-dji_20241120120125_0070_d.jpg.webp)
 
 [Bounty Cruise Klook优惠价](https://affiliate.klook.com/redirect?aid=116349&aff_adid=816438&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F205637-bali-luxury-and-romantic-evening-dinner-cruise-with-entertainments%2F)
 

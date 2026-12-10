@@ -23,7 +23,7 @@ _srcHash: 0ba36e42902b68899586eddeef695afa
 
 巴厘岛游记的第三个瀑布，我们来到乌布附近，经过两小时的车程，抵达被誉为「巴厘岛仙境」的Tukad Cepung瀑布。这个隐藏在壮丽自然景观中的瑰宝，绝对是您旅程中的必访之地。
 
-![峇里島的這一個仙境瀑布值得去嗎？Tukad Cepung Waterfall｜巴里島遊記烏布景點｜Tukat Cepun](https://images.gobaligo.id/vocus/vocus_9435703db785ef061430027306ad4885.jpg)
+![峇里岛的这一个仙境瀑布值得去吗？Tukad Cepung Waterfall｜巴里岛游记乌布景点｜Tukat Cepun](https://images.gobaligo.id/vocus/vocus_9435703db785ef061430027306ad4885.jpg)
 
 无论您是摄影爱好者还是自然景观的追寻者，Tukad Cepung瀑布都能满足您的每一个期待。在这个神秘的自然瑰宝面前，时间与光线交织，创造出令人惊叹的画面。
 

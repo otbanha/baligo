@@ -50,7 +50,7 @@ https://youtu.be/f0N6FE2dxys
 
 约6:30，Agus准时来到我们的别墅接我们，带我们去码头取票，并指导我们怎么走，完全不用担心会迷路😌。当天的行程包括了**钻石海滩**和**精灵海滩**两个美丽的海滩。虽然时间充裕，但对于平时不运动的我来说，走到海滩实在是有些累，尤其路况真的不佳，有时甚至觉得像是在冒险😂。
 
-![Nusa Penida景點（Feilin Huang提供）](https://images.gobaligo.id/vocus/vocus_d2991f6af729bac9170c2a092bad7188.jpg)
+![Nusa Penida景点（Feilin Huang提供）](https://images.gobaligo.id/vocus/vocus_d2991f6af729bac9170c2a092bad7188.jpg)
 
 珀尼达岛景点（Feilin Huang提供）
 
@@ -206,7 +206,7 @@ Agus Jon Devn (Feilin Huang提供)
 
 🫶🏻 **预订行程&按摩的隐藏优惠**
 
-Agus不仅仅是司机，还帮我们预订各种行程和按摩！价格竟然比我们在网上或当地菜单上看到的还便宜。这感觉像是有了一個当地熟人的特权，无形中省了不少钱。
+Agus不仅仅是司机，还帮我们预订各种行程和按摩！价格竟然比我们在网上或当地菜单上看到的还便宜。这感觉像是有了一个当地熟人的特权，无形中省了不少钱。
 
 🫶🏻 **时间管理超优秀**
 
@@ -224,7 +224,7 @@ Agus不仅仅是司机，还帮我们预订各种行程和按摩！价格竟然�
 
 他的开车技术真的让人放心。我平时容易晕车，但每次在Agus的车上都睡得非常安稳，完全没有任何不适感。尤其有两天我们住在树屋别墅，路超级狭窄蜿蜒，对于一般司机来说可能是挑战，但对Agus来说完全不是问题，技术真是让人佩服！👍👍
 
-![為什麼推薦Agus Jon Devn？](https://images.gobaligo.id/vocus/vocus_c787863404d3c1a990e38ac7af8f84fa.jpg)
+![为什么推荐Agus Jon Devn？](https://images.gobaligo.id/vocus/vocus_c787863404d3c1a990e38ac7af8f84fa.jpg)
 
 🫶🏻 **贴心的行李寄存**
 

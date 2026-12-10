@@ -22,7 +22,7 @@ _srcHash: afb38241b3761e70c7bf85ef68614779
 ---
 (以下图文由脸书社团团友**萧雅心Coco**提供，并同意修改编辑)
 
-![吉利群島  蕭雅心提供](https://images.gobaligo.id/vocus/vocus_ae6b8b3898366dad14cbbbc4fae41cfd.jpg)
+![吉利群岛  萧雅心提供](https://images.gobaligo.id/vocus/vocus_ae6b8b3898366dad14cbbbc4fae41cfd.jpg)
 
 吉利群岛 萧雅心提供
 
@@ -32,7 +32,7 @@ _srcHash: afb38241b3761e70c7bf85ef68614779
 
 ## 吉利群岛简介
 
-![吉利群島  蕭雅心提供](https://images.gobaligo.id/vocus/vocus_548da6ca68b9022e537bcba1e1b85b9d.jpg)
+![吉利群岛  萧雅心提供](https://images.gobaligo.id/vocus/vocus_548da6ca68b9022e537bcba1e1b85b9d.jpg)
 
 吉利群岛 萧雅心提供
 
@@ -44,13 +44,13 @@ _srcHash: afb38241b3761e70c7bf85ef68614779
 
 > [沙努尔往返吉利群岛船票](https://affiliate.klook.com/redirect?aid=116349&aff_adid=841643&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F80112-fast-boat-ticket-bali-sanur-gili-trawangan%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dc90f91590b)
 
-![吉利群島  蕭雅心提供](https://images.gobaligo.id/vocus/vocus_84777d84de8c3816eaf30f48f9c0b429.jpg)
+![吉利群岛  萧雅心提供](https://images.gobaligo.id/vocus/vocus_84777d84de8c3816eaf30f48f9c0b429.jpg)
 
 吉利群岛 萧雅心提供
 
 一旦踏上吉利群岛的洁白细沙滩，你就会被这片绝美景致完全吸引住。整个岛屿被那片蔚蓝的印度洋大海环绕，宁静而又原始。岛上完全禁止一切机动车辆进入，只有徒步和自行车还有马车这三种朴素却悠闲的交通方式。
 
-![吉利群島交通方式只有步行/腳踏車/馬車](https://images.gobaligo.id/vocus/vocus_2e07117bb37de261bfa7f139e2979100.jpg)
+![吉利群岛交通方式只有步行/脚踏车/马车](https://images.gobaligo.id/vocus/vocus_2e07117bb37de261bfa7f139e2979100.jpg)
 
 吉利群岛交通方式只有步行/自行车/马车
 
@@ -64,13 +64,13 @@ Gili T，这座被称为派对岛的面积是三座岛中最大的，这个岛�
 
 在这座美丽奇幻的白沙小岛上，你可以度过几天惬意的时光。尽管从巴厘岛来到这里需要花费一些时间，但当你踏上这片陆地，你会发现这里与众不同。多数游客是来自欧美的游人，让这里显得更为独特。
 
-![吉利群島  蕭雅心提供](https://images.gobaligo.id/vocus/vocus_2bed84a8a4da6caa34e8f5f9a0b1041b.jpg)
+![吉利群岛  萧雅心提供](https://images.gobaligo.id/vocus/vocus_2bed84a8a4da6caa34e8f5f9a0b1041b.jpg)
 
 吉利群岛 萧雅心提供
 
 Gili T的魅力在于它的多样性。你可以轻松步行或骑着自行车环岛一圈，这座岛真的非常小，但拥有完善的设施。在这里，你可以找到户外电影院、泳池酒吧、各式餐厅、瑜伽中心、健身房、鱼市场、烹饪课程、潜水活动、按摩和洗发店等等。岛上的居民总是热情好客，每个月甚至还有满月派对，绝对能满足你对度假探险的一切渴望。
 
-![吉利群島  蕭雅心提供](https://images.gobaligo.id/vocus/vocus_a0b8da0bfa23cfda98cd6e9135a6322d.jpg)
+![吉利群岛  萧雅心提供](https://images.gobaligo.id/vocus/vocus_a0b8da0bfa23cfda98cd6e9135a6322d.jpg)
 
 吉利群岛 萧雅心提供
 
@@ -78,7 +78,7 @@ Gili T的魅力在于它的多样性。你可以轻松步行或骑着自行车�
 
 如果你喜欢水肺潜水，Gili T绝对是你的天堂。这里的海域虽然没有丰富的生态，也没有什么珊瑚，但是你可以近距离观察到各种海洋生物，甚至浮潜就可以看到海龟，水肺的时候可以看到鲨鱼。
 
-![吉利群島浮潛  蕭雅心提供](https://images.gobaligo.id/vocus/vocus_0553102b19d31741e574732c994d3e74.jpg)
+![吉利群岛浮潜  萧雅心提供](https://images.gobaligo.id/vocus/vocus_0553102b19d31741e574732c994d3e74.jpg)
 
 吉利群岛浮潜 萧雅心提供
 
@@ -92,7 +92,7 @@ Gili T的魅力在于它的多样性。你可以轻松步行或骑着自行车�
 
 而晚上，岛上的酒吧也营业到很晚，对于喜欢夜生活的人来说，这里更是一个不容错过的地方。
 
-![吉利T入夜變身成為派對島](https://images.gobaligo.id/vocus/vocus_70af779008a72efbaeb2f1fdc8ed2461.jpg)
+![吉利T入夜变身成为派对岛](https://images.gobaligo.id/vocus/vocus_70af779008a72efbaeb2f1fdc8ed2461.jpg)
 
 吉利T入夜变身成为派对岛
 
@@ -114,7 +114,7 @@ Gili T的魅力在于它的多样性。你可以轻松步行或骑着自行车�
 - 跳岛行程：可以参加半日或全日的跳岛行程，浮潜观赏海龟和水底雕像。
 - 我们订的吉利三岛浮潜包船六小时行程，含水底摄影师约68美元/人，想留下珍贵回忆的朋友不要错过。 [这里订](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1063130&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F29159-northern-coast-gili-islands-private-snorkeling-day-tour-lombok%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D9d38168c52)
 
-![吉利三島浮潛包船六小時行程](https://images.gobaligo.id/vocus/vocus_2aea3ef5393ba3aadd915dec0700636f.jpg)
+![吉利三岛浮潜包船六小时行程](https://images.gobaligo.id/vocus/vocus_2aea3ef5393ba3aadd915dec0700636f.jpg)
 
 [吉利三岛浮潜包船六小时行程](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1063130&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F29159-northern-coast-gili-islands-private-snorkeling-day-tour-lombok%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D9d38168c52)
 
@@ -127,7 +127,7 @@ Gili T的魅力在于它的多样性。你可以轻松步行或骑着自行车�
 - 也有烹饪教室，体验印尼菜制作
 - 其他如台球、水烟、健身房都有
 
-![吉利群島  蕭雅心提供](https://images.gobaligo.id/vocus/vocus_74866f327feb5f3bfd226380adb2a4b4.jpg)
+![吉利群岛  萧雅心提供](https://images.gobaligo.id/vocus/vocus_74866f327feb5f3bfd226380adb2a4b4.jpg)
 
 吉利群岛 萧雅心提供
 
@@ -141,11 +141,11 @@ Gili T的魅力在于它的多样性。你可以轻松步行或骑着自行车�
 - [吉利岛日出海钓之旅](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1063130&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F153277-sunrise-fishing-trip-from-gili-islands-in-lombok%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D9495c0a071)
 - [吉利特拉旺安日落或日出海滩骑马体验](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1063130&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F118951-gili-trawangan-sunset-or-sunrise-riding-horse-on-the-beach-trip%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D1f8bef4ece)
 
-![其他吉利群島有趣的活動](https://images.gobaligo.id/vocus/vocus_02fe25f26e53d367f503c801df5e4d17.png)
+![其他吉利群岛有趣的活动](https://images.gobaligo.id/vocus/vocus_02fe25f26e53d367f503c801df5e4d17.png)
 
 [吉利群岛玻璃底船+浮潜私人游](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1063130&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F45029-lombok-gili-islands-private-tour-glass-bottom-boat%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3De6ae657c74)
 
-![其他吉利群島有趣的活動](https://images.gobaligo.id/vocus/vocus_d667e4ef69fc35123785690ac1022f9b.jpg)
+![其他吉利群岛有趣的活动](https://images.gobaligo.id/vocus/vocus_d667e4ef69fc35123785690ac1022f9b.jpg)
 
 [龙目岛粉红沙滩 & 吉利东南岛私人一日游](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1063130&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F127693-pink-beach-and-southeast-gili-islands-private-tour-full-day%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D38aaab2191)
 
@@ -166,7 +166,7 @@ Gili T的魅力在于它的多样性。你可以轻松步行或骑着自行车�
 
 ## PS. 关于吉利群岛上的魔幻蘑菇
 
-![吉利群島上的魔幻蘑菇  蕭雅心提供](https://images.gobaligo.id/vocus/vocus_a4939d05c6c91d076df84b4e125c2b84.jpg)
+![吉利群岛上的魔幻蘑菇  萧雅心提供](https://images.gobaligo.id/vocus/vocus_a4939d05c6c91d076df84b4e125c2b84.jpg)
 
 吉利群岛上的魔幻蘑菇 萧雅心提供
 

@@ -23,13 +23,13 @@ _srcHash: a1b81a0692b53af3225a18a5b374276a
 
 乌布（Ubud）作为巴厘岛文化与艺术的中心，拥有多个极具特色的艺术市场，每一处都蕴含着独特的魅力与宝藏。今天就让我们一起探索这五个必访的艺术市场，感受巴厘岛最地道的文化氛围。
 
-![推薦烏布五大藝術市集/藝術市場完整指南：購買紀念品/伴手禮，尋訪峇里島文化寶藏](https://images.gobaligo.id/vocus/vocus_bc06ce29e5089cfece271e264d77f120.jpg)
+![推荐乌布五大艺术市集/艺术市场完整指南：购买纪念品/伴手礼，寻访峇里岛文化宝藏](https://images.gobaligo.id/vocus/vocus_bc06ce29e5089cfece271e264d77f120.jpg)
 
 ## 1. Ubud Art Market（乌布艺术市场）
 
 位于乌布市中心，这里是最著名的传统艺术市场之一。电影《享受吧！一个人的旅行》（Eat Pray Love）曾在此取景，使其声名大噪。
 
-![Julia Roberts主演的「Eat, Pray, Love」在烏布藝術市場取景](https://images.gobaligo.id/vocus/vocus_8b10b3f0782a8f55634de8bd99244af2.jpg)
+![Julia Roberts主演的「Eat, Pray, Love」在乌布艺术市场取景](https://images.gobaligo.id/vocus/vocus_8b10b3f0782a8f55634de8bd99244af2.jpg)
 
 Julia Roberts主演的「Eat, Pray, Love」在乌布艺术市场取景
 
@@ -51,7 +51,7 @@ Julia Roberts主演的「Eat, Pray, Love」在乌布艺术市场取景
 
 这条充满艺术气息的街道以其精品店和艺廊闻名。
 
-![2. Jalan Goutama（高塔瑪路）](https://images.gobaligo.id/vocus/vocus_dc338e01ed09d3ce9c1251be69b6b1b0.jpg)
+![2. Jalan Goutama（高塔玛路）](https://images.gobaligo.id/vocus/vocus_dc338e01ed09d3ce9c1251be69b6b1b0.jpg)
 
 ### 值得一看：
 
@@ -91,7 +91,7 @@ Julia Roberts主演的「Eat, Pray, Love」在乌布艺术市场取景
 
 这是当地人最常光顾的艺术市场，价格相对实惠。
 
-![4. Sukawati Art Market（蘇卡瓦提藝術市場）](https://images.gobaligo.id/vocus/vocus_92238406ed523649c94d45eeb0afe549.jpg)
+![4. Sukawati Art Market（苏卡瓦提艺术市场）](https://images.gobaligo.id/vocus/vocus_92238406ed523649c94d45eeb0afe549.jpg)
 
 ### 必买商品：
 
@@ -113,7 +113,7 @@ Julia Roberts主演的「Eat, Pray, Love」在乌布艺术市场取景
 
 较少游客造访，是寻找独特艺术品的好去处。
 
-![5. Guwang Art Market（古旺藝術市場）](https://images.gobaligo.id/vocus/vocus_34b5eb5728027dd48cb10e11bda274c3.jpg)
+![5. Guwang Art Market（古旺艺术市场）](https://images.gobaligo.id/vocus/vocus_34b5eb5728027dd48cb10e11bda274c3.jpg)
 
 ### 市场特色：
 
@@ -132,7 +132,7 @@ Julia Roberts主演的「Eat, Pray, Love」在乌布艺术市场取景
 
 ## 实用小贴士
 
-![實用小貼士](https://images.gobaligo.id/vocus/vocus_aa743f0755f2c685561b29cc3268fda6.jpg)
+![实用小贴士](https://images.gobaligo.id/vocus/vocus_aa743f0755f2c685561b29cc3268fda6.jpg)
 
 ### 砍价技巧：
 
@@ -152,7 +152,7 @@ Julia Roberts主演的「Eat, Pray, Love」在乌布艺术市场取景
 
 ## 更多乌布吃喝玩乐攻略
 
-![「烏布完整攻略」涵蓋了烏布景點、美食、玩樂、住宿](https://images.gobaligo.id/vocus/vocus_aee38149f182eafd547c2e59a2e0acfa.jpg)
+![「乌布完整攻略」涵盖了乌布景点、美食、玩乐、住宿](https://images.gobaligo.id/vocus/vocus_aee38149f182eafd547c2e59a2e0acfa.jpg)
 
 [「乌布完整攻略」涵盖了乌布景点、美食、玩乐、住宿](/zh-cn/blog/ubud-guide/)
 

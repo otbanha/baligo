@@ -26,7 +26,7 @@ originalUrl: 'https://vocus.cc/article/65b79bfdfd89780001948d10'
 lang: zh-cn
 _srcHash: 964b8f37e877699129244ab0374bb26d
 ---
-![在峇里島東部有三個相隔不遠的景點，是可以拍出仙氣美照的好地方喔！](https://images.gobaligo.id/vocus/vocus_f857899475fdab3ed10fd44672c1ba21.jpg)
+![在峇里岛东部有三个相隔不远的景点，是可以拍出仙气美照的好地方喔！](https://images.gobaligo.id/vocus/vocus_f857899475fdab3ed10fd44672c1ba21.jpg)
 
 **先讲结论**：巴厘岛东部三大仙境景点——**天空之门（连普扬寺，以阿贡火山为背景的招牌美照）、恒河圣泉花园（Tirta Gangga）、乌戎水宫（Taman Ujung）**彼此相距不远，适合安排成一天的东部景点包车行程；天空之门通常需要排队拍照，建议提早前往或参考本文排队攻略。
 
@@ -62,7 +62,7 @@ https://youtu.be/zePMt3KSwTo
 
 从天空之门的神山阿贡火山美景到恒河圣泉花园的如仙境般的水上宫殿，再到乌戎水宫的古代皇宫遗址，每一处都蕴藏着独特的风情和拍摄价值。无论是踏青赏花还是寻觅美景拍照，这三个景点都能满足您的游玩需求。别忘了携带好相机，让这些美景留下您的足迹与回忆。
 
-![烏戎水宮](https://images.gobaligo.id/vocus/vocus_1b788d4b2052c6e67e9c475e88df1921.jpg)
+![乌戎水宫](https://images.gobaligo.id/vocus/vocus_1b788d4b2052c6e67e9c475e88df1921.jpg)
 
 别忘了顺便造访东部的艾眉和土兰奔喔！攻略在[这儿](/zh-cn/blog/amed-tulamben-diving-guide/)
 

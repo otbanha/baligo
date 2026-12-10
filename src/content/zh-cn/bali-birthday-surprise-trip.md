@@ -37,35 +37,35 @@ _srcHash: 19c0189ed6060a70c0ef128107f43218
 
 随后，我们前往附近的换汇点兑换当地货币，这里的汇率比机场好得多。接着，在Dwik的推荐下，我们来到了**Calma Spa**，享受了两小时的水疗放松，并且通过Dwik还拿到比menu价格更优惠的价钱。这次的水疗体验真是令人放松，整个人都得到了完全的舒缓。
 
-![Rock Bar（張家偉提供）](https://images.gobaligo.id/vocus/vocus_61d19f2387a4ad0151f756ca7d95e55a.png)
+![Rock Bar（张家伟提供）](https://images.gobaligo.id/vocus/vocus_61d19f2387a4ad0151f756ca7d95e55a.png)
 
 Rock Bar（张家伟提供）
 
 结束了水疗之后，我们前往巴厘岛著名的**Rock Bar**欣赏日落美景。坐在悬崖边的座位上，随着夕阳缓缓下沉，眼前的壮丽景色让人心神完全陶醉。
 
-![Wahaha Pork Ribs（張家偉提供）](https://images.gobaligo.id/vocus/vocus_b40318171fd5395ef3b7b24a93e6b753.jpg)
+![Wahaha Pork Ribs（张家伟提供）](https://images.gobaligo.id/vocus/vocus_b40318171fd5395ef3b7b24a93e6b753.jpg)
 
 Wahaha Pork Ribs（张家伟提供）
 
 晚餐则选择了**Wahaha Pork Ribs**，烤猪肋排和烤玉米味道都很满意，餐厅内还有巴厘岛传统的巴龙舞表演，增添了不少情调。晚上，我们入住了万豪的**Fairfield Legian**，这里位置很好，员工很友善而且热情，有干净漂亮的泳池，完美结束了放松而愉快的第一天旅程。
 
-![9月4日：歡迎的花圈與初體驗的按摩水療](https://images.gobaligo.id/images/2026-05/1778770405965-542155852.jpg)
+![9月4日：欢迎的花圈与初体验的按摩水疗](https://images.gobaligo.id/images/2026-05/1778770405965-542155852.jpg)
 
-![9月4日：歡迎的花圈與初體驗的按摩水療](https://images.gobaligo.id/images/2026-05/1778770407107-465549953.jpg)
+![9月4日：欢迎的花圈与初体验的按摩水疗](https://images.gobaligo.id/images/2026-05/1778770407107-465549953.jpg)
 
-![9月4日：歡迎的花圈與初體驗的按摩水療](https://images.gobaligo.id/images/2026-05/1778770407570-465549992.jpg)
+![9月4日：欢迎的花圈与初体验的按摩水疗](https://images.gobaligo.id/images/2026-05/1778770407570-465549992.jpg)
 
-![9月4日：歡迎的花圈與初體驗的按摩水療](https://images.gobaligo.id/images/2026-05/1778770408258-465550003.jpg)
+![9月4日：欢迎的花圈与初体验的按摩水疗](https://images.gobaligo.id/images/2026-05/1778770408258-465550003.jpg)
 
-![9月4日：歡迎的花圈與初體驗的按摩水療](https://images.gobaligo.id/images/2026-05/1778770408714-465550035.jpg)
+![9月4日：欢迎的花圈与初体验的按摩水疗](https://images.gobaligo.id/images/2026-05/1778770408714-465550035.jpg)
 
-![9月4日：歡迎的花圈與初體驗的按摩水療](https://images.gobaligo.id/images/2026-05/1778770409260-465550045.jpg)
+![9月4日：欢迎的花圈与初体验的按摩水疗](https://images.gobaligo.id/images/2026-05/1778770409260-465550045.jpg)
 
-![9月4日：歡迎的花圈與初體驗的按摩水療](https://images.gobaligo.id/images/2026-05/1778770409893-465550080.jpg)
+![9月4日：欢迎的花圈与初体验的按摩水疗](https://images.gobaligo.id/images/2026-05/1778770409893-465550080.jpg)
 
-![9月4日：歡迎的花圈與初體驗的按摩水療](https://images.gobaligo.id/images/2026-05/1778770410687-465550095.jpg)
+![9月4日：欢迎的花圈与初体验的按摩水疗](https://images.gobaligo.id/images/2026-05/1778770410687-465550095.jpg)
 
-![9月4日：歡迎的花圈與初體驗的按摩水療](https://images.gobaligo.id/images/2026-05/1778770411095-465550097.jpg)
+![9月4日：欢迎的花圈与初体验的按摩水疗](https://images.gobaligo.id/images/2026-05/1778770411095-465550097.jpg)
 
 [**▶Fairfield Legian空房查询 & 房价**](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2179176) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-8669641/fairfield-by-marriott-bali-legian/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/AaX6Ygwm)
 
@@ -73,7 +73,7 @@ Wahaha Pork Ribs（张家伟提供）
 
 ## **9月5日：壮观的Nusa Penida一日游与浮潜体验**
 
-![9月5日：壯觀的Nusa Penida一日遊與浮潛體驗](https://images.gobaligo.id/vocus/vocus_732ed238988d475c0faa6b704e8e9383.jpg)
+![9月5日：壮观的Nusa Penida一日游与浮潜体验](https://images.gobaligo.id/vocus/vocus_732ed238988d475c0faa6b704e8e9383.jpg)
 
 今天的行程重点是**Nusa Penida**一日游。我们一早就出发，包车司机还特别安排了他的女友Indah作为助理导游，全程陪伴我们，不仅帮忙挑选船上的好座位，还随时为我们拍照并协助保管物品。到达Nusa Penida后，我们一一拜访了岛上的壮丽景点，像是**Broken Beach**和**Kelingking Beach**，碧蓝清澈的海水如蓝宝石般闪耀，景色令人震撼。
 
@@ -85,13 +85,13 @@ Wahaha Pork Ribs（张家伟提供）
 
 ## **9月6日：火山日出与**猪肉料理**之旅**
 
-![（張家偉提供）](https://images.gobaligo.id/vocus/vocus_253a0e66912d86a4a15cf6119b7cbd24.jpg)
+![（张家伟提供）](https://images.gobaligo.id/vocus/vocus_253a0e66912d86a4a15cf6119b7cbd24.jpg)
 
 （张家伟提供）
 
 今天的冒险从凌晨2点的**巴图尔火山日出**之旅开始。裹着提供的厚毯子，我们乘着吉普车颠簸前行，夜空闪烁的星光一路伴随着我们。当太阳徐徐升起，火山的壮丽景色逐渐展现在眼前，Indah和司机也不忘帮我们拍下浪漫的星空照，这一刻成为整趟行程的美好回忆之一。
 
-![（張家偉提供）](https://images.gobaligo.id/vocus/vocus_ab96183361d695672dc53e45925efcc7.jpg)
+![（张家伟提供）](https://images.gobaligo.id/vocus/vocus_ab96183361d695672dc53e45925efcc7.jpg)
 
 （张家伟提供）
 
@@ -99,7 +99,7 @@ Wahaha Pork Ribs（张家伟提供）
 
 > 编按：Siobak：新卡拉加的巴厘岛美食
 
-![9月6日：火山日出與豬肉料理之旅](https://images.gobaligo.id/vocus/vocus_5c5fd5848222adbc7cbc5b7ebac95bdf.jpg)
+![9月6日：火山日出与猪肉料理之旅](https://images.gobaligo.id/vocus/vocus_5c5fd5848222adbc7cbc5b7ebac95bdf.jpg)
 
 Siobak是来自新卡拉加（Singaraja）的地道美食，由猪肉制成，名称源于中华文化（烧肉），完美融合了当地与中华文化的风味。由于当地信奉印度教，牛肉被视为神圣，猪肉成为受欢迎的选择。
 
@@ -111,7 +111,7 @@ Siobak是来自新卡拉加（Singaraja）的地道美食，由猪肉制成，�
 
 今天的行程稍微轻松一些，我们晚些出发，首先前往**Tegennungan瀑布**，这壮观的自然景观让人惊叹，四周的绿意与奔腾的水流相映成趣。中午我们享用了包车司机推荐的**脆皮猪肉饭**，虽然客人大多是外国游客，但餐点还是充满当地特色。
 
-![（張家偉提供）](https://images.gobaligo.id/vocus/vocus_1bea356d71087b0aa095bd4a6649baf4.jpg)
+![（张家伟提供）](https://images.gobaligo.id/vocus/vocus_1bea356d71087b0aa095bd4a6649baf4.jpg)
 
 （张家伟提供）
 
@@ -129,7 +129,7 @@ Siobak是来自新卡拉加（Singaraja）的地道美食，由猪肉制成，�
 
 这一天我们入住了乌布的**Ubud Element by Westin**，升级的房型让我们享受了舒适的夜晚。
 
-![9月7日：瀑布與夜間動物園](https://images.gobaligo.id/images/2026-05/1778770782016-ue1.webp)
+![9月7日：瀑布与夜间动物园](https://images.gobaligo.id/images/2026-05/1778770782016-ue1.webp)
 
 [**▶Ubud Element by Westin空房查询 & 房价**](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=4949741) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-15238353/element-by-westin-bali-ubud/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/xoKiFy4a)
 
@@ -139,7 +139,7 @@ Siobak是来自新卡拉加（Singaraja）的地道美食，由猪肉制成，�
 
 今天我们来到**Tirta Empul**圣泉寺，体验了当地的净化仪式。这场仪式让我们感受到巴厘岛独特的文化和精神氛围。随着水流经身，心灵也随之得到了平静与释放，这种感受让我们充满了新生的能量。
 
-![（張家偉提供）](https://images.gobaligo.id/vocus/vocus_ee7bd5776694f08e83ae48c4a34a5ffd.jpg)
+![（张家伟提供）](https://images.gobaligo.id/vocus/vocus_ee7bd5776694f08e83ae48c4a34a5ffd.jpg)
 
 （张家伟提供）
 
@@ -151,7 +151,7 @@ Siobak是来自新卡拉加（Singaraja）的地道美食，由猪肉制成，�
 
 晚上，我们自行前往**Ubud皇宫**，观赏了传统的表演。对于喜欢看表演的我们来说，这场演出真的很值得，让我们更深入地感受到巴厘岛的文化魅力。整个一天的行程既充实又愉快，为这趟旅程增添了不少美好回忆。
 
-![（張家偉提供）](https://images.gobaligo.id/vocus/vocus_79536e41591e3d89881bd2145046c439.jpg)
+![（张家伟提供）](https://images.gobaligo.id/vocus/vocus_79536e41591e3d89881bd2145046c439.jpg)
 
 （张家伟提供）
 
@@ -169,27 +169,27 @@ Siobak是来自新卡拉加（Singaraja）的地道美食，由猪肉制成，�
 
 夜宿在**VIVARA private pool Villas & Spa Retreats**。刚抵达时，酒店送上欢迎果汁shot与冰毛巾，让人倍感清爽。随着高尔夫球车载我们到门口，进门后我们看到了宽敞的私人游泳池、户外厨房和用餐区（冰箱里的饮料全免费！），房间宽敞舒适，还有露天浴室和浴缸花洒淋浴区。唯一小缺憾是热水不够热，浴缸水塞有些松导致水会漏，但整体还是非常满意。
 
-![9月9日：女朋友的驚喜生日祝福](https://images.gobaligo.id/images/2026-05/1778770890235-434285647.jpeg)
+![9月9日：女朋友的惊喜生日祝福](https://images.gobaligo.id/images/2026-05/1778770890235-434285647.jpeg)
 
-![9月9日：女朋友的驚喜生日祝福](https://images.gobaligo.id/images/2026-05/1778770890753-434285792.jpeg)
+![9月9日：女朋友的惊喜生日祝福](https://images.gobaligo.id/images/2026-05/1778770890753-434285792.jpeg)
 
-![9月9日：女朋友的驚喜生日祝福](https://images.gobaligo.id/images/2026-05/1778770891138-511160052.jpeg)
+![9月9日：女朋友的惊喜生日祝福](https://images.gobaligo.id/images/2026-05/1778770891138-511160052.jpeg)
 
-![9月9日：女朋友的驚喜生日祝福](https://images.gobaligo.id/images/2026-05/1778770891611-511160140.jpeg)
+![9月9日：女朋友的惊喜生日祝福](https://images.gobaligo.id/images/2026-05/1778770891611-511160140.jpeg)
 
-![9月9日：女朋友的驚喜生日祝福](https://images.gobaligo.id/images/2026-05/1778770892051-511160261.jpeg)
+![9月9日：女朋友的惊喜生日祝福](https://images.gobaligo.id/images/2026-05/1778770892051-511160261.jpeg)
 
-![9月9日：女朋友的驚喜生日祝福](https://images.gobaligo.id/images/2026-05/1778770892450-399460071.jpeg)
+![9月9日：女朋友的惊喜生日祝福](https://images.gobaligo.id/images/2026-05/1778770892450-399460071.jpeg)
 
-![9月9日：女朋友的驚喜生日祝福](https://images.gobaligo.id/images/2026-05/1778770892788-399460105.jpeg)
+![9月9日：女朋友的惊喜生日祝福](https://images.gobaligo.id/images/2026-05/1778770892788-399460105.jpeg)
 
-![9月9日：女朋友的驚喜生日祝福](https://images.gobaligo.id/images/2026-05/1778770893206-406886200.jpeg)
+![9月9日：女朋友的惊喜生日祝福](https://images.gobaligo.id/images/2026-05/1778770893206-406886200.jpeg)
 
 [**▶VIVARA private pool Villas & Spa Retreats空房查询 & 房价**](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=36762751) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-104656334/vivara-bali-private-pool-villas-and-spa-retreat/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/q9wlDejz)
 
 ## **9月10日：GWK神鹰广场与卡恰火舞之旅**
 
-![（張家偉提供）](https://images.gobaligo.id/vocus/vocus_1033d331528078fc690724949582df98.jpg)
+![（张家伟提供）](https://images.gobaligo.id/vocus/vocus_1033d331528078fc690724949582df98.jpg)
 
 （张家伟提供）
 
@@ -203,7 +203,7 @@ Siobak是来自新卡拉加（Singaraja）的地道美食，由猪肉制成，�
 
 下午，我们驱车前往**乌鲁瓦图寺**（Uluwatu Temple），沿途可要小心猴子哦！这里的猴子以聪明狡猾闻名，随时会偷走（或以迅雷不及掩耳的速度抢走）游客的墨镜、帽子，甚至是酒精消毒液！亲眼看到猴子「解锁」人类的随身物品，竟然津津有味地啃食，还让园区人员用食物「赎回」，所以建议随身贵重物品留在车上，避免麻烦。
 
-![（張家偉提供）](https://images.gobaligo.id/vocus/vocus_430945d058d78bbef4733cf6ac83c202.jpg)
+![（张家伟提供）](https://images.gobaligo.id/vocus/vocus_430945d058d78bbef4733cf6ac83c202.jpg)
 
 （张家伟提供）
 
@@ -223,7 +223,7 @@ Siobak是来自新卡拉加（Singaraja）的地道美食，由猪肉制成，�
 
 随着飞机逐渐腾空，我们向巴厘岛挥手告别。这次旅行不仅是生日的喜悦，也因旅途中的小波折而更加深刻。虽然一度遇到行李失窃的困扰，但更多的是那温暖的人情和不期而遇的惊喜，在笑声与感动中，让我们学会更珍惜当下的美好。
 
-![9月11日：依依不捨的告別](https://images.gobaligo.id/vocus/vocus_62c300668d567a3aacd7c5bed5ddce4b.jpg)
+![9月11日：依依不舍的告别](https://images.gobaligo.id/vocus/vocus_62c300668d567a3aacd7c5bed5ddce4b.jpg)
 
 巴厘岛的美，不仅在于那壮丽的自然风光，更在于那些曾经帮助我们、让我们感动的当地人，还有我们之间一起度过的点点滴滴。期待下次再回到这片土地，在这片无边无际的碧蓝中，展开新的冒险。
 
@@ -247,7 +247,7 @@ Siobak是来自新卡拉加（Singaraja）的地道美食，由猪肉制成，�
 
 ### **推荐司机Dwik的贴心服务**
 
-![推薦司機Dwik的貼心服務](https://images.gobaligo.id/vocus/vocus_873fb70086b114bc81543b45f344972a.jpg)
+![推荐司机Dwik的贴心服务](https://images.gobaligo.id/vocus/vocus_873fb70086b114bc81543b45f344972a.jpg)
 
 在这趟旅程中，司机Dwik不仅展现了极高的专业水准，更以他的热情与细心照顾，让我们感到备受欢迎。他精通英语沟通，使我们的行程规划顺畅无比，且经常主动提供有趣的当地信息，为整趟旅程增添了更多难忘的回忆。
 
@@ -265,7 +265,7 @@ Siobak是来自新卡拉加（Singaraja）的地道美食，由猪肉制成，�
 
 您觉得张家伟他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程哦！
 
-![推薦司機Dwik的貼心服務](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
+![推荐司机Dwik的贴心服务](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
 
 点击这里观看更多巴厘岛精彩游记
 

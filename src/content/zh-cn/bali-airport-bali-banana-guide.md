@@ -19,7 +19,7 @@ category:
 lang: zh-cn
 _srcHash: 4da51a382694648d9fc1c8c2740b0aa4
 ---
-![峇里島國際機場買Bali Banana當伴手禮怎麼去？如何從國際線步行到國內線？](https://images.gobaligo.id/vocus/vocus_6fb17aeb28479bd7b7d5a57f318dea63.jpg)
+![峇里岛国际机场买Bali Banana当伴手礼怎么去？如何从国际线步行到国内线？](https://images.gobaligo.id/vocus/vocus_6fb17aeb28479bd7b7d5a57f318dea63.jpg)
 
 **先说结论**：巴厘岛机场**国际线抵达区现在已经买得到 Bali Banana 香蕉蛋糕**（经团友实地确认）。如果你在国际线没找到店面，备案是走去国内线：从国际线抵达出口出来后，跟着「Domestic Terminal」指标直走约 **6 分钟**，到国内线抵达（Domestic Arrival）出口的商店街就能买到。
 
@@ -31,7 +31,7 @@ _srcHash: 4da51a382694648d9fc1c8c2740b0aa4
 
 **团友补充：**
 
-![感謝團友更正](https://images.gobaligo.id/vocus/vocus_e4c6dc91df90540c5875877d3a944aa5.png)
+![感谢团友更正](https://images.gobaligo.id/vocus/vocus_e4c6dc91df90540c5875877d3a944aa5.png)
 
 感谢团友更正
 
@@ -51,13 +51,13 @@ _srcHash: 4da51a382694648d9fc1c8c2740b0aa4
 
 大约步行6分钟，你就会抵达「Domestic Arrival」的出口。这段路程不算长，但建议保持步伐稳定。
 
-![3. 路程約6分鐘](https://images.gobaligo.id/vocus/vocus_f056d22cf1bed835ef9123c318dd302f.png)
+![3. 路程约6分钟](https://images.gobaligo.id/vocus/vocus_f056d22cf1bed835ef9123c318dd302f.png)
 
 ### 4. 拍照纪念景点
 
 在国内线抵达的出口附近，向右手边看，有一个可以拍照纪念的景点。这是个留念的好地方，记得拍张照做纪念。
 
-![4. 拍照紀念景點](https://images.gobaligo.id/vocus/vocus_6aff46880bacb87bf78aa5df4a4251d9.png)
+![4. 拍照纪念景点](https://images.gobaligo.id/vocus/vocus_6aff46880bacb87bf78aa5df4a4251d9.png)
 
 ### 5. 进入国内线抵达的商店街
 

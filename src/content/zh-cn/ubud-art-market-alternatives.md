@@ -19,7 +19,7 @@ category:
 lang: zh-cn
 _srcHash: 0cecbc838972bbc8ba9649dfbe459971
 ---
-![烏布藝術市場關閉，遊客有什麼替代購物選擇？](https://images.gobaligo.id/vocus/vocus_90c38ac72764dbb29c604f9b35b3f960.jpg)
+![乌布艺术市场关闭，游客有什么替代购物选择？](https://images.gobaligo.id/vocus/vocus_90c38ac72764dbb29c604f9b35b3f960.jpg)
 
 **先讲结论**：乌布艺术市场因 **2024 年 8 月 17 日**电路短路引发的火灾（摧毁超过 **400 个摊位**）暂时关闭，前往乌布若想购买纪念品/手工艺品，建议改往本文列出的替代购物地点，出发前先确认市场最新重新开放状态。
 
@@ -37,7 +37,7 @@ _srcHash: 0cecbc838972bbc8ba9649dfbe459971
 
 ## **游客的替代购物选择**
 
-![遊客的替代購物選擇](https://images.gobaligo.id/vocus/vocus_b760e753c909251d2d41f17357a8e93d.png)
+![游客的替代购物选择](https://images.gobaligo.id/vocus/vocus_b760e753c909251d2d41f17357a8e93d.png)
 
 尽管乌布艺术市场目前关闭，但游客仍然可以在巴厘岛的其他地点享受购物体验。我们的「**乌布攻略地图**」提供了「[五个乌布市场替代方案](https://www.google.com/maps/d/u/0/edit?mid=1jrOaKVOZ4jpcB_kprr67w3ltg3WPbf4&usp=sharing)」，让游客不必错过购买当地艺术品和手工艺品的机会。
 
@@ -45,7 +45,7 @@ _srcHash: 0cecbc838972bbc8ba9649dfbe459971
 
 ## 更了解乌布
 
-![50種深入認識烏布的方式｜探索烏布的魅力](https://images.gobaligo.id/vocus/vocus_80395bdba038994228a52ece28779e07.jpg)
+![50种深入认识乌布的方式｜探索乌布的魅力](https://images.gobaligo.id/vocus/vocus_80395bdba038994228a52ece28779e07.jpg)
 
 [50种深入认识乌布的方式｜探索乌布的魅力](/zh-cn/blog/ubud-guide/)
 
@@ -55,7 +55,7 @@ _srcHash: 0cecbc838972bbc8ba9649dfbe459971
 
 📩 **立即加入「巴厘岛旅游攻略」博客，成为巴厘岛旅游达人！**
 
-![註冊加入我們的網誌](https://images.gobaligo.id/vocus/vocus_42cc573e64bc77b3e507559a1dda5476.jpg)
+![注册加入我们的网志](https://images.gobaligo.id/vocus/vocus_42cc573e64bc77b3e507559a1dda5476.jpg)
 
 **通过免费订阅，你将获得：**
 

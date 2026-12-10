@@ -21,15 +21,15 @@ _srcHash: 13b287e4075c5f7972bd9f02fd6db530
 
 **先讲结论**：巴厘岛蜜月浪漫活动前三名——**乌布荡秋千**（Aloha Swing、Bali Swing、Desa Swing 三选一，拍出仙气情侣照）、**参观咖啡庄园**（Satria Luwak Coffee，体验麝香猫咖啡制作工作坊）、找远离人群的私人 Villa 度过两人时光。以下完整列出十大浪漫活动推荐。
 
-![峇里島度蜜月/情人共遊，十大創造浪漫活動推薦！](https://images.gobaligo.id/vocus/vocus_ff0381cd059b07cbc8326fddc828da68.png)
+![峇里岛度蜜月/情人共游，十大创造浪漫活动推荐！](https://images.gobaligo.id/vocus/vocus_ff0381cd059b07cbc8326fddc828da68.png)
 
 在印度尼西亚的18000个岛屿中，巴厘岛以其热带彩虹般的海岸、高耸的火山、郁郁葱葱的稻田和茂密的丛林描绘了一幅浪漫的画面。它的自然美景与丰富的文化、印度教的传统和热闹的夜生活相结合，使它成为一个令人向往的蜜月圣地，巴厘岛适合蜜月/爱侣同游景点值得一试！
 
-![峇里島度蜜月/情人共遊，十大創造浪漫活動推薦！](https://images.gobaligo.id/vocus/vocus_eb197a3de4cc07f6005065464d2d6af0.jpg)
+![峇里岛度蜜月/情人共游，十大创造浪漫活动推荐！](https://images.gobaligo.id/vocus/vocus_eb197a3de4cc07f6005065464d2d6af0.jpg)
 
 如果新婚夫妇想要一些私人时间，巴厘岛的蜜月旅行是最好的，因为有很多鲜为人知的华丽景点可以远离人群，变成一个恋人的天堂。那么，在巴厘岛度蜜月，/爱侣同游有哪些推荐的景点呢？
 
-![峇里島度蜜月/情人共遊，十大創造浪漫活動推薦！](https://images.gobaligo.id/vocus/vocus_02eec5df709ac31700b0649508efe3b0.jpg)
+![峇里岛度蜜月/情人共游，十大创造浪漫活动推荐！](https://images.gobaligo.id/vocus/vocus_02eec5df709ac31700b0649508efe3b0.jpg)
 
 ## 乌布玩荡秋千
 
@@ -41,13 +41,13 @@ _srcHash: 13b287e4075c5f7972bd9f02fd6db530
 
 [> Desa Swing](https://affiliate.klook.com/redirect?aid=116349&aff_adid=772796&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F29072-desa-swing-package-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Da856b7dd6e)
 
-![烏布玩盪鞦韆](https://images.gobaligo.id/vocus/vocus_b017698b67b6add55e1cf53f92a3f722.jpg)
+![乌布玩荡秋千](https://images.gobaligo.id/vocus/vocus_b017698b67b6add55e1cf53f92a3f722.jpg)
 
 ## 参观咖啡庄园
 
 寻找难忘蜜月目的地？Satria Luwak Coffee给你梦幻体验！在巴厘岛，与爱人漫游翠绿咖啡园，一同参与麝香猫咖啡制作工作坊。探索浪漫风景，享受独特咖啡品味，制造难以磨灭的回忆。咖啡的故事融合情感，成就爱情充满惊喜的奇妙之旅。
 
-![參觀咖啡莊園](https://images.gobaligo.id/vocus/vocus_a02260ae7e4d55044dc505ed7c21a96f.jpg)
+![参观咖啡庄园](https://images.gobaligo.id/vocus/vocus_a02260ae7e4d55044dc505ed7c21a96f.jpg)
 
 ## 造访圣泉
 
@@ -57,7 +57,7 @@ _srcHash: 13b287e4075c5f7972bd9f02fd6db530
 
 > 人少很多的圣泉[乌布心灵之旅 & 净化体验](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773108&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F97096-spiritual-journey-purification-healing-ritual-ubud-bali%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3D04bd5eb44f)
 
-![造訪聖泉](https://images.gobaligo.id/vocus/vocus_78976e0bfb2637c388ca25e169325139.jpg)
+![造访圣泉](https://images.gobaligo.id/vocus/vocus_78976e0bfb2637c388ca25e169325139.jpg)
 
 ## 参观梯田
 
@@ -67,7 +67,7 @@ _srcHash: 13b287e4075c5f7972bd9f02fd6db530
 
 > [Jatiluwih 梯田电动自行车之旅](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773108&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F33428-jatiluwih-rice-terraces-electric-bike-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D3124496931)
 
-![參觀梯田](https://images.gobaligo.id/vocus/vocus_4e72a56fa6e2e34e2b23638f27a4c7e3.jpg)
+![参观梯田](https://images.gobaligo.id/vocus/vocus_4e72a56fa6e2e34e2b23638f27a4c7e3.jpg)
 
 ## 与大象玩耍
 
@@ -79,7 +79,7 @@ _srcHash: 13b287e4075c5f7972bd9f02fd6db530
 
 > 想比价更多景点门票？可以到 **[巴厘岛门票票价总表](/zh-cn/tickets/)** 看看，49 个热门景点都附 Klook／Agoda／Trip.com 订票链接。
 
-![與大象玩耍](https://images.gobaligo.id/vocus/vocus_6e4733feba662f7ac7c16978f32a21d3.jpg)
+![与大象玩耍](https://images.gobaligo.id/vocus/vocus_6e4733feba662f7ac7c16978f32a21d3.jpg)
 
 ## 圣猴森林
 
@@ -91,7 +91,7 @@ _srcHash: 13b287e4075c5f7972bd9f02fd6db530
 
 [> 乌布猴子森林＆秘境瀑布之旅（含专业拍摄服务）](https://affiliate.klook.com/redirect?aid=116349&aff_adid=772894&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F49143-ubud-monkey-forest-tegalalang-tukad-cepung-waterfall-tour-bali%2F%3Fspm%3DActivity.SearchSuggest_LIST%26clickId%3D748d67cbb5)）
 
-![聖猴森林](https://images.gobaligo.id/vocus/vocus_316a573938d36a0c28255e9234378c86.jpg)
+![圣猴森林](https://images.gobaligo.id/vocus/vocus_316a573938d36a0c28255e9234378c86.jpg)
 
 ## 享受SPA
 
@@ -113,7 +113,7 @@ _srcHash: 13b287e4075c5f7972bd9f02fd6db530
 
 [> ATV登火山](https://affiliate.klook.com/redirect?aid=116349&aff_adid=772796&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F79494-kintamani-pine-tree-atv-quad-bike-trip-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D3a7c769872)
 
-![ATV探險](https://images.gobaligo.id/vocus/vocus_268f0b70731e9d943f29e60513bde4b1.jpg)
+![ATV探险](https://images.gobaligo.id/vocus/vocus_268f0b70731e9d943f29e60513bde4b1.jpg)
 
 ## 海滩俱乐部共享浪漫
 

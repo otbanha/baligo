@@ -23,7 +23,7 @@ _srcHash: 3b6988ea3662d861229e8de37da2a1ac
 
 巴厘岛省长 **Wayan Koster** 宣布，为提升地方收入并改善观光管理，**旅游税（或叫观光税 Tourist Levy）** 将正式纳入签证申请流程。
 
-![峇里島旅遊稅新規簡介](https://images.gobaligo.id/vocus/vocus_2a29412d867ed5a676e351934576fdd1.png)
+![峇里岛旅游税新规简介](https://images.gobaligo.id/vocus/vocus_2a29412d867ed5a676e351934576fdd1.png)
 
 目前，虽然规定每位外国旅客需支付 **150,000 印尼盾**（约10美元），但实际缴纳率仅约 **35%**。这导致当地政府每年损失数千亿印尼盾的潜在收入。
 
@@ -55,7 +55,7 @@ Koster 已与印尼司法与人权部长 **Yusril Ihza Mahendra** 讨论此改�
 
 目前仍可通过 **LoveBali 网站或 App（App Store / Google Play）** 完成缴纳。
 
-![繳費方式與新制生效後的變化](https://images.gobaligo.id/vocus/vocus_cd3ba5773e028d2fdf173741945a7708.png)
+![缴费方式与新制生效后的变化](https://images.gobaligo.id/vocus/vocus_cd3ba5773e028d2fdf173741945a7708.png)
 
 但在新制上线后，缴税将直接绑定签证申请，**无法再避缴**。
 
@@ -99,7 +99,7 @@ A5. 主要用于 **环境保育、基础设施建设** 以及 **旅游设施改�
 
 ## 📩 **「巴厘岛旅游攻略」首页说明**
 
-![「峇里島旅遊攻略」首頁說明](https://images.gobaligo.id/vocus/vocus_1799457d4c578f617a268ad8535c73ec.jpg)
+![「峇里岛旅游攻略」首页说明](https://images.gobaligo.id/vocus/vocus_1799457d4c578f617a268ad8535c73ec.jpg)
 
 **通过免费订阅，你将获得：**
 

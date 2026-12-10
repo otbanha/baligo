@@ -23,7 +23,7 @@ originalUrl: 'https://vocus.cc/article/67500802fd89780001be8e7a'
 lang: zh-cn
 _srcHash: 1abda3050b513c5e12426914c1cdf30f
 ---
-![峇里島雨季旅行指南：這些注意事項讓你的行程更順暢](https://images.gobaligo.id/vocus/vocus_3e753d11092ea6e75b9d46f601928451.png)
+![峇里岛雨季旅行指南：这些注意事项让你的行程更顺畅](https://images.gobaligo.id/vocus/vocus_3e753d11092ea6e75b9d46f601928451.png)
 
 **先说结论**：巴厘岛雨季约**10月底到次年3月下旬/4月初**，每天降雨约**1-2小时**（多为清晨或午后雷阵雨），若遇反圣婴现象会更强更久。水明漾、库塔、金巴兰、Melasti海滩曾传出局部淹水，出发前留意当地公告；行程建议安排SPA、室内烹饪教室、酒店下午茶等雨天备选方案，把阵雨时段转换成放松时光。
 
@@ -72,7 +72,7 @@ _srcHash: 1abda3050b513c5e12426914c1cdf30f
 - **咖啡馆探店**：雨天是悠闲探索巴厘岛独特咖啡馆的绝佳机会，例如**Ubud**的隐秘森林咖啡店。
 - **60项下雨天的备选方案**：我们也准备了完整的下雨天备选方案，让你可以在遇到下雨时也不无聊！请看[这里](/zh-cn/blog/2026-bali-indoor-activities/)。
 
-![3. 靈活選擇活動](https://images.gobaligo.id/vocus/vocus_c998b2b80ee7599ccd5311ab3e33b94c.png)
+![3. 灵活选择活动](https://images.gobaligo.id/vocus/vocus_c998b2b80ee7599ccd5311ab3e33b94c.png)
 
 ### **4. 保持警惕并密切关注天气**
 
