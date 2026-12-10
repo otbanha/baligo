@@ -83,9 +83,7 @@ PS：喺呢度嘅時候，你一定要落去同樣喺Batu Belig Beach附近嘅La
 > **價錢：** USD $160起  
 > **更多相片：** 撳呢度
 
-```
-▶Agoda價格優惠 | Booking優惠價
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=781701)
 
 # Ayona Villa
 
@@ -109,9 +107,7 @@ Ayona Villa位於水明漾嘅心臟地帶，距離Batu Belig Beach大約5分鐘�
 > **價錢：** USD $148起  
 > **更多相片：** 撳呢度
 
-```
-▶Agoda價格優惠 | Booking優惠價
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=7478109)
 
 # Adiwana Dara Ayu Villas
 
@@ -139,9 +135,7 @@ Adiwana Dara Ayu Villas位於Majangan村，距離烏布大約30分鐘車程，�
 > **價格:** USD $188起  
 > **更多圖片:** 按此
 
-```
-▶Agoda價格優惠 | Booking優惠價
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=237782)
 
 # Morabito Art Cliff
 
@@ -165,9 +159,7 @@ Morabito Art Cliff 好啱想真正擺脫一切瑣事嘅情侶，全方位陶醉�
 > **價格:** USD $243起  
 > **更多圖片:** 按此
 
-```
-▶Agoda價格優惠 | Booking優惠價
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=46045067)
 
 # Ini Vie Villa
 
@@ -199,9 +191,7 @@ Ini Vie 每間寬敞嘅單房別墅都有私人泳池同按摩浴缸，仲鋪滿
 > **價錢：** USD $141起  
 > **更多相片：** 按此
 
-```
-▶Agoda價格優惠 | Booking優惠價
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=968032)
 
 # Uma Kakul Sebatu
 
@@ -225,9 +215,7 @@ Ini Vie 每間寬敞嘅單房別墅都有私人泳池同按摩浴缸，仲鋪滿
 【價錢】USD $68起
 【更多相】㩒呢度
 
-```
-▶Agoda價格優惠 | Booking優惠價
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=9740998)
 
 喺呢度，有咩浪漫得過同你嘅伴侶一齊瞓喺床上，睇住螢火蟲喺叢林景色入面飛舞呢？
 
@@ -253,9 +241,7 @@ Ini Vie 每間寬敞嘅單房別墅都有私人泳池同按摩浴缸，仲鋪滿
 > **價錢:** USD $124起  
 > **更多相:** 撳呢度
 
-```
-▶Agoda價格優惠 | Booking優惠價
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=286660)
 
 # Taman Sari Bali Villa
 
@@ -279,9 +265,7 @@ Ini Vie 每間寬敞嘅單房別墅都有私人泳池同按摩浴缸，仲鋪滿
 > **價錢:** USD $88起  
 > **更多相:** 撳呢度
 
-```
-▶Agoda價格優惠 | Booking優惠價
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1021340)
 
 # Ubud Padi Villas
 
@@ -305,9 +289,7 @@ Ubud Padi Villas 仲為蜜月旅行者提供咗特別嘅蜜月套餐。如果你
 > **價錢：** USD $130起  
 > **更多相片：** 撳呢度
 
-```
-▶Agoda價格優惠 | Booking優惠價
-```
+[▶Agoda價格優惠](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=442368)
 
 注意：以上所列價格係淡季價格，唔包括稅費同服務費。住宿費率通常會隨房間供應情況同淡季或旺季而變動。我哋建議你喺確認預訂之前仔細檢查最終價格。
 

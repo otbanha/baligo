@@ -87,9 +87,7 @@ PS: While you're here, be sure to head down to La Laguna, also near Batu Belig B
 > **Price:** From USD $160  
 > **More Pictures:** Click Here
 
-```
-▶Agoda價格優惠 | Booking優惠價
-```
+[▶ Check Agoda rates](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=781701)
 
 # Ayona Villa
 
@@ -113,9 +111,7 @@ Beyond its convenience, the villa itself is absolutely charming! Ayona Villa fea
 > **Price:** From USD $148  
 > **More Pictures:** Click Here
 
-```
-▶Agoda價格優惠 | Booking優惠價
-```
+[▶ Check Agoda rates](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=7478109)
 
 # Adiwana Dara Ayu Villas
 
@@ -143,9 +139,7 @@ If you want a deeper experience of Bali's charm, you can also join the tradition
 > **Price:** Starting from USD $188  
 > **More Pictures:** Click Here
 
-```
-▶Agoda價格優惠 | Booking優惠價
-```
+[▶ Check Agoda rates](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=237782)
 
 # Morabito Art Cliff
 
@@ -169,9 +163,7 @@ Morabito Art Cliff is perfect for couples yearning to truly escape from it all, 
 > **Price:** Starting from USD $243  
 > **More Pictures:** Click Here
 
-```
-▶Agoda價格優惠 | Booking優惠價
-```
+[▶ Check Agoda rates](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=46045067)
 
 # Ini Vie Villa
 
@@ -203,9 +195,7 @@ If you can tear yourself away from the pool (or momentarily release your private
 > **Price:** From USD $141  
 > **More Pictures:** Click Here
 
-```
-▶Agoda價格優惠 | Booking優惠價
-```
+[▶ Check Agoda rates](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=968032)
 
 # Uma Kakul Sebatu
 
@@ -229,9 +219,7 @@ Although it's a bit far from downtown Ubud, the area is surrounded by many local
 > **Price:** From USD $68  
 > **More Pictures:** Click Here
 
-```
-▶Agoda價格優惠 | Booking優惠價
-```
+[▶ Check Agoda rates](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=9740998)
 
 # Villa Awang Awang
 
@@ -257,9 +245,7 @@ Did you know that the villa and plunge pool are designed based on one of nature'
 > **Price:** From USD $124  
 > **More Pictures:** Click Here
 
-```
-▶Agoda價格優惠 | Booking優惠價
-```
+[▶ Check Agoda rates](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=286660)
 
 # Taman Sari Bali Villa
 
@@ -283,9 +269,7 @@ Located in the vibrant Seminyak, it's essentially at the heart of all the latest
 > **Price:** From USD $88  
 > **More Pictures:** Click Here
 
-```
-▶Agoda價格優惠 | Booking優惠價
-```
+[▶ Check Agoda rates](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1021340)
 
 # Ubud Padi Villas
 
@@ -309,9 +293,7 @@ Ubud Padi Villas also offers a special honeymoon package for couples. If you wan
 > **Price:** Starting from USD $130  
 > **More Pictures:** Click Here
 
-```
-▶Agoda價格優惠 | Booking優惠價
-```
+[▶ Check Agoda rates](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=442368)
 
 Stay tuned for the next episode with 10 more villa recommendations! Click here.
 

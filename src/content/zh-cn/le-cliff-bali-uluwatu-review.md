@@ -115,6 +115,8 @@ Check-in后我给了两万印尼盾的小费，真心觉得这是整趟旅程最
 
 乌鲁瓦图不适合每个人。但如果你刚好是那个不怕麻烦、不怕浪、不怕猴子抢薯条的人，这里会是你做过最值得的一场梦。
 
+> Le Cliff Bali 房价与空房 ▶ [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=6383164)
+
 住宿详细介绍：
 
 > [【乌鲁瓦图住宿】Le Cliff Bali 全攻略：乌鲁瓦图悬崖海景第一排、听着海浪入睡的极致浪漫](/zh-cn/blog/le-cliff-bali/)

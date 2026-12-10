@@ -115,6 +115,8 @@ Check-in 之後我畀咗兩萬印尼盾嘅小費，真心覺得係成趟旅程�
 
 烏魯瓦圖唔適合每個人。但如果你啱啱係嗰個唔怕麻煩、唔怕浪、唔怕馬騮搶薯條嘅人，呢度會係你做過最值得嘅一場夢。
 
+> Le Cliff Bali 房價與空房 ▶ [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=6383164)
+
 住宿詳細介紹：
 
 > [【烏魯瓦圖住宿】Le Cliff Bali 全攻略：烏魯瓦圖懸崖海景第一排、聽住海浪入睡嘅極致浪漫](/zh-hk/blog/le-cliff-bali/)

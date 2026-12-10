@@ -46,9 +46,7 @@ Ruangannya lumayan luas, dilengkapi kolam renang umum, teras yoga, dan taman org
 > Harga: Mulai USD $17  
 > Tonton video
 
-```
-▶Agoda價格優惠 | Booking價格優惠
-```
+[▶ Cek harga Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=71736606)
 
 # Bliss Surfer Hotel
 
@@ -68,9 +66,7 @@ Kolam renang mereka bikin kamu hampir nggak punya alasan buat keluar hotel — s
 > Harga: Mulai USD $29  
 > Tonton video
 
-```
-▶Agoda價格優惠 | Booking價格優惠
-```
+[▶ Cek harga Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=295931)
 
 # Cara Cara Inn
 
@@ -86,9 +82,7 @@ Kayak taman bermain buat orang dewasa, Cara Cara Inn punya kolam renang dengan p
 > Harga: mulai USD $21  
 > Lihat video
 
-```
-▶Agoda價格優惠  | Booking價格優惠
-```
+[▶ Cek harga Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2816945)
 
 # Fashion Hotel
 
@@ -108,9 +102,7 @@ Pamer foto penginapan kece ke temen-temen setiap hari nggak perlu mahal-mahal, F
 > Harga: mulai USD $17  
 > Lihat video
 
-```
-▶Agoda價格優惠  | Booking價格優惠
-```
+[▶ Cek harga Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=626469)
 
 # Grandmas Plus Hotel @ Seminyak
 
@@ -128,9 +120,7 @@ Pijat berkualitas di hotel ini harganya lebih murah dibanding tempat pijat di se
 > Harga: mulai USD $15  
 > Lihat video
 
-```
-▶Agoda價格優惠 | Booking價格優惠
-```
+[▶ Cek harga Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=22627043)
 
 # Ibis Bali Legian Street
 
@@ -146,9 +136,7 @@ Lokasi Ibis Bali Legian Street dekat dengan pusat perbelanjaan dan pantai — in
 > Harga: USD $23 per malam  
 > Tonton video
 
-```
-▶Agoda價格優惠 | Booking價格優惠
-```
+[▶ Cek harga Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=399927)
 
 # Koa D’Surfer Hotel
 
@@ -166,9 +154,7 @@ Restoran warna-warni di tepi kolam renang juga tempat yang pas buat nikmatin sun
 > Harga: USD $31 per malam  
 > Tonton video
 
-```
-▶Agoda價格優惠 | Booking價格優惠
-```
+[▶ Cek harga Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2972939)
 
 # Kubu Kutus Canggu
 
@@ -184,9 +170,7 @@ Tinggal di Canggu juga berarti kamu bakal banjir pilihan kafe kekinian, tempat s
 > Harga: mulai USD $25  
 > Tonton video
 
-```
-▶Agoda價格優惠 | Booking價格優惠
-```
+[▶ Cek harga Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2987341)
 
 # Liberta Hotel Seminyak
 
@@ -202,9 +186,7 @@ Hotel butik yang memukau ini cuma 5 menit jalan kaki dari Potato Head Beach Club
 > Harga: mulai USD $31  
 > Tonton video
 
-```
-▶Agoda價格優惠 | Booking價格優惠
-```
+[▶ Cek harga Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=745970)
 
 # MaxOne Hotels at Bukit Jimbaran
 
@@ -220,9 +202,7 @@ Pas hari Sabtu, kamu bisa menikmati Sunset Food Bazaar di SKYMAX Garden Bar — 
 > Harga: USD $15  
 > Lihat video
 
-```
-▶Agoda價格優惠 | Booking價格優惠
-```
+[▶ Cek harga Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=442343)
 
 # **Tijili Hotel Seminyak**
 
@@ -238,8 +218,6 @@ Sore hari, santai aja di pinggir kolam renang sambil ngopi — angin sepoi-sepoi
 > Harga: USD $45  
 > Lihat video
 
-```
-▶Agoda價格優惠
-```
+[▶ Cek harga Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=64486188)
 
 #

@@ -98,6 +98,8 @@ The Ayana Villa at Ayana Resort is truly a dream destination that lets you escap
 
 ![結語：奢華與大自然的完美結合](https://images.gobaligo.id/vocus/vocus_d8eb27fbf4574c019afed70c4bdf4193.png)
 
+> Ayana Villa rates & availability ▶ [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=478524)
+
 ## Further Reading：
 
 > [【Bali Ayana】Ayana Bali Accommodation Guide》Ayana Segara, RIMBA, Ayana Resort, Ayana Villa](/en/blog/ayana-resort-bali-guide/)

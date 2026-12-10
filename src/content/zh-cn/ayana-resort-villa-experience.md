@@ -93,6 +93,8 @@ _srcHash: fab8ea5908cbfc738ba9ded7ba1cc41e
 
 ![結語：奢華與大自然的完美結合](https://images.gobaligo.id/vocus/vocus_d8eb27fbf4574c019afed70c4bdf4193.png)
 
+> Ayana Villa 房价与空房 ▶ [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=478524)
+
 ## 延伸阅读：
 
 > [【巴厘岛阿雅那】Ayana Bali 住宿懒人包》Ayana Segara, RIMBA, Ayana Resort, Ayana Villa](/zh-cn/blog/ayana-resort-bali-guide/)
