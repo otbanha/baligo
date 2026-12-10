@@ -155,6 +155,8 @@ async function fetchHotelBatch(hids) {
     city:       'Bali',
     latitude:   h.latitude ?? null,
     longitude:  h.longitude ?? null,
+    // lowestRate 是「今天 + daysAhead 天入住」的價格；網站只在 daysAhead 夠近時才輸出 Offer
+    daysAhead:  DAYS_AHEAD,
   }));
 }
 
