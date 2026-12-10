@@ -27,7 +27,7 @@ agoda_star_rating: 5
 latitude: -8.845608711242676
 longitude: 115.1370620727539
 lang: zh-cn
-_srcHash: db25f1e0405dceb1daab4e61a6d0e6c1
+_srcHash: 7f61325a04551f19d45160195adcb053
 ---
 
 ![Alila Villas Uluwatu｜烏魯瓦圖懸崖無邊際泳池頂奢別墅 2027 - Go Bali Go](https://images.gobaligo.id/vocus/vocus_69325ed505e288e110803e6f0e1eccbd.jpg)
@@ -36,13 +36,13 @@ _srcHash: db25f1e0405dceb1daab4e61a6d0e6c1
 
 由新加坡顶尖建筑团队 **WOHA** 设计，2009年开业即横扫国际大奖，包括：
 
-🏆 **「全球最受瞩目度假村」**（Conde Nast Traveler）
+🏆 **“全球最受瞩目度假村”**（Conde Nast Traveler）
 
-🏆 **「亚洲最佳环保酒店」**（EarthCheck认证）
+🏆 **“亚洲最佳环保酒店”**（EarthCheck认证）
 
-🏆 **「世界十大无边泳池」**（Infinity Pool榜单）
+🏆 **“世界十大无边泳池”**（Infinity Pool榜单）
 
-这里更是 **贝克汉姆、安吉丽娜·朱莉** 等巨星低调度假的爱店，也是Instagram上爆红的 **「悬崖婚礼」** 首选地！
+这里更是 **贝克汉姆、安吉丽娜·朱莉** 等巨星低调度假的爱店，也是Instagram上爆红的 **“悬崖婚礼”** 首选地！
 
 ![關於Alila Uluwatu：得獎無數的建築奇蹟](https://images.gobaligo.id/vocus/vocus_a026a6668fd17837c1103d9e4a691334.jpg)
 
@@ -131,7 +131,7 @@ _srcHash: db25f1e0405dceb1daab4e61a6d0e6c1
 
 > 💡 **小知识**：Alila Uluwatu的泳池采用 **矿物净化系统**，不伤肌肤也不刺激眼睛！
 
-## 📸 **拍照攻略｜摄影师独家角度**
+## 📸 **拍照攻略｜摄影师独家角度**
 
 1. **泳池日出**：6AM无人时拍「镜面倒影」
 2. **Villa 38号**：悬崖转角处，海景构图最完美
@@ -143,8 +143,8 @@ _srcHash: db25f1e0405dceb1daab4e61a6d0e6c1
 
 **🔍 实用信息**
 
-* 淡季（11-3月）房价最低可达 **6折**
-* 婚礼咨询需提前 **半年** 预约
+* 淡季（11-3月）房价最低可达 **6折**
+* 婚礼咨询需提前 **半年** 预约
 
 ▶[Alila Villas Uluwatu最新房价查询](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=148738) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-926202/alila-villas-uluwatu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/8YoSt8kN)
 

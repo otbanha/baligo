@@ -21,7 +21,7 @@ sourceUrl: ''
 contentUpdatedAt: '2026-10-20T22:04:47+08:00'
 updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-cn
-_srcHash: 2ee728be2468b98b4354214c2f06c8b6
+_srcHash: 9958047dfda7ebc8871ca115cd9b1551
 ---
 
 巴厘岛自由行攻略之六：金巴兰攻略
@@ -112,7 +112,7 @@ Locca Sea House 提供多种座位与套餐方案，像是双人 Chill Pass、�
 
 Rock Bar是金巴兰一个著名的餐厅和酒吧，坐拥壮观的海景。这个地方以其独特的岩石位置而闻名，位于悬崖边缘，环绕着大海。在这里，您可以享受美味的国际和印尼美食，同时欣赏日落时大海变换的美丽景色。Rock Bar也是一个流行的夜生活场所，提供各种美味的鸡尾酒和音乐表演，为您的夜晚增添乐趣。
 
-> 需提前预订，预订方式[请参考这里](/zh-cn/blog/ayana-resort-bali-guide/)
+> 需先预订，预订方式[请参考这里](/zh-cn/blog/ayana-resort-bali-guide/)
 
 ## 骑骆驼看海景，享受悠闲时光（👉🏼地图：[金巴兰必访景点](https://www.google.com/maps/d/u/0/edit?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&usp=sharing)）
 
@@ -128,7 +128,7 @@ Rock Bar是金巴兰一个著名的餐厅和酒吧，坐拥壮观的海景。这
 
 在巴厘岛最受欢迎的海滨目的地——金巴兰海滩，享受一场难忘的海边骑马冒险。这项活动专为所有经验程度的骑士设计，提供温驯且经过良好训练的马匹，让初学者也能轻松上手。
 
-骑行期间，您将沿着宁静的海滩漫步，欣赏壮丽的海景，感受清爽的海风拂过面庞。专业的马匹管理员全程陪同，引导马匹确保安全。活动开始前会有简短的安全说明，让您放心享受体验。
+骑乘期间，您将沿着宁静的海滩漫步，欣赏壮丽的海景，感受清爽的海风拂过脸庞。专业的马匹管理员全程陪同，引导马匹确保安全。活动开始前会有简短的安全说明，让您放心享受体验。
 
 **活动详情：**
 
@@ -148,15 +148,15 @@ Rock Bar是金巴兰一个著名的餐厅和酒吧，坐拥壮观的海景。这
 
 巴厘岛的宗教遗产和文化活动在乌鲁瓦图庙（Uluwatu Temple）和卡恰火舞（Kecak Dance）之旅中达到高潮。乌鲁瓦图庙是巴厘岛上最壮观的寺庙之一，坐落在悬崖上，俯瞰着壮观的印度洋。这个寺庙是一个重要的宗教场所，也是一个绝佳的观赏夕阳的地点。当太阳西下，乌鲁瓦图庙的轮廓映衬在火红的夕阳下，营造出一幅壮观的景色。
 
-在乌鲁瓦图庙之后，您可以前往观看卡恰火舞表演，这是一种巴厘岛传统的文化表演。卡恰火舞表演结合了舞蹈、音乐和戏剧，以叙述古老的巴厘岛故事。表演通常在露天剧场进行，观众坐在半圆形的露天剧场中，享受表演和夜晚的星光。表演中的特别之处是，演员们不使用音乐乐器，而是利用他们的声音合唱出卡恰的独特音乐，营造出一种震撼人心的氛围。
+在乌鲁瓦图庙之后，您可以前往观看卡恰火舞表演，这是一种巴厘岛传统的文化表演。卡恰火舞表演结合了舞蹈、音乐和戏剧，以叙述古老的巴厘岛故事。表演通常在露天剧场进行，观众坐在半圆形的露天剧场上，享受表演和夜晚的星光。表演中的特别之处是，演员们不使用音乐乐器，而是利用他们的声音合唱出卡恰的独特音乐，营造出一种震撼人心的氛围。
 
 > 卡恰火舞的表演内容是什么？如何事先订票？[请看这里](/zh-cn/blog/kecak-fire-dance-bali/)
 
 ## **享受SPA：巴厘岛的休闲和疗愈之旅 （👉🏼地图：**[**SPA推荐**](https://www.google.com/maps/d/u/0/edit?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&usp=sharing)**）**
 
-巴厘岛以其丰富的自然资源和治愈的SPA体验而闻名。金巴兰地区提供各种豪华SPA度假村和水疗中心，为游客提供一个绝佳的休闲和治愈之旅。
+巴厘岛以其丰富的自然资源和疗愈的SPA体验而闻名。金巴兰地区提供各种豪华SPA度假村和水疗中心，为游客提供一个绝佳的休闲和疗愈之旅。
 
-在这里，您可以选择在沙滩边的露天SPA，或在浓密的热带丛林中的SPA设施中享受治疗。SPA度假村通常提供各种按摩疗程、面部疗程、身体磨砂和水疗浸浴，让您沉浸在放松和治愈的氛围中。许多SPA度假村还提供瑜伽和冥想课程，以帮助您达到身心平衡。
+在这里，您可以选择在沙滩边的露天SPA，或在浓密的热带丛林中的SPA设施中享受治疗。SPA度假村通常提供各种按摩疗程、面部疗程、身体磨砂和水疗浸浴，让您沉浸在放松和疗愈的氛围中。许多SPA度假村还提供瑜伽和冥想课程，以帮助您达到身心平衡。
 
 ![](https://images.gobaligo.id/images/2026-04/1775894049815-mixcollage-11-apr-2026-02-50-pm-6422.jpg)
 
@@ -165,7 +165,7 @@ Rock Bar是金巴兰一个著名的餐厅和酒吧，坐拥壮观的海景。这
 > Klook优惠券：[金巴兰Hua Spa](https://affiliate.klook.com/redirect?aid=116349&aff_adid=771472&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F73137-hua-spa-jimbaran-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dd2a20e8022)
 > [Sekar Jepun Spa](https://affiliate.klook.com/redirect?aid=116349&aff_adid=771472&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F84346-sekar-jepun-spa-jimbaran-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dbdce49c54a)
 > [Ayutaya 花浴 Spa](https://affiliate.klook.com/redirect?aid=116349&aff_adid=771472&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F87655-ayutaya-spa-jimbaran-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D96e7764301)
-> [上门服务 Spa](https://affiliate.klook.com/redirect?aid=116349&aff_adid=771472&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F32944-home-service-spa-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Da9ea51fe1b)
+> [到府服务 Spa](https://affiliate.klook.com/redirect?aid=116349&aff_adid=771472&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F32944-home-service-spa-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Da9ea51fe1b)
 > [莱佛士SPA](https://affiliate.klook.com/redirect?aid=116349&aff_adid=816438&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F167025-balinese-healing-massage-at-raffles-spa-jimbaran%2F)
 
 ## 五星下午茶/用餐
@@ -184,7 +184,7 @@ Wanaku 中式料理位于 Sidewalk Jimbaran 里，是金巴兰的中型购物中
 
 Wanaku 中式料理，餐厅气氛温馨，灵感来自中国居家美食，点心每日新鲜烹制，饺子、包子、烧卖等经典款一应俱全，每道都经过精心蒸制，口感柔软细腻。想吃得更丰盛，也有海鲜搭配点心的套餐可选，由专业厨师精心烹调。无论是家人聚餐、朋友小聚还是情侣约会，这里的氛围都很合适。通过 Klook 预订，点心方案 USD$12 起，24 小时前还能免费取消，安排行程更自在。
 
-[预订 Wanaku 中式料理优惠套餐](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1491675&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F143414-wanaku-chinese-food-seafood-dimsum-in-jimbaran-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D4ddd894f6e)
+[> 预订 Wanaku 中式料理优惠套餐](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1491675&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F143414-wanaku-chinese-food-seafood-dimsum-in-jimbaran-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D4ddd894f6e)
 
 ## 享受豪华的度假村 （👉🏼地图：[金巴兰住宿推荐](https://www.google.com/maps/d/u/0/edit?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&usp=sharing)）
 
@@ -202,11 +202,11 @@ Wanaku 中式料理，餐厅气氛温馨，灵感来自中国居家美食，点�
 
 ![租借大型浮床拍美照](https://images.gobaligo.id/vocus/vocus_95e272186db9a8a64102950e3b8fdd0d.jpg)
 
-搞定了住宿的选择，在美美的旅馆/villa内，怎么能不拍个美照呢！？这时候，有造型的大型浮床是在热带岛屿度假时，泳池里不可或缺的摆拍道具。然而，大型浮床加上打气机，体积不小，重量也不轻，这使得它们不太方便带出国。但有了巴厘岛的这项服务，您无需烦恼这些问题。只要在南部地区入住，例如金巴兰、库塔、雷吉安、水明漾、坎古、乌鲁瓦图、努沙杜瓦和沙努尔，您便能轻松享受到好多种造型的大型浮床所带来的乐趣。
+搞定了住宿的选择，在美美的旅馆/villa内，怎么能不拍个美照呢！？这时候，有造型的大型浮床是在热带岛屿度假时，泳池里不可或缺的摆拍道具。然而，大型浮床加上打气机，体积不小，重量也不轻，这使得它们不太方便带出国。但有了巴厘岛的这项服务，您无需烦恼这些问题。只要在南部地区入住，例如金巴兰、库塔、雷吉安、水明漾、坎古、乌鲁瓦图、努沙杜瓦和沙努尔，您便能轻松享受到好多造型的大型浮床所带来的乐趣。
 
 这项服务直接送到您所入住的旅馆或别墅门口，专人负责充气和放气，为您带来无尽的泳池乐趣，而无需携带这些笨重的物品前往度假地。这可算是一种度假的极致享受，让您轻松放松在巴厘岛的阳光和泳池中，享受悠闲时光。
 
-> [大型浮床租借服务](https://affiliate.klook.com/redirect?aid=116349&aff_adid=775806&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F4837-pool-float-rental-bali%2F)
+[> 大型浮床租借服务](https://affiliate.klook.com/redirect?aid=116349&aff_adid=775806&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F4837-pool-float-rental-bali%2F)
 
 https://youtu.be/HKMalFa6zMw
 

@@ -22,7 +22,7 @@ private: false
 embeds: []
 originalUrl: ''
 lang: zh-cn
-_srcHash: 444f19c4c4b415d9c81b4bec9c8a29c7
+_srcHash: ef2e26b6a81d4a57d2880eaaa1d54a68
 ---
 
 ![【2026 寒暑假峇里島】帶小孩親子長輩攻略：四大區域推薦、乾季天氣與住宿推薦](https://images.gobaligo.id/images/2026-03/1774870755237-e6b7f45d429dc39d54ecae13ff2c6401.jpg)
@@ -77,7 +77,7 @@ https://youtu.be/MdQYUy31LiY?si=_oj6pEam_FE87pau
 
 #### 🎨 乌布的亲子活动，多到让你选不完
 
-乌布我们特别整理了一份超完整的亲子活动攻略，收录超过 55 项专为家庭设计的体验，从骑大象、ATV 越野车、泛舟，到各种文化工艺课程，丰富到一次根本玩不完。
+乌布我们特别整理了一份超完整的亲子活动攻略，收录超过55项专为家庭设计的体验，从骑大象、ATV越野车、泛舟，到各种文化工艺课程，丰富到一次根本玩不完。
 
 > 👉 详细内容请参考：[【乌布亲子攻略】巴厘岛家庭亲子旅游活动精选攻略：乌布55项亲子活动带小朋友最轻松！](/zh-cn/blog/ubud-with-kids-guide/)
 

@@ -27,10 +27,10 @@ embeds: []
 contentUpdatedAt: '2026-12-02T22:56:09+08:00'
 updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-cn
-_srcHash: 7d92332f2e277bf60c8ac066ca4e09aa
+_srcHash: 5a705164b0eef3c8e800c2888f9f27c0
 ---
 
-# 2026–2027 巴厘岛圣诞跨年攻略：派对阵容、住宿分区、避雷与交通
+# 2026–2027 巴厘岛圣诞跨年攻略：派对卡司、住宿分区、避雷与交通
 
 ### 巴厘岛 12 月活动：圣诞节前就很热闹
 
@@ -39,7 +39,7 @@ _srcHash: 7d92332f2e277bf60c8ac066ca4e09aa
 #### 音乐与表演
 
 - **12/4｜Defected at Savaya**：伦敦浩室音乐厂牌的派对，由日落玩到夜晚，有 Sam Divine 与 TSHA，限 21 岁以上。时间 15:00–23:59。
-- **12/5｜Spectra Fest 2026**：地点在登巴萨 Renon，15:00–23:00。阵容有 Dewa 19、Ari Lasso、Pamungkas、Yura Yunita、Yovie & Nuno，还有烟火秀，Dewatiket 售票。
+- **12/5｜Spectra Fest 2026**：地点在登巴萨 Renon，15:00–23:00。卡司有 Dewa 19、Ari Lasso、Pamungkas、Yura Yunita、Yovie & Nuno，还有烟火秀，Dewatiket 售票。
 - **12/11–12｜烛光音乐会**：在[乌鲁瓦图](https://gobaligo.id/zh-cn/blog/uluwatu-guide/)的 Renaissance Bali Uluwatu，19:00–20:00。弦乐四重奏演出 Adele、Coldplay、Queen vs ABBA、韦瓦第等曲目。IDR 270,000 起，仅在 Fever 售票，现场不卖。
 - **12/12｜Angkara Wicwakarma**：学生主办的音乐会，16:00 起，IDR 185,000 起另加手续费，Pytixs 售票，地点在登巴萨（确切场地未公布）。
 - **12/13｜Björn Again ABBA 致敬秀**：在[努沙杜瓦](https://gobaligo.id/zh-cn/blog/nusa-dua-guide/)的 BNDCC 会议中心，19:30–22:00，只演一晚。IDR 550,000 起，Megatix 售票。
@@ -91,12 +91,12 @@ _srcHash: 7d92332f2e277bf60c8ac066ca4e09aa
 
 ### Nataru：印尼人也在放圣诞跨年假
 
-这段时间在印尼叫 Nataru，由 Natal（圣诞）和 Tahun Baru（新年）合成。它本身不是法定假日，而是整段年末假期的统称，也是印尼全国国内旅游最忙的时候。
+这段时间在印尼叫 Nataru，由 Natal（圣诞）和 Tahun Baru（新年）合成。它本身不是国定假日，而是整段年末连假的统称，也是印尼全国国内旅游最忙的时候。
 
 2026–2027 的官方日期如下：
 
-- 12/24（周四）：圣诞节共同休假（cuti bersama）
-- 12/25（周五）：圣诞节，法定假日
+- 12/24（四）：圣诞节共同休假（cuti bersama）
+- 12/25（五）：圣诞节，国定假日
 - 12/26–27：周末，所以圣诞连休共4天
 - 1/1（周五）：元旦，国定假日，连同周末休3天
 - 12/28–31：不是法定假日，要靠请特休
@@ -122,7 +122,7 @@ Quavo 压轴 12/31，下午 1 点开场，限 16 岁以上，早鸟票从 IDR 1.
 
 ### Savaya Bali（乌鲁瓦图）
 
-Carl Cox、Nic Fanciulli、Prospa 领军，午夜有海上烟火。Sara Siu 9 点开场，Sarabi 10:30，Prospa 午夜到凌晨 3 点，之后 Carl Cox 与 Nic Fanciulli 对场到日出。限 21 岁以上，票价 IDR 5m 起。
+Carl Cox、Nic Fanciulli、Prospa 领军，午夜有海上烟花。Sara Siu 9 点开场，Sarabi 10:30，Prospa 午夜到凌晨 3 点，之后 Carl Cox 与 Nic Fanciulli 对场到日出。限 21 岁以上，票价 IDR 5m 起。
 
 > [官网售票系统](https://megatix.co.id/events/nye-carl-cox-nic-fanciulli-prospa)
 
@@ -132,9 +132,9 @@ Carl Cox、Nic Fanciulli、Prospa 领军，午夜有海上烟火。Sara Siu 9 �
 
 > [官网售票系统](https://seminyak.potatohead.co/experience/new-years-eve)
 
-### 预算友善、可带小孩
+### 预算友好、可带小孩
 
-- **White Rock（Melasti）**：下午 1 点开场，持手环可再入场，共八组 DJ，午夜烟火，早鸟站票 IDR 182,000 起含一杯饮料
+- **White Rock（Melasti）**：下午 1 点开场，持手环可再入场，共八组 DJ，午夜烟花，早鸟站票 IDR 182,000 起含一杯饮料
 
 [> White Rock Beach Club通票](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1565728&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F83057-white-rock-beach-club-day-pass-ungasan-south-kuta-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D1ea719a030)
 
@@ -144,16 +144,16 @@ Carl Cox、Nic Fanciulli、Prospa 领军，午夜有海上烟火。Sara Siu 9 �
 
 ### 其他
 
-**坎古 / 水明漾 / 乌鲁瓦图**
+**Canggu / Seminyak / Uluwatu**
 
 - [Motel Mexicola（三家分店共用官网）](https://motelmexicola.info/)
 
-**库塔**
+**Kuta / 库塔**
 
 - [Zumana](https://zumanabali.com/events/new-years-eve-pre-reg)
 - Bali Dynasty Resort（H2O）
 
-**乌鲁瓦图**
+**Uluwatu / 乌鲁瓦图**
 
 - [Karma Beach（Karma Group 官网）](https://karmagroup.com/)
 
@@ -202,9 +202,9 @@ Carl Cox、Nic Fanciulli、Prospa 领军，午夜有海上烟火。Sara Siu 9 �
 
 Jimbaran视野最宽；Seminyak、Legian、Kuta、Berawa、Batu Bolong、Melasti也能看。公共海滩很快就满，建议11点前到。沙努尔较安静、适合家庭；库塔最热闹也最挤。
 
-## 五、圣诞节怎么安排
+## 五、圣诞节怎么排
 
-多数节庆菜单集中在12/24晚餐和12/25早午餐，单独的圣诞当天晚餐反而比较少，想吃大餐就锁24号晚上或25号中午。
+多数节庆菜单集中在12/24晚餐和12/25早午餐，单独的圣诞当天晚餐反而比较少，想吃大餐就锁定24号晚上或25号中午。
 
 #### 圣诞大餐推荐
 
@@ -232,7 +232,7 @@ Jimbaran视野最宽；Seminyak、Legian、Kuta、Berawa、Batu Bolong、Melasti
 >[【巴厘岛交通全攻略】什么时候该包车？什么场合用 Gojek/Grab？包车 vs. 叫车优缺点与场景分析](https://gobaligo.id/zh-cn/blog/bali-transportation-guide-car-rental/)
 
 - 不建议跨年夜自己骑摩托车
-- 一定要移动就下午出发，并提前取好现金，热门区 ATM 可能被取空。
+- 一定要移动就下午出发，并提前领好现金，热门区 ATM 可能被取空。
 
 > 换汇方式见 [印尼/巴厘岛换汇：直接换 vs 先换美金再换印尼盾，哪个划算？](https://gobaligo.id/zh-cn/blog/bali-currency-exchange-tips/)
 
@@ -242,7 +242,7 @@ Jimbaran视野最宽；Seminyak、Legian、Kuta、Berawa、Batu Bolong、Melasti
 
 ## 结语
 
-跨年夜的巴厘岛可以很疯，也可以很安静，关键是把住宿和活动绑在同一区。派对咖锁定坎古或乌鲁瓦图，亲子走努沙杜瓦或金巴兰，想清静就往乌布、东部或北部走，北部可看〔[15个前往巴厘岛北部旅游的小贴士](https://gobaligo.id/zh-cn/blog/north-bali-travel-guide/)〕。票价、卡司与时间可能调整，下单前请再到各场馆官网确认。
+跨年夜的巴厘岛可以很疯，也可以很安静，关键是把住宿和活动绑在同一区。派对咖选坎古或乌鲁瓦图，亲子走努沙杜瓦或金巴兰，想清静就往乌布、东部或北部走，北部可看〔[15个前往巴厘岛北部旅游的小贴士](https://gobaligo.id/zh-cn/blog/north-bali-travel-guide/)〕。票价、卡司与时间可能调整，下单前请再到各场馆官网确认。
 
 {{block:戶外}}
 

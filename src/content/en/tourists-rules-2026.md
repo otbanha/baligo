@@ -1,15 +1,16 @@
 ---
 title: >-
-  Must-read before going to Bali—2027's latest tourist ban, people have actually
-  been deported for this
+  Must-See Before Going to Bali — The Latest 2027 Tourist Ban, People Have
+  Actually Been Deported for This
 slug: tourists-rules-2026
 description: >-
-  Essential reading before visiting Bali in 2027! Official tourist regulations
-  have been fully upgraded, covering visas, motorcycle licenses, and temple
-  etiquette. Tourist tax of 150,000 IDR, fines for riding without a license, and
-  deportation for desecrating sacred sites—1,430 people have already been
-  expelled for violations. From dress codes to environmental rules, knowing
-  these new regulations will help you avoid trouble.
+  Essential Reading Before Visiting Bali in 2027! Official tourist regulations
+  have been fully upgraded, from visas and motorcycle licenses to temple
+  etiquette. The tourist tax is 150,000 IDR, riding a motorcycle without a
+  license gets you fined, and desecrating sacred sites leads to deportation —
+  1,430 people have already been expelled for violations. From dress codes to
+  environmental rules, knowing these new regulations will help you avoid
+  trouble.
 pubDate: 2026-07-27T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 8
@@ -29,69 +30,68 @@ heroImage: >-
   https://images.gobaligo.id/images/2026-07/1785165954343-bali-rules-for-tourist-6a6597f34e457-1024x683.webp
 imageAlt: ''
 originalUrl: ''
-newsCategory: ''
 source: ''
 sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: cc7c2e5a3357d3641d55e37c6e7b250a
+_srcHash: c6f5451a358aaa406861ec76a966c50e
 ---
-Update: July 27, 2026
+Update: 2026/07/27
 
-Have you ever thought that riding a rented scooter in Bali or wearing skimpy clothes to a temple—seemingly ordinary tourist behaviors—could now land you on a wanted list?
+Have you ever thought that renting a scooter in Bali or wearing skimpy clothes to a temple — seemingly ordinary tourist behavior — could now land you on a wanted list?
 
-To be honest, I only recently realized that Bali is no longer the 'relaxed' travel destination it used to be. Since the government released its first wave of tourist regulations in 2023, and updated them in 2025, local authorities have become very specific about what's expected of visitors—they've even set up a complaint hotline on WhatsApp (+62 812-8759-0999). If a local reports you, the police can freeze your passport within 24 hours.
+To be honest, I only recently realized that Bali is no longer the 'relatively relaxed' tourist destination it used to be. Since the government released its first wave of tourist regulations in 2023, and updated them in 2025, local authorities have become very specific about what they expect from visitors — they've even set up a complaint hotline on WhatsApp (+62 812-8759-0999). If a local reports you, the police can freeze your passport within 24 hours.
 
-## Why has Bali suddenly gotten stricter? The numbers speak for themselves
+## Why Has Bali Suddenly Gotten So Strict? The Numbers Speak for Themselves
 
-Last year, Bali welcomed 6.3 million international tourists, accounting for more than half of Indonesia's total foreign visitors. With that volume came trouble—illegal work, visa overstays, desecration of sacred sites, littering, and even tourists getting involved in transnational crime.
+Last year, Bali welcomed 6.3 million international tourists, accounting for more than half of Indonesia's total foreign visitors. With that volume came destruction — illegal work, visa overstays, desecration of sacred sites, littering, and even tourists involved in transnational crime.
 
-Indonesia's Immigration Director General, Silmy Karim, put it bluntly: 'Some foreigners are even involved in cross-border crime; some resist arrest, and others show no respect for Balinese traditions.' The data behind his words is even more striking—from January to September 2024 alone, 378 foreigners were deported; by 2025, that number had surged to around 1,430.
+Indonesia's Immigration Director General, Silmy Karim, put it bluntly: 'Some foreigners are even involved in transnational crime; some resist arrest, and others disrespect Bali's traditions.' The data behind his words is even more staggering — from January to September 2024 alone, 378 foreigners were deported; by 2025, the number of deportations skyrocketed to around 1,430.
 
-## What you need to know: Must-dos for visiting Bali
+## What You Need to Know: Must-Do Things Before Going to Bali
 
-- **Pay the tourist tax**: 150,000 IDR (about USD$5), to be paid before departure or upon arrival. Without it, you won't be able to enter attractions like Uluwatu Temple or the rice terraces.
-- **Dress appropriately**: Always wear a sarong when visiting temples, covering your shoulders and knees. Especially near the main shrine area, it's completely off-limits—only local worshippers can enter.
-- **Ride legally**: Have an international or Indonesian driver's license, and wear a helmet. No valid license? Police are cracking down hard on this now.
-- **Respect local culture**: Behave respectfully around temples, monuments, and sacred sites. Don't climb on sacred structures for photos—this has already led to several tourists being deported on the spot.
-- **Go green**: Avoid plastic bags, plastic straws, and Styrofoam containers. These are now explicitly banned in Bali.
-- **Use authorized currency exchange**: Only exchange money at bank-authorized outlets. Street-side black market exchangers might offer better rates, but if you're caught, you could face fines or even jail time.
+- **Pay the Tourist Tax**: 150,000 IDR (about USD$5), to be paid before departure or upon arrival. If you don't pay, you won't be able to enter attractions like Uluwatu Temple and the rice terraces.
+- **Dress Appropriately**: When visiting temples, you must wear a sarong and cover your shoulders and knees. Especially near the sanctuary area, it's completely off-limits—only local worshippers are allowed in.
+- **Ride Legally**: Have an international driver's license or an Indonesian one, and wear a helmet. No official license? Police are cracking down hard on this now.
+- **Respect Local Culture**: Behave respectfully around temples, monuments, and sacred sites. In particular, don't climb on sacred structures for photos—this has already led to several tourists being deported on the spot.
+- **Go Green**: Avoid plastic bags, plastic straws, and Styrofoam containers. These are now explicitly banned in Bali.
+- **Use Authorized Money Changers**: Only go to bank-authorized exchange offices. Street-side black market exchangers might offer better rates, but if you're caught, you'll face fines and even jail time.
 
 https://youtube.com/shorts/lh2vbLWkzyE
 
-## What Are the Most Common Mistakes Tourists Make?
+## What Are the Most Common Tourist Mistakes?
 
-Honestly, the most frequent violations boil down to these:
+Honestly, these are the most frequent violations:
 
-1. **Riding a scooter without a license** — still the top excuse
-2. **Inappropriate attire at temples** — Uluwatu Temple and Tanah Lot Temple turn away improperly dressed visitors daily
-3. **Climbing sacred sites for Instagram shots** — there have already been several cases of immediate deportation, no joke
-4. **Overstaying a visa** — the biggest contributor to annual deportations
-5. **Using black market currency exchange** — getting caught means not just a fine, but a record on file
+1. **Riding a scooter without a license** —still the top reason
+2. **Inappropriate attire at temples** —Uluwatu Temple and Tanah Lot Temple are constantly turning away improperly dressed visitors
+3. **Climbing sacred sites for Instagram photos** —there have been several cases of on-the-spot deportation, no joke
+4. **Overstaying a visa** —the biggest contributor to annual deportations
+5. **Using black market money changers** —if caught, you'll not only be fined but also have a record filed
 
-## Why Are Scooter Riders Under Police Scrutiny?
+## Why Are Scooter Riders Becoming a Police Target?
 
-In just two weeks from February to March 2023, over 170 foreign tourists were pulled over for traffic violations—drunk driving, speeding, fake license plates, you name it. The Governor of Bali made a blunt statement: 'Tourists should just be tourists, not ride scooters everywhere without shirts, helmets, licenses, and while breaking traffic rules.'
+In just two weeks from February to March 2023, over 170 foreign tourists were stopped for traffic violations—drunk driving, speeding, fake license plates, you name it. Bali's governor at the time made a blunt statement: 'Tourists should just be tourists, not ride scooters everywhere without shirts, helmets, licenses, and breaking traffic rules.'
 
-Although there's no full ban on scooter rentals yet, the policy direction is clear—if you ride, you need a valid license, full gear, and must follow the rules. The cost of violations is now far higher than before.
+Although there's no official blanket ban on scooter rentals yet, the policy direction is clear—if you want to ride, you need a valid license, full gear, and must follow the rules. The consequences for violations are now far more severe than before.
 
 https://youtu.be/lIV-T2jYhVk
 
-## What Happens If You Get Caught? Can You Really Be Deported?
+## What happens if you get caught? Will you really be deported?
 
-Haven't paid the tourist tax? You won't get into popular attractions. Disrespect sacred sites, cause repeated trouble, or work illegally? Expect fines, prosecution, and deportation in one go.
+Didn't pay the tourist tax? You can't enter popular attractions. Desecrated a sacred site, caused repeated trouble, or worked illegally? Expect fines, prosecution, and deportation—all in one package.
 
-And now there's even a reporting system—if locals report you via WhatsApp, the police will launch an investigation. In serious cases, it takes just 24 to 48 hours from the report to having your passport frozen.
+And now there's a reporting system—if locals report you via WhatsApp, the police will launch an investigation. For serious cases, it takes just 24 to 48 hours from a report to having your passport frozen.
 
-Bali Governor Wayan Koster put it bluntly: 'Bali is a beautiful and sacred place. We show respect to tourists, and we hope tourists will return that same respect.'
+Bali Governor Wayan Koster put it plainly: 'Bali is a beautiful and sacred place. We show respect to tourists, and we hope tourists will show the same respect in return.'
 
 ## Honestly, understanding these rules benefits everyone
 
-Actually, you don't need to think of these rules as 'Bali making things difficult for tourists.' Locals are also troubled by tourism pollution and environmental damage—motorbike rental shops popping up everywhere, trash piling up, sacred sites being trampled like tourist attractions. To some extent, these rules are about protecting the island itself and preserving the dignity of local culture.
+You don't have to think of these rules as 'Bali making things hard for tourists.' Locals are also troubled by tourism pollution and environmental damage—scooter rental shops popping up everywhere, trash piling up, sacred sites being trampled like ordinary attractions. These rules, in a way, protect the island itself and preserve the dignity of local culture.
 
-Most well-behaved tourists won't be affected at all. Taking ten minutes to learn these rules beforehand, along with a respectful attitude toward local culture, is usually more than enough.
+Most law-abiding tourists won't be affected at all. Taking ten minutes to learn these rules beforehand, along with a respectful attitude toward local culture, is usually enough.
 
 Seriously, spending a bit of time reading this list before you leave will save you a ton of trouble on your trip.
 

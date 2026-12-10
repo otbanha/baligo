@@ -1,13 +1,14 @@
 ---
 title: >-
-  How to Take the Most Time Off in 2027? Plan Around Lunar New Year, Teachers'
-  Day, and New Year's Eve for the Ultimate Bali Getaway!
+  How to plan your 2027 leave for maximum vacation? Line up Lunar New Year,
+  Teachers' Day, and New Year's Eve for an unforgettable Bali getaway!
 slug: 2027-leave-plan-bali
 description: >-
-  Before booking flights for 2027, hold on. We've mapped out the best leave
-  dates and break periods for Lunar New Year, Teachers' Day, and year-end New
-  Year's Eve—including a plan that stretches into 2027. Once your leave is
-  sorted, then fly to Bali.
+  If you're planning to travel abroad in 2027, don't rush to buy plane tickets
+  just yet. We've compiled all the best leave dates and holiday periods for
+  Lunar New Year, Teachers' Day, and the year-end New Year's Eve, including
+  plans that stretch into 2028's New Year's Day—so you can sort out your leave
+  before flying to Bali.
 pubDate: 2026-11-08T00:00:00.000Z
 pubHour: 20
 category:
@@ -32,79 +33,80 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: 4a16432b3f843c830de58bd9afa2dc69
+_srcHash: 62a313dab1dceaaf57ca9969bb69a6f2
 ---
-Living in Indonesia, I often hear friends from Taiwan say, 'I really want to go, but I can't get the time off.'
 
-I've realized the issue isn't usually about whether you can go—it's about not planning your leave right. You browse flights endlessly, only to hit a wall at work, and it stings.
+Living in Indonesia, I often hear friends from Taiwan say, 'I really want to go, but I can't get time off.'
 
-So this post won't talk about attractions—just dates. I've lined up three key windows in 2027 worth securing. Save this first, then decide if you're flying to Bali.
+Later, I realized the issue isn't usually about 'whether you can go,' but rather that the leave wasn't planned right. You browse flights endlessly, only to get stuck at the company approval stage—heartbreaking and wasteful.
+
+So this article won't talk about attractions first—just dates. I've lined up three key periods in 2027 worth securing. Save this first, then decide if you want to fly to Bali.
 
 ![raw-image](https://images.gobaligo.id/images/2026-11/1794017643212-15512.jpg)
 
-## First, the Bottom Line: Three Windows
+## Quick Take: Three Key Periods
 
-I've turned the year's leave plans into three charts. Each answers one question:
+I've turned the year's leave plans into three charts, each answering one question:
 
-- Which days to request off
-- From which date to which date you can be off
-- Which plans cross into the previous or next year
+- Which days to take off
+- What dates you can start and end your vacation
+- Which plans cross over into the previous or next year
 
 ## 🧧 Chinese New Year: Take 2 Days Off, Enjoy 11 Days Off
 
 - **Days to take off:** Feb 11–12
 - **Days off:** Feb 4–14
 
-This is the longest break of the year. With such a rare stretch of free time, I’d suggest not cramming your schedule—find a villa with a pool in Bali, sleep in until you naturally wake up, and spend afternoons lounging by the water. Bali is perfect for this kind of getaway.
+This is the longest break of the year. With such a rare stretch of free time, I'd suggest not cramming your schedule—find a villa with a pool, sleep in until you naturally wake up, and lounge by the water in the afternoon. Bali is perfect for this kind of slow-paced getaway.
 
-## 📚 Teachers' Day: Take 1 Day Off, Enjoy 4 Days Off
+## 📚 Teacher's Day: Take 1 Day Off, Enjoy 4 Days Off
 
 - **Days to take off:** Sep 27
 - **Days off:** Sep 25–28
 
-Taking just one day off means your boss is less likely to frown. Though the time is short, it’s enough to fly to Bali, clear your mind, and come back ready for work.
+Taking just one day off means your boss is less likely to frown. Though the time is short, it's enough for a quick trip to Bali to clear your mind and come back ready for work.
 
-## 🎆 New Year's Eve 2027: Take 4 Days Off, Enjoy 10 Days Off
+## 🎆 2027 New Year's Eve: Take 4 Days Off, Enjoy 10 Days Off
 
 - **Days to take off:** Dec 27–30, 2027
-- **Available Leave:** 2027/12/24 – 2028/1/2
+- **Available dates:** 2027/12/24 – 2028/1/2
 
-Bali is buzzing at the end of the year—beaches and restaurants everywhere are filled with New Year's Eve vibes. If you've been thinking about counting down somewhere different, this stretch is worth planning ahead for.
+Bali is buzzing at the end of the year, with a festive New Year's vibe everywhere from the beaches to the restaurants. If you've been thinking about counting down somewhere different, this stretch is worth planning ahead for.
 
-## 📌 The Easiest One to Miss
+## 📌 The one that's easiest to overlook
 
-If you're aiming to welcome 2027's New Year, pay attention here.
+If you're aiming to welcome New Year's Day 2027, pay attention here.
 
-If you take leave from **2026/12/28 to 12/31**, combined with the 2026 Constitution Day holiday, you can enjoy a break from **2026/12/25 to 2027/1/3—10 days in total**.
+If you take leave from **2026/12/28 to 12/31**, combined with the 2026 Constitution Day holiday, you can enjoy a break from **2026/12/25 to 2027/1/3 — a total of 10 days**.
 
-⚠️ Key point: These 4 days of leave must be taken in **2026**, not 2027. Many people only look at next year's calendar and end up missing this window.
+⚠️ Key point: These 4 days of leave must be taken in **2026**, not 2027. Many people only focus on next year's calendar and miss this window.
 
 {{block:戶外}}
 
-## A Few Things to Confirm Before Planning Leave
+## A few things to confirm before planning your leave
 
-- The above is based on Saturday and Sunday as rest days, with compensatory holidays calculated according to the government calendar.
-- The 'days off' include your own leave—it's not an automatic long weekend.
-- For private sector and shift workers, please confirm based on applicable labor laws, employer-employee agreements, and shift schedules.
+- The above assumes weekends (Saturday and Sunday) are rest days, with compensatory holidays calculated according to the government calendar.
+- The 'leave X days for Y days off' includes the leave you take yourself; it doesn't mean such a long break exists automatically.
+- For private enterprises and shift workers, please confirm based on applicable laws, labor agreements, and shift schedules.
 
 ## My Suggested Order
 
 ![raw-image](https://images.gobaligo.id/images/2026-11/1794017856360-15513.jpg)
 
-1. First, lock in your dates
-2. Confirm your leave with the company
+1. First, lock in the dates
+2. Confirm with your company that you can take leave
 3. Once leave is approved, book flights and accommodation
-4. Share the dates with family or travel buddies to discuss together
+4. Share the dates with family or travel companions to discuss together
 
-If you reverse the order, you might end up paying for flights before your leave is approved.
+If you reverse this order, you might end up paying for flights before your leave is approved.
 
 ## One Last Question for You
 
 ![raw-image](https://images.gobaligo.id/images/2026-11/1794017857040-15514.jpg)
 
-If you could only choose one trip, would you go for the 11 days during Chinese New Year or the 10 days over New Year’s Eve?
+If you could only choose one trip, would you go for the 11 days during Chinese New Year or the 10 days over New Year's Eve?
 
-For me… just thinking about taking it slow during the Chinese New Year stretch already has me tempted. 🌴
+For me... just thinking about taking it slow during the Spring Festival already has me tempted. 🌴
 
 > [Bali Trip Planner Tool](https://gobaligo.id/en/trip-planner/)
 

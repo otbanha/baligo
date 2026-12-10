@@ -25,7 +25,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: 3e3668ec6ed512487eef4bf85f0eef4f
+_srcHash: 41bd222fcf406667392fac7ac4f7bd2e
 ---
 
 每个飞过巴厘岛伍拉莱国际机场（I Gusti Ngurah Rai International Airport）的人，大概都有一个共同的痛苦回忆——尤其是旺季或航班高峰时段，从入境海关排到行李转盘，整个过程动辄一两个小时起跳。老实说，飞机一落地就被困在排队人龙里，假期心情直接打对折。
@@ -36,7 +36,7 @@ _srcHash: 3e3668ec6ed512487eef4bf85f0eef4f
 
 这次主导改革的是巴厘岛伍拉莱机场第一特别移民办公室（Class I Special Immigration Office），他们已经正式宣布要彻底重组国际入境区的旅客动线。
 
-移民办公室主管 Bugie Kurniawan 坦言，伍拉莱机场目前的入境配置跟雅加达的苏卡诺哈达机场（Soekarno-Hatta Airport）不一样，这边的入境通道相对较短，导致塞车状况特别严重。
+移民办公室主管 Bugie Kurniawan 坦言，伍拉莱机场目前的入境配置跟雅加达的苏加诺哈达机场（Soekarno-Hatta Airport）不一样，这边的入境通道相对较短，导致拥堵状况特别严重。
 
 新的动线设计核心很简单：**让所有旅客一下飞机就直奔移民查验，不再走冤枉路**。
 
@@ -63,7 +63,7 @@ _srcHash: 3e3668ec6ed512487eef4bf85f0eef4f
 
 为了让入境顺畅，飞巴厘岛前最好把这些事先做完：
 
-- **申请 eVOA 电子落地签**（建议出发前两周办理）：费用 IDR 500,000（约 USD$32），有效期 30 天，可在线延签一次再加 30 天
+- **申请 eVOA 电子落地签**（建议出发前两周办理）：费用 IDR 500,000（约 USD$32），有效期 30 天，可在线延期一次再加 30 天
 - **填写 All Indonesia App 的入境卡与海关申报**
 - **缴纳巴厘岛观光税**（在 LoveBali 网站或 App 上完成）
 - **QR Code 准备好**：登机前后手机画面要能随时调出来
@@ -72,7 +72,7 @@ _srcHash: 3e3668ec6ed512487eef4bf85f0eef4f
 
 ![](https://static.bali.live/uploads/210133/responsive-images/IMG_7139___responsive-avif_768_442.avif)
 
-这部分是配合最近 MV Hondius 邮轮上的汉他病毒（Hantavirus）疫情而做的补强：
+这部分是配合最近 MV Hondius 邮轮上的汉坦病毒（Hantavirus）疫情而做的补强：
 
 - 国际入境大厅新增 **2 台热感应扫描器**
 - 国内入境区也加装 **1 台热感应扫描器**
@@ -95,7 +95,7 @@ _srcHash: 3e3668ec6ed512487eef4bf85f0eef4f
 3. **观光税**（IDR 150,000）出发前在 LoveBali App 缴完，入境时不用再现场排队
 4. 抵达后 **直接走 autogate 自动通关**，您的护照符合资格的话，整个过程真的只要几秒钟
 
-![我们的建议](https://images.gobaligo.id/images/2026-05/1779192487274-_3_1_.png)
+![我們的建議](https://images.gobaligo.id/images/2026-05/1779192487274-_3_1_.png)
 
 说真的，巴厘岛这几年在观光基础设施建设上的进步速度很惊人，从机场、乌鲁瓦图（Uluwatu）的交通改善，到库塔（Kuta）海滩的升级计划，看得出来他们真的有心要把这座岛打造成国际级的旅游枢纽。
 

@@ -1,16 +1,16 @@
 ---
 title: >-
-  【2027 Bali Travel Warning】Krisis Sampah Makin Parah: Setelah TPA Besar
-  Ditutup, Kondisi Jalan, Dampak ke Wisatawan & Tips Travel Ramah Lingkungan
+  【2027 Peringatan Wisata Bali】Krisis Sampah Meningkat: Setelah TPA Besar
+  Ditutup, Kondisi Jalan, Dampak ke Wisatawan, dan Tips Wisata Ramah Lingkungan
 slug: bali-waste-crisis-2026
 description: >-
-  Keindahan di balik kekhawatiran! Dengan ditutupnya TPA utama Bali, masalah
-  sampah di pulau ini semakin mendekati titik kritis. Artikel ini akan mengajak
-  kamu melihat langsung kondisi jalanan saat ini, kawasan wisata mana yang
+  Kekhawatiran di Balik Keindahan! Dengan ditutupnya TPA utama Bali, masalah
+  sampah di pulau ini semakin mendekati titik kritis. Artikel ini akan
+  mengajakmu melihat langsung kondisi jalan saat ini, kawasan wisata mana yang
   paling terdampak, dan bagaimana traveler bisa melindungi Pulau Dewata ini
-  lewat aksi sederhana seperti 'kurangi plastik' dan dukung hotel ramah
-  lingkungan. Lihatlah ketangguhan dan perubahan Bali di tengah krisis, jadilah
-  traveler yang bertanggung jawab.
+  dengan aksi 'kurangi plastik' sederhana dan mendukung hotel ramah lingkungan.
+  Di tengah krisis, lihatlah ketangguhan dan perubahan Bali, jadilah traveler
+  yang bertanggung jawab.
 pubDate: 2026-05-10T00:00:00.000Z
 pubHour: 18
 category:
@@ -33,75 +33,75 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: d02ad24dfa5b6bac230ad9c1028ec777
+_srcHash: d98059991f82e8479a786b8f55ad7220
 ---
 
-Kalau akhir-akhir ini kamu cari berita tentang Bali, mungkin kamu lihat gambar-gambar ini: tumpukan sampah setinggi pinggang di pinggir jalan, sungai yang bau busuk, warga bakar sampah di lahan kosong, ratusan truk sampah demo di depan kantor gubernur...
+Kalau kamu baru-baru ini cari berita tentang Bali, mungkin lihat pemandangan seperti ini: tumpukan sampah setinggi pinggang di pinggir jalan, sungai yang bau busuk, warga bakar sampah di lahan kosong, ratusan truk sampah demo di depan kantor gubernur...
 
-Ini bukan desa terpencil, lho — ini terjadi di Denpasar, Kuta, jantung pariwisata Bali yang paling ramai.
+Ini bukan desa terpencil, tapi terjadi di Denpasar, Kuta, jantung pariwisata paling ramai di Bali.
 
-Pemicu masalahnya adalah TPA tua berusia 40 tahun yang sudah di ujung jalan.
+Pemicu masalahnya adalah TPA tua berusia 40 tahun yang menuju akhir masa pakainya.
 
-## TPA Suwung: Bom Waktu Besar yang Bertahan 40 Tahun
+## TPA Suwung: Bom Besar yang Bertahan 40 Tahun
 
-TPA Suwung terletak sekitar 10 km di timur laut Bandara Internasional Denpasar. Dulu, tempat ini mengolah hampir 1.000 ton sampah per hari — bukan cuma dari Kota Denpasar, tapi juga dari Kabupaten Badung, Gianyar, Tabanan. Artinya, hampir seluruh sampah dari kawasan wisata utama Bali selatan berakhir di sini.
+TPA Suwung terletak sekitar 10 km timur laut Bandara Internasional Denpasar, dulu memproses hampir 1.000 ton sampah setiap hari. Sampah yang diterima bukan cuma dari Kota Denpasar, tapi juga dari kabupaten Badung, Gianyar, Tabanan — artinya, hampir semua sampah dari kawasan wisata utama Bali selatan dibuang ke sini.
 
-Masalahnya, TPA ini sudah kelebihan kapasitas sejak lama. Menurut Nur Azizah, ahli pengelolaan sampah dari Universitas ... (nama universitas tidak disebut), sampah organik di Suwung mencapai 70% — ini sangat berbahaya. Penumpukan sampah organik dalam jangka panjang menghasilkan metana yang bisa memicu ledakan dan longsor. Kecelakaan seperti ini sudah terjadi beberapa kali. Pada Maret lalu, TPA terbesar di Indonesia (di pinggiran Jakarta) longsor dan menewaskan 7 orang.
+Masalahnya, TPA ini sudah kelebihan kapasitas. Pakar manajemen sampah Universitas Udayana, Nur Azizah, menunjukkan bahwa sampah organik di Suwung mencapai 70%, ini sangat berbahaya — penumpukan sampah organik dalam jangka panjang menghasilkan metana, yang bisa memicu ledakan dan longsor. Kecelakaan seperti ini sudah terjadi beberapa kali, Maret lalu TPA terbesar di Indonesia (di pinggiran Jakarta) longsor dan menewaskan 7 orang.
 
-## 1 April: Larangan Tanpa Persiapan Matang
+## 1 April: Larangan Tanpa Persiapan
 
-Mulai 1 April 2026, TPA Suwung berhenti total menerima sampah organik, dan direncanakan tutup permanen pada 1 Agustus. Kebijakannya bagus, tapi masalahnya di lapangan: solusi alternatifnya belum siap sama sekali.
+Mulai 1 April 2026, TPA Suwung berhenti total menerima sampah organik, dan direncanakan tutup permanen pada 1 Agustus. Kebijakannya bagus, tapi masalahnya di lapangan: solusi alternatif belum siap sama sekali.
 
-Hasilnya bisa ditebak. Sampah mulai menumpuk di jalanan, menarik tikus berkumpul, bau busuk menyebar; warga yang sudah kehabisan akal mulai membakar sampah di halaman rumah atau lahan kosong di dekatnya, asap hitam menyengat yang dihasilkan sudah menimbulkan kekhawatiran kesehatan masyarakat.
+Hasilnya bisa ditebak. Sampah mulai menumpuk di jalanan, mengundang tikus berkumpul, bau busuk menyebar; warga yang buntu mulai membakar sampah di halaman rumah atau lahan kosong di dekatnya, asap hitam menyengat yang dihasilkan sudah menimbulkan kekhawatiran kesehatan masyarakat.
 
-Penduduk Denpasar, Tyas Ardi, bilang: "Orang-orang di dekat rumahku terus membakar sampah, asapnya memenuhi udara, bau plastik terbakar bikin khawatir banget."
+Warga Denpasar, Tyas Ardi, bilang: 'Orang-orang di dekat rumahku terus membakar sampah, asap memenuhi udara, bau busuk plastik terbakar bikin khawatir banget.'
 
-Bukan cuma rumah tinggal, di pinggir jalan, sungai, taman, bahkan sekitar sekolah juga mulai ada tumpukan sampah. Di beberapa tempat, sampah sudah berminggu-minggu bahkan berbulan-bulan tidak diangkut.
+Bukan cuma rumah tinggal, di pinggir jalan, sungai, taman, bahkan sekitar sekolah juga ada tumpukan sampah. Di beberapa tempat, sampah sudah berminggu-minggu, bahkan berbulan-bulan tidak diangkut.
 
-![1 April: Larangan Tanpa Persiapan Matang](https://images.gobaligo.id/images/2026-05/1778410715936-875170398066f6d1c6425d0677782900183c626ac4476a62b5884ef1cec23261.webp)
+![4 月 1 日：一道沒有配套的禁令](https://images.gobaligo.id/images/2026-05/1778410715936-875170398066f6d1c6425d0677782900183c626ac4476a62b5884ef1cec23261.webp)
 
-## Dilema Sopir Truk Sampah: Sudah Diangkut, Tapi Mau Dibuang ke Mana?
+## Dilema Sopir Truk Sampah: Ngambil Sampah Tapi Gak Ada Tempat Buang
 
-Lebih dari 400 sopir truk sampah bersatu, mereka langsung membawa truk-truk berisi sampah organik yang bau busuk ke depan kantor pemerintah sebagai protes.
+Lebih dari 400 sopir truk sampah bersatu, membawa truk-truk penuh sampah organik yang bau busuk langsung ke depan kantor pemerintah untuk protes.
 
-Salah satu pengunjuk rasa, I Wayan Tedi Brahmanca, menyuarakan isi hati semua petugas kebersihan: "Kalau kami tidak mengambil sampah pelanggan, itu salah kami; tapi kalau sudah diambil, kami bingung mau dibuang ke mana — ini gimana dong?"
+Salah satu pengunjuk rasa, I Wayan Tedi Brahmanca, mengungkapkan isi hati semua petugas kebersihan: 'Kalau kami tidak ambil sampah pelanggan, itu salah kami; tapi kalau sudah ambil, kami bingung mau buang ke mana — ini gimana dong?'
 
-## Di Pinggir Pantai Kuta, Kantong Sampah Menumpuk Setinggi Pinggang
+## Di Pinggir Pantai Kuta, Kantong Sampah Setinggi Pinggang
 
-Di dekat area parkir dan jalur pejalan kaki Pantai Kuta, sudah terlihat tumpukan kantong sampah. Kepala Dinas Pariwisata Pantai Kuta, I Nyoman Arya Arimbawa, bilang tim kebersihan di satu sisi membersihkan, di sisi lain masih ada yang buang sampah sembarangan, jadi nggak ada habisnya. Apalagi sampah-sampah ini kelihatannya dibawa dari luar Kuta.
+Di dekat tempat parkir dan jalur pejalan kaki Pantai Kuta, sudah ada tumpukan kantong sampah. Kepala Dinas Pariwisata Pantai Kuta, I Nyoman Arya Arimbawa, bilang tim kebersihan terus membersihkan, tapi di luar masih ada yang buang sampah sembarangan, jadi gak pernah selesai. Apalagi sampah ini kelihatannya dibawa dari luar Kuta.
 
-Wisatawan asal Australia, Justin Butcher, yang ada di lokasi bilang: "Malam hari banyak tikus di sini, baunya juga nggak enak... pemandangannya jelek banget."
+Wisatawan Australia, Justin Butcher, bilang di lokasi: 'Malam hari banyak tikus di sini, baunya tidak enak... pemandangannya jelek banget.'
 
-## Respons Pemerintah: Dibuka Sementara, Jangka Panjang Masih Misteri
+## Respons Pemerintah: Buka Sementara, Masa Depan Masih Belum Jelas
 
-Menghadapi gelombang protes, Menteri Lingkungan akhirnya mengalah. TPA Suwung sekarang hanya menerima sampah organik dua kali seminggu — tapi kebijakan darurat ini cuma bertahan sampai 31 Juli. Setelah Agustus gimana? Belum ada jawaban pasti.
+Menghadapi gelombang protes, Menteri Lingkungan akhirnya mengalah. Tempat pembuangan sampah Suwung sekarang diubah menjadi menerima sampah organik dua kali seminggu, tapi langkah darurat ini hanya bertahan sampai 31 Juli — bagaimana setelah Agustus? Belum ada jawaban yang jelas.
 
-Solusi jangka panjangnya adalah membangun fasilitas Waste-to-Energy di Benoa yang rencananya bisa mengolah 1.200 ton sampah per hari. Tapi meskipun konstruksinya lancar, butuh beberapa tahun sampai benar-benar beroperasi.
+Solusi jangka panjangnya adalah membangun fasilitas Waste-to-Energy di Benoa, yang diperkirakan bisa mengolah 1.200 ton sampah per hari. Tapi meskipun konstruksi berjalan lancar, butuh beberapa tahun untuk beroperasi.
 
-Sesuai aturan yang berlaku, siapa pun yang ketahuan membuang atau membakar sampah ilegal bisa kena hukuman penjara maksimal tiga bulan dan denda Rp50 juta (sekitar USD$3.200). Tapi banyak warga bilang mereka nggak punya pilihan lain.
+Berdasarkan peraturan yang berlaku, siapa pun yang tertangkap membuang atau membakar sampah ilegal bisa menghadapi hukuman penjara maksimal tiga bulan dan denda Rp50 juta (sekitar USD$3.200). Tapi banyak warga bilang, mereka nggak punya pilihan lain.
 
-## Testimoni Langsung dari Member Grup Kami
+## Testimoni Langsung dari Anggota Grup Kami
 
-Data dan berita itu satu hal, tapi pengalaman orang yang benar-benar ke sana beda lagi. Member grup kami yang baru balik dari Taiwan, **Zhang Changyong**, bilang "nggak ada pengaruh", **Li Yingjie** juga bilang "nggak kok"; **Fiona Wu** yang baru dua hari lalu ke Sanur juga bilang masih oke.
+Data dan berita itu satu hal, tapi pengalaman orang yang benar-benar ke sana lain lagi. Anggota grup kami yang baru pulang dari Taiwan, **Zhang Changyong**, bilang 'nggak ada pengaruh', **Li Yingjie** juga bilang 'nggak kok'; **Fiona Wu** yang pergi ke Sanur dua hari lalu juga bilang masih oke.
 
-**PeacefulNectarine** bilang dengan jujur: "Sebenernya biasa aja, orang-orang di sana emang nggak terlalu peduli lingkungan, tapi nggak sampai kotor banget atau menjijikkan."
+**PeacefulNectarine** bilang dengan jujur: 'Sebenernya masih lumayan, orang-orang di sana memang nggak terlalu peduli lingkungan, tapi nggak sampai kotor banget atau menjijikkan.'
 
-Feedback ini mencerminkan kenyataan: dampak krisis sampah sangat berbeda di tiap area. Di Nusa Dua dan Sanur, karena hotelnya padat dan pengelolaannya ketat, dampak ke pengalaman traveling masih relatif terbatas. Tapi di Kuta dan pusat kota Denpasar, masalahnya sudah keliatan banget.
+Feedback ini mencerminkan satu kenyataan: dampak krisis sampah sangat berbeda di tiap area. Di Nusa Dua dan Sanur, karena hotelnya padat dan pengelolaannya ketat, dampak ke pengalaman traveling masih relatif terbatas. Tapi di Kuta dan pusat kota Denpasar, masalahnya sudah kelihatan banget.
 
 {{block:sanur}}
 
-## Kalau Mau ke Bali Sekarang, Siap-siap Aja
+## Sekarang Pergi ke Bali? Siap-siap Mental
 
 Ini bukan berarti kamu nggak boleh pergi. Tapi kalau kamu punya rencana ke Bali dalam waktu dekat, ada beberapa hal yang perlu kamu tahu:
 
-**Prioritasin nginep di Nusa Dua atau Sanur** — hotel di dua area ini lebih ketat ngelola sampahnya, lokasinya juga bikin sampah laut susah masuk, dan lingkungan jalannya relatif lebih bersih.
+**Pilih akomodasi di Nusa Dua atau Sanur** — dua area ini hotelnya lebih ketat dalam mengelola sampah, lokasinya juga bikin sampah laut lebih susah masuk, dan lingkungan jalannya relatif lebih bersih.
 
-**Kuta dan Legian saat ini agak kurang stabil**, kalau ke sana kamu mungkin bakal nemu tumpukan sampah atau bau kurang sedap. Buat yang jijikan atau bawa anak kecil, mesti ekstra hati-hati.
+**Kondisi di sekitar Kuta dan Legian saat ini kurang stabil**, saat keluar masuk kamu mungkin akan menemukan tumpukan sampah atau bau tidak sedap. Buat kamu yang punya masalah dengan kebersihan atau bawa anak kecil, harus ekstra hati-hati.
 
-**Jangan asal kasih sampah ke 'pengepul' pinggir jalan**, karena dengan keterbatasan infrastruktur, nggak jelas banget sampah itu bakal dibuang ke mana.
+**Jangan sembarangan kasih sampah ke 'pengepul' di pinggir jalan**, karena dengan keterbatasan sumber daya, nasib sampah-sampah itu sulit dipastikan.
 
 https://youtu.be/HkZLjpiELHc?si=cOJVc9UYQS7FklHv
 
-Krisis penutupan TPA di Bali ini, intinya adalah akibat dari utang infrastruktur yang menumpuk selama puluhan tahun. Kebijakan jalan duluan, tapi pendukungnya belum siap — yang repot ya warga dan pengelola sampah di lapangan. Soal kondisi setelah Agustus, belum ada yang bisa pastiin — pulau ini lagi berlomba dengan waktu.
+Krisis yang dipicu penutupan tempat pembuangan sampah di Bali ini, pada akhirnya adalah akibat dari utang infrastruktur selama puluhan tahun yang meledak sekaligus. Kebijakan berjalan di depan kesiapan, yang susah adalah warga dan pengelola sampah yang terjepit di tengah. Situasi setelah Agustus nggak ada yang bisa pastikan — pulau ini sedang berlomba dengan waktu.
 
 {{block:dua}}

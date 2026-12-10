@@ -25,13 +25,14 @@ heroImage: 'https://images.gobaligo.id/images/2026-06/1781587544726-uluwatu_temp
 originalUrl: 'https://vocus.cc/article/678b1d81fd89780001f7fe4d'
 update: 2026/05/22
 lang: zh-cn
-_srcHash: c19eaed328fe0b96a0e23b9225289e7b
+_srcHash: PENDING_RETRY_a14844904baaa6038d0dc075f80adba8
+_translateAttempts: 1
 ---
-**先说结论**：乌鲁瓦图庙门票成人 **Rp 60,000**，卡恰火舞另外购票 **Rp 150,000**（每天 18:00-19:00 与 19:00-20:00 两场，建议提前买 Klook 优惠票并早点入场占位）。园内有野生猕猴会抢太阳眼镜、手机等贵重物品，收好随身物品最重要；若被抢走，用花生或香蕉“交易”通常能换回。进入寺庙需穿纱笼（入口免费租借）。
+**先讲结论**：乌鲁瓦图庙门票成人 **Rp 60,000**，卡恰火舞另外购票 **Rp 150,000**（每天 18:00-19:00 与 19:00-20:00 两场，建议提前买 Klook 优惠票并早点入场卡位）。园内有野生猕猴会抢太阳眼镜、手机等贵重物品，收好随身物品最重要；若被抢走，用花生或香蕉「交易」通常能换回。进入寺庙需穿纱笼（入口免费租借）。
 
 > 想比价更多景点门票？可以到 **[巴厘岛门票票价总表](/zh-cn/tickets/)** 看看，49 个热门景点都附 Klook／Agoda／Trip.com 订票链接。
 
-乌鲁瓦图庙（Uluwatu Temple）已成为旅客们广为熟知的目的地，当地人称之为「Pura Luhur Uluwatu」。这座寺庙不仅提升了巴厘岛南部景点的知名度，更因其独特的地理位置与文化意义而备受推崇。寺庙坐落于97米高的悬崖之上，不仅是信徒的朝圣地，更提供了令人惊叹的壮丽景色，绝对会让你大开眼界。在这篇乌鲁瓦图庙旅游指南中，我将为你提供所有必备信息，帮助你更好地规划行程，包括门票价格、历史背景、参观时的穿着建议等。准备好展开一场冒险了吗？让我们开始吧！
+乌鲁瓦图庙（Uluwatu Temple）已成为旅客们广为熟知的目的地，当地人称之为「Pura Luhur Uluwatu」。这座寺庙不仅提升了巴厘岛南部景点的知名度，更因其独特的地理位置与文化意义而备受推崇。寺庙坐落于97米高的悬崖之上，不仅是信徒的朝圣地，更提供了令人惊叹的壮丽景色，绝对会让你大开眼界。在这篇乌鲁瓦图庙旅游指南中，我将为你提供所有必备信息，帮助你更好地规划行程，包括门票价格、历史背景、参访时的穿着建议等。准备好展开一场冒险了吗？让我们开始吧！
 
 ![【峇里島景點】烏魯瓦圖廟情人崖全攻略：卡恰舞火舞搶票、落日卡位與野生獼猴避雷指南](https://images.gobaligo.id/vocus/vocus_0942869a24bc2de969579c4727678bef.jpg)
 
@@ -70,9 +71,9 @@ _srcHash: c19eaed328fe0b96a0e23b9225289e7b
 
 ***
 
-## **乌鲁瓦图庙的参观指南：入口、森林与猴子**
+## **乌鲁瓦图庙的参访指南：入口、森林与猴子**
 
-当你踏入乌鲁瓦图寺，你将进入一个不同的世界——这里有令人屏息的美景，还有调皮的猴子。以下是你需要知道的信息，以确保你的参观安全且愉快。
+当你踏入乌鲁瓦图寺，你将进入一个不同的世界——这里有令人屏息的美景，还有调皮的猴子。以下是你需要知道的信息，以确保你的参访安全且愉快。
 
 ![烏魯瓦圖廟的參訪指南：入口、森林與猴子](https://images.gobaligo.id/vocus/vocus_a6b613c677f33ef44de0d9ba843cb008.jpg)
 
@@ -86,7 +87,7 @@ _srcHash: c19eaed328fe0b96a0e23b9225289e7b
 - **如果猴子抢走你的物品**：不要惊慌，猴子很喜欢「交易」，给它们一些花生或香蕉可能会让它们归还物品。如果无效，可以请保安或当地人帮忙。
 - **保持在步道上**：请遵循标记的路径，避免偏离路线。猴子通常会待在这些区域附近，偏离路线可能会让你成为不受欢迎的入侵者。
 - **安全喂食猴子**：如果你想喂食猴子，请小心进行，最好从安全距离投掷食物。
-- **小心手机、相机**：如果你要在这里拍照，最好就是有一个人在旁边戒备猴子的靠近！以免你专心构图的时候，手机或相机被抢走！
+- **小心手机、相机**：如果你要在这里拍照，最好有一个人在旁边戒备猴子的靠近！以免你专心构图的时候，手机或相机被抢走！
 
 https://youtube.com/shorts/tpPWsvsH-Eo
 
@@ -129,11 +130,11 @@ https://youtube.com/shorts/tpPWsvsH-Eo
 ## **乌鲁瓦图庙的开放时间与最佳参访时间**
 
 - **开放时间**：游客可于每天早上7:00至晚上7:00参观乌鲁瓦图庙。若为祈祷目的，寺庙24小时开放。
-- **建议参观时间**：若想欣赏日落，建议于下午4:30至5:00之间抵达。若喜欢宁静的氛围，则可选择早上7:00左右到访。
+- **建议参访时间**：若想欣赏日落，建议于下午4:30至5:00之间抵达。若喜欢宁静的氛围，则可选择早上7:00左右到访。
 
 ***
 
-## **乌鲁瓦图庙的门票与凯卡克舞表演信息**
+## **乌鲁瓦图庙的门票与凯卡克舞表演资讯**
 
 - **门票**：进入乌鲁瓦图庙需要支付门票费用，建议提前在网上查询最新价格。目前国际游客的门票价格为成人60,000印尼盾，6至12岁儿童40,000印尼盾，6岁以下儿童免费入场。此门票费用不包含卡洽火舞表演的入场费。印尼本地游客可享有小幅折扣，成人票价为30,000印尼盾，儿童票价为15,000印尼盾。
 
@@ -144,10 +145,10 @@ https://youtube.com/shorts/tpPWsvsH-Eo
 
 ***
 
-## **参观乌鲁瓦图庙的实用建议**
+## **参访乌鲁瓦图庙的实用建议**
 
 1. **穿着要求**：进入寺庙需穿着纱笼与腰带，可在入口处免费租借。
-2. **准备工作**：建议穿着舒适防滑的鞋子，并携带帽子、雨伞与水壶以应对天气变化。
+2. **准备工作**：建议穿着舒适防滑的鞋子，并携带帽子、雨伞与水瓶以应对天气变化。
 3. **摄影技巧**：日落时分是拍摄的最佳时机，请注意安全，远离悬崖边缘。
 
 ***
@@ -166,21 +167,21 @@ https://youtube.com/shorts/tpPWsvsH-Eo
 
 寺庙周围也有一些非常棒的住宿选择，包括：
 
-1. 阿雅娜度假村 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=6504) – 这里极尽奢华，甚至在同一片土地上还建有一座更为独特的度假村「RIMBA」。
-2. 宝格丽度假村巴厘岛 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=77182) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-926153/bvlgari-resort-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/TSgka4Qj) – 拥有令人惊叹的悬崖海景，提供真正世界级的体验。
-3. 阿丽拉别墅 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=148738) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-926202/alila-villas-uluwatu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/8YoSt8kN) – 岛上最令人难以置信的私人别墅群之一。
-4. 安纳塔拉乌鲁瓦图巴厘度假村 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=255129) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-981620/anantara-uluwatu-bali-resort/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/ayvjoETy) – 文化氛围浓厚，同时极尽奢华，并拥有巴厘岛最好的水疗中心之一。
-5. 巴厘岛边际度假村 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=239727) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685862/the-edge-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/wvZXpWCo) – 一家精品度假村，拥有世界上最佳的日落海景之一。
-
-***
-
-希望这篇指南能帮助你规划一次难忘的乌鲁瓦图寺之旅！
+1. 阿雅娜度假村 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=6504) – 這裡極盡奢華，甚至在同一片土地上還建有一座更為獨特的度假村「RIMBA」。
+2. 寶格麗度假村峇里島 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=77182) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-926153/bvlgari-resort-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/TSgka4Qj) – 擁有令人驚嘆的懸崖海景，提供真正世界級的體驗。
+3. 阿麗拉別墅 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=148738) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-926202/alila-villas-uluwatu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/8YoSt8kN) – 島上最令人難以置信的私人別墅群之一。
+4. 安納塔拉烏魯瓦圖峇里度假村 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=255129) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-981620/anantara-uluwatu-bali-resort/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/ayvjoETy) – 文化氛圍濃厚，同時極盡奢華，並擁有峇里島最好的水療中心之一。
+5. 峇里島邊際度假村 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=239727) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685862/the-edge-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/wvZXpWCo) – 一家精品度假村，擁有世界上最佳的日落海景之一。
 
 ***
 
 ## **常见问题**
 
+***
+
 **1. 乌鲁瓦图庙值得一游吗？**
+
+当然值得！乌鲁瓦图庙是巴厘岛最受欢迎的景点之一，原因很充分。光是美丽的日落就足以让这趟旅程物超所值，但人们选择造访乌鲁瓦图庙，还因为它是一个极具意义且有趣的地方。虽然有时会有点拥挤，但这并不影响这个位于悬崖顶端、海浪拍打下方的神奇之地的魅力。
 
 当然值得！乌鲁瓦图庙是巴厘岛最受欢迎的景点之一，原因很充分。光是美丽的日落就足以让这趟旅程物超所值，但人们选择造访乌鲁瓦图庙，还因为它是一个极具意义且有趣的地方。虽然有时会有点拥挤，但这并不影响这个位于悬崖顶端、海浪拍打下方的神奇之地的魅力。
 

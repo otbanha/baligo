@@ -1,8 +1,8 @@
 ---
 slug: 2024-bali-automated-immigration
 title: >-
-  Bali launched a facial recognition automated clearance system in 2024: e-visa
-  holders can speed through immigration.
+  Bali Launches Facial Recognition Auto-Gate System in 2024: Faster Clearance
+  for e-Visa Holders
 description: >-
   Holders of electronic visa on arrival (e-VOA) can now use the automated
   clearance system!
@@ -19,31 +19,31 @@ originalUrl: 'https://vocus.cc/article/6596cae5fd89780001f43bff'
 category:
   - 簽證通關
 lang: en
-_srcHash: 550a32ad2d6ca08c313c11cc7548e45b
+_srcHash: 9ea98757c9c48113d7a0dd52315b6460
 ---
-**Bottom line**: As long as you apply for an e-VOA online in advance, you can go directly through the **facial recognition automated clearance gates** at Bali's Ngurah Rai Airport upon arrival, skipping the queue for immigration officer stamps. The system was launched in January 2024, with 50-60 automated gates in the arrival area—the key to a fast exit is getting your e-VOA before you depart.
+**Bottom line**: If you apply for an e-VOA online in advance, upon arrival at Bali's Ngurah Rai Airport, you can go straight to the **facial recognition auto-gates** without queuing for an immigration officer to stamp your passport. The system launched in January 2024, with 50-60 auto-gates in the arrival hall—the key to a speedy exit is getting your e-VOA before you travel.
 
-**Those who apply for an e-visa online in advance can now use the automated clearance system!**
+**Those who apply for an e-Visa online in advance can now use the automated clearance system!**
 
-**Bali Airport will soon launch an automated clearance system**
+**Bali Airport to Launch Auto-Gate System Soon**
 
 Bali's Ngurah Rai International Airport has recently completed a major upgrade and will launch an automated clearance system equipped with facial recognition technology.
 
-This system has been in use for over a year at Jakarta's Soekarno-Hatta International Airport, Indonesia's capital, and has been highly successful, with the long queues for immigration stamps now a thing of the past.
+This system has been in use at Jakarta's Soekarno-Hatta International Airport for over a year with great success, eliminating the long queues for immigration stamping that were once common.
 
 ![雅加達/峇里島都採用同一套系統以加速通關](https://images.gobaligo.id/vocus/vocus_eecaa7bb2c8d6874b2bf3a371cc22716.jpg)
 
-Jakarta and Bali both use the same system to speed up clearance.
+Jakarta and Bali use the same system to speed up clearance.
 
 ➡️[Find Bali deals on Klook](https://affiliate.klook.com/redirect?aid=116349&aff_adid=794001&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fcity%2F8-bali-things-to-do%2F%3Fspm%3DHome.TopDestination%3Aany%3A%3ATopDestination%3ACard_LIST%26clickId%3De180393a33)⬅️
 
-Starting January 2024, Bali will also launch this automated clearance system. It is expected to add 50 more automated gate units within a few months, bringing the total to 80 units in the international terminal for fast clearance (50-60 automated gates for arrivals/entry; 20 for departures/exit).
+Starting January 2024, Bali will also launch this automated clearance system. Within a few months, 50 additional auto-gate units are expected to be added, bringing the total to 80 units in the international terminal for fast clearance (50-60 auto-gates for arrivals/entry; 20 for departures/exit).
 
-**Apply for Your Visa Online for a Smoother Entry**
+**Apply for Visas Online to Simplify Entry**
 
-Starting in 2024, Indonesia will encourage travelers heading to Bali to use its online immigration services. You can apply for various Indonesian visas online, and even extend your visa without having to visit an immigration office in person!
+Additionally, starting in 2024, Indonesia will encourage travelers planning to visit Bali to use online immigration services. Travelers can apply for various Indonesian visas online and also handle visa extension procedures online, eliminating the need to visit immigration offices in person!
 
-**The following visa types can now be extended online:**
+**The following visa categories can now be extended online:**
 
 - Single-entry visitor visas for vacation, family visits, and transit
 - Single-entry visitor visas for medical treatment
@@ -53,14 +53,14 @@ Starting in 2024, Indonesia will encourage travelers heading to Bali to use its 
 
 ![使用人臉辨識自動通關，幾乎完全不用排隊](https://images.gobaligo.id/vocus/vocus_0229227f2e9a31a64006a069cb8ada83.jpg)
 
-Use facial recognition for automated clearance and skip the queues almost entirely.
+**Use facial recognition automated gates for almost no waiting in line**
 
 ➡️[Find Bali deals on Klook](https://affiliate.klook.com/redirect?aid=116349&aff_adid=794001&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fcity%2F8-bali-things-to-do%2F%3Fspm%3DHome.TopDestination%3Aany%3A%3ATopDestination%3ACard_LIST%26clickId%3De180393a33)⬅️
 
-So starting in 2024, getting your e-Visa on Arrival in advance means you won't have to queue for a VoA or wait in line at immigration for a stamp. The time you save lets you soak up even more of Bali!
+Starting from 2024, getting your e-Visa on Arrival (e-VoA) sorted in advance not only saves you from queuing for a VoA at the airport, but also skips the immigration line for stamping! The time you save lets you soak up even more of Bali's magic!
 
 ---
 
-👈 **Back to the Ultimate Bali Travel Guide**
+👈 **Back to the Ultimate Bali Self-Guided Tour Guide**
 
-Want to see the complete beginner's guide? [Click here to read the '2027 Bali Ultimate Travel Guide'](/en/blog/bali-ultimate-guide-2026/) to get everything sorted before you go.
+Want to read the complete beginner's guide? [Click here to read the '2027 Bali Self-Guided Tour Ultimate Guide'](/en/blog/bali-ultimate-guide-2026/) and get everything sorted before you go.

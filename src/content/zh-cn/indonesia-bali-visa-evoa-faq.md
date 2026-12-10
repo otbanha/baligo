@@ -16,7 +16,7 @@ originalUrl: 'https://vocus.cc/article/64db6b7dfd897800013a978a'
 category:
   - 簽證通關
 lang: zh-cn
-_srcHash: b2e67ba14acf0ecaa57a5f1603fbd2c4
+_srcHash: 6346bf7bef51f740bba4dbc06dbd991c
 ---
 ![2025最新版印尼/峇里島入境簽證&電子簽證eVoA 填寫相關 FAQ](https://images.gobaligo.id/vocus/vocus_d3fe29fb0bf4ee0c337c1560d8efee0f.jpg)
 

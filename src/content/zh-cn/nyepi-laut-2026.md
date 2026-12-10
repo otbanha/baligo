@@ -6,6 +6,7 @@ description: >-
   Laut）」即将到来，这意味着计划前往巴厘岛、努沙佩尼达岛、金银岛和蓝梦岛的游客需要仔细检查他们的行程，以避免不必要的麻烦。
 pubDate: 2026-09-16T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
+contentUpdatedAt: '2026-09-16T21:58:15+08:00'
 pubHour: 20
 category:
   - 旅遊專題
@@ -42,7 +43,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: 0ce479fe9eb985ee080608e8cee104f0
+_srcHash: ace24affa1732d468f72ea01afd998d6
 ---
 
 ## 巴厘岛文化节庆可能影响9月27日的旅游计划

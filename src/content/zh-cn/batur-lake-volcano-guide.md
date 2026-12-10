@@ -23,7 +23,8 @@ tags:
 heroImage: 'https://images.gobaligo.id/images/2026-06/1781677272545-batur_lake.jpg'
 originalUrl: 'https://vocus.cc/article/68e786abfd89780001c1b9b7'
 lang: zh-cn
-_srcHash: 5efaca7f9c0f5b38d4bff6dab3e0280e
+_srcHash: PENDING_RETRY_37a8eaa5bb2564ab77f1f15bac7ff8b4
+_translateAttempts: 1
 ---
 <a href="/map/kintamani/" style="display:block;background:linear-gradient(135deg,#ff6b35,#f7c948,#2ec4b6);color:#fff;font-size:1.1rem;font-weight:700;text-align:center;padding:14px 20px;border-radius:12px;text-decoration:none;margin-bottom:24px;letter-spacing:0.03em;box-shadow:0 4px 16px rgba(0,0,0,0.18);">🗺️ 金塔马尼 × 巴杜尔火山 互动地图 ── 景点、咖啡厅、温泉一图掌握 →</a>
 
@@ -31,7 +32,7 @@ _srcHash: 5efaca7f9c0f5b38d4bff6dab3e0280e
 
 ![壯麗與靜謐共存的巴杜爾火山湖](https://images.gobaligo.id/vocus/vocus_a5e37e35b2726428b7743348685d03c0.jpg)
 
-**先讲结论**：巴杜尔火山湖位于金塔马尼，湖面海拔约 **1,000 米**，除了知名的巴杜尔火山日出徒步，湖畔还有较少人知道的 **Pura Segara Ulun Danu Batur 水神庙**（有别于布拉坦湖那座知名水神庙），适合安排结合日出徒步、游船、湖景咖啡厅与火山温泉的一日包车行程。
+**先说结论**：巴杜尔火山湖位于金塔马尼，湖面海拔约 **1,000 米**，除了知名的巴杜尔火山日出徒步，湖畔还有较少人知道的 **Pura Segara Ulun Danu Batur 水神庙**（有别于布拉坦湖那座知名水神庙），适合安排结合日出徒步、游船、湖景咖啡厅与火山温泉的一日包车行程。
 
 位于金塔马尼（Kintamani）地区的巴杜尔火山湖，是由古老火山爆发形成的巨大火山口湖。湖面海拔约1,000米，被层层山峦包围，晨曦时分云雾缭绕，仿佛一幅会呼吸的画。
 
@@ -61,7 +62,7 @@ https://www.instagram.com/reel/DZpFHr_Bedh/?utm_source=ig_web_copy_link&igsh=NTc
 
 这里游客相对稀少，氛围极度清幽宁静，非常适合喜欢探索秘境、远离尘嚣的旅人。特别是在清晨或黄昏时分造访，更能感受到这座寺庙的精妙之处。
 
-**门票信息：** 约为 20,000 至 25,000 印尼盾（约 USD$1-2）
+**门票信息：** 约为 20,000 至 25,000 印尼盾（约 USD$1-2 美元）
 
 > 这类景点的门票行情会随旺季调整，建议出发前到 **[巴厘岛门票票价总表](/zh-cn/tickets/)** 确认最新参考价。
 
@@ -113,7 +114,7 @@ https://www.instagram.com/reel/DZpFHr_Bedh/?utm_source=ig_web_copy_link&igsh=NTc
 
 游船上有现场文化表演、茶饮服务与全景座位，适合浪漫情侣与家庭旅行。
 
-> ▶[点击订巴杜尔湖游船](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1140524&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F155020-lake-batur-sightseeing-cruise-with-royal-songan-cruise-in-kintamani%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D102582f06c)
+> ▶[點擊訂巴杜爾湖游船](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1140524&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F155020-lake-batur-sightseeing-cruise-with-royal-songan-cruise-in-kintamani%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D102582f06c)
 
 ***
 
@@ -137,7 +138,7 @@ https://www.instagram.com/reel/DZpFHr_Bedh/?utm_source=ig_web_copy_link&igsh=NTc
 
 感受从缤纷滑道急速滑下的快感，在欣赏壮丽景观的同时享受色彩缤纷的乐趣；体验惊险刺激的秋千，配上令人屏息的自然美景，感受飞翔快感的同时欣赏金塔马尼巴厘岛之美。这里是肾上腺素与大自然的完美结合，由你掌控冒险节奏，探索巴厘岛的隐藏秘境，体验越野刺激，最适合想要挑战自我、亲近自然的旅人！
 
-> [Klook优惠票](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1201576&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F140770-the-grand-lagunas-experience-in-kintamani-bali%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D8bb54bcb73)
+[> [Klook优惠票](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1201576&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F140770-the-grand-lagunas-experience-in-kintamani-bali%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D8bb54bcb73)
 
 ***
 
@@ -157,7 +158,7 @@ https://www.instagram.com/reel/DZpFHr_Bedh/?utm_source=ig_web_copy_link&igsh=NTc
 
 ## **交通与小建议**
 
-- 从乌布出发约需1.5小时车程。可包车或参加行程。
+- 乌布出发约需1.5 小时车程。可包车或参加行程。
 - 干季（5–10月）天气稳定，是最佳拍照季节。
 - 记得携带外套与防晒用品，山区气候多变。
 
@@ -173,11 +174,11 @@ https://www.instagram.com/reel/DZpFHr_Bedh/?utm_source=ig_web_copy_link&igsh=NTc
 
 非常适合！有专业司机，全程安全又刺激。
 
-**3.皇家松根游轮需要提前预订吗？**
+**3. 皇家松根游轮需要提前预订吗？**
 
 建议提前预约，特别是旺季期间。可通过旅游平台或官方网站订票。
 
-**4.哪家咖啡厅最适合拍照？**
+**4. 哪间咖啡厅最适合拍照？**
 
 我们推荐的每一家都很赞！
 
@@ -185,7 +186,7 @@ https://www.instagram.com/reel/DZpFHr_Bedh/?utm_source=ig_web_copy_link&igsh=NTc
 
 非常适合，湖上游船、咖啡厅与温泉都适合亲子同行。
 
-**6.能否安排一日游？**
+**6. 能否安排一日游？**
 
 大部分的包车司机都能提供一日游的安排。
 
@@ -193,4 +194,4 @@ https://www.instagram.com/reel/DZpFHr_Bedh/?utm_source=ig_web_copy_link&igsh=NTc
 
 {{block:ubud}}
 
-<a href="/map/kintamani/" style="display:block;background:linear-gradient(135deg,#ff6b35,#f7c948,#2ec4b6);color:#fff;font-size:1.1rem;font-weight:700;text-align:center;padding:14px 20px;border-radius:12px;text-decoration:none;margin-top:24px;letter-spacing:0.03em;box-shadow:0 4px 16px rgba(0,0,0,0.18);">🗺️ 金塔玛尼景点互动地图 ── 出发前先看地图，玩得更顺！→</a>
+<a href="/map/kintamani/" style="display:block;background:linear-gradient(135deg,#ff6b35,#f7c948,#2ec4b6);color:#fff;font-size:1.1rem;font-weight:700;text-align:center;padding:14px 20px;border-radius:12px;text-decoration:none;margin-top:24px;letter-spacing:0.03em;box-shadow:0 4px 16px rgba(0,0,0,0.18);">🗺️ 金塔马尼景点互动地图 ── 出发前先看地图，玩得更顺！→</a>

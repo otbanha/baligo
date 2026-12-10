@@ -1,15 +1,16 @@
 ---
 title: >-
-  Bali Tourism Tax Can't Be Avoided! 'Secondary Checkpoint' Officially Launched:
-  Latest Payment Process, Penalties, and Tips
+  Bali Tourism Tax Is Unavoidable! 'Second Checkpoint' Officially Launched:
+  Latest Payment Process, Penalties for Evasion, and Contingency Guide
 slug: bali-levy-check-warning
 description: >-
-  Bali Tourism Levy checks have been fully upgraded! Authorities have officially
-  launched a 'secondary checkpoint' verification system, where proof of payment
-  may be required at airports or popular tourist spots. This article details the
-  latest 2027 tourism tax payment process, verification locations, and FAQs,
-  reminding travelers to pay online in advance to avoid unnecessary fines or
-  delays during their trip.
+  Bali's tourism tax (Bali Levy) inspection has been fully upgraded! The
+  government has officially launched a 'second checkpoint' verification
+  mechanism, where tourists may be asked to show proof of payment at both the
+  airport and popular attractions. This article details the latest 2027 tourism
+  tax payment process, inspection locations, and common FAQs, urging travelers
+  to pay online in advance to avoid unnecessary fines or delays during their
+  trip.
 pubDate: 2026-04-27T00:00:00.000Z
 pubHour: 8
 category:
@@ -32,25 +33,26 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: b990c42a4bebccee1c5261ccbc3f22a7
+_srcHash: 97d3e7afc9545bd31dd0b5b11a09a3f1
 ---
-## 🗞️ 'Secondary Checkpoint' for Tourism Tax Verification Officially Launched
 
-With the advancement of the 2026 high-quality tourism policy, **Ngurah Rai International Airport (DPS)** has shifted from 'self-declaration' to 'comprehensive interception' for the collection of the **150,000 IDR Tourism Levy**. The 'secondary checkpoint' launched today makes avoiding payment impossible:
+## 🗞️ 'Second Checkpoint' for Tourism Tax Verification Officially Launched
 
-- **Interception Location and Process**: The Levy Vouchers Lane is precisely set up **between the baggage claim area and the arrival hall exit**. This means that even if travelers have passed immigration and collected their luggage, they must pass through this digital scanning gate before stepping out of the airport's final door to meet their driver or family.
-- **Digital Connection and Payment Mechanism**: Officers will ask travelers to show the **Love Bali** QR Code for scanning. Multiple **quick payment counters** set up by Bank Rakyat Indonesia (BRI) are available on-site. Travelers who haven't paid cannot proceed directly and must pay immediately via **QRIS** (supports international digital payments), credit card, or debit card.
-- **Background and Data**: Official data shows that only about 40% of foreign tourists voluntarily paid the tourism tax in the early stages. To achieve the 2026 target of 6.63 million tourist arrivals and allocate funds to waste management centers (TPST) and cultural heritage protection, the provincial government has decided to implement 'comprehensive verification'.
-- **Departure Restrictions**: In addition to entry checks, the tourism bureau and airlines (SITA system) are in a critical phase of testing linkage. In the future, if the system shows that a traveler has not paid the tourism tax during their stay, **they may not be able to obtain their boarding pass upon departure** and must settle the payment before being allowed to proceed.
+With the advancement of high-quality tourism policies in 2026, **Ngurah Rai International Airport (DPS)** has shifted the collection of the **IDR 150,000 Tourism Levy** from 'self-declaration' to 'comprehensive inspection.' The newly launched 'second checkpoint' makes it impossible to evade payment:
 
-!['Secondary Checkpoint' for Tourism Tax Verification Official](https://images.gobaligo.id/images/2026-04/1777252730266-782544334399662200.png)
+- **Interception Location and Process**: The inspection lane (Levy Vouchers Lane) is precisely positioned **between the 'Customs Baggage Claim Area' and the 'Arrival Hall Exit'**. This means that even after smoothly passing through immigration and collecting luggage, tourists must pass through this digital scanning gate before stepping out the final airport door to meet their driver or family.
+- **Digital Integration and On-Site Payment**: Inspectors will ask tourists to present their **Love Bali** QR Code for scanning. Multiple **quick payment counters** operated by Bank Rakyat Indonesia (BRI) are set up on-site. Tourists who haven't paid cannot pass directly and must pay instantly via **QRIS** (supporting international digital payments), credit card, or debit card.
+- **Strict Enforcement Background and Data**: Official data shows that only about 40% of foreign tourists initially paid the tourism levy voluntarily. To achieve the 2026 tourism revenue target of 6.63 million visitors and allocate funds to waste treatment centers (TPST) and cultural heritage protection, the provincial government decided to implement 'zero-blind-spot inspections.'
+- **Departure Chain Restrictions**: In addition to entry checks, the integration testing between the tourism office and airlines (SITA system) has entered a critical phase. In the future, if the system shows that a tourist hasn't paid the tourism levy during their stay on the island, **they may be unable to obtain a boarding pass for departure** until the payment is settled.
+
+![旅遊稅查驗「二次關卡」正式啟用](https://images.gobaligo.id/images/2026-04/1777252730266-782544334399662200.png)
 
 ***
 
-## 📄 Traveler Concerns: How to Avoid Getting Stuck?
+## 📄 Tourist Concerns: How to Avoid Getting Stuck?
 
-- **Pre-download Proof**: Airport Wi-Fi is extremely unreliable during peak hours. It is strongly recommended that travelers download the **Love Bali** PDF certificate or QR Code screenshot to their phone gallery or bind it directly with the **All Indonesia App** before departure.
-- **Risk of Double Payment**: If traveling to nearby Nusa Lembongan or Nusa Penida and returning to the main island during your stay, **no additional payment is required**. However, be sure to retain the original QR Code for verification by boat or dock personnel.
-- **Avoid Fake Websites**: Recently, several counterfeit websites charging up to 300,000 IDR (double the price) have emerged. Always verify the official domain: [**lovebali.baliprov.go.id**](https://lovebali.baliprov.go.id/).
+- **Pre-Download Your Voucher**: Airport Wi-Fi is extremely unstable during peak crowds. It's strongly recommended that travelers save the **Love Bali** PDF voucher or QR Code screenshot to their phone's photo album before departure, or link it directly with the **All Indonesia App**.
+- **No Double Payment Needed**: If you visit nearby Nusa Lembongan or Nusa Penida during your stay and return to the main island, **you don't need to pay again**. Just keep your original QR Code handy for inspection by boat or dock staff.
+- **Beware of Fake Websites**: Recently, several scam sites have appeared charging up to IDR 300,000 (double the price). Make sure you only use the official website: [**lovebali.baliprov.go.id**](https://lovebali.baliprov.go.id/).
 
 {{block:klook}}

@@ -1,15 +1,15 @@
 ---
 title: >-
-  【2027 Ubud Hotel Baru】Unboxing Sanggraloka Ubud: Dibuka Juni, Hutan Organik &
-  Vila Pelarian yang Tenang
+  【2027 Hotel Baru di Ubud】Review Sanggraloka Ubud: Baru Buka Juni, Peternakan
+  Organik di Hutan & Panduan Vila Pelarian
 slug: Sanggraloka-Ubud
 description: >-
-  Menyelinap ke surga hijau paling murni di Ubud Utara! Unboxing eksklusif
-  Sanggraloka Ubud yang baru dibuka Juni 2027. Artikel ini membahas tuntas: vila
-  pelarian yang memadukan pertanian organik dan metode irigasi Subak
-  tradisional, estetika makanan nabati bebas racun dari ladang ke meja,
-  pemandangan lembah sungai di pegunungan, serta tips aman dan cara menghindari
-  penipuan saat memesan kamar di musim kemarau dan liburan sekolah.
+  Menyelami surga hijau paling murni di Ubud Utara! Unboxing eksklusif
+  Sanggraloka Ubud yang baru buka Juni 2027. Artikel ini bahas tuntas: vila
+  tersembunyi yang memadukan organic farm dan sistem irigasi Subak tradisional,
+  estetika makanan nabati bebas racun dari farm-to-table, pemandangan lembah
+  sungai pegunungan, plus strategi aman legal dan tips hindari booking scam di
+  musim kemarau liburan sekolah.
 pubDate: 2026-06-15T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 16
@@ -32,14 +32,14 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: 6c2d055b653bd2ada4bcd65d79a595a4
+_srcHash: 07b961b476e0ad06c3caa1ba1c679600
 ---
 
-## 🆕 Juni 2026 Baru Dibuka｜Surga Mewah Hutan Organik di Ubud - Sanggraloka Ubud
+## 🆕 Juni 2026 Baru Buka｜Hidden Gem Mewah di Tengah Hutan Ubud - Sanggraloka Ubud
 
 ![2026年6月 新開幕｜烏布叢林有機農場奢華秘境 - Sanggraloka Ubud](https://images.gobaligo.id/images/2026-06/1781513260709-1mc0812000p1vcdvd6973_w_1280_853_r5.webp)
 
-Payangan, dataran tinggi di Ubud Utara, terkenal dengan suasana hutan tropis yang lebih dalam daripada pusat kota Ubud. Pada Mei 2026, sebuah resor baru yang memadukan 'akomodasi mewah' dan 'kehidupan pertanian organik' lahir di sini——**Sanggraloka Ubud** resmi dibuka pada 31 Mei 2026, menjadi salah satu resor bintang lima terbaru di Bali. Resor ini berpusat pada pertanian berkelanjutan, menggabungkan filosofi kuliner farm-to-table dengan budaya lokal Bali, menawarkan pengalaman menginap yang menyembuhkan dan alami.
+Dataran tinggi Payangan di utara Ubud terkenal dengan suasana hutan tropis yang lebih dalam dibanding pusat kota Ubud. Pada Mei 2026, sebuah resor baru yang memadukan 'akomodasi mewah' dengan 'kehidupan pertanian organik' lahir di sini — **Sanggraloka Ubud** resmi dibuka pada 31 Mei 2026, menjadi salah satu resor bintang lima terbaru di Bali. Resor ini berfokus pada pertanian berkelanjutan, menggabungkan filosofi kuliner farm-to-table dengan budaya lokal Bali, menawarkan pengalaman menginap yang menyembuhkan dan alami.
 
 ***
 
@@ -47,33 +47,33 @@ Payangan, dataran tinggi di Ubud Utara, terkenal dengan suasana hutan tropis yan
 
 ![位置與周邊環境](https://images.gobaligo.id/images/2026-06/1781513338926-0226612000oy42u9o5345_w_1280_853_r5.webp)
 
-Sanggraloka Ubud terletak di Jl. Raya Bresela, Payangan. Tempat wisata di sekitarnya termasuk Jungle Swing (sekitar 16 menit berkendara) dan sawah terasering Tegallalang yang terkenal (sekitar 16 menit berkendara), serta Aloha Ubud Swing (sekitar 17 menit). Dari sini, jarak ke pusat kota Ubud sekitar 15 menit berkendara. Meskipun lokasinya lebih tenang, akses ke pusat kota tetap mudah. Area Payangan dipenuhi pepohonan rindang dan lembah sungai, menjadikannya pilihan utama bagi wisatawan yang mencari tempat tersembunyi di pegunungan.
+Sanggraloka Ubud terletak di Jl. Raya Bresela, Payangan. Di sekitarnya ada Jungle Swing (sekitar 16 menit berkendara) dan Tegallalang Rice Terrace yang terkenal (sekitar 16 menit), plus bisa juga ke Aloha Ubud Swing (sekitar 17 menit). Dari sini ke pusat Ubud cuma butuh 15 menit naik mobil — lokasinya memang lebih tenang, tapi akses ke pusat kota tetap gampang. Area Payangan ini rindang banget, banyak lembah dan sungai, cocok banget buat kamu yang suka hidden gem di pedalaman.
 
 ***
 
-### 🏨 Fasilitas
+### 🏨 Fasilitas Hotel
 
-Sanggraloka Ubud memposisikan dirinya sebagai perpaduan antara 'kemewahan, budaya, dan kehidupan pertanian organik'. Baik kamu mencari relaksasi, petualangan, atau pengalaman budaya Bali yang mendalam, kamu bisa menemukan ritme sendiri di sini.
+Sanggraloka Ubud memposisikan dirinya sebagai perpaduan antara 'kemewahan, budaya, dan kehidupan pertanian organik'. Baik kamu yang mencari relaksasi, petualangan, atau pengalaman budaya Bali yang mendalam, semuanya bisa menemukan ritme sendiri di sini.
 
 ![設施介紹](https://images.gobaligo.id/images/2026-06/1781513373760-1mc2l12000poe3l392156_w_1280_853_r5.webp)
 
-Resor ini memiliki dua kolam renang yang dikelilingi taman tropis, tempat kamu bisa berenang santai di bawah sinar matahari Bali. Atap teras menawarkan pemandangan lembah Payangan, sambil menikmati koktail yang dibuat dengan ahli. Fasilitas spa menawarkan perawatan seperti pijat batu panas dan body wrap, membuat tubuh dan pikiran benar-benar rileks di tengah hutan.
+Resor ini punya dua kolam renang yang dikelilingi taman tropis, jadi kamu bisa berenang santai di bawah sinar matahari Bali. Di rooftop terrace, kamu bisa menikmati pemandangan lembah Payangan sambil minum cocktail spesial. Fasilitas spa-nya menyediakan pijat batu panas, body wrap, dan perawatan lainnya — bikin tubuh dan pikiran rileks total di tengah hutan.
 
 ![設施介紹](https://images.gobaligo.id/images/2026-06/1781513405660-0221s12000p80y955ef27_w_1280_853_r5.webp)
 
-Pertanian resor adalah daya tarik utama: terdapat kebun buah organik, taman ekologi sayuran, dan taman kupu-kupu kecil yang menampilkan ekosistem lokal Bali. Bahan-bahan yang dipanen dari pertanian langsung dipasok ke restoran resor, menciptakan pengalaman farm-to-table yang autentik. Ada dua restoran dan satu kafe, dengan menu yang mencakup masakan Indonesia dan internasional, dan ulasan makanannya sangat bagus.
+Farm di resort ini jadi daya tarik utama: ada kebun buah organik, kebun sayur ramah lingkungan, dan taman kupu-kupu kecil yang menampilkan ekosistem lokal Bali. Bahan-bahan hasil panen langsung dipasok ke restoran resort, beneran bikin pengalaman farm-to-table. Tempat makannya ada dua restoran dan satu kafe, menunya mencakup masakan Indonesia dan internasional, ratingnya tinggi banget.
 
 ![設施介紹](https://images.gobaligo.id/images/2026-06/1781513428141-1mc0512000p1v4wqs8d67_w_1280_853_r5.webp)
 
-Pengalaman budaya di malam hari juga jadi highlight. Resort ini rutin mengadakan pertunjukan tari tradisional Bali dan musik gamelan, jadi kamu nggak perlu keluar resort buat merasakan jiwa budaya Ubud di tengah suasana hutan. Selain itu, kelas memasak juga jadi salah satu aktivitas andalan resort — cocok banget buat kamu yang pengen bawa pulang sedikit cita rasa Bali.
+Pengalaman budaya di malam hari juga jadi highlight. Resort ini rutin mengadakan pertunjukan tari tradisional Bali dan musik gamelan, jadi kamu nggak perlu keluar untuk merasakan jiwa budaya Ubud di tengah suasana hutan. Selain itu, kelas memasak juga salah satu aktivitas khas resort, cocok buat kamu yang pengen bawa pulang sedikit rasa Bali.
 
-Fasilitas lainnya termasuk: area BBQ, ruang piknik outdoor, toko suvenir, dan perapian di lobi.
+Fasilitas lainnya termasuk: area BBQ, ruang piknik outdoor, toko oleh-oleh, dan perapian di lobi.
 
 ***
 
 ### 🛏️ Tipe Kamar
 
-Pilihan kamarnya beragam banget, mulai dari Deluxe Room, Premiere Suite, sampai Deluxe Private Pool Villa, Premiere Private Pool Villa (dua lantai dengan kolam renang pribadi), plus Presidential Pool Villa satu dan dua kamar — semua tersedia lengkap.
+Pilihan kamarnya beragam banget, mulai dari Deluxe Room, Premiere Suite, sampai Deluxe Private Pool Villa, Premiere Private Pool Villa (dua lantai dengan kolam renang pribadi), serta Presidential Pool Villa satu dan dua kamar — semuanya tersedia.
 
 ![Tipe Kamar](https://images.gobaligo.id/images/2026-06/1781513559571-1mc4e12000p6jzw3z9944_w_1280_853_r5.webp)
 ![Tipe Kamar](https://images.gobaligo.id/images/2026-06/1781513560059-1mc4v12000p6kegc45b12_w_1280_853_r5.webp)
@@ -100,23 +100,23 @@ Setiap tipe kamar punya balkon dengan pemandangan lembah. Premiere Suite luasnya
 
 ▲Premiere Private Pool Villa
 
-Semua tipe kamar dilengkapi dengan minibar gratis, brankas, tirai blackout, peredam suara, serta kamar mandi dengan jubah mandi, sandal, dan pengering rambut. Kecepatan Wi-Fi mencapai 50+ Mbps. Harga menginap mulai dari sekitar USD$140 per malam.
+Semua kamar dilengkapi dengan kulkas mini gratis, brankas, tirai blackout, peredam suara, serta kamar mandi dengan jubah mandi, sandal, dan pengering rambut. Kecepatan Wi-Fi mencapai 50+ Mbps. Harga menginap mulai dari sekitar USD$140 per malam.
 
 ***
 
-### 👥 Cocok Buat Siapa
+### 👥 Cocok untuk siapa?
 
-Sanggraloka Ubud paling cocok buat kamu yang pengin kabur dari hiruk-pikuk pusat Ubud dan lebih suka nginep yang sifatnya healing banget. Pengalaman organic farm jadi nilai plus buat keluarga dengan anak-anak atau pecinta wellness; seri Pool Villa-nya yang punya kolam renang pribadi juga bikin pasutri atau pasangan yang lagi bulan madu dapet privasi maksimal.
+Sanggraloka Ubud paling cocok buat kamu yang pengin kabur dari keramaian pusat Ubud dan lebih suka nginep yang sifatnya healing banget. Pengalaman organic farm jadi nilai plus buat keluarga dengan anak-anak atau yang lagi program wellness; sementara Pool Villa dengan kolam renang pribadi bikin pasutri atau yang lagi bulan madu dapet privasi maksimal.
 
 ***
 
-### 💬 Review Tamu
+### 💬 Review tamu
 
 [https://www.instagram.com/reel/DXZN3OLk1Qv/?utm_source=ig_web_button_share_sheet](https://www.instagram.com/reel/DXZN3OLk1Qv/?utm_source=ig_web_button_share_sheet)
 
-"Ini beneran kayak mimpi, pas di tengah hutan, kamarnya nyaman dan fasilitas lengkap, pelayanan bintang lima bikin kita merasa kayak di rumah sendiri. Makanan Indonesia dan internasional di restorannya bikin kagum, satu-satunya masalah adalah ogah pulang!" (Sumber: Tripadvisor)
+“Tempat ini kayak mimpi, benar-benar di tengah hutan, kamarnya nyaman dan fasilitas lengkap, pelayanan bintang lima bikin betah kayak di rumah. Masakan Indonesia dan internasional di restoran juga bikin terkesan, satu-satunya masalah adalah ogah pulang!” (Sumber: Tripadvisor)
 
-"Sungguh hidden gem di Ubud. Kamar pakai material alami, desainnya kece abis; kasurnya nyaman, kamar mandi bersih dan terang, air panas lancar. Staf dari check-in sampai check-out selalu ramah dan helpful." (Sumber: Tripadvisor)
+“Ini benar-benar hidden gem di Ubud. Kamar dibangun dari material alami, desainnya keren; kasurnya nyaman, kamar mandi bersih dan terang, air panas lancar. Stafnya ramah dari check-in sampai check-out.” (Sumber: Tripadvisor)
 
 ***
 

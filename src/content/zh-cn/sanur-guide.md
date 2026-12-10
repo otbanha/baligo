@@ -3,7 +3,7 @@ title: 【巴厘岛亲子景点】沙努尔攻略 Sanur 终极地图：50+吃喝
 slug: sanur-guide
 description: >-
   最适合带长辈、嫩婴的慢活天堂！2027 巴厘岛沙努尔（Sanur）自由行最强全攻略。一文打包 50 个在地人才知道的吃喝玩乐景点：直击全新 Icon
-  Bali 漂浮市场商场、辛杜夜市地道沙嗲、老字号儿童咖啡馆与海滨单车看日出路线。附上 20+ 精选顶级与平价 Villa、高质感 Spa
+  Bali 漂浮市场商场、辛杜夜市地道沙爹、老字号儿童咖啡厅与海滨单车看日出路线。附上 20+ 精选顶级与平价 Villa、高质感 Spa
   推荐，带全家享受最丝滑的海岛假期！
 pubDate: 2024-02-11T00:00:00.000Z
 pubHour: null
@@ -29,10 +29,10 @@ source: ''
 sourceUrl: ''
 updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-cn
-_srcHash: 2f9042f549622e4f21171b24638c8eec
+_srcHash: 26214f507c7e7c275f331bcc556922ea
 ---
 
-**先讲结论**：沙努尔距巴厘岛国际机场约 **30 分钟车程**，交通便利却远离喧嚣，本文精选 **50+ 个吃喝玩乐景点**，包含 Icon Bali 商场、兴都夜市（Pasar Sindhu）地道沙嗲、海滨单车道与 20+ 家住宿推荐，适合带长辈或婴幼儿的慢活家庭旅游。
+**先讲结论**：沙努尔距巴厘岛国际机场约 **30 分钟车程**，交通便利却远离喧嚣，本文精选 **50+ 个吃喝玩乐景点**，包含 Icon Bali 商场、兴都夜市（Pasar Sindhu）地道沙爹、海滨自行车道与 20+ 家住宿推荐，适合带长辈或婴幼儿的慢活家庭旅游。
 
 你是否厌倦了巴厘岛的喧嚣？你是否在寻找一个可以放松身心的度假胜地？还是你想找一个足够方便又不是那么热闹的地方？那么，沙努尔（Sanur）就是你的最佳选择！
 
@@ -52,7 +52,7 @@ _srcHash: 2f9042f549622e4f21171b24638c8eec
 
 ## 沙努尔攻略地图
 
-巴厘岛的魅力在于日新月异的变化，而我们的**攻略地图**永远在线、持续进化！无论是最新开幕的打卡新景点、话题度满点的热门餐厅，还是各项在地情报，我们都通过即时维护与信息同步为大家紧盯最新动态。拒绝过时的旧信息，让所有热爱自由行的巴厘岛玩家，随时随地都能通过这张不断更新的地图，轻松掌握第一手玩乐情报，解锁最潮的岛屿假期！
+巴厘岛的魅力在于日新月异的变化，而我们的**攻略地图**永远在线、持续进化！无论是最新开幕的打卡新景点、话题度满点的热门餐厅，还是各项在地情报，我们都通过即时维护与资讯同步为大家紧盯最新动态。拒绝过时的旧信息，让所有热爱自由行的巴厘岛玩家，随时随地都能通过这张不断更新的地图，轻松掌握第一手玩乐情报，解锁最潮的岛屿假期！
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&ehbc=2E312F" width="640" height="480"></iframe>
 
@@ -88,7 +88,7 @@ Mertasari Beach 退潮的时候露出的沙滩有数百米！
 
 ![海灘步道](https://images.gobaligo.id/vocus/vocus_d124800f990b3fd545451b4c77015a4f.jpg)
 
-说到Sanur就不能不提到这里长达四公里以上的滨海步道！长长的滨海步道是沙努尔最具特色的一部分，可以沿着步道旁的商店逛逛，散步、慢跑或租辆自行车和孩子在平坦的步道上悠哉地骑行。而步道一侧的沙滩，凭借沿途的长度和变化保证您会找到一片可以独享的沙滩，拥有巨大的树木和可爱的阴凉处，而且旁边没有抽烟的游客！您可以铺上垫子在这个你独享的区域放松身心。
+说到Sanur就不能不提到这里长达四公里以上的滨海步道！长长的滨海步道是沙努尔最具特色的一部分，可以沿着步道旁的商店逛逛，散步、慢跑或租辆自行车和孩子在平坦的步道上悠哉地骑行。而步道一侧的沙滩，凭借着一路的长度和变化保证您会找到一片可以独享的沙滩，拥有巨大的树木和可爱的阴凉处，而且旁边没有抽烟的游客！您可以铺上垫子在这个你独享的区域放松身心。
 
 此外，您还可以考虑参加底下这两项半日游的行程。
 
@@ -137,13 +137,13 @@ Shotgun Social Bali 是一个在沙努尔受欢迎的社交空间。它提供多
 
 ![Kids SoHo Playground（地圖）](https://images.gobaligo.id/vocus/vocus_aab29c9021f09388405829b6f37926dc.jpg)
 
-Kids SoHo Playground是位于沙努尔（Sanur）的一个受欢迎的儿童游乐场，为家庭游客提供了一个极具娱乐性和安全性的场所。这个游乐场设施齐全，设有各种设备，让孩子们尽情玩耍，同时提供了舒适的环境给父母和监护人观察。
+Kids SoHo Playground是位于沙努尔的一个受欢迎的儿童游乐场，为家庭游客提供了一个极具娱乐性和安全性的场所。这个游乐场设施齐全，设有各种设备，让孩子们尽情玩耍，同时提供了舒适的环境给父母和监护人观察。
 
 Kids SoHo Playground的主要特色之一是其现代化的游戏设施，旨在提供最大的乐趣和挑战，同时确保孩子的安全。这些设施不仅可以帮助孩子们发展协调能力和肌肉力量，还能激发他们的想象力和创造力。
 
 此外，Kids SoHo Playground还设有一个舒适的休息区，供父母和监护人放松身心，同时观察孩子们的活动。这里还提供了各种饮料和小吃，让游客可以在轻松愉快的氛围中享受美食。
 
-门票价格为100K，约3美元。
+门票价格为100K，约6美元。
 
 ### Byrd House Bali/Kids Club（📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
@@ -159,7 +159,7 @@ Lamis Resto整家餐厅就是一个中型游乐场！有很多让小朋友放电
 
 ### 猫咪咖啡厅 Cat Cafe & Cat Boarding Sanur（📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-小杰曾经造访的那家 Cat Cafe Sanur现已更名并迁至更大的场地。如今，这家咖啡馆拥有两层楼的建筑，楼上是专为猫咪设计的猫咪旅馆，而楼下则是开放式的咖啡厅，让顾客可以在这里与猫咪们一起玩耍和享受咖啡、简餐的美好时光。这家猫咪咖啡馆&猫咪寄养Sanur已成为沙努尔地区一个受欢迎的休闲去处。这种与可爱的猫咪互动的独特体验吸引了许多游客，他们可以与这些可爱的毛茸茸的动物们亲密接触，放松身心，享受愉快的时光。韩国籍的老板娘很有爱心地收养了超过30只流浪猫并给他们最好的照护，这使得这里成为了一个独特而美好的地方，让人们在与可爱的猫咪互动的同时，度过一段愉快的时光。
+小杰曾经造访的那家Cat Cafe Sanur现已更名并迁至更大的场地。如今，这家咖啡馆拥有两层楼的建筑，楼上是专为猫咪设计的猫咪旅馆，而楼下则是开放式的咖啡厅，让顾客可以在这里与猫咪们一起玩耍和享受咖啡、简餐的美好时光。这家猫咪咖啡馆&猫咪寄养Sanur已成为沙努尔地区一个受欢迎的休闲去处。这种与可爱的猫咪互动的独特体验吸引了许多游客，他们可以与这些可爱的毛茸茸的动物们亲密接触，放松身心，享受愉快的时光。韩国籍的老板娘很有爱心地收养了超过30只流浪猫并给他们最好的照护，这使得这里成为了一个独特而美好的地方，让人们在与可爱的猫咪互动的同时，度过一段愉快的时光。
 
 入场费35K，约2美元。
 
@@ -201,7 +201,7 @@ Big Garden Corner 是位于沙努尔的一个迷人景点，对于小朋友来�
 
 ![Massimo Italian Restaurant （地圖）](https://images.gobaligo.id/vocus/vocus_30924183c91352405729850acdc10976.png)
 
-另一家有名的冰淇淋店是沙努尔的意大利餐厅，供应意大利美食和冰淇淋。他们的冰淇淋是手工制作的，使用来自意大利和印度尼西亚的天然成分。有48种口味可供选择，请看[小杰的视频](https://youtu.be/laRb_l8BdLM?si=pie6QIzYUNimI4vc&t=884)。
+另外一家有名的冰淇淋店是沙努尔的意大利餐厅，供应意大利美食和冰淇淋。他们的冰淇淋是手工制作的，使用来自意大利和印度尼西亚的天然成分。有48种口味可供选择，请看[小杰的视频](https://youtu.be/laRb_l8BdLM?si=pie6QIzYUNimI4vc&t=884)。
 
 小杰每次来沙努尔必来这里用餐、品尝冰淇淋！
 
@@ -249,7 +249,7 @@ https://youtu.be/9EeW2YH0iY0?si=QB33KX6XY-p3KexG
 
 ![](https://images.gobaligo.id/images/2026-07/1785508711141-sira_index.jpg)
 
-巴厘岛首座大型Premium Outlet，也是目前规模最大的Outlet Shopping Village。园区集结超过100个国际知名品牌，商品价格平均比一般购物中心便宜约30%，全年皆可享有Outlet折扣。除了购物之外，还结合特色餐厅、在地美食、艺术文化展演、海景步道及夕阳景观，打造悠闲的度假式购物体验。园区更提供即时航班信息（Live Flight Information），方便旅客一边逛街、一边掌握班机动向，非常适合安排在回国前的最后一站。
+巴厘岛首座大型Premium Outlet，也是目前规模最大的Outlet Shopping Village。园区集结超过100个国际知名品牌，商品价格平均比一般购物中心便宜约30%，全年皆可享有Outlet折扣。除了购物之外，还结合特色餐厅、在地美食、艺术文化展演、海景步道及夕阳景观，打造悠闲的度假式购物体验。园区更提供即时航班资讯（Live Flight Information），方便旅客一边逛街、一边掌握班机动向，非常适合安排在回国前的最后一站。
 
 > 详细介绍请看：[巴厘岛首座Premium Outlet开幕！海龟岛Sira Village Grand Outlet Bali必逛品牌、购物亮点一次看](https://gobaligo.id/zh-cn/blog/sira-village-grand-outlet-bali/)
 
@@ -273,7 +273,7 @@ https://youtube.com/shorts/yebdtkV5tX0
 
 ![Genius Cafe Sanur （地圖）](https://images.gobaligo.id/vocus/vocus_fd40539b9efb68f841c3cea6871ac043.jpg)
 
-沙努尔的Genius Cafe是一个非常亲子的地方。这里有舒适的用餐环境，提供各种美味的健康食品和饮料，非常适合一家人一同享用。此外，Genius Cafe的位置非常优越，位于海边，可以欣赏到美丽的海景，让小朋友和家长们都能在用餐的同时享受到海滨的乐趣。他们提供kids menu和婴儿高脚椅。如果你爱健康饮食、素食、好咖啡、好smoothie bowl，那你就不能错过这家在沙滩上的cafe!
+沙努尔的Genius Cafe是一个非常亲子的地方。这里有舒适的用餐环境，提供各种美味的健康食品和饮料，非常适合一家人一同享用。此外，Genius Cafe的位置非常优越，位于海边，可以欣赏到美丽的海景，让小朋友和家长们都能够在用餐的同时享受到海滨的乐趣。他们提供 kids menu 和婴儿高脚椅。如果你爱健康饮食、素食、好咖啡、好smoothie bowl，那你就不能错过这家在沙滩上的cafe!
 
 ### Cheeky Monkeys （📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
@@ -318,7 +318,7 @@ Sanur Harbour是巴厘岛上位于沙努尔的一个重要港口。这个港口�
 
 ![Icon Bali （地圖）](https://images.gobaligo.id/vocus/vocus_7a22c365ba0af5a991d81f41d0cf9fdc.jpg)
 
-Icon Bali是一个于2024年6月7日开幕的购物中心，它是一个沿海购物中心，有两个主要入口，分别位于Danau Tamblingan街和Sanur海滩。Icon Bali将拥有多个独特景点，包括最大的室内水上市场、室内文化舞台、垂直森林、海滨餐厅、海滩日落水幕秀、海滩画廊、蝴蝶公园和可食用花园等。
+Icon Bali是一个在2024年6月7日开幕的购物中心，它是一个沿海的购物中心，有两个主要入口，分别从Danau Tamblingan街和Sanur海滩。Icon Bali 将拥有多个独特的景点，包括最大的室内水上市场、室内文化舞台、垂直森林、海滨餐厅、海滩日落水幕秀、海滩画廊、蝴蝶公园和可食用花园...等。
 
 https://youtu.be/hdIKOX5wghU?si=_9o-EEDW6YYSivzj
 
@@ -328,10 +328,10 @@ https://youtu.be/hdIKOX5wghU?si=_9o-EEDW6YYSivzj
 
 沙努尔美居度假村（Mercure Resort Sanur）过去举办的「每月最后一个周日市集（Sanur Sunday Market）」**目前已非常态性的定期活动**。该市集在几年前非常活跃，但随后调整为不定期或特定主题的快闪活动（Pop-up Market），若要前往建议事先通过饭店官方社群确认最新公告。
 
-如果想在沙努尔寻找现行运营中的周末市集，目前较活跃的选择包括：
+如果想在沙努尔寻找现行营运中的周末市集，目前较活跃的选择包括：
 
-- **Byrd House Sunday Market**：位于 Segara Ayu 海滩边，每周日 09:00 - 17:00 运营，集结在地手作、风格选物与餐饮音乐，是目前沙努尔最热门的海边周日市集。
-- **éL Hotel Sanur Weekend Market**：位于 Danau Tamblingan 主街附近，每周六举办（10/10开始），邀请在地 UMKM 品牌与文创摊位进驻。
+- **Byrd House Sunday Market**：位于 Segara Ayu 海滩边，每周日 09:00 - 17:00 营运，集结在地手作、风格选物与餐饮音乐，是目前沙努尔最热门的海边周日市集。
+- **éL Hotel Sanur Weekend Market**：位于 Danau Tamblingan 主街附近，每周六间举办（10/10开始），邀请在地 UMKM 品牌与文创摊位进驻。
 
 ### 兴都夜市 (📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing))
 
@@ -409,9 +409,9 @@ Clip 'n Climb Bali结合运动与娱乐，是巴厘岛新兴的室内冒险景�
 
 https://www.instagram.com/reel/DbzUYihj8e0/
 
-**巴厘岛高尔夫室内球场：适合所有人的欢乐聚集地**
+**巴厘岛高尔夫室内球场：适合所有人的欢乐聚聚地**
 
-来到巴厘岛，除了沙滩和美食，巴厘岛国际高尔夫球场的VVIP包厢是个意外好玩的活动。无论是高尔夫爱好者还是初学者，这项运动的魅力在于它的包容性。初学者开心地挥杆失手，经验丰富的玩家展现球技，每一杆都能引发笑声和友善的竞争。
+来到巴厘岛，除了沙滩和美食，巴厘岛国际高尔夫球场的VVIP包厢是个意外好玩的活動。无论你是高尔夫爱好者还是初学者，这项运动的魅力在于它的包容性。初学者开心地挥杆失误，经验丰富的玩家展现球技，每一杆都能引发笑声和友善的竞争。
 
 VVIP包厢的设计贴心实用。客人拥有独立私人空间，各式饮品和餐点可直接送到包厢内享用。朋友和家人可以轮流比试，这些互动往往成了最难忘的回忆。
 
@@ -429,7 +429,7 @@ https://www.instagram.com/p/DeGowDSM3Rl/?utm_source=ig_web_copy_link
 
 坐落于沙努尔海滩旁，是一间结合地中海与意大利美食的高人气海景餐厅。这里不仅有绝佳的无敌海景与窑烤披萨、手工意大利面等美味餐点，更以超强的亲子友善游乐设施闻名。
 
-餐厅特别规划了设施完善的户外遮阳游乐场、弹跳床以及 PlayStation 游戏区，让小朋友在海风吹拂下拥有专属的欢乐冒险。玩累了还能直接享用美味冰淇淋。   这样兼顾大人放松与小孩放电的梦幻设计，让父母能安心坐在沙滩露台享受浪漫海景与微风，是沙努尔极具代表性的亲子度假天堂。
+餐厅特别规划了设施完善的户外遮阳游乐场、弹跳床以及 PlayStation 游戏区，让小朋友在海风吹拂下拥有专属的欢乐冒险。玩累了还能直接享用美味冰淇淋。这样兼顾大人放松与小孩放电的梦幻设计，让父母能安心坐在沙滩露台享受浪漫海景与微风，是沙努尔极具代表性的亲子度假天堂。
 
 ### 沙努尔沙滩骑骆驼体验 🐪（📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing) ）
 
@@ -453,7 +453,7 @@ https://www.instagram.com/reel/DFAaomuza_i/?utm_source=ig_web_copy_link&obrf=MzR
 
 ![沙努爾的美食](https://images.gobaligo.id/vocus/vocus_37bc5de638c92dd66ae48ac85fb4cfd2.jpg)
 
-巴厘岛的沙努尔以其丰富多样的美食而闻名，我们一共推荐超过30家餐厅和cafe提供各种口味和风格的美食。这些餐厅包括传统的印度尼西亚料理、新鲜的海鲜、国际美食以及当地特色小吃，满足了各种饮食偏好和口味需求。让我们一起探索这些引人入胜的美食场所吧！
+巴厘岛的沙努尔以其丰富多样的美食而闻名，我们一共推荐超过30家餐厅和cafe提供各种口味和风格的美食。这些餐厅包括传统的印度尼西亚料理、新鲜的海鲜、国际美食以及当地特色小吃，满足了各种饮食偏好和口味需求。让我们一起来探索这些引人入胜的美食场所吧！
 
 ### 沙努尔洲际酒店Pier Eight下午茶 （Google 4.6颗星 📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
@@ -481,7 +481,7 @@ Tsune Bali是一家地道的日式餐厅，以精致摆盘带来味觉与视觉�
 
 Tsune Bali结合了日式料理的精髓与巴厘岛的热带风情，是您巴厘岛之旅不可错过的美食体验。
 
-> [Klook八折优惠券](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1068751&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F125065-tsune-sanur-dining-experience-in-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D99ad86c54a)
+[Klook八折优惠券](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1068751&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F125065-tsune-sanur-dining-experience-in-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D99ad86c54a)
 
 ### Paed Thai Sanur 泰式餐厅（Google 4.8颗星 📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing) ）
 
@@ -499,7 +499,7 @@ Paed Thai 提供富有创意的舒适料理，每道菜都适合分享且味道�
 
 The Village Cucina是沙努尔高人气的标志性意大利餐厅，位于沙努尔大街星巴克隔壁，地理位置绝佳。这里汇聚众多宾客，共享美味意大利美食与美酒佳酿，是畅谈交流的绝佳场所。
 
-餐厅经过精心设计，营造温馨宜人的用餐氛围。多样化的用餐区域满足不同需求：私密餐桌适合情侣约会，雅致区域适合团体聚会，树荫下的户外露台提供清爽的用餐环境，而配备全套空调的室内餐厅则带来更舒适精致的用餐体验。
+餐厅经过精心设计，营造温馨宜人的用餐氛围。多样化的用餐区域满足不同需求：私密餐桌适合情侣约会，雅致区域perfect for团体聚会，树荫下的户外露台提供清爽的用餐环境，而配备全套空调的室内餐厅则带来更舒适精致的用餐体验。
 
 无论是与好友轻松聚餐，还是享受浪漫晚餐，The Village Cucina都能为您提供难忘的意式美食之旅。
 
@@ -509,9 +509,9 @@ The Village Cucina是沙努尔高人气的标志性意大利餐厅，位于沙�
 
 https://www.instagram.com/reel/Dcnm0cnRMRA/?utm_source=ig_web_copy_link&stkn=NTc4MTIwNjQ2YQ==
 
-Mozza Sanur 是沙努尔一家知名的餐饮与酒吧，坐落于热闹的Jl. Danau Tamblingan，提供兼具舒适氛围与丰富美食的绝佳去处。
+Mozza Sanur 是沙努尔一家知名的餐饮与酒吧，坐落在热闹的Jl. Danau Tamblingan，提供兼具舒适氛围与丰富美食的绝佳去处。
 
-- **环境与氛围**：餐厅邻近海滩，拥有充满度假风情的轻松海岸氛围，是旅客在探索当地后放松休憩、享受微风与美食的热门据点。
+- **环境与氛围**：餐厅靠近海滩，拥有充满度假风情的轻松海岸氛围，是旅客在探索当地后放松休憩、享受微风与美食的热门据点。
 - **餐点特色**：主打多元的欧陆西式料理与精致印尼在地风味，包含招牌的碳烤猪肋排、肋眼牛排、手工意大利面、窑烤披萨，以及经典的印尼炒饭与巴东牛肉等，深受食客喜爱。
 
 > [Klook优惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1455156&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F144852-dining-experience-at-mozza-restaurant-sanur%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D0edb982727)
@@ -522,7 +522,7 @@ https://www.instagram.com/reel/DdvgjDDPSwj/?utm_source=ig_web_copy_link&stkn=NTc
 
 Neun cafe 是一家位于巴厘岛沙努尔（Sanur）的热门网红咖啡厅，以浪漫唯美的梦幻花园造景与古典奢华的氛围闻名，是当地备受瞩目的打卡热点。
 
-特色环境：店名「Neun」源自德语的「九」，店内设计巧妙融入数字9的元素。园区内满布色彩缤纷的九重葛花丛与优雅的水池，营造出仿佛热带秘境般的舒适氛围。
+特色环境：店名「Neun」源自德语的「九」，店内设计巧妙融入数字9的元素。园区内布满色彩缤纷的九重葛花丛与优雅的水池，营造出仿佛热带秘境般的舒适氛围。
 
 餐点选择：提供多样化的早午餐、精致西式餐点、地道印尼美食（如巴厘岛杂菜饭）以及特色咖啡与饮品。
 
@@ -553,7 +553,7 @@ https://www.instagram.com/reel/Dd_Nq_0tAQD/?utm_source=ig_web_copy_link&cplk=NTc
 
 ### 其他沙努尔美食 （📌[地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)）
 
-Sanur的美食还有很多，大家可以参考我们提供的【[沙努尔家庭攻略地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)】，上面标注了各种强力推荐的当地餐厅、小吃摊和咖啡店，包括传统印尼料理、新鲜海鲜、国际美食和当地特色小吃，满足各种口味和喜好。欢迎大家一起来探索Sanur的美食之旅哦！
+Sanur的美食还有很多，各位可以参考我们提供的【[沙努尔家庭攻略地图](https://www.google.com/maps/d/u/0/edit?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&usp=sharing)】，上面标注了各种强力推荐的当地餐厅、小吃摊和咖啡店，包括传统印尼料理、新鲜海鲜、国际美食和当地特色小吃，满足各种口味和喜好。欢迎大家一起来探索Sanur的美食之旅哦！
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=12W9y9WtufmH2a430BAds6QtTa5TyHoE&ehbc=2E312F" width="640" height="480"></iframe>
 
@@ -597,7 +597,7 @@ Sanur的美食还有很多，大家可以参考我们提供的【[沙努尔家�
 
 ### 沙努尔住宿指南
 
-我们收集了超过20家包括奢华的沙努尔度假村、靠近沙努尔码头（沙努尔港）的旅馆、villa推荐、还有平价旅馆的「[Sanur沙努尔20+从奢华到平价的度假村/villa收集](/zh-cn/blog/sanur-luxury-budget-resorts/)」不要错过哦！
+我们收集了超过20家包括奢华的沙努尔度假村、靠近沙努尔码头（沙努尔港）的旅馆、villa推荐、还有平价旅馆的「[Sanur沙努尔20+从奢华到平价的度假村/villa收集](/zh-cn/blog/sanur-luxury-budget-resorts/)」不要错过喔！
 
 ![Sanur沙努爾21家從奢華到平價的渡假村/villa收集](https://images.gobaligo.id/vocus/vocus_c9b555d1a2f729dc2eec89a632d5ffe1.jpg)
 
@@ -607,7 +607,7 @@ Sanur的美食还有很多，大家可以参考我们提供的【[沙努尔家�
 
 ![租借大型浮床拍美照](https://images.gobaligo.id/vocus/vocus_7367aefbce2dfaf311e700d4fe626662.jpg)
 
-搞定了住宿的选择，在美美的旅馆/villa内，怎么能不拍个美照呢！？这时候，有造型的大型浮床是在热带岛屿度假时，泳池里不可或缺的摆拍道具。然而，大型浮床加上打气机，体积不小，重量也不轻，这使得它们不太方便带出国。但有了巴厘岛的这项服务，您无需烦恼这些问题。只要在南部地区入住，例如库塔、雷吉安、水明漾、坎古、乌鲁瓦图、努沙杜瓦和沙努尔，您便能轻松享受到好多种造型的大型浮床所带来的乐趣。
+搞定了住宿的选择，在美美的旅馆/villa内，怎么能不拍个美照呢！？这时候，有造型的大型浮床是在热带岛屿度假时，泳池里不可或缺的摆拍道具。然而，大型浮床加上打气机，体积不小，重量也不轻，这使得它们不太方便带出国。但有了巴厘岛的这项服务，您无需烦恼这些问题。只要在南部地区入住，例如库塔、雷吉安、水明漾、坎古、乌鲁瓦图、努沙杜瓦和沙努尔，您便能轻松享受到好多造型的大型浮床所带来的乐趣。
 
 这项服务直接送到您所入住的旅馆或别墅门口，专人负责充气和放气，为您带来无尽的泳池乐趣，而无需携带这些笨重的物品前往度假地。这可算是一种度假的极致享受，让您轻松放松在巴厘岛的阳光和泳池中，享受悠闲时光。
 
@@ -625,6 +625,6 @@ https://www.instagram.com/reel/DeD8EIsO4QN/?utm_source=ig_web_copy_link&stkn=NTc
 
 ## 小杰的沙努尔游记
 
-如果你想要真实了解沙努尔的风貌，那么你绝对不能错过小杰的[游记视频](https://youtu.be/laRb_l8BdLM)！通过这段视频，你将能够深入了解这个迷人地区的景点、美食、文化和人文风情。跟随小杰的摄影镜头，一起探索沙努尔的风光美景，感受其独特的魅力和鲜明的文化特色。无论你是在计划旅行，还是想要了解这个地区的种种魅力，这段游记视频绝对会让你心动不已！
+如果你想要真实了解沙努尔的风貌，那么你绝对不能错过小杰的[游记视频](https://youtu.be/laRb_l8BdLM)！通过这段视频，你将能够深入了解这个迷人地区的景点、美食、文化和人文风情。跟随小杰的摄影镜头，一起探索沙努尔的风光美景，感受其独特的魅力和鲜明的文化特色。无论你是正在计划旅行，还是想要了解这个地区的种种魅力，这段游记视频绝对会让你心动不已！
 
 {{block:攻略}}

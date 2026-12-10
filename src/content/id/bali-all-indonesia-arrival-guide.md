@@ -1,15 +1,15 @@
 ---
 slug: bali-all-indonesia-arrival-guide
 title: >-
-  【Edisi 2027】Bali Masuk Pakai Kartu Kedatangan "All Indonesia"｜1 Menit Paham Proses
-  Terbaru: Turun Pesawat → Lewati Imigrasi → Ambil Bagasi
+  【2027版】Masuk ke Bali, Indonesia pakai Kartu Kedatangan 'All Indonesia'｜Pahami
+  Proses Terbaru dalam 1 Menit: Turun Pesawat → Imigrasi → Ambil Bagasi
 description: >-
-  Rencana ke Bali tahun 2027? Simak penjelasan lengkap soal ECD (Electronic
-  Customs Declaration) terbaru dan sistem "All Indonesia". Panduan bergambar ini
-  bakal ngajak kamu ngerti proses masuk Bandara Internasional Ngurah Rai (DPS)
-  dari turun pesawat, scan QR Code, lewati imigrasi, sampai ambil bagasi. Plus
-  update soal pembayaran pajak turis dan tips urus Visa on Arrival (VoA) biar
-  makin cepet masuk, siap-siap liburan pulau yang kece abis.
+  Rencana ke Bali tahun 2027? Simak penjelasan lengkap soal e-CD (Electronic
+  Customs Declaration) terbaru dan sistem 'All Indonesia'. Panduan bergambar ini
+  bakal ngasih tahu kamu proses terbaru di Bandara Internasional Ngurah Rai
+  (DPS): dari turun pesawat, scan QR Code, lewati imigrasi, sampai ambil bagasi.
+  Plus update soal pembayaran Pajak Wisatawan dan tips bikin Visa on Arrival
+  (VoA) biar kamu bisa masuk dengan cepat dan mulai liburan pulau yang sempurna.
 pubDate: 2025-08-14T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
 category:
@@ -32,13 +32,13 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_79df9229a3131a48507912ff8ed38f07.png'
 originalUrl: 'https://vocus.cc/article/689dcce7fd8978000125fc52'
 lang: id
-_srcHash: deac42b8f7f292545aee315be52726de
+_srcHash: 5df00f00a174b2ae79c4f15e8a164581
 ---
-**Kesimpulan dulu**: Mulai 18 Agustus 2025, proses masuk Bali resmi disederhanakan jadi **3 langkah** — ① Urus eVisa sebelum berangkat ② 3 hari sebelum berangkat, isi deklarasi bea cukai + pernyataan kesehatan di [platform All Indonesia](https://allindonesia.imigrasi.go.id/) (AIAC) sekali jalan, lalu screenshot QR Code-nya ③ Sesampainya di sana, ikuti tanda Arrival sampai selesai dan ambil bagasi. Lebih simpel dari sistem lama yang 4 langkah, ini dia panduan gambarnya.
+**Intinya sih**: Mulai 18 Agustus 2025, proses masuk Bali udah disederhanain jadi **3 langkah** — ① Urus eVisa sebelum berangkat ② Dalam 3 hari sebelum berangkat, isi deklarasi bea cukai + pernyataan kesehatan di platform [All Indonesia](https://allindonesia.imigrasi.go.id/) (AIAC) sekali aja, lalu screenshot QR Code-nya ③ Sesampainya di sana, ikuti tanda Arrival sampai selesai imigrasi dan ambil bagasi. Lebih simpel dari sistem lama yang 4 langkah, nih panduan gambarnya.
 
-### **📢 Update Penting! Mulai 18 Agustus 2025, Indonesia resmi pakai sistem kartu kedatangan "All Indonesia"**
+### **📢 Update Penting! Mulai 18 Agustus 2025, Indonesia resmi pakai sistem Kartu Kedatangan 'All Indonesia'**
 
-Mulai sekarang **gak perlu lagi isi terpisah** deklarasi bea cukai (e-CD) dan pernyataan kesehatan (SSHP), dua proses udah digabung jadi satu di [**platform All Indonesia**](https://allindonesia.imigrasi.go.id/) (disingkat "AIAC", All Indonesia Arrival Card), bikin urusan masuk makin gampang!
+Mulai sekarang **nggak perlu lagi isi terpisah** deklarasi bea cukai (e-CD) dan pernyataan kesehatan (SSHP), dua proses udah digabung di [**platform All Indonesia**](https://allindonesia.imigrasi.go.id/) (disingkat 'AIAC', All Indonesia Arrival Card), bikin proses masuk makin gampang!
 
 ***
 
@@ -46,42 +46,42 @@ Mulai sekarang **gak perlu lagi isi terpisah** deklarasi bea cukai (e-CD) dan pe
 
 ### **Wajib Dilakukan Sebelum Berangkat**:
 
-1. Pastikan udah selesai urus eVisa. Cek [panduan ini](/id/blog/bali-evisa-application-guide/) biar nggak kena situs penipuan.
-2. Tiga hari sebelum berangkat, isi kartu kedatangan AIAC, lalu **screenshot QR Code** buat jaga-jaga. Lihat juga [FAQ lengkapnya](/id/blog/bali-evisa-customs-health-declaration/) dari kami.
+1. Pastikan kamu udah selesai urus eVisa. Cek [di sini](/id/blog/bali-evisa-application-guide/) untuk penjelasan lebih lanjut, biar nggak kena situs penipuan.
+2. Tiga hari sebelum berangkat, isi Kartu Kedatangan AIAC, dan **screenshot QR Code** buat diperiksa. Lihat [FAQ](/id/blog/bali-evisa-customs-health-declaration/) yang udah kami siapin.
 
 ![行前必做：](https://images.gobaligo.id/vocus/vocus_47def0beb4f9737f8e70065afa8db58b.png)
 
 ### **1️⃣ Turun Pesawat**
 
-- Ikuti tanda "Arrival" di bandara menuju hall kedatangan.
+- Ikuti tanda 'Arrival' di bandara menuju hall kedatangan.
 
 ### **2️⃣ Urus Visa on Arrival (VoA)**
 
-- **Kalau belum apply eVisa sebelumnya**, kamu harus antre dulu di konter 'Visa on Arrival' buat bayar (biaya 2025: 500.000 IDR, sekitar USD$16).
-- Yang udah punya eVisa/eVoA bisa skip langkah ini.
+- **Kalau belum daftar e-visa**, kamu harus antre di loket 'Visa on Arrival' buat bayar (2025 biayanya: 500.000 IDR, sekitar USD$16).
+- Punya eVisa/eVoA? Langsung skip langkah ini.
 
 ### **3️⃣ Pemeriksaan Imigrasi (Stempel Paspor)**
 
-- **Antre di konter**: Yang pake VoA harus antre buat diperiksa.
-- **Pintu elektronik**: Yang udah apply/bayar eVisa bisa pakai 'Autogate' tanpa perlu antre stempel manual.
+- **Antre di loket**: Yang pakai VoA wajib antre buat diperiksa.
+- **Pintu otomatis**: Kalau udah daftar/bayar eVisa, kamu nggak perlu antre stempel manual — bisa pakai 'gerbang autogate'.
 
 ▶️ Cara pakai autogate? Cek [panduan autogate Bali](/id/blog/2025-bali-automatic-customs/)
 
 ### **4️⃣ Ambil Bagasi**
 
 - Setelah lewat imigrasi/autogate, ambil bagasi di conveyor sesuai nomor penerbangan.
-- 💡 **Tips**: Bagasi biasanya agak lambat, saran pasang label koper biar gak ketuker.
+- 💡 **Tips**: Bagasi biasanya agak lambat, jadi tempelin label koper yang mencolok biar nggak ketuker.
 
-### **5️⃣ Deklarasi Kesehatan (sudah digabung ke AIAC)**
+### **5️⃣ Pernyataan Kesehatan (Sudah Terintegrasi ke AIAC)**
 
-- **Gak perlu isi SSHP lama lagi**! Sistem baru udah include deklarasi kesehatan, tinggal tunjukin QR Code buat discan.
+- **Gak perlu isi SSHP Health Declaration versi lama lagi**! Sistem baru udah include health declaration, tinggal tunjukin QR Code buat discan.
 
-### **6️⃣ Pemeriksaan Bea Cukai (sudah digabung ke AIAC)**
+### **6️⃣ Bea Cukai（Udah digabung ke AIAC）**
 
-Setelah ambil bagasi, lewati pemeriksaan imigrasi
+Setelah ambil bagasi, lewati pemeriksaan bea cukai
 
 - Langsung tunjukin QR Code AIAC.
-- **Dilarang bawa**: daging, buah, mata uang asing berlebih (>1 miliar IDR), dan lainnya. Kalau ketahuan, dendanya berat.
+- **Dilarang bawa**: daging, buah, mata uang asing berlebih (>1 miliar IDR), dan barang terlarang lainnya. Pelanggar kena denda berat.
 
 ### **7️⃣ Bayar Pajak Wisatawan Bali**
 
@@ -89,11 +89,11 @@ Setelah ambil bagasi, lewati pemeriksaan imigrasi
 
 ▶️ Cara bayar? Cek panduan [Pajak Wisatawan](/id/blog/2026-bali-tourism-tax-guide/)
 
-👉**Info tambahan:** [Panduan visa anak-anak masuk Indonesia/Bali](/id/blog/bali-child-visa-guide/)
+👉**Info tambahan:** [Panduan Visa Anak untuk masuk Indonesia/Bali](/id/blog/bali-child-visa-guide/)
 
-## ⏰ Berapa lama sebelum keberangkatan harus urus?
+## ⏰ Berapa lama sebelum keberangkatan harus diurus?
 
-Liat gambar aja, langsung paham
+Lihat gambar, langsung paham
 
 ![⏰ 多久前要辦理？](https://images.gobaligo.id/images/2026-04/1776906855235-chatgpt_image_2026_4_23_08_13_09.png)
 
@@ -101,34 +101,34 @@ Liat gambar aja, langsung paham
 
 ## **✅ Checklist Wajib Sebelum Berangkat**
 
-1. **Paspor** (masa berlaku >6 bulan)
-2. **Visa elektronik** atau **bayar tunai/kartu untuk Visa on Arrival**
-3. **All Indonesia QR Code** (ganti formulir bea cukai & kesehatan)
-4. **Bukti bayar pajak wisatawan** (digital atau cetak)
-5. **Tiket pulang & booking hotel** (bisa dicek petugas imigrasi)
+1. **Paspor** (masa berlaku > 6 bulan)
+2. **_E-Visa_ atau _Bayar Visa on Arrival pakai uang tunai/kartu_**
+3. **All Indonesia QR Code** (menggantikan deklarasi bea cukai & kesehatan)
+4. **Bukti pembayaran pajak turis** (versi digital atau cetak)
+5. **Tiket pulang & konfirmasi booking hotel** (bisa dicek petugas imigrasi)
 
 ***
 
-## **💡 Pasang eVisa/All Indonesia? Ini Dia Masalah yang Sering Muncul**
+## **💡 Masalah umum saat mengajukan E-Visa / All Indonesia**
 
 Cek [FAQ kami](/id/blog/bali-evisa-customs-health-declaration/)
 
 ***
 
-## **🌴 Udah Lewat Imigrasi? Selamat, Kamu Resmi Masuk!**
+## **🌴 Setelah lolos imigrasi, selamat kamu resmi masuk!**
 
 **Mulai nikmati liburanmu!**
 
-Setelah melewati imigrasi, selamat — proses masuk sudah selesai! Sekarang kamu bisa langsung ke hall kedatangan, ketemu sopir atau teman/keluarga yang udah dijanjiin, dan mulai petualangan seru!
+Setelah melewati imigrasi, selamat kamu sudah selesai proses masuk! Sekarang bisa langsung ke hall kedatangan, ketemu sopir atau teman/keluarga yang udah dijanjikan, dan mulai petualangan seru!
 
 ![通過海關後，恭喜你正式入境！](https://images.gobaligo.id/vocus/vocus_4e41a1f6d506de9fed49c3228e4407a8.png)
 
-**📌 Share ke teman yang mau traveling biar nggak stuck!**
+**📌 Bagikan ke teman yang mau traveling biar nggak kena masalah!**
 
 {{block:klook}}
 
 ---
 
-👈 **Kembali ke Panduan Utama Liburan Mandiri ke Bali**
+👈 **Kembali ke Panduan Utama Liburan ke Bali**
 
-Mau lihat paket lengkap untuk pemula? [Klik di sini baca 「Panduan Utama Liburan Mandiri ke Bali 2026」](/id/blog/bali-ultimate-guide-2026/), langsung paham apa yang harus dilakukan sebelum berangkat.
+Mau lihat panduan lengkap buat pemula? [Klik di sini baca 'Panduan Ultimate Liburan ke Bali 2026'](/id/blog/bali-ultimate-guide-2026/), biar semuanya beres sebelum berangkat.

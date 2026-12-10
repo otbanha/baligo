@@ -28,14 +28,14 @@ source: ''
 sourceUrl: ''
 updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-cn
-_srcHash: f965485ee465ed4d7b8c28208b7b8540
+_srcHash: e86719b0c53f7ad350bc14225723f3e9
 ---
 
-# 巴厘岛坎古旅游攻略
+# 巴厘岛Canggu坎古旅游攻略
 
 ![峇里島Canggu長谷/倉古旅遊攻略](https://images.gobaligo.id/vocus/vocus_f62143bd1a7a4f1f22631c0e674aa569.jpg)
 
-巴厘岛坎古是现在巴厘岛最热门的区域，没有之一！这个迷人的地方吸引着无数的游客，不论是想要沉浸在美丽的海滩风光中，还是寻找时尚的咖啡厅和餐厅，坎古都能够满足各种不同的旅行爱好者。
+巴厘岛Canggu是现在巴厘岛最热门的区域，没有之一！这个迷人的地方吸引着无数的游客，不论是想要沉浸在美丽的海滩风光中，还是寻找时尚的咖啡厅和餐厅，Canggu都能够满足各种不同的旅行爱好者。
 
 以下我们为您介绍100个坎古景点，是您在坎古不能错过的必访清单，一探这片潮流与传统共存的宝地。底下有我们准备的攻略地图和详细说明，包含超过30多个坎古美食推荐、3家新开幕的海滩俱乐部、3个亲子乐园、超多必访景点... 总共有100个景点收集，是您成为巴厘岛旅游专家的唯一攻略！
 
@@ -49,7 +49,7 @@ _srcHash: f965485ee465ed4d7b8c28208b7b8540
 
 巴图伯隆海滩是坎古区域最热门的海滩，这里虽然浪比较大一些，比较适合有冲浪经验的人，沙滩上还是有很多冲浪学校可以选择。这里不仅是一个放松心情的好地方，还是学习冲浪的理想场所。当您踏上柔软的沙滩，听着波浪拍打的声音，您将感受到一种无与伦比的海滩体验。
 
-位置图可以参考最下面的「坎古攻略地图」
+位置图可以参考最下面的「Canggu攻略地图」
 
 > 巴图伯隆沙滩[两小时冲浪教学](https://affiliate.klook.com/redirect?aid=116349&aff_adid=758228&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F32669-surfing-lesson-old-mans-beach-canggu%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dd23f3ea4ef)
 
@@ -107,17 +107,17 @@ La Brisa的Sunday Market提供了一个独特的购物体验，让您在巴厘�
 
 ![薩瑪迪假日市集 Samadi Sunday Market (地圖)](https://images.gobaligo.id/vocus/vocus_89b4424ac71b1812936b12f6f58b9ec5.jpg)
 
-[Samadi Sunday Market](http://www.samadisupermarket.com/) 是坎古地区一个受欢迎的星期日市场。它位于靠近Echo Beach海滩。市场每周日上午8点至下午4点开放。
+[Samadi Sunday Market](http://www.samadisupermarket.com/) 是坎古地区一个受欢迎的星期日市场。它位于靠近回声海滩（Echo Beach）的海滩。市场每周日上午8点至下午4点开放。
 
-Samadi Sunday Market以其有机农产品和手工艺品而闻名。市场上有各种各样的摊位，出售新鲜水果、蔬菜、肉类、鱼类和谷物。此外，还有许多摊位出售手工制作的服装、珠宝、家居用品和纪念品。
+Samadi Sunday Market 以其有机农产品和手工艺品而闻名。市场上有各种各样的摊位，出售新鲜水果、蔬菜、肉类、鱼类和谷物。此外，还有许多摊位出售手工制作的服装、珠宝、家居用品和纪念品。
 
-Samadi Sunday Market是一个购买当地产品和支持当地企业的好地方。它也是一个放松身心、享受美食和音乐的好地方。
+Samadi Sunday Market 是一个购买当地产品和支持当地企业的好地方。它也是一个放松身心、享受美食和音乐的好地方。
 
 ### **Tropicalife Canggu（👉🏼地图：**[坎古必访景点](https://www.google.com/maps/d/u/0/edit?mid=1BZB_5sqY7fAPbfZJkSKFuZI7ar1UTF8U&usp=sharing)**）**
 
 ![raw-image](https://images.gobaligo.id/images/2026-09/1790409098689-tropicallife.jpeg)
 
-Tropicalife Canggu（又称Tropicalife Bazaar）位于坎古的热闹街区，是一个充满海岛风情的露天创意市集与文创空间。这里汇集了当地特色的独立品牌、精美手工艺品、海岛风格服饰以及各式美味小吃。它完美展现了巴厘岛蓬勃的在地手工与社群活力，是旅客寻找独特纪念品、感受悠闲度假氛围的绝佳去处。
+Tropicalife Canggu（又称 Tropicalife Bazaar）位于坎古的热闹街区，是一个充满海岛风情的露天创意市集与文创空间。这里汇集了当地特色的独立品牌、精美手工艺品、海岛风格服饰以及各式美味小吃。它完美展现了巴厘岛蓬勃的在地手工与社群活力，是旅客寻找独特纪念品、感受悠闲度假氛围的绝佳去处。
 
 ### Lestari Thrift Shop Canggu（👉🏼地图：[坎古必访景点](https://www.google.com/maps/d/u/0/edit?mid=1BZB_5sqY7fAPbfZJkSKFuZI7ar1UTF8U&usp=sharing)）
 
@@ -125,7 +125,7 @@ Tropicalife Canggu（又称Tropicalife Bazaar）位于坎古的热闹街区，�
 
 Lestari Thrift Shop 是一间结合二手服饰淘宝与休闲咖啡厅的热门复合式空间。
 
-该店为两层独栋建筑，内部空间宽敞明亮且充满文艺氛围。一楼设有舒适的咖啡区，供顾客品尝咖啡与轻食；二楼则为服饰区，整齐陈列着琳琅满目的男女二手衣物、特色包款及饰品配件。不同于传统拥挤的旧衣仓库，这里逛起来相当舒适，是游客在巴厘岛体验可持续时尚、寻找复古单品及拍照打卡的绝佳去处。
+该店为两层楼独栋建筑，内部空间宽敞明亮且充满文艺氛围。一楼设有舒适的咖啡区，供顾客品尝咖啡与轻食；二楼则为服饰区，整齐陈列着琳琅满目的男女二手衣物、特色包款及饰品配件。不同于传统拥挤的旧衣仓库，这里逛起来相当舒适，是游客在巴厘岛体验可持续时尚、寻找复古单品及拍照打卡的绝佳去处。
 
 Berawa Sunset Market
 
@@ -133,7 +133,7 @@ Berawa Sunset Market
 
 坎古傍晚逛个市集，走几步居然就是海边夕阳！😍
 
-巴厘岛坎古的 Berawa Sunset Market 在 11/28 开幕啦！每天下午 3 点开始营业，初期就有 35 个摊位，艺术品、服饰、吃的喝的通通有！
+巴厘岛坎古的 Berawa Sunset Market 在 11/28 开幕啦！每天下午 3 点开始营业，初期就有 35 个摊位，艺术品、服饰、吃的喝的统统有！
 
 太阳还高挂的时候先慢慢逛、找点好吃的，等天色开始变漂亮，直接往 Berawa 海滩走过去！灰黑色沙滩配夕阳，这个傍晚也太会安排了吧！🌅
 
@@ -191,7 +191,7 @@ Berawa Sunset Market
 
 ![文化饗宴的用餐體驗](https://images.gobaligo.id/vocus/vocus_2c2ca051f028f10fefdad167d643fb3e.jpg)
 
-在坎古品尝美食不仅仅是味蕾的享受，还包含文化和艺术的盛宴。有些餐厅提供文化表演，如巴厘岛舞蹈和音乐，为用餐体验增添了独特的魅力。
+在坎古品尝美食不仅仅是味蕾的享受，还包含文化和艺术的盛宴。有些餐厅提供文化表演，如巴厘岛舞蹈和音乐，为用餐体验增添了独特的风采。
 
 > [坎古文化盛宴用餐券](https://affiliate.klook.com/redirect?aid=116349&aff_adid=772420&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F90526-dining-experience-hotel-tugu-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Db101cc332d)
 
@@ -199,7 +199,7 @@ Berawa Sunset Market
 
 ![參觀海神廟（地圖：長谷必訪景點）](https://images.gobaligo.id/vocus/vocus_27727cc971e3c80e5832f4bb4398567c.jpg)
 
-在坎古以北不远处，您绝不能错过的一个古老而神圣的景点是「海神庙（Pura Tanah Lot）」。这座寺庙建在海岸的巨大岩石上，是巴厘岛最著名的海滨寺庙之一。在日落时分，寺庙的景色特别壮观，太阳的金光照耀在庙宇上，形成一幅令人难以置信的风景。除了欣赏美景，您还可以感受到当地宗教文化的深厚底蕴，这绝对是一场充满灵性和历史意义的参观之旅。海神庙的详细介绍、拜访禁忌[请看这里](/zh-cn/blog/bali-tanah-lot-guide/)。
+在坎古以北不远处，您绝不能错过的一个古老而神圣的景点是「海神庙（Pura Tanah Lot」。这座寺庙建在海岸的巨大岩石上，是巴厘岛最著名的海滨寺庙之一。在日落时分，寺庙的景色特别壮观，太阳的金光照耀在庙宇上，形成一幅令人难以置信的风景。除了欣赏美景，您还可以感受到当地宗教文化的深厚底蕴，这绝对是一场充满灵性和历史意义的参观之旅。海神庙的详细介绍、拜访禁忌[请看这里](/zh-cn/blog/bali-tanah-lot-guide/)。
 
 > [专车接送海神庙之旅](https://affiliate.klook.com/redirect?aid=116349&aff_adid=772665&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F152-tanah-lot-sunset-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D25157e7304)
 
@@ -269,7 +269,7 @@ Canggu 攻略地图
 
 ![品味美味且經濟實惠的當地美食](https://images.gobaligo.id/vocus/vocus_47ffeccd5dfebdb63eca42f57f2f7695.jpg)
 
-来到巴厘岛当然要尝试看看当地美食！而巴厘岛有哪些当地美食呢？请看小杰介绍的「[巴厘岛十大当地美食](/zh-cn/blog/bali-travel-tips/)」，这将是一场美食的冒险之旅。
+来到巴厘岛当然要尝试看看当地美食！而巴厘岛有哪些当地美食呢？请看看小杰介绍的「[巴厘岛十大当地美食](/zh-cn/blog/bali-travel-tips/)」，这将是一场美食的冒险之旅。
 
 ## The Wheel 摩天轮（👉🏼地图：[坎古必访景点](https://www.google.com/maps/d/u/0/edit?mid=1BZB_5sqY7fAPbfZJkSKFuZI7ar1UTF8U&usp=sharing)）
 
@@ -307,7 +307,7 @@ Canggu 攻略地图
 
 ![](https://images.gobaligo.id/images/2026-07/1785395370014-banner.png)
 
-「Wellness Travel（健康旅游）」逐渐成为新的旅游趋势。位于坎古Berawa 海滩附近的 **Holywings Wellness Club**，正是近期最受瞩目的新景点之一。它由打造亚洲知名 **Atlas Beach Club** 的 **HW Group（Holywings Group）** 推出，将健身、恢复与社交三大元素结合，打造一站式的健康生活空间。馆内除了配备高规格健身房外，还提供 HYROX 训练、Hot Yoga、Hot Pilates、拳击课程，以及近年来相当热门的冰浴（Ice Bath）、冷水池、芬兰桑拿与 SPA 等恢复设施，让旅客能在运动后彻底放松身心。无论是长住巴厘岛的数码游牧族、健身爱好者，还是希望在旅行中维持健康生活步调的游客，都能在这里找到适合自己的体验。如果你的行程安排在坎古或水明漾一带，不妨将 Holywings Wellness Club 纳入行程，感受巴厘岛结合运动、疗愈与度假的全新魅力。
+「Wellness Travel（健康旅游）」逐渐成为新的旅游趋势。位于坎古Berawa 海滩附近的 **Holywings Wellness Club**，正是近期最受瞩目的新景点之一。它由打造亚洲知名 **Atlas Beach Club** 的 **HW Group（Holywings Group）** 推出，将健身、恢复与社交三大元素结合，打造一站式的健康生活空间。馆内除了配备高规格健身房外，还提供 HYROX 训练、Hot Yoga、Hot Pilates、拳击课程，以及近年相当热门的冰浴（Ice Bath）、冷水池、芬兰桑拿与 SPA 等恢复设施，让旅客能在运动后彻底放松身心。无论是长住巴厘岛的数字游牧族、健身爱好者，还是希望在旅行中维持健康生活步调的游客，都能在这里找到适合自己的体验。如果你的行程安排在坎古或水明漾一带，不妨将 Holywings Wellness Club 纳入行程，感受巴厘岛结合运动、疗愈与度假的全新魅力。
 
 详细介绍看[这里](https://gobaligo.id/zh-cn/blog/holywings-wellness-club-bali/)。
 
@@ -361,7 +361,7 @@ Aurora Park不仅是夜间游览的景点，更是一个结合艺术、自然与
 
 ### 5.Pacha Alpaca 羊驼互动体验
 
-如果你正在寻找一个适合全家出游的巴厘岛景点，位于坎古的 **Pacha Alpaca 羊驼互动体验** 绝对是理想选择！这里不仅能让孩子们与温驯可爱的羊驼近距离接触，还能通过导览和工作人员的讲解，学习到关于羊驼的知识，是一场充满教育意义的自然之旅。家长可以和孩子一起喂食、抚摸羊驼，甚至参与野餐或摄影活动，创造难忘的亲子回忆。
+如果你正在寻找一个适合全家出游的巴厘岛景点，位于坎古的 **Pacha Alpaca 羊驼互动体验** 绝对是理想选择！这里不仅能让孩子们与温顺可爱的羊驼近距离接触，还能通过导览和工作人员的讲解，学习到关于羊驼的知识，是一场充满教育意义的自然之旅。家长可以和孩子一起喂食、抚摸羊驼，甚至参与野餐或摄影活动，创造难忘的亲子回忆。
 
 Pacha Alpaca 提供多种套票选择，包括导览互动、羊驼摄影、野餐体验以及竹屋住宿，满足不同家庭的需求。无论是想要放松身心，还是让孩子们在大自然中尽情探索，这里都能为全家带来一场疗愈而欢乐的冒险。快来预订你的专属体验，与羊驼共度一段美好时光吧！详细介绍&官网预订链接请看[这里](/zh-cn/blog/pacha-alpaca-family-canggu/)。
 

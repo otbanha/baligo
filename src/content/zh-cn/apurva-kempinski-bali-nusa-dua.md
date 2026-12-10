@@ -2,7 +2,7 @@
 title: Apurva Kempinski Bali｜凯宾斯基 努沙杜瓦奢华度假村完整攻略 2027
 slug: apurva-kempinski-bali-nusa-dua
 description: >-
-  努沙杜瓦顶尖五星酒店！Apurva Kempinski Bali 凯宾斯基融合巴厘传统建筑与现代奢华，坐拥私人沙滩、无边泳池与世界级水疗中心。详解 2027
+  努沙杜瓦顶尖五星饭店！Apurva Kempinski Bali 凯宾斯基融合巴厘传统建筑与现代奢华，坐拥私人沙滩、无边泳池与世界级水疗中心。详解 2027
   最佳房型、订房技巧与入住体验，蜜月与家庭度假的巴厘岛顶选。
 pubDate: 2026-03-07T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
@@ -21,7 +21,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_109fa4ab6c04ea54101f82e65cbb5948.jpg'
 originalUrl: 'https://vocus.cc/article/660ff581fd89780001f31315'
 lang: zh-cn
-_srcHash: 4608df6e1d848c6e2ab6758007c103df
+_srcHash: ed9cc254690aeb6eaf934d19e6d44be9
 ---
 
 巴厘岛一直是旅游者的热门度假胜地，其中位于努沙杜瓦区的Apurva Kempinski酒店无疑是最顶级的选择之一。这家由德国连锁酒店品牌Kempinski在2019年2月新开幕的酒店，融合了现代奢华设计和巴厘传统风格，为旅客带来无可媲美的度假体验。
@@ -68,7 +68,7 @@ Selasar Deli 下午茶的无敌美景
 
 ![豐富設施](https://images.gobaligo.id/vocus/vocus_6ff66fdd5f84ad3f3f1b8b1c84321167.jpg)
 
-私人海滩是酒店最大的资源，几乎成为酒店的私家海滩。白色细沙柔软，整个海滩面积辽阔，沿岸并排着日光浴床、泳池和REEH BEACH CLUB餐厅，让住客一整天都可在这里放松身心。还有"水球"这项冷门的水上运动，让游人能在大球中漫步海上。主楼前的游泳池同样赞不绝口，池畔酒吧供应小吃和饮料，是放松身心的理想去处。
+私人海滩是酒店最大的资源，几乎成为酒店的私家海滩。白色细沙柔软，整个海滩面积辽阔，沿岸并排着日光浴床、泳池和REEH BEACH CLUB餐厅，让住客一整天都可在这里放松身心。还有"水球"这项冷门的水上运动，让游人能在大球中漫步水上。主楼前的游泳池同样赞不绝口，池畔酒吧供应小吃和饮料，是放松身心的理想去处。
 
 ![豐富設施](https://images.gobaligo.id/vocus/vocus_76729aaf5f976905c196a129eec8168d.jpg)
 
@@ -80,7 +80,7 @@ Selasar Deli 下午茶的无敌美景
 
 入住Apurva Kempinski酒店绝对是一次难忘的高端度假体验，这里将是游览巴厘岛不二之选。无与伦比的自然风光、现代化的豪华设施、贴心周到的服务，让住客有种物超所值的满足感。这里绝对值得再访，尽情享受悠闲时光！
 
-> 凯宾斯基订房链接： [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=5941544)  [Trip](https://hk.trip.com/hotels/bali-hotel-detail-25195229/the-apurva-kempinski-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)  [Booking.com](https://booking.tpm.li/QGYx9LPu)
+凯宾斯基订房链接： [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=5941544)  [Trip](https://hk.trip.com/hotels/bali-hotel-detail-25195229/the-apurva-kempinski-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)  [Booking.com](https://booking.tpm.li/QGYx9LPu)
 
 ## 延伸阅读：
 

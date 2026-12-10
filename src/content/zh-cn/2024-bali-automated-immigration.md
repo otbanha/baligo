@@ -1,7 +1,7 @@
 ---
 slug: 2024-bali-automated-immigration
 title: 巴厘岛2024年启用人脸识别的自动通关系统：持电子签证者可加速通关
-description: 持有电子落地签签证者，将可使用自动通关系统啦！
+description: 持有电子落地签签证者，将可使用自动通关系统哦！
 pubDate: '2024-01-04'
 updatedDate: 2026-12-09T00:00:00.000Z
 heroImage: 'https://images.gobaligo.id/vocus/vocus_06650d2e8a127953bed5961b505cf2b9.jpg'
@@ -15,11 +15,11 @@ originalUrl: 'https://vocus.cc/article/6596cae5fd89780001f43bff'
 category:
   - 簽證通關
 lang: zh-cn
-_srcHash: 550a32ad2d6ca08c313c11cc7548e45b
+_srcHash: 9ea98757c9c48113d7a0dd52315b6460
 ---
 **先说结论**：只要事先在线办好电子签证（e-VOA），抵达巴厘岛伍拉·赖机场就能直接走**人脸识别自动通关闸门**，不用排队等移民官盖章。系统自2024年1月启用，入境区配有50-60个自动闸门——想快速出关，关键就是出发前先办好e-VOA。
 
-**事先在线申请电子签证者，将可使用自动通关系统啦！**
+**事先在线申请电子签证者，将可使用自动通关系统哦！**
 
 **巴厘岛机场将于近期启用自动通关系统**
 
@@ -53,7 +53,7 @@ _srcHash: 550a32ad2d6ca08c313c11cc7548e45b
 
 ➡️[到Klook找巴厘岛优惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=794001&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fcity%2F8-bali-things-to-do%2F%3Fspm%3DHome.TopDestination%3Aany%3A%3ATopDestination%3ACard_LIST%26clickId%3De180393a33)⬅️
 
-所以从2024年开始，先办好电子落地签不只不用排队办理VoA（落地签），连移民局排队等盖章都不用了！节省下来的时间让你多多感受巴厘岛喔！
+所以从2024年开始，先办好电子落地签不仅不用排队办理VoA（落地签），连移民局排队等盖章都不用了！节省下来的时间让你多多感受巴厘岛哦！
 
 ---
 

@@ -26,12 +26,12 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: a48a2dba3f4a93ec1b120581efab663a
+_srcHash: 54cdfe856f2753c24622101d8a9adc86
 ---
 
 # 巴厘岛雨季不怕下雨！五星酒店下午茶推荐，午后阵雨就来场优雅的室内时光
 
-我们在另一篇文章整理过：[巴厘岛雨季延后！南部12月中才来，11月初强降雨别误会!](https://gobaligo.id/zh-cn/blog/bali-rainy-season-2026-delayed/) 南部（登巴萨、库塔、坎古、乌鲁瓦图）预计 12 月 11 日到 20 日之间才正式进入雨季，如果你现在在巴厘岛遇到几场又急又猛的大雨，更像是季节转换期的局部对流，不代表雨季已经到了。
+我们在另一篇文章整理过：[巴厘岛雨季延后！南部12月中才来，11月初强降雨别误会!](https://gobaligo.id/zh-cn/blog/bali-rainy-season-2026-delayed/) 南部（登巴萨、库塔、坎古、乌鲁瓦图）预计 12 月 11 日到 20 日之间才正式进入雨季，如果你现在在巴厘岛遇到几场又急又猛的大雨，更像是季节转换期的局部对流，不代表雨季已经来了。
 
 延后的主因是很强的厄尔尼诺现象，整个印尼的雨季都比常年晚了大约 20 到 30 天。
 
@@ -57,7 +57,7 @@ _srcHash: a48a2dba3f4a93ec1b120581efab663a
 
 > 完整心得在这篇：[凯宾斯基下午茶游记：Selasar Deli的梦幻午后时光](https://gobaligo.id/zh-cn/blog/kempinski-selasar-deli-afternoon-tea/)
 
-努沙杜瓦还有两个很多人会列进口袋名单的选择：雅度假村（The Mulia）的美食体验，以及丽思卡尔顿（The Ritz-Carlton）的用餐/下午茶。两间都在同一个区域，想在努沙杜瓦待一个下午，可以挑自己喜欢的气氛。
+努沙杜瓦还有两个很多人会列进口袋名单的选择：雅度假村（The Mulia）的美食体验，以及丽思卡尔顿（The Ritz-Carlton）的用餐/下午茶。两间都在同一个区域，想在努沙杜瓦待一个下午，可以挑自己喜欢的氛围。
 
 > [努沙杜瓦穆丽雅度假村美食体验](https://mn-tz.com/re?campaign_id=137&marker=654252&p=4110&trs=519937&u=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F94019-dining-experience-the-mulia-resort-nusa-dua-bali%2F%3FclickId%3D70d06cb2ea%26spm%3DSearchResult.SearchResult_LIST&product_type=linkswitcher&journey_id=wufT1OIQYDJCa3yYeTneL&trace_id=Zz82e523b98b2c444ebc82e3a-654252&promo_kind=tp_long_with_tooltip_widget&page_url=https%3A%2F%2Fgobaligo.id%2Fblog%2F2026-bali-indoor-activities%2F&install_type=partner&is_tooltip=true&tooltip_subtype=activity&promo_subkind=tooltip_desktop_general)
 
@@ -100,13 +100,13 @@ _srcHash: a48a2dba3f4a93ec1b120581efab663a
 
 乌布的雨又是另一种风景。梯田和丛林被雨洗得特别绿，这时候窝在酒店里喝下午茶，是很多旅人心中的雨季奢侈。
 
-乌布的塔娜伽嘉酒店（Tanah Gajah）有下午茶、烹饪课程和美食体验可选。想要边吃边玩的人，烹饪课程是个不错的下午安排。
+乌布的塔娜伽嘉酒店（Tanah Gajah）有下午茶、烹饪课程和美食体验可以选。想要边吃边玩的人，烹饪课程是个不错的下午安排。
 
 > [乌布塔娜伽嘉酒店下午茶 & 烹饪课程 & 美食体验](https://mn-tz.com/re?campaign_id=137&marker=654252&p=4110&trs=519937&u=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F16268-afternoon-tea-tanah-gajah-ubud%2F%3FclickId%3D8d9603c503%26spm%3DSearchResult.SearchResult_LIST&product_type=linkswitcher&journey_id=aVyVHxpfVwK7-aWn7kQcb&trace_id=Zz82e523b98b2c444ebc82e3a-654252&promo_kind=tp_long_with_tooltip_widget&page_url=https%3A%2F%2Fgobaligo.id%2Fblog%2F2026-bali-indoor-activities%2F&install_type=partner&is_tooltip=true&tooltip_subtype=activity&promo_subkind=tooltip_desktop_general)
 
 ## 雨季下午茶这样安排，更从容
 
-- 上午先安排户外行程，下午预约下午茶，无论天气好坏都不慌。
+- 上午先安排户外行程，下午预约下午茶，天气好坏都不慌。
 - 热门酒店的下午茶和周日Brunch建议提前预订。
 - 雨季出门前先看一下天气预报，路上预留一些交通时间。
 - 同一个区域的下午茶和景点串在一起，雨天不用跑远。
@@ -118,7 +118,7 @@ _srcHash: a48a2dba3f4a93ec1b120581efab663a
 - [库塔Azul Beach Club下午茶](https://mn-tz.com/re?campaign_id=137&marker=654252&p=4110&trs=519937&u=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F89711-azul-beach-club-afternoon-tea-legian-bali%2F%3FclickId%3Dce36360324%26spm%3DSearchResult.SearchResult_LIST&product_type=linkswitcher&journey_id=ctpojMbgZ6DLUZ_oN58OB&trace_id=Zz82e523b98b2c444ebc82e3a-654252&promo_kind=tp_long_with_tooltip_widget&page_url=https%3A%2F%2Fgobaligo.id%2Fblog%2F2026-bali-indoor-activities%2F&install_type=partner&is_tooltip=true&tooltip_subtype=activity&promo_subkind=tooltip_desktop_general)
 - [金巴兰Wanaku中式料理、海鲜、港式点心](https://mn-tz.com/re?campaign_id=137&marker=654252&p=4110&trs=519937&u=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F143414-wanaku-chinese-food-seafood-dimsum-in-jimbaran-bali%2F%3FclickId%3Ddbce027069%26spm%3DSearchResult.SearchResult_LIST&product_type=linkswitcher&journey_id=MNOEtQx0H6Km692GjB-VM&trace_id=Zz82e523b98b2c444ebc82e3a-654252&promo_kind=tp_long_with_tooltip_widget&page_url=https%3A%2F%2Fgobaligo.id%2Fblog%2F2026-bali-indoor-activities%2F&install_type=partner&is_tooltip=true&tooltip_subtype=activity&promo_subkind=tooltip_desktop_general)
 - [乌布Taman Dedari餐厅用餐体验](https://mn-tz.com/re?campaign_id=137&marker=654252&p=4110&trs=519937&u=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F93907-taman-dedari-ubud-dining-experience-bali%2F%3FclickId%3Dbb14d06067%26spm%3DSearchResult.SearchResult_LIST&product_type=linkswitcher&journey_id=4b-GYlDoB6iSaSCFEnjsD&trace_id=Zz82e523b98b2c444ebc82e3a-654252&promo_kind=tp_long_with_tooltip_widget&page_url=https%3A%2F%2Fgobaligo.id%2Fblog%2F2026-bali-indoor-activities%2F&install_type=partner&is_tooltip=true&tooltip_subtype=activity&promo_subkind=tooltip_desktop_general)
-- [乌布巴厘岛的D'Tukad河畔俱乐部用餐/下午茶](https://mn-tz.com/re?campaign_id=137&marker=654252&p=4110&trs=519937&u=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F120601-d-tukad-river-club-in-ubud-bali%2F%3FclickId%3D4ddecba953%26spm%3DSearchResult.SearchResult_LIST&product_type=linkswitcher&journey_id=px27dqoCygW2aa0FUvJCq&trace_id=Zz82e523b98b2c444ebc82e3a-654252&promo_kind=tp_long_with_tooltip_widget&page_url=https%3A%2F%2Fgobaligo.id%2Fblog%2F2026-bali-indoor-activities%2F&install_type=partner&is_tooltip=true&tooltip_subtype=activity&promo_subkind=tooltip_desktop_general)
+- [乌布巴厘岛的D’Tukad河畔俱乐部用餐/下午茶](https://mn-tz.com/re?campaign_id=137&marker=654252&p=4110&trs=519937&u=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F120601-d-tukad-river-club-in-ubud-bali%2F%3FclickId%3D4ddecba953%26spm%3DSearchResult.SearchResult_LIST&product_type=linkswitcher&journey_id=px27dqoCygW2aa0FUvJCq&trace_id=Zz82e523b98b2c444ebc82e3a-654252&promo_kind=tp_long_with_tooltip_widget&page_url=https%3A%2F%2Fgobaligo.id%2Fblog%2F2026-bali-indoor-activities%2F&install_type=partner&is_tooltip=true&tooltip_subtype=activity&promo_subkind=tooltip_desktop_general)
 - [乌布Omma Dayclub俱乐部下午茶](https://mn-tz.com/re?campaign_id=137&marker=654252&p=4110&trs=519937&u=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F100356-omma-dayclub-day-pass-ubud-sukawati-gianyar-bali%2F%3FclickId%3Db282f593fe%26spm%3DSearchResult.SearchResult_LIST&product_type=linkswitcher&journey_id=6TAjTx2xnujXY-L4BP-ry&trace_id=Zz82e523b98b2c444ebc82e3a-654252&promo_kind=tp_long_with_tooltip_widget&page_url=https%3A%2F%2Fgobaligo.id%2Fblog%2F2026-bali-indoor-activities%2F&install_type=partner&is_tooltip=true&tooltip_subtype=activity&promo_subkind=tooltip_desktop_general)
 - [乌布Amateras餐厅下午茶和用餐体验](https://mn-tz.com/re?campaign_id=137&marker=654252&p=4110&trs=519937&u=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F140809-afternoon-tea-and-dining-experience-at-amateras-restaurant-ubud%2F%3FclickId%3Dc44f0a0981%26spm%3DSearchResult.SearchResult_LIST&product_type=linkswitcher&journey_id=DXUppBiGjoOVgpLfOpSkr&trace_id=Zz82e523b98b2c444ebc82e3a-654252&promo_kind=tp_long_with_tooltip_widget&page_url=https%3A%2F%2Fgobaligo.id%2Fblog%2F2026-bali-indoor-activities%2F&install_type=partner&is_tooltip=true&tooltip_subtype=activity&promo_subkind=tooltip_desktop_general)
 - [乌布 D’Tukad Coffee Club 用餐/下午茶体验](https://mn-tz.com/re?campaign_id=137&marker=654252&p=4110&trs=519937&u=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F120659-d-tukad-coffee-club-in-ubud-bali%2F%3FclickId%3D0c044edf49%26spm%3DSearchResult.SearchResult_LIST&product_type=linkswitcher&journey_id=3Vi4-OvP74n_UP0WChXBr&trace_id=Zz82e523b98b2c444ebc82e3a-654252&promo_kind=tp_long_with_tooltip_widget&page_url=https%3A%2F%2Fgobaligo.id%2Fblog%2F2026-bali-indoor-activities%2F&install_type=partner&is_tooltip=true&tooltip_subtype=activity&promo_subkind=tooltip_desktop_general)

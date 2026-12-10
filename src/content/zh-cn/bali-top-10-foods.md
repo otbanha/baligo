@@ -24,14 +24,14 @@ heroImage: >-
   https://images.gobaligo.id/images/2026-06/1782197108428-mixcollage-23-jun-2026-01-44-pm-455.jpg
 originalUrl: 'https://vocus.cc/article/64db6b81fd897800013a98e3'
 lang: zh-cn
-_srcHash: 2dd883004abde5c4193c0be940928d7f
+_srcHash: 6a6e5c96531e52e5cd5bba29ca07866d
 ---
 
-**先讲结论**：巴厘岛公认十大美食以**烤猪饭（Babi Guling）、脏鸭饭（Bebek Betutu）、印尼炒饭（Nasi Goreng）**为代表，加上羊肉/猪肉沙爹、烤玉米、Martabak 甜蛋饼等在地小吃，本文另补充当地人私推的名店（如 Wahaha、Massimo Gelato），合计已介绍超过 20 种巴厘岛必吃美食。
+**先说结论**：巴厘岛公认十大美食以**烤猪饭（Babi Guling）、脏鸭饭（Bebek Betutu）、印尼炒饭（Nasi Goreng）**为代表，加上羊肉/猪肉沙爹、烤玉米、Martabak 甜蛋饼等在地小吃，本文另补充当地人私推的名店（如 Wahaha、Massimo Gelato），合计已介绍超过 20 种巴厘岛必吃美食。
 
 巴厘岛是印尼的旅游胜地之一，不仅有美丽的沙滩和热带气候，还有丰富的美食文化，就算是冲着美食而来，巴厘岛多样的美食、平易的价格也能让饕客们大快朵颐而不用担心口袋不够深！
 
-上次我们为大家介绍了「公认的」巴厘岛十大美食，这些十大美食有：
+上次我们为大家介绍了“公认的”巴厘岛十大美食，这些十大美食有：
 
 ## 公认的巴厘岛十大美食
 
@@ -46,7 +46,7 @@ https://youtu.be/RodQvCZKwD0
 - 烤玉米（jagung bakar）▶[介绍](https://youtu.be/HKMalFa6zMw)
 - 炸香蕉（pisang goreng）
 - Martabak甜蛋饼（martabak manis）▶[介绍](https://youtu.be/EKJ4-jvhTiU)
-- 牛油果果汁（jus alpukat）
+- 酪梨果汁（jus alpukat）
 
 https://youtu.be/FphhiUzB7gM
 

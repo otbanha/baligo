@@ -27,7 +27,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_bc5effe6be71d08b10556ee097f70753.jpg'
 originalUrl: 'https://vocus.cc/article/67270573fd89780001adf758'
 lang: zh-cn
-_srcHash: 4a270e04e7f7716a4a46e3bfe5afdd07
+_srcHash: 9d29287c16de0c93fbb6bbe1ab07adb2
 ---
 
 **先说结论**：Rock Bar **日落时段（16:00-17:00）只开放 Ayana 度假村住客预约**，非住客只能现场排队碰运气；**夜间时段（19:30 起）则所有人都可预约**，最保险的玩法是订夜间时段。非住客现场消费有最低门槛（Tapas Table 每人 Rp 300,000++、Dinner Table 每人 Rp 500,000++），穿着避免背心、沙滩裤，夜间建议穿正式一点。
@@ -54,42 +54,42 @@ https://youtube.com/shorts/tHRxnJqxqbw
 
 ***
 
-## 必备攻略：如何优雅地享受Rock Bar
+## 必備攻略：如何優雅地享受Rock Bar
 
 ![必備攻略：如何優雅地享受Rock Bar](https://images.gobaligo.id/vocus/vocus_f840ddbf6798af98977bcb17e4977cdc.jpg)
 
-1. **提前到达，避免排队**：Rock Bar人气非常高，建议早点到达，下午4点开门，最好3:45左右就抵达。如果不想挤在夕阳人潮中，也可以选择日落后前来享受夜晚的派对。
-2. **入住Ayana或RIMBA有优先进场权**：如果你住在Ayana Resort或阿雅那园区内的任何酒店，都可以享有优先进场的福利。
-3. **穿着要求**：请注意Rock Bar的着装规范，AYANA Rock Bar 采用 Smart Attire（时尚休闲）穿着规定，建议穿着整洁、有质感的服装，例如连衣裙、衬衫、T恤、长裤或休闲短裤皆可。避免穿着背心、冲浪裤，以及印有酒精品牌Logo的服饰。若是傍晚前往欣赏夕阳，建议稍微打扮一下，更符合Rock Bar的氛围，也更容易拍出美照。
-4. **准备好遮阳用品**：由于日落时分的阳光可能强烈，虽然Rock Bar会提供遮阳伞，但自备墨镜或防晒霜也是不错的选择。
+1. **提前到達，避免排隊**：Rock Bar人氣非常高，建議早點到達，下午4點開門，最好3:45左右就抵達。如果不想擠在夕陽人潮中，也可以選擇日落後來享受夜晚的派對。
+2. **入住Ayana或RIMBA有優先進場權**：如果你住在Ayana Resort或阿雅那園區內的任何酒店，都可以享有優先進場的福利。
+3. **穿著要求**：請注意Rock Bar的著裝規範，AYANA Rock Bar 採 Smart Attire（時尚休閒） 穿著規定，建議穿著整潔、有質感的服裝，例如洋裝、襯衫、T 恤、長褲或休閒短褲皆可。避免穿著背心、衝浪褲，以及印有酒精品牌 Logo 的服飾。若是傍晚前往欣賞夕陽，建議稍微打扮一下，更符合 Rock Bar 的氛圍，也更容易拍出美照。
+4. **準備好遮陽用品**：由於日落時分的陽光可能強烈，雖然Rock Bar會提供遮陽傘，但自備墨鏡或防曬霜也是不錯的選擇。
 
 https://youtube.com/shorts/lbDfKut2J7M
 
 ***
 
-## Rock Bar 的经典饮品与娱乐🎶
+## Rock Bar 的經典飲品與娛樂🎶
 
-Rock Bar的饮品单非常丰富，著名调酒师Bonnefoi设计了许多特调鸡尾酒，融合了当地的草本植物和水果，让人感受到巴厘岛独特的风味。入夜后，这里的气氛更为热闹，有现场乐队表演与知名DJ的表演，偶尔还能听到Ibiza俱乐部的来宾DJ助阵，让你的夜晚充满惊喜。
+Rock Bar的飲品單非常豐富，著名調酒師Bonnefoi設計了許多特調雞尾酒，融合了當地的草本植物和水果，讓人感受到巴厘島獨特的風味。入夜後，這裡的氣氛更為熱鬧，有現場樂隊表演與知名DJ的表演，偶爾還能聽到Ibiza俱樂部的來賓DJ助陣，讓你的夜晚充滿驚喜。
 
 ![Rock Bar 的經典飲品與娛樂](https://images.gobaligo.id/vocus/vocus_22dd7744b4378f4b30816cde3a9fd1f0.jpg)
 
 ***
 
-## 如何预约巴厘岛Rock Bar的完美日落时光？☀️
+## 如何預約巴厘島Rock Bar的完美日落時光？☀️
 
-为了确保您的Rock Bar体验更加顺畅，这里提供最新的预约政策与注意事项，让您轻松享受这个美妙的日落与夜间时光。
+為了確保您的Rock Bar體驗更加順暢，這裡提供最新的預約政策與注意事項，讓您輕鬆享受這個美妙的日落與夜間時光。
 
-### Rock Bar 日落时段预约政策 🌄
+### Rock Bar 日落時段預約政策 🌄
 
-**日落时段 (16:00 - 17:00) 预约：**
+**日落時段 (16:00 - 17:00) 預約：**
 
-这个时段的预约仅限于Ayana度假村内的**住客**，包括Ayana Resort Bali、Ayana Villas Bali、Ayana Segara Bali或RIMBA by Ayana Bali的住客。若您已入住这些酒店，可以利用度假村的App进行预订（[Android](https://play.google.com/store/apps/details?id=com.ayanahospitality.app&pcampaignid=web_share) | [iOS](https://apps.apple.com/id/app/ayana-hotels-resorts/id6478279462?platform=iphone)）。
+這個時段的預約僅限於Ayana度假村內的**住客**，包括Ayana Resort Bali、Ayana Villas Bali、Ayana Segara Bali或RIMBA by Ayana Bali的住客。若您已入住這些酒店，可以利用度假村的App進行預訂（[Android](https://play.google.com/store/apps/details?id=com.ayanahospitality.app&pcampaignid=web_share) | [iOS](https://apps.apple.com/id/app/ayana-hotels-resorts/id6478279462?platform=iphone)）。
 
 > Ayana住宿如何选择？请看[Ayana住宿懒人包](/zh-cn/blog/ayana-resort-bali-guide/)
 
 **现场入场**：
 
-**非住客不提供预约**，只可以现场排队方式享受日落时段，但由于座位有限，建议提早到场，以增加获得座位的机会。
+**非住客不提供预约**，只可以以现场排队方式享受日落时段，但由于座位有限，建议提早到场，以增加获得座位的机会。
 
 **夜间时段 (19:30 - 打烊) 预约：**
 
@@ -114,14 +114,14 @@ Rock Bar的饮品单非常丰富，著名调酒师Bonnefoi设计了许多特调�
 
 ![預約流程與注意事項](https://images.gobaligo.id/vocus/vocus_079073365a460e891ca233854ec1d384.jpg)
 
-1. **预订确认**：成功预约后，您将收到确认邮件。请务必查看邮件中的「重要须知」，了解Rock Bar的最新政策及入场注意事项。
-2. **天气与座位限制**：由于天气或座位满员情况，Rock Bar可能会临时关闭或停止接待顾客，无法提前通知。敬请谅解，并建议在出发前确认营业情况。
+1. **预订确认**：成功预约后，您将收到确认电子邮件。请务必查看邮件中的「重要须知」，了解Rock Bar的最新政策及入场注意事项。
+2. **天气与座位限制**：由于天候或座位满员情况，Rock Bar可能会临时关闭或停止接待顾客，无法提前通知。敬请见谅，并建议在出发前确认营业情况。
 
 ***
 
 ### 小贴士 🌅
 
-Rock Bar的日落时段十分热门，建议住客提前一小时到达，以确保不错过最美的日落景致。即便是夜间时段，这里的氛围依然浪漫迷人，让您在巴厘岛度过难忘的夜晚！
+Rock Bar的日落时段十分热门，建议住客提前一小时到达，以确保不错过最美的日落景致。即便是夜间时段，这里的气氛依然浪漫迷人，让您在巴厘岛度过难忘的夜晚！
 
 ### 预约链接
 

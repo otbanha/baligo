@@ -26,14 +26,14 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: 6c2d055b653bd2ada4bcd65d79a595a4
+_srcHash: 07b961b476e0ad06c3caa1ba1c679600
 ---
 
 ## 🆕 2026年6月 新开业｜乌布丛林有机农场奢华秘境 - Sanggraloka Ubud
 
 ![2026年6月 新開幕｜烏布叢林有機農場奢華秘境 - Sanggraloka Ubud](https://images.gobaligo.id/images/2026-06/1781513260709-1mc0812000p1vcdvd6973_w_1280_853_r5.webp)
 
-乌布北部的高地 Payangan，向来以比乌布市区更深邃的热带丛林氛围闻名。2026年5月，一座将“豪华住宿”与“有机农场生活”融为一体的全新度假村在此诞生——**Sanggraloka Ubud** 于2026年5月31日盛大开业，是目前巴厘岛最新的五星级度假村之一。这座度假村以可持续农场为核心，结合 farm-to-table 餐饮哲学与巴厘岛在地文化，提供兼顾疗愈与自然的沉浸式住宿体验。
+乌布北部的高地 Payangan，向来以比乌布市区更深邃的热带丛林氛围闻名。2026年5月，一座将「豪华住宿」与「有机农场生活」融为一体的全新度假村在此诞生——**Sanggraloka Ubud** 于2026年5月31日盛大开业，是目前巴厘岛最新的五星级度假村之一。这座度假村以可持续农场为核心，结合 farm-to-table 餐饮哲学与巴厘岛在地文化，提供兼顾疗愈与自然的沉浸式住宿体验。
 
 ***
 
@@ -47,7 +47,7 @@ Sanggraloka Ubud 坐落于 Payangan 的 Jl. Raya Bresela，周边景点有 Jungl
 
 ### 🏨 设施介绍
 
-Sanggraloka Ubud 将自身定位为“奢华、文化与有机农场生活”的融合场域，无论是追求放松、冒险，还是深度巴厘岛文化体验的旅客，都能在此找到属于自己的节奏。
+Sanggraloka Ubud 将自身定位为「奢华、文化与有机农场生活」的融合场域，无论是追求放松、冒险，还是深度巴厘岛文化体验的旅客，都能在此找到属于自己的节奏。
 
 ![設施介紹](https://images.gobaligo.id/images/2026-06/1781513373760-1mc2l12000poe3l392156_w_1280_853_r5.webp)
 
@@ -61,13 +61,13 @@ Sanggraloka Ubud 将自身定位为“奢华、文化与有机农场生活”的
 
 夜晚的文化体验同样是亮点。度假村定期举办巴厘岛传统舞蹈表演与甘美兰音乐演出，让旅客不必出门便能在丛林氛围中感受乌布的文化灵魂。此外，烹饪课程也是度假村的特色活动之一，适合想带回一份巴厘岛味道的旅客。
 
-其他设施包括：BBQ 烧烤区、户外野餐空间、礼品商店、大厅壁炉等。
+其他设施包括：BBQ烧烤区、户外野餐空间、礼品商店、大厅壁炉等。
 
 ***
 
 ### 🛏️ 房型介绍
 
-房型选择丰富多样，从 Deluxe Room、Premiere Suite，到 Deluxe Private Pool Villa、Premiere Private Pool Villa（双层楼设计含私人泳池），以及一房与两房的 Presidential Pool Villa，一应俱全。
+房型选择丰富多样，从Deluxe Room、Premiere Suite，到Deluxe Private Pool Villa、Premiere Private Pool Villa（双层设计含私人泳池），以及一房与两房的Presidential Pool Villa，一应俱全。
 
 ![房型介绍](https://images.gobaligo.id/images/2026-06/1781513559571-1mc4e12000p6jzw3z9944_w_1280_853_r5.webp)
 ![房型介绍](https://images.gobaligo.id/images/2026-06/1781513560059-1mc4v12000p6kegc45b12_w_1280_853_r5.webp)
@@ -80,7 +80,7 @@ Sanggraloka Ubud 将自身定位为“奢华、文化与有机农场生活”的
 
 ▲Premiere Suite with Valley View
 
-各房型均配有谷地景观阳台，Premiere Suite 约87平方米，Deluxe Private Pool Villa 约137平方米，顶级的Premiere Private Pool Villa约137平方米。
+各房型均配有谷地景观阳台，Premiere Suite约87平方米，Deluxe Private Pool Villa约137平方米，顶级的Premiere Private Pool Villa约137平方米。
 
 ![房型介绍](https://images.gobaligo.id/images/2026-06/1781513633878-unnamed_1_.webp)
 ![房型介绍](https://images.gobaligo.id/images/2026-06/1781513634291-1mc2h12000p6jrze46041_w_1280_853_r5.webp)
@@ -94,7 +94,7 @@ Sanggraloka Ubud 将自身定位为“奢华、文化与有机农场生活”的
 
 ▲Premiere Private Pool Villa
 
-所有房型均配备免费迷你冰箱、保险箱、遮光窗帘、隔音设施，卫浴备有浴袍、拖鞋、吹风机，Wi-Fi 速度达 50+ Mbps。入住价格起自约 $140 美金／晚。
+所有房型均配备免费迷你冰箱、保险箱、遮光窗帘、隔音设施，卫浴备有浴袍、拖鞋、吹风机，Wi-Fi速度达50+ Mbps。入住价格起自约$140美金/晚。
 
 ***
 
@@ -108,7 +108,7 @@ Sanggraloka Ubud 最适合渴望远离乌布市区喧嚣、偏好深度疗愈型
 
 [https://www.instagram.com/reel/DXZN3OLk1Qv/?utm_source=ig_web_button_share_sheet](https://www.instagram.com/reel/DXZN3OLk1Qv/?utm_source=ig_web_button_share_sheet)
 
-「这里简直是梦境，身处丛林正中央，房间舒适且设备齐全，五星级的服务让人备感宾至如归。餐厅的印尼料理与国际料理都令人印象深刻，唯一的问题就是不舍得离开！」（来源：Tripadvisor）
+「这里简直是梦境，身处丛林正中央，房间舒适且设备齐全，五星级的服务让人倍感宾至如归。餐厅的印尼料理与国际料理都令人印象深刻，唯一的问题就是不舍得离开！」（来源：Tripadvisor）
 
 「这里真的是乌布的隐藏宝石。房间以天然建材打造，设计感十足；床铺舒适、浴室整洁明亮、热水充足。工作人员从入住到退房始终亲切友善。」（来源：Tripadvisor）
 

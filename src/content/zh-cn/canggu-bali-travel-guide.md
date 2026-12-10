@@ -21,7 +21,7 @@ embeds:
     platform: youtube
     url: 'https://youtu.be/aglSSIW2vZg'
 lang: zh-cn
-_srcHash: ca6a877ed9adf1f57e3c4e117b156c2c
+_srcHash: 56d544fb4207c549c703d31b22169adf
 ---
 **先说结论**：坎古（Canggu）方向感的关键是抓住主干道 **Jl. Raya Canggu（坎古大道）**——它横贯全区，往海滩的三条主要道路（伯拉瓦海滩路、巴图伯隆海滩路、巴当林琼路）都是从这条大道分岔出去，搞懂这个结构就不会在坎古迷路。
 
@@ -41,7 +41,7 @@ Canggu 主要由一条交通繁忙的 Jl. Raya Canngu 横越贯穿，这一条�
 
 ![掌握Canggu的方位/地圖](https://images.gobaligo.id/vocus/vocus_bcb115402d89cc7fbbb2a73787e279fc.png)
 
-从这条坎古大道要去海滩，必须经由以下三条路：
+从这条坎古大道要去到海滩，必须经由以下三条路：
 
 - Jl. Pantai Berawa（伯拉瓦海滩路）
 - Jl. Pantai Batu Bolong（巴图伯隆海滩路）
@@ -49,7 +49,7 @@ Canggu 主要由一条交通繁忙的 Jl. Raya Canngu 横越贯穿，这一条�
 
 ### Jl. Pantai Berawa（伯拉瓦海滩路）
 
-我们先从最右边的「Jl. Pantai Berawa」说起。这条路连接到 Berawa 海滩，Berawa 海滩有一个非常有名的海滩俱乐部「Finns Beach Club」，是这个地区最具时尚感的海滩俱乐部；还有一个疫情后才开业的Atlas Beach Fest海滩俱乐部。通常这条路到傍晚时分就会挤满人潮。
+我们先从最右边的「Jl. Pantai Berawa」说起。这条连接到 Berawa 海滩，Berawa 海滩有一个非常有名的海滩俱乐部「Finns Beach Club」，是这个地区最时尚的海滩俱乐部；还有一个疫情后才开业的Atlas Beach Fest海滩俱乐部。通常这条路到傍晚的时候就会挤满人潮。
 
 值得一提的是 Finns Beach Club 外面的公共沙滩，这个沙滩有什么特别的呢？一般我们在拍海滩夕阳的人像时，在距离相机/手机比较远的时候通常只能把人像拍成剪影。我们在没有带任何补光设备+手机拍照的情况下，在这个沙滩上拍到了这样一张清晰、人像光线充足、又有夕阳美景的照片。
 
@@ -57,7 +57,7 @@ Canggu 主要由一条交通繁忙的 Jl. Raya Canngu 横越贯穿，这一条�
 
 [坎古还能玩什么?](https://affiliate.klook.com/redirect?aid=116349&aff_adid=816438&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3Dcanggu%26spm%3DCity.TopNavigation.SearchInput%26clickId%3Dcdfbb0560e)
 
-那到底是如何做到的呢？其实是因为 Finns Beach Club 有强光打向沙滩，因此只要日落时分在这个沙滩上随便一站就能拍出这样专业级百万打光的照片。
+那到底是如何做到的呢？其实是因为 Finns Beach Club 有强光打向海滩，因此只要日落时分在这个沙滩上随便一站就能拍出这样专业级百万打光的照片。
 
 离 Finns Beach Club 不远的 Panama Kitchen & Pool 是个适合拍照的好地方。
 
@@ -69,15 +69,15 @@ Canggu 主要由一条交通繁忙的 Jl. Raya Canngu 横越贯穿，这一条�
 
 ### Jl. Pantai Batu Bolong（巴图伯隆海滩路）
 
-位于中间的 Jl. Pantai Batu Bolong（巴图伯隆海滩路），这条路上的餐厅、酒吧、咖啡馆最多，是坎古最主要的购物街道，也可以算是坎古的市中心。如果要推荐给你们的话，这里是第一次来坎古的最佳住宿地区。沿着 Batu Bolong 的住宿可以很容易地步行到所有最好的咖啡馆、餐馆、商店和海滩。
+位于中间的 Jl. Pantai Batu Bolong（巴图伯隆海滩路），这条路的餐厅、酒吧、咖啡馆最多，是坎古最主要的购物街道，也可以算是坎古的市中心。要是推荐给你们的话，这里是第一次来坎古的最佳住宿地区。沿着 Batu Bolong 的住宿可以很容易地步行到所有最好的咖啡馆、餐馆、商店和海滩。
 
-这条路上有一个售卖精美手工艺品的「Love Anchor」，它是一个半露天的市场，东西很精美但是价格也不便宜。不过来这个地方的氛围很特别，有一种说不出的感觉。拍拍装逼照还不错哦！
+在这条路上有一个售卖精美手工艺品的「Love Anchor」，它是一个半露天的市场，东西很精美但是价格也不便宜。不过来这个地方的氛围很特别，有一种说不出的感觉。拍拍假掰照还不错哦！
 
 ![Jl. Pantai Batu Bolong（巴圖伯隆海灘路）](https://images.gobaligo.id/vocus/vocus_3d86b5d411474b4ceddab20f8043ebe4.jpg)
 
 [坎古还能玩什么?](https://affiliate.klook.com/redirect?aid=116349&aff_adid=816438&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3Dcanggu%26spm%3DCity.TopNavigation.SearchInput%26clickId%3Dcdfbb0560e)
 
-坎古还有其他几个很有特色的市场，喜欢淘宝的朋友们可以上网搜索一下「Canggu Markets Guide」，一个一个去淘宝。
+坎古还有其他几个很有特色的市场，喜欢挖宝的朋友们可以上网搜索一下「Canggu Markets Guide」，一个一个前往挖宝。
 
 继续往海边走，Jl. Pantai Batu Bolong 这条路通往广受欢迎的 Old Man's Bar 和 Batu Bolong 海滩的日落观赏点。来到这里别忘了和可以作为坎古地标的 Oldman 的壁画和招牌来张合照哦！
 
@@ -89,32 +89,32 @@ Canggu 主要由一条交通繁忙的 Jl. Raya Canngu 横越贯穿，这一条�
 
 ### Canggu Shortcut
 
-在刚介绍的这两条路之间，Jl. Pantai Berawa（伯拉瓦海滩路）和 Jl. Pantai Batu Bolong（巴图伯隆海滩路）还有一条秘密捷径相连哦！当地人就叫这条路为 Canggu Shortcut，它连接了 Batu Bolong 和 Batu Bewara 这两个区域，不用大老远回到几乎都在塞车的坎古大道绕一大圈才能到达另一个地方，能让这两条主要道路更快的通勤运输。Canggu Shortcut 给人们带来了很大的方便，在 2017 年的 Canggu Shortcut 是这个样子的，一条小路穿越绿意盎然的大片稻田，那个感觉就好比是人间仙境一般，好开阔、好自在！
+在刚介绍的这两条路之间，Jl. Pantai Berawa（伯拉瓦海滩路）和 Jl. Pantai Batu Bolong（巴图伯隆海滩路）还有一条秘密捷径相连喔！当地人就叫这条路为 Canggu Shortcut，它连接了 Batu Bolong 和 Batu Bewara 这两个区域，不用大老远回到几乎都在堵车的坎古大道绕一大圈才能到达另一个地方，能让这两条主要道路更快的通勤运输。Canggu Shortcut 给人们带来很大的方便，在 2017 年的 Canggu Shortcut 是这个样子的，一条小路穿越绿意盎然的大片稻田，那个感觉就好比是人间仙境一般，好开阔、好自在！
 
 ![小傑Canggu攻略視頻截圖](https://images.gobaligo.id/vocus/vocus_36fc37858acc4c3c0e4c64442b683117.jpg)
 
-[小杰坎古攻略视频截图](https://www.youtube.com/watch?v=aglSSIW2vZg)
+[小杰Canggu攻略视频截图](https://www.youtube.com/watch?v=aglSSIW2vZg)
 
-但是随着坎古的飞快发展，在疫情爆发之前坎古捷径已经变成这样，人潮、车流、路旁的广告牌林立、一栋又一栋的房屋、咖啡馆沿着狭窄的路旁兴建，已经让坎古捷径变成一条毫无美感的小路，路况越来越差、车也越来越多，坎古捷径后来变成了「每天都有人摔车」的路段！
+但是随着 Canggu 的飞快速度发展，在疫情爆发之前 Canggu Shortcut 已经变成这样，人潮、车潮、路旁的广告看板林立、一栋又一栋的房舍、咖啡厅沿着狭窄的路旁兴建已经让 Canggu Shortcut 变成一点美感都没有的小路，路况越来越不好、车又越来越多，Canggu Shortcut 后来都变成「每天都有人摔车」的路段了！
 
-2021 年底这条捷径重新铺设成了柏油路，路好像也宽了一点，不过某些时段可能还是一样堵车。
+2021 年底这条捷径有重新铺设改成柏油路，路好像也宽了一点，不过某些时段可能还是一样堵车。
 
 ![小傑Canggu攻略視頻截圖](https://images.gobaligo.id/vocus/vocus_d7c5ea859ad40ffcf173f2a18aeedb2c.jpg)
 
-[小杰坎古攻略视频截图](https://www.youtube.com/watch?v=aglSSIW2vZg)
+[小杰Canggu攻略视频截图](https://www.youtube.com/watch?v=aglSSIW2vZg)
 
 ### Jl. Padang Lingjong（巴当林琼路）
 
-第三条主要道路是Jl. Padang Lingjong 巴当林琼路，这条路连接到回声海滩。最近在靠近海边的地区集中了许多商店和住宿选择。在海边有一个La Brisa Beach Club，占地很大的这个地方要先网上预约才能进入。这个海滩俱乐部的装修很有风格，让人很难不爱上这里随意的用餐氛围，里面都是用漂流木搭建的木地板和建筑，种植了超级多的椰子树，还有适合小朋友游玩的游泳池。很有不一样的风情。
+第三条主要道路的 Jl. Padang Lingjong 巴当林琼路，这条路连接到 Echo Beach（回声海滩）。最近在靠近海的地区集中了许多商店和住宿选择。在海边有一个 La Brisa Beach Club，占地很大的这个地方要先网络预约才能进入。这个海滩俱乐部的装修很有风格，让人很难不爱上这里随意的用餐氛围，里面都是用漂流木搭建的木地板和建筑，种植了超级多的椰子树，还有适合小朋友游玩的游泳池。很有不一样的风情。
 
 延伸阅读:
-[被誉为是「巴厘岛最漂亮的餐厅」：La Brisa在数以万计的美食餐厅之中如何脱颖而出？](/zh-cn/blog/canggu-la-brisa-restaurant-guide/)
+[被誉为是「巴厘岛最漂亮的餐厅」：La Brisa在数以万计的美食餐厅之中如何脱瘾而出？](/zh-cn/blog/canggu-la-brisa-restaurant-guide/)
 
 ![Jl. Padang Lingjong（巴當林瓊路）](https://images.gobaligo.id/vocus/vocus_ba0b7ff191ef1623871c136afd30e67a.jpg)
 
 ![Jl. Padang Lingjong（巴當林瓊路）](https://images.gobaligo.id/vocus/vocus_9325d7376edebec9e1b034f658cf5b36.jpg)
 
-[坎古还能玩什么?](https://affiliate.klook.com/redirect?aid=116349&aff_adid=816438&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3Dcanggu%26spm%3DCity.TopNavigation.SearchInput%26clickId%3Dcdfbb0560e)
+[Canggu还能玩什么?](https://affiliate.klook.com/redirect?aid=116349&aff_adid=816438&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3Dcanggu%26spm%3DCity.TopNavigation.SearchInput%26clickId%3Dcdfbb0560e)
 
 这里也是一个很棒的拍照地点，在日落之前随便拍都是美照！
 
@@ -142,11 +142,11 @@ Canggu 主要由一条交通繁忙的 Jl. Raya Canngu 横越贯穿，这一条�
 
 {{video1}}
 
-## 坎古的100个推荐景点/咖啡厅
+## 坎古的 100 个推荐景点/咖啡厅
 
-为了帮助您在坎古的探险中不迷路，我们特别制作了一份坎古攻略地图，内容丰富多彩。这份地图涵盖了巴厘岛坎古区的超过100多家餐厅、咖啡厅，购物点、旅馆推荐，以及其他您不容错过的旅游必访景点。
+为了帮助您在坎古的探险中不迷路，我们特别制作了一份坎古攻略地图，内容丰富多采。这份地图涵盖了巴厘岛坎古区的超过100多家餐厅、咖啡厅，购物点、旅馆推荐，以及其他您不容错过的旅游必访景点。
 
-准备好展开一场坎古的冒险之旅了吗？下面链接有巴厘岛坎古的精彩地图，别忘了收藏起来，让您在巴厘岛的旅程更加充实丰盛！
+准备好展开一场坎古的冒险之旅了吗？下面链接有巴厘岛坎古的精彩地图，不要忘了收藏起来，让您在巴厘岛的旅程更加充实丰盛！
 
 ![Canggu吃喝玩樂攻略](https://images.gobaligo.id/vocus/vocus_c0262b12ea0d70b991550ffe89b65cd2.jpg)
 
@@ -156,9 +156,9 @@ Canggu 主要由一条交通繁忙的 Jl. Raya Canngu 横越贯穿，这一条�
 
 > [巴厘岛坎古完美探险地图：100个坎古必游景点｜2027指南](/zh-cn/blog/canggu-guide/)
 
-> [巴厘岛住宿推荐：坎古Top 11 你不能错过的住宿推荐](/zh-cn/blog/canggu-top-hotels-guide/)
+> [巴厘岛住宿推荐：坎古 Top 11 你不能错过的住宿推荐](/zh-cn/blog/canggu-top-hotels-guide/)
 
-> [坎古区16间私人泳池别墅推荐 坎古Villa 你不能错过的巴厘岛别墅](/zh-cn/blog/canggu-villas-guide/)
+> [坎古区16间私人泳池别墅推荐 Canggu Villa 你不能错过的巴厘岛别墅](/zh-cn/blog/canggu-villas-guide/)
 
 > [海神庙介绍 & 潮汐指南](/zh-cn/blog/bali-tanah-lot-guide/)
 

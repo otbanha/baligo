@@ -1,15 +1,16 @@
 ---
 title: >-
-  Tiket Masuk Tempat Wisata Nusa Penida Resmi Berbayar! Pantai & Spot
-  Pemandangan 2027, Panduan Pembayaran QRIS
+  Biaya Masuk Tempat Wisata Nusa Penida Naik! Panduan Tiket Pantai & Viewpoint
+  2027 & Pembayaran QRIS
 slug: Nusa-Penida-Entry-Fees=Expand
 description: >-
-  Mulai 12 Agustus 2027, pantai dan spot pemandangan populer di Nusa Penida
-  resmi memberlakukan tiket masuk. Berikut harga terbaru, daftar tempat
-  berbayar, perbedaan biaya masuk pulau, dan cara bayar pakai QRIS. Catat
-  sebelum berangkat!
+  Mulai 12 Agustus 2027, pantai dan viewpoint populer di Nusa Penida akan
+  memberlakukan tiket masuk. Berikut ringkasan harga terbaru, tempat berbayar,
+  perbedaan biaya masuk pulau, dan cara pembayaran QRIS — baca dulu sebelum
+  berangkat!
 pubDate: 2026-08-12T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
+contentUpdatedAt: '2026-08-12T13:57:32+08:00'
 pubHour: 8
 category:
   - 美食景點活動
@@ -31,87 +32,86 @@ heroImage: >-
   https://images.gobaligo.id/images/2026-08/1786514205094-mixcollage-12-aug-2026-12-56-pm-6308.jpg
 imageAlt: ''
 originalUrl: ''
-newsCategory: ''
 source: ''
 sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: 175e22dc6a1dac8cf470ca0391f8692c
+_srcHash: d132de528da2927bbdc38b0d0d43ea8f
 ---
 
-# Bali Nusa Penida Kena Biaya Lagi! Mulai 12 Agustus Tiket Masuk Berlaku untuk Pantai & Tempat Wisata Populer
+# Nusa Penida Bali Kena Biaya Lagi! Mulai 12 Agustus, Pantai & Tempat Wisata Populer Wajib Tiket
 
 Kalau kamu lagi rencana one day trip ke Nusa Penida, jangan lupa masukin biaya ini ke budget ya.
 
-Awalnya dijadwalkan mulai 12 Agustus 2026, sistem tiket masuk baru Nusa Penida ini diundur ke 1 September 2026. Mulai tanggal itu, Nusa Penida bakal nerapin sistem 'One Gate One Destination' (OGOD). Selain biaya masuk pulau yang udah ada, kamu juga harus beli tiket terpisah buat masuk ke pantai dan spot pemandangan populer di sana.
+Awalnya sistem tiket baru Nusa Penida dijadwalkan mulai 12 Agustus 2026, tapi terakhir diundur ke 1 September 2026. Nusa Penida bakal nerapin sistem tiket 'One Gate One Destination' (OGOD). Selain biaya masuk pulau yang udah ada, kamu juga harus beli tiket terpisah kalau mau ke pantai dan viewpoint populer di sana.
 
-## Setiap Tempat Kena Biaya Tambahan
+## Setiap Tempat Kena Biaya Lagi
 
-Tiket masuk baru ini nggak cuma buat turis asing, tapi **semua pengunjung wajib bayar**.
+Tiket tambahan ini nggak cuma buat turis asing, tapi **semua pengunjung wajib bayar**.
 
-Harga yang diumumkan sejauh ini:
+Harga yang udah diumumkan:
 
 - **Dewasa: 25.000 IDR**
 - **Anak-anak: 15.000 IDR**
 
-Dan uang ini dipungut saat masuk ke "setiap tempat wisata", bukan dibayar sekali untuk semuanya.
+Dan uang ini dipungut saat masuk ke 'setiap tempat wisata', bukan dibayar sekali untuk semua.
 
-Tahap pertama mencakup tempat-tempat wisata berikut:
+Tempat wisata yang termasuk dalam tahap pertama meliputi:
 
 **Broken Beach, Angel's Billabong, Bukit Teletubbies, Devil's Tears, Crystal Bay, Kelingking Beach, dan Molenteng Viewpoint.**
 
 Artinya, kalau dalam sehari kamu rencanakan tiga tempat seperti Kelingking Beach, Broken Beach, dan Angel's Billabong, biaya tiket masuk untuk dewasa bisa mencapai **75.000 Rupiah**.
 
-## Yang paling gampang bingung: ini beda sama biaya masuk Pulau Nusa Penida
+## Yang Paling Gampang Bingung: Ini Bukan Biaya Masuk Pulau Nusa Penida yang Sama
 
-Yang perlu dicatat, Nusa Penida sekarang punya **dua jenis biaya** yang berbeda.
+Yang paling perlu dicatat, sekarang di Nusa Penida ada **dua jenis biaya yang berbeda**.
 
 Pertama adalah biaya wisata pulau Nusa Penida, yang saat ini dikenakan sekali saat masuk pulau, khusus untuk turis asing.
 
 Kedua adalah tiket masuk tempat wisata yang baru ini, **baik warga Indonesia maupun turis asing wajib bayar**, dan dihitung per tempat secara terpisah.
 
-Jadi, kalau agen travel atau supir sewaan bilang "udah bayar biaya Nusa Penida", itu belum tentu termasuk semua tiket masuk tempat wisata.
+Jadi, kalau agen travel atau supir sewaan bilang 'udah bayar biaya Nusa Penida', itu belum tentu mencakup semua tiket masuk tempat wisata.
 
-## Kenapa mulai dipungut biaya ini?
+## Kenapa Mulai Dikenakan Biaya Ini?
 
-Pemerintah setempat bilang, sistem ini selain bikin tarif tempat wisata lebih transparan, juga mau pakai pendapatan buat ningkatin fasilitas wisata dan infrastruktur di Nusa Penida.
+Pemerintah setempat bilang, sistem ini selain bikin tarif wisata lebih transparan, juga mau pakai pendapatan buat fasilitas wisata dan infrastruktur di Nusa Penida.
 
-Biaya masuk tempat wisata bakal dipungut sama warga lokal di bawah koordinasi desa adat (Desa Adat), dan sekarang pakai **pembayaran non-tunai**. Beberapa tempat udah mulai dibangun gerbang tiket dan toilet.
+Biaya masuk tempat wisata bakal dipungut sama warga lokal di bawah koordinasi Desa Adat, dan sekarang pakai **pembayaran non-tunai**. Gerbang tiket dan toilet di beberapa tempat juga udah mulai dibangun.
 
-Pemerintah Kabupaten Klungkung memperkirakan, setelah sistem baru diterapkan, target pendapatan pariwisata tahun 2026 sekitar **132 miliar Rupiah**, dan sebagiannya bakal dipakai buat perawatan tempat wisata dan infrastruktur.
+Pemerintah Kabupaten Klungkung memperkirakan, setelah sistem baru ini jalan, target pendapatan pariwisata tahun 2026 sekitar **132 miliar Rupiah**, dan sebagian rencananya dipakai buat perawatan tempat wisata dan infrastruktur.
 
 ![](https://images.gobaligo.id/images/2026-05/1779116418270-bounty-cruise-wibit-nusa-penida.webp)▲佩尼達島水上樂園[：海上滑水道、無限次浮潛，比佩尼達島更震撼的漂浮遊艇樂園](https://gobaligo.id/id/blog/bounty-cruise-nusa-penida/)
 
-## Ke Nusa Penida Sekarang, Gimana Cara Hitung Budget?
+## Ke Nusa Penida, Gimana Cara Hitung Budget Sekarang?
 
-Kalau kamu pertama kali ke sini, saran aku jangan cuma lihat biaya tiket kapal, sewa mobil, dan snorkeling aja.
+Kalau kamu pertama kali ke sini, saran gue jangan cuma mikirin tiket kapal, paket mobil, dan biaya snorkeling aja.
 
-Misalnya, tur klasik sehari di Nusa Penida Barat, banyak orang biasanya atur:
+Misalnya trip sehari klasik ke Nusa Penida Barat, banyak orang yang atur jadwal kayak gini:
 
 **Kelingking Beach → Broken Beach → Angel's Billabong**
 
-Tiga tempat ini aja, buat dewasa kamu harus siapin minimal **75.000 Rupiah** buat tiket masuk, plus ditambah biaya masuk pulau Nusa Penida dan biaya lain dari aktivitas lainnya.
+Cuma buat tiga tempat ini aja, dewasa udah harus siapin minimal **75.000 Rupiah** buat tiket masuk, plus ditambah biaya masuk pulau Nusa Penida dan biaya lain dari aktivitas lainnya.
 
-Kalau liburan keluarga, tiket anak-anak lebih murah sih, tapi kalau satu keluarga berempat main ke banyak tempat, akumulasinya juga lumayan.
+Kalau liburan keluarga, tiket anak-anak relatif lebih murah, tapi kalau satu keluarga berempat jalan ke banyak tempat, akumulasinya juga lumayan.
 
-Sistem ini baru aja mulai jalan, dan beberapa pelaku wisata lokal ngeluh kalau ada turis yang bingung 'udah bayar biaya masuk pulau, kok tempat wisata dipungut lagi?', bahkan ada beberapa tur yang batal. Dinas pariwisata setempat bilang bakal terus pantau pelaksanaannya.
+Sistem ini baru aja mulai jalan, dan beberapa pelaku wisata lokal ngeluh ada turis yang bingung 'kok udah bayar tiket masuk pulau, tempat wisata masih bayar lagi?', bahkan ada trip yang batal gara-gara ini. Dinas pariwisata setempat bilang bakal terus pantau pelaksanaannya ke depan.
 
-💰 **Mau langsung bandingin harga speed boat sama paket one day trip?** Tiket speed boat dari Bali ke Nusa Penida dan itinerary one day trip paket mobil udah dirangkum di **[Daftar Harga Tiket Bali](/id/tickets/)** (klik tab "🏝️ Nusa Penida"), lengkap dengan tombol perbandingan harga Klook/Trip.com. Cek dulu biar tenang sebelum booking.
+> 💰 **Mau langsung bandingin harga fast boat & day trip?** Tiket fast boat dari Bali ke Nusa Penida dan paket day trip mobil pribadi udah dirangkum di **[Daftar Harga Tiket Bali](/id/tickets/)** (klik aja "🏝️ Nusa Penida"), lengkap dengan tombol perbandingan Klook/Trip.com. Cek dulu sebelum booking biar lebih tenang.
 
 {{block:penidaklook}}
 
-### Saran dari Aku
+### Saran Gue
 
-Ini bukan berarti Nusa Penida "gak worth it" lagi, tapi kalau dulu kamu biasa jalanin spot-spot barat dengan budget minim, sekarang emang harus hitung ulang.
+Ini bukan berarti Nusa Penida "gak worth it" lagi, tapi kalau dulu kamu biasa jalanin spot-spot West Coast dengan budget minim, sekarang emang harus hitung ulang.
 
-Apalagi kalau **one day trip, sewa mobil rombongan, atau liburan keluarga**, mending tanya dulu detail harga paketnya — udah termasuk tiket masuk spot atau belum. Biar gak kaget pas di lokasi harus bayar tambahan.
+Apalagi kalau **day trip, sewa mobil rombongan, atau liburan keluarga**, mending tanya dulu detail harga paketnya udah termasuk tiket masuk atau belum, biar gak kaget pas di lokasi harus bayar tambahan.
 
-Ngomong-ngomong, Nusa Penida juga mulai beralih ke sistem pembayaran digital. Tiket masuk spot sekarang pakai sistem **cashless**. Selain kartu kredit atau pembayaran tap, **kalau kamu punya e-wallet lokal Indonesia, bisa juga bayar pakai QRIS scan**.
+Selain itu, Nusa Penida juga mulai menerapkan sistem pembayaran digital. Tiket masuk kali ini juga pakai sistem **cashless**. Selain kartu kredit atau pembayaran tap, **kalau kamu punya dompet digital lokal Indonesia, bisa juga bayar pakai QRIS**.
 
-Jadi kalau mau ke Nusa Penida dalam waktu dekat, jangan cuma bawa uang tunai. **Siapin kartu kredit + e-wallet Indonesia QRIS** biar bayar tiket masuknya lebih gampang.
+Jadi kalau mau ke Nusa Penida dalam waktu dekat, saran gue jangan cuma bawa uang tunai. **Siapkan kartu kredit + dompet digital Indonesia QRIS** biar bayar tiketnya lebih gampang.
 
-> [Apa itu pembayaran QRIS? Bisa dipakai turis Taiwan/Hong Kong?](https://gobaligo.id/id/blog/QRIS/)
+> [Apa itu pembayaran QRIS? Bisa dipakai orang Taiwan/Hong Kong?](https://gobaligo.id/id/blog/QRIS/)
 
 {{block:penidaguide}}

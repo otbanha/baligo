@@ -1,15 +1,14 @@
 ---
 title: >-
-  【2027 Bali Airport New System】Immigration Process Overhaul: Complete Route
-  Reorganization, Automated Gates (Autogate) Queue-Free Guide
+  [2027 Bali Airport New Rules] Entry Process Overhaul: New Flow Redesign,
+  Autogate to Skip Queues – Complete Guide
 slug: bali-airport-autogate-arrival-guide-2026
 description: >-
-  No more endless queues! In 2027, Bali Airport will completely reorganize its
-  international arrival routes, eliminating the chaotic central area counters.
-  This article details the latest 'instant customs clearance' process: how to
-  use e-VOA for automated gates (Autogate), pre-fill electronic customs
-  declaration (e-CD) and tourism tax, guiding you through the latest smooth
-  immigration steps!
+  No more waiting forever! In 2027, Bali Airport will completely restructure the
+  international arrival flow, clearing out the chaotic central counters. This
+  article details the latest 'lightning-fast customs' process: how to use e-VOA
+  for Autogate gates, fill out the electronic customs declaration (e-CD) and
+  tourism tax in advance, and get a seamless entry step-by-step!
 pubDate: 2026-05-19T00:00:00.000Z
 pubHour: 19
 category:
@@ -31,82 +30,82 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: 3e3668ec6ed512487eef4bf85f0eef4f
+_srcHash: 41bd222fcf406667392fac7ac4f7bd2e
 ---
 
-Everyone who has flown into Bali's Ngurah Rai International Airport likely shares a painful memory—especially during peak seasons or flight rush hours, the process from immigration to baggage claim can easily take one to two hours. Honestly, being stuck in a queue right after landing can halve your vacation mood.
+Anyone who has flown into Bali's I Gusti Ngurah Rai International Airport likely shares a painful memory—especially during peak season or busy flight times, the process from immigration to baggage claim can easily take one to two hours. Honestly, landing and immediately getting stuck in a queue can cut your vacation mood in half.
 
-But good news is here, Bali Airport is seriously revamping its immigration process with significant changes. I've compiled the latest key points to help you prepare for your trip to Bali.
+But here's the good news: Bali Airport is seriously revamping the entry process, and the changes are significant. I've compiled the key updates announced recently, so travelers heading to Bali can prepare mentally.
 
-## Complete Reorganization of Immigration Routes
+## Entry Flow Completely Redesigned
 
-Leading this reform is the Class I Special Immigration Office at Ngurah Rai Airport, which has officially announced a complete overhaul of the international arrival area's passenger routes.
+Leading this overhaul is the Class I Special Immigration Office at Bali's Ngurah Rai Airport, which has officially announced a full restructuring of the passenger flow in the international arrival area.
 
-Immigration Office Head Bugie Kurniawan admitted that Ngurah Rai Airport's current immigration setup differs from Jakarta's Soekarno-Hatta Airport, with shorter immigration channels leading to severe congestion.
+Immigration Office Head Bugie Kurniawan admitted that Ngurah Rai's current entry setup differs from Jakarta's Soekarno-Hatta Airport, with shorter entry corridors here, leading to severe congestion.
 
-The core of the new route design is simple: **direct all passengers straight to immigration checks upon disembarking, eliminating unnecessary detours**.
+The core of the new flow design is simple: **All passengers head straight to immigration checks upon landing, with no detours**.
 
 ## Key Improvements at a Glance
 
-The announced improvements are summarized into several key points:
+The announced improvement plan is summarized into several key points:
 
-### 1. New Arrival Route Design
+### 1. Brand New Arrival Flow Design
 
-- Upon arrival, passengers proceed directly to immigration checkpoints (autogate or manual counters)
-- No more complex routing, saving significant time spent walking around the airport
-- Expected to greatly reduce overall clearance time
+- Upon arrival, passengers head directly to the immigration inspection area (autogate or manual counters).
+- No more complicated分流 routes, saving a lot of time walking around the airport.
+- Expected to significantly reduce overall clearance time.
 
-### 2. eVOA Electronic Visa on Arrival with Autogate is the Way to Go
+### 2. eVOA with Autogate is the Way to Go
 
 ![](https://thebalisun.com/wp-content/uploads/2025/01/Tourists-Use-Autogates-at-Immigration-728x728.jpg.webp)
 
-- Passengers who have already applied for eVisa or eVOA can use the autogate, completing immigration in **seconds**
-- Visa on Arrival (VOA) service will still be available but requires separate counters
-- Passengers without pre-arranged visas will be directed to VOA counters
-- Those who haven't filled out the All Indonesia Arrival Card will be guided to electronic kiosks for completion
+- Travelers who have already applied for eVisa or eVOA can use the autogate and clear immigration in **seconds**.
+- The VOA service will still be available, but through separate counters.
+- Passengers who haven't applied for VOA will be directed to the VOA counters.
+- Those who haven't filled out the All Indonesia Arrival Card will be guided to on-site electronic devices to complete it.
 
-### 3. Complete Pre-Arrival Tasks All at Once
+### 3. Pre-Arrival Checklist Done Right
 
-To ensure smooth entry, complete these tasks before flying to Bali:
+To ensure a smooth entry into Bali, it's best to complete these steps beforehand:
 
-- **Apply for eVOA Electronic Visa on Arrival** (recommended two weeks before departure): Cost IDR 500,000 (~USD$16), valid for 30 days, extendable online for another 30 days
-- **Fill out the All Indonesia App arrival card and customs declaration**
-- **Pay the Bali Tourism Tax** (via LoveBali website or App)
-- **Prepare QR Code**: Ensure your phone screen can display it anytime before and after boarding
+- **Apply for the eVOA (Electronic Visa on Arrival)** (recommended two weeks before departure): Fee IDR 500,000 (approximately USD$16), valid for 30 days, with one online extension of another 30 days
+- **Fill out the arrival card and customs declaration on the All Indonesia App**
+- **Pay the Bali tourism tax** (via the LoveBali website or app)
+- **Have your QR code ready**: Ensure you can pull it up on your phone screen anytime before and after boarding
 
-### 4. Enhanced Health Quarantine Measures
+### 4. Enhanced Health Screening Measures
 
 ![](https://static.bali.live/uploads/210133/responsive-images/IMG_7139___responsive-avif_768_442.avif)
 
-These measures are in response to the recent Hantavirus outbreak on the MV Hondius cruise ship:
+This part is in response to the recent Hantavirus outbreak on the MV Hondius cruise ship:
 
-- **2 thermal scanners** added to the international arrival hall
-- **1 thermal scanner** installed in the domestic arrival area
-- Monitored on-site by Denpasar Health Quarantine Center (BBKK) personnel
+- **2 thermal scanners** have been added at the international arrival hall
+- **1 thermal scanner** has also been installed in the domestic arrival area
+- Monitored on-site by personnel from the Denpasar Health Quarantine Center (BBKK)
 
-Airport Communications and Legal Affairs Director Gede Eka Sandi Asmadi mentioned that these are preliminary measures to strengthen biosecurity protection. So in the future, when entering the country, you'll go through a more comprehensive health screening process. No need to be too nervous, just proceed through customs as usual.
+Gede Eka Sandi Asmadi, head of the airport's communications and legal affairs department, mentioned that this is an initial measure to strengthen biosecurity protection. So when entering the country in the future, you'll go through a more thorough health screening process—no need to worry, just clear customs as usual.
 
-## Passenger Traffic Is Truly Remarkable
+## Passenger traffic is truly no small matter
 
-Here's a statistic to help you understand the pressure on Bali's airport — from January to April 2026 alone, Ngurah Rai Airport handled over **4.5 million passengers**, a growth of more than 10% compared to the same period last year. This year, Bali aims to welcome **7.5 million international tourists**, and within the next three to four years, they plan to upgrade the airport's capacity to 32 million passengers.
+Here's a number that gives you a sense of the pressure on Bali's airport: from January to April 2026 alone, Ngurah Rai Airport handled over **4.5 million** passengers, up more than 10% from the same period last year. This year, Bali aims to welcome **7.5 million international visitors**, and over the next three to four years, it even plans to upgrade the airport's capacity to 32 million passengers.
 
-This is why the airport and immigration authorities must speed up process improvements — if they don't act, the queues during peak season will be unbearable.
+That's why the airport and immigration authorities have to step up and improve the process—if they don't, the queues during peak season will drive everyone crazy.
 
-## Our Recommendations
+## Our Advice
 
-Honestly, these changes are very practical good news for travelers. Here are our suggestions for those planning to fly to Bali:
+Honestly, these changes are very practical good news for travelers. Here are a few tips for those planning a trip to Bali:
 
-1. **Two weeks before departure**, complete your eVOA to save time queuing for a visa on arrival
-2. **Before landing**, fill out the arrival card on the All Indonesia App and save a screenshot of the QR code for backup
-3. **Tourism tax** (IDR 150,000) — pay it in advance on the LoveBali App so you don't have to queue on arrival
-4. After arrival, **go straight through the autogate for automated immigration** — if your passport qualifies, the whole process takes just seconds
+1. **Two weeks before departure**, apply for your eVOA to save time queuing for a visa on arrival at the airport.
+2. **Before landing**, fill out the All Indonesia App's arrival card on the plane and save the QR code screenshot for backup.
+3. **Pay the tourism levy** (IDR 150,000) via the LoveBali App before departure, so you don't have to queue on arrival.
+4. After landing, **head straight to the autogate** for automated clearance—if your passport is eligible, the whole process takes just seconds.
 
-![Our Recommendations](https://images.gobaligo.id/images/2026-05/1779192487274-_3_1_.png)
+![我們的建議](https://images.gobaligo.id/images/2026-05/1779192487274-_3_1_.png)
 
-Truthfully, Bali's progress in tourism infrastructure over the past few years has been astonishing. From airport improvements to traffic upgrades in Uluwatu and beach enhancement projects in Kuta, it's clear they're serious about making the island an international tourism hub.
+To be honest, Bali's progress in tourism infrastructure over the past few years has been remarkable. From airport upgrades and traffic improvements in Uluwatu to the revitalization plan for Kuta Beach, it's clear they're serious about turning the island into a world-class travel hub.
 
-Next time you land at Ngurah Rai Airport, hopefully we'll all experience that smooth "from plane to car in under 30 minutes" feeling. After all, every minute of your vacation should be spent by the beach or enjoying great food, not standing in queues.
+Next time you land at Ngurah Rai Airport, we hope you'll experience that smooth feeling of 'getting from the plane to the car in under 30 minutes.' After all, every minute of your vacation should be spent by the beach or enjoying great food, not standing in line.
 
-👉 Quick Reference: [2026 Bali Ultimate Guide | Must-Read First-Timer's Guide](/en/blog/bali-ultimate-guide-2026/)
+👉 Quick Reference: [2026 Bali Travel Ultimate Guide | First-Timer's Must-Read Cheat Sheet](/en/blog/bali-ultimate-guide-2026/)
 
 {{block:klook}}

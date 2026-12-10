@@ -2,8 +2,8 @@
 title: IZE Seminyak｜水明漾高CP值精品酒店深度評測2027
 slug: ize-seminyak-hotel-review
 description: >-
-  水明漾CP值最高嘅精品設計旅館之一！IZE Seminyak
-  以合理價位提供精緻設計感客房、屋頂無邊際泳池同超方便位置。詳解各房型差異、設施使用心得同訂房時機，首訪水明漾旅客嘅強力推薦。
+  水明漾CP值最高嘅精品設計旅館之一！IZE
+  Seminyak以合理價位提供精緻設計感客房、屋頂無邊際泳池同超方便位置。詳解各房型差異、設施使用心得同訂房時機，首訪水明漾旅客嘅強力推薦。
 pubDate: 2026-04-18T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 16
@@ -33,12 +33,12 @@ agoda_star_rating: 4
 latitude: -8.68421363830566
 longitude: 115.161010742188
 lang: zh-hk
-_srcHash: 79d94f1086fdd2051b6166138dc3d6a5
+_srcHash: 6fd8677042ac6cbcc47b0fdf5b10d16e
 ---
 
 ![IZE Seminyak｜水明漾高 CP 值精品飯店深度評測 2026 - Go Bali Go](https://images.gobaligo.id/images/2026-04/1776244520574-954a1216262b0375452a8286fe715ba5.webp)
 
-喺 Seminyak 嘅酒店選項入面，IZE Seminyak 算係一個好有辨識度嘅存在。就坐落喺 Jl. Kayu Aya 68 號——即係 Eat Street 嘅正中心——呢間四星精品酒店行 Scandinavian 現代簡約風，冰藍色調配搭大量白色同木質元素，整體感覺俐落、年輕、有設計感，住入嚟嘅客人多數係30歲左右想玩夜生活同逛街嘅旅客。總共有81間客房、六層樓，規模唔大但設施齊全，服務口碑一向好好。
+喺Seminyak嘅酒店選擇入面，IZE Seminyak算係一個好有辨識度嘅存在。就坐落喺Jl. Kayu Aya 68號——即係Eat Street嘅正中心——呢間四星精品酒店行Scandinavian現代簡約風，冰藍色調配搭大量白色同木質元素，整體感覺俐落、年輕、有設計感，住入嚟嘅客人多數係30歲左右想玩夜生活同逛街嘅旅客。總共有81間客房、六層樓，規模唔大但設施齊全，服務口碑一向好好。
 
 ![IZE Seminyak｜水明漾高 CP 值精品飯店深度評測 2026 - Go Bali Go](https://images.gobaligo.id/images/2026-04/1776244750774-mixcollage-15-apr-2026-04-18-pm-2978.jpg)
 
@@ -48,11 +48,11 @@ _srcHash: 79d94f1086fdd2051b6166138dc3d6a5
 
 位置幾乎係呢間酒店最無可取代嘅優勢。
 
-酒店就喺 Kayu Aya 街（Eat Street）上，步出大門左右都係餐廳、酒吧同精品服飾店，Sisterfields、Sarong、Mama San 呢啲 Seminyak 名店都喺步行五分鐘以內。Seminyak Square 購物中心步行約十分鐘，Seminyak Village Mall 約600米。
+酒店就喺Kayu Aya街（Eat Street）上，行出門口左右都係餐廳、酒吧同精品服飾店，Sisterfields、Sarong、Mama San呢啲Seminyak名店都喺步行五分鐘以內。Seminyak Square購物中心行路大約十分鐘，Seminyak Village Mall約600米。
 
-海灘方面，Petitenget Beach 步行約15分鐘，搭 Grab 車大約五分鐘，算係正常距離。Ku De Ta 行路十分鐘，Potato Head Beach Club 行路約二十分鐘或者搭車五分鐘。機場車程大約25分鐘。
+海灘方面，Petitenget Beach行路約15分鐘，搭Grab車大約五分鐘，算係正常距離。Ku De Ta行路十分鐘，Potato Head Beach Club行路約二十分鐘或者打車五分鐘。機場車程大約25分鐘。
 
-Tripadvisor 嘅「徒步友好度」評分呢個地段接近滿分，基本上將 Seminyak 最熱鬧嘅核心全部涵蓋喺步行範圍。
+Tripadvisor嘅「徒步友好度」評分呢個地段接近滿分，基本上將Seminyak最熱鬧嘅核心全部涵蓋喺步行範圍。
 
 ***
 
@@ -76,13 +76,13 @@ Tripadvisor 嘅「徒步友好度」評分呢個地段接近滿分，基本上�
 
 ![設施介紹](https://images.gobaligo.id/images/2026-04/1776244840623-0531ef0c73a7521a52354eab5e3de73e.webp)
 
-IZE Seminyak 最大嘅亮點係兩座泳池嘅設計邏輯——分工明確，各有用途。
+IZE Seminyak最大嘅亮點係兩座泳池嘅設計邏輯——分工明確，各有用途。
 
-**屋頂泳池（Rooftop Pool）**喺第七層，係個觀景型嘅設計，視野可以俯瞰 Seminyak 市區，傍晚配埋夕陽同調酒係住客最常分享嘅體驗。旁邊有 Rooftop Pool Bar，食物都可以從 Meja 餐廳直接外送上嚟。呢座泳池係所有住客共用。
+**屋頂泳池（Rooftop Pool）**喺第七層，係個觀景型嘅設計，視野可以俯瞰Seminyak市區，傍晚配埋夕陽同調酒係住客最常分享嘅體驗。旁邊有Rooftop Pool Bar，食物都可以從Meja餐廳直接外送上嚟。呢座泳池係所有住客共用。
 
-**一樓泳池（IZE Pool）**係一條30米長嘅藍瓷磚泳池，係專屬 Deluxe Pool Room 住客嘅私人泳池，唔對其他房型開放，朝早可以喺冇人嘅狀態下悠閒游水，呢種獨享感係好多住客揀呢個房型嘅主要原因。
+**一樓泳池（IZE Pool）**係一條30米長嘅藍瓷磚泳池，係專屬Deluxe Pool Room住客嘅私人泳池，唔對其他房型開放，朝早可以喺冇人嘅狀態下悠閒游水，呢種獨享感係好多住客揀呢個房型嘅主要原因。
 
-餐飲方面，**Meja Restaurant**（Meja 喺印尼話係「枱」嘅意思）提供早午晚三餐，菜單兼顧峇里島料理同歐式料理，室內同戶外露台都可以食嘢。另外有兩個酒吧：**Single Malt**係比較靜嘅威士忌同調酒吧，**Rooftop Pool Bar**就係更加活躍熱鬧嘅社交空間。酒店有24小時健身室（EnergIZE Gym）、圖書館閱覽室、商務中心，整體設施對各種旅客需求都覆蓋得唔錯。
+餐飲方面，**Meja Restaurant**（Meja 喺印尼文係「枱」嘅意思）提供早午晚三餐，餐牌兼顧峇里島菜同歐式菜，室內同戶外露台都可以食飯。另外有兩個酒吧：**Single Malt**係比較靜嘅威士忌同調酒吧，**Rooftop Pool Bar**就係更熱鬧嘅社交空間。酒店有24小時健身室（EnergIZE Gym）、圖書館閱覽室、商務中心，整體設施對各種旅客需求都覆蓋得唔錯。
 
 另外值得一提：酒店冇附設SPA，但係提供免費接駁去附近合作嘅SPA，車程大約五分鐘。
 
@@ -90,9 +90,9 @@ IZE Seminyak 最大嘅亮點係兩座泳池嘅設計邏輯——分工明確，�
 
 ## 🛏️ 房型介紹
 
-IZE Seminyak 總共有四個主要房型，每種定位清晰：
+IZE Seminyak 總共有四個主要房型，每種定位都好清晰：
 
-**Deluxe Room** 係入門房型，空間寬敞，標準配備有陽台、冷氣、LED電視、迷你吧、保險箱、Nespresso膠囊咖啡機，浴室有雨淋花灑。部分房型附有Jacuzzi浴缸（Deluxe Jacuzzi Room）。
+**Deluxe Room** 係入門房型，空間闊落，標準配備有露台、冷氣、LED電視、迷你吧、保險箱、Nespresso膠囊咖啡機，浴室有雨淋花灑。部分房型有Jacuzzi浴缸（Deluxe Jacuzzi Room）。
 
 ![房型介紹](https://images.gobaligo.id/images/2026-04/1776244888349-c3d12a7579586757ea07178b869a568c.webp)
 
@@ -100,7 +100,7 @@ IZE Seminyak 總共有四個主要房型，每種定位清晰：
 
 ![房型介紹](https://images.gobaligo.id/images/2026-04/1776244889213-337808_17072916320054759563.webp)
 
-**Deluxe Pool Room** 係呢間酒店最熱賣嘅房型。40平方米，直接開門就係地下嘅IZE Pool，呢條30米藍色瓷磚泳池只有呢個房型嘅住客可以用。想清晨私人游水嘅旅客強力推薦。呢個房型近街，部分評論提到夜晚有啲外面嘅聲，揀房時可以留意要求後邊嘅房間。
+**Deluxe Pool Room** 係呢間酒店最暢銷嘅房型。40平方米，直接開門就係地下嘅IZE Pool，呢條30米藍色瓷磚泳池只有呢個房型嘅住客先用得。想清晨私人游水嘅旅客強烈推薦。呢個房型近街，部分評論話夜晚有啲街外噪音，揀房時可以留意要求後側房間。
 
 ![房型介紹](https://images.gobaligo.id/images/2026-04/1776244926357-dc1f3352a9afb0c9723adc9afe6185eb.webp)
 
@@ -112,7 +112,7 @@ IZE Seminyak 總共有四個主要房型，每種定位清晰：
 
 ![房型介紹](https://images.gobaligo.id/images/2026-04/1776244928017-740940219.jpg)
 
-**Club Room** 喺第七層頂樓，樓底高，40平方米，朱古力啡色裝修風格偏向沉穩精緻，部分房間有可以俯瞰Seminyak全景嘅陽台，亦可以直接入屋頂泳池。另外附免費機場接送、每日洗衫同Meja餐廳每晚小食同夕陽調酒等禮遇。
+**Club Room** 喺第七層頂樓，樓底高，40平方米，朱古力啡色裝修風格偏向沉穩精緻，部分房間有可以俯瞰Seminyak全景嘅露台，亦可以直接入屋頂泳池。另外附送免費機場接送、每日洗衫同Meja餐廳每晚小食同夕陽調酒等禮遇。
 
 ![房型介紹](https://images.gobaligo.id/images/2026-04/1776244965134-cea78566622e8493224855b2796ec1de.webp)
 
@@ -124,7 +124,7 @@ IZE Seminyak 總共有四個主要房型，每種定位清晰：
 
 ![房型介紹](https://images.gobaligo.id/images/2026-04/1776244966948-b80feae13a89dcc06f3922e0e63657b5.webp)
 
-**Junior Suite** 係成棟最大嘅房型，位於頂層，80平方米，係Club Room嘅兩倍大，配備Nespresso機同手工峇里島番梘，定位好似市中心嘅私人豪華套房。
+**Junior Suite** 係成棟最大嘅房型，位於頂層，80平方米，係Club Room嘅兩倍大，配備Nespresso機同手工峇里島番梘，定位似市中心嘅私人豪華套房。
 
 ![房型介紹](https://images.gobaligo.id/images/2026-04/1776244997041-8e720b5268f5490aed9a672fa4b8acf4.webp)
 
@@ -140,13 +140,13 @@ IZE Seminyak 總共有四個主要房型，每種定位清晰：
 
 ![房型介紹](https://images.gobaligo.id/images/2026-04/1776245000212-b4ffaab2d04faf95f68a3269f0dee016.webp)
 
-🔗 **相連房（Connecting Rooms）補充說明**：呢個係特別值得提嘅一點。IZE Seminyak 提供相連房型（兩間客房中間有內部連通門），兩房各自有獨立浴室、冷氣、陽台，但係可以直接互通，唔需要出房間走廊先至可以來往。呢個配置非常適合帶細路嘅家庭、兩對情侶同遊，或者希望分房但保持隨時互通嘅小團體旅客。相連房根據現有空房安排，訂房時建議提前喺備註欄或者直接聯絡酒店確認需求。
+🔗 **相連房（Connecting Rooms）補充說明**：呢點特別值得提。IZE Seminyak 提供相連房型（兩間客房中間有內部連通門），兩房各自有獨立浴室、冷氣、露台，但可以直接互通，唔使經走廊先可以來往。呢個配置好啱帶住小朋友嘅家庭、兩對情侶一齊去，或者想分房但保持隨時互通嘅小團體旅客。相連房按現有空房安排，訂房時建議提前喺備註欄或者直接聯絡酒店確認需求。
 
 ***
 
 ## 👥 適合族群
 
-最啱**後生仔或者情侶去旅行**，鍾意設計感、夜生活方便、同埋 Seminyak 精華地段嘅住客會好滿意。**一大班朋友**訂相連房都好理想，可以一齊玩又保持到私隱。**家庭旅行**就要留意：酒店冇兒童泳池或者兒童俱樂部，帶住細路仔嘅家庭可能要諗清楚。想搵度假村感覺或者傳統峇里島風格嘅旅客，呢度明顯唔係嗰回事。
+最啱**後生仔或者情侶去旅行**，鍾意設計感、夜生活方便、同Seminyak精華地段嘅住客會好滿意。**多人小團體**訂相連房都係好理想嘅選擇，既可以共享空間又保持各自私隱。**家庭旅行**就要注意：酒店冇兒童泳池或者兒童俱樂部，帶住幼兒嘅家庭可能要諗清楚。追求度假村感覺或者傳統峇里島風格嘅旅客，呢度明顯唔係嗰個方向。
 
 ***
 
@@ -154,21 +154,21 @@ IZE Seminyak 總共有四個主要房型，每種定位清晰：
 
 ![住客真實評論](https://images.gobaligo.id/images/2026-04/1776245143090-b857f676112e9e3718c2f58957b3b3bd.webp)
 
-有位 2025 年 11 月喺 Tripadvisor 留評嘅旅客話，酒店員工喺 check-in 時好主動又親切，仲額外送咗房型升級，七樓嘅天台泳池令佢印象好深刻，整體環境乾淨整潔，係佢喺 Seminyak 住過最滿意嘅選擇之一。（來源：Tripadvisor ⭐ 5.0）
+一位2025年11月喺Tripadvisor留評論嘅旅客提到，酒店工作人員喺check-in時好主動親切，仲額外送咗房型升級，第七層嘅屋頂泳池令佢印象好深刻，整體環境整潔，係佢喺Seminyak住過最滿意嘅選擇之一。（來源：Tripadvisor ⭐ 5.0）
 
-另一位住咗兩間房、一行五人嘅住客分享，佢哋將呢度當成探索 Seminyak 嘅基地，地點方便到完全唔使擔心食飯問題——隨便行出去都有得揀。酒店嘅隔音效果都令佢有啲意外，雖然隔籬係熱鬧街道，但房入面好安靜。 ⭐ 4.0
+另一個住兩間房嘅五人團住客分享，佢哋將呢度當成探索 Seminyak 嘅出發基地，地點方便到唔使擔心食飯問題——隨便行出去都有選擇。酒店嘅隔音效果都令佢意外，雖然隔籬係熱鬧街道，但房間入面都幾安靜。 ⭐ 4.0
 
 ***
 
 ## ⚠️ 缺點老實講
 
-有幾點值得提一提。第一，天台泳池大部分嘅躺椅位有遮蔭，中午想曬太陽嘅旅客要留意，呢個泳池嘅設計比較偏向傍晚社交型，唔係日光浴型。第二，Deluxe Pool Room 近馬路，夜晚街上嘅聲浪對瞓覺敏感嘅旅客會有啲干擾，建議訂房時特別要求後面安靜嘅房間。第三，早餐自助吧嘅選擇比起同級酒店嚟講比較基本，住得耐嘅旅客好易覺得重複。
+有幾點值得提吓。第一，天台泳池大部分躺椅區域有遮蔭，中午想曬太陽嘅旅客可能要留意，呢個泳池嘅設計比較偏向傍晚社交型，唔係日光浴型。第二，Deluxe Pool Room 近街，夜晚街上嘅聲浪對睡眠敏感嘅旅客有啲干擾，建議訂房時特別要求後面安靜嘅房間。第三，早餐自助吧嘅選擇同同等級酒店比較算係基本，住得耐嘅旅客容易覺得重複。
 
 ***
 
 ## 📌 訂房資訊
 
 > 評分：Tripadvisor 4.0/5（2,274則評價）⭐ | Agoda 綜合評分 8.7 / 位置 9.3
-> 👉 㩒呢度睇最新房價同空房：[Agoda ](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=337808) [Booking](https://booking.tpm.li/uGVpUopY)｜ [Trip](https://hk.trip.com/hotels/bali-hotel-detail-982037/ize-seminyak/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
+> 👉 撳呢度睇最新房價同空房：[Agoda ](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=337808) [Booking](https://booking.tpm.li/uGVpUopY)｜ [Trip](https://hk.trip.com/hotels/bali-hotel-detail-982037/ize-seminyak/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
 
 {{block:smk}}

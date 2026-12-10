@@ -1,15 +1,16 @@
 ---
 title: >-
-  【2027 Canggu Villa Rekomendasi】10+ Panduan Villa Kolam Renang Pribadi di
-  Canggu: Gaya Wabi-Sabi Kekinian, Tips Hindari Macet Parah, dan Cara Aman Legal
+  【2027 Rekomendasi Villa Canggu】10+ Villa Private Pool di Canggu: Gaya
+  Wabi-Sabi Kekinian, Tips Hindari Macet Parah & Panduan Legal Biar Aman
 slug: canggu-villas-guide
 description: >-
-  Mau liburan kekinian di Canggu, Bali yang paling hits? Artikel ini pilihkan
-  10+ Villa kolam renang di Canggu yang paling banyak dibicarakan tahun 2027!
-  Mulai dari penginapan estetik yang tinggal jalan kaki ke kafe hits dan pantai,
-  vila minimalis micro-cement yang direkomendasikan desainer Eropa, sampai
-  apartemen mewah di pantai pasir hitam yang tenang. Mencakup rekomendasi Villa
-  Canggu di berbagai harga, biar kamu nggak salah pilih.
+  Mau merasakan liburan kekinian di Canggu, kawasan paling hits di Bali? Artikel
+  ini pilihkan 10+ Villa dengan kolam renang pribadi di Canggu yang paling
+  banyak dibicarakan tahun 2027! Mulai dari penginapan estetik yang tinggal
+  jalan kaki ke kafe hits dan pantai, vila minimalis micro-cement yang
+  direkomendasi desainer Eropa, sampai apartemen mewah di tepi pantai pasir
+  hitam yang tenang. Mencakup rekomendasi Villa Canggu di berbagai harga, biar
+  kamu nggak salah pilih.
 pubDate: 2024-08-07T00:00:00.000Z
 pubHour: null
 category:
@@ -51,25 +52,24 @@ sourceUrl: ''
 updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/06/06
 lang: id
-_srcHash: 012b1ac3cd93fbf6d9fb2d7d1e5626a9
-_translateIncomplete: true
+_srcHash: 53ff46bdc9492f2725cacf09037f4466
 ---
 
-**Kesimpulan Awal**: Pilihan **10+ Villa kolam renang** di Canggu tahun 2027, mencakup penginapan estetik yang dekat dengan kafe hits dan pantai, vila desain minimalis micro-cement, apartemen pantai pasir hitam yang tenang, dan gaya lainnya. Cocok untuk peselancar, digital nomad, dan wisatawan yang mencari liburan mewah, bisa dipilih sesuai budget dan preferensi. Sebelum booking, pastikan pemilik punya izin resmi biar nggak salah nginep di tempat ilegal.
+**Kesimpulan Awal**: Pilihan **10+ Villa dengan kolam renang** di Canggu tahun 2027, meliputi penginapan estetik yang dekat dengan kafe hits dan pantai, vila desain micro-cement minimalis, apartemen pantai pasir hitam yang tenang, dan gaya lainnya. Cocok untuk peselancar, digital nomad, dan wisatawan yang mencari liburan mewah, bisa dipilih sesuai budget dan selera. Sebelum booking, pastikan pemilik punya izin resmi biar nggak kena masalah dengan vila ilegal.
 
-Canggu (dibaca: Cang-gu), kota kecil yang terletak di pesisir barat daya Bali ini, udah jadi destinasi favorit para traveler global. Dengan suasana santai, budaya yang kaya, dan pemandangan alam yang spektakuler, Canggu menarik berbagai macam wisatawan, termasuk peselancar, digital nomad, dan mereka yang mencari liburan mewah. Di sini ada pantai pasir hitam yang luas, sawah hijau yang asri, dan banyak kafe serta restoran kekinian, bikin setiap pengunjung dapat pengalaman unik dan nggak terlupakan.
+Canggu (dibaca: Cang-gu), kota kecil yang memesona di pesisir barat daya Bali, dengan cepat menjadi destinasi favorit wisatawan global. Dengan suasana santai, budaya yang kaya, dan pemandangan alam yang spektakuler, Canggu menarik berbagai kalangan, termasuk peselancar, digital nomad, dan mereka yang mencari liburan mewah. Di sini ada pantai pasir hitam yang luas, sawah yang hijau, serta kafe dan restoran kekinian yang nggak terhitung jumlahnya, memberikan pengalaman unik dan tak terlupakan bagi setiap pengunjung.
 
-Penasaran apa aja sih yang bikin Canggu seru? Jangan lewatkan panduan kami: [Peta Petualangan Sempurna di Canggu, Bali: 100 Tempat Wajib Kunjungi di Canggu | Panduan 2027](/id/blog/canggu-guide/)
+Penasaran apa yang bikin Canggu begitu memikat? Jangan lewatkan panduan kami: [Peta Petualangan Canggu Bali: 100 Tempat Wajib Kunjungi di Canggu | Panduan 2027](/id/blog/canggu-guide/)
 
 ![長谷攻略裡有景點、餐廳、住宿、SPA推薦](https://images.gobaligo.id/vocus/vocus_55f2f31688753fb3500e30ac5c809196.jpg)
 
-Panduan Canggu berisi rekomendasi tempat wisata, restoran, penginapan, dan SPA
+Panduan Canggu berisi rekomendasi tempat wisata, restoran, penginapan, dan SPA.
 
-Entah kamu mau bersantai di pantai sambil berjemur, coba surfing kelas dunia, atau menjelajahi pasar lokal dan desa seni, Canggu bisa memenuhi semua keinginanmu. Dan rekomendasi 10+ villa pilihan kami ini bakal bikin liburanmu di Canggu makin berkesan! Villa-villa ini nggak cuma nawarin pengalaman menginap yang mewah, tapi juga menggabungkan fasilitas modern dengan gaya tradisional lokal, bikin kamu nyaman sambil merasakan budaya khas Bali. Mau kamu pasangan, keluarga, atau grup teman, villa-villa ini bisa jadi tempat tinggal ideal, bikin liburanmu di Canggu jadi kenangan indah.
+Entah kamu ingin berjemur di pantai, mencoba surfing kelas dunia, atau menjelajahi pasar lokal dan desa seni, Canggu bisa memenuhi semua keinginanmu. Dan rekomendasi 10+ vila pilihan kami ini bikin liburanmu di Canggu makin sempurna! Vila-vila ini nggak cuma menawarkan pengalaman menginap mewah, tapi juga menggabungkan fasilitas modern dengan gaya tradisional lokal, bikin kamu nyaman sambil merasakan budaya khas Bali. Mau kamu pasangan, keluarga, atau grup teman, vila-vila ini bisa jadi tempat tinggal ideal, bikin liburanmu di Canggu jadi kenangan indah.
 
 <!-- shuffle-start -->
 
-## ZIN Canggu Resort & Villas - Unggul dari Lokasi dan Kenyamanan
+## ZIN Canggu Resort & Villas - Lokasi/Kenyamanan Juara
 
 ![ZIN Canggu Resort & Villas - 地點/舒適取勝](https://images.gobaligo.id/images/2026-03/1774451197203-520973166.jpg)
 
@@ -89,17 +89,17 @@ Entah kamu mau bersantai di pantai sambil berjemur, coba surfing kelas dunia, at
 
 ![ZIN Canggu Resort & Villas - 地點/舒適取勝](https://images.gobaligo.id/images/2026-03/1774451202341-520973143.jpg)
 
-ZIN Resort & Villas, penginapan bintang empat yang terletak di pusat Canggu, punya lokasi yang super strategis, cuma satu menit jalan kaki dari pantai. Jarak sedekat ini bikin kamu bisa menikmati jalan-jalan santai di pasir, dan dengan mudah mengakses klub pantai terkenal kayak The Lawn, Echo Beach Club, La Brisa, dan lainnya.
+ZIN Resort & Villas, akomodasi bintang empat ini terletak di pusat Canggu, dengan lokasi yang super strategis—cuma satu menit jalan kaki dari pantai. Jarak sedekat ini bikin kamu bisa dengan mudah menikmati jalan santai di pasir, dan langsung akses ke klub pantai terkenal seperti The Lawn, Echo Beach Club, La Brisa, dan lainnya.
 
-**Lokasi** | ZIN Canggu Resort & Villas cuma 1 menit jalan kaki dari Canggu Beach / 200 meter dari Nelayan Beach, dekat sama beberapa beach club dan tempat makan terkenal. (🗺️[Petunjuk Peta](/map/canggu/)
+**Lokasi** | ZIN Canggu Resort & Villas hanya satu menit jalan kaki dari Canggu Beach / 200 meter dari Nelayan Beach, dekat dengan banyak klub pantai dan tempat makan terkenal. (🗺️[Petunjuk Peta](/map/canggu/)
 
-**Fasilitas** | ZIN Coffee ada di pintu masuk, area resepsionis villa tersembunyi di belakang kafe. Villa ini punya 4 villa mewah dengan kolam renang pribadi dari kayu jati, 2 bamboo house dengan kolam renang pribadi, 24 kamar mewah, dan 6 junior suite. Setiap unit didekorasi dengan apik, kasur king atau twin bed, area duduk atau sofa yang nyaman, AC, kipas angin langit-langit, smart TV, WiFi gratis, dan kulkas. Tamu bisa pakai co-working space ZIN@work dan cobain kopi terbaik Bali yang dipanggang langsung di tempat. Restorannya menyajikan hidangan fusion internasional dan lokal. Mau makan rooftop dengan menu Mediterania atau santai di pool bar tepi sungai, dijamin seru.
+**Fasilitas** | Kafe ZIN ada di pintu masuk, area resepsionis villa tersembunyi di belakang kafe. Villa ini terdiri dari empat villa pribadi dengan kolam renang dari kayu jati yang elegan, dua villa bambu dengan kolam renang pribadi, 24 kamar mewah, dan enam suite kecil. Setiap unit didekorasi dengan cermat, menawarkan pilihan tempat tidur king atau twin, area duduk atau sofa yang nyaman, AC menyeluruh, kipas angin gantung, TV pintar, Wi-Fi gratis, dan kulkas. Tamu bisa bebas menggunakan ruang kerja bersama ZIN@work dan mencicipi kopi terbaik Bali yang dipanggang di tempat. Restoran menyajikan hidangan perpaduan bahan dan resep internasional serta lokal. Baik menikmati makanan Mediterania di Rooftop atau bersantai di bar kolam renang tepi sungai, semuanya menjamin pengalaman yang menyenangkan bagi tamu.
 
-**Kamar** | Kamar-kamarnya lengkap banget, bikin nginep makin nyaman, dan ada banyak pilihan aktivitas kayak kelas fitness, bela diri, dansa, dan tinju. Kalau mau rileks, spa tepi sungai siap kasih pengalaman relaksasi yang mewah.
+**Kamar** | Fasilitas kamar lengkap, menyediakan lingkungan menginap yang nyaman, dan juga menawarkan berbagai pilihan aktivitas seperti kelas kebugaran, seni bela diri, dansa, dan kelas tinju. Saat butuh relaksasi, spa tepi sungai menawarkan pengalaman relaksasi yang mewah.
 
-> ▶Cek ketersediaan kamar & harga ZIN Canggu Resort & Villas [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=34850151) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-23962763/zin-canggu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/v8XYuX6B)
+> ▶Cek Ketersediaan Kamar & Harga ZIN Canggu Resort & Villas [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=34850151) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-23962763/zin-canggu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/v8XYuX6B)
 
-## Kharista Villas & Retreat – Villa Canggu dengan Pengalaman Menginap Mewah Tradisional
+## Kharista Villas & Retreat – Villa Canggu dengan Pengalaman Menginap Tradisional Mewah
 
 ![Kharista Villas & Retreat – 豪華傳統住宿體驗的Canggu別墅](https://images.gobaligo.id/images/2026-03/1774451258426-373324101.jpg)
 
@@ -121,17 +121,17 @@ ZIN Resort & Villas, penginapan bintang empat yang terletak di pusat Canggu, pun
 
 ![Kharista Villas & Retreat – 豪華傳統住宿體驗的Canggu別墅](https://images.gobaligo.id/images/2026-03/1774451262153-e150aa52ef2b6c137560595e95728f0a.jpeg)
 
-Villa mewah bintang lima ini punya lantai kayu, atap alang-alang tinggi, dan furnitur kayu, kasih pengalaman menginap ala Bali asli dengan harga yang ramah banget di kantong.
+Villa mewah bintang lima ini memiliki lantai kayu, atap jerami tinggi, dan furnitur kayu, memberikan pengalaman menginap khas Bali yang autentik dengan harga yang sangat terjangkau.
 
-**Lokasi** | Kharista Villas jaraknya 2 km dari Pantai Batu Bolong. Bahkan, dalam radius 3 km ada empat pantai. Dalam 150 meter dari villa ada tiga restoran. (🗺️[Petunjuk Peta](/map/canggu/)
+**Lokasi** | Kharista Villas berjarak dua kilometer dari Pantai Batu Bolong. Sebenarnya, dalam radius tiga kilometer ada empat pantai. Dalam jarak 150 meter dari villa, terdapat tiga restoran. (🗺️[Petunjuk Peta](/map/canggu/)
 
-**Fasilitas** | Kharista Villas menyediakan layanan antar-jemput bandara berbayar dan resepsionis 24 jam. Sarapan ala carte sudah termasuk dalam harga villa.
+**Fasilitas** | Kharista Villas menyediakan layanan antar-jemput bandara berbayar dan resepsionis 24 jam. Harga villa sudah termasuk sarapan ala carte.
 
-Villa satu dan dua kamar tidur punya area duduk indoor dan outdoor, kamar mandi besar dengan bathtub terpisah, dan pancuran outdoor. Dilengkapi dengan ketel, mesin kopi, kulkas, dan brankas. Kolam renang outdoor berbentuk persegi panjang ukurannya pas, lengkap dengan sun deck dan kanopi alang-alang.
+Villa satu dan dua kamar tidur memiliki area duduk indoor dan outdoor, kamar mandi besar dengan bak mandi terpisah, dan pancuran hujan outdoor. Dilengkapi dengan ketel, mesin kopi, kulkas, dan brankas. Kolam renang outdoor berbentuk persegi panjang berukuran sedang, dilengkapi dengan teras berjemur dan kanopi jerami.
 
-**Kamar** | Kamar tidur utama punya tempat tidur four-poster besar, sofa, dan pintu kaca yang mengarah ke teras atau balkon. Dekorasinya elegan dan stylish, penuh nuansa Bali.
+**Kamar** | Kamar tidur utama memiliki tempat tidur king four-poster besar, sofa, dan pintu kaca yang mengarah ke teras atau balkon. Dekorasinya elegan dan bergaya, penuh dengan nuansa khas Bali.
 
-> ▶Kharista Villas & Retreat Cek Ketersediaan & Harga Kamar [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=33813216) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-96220808/kharista-villas-retreat-by-ekosistem/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
+> ▶Cek Ketersediaan Kamar & Harga Kharista Villas & Retreat [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=33813216) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-96220808/kharista-villas-retreat-by-ekosistem/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
 
 ## La Paradis Villa – Vila Modern, Cocok untuk Pasangan atau Keluarga
 
@@ -155,19 +155,19 @@ Villa satu dan dua kamar tidur punya area duduk indoor dan outdoor, kamar mandi 
 
 ![La Paradis Villa – 現代化別墅，適合情侶或家庭](https://images.gobaligo.id/images/2026-03/1774451315033-186332140.jpg)
 
-Vila modern ini menawarkan ruang dan privasi, dengan harga yang sangat worth it untuk fasilitas yang diberikan!
+Vila modern ini menawarkan ruang dan privasi, dengan harga yang sangat worth it untuk fasilitas yang disediakan!
 
-**Lokasi** | Vila bintang empat ini berjarak satu kilometer dari Pantai Pererenan dan Pantai Echo. (🗺️[Petunjuk Peta](/map/canggu/)
+**Lokasi** | Vila bintang empat ini berjarak 1 km dari Pantai Pererenan dan Pantai Echo. (🗺️[Petunjuk peta](/map/canggu/)
 
 **Fasilitas** | Le Paradis Villas menyediakan layanan sewa sepeda dan mobil, serta antar-jemput bandara berbayar. Sarapan ala Amerika sudah termasuk dalam harga vila. Spa di dalam hotel menawarkan pijat dan bak air panas.
 
-Vila satu, dua, dan tiga kamar tidur masing-masing memiliki pintu masuk bergaya Bali, menyediakan area tamu, dapur kecil (dengan kulkas dan mesin pencuci piring), serta kamar mandi dengan shower dan bathtub terpisah. Di luar terdapat kolam renang kecil, area makan, dan teras berjemur dengan kursi santai.
+Vila satu kamar, dua kamar, dan tiga kamar masing-masing memiliki pintu masuk bergaya Bali, menyediakan area ruang tamu, dapur kecil (dengan kulkas dan pencuci piring), serta kamar mandi dengan shower dan bathtub terpisah. Di luar ada kolam renang kecil, area makan, dan teras berjemur dengan kursi santai.
 
-**Kamar** | Kamar tidur dengan lantai keramik besar dilengkapi tempat tidur king-size atau twin, kursi santai, dan TV.
+**Kamar** | Kamar tidur dengan lantai keramik besar dilengkapi tempat tidur super king atau single, kursi santai, dan TV.
 
-> ▶La Paradis Villa 空房 & 房價查詢 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=8934316) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-44427390/la-paradis-villa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
+> ▶Cek ketersediaan & harga La Paradis Villa [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=8934316) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-44427390/la-paradis-villa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
 
-## The River Studio – Vila Pribadi untuk Pasangan Pencinta Pantai
+## The River Studio – Vila Pribadi untuk Pasangan Pecinta Pantai
 
 ![The River Studio – 適合愛好海灘情侶的私人別墅](https://images.gobaligo.id/images/2026-03/1774451359250-237198464.jpg)
 
@@ -189,17 +189,17 @@ Vila satu, dua, dan tiga kamar tidur masing-masing memiliki pintu masuk bergaya 
 
 ![The River Studio – 適合愛好海灘情侶的私人別墅](https://images.gobaligo.id/images/2026-03/1774451362457-325374076.jpg)
 
-Vila khusus dewasa bintang empat ini memiliki desain modern yang mencolok, dengan atap tinggi miring, tangga terbuka, serta furnitur dan dekorasi modern yang trendi.
+Vila bintang empat khusus dewasa ini memiliki desain modern yang mencolok, dengan atap tinggi miring, tangga terbuka, serta furnitur dan dekorasi modern yang trendi.
 
-**Lokasi** | River Studio jaraknya cuma 700 meter dari Pantai Pererenan, jalan kaki 13 menit ke Pantai Seseh. Dalam radius 200 meter ada beberapa kafe dan restoran. (🗺️[Petunjuk Peta](/map/canggu/)
+**Lokasi** | River Studio berjarak 700 meter dari Pantai Pererenan, dan 13 menit jalan kaki ke Pantai Seseh. Dalam radius 200 meter terdapat beberapa kafe dan restoran. (🗺️[Petunjuk peta](/map/canggu/)
 
-**Fasilitas** | Vila ini punya satu kamar tidur, ruang tamu besar, kamar mandi dengan shower hujan, dan dapur kecil lengkap dengan oven, pemanggang roti, dan kulkas. Pintu lipatnya terbuka ke kolam renang kecil dan teras yang rindang dengan kursi santai. Ada juga layanan sewa mobil di lokasi.
+**Fasilitas** | Vila ini punya satu kamar tidur, ruang tamu besar, kamar mandi dengan shower hujan, dan dapur kecil lengkap dengan oven, pemanggang roti, dan kulkas. Pintu lipatnya terbuka ke kolam renang kecil dan teras yang rindang dengan kursi santai. Ada juga layanan rental mobil di tempat.
 
-**Kamar** | Kamar tidur mezzanine berlantai kayu punya tempat tidur super king-size, lemari, dan meja samping tempat tidur.
+**Kamar** | Kamar tidur di lantai mezzanine kayu punya tempat tidur super king size, lemari, dan meja samping tempat tidur.
 
-> ▶ Cek ketersediaan & harga The River Studio [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=9456945) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-47203083/the-river-studio/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
+> ▶Cek ketersediaan & harga The River Studio [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=9456945) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-47203083/the-river-studio/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
 
-## THE WĀVE BALI – Pusat Canggu Paling Kece buat Staycation Bergaya
+## THE WĀVE BALI – Pusat Canggu Paling Cocok untuk Menginap Stylish
 
 ![THE WĀVE BALI – 最適合時尚住宿的Canggu中心](https://images.gobaligo.id/images/2026-03/1774451425115-509980811.jpg)
 
@@ -219,19 +219,19 @@ Vila khusus dewasa bintang empat ini memiliki desain modern yang mencolok, denga
 
 ![THE WĀVE BALI – 最適合時尚住宿的Canggu中心](https://images.gobaligo.id/images/2026-03/1774451428170-509980799.jpg)
 
-Vila dengan desain unik ini cocok banget buat pasangan atau keluarga kecil yang pengin liburan seru di jantung Canggu yang super hidup.
+Vila dengan desain unik ini adalah tempat liburan sempurna untuk pasangan atau keluarga kecil di pusat Canggu yang super hidup.
 
-**Lokasi** | THE WĀVE BALI ada di lingkungan yang tenang, tapi jalan kaki sebentar aja udah sampai ke kafe, restoran, dan spa paling hits di Canggu, plus Pantai Echo. (🗺️[Petunjuk Peta](/map/canggu/)
+**Lokasi** | THE WĀVE BALI terletak di lingkungan yang tenang, tapi tetap dekat dengan kafe, restoran, dan spa paling keren di Canggu, plus Pantai Echo yang bisa dijangkau dengan jalan kaki singkat. (🗺️[Petunjuk Peta](/map/canggu/)
 
-**Fasilitas** | Vila THE WĀVE BALI punya dua kamar tidur dan dua kolam renang pribadi: kolam besar di lantai dasar dan kolam hydromassage di atap dengan pemandangan sawah yang ciamik. Ada ekstra berbayar seperti dekorasi mandi kelopak bunga, sarapan terapung, pijat di vila, sopir pribadi, layanan belanja, koki pribadi, dan instruktur fitness atau surfing privat.
+**Fasilitas** | Vila THE WĀVE BALI punya dua kamar tidur dan dua kolam renang pribadi: kolam besar di lantai dasar dan kolam renang hydromassage di atap dengan pemandangan sawah yang kece abis. Ada juga dekorasi mandi bunga, sarapan terapung, pijat di vila, sopir pribadi, layanan belanja, layanan koki, dan instruktur fitness atau surfing pribadi (dengan biaya tambahan).
 
-**Kamar** | Vila ini punya ruang tamu tertutup, dapur desainer modern lengkap dengan mesin kopi Nespresso, kopi dan teh gratis, air minum, smart TV, speaker Marshall, meja kerja, shower dan bathtub ala hutan, tempat tidur pijat, kasur besar, dan pencahayaan artistik di seluruh vila. Kamu bisa nikmatin sunset Bali yang spektakuler dari balkon atau teras atap yang keren abis.
+**Kamar** | Vila ini punya ruang tamu tertutup, dapur desainer modern lengkap dengan mesin kopi Nespresso, kopi dan teh gratis, air minum, TV pintar, speaker Marshall, meja kerja, shower dan bak mandi ala hutan, ranjang pijat, tempat tidur besar, dan pencahayaan artistik di seluruh vila. Kamu bisa nikmatin sunset Bali yang spektakuler dari balkon atau teras atap yang keren.
 
-Interior vila ini perpaduan sempurna antara gaya modern dan kontemporer, dengan sentuhan kayu jati dan elemen alami yang bikin suasananya hangat dan mengundang. Vila ini cocok untuk dua orang dewasa, atau ditambah satu atau dua anak kecil.
+Interior vila ini memadukan gaya modern dan kontemporer dengan sempurna, ditambah sentuhan kayu jati dan elemen alami yang bikin suasananya hangat dan mengundang. Vila ini cocok untuk dua orang dewasa, atau ditambah satu atau dua anak kecil.
 
-> ▶THE WĀVE BALI 空房 & 房價查詢 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=31610229)
+> ▶Cek ketersediaan & harga THE WĀVE BALI [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=31610229)
 
-## Ametis Villa – Cocok Banget Buat Pasangan & Keluarga
+## Ametis Villa – Cocok Banget untuk Pasangan dan Keluarga
 
 ![Ametis Villa – 完美適合情侶和家庭](https://images.gobaligo.id/images/2026-03/1774451866994-11071921.jpg)
 
@@ -253,15 +253,15 @@ Interior vila ini perpaduan sempurna antara gaya modern dan kontemporer, dengan 
 
 ![Ametis Villa – 完美適合情侶和家庭](https://images.gobaligo.id/images/2026-03/1774451870428-582625556.jpg)
 
-Villa bintang lima ini penuh pesona dan kemewahan. Kalau kamu lagi cari private pool villa di Canggu yang oke punya, Ametis wajib masuk daftar incaranmu.
+Resor vila bintang lima ini penuh pesona dan kemewahan. Kalau kamu lagi cari vila dengan kolam renang pribadi di Canggu yang sempurna, Ametis wajib masuk daftar incaranmu.
 
-**Lokasi** | Villa ini cuma 300 meter dari Pantai Batu Bolong, dan 3 menit naik mobil ke Echo Beach. (🗺️[Petunjuk Peta](/map/canggu/)
+**Lokasi** | Vila ini cuma 300 meter dari Pantai Batu Bolong, dan 3 menit naik mobil ke Pantai Echo. (🗺️[Petunjuk Peta](/map/canggu/)
 
-**Fasilitas** | Kompleks villa ini menyediakan layanan antar-jemput bandara gratis dan antar-jemput gratis di area Canggu. Ada spa, restoran dengan hidangan kelas atas, dan lobby pusat dengan perpustakaan. Setiap villa punya area duduk semi-terbuka atau tertutup, kamar tidur dan kamar mandi yang lebih besar dari rata-rata, dengan shower hujan dan bathtub. Ada juga teras berjemur dengan kursi. Villa yang lebih besar dilengkapi dapur kecil dengan kulkas dan mesin kopi, plus area makan. Semua villa punya layanan butler 24 jam. Kolam renang infinity pribadi besar dan privasinya terjaga banget.
+**Fasilitas** | Resor vila pribadi ini menyediakan antar-jemput bandara gratis dan layanan antar-jemput gratis di area Canggu. Ada spa, restoran dengan hidangan kelas atas, dan lobi pusat yang dilengkapi perpustakaan. Setiap vila punya ruang tamu semi-terbuka atau tertutup, kamar tidur dan kamar mandi yang lebih besar dari ukuran standar, dengan shower hujan dan bathtub. Ada juga teras berjemur dengan kursi. Vila yang lebih besar dilengkapi dapur kecil dengan kulkas dan mesin kopi, plus area makan. Semua vila punya layanan butler 24 jam. Kolam renang pribadi tanpa batasnya luas dan privasinya terjaga.
 
-**Kamar** | Kamar tidur punya tempat tidur super king atau single, meja kerja, area duduk dengan sofa, dan minibar. Beberapa kamar punya pintu geser ke balkon dengan kursi. Ada juga one-bedroom pool villa yang bisa dihubungkan, kapasitas maksimal 4 orang, dan three-bedroom villa untuk 6 orang.
+**Kamar** | Kamar tidur punya tempat tidur super king atau twin, meja kerja, area duduk dengan sofa, dan minibar. Beberapa kamar punya pintu geser ke balkon dengan kursi. Tersedia vila kolam renang satu kamar tidur yang terhubung, bisa muat maksimal 4 orang, dan vila tiga kamar tidur untuk 6 orang.
 
-> ▶Ametis Villa 空房 & 房價查詢 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=241416) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685815/ametis-villa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/iznY7XZh)
+> ▶ Cek ketersediaan & harga Ametis Villa [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=241416) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685815/ametis-villa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/iznY7XZh)
 
 ## Theanna Villa and Spa – Desain Interior Terbaik
 
@@ -287,15 +287,15 @@ Villa bintang lima ini penuh pesona dan kemewahan. Kalau kamu lagi cari private 
 
 ![Theanna Villa and Spa – 最佳室內設計](https://images.gobaligo.id/images/2026-03/1774451914667-79498238.jpg)
 
-Boutique villa di Canggu dari Theanna Villa and Spa ini menawarkan desain interior kelas atas dan pelayanan pelanggan yang juara.
+Vila butik di Canggu dari Theanna Villa and Spa menawarkan desain interior kelas atas dan layanan pelanggan yang luar biasa.
 
-**Lokasi** | Hotel ini terletak di gang sepi di Canggu, 2 km dari Pantai Batu Bolong, dan 6 menit naik mobil ke Echo Beach. Dalam radius 100 meter ada tiga restoran. (🗺️[Petunjuk Peta](/map/canggu/)
+**Lokasi** | Hotel ini terletak di gang tenang di Canggu, 2 km dari Pantai Batu Bolong, 6 menit naik mobil ke Pantai Echo. Dalam radius 100 meter ada tiga restoran. (🗺️[Petunjuk Peta](/map/canggu/)
 
-**Fasilitas** | Theanna Villa and Spa punya resepsionis 24 jam, restoran, bar, toko kecil, dan ATM. Ada juga layanan laundry dengan biaya tambahan. Spa di dalam hotel menawarkan pijat, plus ada sepeda gratis dan antar-jemput lokal gratis. 17 vila satu dan dua kamar tidur dilengkapi area duduk, area makan outdoor, dan kamar mandi dengan bathtub serta shower terpisah. Kolam renangnya tipe plunge pool, kecuali Vila Kirana yang punya kolam besar.
+**Fasilitas** | Theanna Villa and Spa punya resepsionis 24 jam, restoran, bar, minimarket, dan ATM. Tersedia layanan laundry dengan biaya tambahan. Spa di hotel menawarkan pijat, dan ada sepeda gratis serta layanan antar-jemput lokal gratis. 17 vila satu dan dua kamar tidur dilengkapi area duduk, area makan outdoor, dan kamar mandi dengan bathtub terpisah dan shower. Kolam renangnya tipe plunge pool, kecuali Vila Kirana yang punya kolam besar.
 
-**Kamar** | Dekorasi kamar tidurnya perpaduan warna dan desain Bali, Jepang, dan Skandinavia. Setiap kamar punya tempat tidur double atau single, kursi empuk, dan minibar.
+**Kamar** | Dekorasi kamar tidur memadukan warna dan desain khas Bali, Jepang, dan Skandinavia. Setiap kamar menyediakan tempat tidur double atau single, kursi empuk, dan mini bar.
 
-> ▶Cek ketersediaan & harga Theanna Villa and Spa [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1203712) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-7596238/theanna-eco-villa-and-spa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/gaREzIJE)
+> ▶ Cek Ketersediaan & Harga Theanna Villa and Spa [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1203712) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-7596238/theanna-eco-villa-and-spa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/gaREzIJE)
 
 ## The Clifton Canggu Villas – Vila Butik Terbaik untuk Pasangan
 
@@ -319,15 +319,15 @@ Boutique villa di Canggu dari Theanna Villa and Spa ini menawarkan desain interi
 
 ![The Clifton Canggu Villas – 最適合情侶的精品別墅](https://images.gobaligo.id/images/2026-03/1774451984106-572060935.jpg)
 
-Clifton Canggu Villas menawarkan vila nyaman dan mewah di lokasi yang super strategis.
+Clifton Canggu Villas menawarkan vila yang nyaman dan mewah dengan lokasi yang sangat strategis di pusat.
 
-**Lokasi** | Vila ini cuma 200 meter dari Pantai Nelayan dan 600 meter dari Pantai Batu Bolong. Banyak pilihan tempat makan dalam jarak jalan kaki. (🗺️[Petunjuk peta](/map/canggu/)
+**Lokasi** | Vila ini berjarak 200 meter dari Pantai Nelayan dan 600 meter dari Pantai Batu Bolong. Dalam jarak berjalan kaki, ada banyak pilihan tempat makan. (🗺️[Petunjuk Peta](/map/canggu/)
 
-**Fasilitas** | Setiap vila pribadi punya satu kamar tidur, kamar mandi dengan shower hujan, dan area duduk. Sarapan à la carte tersedia setiap hari (biaya tambahan). Kolam renang pribadi ukurannya pas buat pasangan, dengan dinding tinggi di sekitar kolam dan teras yang bikin privasi terjaga. Vila juga menyediakan antar-jemput bandara berbayar dan resepsionis 24 jam.
+**Fasilitas** | Setiap vila pribadi memiliki satu kamar tidur, satu kamar mandi dengan shower hujan, dan area duduk. Sarapan à la carte tersedia setiap hari (dengan biaya tambahan). Ukuran kolam renang pribadi cocok untuk pasangan, dengan dinding tinggi di sekitar kolam dan teras untuk privasi. Vila juga menyediakan layanan antar-jemput bandara berbayar dan resepsionis 24 jam.
 
-**Kamar** | Kamar tidur ber-AC dengan lantai keramik, tempat tidur super king, dan lemari pakaian.
+**Kamar** | Kamar tidur berlantai keramik dengan AC dilengkapi tempat tidur super double dan lemari pakaian.
 
-> ▶Cek ketersediaan & harga The Clifton Canggu Villas [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=37303020) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-105247231/the-clifton-villas-canggu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/lWYytTVt)
+> ▶ Cek Ketersediaan & Harga The Clifton Canggu Villas [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=37303020) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-105247231/the-clifton-villas-canggu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/lWYytTVt)
 
 ## The Cali Villas - Oasis Palm Springs di Bali
 
@@ -351,17 +351,17 @@ Clifton Canggu Villas menawarkan vila nyaman dan mewah di lokasi yang super stra
 
 ![The Cali Villas - 峇里島的綠洲棕櫚泉](https://images.gobaligo.id/images/2026-03/1774452024624-334597843.jpg)
 
-Selain jadi surganya kafe Instagramable, Canggu sekarang makin berkembang dengan banyak villa dan hotel yang estetik banget.
+Selain sebagai surga bagi kafe bergaya Instagram, kanvas Canggu telah meluas hingga mencakup serangkaian vila dan hotel yang indah.
 
-**Lokasi** | The Cali Villas cuma 10 menit jalan kaki dari Pantai Canggu. Tempat ini oase yang memadukan pesona Palm Springs dengan keindahan alam pulau. (🗺️[Petunjuk peta](/map/canggu/)
+**Lokasi** | The Cali Villas cuma 10 menit jalan kaki dari Pantai Canggu. Tempat ini oase yang memesona, menggabungkan pesona Palm Springs dengan keindahan alami pulau. (🗺️[Petunjuk Peta](/map/canggu/)
 
-**Fasilitas** | Interior setiap villa putih bersih kayak awan. Kaktus berdiri seperti penjaga, bikin suasana jadi unik ala gurun. Kasurnya empuk, cocok buat bersantai dan mimpi. Ada kolam renang pribadi yang berkilau setiap hari, jadi tempat berteduh di musim panas Bali yang abadi. Villa tersedia pilihan 2 sampai 3 kamar, semua dilengkapi AC, sound system Bose, dapur lengkap, dan minibar yang isinya banyak. Plus, ada keamanan 24 jam buat kenyamanan tamu.
+**Fasilitas** | Interior setiap vila seputih awan, dengan dinding putih. Kaktus berdiri seperti penjaga, menambah sentuhan gurun yang unik. Di dalamnya ada tempat tidur empuk yang mengundang tamu untuk bersantai dan bermimpi, plus kolam renang pribadi yang berkilau setiap hari, jadi tempat berteduh di musim panas abadi Bali. Vila tersedia pilihan 2 hingga 3 kamar tidur, semuanya dilengkapi fasilitas modern seperti AC, sistem audio Bose, dapur lengkap, dan minibar yang berlimpah. Selain itu, vila punya keamanan 24 jam, memastikan kenyamanan dan ketenangan semua tamu.
 
-Kamar | Interior villa elegan, setiap kamar tidur punya kasur nyaman dan fasilitas modern.
+Kamar | Interior vila elegan, setiap kamar tidur punya tempat tidur nyaman dan fasilitas modern.
 
-> ▶ Cek ketersediaan & harga THE Cali Villas [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=30372036) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-123967346/the-cali-villas-canggu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/113jihU8)
+> ▶Cek Ketersediaan & Harga The Cali Villas [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=30372036) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-123967346/the-cali-villas-canggu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/113jihU8)
 
-## Shore Amora Canggu - Pilihan Bohemian buat Pasangan
+## Shore Amora Canggu - Pilihan Bohemian untuk Pasangan
 
 ![Shore Amora Canggu - 情侶的波西米亞風選擇](https://images.gobaligo.id/images/2026-03/1774452084717-235489360.jpg)
 
@@ -383,17 +383,17 @@ Kamar | Interior villa elegan, setiap kamar tidur punya kasur nyaman dan fasilit
 
 ![Shore Amora Canggu - 情侶的波西米亞風選擇](https://images.gobaligo.id/images/2026-03/1774452088475-224634763.jpg)
 
-Melihat sawah bergoyang ditiup angin, ditemani kicauan burung, bisikan angin, dan hangatnya matahari, sensasi tenang di kolam renang pribadi nggak ada duanya.
+Melihat sawah bergoyang ditiup angin, ditemani kicauan burung, bisikan angin, dan hangatnya matahari, ketenangan kolam renang pribadi benar-benar tak tertandingi.
 
-**Lokasi** | Shore Amora Canggu dekat Pantai Pererenan, dikelilingi kafe-kafe kekinian. Cocok buat pasangan yang pengin jalan-jalan santai sambil ngemil. (🗺️[Petunjuk peta](/map/canggu/)
+**Lokasi** | Shore Amora Canggu dekat dengan Pantai Pererenan, dikelilingi banyak kafe kekinian, cocok untuk pasangan yang ingin keluar makan kapan saja sambil berpelukan. (🗺️[Petunjuk Peta](/map/canggu/)
 
-**Fasilitas** | Di Shore Amora, pasangan bisa ikut banyak aktivitas santai dan seni, kayak workshop keramik atau parfum, kelas 'Sip and Paint', yoga, surfing, atau tinju. Villa punya kolam renang pribadi, plus kursi gantung buat quality time berdua.
+**Fasilitas** | Di Shore Amora, pasangan bisa ikut banyak aktivitas santai dan seni, seperti workshop keramik atau parfum, kelas "Sip and Paint", yoga, selancar, atau tinju. Vila punya kolam renang pribadi, plus kursi hammock untuk pasangan menikmati waktu bersama.
 
-**Kamar** | Kamar didekorasi romantis, ada kasur nyaman dan fasilitas modern, bikin suasana liburan pasangan jadi nyaman banget.
+**Kamar** | Kamar didekorasi romantis, dengan tempat tidur nyaman dan fasilitas modern, menciptakan suasana liburan yang cozy untuk pasangan.
 
-> ▶Shore Amora 空房 & 房價查詢 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=7223142) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-40708610/shore-amora-canggu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/Dso8adAE)
+> ▶Cek Ketersediaan & Harga Shore Amora [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=7223142) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-40708610/shore-amora-canggu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/Dso8adAE)
 
-## La Rose Villas and Suites Camp – Villa Canggu yang Bikin Tercengang
+## La Rose Villas and Suites Camp – Villa Canggu yang Bikin Speechless
 
 ![La Rose Villas and Suites Camp – 令人驚豔的Canggu別墅](https://images.gobaligo.id/images/2026-03/1774452155304-521551111.jpg)
 
@@ -415,17 +415,17 @@ Melihat sawah bergoyang ditiup angin, ditemani kicauan burung, bisikan angin, da
 
 ![La Rose Villas and Suites Camp – 令人驚豔的Canggu別墅](https://images.gobaligo.id/images/2026-03/1774452158712-521551109.jpg)
 
-Di La Rose Villas and Suites Camp, kamu bakal tenggelam dalam surga tropis.
+Di La Rose Villas and Suites Camp, kamu bakal tenggelam dalam surga tropis banget.
 
-Desainnya yang unik, pemandangannya, dan perhatian terhadap detail bikin properti yang penuh nuansa tradisional Bali ini terasa berkesan dan beda dari yang lain.
+Desainnya yang unik, pemandangannya, dan perhatian terhadap detail bikin properti dengan nuansa tradisional Bali ini terasa memorable dan standout.
 
-**Lokasi** | Hotel ini berjarak 750 meter dari Pantai Batu Bolong. Dalam radius 100 meter ada beberapa restoran. (🗺️[Petunjuk Peta](/map/canggu/)
+**Lokasi** | Hotel ini cuma 750 meter dari Pantai Batu Bolong. Dalam radius 100 meter ada beberapa restoran. (🗺️[Petunjuk peta](/map/canggu/)
 
-**Fasilitas** | Hotel punya resepsionis 24 jam, spa, dan layanan antar-jemput bandara berbayar. Vila dengan kolam renang pribadi bisa muat sampai enam orang, punya tiga kamar tidur dan satu kamar mandi dengan shower hujan dan bathtub terpisah. Vila juga dilengkapi dapur kecil dengan microwave, kompor, kulkas, dan meja makan. Di sampingnya ada area makan outdoor tambahan dan ruang tamu luas yang langsung bersebelahan dengan kolam renang yang cantik.
+**Fasilitas** | Hotel punya resepsionis 24 jam, spa, dan layanan antar-jemput bandara berbayar. Vila dengan kolam renang pribadi bisa muat sampai enam orang, dengan tiga kamar tidur dan satu kamar mandi yang dilengkapi shower hujan dan bathtub terpisah. Vila juga punya dapur kecil dengan microwave, kompor, dan kulkas, plus meja makan. Di sampingnya ada area makan outdoor tambahan dan ruang tamu luas yang langsung menghadap kolam renang yang cantik.
 
-**Kamar** | Kamar tidur dengan lantai kayu penuh nuansa romantis, salah satunya punya tempat tidur four-poster besar dan lemari. Kamar tidur lainnya menghadap ke teras tinggi dengan tempat duduk.
+**Kamar** | Kamar tidur dengan lantai kayu penuh nuansa romantis, salah satunya punya tempat tidur four-poster super besar dan lemari. Kamar lainnya punya akses ke teras tinggi dengan tempat duduk.
 
-> ▶La Rose Villas and Suites Camp 空房 & 房價查詢 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=13860634) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-105645871/larose-villas-and-boutique-camp-canggu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/ZnseU0Li)
+> ▶Cek ketersediaan & harga La Rose Villas and Suites Camp [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=13860634) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-105645871/larose-villas-and-boutique-camp-canggu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/ZnseU0Li)
 
 ## Villa Canggu by Plataran – Menginap Mewah di Tengah Sawah Hijau
 
@@ -449,17 +449,17 @@ Desainnya yang unik, pemandangannya, dan perhatian terhadap detail bikin propert
 
 ![Villa Canggu by Plataran - 青蔥稻田中的奢華住宿](https://images.gobaligo.id/images/2026-03/1774452440975-251726579.jpg)
 
-Villa Canggu by Plataran terletak di tengah sawah hijau di Bali, persis di samping taman tropis dan sungai.
+Villa Canggu by Plataran terletak di tengah sawah hijau Bali, di samping taman tropis dan sungai.
 
-**Lokasi** | Meskipun hotel ini berada di pusat kota, tapi rasanya cukup terpencil. Tamu menginap di vila premium, mulai dari satu hingga dua kamar tidur, kebanyakan punya kolam renang pribadi. (🗺️[Petunjuk Peta](/map/canggu/)
+**Lokasi** | Meskipun di pusat kota, suasananya terasa sangat terpencil. Tamu menginap di vila kelas atas, mulai dari satu hingga dua kamar tidur, kebanyakan punya kolam renang pribadi. (🗺️[Petunjuk peta](/map/canggu/)
 
-**Fasilitas** | Hotel ini punya Padma Spa yang mewah, menawarkan berbagai terapi dan perawatan kecantikan untuk menyeimbangkan tubuh dan pikiran, serta menyalakan kembali cahaya batin. Pilihan makan di vila termasuk Plataran At Canggu yang populer banget, restoran bintang lima di dalam bangunan Joglo, menyajikan masakan Indonesia yang lezat.
+**Fasilitas** | Hotel ini punya Padma Spa yang mewah banget, menawarkan berbagai terapi dan perawatan kecantikan yang dirancang buat menyeimbangkan tubuh dan pikiran, serta menyalakan kembali cahaya dalam dirimu. Pilihan tempat makannya termasuk Plataran At Canggu yang populer banget, restoran bintang lima di bangunan Joglo yang menyajikan masakan Indonesia yang lezat.
 
-**Kamar** | Kamar didekorasi dengan elegan, dilengkapi tempat tidur nyaman dan fasilitas modern, memberikan pengalaman menginap yang mewah.
+**Kamar** | Kamar-kamarnya didekorasi dengan elegan, punya tempat tidur yang nyaman dan fasilitas modern, bikin pengalaman menginap yang mewah buat tamu.
 
-> ▶ Cek Ketersediaan Kamar & Harga Villa Canggu by Plataran [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=255344) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685797/plataran-canggu-bali-resort-and-spa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/eprXA2zC)
+> ▶ Cek ketersediaan kamar & harga Villa Canggu by Plataran [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=255344) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685797/plataran-canggu-bali-resort-and-spa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/eprXA2zC)
 
-## Morning Glory Villa – Vila Kolam Renang Pribadi dengan Desain Keren
+## Morning Glory Villa – Vila dengan Kolam Renang Pribadi yang Penuh Gaya
 
 ![Morning Glory Villa – 設計感私人泳池別墅](https://images.gobaligo.id/images/2026-03/1774452495310-452956926.jpg)
 
@@ -481,17 +481,17 @@ Villa Canggu by Plataran terletak di tengah sawah hijau di Bali, persis di sampi
 
 ![Morning Glory Villa – 設計感私人泳池別墅](https://images.gobaligo.id/images/2026-03/1774452498663-452956917.jpg)
 
-Kalau kamu lagi cari vila mewah terbaik di Canggu Bali, cek Morning Glory Villa yang baru dibangun. Vila ini dirancang, dibangun, dan didekorasi dengan standar tinggi, menawarkan pengalaman menginap yang super mewah.
+Kalau kamu lagi cari vila mewah terbaik di Canggu, Bali, coba deh lihat Morning Glory Villa yang baru dibangun. Vila ini dirancang, dibangun, dan didekorasi dengan standar tinggi, menawarkan pengalaman menginap yang mewah.
 
-**Lokasi** | Vila ini jaraknya sedikit lebih dari dua kilometer dari Pantai Pererenan. Dalam radius satu kilometer dari vila, ada tiga restoran. Toko kelontong terdekat butuh jalan kaki 20 menit. (🗺️[Petunjuk Peta](/map/canggu/)
+**Lokasi** | Vila ini jaraknya sedikit lebih dari dua kilometer dari Pantai Pererenan. Dalam radius satu kilometer dari vila, ada tiga restoran, dan toko kelontong terdekat butuh jalan kaki 20 menit. (🗺️[Petunjuk peta](/map/canggu/)
 
-**Fasilitas** | Vila dua kamar tidur ini punya kamar mandi dengan shower dan bathtub terpisah, dapur lengkap dengan kompor, kulkas, dan mesin pencuci piring. Ada meja makan untuk enam orang dan ruang tamu terbuka dengan sofa sudut. Balkon melengkung punya kursi teduh dan kipas gantung, menghadap ke kolam renang besar dan taman yang dilengkapi kursi dan shower terbuka. Hotel menyediakan layanan antar-jemput bandara berbayar.
+**Fasilitas** | Vila dua kamar tidur ini punya kamar mandi dengan shower dan bathtub terpisah, dapur lengkap dengan kompor, kulkas, dan mesin pencuci piring. Ada meja makan untuk enam orang dan ruang tamu terbuka dengan sofa sudut. Balkon melengkung punya kursi teduh dan kipas angin langit-langit, menghadap ke kolam renang besar dan taman yang dilengkapi kursi dan shower hujan. Hotel menyediakan layanan antar-jemput bandara berbayar.
 
-**Kamar** | Vila dua kamar tidur, setiap kamar tidur ber-AC luas dengan tempat tidur super king, meja samping, dan lemari. Salah satu kamar tidur langsung terhubung ke taman dan kolam renang. Desain vila bertema hitam-putih ini keren banget, dengan aksesori premium, seni dinding, tanaman, dan dekorasi lembut. Jendela dan pintu melengkung menambah sentuhan unik. Vila ini benar-benar spesial, lihat saja, kamu pasti nggak bakal kecewa.
+**Kamar** | Vila dua kamar tidur, setiap kamar tidur ber-AC luas punya tempat tidur super king, meja samping, dan lemari. Salah satu kamar tidur langsung menghubungkan ke taman dan kolam renang. Vila bertema hitam-putih ini dirancang dengan apik, dilengkapi aksesori premium, seni dinding, tanaman, dan dekorasi lembut. Jendela dan pintu melengkung menambah sentuhan unik. Vila ini benar-benar spesial banget, lihat saja, kamu pasti nggak bakal kecewa.
 
-> ▶ Cek Ketersediaan Kamar & Harga Morning Glory Villa [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=56830063) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-102963630/morning-glory-villa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
+> ▶ Cek ketersediaan kamar & harga Morning Glory Villa [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=56830063) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-102963630/morning-glory-villa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
 
-## Villa Yasa – Villa Terbaik di Canggu untuk Kelompok
+## Villa Yasa – Salah Satu Vila Terbaik di Canggu untuk Kelompok
 
 ![Villa Yasa – 最適合群體的Canggu最佳別墅之一](https://images.gobaligo.id/images/2026-03/1774452543059-374888377.jpg)
 
@@ -513,17 +513,17 @@ Kalau kamu lagi cari vila mewah terbaik di Canggu Bali, cek Morning Glory Villa 
 
 ![Villa Yasa – 最適合群體的Canggu最佳別墅之一](https://images.gobaligo.id/images/2026-03/1774452547099-374888367.jpg)
 
-Kalau kamu suka arsitektur keren dan ruangan yang penuh cahaya, Villa Yasa yang unik banget ini pilihan sempurna.
+Kalau kamu suka arsitektur yang keren dan kamar yang penuh cahaya, Villa Yasa yang unik banget ini pilihan yang sempurna.
 
-**Lokasi** | Villa ini cuma 700 meter dari Pantai Batu Bolong. Kalau nggak mau masak sendiri, ada tiga restoran dalam radius 200 meter. Toko kelontong terdekat jalan kaki 20 menit. (🗺️[Petunjuk peta](/map/canggu/)
+**Lokasi** | Villa ini cuma 700 meter dari Pantai Batu Bolong. Kalau males masak sendiri, ada tiga restoran dalam radius 200 meter. Toko kelontong terdekat jalan kaki 20 menit. (🗺️[Petunjuk peta](/map/canggu/)
 
-**Fasilitas** | Hotel menyediakan sewa sepeda dan mobil. Villa tiga kamar tidur ini muat nyaman untuk enam orang. Ada ruang tamu terbuka dua lantai yang luas dengan sofa dan TV, dapur lengkap kompor, kulkas, dan mesin kopi, plus area makan. Kolam renang outdoor ukuran sedang, dikelilingi tanaman hijau dan teras.
+**Fasilitas** | Hotel ini menyediakan sewa sepeda dan mobil. Villa tiga kamar tidur ini muat nyaman untuk enam orang. Ada ruang tamu terbuka dua lantai yang luas banget, lengkap dengan sofa dan TV, dapur dengan kompor, kulkas, dan mesin kopi, plus area makan. Kolam renang outdoor ukurannya pas, dikelilingi tanaman hijau dan teras.
 
-**Kamar** | Setiap kamar tidur ber-AC dengan lantai keramik luas punya dua sisi; satu kamar di lantai atas berbentuk kotak kaca dengan pemandangan 360 derajat ke sekeliling. Setiap kamar punya kamar mandi luas dengan shower dan bathtub. Dekorasi modern tapi hangat, dengan sentuhan seperti lampu meja, patung, dan mural. Villa ini wajib dilihat langsung, nggak salah satu villa terbaik di Canggu.
+**Kamar** | Setiap kamar tidur ber-AC dengan lantai keramik luas dan punya dua sisi; satu kamar di lantai atas berbentuk kotak kaca, bisa lihat pemandangan sekitar 360 derajat. Setiap kamar punya kamar mandi luas dengan shower dan bathtub. Dekorasinya modern tapi tetap hangat, dengan sentuhan lampu meja, patung, dan mural. Villa ini wajib dilihat langsung, jelas salah satu villa terbaik di Canggu.
 
 > ▶Cek ketersediaan & harga Villa Yasa [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=33579586) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-105629617/villa-yasa-canggu-by-exotic-bali-properties/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
 
-## Villa Umami – Cocok untuk Perjalanan Kelompok
+## Villa Umami – Cocok untuk Liburan Bareng Teman
 
 ![Villa Umami – 適合團體旅行](https://images.gobaligo.id/images/2026-03/1774452588804-384481819.jpg)
 
@@ -545,17 +545,17 @@ Kalau kamu suka arsitektur keren dan ruangan yang penuh cahaya, Villa Yasa yang 
 
 ![Villa Umami – 適合團體旅行](https://images.gobaligo.id/images/2026-03/1774452592484-384481861.jpg)
 
-Villa bintang empat modern ini punya ruang yang luas dan fasilitas mandiri yang oke.
+Villa bintang empat modern ini punya ruang yang lega dan fasilitas mandiri yang oke banget.
 
-**Lokasi** | Villa Umami agak lebih dari satu kilometer dari Pantai Batu Bolong, dan dua kilometer dari Pantai Pererenan. Ada tiga restoran dalam radius 250 meter, toko kelontong terdekat jalan kaki 15 menit. (🗺️[Petunjuk peta](/map/canggu/)
+**Lokasi** | Villa Umami jaraknya sedikit lebih dari satu kilometer dari Pantai Batu Bolong, dan dua kilometer dari Pantai Pererenan. Dalam radius 250 meter ada tiga restoran, dan toko kelontong terdekat jalan kaki 15 menit. (🗺️[Petunjuk peta](/map/canggu/)
 
-**Fasilitas** | Villa ini muat sampai enam orang dengan tiga kamar tidur. Ada ruang tamu terbuka besar dengan sofa, dapur kecil lengkap kulkas, kompor, dan oven, plus area makan. Pintu ruang tamu terbuka ke teras sinar matahari yang memanjang dengan kursi dan kolam renang ukuran sedang. Villa Umami juga menyediakan layanan antar-jemput bandara berbayar.
+**Fasilitas** | Villa ini bisa muat sampai enam orang, dengan tiga kamar tidur. Ada ruang tamu terbuka besar dengan sofa, dapur kecil lengkap dengan kulkas, kompor, dan oven, plus area makan. Pintu ruang tamu terbuka ke teras sinar matahari yang memanjang, lengkap dengan kursi dan kolam renang ukuran pas. Villa Umami juga menyediakan jemput bandara berbayar.
 
-**Kamar** | Tiga kamar tidur ber-AC semuanya luas, ada tempat tidur double, lemari, dan meja samping tempat tidur. Dekorasi propertinya modern minimalis dengan skema warna hitam-putih yang elegan.
+**Kamar** | Tiga kamar tidur ber-AC semuanya besar, punya tempat tidur double, lemari, dan meja samping tempat tidur. Dekorasi properti ini modern dan minimalis, dengan skema warna hitam-putih yang elegan.
 
-> ▶ Cek ketersediaan & harga Villa Umami [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=28833708)
+> ▶Cek Ketersediaan & Harga Villa Umami [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=28833708)
 
-## OXO Townhouses - Bikin Kamu Pengen Jadikan Rumah
+## OXO Townhouses - Bikin Kamu Pengen Jadi Penghuni Tetap
 
 ![OXO Townhouses - 讓你想要當作你家](https://images.gobaligo.id/images/2026-03/1774452647371-366128777.jpg)
 
@@ -577,16 +577,16 @@ Villa bintang empat modern ini punya ruang yang luas dan fasilitas mandiri yang 
 
 ![OXO Townhouses - 讓你想要當作你家](https://images.gobaligo.id/images/2026-03/1774452651449-366128767.jpg)
 
-OXO Townhouses bikin standar baru hidup modern di Canggu, dengan deretan private villa dari satu kamar sampai dua kamar, jadi tempat singgah paling oke buat pasangan atau grup teman-teman.
+OXO Townhouses bikin standar baru hidup modern di Canggu, dengan deretan vila pribadi dari satu kamar sampai dua kamar, jadi surga buat pasangan atau grup teman-teman.
 
-**Lokasi** | OXO Townhouses dekat Canggu Shortcut, aksesnya gampang, jalan kaki bisa ke kafe, restoran, tempat santai, dan pantai terbaik di Canggu. (🗺️[Petunjuk peta](/map/canggu/)
-**Fasilitas** | Setiap unit studio punya desain terbuka, ruang luas, area kerja khusus, taman pribadi, dan kolam renang dangkal. Ruang tamu dengan pintu geser menyatu sama area outdoor, cocok buat jamu tamu atau cari ketenangan sendiri. Dapur terbuka punya estetika fungsional dan stylish, lengkap dengan peralatan premium dan alat elektronik canggih.
+**Lokasi** | OXO Townhouses dekat Canggu Shortcut, aksesnya gampang, jalan kaki bisa ke kafe, restoran, tempat santai, dan pantai terbaik di Canggu. (🗺️[Petunjuk Peta](/map/canggu/)
+**Fasilitas** | Setiap unit studio punya desain terbuka, ruang luas, area kerja khusus, taman pribadi, dan kolam renang. Ruang tamu dengan pintu geser menyatu sama area outdoor, cocok buat招待 tamu atau cari ketenangan pribadi. Dapur terbuka dengan estetika fungsional dan stylish, dilengkapi peralatan premium.
 
-**Kamar** | Kamar tidurnya luas dan nyaman, bergaya industrial ringan tapi tetap hangat, dilengkapi fasilitas modern buat tamu betah.
+**Kamar** | Kamar luas dan nyaman, bergaya industrial ringan tapi tetap hangat, dengan fasilitas modern buat pengalaman menginap yang nyaman.
 
-> ▶ Cek ketersediaan & harga OXO Townhouses [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=31174514) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-91598304/oxo-townhouses-berawa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/Gs9Nk1zo)
+> ▶Cek Ketersediaan & Harga OXO Townhouses [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=31174514) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-91598304/oxo-townhouses-berawa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/Gs9Nk1zo)
 
-## Domisili Villa Canggu - Villa Private Butik Baru yang Kece
+## Domisili Villa Canggu - Vila Pribadi Butik Baru yang Kece
 
 ![Domisili Villa Canggu - 新落成精品私人度假別墅](https://images.gobaligo.id/images/2026-06/1780716765027-469990321.jpg)
 
@@ -608,19 +608,19 @@ OXO Townhouses bikin standar baru hidup modern di Canggu, dengan deretan private
 
 ![Domisili Villa Canggu - 新落成精品私人度假別墅](https://images.gobaligo.id/images/2026-06/1780716770777-469990314.jpg)
 
-Domisili Villa Canggu Bali By Fays Hospitality terkenal dengan fasilitas luas, furnitur baru, dan perawatan rapi. Punya kolam renang cantik dan area santai, yang bikin beda adalah desain kamar villa terpisah, jadi lebih privat. Ini kompleks villa butik baru yang mengusung desain modern minimalis dipadu gaya tropis. ([**Recomendasi Rosie**](https://www.facebook.com/share/p/1E4Y3wDVig/))
+Domisili Villa Canggu Bali By Fays Hospitality terkenal dengan fasilitas luas, furnitur baru, dan perawatan rapi, punya kolam renang cantik dan area santai. Keunikannya ada di desain vila kamar terpisah yang kasih privasi lebih. Ini adalah kompleks vila butik baru dengan desain minimalis modern dipadu gaya tropis. ([**Rekomendasi Rosie**](https://www.facebook.com/share/p/1E4Y3wDVig/))
 
-**Lokasi** | Villa di Canggu, dikelilingi sawah, suasananya tenang dan santai. Jarak ke Pantai Canggu sekitar 15 menit naik motor, jalan kaki 5 menit ke restoran dan laundry. Aksesnya gampang dan dekat jalan utama. (🗺️[Petunjuk peta](/map/canggu/)
+**Lokasi** | Vila di Canggu, dikelilingi sawah, bikin suasana tenang dan santai. Jarak sekitar 15 menit naik motor ke Pantai Canggu, jalan kaki 5 menit ke restoran dan laundry. Akses mudah dan dekat jalan utama. (🗺️[Petunjuk Peta](/map/canggu/)
 
-**Fasilitas** | Setiap kamar punya kolam renang pribadi dan dapur, seluruh resort punya 10 kolam renang indoor, WiFi gratis dan parkir. Ruang tamu outdoor bersama didesain cantik dan nyaman, tempat sempurna buat bersantai bareng teman atau pasangan. Juga ada keamanan 24 jam dan Amolas Cafe.
+**Fasilitas** | Setiap kamar punya kolam renang pribadi dan dapur. Seluruh resort punya 10 kolam renang indoor, WiFi dan parkir gratis. Ruang tamu outdoor umum didesain cantik dan nyaman, cocok buat santai bareng teman atau pasangan. Ada juga keamanan 24 jam dan Amolas Cafe.
 
-**Tipe Kamar** | Pilihannya fleksibel. Villa kolam renang pribadi satu kamar tidur seluas 108 meter persegi, cocok buat pasangan atau keluarga kecil; villa kolam renang pribadi dua kamar tidur seluas 120 meter persegi, bisa muat 3-4 orang; villa tiga kamar tidur seluas 176 meter persegi, pas buat grup keluarga besar. Semua tipe kamar dilengkapi seprai katun Mesir, perlengkapan tidur premium, minibar, brankas kamar, dapur dengan kulkas, microwave, kompor, dan mesin pencuci piring. Kamar punya langit-langit tinggi dan jendela besar yang bikin cahaya masuk maksimal, setiap kamar punya kolam renang pribadi luas di antara kamar tidur dan area dapur.
+**Tipe Kamar**｜Pilihan fleksibel. Villa pribadi satu kamar tidur dengan kolam renang seluas 108 m², cocok untuk pasangan atau keluarga kecil; Villa pribadi dua kamar tidur dengan kolam renang seluas 120 m², bisa menampung 3-4 orang; Villa tiga kamar tidur seluas 176 m², cocok untuk keluarga besar atau grup. Semua tipe kamar dilengkapi seprai katun Mesir, perlengkapan tidur premium, minibar, brankas kamar, dan dapur dengan kulkas, microwave, kompor, serta mesin pencuci piring. Kamar-kamar punya langit-langit tinggi dan jendela besar yang bikin ruangan terang, setiap unit punya kolam renang pribadi luas di antara kamar tidur dan area dapur.
 
-**Ulasan Tamu** | Tamu memuji bangunan baru dan desainnya yang cantik, kolam renang pribadi super besar, kamar mandi bersih, dan sofa nyaman. Mereka bilang villa ini desainnya oke, fasilitas lengkap, dan value for money banget.
+**Testimoni Tamu**｜Tamu memuji bangunan baru dan desainnya yang cantik, kolam renang pribadi super besar, kamar mandi bersih, dan sofa nyaman. Mereka bilang villa ini dirancang dengan baik, fasilitas lengkap, dan worth it banget.
 
-> ▶ Cek ketersediaan & harga Domisili Villa Canggu Bali [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=41352276) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-111881228/domisili-villa-canggu-bali-by-fays-hospitality/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/vwtZZSj7)
+> ▶Cek ketersediaan & harga Domisili Villa Canggu Bali [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=41352276) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-111881228/domisili-villa-canggu-bali-by-fays-hospitality/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/vwtZZSj7)
 
-## White Palm Villa, Value for Money Banget
+## White Palm Villa Super Worth It
 
 ![raw-image](https://images.gobaligo.id/images/2026-09/1789797036088-603283249.jpg)
 
@@ -642,17 +642,17 @@ Domisili Villa Canggu Bali By Fays Hospitality terkenal dengan fasilitas luas, f
 
 ![raw-image](https://images.gobaligo.id/images/2026-09/1789797041905-603283233.jpg)
 
-**Lokasi** | White Palm Villa ada di Canggu, suasananya tenang tapi dekat dengan area Canggu dan pantai, jadi kamu bisa dapet privasi dan kemudahan. Jaraknya 19 km (sekitar 12 mil) dari Bandara Internasional Ngurah Rai, dan ada shuttle bandara berbayar. Tamu pasangan kasih rating lokasi 9,2.
+**Lokasi**｜White Palm Villa terletak di Canggu, lingkungannya tenang tapi dekat dengan area Canggu dan pantai, jadi kamu tetap dapat privasi dan kemudahan. Jaraknya 19 km dari Bandara Internasional Ngurah Rai (sekitar 12 mil), dan tersedia antar-jemput bandara berbayar. Pasangan yang menginap memberi skor lokasi 9,2.
 
-**Fasilitas** | Setiap villa punya kolam renang outdoor, lengkap dengan teras berjemur, tempat duduk outdoor, dan teras dengan pemandangan kolam. WiFi gratis, layanan streaming, dan meja kerja bikin liburan dan kerja jarak jauh tetap jalan. Mesin cuci, AC, dan dapur kecil lengkap juga tersedia. Layanannya ada concierge, minimarket, pembersihan harian, check-in dan check-out pribadi, penitipan barang, dan tempat parkir sepeda.
+**Fasilitas**｜Setiap villa punya kolam renang outdoor, lengkap dengan teras berjemur, tempat duduk outdoor, dan teras dengan pemandangan kolam. WiFi gratis, layanan streaming, dan meja kerja tersedia, jadi kamu bisa liburan sambil kerja jarak jauh. Mesin cuci, AC, dan dapur kecil lengkap juga ada. Layanan meliputi concierge, minimarket, pembersihan harian, check-in dan check-out pribadi, penitipan barang, dan parkir sepeda.
 
-**Kamar** | Ini villa dua kamar tidur, total 2 kamar tidur dan 2 kamar mandi, kamar mandi ada shower dan bathtub. Di dalam kamar ada perlengkapan tidur, handuk, TV layar datar, dan dispenser air. Balkon kamar tidur bisa lihat matahari terbit, cocok buat pasangan atau grup kecil.
+**Kamar**｜Ini villa dua kamar tidur dengan 2 kamar tidur dan 2 kamar mandi, kamar mandi dilengkapi shower dan bathtub. Kamar menyediakan perlengkapan tidur, handuk, TV layar datar, dan dispenser air minum. Balkon kamar tidur bisa lihat matahari terbit, cocok untuk pasangan atau grup kecil.
 
-**Ulasan Tamu** | Reputasi secara umum bagus banget, tamu terbaru kasih rating 9,0 sampai 10. Yang paling sering dipuji adalah privasi tinggi, suasana tenang, pembersihan harian oke, kolam renang keren, dan kasur yang pas buat tidur. Ada juga tamu yang bilang ruangannya modern dan bersih, komunikasi dengan manajer Shan lancar, bahkan nambah malam pun gampang, dan ada yang bilang bakal nginep lagi.
+**Testimoni Tamu**｜Ratingnya bagus banget, tamu terbaru kasih skor 9,0 sampai 10. Yang paling sering dipuji adalah privasi tinggi, lingkungan tenang, pembersihan harian oke, kolam renang keren, dan kasur yang pas untuk tidur. Ada juga tamu yang bilang ruangannya modern dan bersih, manajer Shan komunikasinya lancar, bahkan gampang banget nambah satu malam, dan ada yang bilang mau balik lagi.
 
 https://www.instagram.com/reel/DdWU39yzPAp/?utm_source=ig_web_copy_link&stkn=NTc4MTIwNjQ2YQ==
 
-> ▶White Palm Villa 空房 & 房價查詢 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=61751954) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-124039982/white-palm-villa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D19888458)
+> ▶Cek ketersediaan & harga White Palm Villa [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=61751954) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-124039982/white-palm-villa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D19888458)
 
 ## The Huntley Canggu
 
@@ -680,19 +680,19 @@ https://www.instagram.com/reel/DdWU39yzPAp/?utm_source=ig_web_copy_link&stkn=NTc
 
 ![raw-image](https://images.gobaligo.id/images/2026-09/1790472087746-809972978.jpg)
 
-The Huntley Canggu adalah resor vila premium yang baru buka di Canggu Berawa, dengan desain ala California mid-century yang beda dari yang lain.
+The Huntley Canggu adalah resort vila premium yang baru dibuka di Canggu Berawa, dengan gaya desain mid-century ala California yang unik banget.
 
-**Lokasi｜**Terletak di jalan perumahan yang tenang, jalan kaki 10 menit ke Finns Beach Club dan Atlas Beach Club, dekat banget sama Berawa Beach dan Canggu Beach. Banyak pilihan restoran kayak Parque Café dan lainnya, aksesnya gampang.
+**Lokasi｜**Terletak di jalan perumahan yang tenang, jalan kaki 10 menit bisa sampai Finns Beach Club dan Atlas Beach Club. Berawa Beach dan Canggu Beach juga dekat banget. Ada Parque Café dan banyak pilihan tempat makan di sekitarnya, aksesnya gampang.
 
-**Fasilitas**｜Resor ini paduan warna krem dan marmer, bikin nuansa Palm Springs. Ada layanan concierge 24 jam, pusat kebugaran, sauna dan ice bath, sewa sepeda, plus Parque Café yang buka seharian.
+**Fasilitas**｜Resort ini memadukan nuansa krem dengan finishing marmer, bikin suasana ala Palm Springs. Dilengkapi layanan concierge 24 jam, pusat kebugaran, sauna dan ice bath, penyewaan sepeda, plus Parque Café yang buka seharian.
 
-**Kamar**｜13 vila pribadi, pilihan 1 sampai 4 kamar tidur. Semua dilengkapi kolam renang pribadi, kasur Tempur-Pedic, dapur lengkap, WiFi gratis. Tipe Premium 4 kamar tidur punya tambahan gym di atap, bak mandi air panas, dan fasilitas mewah lainnya, cocok buat kumpul-kumpul besar.
+**Kamar**｜Ada 13 vila pribadi dengan pilihan 1 sampai 4 kamar tidur. Semuanya punya kolam renang pribadi, kasur Tempur-Pedic, dapur lengkap, dan WiFi gratis. Tipe Premium 4 kamar tidur punya fasilitas tambahan seperti rooftop gym, jacuzzi, dan lainnya — cocok buat kumpul-kumpul besar.
 
-**Review**｜Booking.com ⭐ 9.9/10 (76 ulasan), Google ⭐ 5.0 sempurna. Tamu memuji desain dan kualitas layanan.
+**Review**｜Booking.com ⭐ 9.9/10 (76 ulasan), Google ⭐ 5.0 sempurna. Tamu memuji eksekusi desain dan kualitas pelayanannya.
 
-**Cocok buat**: pasangan bulan madu, kumpul teman, digital nomad yang tinggal lama, pecinta desain.
+**Cocok buat**: pasangan bulan madu, kumpul teman, digital nomad yang mau stay lama, pecinta desain.
 
-> **Link Booking**：[Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=64066733) | [Booking](https://booking.tpm.li/WnWOIw3J)
+> **Link booking**: [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=64066733) | [Booking](https://booking.tpm.li/WnWOIw3J)
 
 ## The Arc House
 
@@ -712,21 +712,21 @@ The Huntley Canggu adalah resor vila premium yang baru buka di Canggu Berawa, de
 
 ![raw-image](https://images.gobaligo.id/images/2026-11/1793800447569-15485.jpg)
 
-Hong Kong Portier Hotels meluncurkan brand butik The Arc House pada 4 November 2026, dengan lokasi pertama di Canggu, Bali. Bangunan dengan lengkungan khas dan sentuhan seni lokal bikin penginapan ini penuh desain dan karakter.
+Portier Hotels dari Hong Kong meluncurkan brand butik hotel The Arc House pada 4 November 2026. Lokasi pertama ada di Canggu, Bali, dengan arsitektur lengkung dan sentuhan seni lokal yang bikin penginapan ini unik dan penuh desain.
 
-📍 Lokasi｜Jl. Pantai Batu Bolong No.21b, dekat Pantai Batu Bolong. Sekitarnya penuh restoran, kafe, toko kurasi, dan tempat wellness — cocok banget buat ngerasain vibe sehari-hari Canggu.
+📍Lokasi｜ Berada di Jl. Pantai Batu Bolong No.21b, dekat Pantai Batu Bolong, dikelilingi restoran, kafe, toko seleksi, dan ruang wellness — paling pas buat ngerasain vibes sehari-hari Canggu.
 
-🏨 Fasilitas｜Kolam renang infinity di atap buat lihat sunset; MYKAZA restoran fusion Indonesia-Jepang yang padu padan teknik Jepang sama cita rasa Bali, dan terbuka untuk umum; Mello Spa di lantai dasar siap manjain kamu dengan treatment relaksasi.
+🏨Fasilitas｜ Kolam renang infinity di atap buat nikmatin sunset; MYKAZA restoran Indonesia-Jepang yang menggabungkan teknik masak Jepang sama cita rasa Bali, terbuka juga buat warga sekitar; Mello Spa di lantai dasar nyediain treatment relaksasi.
 
-🛏️ Kamar｜Total 19 villa dua lantai dengan kolam renang pribadi. Setiap villa punya kolam sendiri, pintu lengkung putih dipadu seni lokal — simpel tapi berkelas. Ada juga bathtub dalam dan ruang tamu yang nyaman.
+🛏️Kamar｜ Total 19 vila pribadi dua lantai dengan kolam renang sendiri, masing-masing punya kolam eksklusif, lengkungan putih dipadu seni lokal, ruangannya simpel tapi berkelas, plus bathtub dalam dan ruang tamu yang nyaman.
 
-💬 Review｜Masih baru buka, jadi review belum banyak. Di Expedia dan platform lain nilainya sempurna 10/10. Tamu khusus nyebutin kolam pribadi, kolam rooftop, dan sarapan sebagai favorit.
+💬Review｜ Masih tahap awal buka, review belum banyak; di platform kayak Expedia sekarang rating sempurna 10, tamu khusus nyebutin kolam pribadi, kolam atap, dan sarapan.
 
-> Cek ketersediaan & harga kamar The Arc House Canggu [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347) | [Booking](https://booking.tpm.li/X3xUmkRP) | [Trip](https://www.trip.com/hotels/bali-hotel-detail-133409815/the-arc-house-canggu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D20906713)
+ > Cek ketersediaan kamar & harga The Arc House Canggu [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347) | [Booking](https://booking.tpm.li/X3xUmkRP) | [Trip](https://www.trip.com/hotels/bali-hotel-detail-133409815/the-arc-house-canggu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D20906713)
 
 <!-- no-shuffle -->
 
-## Peta Lokasi Penginapan Canggu
+## Peta Lokasi Akomodasi Canggu
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1BYgJ-BGp8_un1OjN2-zrpxIJm4E3SwM&ehbc=2E312F&noprof=1" width="640" height="480"></iframe>
 

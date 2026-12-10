@@ -21,19 +21,18 @@ tags:
 heroImage: 'https://images.gobaligo.id/images/2026-08/1787550002506-zumana.jpg'
 imageAlt: ''
 originalUrl: ''
-newsCategory: ''
 source: ''
 sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: 0438a59b2aa161a433cc0eef1b60ca77
+_srcHash: cc8f415a5727e0ffec93769b621187eb
 ---
 
-## 库塔海滩大变身！Zumana 夜店开幕，夜生活又升级
+## 库塔海滩大变身！Zumana 夜店开幕，夜生活再升级
 
-这几年库塔的发展有点沉闷，但最近又有新动静了。Savaya 集团——就是那间连续三年称霸亚洲夜店排名、世界排名前五的传奇场子——决定把触角延伸到库塔海滩，推出全新的夜店「Zumana」。8 月中已经开始试营，9 月 25 至 26 日要举办盛大的正式开幕派对。
+这几年库塔的发展有点沉闷，但最近又有新动静了。Savaya 集团——就是那间连续三年称霸亚洲夜店排名、世界排名前五的传奇场子——决定把触角延伸到库塔海滩，推出全新的夜店「Zumana」。8 月中已经开始试营业，9 月 25 至 26 日要举办盛大的正式开幕派对。
 
 ### 世界级设计团队打造，雕塑成场内焦点
 
@@ -49,9 +48,9 @@ https://www.instagram.com/p/DcLm4fmEqWU/?utm_source=ig_web_copy_link&igsi=MzRlOD
 
 ### 订位、禁止项目与必知细节
 
-想要订桌？直接上官网表单预约就行。不过场内有些东西不能带进来：自备饮食饮料、专业相机、脚架和无人机都禁止。进场前会进行包包检查——这是安全考量，颇为合理。
+想要订桌？直接上官网表单预约就行。不过场内有些东西不能带进来：自备饮食饮料、专业相机、三脚架和无人机都禁止。进场前会进行包包检查——这是安全考量，颇为合理。
 
-正式开幕那个周末，国际 DJ 阵容坚强，周五有 Martinez Brothers，周六则是 Satori 的演出。
+正式开幕那周末，国际 DJ 阵容阵容坚强，周五有 Martinez Brothers，周六则是 Satori 的演出。
 
 ### Savaya 集团的品牌实力
 

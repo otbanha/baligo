@@ -24,58 +24,58 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: 70fced645d81bb385d349ea76fe1c2a1
+_srcHash: fca72645ecd6c09ce2f545bae66eb11a
 ---
-**Bottom line**: Foreign tourists shopping in Bali can get a **11-12% VAT refund** — as long as you spend at **stores displaying a Tax Refund sign**, with **a minimum tax amount of Rp 50,000 per receipt (total tax of at least Rp 500,000)**, and make your purchase within **1 month before departure**. At the airport, head to the Ngurah Rai Airport tax refund counter with your passport and receipts. **The Rp 150,000 tourist tax paid on arrival is separate and cannot be offset against this shopping refund.**
+**Bottom line first**: Foreign tourists shopping in Bali can get an **11-12% VAT refund** — as long as you spend at **stores displaying the Tax Refund sign**, the **tax on a single receipt is at least Rp 50,000 (with a total tax of at least Rp 500,000)**, and the purchase is made within 1 month before departure. At the airport, head to the Ngurah Rai Airport tax refund counter with your passport and receipts to process it. **The tourist tax paid upon entry (Rp 150,000) is separate from this shopping refund and cannot be offset.**
 
-The Indonesian government offers a "Tax Refund for Tourists" program, allowing eligible foreign visitors to claim back the Value Added Tax (VAT, currently around 11-12%) on goods. Below are the latest official rules (from Indonesia's Directorate General of Taxes, pajak.go.id, applicable in 2026), especially relevant for shopping in Bali.
+The Indonesian government offers a 'Tax Refund for Tourists' program, allowing eligible foreign visitors to get a refund on the Value Added Tax (VAT, currently around 11-12%) for goods. Below are the latest official rules (from the Indonesian Directorate General of Taxes, pajak.go.id, applicable in 2026), especially relevant for shopping in Bali.
 
 ## 1. **Who is eligible for a tax refund?**
 
 - Tourists holding a foreign passport (not Indonesian citizens or permanent residents).
-- Stay in Indonesia **no longer than 60 days** (counted from the day of arrival).
-- Airline crew members are **not** eligible.
-- Goods must be taken out of Indonesia **as carry-on luggage** (not checked in or shipped).
-- Purchases must be made **within 1 month before departure**, and goods must leave Indonesia within 1 month of purchase.
+- Staying in Indonesia for **no more than 60 days** (counted from the day of entry).
+- Airline crew members are **not** eligible for a refund.
+- Goods must be **carried as hand luggage** when departing (not checked in or shipped).
+- Purchases must be made **within 1 month before departure**, and the goods must leave Indonesia within 1 month of purchase.
 
-**Note**: Bali's "Foreign Tourist Levy" (IDR 150,000) is an entry tax, **non-refundable**, and completely separate from the shopping VAT refund.
+**Note**: Bali's 'Foreign Tourist Levy' (IDR 150,000) is an entry tax, **non-refundable**, and completely different from the shopping tax refund.
 
-## 2. **What to look for when shopping?**
+## 2. **What to watch out for when shopping?**
 
 ![2. 購物時要注意什麼？](https://images.gobaligo.id/images/2026-04/1776321690797-untitled_design_24_.webp)
 
-- **Only** at stores displaying the **"Tax Refund for Tourists"** or **"VAT Refund for Tourists"** sign (most large department stores, brand shops, and popular areas like Kuta, Seminyak, and Ubud have them).
-- **Always show your passport** when shopping and tell the staff you want a VAT refund. The store will issue a **valid tax invoice with a payment receipt**.
-- **Minimum amounts**:
-    - Minimum tax per receipt: Rp 50,000 (roughly equivalent to a total purchase of Rp 500,000).
-    - Total tax from all receipts must be at least Rp 500,000 to qualify (receipts from **different stores and dates can be combined**).
-- Keep all receipts, packaging, and goods intact (they will be inspected at departure).
+- **Only** valid at stores displaying the **"Tax Refund for Tourists"** or **"VAT Refund for Tourists"** sign (most large department stores, brand shops, and popular areas like Kuta, Seminyak, and Ubud have them).
+- **Always show your passport** when shopping and tell the staff you want a VAT refund. The store will issue a **valid tax invoice** with a payment receipt.
+- **Minimum amount**:
+    - Minimum tax per invoice: Rp 50,000 (roughly equivalent to a total purchase of Rp 500,000).
+    - Total tax from all invoices must be at least Rp 500,000 to qualify for a refund (invoices from **different stores and dates can be combined**).
+- Keep all invoices, packaging, and items intact (they will be inspected upon departure).
 
 **Quick tip**: Not all stores have the sign, so ask the staff or check the official website [www.pajak.go.id](http://www.pajak.go.id) for a list of participating shops.
 
-## 3. **Refund process (most common for Bali)**
+## 3. **Refund Process (Most Common Method in Bali)**
 
 1. **After shopping**: Collect all tax invoices.
-2. **On departure day (Bali's Ngurah Rai International Airport, DPS)**:
+2. **On the day of departure (Bali Ngurah Rai International Airport DPS)**:
 
-First, pre-apply using your phone or computer on the official app: Go to [**https://vatrefundapp.pajak.go.id/**](https://vatrefundapp.pajak.go.id/) and log in or register → Create a new tax refund application → Fill in your address, departure/arrival dates → Select the invoices for refund → Choose your refund method → Take photos of the goods → Submit.
-- Then head to the **Tax Refund Counter**: **Location**: International Terminal, **3rd Floor** (near the departure area).
-- Present: passport, boarding pass, all tax invoices, and physical goods (for inspection).
-- After customs/tax officials verify, you can receive your refund.
+    - Pre-apply via the official app on your phone or computer: Go to [**https://vatrefundapp.pajak.go.id/**](https://vatrefundapp.pajak.go.id/) → Log in or register → Create a new refund application → Enter your address, departure/arrival dates → Select the invoices for refund → Choose refund method → Take photos of the items → Submit.
+    - Head to the **Tax Refund Counter**: **Location**: **3rd Floor** of the International Terminal (near the departure area).
+    - Present: Passport, boarding pass, all tax invoices, and physical goods (for inspection).
+    - After customs/tax officials verify, you can receive your refund.
 
-**Tip**: Allow at least 30–60 minutes for this process, ideally after check-in but before security. Arrive early at the airport during peak hours.
+**Tip**: Allow at least 30–60 minutes for this process, ideally after check-in but before security. Arrive early during peak hours.
 
 ## 4. **Refund Methods and Amount Limits**
 
-- **Cash refund** (in Indonesian Rupiah IDR): If the total refund amount is **≤ Rp 5,000,000**, you can collect cash directly at the airport.
-- **Over Rp 5,000,000**: Must be done via bank transfer (provide overseas bank account number, account name, SWIFT Code, etc.), with funds credited within 1 month; or you can choose to take only Rp 5,000,000 in cash and forfeit the rest.
-- Refund amount = VAT portion on the invoice (after deducting a small handling fee, if any).
+- **Cash Refund** (Indonesian Rupiah, IDR): If the total refund is **≤ Rp 5,000,000**, you can collect cash directly at the airport.
+- **Over Rp 5,000,000**: Must be done via bank transfer (provide overseas bank account number, account name, SWIFT Code, etc.), with funds credited within 1 month; or you can choose to receive only Rp 5,000,000 in cash and forfeit the rest.
+- Refund amount = VAT portion on the invoice (possibly minus a small handling fee).
 
 ## 5. **Common Exclusions**
 
 - Food, beverages, tobacco products, firearms, explosives, and items prohibited on flights.
-- Services (accommodation, restaurants, car rentals, guided tours, etc.) are not eligible for tax refunds.
-- Purchases from unregistered shops, invoices without passport details, and goods not physically taken out of the country are all ineligible.
+- Service categories (accommodation, restaurants, car rentals, tour guides, etc.) are not eligible for tax refunds.
+- Shops without tax refund signs, invoices without passport presentation, and purchases without physical goods taken out of the country are all ineligible for tax refunds.
 
 {{block:klook}}
 
@@ -83,11 +83,11 @@ First, pre-apply using your phone or computer on the official app: Go to [**http
 
 ![6. 實用小Tips（峇里島購物族必看）](https://images.gobaligo.id/images/2026-04/1776321764381-vat_refund_11zon.jpeg)
 
-▲ Airport Tax Refund Counter
+▲ Airport tax refund counter
 
-- Popular refund shopping areas: Kuta, Seminyak, Discovery Mall, Bali Collection, etc.
-- The airport tax refund counter is only at the **International Terminal**; domestic transit cannot process refunds.
-- It's recommended to accumulate multiple small invoices to meet the threshold. If traveling with two or more people, you can file separately (each person is calculated independently).
-- For the latest information, refer to the official website **pajak.go.id**, as regulations may be adjusted.
+- Popular tax refund shopping areas: Kuta, Seminyak, Discovery Mall, Bali Collection, etc.
+- The airport tax refund counter is only available at the **international terminal**; it cannot be processed for domestic connecting flights.
+- It's recommended to accumulate multiple small invoices to meet the threshold. Two or more people can file separately (each person's purchases are calculated independently).
+- For the latest information, refer to the official website **pajak.go.id**, as regulations may be subject to minor adjustments.
 
-Follow these steps, and tax refunds are actually quite simple! If you've bought plenty of branded goods, souvenirs, or keepsakes in Bali, remember to keep your invoices and take photos of the items. You'll easily get your tax back when you leave. Happy shopping and smooth refunds! 🛍️
+Follow these steps, and tax refunds are actually quite simple! If you've bought plenty of名牌 (brand-name goods), souvenirs, or keepsakes in Bali, remember to keep your invoices and take photos of your purchases. You'll be able to easily get your tax back when you depart. Happy shopping and smooth tax refunds! 🛍️
