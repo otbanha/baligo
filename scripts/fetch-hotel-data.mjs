@@ -25,7 +25,10 @@ import { join } from 'path';
 // SITE_ID 不是機密（站上 4,000+ 條 Agoda 連結都帶著它），留預設值方便執行。
 // API_KEY 是機密，只從環境變數讀，沒設就在真的要打 API 前中止（見 main）。
 const SITE_ID = process.env.AGODA_SITE_ID || '1961347';
-const API_KEY = process.env.AGODA_API_KEY;
+const API_KEY = process.env.AGODA_API_KEY?.trim();
+// Agoda 後台給的常是完整的「站台ID:金鑰」。含冒號就直接當 Authorization 值，
+// 只有純金鑰（不含冒號）才用 SITE_ID 補上前綴。
+const AUTH_VALUE = API_KEY ? (API_KEY.includes(':') ? API_KEY : `${SITE_ID}:${API_KEY}`) : '';
 
 const BLOG_DIR      = 'src/content/blog';
 const DATA_DIR      = 'src/data';
@@ -106,7 +109,7 @@ async function fetchHotelBatch(hids) {
   const res = await fetch(url, {
     method: 'POST',
     headers: {
-      'Authorization': `${SITE_ID}:${API_KEY}`,
+      'Authorization': AUTH_VALUE,
       'Content-Type':  'application/json',
     },
     body: JSON.stringify({
