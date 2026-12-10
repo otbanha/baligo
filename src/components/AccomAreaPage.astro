@@ -14,6 +14,7 @@ import {
   ACCOM_CAT, AREA_GUIDE, areaSlug, areaPagePath, areaPageUrl, areasWithPages, loadAccomPosts, areaText, type AreaStats,
 } from '../lib/accomAreaPages';
 import { loadUi } from '../lib/accomUi';
+import { hotelAnchor } from '../lib/articleAnchors';
 import { hotelIdsFromBody, hotelsFor, offerValidUntil, checkedDate, baliAreaFor, type HotelEntry } from '../lib/hotelFacts';
 
 interface Props { lang: Lang; area: string; }
@@ -36,13 +37,22 @@ const areaItems = items
   .sort((x, y) => (y.rating ?? 0) - (x.rating ?? 0));
 const areaPosts = areaItems.map(i => ({ item: i, post: postBySlug.get(i.slug)! })).filter(x => x.post);
 
-// 該區的飯店（去重）：只收座標落在本區的飯店；每間記下第一篇收錄它的文章
-type Row = { h: HotelEntry; slug: string; articleTitle: string };
+// 該區的飯店（去重）：只收座標落在本區的飯店。
+// 「看評測」優先連到只介紹這一間的單篇評測；只有集合式文章（一篇介紹多間）收錄時，
+// 連到該飯店所在的段落（#標題錨點），而不是文章開頭。
+type Row = { h: HotelEntry; slug: string; articleTitle: string; anchor: string | null };
 const seen = new Map<string, Row>();
-for (const { item, post } of areaPosts) {
-  for (const h of hotelsFor(hotelIdsFromBody(post.body))) {
-    if (seen.has(h.id) || baliAreaFor(h.latitude, h.longitude) !== area) continue;
-    seen.set(h.id, { h, slug: item.slug, articleTitle: item.title });
+for (const pass of ['single', 'multi'] as const) {
+  for (const { item, post } of areaPosts) {
+    const ids = hotelIdsFromBody(post.body);
+    if ((pass === 'single') !== (ids.length === 1)) continue;
+    for (const h of hotelsFor(ids)) {
+      if (seen.has(h.id) || baliAreaFor(h.latitude, h.longitude) !== area) continue;
+      seen.set(h.id, {
+        h, slug: item.slug, articleTitle: item.title,
+        anchor: ids.length > 1 ? hotelAnchor(post.localBody, h.id) : null,
+      });
+    }
   }
 }
 const hotelRows = [...seen.values()]
@@ -175,7 +185,7 @@ const breadcrumbSchema = {
                     <td data-label={t.cols.stars}>{r.h.stars ? `${r.h.stars}★` : '—'}</td>
                     <td data-label={t.cols.rating}>{r.h.rating}/10{r.h.reviews ? ` (${r.h.reviews.toLocaleString('en-US')} ${t.reviews})` : ''}</td>
                     <td data-label={t.cols.price}>{offerValidUntil(r.h) ? `${money(r.h)}${t.night}` : '—'}</td>
-                    <td data-label={t.cols.article}><a href={`${blogBase}/${r.slug}/`}>{t.viewArticle}</a></td>
+                    <td data-label={t.cols.article}><a href={`${blogBase}/${r.slug}/${r.anchor ? "#" + r.anchor : ""}`}>{t.viewArticle}</a></td>
                     <td data-label={t.cols.check}><a href={agodaUrl(r.h.id)} rel="sponsored noopener" target="_blank">{t.checkRates}</a></td>
                   </tr>
                 ))}

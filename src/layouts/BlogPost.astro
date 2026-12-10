@@ -1538,6 +1538,9 @@ main {
 .news-byline a:hover { text-decoration: underline; }
 hr { margin: 1.2em 0 1.8em; }
 
+/* 從區域頁、目錄跳到文章某一段時，標題不要被 sticky header 蓋住 */
+.prose :global(:is(h1, h2, h3, h4)[id]) { scroll-margin-top: 84px; }
+
 .prose :global(h2:not(.tp-banner-title)) {
   font-size: 1.2em; font-weight: 700; color: var(--ocean);
   border-left: 4px solid var(--gold); padding-left: 0.7em;
