@@ -221,9 +221,9 @@ const basePathMap: Record<string, string> = {
                 {config.areaTable.rows.map(r => (
                   <tr>
                     <th scope="row" class="area-cell">{r.area}</th>
-                    <td>{r.who}</td>
-                    <td class="price-cell">{r.price}</td>
-                    <td>{r.vibe}</td>
+                    <td data-label={config.areaTable.headers[1]}>{r.who}</td>
+                    <td class="price-cell" data-label={config.areaTable.headers[2]}>{r.price}</td>
+                    <td data-label={config.areaTable.headers[3]}>{r.vibe}</td>
                     <td>
                       <a href={lp(lang, r.path)} class="area-link">{areaTableViewLabel[lang]}</a>
                       {browse.items.length > 0 && r.anchor && <a href={areaPageByAnchor[r.anchor] ?? `#${r.anchor}`} class="area-link area-link-all">{areaTableAllLabel[lang]}</a>}
@@ -389,6 +389,20 @@ const basePathMap: Record<string, string> = {
   .cat-back-link { margin-top: 2.5em; text-align: center; }
   .cat-back-link a { font-size: 0.9em; color: var(--ocean, #0a3d6b); text-decoration: none; border-bottom: 1px dashed rgba(10, 61, 107, 0.3); padding-bottom: 2px; }
   .cat-back-link a:hover { border-bottom-style: solid; }
+
+
+  /* 手機：表格改成一張張卡片，不需要左右捲動 */
+  @media (max-width: 640px) {
+    .cat-area-table { min-width: 0 !important; width: 100%; font-size: 0.92em; }
+    .cat-area-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .cat-area-table tbody, .cat-area-table tr, .cat-area-table th, .cat-area-table td { display: block; width: 100%; box-sizing: border-box; }
+    .cat-area-table tbody tr { margin: 0 0 0.8em; padding: 0.4em 0.9em 0.5em; background: #fff; border: 1px solid rgba(10,61,107,0.14); border-radius: 10px; }
+    .cat-area-table tbody tr:nth-child(even) { background: #fff; }
+    .cat-area-table tbody th { padding: 0.45em 0 0.5em; margin-bottom: 0.2em; border-bottom: 1px solid rgba(10,61,107,0.12); font-size: 1.04em; white-space: normal; }
+    .cat-area-table tbody td { display: flex; justify-content: space-between; align-items: baseline; gap: 1em; padding: 0.4em 0; border-bottom: 1px dashed rgba(10,61,107,0.1); text-align: right; white-space: normal; }
+    .cat-area-table tbody td::before { content: attr(data-label); flex: 0 0 auto; max-width: 42%; text-align: left; font-size: 0.85em; font-weight: 600; color: #777; }
+    .cat-area-table tbody td:last-child { border-bottom: none; }
+  }
 
   @media (max-width: 600px) {
     .cat-page-h1 { font-size: 1.4em; }
