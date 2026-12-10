@@ -41,7 +41,7 @@ _srcHash: 962be6727155601e18703fcbe1c1b921
 
 如果你对巴厘岛的印象只停留在库塔的喧嚣或水明漾的夜生活，那 The Meru Sanur 可能会让你重新定义「巴厘岛度假」这件事。
 
-![The Meru Sanur｜沙努尔五星疗愈度假村 全套房海景＆顶级 SPA 2026 - Go Bali Go](https://images.gobaligo.id/images/2026-04/1776438711480-549267171.jpg)
+![The Meru Sanur｜沙努爾五星療癒度假村 全套房海景＆頂級 SPA 2026 - Go Bali Go](https://images.gobaligo.id/images/2026-04/1776438711480-549267171.jpg)
 
 这家五星级全套房度假村 2024 年年底在沙努尔开业，Agoda 整体评分 9.1，更荣获 【2025 旅人鉴赏优胜】。它坐落在巴厘岛东岸最安静的海岸线上，主打高端疗愈感，从建筑设计到餐饮到 Spa，每一个环节都像是刻意慢下来的——这在巴厘岛其实不容易做到。
 
@@ -49,7 +49,7 @@ _srcHash: 962be6727155601e18703fcbe1c1b921
 
 ## 📍 位置与周边环境
 
-![位置与周边环境](https://images.gobaligo.id/images/2026-04/1776438777658-a654724c299c2c110131e3bcb1612476.webp)
+![位置與周邊環境](https://images.gobaligo.id/images/2026-04/1776438777658-a654724c299c2c110131e3bcb1612476.webp)
 
 The Meru Sanur 位于沙努尔北端，紧邻白沙海滩，步行几分钟就能抵达沙努尔著名的海滨木栈道（Sanur Promenade）。这条长 8 公里的步道是当地人晨跑、骑车、散步的日常场所，日出时分走在上面，你会觉得全世界只剩下海风和光线。
 
@@ -60,10 +60,9 @@ The Meru Sanur 位于沙努尔北端，紧邻白沙海滩，步行几分钟就�
 另外值得一提的是，The Meru 整个基地隶属于「沙努尔健康特别经济区（Sanur SEZ）」，同区还有巴厘国际医院（Bali International Hospital）和巴厘岛第一座民族植物药草园——如果有医疗需求或健康疗程需求的旅客，选这里真的非常有策略性。
 
 ***
-
 ## 🏨 设施介绍
 
-![设施介绍](https://images.gobaligo.id/images/2026-04/1776438822906-151d9dfd097595970022cdd4bf5833d3.webp)
+![設施介紹](https://images.gobaligo.id/images/2026-04/1776438822906-151d9dfd097595970022cdd4bf5833d3.webp)
 
 进入 The Meru 的第一个印象就是那条「隧道走廊」——从车道步行到大厅，你得穿过一段用粗纹大理石与镜面天花板打造的走廊，两侧摆放着演奏巴厘传统乐器的石雕像。走完整条廊道再步入挑高大厅的瞬间，说真的，有点被震撼到。
 
@@ -73,7 +72,7 @@ The Meru Sanur 位于沙努尔北端，紧邻白沙海滩，步行几分钟就�
 
 **两座泳池** — 其中一座是奥运规格大泳池，另一座是安静区专属池，适合不想被小孩吵到的旅客。
 
-![主要设施一览：](https://images.gobaligo.id/images/2026-04/1776438855819-0267ab8bb759f1442ea29ba0efff2808.webp)
+![主要設施一覽：](https://images.gobaligo.id/images/2026-04/1776438855819-0267ab8bb759f1442ea29ba0efff2808.webp)
 
 **Svasana Spa** — 度假村招牌疗程是「Meru Signature Massage」深层舒压按摩，另有颂钵声音疗愈（Sound Healing Therapy），结合传统巴厘仪式，疗愈感很真实。Spa 设施目前仍在扩建，未来空间会更大。
 
@@ -81,37 +80,36 @@ The Meru Sanur 位于沙努尔北端，紧邻白沙海滩，步行几分钟就�
 
 **Arunika Restaurant** — 开放式露台设计，面对泳池，早晨坐在这里喝咖啡看日出，是不少住客直接提到的高光时刻。菜单走本地食材现代化路线，木薯冰淇淋（Cassava Ice Cream）是人气甜点，Coral Trout Pepes（香蕉叶蒸珊瑚鳟鱼）也很值得试。早餐自助餐免费附赠，品项丰富。
 
-![主要设施一览：](https://images.gobaligo.id/images/2026-04/1776438923066-15a21f702dde56fb3a63b2543690ebbf.webp)
+![主要設施一覽：](https://images.gobaligo.id/images/2026-04/1776438923066-15a21f702dde56fb3a63b2543690ebbf.webp)
 
 **其他设施** — 免费自行车出借、海滩瑜伽课程、拳击课、Kids Club（儿童俱乐部）、健身中心、24 小时管家服务、商务中心。度假村共有四栋建筑，以天桥连接，整体都能自然通风，走动起来不会闷热。
 
-![主要设施一览：](https://images.gobaligo.id/images/2026-04/1776439126346-597219416.jpg)
+![主要設施一覽：](https://images.gobaligo.id/images/2026-04/1776439126346-597219416.jpg)
 
 ***
-
 ## 🛏️ 房型介绍
 
 The Meru Sanur 是一间「全套房」度假村，184 间客房全部是 Suite 规格，没有普通标准房，最小的房间都有 **83 平方米**起跳，最大的总统套房达 **209 平方米**。
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776439080704-537982447.jpg)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776439080704-537982447.jpg)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776439081086-537982534.jpg)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776439081086-537982534.jpg)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776439081660-537983614.jpg)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776439081660-537983614.jpg)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776439082059-575293685.jpg)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776439082059-575293685.jpg)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776439082578-a9144c28a802b8643d969866520aa8ad.webp)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776439082578-a9144c28a802b8643d969866520aa8ad.webp)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776439083008-c53d3d8855e7461478a4b778ad054e9a.webp)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776439083008-c53d3d8855e7461478a4b778ad054e9a.webp)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776439083495-2ce8751393783e79ec077dd2adf4dc61.webp)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776439083495-2ce8751393783e79ec077dd2adf4dc61.webp)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776439084050-8b8afa9c27b4d95ba8efe416dfe60ec5.webp)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776439084050-8b8afa9c27b4d95ba8efe416dfe60ec5.webp)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776439084585-38f0ebb7fb873159fe12d2d2a4451a98.webp)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776439084585-38f0ebb7fb873159fe12d2d2a4451a98.webp)
 
-![房型介绍](https://images.gobaligo.id/images/2026-04/1776439085041-516bd242209ffe8401ef7b4f9a354eef.webp)
+![房型介紹](https://images.gobaligo.id/images/2026-04/1776439085041-516bd242209ffe8401ef7b4f9a354eef.webp)
 
 主要房型：
 
@@ -125,15 +123,13 @@ The Meru Sanur 是一间「全套房」度假村，184 间客房全部是 Suite 
 想看海景、享受沙努尔日出的旅客建议直接选 Ocean View 房型，值得加价。
 
 ***
-
 ## 👥 适合人群
 
 **蜜月旅客和情侣**最适合——沙努尔安静、日出美、Spa 资源丰富，加上套房空间大，不会住得挤。**带孩子的家庭**也很合适，Kids Club 完善，泳池有儿童友好区域。另外，**长住疗养型旅客**或有医疗需求、养生需求的旅客，选在 Sanur SEZ 特区内的 The Meru 非常方便。
 
-![适合族群](https://images.gobaligo.id/images/2026-04/1776439230848-2024-07-02.webp)
+![適合族群](https://images.gobaligo.id/images/2026-04/1776439230848-2024-07-02.webp)
 
 ***
-
 ## 🏅刚开业就获奖
 
 2026年刚拿下了亚洲最具分量的旅游媒体之一 Tatler Asia，在「2026 印尼最佳新酒店」评选中的最高荣誉，同时也入选「印尼最佳酒店二十强」名单。
