@@ -13,6 +13,7 @@
 // 並發寫入只會互相覆蓋「同一篇」的增量，跟舊版日計數的衝突範圍相同。
 
 import { listAllKeys } from '../lib/kv.js';
+import { isBotUserAgent } from '../lib/bot-detect.js';
 
 const PREFIX = 'pv:';
 const DAYS_KEPT = 9;
@@ -34,6 +35,9 @@ function dayStr(date = new Date()) {
 export async function onRequestPost(context) {
   const { request, env } = context;
   if (!env.PAGEVIEW_KV) return new Response('ok');
+
+  // 爬蟲（含 AI／搜尋引擎的無頭瀏覽器）渲染頁面時會觸發這支 API，不能算進瀏覽數
+  if (isBotUserAgent(request.headers.get('user-agent'))) return new Response('ok');
 
   let slug;
   try {
