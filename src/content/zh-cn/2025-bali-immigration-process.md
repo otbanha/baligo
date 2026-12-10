@@ -19,7 +19,7 @@ lang: zh-cn
 _srcHash: 4213b929c1cc8815f5271ad154e7d45b
 ---
 
-![一分鐘搞懂下飛機到出境的流程](https://images.gobaligo.id/vocus/vocus_1019ef9c6f5df198a383b2b7cd81d01c.png)
+![一分钟搞懂下飞机到出境的流程](https://images.gobaligo.id/vocus/vocus_1019ef9c6f5df198a383b2b7cd81d01c.png)
 
 一分钟搞懂下飞机到出境的流程
 
@@ -64,7 +64,7 @@ _srcHash: 4213b929c1cc8815f5271ad154e7d45b
 
 ➡️[找巴厘岛住宿请看这里](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&city=17193)⬅️
 
-![峇里島的陽光沙灘等著你！ 圖源：Tensor Arts AI繪圖](https://images.gobaligo.id/vocus/vocus_8e5d99ddf52d4877c607ac47b334cf4b.png)
+![峇里岛的阳光沙滩等著你！ 图源：Tensor Arts AI绘图](https://images.gobaligo.id/vocus/vocus_8e5d99ddf52d4877c607ac47b334cf4b.png)
 
 [巴厘岛的阳光沙滩等着你！ 图源：Tensor Arts AI绘图](https://tensor.art/images/668572433688786211?post_id=668572433684591909&source_id=nzqzr17qkEWzoPoubHnz9xMi)
 

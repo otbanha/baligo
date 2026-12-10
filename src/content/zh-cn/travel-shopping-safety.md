@@ -17,7 +17,7 @@ category:
 lang: zh-cn
 _srcHash: bb2e02032c9ce4405f53baf1d3e3fbc5
 ---
-![旅行購物必知：安全又便利的消費指南](https://images.gobaligo.id/vocus/vocus_3b0f447cc3f00ad2869b6c9d9b734cc6.png)
+![旅行购物必知：安全又便利的消费指南](https://images.gobaligo.id/vocus/vocus_3b0f447cc3f00ad2869b6c9d9b734cc6.png)
 
 **重点整理**：在巴厘岛购物防扒防丢的 4 个原则——① 现金带「够用就好」，多的放酒店保险箱；② 现金与护照/证件**分开存放**；③ 贵重物品放胸前或腰间的小包，跟购物袋分开；④ 观光区近九成商家收 **GoPay** 电子钱包（Gojek APP 内建，可绑信用卡或请司机代充值），优先用非现金支付、少掏钱包最安全。
 

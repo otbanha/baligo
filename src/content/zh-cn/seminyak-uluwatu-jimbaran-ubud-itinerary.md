@@ -26,13 +26,13 @@ _srcHash: 67641b44074e24555c8cb61defdc3104
 
 这次因为要参加朋友婚礼，我们选择在七月份前往巴厘岛。巴厘岛的旅游信息非常繁杂，我们花了两三个月的时间才把行程规划出来。
 
-![【水明漾-烏魯瓦圖-金巴蘭-烏布】峇里島自由行完整行程分享](https://images.gobaligo.id/vocus/vocus_a22d6c37c8a63306b663eaf1af023ba8.jpg)
+![【水明漾-乌鲁瓦图-金巴兰-乌布】峇里岛自由行完整行程分享](https://images.gobaligo.id/vocus/vocus_a22d6c37c8a63306b663eaf1af023ba8.jpg)
 
 在行前规划的这段时间里，我们发现当地的交通状况非常混乱，经常有司机拒载跨区游客，或是会在半路抬价等问题。为了避免这些困扰，我们决定请一位包车司机，这样不仅可以减少找车的麻烦，也让我们的旅程更加顺畅和安心。我们的司机是 Komang WikaSutresna（最底下有介绍）。最终，我们觉得选择包车真的是一个非常明智的决定！
 
 ## 第一天：
 
-![水明漾夕陽。連育諄提供](https://images.gobaligo.id/vocus/vocus_6dc896b39c10af9bac23d825129c22b9.jpg)
+![水明漾夕阳。连育谆提供](https://images.gobaligo.id/vocus/vocus_6dc896b39c10af9bac23d825129c22b9.jpg)
 
 水明漾夕阳。连育谆提供
 
@@ -58,7 +58,7 @@ https://youtu.be/hQbBTktqEqY
 
 > [Kecak Fire Dance卡恰火舞秀 巴厘岛必看的震撼表演（附订票信息）](/zh-cn/blog/kecak-fire-dance-bali/)
 
-![烏魯瓦圖美景。連育諄提供](https://images.gobaligo.id/vocus/vocus_a2ffbc76870b45338de0935d3e72d256.jpg)
+![乌鲁瓦图美景。连育谆提供](https://images.gobaligo.id/vocus/vocus_a2ffbc76870b45338de0935d3e72d256.jpg)
 
 乌鲁瓦图美景。连育谆提供
 
@@ -96,7 +96,7 @@ https://youtu.be/UoGlRyAdyB8
 
 ## 第五天：
 
-![聖泉寺。連育諄提供](https://images.gobaligo.id/vocus/vocus_dbc6e9fddb7c4642b0a7e4bfee0a2182.jpg)
+![圣泉寺。连育谆提供](https://images.gobaligo.id/vocus/vocus_dbc6e9fddb7c4642b0a7e4bfee0a2182.jpg)
 
 圣泉寺。连育谆提供
 
@@ -104,7 +104,7 @@ https://youtu.be/UoGlRyAdyB8
 
 https://youtube.com/shorts/fiYs5GKdINU
 
-![Montana Del Café可惜天氣不好。連育諄提供](https://images.gobaligo.id/vocus/vocus_8bba492232d63a05b16658986210416d.jpg)
+![Montana Del Café可惜天气不好。连育谆提供](https://images.gobaligo.id/vocus/vocus_8bba492232d63a05b16658986210416d.jpg)
 
 Montana Del Café可惜天气不好。连育谆提供
 
@@ -134,7 +134,7 @@ https://youtu.be/op78Dk8CjL4
 
 总结来说，第一次来巴厘岛，想要走一些景点但又没有方向的人，包车是一个很好的选择。不仅有专业的建议，路线安排也更方便，不用担心行李问题。
 
-![推薦包車](https://images.gobaligo.id/vocus/vocus_1fd9d65047cadfd58a1e16cce702fbb1.jpg)
+![推荐包车](https://images.gobaligo.id/vocus/vocus_1fd9d65047cadfd58a1e16cce702fbb1.jpg)
 
 我们的司机Komang WikaSutresna是一位非常友善的人。他听说我们是来参加婚礼的，非常高兴，还和我们分享了他半年前的婚礼短片，并且与他可爱的儿子视频聊天。Komang的英文水平不错，而且非常细心，旅途中有任何问题都可以向他询问，他都会耐心解答。
 
@@ -142,7 +142,7 @@ Komang 对每位客人都非常认真。我们这几天的旅程中，Komang一�
 
 ### 司机信息：
 
-![司機資訊：](https://images.gobaligo.id/vocus/vocus_d417da9787e70ff453294eb643a0276a.png)
+![司机资讯：](https://images.gobaligo.id/vocus/vocus_d417da9787e70ff453294eb643a0276a.png)
 
 - ID Line : 31011994bopeas
 - Whatsapp : +62 821-4433-9665

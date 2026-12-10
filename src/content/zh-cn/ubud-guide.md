@@ -54,7 +54,7 @@ _srcHash: 522a051cc7013d3b3b7a6717e0ad328b
 
 > 这类景点的门票行情会随旺季调整，建议出发前到 [**巴厘岛门票票价总表**](/zh-cn/tickets/) 确认最新参考价。
 
-![烏布中心地圖。小傑的視頻帶你徒步逛一圈！](https://images.gobaligo.id/vocus/vocus_c6fdef7285695a13059f6b83b709d9a1.png)
+![乌布中心地图。小杰的视频带你徒步逛一圈！](https://images.gobaligo.id/vocus/vocus_c6fdef7285695a13059f6b83b709d9a1.png)
 
 https://youtu.be/JtxZHtijEkE
 
@@ -87,7 +87,7 @@ https://youtu.be/JtxZHtijEkE
 
 ### 乌布皇宫卡恰火舞秀（👉🏼地图：[乌布中心](/map/ubud/)）
 
-![烏布皇宮卡恰火舞秀（地圖：烏布中心）](https://images.gobaligo.id/vocus/vocus_71b471a674052df7495db6869ab3fe8f.jpg)
+![乌布皇宫卡恰火舞秀（地图：乌布中心）](https://images.gobaligo.id/vocus/vocus_71b471a674052df7495db6869ab3fe8f.jpg)
 
 在乌布皇宫，夜幕降临时会有一场精彩的表演，探索卡恰火舞秀的神秘之美。这是一场结合了巴厘岛独特舞蹈、音乐和戏剧元素的精彩表演。跃动的火焰与优雅的舞姿在皇宫的庭院中交织，为你带来一场令人难以忘怀的文化盛宴。
 
@@ -111,7 +111,7 @@ https://youtu.be/JtxZHtijEkE
 
 ### 乌布艺术市集（👉🏼地图：[乌布中心](/map/ubud/)）
 
-![烏布藝術市集](https://images.gobaligo.id/vocus/vocus_67fb13bc56e5bc20ca5def2d59d70a41.jpg)
+![乌布艺术市集](https://images.gobaligo.id/vocus/vocus_67fb13bc56e5bc20ca5def2d59d70a41.jpg)
 
 乌布的艺术市集不只有知名的「Ubud Art Market」！想要探索在地文化与艺术之美，这些隐藏版市集绝对值得一访。让我们带您走访四个各具特色、由在地艺术家经营的市集，体验最地道的乌布艺术风情。从手工艺品到绘画作品，每个市集都蕴藏着独特的宝藏等您发掘。
 
@@ -129,7 +129,7 @@ https://www.tiktok.com/@marlousbrinkman/video/7427773637245127968?is_from_webapp
 
 ### Folk Pool & Gardens 隐藏在乌布闹区中的幽静Pool Club
 
-![Folk Pool & Gardens 隱藏在烏布鬧區中的幽靜Pool Club](https://images.gobaligo.id/vocus/vocus_2cc396ec6670466a36f49416c315f046.jpg)
+![Folk Pool & Gardens 隐藏在乌布闹区中的幽静Pool Club](https://images.gobaligo.id/vocus/vocus_2cc396ec6670466a36f49416c315f046.jpg)
 
 在巴厘岛的乌布闹区，除了有数不完的商店、逛不完的特色艺品、好吃又健康的各国风味美食、舒展身心灵的Yoga和Spa... 之外，居然还隐藏了一个与世隔绝的世外桃源：Folk Pool & Garden
 
@@ -143,7 +143,7 @@ https://www.tiktok.com/@marlousbrinkman/video/7427773637245127968?is_from_webapp
 
 ### 世界遗产梯田景观（👉🏼地图：[乌布周边热门景点](/map/ubud/)）
 
-![世界遺產梯田景觀（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_b32736a5ef98517bd7b4ebd87af9506f.jpg)
+![世界遗产梯田景观（地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_b32736a5ef98517bd7b4ebd87af9506f.jpg)
 
 乌布周边的梯田景观是巴厘岛的一大亮点，一幅宛如画卷的壮丽景致，更荣获联合国教科文组织的世界遗产称号。这片梯田区域不仅呈现出大自然的奇迹，更彰显了自然和人类和谐相处的美好场景，成为巴厘岛不可错过的旅游胜地之一。
 
@@ -159,7 +159,7 @@ https://www.tiktok.com/@marlousbrinkman/video/7427773637245127968?is_from_webapp
 
 ### Alas Harum （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
 
-![Alas Harum （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_bb9942f9c364faf4117fcfd96a564d01.jpg)
+![Alas Harum （地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_bb9942f9c364faf4117fcfd96a564d01.jpg)
 
 在上面提到的德格拉朗梯田附近，有一处名叫「Alas Harum」的园区。Alas Harum位于乌布市中心以北约 20 分钟车程处。Alas Harum最著名的景点是其水稻梯田景观。
 
@@ -177,7 +177,7 @@ Alas Harum也拥有丰富的文化遗产。该地区有许多寺庙、雕像和�
 
 ### 三大瀑布探秘 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
 
-![烏布附近三大瀑布探秘](https://images.gobaligo.id/vocus/vocus_e883e487b364bdf8a8aa37988f64462c.png)
+![乌布附近三大瀑布探秘](https://images.gobaligo.id/vocus/vocus_e883e487b364bdf8a8aa37988f64462c.png)
 
 [乌布附近三大瀑布探秘](/zh-cn/blog/ubud-waterfalls-guide/)
 
@@ -193,7 +193,7 @@ Alas Harum也拥有丰富的文化遗产。该地区有许多寺庙、雕像和�
 
 ### 探索隐匿的圣泉寺 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
 
-![Dalem Pingit聖泉有著圖左的瀑布灌頂/Pura Gunung Kawi聖泉有壯觀的石壁雕刻](https://images.gobaligo.id/vocus/vocus_a66b07d43a02c4b60dec0d83a7177f83.jpg)
+![Dalem Pingit圣泉有著图左的瀑布灌顶/Pura Gunung Kawi圣泉有壮观的石壁雕刻](https://images.gobaligo.id/vocus/vocus_a66b07d43a02c4b60dec0d83a7177f83.jpg)
 
 Dalem Pingit圣泉有着图左的瀑布灌顶/Pura Gunung Kawi圣泉有壮观的石壁雕刻
 
@@ -219,7 +219,7 @@ https://youtube.com/shorts/fiYs5GKdINU
 
 ### 参观彭里普兰村 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
 
-![參觀彭里普蘭村 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_52e021ca1f655e109c3a05e03e3df486.jpg)
+![参观彭里普兰村 （地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_52e021ca1f655e109c3a05e03e3df486.jpg)
 
 漫步彭里普兰村（Penglipuran Village）传统村庄，探索其历史和遗产。这个被誉为「巴厘岛最美村庄」的地方，保留最为完整的巴厘岛传统社区之一，其特殊意义在于保留着原始的巴厘文化和独特的生活方式。村庄充满了巴厘文化的熏陶，是一个极具价值的巴厘岛宝藏。
 
@@ -231,7 +231,7 @@ https://youtube.com/shorts/fiYs5GKdINU
 
 ### 参观仙女园 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
 
-![參觀仙女園 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_809bfed2477253b1d4a6dff5862b0b31.png)
+![参观仙女园 （地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_809bfed2477253b1d4a6dff5862b0b31.png)
 
 仙女园（Taman Dedari）是乌布的一个备受瞩目的景点，以其标志性的巨大仙女雕像而闻名。这里不仅提供美味的美食，更是一个融合了文化艺术场所。在仙女的庇护下，品味当地美食，感受乌布特有的氛围，成为一场难忘的用餐体验。
 
@@ -243,7 +243,7 @@ https://youtube.com/shorts/fiYs5GKdINU
 
 ### 与大象亲密接触 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
 
-![與大象親密接觸 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_471a6d202fac321f8d10bdd75ccfecba.jpg)
+![与大象亲密接触 （地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_471a6d202fac321f8d10bdd75ccfecba.jpg)
 
 梅森大象公园（Mason Elephant Park）是乌布地区一个令人惊喜的动物乐园，以其大象保护区闻名。这里提供与大象亲密互动的难得机会。
 
@@ -257,7 +257,7 @@ https://youtube.com/shorts/fiYs5GKdINU
 
 ### Bali Safari动物园的奇幻野生之旅 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
 
-![Bali Safari動物園的奇幻野生之旅 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_2e404b6b5bbf85614fde2c6d98068eaa.jpg)
+![Bali Safari动物园的奇幻野生之旅 （地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_2e404b6b5bbf85614fde2c6d98068eaa.jpg)
 
 Bali Safari动物园是一趟令人惊奇的野生冒险之旅。园区汇聚了大自然中最迷人的生物，是亲子旅游寓教于乐的首选地点。
 
@@ -271,7 +271,7 @@ Bali Safari动物园提供冒险野生游览车，带您穿越动物们的家园
 
 ### Marine Safari Bali 巴厘岛海洋野生动物园（👉🏼地图：[乌布周边热门景点](/map/ubud/)）
 
-![Marine Safari Bali 峇里島海洋野生動物園（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_7d2f30ebdf8c684b0a79022b574490b5.jpg)
+![Marine Safari Bali 峇里岛海洋野生动物园（地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_7d2f30ebdf8c684b0a79022b574490b5.jpg)
 
 想要拜访一个目的地就可以参观两个世界吗？
 
@@ -279,7 +279,7 @@ Bali Safari动物园提供冒险野生游览车，带您穿越动物们的家园
 
 > 「巴厘岛海洋野生动物园」的详细攻略[请看我们的介绍](/zh-cn/blog/marine-safari-bali-guide/)
 
-![Marine Safari Bali 峇里島海洋野生動物園（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_ca1f0902f94caa16d3c871e271096227.png)
+![Marine Safari Bali 峇里岛海洋野生动物园（地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_ca1f0902f94caa16d3c871e271096227.png)
 
 > 门票预订，可享受[优惠价格](https://affiliate.klook.com/redirect?aid=116349&aff_adid=986936&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F142815-marine-safari-bali%2F%3Fspm%3DActivity.TopNavigation.SelectCurrency%26clickId%3D242e58b391)
 
@@ -287,7 +287,7 @@ Bali Safari动物园提供冒险野生游览车，带您穿越动物们的家园
 
 ### 陶艺工厂 Serayu Pot （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
 
-![陶藝工廠 Serayu Pot （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_92cd13cd6652629a34cb2c497e611615.jpg)
+![陶艺工厂 Serayu Pot （地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_92cd13cd6652629a34cb2c497e611615.jpg)
 
 Serayu Pot位于乌布的心脏地带，是一处制陶工作室和画廊。这个独特的场所不仅展示了传统陶艺的精湛工艺，还提供了一个与艺术家互动的机会。游客可以亲自参与陶艺工作坊，了解制陶的过程，从泥土到精美的陶器，让您亲身感受艺术的魅力。在Serayu Pot，您可以寻找独特的陶艺品，同时欣赏当地艺术家的精彩创作。这里是品味乌布文化艺术的极佳场所，让您身临其境感受陶艺的魅力。此外您还可以在这里参加陶艺制作课程喔！
 
@@ -295,7 +295,7 @@ Serayu Pot位于乌布的心脏地带，是一处制陶工作室和画廊。这�
 
 ### Bali Bird Park（👉🏼地图：[乌布周边热门景点](/map/ubud/)）
 
-![Bali Bird Park（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_37e4c8975e85f934d0d43d1f8d8f3a69.png)
+![Bali Bird Park（地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_37e4c8975e85f934d0d43d1f8d8f3a69.png)
 
 Bali Bird Park 是乌布地区一个充满活力和知识的地方，特别为亲子游客打造。这里不仅是一个展示近 1,350 种不同鸟类的美丽场所，更是一个让孩子们深入了解鸟类生态世界的理想场所。
 
@@ -319,7 +319,7 @@ Kemenuh Monkey River 距离乌布仅20分钟车程，这个自然天堂让您沉
 
 ### Taman Beji Griya Waterfall（👉🏼地图：[乌布周边热门景点](/map/ubud/)）
 
-![Taman Beji Griya Waterfall（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_e6e25f5e73d83736336089f22edff298.jpg)
+![Taman Beji Griya Waterfall（地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_e6e25f5e73d83736336089f22edff298.jpg)
 
 这座瀑布完全隐藏在绿意盎然的森林中，被认为是该区域最美丽且最具灵性意义的瀑布之一。这个景点的独特之处在于它结合了自然美景与深厚的灵性元素。Taman Beji Griya Gede Manuaba Punggul寺庙拥有九个泉水和两个瀑布，为游客提供不仅是视觉享受，更是心灵净化的体验。大部分的访客会在此进行传统巴厘岛的**melukat**仪式，这是一种在圣水泉源进行的净化仪式，相信能洗去一切负能量。
 
@@ -333,7 +333,7 @@ Kemenuh Monkey River 距离乌布仅20分钟车程，这个自然天堂让您沉
 
 ✨ 巴厘岛萤火虫花园夺下生态旅游大奖！
 
-![螢火蟲花園 The Firefly Garden（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_f390ebaed29268e4d1bc7c04e5e1a6e5.jpg)
+![萤火虫花园 The Firefly Garden（地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_f390ebaed29268e4d1bc7c04e5e1a6e5.jpg)
 
 在浪漫夜色下欣赏萤火虫飞舞 🌌，同时支持保育与有机农业 🌿。 👉 下次来乌布，不妨安排一场奇幻的夜间体验！详细介绍在[这里](/zh-cn/blog/the-firefly-garden-ubud/)
 
@@ -341,7 +341,7 @@ Kemenuh Monkey River 距离乌布仅20分钟车程，这个自然天堂让您沉
 
 ### 乌布Hikaria沉浸式光影艺术体验（👉🏼地图：[乌布周边热门景点](/map/ubud/)）
 
-![烏布Hikaria沉浸式光影藝術體驗（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_c6bc3ac263f6d6a9188ed3aa6b2c582d.jpg)
+![乌布Hikaria沉浸式光影艺术体验（地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_c6bc3ac263f6d6a9188ed3aa6b2c582d.jpg)
 
 在巴厘岛乌布的沉浸式夜行光影体验，由数字创新与沉浸式娱乐专家联手打造，将传统神话与尖端科技完美融合。全长一公里的森林步道化身为梦幻光影世界，通过先进投影映射技术，讲述光之神与影之神的传说。
 
@@ -351,7 +351,7 @@ Kemenuh Monkey River 距离乌布仅20分钟车程，这个自然天堂让您沉
 
 ### Wisata Kayu Putih Bayan 神木风景区（👉🏼地图：[乌布周边热门景点](/map/ubud/)）
 
-![Wisata Kayu Putih Bayan 神木風景區（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_2c3bc45f0626ebf69733b0745a47a021.jpg)
+![Wisata Kayu Putih Bayan 神木风景区（地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_2c3bc45f0626ebf69733b0745a47a021.jpg)
 
 神木风景区（Wisata Kayu Putih Bayan）位于巴厘岛北部布勒冷县，以其壮观的千年神木而闻名。这棵巨大的白千层树（Kayu Putih，印尼语意为「白木」）树龄据估计超过千年，树干粗壮需要数十人才能环抱，高耸入云的树冠覆盖了广阔的区域。当地居民视这棵古树为神圣的存在，相信它具有灵性力量，常有信徒前来祈福和举行传统仪式。
 
@@ -367,7 +367,7 @@ Kemenuh Monkey River 距离乌布仅20分钟车程，这个自然天堂让您沉
 
 ### 参加泛舟
 
-![參加泛舟](https://images.gobaligo.id/vocus/vocus_5854ad12287ebc9495ee29e43f9dbb53.jpg)
+![参加泛舟](https://images.gobaligo.id/vocus/vocus_5854ad12287ebc9495ee29e43f9dbb53.jpg)
 
 对于热爱挑战的冒险者来说，参加泛舟活动（rafting）是一个极具吸引力的选择。乌布周边的河流迂回蜿蜒，穿越蔚蓝的山谷和丛林，为冒险爱好者提供了一场全新的探险之旅。在这趟冒险中，你将穿越宜人的风景，沿途遇到急流和平缓的水道，让你能够充分体验刺激和放松并存的愉悦感觉。这不仅仅是一场冒险，更是一次与自然亲密接触的契机，让你感受到水流、树木和大地的充沛活力。
 
@@ -383,7 +383,7 @@ https://youtu.be/ZEkv46_-_mM
 
 顺道一提，这些在乌布地区挖掘的洞穴，有很大一部分可以追溯到日本短暂统治巴厘岛时期。在第二次世界大战期间，日本军队在巴厘岛进行工程建设，包括建造掩体、洞穴和隧道等防御工事。这些洞穴和隧道往往被用作军事用途。
 
-即使日本统治结束后，这些洞穴和隧道也有时被当地居民或政府机构重新利用或进行改造，有些被改造为游客参观的景点，有些被改造为灌溉用的水道，这些洞穴见证了过去的歷史时期，而在当今，它们的存在则成为巴厘岛歷史和文化的一部分。
+即使日本统治结束后，这些洞穴和隧道也有时被当地居民或政府机构重新利用或进行改造，有些被改造为游客参观的景点，有些被改造为灌溉用的水道，这些洞穴见证了过去的历史时期，而在当今，它们的存在则成为巴厘岛历史和文化的一部分。
 
 回到正题，这两种乌布的水上活动 - 泛舟和漂流河，为探险者提供了难忘的体验，让你在流淌的河水中感受到挑战的激情，同时享受大自然所赋予的宁静和活力。
 
@@ -393,7 +393,7 @@ https://youtu.be/ZEkv46_-_mM
 
 https://youtu.be/Ay_Dkm2gbnc
 
-想要以更快的速度探索乌布的自然之美吗？骑乘ATV（全地形车）是一个极富挑战性和刺激的选择。乌布的ATV之旅通常穿越热带雨林、河道、隧道和崎岖的山區，让你置身于一场刺激的冒险之中。这种极速穿越大自然的方式，让你能够在短时间内体验到乌布多样的地形和风光，绝对是冒险者的最爱。
+想要以更快的速度探索乌布的自然之美吗？骑乘ATV（全地形车）是一个极富挑战性和刺激的选择。乌布的ATV之旅通常穿越热带雨林、河道、隧道和崎岖的山区，让你置身于一场刺激的冒险之中。这种极速穿越大自然的方式，让你能够在短时间内体验到乌布多样的地形和风光，绝对是冒险者的最爱。
 
 还有一种「火山 ATV 之旅」，您将穿越茂密的森林，攀越黑色熔岩山坡地，并征服具有挑战性的越野地形。导游将带领您穿越这些变化万千的地形，让您充分体验ATV带来的刺激和乐趣。
 
@@ -447,7 +447,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 ### 热气球体验
 
-![熱氣球體驗](https://images.gobaligo.id/vocus/vocus_f0dac48fd42229c3542a128ffed13161.jpg)
+![热气球体验](https://images.gobaligo.id/vocus/vocus_f0dac48fd42229c3542a128ffed13161.jpg)
 
 乘坐热气球惊险刺激，俯瞰巴厘岛上空的绝美景色，其中包括乌布的壮丽稻田和其他海拔50米的自然景观。这是一次难得的空中冒险，让你能够在高空中俯瞰大地，感受到大自然的壮阔和宏伟。体验结束后，你还能携带着热气球证书回家，永久保留这段难忘经历。
 
@@ -455,7 +455,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 ### 空中滑索&空中自行车活动
 
-![空中滑索&空中腳踏車活動](https://images.gobaligo.id/vocus/vocus_9463ace45d906d0629a44128f0abeebb.jpg)
+![空中滑索&空中脚踏车活动](https://images.gobaligo.id/vocus/vocus_9463ace45d906d0629a44128f0abeebb.jpg)
 
 在乌布体验冒险的Zipline或Sky Bike，欣赏美丽的梯田景色。这两种活动都提供给初学者安全的体验，因运营商提供高质量的安全设备。在空中尽情滑翔或踏行，将巴厘岛独特的地形一览无遗，给予你一场高空冒险的难忘体验。
 
@@ -463,7 +463,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 ### 越野吉普车日出体验
 
-![越野吉普車日出體驗](https://images.gobaligo.id/vocus/vocus_76ca2a47f4c5c29841e4377ac301df0a.jpg)
+![越野吉普车日出体验](https://images.gobaligo.id/vocus/vocus_76ca2a47f4c5c29841e4377ac301df0a.jpg)
 
 早晨，当阳光初现地平线，来参与一场越野吉普车日出体验吧！早早起床，乘坐4x4吉普车穿越特鲁扬山（Trunyan Hill），不需徒步旅行即可欣赏到令人惊叹的日出。吉普车沿着山麓探索这片独特的景观，让你亲身见证黑色熔岩所营造出的美丽奇观。探险之旅包括便捷的酒店接送服务，确保安全又舒适的往返。
 
@@ -471,7 +471,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 ### 越野吉普车+徒步登巴杜尔火山
 
-![越野吉普車+徒步登巴杜爾火山](https://images.gobaligo.id/vocus/vocus_ca3fb10c2862e334d2d0f094bfa2d44c.jpg)
+![越野吉普车+徒步登巴杜尔火山](https://images.gobaligo.id/vocus/vocus_ca3fb10c2862e334d2d0f094bfa2d44c.jpg)
 
 这是一场结合越野吉普车和徒步的冒险之旅。乘坐4x4吉普车穿越巴杜尔山的松林，一边欣赏日出时分的火山景观，一边感受越野的刺激。日出后，随着专业向导的带领，步行至巴杜尔山山顶，探索数百年前喷发而闻名的黑色熔岩，给你带来一场极具历史与冒险色彩的旅程。而吉普车的体验更可以将你的探险之旅延伸至更远的地方。
 
@@ -479,7 +479,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 ### 巴杜尔火山日出徒步之旅
 
-![巴杜爾火山日出徒步之旅](https://images.gobaligo.id/vocus/vocus_20dfb80e11967f92176cc823e6e386f6.png)
+![巴杜尔火山日出徒步之旅](https://images.gobaligo.id/vocus/vocus_20dfb80e11967f92176cc823e6e386f6.png)
 
 为了一睹巴杜尔火山的日出美景，你可以参与徒步之旅。在黎明时分，踏上巴杜尔山顶，将目光延伸至远方，感受火山在太阳升起时的神秘氛围。同时，安排一场丰盛的早餐，让你在巴杜尔山顶享受美食的同时，欣赏到大自然最宏伟的奇迹。
 
@@ -487,7 +487,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 ### 巴杜尔火山吉普车日落之旅（含摄影师 & 吉普车颜色客制化）
 
-![巴杜爾火山吉普車日落之旅（含攝影師 & 吉普車顏色客製化）](https://images.gobaligo.id/vocus/vocus_a763e29e60960e92cc19beecc3bffb3a.png)
+![巴杜尔火山吉普车日落之旅（含摄影师 & 吉普车颜色客制化）](https://images.gobaligo.id/vocus/vocus_a763e29e60960e92cc19beecc3bffb3a.png)
 
 巴杜尔火山不仅仅是只有半夜起床赶日出的行程，还有见证壮丽巴杜尔火山日落的选择喔！乘坐四轮驱动吉普车进行私人旅游，探索巴杜尔火山的壮丽景观及其清新氛围，周围环绕着数百年前火山爆发后留下的著名黑色熔岩。无需担心拍照问题，因为这次活动已包括具备专业摄影技巧的吉普车司机，确保在您的旅程中拍摄出美丽的照片，留下珍贵回忆。
 
@@ -495,7 +495,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 ### 乌布丛林马里奥赛车
 
-![烏布叢林馬力歐賽車](https://images.gobaligo.id/vocus/vocus_ad4756141a707604469096b283c641de.jpg)
+![乌布丛林马力欧赛车](https://images.gobaligo.id/vocus/vocus_ad4756141a707604469096b283c641de.jpg)
 
 探索乌布的独特体验！Jungle Cart 提供一场特别的赛车冒险！让您穿越神圣的巴厘岛丛林、稻田、寺庙和巴厘岛传统村庄（全程约15-25分钟）。这不仅是一场速度与欢笑的旅程，更是一次感受当地自然和文化之美的契机。
 
@@ -507,7 +507,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 ### 体验农忙生活
 
-![體驗農忙生活](https://images.gobaligo.id/vocus/vocus_0976bfe2e5f97ee8c6c1f971a79d3896.jpg)
+![体验农忙生活](https://images.gobaligo.id/vocus/vocus_0976bfe2e5f97ee8c6c1f971a79d3896.jpg)
 
 适合亲子共游的巴厘岛农村生活！这项活动特别适合亲子一同参与，让您和七岁以上的小童一起体验一整天的巴厘岛当地居民生活。感受他们的热情好客，并深入了解他们的社区。您和孩子将参观巴厘岛特有的建筑风格，观摩铁匠的技艺示范，甚至亲身体验巴厘岛的葡萄酒酿制过程。同时，你们还有机会亲眼见证椰子油的制作方式，以及参与稻田的耕作体验。这项活动是一个极佳的家庭体验，让您和孩子更加认识和体验巴厘岛当地文化与生活方式。对于想要与孩子一同深入了解当地生活的家庭来说，绝对是一个不容错过的选择！
 
@@ -515,7 +515,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 ### 参加手作坊体验
 
-![參加手作坊體驗](https://images.gobaligo.id/vocus/vocus_81e59086fa728481258210e23555511c.jpg)
+![参加手作坊体验](https://images.gobaligo.id/vocus/vocus_81e59086fa728481258210e23555511c.jpg)
 
 乌布不仅是自然之美的宝库，还是艺术与手工艺的摇篮。参加蜡染、木雕、陶艺、银饰等手作坊，是一次丰富的文化体验。这些工作坊不仅提供专业导师指导，还能让你亲手制作出具有巴厘岛风格的手工艺品，将当地艺术带回家，成为独特的纪念品。
 
@@ -529,7 +529,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 ### 乌布美食烹饪班
 
-![烏布美食烹飪班](https://images.gobaligo.id/vocus/vocus_521ad548041599b5da96c3537a2815fb.jpg)
+![乌布美食烹饪班](https://images.gobaligo.id/vocus/vocus_521ad548041599b5da96c3537a2815fb.jpg)
 
 乌布的烹饪班为您提供深入体验当地饮食文化的绝佳机会。活动流程包含市场采购、料理技巧学习、亲自动手烹饪和品尝成果。参与者将与导师一同前往市场，挑选新鲜食材，并学习巴厘岛特有的烹饪技巧。接着，在厨房中动手制作经典菜肴，最后坐下享用亲手烹制的美味大餐。这是一场充满文化魅力的美食之旅，将让您深深爱上巴厘岛的独特风味。
 
@@ -543,7 +543,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 ### 瑜伽课程
 
-![瑜珈課程](https://images.gobaligo.id/vocus/vocus_fae45ccfe567f1b66f0d091afafeb441.png)
+![瑜珈课程](https://images.gobaligo.id/vocus/vocus_fae45ccfe567f1b66f0d091afafeb441.png)
 
 在乌布的宁静环境中，参加一堂瑜伽课程是放松身心的极佳方式。在翠绿的稻田间，或者是位于度假村的露天瑜伽空间，你可以跟随瑜伽导师的引导，感受身体的拉伸和呼吸的平静。这不仅是对身体的养生，更是对心灵的沉潜与平衡。
 
@@ -555,7 +555,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 ### Beji Guwang 隐秘峡谷 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
 
-![Beji Guwang隱秘峽谷 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_9c726e647d3b2567bae6bafd56d02973.png)
+![Beji Guwang隐秘峡谷 （地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_9c726e647d3b2567bae6bafd56d02973.png)
 
 你喜欢登山、溯溪、探秘吗？如果是，那么巴厘岛的 Beji Guwang 隐藏峡谷绝对是您的理想选择！这里有着令人惊叹的岩层景观和深不可测的峡谷，让您挑战自己的勇气和身体素质。在专业导游的带领下，您将征服这个壮丽的地方，并体验到前所未有的探险之旅。不仅如此，还提供往返住宿的私人交通服务，确保您的旅程舒适又便捷。赶快加入我们，探索Beji Guwang Hidden Canyon的神秘之处吧！
 
@@ -563,7 +563,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 ### 巴厘岛传统音乐/舞蹈的殿堂 Balerung Stage（👉🏼地图：[乌布周边热门景点](/map/ubud/)）
 
-![峇里島傳統音樂/舞蹈的殿堂 Balerung Stage（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_49ee87d707af9054711f3b8f69d816fb.jpg)
+![峇里岛传统音乐/舞蹈的殿堂 Balerung Stage（地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_49ee87d707af9054711f3b8f69d816fb.jpg)
 
 如果你想要深度体验巴厘岛的传统文华，那么 Balerung Stage 的表演绝对不容错过！这个位于乌布的传统舞台，每周上演经典的巴厘舞蹈和音乐，让观众有机会感受这座岛屿丰富的文化遗产。与商业化的旅游表演不同，Balerung Stage 以其真实性和纯粹的艺术表现著称，让你仿佛置身于巴厘的过去，沉浸在舞蹈和音乐的魅力之中。
 
@@ -573,7 +573,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 ### 乌布电动自行车之旅
 
-![烏布電動自行車之旅](https://images.gobaligo.id/vocus/vocus_01f4b721a6de3b756ca2ddd3873a7f60.png)
+![乌布电动自行车之旅](https://images.gobaligo.id/vocus/vocus_01f4b721a6de3b756ca2ddd3873a7f60.png)
 
 乌布电动自行车之旅的导游具备丰富的乌布周边景点知识，为参与者提供深度解说。参与者有机会参观寺庙、探索传统的巴厘岛房屋，并欣赏稻田、德戈拉朗和咖啡种植园的美景。骑乘电动自行车既有趣，又让穿越乡村山区的行程变得更加轻松。这三小时的旅行提供了近距离体验乌布的绝佳方式。
 
@@ -583,7 +583,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 ### Moonstone Beach Lounge（👉🏼地图：[乌布周边热门景点](/map/ubud/)）
 
-![Moonstone Beach Lounge（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_e79080df5037e203cea1b29016b3a72e.png)
+![Moonstone Beach Lounge（地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_e79080df5037e203cea1b29016b3a72e.png)
 
 巴厘岛吉安雅的梦幻海滩酒吧，2024新开业，距 Bali Safari & Marine Park 仅 15 分钟车程！
 
@@ -602,7 +602,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 ### 乌布的颂钵疗愈
 
-![烏布的頌缽療癒](https://images.gobaligo.id/vocus/vocus_5fa73cba02836c4b4259897fb3827da9.jpg)
+![乌布的颂钵疗愈](https://images.gobaligo.id/vocus/vocus_5fa73cba02836c4b4259897fb3827da9.jpg)
 
 乌布是寻求身心疗愈的理想圣地。颂钵疗愈（singing bowl meditation）在这座“众神之岛”上已成为热门的养生体验，结合了古老的声音疗法与巴厘岛独特的灵性氛围。当铜制颂钵被轻柔敲击或摩擦时，会产生深沉而和谐的共鸣音频，这些声波能穿透身体，帮助释放压力、平衡脉轮，并引导参与者进入深度冥想状态。在巴厘岛的热带雨林中、稻田边或河谷旁体验颂钵疗愈，更能让人与大自然的能量产生共鸣，达到身心灵的完整放松。
 
@@ -620,7 +620,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 ### 金塔马尼山林游乐场 The Grand Lagunas（👉🏼地图：[亲子友好游乐场、餐厅](/map/ubud/)）
 
-![金塔瑪尼山林遊樂場 The Grand Lagunas（地圖：親子友善遊樂場、餐廳）](https://images.gobaligo.id/vocus/vocus_9a9a882fda8e0d1a069384ba95922dc4.png)
+![金塔玛尼山林游乐场 The Grand Lagunas（地图：亲子友善游乐场、餐厅）](https://images.gobaligo.id/vocus/vocus_9a9a882fda8e0d1a069384ba95922dc4.png)
 
 在The Grand Lagunas挑战极限，体验刺激冒险与绝美景色！这里提供丰富多样的户外活动设施，包括缤纷彩虹滑道(Rainbow Slide)、飞索(Flying Fox)、树顶探险(Tree Top)、苏丹篮(Keranjang Sultan)、弹跳床(Trampoline Jump)、吊床(Hammock)、鸟巢(Nest)、攀爬网(Climbing Net)、爬树体验(Climbing Tree)和丛林吊桥(Jungle Bridge)、还有ATV骑乘等精彩项目，让你尽情释放冒险精神。
 
@@ -644,7 +644,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 ### 在D'Tukad River Club欣赏瀑布的独特美景（👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![在D'Tukad River Club欣賞瀑布的獨特美景（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_5d0bb25e202668ccbce347399768abd7.jpg)
+![在D'Tukad River Club欣赏瀑布的独特美景（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_5d0bb25e202668ccbce347399768abd7.jpg)
 
 D'Tukad河畔俱乐部是位于Tegenungan Waterfall顶部的一个日间俱乐部，综合了树屋概念与令人叹为观止的自然景观。在这里，你可以尽情享受令人惊艳的秋千和游泳池，沉浸在巴厘岛艺术的氛围中。D'Tukad拥有360度瀑布景观，让你在午餐时同时欣赏到瀑布流水的壮观和自然的宏伟。
 
@@ -660,7 +660,7 @@ https://youtube.com/shorts/WdPWlqgn_jY
 
 ### Omma Dayclub （👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![Omma Dayclub （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_c23bae83b3bdfa50d92f9c68fff396c5.jpg)
+![Omma Dayclub （地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_c23bae83b3bdfa50d92f9c68fff396c5.jpg)
 
 Omma Dayclub 以其壮丽的瀑布景色而闻名。瀑布高约 30 米，游客可以从俱乐部的露台、建在河流边的游泳池欣赏近在眼前的壮丽瀑布景色。
 
@@ -700,7 +700,7 @@ https://www.instagram.com/p/Dd0pIetsN2S/?utm_source=ig_web_copy_link
 
 ### Cretya Ubud （👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![Cretya Ubud （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_78a4fa73c96848474643868d81d1d4c5.jpg)
+![Cretya Ubud （地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_78a4fa73c96848474643868d81d1d4c5.jpg)
 
 Cretya Ubud 是乌布区的一家豪华日间俱乐部，三层的泳池极具特色。它位于上面介绍过的Alas Harum里面，面对郁郁葱葱的稻田，坐拥壮丽的景色。
 
@@ -712,7 +712,7 @@ Cretya Ubud 开放时间为每天上午 8 点至晚上 9 点。请继续参考�
 
 ### Bebek Bengil享受美食脏鸭饭 （👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![Bebek Bengil享受美食髒鴨飯 （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_a11ec7ea410bd2d05da624d72bdfc547.jpg)
+![Bebek Bengil享受美食脏鸭饭 （地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_a11ec7ea410bd2d05da624d72bdfc547.jpg)
 
 巴厘岛三大特色美食之中，不可错过的一道佳肴就是「脏鸭饭」，当地俗称Bebek Bengil。这道美食以其独特的烹调方式而闻名，外皮酥脆，内里多汁鲜嫩。在乌布的Bebek Bengil餐厅，你可以享受这道美味的脏鸭饭，同时感受当地的美食文化。
 
@@ -730,7 +730,7 @@ Cretya Ubud 开放时间为每天上午 8 点至晚上 9 点。请继续参考�
 
 ### The Sayan House 用餐体验 （👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![The Sayan House 用餐體驗 （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_a63e57cac7591a54734dbb073bffa5eb.jpg)
+![The Sayan House 用餐体验 （地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_a63e57cac7591a54734dbb073bffa5eb.jpg)
 
 居高临下俯瞰整个阿勇河溪谷，欣赏丛林日落，再加上享受美食，这是怎么样的体验？在Sayan地区的The Sayan House，这一切都成为可能。提供着融合日本、拉丁美洲和东南亚美食的独特口味。您可以在此享用美味的料理，同时欣赏到壮观的乌布峡谷景观。The Sayan House不仅提供美食，更是一场视觉和味觉的双重盛宴，将让您留下难忘的用餐回忆。
 
@@ -738,7 +738,7 @@ Cretya Ubud 开放时间为每天上午 8 点至晚上 9 点。请继续参考�
 
 ### 五星级旅馆的用餐体验 （👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![五星級旅館的用餐體驗 （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_44d2c49ec964161c78a680a604d97c75.jpg)
+![五星级旅馆的用餐体验 （地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_44d2c49ec964161c78a680a604d97c75.jpg)
 
 在乌布的五星度假村「丽思卡尔顿度假村」，享受一场精致的用餐体验！餐厅俯瞰美丽的稻田和热带森林，全天候供应美食。这里提供的菜肴凸显了巴厘岛美食、亚洲精致料理以及来自主厨有机花园的新鲜农产品，融合了农场至餐桌的理念。优雅浪漫的竹编形状用餐区提供法式菜单的多种选择。在Kubu，您可以感受热带微风和悠悠水声，享用精致的地中海-欧洲美食，并可选择单点或品尝菜单。
 
@@ -746,7 +746,7 @@ Cretya Ubud 开放时间为每天上午 8 点至晚上 9 点。请继续参考�
 
 ### Bebek Tepi Sawah宁静的稻田中用餐 （👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![Bebek Tepi Sawah寧靜的稻田中用餐 （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_291b7dabefee7864dcac47b291c373b6.jpg)
+![Bebek Tepi Sawah宁静的稻田中用餐 （地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_291b7dabefee7864dcac47b291c373b6.jpg)
 
 Bebek Tepi Sawah 是一家位于乌布的知名餐厅，其名字意为「稻田边的鸭子」。这家餐厅以其特色菜鸭肉料理而闻名，提供多种风味丰富的印尼美食，尤其以其招牌菜鸭肉为佳。这里的餐点通常以当地传统烹饪方式制作，让您品尝到地道的印尼美食风味。
 
@@ -758,7 +758,7 @@ Bebek Tepi Sawah 是一家位于乌布的知名餐厅，其名字意为「稻田
 
 ### Boni Bali Restaurant梯田美景餐厅 （👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![Boni Bali Restaurant梯田美景餐廳 （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_5046f26f284c95d89a998876cafa9852.jpg)
+![Boni Bali Restaurant梯田美景餐厅 （地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_5046f26f284c95d89a998876cafa9852.jpg)
 
 一边眺望德格拉朗梯田的美景，一边享用印尼传统美食，是巴厘岛旅游的一大乐趣。
 
@@ -770,7 +770,7 @@ Boni Bali Restaurant位于德格拉朗梯田的边上，提供印尼传统美食
 
 ### The Cafe Lotus Ubud（👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![The Cafe Lotus Ubud（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_7fd47ea0a9d53273ba30c43bd4cb8ebe.png)
+![The Cafe Lotus Ubud（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_7fd47ea0a9d53273ba30c43bd4cb8ebe.png)
 
 在乌布水皇宫的莲花池畔享受美食，以独特的漂浮式早餐体验开启您的一天！在迷人的乌布水宫旁享受一顿宁静的莲花池畔早餐体验，并在周围漫步。如果是选择在这里晚餐，还可以观赏精彩绝伦的传统巴厘舞蹈表演喔！
 
@@ -778,7 +778,7 @@ Boni Bali Restaurant位于德格拉朗梯田的边上，提供印尼传统美食
 
 ### The Jungle Club Ubud（👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![The Jungle Club Ubud（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_ac20347e0b49990e7a03ca914ba83df0.jpg)
+![The Jungle Club Ubud（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_ac20347e0b49990e7a03ca914ba83df0.jpg)
 
 Google评价4.9颗星。The Jungle Club Ubud 是巴厘岛最新的丛林乐园，集休闲与奢华于一身。位于乌布南部茂密的绿意中，这座**仅限成人**的世外桃源重新定义了精品日间俱乐部的体验，结合了亲密、专属以及充满野性冒险的氛围。在这里，你可以品尝精致的美酒佳肴，同时欣赏壮丽的河景与四周环绕的丛林美景。随着丛林中节奏感十足的声音律动迷失自我，The Jungle Club Ubud 每周七天都有精心策划的娱乐活动和表演，为你的旅程增添无限乐趣。
 
@@ -786,7 +786,7 @@ Google评价4.9颗星。The Jungle Club Ubud 是巴厘岛最新的丛林乐园�
 
 ### Kenran Resort（👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![Kenran Resort（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_3aaa84b1e68535e2fe8c12eabf926e27.png)
+![Kenran Resort（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_3aaa84b1e68535e2fe8c12eabf926e27.png)
 
 Google评价4.3颗星。在巴厘岛乌布的 Grand Kenran Resort，您将体验到无与伦比的用餐享受。这座度假村坐落于宁静的稻田之间，周围是绿意盎然的丛林，并伴随着佩塔努河的潺潺流水声，让您彻底沉浸在大自然的怀抱中。无论是享用漂浮早餐、悠闲午餐、悠然下午茶，还是浪漫烛光晚餐，您都可以在 T'dung 餐厅一边品尝美食，一边欣赏乌布那如画的景致。这里四周环绕着生机勃勃的绿植，是放松身心、犒赏自己的理想之地。
 
@@ -794,7 +794,7 @@ Google评价4.3颗星。在巴厘岛乌布的 Grand Kenran Resort，您将体验
 
 ### Birdhill（👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![Birdhill（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_953a7fbf7ac0d4d69542877b6f3cf991.jpg)
+![Birdhill（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_953a7fbf7ac0d4d69542877b6f3cf991.jpg)
 
 Google评价4.9颗星。在 Birdhill 餐厅享受非凡的美食体验，这里正宗的巴厘岛美食艺术与西方精致美食的精髓相得益彰。餐厅位于翠绿色的泳池旁，优雅地漂浮在风景如画的河谷之上，为客人提供令人难忘的用餐体验，环境令人叹为观止！
 
@@ -802,7 +802,7 @@ Google评价4.9颗星。在 Birdhill 餐厅享受非凡的美食体验，这里�
 
 ### Wedja Bali（👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![Wedja Bali（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_60dd495f98d0b373ca455ac4f974d9d7.jpg)
+![Wedja Bali（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_60dd495f98d0b373ca455ac4f974d9d7.jpg)
 
 Google评价4.8颗星。Wedja 餐厅是乌布最适合拍照打卡的热门餐厅之一！餐厅四周环绕着迷人的荷花池，让您在美丽的自然景致中享受惬意的用餐时光。这里提供多种巴厘岛及印尼美食选择，满足您的味蕾。同时，Wedja 也拥有多处绝佳的拍照打卡点，是享用美食与捕捉美丽瞬间的完美结合地。
 
@@ -810,7 +810,7 @@ Google评价4.8颗星。Wedja 餐厅是乌布最适合拍照打卡的热门餐�
 
 ### Sans Indian Cuisine（👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![餐廳在頂樓，一覽田園風光](https://images.gobaligo.id/vocus/vocus_5aab484d62dc379010831b1a7d94175e.png)
+![餐厅在顶楼，一览田园风光](https://images.gobaligo.id/vocus/vocus_5aab484d62dc379010831b1a7d94175e.png)
 
 餐厅在顶楼，一览田园风光
 
@@ -820,7 +820,7 @@ Google评价4.7颗星。Sans Indian Cuisine 餐厅是位于乌布的一家正宗
 
 ### Botanist 餐厅餐饮和烹饪课程体验（👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![Botanist 餐廳餐飲和烹飪課程體驗（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_abb2a14f327e01b756e00abc4a5a9ead.jpg)
+![Botanist 餐厅餐饮和烹饪课程体验（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_abb2a14f327e01b756e00abc4a5a9ead.jpg)
 
 Google评价4.5颗星。在 Botanist Restaurant Ubud 尽享美味佳肴，无论是与亲朋好友共享的野餐午餐，还是浪漫的晚餐，这里都能满足您的需求。您还可以参加餐厅提供的烹饪课程，学习食物知识和烹饪技巧，增添假期的乐趣。在这里停留，定能让您的巴厘岛假期更上一层楼！
 
@@ -828,7 +828,7 @@ Google评价4.5颗星。在 Botanist Restaurant Ubud 尽享美味佳肴，无论
 
 ### Terracotta Restaurant Ubud（👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![Terracotta Restaurant Ubud（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_5f14ff93899b6d0ec4ad45063b1834ee.jpg)
+![Terracotta Restaurant Ubud（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_5f14ff93899b6d0ec4ad45063b1834ee.jpg)
 
 Google评价4.7颗星。在 Terracotta 餐厅，访客可以逃离尘嚣，进入一个宁静浪漫的世界，欣赏壮丽的稻田美景，感受大自然带来的祥和氛围。与伴侣共享美味佳肴，同时沉浸于自然的美景中。这里还提供私人烹饪课程，让参加者踏上一段美食之旅，探索巴厘岛的浓郁风味。不仅能学习烹调美味的当地菜肴，还能将这些技巧和灵感带回家，在自己的厨房中重现巴厘岛的滋味。加入餐饮课程探索真正的天堂美味，并享受奢华的体验。有漂浮早餐、野餐午餐、浪漫晚餐、烹饪课程等选项。
 
@@ -836,7 +836,7 @@ Google评价4.7颗星。在 Terracotta 餐厅，访客可以逃离尘嚣，进�
 
 ### The Puhu Restaurant & Lounge @Padma Resort Ubud（👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![The Puhu Restaurant & Lounge @Padma Resort Ubud（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_6292145b559cd7e3df3fa6b8d4c7e707.jpg)
+![The Puhu Restaurant & Lounge @Padma Resort Ubud（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_6292145b559cd7e3df3fa6b8d4c7e707.jpg)
 
 Google评价4.8颗星。在 Padma Resort Ubud 享受多样的美食体验！Puhu 餐厅是度假村的全日餐厅，提供丰盛的料理，并拥有无可比拟的180度视野，可俯瞰度假村、森林及壮丽的热带山谷。漂浮下午茶则将餐厅的下午茶体验带到隐秘的下层泳池，在宁静的私密氛围中享用。您可以在 Payangan 丛林的高地，度过轻松的午后，品尝丰富的咸甜点心，并搭配茶或咖啡。想要庆祝爱情？在竹巢内享受浪漫的私密晚餐，细品一系列精选美馔，为您的特别时刻增添更多回忆。
 
@@ -844,7 +844,7 @@ Google评价4.8颗星。在 Padma Resort Ubud 享受多样的美食体验！Puhu
 
 ### Cretya Sunset by Alas Harum（👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![Cretya Sunset by Alas Harum（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_ff6e8ddd6aa93c66985c70061af1de0b.jpg)
+![Cretya Sunset by Alas Harum（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_ff6e8ddd6aa93c66985c70061af1de0b.jpg)
 
 在饱览德哥拉郎梯田美景的 Cretya Ubub 大受欢迎后，Alas Harum集团推出全新力作——Cretya Sunset by Alas Harum, Ubud。这座位于乌布的日间俱乐部与餐厅，结合奢华、自然与娱乐，拥有无边泳池、时尚休闲区，以及融合现代与巴厘岛风格的设计，让您享受美食与鸡尾酒的同时，沉浸于绝美日落与梯田景致中。
 
@@ -854,7 +854,7 @@ Cretya Sunset 坐落于乌布郁郁葱葱的稻田中，面向西边的地理位
 
 ### 浪漫游船野餐
 
-![浪漫遊船野餐](https://images.gobaligo.id/vocus/vocus_5b0556f47ff8e26625fbf54926703dbd.png)
+![浪漫游船野餐](https://images.gobaligo.id/vocus/vocus_5b0556f47ff8e26625fbf54926703dbd.png)
 
 想要在巴厘岛乌布的丛林中享受一段宁静又浪漫的时光吗？「乌布浪漫游船野餐」将带您和挚爱、朋友、同事或家人，搭乘精心装饰的木船，航行于乌布丛林环绕的静谧湖面上，度过难忘的一小时。这不仅是情侣共创美好回忆的完美选择，也是与亲友共享独特体验的绝佳机会！船上还提供精致野餐篮，内含美味的三明治、蔬菜鹰嘴豆泥蘸酱、新鲜水果、酸奶谷物，以及一瓶气泡酒，让您边赏景边享用美食。
 
@@ -864,7 +864,7 @@ Cretya Sunset 坐落于乌布郁郁葱葱的稻田中，面向西边的地理位
 
 ### Tuju Tropical Club & Dining（👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![Tuju Tropical Club & Dining（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_aa0ec09dc7b0ef531f313d8f5e414273.jpg)
+![Tuju Tropical Club & Dining（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_aa0ec09dc7b0ef531f313d8f5e414273.jpg)
 
 在乌布喧闹的街区背后，藏着一处静谧的热带绿洲——Tuju Tropical Club & Dining。这栋融合当代设计与巴厘传统元素的建筑，隐身于茂密绿植之间，开放式的空间让自然光与微风自由流动。
 
@@ -876,7 +876,7 @@ Cretya Sunset 坐落于乌布郁郁葱葱的稻田中，面向西边的地理位
 
 ### Sari Timbul By Kubu Bali/ST玻璃工厂 （👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![Sari Timbul By Kubu Bali/ST玻璃工廠 （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_e238001fbe0cdbd3b6a7710469c1ab47.jpg)
+![Sari Timbul By Kubu Bali/ST玻璃工厂 （地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_e238001fbe0cdbd3b6a7710469c1ab47.jpg)
 
 这是位于巴厘岛德格拉朗（Tegallalang）的复合式景观餐厅，结合美食、艺术与自然体验，打造出如童话般的梦幻空间。餐厅被翠绿丛林与梯田环绕，提供印尼传统料理、西式、墨西哥及印度风味等多国菜系，摆盘精致且风味独特。园区内设有高空秋千、丛林泳池和玻璃艺术装置、梦幻干冰等打卡热点，门票已包含摄影服务，让游客轻松拍出绝美照片。
 
@@ -886,7 +886,7 @@ Cretya Sunset 坐落于乌布郁郁葱葱的稻田中，面向西边的地理位
 
 ### Kamandalu Ubud 双人船上用餐（👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![Kamandalu Ubud 雙人船上用餐（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_3b322acf45856a93b3945c16a107c8ad.jpg)
+![Kamandalu Ubud 双人船上用餐（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_3b322acf45856a93b3945c16a107c8ad.jpg)
 
 在卡曼达鲁度假村的静谧锦鲤漂流河中央，与挚爱享受独一无二的船上用餐体验。两人乘坐在传统木船上，被翠绿热带花园环绕，色彩斑斓的锦鲤在清澈水波间悠游，创造出绝美的浪漫场景。度假村主厨特别设计丰盛的五星级双人套餐，精选当季新鲜食材，融合印尼传统风味与国际烹饪手法，搭配精选气泡酒与特色调饮，让味蕾与视觉同步享受。
 
@@ -896,7 +896,7 @@ Cretya Sunset 坐落于乌布郁郁葱葱的稻田中，面向西边的地理位
 
 ### D'Tukad Coffee Club：乌布巴厘的梯田天堂（👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![D'Tukad Coffee Club：烏布峇里的梯田天堂（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_030de012eed182d27698f8168b019df1.jpg)
+![D'Tukad Coffee Club：乌布峇里的梯田天堂（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_030de012eed182d27698f8168b019df1.jpg)
 
 位于巴厘岛乌布的D'Tukad Coffee Club，以其面向德格拉朗梯田的绝佳位置闻名。游客可以一边享用美食，一边欣赏令人惊叹的层层稻田美景。俱乐部设有无边泳池，周围环绕舒适的日光浴床，让客人在热带氛围中尽情放松。这里提供丰富的国际美食和手工调制鸡尾酒，搭配专业友善的服务团队，营造出完美的用餐体验。
 
@@ -906,7 +906,7 @@ Cretya Sunset 坐落于乌布郁郁葱葱的稻田中，面向西边的地理位
 
 ### Titi Batu Ubud Club（👉🏼地图：[沉浸山水美景](/map/ubud/)）
 
-![Titi Batu Ubud Club（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_a2bf4eb4a96fb28e441b16ba81c0c21e.jpg)
+![Titi Batu Ubud Club（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_a2bf4eb4a96fb28e441b16ba81c0c21e.jpg)
 
 Titi Batu Ubud Club 是一个结合健身、休闲与亲子娱乐的生活俱乐部。这里拥有健身房、篮球场、壁球场、滑板公园、游泳池、SPA、舞蹈教室、瑜伽教室、桑拿、餐厅与儿童游乐设施，无论是想运动流汗、放松身心，或是带着小朋友一起玩水，都能在这里找到合适的空间。由于环境宽敞舒适，氛围带点乌布独有的自然气息，也吸引不少长居巴厘岛的外籍家庭，成为他们日常生活的一部分，是大人和小朋友的天堂。
 
@@ -948,7 +948,7 @@ Bambu Indah 在乌布 Sayan 山谷，不住宿也能买 Day Pass 进去。最特
 
 ## 【乌布其他美食餐厅】
 
-![我們的攻略地圖標注了20幾家網友推薦的必吃美食餐廳](https://images.gobaligo.id/vocus/vocus_b29eca7c1d124c3f6b9de6cbe4a6a876.png)
+![我们的攻略地图标注了20几家网友推荐的必吃美食餐厅](https://images.gobaligo.id/vocus/vocus_b29eca7c1d124c3f6b9de6cbe4a6a876.png)
 
 我们的攻略地图标注了20多家网友推荐的必吃美食餐厅
 
@@ -956,7 +956,7 @@ Bambu Indah 在乌布 Sayan 山谷，不住宿也能买 Day Pass 进去。最特
 
 ### 品味美味且经济实惠的当地美食
 
-![品味美味且經濟實惠的當地美食](https://images.gobaligo.id/vocus/vocus_4182aca9b5cf1fe4d85278c159021273.jpg)
+![品味美味且经济实惠的当地美食](https://images.gobaligo.id/vocus/vocus_4182aca9b5cf1fe4d85278c159021273.jpg)
 
 来到巴厘岛当然要尝试看看当地美食！而巴厘岛有哪些当地美食呢？
 
@@ -968,11 +968,11 @@ Bambu Indah 在乌布 Sayan 山谷，不住宿也能买 Day Pass 进去。最特
 
 ### 巴厘岛水神庙 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
 
-![峇里島水神廟 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_0bcbb190a64dc4d8d05b92348d7fda9c.jpg)
+![峇里岛水神庙 （地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_0bcbb190a64dc4d8d05b92348d7fda9c.jpg)
 
 乌伦达努水神庙（Pura Ulun Danau）竣工于1633年，坐落于巴厘岛中部的布拉坦湖（Lake Bratan）湖畔，也有人称它是「布拉坦水神庙」。由于布拉坦湖对于巴厘岛中部来说，是灌溉的主要水源，因此乌伦达努水神庙曾经被用来祭祀巴厘岛的水、湖、河的达努女神（Dewi Danu）的仪式举办地。除此之外，11层高的乌伦达努水神庙也是为湿婆神和雪山神女而建的庙，如来佛祖的塑像也被供奉在这座寺庙里，是印度教和佛教融合的寺庙。
 
-![峇里島水神廟 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_bf3c1b5963a5c33d38b37b9e3375ccf4.jpg)
+![峇里岛水神庙 （地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_bf3c1b5963a5c33d38b37b9e3375ccf4.jpg)
 
 特别的是，这个巴厘岛的水神庙，还被印在印尼国币上，是目前印尼流通的货币中面额第二大的，50,000印尼盾折合美金约为1.6元。
 
@@ -980,7 +980,7 @@ Bambu Indah 在乌布 Sayan 山谷，不住宿也能买 Day Pass 进去。最特
 
 ### 巴厘岛金塔玛尼12大景观咖啡厅推荐
 
-![12家景觀咖啡廳介紹](https://images.gobaligo.id/vocus/vocus_075571a329c945f6dd5e23eecb659683.jpg)
+![12家景观咖啡厅介绍](https://images.gobaligo.id/vocus/vocus_075571a329c945f6dd5e23eecb659683.jpg)
 
 > [12家景观咖啡厅介绍](/zh-cn/blog/kintamani-volcano-cafes-restaurants/)
 
@@ -988,13 +988,13 @@ Bambu Indah 在乌布 Sayan 山谷，不住宿也能买 Day Pass 进去。最特
 
 ### Toya Devasya温泉水上乐园 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
 
-![Toya Devasya溫泉水上樂園 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_d938aab64c88210c3c4550474c7836f5.jpg)
+![Toya Devasya温泉水上乐园 （地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_d938aab64c88210c3c4550474c7836f5.jpg)
 
 巴厘岛作为一个火山岛，其中最有名的一个温泉就是Toya Devasya。这个温泉水上乐园建在巴杜尔湖畔，是该岛最受欢迎的景点之一。它以其天然温泉、水上乐园和壮丽的湖景而闻名。
 
 温泉水上乐园占地 2.5 公顷，拥有七个不同温度的温泉池。温泉水来自巴杜尔火山，含有丰富的矿物质，据信具有治疗功效。水上乐园设有各种滑水道、游泳池和其他水上活动。游客可以在这里享受放松的泡汤时光，也可以在水上乐园尽情玩乐。
 
-![Toya Devasya溫泉的游泳池與巴杜爾湖完美連接](https://images.gobaligo.id/vocus/vocus_ce94d3e14914ce887875855cca2ff7cd.jpg)
+![Toya Devasya温泉的游泳池与巴杜尔湖完美连接](https://images.gobaligo.id/vocus/vocus_ce94d3e14914ce887875855cca2ff7cd.jpg)
 
 Toya Devasya温泉的游泳池与巴杜尔湖完美连接
 
@@ -1014,7 +1014,7 @@ Toya Devasya温泉水上乐园是游览巴厘岛乌布以北的理想场所。�
 
 ## 【天空之门周边】
 
-![【天空之門周邊】](https://images.gobaligo.id/vocus/vocus_3935fc95f48473d004b5876f6ee21fc4.jpg)
+![【天空之门周边】](https://images.gobaligo.id/vocus/vocus_3935fc95f48473d004b5876f6ee21fc4.jpg)
 
 在巴厘岛东部有三个相隔不远的景点，是可以拍出仙气美照的好地方哦！
 
@@ -1048,7 +1048,7 @@ https://youtu.be/zePMt3KSwTo
 
 ### Lahangan Sweet（👉🏼地图：[乌布周边热门景点](/map/ubud/)）
 
-![Lahangan Sweet（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_74598b56d57a7612b9194f61252b5a43.jpg)
+![Lahangan Sweet（地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_74598b56d57a7612b9194f61252b5a43.jpg)
 
 新兴秘境 Lahangan Sweet，等你一起来捕捉梦幻美照！
 
@@ -1086,7 +1086,7 @@ https://youtu.be/zePMt3KSwTo
 
 ## 【在旅馆内享受宁静的大自然】
 
-![【在旅館內享受寧靜的大自然】](https://images.gobaligo.id/vocus/vocus_a8a800870e5d4dde0de0e5abdc92693c.jpg)
+![【在旅馆内享受宁静的大自然】](https://images.gobaligo.id/vocus/vocus_a8a800870e5d4dde0de0e5abdc92693c.jpg)
 
 在乌布的旅馆内，您可以沉浸在宁静的大自然中。这些旅馆通常位于郁郁葱葱的热带丛林或绿意盎然的稻田之间，提供您一种融入自然的舒适体验。您可以在宽敞的露台上欣赏晨曦中升起的太阳，或是在凉爽的泳池中放松身心。
 
@@ -1128,7 +1128,7 @@ https://youtu.be/zePMt3KSwTo
 
 ### 乌布特色酒店/度假村
 
-![烏布最具特色的28家住宿推薦](https://images.gobaligo.id/vocus/vocus_8092290c2bac6096557c0e32556c5b0c.jpg)
+![乌布最具特色的28家住宿推荐](https://images.gobaligo.id/vocus/vocus_8092290c2bac6096557c0e32556c5b0c.jpg)
 
 [乌布最具特色的30+住宿推荐](/zh-cn/blog/ubud-resorts-guide/)
 
@@ -1136,7 +1136,7 @@ https://youtu.be/zePMt3KSwTo
 
 ### Bamboo Villa
 
-![10家bamboo villa推薦](https://images.gobaligo.id/vocus/vocus_b96e9d765ccf52dae074554359f07d08.png)
+![10家bamboo villa推荐](https://images.gobaligo.id/vocus/vocus_b96e9d765ccf52dae074554359f07d08.png)
 
 10+[bamboo villa推荐](/zh-cn/blog/ubud-treehouse-bamboo-villa-stays/)
 
@@ -1144,7 +1144,7 @@ https://youtu.be/zePMt3KSwTo
 
 ### 乌布私人泳池villa
 
-![18間烏布私人泳池別墅推薦](https://images.gobaligo.id/vocus/vocus_8ed3633db6e0cf72382b29c543916d60.jpg)
+![18间乌布私人泳池别墅推荐](https://images.gobaligo.id/vocus/vocus_8ed3633db6e0cf72382b29c543916d60.jpg)
 
 20+[间乌布私人泳池别墅推荐](/zh-cn/blog/ubud-villa-pool-guide/)
 
@@ -1152,7 +1152,7 @@ https://youtu.be/zePMt3KSwTo
 
 ### 瑜伽课程饭店/度假村
 
-![烏布瑜伽住宿推薦](https://images.gobaligo.id/vocus/vocus_f608b6fd11e1f970775f39493357f0b1.jpg)
+![乌布瑜伽住宿推荐](https://images.gobaligo.id/vocus/vocus_f608b6fd11e1f970775f39493357f0b1.jpg)
 
 [乌布瑜伽住宿推荐](/zh-cn/blog/ubud-yoga-retreats-bali/)
 
@@ -1160,7 +1160,7 @@ https://youtu.be/zePMt3KSwTo
 
 ### 露营营地
 
-![露營營地](https://images.gobaligo.id/vocus/vocus_aa2e5903772efc3eb6c62e1a5eb3ec46.jpg)
+![露营营地](https://images.gobaligo.id/vocus/vocus_aa2e5903772efc3eb6c62e1a5eb3ec46.jpg)
 
 2025新开幕豪华露营营地 Toya Ubud，每晚USD$19起。请看[详细介绍](/zh-cn/blog/toya-ubud-new-attraction/)
 

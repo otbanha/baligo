@@ -21,7 +21,7 @@ _srcHash: a0e360ad28fa059e4bf6c4f17700862d
 
 据中央社报道，12月8日的消息，印尼正在考虑对来自20个国家的访客实施免签证政策，其中包括台湾。
 
-![赴印尼/峇里島旅遊將享有免簽待遇](https://images.gobaligo.id/vocus/vocus_003229f502db910ed37023c9fd244dfb.png)
+![赴印尼/峇里岛旅游将享有免签待遇](https://images.gobaligo.id/vocus/vocus_003229f502db910ed37023c9fd244dfb.png)
 
 赴印尼/巴厘岛旅游将享有免签待遇
 
@@ -31,7 +31,7 @@ _srcHash: a0e360ad28fa059e4bf6c4f17700862d
 
 根据现行规定，台湾或香港访客可以申请落地签证或付费申请电子落地签（e-VOA），费用约 USD$32（Rp. 500,000）。该文件有效期为30天，可以延期一次。
 
-![旅遊便利升級！印尼或擬開放免簽，台灣遊客福利大增](https://images.gobaligo.id/vocus/vocus_62407b2522dba31e259fd695ae51864b.png)
+![旅游便利升级！印尼或拟开放免签，台湾游客福利大增](https://images.gobaligo.id/vocus/vocus_62407b2522dba31e259fd695ae51864b.png)
 
 在阅读我们的**「巴厘岛自由行终极旅行攻略」**之前，我们诚挚地邀请您先订阅我们更多视觉体验分享的YouTube频道**「小杰 印尼」**。[点击这里](https://bit.ly/youtube-jason)，立即订阅
 

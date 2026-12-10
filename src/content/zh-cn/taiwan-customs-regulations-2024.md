@@ -18,7 +18,7 @@ category:
 lang: zh-cn
 _srcHash: b892bfd1db0eee3e332fd21983c7be0e
 ---
-![2024入境台灣必知規定，帶錯東西小心被罰！](https://images.gobaligo.id/vocus/vocus_75accaa2bc49a2e100d7be4df6a8016b.jpg)
+![2024入境台湾必知规定，带错东西小心被罚！](https://images.gobaligo.id/vocus/vocus_75accaa2bc49a2e100d7be4df6a8016b.jpg)
 
 **先讲结论**：2024 年 6 月 26 日起，台湾入境旅客行李免税额度从 **2 万元调高至 3.5 万元**。但生乳、鲜奶、新鲜/冷冻/真空肉类、肉干肉松、新鲜松露等食品类**一律禁止入境，不论包装方式**，从巴厘岛带伴手礼回台前务必先确认品项是否在禁止清单内，以免被海关没收或开罚。
 
@@ -35,7 +35,7 @@ _srcHash: b892bfd1db0eee3e332fd21983c7be0e
 
 ## 台湾入境规定限制
 
-![台灣入境規定限制](https://images.gobaligo.id/vocus/vocus_c1d6ac4830b9bdc7166a59c589adf9fb.png)
+![台湾入境规定限制](https://images.gobaligo.id/vocus/vocus_c1d6ac4830b9bdc7166a59c589adf9fb.png)
 
 ### 食品类
 
@@ -87,7 +87,7 @@ _srcHash: b892bfd1db0eee3e332fd21983c7be0e
 
 ### 备注
 
-![圖片來源：財政部關務署臺北關](https://images.gobaligo.id/vocus/vocus_a9ce86bf62211b45374e6a1fb52723ab.png)
+![图片来源：财政部关务署台北关](https://images.gobaligo.id/vocus/vocus_a9ce86bf62211b45374e6a1fb52723ab.png)
 
 图片来源：财政部关务署台北关
 
@@ -149,7 +149,7 @@ _srcHash: b892bfd1db0eee3e332fd21983c7be0e
 - 仿冒商品
 - 各类肉制品及肉松（包含火腿、肉干、香肠等）、牛肉、羊肉、猪肉、鸭肉、鹅肉等均禁止
 
-![禁攜物品](https://images.gobaligo.id/vocus/vocus_33e89c6d295003e7b33fc47475d158f0.jpg)
+![禁携物品](https://images.gobaligo.id/vocus/vocus_33e89c6d295003e7b33fc47475d158f0.jpg)
 
 **预订、省钱就看这里：**
 

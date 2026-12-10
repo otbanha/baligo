@@ -38,7 +38,7 @@ _srcHash: 749edbbfac648b58e6b07078fe18c448
 
 Klook 平台上提供超过 **200 种不同主题**的一日游行程，涵盖自然奇景、文化古迹、水上活动、IG 打卡景点、美食体验，甚至还有奢华住宿与夕阳晚餐等行程，满足各种旅游风格！
 
-![不想煩惱規劃？這些一日遊行程讓你「上車睡覺、下車拍照」！](https://images.gobaligo.id/vocus/vocus_347c525c2e3191eb083fef2d9875c8e3.png)
+![不想烦恼规划？这些一日游行程让你「上车睡觉、下车拍照」！](https://images.gobaligo.id/vocus/vocus_347c525c2e3191eb083fef2d9875c8e3.png)
 
 对于**第一次来巴厘岛**的旅客，或是只想单纯放松、不想花时间安排行程的自由行玩家，Klook 的一日游行程无疑是一帖懒人良方。
 
@@ -98,7 +98,7 @@ Klook 平台上提供超过 **200 种不同主题**的一日游行程，涵盖�
 
 🚗 [中文导游佩尼达岛一日游](https://affiliate.klook.com/redirect?aid=116349&aff_adid=807066&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F15758-nusa-penida-full-day-trip-bali%2F%3Fspm%3DTravelTheme.AmazingExperiencesCard_LIST%26clickId%3D7e1e0da9d2)
 
-![推薦熱門一日遊類型](https://images.gobaligo.id/vocus/vocus_1bdaa0b5ff810875bcbeb9606d8dbdd3.png)
+![推荐热门一日游类型](https://images.gobaligo.id/vocus/vocus_1bdaa0b5ff810875bcbeb9606d8dbdd3.png)
 
 这里还有更多可选 ▶[Klook精选巴厘岛热门活动](https://affiliate.klook.com/redirect?aid=116349&aff_adid=807836&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fcity%2F8-bali-things-to-do%2F%3Fpage%3D1%26sort%3Dparticipants%26frontend_id_list%3D9%2C10%2C14%2C29%2C13%2C127%2C162%2C163)
 
@@ -123,7 +123,7 @@ Klook 平台上提供超过 **200 种不同主题**的一日游行程，涵盖�
 3. 留意导游语言、是否含午餐等细节
 4. 建议提前一周以上预订热门行程，以免额满
 
-![參加方式與小建議](https://images.gobaligo.id/vocus/vocus_e29052eab2810585aa0bb550a20c7c55.jpg)
+![参加方式与小建议](https://images.gobaligo.id/vocus/vocus_e29052eab2810585aa0bb550a20c7c55.jpg)
 
 ***
 

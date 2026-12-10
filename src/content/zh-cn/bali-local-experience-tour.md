@@ -40,7 +40,7 @@ https://youtu.be/RRurkFC7UG4
 
 (团友 Fran Cisco提供。[原文在此](https://www.facebook.com/share/p/d9Bh4epnNiYGMsy8/))对于喜欢品尝当地水果的朋友，Pasar Badung（巴东市场）绝对不能错过。这里充满了各种摊贩，售卖着新鲜的水果和其他本地食品。虽然市场内部可能有些拥挤和混乱，但在户外区域，你可以轻松地找到各种美味的水果。
 
-![Fran Cisco提供:（價格可能隨季節而有不同） 山竹 IDR 10000 /1公斤 白榴蓮 IDR 15000/20000/30000顆 （圖片是20000的，果肉爆炸多！）](https://images.gobaligo.id/vocus/vocus_99114756823a709b41f05ead1f12f4ba.jpg)
+![Fran Cisco提供:（价格可能随季节而有不同） 山竹 IDR 10000 /1公斤 白榴莲 IDR 15000/20000/30000颗 （图片是20000的，果肉爆炸多！）](https://images.gobaligo.id/vocus/vocus_99114756823a709b41f05ead1f12f4ba.jpg)
 
 Fran Cisco提供:（价格可能随季节而有不同） 山竹 IDR 10000 /1公斤 白榴莲 IDR 15000/20000/30000颗 （图片是20000的，果肉爆炸多！）
 
@@ -70,7 +70,7 @@ https://youtu.be/FphhiUzB7gM
 
 ## Klook登巴萨世界遗产一日游
 
-![Klook登巴薩世界遺產一日遊](https://images.gobaligo.id/vocus/vocus_630b7e2478042e5eb703cc858917c81b.png)
+![Klook登巴萨世界遗产一日游](https://images.gobaligo.id/vocus/vocus_630b7e2478042e5eb703cc858917c81b.png)
 
 你也可以参加Klook的登巴萨一日游，这个行程让你可以深入体验印尼的丰富文化和遗产。行程包括旅馆接送、参观联合国教科文组织世界遗产之一的塔曼阿云水寺（Taman Ayun Water Temple）、巴厘博物馆等历史地标。你还可以到登巴萨最大的Badung和Kumbasari传统市场，浏览各种有趣的本地产品，感受在地购物的乐趣。
 
@@ -80,13 +80,13 @@ https://youtu.be/FphhiUzB7gM
 
 ▶[预订KKday登巴萨一日游](https://www.kkday.com/zh-tw/product/162642?qs=denpasar&cid=25072)
 
-![詳細地圖指引，請點我](https://images.gobaligo.id/vocus/vocus_a852039757cecba9641ddebfeca49539.png)
+![详细地图指引，请点我](https://images.gobaligo.id/vocus/vocus_a852039757cecba9641ddebfeca49539.png)
 
 [详细地图指引，请点我](/map/denpasar/)
 
 希望这篇文章能够为你的巴厘岛之旅提供灵感，让你也能体验到最在地的巴厘岛风情。
 
-![點擊這裡觀看更多峇里島精彩遊記](https://images.gobaligo.id/vocus/vocus_3ecdfc74b117e6c23fbdc9b409ffd580.jpg)
+![点击这里观看更多峇里岛精彩游记](https://images.gobaligo.id/vocus/vocus_3ecdfc74b117e6c23fbdc9b409ffd580.jpg)
 
 点击这里观看更多巴厘岛精彩游记
 

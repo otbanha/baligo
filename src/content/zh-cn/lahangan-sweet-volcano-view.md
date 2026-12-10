@@ -32,7 +32,7 @@ _srcHash: 00e5f09d2ccab7e59e8f07d5d692f48a
 
 **如果你热爱壮丽的自然风光，或是正在寻找能拍出美美IG照的地方，Lahangan Sweet 绝对值得列入你的行程！这里提供了一个360度的视野，可以清楚地看到巴厘岛最具标志性的阿贡山，尤其在日出或日落时分，景色更是令人屏息！🌅**
 
-![【峇里島東部秘境】Lahangan Sweet 攻略：正對阿貢火山的絕美木平台、日出攝影位與空拍建議](https://images.gobaligo.id/vocus/vocus_e5ed27e67efa310391c42389e2fd071c.jpg)
+![【峇里岛东部秘境】Lahangan Sweet 攻略：正对阿贡火山的绝美木平台、日出摄影位与空拍建议](https://images.gobaligo.id/vocus/vocus_e5ed27e67efa310391c42389e2fd071c.jpg)
 
 ## **关于 Lahangan Sweet**
 
@@ -78,11 +78,11 @@ Lahangan Sweet 不仅拥有壮丽的自然景色，这里的观景平台更是�
 
 **建议选择日出或日落时间，光影交错的景色更加迷人，还能避开正午的炎热！**
 
-![這裡有幾乎不用排隊的天空之門](https://images.gobaligo.id/vocus/vocus_2ff3d8c9d4cd26a4717326d92cdf81a3.jpg)
+![这里有几乎不用排队的天空之门](https://images.gobaligo.id/vocus/vocus_2ff3d8c9d4cd26a4717326d92cdf81a3.jpg)
 
 这里有几乎不用排队的天空之门
 
-![運氣好的時候可以拍攝到壯觀的峇里島聖山-阿貢火山](https://images.gobaligo.id/vocus/vocus_da1472245bd7b81503c8292293f3dba8.jpg)
+![运气好的时候可以拍摄到壮观的峇里岛圣山-阿贡火山](https://images.gobaligo.id/vocus/vocus_da1472245bd7b81503c8292293f3dba8.jpg)
 
 运气好的时候可以拍摄到壮观的巴厘岛圣山-阿贡火山
 
@@ -103,7 +103,7 @@ Lahangan Sweet 不仅拥有壮丽的自然景色，这里的观景平台更是�
 
 Lahangan Sweet 周边有「[巴厘岛东部三大梦幻景点](/zh-cn/blog/bali-east-tour-guide/)」
 
-![峇里島東部三大夢幻景點](https://images.gobaligo.id/vocus/vocus_7a661cfed6b6052d1f85e5dccd0fd05d.png)
+![峇里岛东部三大梦幻景点](https://images.gobaligo.id/vocus/vocus_7a661cfed6b6052d1f85e5dccd0fd05d.png)
 
 > [巴厘岛东部三大梦幻景点](/zh-cn/blog/bali-east-tour-guide/)
 

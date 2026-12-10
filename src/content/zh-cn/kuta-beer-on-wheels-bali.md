@@ -21,7 +21,7 @@ _srcHash: 9e2e7829cccc56b73fe907c7c93ab147
 
 想在巴厘岛体验一场与众不同的欢乐时光吗？那就千万别错过 **Beer on Wheels Bali**！这是一个将酒吧搬到车轮上的独特体验，让游客在库塔和雷吉安地区的街道上，一边畅饮冰镇啤酒，一边享受音乐和派对氛围。无论是与朋友、家人还是独自旅行，这趟2小时的啤酒巴士之旅绝对会让人爱上巴厘岛的活力与热情！难得出国就疯一回吧！
 
-![峇里島庫塔的啤酒巴士：Beer on Wheels Bali 無限暢飲與歡樂之旅！](https://images.gobaligo.id/vocus/vocus_8379eb79960a502dff798167ae683904.jpg)
+![峇里岛库塔的啤酒巴士：Beer on Wheels Bali 无限畅饮与欢乐之旅！](https://images.gobaligo.id/vocus/vocus_8379eb79960a502dff798167ae683904.jpg)
 
 ***
 
@@ -35,7 +35,7 @@ _srcHash: 9e2e7829cccc56b73fe907c7c93ab147
 - **秘密派对模式**：巴士还有一个神秘的派对模式，等待游客来解锁！
 - **现场音乐表演**：有些巴士上设有现场乐队表演区，如果有兴趣，游客甚至可以拿起麦克风高歌一曲！
 
-![活動亮點：啤酒巴士的獨特魅力](https://images.gobaligo.id/vocus/vocus_2ca3903c76318b97fbc8680db151a0f1.jpg)
+![活动亮点：啤酒巴士的独特魅力](https://images.gobaligo.id/vocus/vocus_2ca3903c76318b97fbc8680db151a0f1.jpg)
 
 ***
 
@@ -59,7 +59,7 @@ _srcHash: 9e2e7829cccc56b73fe907c7c93ab147
 3. **告知人数**：用手势告诉工作人员团体人数，调酒师会为游客准备饮料。
 4. **跳上巴士**：准备好加入这场无限畅饮的派对吧！
 
-![跳上巴士系統：隨時加入歡樂之旅](https://images.gobaligo.id/vocus/vocus_67191f3259c604b95e89cdcc9321fcde.jpg)
+![跳上巴士系统：随时加入欢乐之旅](https://images.gobaligo.id/vocus/vocus_67191f3259c604b95e89cdcc9321fcde.jpg)
 
 ***
 
@@ -78,7 +78,7 @@ _srcHash: 9e2e7829cccc56b73fe907c7c93ab147
 
 **Beer on Wheels Bali** 不仅是一场啤酒之旅，更是一场探索巴厘岛的冒险。巴士的路线涵盖了库塔和雷吉安地区的精华景点，让游客在享受美酒的同时，也能欣赏巴厘岛的美景。无论是来放松还是寻找刺激，这趟旅程都能满足需求。
 
-![路線圖](https://images.gobaligo.id/vocus/vocus_a9d422d61d1041c469571fc1422e1f49.jpg)
+![路线图](https://images.gobaligo.id/vocus/vocus_a9d422d61d1041c469571fc1422e1f49.jpg)
 
 路线图
 
@@ -90,7 +90,7 @@ _srcHash: 9e2e7829cccc56b73fe907c7c93ab147
 
 https://www.instagram.com/reel/DWeyEf6zn6X/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==
 
-准备好踏上这场无限畅饮与欢乐之旅了吗？预想出國一定要疯一次吗？快来 **Beer on Wheels Bali**，一起在巴厘岛的街道上狂欢吧！🎶🍺
+准备好踏上这场无限畅饮与欢乐之旅了吗？预想出国一定要疯一次吗？快来 **Beer on Wheels Bali**，一起在巴厘岛的街道上狂欢吧！🎶🍺
 
 > [立即预订](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1015016&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F147036-beer-on-wheels-kuta-tour%2F%3Fspm%3DCity.ActivityList%3Aany%3A%3ACityActivitiesFilter%3ACard_LIST%26clickId%3D3b818fbb07)
 

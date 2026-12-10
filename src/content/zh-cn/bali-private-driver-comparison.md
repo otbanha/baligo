@@ -27,7 +27,7 @@ _srcHash: 71e27654688888c239572231985f91f1
 
 当您计划前往巴厘岛时，选择一位优质的司机对您的旅行体验至关重要。在这篇文章中，我们将详细分析为什么社团推荐的优质司机优于随机在Klook上找的司机。
 
-![選擇一位司機就像是在選擇開盲盒和參考網友推薦之間做出抉擇](https://images.gobaligo.id/vocus/vocus_2ef2b2e8d79121bb3e2aab6e4b88e706.png)
+![选择一位司机就像是在选择开盲盒和参考网友推荐之间做出抉择](https://images.gobaligo.id/vocus/vocus_2ef2b2e8d79121bb3e2aab6e4b88e706.png)
 
 选择一位司机就像是在选择开盲盒和参考网友推荐之间做出抉择
 
@@ -53,7 +53,7 @@ _srcHash: 71e27654688888c239572231985f91f1
 
 ## 本地文化体验
 
-![我們社團從來沒有團友稱讚過Klook司機](https://images.gobaligo.id/vocus/vocus_f1be6983fc8f514f709040ce20f47362.png)
+![我们社团从来没有团友称赞过Klook司机](https://images.gobaligo.id/vocus/vocus_f1be6983fc8f514f709040ce20f47362.png)
 
 我们社团很少有团友称赞过Klook司机
 

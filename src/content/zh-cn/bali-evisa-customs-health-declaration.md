@@ -30,7 +30,7 @@ _srcHash: 1b686a3a726b717ec66473891cb7d3d6
 
 亲爱的旅客朋友注意啦！印尼政府最新公告✨ 自 **2025年8月18日（周一）**起，将启用全新整合式入境申报平台—— [All Indonesia](https://allindonesia.imigrasi.go.id/)，统一处理海关申报、健康声明等申报手续，从此不用再分头填写旧有的ECD（海关）和SSHP（健康声明）系统啰！
 
-![非持有印尼護照的旅客請點選「外国访客」](https://images.gobaligo.id/vocus/vocus_3dcc46a95e9378e483d3c882f96e1ad9.png)
+![非持有印尼护照的旅客请点选「外国访客」](https://images.gobaligo.id/vocus/vocus_3dcc46a95e9378e483d3c882f96e1ad9.png)
 
 非持有印尼护照的旅客请点击「外国访客」
 

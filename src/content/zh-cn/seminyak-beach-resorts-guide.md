@@ -96,7 +96,7 @@ Potato Head Suites & Studios在2024年再次入选全球前50家酒店名单的�
 
 ![Double Six Luxury](https://images.gobaligo.id/vocus/vocus_a6cad4636a8623d6ce2e37492a5fb164.jpg)
 
-这家酒店是一家带有强烈时尚风的五星级豪华酒店，适合寻求奢华体验的你。酒店采用巨大的玻璃窗设计，每间房间都可以180度观海，景观极佳。底层的餐厅提供顶级融合亚洲各国美食的菜色，值得一试！而天台的無邊際泳池更是让人陶醉，配合极佳的热带气候，在这里享受下午茶和日落时分绝对是人生的乐事。
+这家酒店是一家带有强烈时尚风的五星级豪华酒店，适合寻求奢华体验的你。酒店采用巨大的玻璃窗设计，每间房间都可以180度观海，景观极佳。底层的餐厅提供顶级融合亚洲各国美食的菜色，值得一试！而天台的无边际泳池更是让人陶醉，配合极佳的热带气候，在这里享受下午茶和日落时分绝对是人生的乐事。
 
 Double Six Luxury Hotel Seminyak 位于水明漾著名的「双六海滩」。这里的客房和套房充满风格，拥有令人惊叹的海景。酒店的 Plantation Grill 餐厅提供顶级的牛排和葡萄酒，是美食爱好者的天堂。此外，您还可以在Roof Bar 欣赏壮观的日落，或在 Acqua Perla Spa 放松身心。
 
@@ -114,25 +114,25 @@ Double Six Luxury Hotel Seminyak 位于水明漾著名的「双六海滩」。�
 
 ## 彩虹巴厘岛酒店Spa - Pelangi Bali Hotel & Spa
 
-![彩虹峇里島酒店Spa - Pelangi Bali Hotel & Spa](https://images.gobaligo.id/images/2026-05/1780132295579-a217b7b9deffc6b3fd00e916b05af6c3.webp)
+![彩虹峇里岛酒店Spa - Pelangi Bali Hotel & Spa](https://images.gobaligo.id/images/2026-05/1780132295579-a217b7b9deffc6b3fd00e916b05af6c3.webp)
 
-![彩虹峇里島酒店Spa - Pelangi Bali Hotel & Spa](https://images.gobaligo.id/images/2026-05/1780132304396-5f0122f8618048a616777191981d4c39.webp)
+![彩虹峇里岛酒店Spa - Pelangi Bali Hotel & Spa](https://images.gobaligo.id/images/2026-05/1780132304396-5f0122f8618048a616777191981d4c39.webp)
 
-![彩虹峇里島酒店Spa - Pelangi Bali Hotel & Spa](https://images.gobaligo.id/images/2026-05/1780132304872-414b55fef6544a7198b462310d39f58a.webp)
+![彩虹峇里岛酒店Spa - Pelangi Bali Hotel & Spa](https://images.gobaligo.id/images/2026-05/1780132304872-414b55fef6544a7198b462310d39f58a.webp)
 
-![彩虹峇里島酒店Spa - Pelangi Bali Hotel & Spa](https://images.gobaligo.id/images/2026-05/1780132305361-14243754.jpg)
+![彩虹峇里岛酒店Spa - Pelangi Bali Hotel & Spa](https://images.gobaligo.id/images/2026-05/1780132305361-14243754.jpg)
 
-![彩虹峇里島酒店Spa - Pelangi Bali Hotel & Spa](https://images.gobaligo.id/images/2026-05/1780132305775-412170935.jpg)
+![彩虹峇里岛酒店Spa - Pelangi Bali Hotel & Spa](https://images.gobaligo.id/images/2026-05/1780132305775-412170935.jpg)
 
-![彩虹峇里島酒店Spa - Pelangi Bali Hotel & Spa](https://images.gobaligo.id/images/2026-05/1780132306195-412170988.jpg)
+![彩虹峇里岛酒店Spa - Pelangi Bali Hotel & Spa](https://images.gobaligo.id/images/2026-05/1780132306195-412170988.jpg)
 
-![彩虹峇里島酒店Spa - Pelangi Bali Hotel & Spa](https://images.gobaligo.id/images/2026-05/1780132306596-470270319.jpg)
+![彩虹峇里岛酒店Spa - Pelangi Bali Hotel & Spa](https://images.gobaligo.id/images/2026-05/1780132306596-470270319.jpg)
 
-![彩虹峇里島酒店Spa - Pelangi Bali Hotel & Spa](https://images.gobaligo.id/images/2026-05/1780132307080-515181754.jpg)
+![彩虹峇里岛酒店Spa - Pelangi Bali Hotel & Spa](https://images.gobaligo.id/images/2026-05/1780132307080-515181754.jpg)
 
-![彩虹峇里島酒店Spa - Pelangi Bali Hotel & Spa](https://images.gobaligo.id/images/2026-05/1780132307630-515182654.jpg)
+![彩虹峇里岛酒店Spa - Pelangi Bali Hotel & Spa](https://images.gobaligo.id/images/2026-05/1780132307630-515182654.jpg)
 
-![彩虹峇里島酒店Spa - Pelangi Bali Hotel & Spa](https://images.gobaligo.id/images/2026-05/1780132315197-c46e84479089823e865fa0d893fb636c.webp)
+![彩虹峇里岛酒店Spa - Pelangi Bali Hotel & Spa](https://images.gobaligo.id/images/2026-05/1780132315197-c46e84479089823e865fa0d893fb636c.webp)
 
 **📍 位置**｜位于水明漾（Seminyak）海滨，沙滩就近在咫尺。靠近知名美食街Eat Street，距国际机场30分钟车程。周边餐厅与购物设施众多，距多个海滩都很近。
 

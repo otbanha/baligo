@@ -26,7 +26,7 @@ _srcHash: 4e04dbec27eabb0e5e7756f409186e63
 
 六天五夜的巴厘岛之旅圆满结束了！这次的旅程非常感谢社群里的热心网友和提供的丰富资讯，让我们这趟带着两个小孩的亲子旅行依然能够轻松愉快，旅途非常顺利！
 
-![帶著孩子看世界：六天五夜峇里島親子旅行的旅程安排與小貼士](https://images.gobaligo.id/vocus/vocus_46eaba429c96b06a7d14c92bea5677e0.jpg)
+![带著孩子看世界：六天五夜峇里岛亲子旅行的旅程安排与小贴士](https://images.gobaligo.id/vocus/vocus_46eaba429c96b06a7d14c92bea5677e0.jpg)
 
 先说说我们的准备/过海关流程：
 
@@ -80,7 +80,7 @@ Natys Restaurant Ubud 用餐
 
 ## **第二天**
 
-![我們在Nukuwera玩River Tubing](https://images.gobaligo.id/vocus/vocus_6568e81ae3a73a6d63bd5d98eebe2e75.jpg)
+![我们在Nukuwera玩River Tubing](https://images.gobaligo.id/vocus/vocus_6568e81ae3a73a6d63bd5d98eebe2e75.jpg)
 
 我们在Nukuwera玩River Tubing
 
@@ -92,7 +92,7 @@ Nukuwera漂漂河的介绍：[巴厘岛洞穴漂流河探险记：Nukuwera River
 
 之后，我们前往著名的 **圣猴森林**
 
-![野生的猴子很容易就暴走，最好保持距離](https://images.gobaligo.id/vocus/vocus_9b47f1081db7082131841f0d5a6803c9.jpg)
+![野生的猴子很容易就暴走，最好保持距离](https://images.gobaligo.id/vocus/vocus_9b47f1081db7082131841f0d5a6803c9.jpg)
 
 野生的猴子很容易就暴走，最好保持距离
 
@@ -104,7 +104,7 @@ https://youtube.com/shorts/tpPWsvsH-Eo
 
 晚餐的安排比较随性，因为我们带着小孩，所以行程排得相对松散。临时用 Google 找到了 **Warung Pulau Kelapa**，还好这家餐厅的食物不错，虽然价格偏高，但环境很好，非常适合家庭聚餐。对于带着孩子旅行的我们来说，舒适的用餐环境和便利的地理位置比价格更重要，这让我们能够轻松享受晚餐时光。
 
-![Warung Pulau Kelapa豬肋排、沙爹、印尼炒飯](https://images.gobaligo.id/vocus/vocus_f03637f17c9aaf0b53884be36d55b084.jpg)
+![Warung Pulau Kelapa猪肋排、沙爹、印尼炒饭](https://images.gobaligo.id/vocus/vocus_f03637f17c9aaf0b53884be36d55b084.jpg)
 
 Warung Pulau Kelapa猪肋排、沙爹、印尼炒饭
 
@@ -138,7 +138,7 @@ Bali Safari Zoo
 
 用餐结束后，餐厅外还提供了与动物合照的服务。我们选择了这项服务，摄影师帮我们拍了很多照片，有妈妈和哥哥的合照，爸爸和妹妹的，以及全家四口的合影。最棒的是，这整组照片包含所有数字文件，还有一张冲洗成 A4 大小的照片配上精美相册，价格只要大约23美元。照片质量很好，全家人都拍得非常漂亮，我们觉得这真的是超值的回忆记录！
 
-![孩子們在動物園玩得很開心！](https://images.gobaligo.id/vocus/vocus_d2a9c9a4213a421155d1dfde20dfb81f.jpg)
+![孩子们在动物园玩得很开心！](https://images.gobaligo.id/vocus/vocus_d2a9c9a4213a421155d1dfde20dfb81f.jpg)
 
 孩子们在动物园玩得很开心！
 
@@ -152,7 +152,7 @@ Bali Safari Zoo
 
 接着，我们询问司机想买伴手礼，我们去了 **Krisna** 和 **The Balinese** 购买伴手礼。Agus 在介绍我们去 Krisna 时，还特别提醒我们如果需要其他的地方，可以随时告诉他，让我们可以自主决定行程。这让我想起十几年前的旅行经验，那时我明明表明不需要购物，却还是被包车司机强行带去几个购物工厂，当时的心情真的非常气愤。这次的体验让我感到非常满意和放松，因为 Agus 完全尊重我们的意愿。
 
-![特別推薦這家峇里島鳳梨酥, 買回去大家都說讚! 詳細介紹請點我](https://images.gobaligo.id/vocus/vocus_a262dcfae127272b45f387f27aa1463b.jpg)
+![特别推荐这家峇里岛凤梨酥, 买回去大家都说赞! 详细介绍请点我](https://images.gobaligo.id/vocus/vocus_a262dcfae127272b45f387f27aa1463b.jpg)
 
 [特别推荐这家巴厘岛凤梨酥，买回去大家都说赞！详细介绍请点我](/zh-cn/blog/bali-souvenirs-gift-guide/)
 
@@ -212,7 +212,7 @@ Bali Safari Zoo
 
 特别想感谢我们的司机 Agus 和 Benny，他们不仅细心，还一直替我们着想，无论是行程安排还是交通接送都很周到。
 
-![圖左：Agus；圖右：Benny](https://images.gobaligo.id/vocus/vocus_8c3a53174c4d9374e166be10fc92b30e.jpg)
+![图左：Agus；图右：Benny](https://images.gobaligo.id/vocus/vocus_8c3a53174c4d9374e166be10fc92b30e.jpg)
 
 图左：Agus；图右：Benny
 
@@ -228,13 +228,13 @@ WhatsApp:+6281239060741
 
 LINE: gosaray 1105
 
-![Agus的聯絡方式](https://images.gobaligo.id/vocus/vocus_1df0cf433375816a009f12cfd6959173.png)
+![Agus的联络方式](https://images.gobaligo.id/vocus/vocus_1df0cf433375816a009f12cfd6959173.png)
 
 {{block:親子}}
 
 您觉得 Sannie Lin 他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程哦！
 
-![Agus的聯絡方式](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
+![Agus的联络方式](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
 
 点击这里观看更多巴厘岛精彩游记
 

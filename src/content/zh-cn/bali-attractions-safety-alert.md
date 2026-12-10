@@ -21,7 +21,7 @@ _srcHash: 77e52dd218ea6151a63ac7f68022bb70
 
 近日，巴厘岛的两个著名景点——佩尼达岛的钻石海滩和乌鲁瓦图的Bingin海滩——发生了两起重大意外事故，当地救援队紧急出动，展开了救援行动。
 
-![佩尼達島這麼美麗的沙灘卻暗藏危機！](https://images.gobaligo.id/vocus/vocus_99cb39ec89e9c64fa76b4dda3a453eef.jpg)
+![佩尼达岛这么美丽的沙滩却暗藏危机！](https://images.gobaligo.id/vocus/vocus_99cb39ec89e9c64fa76b4dda3a453eef.jpg)
 
 佩尼达岛这么美丽的沙滩却暗藏危机！
 
@@ -33,7 +33,7 @@ _srcHash: 77e52dd218ea6151a63ac7f68022bb70
 
 延伸阅读：乌鲁瓦图的秘境海滩[乌鲁瓦图景点 47个吃喝玩乐推荐](/zh-cn/blog/uluwatu-guide/)
 
-![峇里島兩大熱門景點發生意外事故，給遊客的提醒！](https://images.gobaligo.id/vocus/vocus_3e535492ebd1e221d48aa49d449d3fde.png)
+![峇里岛两大热门景点发生意外事故，给游客的提醒！](https://images.gobaligo.id/vocus/vocus_3e535492ebd1e221d48aa49d449d3fde.png)
 
 这两起意外事件引发了当地居民和旅游业者对旅游安全的广泛关注。尽管佩尼达岛的官员承诺会加强旅游景点的安全措施，但当地的政界人士和旅游业界呼吁政府加快进度，尽早制定更严格的安全规范，保护游客的生命安全。他们认为，相关部门需要加强合作与协调，为这些受欢迎的旅游景点建立统一的安全标准，以防止类似的悲剧再次发生。
 

@@ -46,7 +46,7 @@ _srcHash: d419dc8d95937e01e9efd5232f11ffed
 
 Budi为人亲切，值得信任。开车途中，对巴厘岛有任何好奇都可以问他。虽然他的英文带有当地口音，但大致上能听懂，沟通过程也很愉快。我们自己用中文聊天，Budi也不会打扰，安静开车，这让我们觉得很自在。机场接送体验不错后，其他天的移动也都选择他，因为已经建立了信任。即使很晚（凌晨）询问，他也总是很快回复并比约定时间提早到。Budi的行程安排得很满，他说只要不是太偏远的地方，他都会接送。
 
-![包車司機 Budi Arnaya / Angel Wu提供](https://images.gobaligo.id/vocus/vocus_88a22ecfd666643437fb6f8f1c80bedf.jpg)
+![包车司机 Budi Arnaya / Angel Wu提供](https://images.gobaligo.id/vocus/vocus_88a22ecfd666643437fb6f8f1c80bedf.jpg)
 
 包车司机 Budi Arnaya / Angel Wu提供
 
@@ -76,7 +76,7 @@ Budi为人亲切，值得信任。开车途中，对巴厘岛有任何好奇都�
 
 > [MoonLite Kitchen and Bar 预订优惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=987897&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F141996-moonlite-kitchen-and-bar-at-grand-seminyak%2F%3Fspm%3DActivity.SearchSuggest_LIST%26clickId%3D80a0eacd12)
 
-![金巴蘭四季酒店下午茶。Angel Wu提供](https://images.gobaligo.id/vocus/vocus_700244ce804b2ec96bd53bc09096fac6.jpg)
+![金巴兰四季酒店下午茶。Angel Wu提供](https://images.gobaligo.id/vocus/vocus_700244ce804b2ec96bd53bc09096fac6.jpg)
 
 金巴兰四季酒店下午茶。Angel Wu提供
 
@@ -90,7 +90,7 @@ https://youtube.com/shorts/sJxJYXkoAZ0?si=nu2TUMa-dhrcVQXj
 
 **晚餐**：有两天的晚餐我们分别在金巴兰和水明漾海滩随机找餐厅用餐。在印尼，除了标价，通常还会加上最高21%的税收（11%政府餐饮税 + 5%～10%服务费）。有的餐厅标价已含税，有的则没有，所以可以先跟店家确认清楚再用餐。我们在金巴兰吃了一家海滩餐厅，我们选择了最基本的餐点套餐，包括一桶饭、一道蔬菜、一份虾、一条鱼、一份贝类、一份沙嗲、一道小菜和两瓶啤酒，还有多种不同的酱料。这样的套餐价格大约是23美元，对两个人来说非常划算。
 
-![這家金巴蘭海鮮餐廳，二人套餐約台幣700。Angel Wu提供](https://images.gobaligo.id/vocus/vocus_9808008c1b43d318cb783ff8571ccf53.jpg)
+![这家金巴兰海鲜餐厅，二人套餐约台币700。Angel Wu提供](https://images.gobaligo.id/vocus/vocus_9808008c1b43d318cb783ff8571ccf53.jpg)
 
 这家金巴兰海鲜餐厅，二人套餐约23美元。Angel Wu提供
 
@@ -108,7 +108,7 @@ https://youtube.com/shorts/sJxJYXkoAZ0?si=nu2TUMa-dhrcVQXj
 
 ## Indigo 内的SAVA SPA
 
-![圖左：SAVA Spa / 圖右：SPA 結束小小休息區。Angel Wu提供](https://images.gobaligo.id/vocus/vocus_7e6548e1f0331b60456a40ecb933e7c8.jpg)
+![图左：SAVA Spa / 图右：SPA 结束小小休息区。Angel Wu提供](https://images.gobaligo.id/vocus/vocus_7e6548e1f0331b60456a40ecb933e7c8.jpg)
 
 图左：SAVA Spa / 图右：SPA 结束小小休息区。Angel Wu提供
 
@@ -164,7 +164,7 @@ Indigo Seminyak是一家设计感十足的精品酒店，地理位置优越，�
 
 ### 凯宾斯基（Apurva Kempinski Bali）
 
-![左一The Apurva Kempinski Bali，中間及右圖英迪格. Angel Wu提供](https://images.gobaligo.id/vocus/vocus_9d96a128f8cf9986a733052ef377c17c.jpg)
+![左一The Apurva Kempinski Bali，中间及右图英迪格. Angel Wu提供](https://images.gobaligo.id/vocus/vocus_9d96a128f8cf9986a733052ef377c17c.jpg)
 
 左一The Apurva Kempinski Bali，中间及右图英迪格. Angel Wu提供
 

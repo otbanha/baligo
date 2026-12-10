@@ -23,7 +23,7 @@ _srcHash: ca746566472746ec1bcc67edd9598d12
 
 ## 巴厘岛灵性节：迎接灵性与启发的盛会
 
-![峇里島靈性節：迎接靈性與啟發的盛會](https://images.gobaligo.id/vocus/vocus_0d872c8654d5b03d669f3932de935a41.jpg)
+![峇里岛灵性节：迎接灵性与启发的盛会](https://images.gobaligo.id/vocus/vocus_0d872c8654d5b03d669f3932de935a41.jpg)
 
 巴厘岛灵性节（Bali Spirit Festival）将于2024年5月1日至5日再次在乌布举行。这场盛会汇聚了世界各地的瑜伽、舞蹈、音乐和疗愈爱好者，是一场启发灵魂的盛宴。在这里，人们可以共同探索身心灵的平衡，获得新的启示，并与全球社区连接。
 
@@ -35,7 +35,7 @@ _srcHash: ca746566472746ec1bcc67edd9598d12
 
 ## 巴厘岛灵性节的独特之处
 
-![官網連結](https://images.gobaligo.id/vocus/vocus_866e0577d8abaf0ccf52eb07df4618ce.png)
+![官网连结](https://images.gobaligo.id/vocus/vocus_866e0577d8abaf0ccf52eb07df4618ce.png)
 
 [官网链接](https://www.balispiritfestival.com/)
 

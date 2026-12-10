@@ -20,7 +20,7 @@ lang: zh-cn
 _srcHash: 745b387d5a4922ab2cbfb4aa890362bd
 ---
 
-![峇里島高 CP 值 Villa 推薦（下集）2027｜20 間精選別墅完整比較 - Go Bali Go](https://images.gobaligo.id/vocus/vocus_7ca7b4c3e16f7eb1bf2e420bceb89e76.jpg)
+![峇里岛高 CP 值 Villa 推荐（下集）2027｜20 间精选别墅完整比较 - Go Bali Go](https://images.gobaligo.id/vocus/vocus_7ca7b4c3e16f7eb1bf2e420bceb89e76.jpg)
 
 上一集我们介绍了10间超棒的villa, 这一集我们继续介绍/推荐另外10间绝对物超所值的豪华villa
 

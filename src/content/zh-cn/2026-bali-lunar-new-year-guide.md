@@ -19,7 +19,7 @@ _srcHash: 0f479e09afceebbf263ee9a5d589c482
 
 农历新年是巴厘岛的热门旅游旺季，每年都会吸引来自世界各地的游客前来度假，尤其是在东亚这一带，将农历新年当作一年之中唯一长假的的国家。
 
-![【2026版】農曆新年峇里島家庭旅遊攻略：春節的機票、簽證、交通、景點、注意事項全攻略](https://images.gobaligo.id/vocus/vocus_aedb411b6e226d4dabf13a829b7b4a0e.png)
+![【2026版】农历新年峇里岛家庭旅游攻略：春节的机票、签证、交通、景点、注意事项全攻略](https://images.gobaligo.id/vocus/vocus_aedb411b6e226d4dabf13a829b7b4a0e.png)
 
 ➡️[找巴厘岛住宿请看这里](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&city=17193)⬅️
 
@@ -54,7 +54,7 @@ _srcHash: 0f479e09afceebbf263ee9a5d589c482
 
 以下是农历新年期间巴厘岛交通的一些具体建议：
 
-![聽說峇里島會大塞車，我該不該去跑景點？](https://images.gobaligo.id/vocus/vocus_deb04b155c3b8aa5daff300c7ccdda62.jpg)
+![听说峇里岛会大塞车，我该不该去跑景点？](https://images.gobaligo.id/vocus/vocus_deb04b155c3b8aa5daff300c7ccdda62.jpg)
 
 听说巴厘岛会大堵车，我该不该去跑景点？
 
@@ -88,7 +88,7 @@ _srcHash: 0f479e09afceebbf263ee9a5d589c482
 
 ## 家庭出游 大家都快乐的指南
 
-![農曆新年期間很多家庭老老少少一起出遊](https://images.gobaligo.id/vocus/vocus_be8b56a87a37552c71699e6e650b07b0.jpg)
+![农历新年期间很多家庭老老少少一起出游](https://images.gobaligo.id/vocus/vocus_be8b56a87a37552c71699e6e650b07b0.jpg)
 
 农历新年期间很多家庭老老少少一起出游
 
@@ -102,7 +102,7 @@ _srcHash: 0f479e09afceebbf263ee9a5d589c482
 
 ## ⚠️必看⚠️2026农历新年庆祝活动
 
-![必看2026農曆新年慶祝活動](https://images.gobaligo.id/vocus/vocus_8e4b2a2c15a42216e739d2c0cdcbdb4f.jpg)
+![必看2026农历新年庆祝活动](https://images.gobaligo.id/vocus/vocus_8e4b2a2c15a42216e739d2c0cdcbdb4f.jpg)
 
 想在今年的春节在巴厘岛也感受农历新年的气氛吗？我们整理了舞龙舞狮表演的地点、除夕团圆大餐的餐厅、新年参拜的中式寺庙等信息，请看「[2026巴厘岛庆祝农历新年的活动信息整理](/zh-cn/blog/2026-bali-lunar-new-year/)」
 

@@ -22,7 +22,7 @@ _srcHash: bec468ce48abdfca54af772b1de3ef11
 
 对于经验丰富的老手来说，这种诈骗可能早已耳熟能详，但对于首次来到巴厘岛的旅人，却仍是陷阱重重的地雷。
 
-![峇里島旅遊旺季來臨，也代表詐騙高峰來了](https://images.gobaligo.id/vocus/vocus_226014221c7efa551ead3b2aae43d46b.png)
+![峇里岛旅游旺季来临，也代表诈骗高峰来了](https://images.gobaligo.id/vocus/vocus_226014221c7efa551ead3b2aae43d46b.png)
 
 ***
 
@@ -65,7 +65,7 @@ https://youtu.be/LuEXL77-Qh0
 
 > 延伸阅读：[印尼/巴厘岛旅游换汇懒人包：印尼/巴厘岛用什么钱？怎么换钱最划算？去哪里换钱最好？](/zh-cn/blog/bali-currency-exchange-guide/)
 
-![該如何保護自己不受詐騙？](https://images.gobaligo.id/vocus/vocus_dea7d3b82c8ff1534bf1b5f882fb2f75.png)
+![该如何保护自己不受诈骗？](https://images.gobaligo.id/vocus/vocus_dea7d3b82c8ff1534bf1b5f882fb2f75.png)
 
 ***
 
@@ -87,7 +87,7 @@ https://youtu.be/LuEXL77-Qh0
 
 建议前往银行、官方授权的兑换所（如有「PVA Berizin」标志），或在大型饭店与机场兑换处换汇，这些地方比较有保障。
 
-![PVA標誌長這樣](https://images.gobaligo.id/vocus/vocus_f5bb99f00b1f20364612538104d2bdc6.jpg)
+![PVA标志长这样](https://images.gobaligo.id/vocus/vocus_f5bb99f00b1f20364612538104d2bdc6.jpg)
 
 PVA标志长这样
 
@@ -107,7 +107,7 @@ PVA标志长这样
 
 印尼盾面额多，从1,000到100,000不等，颜色相近，且数字长（有许多个0），新手容易看错数量与面额，需特别留意。
 
-![印尼盾面額新手容易搞混](https://images.gobaligo.id/vocus/vocus_002f88447bdcce5c9ccf029bb2e2238d.jpg)
+![印尼盾面额新手容易搞混](https://images.gobaligo.id/vocus/vocus_002f88447bdcce5c9ccf029bb2e2238d.jpg)
 
 印尼盾面额新手容易搞混
 

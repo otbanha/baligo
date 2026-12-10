@@ -18,7 +18,7 @@ originalUrl: 'https://vocus.cc/article/65fe8194fd8978000162e7b5'
 lang: zh-cn
 _srcHash: 25239ca2feca27433cb7359951aa1a90
 ---
-![帶著兩名辣妹烏魯瓦圖衝浪趣！](https://images.gobaligo.id/vocus/vocus_9fe91c6a839a47c4f5e72632bb07328a.jpg)
+![带著两名辣妹乌鲁瓦图冲浪趣！](https://images.gobaligo.id/vocus/vocus_9fe91c6a839a47c4f5e72632bb07328a.jpg)
 
 **先说结论**：乌鲁瓦图冲浪热门路线是 **Single Fin 酒吧观浪 → 经 Suluban Beach 隧道沙滩下水**，但这里**离岸流速湍急**，实测差点无法返回岸边，新手务必评估自身能力并留意安全。若同行有不冲浪的伙伴，建议先满足对方看美景美食的需求，再抽时间专心追浪，两全其美。
 
@@ -40,17 +40,17 @@ Suluban Beach的秘境沙滩
 
 影片最后,他强调要先满足随行伙伴的需求,自己才能尽情投入冲浪的乐趣。
 
-![帶著兩名辣妹烏魯瓦圖衝浪趣！](https://images.gobaligo.id/vocus/vocus_9468e44e84f0c2df36e48c0335495cf1.jpg)
+![带著两名辣妹乌鲁瓦图冲浪趣！](https://images.gobaligo.id/vocus/vocus_9468e44e84f0c2df36e48c0335495cf1.jpg)
 
 其他在视频中没有介绍到的「Tanah Barak Cliff」蓝色公路、11个乌鲁瓦图海滩俱乐部、16家美食餐厅推荐、两家亲子餐厅、四个购物点、各种精彩活动... 等介绍,请参考我们的「[【乌鲁瓦图攻略】乌鲁瓦图景点 50个吃喝玩乐推荐](/zh-cn/blog/uluwatu-guide/)」
 
-![烏魯瓦圖的活動也很精彩！](https://images.gobaligo.id/vocus/vocus_9e0e86a47efb0c721d702157c2706225.jpg)
+![乌鲁瓦图的活动也很精彩！](https://images.gobaligo.id/vocus/vocus_9e0e86a47efb0c721d702157c2706225.jpg)
 
 乌鲁瓦图的活动也很精彩！
 
 您觉得他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程喔！
 
-![帶著兩名辣妹烏魯瓦圖衝浪趣！](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
+![带著两名辣妹乌鲁瓦图冲浪趣！](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
 
 点击这里观看更多巴厘岛精彩游记
 

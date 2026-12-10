@@ -17,7 +17,7 @@ category:
 lang: zh-cn
 _srcHash: 3f56ce115412bacb0d27a7816365eb3a
 ---
-![峇里島D1多次入境簽證：2024年最新峇里島簽證更新](https://images.gobaligo.id/vocus/vocus_75a017bcc23776bfdf405a8361b72773.jpg)
+![峇里岛D1多次入境签证：2024年最新峇里岛签证更新](https://images.gobaligo.id/vocus/vocus_75a017bcc23776bfdf405a8361b72773.jpg)
 
 **先讲结论**：D1 多次入境签证单次有效期 **60 天，可延长两次**，最长可累积停留 **180 天**且期间无限次自由进出印尼。申请需准备：护照有效期 18 个月以上、巴厘岛首晚订房证明、近 3 个月银行对账单余额 **不低于 2,000 美元**、素色背景清晰自拍照。
 
@@ -40,7 +40,7 @@ D1签证一次的有效期限为60天，可延长两次，因此可以得到 60 
 3. 最近三个月的银行账单，余额不低于2000美元。
 4. 背景为单色墙的清晰照片，确保自拍照片清晰可见。
 
-![D1簽證相關條件](https://images.gobaligo.id/vocus/vocus_7867ad9edfc76e26bbc9392e89cde713.png)
+![D1签证相关条件](https://images.gobaligo.id/vocus/vocus_7867ad9edfc76e26bbc9392e89cde713.png)
 
 **预订、省钱就看这里：**
 

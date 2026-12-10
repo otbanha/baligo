@@ -23,7 +23,7 @@ _srcHash: 6cf91614f1c34bf36c2508df03ec34b4
 
 巴厘岛再度确认了其「印尼最安全省份」的地位。在2024年安全指数评比中，巴厘岛以**4.74/5**的高分居冠，远超印尼平均的 **4.18**，展现了稳定的治安环境与高度的社会安全感。
 
-![峇里島治安安全指數排名第一](https://images.gobaligo.id/vocus/vocus_34e434049d51568f76494abe75806134.png)
+![峇里岛治安安全指数排名第一](https://images.gobaligo.id/vocus/vocus_34e434049d51568f76494abe75806134.png)
 
 巴厘岛治安安全指数排名第一
 
@@ -33,7 +33,7 @@ _srcHash: 6cf91614f1c34bf36c2508df03ec34b4
 
 ## **巴厘岛犯罪率创下历史新低**
 
-![峇里島犯罪率創下歷史新低](https://images.gobaligo.id/vocus/vocus_26c345dd21b57218a13b8b59094e84af.jpg)
+![峇里岛犯罪率创下历史新低](https://images.gobaligo.id/vocus/vocus_26c345dd21b57218a13b8b59094e84af.jpg)
 
 2024年，巴厘岛的犯罪率仅 **0.07%**，成为全印尼最低纪录。相比2022年的 **0.20%**，数据持续下滑，显示当地治安正逐年改善。
 
@@ -75,7 +75,7 @@ _srcHash: 6cf91614f1c34bf36c2508df03ec34b4
 
 ## **常见问题 FAQ**
 
-![常見問題 FAQ](https://images.gobaligo.id/vocus/vocus_03141a4e39b1177082670e3423f755ac.png)
+![常见问题 FAQ](https://images.gobaligo.id/vocus/vocus_03141a4e39b1177082670e3423f755ac.png)
 
 ### **1. 巴厘岛对外国游客来说安全吗？**
 

@@ -53,7 +53,7 @@ _srcHash: 06a45eee1a50cceabe3741a6e7d603ca
 
 ## GoBoat 海上出租车路线的细节
 
-![GoBoat 海上計程車路線的細節](https://images.gobaligo.id/vocus/vocus_758cb8328c22d3ffda18f453d04f626c.png)
+![GoBoat 海上计程车路线的细节](https://images.gobaligo.id/vocus/vocus_758cb8328c22d3ffda18f453d04f626c.png)
 
 这条崭新的海上出租车路线将设有三个主要停靠点：
 

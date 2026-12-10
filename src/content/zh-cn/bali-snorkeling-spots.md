@@ -20,7 +20,7 @@ _srcHash: 701c9b1c3e4d4dec8a7f5a8e5b13c5d5
 
 浮潜是巴厘岛最受欢迎的水上活动之一。即使你没有任何潜水经验，只要会一点游泳、或具备基本水中自信，就可以轻松享受巴厘岛缤纷的海底世界。这座热带天堂拥有众多适合初学者的浮潜地点，保证带来难忘的海洋邂逅。
 
-![峇里島最美浮潛地點大收集：新手友善海洋冒險指南](https://images.gobaligo.id/vocus/vocus_38db1470f7f6b3feed94185349288f6f.jpg)
+![峇里岛最美浮潜地点大收集：新手友善海洋冒险指南](https://images.gobaligo.id/vocus/vocus_38db1470f7f6b3feed94185349288f6f.jpg)
 
 出发前，记得选择合格业者、购买旅游保险，并听从导游的安全指示，让每一趟浮潜旅程既安心又精彩。
 
@@ -42,7 +42,7 @@ Gamat Bay是岛上最理想的浮潜点之一。坡度缓和、珊瑚健康，�
 
 ### Manta Point 鬼蝠魟的故乡
 
-这个经典浮潜地点以巨大的鬼蝠魟(魔鬼鱼)闻名，是许多游客心中的梦幻之地。你将在开阔水域中见到这些温和生物在水中优雅穿梭，这画面令人震撼。
+这个经典浮潜地点以巨大的鬼蝠𫚉(魔鬼鱼)闻名，是许多游客心中的梦幻之地。你将在开阔水域中见到这些温和生物在水中优雅穿梭，这画面令人震撼。
 
 > [佩尼达岛浮潜多种套餐任选](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1106567&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3D%25E4%25BD%25A9%25E5%25B0%25BC%25E9%2581%2594%25E5%25B3%25B6%25E6%25B5%25AE%25E6%25BD%259B%26needQueryIdentification%3Dtrue%26spm%3DSearchResult.SearchSuggest_LIST%26clickId%3D209a948d88)
 
@@ -86,7 +86,7 @@ https://youtube.com/shorts/qdS8Td7QPYY?si=bJjbnqgb_pig4qI4
 
 这艘著名的美国自由号沉船位于相对较浅的海域，浮潜者也能轻松接触。除了沉船，周边还有珊瑚花园及丰富鱼群，是摄影爱好者的天堂。
 
-![Tulamben：與USS Liberty沉船共舞](https://images.gobaligo.id/vocus/vocus_8b993725fd631efbf943b5af66e9e26b.jpg)
+![Tulamben：与USS Liberty沉船共舞](https://images.gobaligo.id/vocus/vocus_8b993725fd631efbf943b5af66e9e26b.jpg)
 
 > [Amed/Tulamben潜水/浮潜体验](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1106567&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3D%25E5%259C%259F%25E8%2598%25AD%25E5%25A5%2594%25E6%25B5%25AE%25E6%25BD%259B)
 

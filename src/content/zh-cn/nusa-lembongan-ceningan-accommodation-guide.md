@@ -45,7 +45,7 @@ _srcHash: 1a8b195785ab9c8b88b7caf157901e31
 
 位于巴厘岛东南方的离岛 - 蓝梦岛/又称伦邦岸岛（Nusa Lembongan）与金银岛（Nusa Ceningan），提供了远离巴厘岛喧嚣与人群的宁静避风港。这两座迷人的小岛以悠闲的气氛、丰富的海洋生态以及壮丽的自然景观而闻名。🐡🌴☀️岛上的宁静氛围会让人深深着迷，有些人会特别喜欢这里人少且悠闲的冲浪地点。
 
-![藍夢島/金銀島六大熱門住宿區域](https://images.gobaligo.id/vocus/vocus_7b1ba58bad27a7170ebca723413dd830.jpg)
+![蓝梦岛/金银岛六大热门住宿区域](https://images.gobaligo.id/vocus/vocus_7b1ba58bad27a7170ebca723413dd830.jpg)
 
 蓝梦岛/金银岛六大热门住宿区域
 
@@ -84,7 +84,7 @@ _srcHash: 1a8b195785ab9c8b88b7caf157901e31
 
 ## 1.Jungut Batu 海滩 – 蓝梦岛最佳夜生活及美食住宿地区
 
-![1.Jungut Batu 海灘 – 藍夢島最佳夜生活及美食住宿地區](https://images.gobaligo.id/vocus/vocus_d197878ac3f5fc80de1603ea6963e74b.jpg)
+![1.Jungut Batu 海滩 – 蓝梦岛最佳夜生活及美食住宿地区](https://images.gobaligo.id/vocus/vocus_d197878ac3f5fc80de1603ea6963e74b.jpg)
 
 位于蓝梦岛西北岸的 **Jungut Batu 海滩**，拥有岛上最长、最美丽的沙滩，是蓝梦岛的顶级海滩目的地。这里以绝美的日落和清澈的海水吸引了众多旅客，也是巴厘岛前来蓝梦岛的主要港口之一，即使不住在这里，也会路过这片沙滩。
 
@@ -120,25 +120,25 @@ Jungut Batu 是住宿的理想地点，拥有多样化的选择，无论是豪�
 
 ### The Tamarind Resort - 蓝梦岛的顶级住宿（🗺️ [地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![The Tamarind Resort - 藍夢島的頂級住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774442745816-136493330.jpg)
+![The Tamarind Resort - 蓝梦岛的顶级住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774442745816-136493330.jpg)
 
-![The Tamarind Resort - 藍夢島的頂級住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774442746300-136493333.jpg)
+![The Tamarind Resort - 蓝梦岛的顶级住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774442746300-136493333.jpg)
 
-![The Tamarind Resort - 藍夢島的頂級住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774442746689-136493400.jpg)
+![The Tamarind Resort - 蓝梦岛的顶级住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774442746689-136493400.jpg)
 
-![The Tamarind Resort - 藍夢島的頂級住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774442747093-136493419.jpg)
+![The Tamarind Resort - 蓝梦岛的顶级住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774442747093-136493419.jpg)
 
-![The Tamarind Resort - 藍夢島的頂級住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774442747524-136493785.jpg)
+![The Tamarind Resort - 蓝梦岛的顶级住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774442747524-136493785.jpg)
 
-![The Tamarind Resort - 藍夢島的頂級住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774442747932-136493789.jpg)
+![The Tamarind Resort - 蓝梦岛的顶级住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774442747932-136493789.jpg)
 
-![The Tamarind Resort - 藍夢島的頂級住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774442748342-136493791.jpg)
+![The Tamarind Resort - 蓝梦岛的顶级住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774442748342-136493791.jpg)
 
-![The Tamarind Resort - 藍夢島的頂級住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774442748763-136493794.jpg)
+![The Tamarind Resort - 蓝梦岛的顶级住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774442748763-136493794.jpg)
 
-![The Tamarind Resort - 藍夢島的頂級住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774442749158-136493939.jpg)
+![The Tamarind Resort - 蓝梦岛的顶级住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774442749158-136493939.jpg)
 
-![The Tamarind Resort - 藍夢島的頂級住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774442749507-156951897.jpg)
+![The Tamarind Resort - 蓝梦岛的顶级住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774442749507-156951897.jpg)
 
 The Tamarind Resort - Nusa Lembongan 为您提供世界级的住宿体验，位于风景如画的蓝梦岛上。这间 5 星级度假村设有多种设施及服务，包含室外游泳池、健身中心、餐厅和酒吧，并提供24小时接待柜台与免费WiFi。
 
@@ -152,25 +152,25 @@ The Tamarind Resort - Nusa Lembongan 为您提供世界级的住宿体验，位�
 
 ### Ohana's Beachfront Resort 轻奢派对度假首选（🗺️ [地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![Ohana's Beachfront Resort 輕奢派對度假首選（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774442911138-158601775.jpg)
+![Ohana's Beachfront Resort 轻奢派对度假首选（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774442911138-158601775.jpg)
 
-![Ohana's Beachfront Resort 輕奢派對度假首選（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774442911549-165973210.jpg)
+![Ohana's Beachfront Resort 轻奢派对度假首选（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774442911549-165973210.jpg)
 
-![Ohana's Beachfront Resort 輕奢派對度假首選（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774442912086-185479759.jpg)
+![Ohana's Beachfront Resort 轻奢派对度假首选（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774442912086-185479759.jpg)
 
-![Ohana's Beachfront Resort 輕奢派對度假首選（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774442912611-324347692.jpeg)
+![Ohana's Beachfront Resort 轻奢派对度假首选（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774442912611-324347692.jpeg)
 
-![Ohana's Beachfront Resort 輕奢派對度假首選（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774442913204-417108962.jpeg)
+![Ohana's Beachfront Resort 轻奢派对度假首选（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774442913204-417108962.jpeg)
 
-![Ohana's Beachfront Resort 輕奢派對度假首選（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774442913929-417108969.jpeg)
+![Ohana's Beachfront Resort 轻奢派对度假首选（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774442913929-417108969.jpeg)
 
-![Ohana's Beachfront Resort 輕奢派對度假首選（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774442914422-417111419.jpeg)
+![Ohana's Beachfront Resort 轻奢派对度假首选（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774442914422-417111419.jpeg)
 
-![Ohana's Beachfront Resort 輕奢派對度假首選（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774442915049-417111422.jpeg)
+![Ohana's Beachfront Resort 轻奢派对度假首选（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774442915049-417111422.jpeg)
 
-![Ohana's Beachfront Resort 輕奢派對度假首選（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774442915591-417111967.jpeg)
+![Ohana's Beachfront Resort 轻奢派对度假首选（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774442915591-417111967.jpeg)
 
-![Ohana's Beachfront Resort 輕奢派對度假首選（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774442916172-417112013.jpeg)
+![Ohana's Beachfront Resort 轻奢派对度假首选（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774442916172-417112013.jpeg)
 
 Ohana's Beachfront Resort 拥有悠闲的海滩氛围、时尚的Boho风格客房、专属的海滩区以及两个泳池。这里提供中等价位的住宿，是一个性价比高的度假选择。
 
@@ -186,25 +186,25 @@ https://youtube.com/shorts/C1JJL-eyDRU
 
 ### Lembongan Beach Club & Resort - 私人泳池别墅+海滩俱乐部（🗺️ [地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![Lembongan Beach Club & Resort - 私人泳池別墅+海灘俱樂部（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443118679-531879503.jpg)
+![Lembongan Beach Club & Resort - 私人泳池别墅+海滩俱乐部（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443118679-531879503.jpg)
 
-![Lembongan Beach Club & Resort - 私人泳池別墅+海灘俱樂部（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443119142-500935226.jpg)
+![Lembongan Beach Club & Resort - 私人泳池别墅+海滩俱乐部（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443119142-500935226.jpg)
 
-![Lembongan Beach Club & Resort - 私人泳池別墅+海灘俱樂部（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443119486-500935235.jpg)
+![Lembongan Beach Club & Resort - 私人泳池别墅+海滩俱乐部（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443119486-500935235.jpg)
 
-![Lembongan Beach Club & Resort - 私人泳池別墅+海灘俱樂部（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443119834-531879505.jpg)
+![Lembongan Beach Club & Resort - 私人泳池别墅+海滩俱乐部（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443119834-531879505.jpg)
 
-![Lembongan Beach Club & Resort - 私人泳池別墅+海灘俱樂部（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443120250-539487752.jpg)
+![Lembongan Beach Club & Resort - 私人泳池别墅+海滩俱乐部（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443120250-539487752.jpg)
 
-![Lembongan Beach Club & Resort - 私人泳池別墅+海灘俱樂部（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443120788-539487768.jpg)
+![Lembongan Beach Club & Resort - 私人泳池别墅+海滩俱乐部（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443120788-539487768.jpg)
 
-![Lembongan Beach Club & Resort - 私人泳池別墅+海灘俱樂部（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443121265-539779379.jpg)
+![Lembongan Beach Club & Resort - 私人泳池别墅+海滩俱乐部（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443121265-539779379.jpg)
 
-![Lembongan Beach Club & Resort - 私人泳池別墅+海灘俱樂部（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443121687-539793798.jpg)
+![Lembongan Beach Club & Resort - 私人泳池别墅+海滩俱乐部（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443121687-539793798.jpg)
 
-![Lembongan Beach Club & Resort - 私人泳池別墅+海灘俱樂部（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443122075-579063500.jpg)
+![Lembongan Beach Club & Resort - 私人泳池别墅+海滩俱乐部（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443122075-579063500.jpg)
 
-![Lembongan Beach Club & Resort - 私人泳池別墅+海灘俱樂部（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443122435-579063505.jpg)
+![Lembongan Beach Club & Resort - 私人泳池别墅+海滩俱乐部（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443122435-579063505.jpg)
 
 Lembongan Beach Club & Resort 提供热带风情的度假体验，度假村内设有餐厅及俱乐部形式的游泳池，并可俯瞰白沙壮丽的Jungut Batu Beach。此度假村提供水上运动设施，并可应住客需求安排潜水及浮潜活动，让游客充分体验海岛生活。
 
@@ -218,7 +218,7 @@ Lembongan Beach Club & Resort 提供热带风情的度假体验，度假村内�
 
 ## **2.Mushroom Bay 家庭度假首选**
 
-![2.Mushroom Bay 家庭度假首選](https://images.gobaligo.id/vocus/vocus_53529b252174ee423d2a36c69be328a2.jpg)
+![2.Mushroom Bay 家庭度假首选](https://images.gobaligo.id/vocus/vocus_53529b252174ee423d2a36c69be328a2.jpg)
 
 Mushroom Bay 位于 Jungut Batu 海滩的南边。这片海湾以平静优美的海滩和亲子友善的浅水区而闻名，是带孩子的家庭最佳的住宿地点。海滩拥有细致的沙滩和浅水区，适合年幼的孩子们在安全的环境下享受海边时光。尽管这里也是巴厘岛来往蓝梦岛的第二大停靠港，因此经常会听到船只的马达声，但这片海湾的悠闲氛围依然值得一游。
 
@@ -242,25 +242,25 @@ Mushroom Bay 以其紧凑便利的布局和亲子友善的环境，成为蓝梦�
 
 ### Hai Tide Beach Resort - 海滩上的四星住宿（🗺️ [地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![Hai Tide Beach Resort - 海灘上的四星住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443486402-217395363.jpg)
+![Hai Tide Beach Resort - 海滩上的四星住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443486402-217395363.jpg)
 
-![Hai Tide Beach Resort - 海灘上的四星住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443486846-98618659.jpg)
+![Hai Tide Beach Resort - 海滩上的四星住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443486846-98618659.jpg)
 
-![Hai Tide Beach Resort - 海灘上的四星住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443487158-217395369.jpg)
+![Hai Tide Beach Resort - 海滩上的四星住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443487158-217395369.jpg)
 
-![Hai Tide Beach Resort - 海灘上的四星住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443487517-217395375.jpg)
+![Hai Tide Beach Resort - 海滩上的四星住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443487517-217395375.jpg)
 
-![Hai Tide Beach Resort - 海灘上的四星住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443487974-392504360.jpg)
+![Hai Tide Beach Resort - 海滩上的四星住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443487974-392504360.jpg)
 
-![Hai Tide Beach Resort - 海灘上的四星住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443488487-425740833.jpg)
+![Hai Tide Beach Resort - 海滩上的四星住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443488487-425740833.jpg)
 
-![Hai Tide Beach Resort - 海灘上的四星住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443488893-425741204.jpg)
+![Hai Tide Beach Resort - 海滩上的四星住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443488893-425741204.jpg)
 
-![Hai Tide Beach Resort - 海灘上的四星住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443489406-425742517.jpg)
+![Hai Tide Beach Resort - 海滩上的四星住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443489406-425742517.jpg)
 
-![Hai Tide Beach Resort - 海灘上的四星住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443489818-425744045.jpg)
+![Hai Tide Beach Resort - 海滩上的四星住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443489818-425744045.jpg)
 
-![Hai Tide Beach Resort - 海灘上的四星住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443490220-597458175.jpg)
+![Hai Tide Beach Resort - 海滩上的四星住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443490220-597458175.jpg)
 
 Hai Tide Beach Resort 位于Mushroom Bay沙滩旁，是一处面向印度洋的独特度假村，提供宁静的四星级住宿环境。度假村经过2013年的全面翻新后，传统的巴厘岛茅草屋风格的住宿设施焕然一新。
 
@@ -274,25 +274,25 @@ Hai Tide Beach Resort 位于Mushroom Bay沙滩旁，是一处面向印度洋的�
 
 ### The Acala Shri Sedana 风景绝佳（🗺️ [地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![The Acala Shri Sedana 風景絕佳（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443615776-412761812.jpg)
+![The Acala Shri Sedana 风景绝佳（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443615776-412761812.jpg)
 
-![The Acala Shri Sedana 風景絕佳（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443616616-135727499.jpg)
+![The Acala Shri Sedana 风景绝佳（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443616616-135727499.jpg)
 
-![The Acala Shri Sedana 風景絕佳（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443616943-135727592.jpg)
+![The Acala Shri Sedana 风景绝佳（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443616943-135727592.jpg)
 
-![The Acala Shri Sedana 風景絕佳（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443617348-224046039.jpg)
+![The Acala Shri Sedana 风景绝佳（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443617348-224046039.jpg)
 
-![The Acala Shri Sedana 風景絕佳（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443617679-404321113.jpg)
+![The Acala Shri Sedana 风景绝佳（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443617679-404321113.jpg)
 
-![The Acala Shri Sedana 風景絕佳（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443618249-404321115.jpg)
+![The Acala Shri Sedana 风景绝佳（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443618249-404321115.jpg)
 
-![The Acala Shri Sedana 風景絕佳（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443618593-404321116.jpg)
+![The Acala Shri Sedana 风景绝佳（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443618593-404321116.jpg)
 
-![The Acala Shri Sedana 風景絕佳（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443618951-420728496.jpg)
+![The Acala Shri Sedana 风景绝佳（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443618951-420728496.jpg)
 
-![The Acala Shri Sedana 風景絕佳（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443619374-493422591.jpg)
+![The Acala Shri Sedana 风景绝佳（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443619374-493422591.jpg)
 
-![The Acala Shri Sedana 風景絕佳（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443619702-526918233.jpg)
+![The Acala Shri Sedana 风景绝佳（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443619702-526918233.jpg)
 
 The Acala Shri Sedana 位于蓝梦岛的一个山顶，距离蘑菇海湾（Mushroom Bay）约3公里，以壮观的居高临下景观和浪漫的豪华套房闻名。度假村提供各项高级设施，让旅客享受宁静的山顶度假时光，并提供多样化的舒适房型。
 
@@ -306,25 +306,25 @@ The Acala Shri Sedana 位于蓝梦岛的一个山顶，距离蘑菇海湾（Mush
 
 ### The Palm Grove Villas 四星级住宿（🗺️ [地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![The Palm Grove Villas 四星級住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443703529-123569809.jpg)
+![The Palm Grove Villas 四星级住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443703529-123569809.jpg)
 
-![The Palm Grove Villas 四星級住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443703959-53532225.jpg)
+![The Palm Grove Villas 四星级住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443703959-53532225.jpg)
 
-![The Palm Grove Villas 四星級住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443704354-53532706.jpg)
+![The Palm Grove Villas 四星级住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443704354-53532706.jpg)
 
-![The Palm Grove Villas 四星級住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443704763-123569813.jpg)
+![The Palm Grove Villas 四星级住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443704763-123569813.jpg)
 
-![The Palm Grove Villas 四星級住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443705288-123569831.jpg)
+![The Palm Grove Villas 四星级住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443705288-123569831.jpg)
 
-![The Palm Grove Villas 四星級住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443705685-123569875.jpg)
+![The Palm Grove Villas 四星级住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443705685-123569875.jpg)
 
-![The Palm Grove Villas 四星級住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443706199-123569889.jpg)
+![The Palm Grove Villas 四星级住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443706199-123569889.jpg)
 
-![The Palm Grove Villas 四星級住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443706721-124120103.jpg)
+![The Palm Grove Villas 四星级住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443706721-124120103.jpg)
 
-![The Palm Grove Villas 四星級住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443707114-124121664.jpg)
+![The Palm Grove Villas 四星级住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443707114-124121664.jpg)
 
-![The Palm Grove Villas 四星級住宿（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774443707526-364700747.jpg)
+![The Palm Grove Villas 四星级住宿（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774443707526-364700747.jpg)
 
 The Palm Grove Villas 距离著名的蘑菇海滩（Mushroom Beach）仅100米，提供具备传统巴厘茅草屋顶和私人入口的别墅，周围景致优美且靠近多个热门潜水点，适合追求放松与冒险的旅客。
 
@@ -338,7 +338,7 @@ The Palm Grove Villas 距离著名的蘑菇海滩（Mushroom Beach）仅100米�
 
 ## **3.Dream Beach 梦幻海滩**
 
-![3.Dream Beach 夢幻海灘](https://images.gobaligo.id/vocus/vocus_2cede1c5928bd642dfc32a9cbe865f57.jpg)
+![3.Dream Beach 梦幻海滩](https://images.gobaligo.id/vocus/vocus_2cede1c5928bd642dfc32a9cbe865f57.jpg)
 
 **Dream Beach** 位于蓝梦岛的南岸，以迷人的隐秘海滩、晶莹剔透的湛蓝海水闻名，成为远离拥挤景点的理想之地。这片小型但惊艳的沙滩，四周环绕着壮丽的悬崖，沙滩柔软细腻，是晒太阳与放松的绝佳选择。Dream Beach 靠近蓝梦岛主要的观光区：距离 Jungut Batu 约 4 公里，距离 Mushroom Bay 约 1.8 公里。这里的海浪较为强劲，建议泳客谨慎下水，特别是携带幼童的家庭可能不适合在这里游泳。
 
@@ -366,31 +366,31 @@ Dream Beach 并不以夜生活闻名，相对于 Jungut Batu 或 Mushroom Bay �
 
 Dream Beach 附近的住宿选择不如 Jungut Batu 或 Mushroom Bay 多，但这里以宁静、风景优美著称。有一些酒店设有无边泳池，可以俯瞰迷人的海滩风光，特别适合追求隐秘与大自然相连的旅客。这里没有繁忙的船只交通，非常适合想要安静放松的游客。
 
-![Dream Beach 的住宿選擇](https://images.gobaligo.id/images/2026-03/1774444242748-dream-beach-nusa-lembongan-1024x682.jpeg)
+![Dream Beach 的住宿选择](https://images.gobaligo.id/images/2026-03/1774444242748-dream-beach-nusa-lembongan-1024x682.jpeg)
 
-![Dream Beach 的住宿選擇](https://images.gobaligo.id/images/2026-03/1774444271311-d_byas_dream_beach_club.jpg)
+![Dream Beach 的住宿选择](https://images.gobaligo.id/images/2026-03/1774444271311-d_byas_dream_beach_club.jpg)
 
 ### Dream Beach Huts 无边泳池大加分（🗺️ [地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![Dream Beach Huts 無邊際泳池大加分（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444314506-153871246.jpg)
+![Dream Beach Huts 无边际泳池大加分（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444314506-153871246.jpg)
 
-![Dream Beach Huts 無邊際泳池大加分（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444314861-148951276.jpg)
+![Dream Beach Huts 无边际泳池大加分（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444314861-148951276.jpg)
 
-![Dream Beach Huts 無邊際泳池大加分（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444315270-153871959.jpg)
+![Dream Beach Huts 无边际泳池大加分（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444315270-153871959.jpg)
 
-![Dream Beach Huts 無邊際泳池大加分（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444315699-153872007.jpg)
+![Dream Beach Huts 无边际泳池大加分（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444315699-153872007.jpg)
 
-![Dream Beach Huts 無邊際泳池大加分（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444316305-181470576.jpg)
+![Dream Beach Huts 无边际泳池大加分（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444316305-181470576.jpg)
 
-![Dream Beach Huts 無邊際泳池大加分（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444316661-181470583.jpg)
+![Dream Beach Huts 无边际泳池大加分（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444316661-181470583.jpg)
 
-![Dream Beach Huts 無邊際泳池大加分（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444317119-181470585.jpg)
+![Dream Beach Huts 无边际泳池大加分（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444317119-181470585.jpg)
 
-![Dream Beach Huts 無邊際泳池大加分（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444317529-181470595.jpg)
+![Dream Beach Huts 无边际泳池大加分（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444317529-181470595.jpg)
 
-![Dream Beach Huts 無邊際泳池大加分（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444317932-413721614.jpg)
+![Dream Beach Huts 无边际泳池大加分（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444317932-413721614.jpg)
 
-![Dream Beach Huts 無邊際泳池大加分（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444318337-415848748.jpg)
+![Dream Beach Huts 无边际泳池大加分（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444318337-415848748.jpg)
 
 Dream Beach Huts是一处位于Dream Beach的特色度假村，建筑采用木制结构设计，充满独特魅力。这家度假村坐落于Lembongan Island岛的南海岸，拥有自己的私人海滩区，为游客提供了一个完美的海滨度假环境。
 
@@ -404,25 +404,25 @@ Dream Beach Huts是一处位于Dream Beach的特色度假村，建筑采用木�
 
 ### Komodo Garden 轻奢精品（🗺️ [地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![Komodo Garden 輕奢精品（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444394742-32861955.jpg)
+![Komodo Garden 轻奢精品（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444394742-32861955.jpg)
 
-![Komodo Garden 輕奢精品（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444395289-32861942.jpg)
+![Komodo Garden 轻奢精品（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444395289-32861942.jpg)
 
-![Komodo Garden 輕奢精品（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444395757-32861949.jpg)
+![Komodo Garden 轻奢精品（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444395757-32861949.jpg)
 
-![Komodo Garden 輕奢精品（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444396102-32861952.jpg)
+![Komodo Garden 轻奢精品（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444396102-32861952.jpg)
 
-![Komodo Garden 輕奢精品（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444396473-32861958.jpg)
+![Komodo Garden 轻奢精品（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444396473-32861958.jpg)
 
-![Komodo Garden 輕奢精品（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444396891-32861959.jpg)
+![Komodo Garden 轻奢精品（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444396891-32861959.jpg)
 
-![Komodo Garden 輕奢精品（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444397304-32861967.jpg)
+![Komodo Garden 轻奢精品（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444397304-32861967.jpg)
 
-![Komodo Garden 輕奢精品（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444397822-32861982.jpg)
+![Komodo Garden 轻奢精品（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444397822-32861982.jpg)
 
-![Komodo Garden 輕奢精品（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444398222-32861985.jpg)
+![Komodo Garden 轻奢精品（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444398222-32861985.jpg)
 
-![Komodo Garden 輕奢精品（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444398636-32861990.jpg)
+![Komodo Garden 轻奢精品（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444398636-32861990.jpg)
 
 Komodo Garden是一家位于蓝梦岛的精品度假村，距离梦幻海滩仅550米。这家度假村提供温馨的住宿环境，并以其传统木制建筑风格闻名。
 
@@ -436,13 +436,13 @@ Komodo Garden是一家位于蓝梦岛的精品度假村，距离梦幻海滩仅5
 
 ## 4.Sandy Bay 宁静迷人的湾区
 
-![4.Sandy Bay 寧靜迷人的灣區](https://images.gobaligo.id/vocus/vocus_1b5537036ea0ba11b0f278dcb4f1ff64.jpg)
+![4.Sandy Bay 宁静迷人的湾区](https://images.gobaligo.id/vocus/vocus_1b5537036ea0ba11b0f278dcb4f1ff64.jpg)
 
 Sandy Bay坐落于蓝梦岛南部，是一个令人心醉的宁静海湾，恰好位于蘑菇湾和梦幻沙滩之间的绝佳位置。从这里前往岛上热闹的Jungutbatu海滩需要14分钟车程，大约4公里的距离；而到著名的黄桥—连接蓝梦岛和紫尼根岛的地标，则需要往东行驶约3公里。这片海湾虽然小巧，却拥有独特的魅力，柔软的白色沙滩被小巧的海湾环抱，成为追求宁静的旅人最佳选择。由于紧邻魔鬼眼泪景点，这里的海浪较为湍急，虽然不适合游泳，但这反而为这片海湾增添了几分原始的野性美。
 
 ### 美食推荐
 
-![美食推薦](https://images.gobaligo.id/vocus/vocus_3fbe2f16bdf9935ef1f695d8949749b6.png)
+![美食推荐](https://images.gobaligo.id/vocus/vocus_3fbe2f16bdf9935ef1f695d8949749b6.png)
 
 在Sandy Bay的美食体验主要集中在Sandy Bay Beach Club。这里不仅是用餐的绝佳场所，更是欣赏日落的完美地点。餐厅拥有一座令人惊艳的无边际泳池，在这里你可以一边品尝美食，一边欣赏壮丽的海景。餐厅的氛围轻松惬意，没有喧嚣的音乐，让人能真正放松享受美食与美景的完美结合。无论是下午茶时光还是浪漫晚餐，这里都能带给游客难忘的用餐体验。
 
@@ -460,25 +460,25 @@ Sandy Bay的住宿以精品风格为主，虽然选择不多，但每一家都�
 
 ### Sandy Bay 住在海滩度假村里（🗺️ [地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![Sandy Bay 住在海灘渡假村裡（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444536899-467174804.jpg)
+![Sandy Bay 住在海滩渡假村里（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444536899-467174804.jpg)
 
-![Sandy Bay 住在海灘渡假村裡（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444537242-467174791.jpg)
+![Sandy Bay 住在海滩渡假村里（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444537242-467174791.jpg)
 
-![Sandy Bay 住在海灘渡假村裡（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444537556-467174795.jpg)
+![Sandy Bay 住在海滩渡假村里（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444537556-467174795.jpg)
 
-![Sandy Bay 住在海灘渡假村裡（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444537857-467174800.jpg)
+![Sandy Bay 住在海滩渡假村里（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444537857-467174800.jpg)
 
-![Sandy Bay 住在海灘渡假村裡（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444538426-467174802.jpg)
+![Sandy Bay 住在海滩渡假村里（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444538426-467174802.jpg)
 
-![Sandy Bay 住在海灘渡假村裡（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444538828-467174812.jpg)
+![Sandy Bay 住在海滩渡假村里（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444538828-467174812.jpg)
 
-![Sandy Bay 住在海灘渡假村裡（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444539223-467174815.jpg)
+![Sandy Bay 住在海滩渡假村里（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444539223-467174815.jpg)
 
-![Sandy Bay 住在海灘渡假村裡（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444539732-531582924.jpg)
+![Sandy Bay 住在海滩渡假村里（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444539732-531582924.jpg)
 
-![Sandy Bay 住在海灘渡假村裡（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444540059-531583022.jpg)
+![Sandy Bay 住在海滩渡假村里（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444540059-531583022.jpg)
 
-![Sandy Bay 住在海灘渡假村裡（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444540372-531583060.jpg)
+![Sandy Bay 住在海滩渡假村里（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444540372-531583060.jpg)
 
 Sandy Bay是一处精致的度假胜地，以其独特的园景环境和优质的服务而闻名。这里不仅提供舒适的住宿环境，更为客人打造了一个完美的度假体验。度假村的设计注重私密性和舒适度，让客人能够在这里享受宁静惬意的假期时光。
 
@@ -492,25 +492,25 @@ Sandy Bay是一处精致的度假胜地，以其独特的园景环境和优质�
 
 ### Villa Waru One - 四房别墅（🗺️ [地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![Villa Waru One - 四房別墅（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444601532-113940825.jpg)
+![Villa Waru One - 四房别墅（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444601532-113940825.jpg)
 
-![Villa Waru One - 四房別墅（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444601882-113940739.jpg)
+![Villa Waru One - 四房别墅（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444601882-113940739.jpg)
 
-![Villa Waru One - 四房別墅（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444602227-113940749.jpg)
+![Villa Waru One - 四房别墅（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444602227-113940749.jpg)
 
-![Villa Waru One - 四房別墅（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444602600-113940777.jpg)
+![Villa Waru One - 四房别墅（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444602600-113940777.jpg)
 
-![Villa Waru One - 四房別墅（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444603013-113940783.jpg)
+![Villa Waru One - 四房别墅（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444603013-113940783.jpg)
 
-![Villa Waru One - 四房別墅（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444603424-113940794.jpg)
+![Villa Waru One - 四房别墅（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444603424-113940794.jpg)
 
-![Villa Waru One - 四房別墅（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444603747-119615035.jpg)
+![Villa Waru One - 四房别墅（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444603747-119615035.jpg)
 
-![Villa Waru One - 四房別墅（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444604146-266089427.jpg)
+![Villa Waru One - 四房别墅（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444604146-266089427.jpg)
 
-![Villa Waru One - 四房別墅（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444604559-266089499.jpg)
+![Villa Waru One - 四房别墅（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444604559-266089499.jpg)
 
-![Villa Waru One - 四房別墅（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444604973-266105768.jpg)
+![Villa Waru One - 四房别墅（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444604973-266105768.jpg)
 
 Villa Waru One是一栋位于Sandy Bay的豪华四卧室别墅，提供高端的度假体验。这座临海别墅以其宽敞的空间和优质的服务闻名，为住客提供24小时前台服务，并可协助安排旅游行程。
 
@@ -524,7 +524,7 @@ Villa Waru One是一栋位于Sandy Bay的豪华四卧室别墅，提供高端的
 
 ## 5.Tamarind Beach 低调的避风港
 
-![5.Tamarind Beach 低調的避風港](https://images.gobaligo.id/vocus/vocus_450cdadfea1fc8e2288ae567f6b68421.jpg)
+![5.Tamarind Beach 低调的避风港](https://images.gobaligo.id/vocus/vocus_450cdadfea1fc8e2288ae567f6b68421.jpg)
 
 Tamarind Beach位于两大住宿热区 Jungut Batu 和 Mushroom Bay 中间，虽不是岛上最受欢迎的住宿区域，但正是这份低调成就了它的独特魅力。这片海滩被巧妙地安置在著名的Mushroom Bay和绵长的Jungutbatu海滩之间，形成一处宁静的避风港。两侧的岩石地形为海滩提供了天然屏障，使这里的海水常年平静温和，非常适合各个程度的游泳爱好者，特别是亲子家庭的戏水选择。这片海滩的独特之处在于它能同时兼顾宁静与便利，步行即可到达周边热门景点。
 
@@ -546,25 +546,25 @@ Tamarind区域的住宿选择注重实惠与舒适的平衡。虽然住宿选择
 
 ### Morin Resort - 低调奢华的住宿选项（🗺️ [地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![Morin Resort - 低調奢華的住宿選項（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444763417-490186364.jpg)
+![Morin Resort - 低调奢华的住宿选项（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444763417-490186364.jpg)
 
-![Morin Resort - 低調奢華的住宿選項（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444763944-459481765.jpg)
+![Morin Resort - 低调奢华的住宿选项（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444763944-459481765.jpg)
 
-![Morin Resort - 低調奢華的住宿選項（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444764685-489369796.jpg)
+![Morin Resort - 低调奢华的住宿选项（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444764685-489369796.jpg)
 
-![Morin Resort - 低調奢華的住宿選項（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444765104-489369801.jpg)
+![Morin Resort - 低调奢华的住宿选项（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444765104-489369801.jpg)
 
-![Morin Resort - 低調奢華的住宿選項（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444765637-489370029.jpg)
+![Morin Resort - 低调奢华的住宿选项（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444765637-489370029.jpg)
 
-![Morin Resort - 低調奢華的住宿選項（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444765981-489370031.jpg)
+![Morin Resort - 低调奢华的住宿选项（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444765981-489370031.jpg)
 
-![Morin Resort - 低調奢華的住宿選項（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444766468-490184069.jpg)
+![Morin Resort - 低调奢华的住宿选项（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444766468-490184069.jpg)
 
-![Morin Resort - 低調奢華的住宿選項（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444766911-490184107.jpg)
+![Morin Resort - 低调奢华的住宿选项（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444766911-490184107.jpg)
 
-![Morin Resort - 低調奢華的住宿選項（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444767406-490184122.jpg)
+![Morin Resort - 低调奢华的住宿选项（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444767406-490184122.jpg)
 
-![Morin Resort - 低調奢華的住宿選項（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444767888-490186423.jpg)
+![Morin Resort - 低调奢华的住宿选项（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444767888-490186423.jpg)
 
 Morin Resort是一家位于蓝梦岛的精品度假村，以其绝美的海景和精致的服务而闻名。度假村提供多种类型的别墅住宿选择，包括家庭别墅、海景别墅和私人泳池别墅，能够满足不同旅客的需求。度假村的设计和服务均获得住客的高度赞赏，特别是其专业友善的工作团队。
 
@@ -578,25 +578,25 @@ Morin Resort是一家位于蓝梦岛的精品度假村，以其绝美的海景�
 
 ### Lembongan Cliff Villas（🗺️ [地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![Lembongan Cliff Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444831043-121250967.jpg)
+![Lembongan Cliff Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444831043-121250967.jpg)
 
-![Lembongan Cliff Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444831865-440274899.jpg)
+![Lembongan Cliff Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444831865-440274899.jpg)
 
-![Lembongan Cliff Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444832315-11231708.jpg)
+![Lembongan Cliff Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444832315-11231708.jpg)
 
-![Lembongan Cliff Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444832726-12595608.jpg)
+![Lembongan Cliff Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444832726-12595608.jpg)
 
-![Lembongan Cliff Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444833049-52530794.jpg)
+![Lembongan Cliff Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444833049-52530794.jpg)
 
-![Lembongan Cliff Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444833432-116841637.jpg)
+![Lembongan Cliff Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444833432-116841637.jpg)
 
-![Lembongan Cliff Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444833897-117635370.jpg)
+![Lembongan Cliff Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444833897-117635370.jpg)
 
-![Lembongan Cliff Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444834341-121249462.jpg)
+![Lembongan Cliff Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444834341-121249462.jpg)
 
-![Lembongan Cliff Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444834676-121250708.jpg)
+![Lembongan Cliff Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444834676-121250708.jpg)
 
-![Lembongan Cliff Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444835093-121250891.jpg)
+![Lembongan Cliff Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444835093-121250891.jpg)
 
 Lembongan Cliff Villas是一家坐落于峭壁上的豪华度假村，以其令人惊艳的美景和多样化的住宿选择而闻名。度假村提供一房和两房别墅套房，特别适合家庭旅客入住。建筑依山而建，环绕于热带花园之中，为客人营造出宁静优雅的度假氛围。
 
@@ -610,21 +610,21 @@ Lembongan Cliff Villas是一家坐落于峭壁上的豪华度假村，以其令�
 
 ### Lembongan Harmony Villas（🗺️ [地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![Lembongan Harmony Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444903987-215404338.jpg)
+![Lembongan Harmony Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444903987-215404338.jpg)
 
-![Lembongan Harmony Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444904387-130151521.jpg)
+![Lembongan Harmony Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444904387-130151521.jpg)
 
-![Lembongan Harmony Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444904806-130196873.jpg)
+![Lembongan Harmony Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444904806-130196873.jpg)
 
-![Lembongan Harmony Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444905196-130198781.jpg)
+![Lembongan Harmony Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444905196-130198781.jpg)
 
-![Lembongan Harmony Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444905546-464066109.jpg)
+![Lembongan Harmony Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444905546-464066109.jpg)
 
-![Lembongan Harmony Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444905929-555749507.jpg)
+![Lembongan Harmony Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444905929-555749507.jpg)
 
-![Lembongan Harmony Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444906328-555749776.jpg)
+![Lembongan Harmony Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444906328-555749776.jpg)
 
-![Lembongan Harmony Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774444906745-555751044.jpg)
+![Lembongan Harmony Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774444906745-555751044.jpg)
 
 Lembongan Harmony Villas 是许多初次前来蓝梦岛的旅客理想住宿选择之一。位于山顶的别墅享有壮丽的景色，远眺 Jungut Batu Beach 以及阿贡火山（Mt. Agung），为旅客带来震撼的视觉体验。这里的一卧室和两卧室别墅设有私人跳水池，是热门的住宿选择，通常需要提前数月预订。
 
@@ -638,7 +638,7 @@ Lembongan Harmony Villas 是许多初次前来蓝梦岛的旅客理想住宿选�
 
 ## **6.Nusa Ceningan -金银岛**
 
-![6.Nusa Ceningan -金銀島](https://images.gobaligo.id/vocus/vocus_c824e22f70b4f9dccca3dc1971f175a6.png)
+![6.Nusa Ceningan -金银岛](https://images.gobaligo.id/vocus/vocus_c824e22f70b4f9dccca3dc1971f175a6.png)
 
 **Nusa Ceningan（金银岛）** 位于蓝梦岛东南方，与更大的努沙佩尼达岛（Nusa Penida）相隔不远，与蓝梦岛之间则由著名的黄色桥梁相连。这座桥梁不仅是金银岛的标志性景点，也成为连接两岛的便利交通枢纽。金银岛相比蓝梦岛更加宁静，非常适合想要远离尘嚣、享受偏远隐秘氛围的旅客。
 
@@ -649,11 +649,11 @@ Lembongan Harmony Villas 是许多初次前来蓝梦岛的旅客理想住宿选�
 - **穿越黄色桥梁**：驾车或步行穿越这座知名的黄色桥梁（Yellow Bridge），连接蓝梦岛与金银岛的必游景点。
 - **探索蓝色潟湖（Blue Lagoon）**：金银岛上的蓝色潟湖以壮观的海景闻名，清澈湛蓝的海水映衬着悬崖，是拍照打卡的理想之地。
 
-![必做活動推薦](https://images.gobaligo.id/vocus/vocus_40df0be93358669e693c1cc77aa919be.jpg)
+![必做活动推荐](https://images.gobaligo.id/vocus/vocus_40df0be93358669e693c1cc77aa919be.jpg)
 
 - **造访 Sea Breeze Cafe**：这家咖啡馆提供美味餐点，位置优越，海景一流，非常适合放松享受轻松的下午时光。
 
-![必做活動推薦](https://images.gobaligo.id/vocus/vocus_f45f1e5afcba5c9631cc572a74cc9214.jpg)
+![必做活动推荐](https://images.gobaligo.id/vocus/vocus_f45f1e5afcba5c9631cc572a74cc9214.jpg)
 
 - 更多金银岛的滨海俱乐部，请看我们的攻略推荐：[蓝梦岛与金银岛的28家最佳餐厅、酒吧、海滩俱乐部推荐](/zh-cn/blog/nusa-lembongan-restaurants/)
 
@@ -663,25 +663,25 @@ Lembongan Harmony Villas 是许多初次前来蓝梦岛的旅客理想住宿选�
 
 ### Blue Lagoon Avia Villas（🗺️ [地图位置](https://www.google.com/maps/d/u/0/edit?mid=1lWr3PTNRvmh44nr_WsTJ-PsnZLtSC30&usp=sharing)）
 
-![Blue Lagoon Avia Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774445000420-222487082.jpg)
+![Blue Lagoon Avia Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774445000420-222487082.jpg)
 
-![Blue Lagoon Avia Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774445000777-222489183.jpg)
+![Blue Lagoon Avia Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774445000777-222489183.jpg)
 
-![Blue Lagoon Avia Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774445001167-265341441.jpg)
+![Blue Lagoon Avia Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774445001167-265341441.jpg)
 
-![Blue Lagoon Avia Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774445001544-265341443.jpg)
+![Blue Lagoon Avia Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774445001544-265341443.jpg)
 
-![Blue Lagoon Avia Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774445002105-265341454.jpg)
+![Blue Lagoon Avia Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774445002105-265341454.jpg)
 
-![Blue Lagoon Avia Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774445002534-265341467.jpg)
+![Blue Lagoon Avia Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774445002534-265341467.jpg)
 
-![Blue Lagoon Avia Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774445003046-265341517.jpg)
+![Blue Lagoon Avia Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774445003046-265341517.jpg)
 
-![Blue Lagoon Avia Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774445003546-265341754.jpg)
+![Blue Lagoon Avia Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774445003546-265341754.jpg)
 
-![Blue Lagoon Avia Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774445003938-265341981.jpg)
+![Blue Lagoon Avia Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774445003938-265341981.jpg)
 
-![Blue Lagoon Avia Villas（ 地圖位置）](https://images.gobaligo.id/images/2026-03/1774445004350-266914453.jpg)
+![Blue Lagoon Avia Villas（ 地图位置）](https://images.gobaligo.id/images/2026-03/1774445004350-266914453.jpg)
 
 Blue Lagoon Avia Villas 位于美丽的蓝色潟湖（Blue Lagoon），为旅客提供一卧室和两卧室的私人泳池别墅选择，并设有共享无边泳池和餐厅。这里的景观壮丽、气氛悠闲，是探索努沙切宁安（Nusa Ceningan）岛的理想选择。
 
@@ -695,7 +695,7 @@ Blue Lagoon Avia Villas 位于美丽的蓝色潟湖（Blue Lagoon），为旅客
 
 ## 蓝梦岛攻略地图
 
-![藍夢島攻略地圖](https://images.gobaligo.id/vocus/vocus_2aabc8867ff2279da8bff154396cf2b5.png)
+![蓝梦岛攻略地图](https://images.gobaligo.id/vocus/vocus_2aabc8867ff2279da8bff154396cf2b5.png)
 
 所有景点、美食、住宿标注的蓝梦岛攻略地图
 

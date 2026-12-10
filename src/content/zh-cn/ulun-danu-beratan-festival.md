@@ -21,15 +21,15 @@ _srcHash: 5e393941750bd03afb96d864044c7a88
 
 随着2025年观光旺季到来，巴厘岛政府与观光业者积极推动一系列文化庆典与传统表演，期望通过这些活动让更多游客深入体验巴厘传统文化。
 
-![峇里島迎接觀光旺季，文化活動全面啟動](https://images.gobaligo.id/vocus/vocus_0939636b4612bd87b9e4362e9fdfeea5.jpg)
+![峇里岛迎接观光旺季，文化活动全面启动](https://images.gobaligo.id/vocus/vocus_0939636b4612bd87b9e4362e9fdfeea5.jpg)
 
-![峇里島迎接觀光旺季，文化活動全面啟動](https://images.gobaligo.id/vocus/vocus_b33b8b112e2aa14e7269e2b8ee2884c5.jpg)
+![峇里岛迎接观光旺季，文化活动全面启动](https://images.gobaligo.id/vocus/vocus_b33b8b112e2aa14e7269e2b8ee2884c5.jpg)
 
 ### 水神庙简介
 
 水神庙（Pura Ulun Danu Beratan）坐落在布拉坦湖畔，自17世纪以来便供奉水女神德维·达努（Dewi Danu），象征巴厘岛对湖泊与河川水源的敬畏，也反映了水资源对农业灌溉、丰收与整岛粮食安全的重要地位。作为岛上九座「Kahyangan Jagat」方向坛场之一，它不仅是信仰中心，也实际参与调配灌溉水道，透过「Āgama Tirta」（水教）与「Tri Hita Karana」理念维系天地、人与神之间的和谐。寺内同时融入佛塔元素，展现多元宗教共存的社会风貌，加上其浮于湖面的壮丽景致，成为巴厘岛文化、宗教与自然美学完美交会的象征。
 
-![印尼紙鈔50,000元象徵圖案](https://images.gobaligo.id/vocus/vocus_7d511ea1af01636c9ddf9fc9c213d0fc.jpg)
+![印尼纸钞50,000元象征图案](https://images.gobaligo.id/vocus/vocus_7d511ea1af01636c9ddf9fc9c213d0fc.jpg)
 
 印尼纸钞50,000元象征图案
 
@@ -47,7 +47,7 @@ Gebogan是一种供奉用的传统花果塔，象征着感恩与祝福。每天�
 
 ### **同步推出Kecak与Barong表演，文化魅力加倍**
 
-![同步推出Kecak與Barong表演，文化魅力加倍](https://images.gobaligo.id/vocus/vocus_b705323d70d8400b29ebbfa065a12e47.jpg)
+![同步推出Kecak与Barong表演，文化魅力加倍](https://images.gobaligo.id/vocus/vocus_b705323d70d8400b29ebbfa065a12e47.jpg)
 
 除了Gebogan游行，主办单位也准备了Kecak与Barong舞等传统表演，为旅客带来更多元的文化体验。具体时间表将陆续在官方社群平台公布。
 
@@ -63,7 +63,7 @@ Gebogan是一种供奉用的传统花果塔，象征着感恩与祝福。每天�
 
 ### 更多乌布吃喝玩乐介绍
 
-![更多烏布吃喝玩樂介紹](https://images.gobaligo.id/vocus/vocus_fd111e3e7cdcc264415ab156ab6988dd.jpg)
+![更多乌布吃喝玩乐介绍](https://images.gobaligo.id/vocus/vocus_fd111e3e7cdcc264415ab156ab6988dd.jpg)
 
 乌布（Ubud）是巴厘岛的文化与艺术中心，以绿意盎然的梯田、静谧的丛林以及深厚的传统文化吸引着无数旅人。这里是放松身心的理想之地。无论是探索当地传统、享受自然美景、还是各种有趣刺激的户外活动美食+美景的独特体验，乌布都能带给您独特的感动！想了解更多乌布攻略？[请点击这里](/zh-cn/blog/ubud-guide/)
 

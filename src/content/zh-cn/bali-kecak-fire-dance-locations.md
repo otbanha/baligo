@@ -24,7 +24,7 @@ lang: zh-cn
 _srcHash: 4d52a3a889a838287aa7b6f67aaad13e
 ---
 
-![【峇里島必看】卡恰火舞 (Kecak Fire Dance) 六大表演地點：懸崖日落、千年古廟與神話震撼](https://images.gobaligo.id/vocus/vocus_595599fd567f9984fb83ddbb02a717ea.jpg)
+![【峇里岛必看】卡恰火舞 (Kecak Fire Dance) 六大表演地点：悬崖日落、千年古庙与神话震撼](https://images.gobaligo.id/vocus/vocus_595599fd567f9984fb83ddbb02a717ea.jpg)
 
 ## 巴厘岛文化表演的亮点
 
@@ -50,7 +50,7 @@ Kecak 起源于20世纪30年代，由巴厘岛艺术家Wayan Limbak与德国画�
 
 ### **1. Uluwatu Temple（乌鲁瓦图庙）**
 
-![1. Uluwatu Temple（烏魯瓦圖廟）](https://images.gobaligo.id/vocus/vocus_d5e4a9cfe8e4f59216a21b8f25ca0d52.jpg)
+![1. Uluwatu Temple（乌鲁瓦图庙）](https://images.gobaligo.id/vocus/vocus_d5e4a9cfe8e4f59216a21b8f25ca0d52.jpg)
 
 在乌鲁瓦图庙欣赏Kecak火舞是一场视觉与精神的双重盛宴。这座坐落在悬崖顶端的寺庙，背靠印度洋，夕阳余晖映衬着演员的表演，营造出无与伦比的魔幻氛围。
 
@@ -69,7 +69,7 @@ Kecak 起源于20世纪30年代，由巴厘岛艺术家Wayan Limbak与德国画�
 
 ### **2. Tanah Lot（海神庙）**
 
-![2. Tanah Lot（海神廟）](https://images.gobaligo.id/vocus/vocus_57393ae17287c457acd6b3903fbd2e82.jpg)
+![2. Tanah Lot（海神庙）](https://images.gobaligo.id/vocus/vocus_57393ae17287c457acd6b3903fbd2e82.jpg)
 
 海神庙以其壮丽的海岸景观闻名，而这里的 Kecak 表演更是将自然与文化完美结合。随着潮水涨退，舞者在火光下演绎出扣人心弦的神话故事。
 
@@ -80,7 +80,7 @@ Kecak 起源于20世纪30年代，由巴厘岛艺术家Wayan Limbak与德国画�
 
 ### **3. Melasti Beach（美拉斯提海滩）**
 
-![3. Melasti Beach（美拉斯提海灘）](https://images.gobaligo.id/vocus/vocus_36a5d659d6f423d7b06381d74432f96e.png)
+![3. Melasti Beach（美拉斯提海滩）](https://images.gobaligo.id/vocus/vocus_36a5d659d6f423d7b06381d74432f96e.png)
 
 如果您偏好更私密的观赏体验，美拉斯提海滩是理想选择。这里的 Kecak 表演以宁静的海洋为背景，为观众带来放松而独特的文化之旅。
 
@@ -93,7 +93,7 @@ Kecak 起源于20世纪30年代，由巴厘岛艺术家Wayan Limbak与德国画�
 
 ### **4. GWK Cultural Park（GWK文化公园）**
 
-![4. GWK Cultural Park（GWK文化公園）](https://images.gobaligo.id/vocus/vocus_001451924cc9b57aec59375420a24d76.jpg)
+![4. GWK Cultural Park（GWK文化公园）](https://images.gobaligo.id/vocus/vocus_001451924cc9b57aec59375420a24d76.jpg)
 
 神鹰广场文化公园的Kecak表演，融合了Ogoh-Ogoh传统，为观众带来充满震撼力的艺术和文化体验。
 
@@ -105,7 +105,7 @@ Kecak 起源于20世纪30年代，由巴厘岛艺术家Wayan Limbak与德国画�
 
 ### **5. Discovery Mall（探索购物中心）**
 
-![5. Discovery Mall（探索購物中心）](https://images.gobaligo.id/vocus/vocus_765b3d6e280d63d9374bb817f5993d4a.jpg)
+![5. Discovery Mall（探索购物中心）](https://images.gobaligo.id/vocus/vocus_765b3d6e280d63d9374bb817f5993d4a.jpg)
 
 想在购物与美食之余欣赏传统表演？探索购物中心每周四提供的免费 Kecak 舞蹈，是体验巴厘岛文化的轻松选择。
 
@@ -115,7 +115,7 @@ Kecak 起源于20世纪30年代，由巴厘岛艺术家Wayan Limbak与德国画�
 
 ### **6. Fire Dance Bali（乌布皇宫附近）**
 
-![6. Fire Dance Bali（烏布皇宮附近）](https://images.gobaligo.id/vocus/vocus_ae6916c01b4ace61282a069171a54b00.png)
+![6. Fire Dance Bali（乌布皇宫附近）](https://images.gobaligo.id/vocus/vocus_ae6916c01b4ace61282a069171a54b00.png)
 
 位于乌布皇宫附近的 Fire Dance Bali，为游客提供一场迷人的 Kecak 火舞表演，展现巴厘岛的文化精髓。这里的表演气氛亲密而热情，适合所有年龄层的观众。
 

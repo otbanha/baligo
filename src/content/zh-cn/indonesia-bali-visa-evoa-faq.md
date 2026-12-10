@@ -18,7 +18,7 @@ category:
 lang: zh-cn
 _srcHash: 6346bf7bef51f740bba4dbc06dbd991c
 ---
-![2025最新版印尼/峇里島入境簽證&電子簽證eVoA 填寫相關 FAQ](https://images.gobaligo.id/vocus/vocus_d3fe29fb0bf4ee0c337c1560d8efee0f.jpg)
+![2025最新版印尼/峇里岛入境签证&电子签证eVoA 填写相关 FAQ](https://images.gobaligo.id/vocus/vocus_d3fe29fb0bf4ee0c337c1560d8efee0f.jpg)
 
 
 

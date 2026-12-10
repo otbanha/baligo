@@ -23,7 +23,7 @@ _srcHash: 5c20cc466fa764515dedad6d7296794c
 
 巴厘岛是印尼最著名的旅游胜地，每年吸引来自世界各地的旅客前往观光。对于非东盟国家的外国旅客来说，入境巴厘岛必须申请落地签证或事先办理电子签证。那么，哪一种方式比较好呢？
 
-![選擇要辦落地簽還是電子簽證  圖源：Tensor Arts AI繪圖](https://images.gobaligo.id/vocus/vocus_43f518b4a77a87e9964e63bcd37f7388.png)
+![选择要办落地签还是电子签证  图源：Tensor Arts AI绘图](https://images.gobaligo.id/vocus/vocus_43f518b4a77a87e9964e63bcd37f7388.png)
 
 [选择要办落地签还是电子签证 图源：Tensor Arts AI绘图](https://tensor.art/images/668525124623917562?post_id=668525124619723259&source_id=nzi1pVnglEW1o_Isbnfy9xQj)
 
@@ -37,7 +37,7 @@ _srcHash: 5c20cc466fa764515dedad6d7296794c
 
 如果你下飞机的时候恰巧有欧美航线抵达，这些来自欧美的旅客大多没有申请电子签证，这时人工缴费、核发落地签的柜台就会大排长龙，排完落地签证还要再排一个移民局护照盖章。是不是要浪费这么多度假的美好时光请自行权衡！
 
-![你永遠無法預估什麼時候會大排長龍！  圖源：Tensor Arts AI繪圖](https://images.gobaligo.id/vocus/vocus_6cae864936c72ebf9cd2ca062a5aa678.png)
+![你永远无法预估什么时候会大排长龙！  图源：Tensor Arts AI绘图](https://images.gobaligo.id/vocus/vocus_6cae864936c72ebf9cd2ca062a5aa678.png)
 
 [你永远无法预估什么时候会大排长龙！ 图源：Tensor Arts AI绘图](https://tensor.art/images/668525124623917562?post_id=668525124619723259&source_id=nzi1pVnglEW1o_Isbnfy9xQj)
 
@@ -56,9 +56,9 @@ _srcHash: 5c20cc466fa764515dedad6d7296794c
 
 ## 请看我们的制表说明：
 
-![請看我們的製表說明：](https://images.gobaligo.id/vocus/vocus_ab3ae48c92112bc243f6e0e137c2d56e.png)
+![请看我们的制表说明：](https://images.gobaligo.id/vocus/vocus_ab3ae48c92112bc243f6e0e137c2d56e.png)
 
-![享受度假的美好時光！  圖源：Tensor Arts AI繪圖](https://images.gobaligo.id/vocus/vocus_90734e22be476c8786cee5ddd6be88c2.png)
+![享受度假的美好时光！  图源：Tensor Arts AI绘图](https://images.gobaligo.id/vocus/vocus_90734e22be476c8786cee5ddd6be88c2.png)
 
 [享受度假的美好时光！ 图源：Tensor Arts AI绘图](https://tensor.art/images/668525124623917562?post_id=668525124619723259&source_id=nzi1pVnglEW1o_Isbnfy9xQj)
 

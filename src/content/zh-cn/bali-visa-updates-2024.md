@@ -21,7 +21,7 @@ _srcHash: 0ff8e4b8eaee40e0a5c6cc0f77cfa358
 
 印尼移民局近日对外公布重大签证改革内容，旨在打击非法活动并简化签证流程。原本复杂的签证类别将进行合并，提供更清晰、统一的制度框架。
 
-![印尼移民局釐清峇里島簽證新規：遊客必看更新](https://images.gobaligo.id/vocus/vocus_64d9be4decc22cde17ee06eb3a9c4b74.png)
+![印尼移民局厘清峇里岛签证新规：游客必看更新](https://images.gobaligo.id/vocus/vocus_64d9be4decc22cde17ee06eb3a9c4b74.png)
 
 ### **签证类别整合详情**
 
@@ -66,7 +66,7 @@ _srcHash: 0ff8e4b8eaee40e0a5c6cc0f77cfa358
 
 ## **eVoA电子落地签证：延长制度新变化**
 
-![eVoA電子落地簽證：延長制度新變化](https://images.gobaligo.id/vocus/vocus_899aeed13fc6814f83802e4104d0f103.png)
+![eVoA电子落地签证：延长制度新变化](https://images.gobaligo.id/vocus/vocus_899aeed13fc6814f83802e4104d0f103.png)
 
 随着印尼推动数字化移民流程，**电子落地签证（eVoA）** 成为目前最便捷、最常见的旅游入境方式之一，特别适合国际旅客前往如 **巴厘岛（Bali）** 等观光胜地。
 

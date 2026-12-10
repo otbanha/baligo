@@ -29,7 +29,7 @@ _translateIncomplete: true
 
 这次行程最让我们感动的，除了美景，还有我们的包车司机 Gede Arimbawa！他不仅贴心，还非常善良且热心。尊重我们的行程安排，并在适当的时候给出一些实用建议，让我们在巴厘岛的几天都非常顺利。无论是提醒我们交通时间，还是帮忙预订餐厅、活动，他的服务都让人无比安心。这么好的司机推荐给大家！🥰
 
-![1. 包車司機推薦：Gede Arimbawa](https://images.gobaligo.id/vocus/vocus_9c6297afa65717ca1de714d7b83a7289.jpg)
+![1. 包车司机推荐：Gede Arimbawa](https://images.gobaligo.id/vocus/vocus_9c6297afa65717ca1de714d7b83a7289.jpg)
 
 Gede 在社团拥有超多好评！[请参考这里](/zh-cn/blog/bali-private-car-drivers-guide/)
 
@@ -61,9 +61,9 @@ Gede 在社团拥有超多好评！[请参考这里](/zh-cn/blog/bali-private-ca
 
 由于我们这次行程还包括跳岛，因此在巴厘岛的时间只有三天。但我们却选择了三个不同的区域去游览，结果每天都在堵车中度过。如果你想要多逛一些地方，建议选择在同一区域待1-2天，这样才不会把宝贵的时间浪费在路上。
 
-> 編按：盡量小區域的移動才是峇里島旅遊的王道啊！請看「[峇里島分區攻略](/zh-cn/blog/?cat=%E5%B3%87%E9%87%8C%E5%B3%B6%E5%88%86%E5%8D%80%E6%94%BB%E7%95%A5)」
+> 编按：尽量小区域的移动才是峇里岛旅游的王道啊！请看「[峇里岛分区攻略](/zh-cn/blog/?cat=%E5%B3%87%E9%87%8C%E5%B3%B6%E5%88%86%E5%8D%80%E6%94%BB%E7%95%A5)」
 
-![烏魯瓦圖火舞的門票可以在網上先買好（Sandra Yun提供）](https://images.gobaligo.id/vocus/vocus_d3a5a16996aa1d2906eea06f2716a19c.jpg)
+![乌鲁瓦图火舞的门票可以在网上先买好（Sandra Yun提供）](https://images.gobaligo.id/vocus/vocus_d3a5a16996aa1d2906eea06f2716a19c.jpg)
 
 [乌鲁瓦图火舞的门票可以在网上先买好（Sandra Yun提供）](/zh-cn/blog/kecak-fire-dance-bali/)
 
@@ -107,7 +107,7 @@ https://youtube.com/shorts/tHRxnJqxqbw
 
 我们的科莫多岛跳岛行程是在Klook上预订的，价格相当实惠，安排也很不错。建议出发前先询问住宿酒店是否提供接送服务，因为有些偏远地区可能无法接送。
 
-![科摩多島 （Sandra Yun提供）](https://images.gobaligo.id/vocus/vocus_50a0af9b9c6ed8695c89bfbc61a9c6c3.jpg)
+![科摩多岛 （Sandra Yun提供）](https://images.gobaligo.id/vocus/vocus_50a0af9b9c6ed8695c89bfbc61a9c6c3.jpg)
 
 科莫多岛 （Sandra Yun提供）
 
@@ -131,7 +131,7 @@ https://youtu.be/GivvqCXp11A
 
 > 编按，用手机叫车就可以避免这种情况发生喔：[在印尼/巴厘岛旅行，一定要下载的APP：Gojek全攻略](/zh-cn/blog/gojek-bali-guide/)
 
-![13. 騎士騙局要小心！](https://images.gobaligo.id/vocus/vocus_132b0fdbdbd2b8f1e37a9dc51b38bd58.png)
+![13. 骑士骗局要小心！](https://images.gobaligo.id/vocus/vocus_132b0fdbdbd2b8f1e37a9dc51b38bd58.png)
 
 以上是我们这次旅程的一些经验，还有很多细节没有来得及分享，有想到的我会再补充！再次感谢我们的司机Gede，虽然后三天我们去了别的岛，但他依然保持联系，随时帮我们解决问题。这次旅程虽然有些波折，但总体来说非常愉快！如果你也有计划去巴厘岛，以上这些建议希望对你有帮助，祝旅途愉快！💼🌞
 

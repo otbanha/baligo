@@ -28,7 +28,7 @@ _srcHash: 6f7068941d0cbce3f67f1c28cf6b3a00
 
 ## 全新奢华体验：voco Bali Seminyak
 
-![全新奢華體驗：voco Bali Seminyak](https://images.gobaligo.id/vocus/vocus_2a13d00251979ae10e03211a317d3c15.jpg)
+![全新奢华体验：voco Bali Seminyak](https://images.gobaligo.id/vocus/vocus_2a13d00251979ae10e03211a317d3c15.jpg)
 
 巴厘岛作为全球最受欢迎的旅游目的地之一，每年吸引无数旅客前来探索其独特的自然美景与文化魅力。2025年，巴厘岛迎来了一座全新的四星奢华酒店——**voco Bali Seminyak**，为旅客提供一个全新的度假选择。这家酒店由印尼知名企业集团**Mayapada Group**与全球酒店业巨头**IHG Hotels & Resorts**联手打造，成为voco品牌在印尼的首个据点，为旅客带来独特的住宿体验。
 
@@ -36,13 +36,13 @@ _srcHash: 6f7068941d0cbce3f67f1c28cf6b3a00
 
 voco是IHG旗下增长最快的奢华酒店品牌，以其独特的设计风格、贴心的服务以及对可持续发展的承诺而闻名。voco Bali Seminyak延续这一品牌理念，为旅客提供高品质的住宿体验。酒店拥有**162间客房**，设计上融合了现代风格与巴厘岛传统元素，并特别注重环保与可持续发展，让旅客在享受奢华的同时，也能为环境尽一份心力。
 
-![關於voco品牌](https://images.gobaligo.id/vocus/vocus_3f1a125fae466831ced7da24a07703a7.jpg)
+![关于voco品牌](https://images.gobaligo.id/vocus/vocus_3f1a125fae466831ced7da24a07703a7.jpg)
 
-![關於voco品牌](https://images.gobaligo.id/vocus/vocus_e1d2e9ee0f77f77c6f5af6706cef4b64.jpg)
+![关于voco品牌](https://images.gobaligo.id/vocus/vocus_e1d2e9ee0f77f77c6f5af6706cef4b64.jpg)
 
-![關於voco品牌](https://images.gobaligo.id/vocus/vocus_e554aecf583bfb1f6bd7e652f122ae08.jpg)
+![关于voco品牌](https://images.gobaligo.id/vocus/vocus_e554aecf583bfb1f6bd7e652f122ae08.jpg)
 
-![關於voco品牌](https://images.gobaligo.id/vocus/vocus_fb90abf39086a64849abbc575fae96f7.jpg)
+![关于voco品牌](https://images.gobaligo.id/vocus/vocus_fb90abf39086a64849abbc575fae96f7.jpg)
 
 ## 酒店设施与服务
 
@@ -53,11 +53,11 @@ voco Bali Seminyak不仅提供舒适的住宿环境，还配备了多样化的�
 - **健身俱乐部**：让旅客在度假期间也能保持健康生活。
 - **游泳池**：让旅客在阳光下放松身心，享受巴厘岛的热带风情。
 
-![酒店設施與服務](https://images.gobaligo.id/vocus/vocus_bebc6d292929835b582f75f2f4c9e2c8.jpg)
+![酒店设施与服务](https://images.gobaligo.id/vocus/vocus_bebc6d292929835b582f75f2f4c9e2c8.jpg)
 
-![酒店設施與服務](https://images.gobaligo.id/vocus/vocus_7e26b7ad7f70214ebc0564c722e50a51.jpg)
+![酒店设施与服务](https://images.gobaligo.id/vocus/vocus_7e26b7ad7f70214ebc0564c722e50a51.jpg)
 
-![酒店設施與服務](https://images.gobaligo.id/vocus/vocus_fd28c38150095846deaf31a9f191f240.jpg)
+![酒店设施与服务](https://images.gobaligo.id/vocus/vocus_fd28c38150095846deaf31a9f191f240.jpg)
 
 ## 地理位置优越
 
@@ -75,7 +75,7 @@ voco Bali Seminyak的开业为巴厘岛的旅游业注入新的活力，为旅�
 
 ## 更多水明漾吃喝玩乐介绍
 
-![更多水明漾吃喝玩樂介紹](https://images.gobaligo.id/vocus/vocus_366287b60b610bfff45aea753d91ba55.jpg)
+![更多水明漾吃喝玩乐介绍](https://images.gobaligo.id/vocus/vocus_366287b60b610bfff45aea753d91ba55.jpg)
 
 [水明漾完整攻略](/zh-cn/blog/seminyak-guide/)
 

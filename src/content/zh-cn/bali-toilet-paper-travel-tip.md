@@ -21,7 +21,7 @@ _srcHash: 7c2f64e52a248e36a01acb86729095f8
 
 巴厘岛是一个充满惊喜和奇幻的旅游胜地，但对于一些游客来说，面对当地的卫生习惯可能会感到困惑和不解。其中一个最让台湾人无法接受的文化差异就是他们用来大便后清理屁股的 - 「屁股枪（bum gun）」。
 
-![印尼/峇里島旅遊請自備衛生紙！](https://images.gobaligo.id/vocus/vocus_d3ec54a485047d9aca008c31271be6cc.jpg)
+![印尼/峇里岛旅游请自备卫生纸！](https://images.gobaligo.id/vocus/vocus_d3ec54a485047d9aca008c31271be6cc.jpg)
 
 预订、省钱就看这里：
 

@@ -24,7 +24,7 @@ _srcHash: dcb5f2a6e1a04bbf8fe85bf0b953f644
 
 Lumeira Wellness Bali 是一个结合社交与健康理念的综合养生空间，位于巴厘岛的 Nuanu Creative City里面。这里不仅提供多元化的疗愈服务，还致力于创造一个让人与自然、与他人建立深刻连结的环境。Lumeira 的设计理念是通过精心策划的设施与疗程，帮助人们恢复身心的平衡，并在巴厘岛的自然美景中获得深层的放松。
 
-![【Nuanu景點】全球最大的木火熱蒸氣浴SPA - Lumeira Wellness Bali](https://images.gobaligo.id/vocus/vocus_1e90b17b35924ceaeec7d4b7f0372d09.jpg)
+![【Nuanu景点】全球最大的木火热蒸气浴SPA - Lumeira Wellness Bali](https://images.gobaligo.id/vocus/vocus_1e90b17b35924ceaeec7d4b7f0372d09.jpg)
 
 ### 特色设施与服务
 
@@ -39,12 +39,12 @@ Lumeira Wellness Bali 是一个结合社交与健康理念的综合养生空间�
 - **无限音疗银河池与冷热水疗池**  
   Lumeira 的泳池区包括一个65平方米的无限音疗银河池，提供全景视野与漂浮体验。此外，还有两个冷水浸泡池和一个热水按摩池，每个设施都设计为促进放松与恢复，让客人在热带花园的环绕下享受宁静时光。
 
-![特色設施與服務](https://images.gobaligo.id/vocus/vocus_2292eb6a45ab3502be43f71f1010c8f8.jpg)
+![特色设施与服务](https://images.gobaligo.id/vocus/vocus_2292eb6a45ab3502be43f71f1010c8f8.jpg)
 
 - **健康餐厅与开放式酒吧**  
   餐厅采用露天设计，围绕着火坑的圆形座位区俯瞰热带花园。这里提供充满活力的健康餐饮选择，结合美味与营养，让客人在享受美食的同时也能滋养身心。
 
-![特色設施與服務](https://images.gobaligo.id/vocus/vocus_7adffc1b23c76c7e4cea2b99a56b9b02.jpg)
+![特色设施与服务](https://images.gobaligo.id/vocus/vocus_7adffc1b23c76c7e4cea2b99a56b9b02.jpg)
 
 ## 主要SPA疗程项目
 
@@ -54,7 +54,7 @@ Lumeira Wellness Bali 是一个结合社交与健康理念的综合养生空间�
 - **高级面部护理**
 - **天然面部护理**
 
-![主要SPA療程項目](https://images.gobaligo.id/vocus/vocus_32708996449702179a31ff3109953f0b.jpg)
+![主要SPA疗程项目](https://images.gobaligo.id/vocus/vocus_32708996449702179a31ff3109953f0b.jpg)
 
 Lumeira Wellness Bali 不仅是一个养生中心，更是一个让人们在自然与疗愈中重新找回平衡的空间。无论是寻求深层放松，还是希望与他人建立联系，这里都能提供独特的体验。
 
@@ -62,7 +62,7 @@ Lumeira Wellness Bali 不仅是一个养生中心，更是一个让人们在自�
 
 ## 更多Nuanu Creative City景点
 
-![更多Nuanu Creative City景點](https://images.gobaligo.id/vocus/vocus_745feefe1f3f909bf47c1d3875c9c3d6.jpg)
+![更多Nuanu Creative City景点](https://images.gobaligo.id/vocus/vocus_745feefe1f3f909bf47c1d3875c9c3d6.jpg)
 
 Nuanu Creative City是巴厘岛最新崛起的创意园区，并推动零碳排放，成为巴厘岛最新可持续旅游地标。现在已经开始吸引全球创意人士，成为下一个必访热点！
 

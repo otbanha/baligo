@@ -20,7 +20,7 @@ _srcHash: c26dbc53280c713077a390f20d85cd34
 
 在回答我们两个脸书社团「[巴厘岛/印尼吃喝玩乐](https://www.facebook.com/groups/indonesia.travelguide/)」和「[Go Bali Go 巴厘岛旅游](https://www.facebook.com/groups/baligo/)」，最多人问到的问题之前，先用一张图表让你快速的了解：
 
-![©️版權所有 請勿盜用](https://images.gobaligo.id/vocus/vocus_84a8ac36d4fd32f0807960a81e89e2c9.png)
+![©️版权所有 请勿盗用](https://images.gobaligo.id/vocus/vocus_84a8ac36d4fd32f0807960a81e89e2c9.png)
 
 ©️版权所有 请勿盗用
 
@@ -38,7 +38,7 @@ _srcHash: c26dbc53280c713077a390f20d85cd34
 
 「平均气温」是实际测量的空气温度，而体感温度是人体感受到的冷热程度，会受湿度、风速和阳光影响。例如，同样30°C，湿度高时体感温度会觉得更闷热，有风时则较凉爽。
 
-![溫度的解釋](https://images.gobaligo.id/vocus/vocus_cad1d4b85960806ae37730b1da52e654.png)
+![温度的解释](https://images.gobaligo.id/vocus/vocus_cad1d4b85960806ae37730b1da52e654.png)
 
 ## **适合旅游指数**
 

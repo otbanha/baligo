@@ -118,14 +118,14 @@ https://youtube.com/shorts/D6ZFGWE74cE
 **精彩活动：浮潜、恶魔眼泪、梦幻沙滩、红树林生态**
 我们在蓝梦岛的浮潜点享受了清澈透明的海水和丰富的海洋生态，五颜六色的热带鱼环绕着我们，真是令人惊叹！接着游览了著名的「恶魔眼泪」，这里的巨浪拍打着岩石，水花四溅，景色壮丽又震撼。之后来到梦幻沙滩，这片沙滩名副其实，细腻的白沙和湛蓝的海水让人完全放松。最后我们还探访了红树林生态区，近距离感受当地的自然奇观，整个行程丰富多彩。
 
-![惡魔的眼淚（Devil's Tear）](https://images.gobaligo.id/vocus/vocus_7a0d26f0255e8b03c1b2a84a2007d87c.jpg)
+![恶魔的眼泪（Devil's Tear）](https://images.gobaligo.id/vocus/vocus_7a0d26f0255e8b03c1b2a84a2007d87c.jpg)
 
 https://youtube.com/shorts/exdiGPLkVjw
 
 **包含午餐，悠闲享受海滩时光，喝Bintang啤酒**
 行程中也贴心地安排了午餐，我们在蓝梦岛的海滩餐厅享用了当地风味餐。餐后，我们在沙滩上悠闲地散步、拍照，还开了一瓶冰凉的Bintang啤酒，彻底享受这难得的悠闲时光。
 
-![藍夢島風光](https://images.gobaligo.id/vocus/vocus_03279e6ea3f8dae6eafa0db94094c97a.jpg)
+![蓝梦岛风光](https://images.gobaligo.id/vocus/vocus_03279e6ea3f8dae6eafa0db94094c97a.jpg)
 
 蓝梦岛风光
 
@@ -142,7 +142,7 @@ https://youtu.be/laRb_l8BdLM
 **晚餐：意式餐厅 Forketta Bali**
 晚餐选择了Sanur的意大利餐厅——Forketta Bali。这家餐厅以精致的意大利料理闻名，我们点了招牌的手工意大利面和烤披萨，口感和味道都非常正宗，让我们大饱口福。这样美味的意式料理是为这充实的一天划上完美句号的好选择！
 
-![第二天行程（藍夢島探險）：](https://images.gobaligo.id/vocus/vocus_142fdb8c22f4c172038e3ade269ef6ef.jpg)
+![第二天行程（蓝梦岛探险）：](https://images.gobaligo.id/vocus/vocus_142fdb8c22f4c172038e3ade269ef6ef.jpg)
 
 {{block:sanur}}
 
@@ -155,7 +155,7 @@ https://youtu.be/laRb_l8BdLM
 
 **网红咖啡店：荡秋千拍照**
 
-![第三天行程（烏布一日遊）：](https://images.gobaligo.id/vocus/vocus_57b0b41ac469b22436f739a53fe74f4f.jpg)
+![第三天行程（乌布一日游）：](https://images.gobaligo.id/vocus/vocus_57b0b41ac469b22436f739a53fe74f4f.jpg)
 
 泛舟结束后，来到一家非常有名的网红咖啡店，这里的特色是巨大的荡秋千，让我们可以一边荡秋千、一边眺望壮丽的稻田景色。当地人真的非常会拍照，整个氛围让每一张照片都美得像明信片一样，真的是拍照打卡的好地方。
 
@@ -201,19 +201,19 @@ https://youtu.be/JtxZHtijEkE
 
 > 延伸阅读：超过50家网友推荐的坎古美食餐厅，请看「[坎古攻略地图](/map/canggu/)」
 
-![第四天行程（長谷區Chill一日遊）：](https://images.gobaligo.id/vocus/vocus_e7a6051d70eb94791ccd07270bdcf2e8.png)
+![第四天行程（长谷区Chill一日游）：](https://images.gobaligo.id/vocus/vocus_e7a6051d70eb94791ccd07270bdcf2e8.png)
 
 **海神庙探访**
 午后，我们前往巴厘岛的地标之一——海神庙。这座位于海岸边的寺庙宛如漂浮在海上的奇景，无论是壮丽的景色还是神圣的氛围，都让人心生敬畏。这里也是观看夕阳的绝佳地点，来到巴厘岛绝对不能错过。
 
-![第四天行程（長谷區Chill一日遊）：](https://images.gobaligo.id/vocus/vocus_c8901a744d0d658d299564b9ec2515af.jpg)
+![第四天行程（长谷区Chill一日游）：](https://images.gobaligo.id/vocus/vocus_c8901a744d0d658d299564b9ec2515af.jpg)
 
 [巴厘岛旅游必访景点：海神庙（Tanah Lot）详细介绍及潮汐、周边景点指南](/zh-cn/blog/bali-tanah-lot-guide/)
 
 **The Lawn Canggu Beach Club**
 今天的最后一站是坎古的知名沙滩俱乐部——The Lawn。这里聚集了阳光、沙滩、美食，还有比基尼美女和帅哥。我们在这里享受了一个悠闲的下午，泡在泳池里，喝着冰凉的鸡尾酒，并等待着巴厘岛著名的夕阳缓缓落下。夜幕降临后，海滩上灯火通明，氛围惬意又浪漫，让我们彻底放松，享受度假的每一刻。
 
-![第四天行程（長谷區Chill一日遊）：](https://images.gobaligo.id/vocus/vocus_324fe7d0c94f96b7efa72d056ac411f2.jpg)
+![第四天行程（长谷区Chill一日游）：](https://images.gobaligo.id/vocus/vocus_324fe7d0c94f96b7efa72d056ac411f2.jpg)
 
 {{block:canggu}}
 
@@ -224,12 +224,12 @@ https://youtu.be/JtxZHtijEkE
 **Canggu Love Anchor 逛街**
 今天的第一站，我们来到坎古非常受欢迎的Love Anchor市集。这里有各式各样的饰品和纪念品可供选购，无论是手工艺品、服饰还是小饰品，都充满了巴厘岛的风情。记得一定要砍价，这里的商品价格有很大的浮动空间，我们成功将不少商品价格砍下了一半，真的超划算！
 
-![第五天行程（準備回家囉！）：](https://images.gobaligo.id/vocus/vocus_adaedf1ccf645b4c1f61c85aa8b81cb6.jpg)
+![第五天行程（准备回家啰！）：](https://images.gobaligo.id/vocus/vocus_adaedf1ccf645b4c1f61c85aa8b81cb6.jpg)
 
 **回Villa享受最后的度假时光**
 购物结束后，我们回到Villa，享受最后几个小时的悠闲时光。Villa的氛围宁静舒适，泡在泳池里晒着暖阳，让我们彻底放松，为这趟美好的巴厘岛之旅画下完美句点。
 
-![第五天行程（準備回家囉！）：](https://images.gobaligo.id/vocus/vocus_1d42efde3fdde2dbb838bb53c0a00f79.jpg)
+![第五天行程（准备回家啰！）：](https://images.gobaligo.id/vocus/vocus_1d42efde3fdde2dbb838bb53c0a00f79.jpg)
 
 **前往机场，准备搭16:30的飞机**
 离开Villa后，我们提前三小时到达机场，这是出行的好习惯，特别是在国际机场，提前到达可以避免因各种手续或突发情况而感到匆忙。准备好了所有证件，安心等待登机。
@@ -257,7 +257,7 @@ https://youtu.be/JtxZHtijEkE
 
 至于我提到的超棒中文包车司机，就是「Wayan Suantara」，也就是大家熟悉的「康哥」。加了他的Line之后，我立刻表明了自己想安排的行程，康哥不但迅速给出安排，还提供了不少专业建议，让整趟行程更加完美。真心大推他！❤️ 完全值得信赖👍
 
-![司機推薦](https://images.gobaligo.id/vocus/vocus_0942104964f65a1688cea7612940f267.jpg)
+![司机推荐](https://images.gobaligo.id/vocus/vocus_0942104964f65a1688cea7612940f267.jpg)
 
 这趟巴厘岛之旅充满了惊喜与回忆，从美景到美食，从冒险到放松，无论是体验巴厘岛的自然风光，还是享受它的悠闲氛围，这里都是度假的天堂。期待下次再来！
 

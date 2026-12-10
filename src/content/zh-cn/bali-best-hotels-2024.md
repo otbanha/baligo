@@ -37,7 +37,7 @@ lang: zh-cn
 _srcHash: ad5c3d3ebc4110561b98e0e59a5e9c90
 ---
 
-![峇里島再度登上全球焦點！2024 年最佳酒店揭曉！](https://images.gobaligo.id/vocus/vocus_eeb44772338cef2351250be97f6b6087.jpg)
+![峇里岛再度登上全球焦点！2024 年最佳酒店揭晓！](https://images.gobaligo.id/vocus/vocus_eeb44772338cef2351250be97f6b6087.jpg)
 
 ### **Adiwana Suweta与Padma Resort Ubud荣登全球前十**
 
@@ -49,7 +49,7 @@ _srcHash: ad5c3d3ebc4110561b98e0e59a5e9c90
 
 ## **Adiwana Suweta——乌布的静谧精品天堂**
 
-![Adiwana Suweta——烏布的靜謐精品天堂](https://images.gobaligo.id/vocus/vocus_108df877bd7660fc575238c51ab89cac.jpg)
+![Adiwana Suweta——乌布的静谧精品天堂](https://images.gobaligo.id/vocus/vocus_108df877bd7660fc575238c51ab89cac.jpg)
 
 **Adiwana Suweta** 位于乌布，是一家完美融入大自然的精品酒店。它被设计为一处让人完全放松的度假胜地，周围环绕着茂密的绿意与清新的热带空气，光是环境就足以消除旅途的疲惫与压力。
 
@@ -57,21 +57,21 @@ _srcHash: ad5c3d3ebc4110561b98e0e59a5e9c90
 
 ✅ **无边泳池** —— 俯瞰壮丽的丛林与稻田，清晨薄雾轻拂大地，黄昏时分则可欣赏夕阳余晖与蝉鸣交织的自然乐章。
 
-![亮點特色](https://images.gobaligo.id/vocus/vocus_9f1bb5865b683d7395cfc793e926a3c3.jpg)
+![亮点特色](https://images.gobaligo.id/vocus/vocus_9f1bb5865b683d7395cfc793e926a3c3.jpg)
 
 ✅ **静谧的绿意环境** —— 适合静心冥想、瑜伽或简单放空，沉浸于大自然的怀抱。
 
-![亮點特色](https://images.gobaligo.id/vocus/vocus_31b4356e43a85d5f810631821852e3e6.jpg)
+![亮点特色](https://images.gobaligo.id/vocus/vocus_31b4356e43a85d5f810631821852e3e6.jpg)
 
 ### **🏯 建筑与设计**
 
 Adiwana Suweta **巧妙融合现代极简风与巴厘岛传统**，所有别墅与套房均采用天然材料打造，如柚木、火山石与藤编家具，呈现与自然和谐共存的优雅氛围。
 
-![建築與設計](https://images.gobaligo.id/vocus/vocus_b15e282e4cc041dade52be72e40baf80.jpg)
+![建筑与设计](https://images.gobaligo.id/vocus/vocus_b15e282e4cc041dade52be72e40baf80.jpg)
 
-![建築與設計](https://images.gobaligo.id/vocus/vocus_33df37ab142d0ed4cc32aa45243b3b91.jpg)
+![建筑与设计](https://images.gobaligo.id/vocus/vocus_33df37ab142d0ed4cc32aa45243b3b91.jpg)
 
-![建築與設計](https://images.gobaligo.id/vocus/vocus_1011fa3499b530b7fc6928a9c2a7690a.jpg)
+![建筑与设计](https://images.gobaligo.id/vocus/vocus_1011fa3499b530b7fc6928a9c2a7690a.jpg)
 
 ### **🍽 餐饮体验**
 
@@ -81,13 +81,13 @@ Adiwana Suweta **巧妙融合现代极简风与巴厘岛传统**，所有别墅�
 
 自 2021 年开业以来，Adiwana Suweta 迅速成为**旅行博主与影响者的心头好**，甚至吸引了一些国际知名人士前来度假（尽管酒店对明星顾客的身份保密）。就连美国 R&B 天王 **Usher** 也曾在巴厘岛旅游时表示：「这是我人生中最幸福的时刻！」
 
-![名流青睞的度假天堂](https://images.gobaligo.id/vocus/vocus_ed8803c0d358d2ef9abedf6efaceda22.jpg)
+![名流青睐的度假天堂](https://images.gobaligo.id/vocus/vocus_ed8803c0d358d2ef9abedf6efaceda22.jpg)
 
-![名流青睞的度假天堂](https://images.gobaligo.id/vocus/vocus_c9c4173fee5ed61e3e0fbb3bc83190e0.jpg)
+![名流青睐的度假天堂](https://images.gobaligo.id/vocus/vocus_c9c4173fee5ed61e3e0fbb3bc83190e0.jpg)
 
-![名流青睞的度假天堂](https://images.gobaligo.id/vocus/vocus_d5f7d3494fa5a96a55801f9b654d6f66.jpg)
+![名流青睐的度假天堂](https://images.gobaligo.id/vocus/vocus_d5f7d3494fa5a96a55801f9b654d6f66.jpg)
 
-![名流青睞的度假天堂](https://images.gobaligo.id/vocus/vocus_c266aff0aff0f378c309761e50112ec1.jpg)
+![名流青睐的度假天堂](https://images.gobaligo.id/vocus/vocus_c266aff0aff0f378c309761e50112ec1.jpg)
 
 ### **💰 房价参考**
 
@@ -101,27 +101,27 @@ Adiwana Suweta **巧妙融合现代极简风与巴厘岛传统**，所有别墅�
 
 相较于 Adiwana Suweta 的静谧氛围，**Padma Resort Ubud 则是一处充满活力的全方位度假胜地**，特别适合家庭旅游。
 
-![Padma Resort Ubud——親子度假的夢幻天堂](https://images.gobaligo.id/vocus/vocus_10707485329bc50ff4b3928871c8927d.jpg)
+![Padma Resort Ubud——亲子度假的梦幻天堂](https://images.gobaligo.id/vocus/vocus_10707485329bc50ff4b3928871c8927d.jpg)
 
 这里提供一应俱全的度假设施，包括：
 
 ✅ 超大无边泳池
 
-![Padma Resort Ubud——親子度假的夢幻天堂](https://images.gobaligo.id/vocus/vocus_15f97804182358ad7ab96973b8f6b901.jpg)
+![Padma Resort Ubud——亲子度假的梦幻天堂](https://images.gobaligo.id/vocus/vocus_15f97804182358ad7ab96973b8f6b901.jpg)
 
-![Padma Resort Ubud——親子度假的夢幻天堂](https://images.gobaligo.id/vocus/vocus_6605cd26d9b9a6b20be1ee55b1f7ac2d.jpg)
+![Padma Resort Ubud——亲子度假的梦幻天堂](https://images.gobaligo.id/vocus/vocus_6605cd26d9b9a6b20be1ee55b1f7ac2d.jpg)
 
 ✅ 迷你动物园
 
-![Padma Resort Ubud——親子度假的夢幻天堂](https://images.gobaligo.id/vocus/vocus_0e775adcd037a3cfbdf29ccc56896d9e.jpg)
+![Padma Resort Ubud——亲子度假的梦幻天堂](https://images.gobaligo.id/vocus/vocus_0e775adcd037a3cfbdf29ccc56896d9e.jpg)
 
 ✅ 儿童俱乐部
 
-![Padma Resort Ubud——親子度假的夢幻天堂](https://images.gobaligo.id/vocus/vocus_a96c93e8ce82a8548154e34510af9cfb.jpg)
+![Padma Resort Ubud——亲子度假的梦幻天堂](https://images.gobaligo.id/vocus/vocus_a96c93e8ce82a8548154e34510af9cfb.jpg)
 
 ✅ 瑜伽课程
 
-![Padma Resort Ubud——親子度假的夢幻天堂](https://images.gobaligo.id/vocus/vocus_f261e6157d9d07d3dd856beb0ba531f3.jpg)
+![Padma Resort Ubud——亲子度假的梦幻天堂](https://images.gobaligo.id/vocus/vocus_f261e6157d9d07d3dd856beb0ba531f3.jpg)
 
 ✅ 多间高级餐厅
 
@@ -129,19 +129,19 @@ Adiwana Suweta **巧妙融合现代极简风与巴厘岛传统**，所有别墅�
 
 ✅ 丛林探险公园
 
-![Padma Resort Ubud——親子度假的夢幻天堂](https://images.gobaligo.id/vocus/vocus_0ebee93ea22de280f09ba27748a4d68e.jpg)
+![Padma Resort Ubud——亲子度假的梦幻天堂](https://images.gobaligo.id/vocus/vocus_0ebee93ea22de280f09ba27748a4d68e.jpg)
 
 ### **🏡 空间宽敞，舒适宜人**
 
 这家度假村拥有 **广阔的园区**，即使在旅游旺季，游客也不会感到拥挤。你可以在丛林小径漫步、与迷你动物园的鹿群互动，或是在俯瞰山谷的露台上冥想，尽情沉浸在巴厘岛的宁静与美好之中。
 
-![空間寬敞，舒適宜人](https://images.gobaligo.id/vocus/vocus_9a171ec61f7f4d79ddb0eb32f22c5f04.jpg)
+![空间宽敞，舒适宜人](https://images.gobaligo.id/vocus/vocus_9a171ec61f7f4d79ddb0eb32f22c5f04.jpg)
 
-![空間寬敞，舒適宜人](https://images.gobaligo.id/vocus/vocus_32163a18e498abbadd24ae4eef26de11.jpg)
+![空间宽敞，舒适宜人](https://images.gobaligo.id/vocus/vocus_32163a18e498abbadd24ae4eef26de11.jpg)
 
-![空間寬敞，舒適宜人](https://images.gobaligo.id/vocus/vocus_2c2ce81267ba85db5dea36c65d41d1a0.jpg)
+![空间宽敞，舒适宜人](https://images.gobaligo.id/vocus/vocus_2c2ce81267ba85db5dea36c65d41d1a0.jpg)
 
-![空間寬敞，舒適宜人](https://images.gobaligo.id/vocus/vocus_f465d276c615a2d77f5d17a7548b0f95.jpg)
+![空间宽敞，舒适宜人](https://images.gobaligo.id/vocus/vocus_f465d276c615a2d77f5d17a7548b0f95.jpg)
 
 ### **🎭 建筑与风格**
 
@@ -211,7 +211,7 @@ Adiwana Suweta 更适合蜜月旅行，提供私密的别墅与浪漫的环境�
 
 ## 更多乌布吃喝玩乐介绍
 
-![更多烏布吃喝玩樂介紹](https://images.gobaligo.id/vocus/vocus_fd111e3e7cdcc264415ab156ab6988dd.jpg)
+![更多乌布吃喝玩乐介绍](https://images.gobaligo.id/vocus/vocus_fd111e3e7cdcc264415ab156ab6988dd.jpg)
 
 乌布（Ubud）是巴厘岛的文化与艺术中心，以绿意盎然的梯田、静谧的丛林以及深厚的传统文化吸引着无数旅人。这里拥有精彩的寺庙、迷人的艺术市场以及丰富的瑜伽与静修体验，是放松身心的理想之地。无论是探索当地传统、享受自然美景、还是各种有趣刺激的户外活动美食+美景的独特体验，乌布都能带给您独特的感动！想了解更多乌布攻略？[请点击这里](/zh-cn/blog/ubud-guide/)。
 

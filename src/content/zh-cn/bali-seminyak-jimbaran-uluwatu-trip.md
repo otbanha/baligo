@@ -26,7 +26,7 @@ _srcHash: 72d0ea11660936a5b5aa1b9f927ce967
 
 一抵达巴厘岛，我们就直奔水明漾这间令人惊叹的住宿——安娜普纳河滨别墅 The Citta Luxury Residence。这里的空间非常宽敞，室内干净明亮，采光非常好。泳池周围种满了美丽的鸡蛋花，让人感觉像置身于天堂一般。
 
-![林彥瑋提供](https://images.gobaligo.id/vocus/vocus_edf58f2a40844210086a19a06c06b3c9.jpg)
+![林彦玮提供](https://images.gobaligo.id/vocus/vocus_edf58f2a40844210086a19a06c06b3c9.jpg)
 
 林彦玮提供
 
@@ -54,7 +54,7 @@ Finns Beach Club位于巴厘岛最负盛名的坎古区Canggu，是巴厘岛最�
 
 ## Pura Tanah Lot 海神庙
 
-![林彥瑋提供](https://images.gobaligo.id/vocus/vocus_39c3d1b80460e3a16f0d50ba87211547.jpg)
+![林彦玮提供](https://images.gobaligo.id/vocus/vocus_39c3d1b80460e3a16f0d50ba87211547.jpg)
 
 林彦玮提供
 
@@ -90,7 +90,7 @@ Finns Beach Club位于巴厘岛最负盛名的坎古区Canggu，是巴厘岛最�
 
 冲浪这件事，真的是此行中最疯狂但也是最不后悔的体验。我参加了 Odysseys Surf School 的课程，总共两个小时，一位教练全程耐心教学。
 
-![林彥瑋提供](https://images.gobaligo.id/vocus/vocus_d2b6fff6e58831ef52a3f8832240efbf.jpg)
+![林彦玮提供](https://images.gobaligo.id/vocus/vocus_d2b6fff6e58831ef52a3f8832240efbf.jpg)
 
 林彦玮提供
 
@@ -129,7 +129,7 @@ Ku De Ta Bali 荣登巴厘岛最美、最 chill 的海边酒吧之一。它占�
 
 ## 乌鲁瓦图神庙
 
-![林彥瑋提供](https://images.gobaligo.id/vocus/vocus_7a12e9e42959f6278b3e29a31a1d34b6.jpg)
+![林彦玮提供](https://images.gobaligo.id/vocus/vocus_7a12e9e42959f6278b3e29a31a1d34b6.jpg)
 
 林彦玮提供
 
@@ -175,7 +175,7 @@ Karma Jimbaran，Jimbaran Beach Villas By Nakula，不得不说这次住的最�
 
 最难忘的是在金巴兰海滩欣赏的夕阳。距离别墅步行只需五分钟，非常方便。我们边踏浪边欣赏绝美的夕阳，金色灿灿，水光光的，忍不住必须拍照。
 
-![林彥瑋提供](https://images.gobaligo.id/vocus/vocus_14604a13fbe71c200d16472cf9245cbf.jpg)
+![林彦玮提供](https://images.gobaligo.id/vocus/vocus_14604a13fbe71c200d16472cf9245cbf.jpg)
 
 林彦玮提供
 
@@ -193,7 +193,7 @@ Karma Jimbaran，Jimbaran Beach Villas By Nakula，不得不说这次住的最�
 
 ## Cuca
 
-![林彥瑋提供](https://images.gobaligo.id/vocus/vocus_6fc7a41afe1e55583fdb17392f461539.jpg)
+![林彦玮提供](https://images.gobaligo.id/vocus/vocus_6fc7a41afe1e55583fdb17392f461539.jpg)
 
 林彦玮提供
 
@@ -223,7 +223,7 @@ Cuca 是我在离开巴厘岛前的最后一餐。听说这是谢霆锋推荐的
 
 ## 司机导游推荐
 
-![林彥瑋提供](https://images.gobaligo.id/vocus/vocus_7dbdaf17808074ea7ebaf6d64db2837e.jpg)
+![林彦玮提供](https://images.gobaligo.id/vocus/vocus_7dbdaf17808074ea7ebaf6d64db2837e.jpg)
 
 林彦玮提供
 
@@ -235,7 +235,7 @@ Facebook : [Manx Liega](https://www.facebook.com/groups/131689774044943/user/100
 
 您觉得林彦玮他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程哦！
 
-![點擊這裡觀看更多峇里島精彩遊記](https://images.gobaligo.id/vocus/vocus_a15a3694e4186dfe0cb00b7d103303ba.jpg)
+![点击这里观看更多峇里岛精彩游记](https://images.gobaligo.id/vocus/vocus_a15a3694e4186dfe0cb00b7d103303ba.jpg)
 
 点击这里观看更多巴厘岛精彩游记
 

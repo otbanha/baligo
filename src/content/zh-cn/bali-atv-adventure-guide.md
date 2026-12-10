@@ -153,6 +153,6 @@ https://youtu.be/Ay_Dkm2gbnc?si=KIxB79I6m3EcnSKO
 
 在四处都是美景又充满冒险的乌布，除了ATV活动，更有其他琳琅满目的景点、活动、美食和文化探索。别忘了参考我们「[100种深入认识乌布的方式](/zh-cn/blog/ubud-guide/)｜探索乌布的魅力」
 
-![周邊景點](https://images.gobaligo.id/vocus/vocus_283f7dd9f717aacdb10f6b48e6cc0969.jpg)
+![周边景点](https://images.gobaligo.id/vocus/vocus_283f7dd9f717aacdb10f6b48e6cc0969.jpg)
 
 ##

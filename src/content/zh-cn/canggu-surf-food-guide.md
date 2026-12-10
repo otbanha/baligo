@@ -22,7 +22,7 @@ _srcHash: 7543067e2b5f7bfdb6c58387b2671c60
 
 坎古这个地区现在是巴厘岛最受外国人喜爱的区域之一！究竟坎古有什么样的魅力呢？要怎么样游玩坎古呢？最后还有50个坎古一定要去的景点、咖啡厅。请看小杰的介绍并记得看到最后喔！
 
-![小傑的視頻截圖](https://images.gobaligo.id/vocus/vocus_8119d932eda8529222d684a79869ec9f.jpg)
+![小杰的视频截图](https://images.gobaligo.id/vocus/vocus_8119d932eda8529222d684a79869ec9f.jpg)
 
 小杰的视频截图
 
@@ -38,7 +38,7 @@ _srcHash: 7543067e2b5f7bfdb6c58387b2671c60
 
 ## 巴厘岛西岸发展史
 
-![小傑的視頻截圖](https://images.gobaligo.id/vocus/vocus_b3b256693bf48cd29dc6244da064f4bf.jpg)
+![小杰的视频截图](https://images.gobaligo.id/vocus/vocus_b3b256693bf48cd29dc6244da064f4bf.jpg)
 
 小杰的视频截图
 
@@ -46,7 +46,7 @@ _srcHash: 7543067e2b5f7bfdb6c58387b2671c60
 
 巴厘岛从 Kuta 和 Legian（库塔/雷吉安）开始，发展成为整个巴厘岛最热闹的区域。我们之前做过一集「库塔攻略」，到巴厘岛旅游不要错过我的「[库塔攻略](/zh-cn/blog/kuta-guide/)」哦！
 
-![小傑的視頻截圖](https://images.gobaligo.id/vocus/vocus_ef926785ed04367981ee15ffdbb273f1.jpg)
+![小杰的视频截图](https://images.gobaligo.id/vocus/vocus_ef926785ed04367981ee15ffdbb273f1.jpg)
 
 小杰的视频截图
 
@@ -56,7 +56,7 @@ Kuta 和 Legian 在经过几年的演变之后，热闹的区域沿着海岸逐�
 
 继续往北走，距离 Seminyak 大约 15 分钟的车程，我们来到了 Canggu。由于这个地方用印尼文发音很像「长谷」，但实际上这个地名跟「很长的山谷」可是没有半点关系哦！
 
-![小傑的視頻截圖](https://images.gobaligo.id/vocus/vocus_56d2626a471ca68d32718be55d062f0b.jpg)
+![小杰的视频截图](https://images.gobaligo.id/vocus/vocus_56d2626a471ca68d32718be55d062f0b.jpg)
 
 小杰的视频截图
 
@@ -70,25 +70,25 @@ Kuta 和 Legian 在经过几年的演变之后，热闹的区域沿着海岸逐�
 
 坎古吸引外国人前往这个地区定居，除了如雨后春笋冒出的精致 villa 之外，还有稳定又高速的网络，这两个条件吸引了很多靠网络就能工作的 Digital nomad（数字游民），就在这里定居工作。在坎古有很多适合上网工作的 coworking space，这些 coworking space 提供了高速网络、桌子，适合工作的环境氛围，此外还有很多餐厅咖啡厅也可以上网工作。
 
-![Canggu 到底是什麼樣子的呢？](https://images.gobaligo.id/vocus/vocus_6e1a64061183f9d6f68721a785eeb899.jpg)
+![Canggu 到底是什么样子的呢？](https://images.gobaligo.id/vocus/vocus_6e1a64061183f9d6f68721a785eeb899.jpg)
 
 [坎古还能玩什么?](https://affiliate.klook.com/redirect?aid=116349&aff_adid=816438&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3Dcanggu%26spm%3DCity.TopNavigation.SearchInput%26clickId%3Dcdfbb0560e)
 
 坎古有一种迷人的特质，这里有一点波西米亚风、有一点嬉皮，融合波希米亚（Bohemia）与 70 年代的嬉皮（Hippie）的风格，英文叫做「Boho Chic」。Boho Chic 代表的是一种时尚、无拘无束的生活风格，从路旁的餐饮咖啡厅、出租的 villa、公寓甚至是出现在街上的外国人，坎古到处都散发出这种 Boho Chic 的风格。
 
-![Canggu 到底是什麼樣子的呢？](https://images.gobaligo.id/vocus/vocus_ffb02ea677f9abc576938a811cd06254.jpg)
+![Canggu 到底是什么样子的呢？](https://images.gobaligo.id/vocus/vocus_ffb02ea677f9abc576938a811cd06254.jpg)
 
 定居在坎古的数字游民，他们可不是每天只会上网的书呆子喔！坎古也是一个热爱运动人士的天堂，在这里你可以在大片的稻田小路中晨跑，享受大自然，每天早晨所有的道路上都可以看到正在慢跑的人们。
 
 你也可以选择在健身房锻炼出吸引帅哥美女的肌肉，光是在小小的坎古就有将近 20 家的健身房，健身活动的火热程度可见一斑！
 
-![這樣的身材衝浪就不帥了](https://images.gobaligo.id/vocus/vocus_169548140aaccbdbe4e76b6ee0c8b51e.jpg)
+![这样的身材冲浪就不帅了](https://images.gobaligo.id/vocus/vocus_169548140aaccbdbe4e76b6ee0c8b51e.jpg)
 
 这样的身材冲浪就不帅了
 
 ## 坎古冲浪
 
-![Canggu衝浪](https://images.gobaligo.id/vocus/vocus_1292b0d5576cbd014063f58cf1ee47e4.jpg)
+![Canggu冲浪](https://images.gobaligo.id/vocus/vocus_1292b0d5576cbd014063f58cf1ee47e4.jpg)
 
 [坎古还能玩什么?](https://affiliate.klook.com/redirect?aid=116349&aff_adid=816438&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3Dcanggu%26spm%3DCity.TopNavigation.SearchInput%26clickId%3Dcdfbb0560e)
 
@@ -106,7 +106,7 @@ Kuta 和 Legian 在经过几年的演变之后，热闹的区域沿着海岸逐�
 
 准备好展开一场坎古的冒险之旅了吗？下面链接有巴厘岛坎古的精彩地图，不要忘了收藏起来，让您在巴厘岛的旅程更加充实丰盛！
 
-![Canggu 的 50 個推薦景點/咖啡廳](https://images.gobaligo.id/vocus/vocus_bf5fcaa065da06946a4591707d1e05be.jpg)
+![Canggu 的 50 个推荐景点/咖啡厅](https://images.gobaligo.id/vocus/vocus_bf5fcaa065da06946a4591707d1e05be.jpg)
 
 ## 延伸阅读
 

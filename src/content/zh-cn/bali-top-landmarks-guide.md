@@ -31,13 +31,13 @@ _srcHash: 18ce64a4660950530232ecb84ac6fe49
 
 我们前不久才发了一篇「[巴厘岛500个热门景点](/zh-cn/blog/bali-top-500-attractions/)」，有读者来信说我们这篇介绍的景点数量太惊人，能不能发一篇精华版的？最好能在一趟巴厘岛之旅就能跑遍的精华景点，标志性景点。
 
-![【2026 峇里島必去】十大標誌性地標景點全攻略：世界遺產、斷崖火舞與火山日出](https://images.gobaligo.id/vocus/vocus_0c670bcc975ce84fdace5189970104b0.jpg)
+![【2026 峇里岛必去】十大标志性地标景点全攻略：世界遗产、断崖火舞与火山日出](https://images.gobaligo.id/vocus/vocus_0c670bcc975ce84fdace5189970104b0.jpg)
 
 经过一番精心筛选，我们特别整理出了「巴厘岛十大标志性景点」。这些景点集中展现了巴厘岛的文化、自然风光和特色魅力，让您在短时间内深入体验巴厘岛的独特魅力。
 
 ## GWK Cultural Park 神鹰广场
 
-![GWK Cultural Park 神鷹廣場](https://images.gobaligo.id/vocus/vocus_fe7847c15db88a7191a1f728c33d7bbe.jpg)
+![GWK Cultural Park 神鹰广场](https://images.gobaligo.id/vocus/vocus_fe7847c15db88a7191a1f728c33d7bbe.jpg)
 
 GWK Culture Park是巴厘岛极为少数受到政府支持发展的热门景点，位于金巴兰附近，以其宏伟的雕塑、壮观的建筑和融合巴厘文化的特色闻名。最著名的是高达121米的湿婆神和神鹰融合的巨型雕塑，是世界第四高的。这里也举办各种文化活动和表演，您可以欣赏当地的传统舞蹈和音乐表演。公园内还有文化中心，提供深入了解巴厘文化的信息。
 
@@ -51,7 +51,7 @@ GWK Culture Park是巴厘岛极为少数受到政府支持发展的热门景点�
 
 ## Penglipuran Village 彭里普兰村
 
-![Penglipuran Village 彭里普蘭村](https://images.gobaligo.id/vocus/vocus_e868ac9e82f28e32c66ef180987e2a24.jpg)
+![Penglipuran Village 彭里普兰村](https://images.gobaligo.id/vocus/vocus_e868ac9e82f28e32c66ef180987e2a24.jpg)
 
 漫步彭里普兰村（Penglipuran Village）传统村庄，探索其历史和遗产。这个被誉为「巴厘岛最美村庄」的地方，保留最为完整的巴厘岛传统社区之一，其特殊意义在于保留着原始的巴厘文化和独特的生活方式。村庄充满了巴厘文化的熏陶，是一个极具价值的巴厘岛宝藏。[请看完整介绍](/zh-cn/blog/penglipuran-village-bali-experience/)
 
@@ -61,7 +61,7 @@ GWK Culture Park是巴厘岛极为少数受到政府支持发展的热门景点�
 
 ## Pura Besakih 百沙基母庙
 
-![Pura Besakih 百沙基母廟](https://images.gobaligo.id/vocus/vocus_145940526f93b2b01a3a93bf4e89daf3.jpg)
+![Pura Besakih 百沙基母庙](https://images.gobaligo.id/vocus/vocus_145940526f93b2b01a3a93bf4e89daf3.jpg)
 
 百沙基母庙（Pura Besakih）是巴厘岛的重要地标之一，也是巴厘岛最大和最神圣的印度教寺庙之一，坐落于阿贡火山的斜坡上。这座寺庙被视为巴厘岛宗教的核心，又被尊称为“母庙”，拥有多个神殿和祭坛，供奉着不同的神祇。
 
@@ -71,7 +71,7 @@ GWK Culture Park是巴厘岛极为少数受到政府支持发展的热门景点�
 
 ## Monkey Forest & Pura Taman Saraswati 猴子森林 & 乌布水皇宫
 
-![Monkey Forest & Pura Taman Saraswati 猴子森林 & 烏布水皇宮](https://images.gobaligo.id/vocus/vocus_bf494c9ed8153f01ba76c1699bb373a3.jpg)
+![Monkey Forest & Pura Taman Saraswati 猴子森林 & 乌布水皇宫](https://images.gobaligo.id/vocus/vocus_bf494c9ed8153f01ba76c1699bb373a3.jpg)
 
 同在乌布中心的猴子森林和乌布水皇宫是乌布不容错过的地标景点。
 
@@ -83,7 +83,7 @@ GWK Culture Park是巴厘岛极为少数受到政府支持发展的热门景点�
 
 ## Nusa Penida 佩尼达岛
 
-![Nusa Penida 佩尼達島](https://images.gobaligo.id/vocus/vocus_553fda5a59aeef7e6851a80fe4136b4f.jpg)
+![Nusa Penida 佩尼达岛](https://images.gobaligo.id/vocus/vocus_553fda5a59aeef7e6851a80fe4136b4f.jpg)
 
 近期非常热门的一个巴厘岛离岛，拥有无敌的自然美景！
 
@@ -97,7 +97,7 @@ GWK Culture Park是巴厘岛极为少数受到政府支持发展的热门景点�
 
 ## Taman Dedari 仙女园
 
-![Taman Dedari 仙女園](https://images.gobaligo.id/vocus/vocus_f5bb24e18ff5f934a2340adedcefbb65.png)
+![Taman Dedari 仙女园](https://images.gobaligo.id/vocus/vocus_f5bb24e18ff5f934a2340adedcefbb65.png)
 
 仙女园是乌布的一个备受瞩目的景点，以其世上独一无二的巨大仙女雕像而闻名。这里不仅提供美味的美食，更是一个融合了文化艺术的场所。在仙女的庇护下，品味当地美食，感受乌布特有的氛围，成为一场难忘的用餐体验。
 
@@ -125,7 +125,7 @@ https://youtube.com/shorts/fiYs5GKdINU
 
 ## Tanah Lot Temple 海神庙
 
-![Tanah Lot Temple 海神廟](https://images.gobaligo.id/vocus/vocus_4627595c4f7e1a1a61c20ebb613256f0.jpg)
+![Tanah Lot Temple 海神庙](https://images.gobaligo.id/vocus/vocus_4627595c4f7e1a1a61c20ebb613256f0.jpg)
 
 巴厘岛的Tanah Lot是一个著名的地标，以其壮丽的海边寺庙而闻名。这座寺庙建于巨大的岩石上，是印尼最著名的印度教寺庙之一。每到日落时分，游客都聚集在这里，欣赏着夕阳映照下的壮丽景色，这成为了巴厘岛十大著名地标之一。
 
@@ -135,7 +135,7 @@ https://youtube.com/shorts/fiYs5GKdINU
 
 ## Pura Ulun Danau 乌伦达努水神庙
 
-![Pura Ulun Danau 烏倫達努水神廟](https://images.gobaligo.id/vocus/vocus_7b504fc83d34c26e674b57a1c762bf58.jpg)
+![Pura Ulun Danau 乌伦达努水神庙](https://images.gobaligo.id/vocus/vocus_7b504fc83d34c26e674b57a1c762bf58.jpg)
 
 乌伦达努水神庙（Pura Ulun Danau）竣工于1633年，坐落于巴厘岛中部的布拉坦湖（Lake Bratan）湖畔，也有人称它是「布拉坦水神庙」。由于布拉坦湖对于巴厘岛中部来说，是灌溉的主要水源，因此乌伦达努水神庙曾经被用来祭祀巴厘岛的水、湖、河的达努女神（Dewi Danu）的仪式举办地。除此之外，11层高的乌伦达努水神庙也是为湿婆神和雪山神女而建的庙，如来佛祖的塑像也被供奉在这座寺庙里，这里是印度教和佛教融合的寺庙。
 
@@ -145,7 +145,7 @@ https://youtube.com/shorts/fiYs5GKdINU
 
 ## Jatiluwih Rice Terrace 加蒂卢易梯田
 
-![Jatiluwih Rice Terrace 加蒂盧易梯田](https://images.gobaligo.id/vocus/vocus_6b26a35c2746bdb8c6ba7f898bc97822.jpg)
+![Jatiluwih Rice Terrace 加蒂卢易梯田](https://images.gobaligo.id/vocus/vocus_6b26a35c2746bdb8c6ba7f898bc97822.jpg)
 
 乌布周边的梯田景观是巴厘岛的一大亮点，一幅宛如画卷的壮丽景致，更荣获联合国教科文组织的世界遗产称号。乌布有两大梯田区：
 
@@ -162,7 +162,7 @@ https://youtube.com/shorts/fiYs5GKdINU
 
 ## 攻略地图 & 如何安排？
 
-![攻略地圖 & 如何安排？](https://images.gobaligo.id/vocus/vocus_c6e1c88da233ba83e7e292988927222c.png)
+![攻略地图 & 如何安排？](https://images.gobaligo.id/vocus/vocus_c6e1c88da233ba83e7e292988927222c.png)
 
 我们已经将上述地点整理在地图上，您可以点击这里（[链接](https://www.google.com/maps/d/u/0/edit?mid=1VHVJ3bCGIB0d-g9aKlCtYdY8cuAYfa8&usp=sharing)）保存地图。
 

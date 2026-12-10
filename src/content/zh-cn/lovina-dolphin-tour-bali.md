@@ -22,7 +22,7 @@ _srcHash: 0445fc4b714a41e3671d328fd38053f9
 
 身为印尼华人YouTuber的VY Journey冰冰晶晶，这次她展开了前往印尼巴厘岛北部Lovina Beach的旅程。通过这支影片，她以自己的观点，生动记录了整个行程。
 
-![峇里島Lovina看海豚遊記](https://images.gobaligo.id/vocus/vocus_43ea8b73cf8a96d8efa3ca1b7c584d45.jpg)
+![峇里岛Lovina看海豚游记](https://images.gobaligo.id/vocus/vocus_43ea8b73cf8a96d8efa3ca1b7c584d45.jpg)
 
 一开始，她说明了这次造访Lovina的主因，就是希望能有机会一睹传说中的海豚群芳踪。为了实现这个梦想，她特地安排在这里住上两天一夜。
 
@@ -30,13 +30,13 @@ _srcHash: 0445fc4b714a41e3671d328fd38053f9
 
 抵达后，她首先带领观众参观入住的度假村。这家度假村地理位置优越，房间阳台直面无边无际的印度洋，能尽收壮阔的海景。不论是清晨日出或黄昏夕照，都是绝佳的赏景时机。
 
-![冰冰晶晶視頻截圖](https://images.gobaligo.id/vocus/vocus_61c4cd00b751d231b61754804dd6480f.jpg)
+![冰冰晶晶视频截图](https://images.gobaligo.id/vocus/vocus_61c4cd00b751d231b61754804dd6480f.jpg)
 
 冰冰晶晶视频截图
 
 房间装潢虽然朴素，但必备的双人床、浴室等设备一应俱全。令她最满意的，当属那片宽敞的阳台，可以尽情欣赏海天一色的美景。
 
-![他們入住的 Lovina Beach Club & Resort](https://images.gobaligo.id/vocus/vocus_6bf57fa7fba7d65835af20b1727a1f31.jpg)
+![他们入住的 Lovina Beach Club & Resort](https://images.gobaligo.id/vocus/vocus_6bf57fa7fba7d65835af20b1727a1f31.jpg)
 
 他们入住的 Lovina Beach Club & Resort
 
@@ -44,7 +44,7 @@ _srcHash: 0445fc4b714a41e3671d328fd38053f9
 
 度假村内也有多项游乐设施，如游泳池、溜索等，供住客消遣。不过，这次她并未特地体验，因为时间实在太赶，只好作罢。
 
-![冰冰晶晶視頻截圖](https://images.gobaligo.id/vocus/vocus_bf41e5e65d0f17537ed6a98e45e2bc67.jpg)
+![冰冰晶晶视频截图](https://images.gobaligo.id/vocus/vocus_bf41e5e65d0f17537ed6a98e45e2bc67.jpg)
 
 冰冰晶晶视频截图
 
@@ -52,7 +52,7 @@ _srcHash: 0445fc4b714a41e3671d328fd38053f9
 
 虽然无法保证每次出海都能看见海豚群，但冰冰晶晶还是抱持着一丝希望。大约过了一个小时，她的愿望终于实现！远远地，一群黑色的身影在波光粼粼的海面上翩翩起舞，正是传说中的海豚！她开心得难以自拔，值回票价并不虚此行了。
 
-![冰冰晶晶視頻截圖](https://images.gobaligo.id/vocus/vocus_a9079f02d75e75f800d1ffb26eb4b1cc.jpg)
+![冰冰晶晶视频截图](https://images.gobaligo.id/vocus/vocus_a9079f02d75e75f800d1ffb26eb4b1cc.jpg)
 
 冰冰晶晶视频截图
 

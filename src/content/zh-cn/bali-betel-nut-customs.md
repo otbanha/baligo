@@ -29,7 +29,7 @@ _srcHash: e9ab55ec331caecefa7e8a3ed08afc60
 
 携带的槟榔数量应以个人自用为限，数量不要太夸张。 应将槟榔保持在原包装内，并妥善保存。
 
-![社團朋友親身經驗](https://images.gobaligo.id/vocus/vocus_cdf45025f04407548fc3024d792824f6.jpg)
+![社团朋友亲身经验](https://images.gobaligo.id/vocus/vocus_cdf45025f04407548fc3024d792824f6.jpg)
 
 社团朋友亲身经验
 

@@ -24,7 +24,7 @@ _srcHash: dff6c8c8fcb6f43fb25918a00f25cf9f
 
 长期以来，巴厘岛致力于吸引「高品质旅游客群」。近日，巴厘岛省长瓦扬·科斯特（Wayan Koster）公开说明，未来将通过更严谨的审核机制，确保进入巴厘岛的外国旅客具备足够的经济能力，同时也能尊重当地文化与法规。
 
-![峇里島擬對外國旅客進行財力審查 旅客赴巴里島前須知重點一次看](https://images.gobaligo.id/vocus/vocus_c1dcd6e46a27f2e95283d42fa682ab0e.jpg)
+![峇里岛拟对外国旅客进行财力审查 旅客赴巴里岛前须知重点一次看](https://images.gobaligo.id/vocus/vocus_c1dcd6e46a27f2e95283d42fa682ab0e.jpg)
 
 ---
 
@@ -44,7 +44,7 @@ _srcHash: dff6c8c8fcb6f43fb25918a00f25cf9f
 
 该政策方向也获得印尼观光部长维迪扬蒂·瓦尔达娜（Widiyanti Wardhana）的支持。根据官方数据，巴厘岛在2025年共接待705万名旅客，省政府希望在2026年至少维持，甚至超越这个数字。
 
-![不只看存款 旅遊行程也將列入審核](https://images.gobaligo.id/vocus/vocus_77d1703ca43de56f00afd3828c760100.jpg)
+![不只看存款 旅游行程也将列入审核](https://images.gobaligo.id/vocus/vocus_77d1703ca43de56f00afd3828c760100.jpg)
 
 ---
 
@@ -86,7 +86,7 @@ _srcHash: dff6c8c8fcb6f43fb25918a00f25cf9f
 
 他最后强调，未来巴厘岛将不只追求观光人数，而是透过区域法规与完善的旅游治理，真正落实以高品质为核心的观光发展方向。
 
-![省長強調長期規劃 聚焦「高品質觀光」](https://images.gobaligo.id/vocus/vocus_3502f8f803871789aef085601ff7fd99.jpg)
+![省长强调长期规划 聚焦「高品质观光」](https://images.gobaligo.id/vocus/vocus_3502f8f803871789aef085601ff7fd99.jpg)
 
 ---
 

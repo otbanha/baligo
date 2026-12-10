@@ -26,7 +26,7 @@ _srcHash: d9a07e6f49fa562273467a4d57027fa1
 
 Belajar Bali Boutique Hotel & Retreat是坎古（Canggu）区一家相当受好评的精品住宿。若你计划来巴厘岛，而且想找一间设计质感强、服务好、风格有点独特的小型酒店，这里可能会是值得纳入清单的选项。以下就从正面亮点、可能待改进之处，以及我们的建议来聊聊。
 
-![長谷波西米亞精品住宿推薦 Belajar Bali Boutique Hotel and Retreat](https://images.gobaligo.id/vocus/vocus_7aa22519bdbfa6d3826a5a36aa6f9e3f.jpg)
+![长谷波西米亚精品住宿推荐 Belajar Bali Boutique Hotel and Retreat](https://images.gobaligo.id/vocus/vocus_7aa22519bdbfa6d3826a5a36aa6f9e3f.jpg)
 
 ***
 
@@ -34,7 +34,7 @@ Belajar Bali Boutique Hotel & Retreat是坎古（Canggu）区一家相当受好�
 
 Belajar Bali Boutique Hotel and Retreat 距离 Batu Bolong 海滩 仅 2.8 公里，是一间只有八间房，融合宁静与奢华的 5 星级精品度假酒店。
 
-![快速一覽](https://images.gobaligo.id/vocus/vocus_2e1137f6dfc10b014965bb6cbc578bab.jpg)
+![快速一览](https://images.gobaligo.id/vocus/vocus_2e1137f6dfc10b014965bb6cbc578bab.jpg)
 
 户外泳池：客房设有私人露台，可欣赏泳池景观，营造放松的度假氛围。
 
@@ -44,7 +44,7 @@ Belajar Bali Boutique Hotel and Retreat 距离 Batu Bolong 海滩 仅 2.8 公里
 
 交通便利：距离 Canggu Beach 同样 2.8 公里，前往 Petitenget Temple 约 8.4 公里，距 伍拉·赖国际机场 仅 17 公里。
 
-![快速一覽](https://images.gobaligo.id/vocus/vocus_b7da17399ac0cb739f0ada56fbb8724c.jpg)
+![快速一览](https://images.gobaligo.id/vocus/vocus_b7da17399ac0cb739f0ada56fbb8724c.jpg)
 
 ***
 

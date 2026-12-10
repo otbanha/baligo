@@ -23,7 +23,7 @@ _srcHash: 8868eae8be6cdf1f9d8a8b0c37ed8b75
 
 eVoA（Electronic Visa on Arrival，电子落地签证）是印尼政府推出的一项便捷签证服务，让外国旅客在抵达印尼前即可申请电子签证。此举为促进旅游及吸引外资，简化了签证流程，提供旅客更顺畅的入境体验。
 
-![什麼是eVoA？](https://images.gobaligo.id/vocus/vocus_ea63f982a4a65c2e26a1a5fcf1a94435.png)
+![什么是eVoA？](https://images.gobaligo.id/vocus/vocus_ea63f982a4a65c2e26a1a5fcf1a94435.png)
 
 ## **免签入境印尼的国家**
 
@@ -61,7 +61,7 @@ VFS Global将于今年**12月上旬**正式启动，恰逢年底旅游旺季，�
 
 ## 📩 **立即加入「巴厘岛旅游攻略」，成为巴厘岛旅游达人！**
 
-![立即加入「峇里島旅遊攻略」，成為峇里島旅遊達人！](https://images.gobaligo.id/vocus/vocus_42cc573e64bc77b3e507559a1dda5476.jpg)
+![立即加入「峇里岛旅游攻略」，成为峇里岛旅游达人！](https://images.gobaligo.id/vocus/vocus_42cc573e64bc77b3e507559a1dda5476.jpg)
 
 **通过免费订阅，你将获得：**
 

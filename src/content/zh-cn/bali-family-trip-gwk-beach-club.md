@@ -30,7 +30,7 @@ _srcHash: 047e075362b26522200f34835f00cd2b
 
 第一次全家巴厘岛的旅游第二天，今天的行程是：
 
-![【兩大兩小的峇里島親子遊記】Day 2：GWK神鷹廣場、烏魯瓦圖免費海灘俱樂部、烏魯瓦圖廟、烏魯瓦圖火舞](https://images.gobaligo.id/vocus/vocus_85927681da5e54d9cc9e2a0075146d7b.jpg)
+![【两大两小的峇里岛亲子游记】Day 2：GWK神鹰广场、乌鲁瓦图免费海滩俱乐部、乌鲁瓦图庙、乌鲁瓦图火舞](https://images.gobaligo.id/vocus/vocus_85927681da5e54d9cc9e2a0075146d7b.jpg)
 
 从生活机能无敌方便的库塔Aloft Kuta（[点我看上一集的介绍](/zh-cn/blog/bali-family-trip-aloft-kuta/)）出发 > 金巴兰神鹰广场Garuda Wisnu Kencana Cultural Park > 乌鲁瓦图海景餐厅Kelly's Warung > 乌鲁瓦图神庙 Uluwatu Temple > 火舞Kecak > 街边小吃
 
@@ -38,7 +38,7 @@ _srcHash: 047e075362b26522200f34835f00cd2b
 
 **体验历史文化的神鹰广场Garuda Wisnu Kencana Cultural Park**
 
-![「Let's Play and Eat 胡志明市」現場實拍](https://images.gobaligo.id/vocus/vocus_482457fa6320b8833b4987bb3367de92.jpg)
+![「Let's Play and Eat 胡志明市」现场实拍](https://images.gobaligo.id/vocus/vocus_482457fa6320b8833b4987bb3367de92.jpg)
 
 「Let's Play and Eat 胡志明市」现场实拍
 
@@ -50,7 +50,7 @@ _srcHash: 047e075362b26522200f34835f00cd2b
 
 在踏入神鹰广场之前，让我们花点时间了解一下背后的故事。巴厘岛传说中的孝子Garuda是一只神鹰，为了拯救被囚禁的母亲，他向印度教三大主神之一的「毗湿奴」寻求帮助。在战胜邪恶势力后，它自愿成为印度教最尊贵神明「毗湿奴」的坐骑，展现了它的忠诚与勇气。
 
-![「Let's Play and Eat 胡志明市」現場實拍](https://images.gobaligo.id/vocus/vocus_dbf3ddf735e4b600ced86bc0fffeb1a0.jpg)
+![「Let's Play and Eat 胡志明市」现场实拍](https://images.gobaligo.id/vocus/vocus_dbf3ddf735e4b600ced86bc0fffeb1a0.jpg)
 
 「Let's Play and Eat 胡志明市」现场实拍
 
@@ -58,7 +58,7 @@ _srcHash: 047e075362b26522200f34835f00cd2b
 
 **探索神鹰广场：一场充满惊喜的旅程**
 
-![「Let's Play and Eat 胡志明市」現場實拍](https://images.gobaligo.id/vocus/vocus_58de5112e860fd8065c1f38427286259.jpg)
+![「Let's Play and Eat 胡志明市」现场实拍](https://images.gobaligo.id/vocus/vocus_58de5112e860fd8065c1f38427286259.jpg)
 
 「Let's Play and Eat 胡志明市」现场实拍
 
@@ -66,7 +66,7 @@ _srcHash: 047e075362b26522200f34835f00cd2b
 
 **探索方式：轻松游神鹰广场**
 
-![「Let's Play and Eat 胡志明市」現場實拍](https://images.gobaligo.id/vocus/vocus_cbd1422938230952219c169102ac1d64.jpg)
+![「Let's Play and Eat 胡志明市」现场实拍](https://images.gobaligo.id/vocus/vocus_cbd1422938230952219c169102ac1d64.jpg)
 
 「Let's Play and Eat 胡志明市」现场实拍
 
@@ -76,7 +76,7 @@ _srcHash: 047e075362b26522200f34835f00cd2b
 
 除了欣赏巨大的雕像，神鹰广场还定期举办免费表演，如Kecak火舞等。这些表演充满魅力，让你仿佛置身于巴厘岛的神话世界中。别忘了查看园区内的其他免费表演，让你的旅程更加丰富多彩。
 
-![GWK的免費表演時刻表（僅供參考，以現場為準）](https://images.gobaligo.id/vocus/vocus_8b068fe5175e2b091689326dbc8a1b43.png)
+![GWK的免费表演时刻表（仅供参考，以现场为准）](https://images.gobaligo.id/vocus/vocus_8b068fe5175e2b091689326dbc8a1b43.png)
 
 GWK的免费表演时刻表（仅供参考，以现场为准）
 
@@ -86,7 +86,7 @@ GWK有定时整点的免费表演，随到随入场。如果不想额外花钱�
 
 **餐饮与购物体验**
 
-![「Let's Play and Eat 胡志明市」現場實拍](https://images.gobaligo.id/vocus/vocus_f77e4b1ed7b4cdead108313d8c963ca0.jpg)
+![「Let's Play and Eat 胡志明市」现场实拍](https://images.gobaligo.id/vocus/vocus_f77e4b1ed7b4cdead108313d8c963ca0.jpg)
 
 「Let's Play and Eat 胡志明市」现场实拍
 
@@ -96,7 +96,7 @@ GWK有定时整点的免费表演，随到随入场。如果不想额外花钱�
 
 **实用小贴士**
 
-![「Let's Play and Eat 胡志明市」現場實拍](https://images.gobaligo.id/vocus/vocus_4692d4577368804ce85a6b9c98e5568d.jpg)
+![「Let's Play and Eat 胡志明市」现场实拍](https://images.gobaligo.id/vocus/vocus_4692d4577368804ce85a6b9c98e5568d.jpg)
 
 「Let's Play and Eat 胡志明市」现场实拍
 
@@ -112,7 +112,7 @@ GWK有定时整点的免费表演，随到随入场。如果不想额外花钱�
 
 旅途的第二站我们来到一个私房秘境景点「Kelly's Warung」。
 
-![「Let's Play and Eat 胡志明市」現場實拍](https://images.gobaligo.id/vocus/vocus_1593d1e7d34e8cb4ed77625ef989f9f9.jpg)
+![「Let's Play and Eat 胡志明市」现场实拍](https://images.gobaligo.id/vocus/vocus_1593d1e7d34e8cb4ed77625ef989f9f9.jpg)
 
 「Let's Play and Eat 胡志明市」现场实拍
 
@@ -126,7 +126,7 @@ GWK有定时整点的免费表演，随到随入场。如果不想额外花钱�
 
 乌鲁瓦图这区有很多知名的海滩俱乐部，而Kelly's Warung是一个鲜为人知的宝藏。虽然有些难以找到，但一旦抵达，你会发现这里是一个绝佳的休闲胜地。
 
-![「Let's Play and Eat 胡志明市」現場實拍](https://images.gobaligo.id/vocus/vocus_15a12a69ea37b9c5189e1056a084ad12.jpg)
+![「Let's Play and Eat 胡志明市」现场实拍](https://images.gobaligo.id/vocus/vocus_15a12a69ea37b9c5189e1056a084ad12.jpg)
 
 「Let's Play and Eat 胡志明市」现场实拍
 
@@ -136,7 +136,7 @@ Kelly's Warung在google map上看似可简单抵达，实际上我们不停在�
 
 **Kelly's Warung的独特之处**
 
-![「Let's Play and Eat 胡志明市」現場實拍](https://images.gobaligo.id/vocus/vocus_e44fadb70fda303ed523a6e8114d7b28.jpg)
+![「Let's Play and Eat 胡志明市」现场实拍](https://images.gobaligo.id/vocus/vocus_e44fadb70fda303ed523a6e8114d7b28.jpg)
 
 「Let's Play and Eat 胡志明市」现场实拍
 
@@ -178,7 +178,7 @@ Kelly's Warung位于海滩边，高性价比免入场费，提供了无敌的海
 
 ## 乌鲁瓦图神庙 Uluwatu Temple：追逐海天一色的浪漫夕阳
 
-![「Let's Play and Eat 胡志明市」現場實拍。神的住所「Meru」烏魯瓦圖寺廟不能進入，👣但沿著寺廟左右兩旁的小路前進，每一幕都是美輪美奐的無價美景💯](https://images.gobaligo.id/vocus/vocus_699d6b5bfb6c9c768a3ad042408e70ef.jpg)
+![「Let's Play and Eat 胡志明市」现场实拍。神的住所「Meru」乌鲁瓦图寺庙不能进入，👣但沿著寺庙左右两旁的小路前进，每一幕都是美轮美奂的无价美景💯](https://images.gobaligo.id/vocus/vocus_699d6b5bfb6c9c768a3ad042408e70ef.jpg)
 
 「Let's Play and Eat 胡志明市」现场实拍。神的住所「Meru」乌鲁瓦图寺庙不能进入，👣但沿着寺庙左右两旁的小路前进，每一幕都是美轮美奂的无价美景💯
 
@@ -198,7 +198,7 @@ Kelly's Warung位于海滩边，高性价比免入场费，提供了无敌的海
 
 **注意事项及建议**
 
-![🗒每天兩場的傳統《Kacak火舞》，不容錯過，👉火舞售票處在園區裡面👈，進入園區後再另外購票](https://images.gobaligo.id/vocus/vocus_4139d1a27b7804fcabab19dca0472c64.jpg)
+![🗒每天两场的传统《Kacak火舞》，不容错过，👉火舞售票处在园区里面👈，进入园区后再另外购票](https://images.gobaligo.id/vocus/vocus_4139d1a27b7804fcabab19dca0472c64.jpg)
 
 🗒每天两场的传统《Kacak火舞》，不容错过，👉火舞售票处在园区里面👈，进入园区后再另外购票
 
@@ -208,7 +208,7 @@ Kelly's Warung位于海滩边，高性价比免入场费，提供了无敌的海
 
 「卡恰火舞」主要在重现印度神话史诗罗摩衍那（Ramayana）其中一段，内容为猴王与恶魔大战等情节，耀眼火焰、斑斓服装，令人目眩神迷！想了解这段印度教知名表演内容的朋友可以[点击这里](/zh-cn/blog/kecak-fire-dance-bali/)，小编曾经做过详细的介绍。这是一段几乎看过的人都觉得值回票价的精彩表演！
 
-![📝強烈建議觀看擁有夕陽相伴的第一場，自然美景和Kacak 表演內容融合在一起，半夢半醒之間💭，非常有意義](https://images.gobaligo.id/vocus/vocus_6c9a483035b9e7089425c30954218809.jpg)
+![📝强烈建议观看拥有夕阳相伴的第一场，自然美景和Kacak 表演内容融合在一起，半梦半醒之间💭，非常有意义](https://images.gobaligo.id/vocus/vocus_6c9a483035b9e7089425c30954218809.jpg)
 
 📝强烈建议观看拥有夕阳相伴的第一场，自然美景和Kacak表演内容融合在一起，半梦半醒之间💭，非常有意义
 
@@ -236,7 +236,7 @@ Kelly's Warung位于海滩边，高性价比免入场费，提供了无敌的海
 
 回到就在 Beachwalk Shopping Center 里面的 Aloft Kuta 休息，这是一家非常适合我们一家四口的旅馆，新颖摩登，还有两张双人床的房型。大家可以看看我第一天的游记【[Day1 住宿安排 Aloft Kuta、包车司机推荐](/zh-cn/blog/bali-family-trip-aloft-kuta/)】有比较详细的介绍。
 
-![Aloft Kuta的兩張雙人床房型，還有一個mini bar](https://images.gobaligo.id/vocus/vocus_6caf8d830268f4376302459bd2d776f4.jpg)
+![Aloft Kuta的两张双人床房型，还有一个mini bar](https://images.gobaligo.id/vocus/vocus_6caf8d830268f4376302459bd2d776f4.jpg)
 
 Aloft Kuta的两张双人床房型，还有一个mini bar
 
@@ -246,7 +246,7 @@ Aloft Kuta的两张双人床房型，还有一个mini bar
 
 但是也要提醒大家当一个称职的旅人，Gede是包车司机，非随行导游，如果没有陪伴入景区，非常合理，请不要过分要求，将心比心喔！
 
-![一個好的司機會帶你上天堂！Gede絕對值得推薦！！](https://images.gobaligo.id/vocus/vocus_37d821579400447ca7225351eae70b0d.jpg)
+![一个好的司机会带你上天堂！Gede绝对值得推荐！！](https://images.gobaligo.id/vocus/vocus_37d821579400447ca7225351eae70b0d.jpg)
 
 一个好司机会带你上天堂！Gede绝对值得推荐！！
 

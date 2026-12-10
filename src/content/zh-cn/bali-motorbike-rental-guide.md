@@ -19,7 +19,7 @@ originalUrl: 'https://vocus.cc/article/65adf238fd89780001a798ea'
 lang: zh-cn
 _srcHash: 2c0d90435ec7c23089fc569d13ee8cd8
 ---
-![峇里島租摩托車攻略！應該租摩托車好，還是包車好？](https://images.gobaligo.id/vocus/vocus_87dd993bf8b3961aa9a0173d0ac8c654.png)
+![峇里岛租摩托车攻略！应该租摩托车好，还是包车好？](https://images.gobaligo.id/vocus/vocus_87dd993bf8b3961aa9a0173d0ac8c654.png)
 
 **先说结论**：大多数巴厘岛游客建议**包车**而非租摩托车。租摩托车一天约 Rp 50,000–80,000 最便宜、机动性最高，但需要国际驾照、交通事故风险高（外国人肇事责任重）、还常遇警察拦查；包车约 Rp 600,000–800,000／天（含司机、油费、停车费），安全舒适、不需任何证件。只有具备摩托车驾驶经验、行程集中在单一区域的旅人，才建议考虑租车。以下用12个项目完整比较。
 
@@ -27,7 +27,7 @@ _srcHash: 2c0d90435ec7c23089fc569d13ee8cd8
 
 ## 12项比较项目：包车 VS 租摩托车
 
-![12項比較項目：包車 VS 租摩托車](https://images.gobaligo.id/vocus/vocus_d4d13794f3492c137a0f6b2dd1600eb6.png)
+![12项比较项目：包车 VS 租摩托车](https://images.gobaligo.id/vocus/vocus_d4d13794f3492c137a0f6b2dd1600eb6.png)
 
 以下是每个比较项目的说明：
 
@@ -75,7 +75,7 @@ _srcHash: 2c0d90435ec7c23089fc569d13ee8cd8
 - **租摩托车：**不容易知道隐藏的私房美食小吃，需靠自己的探索。
 - **包车：**司机通常会熟悉当地的餐饮信息，可以推荐一些特色美食，提供更丰富的饮食体验。
 
-![慎選適合的交通方式](https://images.gobaligo.id/vocus/vocus_8b1a7feef60f1a73fb134d9cb65795b4.png)
+![慎选适合的交通方式](https://images.gobaligo.id/vocus/vocus_8b1a7feef60f1a73fb134d9cb65795b4.png)
 
 慎选适合的交通方式
 
@@ -106,7 +106,7 @@ _srcHash: 2c0d90435ec7c23089fc569d13ee8cd8
 - **租摩托车：**两个人自己骑车旅游。除非带着三脚架，否则要和巴厘岛壮丽的风景合照比较困难。
 - **包车：**大多数巴厘岛包车司机都有一定的摄影水平，他们也熟悉在哪里取景才能拍出最棒的旅游照。通常只要你提出要求，包车司机都可以帮你拍摄许多你很满意的美照！
 
-![出門在外，切記安全第一，勿因小失大！](https://images.gobaligo.id/vocus/vocus_02fefe92d4a3580c9b008afe31628270.png)
+![出门在外，切记安全第一，勿因小失大！](https://images.gobaligo.id/vocus/vocus_02fefe92d4a3580c9b008afe31628270.png)
 
 出门在外，切记安全第一，勿因小失大！
 

@@ -17,7 +17,7 @@ category:
 lang: zh-cn
 _srcHash: 90ae3112b26b0bcd7abe11472197dcc6
 ---
-![葉庭瑜提供](https://images.gobaligo.id/vocus/vocus_b9b851c72e80d23fe32bd01a7a52c7c5.jpg)
+![叶庭瑜提供](https://images.gobaligo.id/vocus/vocus_b9b851c72e80d23fe32bd01a7a52c7c5.jpg)
 
 叶庭瑜提供
 

@@ -24,7 +24,7 @@ _srcHash: 757fa250701f70208e11d1e104d75c27
 
 印尼政府于2025年7月24日正式在雅加达Soekarno-Hatta国际机场试行「All Indonesia」系统。该系统是一个整合性数字报关平台，让入境旅客能够提前完成海关申报、健康申报等程序。
 
-![系統有印尼文/英文/中文（簡體）](https://images.gobaligo.id/vocus/vocus_8cabc11e49da2d9a08d43081608493cc.png)
+![系统有印尼文/英文/中文（简体）](https://images.gobaligo.id/vocus/vocus_8cabc11e49da2d9a08d43081608493cc.png)
 
 系统有印尼文/英文/中文（简体）
 

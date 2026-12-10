@@ -26,7 +26,7 @@ _srcHash: 8d184af68445340dd661852cdfaeb063
 
 （读完这篇再回头看[巴厘岛即时天气看板](/zh-cn/weather/)，你会发现同样一组数字看起来完全不一样。）
 
-![看到類似這樣的天氣先不要昏倒! 請看下面的解釋](https://images.gobaligo.id/vocus/vocus_686bf4324352ed644f971ec89d46d424.jpg)
+![看到类似这样的天气先不要昏倒! 请看下面的解释](https://images.gobaligo.id/vocus/vocus_686bf4324352ed644f971ec89d46d424.jpg)
 
 看到类似这样的天气先不要昏倒！请看下面的解释
 
@@ -54,7 +54,7 @@ _srcHash: 8d184af68445340dd661852cdfaeb063
 
 ---
 
-![誤區二：每天都寫「雷雨」，是不是每天都會下到爆？](https://images.gobaligo.id/vocus/vocus_de7cab4b2e1639fa6a19b826f78c172b.jpg)
+![误区二：每天都写「雷雨」，是不是每天都会下到爆？](https://images.gobaligo.id/vocus/vocus_de7cab4b2e1639fa6a19b826f78c172b.jpg)
 
 ## 📸 小撇步：善用天气预报时间轴
 
@@ -85,6 +85,6 @@ _srcHash: 8d184af68445340dd661852cdfaeb063
 
 ---
 
-![小總結：天氣預報不要看圖嚇自己！](https://images.gobaligo.id/vocus/vocus_09e4e66f29ac27a468ecc350cf0c839d.png)
+![小总结：天气预报不要看图吓自己！](https://images.gobaligo.id/vocus/vocus_09e4e66f29ac27a468ecc350cf0c839d.png)
 
 如果真的担心下雨天影响行程，【[雨天的60个备选景点推荐](/zh-cn/blog/2026-bali-indoor-activities/)】，赶快收藏起来吧！

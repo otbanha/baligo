@@ -23,7 +23,7 @@ _srcHash: eac0a3a7ecc48dbd327fda3326b164ec
 
 ## 第一天：坎古
 
-![Hea遊美食在海神廟欣賞了壯麗的海景，並了解了當地宗教文化](https://images.gobaligo.id/vocus/vocus_852a221e388b61983529c8eb8f87d3e2.jpg)
+![Hea游美食在海神庙欣赏了壮丽的海景，并了解了当地宗教文化](https://images.gobaligo.id/vocus/vocus_852a221e388b61983529c8eb8f87d3e2.jpg)
 
 Hea游美食在海神庙欣赏了壮丽的海景，并了解了当地宗教文化
 
@@ -37,13 +37,13 @@ Hea游美食在海神庙欣赏了壮丽的海景，并了解了当地宗教文�
 
 第二天行程她来到了金巴兰海滩和南湾海滩。金巴兰海滩是著名的观赏日落景点，Hea游美食和她的朋友们在这里享用了一顿美味的海鲜烧烤，一边欣赏着美丽的日落。
 
-![Hea遊美食視頻截圖](https://images.gobaligo.id/vocus/vocus_a67fd77ed2a463f3a24f9574364f61cb.jpg)
+![Hea游美食视频截图](https://images.gobaligo.id/vocus/vocus_a67fd77ed2a463f3a24f9574364f61cb.jpg)
 
 Hea游美食视频截图
 
 {{block:jim}}
 
-![Hea遊美食視頻截圖](https://images.gobaligo.id/vocus/vocus_332b868a1d443ddc4bcc394b098338eb.png)
+![Hea游美食视频截图](https://images.gobaligo.id/vocus/vocus_332b868a1d443ddc4bcc394b098338eb.png)
 
 Hea游美食视频截图
 
@@ -61,7 +61,7 @@ Hea游美食视频截图
 
 ## 第三天：乌鲁瓦图 & 乌布
 
-![Hea遊美食視頻截圖](https://images.gobaligo.id/vocus/vocus_65cc167095e3625c5b72767667c376e4.png)
+![Hea游美食视频截图](https://images.gobaligo.id/vocus/vocus_65cc167095e3625c5b72767667c376e4.png)
 
 Hea游美食视频截图
 
@@ -69,7 +69,7 @@ Hea游美食视频截图
 
 > [巴厘岛乌鲁瓦图庙/情人崖旅游指南：必看亮点与实用建议](/zh-cn/blog/uluwatu-temple-travel-guide/)
 
-![Hea遊美食視頻截圖](https://images.gobaligo.id/vocus/vocus_840392aad64f284a6ab6c6ff79f9e264.png)
+![Hea游美食视频截图](https://images.gobaligo.id/vocus/vocus_840392aad64f284a6ab6c6ff79f9e264.png)
 
 Hea游美食视频截图
 
@@ -93,13 +93,13 @@ Pura Tirta Empul 圣泉庙是巴厘岛六大神庙之一，也是一个重要的
 
 ## 第四天：乌布
 
-![Hea遊美食視頻截圖](https://images.gobaligo.id/vocus/vocus_e55f123ce4f5ecdce93b6b2b7e86d49b.png)
+![Hea游美食视频截图](https://images.gobaligo.id/vocus/vocus_e55f123ce4f5ecdce93b6b2b7e86d49b.png)
 
 Hea游美食视频截图
 
 Hea游美食的第四天来到了乌布皇宫和乌布市集。乌布皇宫是巴厘岛最著名的景点之一，也是传统巴厘岛建筑的代表。Hea游美食在这里欣赏了精美的建筑和舞蹈表演。
 
-![Hea遊美食視頻截圖](https://images.gobaligo.id/vocus/vocus_10b149d31b9a21c95b32b98cb10e1ce4.png)
+![Hea游美食视频截图](https://images.gobaligo.id/vocus/vocus_10b149d31b9a21c95b32b98cb10e1ce4.png)
 
 Hea游美食视频截图
 
@@ -111,7 +111,7 @@ Hea游美食视频截图
 
 ## 第五天：坎古
 
-![Hea遊美食視頻截圖](https://images.gobaligo.id/vocus/vocus_f208bab0ed0d392d835a228aab5bd388.png)
+![Hea游美食视频截图](https://images.gobaligo.id/vocus/vocus_f208bab0ed0d392d835a228aab5bd388.png)
 
 Hea游美食视频截图
 
@@ -139,7 +139,7 @@ https://youtu.be/0pMOJfzfEfY?si=Bc_ycWvMgdwUkluQ
 
 您觉得他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程哦！
 
-![請觀看Hea遊美食視頻：](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
+![请观看Hea游美食视频：](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
 
 点击这里观看更多巴厘岛精彩游记
 

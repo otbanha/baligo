@@ -29,7 +29,7 @@ _srcHash: a9287508a9cd5e98bae34b79791f3df4
 
 [AeroXSpace室内冒险乐园](https://aeroxspace.id/)的开幕为巴厘岛的家庭和游客带来了新的娱乐选择。这个面积达3,500平方米的冒险中心，拥有26种不同的吸引力和游戏活动，无论晴天或雨天，都能让所有年龄段的游客享受其中。
 
-![AeroXSpace是佔地有1000多坪的室內遊樂場](https://images.gobaligo.id/vocus/vocus_d3a30e0fe3ea2ae0e3f2554f11a9875e.jpg)
+![AeroXSpace是占地有1000多坪的室内游乐场](https://images.gobaligo.id/vocus/vocus_d3a30e0fe3ea2ae0e3f2554f11a9875e.jpg)
 
 AeroXSpace是占地有1000多平米的室内游乐场
 
@@ -85,7 +85,7 @@ AeroXSpace的总经理Tourino Dilaga表示，这个乐园不仅仅是冒险的�
 
 AeroXSpace 还有一个让小朋友疯狂的隐藏亮点——每逢周六下午五点后，乐园摇身一变成为专属儿童的派对天堂。现场有 DJ 放歌、舞者热力演出，还有空中飞人从高处撒下糖果与红包，气氛热闹非凡。
 
-![週六限定派對時段：小孩也能體驗的「迷你夜店」](https://images.gobaligo.id/vocus/vocus_2ebc3daabf903126c0b5d744f860c0b5.jpg)
+![周六限定派对时段：小孩也能体验的「迷你夜店」](https://images.gobaligo.id/vocus/vocus_2ebc3daabf903126c0b5d744f860c0b5.jpg)
 
 活动时段为下午五点至晚上九点，购票入场还附赠一组派对包，内含衣服、袜子、发光眼镜、LED 戒指与荧光手环，让孩子从头到脚都能融入派对氛围。
 
@@ -104,7 +104,7 @@ AeroXSpace 还有一个让小朋友疯狂的隐藏亮点——每逢周六下午
 
 ## 亲子度假胜地：沙努尔
 
-![沙努爾攻略地圖｜45項吃喝玩樂](https://images.gobaligo.id/vocus/vocus_fe05c3b56f6dc3de245d215193f93a7f.jpg)
+![沙努尔攻略地图｜45项吃喝玩乐](https://images.gobaligo.id/vocus/vocus_fe05c3b56f6dc3de245d215193f93a7f.jpg)
 
 [沙努尔攻略地图｜45项吃喝玩乐](/zh-cn/blog/sanur-guide/)
 
@@ -122,7 +122,7 @@ Trans Studio Bali有七大主题区，拥有 23 个游乐设施和景点，玩�
 
 ### 2.住在沙努尔：沙努尔住宿推荐
 
-![沙努爾住宿指南](https://images.gobaligo.id/vocus/vocus_0ae60becd2c9670c57f5d542c8a1d774.jpg)
+![沙努尔住宿指南](https://images.gobaligo.id/vocus/vocus_0ae60becd2c9670c57f5d542c8a1d774.jpg)
 
 [沙努尔住宿指南](/zh-cn/blog/sanur-luxury-budget-resorts/)
 
@@ -132,7 +132,7 @@ Trans Studio Bali有七大主题区，拥有 23 个游乐设施和景点，玩�
 
 ### 3. 亲子度假：推荐巴厘岛13个家庭亲子度假村
 
-![親子渡假村推薦](https://images.gobaligo.id/vocus/vocus_0fff621dfe2d6f977c9d6c5a59b80337.png)
+![亲子渡假村推荐](https://images.gobaligo.id/vocus/vocus_0fff621dfe2d6f977c9d6c5a59b80337.png)
 
 [亲子度假村推荐](/zh-cn/blog/bali-family-resorts-kids-club/)
 
@@ -142,7 +142,7 @@ Trans Studio Bali有七大主题区，拥有 23 个游乐设施和景点，玩�
 
 ### **4.巴厘岛亲子度假玩什么？**
 
-![峇里島家庭親子友善景點大全｜巴里島超過100樣適合親子同樂活動](https://images.gobaligo.id/vocus/vocus_00d4395e5eb515dfe6d1d360db69bf04.jpg)
+![峇里岛家庭亲子友善景点大全｜巴里岛超过100样适合亲子同乐活动](https://images.gobaligo.id/vocus/vocus_00d4395e5eb515dfe6d1d360db69bf04.jpg)
 
 [巴厘岛家庭亲子友善景点大全｜巴厘岛超过100样适合亲子同乐活动](/zh-cn/blog/bali-family-travel-guide/)
 

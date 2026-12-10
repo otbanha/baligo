@@ -117,7 +117,7 @@ Penjor Festival 不只有文化展览，还有连续四天的音乐及舞蹈活�
 
 ![raw-image](https://images.gobaligo.id/images/2026-11/1793864362029-15493.webp)
 
-目前公布的活動安排包括：
+目前公布的活动安排包括：
 
 - **11月5日：** Penjor 制作工作坊，15:00–17:00
 - **11月6日：** Batik 蜡染工作坊，16:00–17:00
@@ -126,7 +126,7 @@ Penjor Festival 不只有文化展览，还有连续四天的音乐及舞蹈活�
 - **每日傍晚：** 音乐学校及在地团体演出，约18:30
 - **每日晚间：** 巴厘岛音乐人演出，约20:00
 
-以上为目前公布的活動时段，实际安排仍可能调整，出发前建议查看 GWK Event 官方 Instagram：@gwkevent。
+以上为目前公布的活动时段，实际安排仍可能调整，出发前建议查看 GWK Event 官方 Instagram：@gwkevent。
 
 ## GWK Cultural Park 值得安排吗？
 

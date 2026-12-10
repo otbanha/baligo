@@ -51,7 +51,7 @@ TNK的暂时关闭预计将对当地旅游业产生重大影响。许多当地�
 
 ### 旅游业者的应对策略
 
-![Pink Beach也是遊客必訪景點](https://images.gobaligo.id/vocus/vocus_b724b8a826a158b6e40b1e4b2d482ad9.jpg)
+![Pink Beach也是游客必访景点](https://images.gobaligo.id/vocus/vocus_b724b8a826a158b6e40b1e4b2d482ad9.jpg)
 
 Pink Beach也是游客必访景点
 

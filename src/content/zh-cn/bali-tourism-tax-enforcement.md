@@ -22,7 +22,7 @@ _srcHash: ce83a46c45d64808e32908b9307ee89c
 
 ### 2024年2月起，除了签证费外，前往巴厘岛的游客需支付10美元（或150,000印尼盾）的观光税。然而，许多旅客未遵守此规定，导致当地政府讨论对违规者实施惩罚的可能性。其中一项建议是禁止未缴纳观光税的旅客进入巴厘岛。
 
-![2024年2月起，除了簽證費外，前往峇里島的遊客需支付10美元（或150,000印尼盾）的觀光稅。然而，許多旅客未遵守此](https://images.gobaligo.id/vocus/vocus_858d130a6da34f4a9f0e9e9766d18106.jpg)
+![2024年2月起，除了签证费外，前往峇里岛的游客需支付10美元（或150,000印尼盾）的观光税。然而，许多旅客未遵守此](https://images.gobaligo.id/vocus/vocus_858d130a6da34f4a9f0e9e9766d18106.jpg)
 
 ---
 
@@ -61,7 +61,7 @@ _srcHash: ce83a46c45d64808e32908b9307ee89c
 
 此外，当局也希望透过强化宣传与教育，确保游客知晓缴纳观光税的重要性。
 
-![未來規劃](https://images.gobaligo.id/vocus/vocus_ec2b84d7b61087b5c15202af5110313f.jpg)
+![未来规划](https://images.gobaligo.id/vocus/vocus_ec2b84d7b61087b5c15202af5110313f.jpg)
 
 ---
 
@@ -89,7 +89,7 @@ _srcHash: ce83a46c45d64808e32908b9307ee89c
 
 ## 📩 **立即加入「巴厘岛旅游攻略」，成为巴厘岛旅游达人！**
 
-![立即加入「峇里島旅遊攻略」，成為峇里島旅遊達人！](https://images.gobaligo.id/vocus/vocus_42cc573e64bc77b3e507559a1dda5476.jpg)
+![立即加入「峇里岛旅游攻略」，成为峇里岛旅游达人！](https://images.gobaligo.id/vocus/vocus_42cc573e64bc77b3e507559a1dda5476.jpg)
 
 **通过免费订阅，你将获得：**
 

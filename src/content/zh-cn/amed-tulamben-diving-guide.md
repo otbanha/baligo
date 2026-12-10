@@ -25,9 +25,9 @@ _srcHash: 5f3238a5fec0f6532f015c345808e86f
 
 **先讲结论**：艾眉（Amed）与土兰奔（Tulamben）位于巴厘岛东北角，从机场车程约 **2.5-3.5 小时**，是远离闹区、以自由沉船潜水与黑沙滩闻名的秘境，天气好时可同时眺望阿贡、阿邦、巴杜尔三座火山，适合安排 1-2 天的深度潜水或宁静海景行程。
 
-位于巴厘岛东北角的艾眉（Amed）与土兰奔（Tulamben），是一处与闹区截然不同的世外桃源。这里既没有库塔的热闹喧嚣，也没有乌布的文藝气息，取而代之的是静谧渔村氛围与壮观的自然景观。
+位于巴厘岛东北角的艾眉（Amed）与土兰奔（Tulamben），是一处与闹区截然不同的世外桃源。这里既没有库塔的热闹喧嚣，也没有乌布的文艺气息，取而代之的是静谧渔村氛围与壮观的自然景观。
 
-![阿貢火山（Gunung Agung）  峇里島最高、最具宗教與文化意義的活火山，海拔約 3,031 公尺；上古火山殘留的 Gunung Abang，海拔約 2,151 公尺；巴杜爾火山（Gunung Batur）  是一座活火山錐，海拔約 1,717 公尺](https://images.gobaligo.id/vocus/vocus_38b4f9c2c400c72b9f94875f5af8aeaa.jpg)
+![阿贡火山（Gunung Agung）  峇里岛最高、最具宗教与文化意义的活火山，海拔约 3,031 公尺；上古火山残留的 Gunung Abang，海拔约 2,151 公尺；巴杜尔火山（Gunung Batur）  是一座活火山锥，海拔约 1,717 公尺](https://images.gobaligo.id/vocus/vocus_38b4f9c2c400c72b9f94875f5af8aeaa.jpg)
 
 阿贡火山（Gunung Agung） 巴厘岛最高、最具宗教与文化意义的活火山，海拔约 3,031 米；上古火山残留的 Gunung Abang，海拔约 2,151 米；巴杜尔火山（Gunung Batur） 是一座活火山锥，海拔约 1,717 米
 
@@ -49,11 +49,11 @@ https://youtube.com/shorts/7lFkNVJzyso
 
 土兰奔的“自由号沉船”（USAT Liberty Wreck）是世界知名的潜水点之一，水深适中、能见度高，让你在与色彩斑斓的热带鱼共舞的同时，也能近距离欣赏这艘被海洋接纳的历史残骸。
 
-![土蘭奔的自由號沈船](https://images.gobaligo.id/vocus/vocus_48a7dc85553f97e116fe4b29e5b7d33b.jpg)
+![土兰奔的自由号沉船](https://images.gobaligo.id/vocus/vocus_48a7dc85553f97e116fe4b29e5b7d33b.jpg)
 
 土兰奔的自由号沉船
 
-![也有豐富的海底景觀](https://images.gobaligo.id/vocus/vocus_67c9e1e828ea9dd333b99e12f09a5613.jpg)
+![也有丰富的海底景观](https://images.gobaligo.id/vocus/vocus_67c9e1e828ea9dd333b99e12f09a5613.jpg)
 
 也有丰富的海底景观
 
@@ -83,7 +83,7 @@ https://youtube.com/shorts/0f-eAQ78no4
 
 ### Sunset Point（📍[地图位置](https://www.google.com/maps/d/u/0/edit?mid=1IrHQ5679D68HUAXlXWyqhgnvITAONfE&usp=sharing)）
 
-![由於地形的關係，很神奇的是Sunset Point這個角度面向西邊](https://images.gobaligo.id/vocus/vocus_5b312da0651b1112f4c52963c74fa9ee.jpg)
+![由于地形的关系，很神奇的是Sunset Point这个角度面向西边](https://images.gobaligo.id/vocus/vocus_5b312da0651b1112f4c52963c74fa9ee.jpg)
 
 由于地形的缘故，很神奇的是Sunset Point这个角度面向西边
 
@@ -171,7 +171,7 @@ Rimba Café 是艾眉少见结合自然风格与轻食创意的咖啡馆，环�
 
 ### **高档美食推荐：Asmat餐厅用餐体验**
 
-![高檔美食推薦：Asmat餐廳用餐體驗](https://images.gobaligo.id/images/2026-03/1774608192068-asmat_restaurant.jpg)
+![高档美食推荐：Asmat餐厅用餐体验](https://images.gobaligo.id/images/2026-03/1774608192068-asmat_restaurant.jpg)
 
 在艾眉山坡上的 **Asmat 餐厅（Asmat Restaurant at Mathis Lodge Amed）**，用餐绝对不只是吃一顿饭，而是一场视觉与味蕾的双重盛宴。餐厅位于群山与海岸之间，视野辽阔，是约会与纪念日的梦幻地点。专属的浪漫晚餐套餐让人沉醉于夕阳染红天际的时刻，一边享用精致的西式料理与现调鸡尾酒，一边沉浸在山海交织的景色中，每一口都是爱情的延伸。
 
@@ -299,7 +299,7 @@ https://youtube.com/shorts/XS1j72uEtTY
 
 若你有多一点时间，推荐造访周边的三个绝美景点：
 
-![FAQ 常見問題解答](https://images.gobaligo.id/vocus/vocus_ed589a98d59d6d3d1de01faf3eb0b822.jpg)
+![FAQ 常见问题解答](https://images.gobaligo.id/vocus/vocus_ed589a98d59d6d3d1de01faf3eb0b822.jpg)
 
 - **天空之门（Lempuyang Temple）**：位于山腰之上，以壮丽火山背景与神圣石门著称，是摄影爱好者的天堂。
 - **恒河圣泉花园（Tirta Gangga）**：前皇室水上花园，池中石雕与锦鲤交织出的景致令人心醉，是散步与拍照的绝佳场所。

@@ -17,7 +17,7 @@ category:
 lang: zh-cn
 _srcHash: e4e62e9bac1b7ac95f75e30338414644
 ---
-![2024年峇里島投資新法規：對國外投資者投資峇里島的影響](https://images.gobaligo.id/vocus/vocus_02f9e0629db3fa5a8e4dc621e9b2389f.jpg)
+![2024年峇里岛投资新法规：对国外投资者投资峇里岛的影响](https://images.gobaligo.id/vocus/vocus_02f9e0629db3fa5a8e4dc621e9b2389f.jpg)
 
 **先讲结论**：2024 年新法规对**做生意（PT PMA 外资公司）没有重大改变**——仍需至少两名股东、最低投资额 70 万美元；但对想申请**投资者居留证（Investor KITAS）**的人变严格——需持有价值达 **10 亿印尼盾（约 70 万美元）**的公司股份并提供资金已转入公司账户的证明，否则 KITAS 会被取消。
 

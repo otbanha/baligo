@@ -76,7 +76,7 @@ _srcHash: d132de528da2927bbdc38b0d0d43ea8f
 
 Klungkung县政府预估，新制度实施后，2026年观光收入目标约为 **1,320亿印尼盾**，并计划将部分收入用于景点维护与基础建设。
 
-![](https://images.gobaligo.id/images/2026-05/1779116418270-bounty-cruise-wibit-nusa-penida.webp)▲佩尼達島水上樂園[：海上滑水道、無限次浮潛，比佩尼達島更震撼的漂浮遊艇樂園](https://gobaligo.id/zh-cn/blog/bounty-cruise-nusa-penida/)
+![](https://images.gobaligo.id/images/2026-05/1779116418270-bounty-cruise-wibit-nusa-penida.webp)▲佩尼达岛水上乐园[：海上滑水道、无限次浮潜，比佩尼达岛更震撼的漂浮游艇乐园](https://gobaligo.id/zh-cn/blog/bounty-cruise-nusa-penida/)
 
 ## 去努沙佩尼达，现在该怎么算预算？
 

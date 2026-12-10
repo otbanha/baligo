@@ -31,7 +31,7 @@ _srcHash: 0cb2638f3c849b57b96e119cbb5f44d0
 
 如果你正在寻找一处既能拥抱巴厘岛自然风光，又能享受现代化便利的度假胜地，那么2023年底全新开业的\*\*_巴厘岛坎古假日酒店（Holiday Inn Resort Bali Canggu By IHG）_**绝对值得列入你的首选清单。这家五星级度假村不仅坐拥绝佳地理位置，更以贴心的服务、完善的设施和极高的性价比，赢得了全球旅客的一致好评，在各大平台上获得高达**_9.4分的综合评分_\*\*。
 
-![Holiday Inn Resort Bali Canggu 峇里島長谷假日酒店：兩大入住兩小免費 豪華與舒適都有](https://images.gobaligo.id/vocus/vocus_4164487f518e958a96464f1555658ad1.jpg)
+![Holiday Inn Resort Bali Canggu 峇里岛长谷假日酒店：两大入住两小免费 豪华与舒适都有](https://images.gobaligo.id/vocus/vocus_4164487f518e958a96464f1555658ad1.jpg)
 
 ***
 
@@ -68,7 +68,7 @@ _srcHash: 0cb2638f3c849b57b96e119cbb5f44d0
 
 「早餐自助餐非常出色，从新鲜热带水果到美味的国际菜肴应有尽有，让每个早晨都成为一种享受。」
 
-![豐富餐飲選擇，早餐備受好評](https://images.gobaligo.id/vocus/vocus_f3023a2f7b257b63a50bff27203069b8.jpg)
+![丰富餐饮选择，早餐备受好评](https://images.gobaligo.id/vocus/vocus_f3023a2f7b257b63a50bff27203069b8.jpg)
 
 「早餐选择多元，包括许多健康选项，还有包含在自助餐内的à la carte菜单，让人每天都有好心情开始一天。」
 
@@ -89,11 +89,11 @@ _srcHash: 0cb2638f3c849b57b96e119cbb5f44d0
 
 健身房
 
-![無邊際泳池+夕陽美景](https://images.gobaligo.id/vocus/vocus_22d7f35ab7451bf3ab5097b4f066b2ca.jpg)
+![无边际泳池+夕阳美景](https://images.gobaligo.id/vocus/vocus_22d7f35ab7451bf3ab5097b4f066b2ca.jpg)
 
 无边泳池+夕阳美景
 
-![屋頂酒吧](https://images.gobaligo.id/vocus/vocus_8f5cbc7c8da2e4afce5a514f95c057aa.jpg)
+![屋顶酒吧](https://images.gobaligo.id/vocus/vocus_8f5cbc7c8da2e4afce5a514f95c057aa.jpg)
 
 屋顶酒吧
 
@@ -119,9 +119,9 @@ _srcHash: 0cb2638f3c849b57b96e119cbb5f44d0
 
 巴厘岛酒店平均价格约在$76–$100美元之间，而坎古假日酒店虽然定价稍高（约$151–$200），但提供的设施、服务与体验完全对得起这个价格。不少旅客直言：「性价比极高，整体体验轻松超越期望。」
 
-![物超所值，定價合理](https://images.gobaligo.id/vocus/vocus_f46a46076ac4642c59561fdae72f94bd.jpg)
+![物超所值，定价合理](https://images.gobaligo.id/vocus/vocus_f46a46076ac4642c59561fdae72f94bd.jpg)
 
-![物超所值，定價合理](https://images.gobaligo.id/vocus/vocus_03096e8f8cdecab5d48ef06a3ec5cd91.jpg)
+![物超所值，定价合理](https://images.gobaligo.id/vocus/vocus_03096e8f8cdecab5d48ef06a3ec5cd91.jpg)
 
 ***
 

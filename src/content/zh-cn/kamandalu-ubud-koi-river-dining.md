@@ -14,7 +14,7 @@ originalUrl: 'https://vocus.cc/article/68404e54fd89780001530054'
 lang: zh-cn
 _srcHash: 9b6983f81fba9ba4a27daa64402e1151
 ---
-![浪漫雙人船上用餐體驗：烏布卡曼達魯的錦鯉漂流河饗宴](https://images.gobaligo.id/vocus/vocus_94270edad192312ca18cd296ef31f4ae.jpg)
+![浪漫双人船上用餐体验：乌布卡曼达鲁的锦鲤漂流河飨宴](https://images.gobaligo.id/vocus/vocus_94270edad192312ca18cd296ef31f4ae.jpg)
 
 **先说结论**：Kamandalu Ubud 度假村的锦鲤漂流河双人船上用餐体验约为 **1 小时**，坐在传统木船上被锦鲤环绕用餐，提供弹性时段（午后或夕阳黄昏），适合情侣庆祝纪念日或求婚等特殊场合，是乌布少见的高浪漫指数体验。
 
@@ -26,13 +26,13 @@ _srcHash: 9b6983f81fba9ba4a27daa64402e1151
 
 这个一小时的体验特别适合情侣庆祝特殊时刻，或是单纯想要逃离日常喧嚣，享受两人世界的甜蜜时光。度假村提供灵活的时间段选择，无论是阳光明媚的午后，还是夕阳西下的黄昏，都能找到最适合您的浪漫时刻。
 
-![漂浮在錦鯉之間的浪漫](https://images.gobaligo.id/vocus/vocus_3648fd618b175b7daa976538684257e2.jpg)
+![漂浮在锦鲤之间的浪漫](https://images.gobaligo.id/vocus/vocus_3648fd618b175b7daa976538684257e2.jpg)
 
 ## 精致美食盛宴
 
 在如此特别的环境中，卡曼达鲁准备了精心设计的菜单，满足各种味蕾需求：
 
-![精緻美食饗宴](https://images.gobaligo.id/vocus/vocus_eae8f33d1d9a12f0c82a4651c147dd3e.png)
+![精致美食飨宴](https://images.gobaligo.id/vocus/vocus_eae8f33d1d9a12f0c82a4651c147dd3e.png)
 
 **常规菜单**提供多样选择：
 

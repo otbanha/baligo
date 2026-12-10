@@ -38,7 +38,7 @@ _srcHash: 3d7053ca6c52e400825f7654d0b83c6c
 
 Labuan Bajo坐落在弗洛勒斯岛（Flores）最西端，地处东努沙登加拉省（East Nusa Tenggara）。这个战略位置使其成为探索科莫多群岛的完美基地，距离科莫多岛仅约40公里航程。同时这也是距离科莫多岛最近的机场/港口所在地。
 
-![從峇里島飛過去需時一小時左右](https://images.gobaligo.id/vocus/vocus_403938f5adb1047e4933a15576fd2399.jpg)
+![从峇里岛飞过去需时一小时左右](https://images.gobaligo.id/vocus/vocus_403938f5adb1047e4933a15576fd2399.jpg)
 
 从巴厘岛飞过去需时一小时左右
 
@@ -58,7 +58,7 @@ Labuan Bajo坐落在弗洛勒斯岛（Flores）最西端，地处东努沙登加
 
 - 雅加达→拉布安巴焦：经巴厘岛转机
 
-![主要旅遊點地圖](https://images.gobaligo.id/vocus/vocus_27b2b73447e644d36d2633a215effc51.png)
+![主要旅游点地图](https://images.gobaligo.id/vocus/vocus_27b2b73447e644d36d2633a215effc51.png)
 
 5. **海上航线（适合冒险者）**
 
@@ -70,7 +70,7 @@ Labuan Bajo坐落在弗洛勒斯岛（Flores）最西端，地处东努沙登加
 
 **世界遗产级的生态奇观**
 
-![1. 科摩多國家公園奇幻之旅](https://images.gobaligo.id/vocus/vocus_0d617fbbf9076c175c31660fc2e01571.jpg)
+![1. 科摩多国家公园奇幻之旅](https://images.gobaligo.id/vocus/vocus_0d617fbbf9076c175c31660fc2e01571.jpg)
 
 这个占地1,817平方公里的国家公园由29个岛屿组成，是地球上唯一能见到野生科莫多龙的地方。这些体长可达3米的「活恐龙」将带给你无与伦比的震撼体验。
 
@@ -80,13 +80,13 @@ Labuan Bajo坐落在弗洛勒斯岛（Flores）最西端，地处东努沙登加
 - **林卡岛（Rinca Island）**：也可以看到科莫多龙，风景更原始
 - **帕达尔岛（Padar Island，又称「龙爪岛」）**：登上顶峰拍摄Instagram经典四个海湾全景
 
-![Padar島一次看到三個不同顏色的海灣](https://images.gobaligo.id/vocus/vocus_c9d82caf5e158efef4fb80de1dc00e9e.jpg)
+![Padar岛一次看到三个不同颜色的海湾](https://images.gobaligo.id/vocus/vocus_c9d82caf5e158efef4fb80de1dc00e9e.jpg)
 
 Padar岛一次看到三个不同颜色的海湾
 
 - **粉红沙滩（Pink Beach）**：世界上仅有的7处粉红沙滩之一
 
-![原始+絕美的粉紅沙灘](https://images.gobaligo.id/vocus/vocus_da389843243e5893c43086686a8ab460.jpg)
+![原始+绝美的粉红沙滩](https://images.gobaligo.id/vocus/vocus_da389843243e5893c43086686a8ab460.jpg)
 
 原始+绝美的粉红沙滩
 
@@ -102,13 +102,13 @@ Padar岛一次看到三个不同颜色的海湾
 
 **被《Dive Magazine》评为全球前10的潜水胜地**
 
-![2. 世界級潛水與浮潛](https://images.gobaligo.id/vocus/vocus_b832ec5131755bf8979725154b5e0337.jpg)
+![2. 世界级潜水与浮潜](https://images.gobaligo.id/vocus/vocus_b832ec5131755bf8979725154b5e0337.jpg)
 
 Labuan Bajo周边海域拥有令人惊叹的海洋生物多样性，水温终年维持在26-29°C，能见度可达30米。
 
 **顶级潜点：**
 
-![2. 世界級潛水與浮潛](https://images.gobaligo.id/vocus/vocus_e954070505f120c1749e80d0e97e9a9a.png)
+![2. 世界级潜水与浮潜](https://images.gobaligo.id/vocus/vocus_e954070505f120c1749e80d0e97e9a9a.png)
 
 **特别体验：**
 
@@ -132,7 +132,7 @@ Labuan Bajo周边海域拥有令人惊叹的海洋生物多样性，水温终年
 
 **探访与世隔绝的传统村落**
 
-![4. 文化沉浸體驗](https://images.gobaligo.id/vocus/vocus_457f7260484739919c2903410e8e79b0.jpg)
+![4. 文化沉浸体验](https://images.gobaligo.id/vocus/vocus_457f7260484739919c2903410e8e79b0.jpg)
 
 Wae Rebo村：云端上的古老部落。这个隐藏在海拔1,200米山区的村落，完整保存了独特的锥形茅草屋（Mbaru Niang）建筑。体验包括：
 
@@ -143,7 +143,7 @@ Wae Rebo村：云端上的古老部落。这个隐藏在海拔1,200米山区的�
 
 **Bena传统村：**
 
-![4. 文化沉浸體驗](https://images.gobaligo.id/vocus/vocus_6236dcdd0cdd7c355beb0fe7a7fbe981.jpg)
+![4. 文化沉浸体验](https://images.gobaligo.id/vocus/vocus_6236dcdd0cdd7c355beb0fe7a7fbe981.jpg)
 
 位于Bajawa地区，以巨石文化与传统祭祀闻名，适合对人类学有兴趣的旅客。
 
@@ -155,13 +155,13 @@ Wae Rebo村：云端上的古老部落。这个隐藏在海拔1,200米山区的�
 
 - **Rangko Cave洞穴探索**：神秘的地下湖泊与钟乳石
 
-![5. 陸海空冒險活動](https://images.gobaligo.id/vocus/vocus_8e27dc7a53097b4889e16ae0c095b640.jpg)
+![5. 陆海空冒险活动](https://images.gobaligo.id/vocus/vocus_8e27dc7a53097b4889e16ae0c095b640.jpg)
 
 **水上活动：**
 
 - 立式划桨（SUP）探索红树林
 
-![5. 陸海空冒險活動](https://images.gobaligo.id/vocus/vocus_9b4ba7cea9192b849250ca40805a3348.jpg)
+![5. 陆海空冒险活动](https://images.gobaligo.id/vocus/vocus_9b4ba7cea9192b849250ca40805a3348.jpg)
 
 - 独木舟环游小岛
 - 钓鱼之旅（可现钓现烤）
@@ -173,7 +173,7 @@ Wae Rebo村：云端上的古老部落。这个隐藏在海拔1,200米山区的�
 
 ### 6.Taka Makassar 月牙湾
 
-![6.Taka Makassar 月牙灣](https://images.gobaligo.id/vocus/vocus_8c6a59dc35b0d52483d05b5a52ddd4d6.jpg)
+![6.Taka Makassar 月牙湾](https://images.gobaligo.id/vocus/vocus_8c6a59dc35b0d52483d05b5a52ddd4d6.jpg)
 
 Taka Makassar 是一座位于印尼科莫多国家公园内的小型沙洲，被称为「漂浮在海上的白沙滩」。🌊 它的面积非常小，退潮时会露出洁白细致的沙滩，涨潮时几乎完全被海水淹没，因此也被称为「会消失的小岛」。
 
@@ -185,7 +185,7 @@ Taka Makassar 是一座位于印尼科莫多国家公园内的小型沙洲，被
 
 **必尝美食：**
 
-![煙燻牛肉](https://images.gobaligo.id/vocus/vocus_dbf0c3ea43e1418e99804691526e7d94.jpg)
+![烟熏牛肉](https://images.gobaligo.id/vocus/vocus_dbf0c3ea43e1418e99804691526e7d94.jpg)
 
 烟熏牛肉
 
@@ -274,7 +274,7 @@ https://youtu.be/amXkwRbzJTE
 
 #### **Ayana Komodo Resort**
 
-![豪華度假村](https://images.gobaligo.id/vocus/vocus_4b45d240ec9f576e31fe74b5f65c7f23.jpg)
+![豪华度假村](https://images.gobaligo.id/vocus/vocus_4b45d240ec9f576e31fe74b5f65c7f23.jpg)
 
 无边泳池+私人海滩的精品五星酒店
 
@@ -282,7 +282,7 @@ https://youtu.be/amXkwRbzJTE
 
 #### **Plataran Komodo Beach Resort**
 
-![豪華度假村](https://images.gobaligo.id/vocus/vocus_89cfec656ea4cc2bd59301d92c259b32.jpg)
+![豪华度假村](https://images.gobaligo.id/vocus/vocus_89cfec656ea4cc2bd59301d92c259b32.jpg)
 
 传统风格+绝佳服务
 
@@ -290,7 +290,7 @@ https://youtu.be/amXkwRbzJTE
 
 #### **Meruorah Komodo**
 
-![豪華度假村](https://images.gobaligo.id/vocus/vocus_20b260f562c085f9c2d5386b969891a7.jpg)
+![豪华度假村](https://images.gobaligo.id/vocus/vocus_20b260f562c085f9c2d5386b969891a7.jpg)
 
 超值五星体验
 
@@ -300,7 +300,7 @@ https://youtu.be/amXkwRbzJTE
 
 #### **Bintang Flores Hotel**
 
-![中價位](https://images.gobaligo.id/vocus/vocus_8a3b468957843c6389d29538aad87996.jpg)
+![中价位](https://images.gobaligo.id/vocus/vocus_8a3b468957843c6389d29538aad87996.jpg)
 
 市中心+屋顶酒吧
 
@@ -308,7 +308,7 @@ https://youtu.be/amXkwRbzJTE
 
 #### **Loccal Collection Hotel**
 
-![中價位](https://images.gobaligo.id/vocus/vocus_9e77d8cb6be0ab3e7f9ae724b14329cc.jpg)
+![中价位](https://images.gobaligo.id/vocus/vocus_9e77d8cb6be0ab3e7f9ae724b14329cc.jpg)
 
 地中海风格住宿
 
@@ -316,7 +316,7 @@ https://youtu.be/amXkwRbzJTE
 
 #### **Komodo Lodge**
 
-![中價位](https://images.gobaligo.id/vocus/vocus_9b07b2ba3dd447e9c8b42b53a2898d29.jpg)
+![中价位](https://images.gobaligo.id/vocus/vocus_9b07b2ba3dd447e9c8b42b53a2898d29.jpg)
 
 邻近港口超值好评住宿
 
@@ -409,7 +409,7 @@ Labuan Bajo 的自然活动，例如潜水、浮潜、科莫多龙观察等，�
 ✓ 根据潮汐安排最佳活动时段
 ✓ 提供高品质浮潜装备租借服务
 
-![你準備好展開一場史詩級探險了嗎？](https://images.gobaligo.id/vocus/vocus_5a16ff247d244e1682e7443541ba541b.jpg)
+![你准备好展开一场史诗级探险了吗？](https://images.gobaligo.id/vocus/vocus_5a16ff247d244e1682e7443541ba541b.jpg)
 
 > 更进一步的介绍、科摩多岛怎么去？怎么玩？请看：[科摩多岛攻略](/zh-cn/blog/komodo-island-labuan-bajo-travel/)
 

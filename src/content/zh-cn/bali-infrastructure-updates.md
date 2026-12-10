@@ -80,7 +80,7 @@ Gilimanuk-Mengwi高速公路计划将持续推进，并将新增南巴厘地铁�
 
 除了这10个尚未/正在动工的计划之外，还有正在施工中的巴厘岛机场轻轨，请看我们[以前的报道](/zh-cn/blog/bali-lrt-construction-update/)
 
-![峇里島將採用和雅加達相同的輕軌系統](https://images.gobaligo.id/vocus/vocus_18c707e4ec41b5fe1c5ccd1650b0aee3.jpg)
+![峇里岛将采用和雅加达相同的轻轨系统](https://images.gobaligo.id/vocus/vocus_18c707e4ec41b5fe1c5ccd1650b0aee3.jpg)
 
 巴厘岛将采用和雅加达相同的轻轨系统
 

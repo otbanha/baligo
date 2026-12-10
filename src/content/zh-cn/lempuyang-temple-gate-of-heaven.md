@@ -75,7 +75,7 @@ Lempuyang寺庙群位于巴厘岛东部 **Karangasem县**，行政上属于Abang
 
 👉 [巴厘岛东部地图与景点总览](/map/ubud/) ｜ [从乌布出发的东部一日游行程](/zh-cn/blog/bali-east-tour-guide/)
 
-![地理位置——在峇里島的哪裡？離你住的地方多遠？](https://images.gobaligo.id/images/2026-05/1779103229342-_2026-05-18_18.20.11.png)
+![地理位置——在峇里岛的哪里？离你住的地方多远？](https://images.gobaligo.id/images/2026-05/1779103229342-_2026-05-18_18.20.11.png)
 
 ## Lempuyang 不只一座庙——六座庙完整结构（99% 的游客只到最底层）
 
@@ -101,7 +101,7 @@ Lempuyang寺庙群位于巴厘岛东部 **Karangasem县**，行政上属于Abang
 
 99% 的游客拍完倒影就离开，但越往上走越安静，第二座庙 Pura Pasar Agung 已几乎没有观光客，气氛与最底层完全不同。如果你有多 1.5 小时、体力尚可，继续往上非常值得。
 
-![Lempuyang 不只一座廟——六座廟完整結構（99% 的遊客只到最底層）](https://images.gobaligo.id/images/2026-05/1779103398760-pura-lempuyang-temple-top-view.jpg)
+![Lempuyang 不只一座庙——六座庙完整结构（99% 的游客只到最底层）](https://images.gobaligo.id/images/2026-05/1779103398760-pura-lempuyang-temple-top-view.jpg)
 
 ## 费用全摊开（2026 现场实际行情）
 
@@ -121,7 +121,7 @@ Lempuyang寺庙群位于巴厘岛东部 **Karangasem县**，行政上属于Abang
 
 👉 [包车费用怎么算？一日游行程费用](/zh-cn/blog/bali-private-car-hire-guide/)
 
-![費用全攤開（2026 現場實際行情）](https://images.gobaligo.id/images/2026-05/1779103736991-lempuyang-temple-opening-hours.jpg)
+![费用全摊开（2026 现场实际行情）](https://images.gobaligo.id/images/2026-05/1779103736991-lempuyang-temple-opening-hours.jpg)
 
 ## 开放时间与最佳造访时段
 
@@ -221,7 +221,7 @@ Pura Penataran Agung（天空之门本身）位于约 600m，比库塔凉 4–6�
 
 只去天空之门（第一座庙）：体力要求低，步行20–30分钟，平坦为主。继续往上爬寺庙：建议有基本健行体力，单程2.5–3小时，有连续石板阶梯段。严重膝关节问题或心肺功能不佳者不建议挑战完整路线。
 
-![體力門檻](https://images.gobaligo.id/images/2026-05/1779103988684-aa7d6728-0a81-4109-8337-59b1ab86c587_sunrise-at-heaven-s-gate-lempuyang-luhur-bali.png)
+![体力门槛](https://images.gobaligo.id/images/2026-05/1779103988684-aa7d6728-0a81-4109-8337-59b1ab86c587_sunrise-at-heaven-s-gate-lempuyang-luhur-bali.png)
 
 ## 倒影照现场操作手册
 
@@ -293,7 +293,7 @@ Pura Penataran Agung Lempuyang 是巴厘岛重要的宗教场所，但天空之�
 - 愿意继续往上走第二、三座寺庙 → 真实的巴厘岛寺庙文化在那里
 - 住在 Amed 或东部 → 距离近、耗时少，半天就能搞定
 
-![去之前要知道的失望清單](https://images.gobaligo.id/images/2026-05/1779104346761-pura-lempuyang-8.jpg)
+![去之前要知道的失望清单](https://images.gobaligo.id/images/2026-05/1779104346761-pura-lempuyang-8.jpg)
 
 ## 常见问题 FAQ
 
@@ -369,9 +369,9 @@ Pura Penataran Agung Lempuyang 是巴厘岛重要的宗教场所，但天空之�
   {
     "@context": "https://schema.org",
     "@type": "TouristAttraction",
-    "name": "Lempuyang Temple — Gates of Heaven (天空之門)",
-    "alternateName": ["Pura Penataran Agung Lempuyang", "Gate of Heaven Bali", "天空之門"],
-    "description": "巴厘岛东部 Karangasem 县的 Lempuyang 寺庙群，以著名的「天空之門」分裂式大门（Candi Bentar）闻名，背景为阿贡火山。整个寺庙群共有六座寺庙，从海拔 600m 延伸至山顶 1,175m 的 Pura Lempuyang Luhur，是巴厘岛九大方位圣庙之一。",
+    "name": "Lempuyang Temple — Gates of Heaven (天空之门)",
+    "alternateName": ["Pura Penataran Agung Lempuyang", "Gate of Heaven Bali", "天空之门"],
+    "description": "巴厘岛东部 Karangasem 县的 Lempuyang 寺庙群，以著名的「天空之门」分裂式大门（Candi Bentar）闻名，背景为阿贡火山。整个寺庙群共有六座寺庙，从海拔 600m 延伸至山顶 1,175m 的 Pura Lempuyang Luhur，是巴厘岛九大方位圣庙之一。",
     "url": "/blog/lempuyang-temple-sky-gate/",
     "image": "https://images.gobaligo.id/vocus/vocus_88e2ce61a3a5ae9cc7db014f4bf3bbfe.png",
     "isAccessibleForFree": false,
@@ -402,7 +402,7 @@ Pura Penataran Agung Lempuyang 是巴厘岛重要的宗教场所，但天空之�
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "天空之門需要门票吗？",
+        "name": "天空之门需要门票吗？",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "需要「入庙捐献」，强制性质，每人约 50,000–75,000 IDR（USD$3–$5）。名义上是「自愿捐献」，但不给无法入场。拍倒影照的摄影师费用另计，150,000–350,000 IDR/30 分钟，不包含在入场费里。"
@@ -410,7 +410,7 @@ Pura Penataran Agung Lempuyang 是巴厘岛重要的宗教场所，但天空之�
       },
       {
         "@type": "Question",
-        "name": "天空之門的倒影照是真的水面反射吗？",
+        "name": "天空之门的倒影照是真的水面反射吗？",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "不是。现场倒影是将手机或平板横放地面、屏幕朝上，利用屏幕反射拍出的效果。庙前没有水池，也没有任何自然水面可以产生倒影。知道这个机制后，你仍然可以选择拍——照片本身依然很好看。"
@@ -418,7 +418,7 @@ Pura Penataran Agung Lempuyang 是巴厘岛重要的宗教场所，但天空之�
       },
       {
         "@type": "Question",
-        "name": "天空之門一定要请摄影师吗？",
+        "name": "天空之门一定要请摄影师吗？",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "不是强制的。如果你自己有大屏幕备用手机并理解操作流程，完全可以自己拍，旺季时还能省 1–2 小时排队时间。庙方摄影师的优点是熟悉角度、省去摸索时间，费用 150,000–350,000 IDR/组。"
@@ -426,7 +426,7 @@ Pura Penataran Agung Lempuyang 是巴厘岛重要的宗教场所，但天空之�
       },
       {
         "@type": "Question",
-        "name": "可以用手机自己拍天空之門倒影吗？",
+        "name": "可以用手机自己拍天空之门倒影吗？",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "可以，但需要两支手机：一支当主镜头，另一支屏幕朝上横放地面当反射板。单靠一支手机拍不出倒影效果。需要同伴协助，或使用自拍架固定主手机。屏幕越大、亮度越高，反射效果越好。"
@@ -434,7 +434,7 @@ Pura Penataran Agung Lempuyang 是巴厘岛重要的宗教场所，但天空之�
       },
       {
         "@type": "Question",
-        "name": "从乌布到天空之門要多久？",
+        "name": "从乌布到天空之门要多久？",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "车程约 1.5–2 小时，视路况与出发时间。旺季建议 05:30–06:00 从乌布出发，目标 07:00–07:30 抵达庙口。含排队、拍照、休息的完整行程，从出发到回乌布约需 5–6 小时。"
@@ -442,7 +442,7 @@ Pura Penataran Agung Lempuyang 是巴厘岛重要的宗教场所，但天空之�
       },
       {
         "@type": "Question",
-        "name": "从库塔到天空之門要多久？",
+        "name": "从库塔到天空之门要多久？",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "车程约 2.5–3 小时，来回至少 5–6 小时的车程。库塔出发建议搭配包车一日游，同天顺游 Tirta Gangga 水宫、Amed 或 Taman Ujung 水宫，让长途车程更值得。"
@@ -450,15 +450,15 @@ Pura Penataran Agung Lempuyang 是巴厘岛重要的宗教场所，但天空之�
       },
       {
         "@type": "Question",
-        "name": "天空之門适合带长辈去吗？",
+        "name": "天空之门适合带长辈去吗？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "视长辈状况而定。停车场到天空之門步行约 20 分钟，有部分上坡石板路，行动不便者可搭接驳车（30,000–50,000 IDR 来回）。庙口本身台阶不多可以进入。继续往上爬庙则不建议 70 岁以上长辈尝试。"
+          "text": "视长辈状况而定。停车场到天空之门步行约 20 分钟，有部分上坡石板路，行动不便者可搭接驳车（30,000–50,000 IDR 来回）。庙口本身台阶不多可以进入。继续往上爬庙则不建议 70 岁以上长辈尝试。"
         }
       },
       {
         "@type": "Question",
-        "name": "天空之門适合带 5 岁以下小孩吗？",
+        "name": "天空之门适合带 5 岁以下小孩吗？",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "5 岁以下幼儿需要大人抱走石板路段，加上旺季等候时间长，容易让小孩难受。如果一定要带，建议旺季平日早场或淡季前往，缩短等待。5 岁以上能自走的孩子通常没问题。"
@@ -466,7 +466,7 @@ Pura Penataran Agung Lempuyang 是巴厘岛重要的宗教场所，但天空之�
       },
       {
         "@type": "Question",
-        "name": "雨季可以去天空之門吗？",
+        "name": "雨季可以去天空之门吗？",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "可以。雨季（11–3 月）的主要问题是阿贡火山被云遮住的几率高，倒影照背景可能是白雾而非火山。寺庙本身全年开放，寺庙文化体验不受影响。雨季人少、等候时间短，纯粹想参观寺庙反而比旺季舒服。"
@@ -474,10 +474,10 @@ Pura Penataran Agung Lempuyang 是巴厘岛重要的宗教场所，但天空之�
       },
       {
         "@type": "Question",
-        "name": "去天空之門一日游还能顺游哪些景点？",
+        "name": "去天空之门一日游还能顺游哪些景点？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "天空之門位于东部，同天可安排（选 2–3 个）：Tirta Gangga 水宫（距天空之門约 30 分钟）、Taman Ujung 水宫（约 40 分钟）、Amed 浮潜（约 1 小时）、Besakih 母庙（约 1.5 小时）。不建议塞超过 3 个景点。"
+          "text": "天空之门位于东部，同天可安排（选 2–3 个）：Tirta Gangga 水宫（距天空之门约 30 分钟）、Taman Ujung 水宫（约 40 分钟）、Amed 浮潜（约 1 小时）、Besakih 母庙（约 1.5 小时）。不建议塞超过 3 个景点。"
         }
       }
     ]
@@ -501,7 +501,7 @@ Pura Penataran Agung Lempuyang 是巴厘岛重要的宗教场所，但天空之�
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "Lempuyang 天空之門深度攻略",
+        "name": "Lempuyang 天空之门深度攻略",
         "item": "/blog/lempuyang-temple-sky-gate/"
       }
     ]

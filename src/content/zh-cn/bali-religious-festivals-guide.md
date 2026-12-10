@@ -13,7 +13,7 @@ lang: zh-cn
 _srcHash: 1c328c8adc11e49a4997d0f34b9d4ff7
 ---
 
-![峇里島傳統節日：2025/2026年的峇里島宗教節慶指南](https://images.gobaligo.id/vocus/vocus_7fe2ad940dc8947435d192f8fe2e8ec3.jpg)
+![峇里岛传统节日：2025/2026年的峇里岛宗教节庆指南](https://images.gobaligo.id/vocus/vocus_7fe2ad940dc8947435d192f8fe2e8ec3.jpg)
 
 巴厘岛被誉为全球最具文化魅力的旅游地之一，拥有深厚的文化传统。当地社区秉持传统，同时让这座岛屿充满活力与现代感。巴厘岛的旅程不仅仅是观光，它可能为你的生活带来深刻的启发与转变。
 
@@ -47,7 +47,7 @@ Nyepi，也被称为「宁静日」、「静居日」，是巴厘岛根据萨卡
 
 Galungan和Kuningan是巴厘岛历法中的重大节日，延续十天，象征善与恶的对抗，并被视作生者和祖先灵魂之间的桥梁。巴厘岛人相信在Galungan期间，祖先灵魂会回到岛上，与生者重聚。家家户户以贡品、祈祷和奉献来纪念先人，向他们寻求庇佑。Galungan的历史可以追溯至九世纪的古爪哇文献。
 
-![Galungan 卡隆安節 和 Kuningan 古寧安節](https://images.gobaligo.id/vocus/vocus_b1a8c54e8548c1e5bac37440bf5200d1.jpg)
+![Galungan 卡隆安节 和 Kuningan 古宁安节](https://images.gobaligo.id/vocus/vocus_b1a8c54e8548c1e5bac37440bf5200d1.jpg)
 
 2025年的Galungan & Kuningan有两次。这段期间，您会在岛上看到大量Penjor（精美装饰的高竹竿），象征丰收的祈福和奉献。在家中和寺庙中，人们精心准备贡品「Banten」以感谢神灵和祖先。十天后，Kuningan节标志着祖先的离去，以黄米和黄色装饰象征繁荣和祈福。在这些节日中，当地居民会返乡与亲人团聚，并准备传统美食，如Lawar和Babi Guling，节日氛围满溢于社交场合和灵性活动之间。
 
@@ -59,7 +59,7 @@ Galungan和Kuningan是巴厘岛历法中的重大节日，延续十天，象征�
 
 **2025年10月7日｜| 2026年9月27日**
 
-![Nyepi Laut 海洋寧靜日](https://images.gobaligo.id/vocus/vocus_4a95e8af75a39af7fa9ae53d359af247.png)
+![Nyepi Laut 海洋宁静日](https://images.gobaligo.id/vocus/vocus_4a95e8af75a39af7fa9ae53d359af247.png)
 
 Nyepi Laut，也称「海洋宁静日」，是佩尼达岛、蓝梦岛和金银岛每年一次的特殊节日。在这一天，所有的海上活动都将全面停止，港口关闭，渔民和游客被要求停止任何海上活动。当地社区对这片海域有着深厚的敬畏和依赖，而Nyepi Laut这个节日正是为了让大海获得一天的「休息」，摆脱日常人为干扰，达到自然的自我修复和平衡。
 
@@ -73,7 +73,7 @@ Nyepi Laut，也称「海洋宁静日」，是佩尼达岛、蓝梦岛和金银�
 
 **各村庙自订**
 
-![Odalan 奧達蘭寺廟週年儀式](https://images.gobaligo.id/vocus/vocus_c1e82e48c5ec0a4832664aca2d8ace9a.jpg)
+![Odalan 奥达兰寺庙周年仪式](https://images.gobaligo.id/vocus/vocus_c1e82e48c5ec0a4832664aca2d8ace9a.jpg)
 
 Odalan节是寺庙的周年纪念日，在巴厘岛的精神和文化生活中至关重要。根据巴厘岛的210天Pawukon历法，许多寺庙每年会庆祝一次甚至多次。
 
@@ -89,7 +89,7 @@ Odalan节是寺庙的周年纪念日，在巴厘岛的精神和文化生活中�
 
 以上介绍的只是主要的节日，我们的「[2025年印尼国定假日&巴厘岛节庆一整年完整指南](/zh-cn/blog/bali-indonesia-holidays-2025/)」提供更完整的说明喔！
 
-![2025節慶完整列表](https://images.gobaligo.id/vocus/vocus_80033ca939ab3cb1d35ef44838601733.jpg)
+![2025节庆完整列表](https://images.gobaligo.id/vocus/vocus_80033ca939ab3cb1d35ef44838601733.jpg)
 
 [2025节日完整列表](/zh-cn/blog/bali-indonesia-holidays-2025/)
 

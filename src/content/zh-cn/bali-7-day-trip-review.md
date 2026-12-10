@@ -58,7 +58,7 @@ _srcHash: 8c53b9ad7539f037cd349c2bb4e17074
 
 巴厘岛的交通相对混乱，对于我们这些注重安全的旅客来说，选择一位开车稳重小心的司机非常关键。幸运的是，我们的司机Komang开车非常谨慎，让我们感到很放心。在前往乌鲁瓦图（Uluwatu）看表演前，我的眼镜被猴子抢走了，导致我们错过了部分表演时间。不过，Komang看到我们沮丧，特别去问了火舞表演的白猴子将军，让我们有机会和他拍照（近看猴子将军真的很震撼XDD）。这次近距离接触当地传统文化的体验，对我们来说是一个非常特别的回忆。
 
-![潘奕勳提供](https://images.gobaligo.id/vocus/vocus_4c2d1ab0f9e7203c313606371c0d77c9.jpg)
+![潘奕勋提供](https://images.gobaligo.id/vocus/vocus_4c2d1ab0f9e7203c313606371c0d77c9.jpg)
 
 {{block:包車}}
 
@@ -68,7 +68,7 @@ _srcHash: 8c53b9ad7539f037cd349c2bb4e17074
 
 也放上司机的联系方式：
 
-![包車司機非常重要！](https://images.gobaligo.id/vocus/vocus_34f3486136ba023e864d48829bee5a03.png)
+![包车司机非常重要！](https://images.gobaligo.id/vocus/vocus_34f3486136ba023e864d48829bee5a03.png)
 
 > ID Line : 31011994bopeas
 

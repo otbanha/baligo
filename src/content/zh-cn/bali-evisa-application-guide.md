@@ -24,7 +24,7 @@ _srcHash: cd8debc54a1245108e529cce9ed35488
 
 电子签证（electronic visa on arrival，简称eVoA/eVisa），是指旅客在出发前，通过印尼移民总局的官方网站线上申请的签证。电子签证的申请费用与下飞机排队办理人工落地签证一样为50万印尼盾（约 USD$32），有效期为30天，可延长一次，最多居留60天。然而刷卡缴费需多付一些手续费。
 
-![什麼是電子簽證？](https://images.gobaligo.id/vocus/vocus_b494c08f27d320e4d119e85eb298d600.png)
+![什么是电子签证？](https://images.gobaligo.id/vocus/vocus_b494c08f27d320e4d119e85eb298d600.png)
 
 ## 电子签证申请步骤
 
@@ -44,7 +44,7 @@ _srcHash: cd8debc54a1245108e529cce9ed35488
 
 **B1观光签证**
 
-![一般遊客要選擇這個簽證喔！(PS. 已不需要創建帳戶/註冊)](https://images.gobaligo.id/vocus/vocus_3e1c8fa4a7c9afa28ae3cec64c64155c.png)
+![一般游客要选择这个签证喔！(PS. 已不需要创建帐户/注册)](https://images.gobaligo.id/vocus/vocus_3e1c8fa4a7c9afa28ae3cec64c64155c.png)
 
 一般游客要选择这个签证哦！(PS. 已不需要创建账户/注册)
 

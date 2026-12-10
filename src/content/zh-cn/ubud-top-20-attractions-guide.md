@@ -34,7 +34,7 @@ _srcHash: 90a890b61f44e1b2d89c8321eeb03851
 
 ### 艺术与文化
 
-![藝術與文化](https://images.gobaligo.id/vocus/vocus_1c5aa41f7f1a617f73a2295d168fb493.jpg)
+![艺术与文化](https://images.gobaligo.id/vocus/vocus_1c5aa41f7f1a617f73a2295d168fb493.jpg)
 
 除了自然美景，乌布也因其巴厘岛艺术和文化而闻名。大多数乌布的当地居民都是艺术家，包括绘画、手工艺和舞蹈艺术家。在乌布的路边，你可以轻易找到画廊、木雕和石雕商店。同时，乌布还有许多博物馆、艺术画廊和售卖当地工艺品的纪念品商店。
 
@@ -44,7 +44,7 @@ _srcHash: 90a890b61f44e1b2d89c8321eeb03851
 
 乌布的旅游业由全面的住宿设施支撑，从便宜的旅馆到豪华的度假村一应俱全。无论你的预算如何，都能在乌布找到合适的住宿。可以参考下面的乌布住宿推荐：
 
-![豐富的住宿選擇](https://images.gobaligo.id/vocus/vocus_13a74a1d8c8fd5941d410b5cd70f4cf0.jpg)
+![丰富的住宿选择](https://images.gobaligo.id/vocus/vocus_13a74a1d8c8fd5941d410b5cd70f4cf0.jpg)
 
 - [【巴厘岛乌布住宿】乌布30+家特色住宿，体验巴厘岛山林美景中的奇幻之旅！](/zh-cn/blog/ubud-resorts-guide/)
 - [探索乌布10+家令人叹为观止的树屋/竹屋别墅 tree house/bamboo villa](/zh-cn/blog/ubud-treehouse-bamboo-villa-stays/)
@@ -81,7 +81,7 @@ _srcHash: 90a890b61f44e1b2d89c8321eeb03851
 
 此外，骑摩托车需要国际驾照。你可以在本国或巴厘岛获得国际驾照。请注意，在巴厘岛骑摩托车时，需全程佩戴头盔，并熟悉当地与台湾相反的右驾交通。如果对交通情况感到不确定，应选择其他交通方式。
 
-![騎摩托車 – 烏布交通指南](https://images.gobaligo.id/vocus/vocus_fc84efe12c3d37e38738d93e3332713f.jpg)
+![骑摩托车 – 乌布交通指南](https://images.gobaligo.id/vocus/vocus_fc84efe12c3d37e38738d93e3332713f.jpg)
 
 > 关于租摩托车的话题，可以参考：[巴厘岛租摩托车攻略！应该租摩托车好，还是包车好？](/zh-cn/blog/bali-motorbike-rental-guide/)
 
@@ -99,7 +99,7 @@ _srcHash: 90a890b61f44e1b2d89c8321eeb03851
 
 以下是几个高评价的乌布旅游套餐：
 
-![烏布旅遊套餐包套行程](https://images.gobaligo.id/vocus/vocus_86bbbd863c5152326830e3cabfa63f41.jpg)
+![乌布旅游套餐包套行程](https://images.gobaligo.id/vocus/vocus_86bbbd863c5152326830e3cabfa63f41.jpg)
 
 乌布旅游套餐包套行程
 
@@ -115,7 +115,7 @@ _srcHash: 90a890b61f44e1b2d89c8321eeb03851
 
 ### 1. 乌布猴子森林 (Monkey Forest Ubud)
 
-![烏布猴子森林](https://images.gobaligo.id/vocus/vocus_9802a9d8d64470391fc74b9eaa207a8f.jpg)
+![乌布猴子森林](https://images.gobaligo.id/vocus/vocus_9802a9d8d64470391fc74b9eaa207a8f.jpg)
 
 乌布猴子森林
 
@@ -127,7 +127,7 @@ _srcHash: 90a890b61f44e1b2d89c8321eeb03851
 
 ### 2. 阿勇河漂流 (Ayung River Rafting)
 
-![泛舟是烏布一項刺激的活動](https://images.gobaligo.id/vocus/vocus_69c47edd0a79f0876c99e9843da0f096.jpg)
+![泛舟是乌布一项刺激的活动](https://images.gobaligo.id/vocus/vocus_69c47edd0a79f0876c99e9843da0f096.jpg)
 
 漂流是乌布一项刺激的活动
 
@@ -145,7 +145,7 @@ _srcHash: 90a890b61f44e1b2d89c8321eeb03851
 
 ### 4. 观看火舞表演 (Watch a Kecak Dance Performance)
 
-![4. 觀看火舞表演 (Watch a Kecak Dance Performance)](https://images.gobaligo.id/vocus/vocus_08e9a66f4ba8c0410cf1f1c73553fc1d.jpg)
+![4. 观看火舞表演 (Watch a Kecak Dance Performance)](https://images.gobaligo.id/vocus/vocus_08e9a66f4ba8c0410cf1f1c73553fc1d.jpg)
 
 乌布是观看巴厘舞蹈表演的好地方，火舞表演时间周二和周日19:00-20:00，乌布皇宫的表演是每周四。票价为每人100,000印尼盾。你可以先预订Klook提供的优惠票。
 
@@ -157,7 +157,7 @@ _srcHash: 90a890b61f44e1b2d89c8321eeb03851
 
 ### 5. 阿贡莱美术馆 (Agung Rai Museum of Art (ARMA)
 
-![5. 阿貢萊美術館 (Agung Rai Museum of Art (ARMA)](https://images.gobaligo.id/vocus/vocus_4f1ede73cfd2d1d8c2aa4cf499b92168.jpg)
+![5. 阿贡莱美术馆 (Agung Rai Museum of Art (ARMA)](https://images.gobaligo.id/vocus/vocus_4f1ede73cfd2d1d8c2aa4cf499b92168.jpg)
 
 阿贡莱美术馆建在一片有起伏的地形上，拥有巴厘文化风格的花园设计，如莲花池和兰花植物。这是一个在乌布至少值得去一次的地方，数量惊人的巴厘风格艺术收藏。强烈推荐参观。虽然入场费不便宜，但值得停下来一次。有机会亲眼看到艺术家在创作。开放时间为09:00-18:00，门票价格为每人150,000印尼盾。
 
@@ -187,7 +187,7 @@ _srcHash: 90a890b61f44e1b2d89c8321eeb03851
 
 ### 8. 圣泉寺 (Tirta Empul Temple)
 
-![8. 聖泉寺 (Tirta Empul Temple)](https://images.gobaligo.id/vocus/vocus_88c944a5fa78e838a7b5907d644ae8ca.jpg)
+![8. 圣泉寺 (Tirta Empul Temple)](https://images.gobaligo.id/vocus/vocus_88c944a5fa78e838a7b5907d644ae8ca.jpg)
 
 圣泉寺以其天然泉水而著名，泉水从寺庙内流出，形成清澈的新鲜水源。游客需穿着纱笼和腰带才能进入寺庙内部，这些可以在入口处租借。请参考 [Tirta Empul 圣泉寺完整指南：巴厘岛最神圣的净化水庙体验](/zh-cn/blog/tirta-empul-temple-guide/)
 
@@ -197,7 +197,7 @@ _srcHash: 90a890b61f44e1b2d89c8321eeb03851
 
 ### 9. 岩庙 (Gunung Kawi Cliff Temple)
 
-![9. 巖廟 (Gunung Kawi Cliff Temple)](https://images.gobaligo.id/vocus/vocus_9bacc76e3ee7526bb8196649a060b07d.jpg)
+![9. 岩庙 (Gunung Kawi Cliff Temple)](https://images.gobaligo.id/vocus/vocus_9bacc76e3ee7526bb8196649a060b07d.jpg)
 
 岩庙是一座古老的寺庙，建在悬崖上，周围环境优美，有帕克利桑河的潺潺水声。开放时间为07:00-18:00。
 
@@ -229,7 +229,7 @@ Wanna Jungle Pool & Bar是乌布新开业的日间俱乐部，以其独特的三
 
 ### 13. 参观彭丽普兰村（Penglipuran Village）
 
-![13. 參觀彭麗普蘭村（Penglipuran Village）](https://images.gobaligo.id/vocus/vocus_3cbf15152fb9545d76d50dc6503fe24b.jpg)
+![13. 参观彭丽普兰村（Penglipuran Village）](https://images.gobaligo.id/vocus/vocus_3cbf15152fb9545d76d50dc6503fe24b.jpg)
 
 彭丽普兰村庄是保留最完整的巴厘岛传统社区之一。其魅力在于保存完好的传统建筑和独特的生活方式，村庄中绵延的街道和古老的房屋体现浓厚巴厘风情，让人仿佛穿越到古老的巴厘社区。
 
@@ -273,7 +273,7 @@ Cretya Ubud 开放时间为每天上午 8 点至晚上 9 点。成人入场费�
 
 ### 18. 乌布秋千 (Swing)
 
-![18. 烏布鞦韆 (Swing)](https://images.gobaligo.id/vocus/vocus_be98dfd4b46b605c281497c7bcd23862.jpg)
+![18. 乌布秋千 (Swing)](https://images.gobaligo.id/vocus/vocus_be98dfd4b46b605c281497c7bcd23862.jpg)
 
 乌布的秋千是拍摄Instagram照片的热门活动。巴厘岛有很多地方可以玩秋千，但乌布是最著名的。
 
@@ -311,7 +311,7 @@ Cretya Ubud 开放时间为每天上午 8 点至晚上 9 点。成人入场费�
 
 需要地图位置的朋友，请参考：「[乌布攻略地图](https://www.google.com/maps/d/u/0/edit?mid=1jrOaKVOZ4jpcB_kprr67w3ltg3WPbf4&usp=sharing)」
 
-![烏布攻略地圖](https://images.gobaligo.id/vocus/vocus_3367ed77b0389b44a3308fb9d167b88a.png)
+![乌布攻略地图](https://images.gobaligo.id/vocus/vocus_3367ed77b0389b44a3308fb9d167b88a.png)
 
 [乌布攻略地图](https://www.google.com/maps/d/u/0/edit?mid=1jrOaKVOZ4jpcB_kprr67w3ltg3WPbf4&usp=sharing)
 

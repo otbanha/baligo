@@ -30,7 +30,7 @@ _srcHash: 0625ac03e3dcaeeca5d3104a7e36563e
 
 这次的巴厘岛之行，最让我难忘的莫过于在Marine Safari Bali体验的《Varuna Show》了！这个结合魔幻、灯光与特技的水下剧场，完全颠覆了我对海洋公园表演的想象。
 
-![2025年開幕即轟動，印尼的時代雜誌也介紹過](https://images.gobaligo.id/vocus/vocus_b7affae461c64b52b610dcb3c036bdb5.jpg)
+![2025年开幕即轰动，印尼的时代杂志也介绍过](https://images.gobaligo.id/vocus/vocus_b7affae461c64b52b610dcb3c036bdb5.jpg)
 
 2025年开幕即轰动，印尼的时代杂志也介绍过
 
@@ -38,7 +38,7 @@ _srcHash: 0625ac03e3dcaeeca5d3104a7e36563e
 
 位于Gianyar的Marine Safari Bali旁边就是有名的 Bali Safari Park，现在两个园区一起叫做「[Bali Safari and Marine Park](https://www.balisafarimarinepark.com/)」，也就是官方说的「一个目的地，两个世界」
 
-![交通與入園](https://images.gobaligo.id/vocus/vocus_a852c7ca33d5bd372e588be693151a71.jpg)
+![交通与入园](https://images.gobaligo.id/vocus/vocus_a852c7ca33d5bd372e588be693151a71.jpg)
 
 由于位置不是在闹区，建议大家包车前往。园区比想象中更大，一进门就被热带风情的造景和欢乐的气氛感染。我们提前在Klook购买了[Day Varuna Premium套票](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1063961&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F142815-marine-safari-bali%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D5cf91e78e5%26utm_medium%3Daffiliate-alwayson%26utm_source%3Dnon-network%26utm_campaign%3D40584%26utm_term%3D%26utm_content%3D)，虽然价格不菲，但绝对物超所值！
 
@@ -46,7 +46,7 @@ _srcHash: 0625ac03e3dcaeeca5d3104a7e36563e
 
 套票包含的午餐是在一个精心设计的「海底世界」主题餐厅享用。整个餐厅以蓝色调为主，墙面装饰着珊瑚、海草等海洋元素，搭配特殊灯光效果，让人仿佛置身海底宫殿。餐点是精致的西式套餐，特别推荐他们的巴厘岛特色饮品，孩子们对造型可爱的甜点也爱不释手。
 
-![海底主題餐廳的驚喜](https://images.gobaligo.id/vocus/vocus_dde920a2ff3ff6a19c243c058206babf.jpg)
+![海底主题餐厅的惊喜](https://images.gobaligo.id/vocus/vocus_dde920a2ff3ff6a19c243c058206babf.jpg)
 
 ## 🎭 Varuna Show 震撼登场
 
@@ -59,11 +59,11 @@ _srcHash: 0625ac03e3dcaeeca5d3104a7e36563e
 - 舞台机关瞬间转换场景，从珊瑚礁到深海峡谷一气呵成
 - 环绕音效让人身临其境
 
-![Varuna Show 震撼登場](https://images.gobaligo.id/vocus/vocus_a9ec96e68a4dfb925af37572839d993b.jpg)
+![Varuna Show 震撼登场](https://images.gobaligo.id/vocus/vocus_a9ec96e68a4dfb925af37572839d993b.jpg)
 
-![Varuna Show 震撼登場](https://images.gobaligo.id/vocus/vocus_ccc79478004fb80ee3858ecaf2f76d1b.jpg)
+![Varuna Show 震撼登场](https://images.gobaligo.id/vocus/vocus_ccc79478004fb80ee3858ecaf2f76d1b.jpg)
 
-![Varuna Show 震撼登場](https://images.gobaligo.id/vocus/vocus_71a7166954f577ff3a806abb0a4bff99.jpg)
+![Varuna Show 震撼登场](https://images.gobaligo.id/vocus/vocus_71a7166954f577ff3a806abb0a4bff99.jpg)
 
 ## 📸 与演员合影
 
@@ -93,7 +93,7 @@ _srcHash: 0625ac03e3dcaeeca5d3104a7e36563e
 
 > 出发前想先抓预算？**[巴厘岛门票票价总表](/zh-cn/tickets/)** 收录全站热门景点的即时参考票价，方便比较 Klook／Trip.com 的优惠。
 
-![Premium票的觀賞位置最好](https://images.gobaligo.id/vocus/vocus_ce0f0c44030644cd9191e3c141ffdb76.jpg)
+![Premium票的观赏位置最好](https://images.gobaligo.id/vocus/vocus_ce0f0c44030644cd9191e3c141ffdb76.jpg)
 
 Premium票的观赏位置最好
 

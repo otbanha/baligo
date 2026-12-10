@@ -17,7 +17,7 @@ _srcHash: 189816d360f3d6b0fc2e24b04e354b60
 ---
 **团友**[**Li Ly**](https://www.facebook.com/lily850711/)**和她的朋友刚结束雨季之中的巴厘岛之旅，就来跟我们分享她们的旅游心得啦！**
 
-![【瘋狂做SPA】峇里島自由行 & 心得分享：SPA推薦清單](https://images.gobaligo.id/vocus/vocus_7566854d107df6ce88ddc76fca498f38.jpg)
+![【疯狂做SPA】峇里岛自由行 & 心得分享：SPA推荐清单](https://images.gobaligo.id/vocus/vocus_7566854d107df6ce88ddc76fca498f38.jpg)
 
 **重点摘要**：这趟雨季巴厘岛自由行心得——库塔海滩冲浪选**早上 9 点时段**人少不晒伤，随身物品交给包车司机保管；入境电子申报全部线上先办好，走自动通关很快（但领行李可能等 40 分钟）。以下依 Activity、SPA、美食分类详细分享推荐清单。
 
@@ -51,7 +51,7 @@ https://youtu.be/gECdNvG16ww
 
 ### 夕阳海滩骑马
 
-![夕陽海灘騎馬](https://images.gobaligo.id/vocus/vocus_6ff1e2744d79be91e88a8775750847dc.png)
+![夕阳海滩骑马](https://images.gobaligo.id/vocus/vocus_6ff1e2744d79be91e88a8775750847dc.png)
 
 1. 通过线上订票订购，每人接近USD$55，提供一对一教练，教练会牵着马。
 2. 体验相当不错，每位教练都会拿着我们各自的手机帮忙拍摄照片和视频。
@@ -62,7 +62,7 @@ https://youtu.be/gECdNvG16ww
 
 ### 日出吉普车
 
-![日出吉普車](https://images.gobaligo.id/vocus/vocus_d007f0cd9a6adf529354c1ea176d2bd4.jpg)
+![日出吉普车](https://images.gobaligo.id/vocus/vocus_d007f0cd9a6adf529354c1ea176d2bd4.jpg)
 
 团友 Li Ly 提供
 
@@ -153,7 +153,7 @@ Inara Alas Harum
 
 ## 司机推荐
 
-![團友 Li Ly 提供](https://images.gobaligo.id/vocus/vocus_8ea91cd233adf18da19de12f41184e3c.jpg)
+![团友 Li Ly 提供](https://images.gobaligo.id/vocus/vocus_8ea91cd233adf18da19de12f41184e3c.jpg)
 
 团友 Li Ly 提供
 
@@ -173,7 +173,7 @@ Inara Alas Harum
 
 在六年前我们曾经去巴厘岛旅行（是由旅行社组织的八人小团），但是当时的体验并不好，其中最差的部分就是司机兼导游。他虽然会说中文，但沟通几乎无法进行，因此我们深切感受到了好的司机对于旅行的重要性，他们可以让旅行更加完整且令人放松。因为Arie太贴心了，所以每天我们都给他20-30%的小费。
 
-![司機推薦](https://images.gobaligo.id/vocus/vocus_45ef0955c4149232b8c65e55bce4f72d.jpg)
+![司机推荐](https://images.gobaligo.id/vocus/vocus_45ef0955c4149232b8c65e55bce4f72d.jpg)
 
 司机推荐：ARIE
 

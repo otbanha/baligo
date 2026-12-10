@@ -21,7 +21,7 @@ _srcHash: 55580a1f5e7d8c6796d86e6972d41344
 
 **时代正在转变，巴厘岛旅游模式也同步升级。**
 
-![峇里島旅遊升級：北部熱門景點全面導入數位支付](https://images.gobaligo.id/vocus/vocus_f407dfb77204d31628755b4581422ffb.jpg)
+![峇里岛旅游升级：北部热门景点全面导入数位支付](https://images.gobaligo.id/vocus/vocus_f407dfb77204d31628755b4581422ffb.jpg)
 
 过去，在巴厘岛旅游几乎只能使用现金，只有少数高端场所接受信用卡，甚至还需要旅行支票。如今，这样的情况已成为历史。
 
@@ -41,7 +41,7 @@ _srcHash: 55580a1f5e7d8c6796d86e6972d41344
 
 ## **北巴厘岛布勒冷县加快导入电子票务设备**
 
-![北峇里島布勒冷縣加快導入電子票務設備](https://images.gobaligo.id/vocus/vocus_d040c6ecb3da6b3c59def471fea05ead.jpg)
+![北峇里岛布勒冷县加快导入电子票务设备](https://images.gobaligo.id/vocus/vocus_d040c6ecb3da6b3c59def471fea05ead.jpg)
 
 北巴厘岛布勒冷（Buleleng）旅游局近日对外说明，正积极在各大景点推动**电子售票与数字支付设备**。
 
@@ -57,7 +57,7 @@ Askara 指出，北巴厘岛在 2026 年预期将迎来显著的旅游成长。�
 
 他补充说明，圣诞节与新年一向是旅游高峰期，从年底到新年初的访客数量通常大幅增加，因此导入更有效率的数字系统势在必行。
 
-![旅遊旺季來臨，北峇里島住房率大幅攀升](https://images.gobaligo.id/vocus/vocus_b49e6706c63f705f973909cf267ea78a.jpg)
+![旅游旺季来临，北峇里岛住房率大幅攀升](https://images.gobaligo.id/vocus/vocus_b49e6706c63f705f973909cf267ea78a.jpg)
 
 ---
 
@@ -77,7 +77,7 @@ Askara 指出，北巴厘岛在 2026 年预期将迎来显著的旅游成长。�
 
 布勒冷县同时也是前往 **西巴厘岛国家公园** 的主要门户。该国家公园栖息着野生鹿群、巨蜥、多样化的海洋生物，以及极度濒危的**巴厘椋鸟**。
 
-![通往西峇里島國家公園的重要門戶](https://images.gobaligo.id/vocus/vocus_e540f3bf22505603cc755ea2e04cfbf1.jpg)
+![通往西峇里岛国家公园的重要门户](https://images.gobaligo.id/vocus/vocus_e540f3bf22505603cc755ea2e04cfbf1.jpg)
 
 随着数字支付与电子票务的全面升级，北巴厘岛正逐步转型为结合自然、生态与智慧旅游的全新目的地。
 
@@ -103,7 +103,7 @@ Askara 指出，北巴厘岛在 2026 年预期将迎来显著的旅游成长。�
 
 ## 📩 **「巴厘岛旅游攻略」首页说明**
 
-![「峇里島旅遊攻略」首頁說明](https://images.gobaligo.id/vocus/vocus_b40dbf59e9051a1a05c1233a188613b8.jpg)
+![「峇里岛旅游攻略」首页说明](https://images.gobaligo.id/vocus/vocus_b40dbf59e9051a1a05c1233a188613b8.jpg)
 
 **通过免费订阅，你将获得：**
 

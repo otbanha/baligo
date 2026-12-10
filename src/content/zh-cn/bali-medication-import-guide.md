@@ -21,7 +21,7 @@ _srcHash: 9e745fbd084ecc48a312ba0b4e792d20
 
 近日，一名来自澳洲的女模在巴厘岛入境时遭遇了麻烦，她因携带的药物在印尼被视为禁药而被拘留长达4天，并接受了长达14小时的审问。这起事件提醒了前往印尼旅游的人们，特别是携带特殊药物的旅客，必须格外小心。
 
-![原文在這裡](https://images.gobaligo.id/vocus/vocus_90a62e839c49498918bba80286886597.png)
+![原文在这里](https://images.gobaligo.id/vocus/vocus_90a62e839c49498918bba80286886597.png)
 
 [原文在这里](https://tw.news.yahoo.com/%E6%BE%B3%E8%BE%A3%E6%A8%A1%E5%B8%B6%E8%99%95%E6%96%B9%E8%97%A5%E9%A3%9B%E5%B3%87%E9%87%8C%E5%B3%B6-%E6%85%98%E8%A2%AB%E7%BD%B082%E8%90%AC%E5%8F%B0%E5%B9%A3-030300180.html)
 
@@ -31,7 +31,7 @@ _srcHash: 9e745fbd084ecc48a312ba0b4e792d20
 
 在出发前，最好先上[外交部领事事务局的官方网站](https://www.boca.gov.tw/sp-foof-countrycp-03-12-c23b0-02-1.html)查询自己要携带的药物在当地是否合法。另外，如果确实需要携带特殊药物，也建议事先咨询当地医生或大使馆，以确保遵守当地法律法规，避免不必要的麻烦和延误。
 
-![攜帶安眠藥/特殊處方藥物前往印尼/峇里島的重要注意事項](https://images.gobaligo.id/vocus/vocus_cc8a421dd3f00e888995468c395919ec.png)
+![携带安眠药/特殊处方药物前往印尼/峇里岛的重要注意事项](https://images.gobaligo.id/vocus/vocus_cc8a421dd3f00e888995468c395919ec.png)
 
 预订、省钱就看这里：
 

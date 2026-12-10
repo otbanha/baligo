@@ -31,7 +31,7 @@ _srcHash: 8cad192acd7e49254957c03a7c20dc29
 
 巴厘岛是亲子乐园的理想目的地，不仅有阳光沙滩和一系列的活动，更有很多让小朋友疯狂的度假村！这些度假村以令人叹为观止的滑水滑梯闻名，让亲子们在巴厘岛上度过难忘的家庭时光。
 
-![峇里島親子樂園：十五家擁有滑水道溜滑梯的親子渡假村 TOP 15](https://images.gobaligo.id/vocus/vocus_f40dc94298e72b6732786f482784040e.png)
+![峇里岛亲子乐园：十五家拥有滑水道溜滑梯的亲子渡假村 TOP 15](https://images.gobaligo.id/vocus/vocus_f40dc94298e72b6732786f482784040e.png)
 
 这篇文章将介绍巴厘岛上最适合亲子旅游的十五家有滑水滑梯的度假村，这些地方不仅提供家庭友善的住宿，更打造了充满欢笑的水上乐园，让小朋友和大人一同享受度假的乐趣。
 
@@ -175,7 +175,7 @@ Prime Plaza Suites Sanur是巴厘岛受欢迎的家庭度假胜地之一。儿�
 
 ## 乌布 Ubud
 
-![烏布 Ubud](https://images.gobaligo.id/vocus/vocus_3b5571bf2988db848cdf0c08b20164cb.png)
+![乌布 Ubud](https://images.gobaligo.id/vocus/vocus_3b5571bf2988db848cdf0c08b20164cb.png)
 
 （延伸阅读：[乌布家庭亲子旅游活动精选攻略：55项亲子活动带小朋友最轻松！](/zh-cn/blog/ubud-with-kids-guide/)）
 

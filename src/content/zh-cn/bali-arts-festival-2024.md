@@ -23,7 +23,7 @@ _srcHash: efcf102c182fd3969c4d2cb248e485d7
 
 > 想比价更多景点门票？可以到 **[巴厘岛门票票价总表](/zh-cn/tickets/)** 看看，49 个热门景点都附 Klook／Agoda／Trip.com 订票链接。
 
-![2024 Bali Arts Festival 峇里島藝術節六月十五日開始為期一個月](https://images.gobaligo.id/vocus/vocus_90ab703b954115885ae714b8d09db502.png)
+![2024 Bali Arts Festival 峇里岛艺术节六月十五日开始为期一个月](https://images.gobaligo.id/vocus/vocus_90ab703b954115885ae714b8d09db502.png)
 
 ## 什么是巴厘岛艺术节？
 
@@ -35,7 +35,7 @@ _srcHash: efcf102c182fd3969c4d2cb248e485d7
 
 ## 巴厘岛艺术节的主题
 
-![峇里島藝術節的主題](https://images.gobaligo.id/vocus/vocus_c32e212b2a773b031367bb0fbbad6089.jpg)
+![峇里岛艺术节的主题](https://images.gobaligo.id/vocus/vocus_c32e212b2a773b031367bb0fbbad6089.jpg)
 
 2024年巴厘岛艺术节的主题是「Jana Kerthi Pramaguna Wikrama」，意思是「提升人类尊严与卓越」。巴厘岛艺术节的主题通常基于这些维持生命的力量之一。因此，艺术节上的表演和展览可能会带有哲学的基础，你将在节日中看到丰富的思想内涵和艺术表现。
 
@@ -45,7 +45,7 @@ _srcHash: efcf102c182fd3969c4d2cb248e485d7
 
 ## 可以欣赏什么样的表演？
 
-![可以欣賞什麼樣的表演？](https://images.gobaligo.id/vocus/vocus_b37c1c6db8934d3aa8bc6d6630976a02.png)
+![可以欣赏什么样的表演？](https://images.gobaligo.id/vocus/vocus_b37c1c6db8934d3aa8bc6d6630976a02.png)
 
 ### 开幕游行
 
@@ -77,7 +77,7 @@ Werdhi Budaya Art Centre
 
 ## 参加巴厘岛艺术节的贴士
 
-![參加峇里島藝術節的貼士](https://images.gobaligo.id/vocus/vocus_eb580db9253ea62dc0130897433dc0e1.jpg)
+![参加峇里岛艺术节的贴士](https://images.gobaligo.id/vocus/vocus_eb580db9253ea62dc0130897433dc0e1.jpg)
 
 ### 天气和衣物
 
@@ -101,7 +101,7 @@ Werdhi Budaya Art Centre
 
 ➡️[找巴厘岛住宿请看这里](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&city=17193)⬅️
 
-![住宿和門票的預訂](https://images.gobaligo.id/vocus/vocus_b2948879decdfe85c71b34e38f4b7957.png)
+![住宿和门票的预订](https://images.gobaligo.id/vocus/vocus_b2948879decdfe85c71b34e38f4b7957.png)
 
 ### 结论
 

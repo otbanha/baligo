@@ -28,7 +28,7 @@ _srcHash: de693fd3950058d14db725aa5874bf1b
 
 ## 巴厘岛日落时间
 
-![峇里島日落時間](https://images.gobaligo.id/vocus/vocus_231febd4ab153a9d1e05dfaf75ce3f24.png)
+![峇里岛日落时间](https://images.gobaligo.id/vocus/vocus_231febd4ab153a9d1e05dfaf75ce3f24.png)
 
 **先讲结论**：巴厘岛日落时间全年约在**下午 6:00 到 6:45 之间**（12、1 月稍晚），变化不大因邻近赤道。7 大必去日落景点包括**乌鲁瓦图断崖庙、金巴兰海滩**等，建议出发前用天气 App 查当天精确日落时间再抓卡位时机，避免扑空。
 
@@ -48,7 +48,7 @@ _srcHash: de693fd3950058d14db725aa5874bf1b
 
 ### **海神庙（Tanah Lot）**
 
-![海神廟](https://images.gobaligo.id/vocus/vocus_d92b5802c0e562004af8e297faa368b3.jpg)
+![海神庙](https://images.gobaligo.id/vocus/vocus_d92b5802c0e562004af8e297faa368b3.jpg)
 
 海神庙
 
@@ -58,7 +58,7 @@ _srcHash: de693fd3950058d14db725aa5874bf1b
 
 ### **乌鲁瓦图庙（Uluwatu Temple）**
 
-![烏魯瓦圖廟](https://images.gobaligo.id/vocus/vocus_674458c1003d8228c3272a62648e15fa.jpg)
+![乌鲁瓦图庙](https://images.gobaligo.id/vocus/vocus_674458c1003d8228c3272a62648e15fa.jpg)
 
 乌鲁瓦图庙
 
@@ -68,7 +68,7 @@ _srcHash: de693fd3950058d14db725aa5874bf1b
 
 ### **金巴兰海滩（Jimbaran Beach）**
 
-![金巴蘭海灘](https://images.gobaligo.id/vocus/vocus_21ef0968b80e6c9a65ffc0431a2e808a.jpg)
+![金巴兰海滩](https://images.gobaligo.id/vocus/vocus_21ef0968b80e6c9a65ffc0431a2e808a.jpg)
 
 金巴兰海滩
 

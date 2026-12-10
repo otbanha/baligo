@@ -21,7 +21,7 @@ embeds:
 lang: zh-cn
 _srcHash: 248195614005a2812fe9272cec20a510
 ---
-![The best of ULUWATU, Bali - 如何規劃你的烏魯瓦圖之旅？](https://images.gobaligo.id/vocus/vocus_31df71252b0296e7d4223bd574817f5b.jpg)
+![The best of ULUWATU, Bali - 如何规划你的乌鲁瓦图之旅？](https://images.gobaligo.id/vocus/vocus_31df71252b0296e7d4223bd574817f5b.jpg)
 
 **先说结论**：乌鲁瓦图一日精华路线是——**Padang Padang Beach**（白沙冲浪胜地）→ **Karang Boma 悬崖**或 **Nyang Nyang Beach**（秘境海滩）→ **Balangan Viewpoint**（最佳日落点）→ **乌鲁瓦图神庙**看卡恰火舞收尾。这篇整理自 YouTuber 'Gypsy in Sneakers' 的实地探访视频，涵盖 Pecatu、Ungasan、Uluwatu、Pandawa 四个分区的景点与网红咖啡厅。
 
@@ -55,13 +55,13 @@ Padang Padang Beach小杰的介绍
 
 最后，她更搭乘直升机从空中俯瞰整个乌鲁瓦图区域，获得前所未有的视野体验。
 
-![The best of ULUWATU, Bali - 如何規劃你的烏魯瓦圖之旅？](https://images.gobaligo.id/vocus/vocus_14404cb9ac9d29034a3956e573c160a7.png)
+![The best of ULUWATU, Bali - 如何规划你的乌鲁瓦图之旅？](https://images.gobaligo.id/vocus/vocus_14404cb9ac9d29034a3956e573c160a7.png)
 
 [巴厘岛搭乘直升机顶级体验](https://affiliate.klook.com/redirect?aid=116349&aff_adid=853434&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F56864-bali-helicopter-ride-experience%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dd5ad384ea8)
 
 这段视频生动地展现了乌鲁瓦图这块区域丰富多元的旅游资源，包括迷人海景、度假胜地、道地体验等，让观众能充分认识这个日渐兴盛的热门旅游胜地。
 
-![烏魯瓦圖攻略有更全面的介紹](https://images.gobaligo.id/vocus/vocus_21777e6a472d74c62c56833f409a2864.jpg)
+![乌鲁瓦图攻略有更全面的介绍](https://images.gobaligo.id/vocus/vocus_21777e6a472d74c62c56833f409a2864.jpg)
 
 [乌鲁瓦图攻略有更全面的介绍](/zh-cn/blog/uluwatu-guide/)
 

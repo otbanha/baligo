@@ -31,7 +31,7 @@ _srcHash: 74eb52e639bee9fe31d3e33a2e80f9dd
 
 巴厘岛不仅是印尼最受欢迎的旅游地之一，更是一座集自然风光与灵性文化于一身的神圣之岛。从拥有超过10,000座寺庙的宗教传统，到被联合国教科文组织认可的梯田与火山景观，每一处都蕴含着独特的故事与能量。
 
-![超過300家的峇里島競選住宿推薦](https://images.gobaligo.id/vocus/vocus_48160d97a9cb055de9d354e4972fa60c.jpg)
+![超过300家的峇里岛竞选住宿推荐](https://images.gobaligo.id/vocus/vocus_48160d97a9cb055de9d354e4972fa60c.jpg)
 
 超过300家的巴厘岛竞选住宿推荐
 

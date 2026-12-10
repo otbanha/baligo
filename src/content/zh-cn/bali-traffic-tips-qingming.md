@@ -87,7 +87,7 @@ _srcHash: 602ff381dd37cbd38b7caed968621c2a
 - [蓝梦岛/金银岛景点全攻略](/zh-cn/blog/nusa-lembongan-ceningan-guide/)
 
 
-![部分知名景點最好放棄，免得把假期浪費在塞車上](https://images.gobaligo.id/vocus/vocus_a3bb9312579d287a186d81246be96731.png)
+![部分知名景点最好放弃，免得把假期浪费在塞车上](https://images.gobaligo.id/vocus/vocus_a3bb9312579d287a186d81246be96731.png)
 
 部分知名景点最好放弃，免得把假期浪费在堵车上
 
@@ -127,7 +127,7 @@ _srcHash: 602ff381dd37cbd38b7caed968621c2a
 - [巴厘岛亲子旅游攻略 - 沙努尔篇](/zh-cn/blog/sanur-family-travel-guide-2/)
 - 巴厘岛家庭亲子旅游专栏
 
-![家庭出遊 大家都快樂的指南](https://images.gobaligo.id/vocus/vocus_02b21980932dcbfaf9c9146ef6bf887b.png)
+![家庭出游 大家都快乐的指南](https://images.gobaligo.id/vocus/vocus_02b21980932dcbfaf9c9146ef6bf887b.png)
 
 ## 结语
 

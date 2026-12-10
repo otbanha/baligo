@@ -26,7 +26,7 @@ _srcHash: 952534578baac66b8bd4d3f5b71480a6
 
 其次，巴厘岛的天气问题并不是旅行的重点。巴厘岛是一个充满着美丽风景和丰富文化的地方，无论天气如何，你都可以找到许多有趣的事情来做。没有必要把太多精力放在天气预报上，反而应该更多地专注于探索这个美丽的地方，体验当地的文化和美食。
 
-![為什麼別再問峇里島的天氣？下雨又如何？](https://images.gobaligo.id/vocus/vocus_26c4410d90cfbacef24b366044b27875.png)
+![为什么别再问峇里岛的天气？下雨又如何？](https://images.gobaligo.id/vocus/vocus_26c4410d90cfbacef24b366044b27875.png)
 
 > 延伸阅读：[巴厘岛碰到下雨天怎么办？巴厘岛下雨天的60个备案攻略](/zh-cn/blog/2026-bali-indoor-activities/)
 
@@ -36,11 +36,11 @@ _srcHash: 952534578baac66b8bd4d3f5b71480a6
 
 最后，天气总是会有不可预测的因素。即使天气预报显示是个晴天，也可能突然间下起雨来。这种情况下，如果你对天气有着固定的期待，可能会让你的行程受到干扰，甚至感到失望。相反，如果你能够接受天气变化，并随遇而安地享受每一刻，你的旅行将会更加愉快和丰富。
 
-![為什麼別再問峇里島的天氣？下雨又如何？](https://images.gobaligo.id/vocus/vocus_7c700014e74e4a3c01835cdc77c9b23e.png)
+![为什么别再问峇里岛的天气？下雨又如何？](https://images.gobaligo.id/vocus/vocus_7c700014e74e4a3c01835cdc77c9b23e.png)
 
 {{block:戶外}}
 
-![團友評論](https://images.gobaligo.id/vocus/vocus_6985a0936f001f7bb0a8d70bb539dfc0.png)
+![团友评论](https://images.gobaligo.id/vocus/vocus_6985a0936f001f7bb0a8d70bb539dfc0.png)
 
 团友评论
 

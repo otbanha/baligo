@@ -27,7 +27,7 @@ _srcHash: 9ea98757c9c48113d7a0dd52315b6460
 
 此系统已在印尼首都雅加达的苏加诺-哈达国际机场投入使用一年以上，并取得了很大成功，以往大排长龙的移民局盖章已不见人潮。
 
-![雅加達/峇里島都採用同一套系統以加速通關](https://images.gobaligo.id/vocus/vocus_eecaa7bb2c8d6874b2bf3a371cc22716.jpg)
+![雅加达/峇里岛都采用同一套系统以加速通关](https://images.gobaligo.id/vocus/vocus_eecaa7bb2c8d6874b2bf3a371cc22716.jpg)
 
 雅加达/巴厘岛都采用同一套系统以加速通关
 
@@ -47,7 +47,7 @@ _srcHash: 9ea98757c9c48113d7a0dd52315b6460
 - 短期课程和培训单次入境访客签证
 - 国际展览单次入境访客签证
 
-![使用人臉辨識自動通關，幾乎完全不用排隊](https://images.gobaligo.id/vocus/vocus_0229227f2e9a31a64006a069cb8ada83.jpg)
+![使用人脸辨识自动通关，几乎完全不用排队](https://images.gobaligo.id/vocus/vocus_0229227f2e9a31a64006a069cb8ada83.jpg)
 
 使用人脸识别自动通关，几乎完全不用排队
 

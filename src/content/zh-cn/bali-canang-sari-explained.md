@@ -28,7 +28,7 @@ _srcHash: 3581f3dde940b12cb4fcc0df2fcb02e9
 
 巴厘岛，这片充满魅力的土地，不仅以其美丽的风景和热情好客的人民而著称，还以其深厚的宗教与文化传统吸引着世界各地的游客。在这些传统中，Canang sari （扎囊萨利）是巴厘岛每日祭拜习俗中不可或缺的一部分。这些精致的祭品随处可见，从家门口到寺庙，一切都弥漫着敬拜和虔诚的气息。
 
-![canang sari 扎囊薩利](https://images.gobaligo.id/vocus/vocus_38d409e643ed12fdc243a2747bad442f.jpg)
+![canang sari 扎囊萨利](https://images.gobaligo.id/vocus/vocus_38d409e643ed12fdc243a2747bad442f.jpg)
 
 canang sari 扎囊萨利
 
@@ -98,7 +98,7 @@ https://youtube.com/shorts/TNB1hIHjsog
 
 在 Canang sari 中，鸡蛋花（Frangipani）是一种常见的花朵。这是因为鸡蛋花在巴厘岛的文化和宗教仪式中具有特殊的象征意义。以下是鸡蛋花在 Canang sari 中常见的原因：
 
-![Frangipani 雞蛋花](https://images.gobaligo.id/vocus/vocus_d95bdf0539d8b363a1e9c08c25c70b0e.jpg)
+![Frangipani 鸡蛋花](https://images.gobaligo.id/vocus/vocus_d95bdf0539d8b363a1e9c08c25c70b0e.jpg)
 
 Frangipani 鸡蛋花
 

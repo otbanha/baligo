@@ -28,13 +28,13 @@ _srcHash: 093c342e51e94e311a682b6173fbd53a
 
 如果你正在计划一趟巴厘岛之旅，水明漾的MoonLite Kitchen and Bar绝对是一个值得列入行程的餐厅。这间餐厅不仅荣获2024年Travelers' Choice奖项，还以其绝佳的屋顶位置和迷人的日落景色闻名，成为许多游客和当地人的热门选择。
 
-![【水明漾日落餐廳】MoonLite Kitchen and Bar：坐擁印度洋夕陽的屋頂酒吧、必吃亞洲融合料理與約會建議](https://images.gobaligo.id/vocus/vocus_c3116c8e96d04b55300645c652026c0a.jpg)
+![【水明漾日落餐厅】MoonLite Kitchen and Bar：坐拥印度洋夕阳的屋顶酒吧、必吃亚洲融合料理与约会建议](https://images.gobaligo.id/vocus/vocus_c3116c8e96d04b55300645c652026c0a.jpg)
 
 ## 环境与景色
 
 MoonLite Kitchen and Bar最吸引人的地方，莫过于它的无敌景观。餐厅位于屋顶，拥有一个面向大海的甲板区，日落时分，整片天空被染成金黄色，远处的海岸线与夕阳交相辉映，简直是拍照打卡的绝佳地点。如果你想要最好的视野，建议提前预订阳台边缘的座位，这里的景色绝对值得你多花一点心思安排。
 
-![環境與景色](https://images.gobaligo.id/vocus/vocus_674ee74440c72c45e1bd53fb44a24b28.jpg)
+![环境与景色](https://images.gobaligo.id/vocus/vocus_674ee74440c72c45e1bd53fb44a24b28.jpg)
 
 ## 美食体验
 
@@ -42,23 +42,23 @@ MoonLite Kitchen and Bar最吸引人的地方，莫过于它的无敌景观。�
 
 价格方面，MoonLite Kitchen and Bar属于中高价位，比一般餐厅略贵一些，但考虑到它的环境和食物品质，这样的价格还是可以接受的。饮品价格则与酒店差不多，算是合理范围。
 
-![美食體驗](https://images.gobaligo.id/vocus/vocus_0a3864dc336d38a65972c371aefaa416.jpg)
+![美食体验](https://images.gobaligo.id/vocus/vocus_0a3864dc336d38a65972c371aefaa416.jpg)
 
 ## 服务与体验
 
 服务方面，餐厅的表现算是中规中矩。虽然员工态度友善，但有时因为客人较多，服务速度会稍慢一些，可能需要主动提醒服务员点餐或提供菜单。如果你是多人团体，这里的座位空间充足，非常适合团体聚餐。不过，如果是特别场合（例如周年纪念或庆祝活动），建议提前预订并确认座位，以免出现像我一样的状况——预订的座位被其他人占用，虽然最后被安排到阳台边缘的座位，反而因祸得福享受到了更好的景色。
 
-![服務與體驗](https://images.gobaligo.id/vocus/vocus_ddfd1d0ef97cf9a73865532cbeedb699.jpg)
+![服务与体验](https://images.gobaligo.id/vocus/vocus_ddfd1d0ef97cf9a73865532cbeedb699.jpg)
 
 ## 周边活动
 
 餐厅附近就是水明漾的漂亮沙滩，吃完饭后可以顺便散步，感受巴厘岛的海风与悠闲氛围。如果你对烹饪感兴趣，还可以参观餐厅的开放式厨房，看看厨师们如何将新鲜食材变成一道道美味佳肴。
 
-![周邊活動](https://images.gobaligo.id/vocus/vocus_817ecc14f927df5954e877b4ffda63a3.jpg)
+![周边活动](https://images.gobaligo.id/vocus/vocus_817ecc14f927df5954e877b4ffda63a3.jpg)
 
-![周邊活動](https://images.gobaligo.id/vocus/vocus_6df0d543f919566fd7f68b9e73d2359f.jpg)
+![周边活动](https://images.gobaligo.id/vocus/vocus_6df0d543f919566fd7f68b9e73d2359f.jpg)
 
-![周邊活動](https://images.gobaligo.id/vocus/vocus_cf122bf423f51ebba76c3b55b1af9c0e.jpg)
+![周边活动](https://images.gobaligo.id/vocus/vocus_cf122bf423f51ebba76c3b55b1af9c0e.jpg)
 
 ## 总结
 

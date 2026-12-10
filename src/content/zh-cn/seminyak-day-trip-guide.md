@@ -29,13 +29,13 @@ _srcHash: 33df169d08ecfde1bd5088c886ad8300
 
 坐落于南部海岸，距离机场仅约30分钟的水明漾，是美丽的海滩俱乐部、热闹的购物区和餐饮街的聚集地。在这里，都市生活与轻松的海滩氛围以及豪华别墅度假相得益彰——这是岛上最时尚、最潮流、最热闹的旅游城镇。
 
-![【2027 水明漾一日遊】峇里島最時髦城鎮攻略：從網美早午餐、精品購物到奢華海景夕陽](https://images.gobaligo.id/vocus/vocus_801e028b3cc35fdd2fdf8edbe6a9eb0d.jpg)
+![【2027 水明漾一日游】峇里岛最时髦城镇攻略：从网美早午餐、精品购物到奢华海景夕阳](https://images.gobaligo.id/vocus/vocus_801e028b3cc35fdd2fdf8edbe6a9eb0d.jpg)
 
 若说坎古吸引着喜爱低单价餐饮和主流舞曲的年轻人，那么水明漾则吸引了偏好更精致旅游的人群。这个区域以其高标准和独特的风格而著称，远高于巴厘岛的其他地方。专业调酒师手中出品的饮料品质一流。俱乐部和酒吧播放从电子乐、浩室、爵士、雷鬼、流行歌曲到老式摇滚等各类音乐。你会看到有人在舞池上狂欢，也有优雅的高端人群在夜晚中放松休闲。
 
 ## 打卡Instagram美照点
 
-![水明漾有超多網美打卡景點](https://images.gobaligo.id/vocus/vocus_62ec23d9f3c3ba7231242ee5577b65f5.jpg)
+![水明漾有超多网美打卡景点](https://images.gobaligo.id/vocus/vocus_62ec23d9f3c3ba7231242ee5577b65f5.jpg)
 
 水明漾有超多网红打卡景点
 
@@ -120,7 +120,7 @@ https://youtu.be/RodQvCZKwD0
 
 ## 享受美食与文化的盛宴
 
-![享受美食與文化的盛宴](https://images.gobaligo.id/vocus/vocus_33178d4decc68d64f632191f4c37c918.png)
+![享受美食与文化的盛宴](https://images.gobaligo.id/vocus/vocus_33178d4decc68d64f632191f4c37c918.png)
 
 享受正宗的巴厘岛晚餐与文化表演，在绿意盎然的花园中品尝巴厘岛自助晚餐的美味，观赏巴厘岛舞蹈、巴龙舞和火舞表演，度过美丽的夜晚。带上你的朋友或亲人，一起在这里享受这难忘的用餐体验吧！
 

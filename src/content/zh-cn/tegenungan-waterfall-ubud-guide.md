@@ -21,13 +21,13 @@ category:
 lang: zh-cn
 _srcHash: bebbeb50c95079756ad945925051a166
 ---
-![巴里島遊記｜你所不知道的印尼峇里島瀑布秘密！｜烏布景點老司機帶路 賞瀑布免鐵腿｜離烏布最近的瀑布 Tegenungan ](https://images.gobaligo.id/vocus/vocus_58deb853e5219dd7c4a2a06f4c88a79f.jpg)
+![巴里岛游记｜你所不知道的印尼峇里岛瀑布秘密！｜乌布景点老司机带路 赏瀑布免铁腿｜离乌布最近的瀑布 Tegenungan ](https://images.gobaligo.id/vocus/vocus_58deb853e5219dd7c4a2a06f4c88a79f.jpg)
 
 巴厘岛乌布景点 Tegenungan Waterfall 是距离乌布市区最近的天然瀑布，虽然只要25分钟车程，但是陡峭的160级阶梯让很多人都大喊吃不消，旅途连续铁腿好几天。我们带你到观赏Tegenungan瀑布最佳的点，保证最轻松欣赏到最美的瀑布景观！
 
-![巴里島遊記｜你所不知道的印尼峇里島瀑布秘密！｜烏布景點老司機帶路 賞瀑布免鐵腿｜離烏布最近的瀑布 Tegenungan ](https://images.gobaligo.id/vocus/vocus_853581166b88f30517fe98257f29d396.jpg)
+![巴里岛游记｜你所不知道的印尼峇里岛瀑布秘密！｜乌布景点老司机带路 赏瀑布免铁腿｜离乌布最近的瀑布 Tegenungan ](https://images.gobaligo.id/vocus/vocus_853581166b88f30517fe98257f29d396.jpg)
 
-![巴里島遊記｜你所不知道的印尼峇里島瀑布秘密！｜烏布景點老司機帶路 賞瀑布免鐵腿｜離烏布最近的瀑布 Tegenungan ](https://images.gobaligo.id/vocus/vocus_1a2df74d4a69179ac863494fea4f869d.jpg)
+![巴里岛游记｜你所不知道的印尼峇里岛瀑布秘密！｜乌布景点老司机带路 赏瀑布免铁腿｜离乌布最近的瀑布 Tegenungan ](https://images.gobaligo.id/vocus/vocus_1a2df74d4a69179ac863494fea4f869d.jpg)
 
 **先讲结论**：Tegenungan Waterfall 距乌布市区车程仅 **25 分钟**，是离乌布最近的天然瀑布，但要爬 **160 级陡峭阶梯**才能近距离欣赏，容易铁腿。若不想爬阶梯，可选择瀑布旁的观景餐厅，就能一览无余地欣赏瀑布全景，轻松版玩法同样值得。
 

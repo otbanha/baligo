@@ -29,13 +29,13 @@ _srcHash: 646d6e7657bdb973c59686c35c91a55a
 
 根据 Go2Africa 的调查，巴厘岛以超过 228 万次的搜索量成为最受欢迎的梦幻旅游地点，稳居榜首。
 
-![峇里島：搜尋熱度超過 228 萬次](https://images.gobaligo.id/vocus/vocus_d4ba57e219f9b6e16abe1a7812239161.jpg)
+![峇里岛：搜寻热度超过 228 万次](https://images.gobaligo.id/vocus/vocus_d4ba57e219f9b6e16abe1a7812239161.jpg)
 
 分析师指出，巴厘岛拥有多元魅力，无论是蜜月旅行、冒险探索、文化体验、家庭度假、亲子玩乐、还是专业冲浪者，都能在这里找到满足。此外，巴厘岛被视为灵性中心，吸引了注重养生与心灵探索的旅客。
 
 不少人梦想踏上巴厘岛，是因为它与知名电影《Eat Pray Love》（中文译名：《一个人的旅行》）的深厚联系。这座岛屿同时以世界级的冲浪、静谧的沙滩、壮丽的瀑布以及标志性寺庙闻名于世，适合各种类型的旅客。
 
-![Julia Roberts主演的Eat, Pray, Love有很多在峇里島拍攝的片段](https://images.gobaligo.id/vocus/vocus_d85492ea48f0a782578fd5e2417169d5.jpg)
+![Julia Roberts主演的Eat, Pray, Love有很多在峇里岛拍摄的片段](https://images.gobaligo.id/vocus/vocus_d85492ea48f0a782578fd5e2417169d5.jpg)
 
 Julia Roberts主演的Eat, Pray, Love有很多在巴厘岛拍摄的片段
 
@@ -101,11 +101,11 @@ Julia Roberts主演的Eat, Pray, Love有很多在巴厘岛拍摄的片段
 
 ---
 
-![峇里島烏布的梯田](https://images.gobaligo.id/vocus/vocus_b2842ee1c0d2bf397e5e1e94120426b1.jpg)
+![峇里岛乌布的梯田](https://images.gobaligo.id/vocus/vocus_b2842ee1c0d2bf397e5e1e94120426b1.jpg)
 
 巴厘岛乌布的梯田
 
-![峇里島的水神廟](https://images.gobaligo.id/vocus/vocus_75f62d18a45fbb94def39f45b2d62226.jpg)
+![峇里岛的水神庙](https://images.gobaligo.id/vocus/vocus_75f62d18a45fbb94def39f45b2d62226.jpg)
 
 巴厘岛的水神庙
 
@@ -143,7 +143,7 @@ Julia Roberts主演的Eat, Pray, Love有很多在巴厘岛拍摄的片段
 
 ## 📩 **立即加入「巴厘岛旅游攻略」，成为巴厘岛旅游达人！**
 
-![立即加入「峇里島旅遊攻略」，成為峇里島旅遊達人！](https://images.gobaligo.id/vocus/vocus_42cc573e64bc77b3e507559a1dda5476.jpg)
+![立即加入「峇里岛旅游攻略」，成为峇里岛旅游达人！](https://images.gobaligo.id/vocus/vocus_42cc573e64bc77b3e507559a1dda5476.jpg)
 
 **通过免费订阅，你将获得：**
 

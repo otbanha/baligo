@@ -53,7 +53,7 @@ _srcHash: 94c8afe74efafac08018fc9ec6959342
 
 巴厘BMKG主任 Cahyo Nugroho 表示：“我们并不是预告地震即将发生，只是提醒公众保持警觉。”
 
-![在峇里島海邊多留意此疏散標誌](https://images.gobaligo.id/vocus/vocus_f7e219a248ebad55dda72ade37bc6821.jpg)
+![在峇里岛海边多留意此疏散标志](https://images.gobaligo.id/vocus/vocus_f7e219a248ebad55dda72ade37bc6821.jpg)
 
 在巴厘岛海边多留意此疏散标志
 

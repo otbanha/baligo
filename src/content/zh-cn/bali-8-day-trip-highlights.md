@@ -25,7 +25,7 @@ _srcHash: d585bca6195011f9484770db9038017c
 
 ## **天气**
 
-![天氣](https://images.gobaligo.id/vocus/vocus_3121af7a76e9ab9aeae87f42ed213a36.jpg)
+![天气](https://images.gobaligo.id/vocus/vocus_3121af7a76e9ab9aeae87f42ed213a36.jpg)
 
 巴厘岛的天气没有想象中那么热，特别是暴雨和艳阳经常在同一天出现。暴雨可以大到倾盆，每一两天就会出现一次，但风没有那么强。建议带好小外套，因为下雨时会有些凉意。在户外活动时，记得随身携带雨具，这样可以避免突如其来的暴雨打乱行程。此外，防晒也是必不可少的，因为即使天气变化多端，艳阳高照时紫外线还是非常强烈。
 
@@ -71,7 +71,7 @@ Haobo LI 提供
 
 ## **瑜伽课程**
 
-![瑜珈課程](https://images.gobaligo.id/vocus/vocus_6968936fa4c0c6ca57750fc1614ccd39.jpg)
+![瑜珈课程](https://images.gobaligo.id/vocus/vocus_6968936fa4c0c6ca57750fc1614ccd39.jpg)
 
 Yoga Barn的课程确实很多，但场馆比较旧，可能是期待过高。花哨的课很多，正统的瑜伽课程却不多。酒店里的免费瑜伽课程倒是很不错。如果对瑜伽有兴趣，不妨多尝试几家不同的瑜伽馆，找到最适合自己的课程和教练。这里的瑜伽课程种类繁多，从初学者到高级学员都有适合的选择，能够满足不同层次的需求。
 
@@ -83,7 +83,7 @@ Yoga Barn的课程确实很多，但场馆比较旧，可能是期待过高。�
 
 ## **人们和服务**
 
-![人們和服務](https://images.gobaligo.id/vocus/vocus_3215b9db05b9e4049dd8c6ef5859a350.jpg)
+![人们和服务](https://images.gobaligo.id/vocus/vocus_3215b9db05b9e4049dd8c6ef5859a350.jpg)
 
 大部分人都非常有礼貌和热情，晚上上街也很安全。这里的SPA服务确实很好，价格便宜，性价比很高。建议在旅程中多尝试不同的SPA，放松身心，享受这里的悠闲时光。当地人的热情好客让人感到非常温暖，不论在餐厅、商店还是景点，都能感受到他们的友善和细心。这种人文氛围为旅程增添了很多美好的回忆。
 
@@ -95,7 +95,7 @@ Yoga Barn的课程确实很多，但场馆比较旧，可能是期待过高。�
 
 您觉得Haobo LI他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程喔！
 
-![結語](https://d2a6d2ofes041u.cloudfront.net/resize)
+![结语](https://d2a6d2ofes041u.cloudfront.net/resize)
 
 点击这里观看更多巴厘岛精彩游记
 

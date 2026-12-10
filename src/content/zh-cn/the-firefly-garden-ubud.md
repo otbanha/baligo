@@ -34,9 +34,9 @@ _translateAttempts: 1
 
 ## 保育与旅游并行的典范
 
-![保育與旅遊並行的典範](https://images.gobaligo.id/vocus/vocus_3d7022976ea005fa26f775014ebf0974.jpg)
+![保育与旅游并行的典范](https://images.gobaligo.id/vocus/vocus_3d7022976ea005fa26f775014ebf0974.jpg)
 
-![保育與旅遊並行的典範](https://images.gobaligo.id/vocus/vocus_8d0cf183d7ade2531fe06e968399fcc4.jpg)
+![保育与旅游并行的典范](https://images.gobaligo.id/vocus/vocus_8d0cf183d7ade2531fe06e968399fcc4.jpg)
 
 萤火虫被视为环境健康的生物指标，对污染极为敏感。花园内设有小型实验室，专注研究萤火虫的繁殖、生命周期与行为，同时推广有机农业，减少化学农药使用。管理者瓦尔迪卡（Wayan Wardika）更希望通过与农民合作，将萤火虫的活动半径扩大至2公里，需要27公顷的农地才能达成此目标。
 
@@ -55,7 +55,7 @@ _translateAttempts: 1
 
 这些体验让游客在享受自然之美的同时，也支持了保育计划。
 
-> [螢火蟲花園之旅，含烏布亮點和金塔瑪尼咖啡之旅](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1110614&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F148460-fireflies-garden-with-ubud-highlight-kintamani-cafe-tour%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3Ded9d6d5bff)
+> [萤火虫花园之旅，含乌布亮点和金塔玛尼咖啡之旅](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1110614&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F148460-fireflies-garden-with-ubud-highlight-kintamani-cafe-tour%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3Ded9d6d5bff)
 
 ***
 

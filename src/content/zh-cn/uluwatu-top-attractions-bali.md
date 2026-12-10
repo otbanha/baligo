@@ -27,7 +27,7 @@ lang: zh-cn
 _srcHash: c2592597a21b3a6f76c38008a6eef7c5
 ---
 
-![峇里島烏魯瓦圖十大景點/必做活動](https://images.gobaligo.id/vocus/vocus_dd3f3b7cadfa7c280b3748820ff69beb.jpg)
+![峇里岛乌鲁瓦图十大景点/必做活动](https://images.gobaligo.id/vocus/vocus_dd3f3b7cadfa7c280b3748820ff69beb.jpg)
 
 **先说结论**：乌鲁瓦图十大必做活动之首是**乌鲁瓦图寺**（矗立在印度洋上17米高的峭壁，巴厘岛三大名庙之一），可欣赏绝美日落，但要特别注意当地猴子非常凶悍会抢夺物品，进场前务必**摘下眼镜和首饰**；另一亮点是傍晚的火舞表演。
 
@@ -35,13 +35,13 @@ _srcHash: c2592597a21b3a6f76c38008a6eef7c5
 
 ## 第十名：参观乌鲁瓦图寺
 
-![第十名：參觀Uluwatu Temple](https://images.gobaligo.id/vocus/vocus_b953b86f0cdb3e5f162eec96ac861d2d.jpg)
+![第十名：参观Uluwatu Temple](https://images.gobaligo.id/vocus/vocus_b953b86f0cdb3e5f162eec96ac861d2d.jpg)
 
 乌鲁瓦图寺被认为是巴厘岛最著名的寺庙之一，与海神庙、百沙基母庙等寺庙齐名。乌鲁瓦图寺矗立在印度洋上17米高的峭壁上，是巴厘岛三大有名寺庙之一，体现了巴厘精神文明的基石。除了宗教意义重大外，您会为那壮丽的海景所吸引而前往参观。您还可在此欣赏绝美的日落景色。要小心的是这里的猴子非常顽皮，是东南亚最野蛮的猴子，所以请务必摘下眼镜和首饰。
 
 ## 第九名：观赏火舞表演
 
-![第九名：觀賞火舞表演](https://images.gobaligo.id/vocus/vocus_8e1e2cb735b2c791a156b870f1022afc.jpg)
+![第九名：观赏火舞表演](https://images.gobaligo.id/vocus/vocus_8e1e2cb735b2c791a156b870f1022afc.jpg)
 
 前来乌鲁瓦图寺参观的游客还可欣赏著名的卡恰火舞表演。这种独特的巴厘舞蹈不需要音乐伴奏，而是由一大群男士一起高声吟唱作为伴奏。如同所有巴厘舞蹈一样，它用舞蹈来诉说故事。在巴厘岛最佳观赏火舞的地点就是乌鲁瓦图寺的舞台，您可在舞者身后欣赏令人赞叹的日落景色。
 
@@ -100,7 +100,7 @@ https://youtu.be/hQbBTktqEqY
 
 ## 第五名：游览GWK文化园区
 
-![第五名：遊覽GWK文化園區](https://images.gobaligo.id/vocus/vocus_6c3c61665afdc5719285358d3e0c4bd9.jpg)
+![第五名：游览GWK文化园区](https://images.gobaligo.id/vocus/vocus_6c3c61665afdc5719285358d3e0c4bd9.jpg)
 
 Garuda Wisnu Kencana文化园区是印尼最大的文化园区。这里供奉印度教主神Wisnu和他的坐骑神鸟"Garuda"。园区内矗立着印尼最高的Wisnu骑鸟铜像，是一大亮点景观。在这个文化胜地，您还可购物、欣赏巴厘舞蹈表演。
 
@@ -130,7 +130,7 @@ https://youtu.be/8mzJm_UrjSg
 
 ## 第二名：Tanah Barak Cliff 断崖公路/蓝色公路
 
-![第二名：Tanah Barak Cliff 斷崖公路/藍色公路](https://images.gobaligo.id/vocus/vocus_7ae1b58d8b51712366caf4610c73688a.jpg)
+![第二名：Tanah Barak Cliff 断崖公路/蓝色公路](https://images.gobaligo.id/vocus/vocus_7ae1b58d8b51712366caf4610c73688a.jpg)
 
 巴厘岛的Tanah Barak Cliff（也有人称 Pantai Batu Barak）是一个隐藏的宝石，最近成为了热门景点。这个海滩是一个新开放的地方，令人惊叹的蓝色海水和色彩斑斓的岩石使其独特。除了壮丽的海景外，这里的道路还是在巨大的石灰岩开凿出来的，远处的蔚蓝海水、马路两侧高耸的岩壁，形成一种巨大的视觉冲击的而且你还可以攀登中间的岩石以获得更好的拍摄角度。 Tanah Barak距离机场约30分钟车程，入场需要门票（目前价格为成人Rp8,000，儿童Rp3,000）。开放时间为每天上午6:00至下午6:00。
 
@@ -160,7 +160,7 @@ https://youtu.be/8mzJm_UrjSg
 
 ## 第一名：冲浪与潜水
 
-![第一名：衝浪與潛水](https://images.gobaligo.id/vocus/vocus_f237c3322eff064a02804f4e6cffcc22.jpg)
+![第一名：冲浪与潜水](https://images.gobaligo.id/vocus/vocus_f237c3322eff064a02804f4e6cffcc22.jpg)
 
 由于乌鲁瓦图海岸线上优质的冲浪点，因此这里是冲浪者的梦想天堂，也是吸引游客到访乌鲁瓦图的重要原因之一。附近有许多冲浪营和课程教学点，像是Uluwatu Beach、Padang Padang Beach、Bingin Beach、Green Bowl Beach和Suluban Beach等，种类繁多，不胜枚举。就以Uluwatu Beach为例，这片海滩被誉为乌鲁瓦图最大的吸引力。除了闻名的峭壁寺庙外，这里也是游客体验冲浪及各种水上活动的热门场所。您可在沙滩上舒适地欣赏夕阳西下，或在附近餐厅品尝美食佳肴，绝对会为这片海滩的迷人风采所折服。不论您是想尽情体验刺激的冲浪运动，还是安然观赏，这里绝对是您不可错过的首选之地。
 

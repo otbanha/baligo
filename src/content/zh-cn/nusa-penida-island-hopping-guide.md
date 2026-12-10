@@ -23,7 +23,7 @@ _srcHash: 6661caf85cbd81c3b6d17fdcff03ff4b
 
 这是我们社团网友「[Sophie](https://www.facebook.com/soficia.chen)」在巴厘岛度过的六天精彩自由行程！有许多参考了「[小杰印尼](https://www.youtube.com/@j_indonesia)」的视频和我们「巴厘岛旅游攻略」的精彩攻略的组合。让我们一起看看这段她自己安排的充满冒险和探索旅程吧！
 
-![Sophie的六天峇里島自由行遊記分享](https://images.gobaligo.id/vocus/vocus_e671db3a3cd3a81bf4a38ec4fd6a5792.jpg)
+![Sophie的六天峇里岛自由行游记分享](https://images.gobaligo.id/vocus/vocus_e671db3a3cd3a81bf4a38ec4fd6a5792.jpg)
 
 Sophie的六天巴厘岛自由行游记分享
 
@@ -41,7 +41,7 @@ Sophie的六天巴厘岛自由行游记分享
 - 👏可以配合所有行程变动
 - 👏我们有帮家人庆生，他在金巴兰推荐餐厅并帮我们安排蛋糕及乐队合唱，非常细心
 
-![包車司機](https://images.gobaligo.id/vocus/vocus_7619892b3fc1f39c15d5098c619943bf.jpg)
+![包车司机](https://images.gobaligo.id/vocus/vocus_7619892b3fc1f39c15d5098c619943bf.jpg)
 
 ## 1/18第一天：抵达巴厘岛，乌布探险
 
@@ -52,7 +52,7 @@ Sophie的六天巴厘岛自由行游记分享
 
 - **18:00**：品尝水上发呆亭脏鸭饭的绝佳选择 - [Bebek Tebasari Resto](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F89252-bebek-tepi-sawah-dining-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D6380339e0f)。这是一家非常值得推荐的餐厅。
 
-![Bebek Tebasari Resto 圖：Sophie提供](https://images.gobaligo.id/vocus/vocus_d54fe9befa8234a9ef697bf296ffa987.jpg)
+![Bebek Tebasari Resto 图：Sophie提供](https://images.gobaligo.id/vocus/vocus_d54fe9befa8234a9ef697bf296ffa987.jpg)
 
 Bebek Tebasari Resto 图：Sophie提供
 
@@ -70,7 +70,7 @@ Bebek Tebasari Resto 图：Sophie提供
 
 - **13:00**：品尝美味的午餐，并欣赏Tis Cafe旁的梯田风景。
 
-![Tis Cafe  圖：Sophie提供](https://images.gobaligo.id/vocus/vocus_00aa6379a6606b966670ef96d7867ecd.jpg)
+![Tis Cafe  图：Sophie提供](https://images.gobaligo.id/vocus/vocus_00aa6379a6606b966670ef96d7867ecd.jpg)
 
 Tis Cafe 图：Sophie提供
 
@@ -90,7 +90,7 @@ Tis Cafe 图：Sophie提供
 
 - **09:00** [Omma Dayclub](/zh-cn/blog/ubud-omma-dayclub-tegenungan-waterfall/) 巴厘岛瀑布+午餐
 
-![Omma Dayclub  圖：Sophie提供](https://images.gobaligo.id/vocus/vocus_699d0a9f7a85019dac97b82980480d3f.jpg)
+![Omma Dayclub  图：Sophie提供](https://images.gobaligo.id/vocus/vocus_699d0a9f7a85019dac97b82980480d3f.jpg)
 
 Omma Dayclub 图：Sophie提供
 
@@ -98,7 +98,7 @@ Omma Dayclub 图：Sophie提供
 - **20:00**：入住[Abian House](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=39854774)，准备在Penida度过一个愉快的晚上。
 - **16:00**：抵达Crystal Bay，欣赏夕阳美景。
 
-![Atuh Beach  圖：Sophie提供](https://images.gobaligo.id/vocus/vocus_5311c2679ed97b91ca5ddf3449ef5c6b.jpg)
+![Atuh Beach  图：Sophie提供](https://images.gobaligo.id/vocus/vocus_5311c2679ed97b91ca5ddf3449ef5c6b.jpg)
 
 Atuh Beach 图：Sophie提供
 
@@ -118,7 +118,7 @@ Atuh Beach 图：Sophie提供
 - **13:00**：探访Broken Beach和Angel's Billabong，欣赏壮观的自然景观。
 - **16:00**：AMARTA Penida享受夕阳和美味的晚餐，这家餐厅有一个不用排队的天空之门哦！
 
-![不用排隊的天空之門  圖：Sophie提供](https://images.gobaligo.id/vocus/vocus_1fae087d3589421ea2550badb57cfabd.jpg)
+![不用排队的天空之门  图：Sophie提供](https://images.gobaligo.id/vocus/vocus_1fae087d3589421ea2550badb57cfabd.jpg)
 
 不用排队的天空之门 图：Sophie提供
 
@@ -129,7 +129,7 @@ Atuh Beach 图：Sophie提供
 - **07:00**：在酒店附近进行最后一次浮潜活动。
 - **08:00**：参观佩尼达岛东岸的Diamond Beach和Atuh Beach，享受海滩的美景。
 
-![Diamond Beach  圖：Sophie提供 ](https://images.gobaligo.id/vocus/vocus_ac69b9dfc6e931ba3f0baaaac68d67d5.jpg)
+![Diamond Beach  图：Sophie提供 ](https://images.gobaligo.id/vocus/vocus_ac69b9dfc6e931ba3f0baaaac68d67d5.jpg)
 
 Diamond Beach 图：Sophie提供
 
@@ -137,7 +137,7 @@ Diamond Beach 图：Sophie提供
 
 （延伸阅读：[金巴兰九家海鲜餐厅推荐](/zh-cn/blog/jimbaran-guide/)）
 
-![金巴蘭夕陽晚餐  圖：Sophie提供](https://images.gobaligo.id/vocus/vocus_0b40e77d3c97f550983e107d821f854b.jpg)
+![金巴兰夕阳晚餐  图：Sophie提供](https://images.gobaligo.id/vocus/vocus_0b40e77d3c97f550983e107d821f854b.jpg)
 
 金巴兰夕阳晚餐 图：Sophie提供
 

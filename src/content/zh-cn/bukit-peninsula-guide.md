@@ -28,7 +28,7 @@ _srcHash: 89527e3934b731975cecce583efd2ac9
 
 武吉半岛过去不太受重视，但是现在已经成为一个快速崛起的旅游热点，也是岛上发展最迅速的度假村所在地。这里最主要大分为三区：金巴兰、乌鲁瓦图、和东岸的努沙杜瓦。这里不仅拥有丰富多样的景点，更有让人惊艳的度假胜地。无论是金巴兰的沙滩夕阳、努沙杜瓦的五星级饭店，还是乌鲁瓦图的世界级冲浪天堂，武吉半岛能满足各类游客的需求。
 
-![機場以南的這個區域就是武吉半島](https://images.gobaligo.id/vocus/vocus_523299ccfa5907d72644967293d8df35.png)
+![机场以南的这个区域就是武吉半岛](https://images.gobaligo.id/vocus/vocus_523299ccfa5907d72644967293d8df35.png)
 
 机场以南的这个区域就是武吉半岛
 
@@ -72,7 +72,7 @@ Ayana Resort 是巴厘岛知名的豪华度假村，拥有壮丽的悬崖景观�
 
 ### **Garuda Wisnu Kencana文化公园（GWK神鹰广场）**
 
-![Garuda Wisnu Kencana文化公園（GWK神鷹廣場）](https://images.gobaligo.id/vocus/vocus_385788101230f38177f03e95e94495a0.jpg)
+![Garuda Wisnu Kencana文化公园（GWK神鹰广场）](https://images.gobaligo.id/vocus/vocus_385788101230f38177f03e95e94495a0.jpg)
 
 位于金巴兰的GWK文化公园（神鹰广场），是一座以巴厘岛文化和印度教神话为主题的文化景点。这里有高达120米的Garuda Wisnu Kencana雕像，是巴厘岛的地标之一。公园内还会举办传统舞蹈和音乐表演，让游客更深入了解当地的文化艺术。
 
@@ -150,7 +150,7 @@ Bali Collection是努沙杜瓦的精品购物中心，拥有许多当地和国�
 
 ## 第一种玩法：乌鲁瓦图探险之旅
 
-![第一種玩法：烏魯瓦圖探險之旅](https://images.gobaligo.id/vocus/vocus_134f994f3e774c47d5e56694a2b1052e.png)
+![第一种玩法：乌鲁瓦图探险之旅](https://images.gobaligo.id/vocus/vocus_134f994f3e774c47d5e56694a2b1052e.png)
 
 ### **早晨：探索壮丽的乌鲁瓦图寺与峭壁美景**
 
@@ -209,7 +209,7 @@ Bali Collection是努沙杜瓦的精品购物中心，拥有许多当地和国�
 
 ## 第二种玩法：金巴兰海鲜与文化体验
 
-![第二種玩法：金巴蘭海鮮與文化體驗](https://images.gobaligo.id/vocus/vocus_6e4d3f6a3f09b6ef0d2c063e9bc05d69.jpg)
+![第二种玩法：金巴兰海鲜与文化体验](https://images.gobaligo.id/vocus/vocus_6e4d3f6a3f09b6ef0d2c063e9bc05d69.jpg)
 
 ### **早晨：拜访渔村与金巴兰市场**
 
@@ -237,7 +237,7 @@ Bali Collection是努沙杜瓦的精品购物中心，拥有许多当地和国�
 
 还有时间的话，可以前往现在乌鲁瓦图旅游的大热点「Batu Barak」，号称蓝色公路的热门打卡点参观参观。
 
-![下午：SPA放鬆](https://images.gobaligo.id/vocus/vocus_46d76bd229be43ff141a38c7465377ec.jpg)
+![下午：SPA放松](https://images.gobaligo.id/vocus/vocus_46d76bd229be43ff141a38c7465377ec.jpg)
 
 [> Batu Barak 蓝色公路最新介绍](/zh-cn/blog/pandawa-beach-traffic-policy/)
 

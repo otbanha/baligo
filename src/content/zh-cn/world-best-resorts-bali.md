@@ -67,7 +67,7 @@ _srcHash: 75589f1db2f3f11f9463b465ea7e6442
 
 ## 3️⃣ Capella Ubud（全球第3名）
 
-![奢華叢林中的浪漫邂逅：Capella Ubud](https://images.gobaligo.id/vocus/vocus_e8029d1375646a90b5cba56b3f998772.jpg)
+![奢华丛林中的浪漫邂逅：Capella Ubud](https://images.gobaligo.id/vocus/vocus_e8029d1375646a90b5cba56b3f998772.jpg)
 
 如果你喜欢森林、梯田与隐世奢华，Capella Ubud 几乎是许多人心中的梦幻酒店。
 
@@ -115,23 +115,23 @@ Ta'aktana 位于**拉布安巴佐（Labuan Bajo）**，也是前往科莫多国�
 
 ## 6️⃣ The Ritz-Carlton Bali
 
-![The Ritz-Carlton Bali（地圖位置）](https://images.gobaligo.id/images/2026-03/1774508547909-505756309.jpg)
+![The Ritz-Carlton Bali（地图位置）](https://images.gobaligo.id/images/2026-03/1774508547909-505756309.jpg)
 
-![The Ritz-Carlton Bali（地圖位置）](https://images.gobaligo.id/images/2026-03/1774508549036-505653821.jpg)
+![The Ritz-Carlton Bali（地图位置）](https://images.gobaligo.id/images/2026-03/1774508549036-505653821.jpg)
 
-![The Ritz-Carlton Bali（地圖位置）](https://images.gobaligo.id/images/2026-03/1774508551756-505655737.jpg)
+![The Ritz-Carlton Bali（地图位置）](https://images.gobaligo.id/images/2026-03/1774508551756-505655737.jpg)
 
-![The Ritz-Carlton Bali（地圖位置）](https://images.gobaligo.id/images/2026-03/1774508554831-433346540.jpg)
+![The Ritz-Carlton Bali（地图位置）](https://images.gobaligo.id/images/2026-03/1774508554831-433346540.jpg)
 
-![The Ritz-Carlton Bali（地圖位置）](https://images.gobaligo.id/images/2026-03/1774508566769-433346589.jpg)
+![The Ritz-Carlton Bali（地图位置）](https://images.gobaligo.id/images/2026-03/1774508566769-433346589.jpg)
 
-![The Ritz-Carlton Bali（地圖位置）](https://images.gobaligo.id/images/2026-03/1774508573330-505652311.jpg)
+![The Ritz-Carlton Bali（地图位置）](https://images.gobaligo.id/images/2026-03/1774508573330-505652311.jpg)
 
-![The Ritz-Carlton Bali（地圖位置）](https://images.gobaligo.id/images/2026-03/1774508580673-505652620.jpg)
+![The Ritz-Carlton Bali（地图位置）](https://images.gobaligo.id/images/2026-03/1774508580673-505652620.jpg)
 
-![The Ritz-Carlton Bali（地圖位置）](https://images.gobaligo.id/images/2026-03/1774508582258-505653052.jpg)
+![The Ritz-Carlton Bali（地图位置）](https://images.gobaligo.id/images/2026-03/1774508582258-505653052.jpg)
 
-![The Ritz-Carlton Bali（地圖位置）](https://images.gobaligo.id/images/2026-03/1774508584368-505653314.jpg)
+![The Ritz-Carlton Bali（地图位置）](https://images.gobaligo.id/images/2026-03/1774508584368-505653314.jpg)
 
 位于努沙杜瓦悬崖海岸，拥有广阔私人沙滩、高级Villa与套房，非常受到蜜月、家庭旅游旅客欢迎。
 
@@ -143,7 +143,7 @@ Ta'aktana 位于**拉布安巴佐（Labuan Bajo）**，也是前往科莫多国�
 
 ## 7️⃣ Raffles Bali
 
-![峇里島萊佛士](https://images.gobaligo.id/vocus/vocus_d0b1cc482f5f986d4a15c01bbbd8faa9.jpg)
+![峇里岛莱佛士](https://images.gobaligo.id/vocus/vocus_d0b1cc482f5f986d4a15c01bbbd8faa9.jpg)
 
 金巴兰近年最具代表性的顶级度假村之一。
 
@@ -157,27 +157,27 @@ Ta'aktana 位于**拉布安巴佐（Labuan Bajo）**，也是前往科莫多国�
 
 ## 8️⃣ The Mulia
 
-![Mulia Resort, Bali（地圖位置）](https://images.gobaligo.id/images/2026-03/1774507480318-unnamed_4_.webp)
+![Mulia Resort, Bali（地图位置）](https://images.gobaligo.id/images/2026-03/1774507480318-unnamed_4_.webp)
 
-![Mulia Resort, Bali（地圖位置）](https://images.gobaligo.id/images/2026-03/1774507482794-unnamed_1_.webp)
+![Mulia Resort, Bali（地图位置）](https://images.gobaligo.id/images/2026-03/1774507482794-unnamed_1_.webp)
 
-![Mulia Resort, Bali（地圖位置）](https://images.gobaligo.id/images/2026-03/1774507485382-unnamed_2_.webp)
+![Mulia Resort, Bali（地图位置）](https://images.gobaligo.id/images/2026-03/1774507485382-unnamed_2_.webp)
 
-![Mulia Resort, Bali（地圖位置）](https://images.gobaligo.id/images/2026-03/1774507486200-2024-07-11.webp)
+![Mulia Resort, Bali（地图位置）](https://images.gobaligo.id/images/2026-03/1774507486200-2024-07-11.webp)
 
-![Mulia Resort, Bali（地圖位置）](https://images.gobaligo.id/images/2026-03/1774507487250-mulia_deli.webp)
+![Mulia Resort, Bali（地图位置）](https://images.gobaligo.id/images/2026-03/1774507487250-mulia_deli.webp)
 
-![Mulia Resort, Bali（地圖位置）](https://images.gobaligo.id/images/2026-03/1774507488701-unnamed_9_.webp)
+![Mulia Resort, Bali（地图位置）](https://images.gobaligo.id/images/2026-03/1774507488701-unnamed_9_.webp)
 
-![Mulia Resort, Bali（地圖位置）](https://images.gobaligo.id/images/2026-03/1774507489611-unnamed_11_.webp)
+![Mulia Resort, Bali（地图位置）](https://images.gobaligo.id/images/2026-03/1774507489611-unnamed_11_.webp)
 
-![Mulia Resort, Bali（地圖位置）](https://images.gobaligo.id/images/2026-03/1774507491102-unnamed_17_.webp)
+![Mulia Resort, Bali（地图位置）](https://images.gobaligo.id/images/2026-03/1774507491102-unnamed_17_.webp)
 
-![Mulia Resort, Bali（地圖位置）](https://images.gobaligo.id/images/2026-03/1774507496431-9d5cd0ab70caa0e4c39605cb63aedae2_large.jpeg)
+![Mulia Resort, Bali（地图位置）](https://images.gobaligo.id/images/2026-03/1774507496431-9d5cd0ab70caa0e4c39605cb63aedae2_large.jpeg)
 
-![Mulia Resort, Bali（地圖位置）](https://images.gobaligo.id/images/2026-03/1774507500553-423587cf2a05b1a8d7e9585ac5aa9b51_large.jpeg)
+![Mulia Resort, Bali（地图位置）](https://images.gobaligo.id/images/2026-03/1774507500553-423587cf2a05b1a8d7e9585ac5aa9b51_large.jpeg)
 
-![Mulia Resort, Bali（地圖位置）](https://images.gobaligo.id/images/2026-03/1774507503809-6532982_19013015410071862949_large.jpeg)
+![Mulia Resort, Bali（地图位置）](https://images.gobaligo.id/images/2026-03/1774507503809-6532982_19013015410071862949_large.jpeg)
 
 提到巴厘岛奢华酒店，The Mulia 几乎不会缺席。
 
@@ -221,7 +221,7 @@ Ta'aktana 位于**拉布安巴佐（Labuan Bajo）**，也是前往科莫多国�
 
 ## 1️⃣5️⃣ Mandapa, a Ritz-Carlton Reserve
 
-![峇里島的寧靜聖殿：Mandapa, A Ritz-Carlton Reserve](https://images.gobaligo.id/vocus/vocus_8e1ba599ed57179fd62e67e057a5cedd.jpg)
+![峇里岛的宁静圣殿：Mandapa, A Ritz-Carlton Reserve](https://images.gobaligo.id/vocus/vocus_8e1ba599ed57179fd62e67e057a5cedd.jpg)
 
 位于乌布阿漾河（Ayung River）旁。
 

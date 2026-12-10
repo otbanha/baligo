@@ -12,7 +12,7 @@ originalUrl: 'https://vocus.cc/article/6571846ffd89780001fe97ee'
 lang: zh-cn
 _srcHash: 7929f066d1c6cdefac53d469946d4ca5
 ---
-![探索Oneeighty Day Club：峇里島懸崖邊的游泳池極致美景](https://images.gobaligo.id/vocus/vocus_8d9d260a2afbba6685fa2a3973cdfc81.jpg)
+![探索Oneeighty Day Club：峇里岛悬崖边的游泳池极致美景](https://images.gobaligo.id/vocus/vocus_8d9d260a2afbba6685fa2a3973cdfc81.jpg)
 
 **先说结论**：Oneeighty Dayclub 位于乌鲁瓦图 The Edge Bali 度假村内，海拔 **162 米悬崖顶泳池**，180 度印度洋美景一览无遗。VIP 门票（最多 3 人共享一张 daybed）约 **Rp 3,127,628（约 USD$200）**，其中 100 万印尼盾可抵扣餐饮费，**12 岁以下儿童禁止进入**。适合想拍悬崖网红照、体验高空泳池的旅人。
 
@@ -26,7 +26,7 @@ Oneeighty属于巴厘岛南部The Edge Bali里面的一处日间泳池俱乐部�
 
 The Edge Bali度假村获得众多殊荣，从2016年的Haute Grandeur全球酒店奖、2016年和2017年的Conde Nast Johansens奖、2017年最佳别墅类别的The Yak奖，到最近的Tripadvisor的2018年旅行者最佳选择。你还在犹豫要不要造访这个深受旅人喜爱的胜地吗？
 
-![探索Oneeighty Day Club：峇里島懸崖邊的游泳池極致美景](https://images.gobaligo.id/vocus/vocus_3652046e3d81cfaf3d93f68912d283d6.jpg)
+![探索Oneeighty Day Club：峇里岛悬崖边的游泳池极致美景](https://images.gobaligo.id/vocus/vocus_3652046e3d81cfaf3d93f68912d283d6.jpg)
 
 ➡️[更多巴厘岛超值优惠请点我](https://affiliate.klook.com/redirect?aid=116349&aff_adid=793296&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fcity%2F8-bali-things-to-do%2F%3Fspm%3DHome.ChangeDestination.Destination%26clickId%3Dc9bc21abca)⬅️
 
@@ -48,7 +48,7 @@ Oneeighty不仅是个受推崇的景区，更提供一系列令人难忘的美�
 
 > Klook提供的[Oneeighty通票](https://affiliate.klook.com/redirect?aid=116349&aff_adid=782859&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F52229-oneeighty-pass-edge-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D92cc562df8)
 
-![圖源：Tensor Arts AI繪圖](https://images.gobaligo.id/vocus/vocus_351611cd22d98bc9b11e482b370f335d.png)
+![图源：Tensor Arts AI绘图](https://images.gobaligo.id/vocus/vocus_351611cd22d98bc9b11e482b370f335d.png)
 
 [图源：Tensor Arts AI绘图](https://tensor.art/images/668588578470711504?post_id=668588578466517201&source_id=nzi1pVnglEW1o_Isbnfy9xQj)
 

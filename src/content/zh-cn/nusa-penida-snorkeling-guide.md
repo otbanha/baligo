@@ -31,7 +31,7 @@ _srcHash: bf65a589cd3f783d2d602a52bba3e243
 
 这是我们介绍Nusa Penida（中文翻译：努沙佩尼达岛、佩尼达岛）这个神奇的岛屿的第三集，我们来跟大家介绍一下这里的四个知名潜点，不管是浮潜还是带着水肺潜水都可以找到许多乐趣的地点。
 
-![努沙佩尼達島 (Nusa Penida) 如何參加浮潛？一日遊船票預約、潛點分布與新手必讀指南](https://images.gobaligo.id/vocus/vocus_9f65ca2cf527e8b51652b690aad51a81.jpg)
+![努沙佩尼达岛 (Nusa Penida) 如何参加浮潜？一日游船票预约、潜点分布与新手必读指南](https://images.gobaligo.id/vocus/vocus_9f65ca2cf527e8b51652b690aad51a81.jpg)
 
 针对佩尼达岛我们共有五集介绍，一起来更深入认识这个海岛天堂！其他四集这里有传送门：
 
@@ -41,7 +41,7 @@ _srcHash: bf65a589cd3f783d2d602a52bba3e243
 4. [佩尼达岛出租车、Gojek/Grab、包车、摩托车交通攻略](/zh-cn/blog/nusa-penida-transport-guide/)
 5. [佩尼达岛的住宿推荐: 13间从奢华到平价的 Nusa Penida 好评住宿](/zh-cn/blog/nusa-penida-hotels-guide/)
 
-![努沙佩尼達島 (Nusa Penida) 如何參加浮潛？一日遊船票預約、潛點分布與新手必讀指南](https://images.gobaligo.id/vocus/vocus_0efc881cd070bd9b15b0d572fe80b427.jpg)
+![努沙佩尼达岛 (Nusa Penida) 如何参加浮潜？一日游船票预约、潜点分布与新手必读指南](https://images.gobaligo.id/vocus/vocus_0efc881cd070bd9b15b0d572fe80b427.jpg)
 
 ## 巴厘岛到处都可以浮潜吗？
 
@@ -63,7 +63,7 @@ Crystal Bay 是佩尼达岛上受欢迎的景点之一，是佩尼达岛西岸�
 
 Crystal Bay除了可以看到种类繁多五彩十色的各种珊瑚、各式各样的热带鱼，更是世上少数可近距离观察翻车鱼（mola-mola，台湾/日本叫做曼波鱼）的地方。这种巨大的洄游鱼体重可达2000公斤，体长可达3米。7到10月间在此潜水，有机会遇到并与它们共游。
 
-![Mola mola 翻車魚](https://images.gobaligo.id/vocus/vocus_36854e676dbdf485e456105f5397843e.jpg)
+![Mola mola 翻车鱼](https://images.gobaligo.id/vocus/vocus_36854e676dbdf485e456105f5397843e.jpg)
 
 Mola mola 翻车鱼
 

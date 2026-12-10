@@ -55,13 +55,13 @@ _srcHash: 404d7693d00995f07345a230f112bbd3
 
 「巴厘岛海洋野生动物园」带领游客从淡水生态系统（如雨林、湖泊、河流）一路探索到深海生态系统。园区内展示超过 **10,000 条鱼类**及 **300 种海洋生物**，包括罕见的 **洪堡企鹅**和在大水槽内自由游动的 **鲨鱼**。
 
-![多樣化的生態體驗](https://images.gobaligo.id/vocus/vocus_64eb64d4aa8e7e4b44be96d9ffe26221.jpg)
+![多样化的生态体验](https://images.gobaligo.id/vocus/vocus_64eb64d4aa8e7e4b44be96d9ffe26221.jpg)
 
-![多樣化的生態體驗](https://images.gobaligo.id/vocus/vocus_60e130480bee4b9a72c113d35aaf30f1.jpg)
+![多样化的生态体验](https://images.gobaligo.id/vocus/vocus_60e130480bee4b9a72c113d35aaf30f1.jpg)
 
-![多樣化的生態體驗](https://images.gobaligo.id/vocus/vocus_4765208e7e8bbb826c9dca02f0bd69b9.jpg)
+![多样化的生态体验](https://images.gobaligo.id/vocus/vocus_4765208e7e8bbb826c9dca02f0bd69b9.jpg)
 
-![也有超級可愛的水豚君](https://images.gobaligo.id/vocus/vocus_1ba7d62c7da4059ebbb1701b9476b99b.jpg)
+![也有超级可爱的水豚君](https://images.gobaligo.id/vocus/vocus_1ba7d62c7da4059ebbb1701b9476b99b.jpg)
 
 也有超级可爱的水豚君
 
@@ -73,11 +73,11 @@ _srcHash: 404d7693d00995f07345a230f112bbd3
 
 在专业安全的环境中，游客可以近距离触摸鲨鱼和鳐鱼，体验与海洋生物亲密接触的美妙感受。
 
-![與鯊魚和魟魚互動](https://images.gobaligo.id/vocus/vocus_53e7d75cc224462f065d1d30b8d004fb.png)
+![与鲨鱼和𫚉鱼互动](https://images.gobaligo.id/vocus/vocus_53e7d75cc224462f065d1d30b8d004fb.png)
 
 ### Pachamaya剧场
 
-![Pachamaya劇場](https://images.gobaligo.id/vocus/vocus_6dcdee0c7f549af283587f1f2e153523.png)
+![Pachamaya剧场](https://images.gobaligo.id/vocus/vocus_6dcdee0c7f549af283587f1f2e153523.png)
 
 走进雨林的心脏地带！这场20至25分钟的精彩表演，将带您穿越时空，用令人着迷的表演和生动的叙事，将传统活灵活现地呈现在眼前。这场令人心驰神往的现场秀，绝对能为所有年龄层的观众留下难忘的回忆。
 
@@ -91,19 +91,19 @@ _srcHash: 404d7693d00995f07345a230f112bbd3
 
 ### 丛林奇航
 
-![叢林奇航](https://images.gobaligo.id/vocus/vocus_7c8208c819c0d0b89a93cc402bae49ad.png)
+![丛林奇航](https://images.gobaligo.id/vocus/vocus_7c8208c819c0d0b89a93cc402bae49ad.png)
 
 漫步于翠绿的丛林奇航区，这里展示了12个来自热带生态系统的迷人陆生动物和鸟类栖息地。这个区域以迷人的阿兹特克风格设计，展现出古老阿兹特克文明的美丽与神秘感。
 
 ### 爬行动物触摸池
 
-![爬蟲類觸摸池](https://images.gobaligo.id/vocus/vocus_b1ec83e598dad23430f97d0d6140fee2.png)
+![爬虫类触摸池](https://images.gobaligo.id/vocus/vocus_b1ec83e598dad23430f97d0d6140fee2.png)
 
 踏入一个充满魅力的爬行动物与两栖动物世界，这里设有13个互动栖息地。千万不要错过触摸体验区，这里是动手学习和享受乐趣的完美之地！
 
 ### 食人鱼喂食秀
 
-![食人魚餵食秀](https://images.gobaligo.id/vocus/vocus_457011e0a856451638b8d3834de34d6c.png)
+![食人鱼喂食秀](https://images.gobaligo.id/vocus/vocus_457011e0a856451638b8d3834de34d6c.png)
 
 游客可以喂食食人鱼，观赏食人鱼以锐利牙齿追逐猎物
 
@@ -121,7 +121,7 @@ _srcHash: 404d7693d00995f07345a230f112bbd3
 
 「巴厘岛海洋野生动物园」除了提供娱乐，还着重推广教育与保育理念。园区设有「\*\*_Behind the Scene_**」导览，带领游客了解园区内的保育工作和动物照护细节。此外，园内专属的**_海洋保育区_\*\*也致力于濒危物种的繁殖与复育，成为保育工作的模范。
 
-![園區地圖](https://images.gobaligo.id/vocus/vocus_e1f36918c6d5638f003b29bd58378186.jpg)
+![园区地图](https://images.gobaligo.id/vocus/vocus_e1f36918c6d5638f003b29bd58378186.jpg)
 
 园区地图
 
@@ -139,7 +139,7 @@ _srcHash: 404d7693d00995f07345a230f112bbd3
 - 教育导览
 - Varuna 水下剧场的限定表演
 
-![開幕特別活動](https://images.gobaligo.id/vocus/vocus_9f30460e416a4d8130afa6b21f0416de.jpg)
+![开幕特别活动](https://images.gobaligo.id/vocus/vocus_9f30460e416a4d8130afa6b21f0416de.jpg)
 
 ***
 
@@ -206,7 +206,7 @@ Marine Safari Bali 结合海洋生态与野生动物保育，提供多样化的�
 
 ***
 
-![5.可以一併納入行程的有什麼景點？](https://images.gobaligo.id/vocus/vocus_246e166544ded3c7a2c5b43d87236a78.jpg)
+![5.可以一并纳入行程的有什么景点？](https://images.gobaligo.id/vocus/vocus_246e166544ded3c7a2c5b43d87236a78.jpg)
 
 乌布是巴厘岛的文化与艺术之心，以郁郁葱葱的稻田、美丽的寺庙和充满灵气的氛围而闻名。不论你是热爱瑜伽、追求美食，沉浸于艺术和手工艺，或是各种惊险刺激的活动，乌布都能满足你的期待，是一个疗愈心灵的度假胜地。
 

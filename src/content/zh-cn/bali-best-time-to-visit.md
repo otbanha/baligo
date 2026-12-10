@@ -32,7 +32,7 @@ _srcHash: 27a11d439027f4a940f76bd25a44aa2a
 
 不过，即使是在雨季，也不必过于担心。热带地区的雷阵雨通常在白天内就会迅速过去，不会持续太久。尽管旱季被誉为最佳时节，但雨季也有其优势，像是：不是旅游旺季人比较少、房价通常低一些、天气较为凉爽...等等。下雨时找个地方避雨，享受杯咖啡，通常很快就雨过天晴！
 
-![雨季也不用太擔心，下雨通常不會很久。圖源：Tensor Arts AI繪圖](https://images.gobaligo.id/vocus/vocus_01a0271c84db4d8b41beee39dcce61ee.png)
+![雨季也不用太担心，下雨通常不会很久。图源：Tensor Arts AI绘图](https://images.gobaligo.id/vocus/vocus_01a0271c84db4d8b41beee39dcce61ee.png)
 
 ## **巴厘岛降雨情况**
 
@@ -40,7 +40,7 @@ _srcHash: 27a11d439027f4a940f76bd25a44aa2a
 
 因此，你也不用再问说「**巴厘岛有没有下雨/巴厘岛会不会下雨**」了！因为整个岛都下雨的几率其实很低；某个区域晴天，不代表其他的区域也是同样的情况喔！
 
-![做好準備就不用擔心！圖源：Tensor Arts AI繪圖](https://images.gobaligo.id/vocus/vocus_78257d84e5e654b565581b152f5c0883.png)
+![做好准备就不用担心！图源：Tensor Arts AI绘图](https://images.gobaligo.id/vocus/vocus_78257d84e5e654b565581b152f5c0883.png)
 
 ## **无论何时造访，随时预备**
 

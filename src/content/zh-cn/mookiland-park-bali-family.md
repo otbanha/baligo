@@ -50,7 +50,7 @@ Mookiland Park 有攀岩墙、障碍赛道和充气城堡等多种设施，每�
 - **Jungle：** 专为 6 岁以下幼儿设计的低矮充气设施。
 - **巨型游戏：** 巨型积木、四连棋、叠叠乐、沙包投掷，餐厅旁还有桌上足球。
 
-![峇里島最大的遊樂場](https://images.gobaligo.id/vocus/vocus_271eb09d4df21b35bff35f9edacbc5a9.jpg)
+![峇里岛最大的游乐场](https://images.gobaligo.id/vocus/vocus_271eb09d4df21b35bff35f9edacbc5a9.jpg)
 
 {{block:smk}}
 

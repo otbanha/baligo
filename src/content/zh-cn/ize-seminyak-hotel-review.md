@@ -36,11 +36,11 @@ lang: zh-cn
 _srcHash: 6fd8677042ac6cbcc47b0fdf5b10d16e
 ---
 
-![IZE Seminyak｜水明漾高 CP 值精品飯店深度評測 2026 - Go Bali Go](https://images.gobaligo.id/images/2026-04/1776244520574-954a1216262b0375452a8286fe715ba5.webp)
+![IZE Seminyak｜水明漾高 CP 值精品饭店深度评测 2026 - Go Bali Go](https://images.gobaligo.id/images/2026-04/1776244520574-954a1216262b0375452a8286fe715ba5.webp)
 
 在水明漾的酒店选项里，IZE Seminyak算是一个很有辨识度的存在。就坐落在Jl. Kayu Aya 68号——也就是Eat Street的正中心——这间四星精品酒店走的是Scandinavian现代简约风，冰蓝色调搭配大量白色和木质元素，整体感觉利落、年轻、有设计感，住进来的客人大多是30岁上下想要玩夜生活和逛街的旅客。共81间客房、六层楼，规模不大但设施完整，服务口碑一贯很好。
 
-![IZE Seminyak｜水明漾高 CP 值精品飯店深度評測 2026 - Go Bali Go](https://images.gobaligo.id/images/2026-04/1776244750774-mixcollage-15-apr-2026-04-18-pm-2978.jpg)
+![IZE Seminyak｜水明漾高 CP 值精品饭店深度评测 2026 - Go Bali Go](https://images.gobaligo.id/images/2026-04/1776244750774-mixcollage-15-apr-2026-04-18-pm-2978.jpg)
 
 ***
 
@@ -58,23 +58,23 @@ Tripadvisor的「徒步友好度」评分这个地段接近满分，基本上把
 
 ## 🏨 设施介绍
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776244836255-954a1216262b0375452a8286fe715ba5.webp)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776244836255-954a1216262b0375452a8286fe715ba5.webp)
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776244836702-337808_16090714250046189679.webp)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776244836702-337808_16090714250046189679.webp)
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776244837211-337808_16090714250046189694.webp)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776244837211-337808_16090714250046189694.webp)
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776244837611-20438021.jpg)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776244837611-20438021.jpg)
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776244838002-a11d29faecafe206d78e29095c8eaa8b.webp)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776244838002-a11d29faecafe206d78e29095c8eaa8b.webp)
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776244838851-c88868027c17c69106c76e305f225f10.webp)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776244838851-c88868027c17c69106c76e305f225f10.webp)
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776244839279-76a427872e96025600402ae56052b067.webp)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776244839279-76a427872e96025600402ae56052b067.webp)
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776244840136-458bc44a5864e208586df1f015c8da94.webp)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776244840136-458bc44a5864e208586df1f015c8da94.webp)
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776244840623-0531ef0c73a7521a52354eab5e3de73e.webp)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776244840623-0531ef0c73a7521a52354eab5e3de73e.webp)
 
 IZE Seminyak最大的亮点是两座泳池的设计逻辑——分工明确，各有用途。
 
@@ -94,51 +94,51 @@ IZE Seminyak 共有四个主要房型，每种定位清晰：
 
 **Deluxe Room** 是入门房型，空间宽敞，标准配备有阳台、空调、LED电视、迷你吧、保险箱、Nespresso胶囊咖啡机，卫浴有雨淋莲蓬头。部分房型附有Jacuzzi浴缸（Deluxe Jacuzzi Room）。
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776244888349-c3d12a7579586757ea07178b869a568c.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776244888349-c3d12a7579586757ea07178b869a568c.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776244888817-f2779805693ce4866339cfdd6be2dffb.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776244888817-f2779805693ce4866339cfdd6be2dffb.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776244889213-337808_17072916320054759563.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776244889213-337808_17072916320054759563.webp)
 
 **Deluxe Pool Room** 是这家酒店最热销的房型。40平方米，直接对外开门就是一楼的IZE Pool，这条30米蓝瓷砖泳池只有这个房型的住客可以使用。想要清晨私人游泳的旅客强力推荐。这个房型靠近街道，部分评论提到夜间有一些外部声音，选房时可留意要求后侧房间。
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776244926357-dc1f3352a9afb0c9723adc9afe6185eb.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776244926357-dc1f3352a9afb0c9723adc9afe6185eb.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776244926816-d8f703ae1c7b8465922841307f9bf774.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776244926816-d8f703ae1c7b8465922841307f9bf774.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776244927269-b80feae13a89dcc06f3922e0e63657b5.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776244927269-b80feae13a89dcc06f3922e0e63657b5.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776244927631-740939523.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776244927631-740939523.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776244928017-740940219.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776244928017-740940219.jpg)
 
 **Club Room** 在第七层顶楼，挑高天花板，40平方米，巧克力棕装修风格偏沉稳精致，部分房间有可以俯瞰Seminyak全景的阳台，也可直接进入屋顶泳池。另附免费机场接送、每日洗衣和Meja餐厅每晚小食与夕阳调酒等礼遇。
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776244965134-cea78566622e8493224855b2796ec1de.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776244965134-cea78566622e8493224855b2796ec1de.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776244965561-47efca7ba398f0a6dd20636f6373d8cf.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776244965561-47efca7ba398f0a6dd20636f6373d8cf.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776244966024-740939593.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776244966024-740939593.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776244966422-740939608.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776244966422-740939608.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776244966948-b80feae13a89dcc06f3922e0e63657b5.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776244966948-b80feae13a89dcc06f3922e0e63657b5.webp)
 
 **Junior Suite** 是整栋最大的房型，位于顶层，80平方米，是Club Room的两倍大，配备Nespresso机器和手工巴厘岛香皂，定位像是市中心的私人豪华套房。
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776244997041-8e720b5268f5490aed9a672fa4b8acf4.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776244997041-8e720b5268f5490aed9a672fa4b8acf4.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776244997472-337808_19071816020078246011.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776244997472-337808_19071816020078246011.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776244997982-337808_19071816020078246051.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776244997982-337808_19071816020078246051.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776244998398-337808_19071816020078246060.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776244998398-337808_19071816020078246060.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776244998833-337808_19071816020078246079.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776244998833-337808_19071816020078246079.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776244999715-337808_16090715090046193371.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776244999715-337808_16090715090046193371.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776245000212-b4ffaab2d04faf95f68a3269f0dee016.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776245000212-b4ffaab2d04faf95f68a3269f0dee016.webp)
 
 🔗 **相连房（Connecting Rooms）补充说明**：这是特别值得提醒的一点。IZE Seminyak 提供相连房型（两间客房中间有内部连通门），两房各自有独立浴室、空调、阳台，但可以直接互通，不需要出房间走廊才能往来。这个配置非常适合带孩子的家庭、两对情侣同游，或是希望分房但保持随时互通的小团体旅客。相连房依现有空房安排，订房时建议提前在备注栏或直接联系酒店确认需求。
 
@@ -152,7 +152,7 @@ IZE Seminyak 共有四个主要房型，每种定位清晰：
 
 ## 💬 住客真实评论
 
-![住客真實評論](https://images.gobaligo.id/images/2026-04/1776245143090-b857f676112e9e3718c2f58957b3b3bd.webp)
+![住客真实评论](https://images.gobaligo.id/images/2026-04/1776245143090-b857f676112e9e3718c2f58957b3b3bd.webp)
 
 一位2025年11月在Tripadvisor留评的旅客提到，酒店工作人员在check-in时相当主动亲切，还额外赠送了房型升级，第七层的屋顶泳池让她留下深刻印象，整体环境整洁，是她在Seminyak住过最满意的选择之一。（来源：Tripadvisor ⭐ 5.0）
 

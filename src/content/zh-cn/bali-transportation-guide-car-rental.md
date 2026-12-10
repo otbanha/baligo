@@ -26,7 +26,7 @@ _srcHash: dea4e1f6d2f71c7a750f1f0ce77c170e
 ---
 [🚗 想预估 Gojek 车资？请点击这里](/zh-cn/map/gojek-fare/)
 
-![【峇里島交通全攻略】什麼時候該包車？什麼場合用 Gojek/Grab？包車 vs. 叫車優缺點與場景分析](https://images.gobaligo.id/vocus/vocus_86a39e40d1c5e42fbdbb7ba5e81f3369.png)
+![【峇里岛交通全攻略】什么时候该包车？什么场合用 Gojek/Grab？包车 vs. 叫车优缺点与场景分析](https://images.gobaligo.id/vocus/vocus_86a39e40d1c5e42fbdbb7ba5e81f3369.png)
 
 **先讲结论**：**跨区、多站点或山区行程（如乌布、金巴兰夕阳）选包车**（约 Rp 600,000／10 小时起，含司机油费，行程弹性、有专属服务）；**单一区域内短程移动选 Grab/Gojek 叫车**（点对点计价，适合水明漾市区内、机场单趟接送等场景）。人数多、有小孩、或一天要跑多个景点，包车划算；行程简单、想省钱就叫车。
 
@@ -63,7 +63,7 @@ https://youtube.com/shorts/wnhyqUekdW0
    大部分叫车司机不愿意聊天，部分司机也不会英文。
    无法提供“突然想吃山竹”、“没吃过蛇皮果想尝尝看”、“你知道哪里可以买到小剪刀吗？”...等服务
 
-![叫車優缺點](https://images.gobaligo.id/vocus/vocus_e9c5ae6c50e5b17cba59e0eccdf6532b.png)
+![叫车优缺点](https://images.gobaligo.id/vocus/vocus_e9c5ae6c50e5b17cba59e0eccdf6532b.png)
 
 ## 包车还是叫车？如何选择？
 
@@ -94,7 +94,7 @@ https://youtube.com/shorts/wnhyqUekdW0
 
 ## FAQ 常见问题
 
-![獨旅選擇社團推薦司機，安全多一層保障](https://images.gobaligo.id/vocus/vocus_9d3ba96f0b8dc80d54cf2a7eebf091b5.png)
+![独旅选择社团推荐司机，安全多一层保障](https://images.gobaligo.id/vocus/vocus_9d3ba96f0b8dc80d54cf2a7eebf091b5.png)
 
 独旅选择社团推荐司机，安全多一层保障
 

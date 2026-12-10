@@ -20,13 +20,13 @@ lang: zh-cn
 _srcHash: eeb702b981125e7dd37c7be0c6ad04a8
 ---
 
-![峇里島最大的購物中心【Icon Bali】將於2024年5月開幕](https://images.gobaligo.id/vocus/vocus_0932df0257cef6b9a3ca00177d132010.jpg)
+![峇里岛最大的购物中心【Icon Bali】将于2024年5月开幕](https://images.gobaligo.id/vocus/vocus_0932df0257cef6b9a3ca00177d132010.jpg)
 
 巴厘岛将迎来一个重大的里程碑，号称巴厘岛最大的购物中心即将于2024年5月17日在沙努尔开业。这标志着巴厘岛旅游业的一个巨大转变，将为游客和当地居民带来无数的购物和娱乐选择。
 
 ## 1. ICON Bali简介
 
-![1. ICON Bali簡介](https://images.gobaligo.id/vocus/vocus_d6e8e706581570f18b613f5e5d516295.jpg)
+![1. ICON Bali简介](https://images.gobaligo.id/vocus/vocus_d6e8e706581570f18b613f5e5d516295.jpg)
 
 ### 1.1 购物中心概述
 
@@ -66,7 +66,7 @@ ICON Bali将提供各种国际和当地美食，包括素食、纯素食和健�
 
 ICON Bali的开业将为巴厘岛带来新的购物和娱乐体验，同时也是巴厘岛旅游业发展的一个重要里程碑。游客将有机会在这里品尝美食、购物和享受沙滩体验，带来无尽的乐趣和回忆。
 
-![結論](https://images.gobaligo.id/vocus/vocus_bd9efca76177b6f53e3e5da6ddf624f9.png)
+![结论](https://images.gobaligo.id/vocus/vocus_bd9efca76177b6f53e3e5da6ddf624f9.png)
 
 在阅读我们的**「巴厘岛自由行终极旅行攻略」**之前，我们诚挚地邀请您先订阅我们更多视觉体验分享的YouTube频道**「小杰 印尼」**。[点击这里](https://bit.ly/youtube-jason)，立即订阅
 

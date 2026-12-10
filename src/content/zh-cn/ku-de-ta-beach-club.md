@@ -14,7 +14,7 @@ _srcHash: 3b918b83eace0fdc746cce175d70a250
 ---
 ## **🌊 Ku De Ta Beach Club 是什么？**
 
-![Ku De Ta Beach Club 是什麼？](https://images.gobaligo.id/vocus/vocus_9a69a22c39659b5c847d024e43652dd0.jpg)
+![Ku De Ta Beach Club 是什么？](https://images.gobaligo.id/vocus/vocus_9a69a22c39659b5c847d024e43652dd0.jpg)
 
 **先讲结论**：Ku De Ta Beach Club 位于水明漾（**Jl. Kayu Aya No.9**），每天 **8:00-24:00** 营业，从库塔约 20 分钟、机场约 30 分钟车程，建议用 Grab/Gojek 叫车前往。想看夕阳选一楼靠海滨的 **Beachside Venue**（有 DJ 现场音乐与海滩座位），是水明漾看日落的最佳位置之一。
 
@@ -36,11 +36,11 @@ Ku De Ta Beach Club 位于巴厘岛水明漾海滩（Seminyak Beach），是当�
 
 ## **🏛️ Ku De Ta Beach Club 内部区域介绍**
 
-![Ku De Ta Beach Club 內部區域介紹](https://images.gobaligo.id/vocus/vocus_f54057368be99be2ecf2886bafabc0a5.jpg)
+![Ku De Ta Beach Club 内部区域介绍](https://images.gobaligo.id/vocus/vocus_f54057368be99be2ecf2886bafabc0a5.jpg)
 
-![Ku De Ta Beach Club 內部區域介紹](https://images.gobaligo.id/vocus/vocus_5b49bdc360497dbbb8adf21801a3d44e.jpg)
+![Ku De Ta Beach Club 内部区域介绍](https://images.gobaligo.id/vocus/vocus_5b49bdc360497dbbb8adf21801a3d44e.jpg)
 
-![Ku De Ta Beach Club 內部區域介紹](https://images.gobaligo.id/vocus/vocus_8df51eb8a6139c650bb4c8cf9e2508b1.jpg)
+![Ku De Ta Beach Club 内部区域介绍](https://images.gobaligo.id/vocus/vocus_8df51eb8a6139c650bb4c8cf9e2508b1.jpg)
 
 ### **1. Ku De Ta Beachside Venue**
 
@@ -79,7 +79,7 @@ Ku De Ta 提供全天候的多样化餐饮服务，从早晨的健康早餐，�
 
 ## **🎶 音乐与现场活动**
 
-![音樂與現場活動](https://images.gobaligo.id/vocus/vocus_1adeff2245c0b2b46777c21e20af521a.jpg)
+![音乐与现场活动](https://images.gobaligo.id/vocus/vocus_1adeff2245c0b2b46777c21e20af521a.jpg)
 
 Ku De Ta 以 **DJ 音乐** 和 **派对活动** 闻名，每天都有专业 DJ 播放轻松的 Lounge 音乐，让你沉浸于度假氛围。
 
@@ -114,7 +114,7 @@ Ku De Ta 的 **Dress Code** 要求十分严格，请务必遵守以下规范：
 
 若想在 **Ku De Ta Beach Club** 享受无边海景与日落，预订 **沙发床** 是极佳选择。以下是预订与消费详细信息，让你提前做好准备，轻松享受度假时光。
 
-![Ku De Ta Beach Club 沙發床預訂指南](https://images.gobaligo.id/vocus/vocus_47631512101f9f9c0f1171942076eb2e.jpg)
+![Ku De Ta Beach Club 沙发床预订指南](https://images.gobaligo.id/vocus/vocus_47631512101f9f9c0f1171942076eb2e.jpg)
 
 ### **📌 沙发床预订信息**
 

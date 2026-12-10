@@ -39,7 +39,7 @@ Batu Barak Beach 位于巴厘岛南部的乌鲁瓦图地区，具体位置在库
 
 这条沿海公路之所以被称为「蓝色公路」，是因为石灰岩悬崖与湛蓝的天空背景交相辉映，形成一幅壮丽的画面。尤其在巴厘岛的艳阳天，天空的蔚蓝和土墙的颜色形成巨大的反差，仿佛一条通往天堂的蓝色道路。又因为道路的两旁就是陡峭的断崖，因此这里也被称为「断崖公路」。
 
-![為什麼叫「藍色公路」或「斷崖公路」？](https://images.gobaligo.id/vocus/vocus_30197729f12704e67d5352e5ad465799.jpg)
+![为什么叫「蓝色公路」或「断崖公路」？](https://images.gobaligo.id/vocus/vocus_30197729f12704e67d5352e5ad465799.jpg)
 
 ***
 
@@ -54,7 +54,7 @@ Batu Barak Beach 位于巴厘岛南部的乌鲁瓦图地区，具体位置在库
 4. **邻近潘达瓦海滩**：
    Batu Barak Beach 与潘达瓦海滩相邻，游客可以轻松步行前往，一次体验两种不同的海滩风情。
 
-![Batu Barak/Tanah Barak 的亮點](https://images.gobaligo.id/vocus/vocus_b1c0bf1ebb9e5f22f466bcb222140ba6.jpg)
+![Batu Barak/Tanah Barak 的亮点](https://images.gobaligo.id/vocus/vocus_b1c0bf1ebb9e5f22f466bcb222140ba6.jpg)
 
 ***
 
@@ -71,7 +71,7 @@ Batu Barak Beach 位于巴厘岛南部的乌鲁瓦图地区，具体位置在库
 
 > 想比价更多景点门票？可以到 **[巴厘岛门票票价总表](/zh-cn/tickets/)** 看看，49个热门景点都附Klook／Agoda／Trip.com订票链接。
 
-![詳細位置請參考「烏魯瓦圖攻略地圖」](https://images.gobaligo.id/vocus/vocus_d55264b0552506fae6f6c3bde6ded6f9.png)
+![详细位置请参考「乌鲁瓦图攻略地图」](https://images.gobaligo.id/vocus/vocus_d55264b0552506fae6f6c3bde6ded6f9.png)
 
 [详细位置请参考「乌鲁瓦图攻略地图」](/zh-cn/blog/uluwatu-guide/)
 
@@ -98,7 +98,7 @@ Batu Barak Beach 位于巴厘岛南部的乌鲁瓦图地区，具体位置在库
 约傍晚 6:00 左右结束
 人多时几乎会一直来回接送
 
-![旅遊建議與注意事項](https://images.gobaligo.id/vocus/vocus_b6cf778b678110c9505db7ed4ee0078b.jpg)
+![旅游建议与注意事项](https://images.gobaligo.id/vocus/vocus_b6cf778b678110c9505db7ed4ee0078b.jpg)
 
 🏖️🪨🌊探索蓝色公路悬崖之美，劈开的壮丽景观，随手一拍就是 Instagram 打卡胜地！▶[Klook优惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=988904&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F114124-tanah-barak-cliff-garuda-wisnu-kencana-malini-sunset-tour-in-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D8aad5d46e9)
 
@@ -122,7 +122,7 @@ Tanah Barak和Pandawa海滩实际距离巴厘岛南部东岸的两个度假胜�
 
 ## Klook一日游：
 
-![Klook一日遊：](https://images.gobaligo.id/vocus/vocus_2d76fdef87ebfb732439f387b51af176.jpg)
+![Klook一日游：](https://images.gobaligo.id/vocus/vocus_2d76fdef87ebfb732439f387b51af176.jpg)
 
 乘坐VW敞篷车游览南巴厘岛！途中停留Padang Padang和Pandawa海滩，欣赏美景，抵达乌鲁瓦图寺观赏日落，享受金巴兰海鲜晚餐。套餐含接送、司机及燃料，无后顾之忧，尽情沉浸在巴厘岛的美好中！
 
@@ -138,9 +138,9 @@ Tanah Barak和Pandawa海滩实际距离巴厘岛南部东岸的两个度假胜�
 
 2024/06 Tanah Barak
 
-![遊玩心得：](https://images.gobaligo.id/vocus/vocus_0b817fd2283ce1fac2445b9fdb010dab.jpg)
+![游玩心得：](https://images.gobaligo.id/vocus/vocus_0b817fd2283ce1fac2445b9fdb010dab.jpg)
 
-![遊玩心得：](https://images.gobaligo.id/vocus/vocus_c80da0118821fee582b6810af405631e.jpg)
+![游玩心得：](https://images.gobaligo.id/vocus/vocus_c80da0118821fee582b6810af405631e.jpg)
 
 同一天傍晚 White Rock Beach Club，大家都说很棒！
 

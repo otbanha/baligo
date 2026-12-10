@@ -25,7 +25,7 @@ _srcHash: 90e9db7cc7871c41f15334c4471214c4
 
 这次的巴厘岛之旅虽然只有短短的5天4夜，但真的觉得扣除前后两天的移动时间后，玩的时间还是太少了！这趟行程比较偏累，并不是那种轻松度假的旅行。巴厘岛的交通状况比较容易堵车，所以建议大家尽量早起，这样可以走更多的行程。
 
-![峇里島5天4夜自由行詳細攻略](https://images.gobaligo.id/vocus/vocus_6f99182573787e91e20458dab3da02a4.jpg)
+![峇里岛5天4夜自由行详细攻略](https://images.gobaligo.id/vocus/vocus_6f99182573787e91e20458dab3da02a4.jpg)
 
 想按自己的天数和旅伴组合排一份？用[巴厘岛行程规划工具](/zh-cn/trip-planner/)几分钟就能生成专属行程表，还能存成PDF分享给旅伴。
 
@@ -115,7 +115,7 @@ _srcHash: 90e9db7cc7871c41f15334c4471214c4
 
 - 体验：ATV骑行的操作并不容易，对于喜欢刺激的旅客，可以加钱让教练载，非常好玩。
 
-![ATV好玩！（楊方瑜提供）](https://images.gobaligo.id/vocus/vocus_8302ac21e9780bace144d15664d603bf.jpg)
+![ATV好玩！（杨方瑜提供）](https://images.gobaligo.id/vocus/vocus_8302ac21e9780bace144d15664d603bf.jpg)
 
 ATV好玩！（杨方瑜提供）
 
@@ -133,7 +133,7 @@ https://youtu.be/MYpBVbJqXL8?si=-t2L2CW-9xyhGRe5
 
 **3.** **阿勇河漂流**
 
-![（楊方瑜提供）](https://images.gobaligo.id/vocus/vocus_3303418739a0e1bb2910415c80d34051.jpg)
+![（杨方瑜提供）](https://images.gobaligo.id/vocus/vocus_3303418739a0e1bb2910415c80d34051.jpg)
 
 （杨方瑜提供）
 
@@ -150,7 +150,7 @@ https://youtu.be/MYpBVbJqXL8?si=-t2L2CW-9xyhGRe5
 
 **4. 秋千网红拍照**
 
-![（楊方瑜提供）](https://images.gobaligo.id/vocus/vocus_85bdfa27a0e675f2c710aea34769cf23.jpg)
+![（杨方瑜提供）](https://images.gobaligo.id/vocus/vocus_85bdfa27a0e675f2c710aea34769cf23.jpg)
 
 （杨方瑜提供）
 
@@ -210,7 +210,7 @@ https://youtu.be/MYpBVbJqXL8?si=-t2L2CW-9xyhGRe5
 
 **3. 南湾活动**
 
-![海底漫步不推薦！（楊方瑜提供）](https://images.gobaligo.id/vocus/vocus_005517e2f2951ef514fd7a9b46d3dc5e.jpg)
+![海底漫步不推荐！（杨方瑜提供）](https://images.gobaligo.id/vocus/vocus_005517e2f2951ef514fd7a9b46d3dc5e.jpg)
 
 海底漫步不推荐！（杨方瑜提供）
 
@@ -245,7 +245,7 @@ https://youtu.be/MYpBVbJqXL8?si=-t2L2CW-9xyhGRe5
 
 **4. 悬崖景点**
 
-![（楊方瑜提供）](https://images.gobaligo.id/vocus/vocus_f3216f5e1cf453fc01e25c5f95501686.jpg)
+![（杨方瑜提供）](https://images.gobaligo.id/vocus/vocus_f3216f5e1cf453fc01e25c5f95501686.jpg)
 
 （杨方瑜提供）
 
@@ -257,7 +257,7 @@ https://youtu.be/MYpBVbJqXL8?si=-t2L2CW-9xyhGRe5
 
 **5. 金巴兰日落**
 
-![（楊方瑜提供）](https://images.gobaligo.id/vocus/vocus_1641cd8d6c099b26327d4dda25e8be43.jpg)
+![（杨方瑜提供）](https://images.gobaligo.id/vocus/vocus_1641cd8d6c099b26327d4dda25e8be43.jpg)
 
 （杨方瑜提供）
 
@@ -325,7 +325,7 @@ https://youtu.be/cbACc0Ey-A4
 
 **2.路上经过买布朗尼好好吃**
 
-![楊方瑜提供。編按：圖左不是洋芋片喔！它是木薯片](https://images.gobaligo.id/vocus/vocus_b2e34c73e636c9ac7b9b322bd4ec6de9.jpg)
+![杨方瑜提供。编按：图左不是洋芋片喔！它是木薯片](https://images.gobaligo.id/vocus/vocus_b2e34c73e636c9ac7b9b322bd4ec6de9.jpg)
 
 杨方瑜提供。编按：图左不是洋芋片喔！它是木薯片
 

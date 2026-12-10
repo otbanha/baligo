@@ -21,13 +21,13 @@ _srcHash: e8ccfd00fa1c1a74f53fec25e41a2cfa
 
 这篇文章帮你整理 **2025 年最新可观赏与参与海龟保育活动的地点**，从库塔到沙努尔一网打尽！
 
-![峇里島看海龜全指南：從庫塔到沙努爾，親子必訪的海龜保育據點](https://images.gobaligo.id/vocus/vocus_26115727e85f2aaed145a82a8c1916b5.jpg)
+![峇里岛看海龟全指南：从库塔到沙努尔，亲子必访的海龟保育据点](https://images.gobaligo.id/vocus/vocus_26115727e85f2aaed145a82a8c1916b5.jpg)
 
   ---
 
 ## 🐢 1️⃣ BSTS — Bali Sea Turtle Society（库塔）
 
-![1⃣ BSTS — Bali Sea Turtle Society（庫塔）](https://images.gobaligo.id/vocus/vocus_10d8cb87fd3795c13748ec3da6d89767.jpg)
+![1⃣ BSTS — Bali Sea Turtle Society（库塔）](https://images.gobaligo.id/vocus/vocus_10d8cb87fd3795c13748ec3da6d89767.jpg)
 
 📍 **地点**：Kuta Beach（库塔海滩旁, 位置请参考[库塔攻略地图](/zh-cn/blog/kuta-guide/)）
 
@@ -52,7 +52,7 @@ BSTS 是巴厘岛最受信任的海龟保育组织之一，主要在库塔海滩
 
 ## 🐢 2️⃣ Sea Turtle Village（沙努尔）
 
-![2⃣ Sea Turtle Village（沙努爾）](https://images.gobaligo.id/vocus/vocus_653a7621066e1f56aaf7e49601283f11.jpg)
+![2⃣ Sea Turtle Village（沙努尔）](https://images.gobaligo.id/vocus/vocus_653a7621066e1f56aaf7e49601283f11.jpg)
 
 📍 **地点**：Sindhu Beach, Sanur 位置请参考[沙努尔攻略地图](/zh-cn/blog/sanur-guide/)
 
@@ -75,7 +75,7 @@ BSTS 是巴厘岛最受信任的海龟保育组织之一，主要在库塔海滩
 
 ## 🐢 3️⃣ Sindu Dwarawati Turtle Conservation Center（沙努尔）
 
-![3⃣ Sindu Dwarawati Turtle Conservation Center（沙努爾）](https://images.gobaligo.id/vocus/vocus_c3a5b550721e4545254d70c3406ea9f0.jpg)
+![3⃣ Sindu Dwarawati Turtle Conservation Center（沙努尔）](https://images.gobaligo.id/vocus/vocus_c3a5b550721e4545254d70c3406ea9f0.jpg)
 
 📍 **地点**：Sindhu Beach, Sanur 位置请参考[沙努尔攻略地图](/zh-cn/blog/sanur-guide/)
 
@@ -97,7 +97,7 @@ https://youtube.com/shorts/9EeW2YH0iY0
 
 ## 🐢 4️⃣ Serangan Island Turtle Conservation & Education Center（海龟岛/沙努尔）
 
-![4⃣ Serangan Island Turtle Conservation & Education Center（海龜](https://images.gobaligo.id/vocus/vocus_210d4b94f50f241c3bd9234150ff0593.jpg)
+![4⃣ Serangan Island Turtle Conservation & Education Center（海龟](https://images.gobaligo.id/vocus/vocus_210d4b94f50f241c3bd9234150ff0593.jpg)
 
 📍 **地点**：Serangan Island（沙努尔外海 位置请参考[沙努尔攻略地图](/zh-cn/blog/sanur-guide/) ）
 

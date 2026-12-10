@@ -25,7 +25,7 @@ _srcHash: 7c930635a8a76886aeef0f7e7d71b3d4
 
 **Clip 'n Climb Bali（沙努尔攀岩乐园）** 是印尼巴厘岛首个Clip 'n Climb室内攀岩中心，位于沙努尔（Sanur），提供适合全年龄层的趣味攀岩体验。
 
-![峇里島超夯室內冒險：25種攀岩牆玩到嗨的Clip 'n Climb](https://images.gobaligo.id/vocus/vocus_ffbecf4bad5c12d684ccccdaefc3a2e9.jpg)
+![峇里岛超夯室内冒险：25种攀岩墙玩到嗨的Clip 'n Climb](https://images.gobaligo.id/vocus/vocus_ffbecf4bad5c12d684ccccdaefc3a2e9.jpg)
 
 Clip 'n Climb Bali结合运动与娱乐，是巴厘岛新兴的室内冒险景点，无论初学者或高手都能找到乐趣！
 
@@ -45,15 +45,15 @@ Clip 'n Climb Bali结合运动与娱乐，是巴厘岛新兴的室内冒险景�
 - - 最低年龄 **4岁**，成人无年龄上限，适合家庭、朋友、企业团队。
   - 设有专属成人时段（16岁以上）。
 
-![1. 特色與亮點](https://images.gobaligo.id/vocus/vocus_a528aca5d94efe9e2be12f3859085643.jpg)
+![1. 特色与亮点](https://images.gobaligo.id/vocus/vocus_a528aca5d94efe9e2be12f3859085643.jpg)
 
-![1. 特色與亮點](https://images.gobaligo.id/vocus/vocus_c4dcac9a898eacd7046033912edc144f.jpg)
+![1. 特色与亮点](https://images.gobaligo.id/vocus/vocus_c4dcac9a898eacd7046033912edc144f.jpg)
 
-![1. 特色與亮點](https://images.gobaligo.id/vocus/vocus_31beb3cba2f706cc37a755aadd012a71.jpg)
+![1. 特色与亮点](https://images.gobaligo.id/vocus/vocus_31beb3cba2f706cc37a755aadd012a71.jpg)
 
-![1. 特色與亮點](https://images.gobaligo.id/vocus/vocus_df38cfa0ffd2a1aec9a9c19f5caf695c.jpg)
+![1. 特色与亮点](https://images.gobaligo.id/vocus/vocus_df38cfa0ffd2a1aec9a9c19f5caf695c.jpg)
 
-![1. 特色與亮點](https://images.gobaligo.id/vocus/vocus_c6f7e4d9b653a24feeb5c97f2e315935.jpg)
+![1. 特色与亮点](https://images.gobaligo.id/vocus/vocus_c6f7e4d9b653a24feeb5c97f2e315935.jpg)
 
 ---
 
@@ -73,11 +73,11 @@ Clip 'n Climb Bali结合运动与娱乐，是巴厘岛新兴的室内冒险景�
 - **团体活动**：企业团队建设、学校户外教学。
 - **攀岩训练**：早晨与晚间开放给专业攀岩者训练，提供课程。
 
-![3. 適合的活動](https://images.gobaligo.id/vocus/vocus_613cc50a3e6d6b528d29212c38de90de.jpg)
+![3. 适合的活动](https://images.gobaligo.id/vocus/vocus_613cc50a3e6d6b528d29212c38de90de.jpg)
 
-![3. 適合的活動](https://images.gobaligo.id/vocus/vocus_f5502feed2d4c42f7b8fe8127853b3b2.jpg)
+![3. 适合的活动](https://images.gobaligo.id/vocus/vocus_f5502feed2d4c42f7b8fe8127853b3b2.jpg)
 
-![3. 適合的活動](https://images.gobaligo.id/vocus/vocus_83c31fb4d0c2dec31008298caa7ee09a.jpg)
+![3. 适合的活动](https://images.gobaligo.id/vocus/vocus_83c31fb4d0c2dec31008298caa7ee09a.jpg)
 
 ▶[购买Clip 'n Climb优惠票](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1026544&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F150182-clip-n-climb-pass-in-sanur-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D3b7aec2eea)
 
@@ -93,6 +93,6 @@ Clip 'n Climb Bali结合运动与娱乐，是巴厘岛新兴的室内冒险景�
 
 - **周边景点**：[Sanur 45项吃喝玩乐攻略](/zh-cn/blog/sanur-guide/)
 
-![4. 小貼士](https://images.gobaligo.id/vocus/vocus_cf950e3526cd5cc4ac4b87c676f9d924.png)
+![4. 小贴士](https://images.gobaligo.id/vocus/vocus_cf950e3526cd5cc4ac4b87c676f9d924.png)
 
 沙努尔（Sanur）是巴厘岛上一个充满宁静气息的海滨小镇，以平静的沙滩、悠闲的氛围和壮丽的日出景色著称。这里拥有适合家庭的度假村、传统市场以及丰富的当地美食，是享受慢生活与探索文化的理想之地。无论是漫步海岸线还是感受当地风情，沙努尔都能带给您无比放松的假期体验！想了解更多沙努尔攻略？[请点击这里](/zh-cn/blog/sanur-guide/)。

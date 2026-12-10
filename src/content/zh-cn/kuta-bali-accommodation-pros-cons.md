@@ -22,7 +22,7 @@ originalUrl: 'https://vocus.cc/article/65f8e4d2fd89780001b5e8f9'
 lang: zh-cn
 _srcHash: 40cea9c0e9b437a2282a825166bbd212
 ---
-![去峇里島住這裡最方便，卻最不推薦！峇里島庫塔區有什麼優缺點？](https://images.gobaligo.id/vocus/vocus_3e810a0ebad0e132e5fd1ca4ccffc859.png)
+![去峇里岛住这里最方便，却最不推荐！峇里岛库塔区有什么优缺点？](https://images.gobaligo.id/vocus/vocus_3e810a0ebad0e132e5fd1ca4ccffc859.png)
 
 **先讲结论**：库塔区优点是夜生活、购物、美食都最热闹方便，也是新手冲浪圣地；缺点是**交通拥堵严重**，高峰时段步行10分钟的距离可能要花很久才能到。若你的行程每天要跑不同景点，建议选交通更方便的区域；若只想待在同一个区玩、不移动，库塔仍是方便的选择。
 
@@ -32,7 +32,7 @@ _srcHash: 40cea9c0e9b437a2282a825166bbd212
 
 如果你选择住在库塔区，你将能够轻松享受巴厘岛的热闹氛围。这里有最棒的夜生活场所，让你可以尽情狂欢。此外，库塔区也是购物的天堂，你可以在这里找到各种各样的商品和纪念品。如果你是美食爱好者，那么库塔区也绝对不会让你失望，这里拥有众多的餐厅，提供各种风味的美食。
 
-![庫塔攻略](https://images.gobaligo.id/vocus/vocus_a57859324b7669581d6e1c16a2d33cc1.jpg)
+![库塔攻略](https://images.gobaligo.id/vocus/vocus_a57859324b7669581d6e1c16a2d33cc1.jpg)
 
 [库塔攻略](/zh-cn/blog/kuta-guide/)
 
@@ -42,7 +42,7 @@ _srcHash: 40cea9c0e9b437a2282a825166bbd212
 
 巴厘岛的道路并不宽阔，一旦车流量增加，就容易发生交通拥堵的情况。因此，如果你计划游览巴厘岛的各个景点，最好避开库塔区，选择交通更为便利的住宿地点。
 
-![峇里島住宿選擇指南](https://images.gobaligo.id/vocus/vocus_8a00355804c47ddbf399e742466c9bd1.png)
+![峇里岛住宿选择指南](https://images.gobaligo.id/vocus/vocus_8a00355804c47ddbf399e742466c9bd1.png)
 
 > 延伸阅读：[巴厘岛攻略之认识巴厘岛区域: 巴厘岛住宿推荐指南 - 认识库塔 水明漾 坎古 乌布](/zh-cn/blog/bali-accommodation-area-guide/)
 

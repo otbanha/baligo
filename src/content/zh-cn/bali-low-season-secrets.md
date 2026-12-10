@@ -15,7 +15,7 @@ originalUrl: 'https://vocus.cc/article/69757a74fd897800011ee4b9'
 lang: zh-cn
 _srcHash: c5347ca2edc79a07610c3ab97ac19c6e
 ---
-![七個峇里島淡季秘密：觀光客錯過，在地人摯愛](https://images.gobaligo.id/vocus/vocus_06359c6b865bb73af6ccde17df378b20.png)
+![七个峇里岛淡季秘密：观光客错过，在地人挚爱](https://images.gobaligo.id/vocus/vocus_06359c6b865bb73af6ccde17df378b20.png)
 
 **先讲结论**：巴厘岛淡季（雨季）当地人才知道的七个秘密——**雨后苏醒的绿色田埂、街角小吃摊的人情温度、寺庙里的宁静时刻、浪人独享的海滩、山间咖啡馆的云雾、清晨市场的生活课、与神灵相遇的祭典仪式**。淡季旅客少、价格便宜，体验到的是游客常常错过的真实巴厘岛。
 

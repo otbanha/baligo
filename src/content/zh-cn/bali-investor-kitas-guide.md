@@ -23,7 +23,7 @@ _srcHash: adfd89e9bf9351afcb92fa1529bf8e6e
 
 巴厘岛，一个令人向往的天堂，不仅仅是旅游胜地，还是一个充满商业机会的地方。想要在巴厘岛长期居住并经营业务，申请投资者KITAS是一个必须的步骤。这篇文章将详细解释如何取得投资者KITAS，成立PT PMA（外国投资有限责任公司），并遵守相关法规。
 
-![如何在峇里島取得投資者KITAS並經營企業 - 峇里島投資法規詳解](https://images.gobaligo.id/vocus/vocus_59530abb9404d5e42755ddff668dce0e.jpg)
+![如何在峇里岛取得投资者KITAS并经营企业 - 峇里岛投资法规详解](https://images.gobaligo.id/vocus/vocus_59530abb9404d5e42755ddff668dce0e.jpg)
 
 ## **什么是投资者KITAS**
 

@@ -20,7 +20,7 @@ _srcHash: 9e188b69e6f2cb2bf6429adb79eedd33
 ---
 ## 🏝️ 巴厘岛移民署小队出动啦！ 🚨
 
-![峇里島移民署小隊出動啦！](https://images.gobaligo.id/vocus/vocus_a4aef93c9f128fe463fa8c99c7f18ed3.jpg)
+![峇里岛移民署小队出动啦！](https://images.gobaligo.id/vocus/vocus_a4aef93c9f128fe463fa8c99c7f18ed3.jpg)
 
 **先说结论**：巴厘岛移民局巡逻队会对外国旅客进行**随机抽查**，范围涵盖整个移民局管辖区域，目的是确保旅客遵守入境规定。合法持有有效签证的旅客配合出示证件即可，不需过度担心；建议随身携带护照与签证文件复印件以备查验。
 
@@ -71,7 +71,7 @@ _srcHash: 9e188b69e6f2cb2bf6429adb79eedd33
 
 ## 巴厘岛的两难：欢迎旅客，但需要规矩
 
-![峇里島的兩難：歡迎旅客，但需要規矩](https://images.gobaligo.id/vocus/vocus_7b5383757dbc1df7b9410fe6c33249c6.png)
+![峇里岛的两难：欢迎旅客，但需要规矩](https://images.gobaligo.id/vocus/vocus_7b5383757dbc1df7b9410fe6c33249c6.png)
 
 巴厘岛依旧是世界最受欢迎的旅游天堂之一，目标是在2025年底迎来650万国际旅客。政府的努力是为了确保：
 
@@ -107,7 +107,7 @@ _srcHash: 9e188b69e6f2cb2bf6429adb79eedd33
 
 ## 📩 **「巴厘岛旅游攻略」首页说明**
 
-![「峇里島旅遊攻略」首頁說明](https://images.gobaligo.id/vocus/vocus_1799457d4c578f617a268ad8535c73ec.jpg)
+![「峇里岛旅游攻略」首页说明](https://images.gobaligo.id/vocus/vocus_1799457d4c578f617a268ad8535c73ec.jpg)
 
 **通过免费订阅，你将获得：**
 

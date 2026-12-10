@@ -24,7 +24,7 @@ _srcHash: e6d6e11f4c6da723ca70ebbdc66851eb
 
 ## 轻奢无购物七日深度之旅 ⭐⭐
 
-![輕奢無購物七日深度之旅](https://images.gobaligo.id/vocus/vocus_cfb6a91de0086e699c1e44388be48b2b.jpg)
+![轻奢无购物七日深度之旅](https://images.gobaligo.id/vocus/vocus_cfb6a91de0086e699c1e44388be48b2b.jpg)
 
 **先讲结论**：巴厘岛 × 日惹七日深度游串联**婆罗浮屠、塞武瀑布、伊真火山蓝火、罗威纳海豚**等世界级景点，主打无自费、无购物纯玩行程，含私人泳池 Villa 住宿，报名优惠可享观光税补助，适合想一次收藏印尼经典地标的深度旅游玩家。
 
@@ -58,7 +58,7 @@ _srcHash: e6d6e11f4c6da723ca70ebbdc66851eb
 
 **Jatiluwih 贾提鲁维梯田区**位于巴厘岛中部山区，是岛上规模最大、最壮观的梯田景观之一，层层稻田顺着山势延展，视野辽阔而宁静，展现出最纯粹的巴厘岛田园风光。
 
-![Jatiluwih賈提魯維梯田區](https://images.gobaligo.id/vocus/vocus_62472c1caf4010fa626e962ecce877ef.jpg)
+![Jatiluwih贾提鲁维梯田区](https://images.gobaligo.id/vocus/vocus_62472c1caf4010fa626e962ecce877ef.jpg)
 
 这里被列为**联合国教科文组织（UNESCO）世界文化遗产**，代表着巴厘岛传统「Subak 水利系统」的智慧结晶。自然景观与千年农耕文化完美融合，使 Jatiluwih 成为巴厘岛最具代表性、也最独特的梯田地标之一。
 
@@ -66,7 +66,7 @@ _srcHash: e6d6e11f4c6da723ca70ebbdc66851eb
 
 清晨出海，追逐跃出海面的野生海豚。
 
-![追逐日出與海豚，感受峇里島的溫柔晨光](https://images.gobaligo.id/vocus/vocus_140b7005ea4564d8e14f8d3a2793e738.jpg)
+![追逐日出与海豚，感受峇里岛的温柔晨光](https://images.gobaligo.id/vocus/vocus_140b7005ea4564d8e14f8d3a2793e738.jpg)
 
 罗威纳之所以成为巴厘岛最著名的赏豚地点之一，正是因为这里的海域相对平静，海豚出现的几率高，且活动自然，不受人工干扰。不同于大型观光港口的追逐式行程，这里更像是一场**静静陪伴自然的晨间相遇**。
 
@@ -78,7 +78,7 @@ _srcHash: e6d6e11f4c6da723ca70ebbdc66851eb
 
 巴厘岛水神庙坐落于布拉坦湖畔，是巴厘岛最具代表性的湖上寺庙之一。寺庙仿佛漂浮在湖面之上，四周被山峦与薄雾环绕，画面宁静而梦幻，是巴厘岛极具辨识度的经典景点。
 
-![峇里島水神廟（Ulun Danu Beratan）](https://images.gobaligo.id/vocus/vocus_326dbb72d243961e8dca8f15de8c3044.jpg)
+![峇里岛水神庙（Ulun Danu Beratan）](https://images.gobaligo.id/vocus/vocus_326dbb72d243961e8dca8f15de8c3044.jpg)
 
 水神庙不仅是重要的宗教圣地，更被印制在印尼纸钞上，象征其国家级地位与文化价值。结合湖泊、信仰与自然景观的独特风貌，使 Ulun Danu Beratan 成为印尼最具代表性的地标之一。
 
@@ -90,9 +90,9 @@ _srcHash: e6d6e11f4c6da723ca70ebbdc66851eb
 
 婆罗浮屠不只是印尼最具象征性的地标，被列入 UNESCO 世界文化遗产的佛教建筑奇迹，也是全球规模最大、保存最完整的佛教寺庙遗址之一。
 
-![走進日惹，探訪世界文化遺產──婆羅浮屠](https://images.gobaligo.id/vocus/vocus_bacb4fd337c601bc015b2897a79573b2.jpg)
+![走进日惹，探访世界文化遗产──婆罗浮屠](https://images.gobaligo.id/vocus/vocus_bacb4fd337c601bc015b2897a79573b2.jpg)
 
-![走進日惹，探訪世界文化遺產──婆羅浮屠](https://images.gobaligo.id/vocus/vocus_67953b67edf91cd45797585e2efa87e5.jpg)
+![走进日惹，探访世界文化遗产──婆罗浮屠](https://images.gobaligo.id/vocus/vocus_67953b67edf91cd45797585e2efa87e5.jpg)
 
 层层堆叠的浮雕与佛塔，记录着千年前的信仰与智慧，亲临现场，才能真正感受它的庄严与震撼。
 
@@ -100,7 +100,7 @@ _srcHash: e6d6e11f4c6da723ca70ebbdc66851eb
 
 **_Prambanan 普兰巴南印度教神庙_**是印尼规模最大、最具代表性的印度教神庙群，并同时被列为**_联合国教科文组织（UNESCO）世界文化遗产_**。高耸尖塔式的建筑群矗立于平原之上，线条利落而庄严，展现出爪哇古文明非凡的建筑美学。
 
-![普蘭巴南印度教神廟｜獨一無二的石雕神話世界](https://images.gobaligo.id/vocus/vocus_4e03ec488508284f45fb35891bb21089.jpg)
+![普兰巴南印度教神庙｜独一无二的石雕神话世界](https://images.gobaligo.id/vocus/vocus_4e03ec488508284f45fb35891bb21089.jpg)
 
 神庙墙面刻满精致浮雕，细腻描绘印度教史诗与神话故事，仿佛一部以石头书写的历史长卷。宗教信仰、艺术雕刻与建筑工艺完美融合，使 Prambanan 成为日惹最独特、也最具世界级价值的文化地标之一。
 
@@ -118,7 +118,7 @@ _srcHash: e6d6e11f4c6da723ca70ebbdc66851eb
 
 Pindul 洞穴是一座充满清澈水流的天然洞穴，水面平稳，节奏缓慢。躺在漂流圈上，随着水流前进，不刺激、不颠簸，是一种非常放松的洞穴探险体验。洞内光影柔和，气氛宁静，让人能安心享受大自然的美好。
 
-![Pindul 洞穴漂流｜輕鬆又療癒的水洞體驗](https://images.gobaligo.id/vocus/vocus_61722699493234c35cc910cf47e68888.jpg)
+![Pindul 洞穴漂流｜轻松又疗愈的水洞体验](https://images.gobaligo.id/vocus/vocus_61722699493234c35cc910cf47e68888.jpg)
 
 ***
 
@@ -126,7 +126,7 @@ Pindul 洞穴是一座充满清澈水流的天然洞穴，水面平稳，节奏�
 
 伊真火山（Ijen Volcano）最令人震撼的，并不是火山爆发时的炽热岩浆，而是在深夜中悄然燃烧的**蓝色火焰**。这种景象在全世界极为罕见，伊真火山正是少数能够亲眼目睹此自然奇观的地方之一。
 
-![伊真火山藍色火焰，夜色中燃燒的奇蹟](https://images.gobaligo.id/vocus/vocus_925eed199d66b8736fed1a6d9634da1e.jpg)
+![伊真火山蓝色火焰，夜色中燃烧的奇迹](https://images.gobaligo.id/vocus/vocus_925eed199d66b8736fed1a6d9634da1e.jpg)
 
 在夜色中徒步前行，看见蓝色火焰在岩壁间流动、闪烁，宛如蓝色的熔岩河流，画面神秘而震撼，那份震撼与感动，绝对值得亲眼目睹。
 
@@ -134,7 +134,7 @@ Pindul 洞穴是一座充满清澈水流的天然洞穴，水面平稳，节奏�
 
 赛武瀑布以气势磅礴闻名，多道水流同时奔流而下，声势浩大。
 
-![賽武瀑布，印尼最壯觀的瀑布群之一](https://images.gobaligo.id/vocus/vocus_59771de885d64f278da9c76684ab069d.jpg)
+![赛武瀑布，印尼最壮观的瀑布群之一](https://images.gobaligo.id/vocus/vocus_59771de885d64f278da9c76684ab069d.jpg)
 
 站在瀑布前，感受大自然最原始的力量，让人完全沉浸其中。
 
@@ -142,7 +142,7 @@ Pindul 洞穴是一座充满清澈水流的天然洞穴，水面平稳，节奏�
 
 清晨登上观景点，等待日出。
 
-![布羅莫火山日出，火山群中的史詩畫面](https://images.gobaligo.id/vocus/vocus_a1b5cfc15bfd61681b9fbd1e1adb5655.jpg)
+![布罗莫火山日出，火山群中的史诗画面](https://images.gobaligo.id/vocus/vocus_a1b5cfc15bfd61681b9fbd1e1adb5655.jpg)
 
 当太阳缓缓升起，照亮布罗莫火山群与云海，那一幕仿佛走进国家地理频道，是此生难忘的瞬间。
 
@@ -192,7 +192,7 @@ Pindul 洞穴是一座充满清澈水流的天然洞穴，水面平稳，节奏�
 
 📩 立即联系客服，确认出发日期
 
-![現在就為自己預約一趟，真正值得回味一輩子的旅程](https://images.gobaligo.id/images/2026-04/1775403717337-omma-day-club-instagram-omma-day-club_169.jpeg)
+![现在就为自己预约一趟，真正值得回味一辈子的旅程](https://images.gobaligo.id/images/2026-04/1775403717337-omma-day-club-instagram-omma-day-club_169.jpeg)
 
 {{block:tour-form-wonders}}
 

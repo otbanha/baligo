@@ -37,7 +37,7 @@ Update: 2026/07/16
 
 我们先来介绍巴厘岛西岸的热门区域:
 
-![【2026 峇里島住宿指南】五大熱門區域比較：庫塔、水明漾、倉古/長谷、烏布怎麼選？](https://images.gobaligo.id/vocus/vocus_e0b6770ccdf202d57b0ec6d77f22332d.png)
+![【2026 峇里岛住宿指南】五大热门区域比较：库塔、水明漾、仓古/长谷、乌布怎么选？](https://images.gobaligo.id/vocus/vocus_e0b6770ccdf202d57b0ec6d77f22332d.png)
 
 不确定该住哪几区？[巴厘岛行程规划工具](/zh-cn/trip-planner/)会依你的天数与旅伴组合，建议最省车程的分区住法。
 
@@ -45,7 +45,7 @@ Update: 2026/07/16
 
 库塔是巴厘岛最早的商业区之一，毗邻巴厘岛国际机场。以著名的库塔海滩闻名，是知名旅游胜地。吸引众多西方游客，拥有众多餐厅、旅馆和咖啡厅，晚上更有热闹酒吧和夜生活场所。想看看库塔的样子 >>[请参考小杰视频的介绍](https://youtu.be/uFv_4Wr6YsI?si=gJSxh9PhSjIcRzGG&t=53)
 
-![庫塔是峇里島上各種人種的大熔爐](https://images.gobaligo.id/vocus/vocus_bd43ec15dd006b475f7c1ceecaa5a595.png)
+![库塔是峇里岛上各种人种的大熔炉](https://images.gobaligo.id/vocus/vocus_bd43ec15dd006b475f7c1ceecaa5a595.png)
 
 库塔是巴厘岛上各种人种的大熔炉
 
@@ -55,7 +55,7 @@ Update: 2026/07/16
 
 跟库塔相连的雷吉安，是一个比起库塔的热闹繁华稍微宁静一点的地方。如果你不喜欢人挤人的库塔海滩，雷吉安的海滩就明显人比较少，而且这里的沙滩也很美丽。这一带的沙滩滨海大多是大型度假村，喜欢比较宁静但又靠近闹区的人可以选择这一带。
 
-![雷吉安海灘南連庫塔海灘, 北通水明漾海灘](https://images.gobaligo.id/vocus/vocus_d81b6d3b45c147ee01cd66e68879f891.png)
+![雷吉安海滩南连库塔海滩, 北通水明漾海滩](https://images.gobaligo.id/vocus/vocus_d81b6d3b45c147ee01cd66e68879f891.png)
 
 雷吉安海滩南连库塔海滩，北通水明漾海滩
 
@@ -67,7 +67,7 @@ Update: 2026/07/16
 
 到水明漾旅游，务必参考我们的>>[水明漾Seminyak旅游攻略地图](/zh-cn/blog/seminyak-guide/)：100个地点详尽介绍！
 
-![水明漾有一種高級的氛圍](https://images.gobaligo.id/vocus/vocus_e236bcb399e2d79bf7b0b77f24166b71.png)
+![水明漾有一种高级的氛围](https://images.gobaligo.id/vocus/vocus_e236bcb399e2d79bf7b0b77f24166b71.png)
 
 水明漾有一种高级的氛围
 
@@ -84,7 +84,7 @@ Update: 2026/07/16
 
 尽管非传统旅游胜地，坎古独特风格吸引世界游客。想看看坎古的样子 >>[请参考小杰视频的介绍](https://youtu.be/uFv_4Wr6YsI?si=JqgwwyGqWFL2BQgD&t=318)
 
-![倉古的西方外國人密度全亞洲最高](https://images.gobaligo.id/vocus/vocus_f8787adf33da2c41ce8b19ff68d724d2.png)
+![仓古的西方外国人密度全亚洲最高](https://images.gobaligo.id/vocus/vocus_f8787adf33da2c41ce8b19ff68d724d2.png)
 
 {{block:canggu}}
 
@@ -97,7 +97,7 @@ Update: 2026/07/16
 
 这里汇集古迹、医学、文化、宗教、艺术，吸引全球游客。提供宁静、放松体验，是文化和心灵净化之地。逛皇宫、水宫、猴林等景点，逛艺术市场购物。
 
-![烏布是每次去峇里島一定要拜訪的地方](https://images.gobaligo.id/vocus/vocus_9681b8ffc501e756826a70983ac4c6e5.png)
+![乌布是每次去峇里岛一定要拜访的地方](https://images.gobaligo.id/vocus/vocus_9681b8ffc501e756826a70983ac4c6e5.png)
 
 乌布是每次去巴厘岛一定要拜访的地方
 
@@ -112,7 +112,7 @@ Update: 2026/07/16
 - [【乌布住宿推荐】乌布泳池别墅私密天堂：18间令人惊艳的巴厘岛villa推荐](/zh-cn/blog/ubud-villa-pool-guide/)
 - [乌布瑜伽住宿推荐：10间结合瑜伽课程与心灵放松的梦幻选择](/zh-cn/blog/ubud-yoga-retreats-bali/)
 
-![烏布 (Ubud)](https://images.gobaligo.id/vocus/vocus_c0a56c56099cc0fe60cba864bdf58052.png)
+![乌布 (Ubud)](https://images.gobaligo.id/vocus/vocus_c0a56c56099cc0fe60cba864bdf58052.png)
 
 {{block:klook}}
 

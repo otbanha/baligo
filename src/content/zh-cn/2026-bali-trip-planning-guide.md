@@ -68,7 +68,7 @@ https://youtu.be/MdQYUy31LiY?si=s6E1DVtnKybOmlLB
 
 **请记住，没有人能够帮你安排一个完全符合你期待的完美行程**！最终所有的决定都应该依据你自己的喜好和需求，才能让这趟巴厘岛之旅成为一段令人难忘的探险之旅。
 
-![峇里島南端的沙灘極為迷人](https://images.gobaligo.id/vocus/vocus_8dd681b8ec49c3412f54795d3cd9aadf.png)
+![峇里岛南端的沙滩极为迷人](https://images.gobaligo.id/vocus/vocus_8dd681b8ec49c3412f54795d3cd9aadf.png)
 
 巴厘岛南端的沙滩极为迷人
 
@@ -99,7 +99,7 @@ https://youtu.be/MdQYUy31LiY?si=s6E1DVtnKybOmlLB
 
 ## **3.** 确定住宿预算与地区
 
-![3. 確定住宿預算與地區](https://images.gobaligo.id/vocus/vocus_b266d033c94077c8ad724b1a492a3720.png)
+![3. 确定住宿预算与地区](https://images.gobaligo.id/vocus/vocus_b266d033c94077c8ad724b1a492a3720.png)
 
 住宿是旅行计划的关键部分。无论你偏好豪华度假还是轻便旅行，巴厘岛的住宿选择总能满足你的需求。
 
@@ -136,7 +136,7 @@ https://youtu.be/MdQYUy31LiY?si=s6E1DVtnKybOmlLB
 
 对于时间有限或不想自行规划细节的旅客来说，参加Klook提供的一日游行程是一个绝佳选择。
 
-![6.參加Klook一日遊體驗](https://images.gobaligo.id/vocus/vocus_303cf6a7368f8a7074493206119adfc2.png)
+![6.参加Klook一日游体验](https://images.gobaligo.id/vocus/vocus_303cf6a7368f8a7074493206119adfc2.png)
 
 ### Klook一日游的独特优势：
 
@@ -167,13 +167,13 @@ https://youtu.be/MdQYUy31LiY?si=s6E1DVtnKybOmlLB
 
 如果想要在巴厘岛轻松无忧地享受假期，找专业旅行社代为规划行程也是一个好选择！这种方式不仅能省去自行安排的繁琐，还能享受专业的建议与贴心的服务。
 
-![7.最省心省力的方式：找旅行社規劃行程](https://images.gobaligo.id/vocus/vocus_1f16489f6682993579d6f517581955e7.jpg)
+![7.最省心省力的方式：找旅行社规划行程](https://images.gobaligo.id/vocus/vocus_1f16489f6682993579d6f517581955e7.jpg)
 
 在众多旅行社中，我们特别推荐一家在巴厘岛当地深耕多年的台湾旅行社──**「isBali」**。这家旅行社由台湾与巴厘岛在地的专业团队组成，了解台湾旅行者的需求，并能提供客制化的行程设计。他们不仅熟悉当地文化和景点，还能根据你的喜好量身打造最合适的行程，从交通安排、住宿选择到活动推荐都一应俱全，让你免去任何顾虑，轻松出游！
 
 此外，透过我们的[优惠码](/zh-cn/blog/isbali-tour-agency-review/)预订「isBali」的服务，还能享受规划折扣喔！这样的优惠让你既省钱又省心，是最棒的出游选择之一。
 
-![7.最省心省力的方式：找旅行社規劃行程](https://images.gobaligo.id/vocus/vocus_aff811a953c18b497d83f3d79e2d6b79.png)
+![7.最省心省力的方式：找旅行社规划行程](https://images.gobaligo.id/vocus/vocus_aff811a953c18b497d83f3d79e2d6b79.png)
 
 **延伸阅读：**
 

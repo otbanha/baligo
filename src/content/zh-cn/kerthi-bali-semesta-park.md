@@ -16,7 +16,7 @@ _srcHash: ef0b85008ce2cdaafec7d54d3feaff78
 ---
 ## **派拉蒙影业进军巴厘岛｜Kerthi Bali Semesta Park 预计 2026 年开幕**
 
-![派拉蒙影業進軍峇里島｜Kerthi Bali Semesta Park 預計 2026 年開幕](https://images.gobaligo.id/vocus/vocus_6e1514a7e3f77a9ddd98d7ba1560bd96.jpg)
+![派拉蒙影业进军峇里岛｜Kerthi Bali Semesta Park 预计 2026 年开幕](https://images.gobaligo.id/vocus/vocus_6e1514a7e3f77a9ddd98d7ba1560bd96.jpg)
 
 **先说结论**：Kerthi Bali Semesta Park 位于西巴厘 Jembrana 区，由派拉蒙影业与印尼 PT Kios Ria Kreas 合作打造，预计 **2026 年开幕**，分为**国际影视娱乐区**（海绵宝宝、朵拉、忍者龟等）与**巴厘神话文化区**（巴龙与兰达传说），搭配 Gilimanuk-Mengwi 高速公路建设，是西巴厘旅游发展的重大新地标，建议计划前往前先查询最新开幕进度。
 
@@ -26,7 +26,7 @@ _srcHash: ef0b85008ce2cdaafec7d54d3feaff78
 
 ## **乐园主题：好莱坞娱乐 × 巴厘岛传说的完美融合**
 
-![樂園主題：好萊塢娛樂 × 峇里島傳說的完美融合](https://images.gobaligo.id/vocus/vocus_2bdc5bdefc0003786f5f2c91e844831b.jpg)
+![乐园主题：好莱坞娱乐 × 峇里岛传说的完美融合](https://images.gobaligo.id/vocus/vocus_2bdc5bdefc0003786f5f2c91e844831b.jpg)
 
 Kerthi Bali Semesta Park 的设计分为两大主题区：
 
@@ -54,7 +54,7 @@ Jembrana 县长 **Kembang Hartawan** 表示：「Kerthi Bali Semesta Park 是结
 
 ## **Gilimanuk-Mengwi 高速公路：连接未来的旅游命脉**
 
-![Gilimanuk-Mengwi 高速公路：連接未來的旅遊命脈](https://images.gobaligo.id/vocus/vocus_d34afd400c1c24665aedfd62011a78c5.jpg)
+![Gilimanuk-Mengwi 高速公路：连接未来的旅游命脉](https://images.gobaligo.id/vocus/vocus_d34afd400c1c24665aedfd62011a78c5.jpg)
 
 为了支撑庞大的观光需求与基础建设，印尼政府同步推进 **Gilimanuk-Mengwi 高速公路（Jagat Kerthi Bali 计划的一部分）**，目前已完成 **超过 20% 的前期工程**。
 

@@ -28,7 +28,7 @@ _srcHash: b9bed4448ba3f133182b4bd56d5529e5
 
 ### **与魔鬼鱼的邂逅：巴厘岛的梦幻体验**
 
-![與魔鬼魚的邂逅：峇里島的夢幻體驗](https://images.gobaligo.id/vocus/vocus_4acb04608f1103e268c7855ddf881930.jpg)
+![与魔鬼鱼的邂逅：峇里岛的梦幻体验](https://images.gobaligo.id/vocus/vocus_4acb04608f1103e268c7855ddf881930.jpg)
 
 走访巴厘岛，不仅能欣赏壮丽的海滩与神圣的寺庙，更能体验世界少数能与魔鬼鱼共游的机会。魔鬼鱼常被称为「海洋温柔巨人」，宽广的翅鳍能达到 5 米，优雅地在水中滑行。当你与它们在海底相遇，会感受到一种无法言喻的震撼与感动。
 
@@ -40,7 +40,7 @@ _srcHash: b9bed4448ba3f133182b4bd56d5529e5
 
 近年来，国际海事组织 (IMO) 也将这片区域列为 **特别敏感海域 (PSSA)**，这不仅是环保上的成就，更展现了当地社区与环境组织多年来的努力。
 
-![Nusa Penida 海洋保護區的重要性](https://images.gobaligo.id/vocus/vocus_42c6540064977434e24c5eb7e2291c0a.jpg)
+![Nusa Penida 海洋保护区的重要性](https://images.gobaligo.id/vocus/vocus_42c6540064977434e24c5eb7e2291c0a.jpg)
 
 {{block:penidaguide}}
 
@@ -80,7 +80,7 @@ _srcHash: b9bed4448ba3f133182b4bd56d5529e5
 
 如果你正计划前往巴厘岛，记得将 **Manta Point 或 Manta Bay** 纳入行程，这段与海洋巨人共舞的时光，将会成为你旅行中最难忘的篇章。
 
-![結語：一次無可取代的海洋冒險](https://images.gobaligo.id/vocus/vocus_d4e265826fd131f59cbac1e0e6925da9.jpg)
+![结语：一次无可取代的海洋冒险](https://images.gobaligo.id/vocus/vocus_d4e265826fd131f59cbac1e0e6925da9.jpg)
 
 {{block:penidaklook}}
 

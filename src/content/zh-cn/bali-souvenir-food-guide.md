@@ -17,7 +17,7 @@ category:
 lang: zh-cn
 _srcHash: f612d0259267eb1e667eed6efa782e34
 ---
-![峇里島推薦必買伴手禮：零食/食品篇](https://images.gobaligo.id/vocus/vocus_b48db35889325f45edd5237d8e0b427a.jpg)
+![峇里岛推荐必买伴手礼：零食/食品篇](https://images.gobaligo.id/vocus/vocus_b48db35889325f45edd5237d8e0b427a.jpg)
 
 ➡️更多巴厘岛超值优惠请点我⬅️
 

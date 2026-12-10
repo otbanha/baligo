@@ -42,7 +42,7 @@ https://youtube.com/shorts/fiYs5GKdINU
 
 ## Melukat 净化仪式是什么？非印度教徒可以参加吗？
 
-![Melukat 淨化儀式是什麼？非印度教徒可以參加嗎？](https://images.gobaligo.id/vocus/vocus_5ba2abc7963542e2253bb38ebb3360ef.jpg)
+![Melukat 净化仪式是什么？非印度教徒可以参加吗？](https://images.gobaligo.id/vocus/vocus_5ba2abc7963542e2253bb38ebb3360ef.jpg)
 
 Melukat 是巴厘岛印度教的净化仪式，信众在泉水中依次通过26座喷泉，通过泼水与祈祷净化心灵。
 
@@ -81,13 +81,13 @@ Melukat 是巴厘岛印度教的净化仪式，信众在泉水中依次通过26�
 
 **外院（Jaba Pura）**
 
-![Tirta Empul 的三大區域介紹](https://images.gobaligo.id/vocus/vocus_3f2cc19c62eca50170a62be966baf1f4.jpg)
+![Tirta Empul 的三大区域介绍](https://images.gobaligo.id/vocus/vocus_3f2cc19c62eca50170a62be966baf1f4.jpg)
 
 进入庙门后即抵达外院，有静谧的鲤鱼池与绿植环绕，非常适合静心冥想。
 
 **中庭（Jaba Tengah）**
 
-![Tirta Empul 的三大區域介紹](https://images.gobaligo.id/vocus/vocus_4700e8862974289fdc9dfce583117aec.jpg)
+![Tirta Empul 的三大区域介绍](https://images.gobaligo.id/vocus/vocus_4700e8862974289fdc9dfce583117aec.jpg)
 
 为净化仪式的主区，拥有两大池与26座泉眼，每一眼水源代表不同的心灵祈愿。
 
@@ -101,7 +101,7 @@ Melukat 是巴厘岛印度教的净化仪式，信众在泉水中依次通过26�
 
 **内殿（Jeroan）**
 
-![Tirta Empul 的三大區域介紹](https://images.gobaligo.id/vocus/vocus_623a206ab810a4a260d720844b62f5f3.jpg)
+![Tirta Empul 的三大区域介绍](https://images.gobaligo.id/vocus/vocus_623a206ab810a4a260d720844b62f5f3.jpg)
 
 最神圣的区域，有主神殿与泉水源头，是结束Melukat仪式后静坐与祈愿的场所。一般非印度教徒不要随便进入。
 
@@ -155,7 +155,7 @@ Melukat 是巴厘岛印度教的净化仪式，信众在泉水中依次通过26�
 
 ## 衣着规范与参拜礼仪
 
-![衣著規範與參拜禮儀](https://images.gobaligo.id/vocus/vocus_de538df8b6d201321be97e49b49d502a.jpg)
+![衣著规范与参拜礼仪](https://images.gobaligo.id/vocus/vocus_de538df8b6d201321be97e49b49d502a.jpg)
 
 **必备穿着：**
 
@@ -174,7 +174,7 @@ Melukat 是巴厘岛印度教的净化仪式，信众在泉水中依次通过26�
 
 ## 其他隐匿的圣泉寺
 
-![Dalem Pingit聖泉有著圖左的瀑布灌頂/Pura Gunung Kawi聖泉有壯觀的石壁雕刻](https://images.gobaligo.id/vocus/vocus_a0e641fa72cd5443fbfe00f02e4c1894.jpg)
+![Dalem Pingit圣泉有著图左的瀑布灌顶/Pura Gunung Kawi圣泉有壮观的石壁雕刻](https://images.gobaligo.id/vocus/vocus_a0e641fa72cd5443fbfe00f02e4c1894.jpg)
 
 Dalem Pingit圣泉有着图左的瀑布灌顶/Pura Gunung Kawi圣泉有壮观的石壁雕刻
 

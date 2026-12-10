@@ -45,7 +45,7 @@ _srcHash: 0d878488e79dcd8ec7fc2eb6051ab311
 
 如果你是榴莲控，来巴厘岛真的要挑对时间，不然可能只闻得到味道却吃不到“爆量版本”😂
 
-![峇里島榴槤產季全攻略｜什麼時候最香、最便宜？](https://images.gobaligo.id/images/2026-04/1775544264541-balipostcom_unik-ada-tradisi-persembahan-durian-di-sidatapa_01.jpg)
+![峇里岛榴梿产季全攻略｜什么时候最香、最便宜？](https://images.gobaligo.id/images/2026-04/1775544264541-balipostcom_unik-ada-tradisi-persembahan-durian-di-sidatapa_01.jpg)
 
 ## 📅 巴厘岛榴莲产季时间
 
@@ -83,7 +83,7 @@ _srcHash: 0d878488e79dcd8ec7fc2eb6051ab311
 - 偶尔会有「第二波小产季」
 - 但品质和数量不稳定
 
-![隨緣型旅人](https://images.gobaligo.id/images/2026-04/1775544297904-banyuwnagi-durian.jpg)
+![随缘型旅人](https://images.gobaligo.id/images/2026-04/1775544297904-banyuwnagi-durian.jpg)
 
 ***
 

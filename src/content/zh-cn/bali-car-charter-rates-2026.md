@@ -50,7 +50,7 @@ _srcHash: ea15cfcfebc3b63b65c5bd0dcdfebddb
 
 > 这样做，您还是清楚看到原本的车资，我们也能补贴真正变贵的油钱。
 
-![新的收費方式（由司機們共同決定）](https://images.gobaligo.id/images/2026-06/1781345800282-mixcollage-13-jun-2026-05-13-pm-5945.jpg)
+![新的收费方式（由司机们共同决定）](https://images.gobaligo.id/images/2026-06/1781345800282-mixcollage-13-jun-2026-05-13-pm-5945.jpg)
 
 ## 📅 生效日期与适用对象
 

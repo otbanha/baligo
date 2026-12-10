@@ -37,15 +37,15 @@ _srcHash: 50d309485e9aa48554fe85befcd1b7d3
 
 如果巴厘岛有一间酒店，是所有顶级奢华旅宿的「天花板」，那毫无疑问就是「宝格丽度假村」 Bvlgari Resort Bali。
 
-![Bvlgari Resort Bali｜寶格麗度假村 烏魯瓦圖懸崖頂奢別墅 2026 - Go Bali Go](https://images.gobaligo.id/images/2026-04/1776583391475-021c17e65dc09e40627bfafe07bbf491.webp)
+![Bvlgari Resort Bali｜宝格丽度假村 乌鲁瓦图悬崖顶奢别墅 2026 - Go Bali Go](https://images.gobaligo.id/images/2026-04/1776583391475-021c17e65dc09e40627bfafe07bbf491.webp)
 
 这间由意大利顶级珠宝品牌 Bvlgari 亲自打造的度假村，坐落在 Bukit 半岛南端的石灰岩悬崖顶端，距离海面整整 160 米高。走出 villa，眼前是无边际的印度洋；傍晚喝一杯 aperitivo，夕阳就这样毫不客气地把整片天空烧成橘红色。说它是巴厘岛最顶的住宿之一，没有人敢反驳。
 
-![Bvlgari Resort Bali｜寶格麗度假村 烏魯瓦圖懸崖頂奢別墅 2026 - Go Bali Go](https://images.gobaligo.id/images/2026-04/1776583423005-da796fc23397d30a15e6a595c13c48cb.webp)
+![Bvlgari Resort Bali｜宝格丽度假村 乌鲁瓦图悬崖顶奢别墅 2026 - Go Bali Go](https://images.gobaligo.id/images/2026-04/1776583423005-da796fc23397d30a15e6a595c13c48cb.webp)
 
 刚刚在 3 月底，BLACKPINK 的 Lisa——她同时也是 Bvlgari 的全球品牌大使——低调在这里度过了她的 29 岁生日前夕。她在 Instagram 晒出无边际泳池搭配落日与辽阔海景的照片，被媒体确认就是 Bvlgari Resort Bali 的景致。这样的名人加持，某种程度上也说明了这里究竟是什么等级的地方。
 
-![Bvlgari Resort Bali｜寶格麗度假村 烏魯瓦圖懸崖頂奢別墅 2026 - Go Bali Go](https://images.gobaligo.id/images/2026-04/1776583168422-mixcollage-19-apr-2026-02-18-pm-4602.jpg)
+![Bvlgari Resort Bali｜宝格丽度假村 乌鲁瓦图悬崖顶奢别墅 2026 - Go Bali Go](https://images.gobaligo.id/images/2026-04/1776583168422-mixcollage-19-apr-2026-02-18-pm-4602.jpg)
 
 ▲Black Pink 的 Lisa到宝格丽私人度假
 
@@ -53,7 +53,7 @@ _srcHash: 50d309485e9aa48554fe85befcd1b7d3
 
 ## 📍 位置与周边环境
 
-![位置與周邊環境](https://images.gobaligo.id/images/2026-04/1776583518454-eb47f8e0655de85da41eccefdc9575ef.webp)
+![位置与周边环境](https://images.gobaligo.id/images/2026-04/1776583518454-eb47f8e0655de85da41eccefdc9575ef.webp)
 
 Bvlgari Resort Bali 位于 Pecatu 区，也就是大家说的 Uluwatu 一带。距离 Uluwatu Temple 和 Jimbaran Beach 车程约 20 分钟，距离 Balangan Beach 约 10 公里，距机场则约 45 分钟车程。
 
@@ -79,39 +79,39 @@ Bvlgari Resort Bali 位于 Pecatu 区，也就是大家说的 Uluwatu 一带。�
 
 **Serpenti Pool Club**：主泳池最近重新设计成以蛇为主题的「Serpenti Pool Club」，是 Bvlgari 最具代表性图腾的致敬之作，视觉相当惊艳。泳池望出去直接面对印度洋，这个角度的无边无际感是巴厘岛其他地方很难复制的。
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776583588168-77182_16030212010040383642.webp)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776583588168-77182_16030212010040383642.webp)
 
 **Il Ristorante Luca Fantin**：由意大利驻场主厨主理的创意意式料理餐厅，融合精致烹饪技法与艺术呈现，是在巴厘岛吃到正统高端意式料理的少数选择。早餐品质也被多位住客公认为全巴厘岛最丰盛之一。
 
 **The Bvlgari Bar**：每日日落时分，住客可以免费享用意式 aperitivo（开胃菜配餐前酒），就坐在悬崖边看夕阳。这个 complimentary 体验实际上价值不菲。
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776583634510-r1.jpg)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776583634510-r1.jpg)
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776583634993-r2.webp)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776583634993-r2.webp)
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776583635409-r3.webp)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776583635409-r3.webp)
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776583635946-r4.webp)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776583635946-r4.webp)
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776583636358-r5.webp)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776583636358-r5.webp)
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776583636846-r6.jpg)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776583636846-r6.jpg)
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776583637302-r6.webp)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776583637302-r6.webp)
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776583637743-r8.jpg)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776583637743-r8.jpg)
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776583638180-r9.jpg)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776583638180-r9.jpg)
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776583638577-r10.jpg)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776583638577-r10.jpg)
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776583639028-r11.webp)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776583639028-r11.webp)
 
 ▲绝美的餐厅景色
 
 **Bvlgari Spa**：由四位理疗师协同进行的顶级疗程，结合深层按摩、异国草本精油，以及热火山石能量疗法，针对身体七个能量中心进行调理。有私人沙滩，从悬崖顶端乘坐缆车式接驳车下去，本身就是一个体验。
 
-![設施介紹](https://images.gobaligo.id/images/2026-04/1776583695851-spa.webp)
+![设施介绍](https://images.gobaligo.id/images/2026-04/1776583695851-spa.webp)
 
 此外，度假村提供的免费活动包括：Melukat 巴厘岛净化仪式、私人瑜伽课程（24 小时皆可预约），以及在地村落散步导览。这些体验不是走形式的，认真做起来很有记忆点。
 
@@ -123,47 +123,47 @@ Bvlgari Resort Bali 位于 Pecatu 区，也就是大家说的 Uluwatu 一带。�
 
 **一卧室 Ocean Cliff, 1 Bedroom Villa**：设有私人无边泳池面向印度洋，户外有遮荫客厅、迷你吧台，泳池旁备有舒适躺椅。适合情侣或蜜月，是这里的入门款，但“入门”也只是相对而言。
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776583884278-643139171.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776583884278-643139171.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776583884675-b11fd003aead66279c658da8a0542d03.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776583884675-b11fd003aead66279c658da8a0542d03.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776583885183-bc9126a07e8cae64809daf1cb8524c01.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776583885183-bc9126a07e8cae64809daf1cb8524c01.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776583885682-d9e1822843ee34b10b71985fc2498e6e.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776583885682-d9e1822843ee34b10b71985fc2498e6e.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776583886091-d38729c20e52fd27b854709b82d52f40.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776583886091-d38729c20e52fd27b854709b82d52f40.webp)
 
 **二卧室 Ocean Cliff Villa**：占地约 500 平方米，设有宽敞中央客厅，融入巴厘岛传统工艺与在地建材。两间套房各有独立浴室，为落地玻璃设计，对着郁郁葱葱的热带花园。适合家庭或两对情侣同游。
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776590150822-3603f1808e684d284a7febd5da9da41e.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776590150822-3603f1808e684d284a7febd5da9da41e.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776590151575-c7c813734828c09da44a7c4b49ea8a57.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776590151575-c7c813734828c09da44a7c4b49ea8a57.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776590152006-c796da5ed45436d3cb817954d40a890e.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776590152006-c796da5ed45436d3cb817954d40a890e.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776590152430-eec413ba05a624c2450300ffd40058cf.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776590152430-eec413ba05a624c2450300ffd40058cf.webp)
 
 **Mansion（三至五卧室）**：设有独立入口，如同“度假村中的度假村”，内部装饰有兰花、印尼古董艺术品，设有专属管家全天候服务，水晶吊灯下的餐厅令人印象深刻。适合大家族或商务包栋。
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776590211612-78764d9d6224a20193ccf7387e363df9.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776590211612-78764d9d6224a20193ccf7387e363df9.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776590212232-ab8e2e4e33ea5bf534830873af6beef2.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776590212232-ab8e2e4e33ea5bf534830873af6beef2.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776590212866-b6dc0d64cb1309f9da2d09860b8044c7.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776590212866-b6dc0d64cb1309f9da2d09860b8044c7.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776590213575-caa2be0952b9cfd0c04fe514db2d819a.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776590213575-caa2be0952b9cfd0c04fe514db2d819a.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776590214088-e2dbb85af6dec405ee961ce2867e71c1.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776590214088-e2dbb85af6dec405ee961ce2867e71c1.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776590214584-e6b04d558de79e7d053a2c394d0be0ca.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776590214584-e6b04d558de79e7d053a2c394d0be0ca.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776590215118-0babe769c4a6f374c814ae37ecf32cc7.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776590215118-0babe769c4a6f374c814ae37ecf32cc7.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776590215606-2b839a3e4930925d3659123eb7f4b840.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776590215606-2b839a3e4930925d3659123eb7f4b840.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776590216127-5ce985878c03d8a62058468271d9e8de.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776590216127-5ce985878c03d8a62058468271d9e8de.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-04/1776590216628-5e8b3052b7af42ad5e9d6eb82986057b.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-04/1776590216628-5e8b3052b7af42ad5e9d6eb82986057b.webp)
 
 所有房型皆含 24 小时早餐、管家服务、无限量洗衣、每日下午泳池点心，以及日落 aperitivo。这些加起来的价值不低。
 
@@ -187,7 +187,7 @@ Bvlgari Resort Bali 位于 Pecatu 区，也就是大家说的 Uluwatu 一带。�
 
 ***
 
-![住客真實評論](https://images.gobaligo.id/images/2026-04/1776590932897-kidsclub2.webp)
+![住客真实评论](https://images.gobaligo.id/images/2026-04/1776590932897-kidsclub2.webp)
 
 ▲宝格丽还有自己的儿童俱乐部
 

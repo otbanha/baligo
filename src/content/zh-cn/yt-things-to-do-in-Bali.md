@@ -26,7 +26,7 @@ _srcHash: 5be6d5e9cb41fd3e65e8d7224c55a774
 
 第一件必做的事就是体验冲浪运动。她们三人在坎古上冲浪课,不仅可上两小时冲浪课,更能欣赏到绝美的巴厘日落。她赞叹那斑斓日落实在难以形容,色彩深浅层次分明,堪称她所见过最动人的日落景致。
 
-![Crazy with YU芳婷視頻截圖](https://images.gobaligo.id/vocus/vocus_20ce49c6aabeb8e1f730fc55e5760509.jpg)
+![Crazy with YU芳婷视频截图](https://images.gobaligo.id/vocus/vocus_20ce49c6aabeb8e1f730fc55e5760509.jpg)
 
 Crazy with YU芳婷视频截图
 
@@ -40,7 +40,7 @@ Crazy with YU芳婷视频截图
 
 > {{block:penidaklook}}
 
-![Crazy with YU芳婷視頻截圖](https://images.gobaligo.id/vocus/vocus_1b9233724099bee74e549e2ed5f2f02f.jpg)
+![Crazy with YU芳婷视频截图](https://images.gobaligo.id/vocus/vocus_1b9233724099bee74e549e2ed5f2f02f.jpg)
 
 Crazy with YU芳婷视频截图
 
@@ -50,7 +50,7 @@ Crazy with YU芳婷视频截图
 
 ## 第三 Bamboo Villa住宿
 
-![Crazy with YU芳婷視頻截圖](https://images.gobaligo.id/vocus/vocus_7f7af582f8b346ecfdebe57145ede528.jpg)
+![Crazy with YU芳婷视频截图](https://images.gobaligo.id/vocus/vocus_7f7af582f8b346ecfdebe57145ede528.jpg)
 
 Crazy with YU芳婷视频截图
 
@@ -60,7 +60,7 @@ Crazy with YU芳婷视频截图
 
 ## 第四 巴厘岛荡秋千
 
-![Crazy with YU芳婷視頻截圖](https://images.gobaligo.id/vocus/vocus_34c80e7c49fa6780e9392935db7bcd05.jpg)
+![Crazy with YU芳婷视频截图](https://images.gobaligo.id/vocus/vocus_34c80e7c49fa6780e9392935db7bcd05.jpg)
 
 Crazy with YU芳婷视频截图
 
@@ -74,7 +74,7 @@ Crazy with YU芳婷视频截图
 
 ## 第五 网红瀑布
 
-![Crazy with YU芳婷視頻截圖](https://images.gobaligo.id/vocus/vocus_d8055c47f3c5d016b36cdd1708e918f6.jpg)
+![Crazy with YU芳婷视频截图](https://images.gobaligo.id/vocus/vocus_d8055c47f3c5d016b36cdd1708e918f6.jpg)
 
 Crazy with YU芳婷视频截图
 

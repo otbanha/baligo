@@ -26,7 +26,7 @@ _srcHash: 674333b34a5c597bc7a9bbe738be785b
 你是不是也习惯这样？
 打开 Airbnb，找到一间超美的巴厘岛泳池别墅，价格比酒店便宜一半，二话不说直接付款。然后心情愉快地倒数出发日……
 
-![去峇里島千萬別急著訂 Airbnb！2026 年三月底這件事可能讓你的旅程瞬間崩盤](https://images.gobaligo.id/vocus/vocus_7bfbbcea9b14e9d87a3cf1605faa4429.jpg)
+![去峇里岛千万别急著订 Airbnb！2026 年三月底这件事可能让你的旅程瞬间崩盘](https://images.gobaligo.id/vocus/vocus_7bfbbcea9b14e9d87a3cf1605faa4429.jpg)
 
 先等等。2026 年，这个习惯可能让你白白损失一笔订金，甚至到了当地才发现“**你订的那间根本不能入住**”。
 
@@ -64,7 +64,7 @@ _srcHash: 674333b34a5c597bc7a9bbe738be785b
 
 ## 我们的建议
 
-![我們的建議](https://images.gobaligo.id/vocus/vocus_b60a90290551cc0591b557f9259371a7.jpg)
+![我们的建议](https://images.gobaligo.id/vocus/vocus_b60a90290551cc0591b557f9259371a7.jpg)
 
 3 月底到 6 月这段过渡期，是巴厘岛 Airbnb 市场最混乱的时候。如果你的巴厘岛行程就在这段期间，我真的建议谨慎一点。
 不是要你不去，是要你去得安心。

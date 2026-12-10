@@ -95,7 +95,7 @@ https://youtube.com/shorts/NEnIZjZnrTk
 
 ## 金巴兰的海滩餐厅
 
-![金巴蘭的海灘餐廳](https://images.gobaligo.id/vocus/vocus_44cc47df3248d9b0ec1e2f48f78c0678.png)
+![金巴兰的海滩餐厅](https://images.gobaligo.id/vocus/vocus_44cc47df3248d9b0ec1e2f48f78c0678.png)
 
 金巴兰的海滩餐厅一般价格较高，但导游介绍了Menega Cafe，价格相对亲民。虽然当天云多，我们没能看到夕阳，但能三代同堂在国外一起用餐，这种珍贵的时光让我们非常珍惜。
 
@@ -121,7 +121,7 @@ HardRock Cafe Bali延续了印尼夜店的风格，每晚9:30有现场乐队表�
 
 ## 佩尼达岛看魟鱼
 
-要去佩尼达岛Nusa Penida看魟鱼，最好前一天就去住岛上，如果住在其他地方如库塔，则需要一大早5点多起床。我们因为不想早起，最终放弃了这个行程。
+要去佩尼达岛Nusa Penida看𫚉鱼，最好前一天就去住岛上，如果住在其他地方如库塔，则需要一大早5点多起床。我们因为不想早起，最终放弃了这个行程。
 
 > [【巴厘岛 - Nusa Penida 佩尼达岛全攻略】地图、搭船、住宿、交通、包车、活动、摄影、景点](/zh-cn/blog/nusa-penida-guide/)
 
@@ -129,7 +129,7 @@ HardRock Cafe Bali延续了印尼夜店的风格，每晚9:30有现场乐队表�
 
 ## 巴厘岛的文化
 
-![峇里島的文化](https://images.gobaligo.id/vocus/vocus_d2bcc00956186161b74a5936edb7dc14.png)
+![峇里岛的文化](https://images.gobaligo.id/vocus/vocus_d2bcc00956186161b74a5936edb7dc14.png)
 
 在巴厘岛，家家户户都有自己的寺庙，墙上有很多美丽的石雕。导游Mr. Fovix解释说，岛民每天要祈祷两次，家里的建筑不能比寺庙高，以示对神的尊敬。这也是为什么巴厘岛大部分地方都没有高楼的原因。
 

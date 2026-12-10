@@ -27,13 +27,13 @@ _srcHash: 8c8e07a9e12dc0418866d0bff0e23696
 
 巴厘岛的住宿选择数不胜数，从经济型酒店到高档度假村，总有一款适合你的预算。而当你以为已经见识过各种独特的度假村或酒店时，巴厘岛的私人飞机别墅（Private Jet Villa）就会彻底颠覆你的想象。
 
-![私人飛機別墅在峇里島](https://images.gobaligo.id/vocus/vocus_4157a56c121d328ca45d19d5c9bc3874.jpg)
+![私人飞机别墅在峇里岛](https://images.gobaligo.id/vocus/vocus_4157a56c121d328ca45d19d5c9bc3874.jpg)
 
 这座最多只规划两卧室的飞机别墅位于乌鲁瓦图的Nyang Nyang海滩悬崖顶上，其主体居然是一架被废弃的波音737飞机。与狭窄过道中排列的座位告别，取而代之的是更像豪华酒店的家具布置。踏入私家飞机别墅，首先映入眼帘的是餐厅。
 
 这里是举办晚餐或小型聚会的理想场所。餐厅与飞机机翼之间由一扇透明的滑动玻璃门隔开，而这翼已经变身为可俯瞰海景的露台，随时都可以享受美景。
 
-![私人飛機別墅在峇里島](https://images.gobaligo.id/vocus/vocus_c5d5c9aeeb3d2db35bc5777c1915fc7a.jpg)
+![私人飞机别墅在峇里岛](https://images.gobaligo.id/vocus/vocus_c5d5c9aeeb3d2db35bc5777c1915fc7a.jpg)
 
 由于Nyang Nyang海滩是观赏日落的绝佳地点，你可以在私人飞机机翼上，从容地欣赏日落。
 
@@ -41,7 +41,7 @@ _srcHash: 8c8e07a9e12dc0418866d0bff0e23696
 
 每个角落都充满温暖的色调和光滑的木质家具设计，让人倍感温馨。两个卧室的设计可媲美巴厘岛其他豪华酒店，每个卧室都有独立的步入式衣橱和化妆间。
 
-![豪華內部設計](https://images.gobaligo.id/vocus/vocus_295edd1f843e40bf07a1e5fd2ba62d96.jpg)
+![豪华内部设计](https://images.gobaligo.id/vocus/vocus_295edd1f843e40bf07a1e5fd2ba62d96.jpg)
 
 ## **机舱热水浴池**
 
@@ -51,13 +51,13 @@ _srcHash: 8c8e07a9e12dc0418866d0bff0e23696
 
 为了极致的放松体验，“出口门”通往一个吊床床，让客人可以在此休息并欣赏美景。想象一下，头发随风飘扬，视野开阔，这不就是我们梦寐以求的度假吗？
 
-![獨特的放鬆體驗](https://images.gobaligo.id/vocus/vocus_d8ddaa596b22f3103837827a8b9ca53d.jpg)
+![独特的放松体验](https://images.gobaligo.id/vocus/vocus_d8ddaa596b22f3103837827a8b9ca53d.jpg)
 
 ## **无边泳池俯瞰海洋**
 
 如果你担心是否有游泳池，那就不必了。别墅还有一个私人无边泳池，可以俯瞰海洋的壮丽景色。夜晚，由于缺乏光污染，你甚至能够看到满天星斗。
 
-![無邊泳池俯瞰海洋](https://images.gobaligo.id/vocus/vocus_82fb97299d1a0bc53e524c812c56a906.jpg)
+![无边泳池俯瞰海洋](https://images.gobaligo.id/vocus/vocus_82fb97299d1a0bc53e524c812c56a906.jpg)
 
 ## **户外活动**
 
@@ -65,7 +65,7 @@ Nyang Nyang海滩是当地人进行滑翔伞、冲浪和其他风力运动的热
 
 除了游泳池，那些不喜欢寒冷的人可以选择在迷你按摩浴缸中放松身心。
 
-![戶外活動](https://images.gobaligo.id/vocus/vocus_f93d30e5fca0ab40c11e54d1b5468168.jpg)
+![户外活动](https://images.gobaligo.id/vocus/vocus_f93d30e5fca0ab40c11e54d1b5468168.jpg)
 
 ## **夜生活与美食**
 
@@ -77,7 +77,7 @@ Nyang Nyang海滩是当地人进行滑翔伞、冲浪和其他风力运动的热
 
 当你想到这一点时，住在这座别墅将你的巴厘岛之旅提升到了一个全新的水平，毕竟，你是住在一架全部被你拥有的飞机里。
 
-![價格與體驗](https://images.gobaligo.id/vocus/vocus_f1c621c5a6797d7c3d63a1f7b2fa4a9c.jpg)
+![价格与体验](https://images.gobaligo.id/vocus/vocus_f1c621c5a6797d7c3d63a1f7b2fa4a9c.jpg)
 
 ## **结论**
 

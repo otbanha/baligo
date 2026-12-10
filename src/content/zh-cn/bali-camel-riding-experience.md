@@ -14,7 +14,7 @@ _srcHash: b29b08f017f386296b33d2979c624a19
 ---
 ## 巴厘岛独特体验：沙滩骑骆驼之旅🐪
 
-![峇里島獨特體驗：沙灘騎駱駝之旅](https://images.gobaligo.id/vocus/vocus_78aaa239e94e16c866dd90393b901e8b.jpg)
+![峇里岛独特体验：沙滩骑骆驼之旅](https://images.gobaligo.id/vocus/vocus_78aaa239e94e16c866dd90393b901e8b.jpg)
 
 **先讲结论**：巴厘岛两大骑骆驼地点各有特色——**Mertasari Beach（沙努尔）** 平价亲民，约 **150 IDR／10-15 分钟**，适合亲子共游的在地版体验；另有 Kelan Beach 主打夕阳浪漫的观光版体验，可依预算与想要的氛围二选一。
 
@@ -22,7 +22,7 @@ _srcHash: b29b08f017f386296b33d2979c624a19
 
 ## Mertasari Beach：在地人最爱的平价骑骆驼体验
 
-![Mertasari Beach：在地人最愛的平價騎駱駝體驗](https://images.gobaligo.id/vocus/vocus_602a438b73356a1509afa111f1831f25.jpg)
+![Mertasari Beach：在地人最爱的平价骑骆驼体验](https://images.gobaligo.id/vocus/vocus_602a438b73356a1509afa111f1831f25.jpg)
 
 位于巴厘岛沙努尔的 Mertasari Beach，是当地人周末休闲的好去处。这里的 [Bali Camel Ride](https://www.instagram.com/balicamelride?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==) 提供轻松、亲民的骑骆驼体验，非常适合亲子共游。
 
@@ -50,7 +50,7 @@ https://youtube.com/shorts/yebdtkV5tX0
 
 ## Kelan Beach：梦幻夕阳下的观光版骆驼之旅🌅
 
-![Kelan Beach：夢幻夕陽下的觀光版駱駝之旅](https://images.gobaligo.id/vocus/vocus_101fba96039bcbebaa03f5a3e76ebd38.jpg)
+![Kelan Beach：梦幻夕阳下的观光版骆驼之旅](https://images.gobaligo.id/vocus/vocus_101fba96039bcbebaa03f5a3e76ebd38.jpg)
 
 位于金巴兰（Jimbaran）的 Kelan Beach，距离巴厘岛机场仅数分钟车程。这里的 [Bali Camel Adventure](https://www.balicameladventure.com/) 以浪漫景致和高品质服务闻名，是许多情侣与旅客的首选。
 

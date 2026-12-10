@@ -27,7 +27,7 @@ _srcHash: 3c8b3c1a49eeed095c3e79627ba00d8b
 
 要入境印尼/巴厘岛观光，并申请电子签证吗？印尼移民总局已将电子签证（EVOA）申请种类进行改版，原本的 B213 已经找不到，旅游的观光签证改为 **TOURISM SINGLE ENTRY VISITOR VISA-60DAYS** 与 **B1 - TOURISM(VISA ON ARRIVAL)-30DAYS** 两种。
 
-![觀光簽證](https://images.gobaligo.id/vocus/vocus_3b50f446bf85ff20e26f33059953c16c.png)
+![观光签证](https://images.gobaligo.id/vocus/vocus_3b50f446bf85ff20e26f33059953c16c.png)
 
 那么，一般旅游要申请哪一项呢？
 
@@ -39,7 +39,7 @@ _srcHash: 3c8b3c1a49eeed095c3e79627ba00d8b
 
 以下是两种申请种类的比较：
 
-![觀光簽證](https://images.gobaligo.id/vocus/vocus_2f3ec80b73a526b4e7ca96f0c3b82a89.png)
+![观光签证](https://images.gobaligo.id/vocus/vocus_2f3ec80b73a526b4e7ca96f0c3b82a89.png)
 
 ➡️[找巴厘岛住宿请看这里](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&city=17193)⬅️  
 ➡️[更多巴厘岛超值优惠请点我](https://affiliate.klook.com/redirect?aid=116349&aff_adid=794001&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fcity%2F8-bali-things-to-do%2F%3Fspm%3DHome.TopDestination%3Aany%3A%3ATopDestination%3ACard_LIST%26clickId%3De180393a33)⬅️
@@ -65,7 +65,7 @@ B1 观光签证是单次入境签证，有效期为30天，仅限于观光、政
 - 护照有效期至少为6个月。
 - 申请资料不得与护照信息有任何出入，**否则签证将失效且不予退款**。
 
-![一般遊客入境未超過30天可以按照這樣選擇（國籍對應你的護照國）](https://images.gobaligo.id/vocus/vocus_77538bb000b87f110636fe2ce2e511d7.png)
+![一般游客入境未超过30天可以按照这样选择（国籍对应你的护照国）](https://images.gobaligo.id/vocus/vocus_77538bb000b87f110636fe2ce2e511d7.png)
 
 一般游客入境未超过30天可以按照这样选择（国籍对应你的护照国）
 
@@ -79,13 +79,13 @@ B1 观光签证是单次入境签证，有效期为30天，仅限于观光、政
 - 电子邮箱地址
 - Mastercard、Visa 或 JCB 信用卡（不限持卡人）
 
-![建議事先申請，以免浪費旅遊的寶貴時光](https://images.gobaligo.id/vocus/vocus_17706edc3b1f918d38e00ea11dc4e48c.png)
+![建议事先申请，以免浪费旅游的宝贵时光](https://images.gobaligo.id/vocus/vocus_17706edc3b1f918d38e00ea11dc4e48c.png)
 
 建议事先申请，以免浪费旅游的宝贵时光
 
 ## 简要说明：
 
-![簡要說明：](https://images.gobaligo.id/vocus/vocus_587d0faa86baaf1230364fe6675ef04f.png)
+![简要说明：](https://images.gobaligo.id/vocus/vocus_587d0faa86baaf1230364fe6675ef04f.png)
 
 ➡️[找巴厘岛住宿请看这里](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&city=17193)⬅️  
 ➡️[更多巴厘岛超值优惠请点我](https://affiliate.klook.com/redirect?aid=116349&aff_adid=794001&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fcity%2F8-bali-things-to-do%2F%3Fspm%3DHome.TopDestination%3Aany%3A%3ATopDestination%3ACard_LIST%26clickId%3De180393a33)⬅️
@@ -100,7 +100,7 @@ B1 观光签证是单次入境签证，有效期为30天，仅限于观光、政
 
 2024起最新的完整八种印尼签证种类请参考下表：
 
-![觀光客、未超過30天，你知道要選哪一個了嗎？](https://images.gobaligo.id/vocus/vocus_1a2955a932c96e6118cb8bb9eaa197c1.png)
+![观光客、未超过30天，你知道要选哪一个了吗？](https://images.gobaligo.id/vocus/vocus_1a2955a932c96e6118cb8bb9eaa197c1.png)
 
 观光客、未超过30天，你知道要选哪一个了吗？
 

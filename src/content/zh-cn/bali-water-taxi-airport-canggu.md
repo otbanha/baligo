@@ -32,7 +32,7 @@ _srcHash: cc73fce3f5a40e6a6404a65c18034b4b
 
 各位热爱巴厘岛的朋友，是不是每次想到要从机场拉到坎古（Canggu），脑中就会浮现塞在车阵中动弹不得的画面？好消息来了！印尼政府正式宣布，将兴建一条从**伍拉·赖国际机场**直达**坎古**的「水路出租车」路线，未来可望避开恼人的陆上交通，**最快30分钟就能抵达**！
 
-![峇里島交通解藥？機場到長谷「水路計程車（water taxi）」2027年登場，30分鐘直達！](https://images.gobaligo.id/images/2026-04/1775968380470-water-taxi-di-bali-hotel-bali-batiqa-hotels_ts6wi.jpg)
+![峇里岛交通解药？机场到长谷「水路计程车（water taxi）」2027年登场，30分钟直达！](https://images.gobaligo.id/images/2026-04/1775968380470-water-taxi-di-bali-hotel-bali-batiqa-hotels_ts6wi.jpg)
 
 ## 🚤 为什么要开这条水路？
 
@@ -57,7 +57,7 @@ _srcHash: cc73fce3f5a40e6a6404a65c18034b4b
 
 {{block:包車}}
 
-![現階段替代方案：包車接送最穩](https://images.gobaligo.id/images/2026-04/1775968411674-pelindo.jpeg)
+![现阶段替代方案：包车接送最稳](https://images.gobaligo.id/images/2026-04/1775968411674-pelindo.jpeg)
 
 ***
 

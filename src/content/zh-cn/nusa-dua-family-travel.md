@@ -33,7 +33,7 @@ _srcHash: f05a214b1c31c13a4e5954b2707aa9ee
 
 巴厘岛努沙杜瓦（Nusa Dua），许多旅客觉得是目前东南亚最适合亲子旅游的地方之一。这里的海滩平静、环境整洁、度假村林立，整个区域几乎就是为了家庭旅游量身打造的。上次带孩子去，从下机到回台湾，整趟旅程我没有担心过任何一刻。
 
-![努沙杜瓦 Nusa Dua 暑假｜寒假親子自由行攻略：十大一日遊亮點、兒童友善親子渡假村推薦](https://images.gobaligo.id/images/2026-04/1775127824196-72633b6ac8d8fe913270cd9634656be0.jpg)
+![努沙杜瓦 Nusa Dua 暑假｜寒假亲子自由行攻略：十大一日游亮点、儿童友善亲子渡假村推荐](https://images.gobaligo.id/images/2026-04/1775127824196-72633b6ac8d8fe913270cd9634656be0.jpg)
 
 但「适合」不代表「完全不用准备」。出发前掌握几个重点，才能让这趟旅行真正轻松又愉快。
 
@@ -48,7 +48,7 @@ _srcHash: f05a214b1c31c13a4e5954b2707aa9ee
 
 努沙杜瓦位于巴厘岛南部，全年气温大约在 26–33°C 之间。干季（5月到10月）是最舒适的旅游时段，雨季（11月到4月）下午偶尔会有短暂阵雨，但通常不影响行程。
 
-![氣候與穿著](https://images.gobaligo.id/images/2026-04/1775127893271-e7cd6a46660c3237454c5f8185b741b5.jpg)
+![气候与穿著](https://images.gobaligo.id/images/2026-04/1775127893271-e7cd6a46660c3237454c5f8185b741b5.jpg)
 
 给孩子的穿着建议：轻薄透气的棉质衣物、凉鞋或防水拖鞋、泳装当然不能少。防晒乳是每天的必备品，海滩边的紫外线比想象中强很多，孩子娇嫩的皮肤更需要注意，建议每隔两、三小时补擦一次。
 
@@ -90,13 +90,13 @@ _srcHash: f05a214b1c31c13a4e5954b2707aa9ee
 
 ### 1. 🐬 努沙杜瓦海滩戏水
 
-![1. 努沙杜瓦海灘戲水](https://images.gobaligo.id/images/2026-04/1775127983449-f5518c75b96f9370968adbb0ae27c709.jpg)
+![1. 努沙杜瓦海滩戏水](https://images.gobaligo.id/images/2026-04/1775127983449-f5518c75b96f9370968adbb0ae27c709.jpg)
 
 这里的海浪非常平静，是带小小孩玩水的首选。金色的沙滩干净整洁，海水清澈，浅水区让孩子可以安心戏水。沿着海滩设置的海上活动摊位，有各种水上玩具可以租借，光是在岸边玩沙就能让孩子开心一整个下午。
 
 ### 2. 🐢 海龟岛 × 玻璃底船 × 红树林游船三合一体验
 
-![2. 海龜島 × 玻璃底船 × 紅樹林遊船三合一體驗](https://images.gobaligo.id/images/2026-04/1775128003311-_2026-04-02_16.11.32.png)
+![2. 海龟岛 × 玻璃底船 × 红树林游船三合一体验](https://images.gobaligo.id/images/2026-04/1775128003311-_2026-04-02_16.11.32.png)
 
 这个行程我觉得是努沙杜瓦亲子活动里性价比最高的一个，一次打包三种体验，孩子玩得超满足。
 
@@ -108,7 +108,7 @@ _srcHash: f05a214b1c31c13a4e5954b2707aa9ee
 
 ### 3. 🤿 潜水初体验（儿童浮潜）
 
-![3. 潛水初體驗（兒童浮潛）](https://images.gobaligo.id/images/2026-04/1775128134418-snorkeling.webp)
+![3. 潜水初体验（儿童浮潜）](https://images.gobaligo.id/images/2026-04/1775128134418-snorkeling.webp)
 
 努沙杜瓦近海的珊瑚生态丰富，8岁以上的孩子可以尝试初级浮潜课程。许多水上活动中心提供儿童浮潜教学，有专业教练全程陪同，父母不用担心安全问题。亲眼看到各种美丽热带鱼从身边游过的那一刻，是孩子这辈子都不会忘记的回忆。
 
@@ -116,7 +116,7 @@ _srcHash: f05a214b1c31c13a4e5954b2707aa9ee
 
 ### 4. 🏄 香蕉船 & 水上摩托
 
-![4. 香蕉船 & 水上摩托車](https://images.gobaligo.id/images/2026-04/1775128198938-water_sports.jpg)
+![4. 香蕉船 & 水上摩托车](https://images.gobaligo.id/images/2026-04/1775128198938-water_sports.jpg)
 
 稍大一点的孩子（建议8岁以上）可以试试香蕉船，几个人坐在一起，被快艇拉着高速前进、偶尔翻覆落水，笑声和尖叫声不断——这就是巴厘岛最经典的度假日常。水上摩托则适合青少年，由父母带着孩子一起骑乘也很安全。
 
@@ -124,7 +124,7 @@ _srcHash: f05a214b1c31c13a4e5954b2707aa9ee
 
 ### 5. 🌊 巴厘岛水上乐园（Waterboom Bali）
 
-![5. 峇里島水上樂園（Waterboom Bali）](https://images.gobaligo.id/images/2026-04/1775128232527-qp1.png)
+![5. 峇里岛水上乐园（Waterboom Bali）](https://images.gobaligo.id/images/2026-04/1775128232527-qp1.png)
 
 距离努沙杜瓦车程约30分钟的 Waterboom Bali，是全亚洲评价最高的水上乐园之一。这里有适合各年龄层的滑水道，从小小孩专区到让大人腿软的极速滑道都有，可以轻松玩上一整天。建议平日前往避开人潮，记得备好防晒和更换衣物。
 
@@ -132,7 +132,7 @@ _srcHash: f05a214b1c31c13a4e5954b2707aa9ee
 
 ### 6. 🦜 巴厘岛文化村（Garuda Wisnu Kencana）
 
-![6. 峇里島文化村（Garuda Wisnu Kencana）](https://images.gobaligo.id/images/2026-04/1775128295472-6a746e42f4cc324c672b9ade957e37ce.jpg)
+![6. 峇里岛文化村（Garuda Wisnu Kencana）](https://images.gobaligo.id/images/2026-04/1775128295472-6a746e42f4cc324c672b9ade957e37ce.jpg)
 
 GWK文化公园坐落在乌鲁瓦图高地上，大型的毗湿奴神像壮观无比，孩子看到一定瞠目结舌。园区内定期有传统舞蹈表演、巴厘岛音乐演出，是让孩子认识印度教文化的好地方。傍晚来还可以欣赏夕阳，背景就是那尊巨大金色神像，画面绝美。
 
@@ -146,7 +146,7 @@ GWK文化公园坐落在乌鲁瓦图高地上，大型的毗湿奴神像壮观�
 
 ### 8. 🌺 巴厘岛烹饪课程（亲子版）
 
-![8. 峇里島烹飪課程（親子版）](https://images.gobaligo.id/images/2026-04/1775128480568-hyatt-regency-bali-p111-mickey-mouse-pizza.webp)
+![8. 峇里岛烹饪课程（亲子版）](https://images.gobaligo.id/images/2026-04/1775128480568-hyatt-regency-bali-p111-mickey-mouse-pizza.webp)
 
 跟着当地厨师学做巴厘岛料理，是越来越受亲子旅客欢迎的活动。从市场采购食材开始，认识各种香料，再亲手炒出一盘炒饭或沙嗲——孩子的参与感超强，回台湾后还会吵着要再做一次。努沙杜瓦有几家酒店提供亲子烹饪课程，也可以通过旅游平台预订。
 
@@ -156,7 +156,7 @@ GWK文化公园坐落在乌鲁瓦图高地上，大型的毗湿奴神像壮观�
 
 【Devdan 天谭秀】💫 高空杂技+五大岛屿文化+绚丽舞台一次看！
 
-![9. 峇里島必看天壇秀](https://images.gobaligo.id/images/2026-04/1775127647696-devdan-show-bali-kite-dance-performance.jpeg)
+![9. 峇里岛必看天坛秀](https://images.gobaligo.id/images/2026-04/1775127647696-devdan-show-bali-kite-dance-performance.jpeg)
 
 一周只有三场的大型舞台表演，通过音乐、舞蹈与高空特技，带领观众展开一段穿越印尼五大岛屿的文化之旅，老少皆宜，绝对不容错过。
 
@@ -187,23 +187,23 @@ GWK文化公园坐落在乌鲁瓦图高地上，大型的毗湿奴神像壮观�
 
 ### 🏨 The Westin Resort Nusa Dua, Bali ⭐ 亲子首选
 
-![The Westin Resort Nusa Dua, Bali 親子首選](https://images.gobaligo.id/images/2026-04/1775128567386-1.avif)
+![The Westin Resort Nusa Dua, Bali 亲子首选](https://images.gobaligo.id/images/2026-04/1775128567386-1.avif)
 
-![The Westin Resort Nusa Dua, Bali 親子首選](https://images.gobaligo.id/images/2026-04/1775128567801-2.jpg)
+![The Westin Resort Nusa Dua, Bali 亲子首选](https://images.gobaligo.id/images/2026-04/1775128567801-2.jpg)
 
-![The Westin Resort Nusa Dua, Bali 親子首選](https://images.gobaligo.id/images/2026-04/1775128568260-3.jpg)
+![The Westin Resort Nusa Dua, Bali 亲子首选](https://images.gobaligo.id/images/2026-04/1775128568260-3.jpg)
 
-![The Westin Resort Nusa Dua, Bali 親子首選](https://images.gobaligo.id/images/2026-04/1775128568644-4.jpg)
+![The Westin Resort Nusa Dua, Bali 亲子首选](https://images.gobaligo.id/images/2026-04/1775128568644-4.jpg)
 
-![The Westin Resort Nusa Dua, Bali 親子首選](https://images.gobaligo.id/images/2026-04/1775128569074-5.jpg)
+![The Westin Resort Nusa Dua, Bali 亲子首选](https://images.gobaligo.id/images/2026-04/1775128569074-5.jpg)
 
-![The Westin Resort Nusa Dua, Bali 親子首選](https://images.gobaligo.id/images/2026-04/1775128569464-494348065.jpg)
+![The Westin Resort Nusa Dua, Bali 亲子首选](https://images.gobaligo.id/images/2026-04/1775128569464-494348065.jpg)
 
-![The Westin Resort Nusa Dua, Bali 親子首選](https://images.gobaligo.id/images/2026-04/1775128569855-504355293.jpg)
+![The Westin Resort Nusa Dua, Bali 亲子首选](https://images.gobaligo.id/images/2026-04/1775128569855-504355293.jpg)
 
-![The Westin Resort Nusa Dua, Bali 親子首選](https://images.gobaligo.id/images/2026-04/1775128570239-552957828.jpg)
+![The Westin Resort Nusa Dua, Bali 亲子首选](https://images.gobaligo.id/images/2026-04/1775128570239-552957828.jpg)
 
-![The Westin Resort Nusa Dua, Bali 親子首選](https://images.gobaligo.id/images/2026-04/1775128570547-429291714.jpg)
+![The Westin Resort Nusa Dua, Bali 亲子首选](https://images.gobaligo.id/images/2026-04/1775128570547-429291714.jpg)
 
 要说努沙杜瓦哪间酒店最适合带孩子，The Westin 绝对是口碑最稳的那一间——连续多年荣获澳洲《Holidays with Kids》杂志「印尼最佳亲子度假村」的肯定，这可不是浮夸，是真材实料。
 
@@ -225,23 +225,23 @@ GWK文化公园坐落在乌鲁瓦图高地上，大型的毗湿奴神像壮观�
 
 ### 🏨 The Apurva Kempinski Bali ⭐ 凯宾斯基顶奢美学
 
-![The Apurva Kempinski Bali 凱賓斯基頂奢美學](https://images.gobaligo.id/images/2026-04/1775128664962-543684038.jpg)
+![The Apurva Kempinski Bali 凯宾斯基顶奢美学](https://images.gobaligo.id/images/2026-04/1775128664962-543684038.jpg)
 
-![The Apurva Kempinski Bali 凱賓斯基頂奢美學](https://images.gobaligo.id/images/2026-04/1775128665368-543684090.jpg)
+![The Apurva Kempinski Bali 凯宾斯基顶奢美学](https://images.gobaligo.id/images/2026-04/1775128665368-543684090.jpg)
 
-![The Apurva Kempinski Bali 凱賓斯基頂奢美學](https://images.gobaligo.id/images/2026-04/1775128665655-543684092.jpg)
+![The Apurva Kempinski Bali 凯宾斯基顶奢美学](https://images.gobaligo.id/images/2026-04/1775128665655-543684092.jpg)
 
-![The Apurva Kempinski Bali 凱賓斯基頂奢美學](https://images.gobaligo.id/images/2026-04/1775128666001-595319338_1300862468749700_2611619189297659561_n.jpg)
+![The Apurva Kempinski Bali 凯宾斯基顶奢美学](https://images.gobaligo.id/images/2026-04/1775128666001-595319338_1300862468749700_2611619189297659561_n.jpg)
 
-![The Apurva Kempinski Bali 凱賓斯基頂奢美學](https://images.gobaligo.id/images/2026-04/1775128666420-596957666_1300862688749678_5350672461555478575_n.jpg)
+![The Apurva Kempinski Bali 凯宾斯基顶奢美学](https://images.gobaligo.id/images/2026-04/1775128666420-596957666_1300862688749678_5350672461555478575_n.jpg)
 
-![The Apurva Kempinski Bali 凱賓斯基頂奢美學](https://images.gobaligo.id/images/2026-04/1775128666780-597210417_1300862828749664_7530289180745397055_n.jpg)
+![The Apurva Kempinski Bali 凯宾斯基顶奢美学](https://images.gobaligo.id/images/2026-04/1775128666780-597210417_1300862828749664_7530289180745397055_n.jpg)
 
-![The Apurva Kempinski Bali 凱賓斯基頂奢美學](https://images.gobaligo.id/images/2026-04/1775128667237-538698594.jpg)
+![The Apurva Kempinski Bali 凯宾斯基顶奢美学](https://images.gobaligo.id/images/2026-04/1775128667237-538698594.jpg)
 
-![The Apurva Kempinski Bali 凱賓斯基頂奢美學](https://images.gobaligo.id/images/2026-04/1775128667810-image.jpeg)
+![The Apurva Kempinski Bali 凯宾斯基顶奢美学](https://images.gobaligo.id/images/2026-04/1775128667810-image.jpeg)
 
-![The Apurva Kempinski Bali 凱賓斯基頂奢美學](https://images.gobaligo.id/images/2026-04/1775128668270-20019601-8afc7f4d1142bd07265ccbf22fb801c1.jpeg)
+![The Apurva Kempinski Bali 凯宾斯基顶奢美学](https://images.gobaligo.id/images/2026-04/1775128668270-20019601-8afc7f4d1142bd07265ccbf22fb801c1.jpeg)
 
 如果预算允许，The Apurva Kempinski 绝对是顶级亲子体验的首选。这座以巴厘岛传统梯田建筑概念打造的度假村，光走进大厅就让人屏息——整栋建筑就是一件艺术品。
 
@@ -261,25 +261,25 @@ GWK文化公园坐落在乌鲁瓦图高地上，大型的毗湿奴神像壮观�
 
 ### 🏨 The Mulia & Mulia Resort ⭐ 静奢海滩
 
-![The Mulia & Mulia Resort 靜奢海灘](https://images.gobaligo.id/images/2026-04/1775128747742-9d5cd0ab70caa0e4c39605cb63aedae2_large.jpeg)
+![The Mulia & Mulia Resort 静奢海滩](https://images.gobaligo.id/images/2026-04/1775128747742-9d5cd0ab70caa0e4c39605cb63aedae2_large.jpeg)
 
-![The Mulia & Mulia Resort 靜奢海灘](https://images.gobaligo.id/images/2026-04/1775128748085-1.jpg)
+![The Mulia & Mulia Resort 静奢海滩](https://images.gobaligo.id/images/2026-04/1775128748085-1.jpg)
 
-![The Mulia & Mulia Resort 靜奢海灘](https://images.gobaligo.id/images/2026-04/1775128748706-2.jpeg)
+![The Mulia & Mulia Resort 静奢海滩](https://images.gobaligo.id/images/2026-04/1775128748706-2.jpeg)
 
-![The Mulia & Mulia Resort 靜奢海灘](https://images.gobaligo.id/images/2026-04/1775128749177-423587cf2a05b1a8d7e9585ac5aa9b51_large.jpeg)
+![The Mulia & Mulia Resort 静奢海滩](https://images.gobaligo.id/images/2026-04/1775128749177-423587cf2a05b1a8d7e9585ac5aa9b51_large.jpeg)
 
-![The Mulia & Mulia Resort 靜奢海灘](https://images.gobaligo.id/images/2026-04/1775128749533-6532982_19013015410071862948_large.jpeg)
+![The Mulia & Mulia Resort 静奢海滩](https://images.gobaligo.id/images/2026-04/1775128749533-6532982_19013015410071862948_large.jpeg)
 
-![The Mulia & Mulia Resort 靜奢海灘](https://images.gobaligo.id/images/2026-04/1775128749973-6532982_19013015410071862949_large.jpeg)
+![The Mulia & Mulia Resort 静奢海滩](https://images.gobaligo.id/images/2026-04/1775128749973-6532982_19013015410071862949_large.jpeg)
 
-![The Mulia & Mulia Resort 靜奢海灘](https://images.gobaligo.id/images/2026-04/1775128750378-6532982_19013015410071862951_large.jpeg)
+![The Mulia & Mulia Resort 静奢海滩](https://images.gobaligo.id/images/2026-04/1775128750378-6532982_19013015410071862951_large.jpeg)
 
-![The Mulia & Mulia Resort 靜奢海灘](https://images.gobaligo.id/images/2026-04/1775128750843-6532982_19052213430074651656_large.jpeg)
+![The Mulia & Mulia Resort 静奢海滩](https://images.gobaligo.id/images/2026-04/1775128750843-6532982_19052213430074651656_large.jpeg)
 
-![The Mulia & Mulia Resort 靜奢海灘](https://images.gobaligo.id/images/2026-04/1775128751274-a6f2689a3b9e0bbc99243b017418e30d.jpg)
+![The Mulia & Mulia Resort 静奢海滩](https://images.gobaligo.id/images/2026-04/1775128751274-a6f2689a3b9e0bbc99243b017418e30d.jpg)
 
-![The Mulia & Mulia Resort 靜奢海灘](https://images.gobaligo.id/images/2026-04/1775128751709-splash-pool-for-children.jpg)
+![The Mulia & Mulia Resort 静奢海滩](https://images.gobaligo.id/images/2026-04/1775128751709-splash-pool-for-children.jpg)
 
 Mulia 在努沙杜瓦是传奇级别的存在，拥有努沙杜瓦最长的私人海滩之一，搭配多个宽广的泳池，光在度假村里就可以完全不无聊。
 
@@ -299,25 +299,25 @@ Mulia 氛围静谧奢华，适合想要好好休息、同时让孩子有得玩�
 
 ### 🏨 Grand Hyatt Bali ⭐ 水上王国
 
-![Grand Hyatt Bali 水上王國](https://images.gobaligo.id/images/2026-04/1775128815136-1.jpg)
+![Grand Hyatt Bali 水上王国](https://images.gobaligo.id/images/2026-04/1775128815136-1.jpg)
 
-![Grand Hyatt Bali 水上王國](https://images.gobaligo.id/images/2026-04/1775128815705-2.jpg)
+![Grand Hyatt Bali 水上王国](https://images.gobaligo.id/images/2026-04/1775128815705-2.jpg)
 
-![Grand Hyatt Bali 水上王國](https://images.gobaligo.id/images/2026-04/1775128816151-3.webp)
+![Grand Hyatt Bali 水上王国](https://images.gobaligo.id/images/2026-04/1775128816151-3.webp)
 
-![Grand Hyatt Bali 水上王國](https://images.gobaligo.id/images/2026-04/1775128816508-4.jpeg)
+![Grand Hyatt Bali 水上王国](https://images.gobaligo.id/images/2026-04/1775128816508-4.jpeg)
 
-![Grand Hyatt Bali 水上王國](https://images.gobaligo.id/images/2026-04/1775128816840-4.jpg)
+![Grand Hyatt Bali 水上王国](https://images.gobaligo.id/images/2026-04/1775128816840-4.jpg)
 
-![Grand Hyatt Bali 水上王國](https://images.gobaligo.id/images/2026-04/1775128817183-539018055.jpg)
+![Grand Hyatt Bali 水上王国](https://images.gobaligo.id/images/2026-04/1775128817183-539018055.jpg)
 
-![Grand Hyatt Bali 水上王國](https://images.gobaligo.id/images/2026-04/1775128817513-539018063.jpg)
+![Grand Hyatt Bali 水上王国](https://images.gobaligo.id/images/2026-04/1775128817513-539018063.jpg)
 
-![Grand Hyatt Bali 水上王國](https://images.gobaligo.id/images/2026-04/1775128817949-539018071.jpg)
+![Grand Hyatt Bali 水上王国](https://images.gobaligo.id/images/2026-04/1775128817949-539018071.jpg)
 
-![Grand Hyatt Bali 水上王國](https://images.gobaligo.id/images/2026-04/1775128818286-539018072.jpg)
+![Grand Hyatt Bali 水上王国](https://images.gobaligo.id/images/2026-04/1775128818286-539018072.jpg)
 
-![Grand Hyatt Bali 水上王國](https://images.gobaligo.id/images/2026-04/1775128818657-539018096.jpg)
+![Grand Hyatt Bali 水上王国](https://images.gobaligo.id/images/2026-04/1775128818657-539018096.jpg)
 
 Grand Hyatt 是努沙杜瓦面积最大的度假村之一，光是那座横跨整个园区的大型水上乐园泳池群，就足以让孩子住几天都不想外出。
 

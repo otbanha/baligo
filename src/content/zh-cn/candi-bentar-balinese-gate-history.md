@@ -24,7 +24,7 @@ _srcHash: 8d2bfb3c5bd973e8738c231d1eb6a841
 
 **巴厘岛的 Candi Bentar 有什么意义? 为何中文翻译成"善恶门"是错的?**
 
-![原來'善惡門'是錯誤翻譯!? Candi Bentar的意義和正確叫法](https://images.gobaligo.id/vocus/vocus_c95607d6aa39c056b9b5f30917cf982a.jpg)
+![原来'善恶门'是错误翻译!? Candi Bentar的意义和正确叫法](https://images.gobaligo.id/vocus/vocus_c95607d6aa39c056b9b5f30917cf982a.jpg)
 
 ## Candi Bentar 的起源与历史
 
@@ -50,7 +50,7 @@ Candi Bentar 的设计是一种象征性的分隔，代表着从世俗世界进�
 
 ## 为何"善恶门"是错误的翻译
 
-![中文翻譯成"善惡門"是錯的!!](https://images.gobaligo.id/vocus/vocus_0ec623b604c3e6b65802ef0969f02a4e.jpg)
+![中文翻译成"善恶门"是错的!!](https://images.gobaligo.id/vocus/vocus_0ec623b604c3e6b65802ef0969f02a4e.jpg)
 
 中文翻译成"善恶门"是错的!!
 

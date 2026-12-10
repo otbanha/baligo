@@ -36,21 +36,21 @@ _srcHash: dcbbdad4c9613acfefa9a945b40eced7
 
 如果你在水明漾（Seminyak）选住宿，地点是最关键的一件事。RC Villas & Spa 就坐落在 Jalan Kayu Aya No. 88——也就是当地人口中的「Eat Street（美食街）」上。这个地址说出去，熟悉水明漾的人都知道那是什么概念。整栋别墅只有 8 间独立 villa，每间都有私人泳池与花园，而且就站在大门口就能直接走进水明漾最精华的餐厅、酒吧、海滩俱乐部区域。位置好到几乎不需要解释，资料就说明一切了。
 
-![【水明漾住宿推薦】RC Villas & Spa Seminyak 開箱：鬧中取靜的私人泳池別墅，出門即是美食街與潮流選](https://images.gobaligo.id/images/2026-05/1777771390514-2b3599ed964e4abdfe476f22e6a888b2.webp)
+![【水明漾住宿推荐】RC Villas & Spa Seminyak 开箱：闹中取静的私人泳池别墅，出门即是美食街与潮流选](https://images.gobaligo.id/images/2026-05/1777771390514-2b3599ed964e4abdfe476f22e6a888b2.webp)
 
-![【水明漾住宿推薦】RC Villas & Spa Seminyak 開箱：鬧中取靜的私人泳池別墅，出門即是美食街與潮流選](https://images.gobaligo.id/images/2026-05/1777771391102-20c45f6fa040152c95dc9d9d5ccb7af4.jpg)
+![【水明漾住宿推荐】RC Villas & Spa Seminyak 开箱：闹中取静的私人泳池别墅，出门即是美食街与潮流选](https://images.gobaligo.id/images/2026-05/1777771391102-20c45f6fa040152c95dc9d9d5ccb7af4.jpg)
 
-![【水明漾住宿推薦】RC Villas & Spa Seminyak 開箱：鬧中取靜的私人泳池別墅，出門即是美食街與潮流選](https://images.gobaligo.id/images/2026-05/1777771391478-73aec2d979e353d557ab2ecc0a80118a.webp)
+![【水明漾住宿推荐】RC Villas & Spa Seminyak 开箱：闹中取静的私人泳池别墅，出门即是美食街与潮流选](https://images.gobaligo.id/images/2026-05/1777771391478-73aec2d979e353d557ab2ecc0a80118a.webp)
 
-![【水明漾住宿推薦】RC Villas & Spa Seminyak 開箱：鬧中取靜的私人泳池別墅，出門即是美食街與潮流選](https://images.gobaligo.id/images/2026-05/1777771391914-676da1830b6e52bbd3a4ca6147ab4d01.webp)
+![【水明漾住宿推荐】RC Villas & Spa Seminyak 开箱：闹中取静的私人泳池别墅，出门即是美食街与潮流选](https://images.gobaligo.id/images/2026-05/1777771391914-676da1830b6e52bbd3a4ca6147ab4d01.webp)
 
-![【水明漾住宿推薦】RC Villas & Spa Seminyak 開箱：鬧中取靜的私人泳池別墅，出門即是美食街與潮流選](https://images.gobaligo.id/images/2026-05/1777771392302-7587d13db51005dd06b2ef8e7fda343e.jpg)
+![【水明漾住宿推荐】RC Villas & Spa Seminyak 开箱：闹中取静的私人泳池别墅，出门即是美食街与潮流选](https://images.gobaligo.id/images/2026-05/1777771392302-7587d13db51005dd06b2ef8e7fda343e.jpg)
 
-![【水明漾住宿推薦】RC Villas & Spa Seminyak 開箱：鬧中取靜的私人泳池別墅，出門即是美食街與潮流選](https://images.gobaligo.id/images/2026-05/1777771392599-28253333.jpg)
+![【水明漾住宿推荐】RC Villas & Spa Seminyak 开箱：闹中取静的私人泳池别墅，出门即是美食街与潮流选](https://images.gobaligo.id/images/2026-05/1777771392599-28253333.jpg)
 
-![【水明漾住宿推薦】RC Villas & Spa Seminyak 開箱：鬧中取靜的私人泳池別墅，出門即是美食街與潮流選](https://images.gobaligo.id/images/2026-05/1777771392945-28253816.jpg)
+![【水明漾住宿推荐】RC Villas & Spa Seminyak 开箱：闹中取静的私人泳池别墅，出门即是美食街与潮流选](https://images.gobaligo.id/images/2026-05/1777771392945-28253816.jpg)
 
-![【水明漾住宿推薦】RC Villas & Spa Seminyak 開箱：鬧中取靜的私人泳池別墅，出門即是美食街與潮流選](https://images.gobaligo.id/images/2026-05/1777771393294-e111fe604569d40be90ee96e546e4421.webp)
+![【水明漾住宿推荐】RC Villas & Spa Seminyak 开箱：闹中取静的私人泳池别墅，出门即是美食街与潮流选](https://images.gobaligo.id/images/2026-05/1777771393294-e111fe604569d40be90ee96e546e4421.webp)
 
 ***
 
@@ -89,47 +89,47 @@ RC Villas 的入口非常不起眼，如果不注意几乎会错过。但走进�
 
 RC Villas 提供两种房型选择：**1 Bedroom Pool Villa** 和 **Two-Bedroom Villa**。
 
-![房型介紹](https://images.gobaligo.id/images/2026-05/1777771576545-295918_14032300230018819057.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-05/1777771576545-295918_14032300230018819057.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-05/1777771577349-295918_17110318250058723983.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-05/1777771577349-295918_17110318250058723983.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-05/1777771577686-295918_17110318250058723987.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-05/1777771577686-295918_17110318250058723987.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-05/1777771578065-295918_17110318250058723990.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-05/1777771578065-295918_17110318250058723990.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-05/1777771578608-295918_17110318260058723998.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-05/1777771578608-295918_17110318260058723998.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-05/1777771578942-28253577.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-05/1777771578942-28253577.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-05/1777771579481-28258191.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-05/1777771579481-28258191.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-05/1777771579948-295918_14032223380018818984.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-05/1777771579948-295918_14032223380018818984.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-05/1777771580330-295918_14032223380018818985.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-05/1777771580330-295918_14032223380018818985.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-05/1777771580756-295918_14032300220018819045.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-05/1777771580756-295918_14032300220018819045.webp)
 
 ▲ **1 Bedroom Pool Villa** 是主力房型，格局包含宽敞客厅、一间卧室、半开放式户外浴室（带浴缸与淋浴），以及独立的私人花园泳池。泳池尺寸是多数住客给高评价的点，不是那种象征性的小水槽，而是可以真的游几圈的大小。适合情侣或蜜月旅客。
 
-![房型介紹](https://images.gobaligo.id/images/2026-05/1777771651828-28253321.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-05/1777771651828-28253321.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-05/1777771652693-28253577.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-05/1777771652693-28253577.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-05/1777771653121-28253695.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-05/1777771653121-28253695.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-05/1777771653621-28253708.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-05/1777771653621-28253708.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-05/1777771654106-28253740.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-05/1777771654106-28253740.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-05/1777771654435-28253793.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-05/1777771654435-28253793.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-05/1777771654710-28253982.jpg)
+![房型介绍](https://images.gobaligo.id/images/2026-05/1777771654710-28253982.jpg)
 
-![房型介紹](https://images.gobaligo.id/images/2026-05/1777771655040-9921e153ff91ceaa058a1a722f6bf7c1.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-05/1777771655040-9921e153ff91ceaa058a1a722f6bf7c1.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-05/1777771655334-295918_17110318260058724047.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-05/1777771655334-295918_17110318260058724047.webp)
 
-![房型介紹](https://images.gobaligo.id/images/2026-05/1777771655845-295918_17110318260058724050.webp)
+![房型介绍](https://images.gobaligo.id/images/2026-05/1777771655845-295918_17110318260058724050.webp)
 
 ▲ **Two-Bedroom Villa** 则提供两间独立卧室的配置，同样配有私人泳池与花园，空间更宽裕，适合小家庭或两对朋友同行。如果你带了小孩，要注意泳池与客厅距离较近，需要特别留意安全。
 
@@ -141,7 +141,7 @@ RC Villas 提供两种房型选择：**1 Bedroom Pool Villa** 和 **Two-Bedroom 
 
 最适合**蜜月旅客或伴侣旅行**。私人泳池、户外浴缸、宁静氛围，加上 Spa 服务，整体调性就是浪漫度假。也适合**想住在水明漾核心区域却不想牺牲隐私感的旅客**——如果你想在泳池旁懒一整天，走出门马上就能去吃晚餐，这里完全符合。不太适合携带婴幼儿，因为泳池与客厅距离较近，有住客特别提醒这个安全问题。
 
-![適合族群](https://images.gobaligo.id/images/2026-05/1777772148772-mixcollage-03-may-2026-08-34-am-2619.jpg)
+![适合族群](https://images.gobaligo.id/images/2026-05/1777772148772-mixcollage-03-may-2026-08-34-am-2619.jpg)
 
 ***
 

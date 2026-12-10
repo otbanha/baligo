@@ -115,11 +115,11 @@ Wae Rebo 位于 Manggarai 的 Satar Mese 区，是一座高地传统村落。圆
 
 如果你不想自己一项一项拼，可以直接参考我们整理好的两条路线，从巴厘岛到科莫多一次串好：
 
-![峇里島+科摩多島輕奢五日遊](https://images.gobaligo.id/images/2026-04/1775403013880-573914366_1243124144524262_1616867715591804103_n.jpg)
+![峇里岛+科摩多岛轻奢五日游](https://images.gobaligo.id/images/2026-04/1775403013880-573914366_1243124144524262_1616867715591804103_n.jpg)
 
 > 巴厘岛＋科莫多岛轻奢五日游，[请点我](https://gobaligo.id/zh-cn/blog/bali-komodo-luxury-tour-2026/)
 
-![科摩多＋峇里島雙 AYANA 奢華五日遊](https://images.gobaligo.id/images/2026-07/1785152290007-index.jpg)
+![科摩多＋峇里岛双 AYANA 奢华五日游](https://images.gobaligo.id/images/2026-07/1785152290007-index.jpg)
 
 > 科莫多＋巴厘岛双AYANA奢华五日游，[请点我](https://gobaligo.id/zh-cn/blog/komodo-bali-double-ayana-luxury-tour/)
 

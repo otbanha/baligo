@@ -29,7 +29,7 @@ _srcHash: afe434a51540b832f64740fd5b8e4dd3
 
 根据印尼中央统计局的数据，从2024年1月到7月底，巴厘岛共接待了775万国际游客。中央统计局分配与服务统计副局长Pudji Ismartini表示：“截至2024年7月的外国游客访问量是自2020年以来的最高纪录。”
 
-![峇里島今年之前的國際觀光客人數](https://images.gobaligo.id/vocus/vocus_d81b29ecc544bc3b5de481cb82ab455b.png)
+![峇里岛今年之前的国际观光客人数](https://images.gobaligo.id/vocus/vocus_d81b29ecc544bc3b5de481cb82ab455b.png)
 
 巴厘岛今年之前的国际观光客人数
 

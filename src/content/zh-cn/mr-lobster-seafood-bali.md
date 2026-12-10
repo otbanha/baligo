@@ -19,7 +19,7 @@ originalUrl: 'https://vocus.cc/article/667ff433fd897800017b331e'
 lang: zh-cn
 _srcHash: 093779a4e89df7ced013b4b2ab86fa2f
 ---
-![探索峇里島的美味寶藏：龍蝦先生 Mr. Lobster 海鮮餐廳](https://images.gobaligo.id/vocus/vocus_3dc7be54d646651c0baffd85a2b0e7c2.jpg)
+![探索峇里岛的美味宝藏：龙虾先生 Mr. Lobster 海鲜餐厅](https://images.gobaligo.id/vocus/vocus_3dc7be54d646651c0baffd85a2b0e7c2.jpg)
 
 **先说结论**：龙虾先生 Mr. Lobster 由台湾老板经营，主业是巴厘岛水产批发，因此海鲜**比金巴兰海滩更新鲜**（现捞现煮），主打简单烹调（蒸、煮、烤、煎）保留天然鲜味，品项涵盖龙虾、螃蟹、皮皮虾、石斑鱼等，适合想吃新鲜海鲜又想避开观光区加价的旅客。
 
@@ -53,13 +53,13 @@ _srcHash: 093779a4e89df7ced013b4b2ab86fa2f
 
 ## Mr Lobster 坎古分店（2025/7开幕，目前整修中）
 
-![Mr Lobster Canggu 分店（2025/7開幕，目前整修中）](https://images.gobaligo.id/vocus/vocus_adc8f803a5987f7d3df34ca6da8de9cb.jpg)
+![Mr Lobster Canggu 分店（2025/7开幕，目前整修中）](https://images.gobaligo.id/vocus/vocus_adc8f803a5987f7d3df34ca6da8de9cb.jpg)
 
 位于坎古的南缘，靠近 Café del Mar Beach Club，地址：Jl. Subak sari, tibubeneng, kec. Kuta utara, badung, Bali, 80361
 
 ## Mr Lobster 南湾店（2025/9开幕）
 
-![Mr Lobster 南灣店（2025/9開幕）](https://images.gobaligo.id/vocus/vocus_2f5804e7062fa15e6aa013cbd08fcd74.png)
+![Mr Lobster 南湾店（2025/9开幕）](https://images.gobaligo.id/vocus/vocus_2f5804e7062fa15e6aa013cbd08fcd74.png)
 
 地址：Jl. Pratama No.83, tanjung, Benoa, Kec. Kuta Sel., Kabupaten Badung, Bali 80361
 
@@ -72,7 +72,7 @@ Line：082112341224
 Whatsapp：082112341224
 Facebook: [许炳辉](https://www.facebook.com/hsu.dick.7)
 
-![許老闆的賴QRcode，敬請提前預約！](https://images.gobaligo.id/vocus/vocus_ccad95f653a0e70e8cd36b5e2c6cf845.jpg)
+![许老板的赖QRcode，敬请提前预约！](https://images.gobaligo.id/vocus/vocus_ccad95f653a0e70e8cd36b5e2c6cf845.jpg)
 
 许老板的赖QRcode，敬请提前预约！
 

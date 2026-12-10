@@ -31,7 +31,7 @@ _srcHash: fee0384f69b1563a1130ca4ff78fcb9d
 
 2024年，E Sanctuary Resort Ubud 正式在巴厘岛乌布静谧登场。这家全新五星级度假村，距离乌布热闹市中心仅约5.8公里，地理位置便利却远离喧嚣，让旅人能静心沉浸于热带雨林的悠然氛围中。这座仅有7间精致客房的精品度假村，以现代简约融合巴厘岛传统风格设计，营造出一处身心皆能彻底放松的度假乐园。
 
-![只有七間超大的villa](https://images.gobaligo.id/vocus/vocus_bb36a48039686279ad678c894c34fe9d.jpg)
+![只有七间超大的villa](https://images.gobaligo.id/vocus/vocus_bb36a48039686279ad678c894c34fe9d.jpg)
 
 只有七间超大的别墅
 
@@ -51,9 +51,9 @@ E Sanctuary Resort Ubud 的餐厅设计是一大亮点，整体以 **天然竹�
 
 E Sanctuary Resort 的娱乐设施恰到好处地融合了巴厘岛的热情与静谧氛围。时尚酒吧内提供各式调酒与当地饮品，无论是黄昏时小酌，或与旅人交流，都非常惬意。想寻求更深层的放松？**热水按摩池**与**园区芳疗按摩**绝对不能错过。除此之外，度假村内还拥有设计感十足的花园步道，静心散步之余，也非常适合静坐冥想。
 
-![精緻設計與親切服務，打造貼心的住宿體驗](https://images.gobaligo.id/vocus/vocus_4cfb697244d585954481c0e6cb6cd0ed.jpg)
+![精致设计与亲切服务，打造贴心的住宿体验](https://images.gobaligo.id/vocus/vocus_4cfb697244d585954481c0e6cb6cd0ed.jpg)
 
-![精緻設計與親切服務，打造貼心的住宿體驗](https://images.gobaligo.id/vocus/vocus_9b5de08954c687682d64c816803f1b5a.jpg)
+![精致设计与亲切服务，打造贴心的住宿体验](https://images.gobaligo.id/vocus/vocus_9b5de08954c687682d64c816803f1b5a.jpg)
 
 ***
 
@@ -137,7 +137,7 @@ E Sanctuary Resort 的房价虽然不算高，但无论服务、设施还是整�
 
 ### **「安静的环境」**
 
-![「安靜的環境」](https://images.gobaligo.id/vocus/vocus_f2dc92d1758f24890a3ab700136ffe98.jpg)
+![「安静的环境」](https://images.gobaligo.id/vocus/vocus_f2dc92d1758f24890a3ab700136ffe98.jpg)
 
 地点非常安静，距离乌布市中心约 20 到 30 分钟（即使距离不远，当地人也会用 Grab 接送）。我们入住的私人别墅非常舒适。如果你不喜欢昆虫，建议选择一般酒店，不过说实话，乌布大多数的度假村都有很多昆虫。这里的员工非常友善，整体来说是一间**性价比很高的度假村**。
 
@@ -145,7 +145,7 @@ E Sanctuary Resort 的房价虽然不算高，但无论服务、设施还是整�
 
 ### **「非常棒的住宿体验」**
 
-![「非常棒的住宿體驗」](https://images.gobaligo.id/vocus/vocus_387ed487a9af0154c0a5b51c578ef9ac.jpg)
+![「非常棒的住宿体验」](https://images.gobaligo.id/vocus/vocus_387ed487a9af0154c0a5b51c578ef9ac.jpg)
 
 对我们来说，这次的住宿是一段难忘的体验。我们刚办理入住手续没多久，整个巴厘岛突然大停电，当下差点以为要用泳池水洗澡，幸好不到一小时电力就恢复了。如果你能接受一些小虫子，以及入口稍微不那么便利，我认为这家酒店几乎没有什么缺点。
 
@@ -153,7 +153,7 @@ E Sanctuary Resort 的房价虽然不算高，但无论服务、设施还是整�
 
 ### **「服务超棒」**
 
-![「服務超棒」](https://images.gobaligo.id/vocus/vocus_e492fe2e062f7bcadc152efc4a72a5cc.jpg)
+![「服务超棒」](https://images.gobaligo.id/vocus/vocus_e492fe2e062f7bcadc152efc4a72a5cc.jpg)
 
 这里的服务真的非常出色，员工亲切又乐于助人。
 
@@ -163,7 +163,7 @@ E Sanctuary Resort 的房价虽然不算高，但无论服务、设施还是整�
 
 ## 更多乌布villa介绍
 
-![更多烏布villa介紹](https://images.gobaligo.id/vocus/vocus_a30b2c12d987f7f2f04e8d47f429fb9d.png)
+![更多乌布villa介绍](https://images.gobaligo.id/vocus/vocus_a30b2c12d987f7f2f04e8d47f429fb9d.png)
 
 想要体验梦幻般的度假时光吗？🌴 乌布泳池别墅将带给你极致的奢华与放松！私人泳池、绝美风景、顶级设施，一切只为让你享受最完美的假期。立即点击[这里](/zh-cn/blog/ubud-villa-pool-guide/)，探索更多间我们推荐的乌布泳池别墅独特魅力，开启你的专属度假之旅！✨
 

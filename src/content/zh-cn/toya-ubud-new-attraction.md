@@ -24,7 +24,7 @@ _srcHash: 364aafe9a9b6eb65da60c48460d6e7ea
 ---
 ## **新生态度假村Toya Ubud于巴厘岛乌布开幕，惊艳游客**
 
-![新生態度假村Toya Ubud於峇里島烏布開幕，驚艷遊客](https://images.gobaligo.id/vocus/vocus_f2d953ffaa337ca9f753204ede51ff78.jpg)
+![新生态度假村Toya Ubud于峇里岛乌布开幕，惊艳游客](https://images.gobaligo.id/vocus/vocus_f2d953ffaa337ca9f753204ede51ff78.jpg)
 
 **先讲结论**：Toya Ubud 是 2024 年 11 月试运营、现已正式全面开业的生态公园与度假村，位于德格拉朗 Kenderan 村，距乌布市区与德格拉朗梯田仅数分钟车程，紧邻 17 世纪的 Pura Griya Sakti Manuaba 寺庙与 Manuaba 瀑布，适合喜欢结合自然、文创与灵性体验的旅客安排半日或下午茶行程。
 

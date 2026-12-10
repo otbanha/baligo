@@ -28,11 +28,11 @@ _translateAttempts: 1
 
 舞狮表演是**巴厘岛**新年的重头戏，几乎所有大型商场与度假村都会安排：
 
-![必看民俗表演：舞獅與舞龍（Barongsai）](https://images.gobaligo.id/vocus/vocus_2e647a22175ae6ca92b4d7ecae82447d.jpg)
+![必看民俗表演：舞狮与舞龙（Barongsai）](https://images.gobaligo.id/vocus/vocus_2e647a22175ae6ca92b4d7ecae82447d.jpg)
 
 ### 🏮 2026 巴厘岛酒店春节表演时间表
 
-![2026 峇里島飯店春節表演時間表](https://images.gobaligo.id/vocus/vocus_993aa3285ebffeae0ee54016c25350b0.png)
+![2026 峇里岛饭店春节表演时间表](https://images.gobaligo.id/vocus/vocus_993aa3285ebffeae0ee54016c25350b0.png)
 
 ### 💡 观赏表演小贴士：
 
@@ -54,7 +54,7 @@ _translateAttempts: 1
 
 ## 🍴 精选新春飨宴 (开运年菜)
 
-![精選新春饗宴 (開運年菜)](https://images.gobaligo.id/vocus/vocus_049126344feb3f43d3f4e43323b1203c.jpg)
+![精选新春飨宴 (开运年菜)](https://images.gobaligo.id/vocus/vocus_049126344feb3f43d3f4e43323b1203c.jpg)
 
 **KUTA & LEGIAN**
 
@@ -93,7 +93,7 @@ _translateAttempts: 1
 **乌布**
 
 - [**Capella Ubud**](/zh-cn/blog/capella-ubud-luxury-resort/)：2 月 17 日有传统的「捞鱼生」仪式与结合印尼特色的 Peranakan（土生华人）料理。
-- [**Padma Resort Ubud**](/zh-cn/blog/ubud-resorts-guide/#%E5%B3%87%E9%87%8C%E5%B3%B6%E7%A7%98%E5%A2%83-padma-resort-ubud-%E6%93%81%E6%8A%B1%E5%AF%A7%E9%9D%9C%E8%88%87%E5%A5%A2%E8%8F%AF)：2 月 17 日晚間推出「開運饗宴」，適合喜歡山林幽靜氛圍的遊客。
+- [**Padma Resort Ubud**](/zh-cn/blog/ubud-resorts-guide/#%E5%B3%87%E9%87%8C%E5%B3%B6%E7%A7%98%E5%A2%83-padma-resort-ubud-%E6%93%81%E6%8A%B1%E5%AF%A7%E9%9D%9C%E8%88%87%E5%A5%A2%E8%8F%AF)：2 月 17 日晚间推出「开运飨宴」，适合喜欢山林幽静氛围的游客。
 - [**The Westin Resort & Spa Ubud**](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=10776988) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-17502897/the-westin-ubud-resort-amp-spa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/Taynizj3) **(Tabia Restaurant)**：2月16日晚上6点至10点30分举办「Ubud Lunar Harmony」除夕自助晚餐（每人IDR 588,000++），含舞狮表演。
 
 ## 🗓️ 重要日期提醒

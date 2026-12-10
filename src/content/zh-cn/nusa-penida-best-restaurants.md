@@ -14,7 +14,7 @@ originalUrl: 'https://vocus.cc/article/65348754fd89780001b2a259'
 lang: zh-cn
 _srcHash: 568df6454ec94777d0ca1381809d04c4
 ---
-![佩尼達島美食和碧海藍天：Nusa Penida的Top 10美食餐廳](https://images.gobaligo.id/vocus/vocus_72f1c56bdf6326c2cfb52375320fb1a9.jpg)
+![佩尼达岛美食和碧海蓝天：Nusa Penida的Top 10美食餐厅](https://images.gobaligo.id/vocus/vocus_72f1c56bdf6326c2cfb52375320fb1a9.jpg)
 
 **先说结论**：佩尼达岛美食餐厅首选 **Amok Sunset**（位于西岸Gamat Bay，以夕阳美景闻名），本文精选10家兼具无边泳池、沙滩与夕阳景观的度假风餐厅，适合安排跳岛行程中的悠闲用餐时光。
 
@@ -174,7 +174,7 @@ The Chill Penida也是一家提供植物性素食的海滩俱乐部。餐厅提�
 
 ## Acropora Bar & Restaurant
 
-坐落在一個僻靜的海灣，周圍環繞著茂密的熱帶雨林
+坐落在一个僻静的海湾，周围环绕著茂密的热带雨林
 
 ![Acropora Bar & Restaurant](https://images.gobaligo.id/images/2026-03/1774881274088-collage_maker-21-oct-2023-10-04-pm-1338_.jpg)
 

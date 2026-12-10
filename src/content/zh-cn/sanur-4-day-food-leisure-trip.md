@@ -22,7 +22,7 @@ _srcHash: 7451136035c6e62681c51767773411e0
 ---
 > 以下内容由团友 [Alice Li](https://www.facebook.com/share/p/uSHXdUNFCKBocSnU/) 提供给我们重新编排：
 
-![【峇里島自由行】在Sanur沙努爾的四天三夜：悠閒與美食的完美結合](https://images.gobaligo.id/vocus/vocus_cc64e1db7f67fa3d6f4952004739d88c.jpg)
+![【峇里岛自由行】在Sanur沙努尔的四天三夜：悠闲与美食的完美结合](https://images.gobaligo.id/vocus/vocus_cc64e1db7f67fa3d6f4952004739d88c.jpg)
 
 **先说结论**：沙努尔四天三夜适合安排出海跳岛行程，因**距码头近**可省去早起赶路时间；推荐入住 **Holiday Inn**（每晚约美金 87 元，两床房型适合两大一小），玩水回来也能快速返回休息，兼顾行程效率与住宿舒适度。
 
@@ -61,7 +61,7 @@ https://youtu.be/hdIKOX5wghU
 
 ## 洗衣服务
 
-![這家Sunrise Laundry很讚！Alice Li 提供](https://images.gobaligo.id/vocus/vocus_fa7b6b629f8919a4797b14dbb1bc91ad.jpg)
+![这家Sunrise Laundry很赞！Alice Li 提供](https://images.gobaligo.id/vocus/vocus_fa7b6b629f8919a4797b14dbb1bc91ad.jpg)
 
 这家Sunrise Laundry很赞！Alice Li 提供
 
@@ -73,7 +73,7 @@ https://youtu.be/hdIKOX5wghU
 
 ## 餐厅推荐
 
-![這道錫箔紙包魚很特別！Alice Li 提供](https://images.gobaligo.id/vocus/vocus_e03b6d2764d647365c7e2940b232a769.jpg)
+![这道锡箔纸包鱼很特别！Alice Li 提供](https://images.gobaligo.id/vocus/vocus_e03b6d2764d647365c7e2940b232a769.jpg)
 
 这道锡箔纸包鱼很特别！Alice Li 提供
 

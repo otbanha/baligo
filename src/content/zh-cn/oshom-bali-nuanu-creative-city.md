@@ -43,9 +43,9 @@ _srcHash: 78c7cc36b3ca240d49faeb45057ae913
 
 Oshom Bali 是一间2024年11月开幕的精品旅馆，位于巴厘岛塔巴南（Tabanan）的 Nuanu 创意城市（Nuanu Creative City）内。这座「创意城市」距离著名的水明漾（Seminyak）和坎古（Canggu）不远，融合艺术、文化与可持续发展概念，致力于打造独一无二的度假体验。
 
-![【Canggu住宿推薦】Nuanu Creative City 的精品旅館：Oshom Bali](https://images.gobaligo.id/vocus/vocus_6d35a594e48ed55c23325be3bfd2b672.jpg)
+![【Canggu住宿推荐】Nuanu Creative City 的精品旅馆：Oshom Bali](https://images.gobaligo.id/vocus/vocus_6d35a594e48ed55c23325be3bfd2b672.jpg)
 
-![【Canggu住宿推薦】Nuanu Creative City 的精品旅館：Oshom Bali](https://images.gobaligo.id/vocus/vocus_d37530d8b4a80bca04bb6e451368fab4.jpg)
+![【Canggu住宿推荐】Nuanu Creative City 的精品旅馆：Oshom Bali](https://images.gobaligo.id/vocus/vocus_d37530d8b4a80bca04bb6e451368fab4.jpg)
 
 旅馆背倚悬崖，面朝黑沙海滩，仅有 11 间客房；还拥有七座建于红树林上的树屋、一座盐水泳池与一间精致餐厅。近期还将推出一座粉橘色屋顶酒吧，并规划阅读空间与瑜伽室，为旅人提供更多静心时刻。
 
@@ -55,13 +55,13 @@ Oshom Bali 是一间2024年11月开幕的精品旅馆，位于巴厘岛塔巴南
 
 进入房间时，首先映入眼帘的是印尼传统雕刻大门，内部空间宽敞，甚至是某些公寓的三倍大。
 
-![Oshom 的獨特房型](https://images.gobaligo.id/vocus/vocus_cc8584ee4552bacdcec960a23e800b28.jpg)
+![Oshom 的独特房型](https://images.gobaligo.id/vocus/vocus_cc8584ee4552bacdcec960a23e800b28.jpg)
 
-![Oshom 的獨特房型](https://images.gobaligo.id/vocus/vocus_68529a8c72cd60a0d261cba72455e8c4.jpg)
+![Oshom 的独特房型](https://images.gobaligo.id/vocus/vocus_68529a8c72cd60a0d261cba72455e8c4.jpg)
 
-![Oshom 的獨特房型](https://images.gobaligo.id/vocus/vocus_937b6e19fae497fba17ff000f6a466fa.jpg)
+![Oshom 的独特房型](https://images.gobaligo.id/vocus/vocus_937b6e19fae497fba17ff000f6a466fa.jpg)
 
-![Oshom 的獨特房型](https://images.gobaligo.id/vocus/vocus_106b219a3239c0f3aecc0c6ffc473408.jpg)
+![Oshom 的独特房型](https://images.gobaligo.id/vocus/vocus_106b219a3239c0f3aecc0c6ffc473408.jpg)
 
 房内拥有极简却豪华的设计，配备：
 
@@ -70,7 +70,7 @@ Oshom Bali 是一间2024年11月开幕的精品旅馆，位于巴厘岛塔巴南
 - 全景落地窗：可直接欣赏壮观的海浪景色
 - 智能设备：iPad 控制灯光与窗帘，提升入住便利性
 
-![Oshom 的獨特房型](https://images.gobaligo.id/vocus/vocus_7f77840f495ab79c2c821d21250679bf.jpg)
+![Oshom 的独特房型](https://images.gobaligo.id/vocus/vocus_7f77840f495ab79c2c821d21250679bf.jpg)
 
 ## ✨ 旅馆设计亮点：
 
@@ -90,7 +90,7 @@ Oshom Bali 是一间2024年11月开幕的精品旅馆，位于巴厘岛塔巴南
 
 Oshom Bali 提供巴厘岛传统美食与西式餐点，旅客可在泳池旁的餐厅享受美食。
 
-![餐廳](https://images.gobaligo.id/vocus/vocus_b9eec4d74cfd62c8c277b148014d3ff5.jpg)
+![餐厅](https://images.gobaligo.id/vocus/vocus_b9eec4d74cfd62c8c277b148014d3ff5.jpg)
 
 ### Luna Beach Club
 
@@ -110,7 +110,7 @@ Oshom Bali不仅是一间旅馆，更是一个激发创意与享受宁静的空�
 
 ## 旅客评论
 
-![旅客評論](https://images.gobaligo.id/vocus/vocus_5632ec2b0d5dcd05655cb651afef477b.jpg)
+![旅客评论](https://images.gobaligo.id/vocus/vocus_5632ec2b0d5dcd05655cb651afef477b.jpg)
 
 Oshom Bali 与我曾经体验过的任何度假村都不同。度假村与自然环境的完美融合令人惊叹，您会感觉完全沉浸在这片宁静的环境中，同时还能享受顶级的奢华设施。
 
@@ -118,7 +118,7 @@ Oshom Bali 与我曾经体验过的任何度假村都不同。度假村与自然
 
 Oshom 的每一个细节，从设计到活动，都体现了深思熟虑与创意。这里绝对物超所值，是任何寻求独特且焕发活力之旅的人的必访之地！
 
-![旅客評論](https://images.gobaligo.id/vocus/vocus_df995ffa39a727de8bbf1a4a9ab14d23.jpg)
+![旅客评论](https://images.gobaligo.id/vocus/vocus_df995ffa39a727de8bbf1a4a9ab14d23.jpg)
 
 Oshom Bali 是一个非常美丽且充满美感的地方，我们在这里度过了美好的时光。早餐非常美味，种类丰富，令人印象深刻。工作人员极其友善且乐于助人，总是能及时满足我们的需求。
 

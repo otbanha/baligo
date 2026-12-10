@@ -27,7 +27,7 @@ AYANA度假村是巴厘岛南部金巴兰海岸上一个极具魅力的度假胜
 
 其中，RIMBA是一个适合小资旅客的不错选择，入住这里即可充分享受度假村内所有泳池和设施。而最新盖好的SEGARA，则提供全新的体验，让您享受更加隐私和尊贵的住宿体验。如果您追求更高端的享受，可以考虑入住VILLA，这里是度假村中等级最高的酒店品牌，提供豪华的住宿和服务。
 
-![「鳥」的視頻截圖](https://images.gobaligo.id/vocus/vocus_d19582667193f85945c6fad3b80f21b4.jpg)
+![「鸟」的视频截图](https://images.gobaligo.id/vocus/vocus_d19582667193f85945c6fad3b80f21b4.jpg)
 
 「天堂鸟」的视频截图
 
@@ -37,7 +37,7 @@ AYANA度假村的设施非常丰富，包括14个室外游泳池、2个健身房
 
 如果您打算入住AYANA度假村，建议至少安排两晚的住宿，并在度假村内安排丰富的行程。度假村地域广大，仅仅住上一晚就不足以完全体验所有的设施和活动。在这里，您可以尽情享受泳池、沙滩以及各种精彩的活动，让整个假期都充满乐趣和回忆。
 
-![「鳥」的視頻截圖](https://images.gobaligo.id/vocus/vocus_b68902fc9aa72b0f9db19265bbfdcdbc.png)
+![「鸟」的视频截图](https://images.gobaligo.id/vocus/vocus_b68902fc9aa72b0f9db19265bbfdcdbc.png)
 
 「天堂鸟」的视频截图
 
@@ -61,7 +61,7 @@ https://youtu.be/Y0KW6eo79fU
 
 ## 爆红的 H2O / River Pool
 
-![爆紅的 H2O / River Pool](https://images.gobaligo.id/images/2026-04/1776081381855-pools-beach-ayana-river.jpeg)
+![爆红的 H2O / River Pool](https://images.gobaligo.id/images/2026-04/1776081381855-pools-beach-ayana-river.jpeg)
 
 不同于天堂鸟过去不用排队随意拍的体验，现在视频中提到的 River Pool (H2O Pool) 已经有了新规则：
 

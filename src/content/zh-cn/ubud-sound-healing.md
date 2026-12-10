@@ -19,7 +19,7 @@ lang: zh-cn
 _srcHash: ad27f07ff96627f15f8ced0d1e5240cc
 ---
 
-![烏布的頌缽療癒/音療 Ubud Sound Healing/Singing Bowl Meditation](https://images.gobaligo.id/vocus/vocus_f0c03f764badb198fc2e90c575d202a6.jpg)
+![乌布的颂钵疗愈/音疗 Ubud Sound Healing/Singing Bowl Meditation](https://images.gobaligo.id/vocus/vocus_f0c03f764badb198fc2e90c575d202a6.jpg)
 
 **先说结论**：乌布颂钵疗愈推荐三大场所——**Yoga Barn**（竹制开放式建筑，适合团体课程）、**Pyramids of Chi**（金字塔能量空间，私密客制化疗程）、**Ubud Bodyworks Centre**（结合颂钵与其他巴厘传统疗法），也可通过 Klook 预约新兴工作室，适合想体验声音疗法搭配灵性氛围放松身心的旅客。
 
@@ -56,7 +56,7 @@ _srcHash: ad27f07ff96627f15f8ced0d1e5240cc
 
 在活动开始前或结束后，老师可能会说这些话：
 
-![2. 您只需要聽懂這幾個關鍵單字（指令）](https://images.gobaligo.id/vocus/vocus_a6052ec2cda08abdf74e460afd4e53a8.png)
+![2. 您只需要听懂这几个关键单字（指令）](https://images.gobaligo.id/vocus/vocus_a6052ec2cda08abdf74e460afd4e53a8.png)
 
 ### 3. 注意事项与小建议
 
@@ -72,7 +72,7 @@ _srcHash: ad27f07ff96627f15f8ced0d1e5240cc
 
 ## 💡 参加音疗的小撇步（2026版）
 
-![參加音療的小撇步（2026 版）](https://images.gobaligo.id/vocus/vocus_0637db6806040294fe1d22fd68ddf89f.jpg)
+![参加音疗的小撇步（2026 版）](https://images.gobaligo.id/vocus/vocus_0637db6806040294fe1d22fd68ddf89f.jpg)
 
 - **穿着建议：** 请穿着**舒适、宽松且保暖**的衣服。虽然巴厘岛很热，但音疗时身体静止不动，且室内通常有风扇，躺久了会冷（加上入睡后体温会下降），记得盖上现场提供的毯子。
 - **淡季优势：** 淡季参加这类课程，原本可能挤满30人的教室，可能只有10人。空间变大、干扰减少，你更能深刻感受到颂钵震动的波长。

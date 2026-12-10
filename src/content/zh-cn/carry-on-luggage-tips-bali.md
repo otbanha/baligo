@@ -24,7 +24,7 @@ originalUrl: 'https://vocus.cc/article/679aca0dfd89780001f4c434'
 lang: zh-cn
 _srcHash: e5b6a603bea28930b5b578277c1054f8
 ---
-![空姐沒告訴你的隨身行李祕辛：登機箱挑選建議、上方行李架放置禮儀與必備清單](https://images.gobaligo.id/vocus/vocus_49316950dc7a762a8401be7816d1dd28.jpg)
+![空姐没告诉你的随身行李秘辛：登机箱挑选建议、上方行李架放置礼仪与必备清单](https://images.gobaligo.id/vocus/vocus_49316950dc7a762a8401be7816d1dd28.jpg)
 
 **先讲结论**：登机箱常被要求托运的关键是**「重量」而非「体积」**超标，选购时务必确认航空公司重量上限；行动电源与液体规定也各有限制，建议出发前对照清单准备，并事先了解上方行李架摆放礼仪（重物先放、避免占用他人空间），提升登机顺畅度。
 

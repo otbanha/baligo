@@ -25,7 +25,7 @@ _srcHash: 40d59ef795c1434d70120eaab488074c
 
 是的，你没看错！根据最新研究，巴厘岛正式成为世界上最让新婚夫妇忍不住拍照分享的蜜月地点，在Instagram上的相关标签数量远远超过了梦幻的马尔代夫和浪漫之都巴黎。
 
-![峇里島擊敗馬爾地夫和巴黎，成為全球最佳拍美照蜜月勝地！](https://images.gobaligo.id/vocus/vocus_b0e6626d2941dbb7de99da8690e604a9.jpg)
+![峇里岛击败马尔地夫和巴黎，成为全球最佳拍美照蜜月胜地！](https://images.gobaligo.id/vocus/vocus_b0e6626d2941dbb7de99da8690e604a9.jpg)
 
 ## 数据会说话：巴厘岛的压倒性胜利
 
@@ -36,7 +36,7 @@ Resorts Collection机构于2025年10月进行的一项研究显示，巴厘岛�
 
 这项研究基于Tripadvisor和Condé Nast Traveller推荐的50个目的地，并统计了三种格式的主题标签：#honeymooninbali、#honeymoonbali和#balihoneymoon，从而确定了新婚夫妇最常自拍的地点。
 
-![數據會說話：峇里島的壓倒性勝利](https://images.gobaligo.id/vocus/vocus_b95d67832c82493c4d8a3e06e2b365e9.jpg)
+![数据会说话：峇里岛的压倒性胜利](https://images.gobaligo.id/vocus/vocus_b95d67832c82493c4d8a3e06e2b365e9.jpg)
 
 ## 全球最「Instagrammable」蜜月目的地前五名
 
@@ -50,7 +50,7 @@ Resorts Collection机构于2025年10月进行的一项研究显示，巴厘岛�
 
 巴厘岛不仅领先，更是取得了压倒性的胜利。这一切绝非偶然，因为岛上的每个角落都美得像一张完美的明信片。
 
-![為什麼峇里島如此迷人？](https://images.gobaligo.id/vocus/vocus_4f6891bd23f289ac7363806b18cebe9a.jpg)
+![为什么峇里岛如此迷人？](https://images.gobaligo.id/vocus/vocus_4f6891bd23f289ac7363806b18cebe9a.jpg)
 
 在一天之内，你可以：
 
@@ -83,7 +83,7 @@ Resorts Collection机构于2025年10月进行的一项研究显示，巴厘岛�
 
 奖项创始人Graham Cooke在声明中强调：「我们很荣幸在香港——世界上最充满活力的城市之一——举办『2025年亚洲及大洋洲』颁奖典礼。今天，我们表彰该地区旅游业的最佳代表，而巴厘岛再次证明了浪漫与品质可以并存。」
 
-![雙喜臨門：峇里島同時榮獲亞洲最佳浪漫目的地](https://images.gobaligo.id/vocus/vocus_47eb74438ba5af076a715638d8a30b9f.jpg)
+![双喜临门：峇里岛同时荣获亚洲最佳浪漫目的地](https://images.gobaligo.id/vocus/vocus_47eb74438ba5af076a715638d8a30b9f.jpg)
 
 {{block:蜜月}}
 

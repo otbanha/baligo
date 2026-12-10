@@ -29,7 +29,7 @@ _srcHash: 1df6f4d04d1cd55121a2ba84519728c2
 
 Kleo Seminyak 是 JdV by Hyatt 品牌在东南亚的首个骄傲呈现，2025年7月开始运营，坐落在活力四射的水明漾区域，成为当地最具话题性的住宿之一。
 
-![【凱悅JdV插旗峇里島】2025/07新飯店 Kleo Seminyak](https://images.gobaligo.id/vocus/vocus_bd8bb7aac4749701f20259e706c43985.jpg)
+![【凯悦JdV插旗峇里岛】2025/07新饭店 Kleo Seminyak](https://images.gobaligo.id/vocus/vocus_bd8bb7aac4749701f20259e706c43985.jpg)
 
 **JdV by Hyatt** 是凯悦酒店集团（Hyatt Hotels Corporation）旗下的精品生活方式酒店品牌，全名来自法文 **“Joie de Vivre”**，意思是「生命的喜悦」。
 
@@ -53,7 +53,7 @@ Kleo Seminyak 主打「精品度假＋社交空间」的结合，提供：
 
 - **健身房与 Spa**：适合在旅途中维持运动习惯或放松身心。
 
-![設施](https://images.gobaligo.id/vocus/vocus_427a513c20ffd59336421ba5d1987b39.jpg)
+![设施](https://images.gobaligo.id/vocus/vocus_427a513c20ffd59336421ba5d1987b39.jpg)
 
 - **24 小时前台、免费 Wi-Fi、机场接送服务（额外付费）、婴儿床（可应要求提供）**。
 

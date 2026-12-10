@@ -43,25 +43,25 @@ Yi Chen Lai 提供
 
 接着晚上我们便直接前往乌布入住【The Ambengan Villas Ubud by Pramana Villas】，这间Villa我大推五星推荐！🌟🌟🌟🌟🌟
 
-![Day 1：海灘夕陽、烏布山林，我們來了！](https://images.gobaligo.id/images/2026-03/1774360355434-69f2625bca68d359eae19ce16c2cd065.jpeg)
+![Day 1：海滩夕阳、乌布山林，我们来了！](https://images.gobaligo.id/images/2026-03/1774360355434-69f2625bca68d359eae19ce16c2cd065.jpeg)
 
-![Day 1：海灘夕陽、烏布山林，我們來了！](https://images.gobaligo.id/images/2026-03/1774360355995-71f8d2ec8c6bf42b8cee817a6fd4c008.jpeg)
+![Day 1：海滩夕阳、乌布山林，我们来了！](https://images.gobaligo.id/images/2026-03/1774360355995-71f8d2ec8c6bf42b8cee817a6fd4c008.jpeg)
 
-![Day 1：海灘夕陽、烏布山林，我們來了！](https://images.gobaligo.id/images/2026-03/1774360356536-182f722c4b1530a8093ee637063ad49a.jpeg)
+![Day 1：海滩夕阳、乌布山林，我们来了！](https://images.gobaligo.id/images/2026-03/1774360356536-182f722c4b1530a8093ee637063ad49a.jpeg)
 
-![Day 1：海灘夕陽、烏布山林，我們來了！](https://images.gobaligo.id/images/2026-03/1774360357094-548958744.jpg)
+![Day 1：海滩夕阳、乌布山林，我们来了！](https://images.gobaligo.id/images/2026-03/1774360357094-548958744.jpg)
 
-![Day 1：海灘夕陽、烏布山林，我們來了！](https://images.gobaligo.id/images/2026-03/1774360357561-558872149.jpg)
+![Day 1：海滩夕阳、乌布山林，我们来了！](https://images.gobaligo.id/images/2026-03/1774360357561-558872149.jpg)
 
-![Day 1：海灘夕陽、烏布山林，我們來了！](https://images.gobaligo.id/images/2026-03/1774360357977-558872169.jpg)
+![Day 1：海滩夕阳、乌布山林，我们来了！](https://images.gobaligo.id/images/2026-03/1774360357977-558872169.jpg)
 
-![Day 1：海灘夕陽、烏布山林，我們來了！](https://images.gobaligo.id/images/2026-03/1774360358349-562314643.jpg)
+![Day 1：海滩夕阳、乌布山林，我们来了！](https://images.gobaligo.id/images/2026-03/1774360358349-562314643.jpg)
 
-![Day 1：海灘夕陽、烏布山林，我們來了！](https://images.gobaligo.id/images/2026-03/1774360358805-562314653.jpg)
+![Day 1：海滩夕阳、乌布山林，我们来了！](https://images.gobaligo.id/images/2026-03/1774360358805-562314653.jpg)
 
-![Day 1：海灘夕陽、烏布山林，我們來了！](https://images.gobaligo.id/images/2026-03/1774360359319-c9c19c0e48144c9e42c8f5cdd5656c7a.jpeg)
+![Day 1：海滩夕阳、乌布山林，我们来了！](https://images.gobaligo.id/images/2026-03/1774360359319-c9c19c0e48144c9e42c8f5cdd5656c7a.jpeg)
 
-![Day 1：海灘夕陽、烏布山林，我們來了！](https://images.gobaligo.id/images/2026-03/1774360359884-d239345d1540ed321f9c749ed1a4279b.jpeg)
+![Day 1：海滩夕阳、乌布山林，我们来了！](https://images.gobaligo.id/images/2026-03/1774360359884-d239345d1540ed321f9c749ed1a4279b.jpeg)
 
 收录在 [乌布20间令人惊艳的巴厘岛villa](/zh-cn/blog/ubud-villa-pool-guide/)
 
@@ -127,7 +127,7 @@ Yi Chen Lai 提供
 
 Yi Chen Lai 提供
 
-![Yi Chen Lai 提供, 最左邊那一位就是 Jimmi](https://images.gobaligo.id/vocus/vocus_5f515baa4c24ad7a411a74fb92364d01.jpg)
+![Yi Chen Lai 提供, 最左边那一位就是 Jimmi](https://images.gobaligo.id/vocus/vocus_5f515baa4c24ad7a411a74fb92364d01.jpg)
 
 Yi Chen Lai 提供, 最左边那一位就是 Jimmi
 
@@ -144,7 +144,7 @@ Yi Chen Lai 提供, 最左边那一位就是 Jimmi
 
 看完日出后，我们接着来到超人气的【Montana Del Cafe】，这间咖啡厅主打火山景观，视野辽阔，一边喝着热拿铁、一边欣赏巴杜尔火山的壮丽山景，根本就是身心灵的三重享受！
 
-![網路圖/Yi Chen Lai 提供](https://images.gobaligo.id/vocus/vocus_9ba541b48258bce06c20876512ae3420.jpg)
+![网路图/Yi Chen Lai 提供](https://images.gobaligo.id/vocus/vocus_9ba541b48258bce06c20876512ae3420.jpg)
 
 网络图/Yi Chen Lai 提供
 
@@ -162,7 +162,7 @@ Yi Chen Lai 提供
 
 我们也租了飘逸长裙搭配，租金是 **37万印尼盾（约22美元）**，虽然有点小贵，但照片真的美到炸裂～尤其当秋千荡出去的瞬间，背后就是整片梯田，仿佛自己变成旅游杂志封面人物 😍
 
-![德哥拉朗梯田 & 網美鞦韆](https://images.gobaligo.id/vocus/vocus_6ad3a7d83fdef931866103201d21e5d3.jpg)
+![德哥拉朗梯田 & 网美秋千](https://images.gobaligo.id/vocus/vocus_6ad3a7d83fdef931866103201d21e5d3.jpg)
 
 https://youtu.be/e1QnJGYvL0U
 
@@ -343,7 +343,7 @@ Klook 提供了多种选择，包括探访Nusa Penida著名景点的行程，以
 
 Jimmi 不收订金，**采「彼此信任制」**，但也因为如此，他的行程真的很快被订满！**想找他，请务必提前预约，千万不要放鸟喔～**
 
-![Jimmi聯絡方式，加Line請掃QRcode](https://images.gobaligo.id/vocus/vocus_c884e0cdbf8e3416c468b9ad69eb0fe8.png)
+![Jimmi联络方式，加Line请扫QRcode](https://images.gobaligo.id/vocus/vocus_c884e0cdbf8e3416c468b9ad69eb0fe8.png)
 
 Jimmi联系方式，加Line请扫QRcode
 
@@ -357,7 +357,7 @@ Jimmi联系方式，加Line请扫QRcode
 
 您觉得 [Yi Chen Lai](https://www.facebook.com/share/p/1AUuB62LBX/) 他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程喔！
 
-![完美結尾：找對司機，整趟旅程順順順！](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
+![完美结尾：找对司机，整趟旅程顺顺顺！](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
 
 点击这里观看更多巴厘岛精彩游记
 

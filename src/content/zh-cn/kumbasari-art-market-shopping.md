@@ -25,7 +25,7 @@ lang: zh-cn
 _srcHash: 34db7df6c8b1b24afeba69b4785ca22c
 ---
 
-![巴里島旅遊購物哪裡最便宜？巴里島購物推薦｜峇里島自由行行程｜巴里島最大藝術批發市場 Kumbasri Art Marke](https://images.gobaligo.id/vocus/vocus_8ffdd23b3ea35924d1c2b50895d7406d.jpg)
+![巴里岛旅游购物哪里最便宜？巴里岛购物推荐｜峇里岛自由行行程｜巴里岛最大艺术批发市场 Kumbasri Art Marke](https://images.gobaligo.id/vocus/vocus_8ffdd23b3ea35924d1c2b50895d7406d.jpg)
 
 **先讲结论**：巴厘岛买纪念品最便宜的地方是登巴萨的 **Kumbasari Art Market**——全岛最大的**批发**艺术市场（批发价比观光区零售便宜一大截），手工艺品、画作、雕塑、服饰通通有，每天营业到**下午 5 点收摊**。顺路可搭配一旁的 Taman Kumbasari 河滨公园与傍晚的 **Pasar Kreneng 夜市**（全岛最大夜市）排成一日购物行程。
 
