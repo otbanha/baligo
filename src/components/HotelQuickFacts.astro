@@ -135,10 +135,10 @@ const heading = rows.length === 1 ? t.single : t.multi(rows.length);
             {rows.map(r => (
               <tr>
                 <th scope="row">{r.h.name}</th>
-                <td>{r.area ?? '—'}</td>
-                <td>{r.stars ?? '—'}</td>
-                <td>{r.rating ?? '—'}</td>
-                {anyPrice && <td>{r.price ?? '—'}</td>}
+                <td data-label={t.area}>{r.area ?? '—'}</td>
+                <td data-label={t.stars}>{r.stars ?? '—'}</td>
+                <td data-label={t.rating}>{r.rating ?? '—'}</td>
+                {anyPrice && <td data-label={t.price}>{r.price ?? '—'}</td>}
                 <td><a href={agodaUrl(r.h.id)} target="_blank" rel="sponsored noopener">{t.check}</a></td>
               </tr>
             ))}
@@ -202,5 +202,18 @@ const heading = rows.length === 1 ? t.single : t.multi(rows.length);
     overflow: hidden;
     white-space: nowrap;
     border: 0;
+  }
+
+  /* 手機：表格改成一張張卡片，不需要左右捲動 */
+  @media (max-width: 640px) {
+    .hotel-facts-table { min-width: 0 !important; width: 100%; font-size: 0.92em; }
+    .hotel-facts-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .hotel-facts-table tbody, .hotel-facts-table tr, .hotel-facts-table th, .hotel-facts-table td { display: block; width: 100%; box-sizing: border-box; }
+    .hotel-facts-table tbody tr { margin: 0 0 0.8em; padding: 0.4em 0.9em 0.5em; background: #fff; border: 1px solid rgba(10,61,107,0.14); border-radius: 10px; }
+    .hotel-facts-table tbody tr:nth-child(even) { background: #fff; }
+    .hotel-facts-table tbody th { padding: 0.45em 0 0.5em; margin-bottom: 0.2em; border-bottom: 1px solid rgba(10,61,107,0.12); font-size: 1.04em; white-space: normal; }
+    .hotel-facts-table tbody td { display: flex; justify-content: space-between; align-items: baseline; gap: 1em; padding: 0.4em 0; border-bottom: 1px dashed rgba(10,61,107,0.1); text-align: right; white-space: normal; }
+    .hotel-facts-table tbody td::before { content: attr(data-label); flex: 0 0 auto; max-width: 42%; text-align: left; font-size: 0.85em; font-weight: 600; color: #777; }
+    .hotel-facts-table tbody td:last-child { border-bottom: none; }
   }
 </style>

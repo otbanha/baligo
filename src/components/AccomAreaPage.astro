@@ -156,7 +156,7 @@ const breadcrumbSchema = {
         <section>
           <h2>{t.hotelsH(aLabel)}</h2>
           <div class="tbl-scroll">
-            <table>
+            <table class="stack">
               <thead>
                 <tr>
                   <th scope="col">{t.cols.hotel}</th><th scope="col">{t.cols.stars}</th>
@@ -168,11 +168,11 @@ const breadcrumbSchema = {
                 {hotelRows.map(r => (
                   <tr>
                     <th scope="row">{r.h.name}</th>
-                    <td>{r.h.stars ? `${r.h.stars}★` : '—'}</td>
-                    <td>{r.h.rating}/10{r.h.reviews ? ` (${r.h.reviews.toLocaleString('en-US')} ${t.reviews})` : ''}</td>
-                    <td>{offerValidUntil(r.h) ? `${money(r.h)}${t.night}` : '—'}</td>
-                    <td><a href={`${blogBase}/${r.slug}/`}>{t.viewArticle}</a></td>
-                    <td><a href={agodaUrl(r.h.id)} rel="sponsored noopener" target="_blank">{t.checkRates}</a></td>
+                    <td data-label={t.cols.stars}>{r.h.stars ? `${r.h.stars}★` : '—'}</td>
+                    <td data-label={t.cols.rating}>{r.h.rating}/10{r.h.reviews ? ` (${r.h.reviews.toLocaleString('en-US')} ${t.reviews})` : ''}</td>
+                    <td data-label={t.cols.price}>{offerValidUntil(r.h) ? `${money(r.h)}${t.night}` : '—'}</td>
+                    <td data-label={t.cols.article}><a href={`${blogBase}/${r.slug}/`}>{t.viewArticle}</a></td>
+                    <td data-label={t.cols.check}><a href={agodaUrl(r.h.id)} rel="sponsored noopener" target="_blank">{t.checkRates}</a></td>
                   </tr>
                 ))}
               </tbody>
@@ -258,5 +258,18 @@ const breadcrumbSchema = {
   .chips b { margin-left: 0.25em; color: #b8860b; }
   .back { text-align: center; margin-top: 2.5em; }
   .back a { font-size: 0.9em; color: var(--ocean, #0a3d6b); text-decoration: none; border-bottom: 1px dashed rgba(10,61,107,0.3); padding-bottom: 2px; }
+
+  /* 手機：表格改成一張張卡片，不需要左右捲動 */
+  @media (max-width: 640px) {
+    .stack { min-width: 0 !important; width: 100%; font-size: 0.92em; }
+    .stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .stack tbody, .stack tr, .stack th, .stack td { display: block; width: 100%; box-sizing: border-box; }
+    .stack tbody tr { margin: 0 0 0.8em; padding: 0.4em 0.9em 0.5em; background: #fff; border: 1px solid rgba(10,61,107,0.14); border-radius: 10px; }
+    .stack tbody tr:nth-child(even) { background: #fff; }
+    .stack tbody th { padding: 0.45em 0 0.5em; margin-bottom: 0.2em; border-bottom: 1px solid rgba(10,61,107,0.12); font-size: 1.04em; white-space: normal; }
+    .stack tbody td { display: flex; justify-content: space-between; align-items: baseline; gap: 1em; padding: 0.4em 0; border-bottom: 1px dashed rgba(10,61,107,0.1); text-align: right; white-space: normal; }
+    .stack tbody td::before { content: attr(data-label); flex: 0 0 auto; max-width: 42%; text-align: left; font-size: 0.85em; font-weight: 600; color: #777; }
+    .stack tbody td:last-child { border-bottom: none; }
+  }
   @media (max-width: 600px) { h1 { font-size: 1.4em; } .art img { width: 56px; height: 42px; } }
 </style>
