@@ -3,7 +3,7 @@ title: 【2027 峇里島交通公告】7月1日起包車價格調整通知：司
 slug: bali-car-charter-rates-2026
 description: >-
   Pengumuman resmi dari tim driver lokal Bali. Mulai 1 Juli 2027, harga layanan
-  sewa mobil keliling pulau akan mengalami penyesuaian kecil. Artikel ini
+  sewa mobil di seluruh pulau akan mengalami penyesuaian kecil. Artikel ini
   mengungkapkan secara lengkap harga terbaru untuk berbagai tipe kendaraan
   (5-seater worth it, ruang lega nyaman, bus grup), biaya overtime, dan detail
   biaya tambahan antar zona.
@@ -30,64 +30,64 @@ shuffle_h2: false
 embeds: []
 lang: id
 _srcHash: PENDING_RETRY_ea15cfcfebc3b63b65c5bd0dcdfebddb
-_translateAttempts: 1
+_translateAttempts: 2
 ---
 **Kesimpulan dulu ya**: Mulai 1 Juli 2026 (berlaku untuk perjalanan setelah tanggal itu), harga sewa mobil di Bali **tetap sama**, cuma ditambah biaya 'subsidi bensin' tetap per trip — **setengah hari IDR 50.000, seharian IDR 100.000**. Tujuannya biar tamu yang sewa jarak pendek atau antar-jemput bandara nggak kena dampak kenaikan harga, dan kalau harga bensin turun nanti, subsidi ini bisa fleksibel diturunin juga.
 
-### 📢 Pengumuman dari Tim Driver Bali: Penyesuaian Harga Sewa Mobil (Berlaku Mulai 1 Juli 2026)
+### 📢 Pengumuman dari Tim Driver Bali: Penyesuaian Harga Sewa Mobil dengan Driver (Berlaku Mulai 1 Juli 2026)
 
 > Kami putuskan: tarif kendaraan tetap, setiap perjalanan dikenakan biaya tambahan bahan bakar – tetap melayani kalian semua
 
 Halo, para traveler!
 
-Kami adalah sekelompok driver yang menyediakan layanan sewa mobil di Bali. Beberapa tahun ini, **Rupiah terus melemah**, ditambah **harga minyak global yang terus naik**, biaya bensin harian, perawatan mobil, bahkan biaya hidup kami jadi semakin berat. Setelah diskusi dan musyawarah bersama, kami memutuskan mulai **1 Juli 2026** untuk menerapkan sistem **
+Kami adalah sekumpulan driver yang menyediakan layanan sewa mobil (private driver) di Bali. Beberapa tahun belakangan ini, **nilai Rupiah terus melemah**, ditambah **harga minyak dunia yang naik terus**, bensin, perawatan mobil, bahkan biaya hidup sehari-hari jadi berat banget buat kami. Setelah diskusi bareng dan saling ngobrol, kami mutusin mulai **1 Juli 2026** bakal pakai sistem **
 
-Kami nggak mau langsung naikin harga asli sewa mobil, karena itu nggak adil buat tamu yang pakai jarak pendek atau jemput bandara. Lagian kalau nanti harga bensin turun, repot lagi kalau harus nurunin harga. Jadi, ini cara paling pas buat jaga **beban semua orang** dan **penghidupan kami**.
+Kami nggak mau langsung naikin harga asli sewa mobil, karena itu nggak adil buat tamu yang sewa jarak pendek atau antar-jemput bandara. Lagian kalau nanti harga bensin turun, bakal repot kalau harus nurunin lagi. Jadi, ini cara paling pas buat **jaga beban semua orang** dan **penghidupan kita**.
 
 ***
 
 ## 🔁 Sistem Tarif Baru (Hasil Kesepakatan Bersama Para Sopir)
 
-- **Harga Sewa Mobil** : Tetap sama (sama seperti daftar harga yang diumumkan sebelumnya)
-- **Setiap perjalanan dikenakan biaya tambahan 'Subsidi BBM'** : tarif tetap berdasarkan durasi sewa mobil
-- **Total biaya** = Harga sewa awal + Subsidi BBM
+- **Harga sewa mobil**：Tetap sama (sama seperti daftar harga yang diumumkan sebelumnya)
+- **Setiap perjalanan dikenakan biaya tambahan «Subsidi BBM»**: tarif tetap berdasarkan durasi sewa mobil
+- **Total biaya** = Harga sewa mobil awal + Subsidi BBM
 
-> Dengan cara ini, kamu tetap bisa lihat tarif asli kendaraan, dan kami bisa subsidi bensin yang memang lagi mahal.
+> Dengan cara ini, kamu tetap bisa melihat biaya awal perjalanan dengan jelas, dan kami bisa menutupi kenaikan harga BBM yang sebenarnya.
 
 ![新的收費方式（由司機們共同決定）](https://images.gobaligo.id/images/2026-06/1781345800282-mixcollage-13-jun-2026-05-13-pm-5945.jpg)
 
-## 📅 Tanggal Berlaku & Yang Terkena Dampak
+## 📅 Tanggal Berlaku & Siapa yang Terkena
 
 - **Mulai berlaku**: 1 Juli 2026
-- **Yang terkena dampak**: Semua pemesanan dengan **tanggal keberangkatan mulai 1 Juli 2026 (termasuk)**
+- **Berlaku untuk**: Semua pemesanan dengan **tanggal keberangkatan pada atau setelah 1 Juli 2026**
 
 ***
 
-## ❓ Kenapa pake 'Subsidi BBM' bukan langsung naikin harga?
+## ❓ Kenapa pakai «Subsidi BBM» bukan langsung naikkan harga?
 
 Karena:
 
-- Kalau langsung naikin harga dasar, semua trip kena dampaknya (termasuk yang cuma perjalanan pendek atau ke bandara), nggak adil buat mereka.
-- Harga bensin bisa aja turun nanti, pakai sistem subsidi lebih fleksibel. Kalau harga bensin turun, kami juga bisa turunkan atau hapus subsidi ini.
-- **Ini kesepakatan mayoritas di grup driver kami** – transparan, simpel, dan semua oke.
-- Sewa mobil setengah hari: subsidi bensin 50,000; sewa mobil sehari penuh: subsidi bensin 100,000
+- Kalau langsung naikkan harga dasar, semua perjalanan kena dampak (termasuk yang cuma jarak pendek, ke bandara aja), nggak adil buat mereka.
+- Harga BBM bisa turun lagi nanti. Pakai sistem subsidi lebih fleksibel — kalau harga BBM turun, kami bisa turunkan atau hapus subsidi ini.
+- **Ini kesepakatan mayoritas di grup supir kami** – transparan, simpel, dan semua orang oke. 
+- Sewa mobil setengah hari: tambahan bensin 50,000; sewa mobil sehari penuh: tambahan bensin 100,000
 
 ***
 
-## 📌 Info Sewa Mobil & Rekomendasi Driver
+## 📌 Panduan Sewa Mobil & Rekomendasi Supir
 
 - Untuk info detail soal sewa mobil (termasuk apa aja, tips, perhitungan overtime), cek 👉[**di sini**](/id/blog/bali-private-car-hire-guide/)
-- Daftar driver yang paling sering direkomendasikan sama anggota grup beserta kontaknya, cek 👉[**di sini**](/id/blog/bali-private-car-drivers-guide/)
+- Daftar supir rekomendasi dan kontak mereka yang paling sering direkomendasikan anggota grup, cek 👉[**di sini**](/id/blog/bali-private-car-drivers-guide/)
 
 ***
 
 ## 🙏 Makasih Banget Atas Pengertiannya
 
-Kami sadar biaya tambahan ini bakal nambah pengeluaran kamu, tapi nilai tukar rupiah udah anjlok banget dan harga bensin naik berkali-kali. Kami tetap pengen kasih **mobil bersih, nyetir aman, dan pelayanan ramah** buat nemenin kamu jalan-jalan di Bali.
+Kami sadar biaya tambahan ini bakal nambah pengeluaran kamu, tapi nilai tukar Rupiah udah anjlok banget dan harga bensin naik berkali-kali. Kami tetap ingin kasih pelayanan terbaik dengan **mobil bersih, nyetir aman, dan pelayanan ramah** selama kamu liburan di Bali.
 
-Kalau ada pertanyaan, langsung aja chat driver yang kamu kenal, kami siap bantu jawab.
+Kalau ada pertanyaan, langsung aja chat supir yang kamu kenal, kami siap bantu jawab.
 
 **Makasih ya, sampai ketemu di Bali!** 🌴
 
-—— Hormat kami, para driver sewa mobil Bali
+—— Dari para supir sewa mobil di Bali
 _13 Juni 2026_

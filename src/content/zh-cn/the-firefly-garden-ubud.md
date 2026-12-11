@@ -22,8 +22,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_acc84e91c5ed724c93e3e9a11109338d.jpg'
 originalUrl: 'https://vocus.cc/article/68aa8849fd8978000171256a'
 lang: zh-cn
-_srcHash: PENDING_RETRY_c90985512cebef611e00234275dcce3f
-_translateAttempts: 1
+_srcHash: c90985512cebef611e00234275dcce3f
 ---
 
 ## 巴厘岛萤火虫花园荣获生态旅游大奖
@@ -34,11 +33,11 @@ _translateAttempts: 1
 
 ## 保育与旅游并行的典范
 
-![保育与旅游并行的典范](https://images.gobaligo.id/vocus/vocus_3d7022976ea005fa26f775014ebf0974.jpg)
+![保育與旅遊並行的典範](https://images.gobaligo.id/vocus/vocus_3d7022976ea005fa26f775014ebf0974.jpg)
 
-![保育与旅游并行的典范](https://images.gobaligo.id/vocus/vocus_8d0cf183d7ade2531fe06e968399fcc4.jpg)
+![保育與旅遊並行的典範](https://images.gobaligo.id/vocus/vocus_8d0cf183d7ade2531fe06e968399fcc4.jpg)
 
-萤火虫被视为环境健康的生物指标，对污染极为敏感。花园内设有小型实验室，专注研究萤火虫的繁殖、生命周期与行为，同时推广有机农业，减少化学农药使用。管理者瓦尔迪卡（Wayan Wardika）更希望通过与农民合作，将萤火虫的活动半径扩大至2公里，需要27公顷的农地才能达成此目标。
+萤火虫被视为环境健康的生物指标，对污染极为敏感。花园内设有小型实验室，专注研究萤火虫的繁殖、生命周期与行为，同时推广有机农业，减少化学农药使用。管理者瓦尔迪卡（Wayan Wardika）更希望透过与农民合作，将萤火虫的活动半径扩大至2公里，需要27公顷的农地才能达成此目标。
 
 ***
 
@@ -51,7 +50,7 @@ _translateAttempts: 1
 ## 游客体验：自然与浪漫兼具
 
 - **萤火虫夜间导览**：仅需10万印尼盾，游客可在星空下欣赏萤火虫飞舞，并享用当地茶饮与炸木薯点心。
-- **浪漫晚餐套餐**：每对情侣50万印尼盾，包含萤火虫导览、专属浪漫餐桌，以及精致的在地料理。
+- **浪漫晚餐套装**：每对情侣50万印尼盾，包含萤火虫导览、专属浪漫餐桌，以及精致的在地料理。
 
 这些体验让游客在享受自然之美的同时，也支持了保育计划。
 
@@ -78,13 +77,13 @@ https://www.instagram.com/reel/DXzBTiWSwj-/?utm_source=ig_web_copy_link&igsh=NTc
 
 位于乌布附近的塔罗村，距离市区不远，是一处当地人经营的生态旅游景点。
 
-### 2. 为什么萤火虫保护很重要？
+### 2. 为什么萤火虫保育很重要？
 
 萤火虫对污染极度敏感，其存在象征生态系统的健康与平衡。
 
 ### 3. 花园的游客体验有哪些？
 
-主要包括夜间萤火虫导览、浪漫晚餐套餐，以及有机农园参观体验。
+主要包括夜间萤火虫导览、浪漫晚餐套装，以及有机农园参观体验。
 
 ### 4. 门票价格是多少？
 
