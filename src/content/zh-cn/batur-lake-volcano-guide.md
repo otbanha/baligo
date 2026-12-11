@@ -23,16 +23,15 @@ tags:
 heroImage: 'https://images.gobaligo.id/images/2026-06/1781677272545-batur_lake.jpg'
 originalUrl: 'https://vocus.cc/article/68e786abfd89780001c1b9b7'
 lang: zh-cn
-_srcHash: PENDING_RETRY_37a8eaa5bb2564ab77f1f15bac7ff8b4
-_translateAttempts: 1
+_srcHash: 37a8eaa5bb2564ab77f1f15bac7ff8b4
 ---
 <a href="/map/kintamani/" style="display:block;background:linear-gradient(135deg,#ff6b35,#f7c948,#2ec4b6);color:#fff;font-size:1.1rem;font-weight:700;text-align:center;padding:14px 20px;border-radius:12px;text-decoration:none;margin-bottom:24px;letter-spacing:0.03em;box-shadow:0 4px 16px rgba(0,0,0,0.18);">🗺️ 金塔马尼 × 巴杜尔火山 互动地图 ── 景点、咖啡厅、温泉一图掌握 →</a>
 
 ## **壮丽与静谧共存的巴杜尔火山湖**
 
-![壮丽与静谧共存的巴杜尔火山湖](https://images.gobaligo.id/vocus/vocus_a5e37e35b2726428b7743348685d03c0.jpg)
+![壯麗與靜謐共存的巴杜爾火山湖](https://images.gobaligo.id/vocus/vocus_a5e37e35b2726428b7743348685d03c0.jpg)
 
-**先说结论**：巴杜尔火山湖位于金塔马尼，湖面海拔约 **1,000 米**，除了知名的巴杜尔火山日出徒步，湖畔还有较少人知道的 **Pura Segara Ulun Danu Batur 水神庙**（有别于布拉坦湖那座知名水神庙），适合安排结合日出徒步、游船、湖景咖啡厅与火山温泉的一日包车行程。
+**先讲结论**：巴杜尔火山湖位于金塔马尼，湖面海拔约 **1,000 米**，除了知名的巴杜尔火山日出徒步，湖畔还有较少人知道的 **Pura Segara Ulun Danu Batur 水神庙**（有别于布拉坦湖那座知名水神庙），适合安排结合日出徒步、游船、湖景咖啡厅与火山温泉的一日包车行程。
 
 位于金塔马尼（Kintamani）地区的巴杜尔火山湖，是由古老火山爆发形成的巨大火山口湖。湖面海拔约1,000米，被层层山峦包围，晨曦时分云雾缭绕，仿佛一幅会呼吸的画。
 
@@ -42,7 +41,7 @@ _translateAttempts: 1
 
 ## 探访圣地：Pura Segara Ulun Danu Batur 水神庙
 
-![探访圣地：Pura Segara Ulun Danu Batur 水神庙](https://images.gobaligo.id/images/2026-06/1781672235683-dscf3056_1200.webp)
+![探訪聖地：Pura Segara Ulun Danu Batur 水神廟](https://images.gobaligo.id/images/2026-06/1781672235683-dscf3056_1200.webp)
 
 ### **巴厘岛不只有一座水神庙**
 
@@ -78,7 +77,7 @@ https://www.instagram.com/reel/DZpFHr_Bedh/?utm_source=ig_web_copy_link&igsh=NTc
 
 ## 🚙 **日出吉普车越野体验**
 
-![日出吉普车越野体验](https://images.gobaligo.id/vocus/vocus_3e7f84a89a04639ed8ef6723260c2939.jpg)
+![日出吉普車越野體驗](https://images.gobaligo.id/vocus/vocus_3e7f84a89a04639ed8ef6723260c2939.jpg)
 
 若你想轻松一点，又不想错过日出美景，可以选择「巴杜尔火山日出吉普车行程」。四轮驱动吉普车将带你穿越黑色火山沙地与熔岩谷地，直达最佳观景点。
 
@@ -102,7 +101,7 @@ https://www.instagram.com/reel/DZpFHr_Bedh/?utm_source=ig_web_copy_link&igsh=NTc
 
 ## **皇家航程：巴杜尔湖的双重体验**
 
-![皇家航程：巴杜尔湖的双重体验](https://images.gobaligo.id/vocus/vocus_3ca74bdad12e693945d91b0c5b5888cf.jpg)
+![皇家航程：巴杜爾湖的雙重體驗](https://images.gobaligo.id/vocus/vocus_3ca74bdad12e693945d91b0c5b5888cf.jpg)
 
 登上巴杜尔火山（Mount Batur），观赏太阳缓缓升起，是旅行者心中最震撼的回忆。结束登山后，不妨体验新兴的湖上活动——**巴杜尔湖皇家松根游轮（Royal Songan Cruise）**。
 
@@ -120,37 +119,37 @@ https://www.instagram.com/reel/DZpFHr_Bedh/?utm_source=ig_web_copy_link&igsh=NTc
 
 ## **在湖畔放松：数十家绝美火山湖景咖啡厅推荐**
 
-![在湖畔放松：数十家绝美火山湖景咖啡厅推荐](https://images.gobaligo.id/vocus/vocus_e879f53736ac69a3fbe2b04bbb409467.jpg)
+![在湖畔放鬆：數十家絕美火山湖景咖啡廳推薦](https://images.gobaligo.id/vocus/vocus_e879f53736ac69a3fbe2b04bbb409467.jpg)
 
 若说巴厘岛的灵魂藏在火山与湖泊之间，那么巴杜尔湖的气质，则藏在一间间面向湖光的咖啡馆里。
 
 以下是我们精选的**数十家巴杜尔湖景咖啡厅**，无论想享受宁静时光还是拍出完美照片，都能找到你的角落。
 
-**快速参考：**[巴厘岛金塔玛尼13大景观火山咖啡厅/餐厅推荐 🌄☕](/zh-cn/blog/kintamani-volcano-cafes-restaurants/)
+**快速参考：**[巴厘岛金塔马尼13大景观火山咖啡厅/餐厅推荐 🌄☕](/zh-cn/blog/kintamani-volcano-cafes-restaurants/)
 
 ***
 
-## 金塔玛尼山林游乐场 The Grand Lagunas
+## 金塔马尼山林游乐场 The Grand Lagunas
 
-![金塔玛尼山林游乐场 The Grand Lagunas](https://images.gobaligo.id/vocus/vocus_9a9a882fda8e0d1a069384ba95922dc4.png)
+![金塔瑪尼山林遊樂場 The Grand Lagunas](https://images.gobaligo.id/vocus/vocus_9a9a882fda8e0d1a069384ba95922dc4.png)
 
 在The Grand Lagunas挑战极限，体验刺激冒险与绝美景色！这里提供丰富多样的户外活动设施，包括缤纷彩虹滑道(Rainbow Slide)、飞索(Flying Fox)、树顶探险(Tree Top)、苏丹篮(Keranjang Sultan)、弹跳床(Trampoline Jump)、吊床(Hammock)、鸟巢(Nest)、攀爬网(Climbing Net)、爬树体验(Climbing Tree)和丛林吊桥(Jungle Bridge)、还有ATV骑乘等精彩项目，让你尽情释放冒险精神。
 
 感受从缤纷滑道急速滑下的快感，在欣赏壮丽景观的同时享受色彩缤纷的乐趣；体验惊险刺激的秋千，配上令人屏息的自然美景，感受飞翔快感的同时欣赏金塔马尼巴厘岛之美。这里是肾上腺素与大自然的完美结合，由你掌控冒险节奏，探索巴厘岛的隐藏秘境，体验越野刺激，最适合想要挑战自我、亲近自然的旅人！
 
-[> [Klook优惠票](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1201576&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F140770-the-grand-lagunas-experience-in-kintamani-bali%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D8bb54bcb73)
+> [Klook优惠票](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1201576&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F140770-the-grand-lagunas-experience-in-kintamani-bali%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D8bb54bcb73)
 
 ***
 
 ## **泡温泉、赏美景，完美结尾**
 
-![泡温泉、赏美景，完美结尾](https://images.gobaligo.id/vocus/vocus_1b2c36cce167df14bcd2e664efd956d0.jpg)
+![泡溫泉、賞美景，完美結尾](https://images.gobaligo.id/vocus/vocus_1b2c36cce167df14bcd2e664efd956d0.jpg)
 
 在结束登山与咖啡行之后，前往 **Toya Devasya 温泉** 放松身心。泡在天然火山地热泉中，望着远处的火山与湖泊，是最疗愈的收尾时光。
 
 除了泡温泉，这里更是一个大型的温泉水上乐园喔！
 
-![泡温泉、赏美景，完美结尾](https://images.gobaligo.id/vocus/vocus_4e239669b1787a60c45be7f558d30237.png)
+![泡溫泉、賞美景，完美結尾](https://images.gobaligo.id/vocus/vocus_4e239669b1787a60c45be7f558d30237.png)
 
 > ▶[Toya Devasya 温泉门票](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1140524&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F24959-toya-devasya-hot-springs-ticket-bali%2F%3Fspm%3DActivity.SearchSuggest_LIST%26clickId%3De7714021bf)
 
@@ -158,7 +157,7 @@ https://www.instagram.com/reel/DZpFHr_Bedh/?utm_source=ig_web_copy_link&igsh=NTc
 
 ## **交通与小建议**
 
-- 乌布出发约需1.5 小时车程。可包车或参加行程。
+- 从乌布出发约需1.5小时车程。可包车或参加行程。
 - 干季（5–10月）天气稳定，是最佳拍照季节。
 - 记得携带外套与防晒用品，山区气候多变。
 
@@ -194,4 +193,4 @@ https://www.instagram.com/reel/DZpFHr_Bedh/?utm_source=ig_web_copy_link&igsh=NTc
 
 {{block:ubud}}
 
-<a href="/map/kintamani/" style="display:block;background:linear-gradient(135deg,#ff6b35,#f7c948,#2ec4b6);color:#fff;font-size:1.1rem;font-weight:700;text-align:center;padding:14px 20px;border-radius:12px;text-decoration:none;margin-top:24px;letter-spacing:0.03em;box-shadow:0 4px 16px rgba(0,0,0,0.18);">🗺️ 金塔马尼景点互动地图 ── 出发前先看地图，玩得更顺！→</a>
+<a href="/map/kintamani/" style="display:block;background:linear-gradient(135deg,#ff6b35,#f7c948,#2ec4b6);color:#fff;font-size:1.1rem;font-weight:700;text-align:center;padding:14px 20px;border-radius:12px;text-decoration:none;margin-top:24px;letter-spacing:0.03em;box-shadow:0 4px 16px rgba(0,0,0,0.18);">🗺️ 金塔玛尼景点互动地图 ── 出发前先看地图，玩得更顺！→</a>
