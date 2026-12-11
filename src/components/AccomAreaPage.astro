@@ -248,14 +248,14 @@ const breadcrumbSchema = {
   .guide-card strong { color: #1a6b4a; font-size: 0.85em; }
   .guide-card span { color: #0a1628; font-weight: 700; line-height: 1.4; }
   .guide-card em { color: #3a4a5a; font-style: normal; font-size: 0.85em; }
-  .tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 10px; border: 1px solid rgba(10,61,107,0.12); }
-  table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 0.88em; background: #fff; }
-  th, td { padding: 0.65em 0.8em; text-align: left; border-bottom: 1px solid rgba(10,61,107,0.09); vertical-align: middle; }
-  thead th { background: var(--ocean, #0a3d6b); color: #fff; font-weight: 600; white-space: nowrap; }
+  .tbl-scroll { overflow: hidden; border-radius: 10px; border: 1px solid rgba(10,61,107,0.12); }
+  table { width: 100%; border-collapse: collapse; font-size: 0.88em; background: #fff; }
+  th, td { padding: 0.65em 0.55em; text-align: left; border-bottom: 1px solid rgba(10,61,107,0.09); vertical-align: middle; }
+  thead th { background: var(--ocean, #0a3d6b); color: #fff; font-weight: 600; line-height: 1.25; }
   tbody th { background: transparent; font-weight: 700; color: var(--ocean, #0a3d6b); }
   tbody tr:nth-child(even) { background: rgba(10,61,107,0.025); }
   tbody tr:last-child th, tbody tr:last-child td { border-bottom: none; }
-  td a { color: var(--ocean, #0a3d6b); font-weight: 600; text-decoration: none; white-space: nowrap; }
+  td a { color: var(--ocean, #0a3d6b); font-weight: 600; text-decoration: none; }
   td a:hover { text-decoration: underline; }
   .note { font-size: 0.78em; color: #888; margin: 0.6em 0 0; }
   .art-list { list-style: none; margin: 0; padding: 0; }
