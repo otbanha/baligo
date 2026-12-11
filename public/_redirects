@@ -266,3 +266,10 @@
 /zh-hk/blog/lempuyang-temple-sky-gate/ /zh-hk/blog/lempuyang-temple-gate-of-heaven/ 301
 /zh-hk/blog/ubud-villas-pool-guide/ /zh-hk/blog/ubud-villa-pool-guide/ 301
 /id/blog/Seminyak-Square%20Hotel%20and%20Villas/ /id/blog/seminyak-square-hotel-villas/ 301
+
+# 5 篇文章內連到不存在的 /blog/airbnb-alert-2026/（GSC 404 來源），併到實際文章
+/blog/airbnb-alert-2026/ /blog/bali-airbnb-warning-2026/ 301
+/en/blog/airbnb-alert-2026/ /en/blog/bali-airbnb-warning-2026/ 301
+/zh-cn/blog/airbnb-alert-2026/ /zh-cn/blog/bali-airbnb-warning-2026/ 301
+/zh-hk/blog/airbnb-alert-2026/ /zh-hk/blog/bali-airbnb-warning-2026/ 301
+/id/blog/airbnb-alert-2026/ /id/blog/bali-airbnb-warning-2026/ 301

@@ -159,6 +159,12 @@ export default defineConfig({
           !page.includes('/go/') &&
           !page.includes('/bookmarks') &&
           !page.includes('/index-all') &&
+          // 頁面本身是 noindex（2026-12 GSC 涵蓋範圍檢查）：sitemap 不該推 Google 不能收的頁
+          !page.includes('/forum/') &&
+          !page.includes('/share/') &&
+          !page.includes('/stage-bridge-preview') &&
+          !page.includes('/atlas') &&
+          !/\/map\/(favorites|itinerary)\/?$/.test(page) &&
           // 行程規劃 V3 預覽頁（noindex），確認後才取代 /trip-planner/
           !page.includes('/trip-planner-v3') &&
           !page.endsWith('/news-sitemap.xml') &&
