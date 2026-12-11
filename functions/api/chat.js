@@ -89,10 +89,11 @@ function localizeUrl(url, lang) {
 }
 
 // ── 指定主題導流 ─────────────────────────────────────────────────────────────
-// 這三類問題有人工指定的權威頁面，一律要導到該頁：
+// 這四類問題有人工指定的權威頁面，一律要導到該頁：
 //   1) 入境印尼要準備什麼 / 入境流程 → 入境卡攻略文
 //   2) 行程怎麼安排（含貼上自己的行程）→ 行程規劃工具
 //   3) 要帶多少現金／換多少印尼盾 → 預算計算器
+//   4) eVOA/電子簽證問題 → 先用文章片段試著回答，再補充簽證討論版連結
 // RAG 不保證每次都檢索到正確文章，所以除了在 system prompt 指定來源，
 // 串流結束後還會檢查回覆有沒有帶到指定連結，沒有就補上（找不到 chunk 的路徑也會補）。
 const ARRIVAL_INTENT_RE = /入境|入關|入关|通關|通关|海關申報|海关申报|電子海關|电子海关|all\s*indonesia|aiac|arrival card|customs declaration|entry (?:card|form|requirement)|immigration form|enter(?:ing)? (?:indonesia|bali)|arriv(?:e|ing) in (?:indonesia|bali)/i;
@@ -165,6 +166,26 @@ const BUDGET_CALC_PIN_PROMPT = {
   'en': '[Pinned CTA] The user is asking how much cash or rupiah to bring/exchange. Give brief pointers first (e.g. a rough amount range, recommend bringing USD to exchange), then always recommend our budget calculator at {url}, which estimates the cash needed from trip days, people count and travel style.',
 };
 
+// eVOA/電子簽證：先用文章片段試著回答，最後一定要補一句「更多問答看簽證討論版」，
+// 不是用討論版連結取代作答——討論版是旅人經驗的補充資源，不是單一權威頁面。
+const EVISA_INTENT_RE = /e[\s-]?voa|e[\s-]?visa|electronic visa|電子簽證|电子签证|電子簽|电子签/i;
+
+const EVISA_FORUM_URL = 'https://community.gobaligo.id/viewforum.php?f=3'; // 簽證通關版，phpBB 只有繁中介面，不需依語系變換網址
+
+const EVISA_PIN_LINE = {
+  'zh-TW': '📖 電子簽證（eVOA/eVisa）申請的詳細問答與旅人經驗，我們的簽證討論版有整理 → {url}',
+  'zh-CN': '📖 电子签证（eVOA/eVisa）申请的详细问答与旅人经验，我们的签证讨论版有整理 → {url}',
+  'zh-HK': '📖 電子簽證（eVOA/eVisa）申請嘅詳細問答同旅人經驗，我哋嘅簽證討論版有整理 → {url}',
+  'en': '📖 For detailed eVOA/eVisa Q&A and traveler experiences, check our visa discussion board → {url}',
+};
+
+const EVISA_PIN_PROMPT = {
+  'zh-TW': '【本題指定導流】使用者在問 eVOA/電子簽證相關問題，請先根據文章片段簡短回答，最後一定要補充一句：更完整的問答與旅人經驗分享，可以到我們的簽證討論版 {url}。',
+  'zh-CN': '【本题指定导流】用户在问 eVOA/电子签证相关问题，请先根据文章片段简短回答，最后一定要补充一句：更完整的问答与旅人经验分享，可以到我们的签证讨论版 {url}。',
+  'zh-HK': '【本題指定導流】用家問緊 eVOA/電子簽證相關問題，請先根據文章片段簡短回答，最後一定要補充一句：更齊全嘅問答同旅人經驗分享，可以去我哋嘅簽證討論版 {url}。',
+  'en': '[Pinned CTA] The user is asking about the eVOA/eVisa (Indonesia electronic visa). Answer briefly using the article excerpts first, then always add that for more detailed Q&A and traveler experiences, they can check our visa discussion board at {url}.',
+};
+
 function pick(table, lang) {
   return table[lang] || table['zh-TW'];
 }
@@ -194,6 +215,13 @@ export function getTopicPins(message, lang) {
       probe: 'bali-budget-calculator',
       line: pick(BUDGET_CALC_PIN_LINE, lang).replace('{url}', url),
       prompt: pick(BUDGET_CALC_PIN_PROMPT, lang).replace('{url}', url),
+    });
+  }
+  if (EVISA_INTENT_RE.test(message)) {
+    pins.push({
+      probe: 'viewforum.php?f=3',
+      line: pick(EVISA_PIN_LINE, lang).replace('{url}', EVISA_FORUM_URL),
+      prompt: pick(EVISA_PIN_PROMPT, lang).replace('{url}', EVISA_FORUM_URL),
     });
   }
   return pins;
