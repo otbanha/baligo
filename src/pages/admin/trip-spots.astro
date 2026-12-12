@@ -154,7 +154,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
           <label><input type="checkbox" value="elderly" />長輩</label>
           <label><input type="checkbox" value="group" />團體</label>
         </div>
-        <label class="rainy-check"><input type="checkbox" id="f-rainy" /> ☔ 雨天備案（勾了會列在住這區那幾天的行程底部）</label>
+        <label class="rainy-check"><input type="checkbox" id="f-rainy" /> 🔆☔ 躲太陽/雨天備案（勾了會列在住這區那幾天的行程底部）</label>
         <label class="f" for="f-url">攻略網址（選填，/blog/xxx/）</label>
         <input type="text" id="f-url" placeholder="/blog/xxx/" />
         <label class="f" for="f-notes">備註（選填，顯示在景點下方）</label>
@@ -272,7 +272,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
       <div class="item${s.enabled === false ? ' off' : ''}">
         <div class="item-body">
           <div class="item-name">${esc(s.name)}</div>
-          <div class="item-meta">${esc(zoneLabel(s.zone))}${s.drive && Object.keys(s.drive).length ? '・手動車程' : ''}・停留 ${s.durationHours} 小時${s.openTime ? `・營業 ${s.openTime}–${s.closeTime}` : ''}${s.rainy ? '・☔ 雨天備案' : ''}${s.allowedTimes?.length ? '・' + s.allowedTimes.map((t) => TIME_LABEL[t]).join('/') : ''}${s.blogUrl ? '・' + esc(s.blogUrl) : ''}</div>
+          <div class="item-meta">${esc(zoneLabel(s.zone))}${s.drive && Object.keys(s.drive).length ? '・手動車程' : ''}・停留 ${s.durationHours} 小時${s.openTime ? `・營業 ${s.openTime}–${s.closeTime}` : ''}${s.rainy ? '・🔆☔ 躲太陽/雨天備案' : ''}${s.allowedTimes?.length ? '・' + s.allowedTimes.map((t) => TIME_LABEL[t]).join('/') : ''}${s.blogUrl ? '・' + esc(s.blogUrl) : ''}</div>
         </div>
         <button class="btn-icon" data-act="toggle" data-i="${i}">${s.enabled === false ? '啟用' : '停用'}</button>
         <button class="btn-icon" data-act="edit" data-i="${i}">編輯</button>
@@ -299,7 +299,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
       const items = all.filter((s) => s.region === r.id);
       if (!items.length) return '';
       return `<div class="group"><h3>${esc(r.label)}（${items.length}）</h3>${items.map((s) => `<div class="bi${editingBuiltIn === s.id ? ' editing' : ''}">
-        <span class="bi-name">${esc(s.name)}${data.overrides[s.id] ? '<span class="tag">已修改</span>' : ''}<br><small>${s.zone ? esc(zoneLabel(s.zone)) : '跳島／外島'}${s.drive && Object.keys(s.drive).length ? '・手動車程' : ''}・停留 ${s.durationHours} 小時${s.openTime ? `・營業 ${s.openTime}–${s.closeTime}` : ''}${s.rainy ? '・☔ 雨天備案' : ''}${s.blogUrl ? '・' + esc(s.blogUrl) : ''}</small></span>
+        <span class="bi-name">${esc(s.name)}${data.overrides[s.id] ? '<span class="tag">已修改</span>' : ''}<br><small>${s.zone ? esc(zoneLabel(s.zone)) : '跳島／外島'}${s.drive && Object.keys(s.drive).length ? '・手動車程' : ''}・停留 ${s.durationHours} 小時${s.openTime ? `・營業 ${s.openTime}–${s.closeTime}` : ''}${s.rainy ? '・🔆☔ 躲太陽/雨天備案' : ''}${s.blogUrl ? '・' + esc(s.blogUrl) : ''}</small></span>
         ${s.zone && !s.fullDay ? `<label><input type="checkbox" data-hide="${s.id}" ${hidden.has(s.id) ? 'checked' : ''}/>隱藏</label>` : ''}
         <button class="btn-icon" data-bi="edit" data-id="${s.id}">編輯</button>
         ${data.overrides[s.id] ? `<button class="btn-icon del" data-bi="reset" data-id="${s.id}">還原</button>` : ''}
