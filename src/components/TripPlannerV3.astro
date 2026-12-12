@@ -153,7 +153,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
       <div class="tp3-grid">
         <div>
           <h2 class="tp3-h2">要住哪幾區？</h2>
-          <p class="tp3-muted">點「加入」排進右邊的住宿順序。卡片上的車程是從機場到該區地標（例如水明漾 Seminyak Square、烏布皇宮）、離峰時間。</p>
+          <p class="tp3-muted">點「新增」排進右邊的住宿順序。卡片上的車程是從機場到該區地標（例如水明漾 Seminyak Square、烏布皇宮）、離峰時間。</p>
           <div id="tp3-regions" class="tp3-regions"></div>
         </div>
         <aside class="tp3-side">
@@ -471,7 +471,12 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
 .tp3-near-row em{font-style:normal;width:56px;flex:none;text-align:center;font-size:13px;font-weight:700;color:var(--ink);background:var(--gold);border-radius:8px;padding:4px 0}
 .tp3-near-row div{flex:1;min-width:0}
 .tp3-near-row b{display:block;font-size:15px}
-.tp3-near-row small{font-size:13px;color:var(--muted)}
+.tp3-near-row small{display:block;font-size:13px;line-height:1.5;color:var(--muted)}
+.tp3-near-guide{display:inline-flex;align-items:center;min-height:44px;margin-top:4px;padding:0 16px;border-radius:999px;background:var(--sea);color:#fff!important;font-size:14px;font-weight:700;text-decoration:none}
+.tp3-near-guide:hover{background:var(--ink)}
+.tp3-near-row{align-items:flex-start}
+.tp3-near-row em{margin-top:4px}
+.tp3-near-row>button{align-self:center}
 .tp3-near-row button{min-height:44px;min-width:56px;padding:0 16px;border-radius:12px;border:0;background:var(--ink);color:#fff;font:inherit;font-weight:700;cursor:pointer}
 .tp3-must-box{background:#FFF4E2;border:1px solid #EBC98E;border-left:8px solid var(--terra);border-radius:16px;padding:14px 16px;margin:0 0 20px}
 .tp3-must-box h3{margin:0 0 4px;font-size:17px;font-family:var(--serif)}
@@ -865,7 +870,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
         ${used.has(r)
           ? `<p class="tp3-added">✓ 已加入，住 ${state.stays.filter((s) => s.region === r).reduce((n, s) => n + s.nights, 0)} 晚</p>
              <button type="button" class="tp3-btn tp3-btn-ghost" data-action="more-night" data-region="${r}" aria-label="${esc(info.label)}多住一晚">＋ 多住一晚</button>`
-          : `<button type="button" class="tp3-btn tp3-btn-primary" data-action="add-region" data-region="${r}">加入</button>`}
+          : `<button type="button" class="tp3-btn tp3-btn-primary" data-action="add-region" data-region="${r}">新增</button>`}
         <div class="meta"><b>${esc(info.label)}住宿推薦</b></div>
         <div class="tp3-topics">${(topics.length ? topics.map((g) => ({ tag: g.tag, url: guideUrl(g) })) : [{ tag: '住宿攻略', url: acc.url }]).map((g) => `<a href="${esc(g.url)}">${esc(g.tag)}</a>`).join('')}</div>
       </article>`;
@@ -985,7 +990,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
       const list = nearbySpots(d, all, state.input);
       near = `<div class="tp3-near" id="tp3-near-${di}">
         <p class="tp3-muted" style="margin:0 0 4px">列出離這天行程${hotelR && ZONES[REGION_HOME_ZONE[hotelR]!]?.landmark ? `（含${esc(ZONES[REGION_HOME_ZONE[hotelR]!].landmark)}）` : ''}<b>${NEARBY_MINUTES} 分鐘車程內</b>、還沒排進去的景點，由近到遠${list.length ? `，共 ${list.length} 個` : ''}。</p>
-        ${list.length ? list.map((n, j) => `<div class="tp3-near-row"><em>${n.minutes} 分</em><div><b>${esc(n.spot.name)}</b><small>${n.spot.name.includes(n.fromTitle) ? `就在${esc(n.fromTitle)}` : `離${esc(n.fromTitle)} ${n.minutes} 分`}・停留約 ${formatMinutes(n.spot.durationHours * 60)}</small></div><button type="button" data-action="near-add" data-d="${di}" data-j="${j}">加入</button></div>`).join('') : '<p>附近沒有還沒排進去的景點了。</p>'}
+        ${list.length ? list.map((n, j) => `<div class="tp3-near-row"><em>${n.minutes} 分</em><div><b>${esc(n.spot.name)}</b><small>${n.spot.name.includes(n.fromTitle) ? `就在${esc(n.fromTitle)}` : `離${esc(n.fromTitle)} ${n.minutes} 分`}・停留約 ${formatMinutes(n.spot.durationHours * 60)}</small>${n.spot.blogUrl ? `<a class="tp3-near-guide" href="${esc(n.spot.blogUrl)}">看攻略</a>` : ''}</div><button type="button" data-action="near-add" data-d="${di}" data-j="${j}">新增</button></div>`).join('') : '<p>附近沒有還沒排進去的景點了。</p>'}
       </div>`;
     }
     // 日型：色條與標籤只看資料，不影響排程
