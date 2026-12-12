@@ -1009,6 +1009,26 @@ export interface NearbySpot {
  * 當天可以加的景點：離當天任何一站（含飯店）車程 maxMinutes 內，且還沒排進行程。
  * 依車程由近到遠排序。回程日只列飯店附近。
  */
+/**
+ * 雨天備案：這天住的區（回程日用前一晚的區），後台勾了「雨天備案」的景點，
+ * 依離該區地標的車程由近到遠。當天已經排了的不列。
+ */
+export function rainyPlans(day: PlannedDay, allDays: PlannedDay[]): (NearbySpot & { onDay?: number })[] {
+  if (day.type === 'island') return [];
+  const region = day.type === 'departure' ? allDays[day.dayNumber - 2]?.hotelRegion : day.hotelRegion;
+  const home = region ? REGION_HOME_ZONE[region] : undefined;
+  if (!region || !home) return [];
+  const here = new Set(day.items.map((i) => i.spotId).filter(Boolean));
+  const title = ZONES[home].landmark ?? `${REGION_INFO[region].label}飯店`;
+  return tripPlannerSpots
+    .filter((s) => s.rainy && s.region === region && s.zone && !here.has(s.id) && !isDayTour(s))
+    .map((s) => {
+      const other = allDays.find((d) => d !== day && d.items.some((i) => i.spotId === s.id));
+      return { spot: s, minutes: home === s.zone ? 10 : driveTime(home, s.zone!).normal, fromTitle: title, onDay: other?.dayNumber };
+    })
+    .sort((a, b) => a.minutes - b.minutes);
+}
+
 export function nearbySpots(
   day: PlannedDay,
   allDays: PlannedDay[],
@@ -1311,6 +1331,7 @@ export interface ExtraSpot {
   notes?: string;
   openTime?: string;
   closeTime?: string;
+  rainy?: boolean;
   enabled?: boolean;
   /** 後台手動填的車程：離各區地標幾分鐘（key 是地標小區 id） */
   drive?: Record<string, number>;
@@ -1332,6 +1353,7 @@ export interface SpotOverride {
   notes?: string;
   openTime?: string;
   closeTime?: string;
+  rainy?: boolean;
   drive?: Record<string, number>;
 }
 
@@ -1354,6 +1376,7 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
     s.notes = o.notes || undefined;
     s.openTime = o.openTime || undefined;
     s.closeTime = o.closeTime || undefined;
+    s.rainy = !!o.rainy || undefined;
   }
   for (const x of data.spots ?? []) {
     if (x.enabled === false || !x.name || !ZONES[x.zone] || !REGION_INFO[x.region] || spotById[x.id]) continue;
@@ -1365,6 +1388,7 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
       allowedTimes: x.allowedTimes?.length ? x.allowedTimes : undefined,
       blogUrl: x.blogUrl || undefined, notes: x.notes || undefined,
       openTime: x.openTime || undefined, closeTime: x.closeTime || undefined,
+      rainy: !!x.rainy || undefined,
     };
     tripPlannerSpots.push(spot);
     spotById[spot.id] = spot;

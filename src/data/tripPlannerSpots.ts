@@ -63,6 +63,8 @@ export interface Spot {
   /** 營業時間（"HH:MM"，選填）。關門早於開門＝營業到隔天凌晨。排程時整段停留都要在營業時間內 */
   openTime?: string;
   closeTime?: string;
+  /** 雨天備案：勾了會列在住這區那幾天的「雨天備案」（後台 Atlas → 附近景點） */
+  rainy?: boolean;
   /** 站內深入攻略連結（部分為 YouTube / Klook 外連） */
   blogUrl?: string;
   /** Klook 搜尋關鍵字（預留欄位，目前多為空） */

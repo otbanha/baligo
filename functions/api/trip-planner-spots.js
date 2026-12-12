@@ -58,6 +58,7 @@ function clean(body) {
       notes: str(s.notes, 200),
       drive: cleanDrive(s.drive),
       ...cleanHours(s, name),
+      rainy: s.rainy === true,
       enabled: s.enabled !== false,
     };
   });
@@ -85,6 +86,7 @@ function clean(body) {
       notes: str(o.notes, 200),
       drive: o.zone ? cleanDrive(o.drive) : {},
       ...cleanHours(o, name),
+      rainy: o.rainy === true,
     };
   }
   const hidden = Array.isArray(body.hidden) ? body.hidden.filter((h) => typeof h === 'string' && /^[a-z0-9_]{1,40}$/.test(h)).slice(0, 300) : [];
