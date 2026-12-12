@@ -125,7 +125,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
         </div>
         {spotGroups.map((g, i) => (
           <details class="tp3-group" open={i === 0}>
-            <summary>{g.title}<span class="tp3-count" data-count={g.region}></span></summary>
+            <summary>{g.title}<span class="tp3-count" data-count={g.region}></span><span class="tp3-more" aria-hidden="true"><span class="tp3-more-open">展開 {g.spots.length} 個景點 ▾</span><span class="tp3-more-close">收起 ▴</span></span></summary>
             <div class="tp3-chips">
               {g.spots.map((s) => (
                 <span class="tp3-chip tp3-chip-i">
@@ -320,6 +320,13 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
 .tp3-scroll{flex-wrap:wrap}
 .tp3-group{border:1px solid var(--line);border-radius:16px;padding:0 14px;margin-bottom:10px;background:#fff}
 .tp3-group summary{font-weight:700;font-size:15px;min-height:48px;display:flex;align-items:center;gap:8px;cursor:pointer}
+.tp3-group summary{flex-wrap:wrap;list-style:none}
+.tp3-group summary::-webkit-details-marker{display:none}
+.tp3-more{margin-left:auto;display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:999px;border:1.5px solid var(--sea);color:var(--sea);background:#fff;font-size:14px;font-weight:700;white-space:nowrap}
+.tp3-group summary:hover .tp3-more{background:#E7F1F3}
+.tp3-more-close{display:none}
+.tp3-group[open] .tp3-more-open{display:none}
+.tp3-group[open] .tp3-more-close{display:inline}
 .tp3-group[open] summary{margin-bottom:4px}
 .tp3-group .tp3-chips{padding-bottom:14px}
 .tp3-count{font-size:12px;font-weight:700;color:#fff;background:var(--terra);border-radius:999px;padding:1px 8px}
