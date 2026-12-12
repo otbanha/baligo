@@ -2,12 +2,13 @@
 title: 【2027 長谷住宿】La Mewali Resort 開箱：首創「現代洞穴風」泳池別墅、環景潟湖與長谷避雷指南
 slug: La-Mewali
 description: >-
-  La Mewali Resort & Spa Canggu menghadirkan konsep unik 'gaya gua modern'
-  dengan perpaduan estetika pertanian tradisional. Vila pribadi dengan kolam
-  renang ini memiliki tekstur dinding batu alami yang khas, dan akses langsung
-  ke kolam renang laguna yang mengelilingi seluruh resor butik. Tempat ini
-  sukses menciptakan suasana tenang dan terisolasi di tengah keramaian Canggu,
-  jadi wajib banget dicoba kalau kamu cari hidden gem buat healing air.
+  La Mewali Resort & Spa Canggu punya konsep unik banget — perpaduan estetika
+  tradisional pertanian dengan gaya 'gua modern' di vila pribadi berkolam
+  renang. Kamar-kamarnya punya tekstur dinding batu ala gua yang khas, dan kamu
+  bisa langsung nyebur ke kolam renang laguna yang melingkari seluruh resort.
+  Tempat ini sukses banget jadi hidden gem yang bikin kamu merasa tenang dan
+  terisolasi dari hiruk-pikuk Canggu yang ramai — surga terapi air yang wajib
+  coba!
 pubDate: 2026-07-04T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 18
@@ -30,19 +31,19 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: PENDING_RETRY_e74978a35dbc653fa8d58c92331aa08c
-_translateAttempts: 2
+_srcHash: e74978a35dbc653fa8d58c92331aa08c
+_translateIncomplete: true
 ---
 
-Kalau kamu lagi cari penginapan desain baru di Canggu yang baru buka tahun 2026, **La Mewali Resort & Spa Canggu** wajib banget masuk radar kamu.
+Kalau akhir-akhir ini kamu lagi cari penginapan desain baru di Canggu yang baru buka tahun 2026, **La Mewali Resort & Spa Canggu** wajib banget masuk radar kamu.
 
 ![raw-image](https://images.gobaligo.id/images/2026-07/1783148600313-65ee973a.jpeg)
 
-Resor butik yang dibangun oleh **Ini Vie Hospitality** dan resmi dibuka tahun 2026 ini, nggak mengikuti gaya villa tropis yang biasa kamu temui di Bali. Konsep utamanya adalah **Modern Cave Retreat（retret gua modern）**, dengan arsitektur melengkung, dinding tanah liat yang artistik, kolam air laguna, dan ruang penyembuhan — bikin pengalaman menginap yang benar-benar beda.
+Resor butik yang digarap oleh **Ini Vie Hospitality** dan resmi dibuka tahun 2026 ini, nggak mengusung gaya villa tropis yang biasa kamu temui di Bali. Konsep utamanya adalah **Modern Cave Retreat (Retret Gua Modern)**, dipadukan dengan arsitektur melengkung, dinding tanah liat yang artistik, kolam laguna, dan ruang penyembuhan — bikin pengalaman menginap yang benar-benar beda.
 
 ![raw-image](https://images.gobaligo.id/images/2026-07/1783148852711-2bc3a90a.jpeg)
 
-Yang paling ikonik dan jadi pusat perhatian di resort ini adalah **Villa dengan kolam renang bergaya gua**. Dari detik pertama kamu masuk kamar, kamu bakal sadar kalau tempat ini nggak ngutamain kemewahan yang berlebihan, tapi lebih ke nuansa alami yang bikin kamu bisa bener-bener slow down dan nikmatin hidup. Kalau kamu udah sering nginep di villa-villa Bali, La Mewali kemungkinan besar bakal kasih pengalaman yang beda banget.
+Yang paling ikonik dan jadi pusat perhatian di resort ini adalah **Villa Kolam Renang Gaya Gua**. Dari detik pertama kamu masuk kamar, kamu bakal sadar kalau tempat ini nggak ngutamain kemewahan yang berlebihan, tapi lebih ke nuansa alami yang bikin kamu bisa bener-bener slow down dan nikmatin hidup. Kalau kamu udah sering nginep di villa-villa Bali, La Mewali kemungkinan besar bakal kasih pengalaman yang beda banget.
 
 ![raw-image](https://images.gobaligo.id/images/2026-07/1783148853262-6ab292ad.jpeg)
 
@@ -54,43 +55,43 @@ Yang paling menarik dari La Mewali bukan kolam renangnya, juga bukan restorannya
 
 ![raw-image](https://images.gobaligo.id/images/2026-07/1783148853777-8b736aff.jpeg)
 
-Secara resmi, tipe kamar ini dikategorikan sebagai **Modern Cave Retreat**, dengan desain yang terinspirasi dari gua alami dan lekukan organik, lalu dipadukan dengan elemen arsitektur lokal Bali, menghadirkan kembali ketenangan dan rasa terlindungi dari ruang gua.
+Resmi, tipe kamar ini dikategorikan sebagai **Modern Cave Retreat**, dengan inspirasi desain dari gua alami dan lekukan organik, lalu dipadukan dengan elemen arsitektur lokal Bali, menghadirkan kembali ketenangan dan rasa terlindungi dari ruang gua.
 
 ![raw-image](https://images.gobaligo.id/images/2026-07/1783148854629-954de5c3.jpeg)
 
-Yang bikin villa ini beda banget dari villa Bali pada umumnya, seluruh ruangannya hampir nggak ada sudut tembok kotak tradisional — semuanya pakai garis lengkung yang lembut. Dindingnya pakai tekstur tanah liat kayak patung, dipadu kayu, batu alam, dan lampu hangat, bikin suasananya terasa lebih hangat dan kayak galeri seni gitu.
+Yang bikin beda dari villa-villa biasa di Bali, seluruh ruangannya hampir nggak ada sudut tembok kotak-kotak tradisional — semuanya pakai garis lengkung yang lembut. Dindingnya pakai tekstur tanah liat kayak patung, dipadu kayu, batu alam, dan lampu hangat. Suasana jadi lebih adem dan terasa kayak galeri seni gitu.
 
-Siang hari, cahaya alami masuk ke dalam ruangan mengikuti lekukan dinding, bayangan dan cahaya perlahan berubah seiring waktu; begitu malam tiba, lampu hangat kekuningan memantul di dinding, menciptakan suasana tenang seperti berada di gua alami. Desain ini bukan sengaja dibuat 'seperti gua', melainkan lewat material, pencahayaan, dan garis-garis arsitektur, menciptakan pengalaman menginap yang nyaman dan penuh dimensi.
+Siang hari, cahaya alami masuk ke dalam ruangan mengikuti lekukan dinding, bayangan dan cahaya perlahan berubah seiring waktu; begitu malam tiba, lampu hangat kekuningan memantul di dinding, menciptakan suasana tenang seperti berada di gua alami. Desain ini bukan sengaja dibuat 'seperti gua', melainkan melalui material, pencahayaan, dan garis-garis arsitektur, menciptakan pengalaman tinggal yang nyaman dan penuh lapisan.
 
 ![raw-image](https://images.gobaligo.id/images/2026-07/1783148855644-ae5d190c48e6ac04e580d62df4e80c90.webp)
 
-Satu lagi yang bikin kaget, batas antara dalam ruangan dan luar ruangan hampir nggak kelihatan.
+Hal lain yang bikin kagum, batas antara dalam dan luar ruangan hampir nggak kelihatan.
 
-Buka pintu kaca besar, langsung ada Plunge Pool pribadi. Maju selangkah lagi, langsung nyambung ke laguna resort, bikin efek visual air yang memanjang. Meski cuma duduk santai di teras, kamu tetap bisa merasakan suasana tenang dari perpaduan air dan bangunan.
+Buka pintu kaca besar, langsung ada Private Plunge Pool sendiri. Maju selangkah lagi, nyambung ke laguna seluruh resort — bikin efek visual air yang memanjang. Meski cuma duduk santai di teras, kamu tetap bisa merasakan suasana tenang dari perpaduan air dan bangunan.
 
-Selain kolam renang pribadi, kamar juga dilengkapi proyektor, tempat tidur gantung, ranjang King Size, kamar mandi artistik, dan teras luas. Lebih dari sekadar tempat tidur, ini kayak surga liburan pribadi yang bikin kamu betah seharian.
+Selain kolam pribadi, kamar juga dilengkapi proyektor, tempat tidur gantung, King Size bed, kamar mandi artistik, dan teras luas. Lebih dari sekadar tempat tidur, ini kayak surga liburan pribadi yang bikin betah seharian.
 
 ![raw-image](https://images.gobaligo.id/images/2026-07/1783148856646-cba1bab1790c7db5b5694c9a563afc0a.webp)
 
-Buat pasangan, honeymoon, atau yang suka foto estetik, menurutku tipe kamar ini adalah highlight paling worth it di La Mewali.
+Buat pasangan, bulan madu, atau yang suka foto estetik, menurutku tipe kamar ini adalah highlight paling worth it di La Mewali.
 
 ![raw-image](https://images.gobaligo.id/images/2026-07/1783148857153-dccd1efb.jpeg)
 
 ***
 
-## 💦 Laguna, Jiwa Sejati Resort Ini
+## 💦 Laguna adalah Jiwa Seluruh Resort
 
-Selain Cave Villa, keunikan La Mewali lainnya adalah pemandangan laguna yang membentang di seluruh area resort.
+Selain Cave Villa, keunikan La Mewali lainnya adalah pemandangan laguna yang mengalir di seluruh area.
 
-Berbeda dari kolam renang besar biasa, di sini pakai desain Lagoon bertingkat yang menghubungkan area penginapan, ruang publik, dan restoran secara alami. Bikin resort ini terlihat seperti resor terapung di atas air.
+Berbeda dari kolam besar biasa, di sini pakai desain Lagoon bertingkat yang menghubungkan setiap area penginapan, ruang publik, dan restoran secara alami. Bikin resort ini terlihat seperti resor yang mengapung di atas air.
 
 ![raw-image](https://images.gobaligo.id/images/2026-07/1783148854208-9ae86e80.jpeg)
 ![raw-image](https://images.gobaligo.id/images/2026-07/1783148855199-44829efa.jpeg)
 ![raw-image](https://images.gobaligo.id/images/2026-07/1783148856225-c46129af.jpeg)
 
-Siang hari, sinar matahari memantul di permukaan air, bikin suasana liburan makin terasa. Sore harinya, lampu hangat terpantul di laguna, kasih pemandangan romantis yang beda banget.
+Siang hari, sinar matahari memantul di permukaan air, penuh suasana liburan. Sore harinya, lampu hangat terpantul di laguna, menciptakan pemandangan romantis yang beda banget.
 
-Resort ini juga punya Swim-up Bar, Floating Breakfast, dan banyak tempat santai menghadap laguna. Mau minum koktail di kolam, atau jalan-jalan santai di tepi air malam hari, bikin kamu lupa kalau sebenarnya lagi di Canggu yang ramai.
+Resort juga punya Swim-up Bar, Floating Breakfast, dan banyak tempat santai menghadap laguna. Mau minum koktail di kolam, atau jalan-jalan santai di tepi air malam hari, semua bikin kamu lupa kalau sebenarnya lagi di Canggu yang ramai.
 
 ***
 
@@ -100,17 +101,17 @@ Meskipun La Mewali adalah resort butik, fasilitas umumnya cukup lengkap.
 
 **Wisteria Rooftop** adalah restoran atap yang buka di siang hari, menyajikan kopi, brunch, dan makanan ringan — cocok banget buat memulai hari dengan santai.
 
-Kalau malam, kamu bisa mampir ke **Puri Pure** untuk mencicipi hidangan Indonesia dengan sentuhan modern, sambil menikmati pemandangan laguna di malam hari dan bersantap dengan ritme yang slow.
+Kalau malam, kamu bisa mampir ke **Puri Pure** untuk mencicipi masakan Indonesia modern dengan sentuhan kontemporer, sambil menikmati pemandangan laguna di malam hari dan bersantap dengan ritme yang slow.
 
-Buat yang suka SPA, kamu juga bisa booking **Svaha Spa La Mewali**. Selain pijat tradisional, mereka juga punya konsep Sound Healing — lewat pijatan, suara, dan desain ruangan, dijamin bikin rileks total.
+Buat kamu yang suka SPA, bisa booking **Svaha Spa La Mewali**. Selain pijat tradisional, mereka juga punya konsep Sound Healing — lewat pijatan, suara, dan desain ruangan, dijamin bikin rileks total.
 
-Resort ini juga punya gym, ruang yoga, Wi-Fi gratis, parkir gratis, dan shuttle service di area Canggu. Hidup di sini tuh praktis banget.
+Resort ini juga punya gym, ruang yoga, Wi-Fi gratis, parkir gratis, dan shuttle service di area Canggu. Hidup di sini praktis banget.
 
 ***
 
 ## 🛏️ Tipe Kamar
 
-Resort ini punya lima tipe kamar, masing-masing punya keunikan sendiri.
+Resort ini punya lima tipe kamar, masing-masing dengan keunikan sendiri.
 
 ### **One-Bedroom Plunge Pool Villa with Lagoon Access**
 
@@ -124,10 +125,10 @@ Resort ini punya lima tipe kamar, masing-masing punya keunikan sendiri.
 ![raw-image](https://images.gobaligo.id/images/2026-07/1783149871302-b51fe9b4.avif)
 ![raw-image](https://images.gobaligo.id/images/2026-07/1783149871838-ba2be6a7.avif)
 
-Ini surga privat yang dirancang khusus untuk pasangan yang mengutamakan privasi dan kenyamanan. Kamarnya mengusung desain terinspirasi gua, dengan tempat tidur king size dan tata ruang yang rapi. Pintu kamar langsung mengarah ke kolam renang pribadi di atap (plunge pool) dan laguna, bikin kamu merasa seluruh sistem air resort ini nyambung mulus dengan kamarmu. Desain kamar mandinya juga istimewa, ada pancuran outdoor dan ruang berendam yang nyaman.
+Ini adalah surga pribadi yang dirancang untuk pasangan yang mengutamakan privasi dan kenyamanan. Kamar-kamarnya mengusung desain terinspirasi gua, dengan tempat tidur king size dan tata ruang yang ditata apik. Pintu kamar langsung mengarah ke kolam pribadi di atap (plunge pool) dan laguna, bikin kamu merasa seluruh sistem air resort ini nyambung mulus dengan kamarmu. Desain kamar mandinya juga istimewa banget, ada shower outdoor dan ruang berendam yang nyaman.
 
 ![raw-image](https://images.gobaligo.id/images/2026-07/1783150053470-71189c197948f44e81ed6a543e510883.webp)
-▲ Kolam renang pribadi di atap
+▲ Kolam pribadi di atap
 
 ### **Grand Suite Room with Lagoon Access** dan **Grand Suite Room with Pool View**
 
@@ -138,29 +139,29 @@ Ini surga privat yang dirancang khusus untuk pasangan yang mengutamakan privasi 
 ![raw-image](https://images.gobaligo.id/images/2026-07/1783149983431-ad840ef5ae46b438216c95b64b7f95b6.webp)
 ![raw-image](https://images.gobaligo.id/images/2026-07/1783149983842-ee38eb70c172bebef31cb3e780f77571.webp)
 
-Tipe kamar ini tetap mempertahankan elemen gaya gua, tapi fokusnya di kamar utama, bukan villa terpisah. Dilengkapi smart TV, Netflix, kulkas, kopi/teh, dan hair dryer. Kamarnya bersih, terang, dan kasurnya nyaman. Beberapa tipe bisa pilih pemandangan laguna atau kolam renang. Setiap kamar dibersihkan setiap hari, suasananya seragam dan elegan, cocok buat tamu dengan berbagai budget.
+Tipe kamar ini tetap mempertahankan elemen gaya gua, tapi fokusnya di kamar utama, tanpa vila terpisah. Dilengkapi smart TV, Netflix, kulkas, kopi/teh, dan hair dryer. Kamarnya bersih, terang, dan tempat tidurnya nyaman banget. Beberapa tipe bisa pilih pemandangan laguna atau kolam renang. Setiap kamar dibersihkan setiap hari, suasananya seragam dan elegan, cocok buat tamu dengan budget berbeda.
 
-## 📍 Lokasi dan Sekitar (Cek [peta panduan Canggu](/map/canggu/) untuk posisi)
+## 📍 Lokasi dan Sekitar (Cek [Peta Panduan Canggu](/map/canggu/) untuk posisi)
 
-La Mewali berada di **Jl. Raya Canggu**, dekat dengan area paling ramai di Canggu, tapi pintar menghindari arus lalu lintas utama, jadi suasananya lebih tenang dari yang kamu bayangkan.
+La Mewali terletak di **Jl. Raya Canggu**, nggak jauh dari area paling ramai di Canggu, tapi pintar menghindari arus lalu lintas utama, jadi suasananya lebih tenang dari yang kamu bayangkan.
 
-Cuma 5–10 menit naik mobil sudah sampai Echo Beach, Batu Bolong dan Berawa Beach juga dalam 10–15 menit. Mau surfing, ngopi di kafe, main ke beach club, atau lihat sunset, semuanya gampang dijangkau.
+Naik mobil sekitar 5–10 menit aja udah sampai Echo Beach, Batu Bolong dan Berawa Beach juga cuma 10–15 menit. Mau surfing, ngopi-ngopi di kafe, main ke beach club, atau lihat sunset, semuanya gampang dijangkau.
 
-Kalau mau jalan-jalan sehari, ke Pura Tanah Lot (Tanah Lot) cuma 20–30 menit naik mobil, ini juga tempat favorit banyak turis.
+Kalau mau jalan-jalan sehari, ke Pura Tanah Lot cuma 20–30 menit naik mobil — tempat favorit banyak turis juga.
 
 ***
 
-# 👥 Cocok buat siapa?
+# 👥 Cocok buat siapa aja?
 
-Menurutku La Mewali paling cocok buat tipe traveler kayak gini:
+Menurutku La Mewali paling cocok buat tipe traveler berikut ini:
 
 - Pasangan, honeymoon
-- Yang suka hotel desain
-- Yang pengin nginep dengan vibe beda dari Villa biasa
-- Yang suka foto-foto aesthetic di penginapan
+- Yang suka hotel dengan desain kece
+- Yang pengin nginep di tempat beda dari villa biasa
+- Yang hobi foto-foto aesthetic di penginapan
 - Yang cari tempat nginep tenang di Canggu
 
-Kalau kebutuhan utamamu fasilitas anak-anak, aktivitas bocah, atau hiburan besar, La Mewali bukan tempat yang unggul di situ.
+Kalau kebutuhan utamamu adalah fasilitas anak, aktivitas bocah, atau hiburan besar, La Mewali bukan tempat yang unggul di situ.
 
 ![raw-image](https://images.gobaligo.id/images/2026-07/1783150143011-49120863ae27ac87d509591a2d00e00c.webp)
 ▲Pool View Room di lantai atas
@@ -169,17 +170,17 @@ Kalau kebutuhan utamamu fasilitas anak-anak, aktivitas bocah, atau hiburan besar
 
 # 💬 Review Asli dari Tamu
 
-Sejauh ini, tamu yang nginep rata-rata bilang yang paling bikin印象深刻 itu desain resortnya dan pemandangan lagunanya.
+Sejauh ini, tamu yang nginep paling sering bilang kalau yang bikin印象深刻 banget adalah desain resort dan pemandangan lagunanya.
 
-Banyak yang bilang, meskipun resor ini baru buka, fasilitasnya masih terawat banget, stafnya ramah dan perhatian, sarapan terapung, lampu malam, dan tipe kamar goa jadi momen paling berkesan selama menginap.
+Banyak yang bilang, meskipun resort ini baru buka, fasilitasnya terawat banget dan masih kelihatan baru. Stafnya ramah dan perhatian. Sarapan terapung, lampu malam yang aesthetic, dan tipe kamar goa — semuanya jadi momen paling berkesan selama nginep di sini.
 
 ***
 
-# 📌 Info Pemesanan
+# 📌 Info Booking
 
 **Alamat:** Jl. Raya Canggu, Gg. Lebak Sari, Tibubeneng, Bali
 
-> Link Pemesanan: [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=87068445) | [Trip](https://hk.trip.com/hotels/bali-hotel-detail-134294957/la-mewali-resort-spa-canggu-by-ini-vie-hospitality/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) | [Booking](https://booking.tpm.li/FO15wODW)
+> Link booking: [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=87068445) | [Trip](https://hk.trip.com/hotels/bali-hotel-detail-134294957/la-mewali-resort-spa-canggu-by-ini-vie-hospitality/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) | [Booking](https://booking.tpm.li/FO15wODW)
 
 ***
 
@@ -187,12 +188,12 @@ Banyak yang bilang, meskipun resor ini baru buka, fasilitasnya masih terawat ban
 
 [https://www.instagram.com/reel/DaMjzE7SGKz/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==](https://www.instagram.com/reel/DaMjzE7SGKz/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==)
 
-Beberapa tahun terakhir, banyak hotel baru bermunculan di Bali, tapi yang benar-benar bikin kesan biasanya bukan soal kamar gede, melainkan apakah punya ciri khas sendiri.
+Beberapa tahun terakhir, banyak hotel baru bermunculan di Bali. Tapi yang bikin kita benar-benar inget, bukan soal kamarnya gede atau nggak, melainkan apakah punya ciri khas sendiri.
 
-Keberhasilan La Mewali paling terasa karena nggak sekadar meniru Villa tropis yang udah biasa, tapi bikin estetika 'goa modern' yang khas banget.
+Keberhasilan La Mewali yang paling oke adalah nggak sekadar niru Villa tropis yang udah biasa kita lihat. Mereka bikin estetika goa modern versi mereka sendiri.
 
-Bukan berarti kamarnya sengaja dibuat kayak goa, tapi lewat arsitektur melengkung, dinding bertekstur artistik, permainan cahaya alami, dan kolam air laguna, mereka ciptakan suasana tenang, santai, dan penuh desain. Yang bikin betah di sini bukan satu fasilitas tertentu, melainkan atmosfer keseluruhannya.
+Bukan berarti kamarnya sengaja dibuat kayak goa beneran, tapi lewat arsitektur melengkung, dinding pahatan, permainan cahaya alami, dan kolam air laguna — semuanya menciptakan suasana tenang, santai, dan penuh desain. Nginep di sini, yang bikin jatuh hati bukan satu fasilitas tertentu, melainkan keseluruhan vibes-nya.
 
-Kalau kamu udah sering ke Bali, pernah nginep di banyak Villa, dan lagi cari hotel baru yang 'berkesan', menurutku La Mewali layak masuk daftar penginapan di Canggu selanjutnya.
+Kalau kamu udah sering ke Bali, udah nginep di banyak Villa, dan lagi nyari hotel baru yang bener-bener 'berkesan', menurutku La Mewali wajib masuk daftar penginapan next trip ke Canggu.
 
 {{block:canggu}}
