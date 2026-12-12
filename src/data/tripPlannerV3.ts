@@ -194,8 +194,18 @@ export const SOUVENIR_ZONE: ZoneId = 'kuta';
 export const isSouvenir = (i: TimelineItem) => i.spotId === SOUVENIR_ID;
 /** 伴手禮項目：在飯店附近買，不另外算車程 */
 export function souvenirItem(zone: ZoneId, start: number): TimelineItem {
-  return { kind: 'spot', start, end: start + SOUVENIR_MINUTES, title: '伴手禮採買', spotId: SOUVENIR_ID, zone, blogUrl: SOUVENIR_URL, note: zone === SOUVENIR_ZONE ? '庫塔：Krisna 伴手禮店、Beachwalk、超市' : '超市、Krisna 伴手禮店或飯店附近商店' };
+  const s = spotById[SOUVENIR_ID];
+  return {
+    kind: 'spot', start, end: start + souvenirMinutes(), title: s.name, spotId: SOUVENIR_ID, zone, blogUrl: s.blogUrl || SOUVENIR_URL,
+    note: s.notes || (zone === SOUVENIR_ZONE ? '庫塔：Krisna 伴手禮店、Beachwalk、超市' : '超市、Krisna 伴手禮店或飯店附近商店'),
+  };
 }
+const souvenirMinutes = () => Math.round((spotById[SOUVENIR_ID].durationHours || SOUVENIR_MINUTES / 60) * 60);
+/**
+ * 後台新增、名稱含「伴手禮」的景點（例如「庫塔購買伴手禮」）：當成最後一天的伴手禮站，
+ * 一律排在回程日去機場前（站長 2026-12-12），不會被排到別天、也不列在附近景點。
+ */
+const isSouvenirName = (name: string) => name.includes('伴手禮');
 
 /** 本身就是一餐的景點（排了就不再另外排晚餐） */
 const MEAL_SPOTS = new Set(['cg_labrisa', 'se_sunset', 'ji_hightea', 'se_sugarsand']);
@@ -803,7 +813,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
       const leaveHotel = fly - 180 - toAirport.peak;
       focus = hotel;
       let t = paceOf(input.companion).start;
-      const SHOP = SOUVENIR_MINUTES;
+      const SHOP = souvenirMinutes();
       // 最後一天的伴手禮一律在庫塔買（站長 2026-12-05）：飯店 → 庫塔 → 機場，行李放車上
       const toShop = hotel === SOUVENIR_ZONE ? 0 : driveTime(hotel, SOUVENIR_ZONE).peak;
       const shopToAirport = driveTime(SOUVENIR_ZONE, AIRPORT).peak;
@@ -831,7 +841,8 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
         }
         goShop();
         shopped = true;
-      } else if (leaveForShop >= Math.max(t, hm(9))) {
+      } else if (leaveForShop >= hm(7)) {
+        // 伴手禮強制排在回程日登機前（站長 2026-12-12）：早點出門也要買
         goShop();
         shopped = true;
         notes.push('時間只夠在去機場的路上，到庫塔買個伴手禮。');
@@ -1013,6 +1024,7 @@ export interface NearbySpot {
  * 雨天備案：這天住的區（回程日用前一晚的區），後台勾了「雨天備案」的景點，
  * 依離該區地標的車程由近到遠。當天已經排了的不列。
  */
+const RAINY_MINUTES = 40;
 export function rainyPlans(day: PlannedDay, allDays: PlannedDay[]): (NearbySpot & { onDay?: number })[] {
   if (day.type === 'island') return [];
   const region = day.type === 'departure' ? allDays[day.dayNumber - 2]?.hotelRegion : day.hotelRegion;
@@ -1021,11 +1033,13 @@ export function rainyPlans(day: PlannedDay, allDays: PlannedDay[]): (NearbySpot 
   const here = new Set(day.items.map((i) => i.spotId).filter(Boolean));
   const title = ZONES[home].landmark ?? `${REGION_INFO[region].label}飯店`;
   return tripPlannerSpots
-    .filter((s) => s.rainy && s.region === region && s.zone && !here.has(s.id) && !isDayTour(s))
+    .filter((s) => s.rainy && s.zone && !here.has(s.id) && !isDayTour(s) && s.id !== SOUVENIR_ID)
     .map((s) => {
       const other = allDays.find((d) => d !== day && d.items.some((i) => i.spotId === s.id));
       return { spot: s, minutes: home === s.zone ? 10 : driveTime(home, s.zone!).normal, fromTitle: title, onDay: other?.dayNumber };
     })
+    // 同一區的，或離這區地標 40 分鐘內的（例如住水明漾也列庫塔的室內景點）
+    .filter((n) => n.spot.region === region || n.minutes <= RAINY_MINUTES)
     .sort((a, b) => a.minutes - b.minutes);
 }
 
@@ -1109,7 +1123,7 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
   const first = stops[0];
   let t = first && (first.kind === 'hotel' || (first.kind === 'flight' && day.type === 'arrival'))
     ? first.start
-    : first?.kind === 'flight' ? hm(4) : pace.start;
+    : first?.kind === 'flight' || (day.type === 'departure' && first && isSouvenir(first)) ? hm(4) : pace.start;
   let driveTotal = 0;
   const hotelZone = day.hotelRegion ? homeZone(day.hotelRegion) : zone;
 
@@ -1379,6 +1393,14 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
     s.rainy = !!o.rainy || undefined;
   }
   for (const x of data.spots ?? []) {
+    if (x.enabled !== false && x.name && isSouvenirName(x.name)) {
+      const s = spotById[SOUVENIR_ID];
+      s.name = x.name;
+      if (x.durationHours) s.durationHours = Math.min(3, Math.max(0.5, x.durationHours));
+      s.blogUrl = x.blogUrl || SOUVENIR_URL;
+      s.notes = x.notes || undefined;
+      continue;
+    }
     if (x.enabled === false || !x.name || !ZONES[x.zone] || !REGION_INFO[x.region] || spotById[x.id]) continue;
     const spot: Spot = {
       id: x.id, name: x.name, region: x.region, zone: hasDrive(x.drive) ? registerCustomZone(`c:${x.id}`, x.zone, x.drive!) : x.zone,

@@ -1045,7 +1045,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
         ${edit ? `<div class="tp3-stop-ctrl">
           <button type="button" class="tp3-icon" data-action="item-up" data-d="${di}" data-k="${k}" aria-label="${esc(it.title)}往前" ${pos <= 0 ? 'disabled' : ''}>↑</button>
           <button type="button" class="tp3-icon" data-action="item-down" data-d="${di}" data-k="${k}" aria-label="${esc(it.title)}往後" ${pos === editIdx.length - 1 ? 'disabled' : ''}>↓</button>
-          ${it.kind === 'spot' ? `<select data-action="item-move" data-d="${di}" data-k="${k}" aria-label="把${esc(it.title)}移到別天"><option value="">移到…</option>${moveOpts}</select>` : ''}
+          ${it.kind === 'spot' && it.spotId !== SOUVENIR_ID ? `<select data-action="item-move" data-d="${di}" data-k="${k}" aria-label="把${esc(it.title)}移到別天"><option value="">移到…</option>${moveOpts}</select>` : ''}
           <button type="button" class="tp3-icon" data-action="item-del" data-d="${di}" data-k="${k}" aria-label="刪除${esc(it.title)}">✕</button>
         </div>` : ''}
       </div></li>`);
