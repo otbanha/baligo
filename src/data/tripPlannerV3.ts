@@ -59,7 +59,7 @@ export interface TimelineItem {
   /** kind = drive：這段是否落在尖峰 */
   peak?: boolean;
   note?: string;
-  /** 前面要提早到港口報到（佩尼達島船班） */
+  /** 前面要提早到港口報到（佩尼達島、藍夢島船班） */
   portEarly?: boolean;
 }
 
@@ -126,8 +126,8 @@ const OFFSHORE: Set<RegionId> = new Set(['nusa-penida', 'lembongan', 'komodo']);
  * 適用：沙努爾碼頭出發的船、佩尼達一日遊（09:00 開船 → 08:00 前到碼頭）、從佩尼達回程的船。
  */
 export const PORT_EARLY_MIN = 60;
-const portEarly = (r?: RegionId) => r === 'nusa-penida';
-const PORT_NOTE = '佩尼達島船班：須提早 1 小時到港口報到';
+const portEarly = (r?: RegionId) => r === 'nusa-penida' || r === 'lembongan';
+const PORT_NOTE = '佩尼達島、藍夢島船班：須提早 1 小時到港口報到';
 
 const BOAT: Partial<Record<RegionId, { minutes: number; label: string }>> = {
   'nusa-penida': { minutes: 45, label: '沙努爾碼頭 → 佩尼達島快艇' },
