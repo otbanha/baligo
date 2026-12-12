@@ -1055,7 +1055,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
     const spots = d.items.filter((i) => i.kind === 'spot').length;
     const endText = d.type === 'departure' ? `${formatClock(r.endTime)} 抵達機場` : `${formatClock(r.items[r.items.length - 1]?.end ?? r.endTime)} 回到飯店`;
     const hotelR = hotelLabelFor(d, all);
-    const rainy = rainyPlans(d, all);
+    const rainy = rainyPlans(d, all, state.input);
     // 排得進這天才給「新增」；排不進就只當備案參考（下雨時拿來換掉戶外行程）
     const rainFits = (n: NearbySpot) => placeSpot(d, n, all, state.input) !== null;
     let near = '';
@@ -1290,7 +1290,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
       }
       case 'rain-add': {
         const sp = spotById[el.dataset.id ?? ''];
-        const n = sp && rainyPlans(state.days![d], state.days!).find((x) => x.spot.id === sp.id && !x.onDay);
+        const n = sp && rainyPlans(state.days![d], state.days!, state.input).find((x) => x.spot.id === sp.id && !x.onDay);
         if (!n) break;
         const placed = placeSpot(state.days![d], n, state.days!, state.input);
         if (placed) { state.days![d] = placed; toast(`已加入 ${n.spot.name}`); }
