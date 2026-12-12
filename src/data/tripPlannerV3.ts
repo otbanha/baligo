@@ -913,7 +913,9 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
         t += d2.minutes;
         items.push({ kind: 'hotel', start: t, end: t + 45, title: `入住${REGION_INFO[tonight].label}飯店`, zone: hotel });
         t += 45;
-        const r = routeDay(ctx, { startZone: hotel, hotelZone: hotel, t, focus: hotel, radius: 30, maxStops: 2 });
+        // 先只排新飯店同一小區（同區移動 10–15 分）；排不出任何景點才放寬到 30 分，免得換到庫塔卻跑去金巴蘭
+        let r = routeDay(ctx, { startZone: hotel, hotelZone: hotel, t, focus: hotel, radius: 15, maxStops: 2 });
+        if (!r.items.some((x) => x.kind === 'spot')) r = routeDay(ctx, { startZone: hotel, hotelZone: hotel, t, focus: hotel, radius: 30, maxStops: 2 });
         items.push(...r.items);
         if (r.items.some((x) => x.kind === 'drive')) backToHotel(items, r.zone, hotel, r.t, tonight);
         focus = hotel;
