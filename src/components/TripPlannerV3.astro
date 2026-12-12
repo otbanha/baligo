@@ -472,6 +472,10 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
 .tp3-near-row div{flex:1;min-width:0}
 .tp3-near-row b{display:block;font-size:15px}
 .tp3-near-row small{display:block;font-size:13px;line-height:1.5;color:var(--muted)}
+.tp3-near-sub{margin:14px 0 4px;padding-top:12px;border-top:2px solid var(--line)}
+.tp3-near-full{color:#8A3410!important;font-weight:700}
+.tp3-near-from{display:inline-flex;align-items:center;margin:2px 0 2px;padding:2px 10px;border-radius:999px;background:#FBE3D3;color:#7A2E0C;font-size:12px;font-weight:700}
+.tp3-near-row .tp3-near-from{margin-bottom:2px}
 .tp3-near-guide{display:inline-flex;align-items:center;min-height:44px;margin-top:4px;padding:0 16px;border-radius:999px;background:var(--sea);color:#fff!important;font-size:14px;font-weight:700;text-decoration:none}
 .tp3-near-guide:hover{background:var(--ink)}
 .tp3-near-row{align-items:flex-start}
@@ -930,6 +934,37 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
   function itemIcon(i: TimelineItem): string {
     return i.kind === 'flight' ? '✈' : i.kind === 'hotel' ? 'H' : i.kind === 'meal' ? '食' : i.kind === 'boat' ? '船' : '景';
   }
+  /** 離這天 60 分內、但已經排在別天的景點（可以直接搬過來）。fit=false 表示這天排不下 */
+  function nearbyElsewhere(di: number, all: PlannedDay[]): { n: NearbySpot; from: number; fit: boolean }[] {
+    const day = all[di];
+    if (day.type === 'island') return [];
+    const where = new Map<string, number>();
+    all.forEach((x, j) => {
+      if (j === di || x.items.some((i) => i.kind === 'boat')) return;
+      x.items.forEach((i) => { if (i.kind === 'spot' && i.spotId) where.set(i.spotId, j); });
+    });
+    if (!where.size) return [];
+    // 距離的算法和「新增附近景點」一樣：這天的飯店地標＋這天每個景點
+    const anchors: { zone: string; title: string }[] = [];
+    const hotelRegion = day.type === 'departure' ? all[day.dayNumber - 2]?.hotelRegion : day.hotelRegion;
+    const hz = hotelRegion ? REGION_HOME_ZONE[hotelRegion] : undefined;
+    if (hz) anchors.push({ zone: hz, title: ZONES[hz].landmark ?? `${label(hotelRegion!)}飯店` });
+    if (day.type !== 'departure') for (const it of day.items) if (it.kind === 'spot' && it.zone) anchors.push({ zone: it.zone, title: it.title });
+    // 別天的景點先拿掉再試排（搬過來之後那天就沒有它了）
+    const others = all.map((x, j) => (j === di ? x : { ...x, items: x.items.filter((i) => !(i.kind === 'spot' && i.spotId)) }));
+    const out: { n: NearbySpot; from: number; fit: boolean }[] = [];
+    where.forEach((from, id) => {
+      const sp = spotById[id];
+      if (!sp || !sp.zone || sp.isFullDay || isDayTour(sp)) return;
+      let best: NearbySpot | null = null;
+      for (const a of anchors) {
+        const m = a.zone === sp.zone ? 10 : driveTime(a.zone as any, sp.zone).normal;
+        if (m <= NEARBY_MINUTES && (!best || m < best.minutes)) best = { spot: sp, minutes: m, fromTitle: a.title };
+      }
+      if (best) out.push({ n: best, from, fit: placeSpot(day, best, others, state.input) !== null });
+    });
+    return out.sort((x, y) => x.n.minutes - y.n.minutes);
+  }
   function renderDay(d: PlannedDay, di: number, all: PlannedDay[]): { html: string; drive: number } {
     const r = retimeDay(d, all, state.input);
     const island = d.items.some((i) => i.kind === 'boat');
@@ -988,9 +1023,12 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
     let near = '';
     if (state.nearOpen === di) {
       const list = nearbySpots(d, all, state.input);
+      const elsewhere = nearbyElsewhere(di, all);
       near = `<div class="tp3-near" id="tp3-near-${di}">
         <p class="tp3-muted" style="margin:0 0 4px">列出離這天行程${hotelR && ZONES[REGION_HOME_ZONE[hotelR]!]?.landmark ? `（含${esc(ZONES[REGION_HOME_ZONE[hotelR]!].landmark)}）` : ''}<b>${NEARBY_MINUTES} 分鐘車程內</b>、還沒排進去的景點，由近到遠${list.length ? `，共 ${list.length} 個` : ''}。</p>
-        ${list.length ? list.map((n, j) => `<div class="tp3-near-row"><em>${n.minutes} 分</em><div><b>${esc(n.spot.name)}</b><small>${n.spot.name.includes(n.fromTitle) ? `就在${esc(n.fromTitle)}` : `離${esc(n.fromTitle)} ${n.minutes} 分`}・停留約 ${formatMinutes(n.spot.durationHours * 60)}</small>${n.spot.blogUrl ? `<a class="tp3-near-guide" href="${esc(n.spot.blogUrl)}">看攻略</a>` : ''}</div><button type="button" data-action="near-add" data-d="${di}" data-j="${j}">新增</button></div>`).join('') : '<p>附近沒有還沒排進去的景點了。</p>'}
+        ${list.length ? list.map((n, j) => `<div class="tp3-near-row"><em>${n.minutes} 分</em><div><b>${esc(n.spot.name)}</b><small>${n.spot.name.includes(n.fromTitle) ? `就在${esc(n.fromTitle)}` : `離${esc(n.fromTitle)} ${n.minutes} 分`}・停留約 ${formatMinutes(n.spot.durationHours * 60)}</small>${n.spot.blogUrl ? `<a class="tp3-near-guide" href="${esc(n.spot.blogUrl)}">看攻略</a>` : ''}</div><button type="button" data-action="near-add" data-d="${di}" data-j="${j}">新增</button></div>`).join('') : elsewhere.length ? '' : '<p>附近沒有還沒排進去的景點了。</p>'}
+        ${elsewhere.length ? `<p class="tp3-muted tp3-near-sub"><b>已排在其他天的景點</b>：按「移到這天」會從原本那天拿掉，排到這天。</p>
+        ${elsewhere.map(({ n, from, fit }, j) => `<div class="tp3-near-row"><em>${n.minutes} 分</em><div><b>${esc(n.spot.name)}</b><span class="tp3-near-from">目前在 D${all[from].dayNumber}</span><small>${n.spot.name.includes(n.fromTitle) ? `就在${esc(n.fromTitle)}` : `離${esc(n.fromTitle)} ${n.minutes} 分`}・停留約 ${formatMinutes(n.spot.durationHours * 60)}</small>${fit ? '' : `<small class="tp3-near-full">這天排不下（只適合${esc(slotText(n.spot))}），先刪掉別的景點才排得進來</small>`}${n.spot.blogUrl ? `<a class="tp3-near-guide" href="${esc(n.spot.blogUrl)}">看攻略</a>` : ''}</div>${fit ? `<button type="button" data-action="near-move" data-d="${di}" data-j="${j}">移到這天</button>` : ''}</div>`).join('')}` : ''}
       </div>`;
     }
     // 日型：色條與標籤只看資料，不影響排程
@@ -1194,6 +1232,21 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
         break;
       }
       case 'near-toggle': state.nearOpen = state.nearOpen === d ? -1 : d; renderStep3(); root.querySelector<HTMLElement>(`#tp3-day-${d} [data-action="near-toggle"]`)?.focus(); break;
+      case 'near-move': {
+        const item = nearbyElsewhere(d, state.days!)[Number(el.dataset.j)];
+        if (!item || !item.fit) break;
+        const { n, from } = item;
+        // 別天先拿掉這個景點（重算用的副本），再排進這天；排不進去就什麼都不動
+        const others = state.days!.map((x, j) => (j === d ? x : { ...x, items: x.items.filter((i) => !(i.kind === 'spot' && i.spotId)) }));
+        const placed = placeSpot(state.days![d], n, others, state.input);
+        if (!placed) { toast(`這天排不進 ${n.spot.name}（只適合${slotText(n.spot)}），可以先刪掉別的景點`); break; }
+        editDay(from, (st) => { const k = st.findIndex((x) => x.spotId === n.spot.id); if (k >= 0) st.splice(k, 1); });
+        state.days![d] = placed;
+        toast(`已把 ${n.spot.name} 從 D${state.days![from].dayNumber} 移到 D${state.days![d].dayNumber}`);
+        state.nearOpen = -1;
+        renderStep3();
+        break;
+      }
       case 'near-add': {
         const list: NearbySpot[] = nearbySpots(state.days![d], state.days!, state.input);
         const n = list[Number(el.dataset.j)];
