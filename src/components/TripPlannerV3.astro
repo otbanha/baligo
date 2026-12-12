@@ -82,7 +82,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
 
       <div class="tp3-row">
         <fieldset>
-          <legend>去程幾點抵達峇里島？</legend>
+          <legend>抵達峇里島時段</legend>
           <div class="tp3-chips">
             {flights.map(([v, l], i) => (
               <label class="tp3-chip"><input type="radio" name="arrival" value={v} checked={i === 1} /><span>{l}</span></label>
@@ -93,7 +93,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
           <legend>回程幾點起飛？</legend>
           <div class="tp3-chips">
             {flights.map(([v, l], i) => (
-              <label class="tp3-chip"><input type="radio" name="departure" value={v} checked={i === 2} /><span>{l}</span></label>
+              <label class="tp3-chip"><input type="radio" name="departure" value={v} checked={i === 1} /><span>{l}</span></label>
             ))}
           </div>
         </fieldset>
@@ -544,7 +544,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
 
   const state: State = {
     step: 1,
-    input: { companion: 'couple', days: 5, arrival: 'pm', departure: 'eve', interests: [], budget: 'mid' },
+    input: { companion: 'couple', days: 5, arrival: 'pm', departure: 'pm', interests: [], budget: 'mid' },
     stays: [],
     days: null,
     nearOpen: -1,
@@ -1184,7 +1184,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
       case 'restart': {
         if (!confirm('重新規劃會清掉目前的旅行資料、住宿區域和行程，確定嗎？')) break;
         try { localStorage.removeItem(STORE_KEY); } catch { /* ignore */ }
-        state.input = { companion: 'couple', days: 5, arrival: 'pm', departure: 'eve', interests: [], mustSpotIds: [], budget: 'mid' };
+        state.input = { companion: 'couple', days: 5, arrival: 'pm', departure: 'pm', interests: [], mustSpotIds: [], budget: 'mid' };
         state.stays = [];
         state.days = null;
         state.built = null;
