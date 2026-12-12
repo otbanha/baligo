@@ -2,8 +2,8 @@
 title: 'Nyepi 2027 in Bali: Exact Date & What Actually Closes'
 slug: Nyepi-ogoh-ogoh-2027
 description: >-
-  Nyepi 2027 falls on Tuesday 9 March, 06:00 to 06:00 on 10 March — not 8 March,
-  which is the Ogoh-ogoh parade night. Bali shuts down for 24 hours: airport
+  Nyepi 2027 falls on Monday 8 March, 06:00 to 06:00 on 9 March, and the
+  Ogoh-ogoh parade is the evening of 7 March. Bali shuts down for 24 hours: airport
   closed, mobile data off. Full timeline, best parade viewing spots, and the
   resorts that stay open.
 pubDate: 2026-05-30T00:00:00.000Z
@@ -127,7 +127,7 @@ During Nyepi, you can't go anywhere, so 'choosing the right resort' becomes ten 
 
 ![AYANA Bali（Jimbaran）——最完整的 Nyepi 全體驗](https://images.gobaligo.id/images/2026-05/1780156879456-rock-bar-bali-3-1024x1024_large.jpeg)
 
-The top recommendation, no contest. AYANA's Nyepi program is a full three-day package — on March 8, they host their signature Ogoh-ogoh parade with two giant statues representing destruction and renewal, creating an incredibly powerful ceremonial vibe. Once the Day of Silence begins, sunrise yoga, aqua Pilates, qigong, sound therapy, singing bowl baths, and mindfulness meditation rotate throughout the day, filling nearly every hour.
+The top recommendation, no contest. AYANA's Nyepi program is a full three-day package — on March 7, they host their signature Ogoh-ogoh parade with two giant statues representing destruction and renewal, creating an incredibly powerful ceremonial vibe. Once the Day of Silence begins, sunrise yoga, aqua Pilates, qigong, sound therapy, singing bowl baths, and mindfulness meditation rotate throughout the day, filling nearly every hour.
 
 **Best for:** Adults and couples seeking a mind-body-spirit experience
 
