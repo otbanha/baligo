@@ -470,6 +470,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
   .tp3-stop.edit>.tp3-stop-time,.tp3-stop.edit>.tp3-stop-main{grid-column:1}
   .tp3-stop.edit>.tp3-stop-ctrl{grid-column:2;grid-row:1/span 2;align-self:center;margin-top:0}
 }
+.tp3-stop-note{display:block;color:#9A3412!important;font-weight:600}
 .tp3-rain{margin:8px 16px 0;padding:12px 14px;border-radius:14px;background:#EEF3FB;border:1px solid #C9D7EE;color:#1E3A5F}
 .tp3-rain-head{margin:0 0 6px;font-size:14px}
 .tp3-rain-head b{display:block;font-size:15px;color:#1E3A8A}
@@ -1041,7 +1042,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
       rows.push(`<li><div class="tp3-stop k-${it.kind}${edit ? ' edit' : ''}${isTour ? ' tour' : ''}">
         <span class="tp3-dot" aria-hidden="true">${itemIcon(it)}</span>
         <span class="tp3-stop-time">${formatClock(it.start)}<i>–${formatClock(it.end)}</i></span>
-        <div class="tp3-stop-main"><b>${esc(it.title)}</b>${meta ? `<small>${esc(meta)}</small>` : ''}${links ? `<div>${links}</div>` : ''}</div>
+        <div class="tp3-stop-main"><b>${esc(it.title)}</b>${meta ? `<small>${esc(meta)}</small>` : ''}${it.kind === 'spot' && it.zone && it.note ? `<small class="tp3-stop-note">${esc(it.note)}</small>` : ''}${links ? `<div>${links}</div>` : ''}</div>
         ${edit ? `<div class="tp3-stop-ctrl">
           <button type="button" class="tp3-icon" data-action="item-up" data-d="${di}" data-k="${k}" aria-label="${esc(it.title)}往前" ${pos <= 0 ? 'disabled' : ''}>↑</button>
           <button type="button" class="tp3-icon" data-action="item-down" data-d="${di}" data-k="${k}" aria-label="${esc(it.title)}往後" ${pos === editIdx.length - 1 ? 'disabled' : ''}>↓</button>
