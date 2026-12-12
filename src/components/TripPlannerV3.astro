@@ -20,6 +20,8 @@ const interests = Object.entries(INTEREST_LABEL);
 const HOT_PICKS = ['u_palace', 'u_tirta', 'u_terraces', 'u_swing', 'cg_tanah', 'ul_temple', 'ul_kecak', 'k_waterbom', 'nd_watersport', 'ji_seafood', 'cg_spa2'];
 // 快選按鈕的顯示名稱（背後還是同一個景點；各區清單照景點原名）
 const HOT_LABEL: Record<string, string> = { ji_seafood: '金巴蘭夕陽晚餐' };
+// 快選按鈕旁要有 ⓘ 介紹的景點
+const HOT_INFO = new Set(['ji_seafood']);
 const GROUP_TITLE: Record<string, string> = {
   ubud: '🌿 烏布必訪景點', kuta: '🏖️ 庫塔必訪景點', seminyak: '💅 水明漾必訪景點', canggu: '☕ 長谷必訪景點',
   jimbaran: '🦞 金巴蘭必訪景點', uluwatu: '🌅 烏魯瓦圖必訪景點', 'nusa-dua': '🏨 努沙杜瓦必訪景點', sanur: '⛵ 沙努爾必訪景點',
@@ -115,9 +117,14 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
         <div class="tp3-hot">
           <div class="tp3-hot-title">🔥 熱門必訪快選</div>
           <div class="tp3-chips tp3-scroll">
-            {HOT_PICKS.map((id) => (
+            {HOT_PICKS.map((id) => (HOT_INFO.has(id) ? (
+              <span class="tp3-chip tp3-chip-i">
+                <label><input type="checkbox" name="must" value={id} data-hot data-label-fixed={HOT_LABEL[id] ? '' : undefined} /><span>{HOT_LABEL[id] ?? spotName(id)}</span></label>
+                <button type="button" class="tp3-i" data-preview={id} aria-label={`${HOT_LABEL[id] ?? spotName(id)}介紹`} aria-haspopup="dialog">ⓘ</button>
+              </span>
+            ) : (
               <label class="tp3-chip"><input type="checkbox" name="must" value={id} data-hot data-label-fixed={HOT_LABEL[id] ? '' : undefined} /><span>{HOT_LABEL[id] ?? spotName(id)}</span></label>
-            ))}
+            )))}
           </div>
         </div>
         {spotGroups.map((g, i) => (
