@@ -235,8 +235,11 @@ function suitable(spot: Spot, input: TripInput): boolean {
   if (input.mustSpotIds?.includes(spot.id)) return true;
   if (!spot.audience.includes(input.companion)) return false;
   if (input.companion === 'elderly' && spot.intensity === 3) return false;
+  // 後台新增時「適合誰」沒勾＝全部；夜生活類的不推給親子、長輩，除非後台明確只勾了他們
+  if ((input.companion === 'family' || input.companion === 'elderly') && spot.audience.length >= 6 && NIGHTLIFE.test(spot.name)) return false;
   return true;
 }
+const NIGHTLIFE = /夜店|酒吧|夜生活|狂歡|派對|club|\bbar\b|pub|holywings/i;
 
 // ── 時間 ────────────────────────────────────────────────────────────
 
@@ -1025,7 +1028,7 @@ export interface NearbySpot {
  * 依離該區地標的車程由近到遠。當天已經排了的不列。
  */
 const RAINY_MINUTES = 40;
-export function rainyPlans(day: PlannedDay, allDays: PlannedDay[]): (NearbySpot & { onDay?: number })[] {
+export function rainyPlans(day: PlannedDay, allDays: PlannedDay[], input: TripInput): (NearbySpot & { onDay?: number })[] {
   if (day.type === 'island') return [];
   const region = day.type === 'departure' ? allDays[day.dayNumber - 2]?.hotelRegion : day.hotelRegion;
   const home = region ? REGION_HOME_ZONE[region] : undefined;
@@ -1033,7 +1036,7 @@ export function rainyPlans(day: PlannedDay, allDays: PlannedDay[]): (NearbySpot 
   const here = new Set(day.items.map((i) => i.spotId).filter(Boolean));
   const title = ZONES[home].landmark ?? `${REGION_INFO[region].label}飯店`;
   return tripPlannerSpots
-    .filter((s) => s.rainy && s.zone && !here.has(s.id) && !isDayTour(s) && s.id !== SOUVENIR_ID)
+    .filter((s) => s.rainy && s.zone && !here.has(s.id) && !isDayTour(s) && s.id !== SOUVENIR_ID && suitable(s, input))
     .map((s) => {
       const other = allDays.find((d) => d !== day && d.items.some((i) => i.spotId === s.id));
       return { spot: s, minutes: home === s.zone ? 10 : driveTime(home, s.zone!).normal, fromTitle: title, onDay: other?.dayNumber };
