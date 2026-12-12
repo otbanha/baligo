@@ -23,9 +23,10 @@ sourceUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
-updatedDate: 2026-09-17T00:00:00.000Z
+updatedDate: 2026-12-12T00:00:00.000Z
+contentUpdatedAt: '2026-12-12T10:38:12+08:00'
 lang: zh-cn
-_srcHash: e4d338e4a1a53e28eba2d31674be6ea3
+_srcHash: 02baba29a65e68f2702e2160924ef150
 ---
 
 https://www.youtube.com/watch?v=ZAGQPxwfs4s
@@ -34,7 +35,7 @@ https://www.youtube.com/watch?v=ZAGQPxwfs4s
 
 - **Ogoh-ogoh 妖怪大游行**：3 月 7 日（周日）傍晚，各区约 16:00 起封路
 - **静居日（Nyepi）**：2027 年 3 月 8 日（周一）06:00 → 3 月 9 日（周二）06:00，整整 24 小时
-- **机场**：关闭 24 小时，不起降任何航班
+- **机场**：关闭 24 小时，不起降任何班机
 - **移动网络**：全岛关闭；酒店 Wi-Fi 通常仍可用，但请低调使用
 - **不能外出**，入夜后要关灯、拉上窗帘
 - **3 月 9 日 06:00 起**逐步恢复正常
@@ -55,7 +56,7 @@ https://www.youtube.com/watch?v=ZAGQPxwfs4s
 
 - 部分路段封路为了当晚的妖怪大游行
 - 记得趁早采购食物、水、日用品
-- 超市、药局、便利店、以及大部分餐厅可能下午就关
+- 超市、药局、便利商店、以及大部分餐厅可能下午就关
 - 建议中午前就把东西买齐，避免晚上找不到吃的
 
 ### 3/8 全天（06:00 ～ 次日06:00）
@@ -66,7 +67,7 @@ https://www.youtube.com/watch?v=ZAGQPxwfs4s
 - 手机网络与移动数据中断（Wi-Fi 可能有限速或正常，但建议低调使用）
 - 禁止外出（除非紧急医疗）
 - 晚上必须拉起窗帘、关灯（外面不能看到光）
-- 不能公开开电视、播放音乐、大声说话
+- 不能公开开电视、播放音乐、大声讲话
 - 酒店内活动照常，但一切保持安静。能不能游泳要看各酒店规定。带小孩的朋友，严禁在泳池或池畔喧闹。
 
 ### 3/9 早晨 06:00 之后
@@ -90,9 +91,9 @@ https://www.youtube.com/watch?v=ZAGQPxwfs4s
 2. **Kuta / Legian Street（库塔／雷吉安街）** 游客最方便，Pasar Kuta附近或Legian Street沿线（靠近Mercure酒店那段）。热闹、灯光多，适合第一次体验。晚上人挤人，但气氛像派对！
 3. **Seminyak / Camplung Tanduk junction 或 Eat Street** 比较时髦、艺术感强的游行。Ogoh-ogoh设计常超有创意。
 4. **Ubud（乌布）Central / Ubud Palace 或 Monkey Forest附近** 更文化、更艺术风。游行相对优雅、戏剧性强，适合喜欢深度体验的人。Peliatan Royal Palace周边也很热闹。
-5. **其他chill地点：Sanur（靠近McDonald's）、Canggu（Batu Bolong & Berawa）、Kerobokan（Lio Square）** 如果你在这些区域住，走出酒店就能看到本地社区版，比较亲切、不那么挤。
+5. **其他chill地点：Sanur（靠近McDonald's）、Canggu（Batu Bolong & Berawa）、Kerobokan（Lio Square）** 如果你在这些区域住，走出饭店就能看到本地社区版，比较亲切、不那么挤。
 
-![最佳观赏地点（从最盛大到chill一点的排序）：](https://images.gobaligo.id/vocus/vocus_973019ee2bd0d68dc174e5e569c030a0.png)
+![最佳觀賞地點（從最盛大到chill一點的排序）：](https://images.gobaligo.id/vocus/vocus_973019ee2bd0d68dc174e5e569c030a0.png)
 
 **小提醒**：很多地方下午就开始封路，Grab或出租车可能进不去。建议提早包车或走路过去。游行后有些Ogoh-ogoh会烧掉，烟雾很大，戴口罩或避开下风处。
 
@@ -100,20 +101,20 @@ https://www.youtube.com/watch?v=ZAGQPxwfs4s
 
 ### 可以：
 
-- 在酒店/别墅里发呆、看书、游泳。很多豪华酒店会举办室内瑜伽、冥想、电影之夜等
-- 吃酒店提供的餐点（他们会提前准备）
+- 在酒店/别墅里发呆、看书、游泳。很多豪华酒店会举办室内瑜伽、冥想、电影夜等
+- 吃酒店内提供的餐点（他们会提前准备）
 - 冥想、写日记、睡大觉（真的超治愈！）
 - 在别墅或度假村里仰望星空——全岛熄灯的那个夜空，保证让你震撼
 
-### 绝对不能（违规会被罚款或劝诫）：
+### 绝对不能（违规会被罚款或劝导）：
 
-- 开灯、开电视、播放音乐（外面能看到光或听到声音就不行）
-- 开车、骑车上路（除非紧急情况）
+- 开灯、开电视、播放音乐（外面看得到光或听得到声音就不行）
+- 开车、骑车上路（除非紧急）
 - 飞机起降（Ngurah Rai机场全天关闭，没有飞机进出）
 - 大声说话、在户外活动
 - 点火、烧东西
 
-**网络：** 酒店或别墅提供的Wi-Fi通常还能用，但很多酒店会限速或提醒低调使用。移动网络全岛关闭一天。
+**网络：** 酒店或villa提供的Wi-Fi通常还能用，但很多酒店会限速或提醒低调使用。移动网络全岛关闭一天。
 
 **交通提醒：** 如果你3月8日要飞进/飞出巴厘岛，千万避开！机场关闭24小时，航班全取消。建议前两天（3/6）抵达，或后一天（3/9）离开。
 
@@ -121,11 +122,11 @@ https://www.youtube.com/watch?v=ZAGQPxwfs4s
 
 Nyepi 期间哪都不能去，所以「选对度假村」这件事比平常重要十倍。以下是几间每年 Nyepi 都会精心规划完整活动的度假村，让你24小时静默一点都不无聊：
 
-### 🏆 AYANA Bali（Jimbaran）——最完整的 Nyepi 全体验
+### 🏆 AYANA Bali（金巴兰）——最完整的 Nyepi 全体验
 
-![AYANA Bali（Jimbaran）——最完整的 Nyepi 全体验](https://images.gobaligo.id/images/2026-05/1780156879456-rock-bar-bali-3-1024x1024_large.jpeg)
+![AYANA Bali（Jimbaran）——最完整的 Nyepi 全體驗](https://images.gobaligo.id/images/2026-05/1780156879456-rock-bar-bali-3-1024x1024_large.jpeg)
 
-最推荐的选择没有之一。AYANA 的 Nyepi 规划是三天完整套装——3/7 当晚举办自家招牌 Ogoh-ogoh 大游行，两座巨型神像代表毁灭与更新，仪式感超强。进入静默日之后，日出瑜伽、水中普拉提、气功、音频治疗、钵声浴、正念冥想轮番上阵，几乎排满一整天。
+最推荐的选项没有之一。AYANA 的 Nyepi 规划是三天完整套装——3/7 当晚举办自家招牌 Ogoh-ogoh 大游行，两座巨型神像代表毁灭与更新，仪式感超强。进入静默日之后，日出瑜伽、水中普拉提、气功、音频治疗、钵声浴、正念冥想轮番上阵，几乎排满一整天。
 
 **适合：** 追求身心体验的大人、情侣
 
@@ -137,29 +138,29 @@ Nyepi 期间哪都不能去，所以「选对度假村」这件事比平常重�
 
 > Ayana Villa 房价与空房 ▶  [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=478524) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-1232235/the-villas-at-ayana-resort-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/9JyxFJPS)
 
-翻译2
+***
 
-翻译3
+### 🌿 Four Seasons Bali（Jimbaran Bay）——文化与家庭兼顾
 
-![Four Seasons Bali（Jimbaran Bay）——文化与家庭兼顾](https://images.gobaligo.id/images/2026-05/1780157440412-445066142_858533772982574_1049567968307874559_n.jpeg)
+![Four Seasons Bali（Jimbaran Bay）——文化與家庭兼顧](https://images.gobaligo.id/images/2026-05/1780157440412-445066142_858533772982574_1049567968307874559_n.jpeg)
 
-翻译4
+Jimbaran Bay 的四季酒店以盛大 Ogoh-ogoh 游行见长。儿童俱乐部安排木偶制作、轻柔瑜伽、说故事等，亲子都照顾到了。
 
-翻译5
+**适合：** 带小孩的家庭、想看游行又要静心的旅客
 
 > 空房 & 房价查询：，[Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=48672) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-1477039/four-seasons-resort-bali-at-jimbaran-bay/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/TsCFActs)
 
 ***
 
-### 🤫 The Apurva Kempinski Bali（努沙杜瓦）——最有深度的静心主题
+### 🤫 The Apurva Kempinski Bali（Nusa Dua）——最有深度的静心主题
 
-![The Apurva Kempinski Bali（Nusa Dua）——最有深度的静心主题](https://images.gobaligo.id/images/2026-05/1780158026812-543684014.jpg)
+![The Apurva Kempinski Bali（Nusa Dua）——最有深度的靜心主題](https://images.gobaligo.id/images/2026-05/1780158026812-543684014.jpg)
 
 如果你把 Nyepi 当作一次真正的心灵退修而不只是「困在酒店」，Apurva Kempinski 的「MAUNA：寂静的艺术」主题计划就是为你设计的。围绕正念、运动、饮食、睡眠四大核心，从神圣仪式、冥想到睡眠工作坊，三天下来像完整做了一次身心排毒。加上面向印度洋的壮观建筑，气场无与伦比。
 
 **适合：** 追求深度静修、高端 wellness 体验的旅客
 
-> 凯宾斯基订房链接： [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=5941544)  [Trip](https://hk.trip.com/hotels/bali-hotel-detail-25195229/the-apurva-kempinski-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)  [Booking.com](https://booking.tpm.li/QGYx9LPu)
+> 凯宾斯基预订链接： [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=5941544)  [Trip](https://hk.trip.com/hotels/bali-hotel-detail-25195229/the-apurva-kempinski-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)  [Booking.com](https://booking.tpm.li/QGYx9LPu)
 
 ***
 
@@ -171,13 +172,13 @@ Nyepi 期间哪都不能去，所以「选对度假村」这件事比平常重�
 
 **适合：** 重视美食体验、想亲手做巴厘文化工艺的旅客
 
-> ▶房价 & 订房链接:[Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1061796) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-2887711/alila-seminyak-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/VxDeIC15)
+> ▶房价 & 预订链接:[Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1061796) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-2887711/alila-seminyak-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/VxDeIC15)
 
 ***
 
 ### 最后小提醒
 
-Nyepi 是巴厘岛人最神圣的日子，我们这些旅客能参与，就是最大的尊重。别把这天当成「被迫关机」，而是难得的「岛屿给你的一天假期」——没有噪音、没有社群、只有自己和大自然。
+Nyepi 是巴厘岛人最神圣的日子，我们这些旅客能参与，就是最大的尊重。别把这天当「被迫关机」，而是难得的「岛屿给你的一天假期」——没有噪音、没有社群、只有自己和大自然。
 
 此外需注意：2027 年的 Nyepi 与 2026 年一样，**与开斋节假期重叠**，会有大量印尼当地旅客涌入。
 

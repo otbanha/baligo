@@ -1,7 +1,7 @@
 ---
 slug: 2026-bali-lunar-new-year
 title: 2027巴厘岛庆祝农历新年的活动信息整理
-description: "2027 年是农历「火马年」，巴厘岛的农历新年（印尼称 Imlek）庆祝活动非常丰富，主要集中在 2 月 16 日（除夕）与 2 月 17 日（大年初一），部分庆典甚至持续到 3 月初的元宵节。以下为您整理的巴厘岛农历新年活动指南：\U0001F3EE 必看民俗表演：舞狮与舞龙（Barongsai）舞狮"
+description: "2027 年是农历「火马年」，巴厘岛的农历新年（印尼称 Imlek）庆祝活动非常丰富，主要集中在 2 月 16 日（除夕）与 2 月 17 日（大年初一），部分庆典甚至持续到 3 月初的元宵节。  以下为您整理的巴厘岛农历新年活动指南：  \U0001F3EE 必看民俗表演：舞狮与舞龙（Barongsai）  舞狮"
 pubDate: '2026-02-04'
 updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/05/23
@@ -16,8 +16,8 @@ originalUrl: 'https://vocus.cc/article/698202dcfd89780001016bf7'
 category:
   - 美食景點活動
 lang: zh-cn
-_srcHash: PENDING_RETRY_28c220b3d2fe7ee92f43923666fa363c
-_translateAttempts: 2
+_srcHash: 28c220b3d2fe7ee92f43923666fa363c
+_translateIncomplete: true
 ---
 
 2026 年是农历「火马年」，**巴厘岛**的农历新年（印尼称 Imlek）庆祝活动非常丰富，主要集中在 **2 月 16 日（除夕）**与 **2 月 17 日（大年初一）**，部分庆典甚至持续到 3 月初的元宵节。
@@ -82,13 +82,13 @@ _translateAttempts: 2
 
 - [**穆丽雅酒店 (Table8)**](/zh-cn/blog/mulia-resort-bali-luxury/)：提供经典的粤式节庆菜单。
 - [**Sofitel Bali Nusa Dua (Kwee Zeen)**](/zh-cn/blog/nusa-dua-resorts-guide/)：2 月 16 日晚间有丰富的亚洲自助餐，包含鱼生（Yee Sang）与命理咨询活动。
-- [**The Ritz-Carlton, Bali**](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=782765)：2月16日在Senses餐厅举办除夕自助晚餐（每人IDR 1,000,000++）。2月15日至20日另提供新春下午茶（两人IDR 1,100,000++）。
+- [**The Ritz-Carlton, Bali**](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=782765)：2月16日于Senses餐厅举办除夕自助晚餐（每人IDR 1,000,000++）。2月15日至20日另提供新春下午茶（两人IDR 1,100,000++）。
 - [**Renaissance Bali Nusa Dua**](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=20375914) **(Lion X)**：2月16日至17日推出新春套餐（每对IDR 1,688,000++起），9日至22日有特色单点菜单。除夕晚餐含传统鞭炮庆祝，期间大厅设有节庆快闪店。
 - [**龙虾先生**](/zh-cn/blog/mr-lobster-seafood-bali/)：2 月 16 日～2 月 21 日，用餐抽红包，大人小孩通通有奖，最大红包100,000印尼盾，敬请提早预约。
 
 **沙努尔**
 
-- [**The Meru Sanur**](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=50081294) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-116694051/the-meru-sanur/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/Pb1nQOIo)：2月16日在roso餐厅举办「Warisan Pecinan」除夕晚餐（每人IDR 588,000++起）。2月17日在Arunika餐厅举办「Lunar Season」早午餐（每人IDR 688,000++起）。两场均含鱼生及舞狮表演。二月入住三晚以上可获IDR 600,000度假村消费额。
+- [**The Meru Sanur**](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=50081294) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-116694051/the-meru-sanur/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/Pb1nQOIo)：2月16日于roso餐厅举办「Warisan Pecinan」除夕晚餐（每人IDR 588,000++起）。2月17日于Arunika餐厅举办「Lunar Season」早午餐（每人IDR 688,000++起）。两场均含鱼生及舞狮表演。二月入住三晚以上可获IDR 600,000度假村消费额。
 
 **乌布**
 
@@ -98,8 +98,8 @@ _translateAttempts: 2
 
 ## 🗓️ 重要日期提醒
 
-- **2月16日 (周一)**：除夕，印尼政府定为连续假日（Cuti Bersama），许多酒店举办团圆晚宴。
-- **2月17日 (周二)**：大年初一，法定假日，商场活动最密集。
-- **3月3日**：元宵节（Lantern Festival），部分地区会有灯会活动。
+- **2 月 16 日 (周一)**：除夕，印尼政府定为连续假日（Cuti Bersama），许多酒店举办团圆晚宴。
+- **2 月 17 日 (周二)**：大年初一，法定假日，商场活动最密集。
+- **3 月 3 日**：元宵节（Lantern Festival），部分地区会有灯会活动。
 
-**💡 温馨提示：** 新年期间**巴厘岛**主要旅游区（如库塔、坎古）的交通可能会比平时拥挤，建议热门餐厅的年夜饭务必提前预约。
+**💡 温馨提醒：** 新年期间**巴厘岛**主要旅游区（如库塔、坎古）的交通可能会较平时拥挤，建议热门餐厅的年夜饭务必提前预约。
