@@ -844,15 +844,11 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
         }
         goShop();
         shopped = true;
-      } else if (leaveForShop >= hm(7)) {
-        // 伴手禮強制排在回程日登機前（站長 2026-12-12）：早點出門也要買
+      } else {
+        // 伴手禮一律排在回程日、去機場前的最後一站（站長 2026-12-12）
         goShop();
         shopped = true;
-        notes.push('時間只夠在去機場的路上，到庫塔買個伴手禮。');
-      } else if (input.departure === 'am') {
-        notes.push('上午的班機，今天只安排前往機場；伴手禮排在前一天。');
-      } else {
-        notes.push('時間只夠在飯店悠閒吃早餐、整理行李，就要出發去機場；伴手禮排在前一天。');
+        notes.push(shopStart < hm(8) ? '班機很早，伴手禮排在去機場的路上；時間很早，出發前先確認店家有沒有開，來不及就在機場買。' : '時間只夠在去機場的路上，到庫塔買個伴手禮。');
       }
       if (!shopped) {
         const start = Math.max(leaveHotel, hm(4));
@@ -1148,7 +1144,7 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
   const first = stops[0];
   let t = first && (first.kind === 'hotel' || (first.kind === 'flight' && day.type === 'arrival'))
     ? first.start
-    : first?.kind === 'flight' || (day.type === 'departure' && first && isSouvenir(first)) ? hm(4) : pace.start;
+    : first?.kind === 'flight' ? hm(4) : day.type === 'departure' && first && isSouvenir(first) ? hm(2) : pace.start;
   let driveTotal = 0;
   const hotelZone = day.hotelRegion ? homeZone(day.hotelRegion) : zone;
 
@@ -1187,12 +1183,16 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
     const spotDef = st.spotId ? spotById[st.spotId] : undefined;
     const nextStop = stops[idx + 1];
     if (isSouvenir(st) && day.type === 'departure' && nextStop?.kind === 'flight') {
+      const startZone = zone;
       // 回程日的伴手禮：盡量晚一點去庫塔，買完直接去機場
       const latest = nextStop.start - driveTime(target, AIRPORT).peak - len;
       t = Math.max(t, latest - (target === zone ? 0 : driveTime(zone, target).peak));
       goTo(target, target === hotelZone ? '前往伴手禮店' : `前往${ZONES[target].label}買伴手禮`, true);
       const start = Math.max(t, Math.min(latest, t));
-      out.push({ ...st, zone: target, start, end: start + len });
+      // 從烏布（或更遠）出發：路上塞車很難說，到了庫塔再看時間夠不夠
+      const far = startZone !== target && driveTime(startZone, target).peak >= driveTime(homeZone('ubud'), target).peak - 5;
+      const farNote = '建議到達庫塔區後，再詢問司機有沒有時間';
+      out.push({ ...st, zone: target, start, end: start + len, note: far ? `${farNote}。${st.note ?? ''}` : st.note });
       t = start + len;
       return;
     }
