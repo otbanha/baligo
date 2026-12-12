@@ -1035,6 +1035,7 @@ export function rainyPlans(day: PlannedDay, allDays: PlannedDay[], input: TripIn
   if (!region || !home) return [];
   const here = new Set(day.items.map((i) => i.spotId).filter(Boolean));
   const title = ZONES[home].landmark ?? `${REGION_INFO[region].label}飯店`;
+  const span = daySpan(day, allDays, input);
   return tripPlannerSpots
     .filter((s) => s.rainy && s.zone && !here.has(s.id) && !isDayTour(s) && s.id !== SOUVENIR_ID && suitable(s, input))
     .map((s) => {
@@ -1043,7 +1044,28 @@ export function rainyPlans(day: PlannedDay, allDays: PlannedDay[], input: TripIn
     })
     // 同一區的，或離這區地標 40 分鐘內的（例如住水明漾也列庫塔的室內景點）
     .filter((n) => n.spot.region === region || n.minutes <= RAINY_MINUTES)
+    // 營業時間要對得上這天能玩的時段（例如抵達日傍晚才入住，下午就關門的不列）
+    .filter((n) => openDuring(n.spot, span, n.minutes))
     .sort((a, b) => a.minutes - b.minutes);
+}
+
+/** 這天能出門玩的時段 */
+function daySpan(day: PlannedDay, allDays: PlannedDay[], input: TripInput): [number, number] {
+  const items = retimeDay(day, allDays, input).items.filter((i) => i.kind !== 'flight');
+  const pace = paceOf(input.companion);
+  if (!items.length) return [pace.start, pace.end];
+  const first = Math.min(...items.map((i) => i.start));
+  const last = Math.max(...items.map((i) => i.end));
+  // 抵達日從入住後算、回程日到去機場前；其他天照作息（晚上的備案也能取代晚餐後的空檔）
+  return [day.type === 'arrival' ? first : Math.min(first, pace.start), day.type === 'departure' ? last : Math.max(last, pace.end)];
+}
+
+/** 營業時間（和適合的時段）內，有沒有辦法在這天的時段裡待完整段停留；來回車程也算進去 */
+function openDuring(spot: Spot, [from, to]: [number, number], minutes: number): boolean {
+  const dur = Math.round(spot.durationHours * 60);
+  const earliest = from + minutes;
+  const latest = to - minutes - dur;
+  return windowsOf(spot).some(([lo, hi]) => Math.max(lo, earliest) <= Math.min(hi, latest));
 }
 
 export function nearbySpots(
