@@ -1086,7 +1086,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
       </div>
       ${alerts.map((a) => `<div class="tp3-warn ${a.level}">${esc(a.message)}</div>`).join('')}
       <ol class="tp3-tl">${rows.join('')}</ol>
-      ${rainy.length ? `<div class="tp3-rain"><p class="tp3-rain-head"><b>☔ ${esc(label(hotelR!))}雨天備案</b>下雨的話，可以換成這些室內或不怕雨的行程。有「新增」的排得進這天；沒有的，先刪掉戶外行程再換上。</p>
+      ${rainy.length ? `<div class="tp3-rain"><p class="tp3-rain-head"><b>🔆☔ ${esc(label(hotelR!))}躲太陽/雨天備案</b>太熱或下雨的話，可以換成這些室內或不怕雨的行程。有「新增」的排得進這天；沒有的，先刪掉戶外行程再換上。</p>
         ${rainy.map((n) => `<div class="tp3-near-row"><em>${n.minutes} 分</em><div><b>${esc(n.spot.name)}</b>${n.onDay ? `<span class="tp3-near-from">目前在 D${n.onDay}</span>` : ''}<small>${n.spot.name.includes(n.fromTitle) ? `就在${esc(n.fromTitle)}` : `離${esc(n.fromTitle)} ${n.minutes} 分`}・停留約 ${formatMinutes(n.spot.durationHours * 60)}${n.spot.openTime ? `・營業 ${n.spot.openTime}–${n.spot.closeTime}` : ''}</small>${n.spot.notes ? `<small>${esc(n.spot.notes)}</small>` : ''}${n.spot.blogUrl ? `<a class="tp3-near-guide" href="${esc(n.spot.blogUrl)}">看攻略</a>` : ''}</div>${n.onDay || island || !rainFits(n) ? '' : `<button type="button" data-action="rain-add" data-d="${di}" data-id="${esc(n.spot.id)}">新增</button>`}</div>`).join('')}
       </div>` : ''}
       ${d.accommodation && d.hotelRegion ? `<div class="tp3-accom-day"><span><b>今晚入住${esc(label(d.hotelRegion))}</b>・還沒訂飯店？看本站整理的${esc(label(d.hotelRegion))}住宿</span>${topicLinks(d.hotelRegion)}</div>` : ''}
