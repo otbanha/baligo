@@ -1032,7 +1032,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
       const foodZone = it.kind === 'meal' && it.zone ? ZONES[it.zone]?.label : '';
       const links = [
         it.blogUrl ? `<a href="${esc(it.blogUrl)}">看攻略</a>` : '',
-        foodZone && FOOD_GUIDE[foodZone] ? `<a href="${esc(FOOD_GUIDE[foodZone])}">${esc(foodZone)}美食</a>` : '',
+        foodZone && FOOD_GUIDE[foodZone] ? `<a href="${esc(FOOD_GUIDE[foodZone])}" aria-label="看攻略：${esc(foodZone)}美食">看攻略</a>` : '',
         spot?.klookKeyword ? `<a href="https://www.klook.com/zh-TW/search/result/?query=${encodeURIComponent(spot.klookKeyword)}" rel="nofollow sponsored noopener" target="_blank">Klook 票券</a>` : '',
       ].join('');
       const tour = isDayTour(it.spotId ? spotById[it.spotId] : undefined);
