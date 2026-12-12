@@ -241,16 +241,39 @@ const SLOT_WINDOW: Record<SlotTime, [number, number]> = {
   evening: [hm(18, 30), hm(20, 30)],
 };
 
-function windowsOf(spot: Spot): [number, number][] {
-  if (spot.allowedTimes?.length) return spot.allowedTimes.map((t) => SLOT_WINDOW[t]);
-  if (isMeal(spot)) return [SLOT_WINDOW.evening];
-  return [SLOT_WINDOW.morning, SLOT_WINDOW.afternoon];
+const parseHM = (s?: string) => {
+  const m = /^(\d{1,2}):(\d{2})$/.exec(s ?? '');
+  return m && +m[1] < 24 && +m[2] < 60 ? hm(+m[1], +m[2]) : null;
+};
+
+/** 營業時間 [開門, 最晚離開]（分鐘）；關門早於開門＝營業到隔天。沒填回傳 null */
+export function hoursOf(spot: Spot): [number, number] | null {
+  const o = parseHM(spot.openTime);
+  const c = parseHM(spot.closeTime);
+  if (o === null || c === null || o === c) return null;
+  return [o, c > o ? c : c + 24 * 60];
 }
 
-/** 傍晚/晚上的時間窗（夕陽景點、晚餐、表演） */
-function eveningWindowOf(spot: Spot): [number, number] {
-  if (spot.allowedTimes?.includes('sunset')) return SLOT_WINDOW.sunset;
-  return SLOT_WINDOW.evening;
+/** 時間窗（可以開始的時間範圍）再扣掉營業時間：整段停留都要在營業時間內 */
+function clipToHours(spot: Spot, wins: [number, number][]): [number, number][] {
+  const h = hoursOf(spot);
+  if (!h) return wins;
+  const lastStart = h[1] - Math.min(Math.round(spot.durationHours * 60), h[1] - h[0]);
+  return wins.map(([lo, hi]): [number, number] => [Math.max(lo, h[0]), Math.min(hi, lastStart)]).filter(([lo, hi]) => lo <= hi);
+}
+
+function windowsOf(spot: Spot): [number, number][] {
+  if (spot.allowedTimes?.length) return clipToHours(spot, spot.allowedTimes.map((t) => SLOT_WINDOW[t]));
+  if (isMeal(spot)) return clipToHours(spot, [SLOT_WINDOW.evening]);
+  const day = clipToHours(spot, [SLOT_WINDOW.morning, SLOT_WINDOW.afternoon]);
+  // 沒勾時段、但只有傍晚以後才營業（例如夜市）：照營業時間排到傍晚／晚上
+  return day.length ? day : clipToHours(spot, [SLOT_WINDOW.sunset, SLOT_WINDOW.evening]);
+}
+
+/** 傍晚/晚上的時間窗（夕陽景點、晚餐、表演）；營業時間對不上回傳 null */
+function eveningWindowOf(spot: Spot): [number, number] | null {
+  const w = spot.allowedTimes?.includes('sunset') ? SLOT_WINDOW.sunset : SLOT_WINDOW.evening;
+  return clipToHours(spot, [w])[0] ?? null;
 }
 
 /** 最多願意等景點開門/等時段的分鐘數，再久就不排這一站 */
@@ -552,6 +575,7 @@ function routeDay(
     ? undefined
     : pool
         .filter((s) => (s.allowedTimes?.some((x) => x === 'sunset' || x === 'evening') ?? false) || isMeal(s))
+        .filter((s) => eveningWindowOf(s) !== null)
         .filter((s) => !s.allowedTimes?.includes('afternoon') || s.allowedTimes.includes('sunset'))
         // 只能傍晚去的（火舞、夕陽餐廳）優先：白天能去的留給白天
         .sort((a, b) => eveningValue(b, ctx.input) - eveningValue(a, ctx.input))[0];
@@ -572,7 +596,7 @@ function routeDay(
   let spaUsed = false;
   while (stops < opts.maxStops) {
     // 傍晚主角需要的出發時間
-    const eveningStart = eveningPick ? eveningWindowOf(eveningPick)[0] : limit;
+    const eveningStart = eveningPick ? eveningWindowOf(eveningPick)![0] : limit;
 
     let best: { s: Spot; start: number; value: number } | null = null;
     for (const s of daytime) {
@@ -616,7 +640,7 @@ function routeDay(
   }
 
   // 白天排完離傍晚還很久、又不在飯店附近：先回飯店休息
-  const restUntil = eveningPick ? eveningWindowOf(eveningPick)[0] - driveTime(opts.hotelZone, eveningPick.zone!).normal : hm(18, 30);
+  const restUntil = eveningPick ? eveningWindowOf(eveningPick)![0] - driveTime(opts.hotelZone, eveningPick.zone!).normal : hm(18, 30);
   if (!opts.skipDinner && !opts.hardEnd && zone !== opts.hotelZone && restUntil - t - driveTime(zone, opts.hotelZone).normal >= 90) {
     pushDrive(opts.hotelZone, '回飯店休息');
     items.push({ kind: 'hotel', start: t, end: Math.max(t, restUntil), title: '飯店休息、泳池時間', zone: opts.hotelZone });
@@ -625,7 +649,7 @@ function routeDay(
 
   if (eveningPick) {
     const d = drive(zone, eveningPick.zone!, t);
-    const [lo, hi] = eveningWindowOf(eveningPick);
+    const [lo, hi] = eveningWindowOf(eveningPick)!;
     const arrive = t + d.minutes;
     const start = arrive <= hi ? Math.max(arrive, lo) : null;
     const back = driveTime(eveningPick.zone!, endZone).peak;
@@ -1145,7 +1169,9 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
     if (spot) {
       const s = startTimeFor(spot, t);
       const lastStart = Math.max(...windowsOf(spot).map((w) => w[1]));
+      const h = hoursOf(spot);
       if (s !== null && s - t <= 150) start = s; // 等開門／等傍晚時段
+      else if (h && (s === null || s - t > 150)) alerts.push({ level: 'warn', message: `${st.title}營業時間 ${spot.openTime}–${spot.closeTime}，現在 ${formatClock(t)} 到、停留到 ${formatClock(t + len)}，不在營業時間內，請調整或刪掉。` });
       else if (s === null && t > lastStart + 30) alerts.push({ level: 'warn', message: `${st.title}只適合${slotText(spot)}，現在 ${formatClock(t)} 才到，請往前移或刪掉。` });
     } else if (st.kind === 'meal' && st.title === '午餐') {
       start = Math.max(t, hm(11, 30));
@@ -1267,7 +1293,8 @@ export function placeSpot(day: PlannedDay, near: NearbySpot, allDays: PlannedDay
 /** 「沙灘騎馬只適合下午、夕陽」這類說明 */
 export function slotText(spot: Spot): string {
   const L: Record<SlotTime, string> = { sunrise: '日出', morning: '上午', afternoon: '下午', sunset: '夕陽', evening: '晚上' };
-  return spot.allowedTimes?.length ? spot.allowedTimes.map((x) => L[x]).join('、') : '上午、下午';
+  const slots = spot.allowedTimes?.length ? spot.allowedTimes.map((x) => L[x]).join('、') : '上午、下午';
+  return hoursOf(spot) ? `${slots}，營業 ${spot.openTime}–${spot.closeTime}` : slots;
 }
 
 // ── 後台手動新增的景點（Atlas → 附近景點，/api/trip-planner-spots） ────
@@ -1282,6 +1309,8 @@ export interface ExtraSpot {
   audience?: Audience[];
   blogUrl?: string;
   notes?: string;
+  openTime?: string;
+  closeTime?: string;
   enabled?: boolean;
   /** 後台手動填的車程：離各區地標幾分鐘（key 是地標小區 id） */
   drive?: Record<string, number>;
@@ -1301,6 +1330,8 @@ export interface SpotOverride {
   audience?: Audience[];
   blogUrl?: string;
   notes?: string;
+  openTime?: string;
+  closeTime?: string;
   drive?: Record<string, number>;
 }
 
@@ -1321,6 +1352,8 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
     if (o.audience?.length) s.audience = o.audience;
     s.blogUrl = o.blogUrl || undefined;
     s.notes = o.notes || undefined;
+    s.openTime = o.openTime || undefined;
+    s.closeTime = o.closeTime || undefined;
   }
   for (const x of data.spots ?? []) {
     if (x.enabled === false || !x.name || !ZONES[x.zone] || !REGION_INFO[x.region] || spotById[x.id]) continue;
@@ -1331,6 +1364,7 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
       intensity: 1,
       allowedTimes: x.allowedTimes?.length ? x.allowedTimes : undefined,
       blogUrl: x.blogUrl || undefined, notes: x.notes || undefined,
+      openTime: x.openTime || undefined, closeTime: x.closeTime || undefined,
     };
     tripPlannerSpots.push(spot);
     spotById[spot.id] = spot;
