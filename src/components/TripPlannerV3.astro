@@ -990,7 +990,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
       const list = nearbySpots(d, all, state.input);
       near = `<div class="tp3-near" id="tp3-near-${di}">
         <p class="tp3-muted" style="margin:0 0 4px">列出離這天行程${hotelR && ZONES[REGION_HOME_ZONE[hotelR]!]?.landmark ? `（含${esc(ZONES[REGION_HOME_ZONE[hotelR]!].landmark)}）` : ''}<b>${NEARBY_MINUTES} 分鐘車程內</b>、還沒排進去的景點，由近到遠${list.length ? `，共 ${list.length} 個` : ''}。</p>
-        ${list.length ? list.map((n, j) => `<div class="tp3-near-row"><em>${n.minutes} 分</em><div><b>${esc(n.spot.name)}</b><small>${n.spot.name.includes(n.fromTitle) ? `就在${esc(n.fromTitle)}` : `離${esc(n.fromTitle)} ${n.minutes} 分`}・停留約 ${formatMinutes(n.spot.durationHours * 60)}</small>${n.spot.blogUrl ? `<a class="tp3-near-guide" href="${esc(n.spot.blogUrl)}">看攻略</a>` : ''}</div><button type="button" data-action="near-add" data-d="${di}" data-j="${j}">新增</button></div>`).join('') : '<p>附近沒有還沒排進去的景點了。</p>'}
+        ${list.length ? list.map((n, j) => `<div class="tp3-near-row"><em>${n.minutes} 分</em><div><b>${esc(n.spot.name)}</b><small>${n.spot.name.includes(n.fromTitle) ? `就在${esc(n.fromTitle)}` : `離${esc(n.fromTitle)} ${n.minutes} 分`}・停留約 ${formatMinutes(n.spot.durationHours * 60)}${n.spot.openTime ? `・營業 ${n.spot.openTime}–${n.spot.closeTime}` : ''}</small>${n.spot.blogUrl ? `<a class="tp3-near-guide" href="${esc(n.spot.blogUrl)}">看攻略</a>` : ''}</div><button type="button" data-action="near-add" data-d="${di}" data-j="${j}">新增</button></div>`).join('') : '<p>附近沒有還沒排進去的景點了。</p>'}
       </div>`;
     }
     // 日型：色條與標籤只看資料，不影響排程
@@ -1071,7 +1071,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
         const where = s.zone ? ZONES[s.zone].label : label(s.region);
         const tour = isDayTour(s);
         const opts = state.days!.map((d, i) => (d.items.some((x) => x.kind === 'boat') || (tour && !canHostDayTour(d, s)) ? '' : `<option value="${i}" ${i === bd ? 'selected' : ''}>D${d.dayNumber} ${esc(currentDayTitle(d))}</option>`)).join('');
-        return `<div class="tp3-must-row"><span><b>${esc(s.name)}</b>・${esc(where)}${isDayTour(s) ? '・一日遊 09:00–16:00，會佔掉那一天' : `・停留約 ${formatMinutes(s.durationHours * 60)}${s.isFullDay ? '（整天行程）' : ''}`}</span>
+        return `<div class="tp3-must-row"><span><b>${esc(s.name)}</b>・${esc(where)}${isDayTour(s) ? '・一日遊 09:00–16:00，會佔掉那一天' : `・停留約 ${formatMinutes(s.durationHours * 60)}${s.isFullDay ? '（整天行程）' : ''}${s.openTime ? `・營業 ${s.openTime}–${s.closeTime}` : ''}`}</span>
           ${opts ? `<select data-must-day="${id}" aria-label="把${esc(s.name)}排在哪一天">${opts}</select>
           <button type="button" class="tp3-btn tp3-btn-primary" data-action="must-add" data-id="${id}">排進去</button>` : '<span class="tp3-muted">沒有完整的一天可以排，可回上一步多住一晚。</span>'}</div>`;
       }).join('')}</div>`;
