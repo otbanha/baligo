@@ -4,8 +4,8 @@ title: >-
   + Rekomendasi Resor
 slug: Nyepi-ogoh-ogoh-2027
 description: >-
-  Nyepi 2027 jatuh pada Selasa, 9 Maret, pukul 06.00 hingga 06.00 tanggal 10
-  Maret; pawai Ogoh-ogoh digelar malam 8 Maret. Bandara tutup dan jaringan
+  Nyepi 2027 jatuh pada Senin, 8 Maret, pukul 06.00 hingga 06.00 tanggal 9
+  Maret; pawai Ogoh-ogoh digelar malam 7 Maret. Bandara tutup dan jaringan
   seluler dimatikan selama 24 jam. Lini masa lengkap, titik terbaik menonton
   pawai, dan resor yang tetap beroperasi.
 pubDate: 2026-05-30T00:00:00.000Z
@@ -129,7 +129,7 @@ Selama Nyepi kamu nggak bisa ke mana-mana, jadi 'pilih resort yang tepat' jadi s
 
 ![AYANA Bali（Jimbaran）——最完整的 Nyepi 全體驗](https://images.gobaligo.id/images/2026-05/1780156879456-rock-bar-bali-3-1024x1024_large.jpeg)
 
-Pilihan paling recommended, nggak ada duanya. AYANA punya paket Nyepi tiga hari lengkap — malam 8/3 ada parade Ogoh-ogoh khas mereka, dua patung raksasa melambangkan kehancuran dan pembaruan, vibes-nya super kuat. Masuk hari hening, ada sunrise yoga, pilates air, chi kung, terapi suara, mandi suara gong, meditasi mindfulness bergantian, hampir penuh seharian.
+Pilihan paling recommended, nggak ada duanya. AYANA punya paket Nyepi tiga hari lengkap — malam 7/3 ada parade Ogoh-ogoh khas mereka, dua patung raksasa melambangkan kehancuran dan pembaruan, vibes-nya super kuat. Masuk hari hening, ada sunrise yoga, pilates air, chi kung, terapi suara, mandi suara gong, meditasi mindfulness bergantian, hampir penuh seharian.
 
 **Cocok untuk:** Dewasa yang cari pengalaman jiwa dan raga, pasangan
 
