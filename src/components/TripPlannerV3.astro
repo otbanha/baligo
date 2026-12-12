@@ -855,7 +855,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
         continue;
       }
       if (prevEnd !== null && it.portEarly && it.start > prevEnd) {
-        rows.push(`<li class="tp3-gap tp3-port">${formatClock(prevEnd)} 到港口報到、等船 ${formatMinutes(it.start - prevEnd)}：佩尼達島船班須提早 1 小時到港口</li>`);
+        rows.push(`<li class="tp3-gap tp3-port">${formatClock(prevEnd)} 到港口報到、等船 ${formatMinutes(it.start - prevEnd)}：船班須提早 1 小時到港口</li>`);
       } else if (prevEnd !== null && it.start - prevEnd >= 45) {
         rows.push(`<li class="tp3-gap">${formatClock(prevEnd)} 空檔 ${formatMinutes(it.start - prevEnd)}：可回飯店休息或自由逛逛</li>`);
       }
