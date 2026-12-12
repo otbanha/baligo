@@ -17,7 +17,9 @@ const budgets = [['budget', '省錢'], ['mid', '中等'], ['luxury', '享受']];
 const interests = Object.entries(INTEREST_LABEL);
 
 // 「有特定想去的景點嗎？」：舊版的熱門快選＋各區景點全部搬過來
-const HOT_PICKS = ['u_tirta', 'u_terraces', 'u_swing', 'cg_tanah', 'ul_temple', 'ul_kecak', 'ji_rockbar', 'k_waterbom', 'nd_watersport'];
+const HOT_PICKS = ['u_palace', 'u_tirta', 'u_terraces', 'u_swing', 'cg_tanah', 'ul_temple', 'ul_kecak', 'k_waterbom', 'nd_watersport', 'ji_seafood', 'cg_spa2'];
+// 快選按鈕的顯示名稱（背後還是同一個景點；各區清單照景點原名）
+const HOT_LABEL: Record<string, string> = { ji_seafood: '金巴蘭夕陽晚餐' };
 const GROUP_TITLE: Record<string, string> = {
   ubud: '🌿 烏布必訪景點', kuta: '🏖️ 庫塔必訪景點', seminyak: '💅 水明漾必訪景點', canggu: '☕ 長谷必訪景點',
   jimbaran: '🦞 金巴蘭必訪景點', uluwatu: '🌅 烏魯瓦圖必訪景點', 'nusa-dua': '🏨 努沙杜瓦必訪景點', sanur: '⛵ 沙努爾必訪景點',
@@ -114,7 +116,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
           <div class="tp3-hot-title">🔥 熱門必訪快選</div>
           <div class="tp3-chips tp3-scroll">
             {HOT_PICKS.map((id) => (
-              <label class="tp3-chip"><input type="checkbox" name="must" value={id} data-hot /><span>{spotName(id)}</span></label>
+              <label class="tp3-chip"><input type="checkbox" name="must" value={id} data-hot data-label-fixed={HOT_LABEL[id] ? '' : undefined} /><span>{HOT_LABEL[id] ?? spotName(id)}</span></label>
             ))}
           </div>
         </div>
@@ -1292,7 +1294,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
     form.querySelectorAll<HTMLInputElement>('input[name=must]').forEach((el) => {
       const s = spotById[el.value];
       const span = el.nextElementSibling;
-      if (s && span && span.textContent !== s.name) span.textContent = s.name;
+      if (s && span && !el.hasAttribute('data-label-fixed') && span.textContent !== s.name) span.textContent = s.name;
       if (s && PREVIEW[s.id]) PREVIEW[s.id].name = s.name;
     });
     const shared = fromHash();
