@@ -11,6 +11,7 @@ const zones = Object.values(ZONES).filter((z) => z.id !== 'airport').map((z) => 
 const builtIn = tripPlannerSpots.map((s) => ({
   id: s.id, name: s.name, region: s.region, zone: s.zone ?? '', durationHours: s.durationHours,
   allowedTimes: s.allowedTimes ?? [], audience: s.audience ?? [], blogUrl: s.blogUrl ?? '', notes: s.notes ?? '',
+  openTime: s.openTime ?? '', closeTime: s.closeTime ?? '',
   fullDay: !!s.isFullDay,
 }));
 ---
@@ -74,6 +75,8 @@ const builtIn = tripPlannerSpots.map((s) => ({
     .bi small { color: #999; }
     .bi .tag { background: #fef3c7; color: #92400e; border-radius: 4px; padding: 0 .35rem; font-size: .72rem; margin-left: .3rem; }
     .bi.editing { background: #fffbeb; }
+    .hours-row { display: flex; align-items: center; gap: .5rem; }
+    .hours-row input { width: auto; flex: 1; min-width: 0; }
     .bi label { display: inline-flex; align-items: center; gap: .2rem; font-size: .78rem; color: #777; white-space: nowrap; cursor: pointer; }
   </style>
 </head>
@@ -127,6 +130,11 @@ const builtIn = tripPlannerSpots.map((s) => ({
         <div class="near" id="near"></div>
         <label class="f" for="f-hours">建議停留（小時）</label>
         <input type="number" id="f-hours" min="0.5" max="8" step="0.5" value="1.5" />
+        <span class="f" style="display:block;font-size:.8rem;font-weight:600;color:#555;margin:.7rem 0 .25rem">營業時間（選填，兩格都空＝不限）</span>
+        <div class="hours-row">
+          <input type="time" id="f-open" aria-label="開門時間" /> <span>到</span> <input type="time" id="f-close" aria-label="關門時間" />
+        </div>
+        <p class="hint" style="margin:.3rem 0 0">排程時整段停留都要在營業時間內，例如 09:00–17:00、停留 2 小時，最晚 15:00 開始。關門比開門早＝營業到隔天凌晨（例如 18:00 到 02:00）。</p>
         <span class="f" style="display:block;font-size:.8rem;font-weight:600;color:#555;margin:.7rem 0 .25rem">適合的時段（不勾＝上午、下午都可以）</span>
         <div class="checks" id="f-times">
           <label><input type="checkbox" value="sunrise" />日出</label>
@@ -166,13 +174,13 @@ const builtIn = tripPlannerSpots.map((s) => ({
   const REGIONS: { id: string; label: string }[] = seed.regions;
   const LANDMARKS: { zone: string; label: string; landmark: string }[] = seed.landmarks;
   const ZONE_LIST: { id: string; label: string }[] = seed.zones;
-  interface BuiltIn { id: string; name: string; region: string; zone: string; durationHours: number; allowedTimes: string[]; audience: string[]; blogUrl: string; notes: string; fullDay: boolean; drive?: Record<string, number> }
+  interface BuiltIn { id: string; name: string; region: string; zone: string; durationHours: number; allowedTimes: string[]; audience: string[]; blogUrl: string; notes: string; openTime?: string; closeTime?: string; fullDay: boolean; drive?: Record<string, number> }
   const BUILT_IN: BuiltIn[] = seed.builtIn;
   const regionLabel = (id: string) => REGIONS.find((r) => r.id === id)?.label ?? id;
   const zoneLabel = (id: string) => ZONE_LIST.find((z) => z.id === id)?.label ?? id;
   const TIME_LABEL: Record<string, string> = { sunrise: '日出', morning: '上午', afternoon: '下午', sunset: '夕陽', evening: '晚上' };
 
-  interface Extra { id: string; name: string; region: string; zone: string; durationHours: number; allowedTimes: string[]; audience: string[]; blogUrl: string; notes: string; enabled: boolean; drive?: Record<string, number> }
+  interface Extra { id: string; name: string; region: string; zone: string; durationHours: number; allowedTimes: string[]; audience: string[]; blogUrl: string; notes: string; openTime?: string; closeTime?: string; enabled: boolean; drive?: Record<string, number> }
   let token = '';
   type Override = Omit<Extra, 'id' | 'enabled'>;
   let data: { spots: Extra[]; hidden: string[]; overrides: Record<string, Override> } = { spots: [], hidden: [], overrides: {} };
@@ -261,7 +269,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
       <div class="item${s.enabled === false ? ' off' : ''}">
         <div class="item-body">
           <div class="item-name">${esc(s.name)}</div>
-          <div class="item-meta">${esc(zoneLabel(s.zone))}${s.drive && Object.keys(s.drive).length ? '・手動車程' : ''}・停留 ${s.durationHours} 小時${s.allowedTimes?.length ? '・' + s.allowedTimes.map((t) => TIME_LABEL[t]).join('/') : ''}${s.blogUrl ? '・' + esc(s.blogUrl) : ''}</div>
+          <div class="item-meta">${esc(zoneLabel(s.zone))}${s.drive && Object.keys(s.drive).length ? '・手動車程' : ''}・停留 ${s.durationHours} 小時${s.openTime ? `・營業 ${s.openTime}–${s.closeTime}` : ''}${s.allowedTimes?.length ? '・' + s.allowedTimes.map((t) => TIME_LABEL[t]).join('/') : ''}${s.blogUrl ? '・' + esc(s.blogUrl) : ''}</div>
         </div>
         <button class="btn-icon" data-act="toggle" data-i="${i}">${s.enabled === false ? '啟用' : '停用'}</button>
         <button class="btn-icon" data-act="edit" data-i="${i}">編輯</button>
@@ -288,7 +296,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
       const items = all.filter((s) => s.region === r.id);
       if (!items.length) return '';
       return `<div class="group"><h3>${esc(r.label)}（${items.length}）</h3>${items.map((s) => `<div class="bi${editingBuiltIn === s.id ? ' editing' : ''}">
-        <span class="bi-name">${esc(s.name)}${data.overrides[s.id] ? '<span class="tag">已修改</span>' : ''}<br><small>${s.zone ? esc(zoneLabel(s.zone)) : '跳島／外島'}${s.drive && Object.keys(s.drive).length ? '・手動車程' : ''}・停留 ${s.durationHours} 小時${s.blogUrl ? '・' + esc(s.blogUrl) : ''}</small></span>
+        <span class="bi-name">${esc(s.name)}${data.overrides[s.id] ? '<span class="tag">已修改</span>' : ''}<br><small>${s.zone ? esc(zoneLabel(s.zone)) : '跳島／外島'}${s.drive && Object.keys(s.drive).length ? '・手動車程' : ''}・停留 ${s.durationHours} 小時${s.openTime ? `・營業 ${s.openTime}–${s.closeTime}` : ''}${s.blogUrl ? '・' + esc(s.blogUrl) : ''}</small></span>
         ${s.zone && !s.fullDay ? `<label><input type="checkbox" data-hide="${s.id}" ${hidden.has(s.id) ? 'checked' : ''}/>隱藏</label>` : ''}
         <button class="btn-icon" data-bi="edit" data-id="${s.id}">編輯</button>
         ${data.overrides[s.id] ? `<button class="btn-icon del" data-bi="reset" data-id="${s.id}">還原</button>` : ''}
@@ -324,7 +332,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
   const checked = (box: string) => [...document.querySelectorAll<HTMLInputElement>(`#${box} input:checked`)].map((x) => x.value);
   const setChecked = (box: string, vals: string[]) => document.querySelectorAll<HTMLInputElement>(`#${box} input`).forEach((x) => { x.checked = vals.includes(x.value); });
 
-  function fillForm(s: { name: string; region: string; zone: string; durationHours: number; allowedTimes?: string[]; audience?: string[]; blogUrl?: string; notes?: string; drive?: Record<string, number> }) {
+  function fillForm(s: { name: string; region: string; zone: string; durationHours: number; allowedTimes?: string[]; audience?: string[]; blogUrl?: string; notes?: string; openTime?: string; closeTime?: string; drive?: Record<string, number> }) {
     $('f-name').value = s.name;
     $('f-region').value = s.region;
     $('f-zone').value = s.zone ?? '';
@@ -333,6 +341,8 @@ const builtIn = tripPlannerSpots.map((s) => ({
     setChecked('f-aud', s.audience?.length === 6 ? [] : s.audience ?? []);
     $('f-url').value = s.blogUrl ?? '';
     $('f-notes').value = s.notes ?? '';
+    $('f-open').value = s.openTime ?? '';
+    $('f-close').value = s.closeTime ?? '';
     $('f-cancel').hidden = false;
     renderDriveInputs(s.drive ?? {});
     ($('f-drive-box') as unknown as HTMLDetailsElement).open = !!s.drive && Object.keys(s.drive).length > 0;
@@ -362,6 +372,8 @@ const builtIn = tripPlannerSpots.map((s) => ({
     setChecked('f-aud', s.audience?.length === 6 ? [] : s.audience ?? []);
     $('f-url').value = s.blogUrl ?? '';
     $('f-notes').value = s.notes ?? '';
+    $('f-open').value = s.openTime ?? '';
+    $('f-close').value = s.closeTime ?? '';
     $('f-submit').textContent = '更新這個景點';
     $('f-cancel').hidden = false;
     renderDriveInputs(s.drive ?? {});
@@ -378,7 +390,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
     ($('f-drive-box') as unknown as HTMLDetailsElement).open = false;
     syncZone();
     $('form-title').textContent = '新增景點';
-    ['f-name', 'f-url', 'f-notes'].forEach((id) => { $(id).value = ''; });
+    ['f-name', 'f-url', 'f-notes', 'f-open', 'f-close'].forEach((id) => { $(id).value = ''; });
     $('f-hours').value = '1.5';
     setChecked('f-times', []);
     setChecked('f-aud', []);
@@ -391,13 +403,16 @@ const builtIn = tripPlannerSpots.map((s) => ({
     const url = $('f-url').value.trim();
     if (!name) { alert('請填景點名稱'); return; }
     if (url && !/^(\/|https:\/\/)/.test(url)) { alert('網址請以 / 或 https:// 開頭'); return; }
+    const openTime = $('f-open').value, closeTime = $('f-close').value;
+    if (!!openTime !== !!closeTime) { alert('營業時間請填開門和關門兩個時間，或兩個都留空'); return; }
+    if (openTime && openTime === closeTime) { alert('開門和關門時間不能一樣（24 小時營業請留空）'); return; }
     if (editingBuiltIn) {
       const id = editingBuiltIn;
       data.overrides[id] = {
         name, region: $('f-region').value, zone: $('f-zone').value,
         durationHours: Number($('f-hours').value) || 1.5,
         allowedTimes: checked('f-times'), audience: checked('f-aud'),
-        blogUrl: url, notes: $('f-notes').value.trim(),
+        blogUrl: url, notes: $('f-notes').value.trim(), openTime, closeTime,
         drive: $('f-zone').value ? readDrive() : {},
       };
       markDirty();
@@ -411,7 +426,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
       name, region: $('f-region').value, zone: $('f-zone').value,
       durationHours: Number($('f-hours').value) || 1.5,
       allowedTimes: checked('f-times'), audience: checked('f-aud'),
-      blogUrl: url, notes: $('f-notes').value.trim(),
+      blogUrl: url, notes: $('f-notes').value.trim(), openTime, closeTime,
       drive: readDrive(),
       enabled: editing >= 0 ? data.spots[editing].enabled : true,
     };

@@ -60,6 +60,9 @@ export interface Spot {
    * 未設定者視為彈性景點，可排入 bestTime 或任一剩餘時段。
    */
   allowedTimes?: SlotTime[];
+  /** 營業時間（"HH:MM"，選填）。關門早於開門＝營業到隔天凌晨。排程時整段停留都要在營業時間內 */
+  openTime?: string;
+  closeTime?: string;
   /** 站內深入攻略連結（部分為 YouTube / Klook 外連） */
   blogUrl?: string;
   /** Klook 搜尋關鍵字（預留欄位，目前多為空） */

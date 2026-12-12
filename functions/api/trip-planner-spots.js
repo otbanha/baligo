@@ -22,6 +22,17 @@ function cleanDrive(d) {
   return out;
 }
 
+// 營業時間（選填）："HH:MM"，開門、關門都要填；關門早於開門＝營業到隔天
+const HM = /^([01]?\d|2[0-3]):[0-5]\d$/;
+function cleanHours(o, name) {
+  const open = str(o.openTime, 5);
+  const close = str(o.closeTime, 5);
+  if (!open && !close) return { openTime: '', closeTime: '' };
+  if (!HM.test(open) || !HM.test(close)) throw new Error(`${name}：營業時間請填 HH:MM，開門和關門都要填`);
+  if (open === close) throw new Error(`${name}：開門和關門時間不能一樣（24 小時營業請留空）`);
+  return { openTime: open, closeTime: close };
+}
+
 const str = (v, max) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
 
 function clean(body) {
@@ -46,6 +57,7 @@ function clean(body) {
       blogUrl,
       notes: str(s.notes, 200),
       drive: cleanDrive(s.drive),
+      ...cleanHours(s, name),
       enabled: s.enabled !== false,
     };
   });
@@ -72,6 +84,7 @@ function clean(body) {
       blogUrl,
       notes: str(o.notes, 200),
       drive: o.zone ? cleanDrive(o.drive) : {},
+      ...cleanHours(o, name),
     };
   }
   const hidden = Array.isArray(body.hidden) ? body.hidden.filter((h) => typeof h === 'string' && /^[a-z0-9_]{1,40}$/.test(h)).slice(0, 300) : [];
