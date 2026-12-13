@@ -844,11 +844,14 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
         }
         goShop();
         shopped = true;
-      } else {
+      } else if (input.departure !== 'am') {
         // 伴手禮一律排在回程日、去機場前的最後一站（站長 2026-12-12）
         goShop();
         shopped = true;
-        notes.push(shopStart < hm(8) ? '班機很早，伴手禮排在去機場的路上；時間很早，出發前先確認店家有沒有開，來不及就在機場買。' : '時間只夠在去機場的路上，到庫塔買個伴手禮。');
+        notes.push('時間只夠在去機場的路上，到庫塔買個伴手禮。');
+      } else {
+        // 上午的班機：直接去機場，不排伴手禮（站長 2026-12-13）
+        notes.push('上午的班機，今天直接前往機場；伴手禮可以在機場買。');
       }
       if (!shopped) {
         const start = Math.max(leaveHotel, hm(4));
@@ -992,7 +995,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
   // 回程日排不下伴手禮：排到前一天（離島日除外）
   const last = days[days.length - 1];
   const prev = days[days.length - 2];
-  if (last && prev && !last.items.some(isSouvenir) && prev.hotelRegion && !prev.items.some((i) => i.kind === 'boat')) {
+  if (last && prev && input.departure !== 'am' && !last.items.some(isSouvenir) && prev.hotelRegion && !prev.items.some((i) => i.kind === 'boat')) {
     const stops = prev.items.filter((i) => i.kind !== 'drive');
     const dinner = stops.findIndex((i) => i.kind === 'meal' && i.title === '晚餐');
     stops.splice(dinner >= 0 ? dinner : stops.length, 0, souvenirItem(homeZone(prev.hotelRegion), 0));
