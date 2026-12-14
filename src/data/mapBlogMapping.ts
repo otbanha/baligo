@@ -333,6 +333,17 @@ export const mapBlogMapping: Record<string, MapBlogLink> = {
     },
   },
 
+  "komodo": {
+    blogUrl: "https://gobaligo.id/blog/komodo-island-labuan-bajo-travel/",
+    blogTitle: "科摩多島 / Labuan Bajo 旅遊攻略",
+    teaser: "科摩多龍、粉紅沙灘、Manta Point 潛水，印尼最壯觀的跳島目的地完整指南",
+    anchors: {
+      full: "科摩多島 / Labuan Bajo 旅遊攻略",
+      verb: "閱讀科摩多島攻略",
+      keyword: "科摩多島 Labuan Bajo 旅遊",
+    },
+  },
+
   "handicraft-shopping": {
     blogUrl: "https://gobaligo.id/blog/bali-handicraft-shopping-ubud-seminyak/",
     blogTitle: "峇里島工藝品購物攻略：烏布＆水明漾兩條在地路線",
