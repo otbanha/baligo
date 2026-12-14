@@ -15,16 +15,17 @@ tags:
   - 巴里島拉肚子
   - 峇里島拉肚子
 heroImage: 'https://images.gobaligo.id/vocus/vocus_eef45058d1c6971ff4946e72428f3b65.png'
+imageAlt: ''
+contentUpdatedAt: '2026-12-13T18:42:41+08:00'
 originalUrl: 'https://vocus.cc/article/69523427fd89780001caa652'
-contentUpdatedAt: '2026-10-02T12:38:20+08:00'
-updatedDate: 2026-10-02T00:00:00.000Z
+updatedDate: 2026-12-13T00:00:00.000Z
 lang: zh-cn
-_srcHash: a4b4aa2ce151003b9162f3908e4f754d
+_srcHash: 5cb64879262ce455fab65e172ed2be7d
 ---
 
-![Bali Belly 峇里岛腹泻/肠胃炎/脏水病如何自救?Bali Belly 纾解成药攻略](https://images.gobaligo.id/vocus/vocus_4d4eba54aefdb7fa2355dfd2cba7bd0b.png)
+![Bali Belly 峇里島腹瀉/腸胃炎/髒水病如何自救?Bali Belly 紓解成藥攻略](https://images.gobaligo.id/vocus/vocus_4d4eba54aefdb7fa2355dfd2cba7bd0b.png)
 
-**先说结论**：Bali Belly（巴厘岛腹泻）发作时**优先补水而非止泻**——当地药店可买 **口服补液盐 ORS**（品牌 Oralit、Hydralyte，治疗核心，比单纯止泻更重要），轻度症状再搭配吸附型止泻药（Norit、Entrostop）。运动饮料无法完全取代 ORS。以下整理完整自救药品清单与何时该就医的判断。
+**先讲结论**：Bali Belly（巴厘岛腹泻）发作时**优先补水而非止泻**——当地药店可买 **口服补液盐 ORS**（品牌 Oralit、Hydralyte，治疗核心，比单纯止泻更重要），轻度症状再搭配吸附型止泻药（Norit、Entrostop）。运动饮料无法完全取代 ORS。以下整理完整自救药品清单与何时该就医的判断。
 
 抵达巴厘岛后，最怕的不是晒黑，而是突如其来的 **Bali Belly（巴厘岛腹泻）**。无论是因为饮食水土不服、细菌感染，还是肠胃比较敏感，症状一来真的会把旅程搞得灰头土脸。这篇文章就帮大家整理一份「在巴厘岛药店就买得到的自救清单」，从补水、止泻、退烧到何时该就医，一次搞定，遇到状况也不会慌！
 
@@ -47,7 +48,7 @@ https://youtu.be/GivvqCXp11A
 
 ### 1. 口服补液盐 (ORS) – 治疗核心
 
-![1. 口服补液盐 (ORS) – 治疗核心](https://images.gobaligo.id/vocus/vocus_a81dcdb7ad41f0217c48c227f3d2376a.jpg)
+![1. 口服補液鹽 (ORS) – 治療核心](https://images.gobaligo.id/vocus/vocus_a81dcdb7ad41f0217c48c227f3d2376a.jpg)
 
 · 作用：预防和纠正腹泻引起的脱水，这比单纯止泻更重要。
 
@@ -57,7 +58,7 @@ https://youtu.be/GivvqCXp11A
 
 ### 2. 止泻药 (吸附剂) – 用于轻度腹泻
 
-![2. 止泻药 (吸附剂) – 用于轻度腹泻](https://images.gobaligo.id/vocus/vocus_29f49f8dcdb2f01829087cc9573e464d.jpg)
+![2. 止瀉藥 (吸附劑) – 用於輕度腹瀉](https://images.gobaligo.id/vocus/vocus_29f49f8dcdb2f01829087cc9573e464d.jpg)
 
 · 作用：吸附肠道内的细菌、毒素，缓解症状，不作为主要治疗。
 
@@ -67,9 +68,9 @@ https://youtu.be/GivvqCXp11A
 
 ### 3. Norit（碳锭 / Activated Carbon Tablet）
 
-![Norit 碳锭](https://medias.watsons.co.id/publishing/WTCID-10461-front-zoom.jpg?version=1728540848)
+![Norit 碳錠](https://medias.watsons.co.id/publishing/WTCID-10461-front-zoom.jpg?version=1728540848)
 
-它在印尼当地非常普遍，许多旅客或当地人遇到巴厘岛肚子痛、腹泻（俗称 Bali Belly）时，常会到药局或超市买它来应急。
+它在印尼当地非常普遍，许多旅客或当地人遇到巴厘岛肚子痛、腹泻（俗称 Bali Belly）时，常会到药局或超商买它来应急。
 
 **关于 Norit 的特点与作用**
 
@@ -87,7 +88,7 @@ https://youtu.be/GivvqCXp11A
 
 ### 4. 止泻药 (抗蠕动剂) – 应急使用
 
-![4. 止泻药 (抗蠕动剂) – 应急使用](https://images.gobaligo.id/vocus/vocus_f236c2f98d598a09ea38642c11f57cad.jpg)
+![4. 止瀉藥 (抗蠕動劑) – 應急使用](https://images.gobaligo.id/vocus/vocus_f236c2f98d598a09ea38642c11f57cad.jpg)
 
 · 作用：强效控制腹泻频率，仅供短期应急（如长途交通）。
 
@@ -97,7 +98,7 @@ https://youtu.be/GivvqCXp11A
 
 ### 5. 止痛/退烧药
 
-![5. 止痛/退烧药](https://images.gobaligo.id/vocus/vocus_a30fbcb9351a7bd327b8c2e225f94572.jpg)
+![5. 止痛/退燒藥](https://images.gobaligo.id/vocus/vocus_a30fbcb9351a7bd327b8c2e225f94572.jpg)
 
 · 作用：缓解腹痛、发烧。
 
@@ -107,27 +108,27 @@ https://youtu.be/GivvqCXp11A
 
 ### 6. 肠胃解痉
 
-![6. 肠胃解痉](https://images.gobaligo.id/vocus/vocus_f1999375de63a55c0537c176c31bd193.jpg)
+![6. 腸胃解痙](https://images.gobaligo.id/vocus/vocus_f1999375de63a55c0537c176c31bd193.jpg)
 
 ·Scopma Plu (hyoscine）→ 直接放松肠胃平滑肌, 减缓绞痛
 
-### 7. 益生菌 (辅助) 
+### 7. 益生菌 (辅助)
 
-· 作用：辅助调节肠道菌群。 
+· 作用：辅助调节肠道菌群。
 
-· 当地常见品牌：Interlac, Lacto-B。 
+· 当地常见品牌：Interlac, Lacto-B。
 
-· 关键提示：是辅助手段，不能替代补液或必要药物。 
+· 关键提示：是辅助手段，不能替代补液或必要药物。
 
-## ⚠️ 重要安全须知与就医警讯 
+## ⚠️ 重要安全须知与就医警讯
 
-**1. 不要自行服用抗生素**：Bali Belly可能由病毒或细菌引起，滥用抗生素无效且有害。抗生素需由医生诊断后开具。 
+**1. 不要自行服用抗生素**：Bali Belly可能由病毒或细菌引起，滥用抗生素无效且有害。抗生素需由医生诊断后开具。
 
-**2.** **首要任务是补水**：无论是否用药，都必须持续、少量多次地补充口服补液盐溶液或干净的瓶装水。 
+**2.** **首要任务是补水**：无论是否用药，都必须持续、少量多次地补充口服补液盐溶液或干净的瓶装水。
 
-**3. 留意危险信号**，立即就医：如果出现以下任何一种情况，请立即停止自行用药并寻求医疗帮助： 
+**3. 留意危险信号**，立即就医：如果出现以下任何一种情况，请立即停止自行用药并寻求医疗帮助：
 
-· 发烧超过 38.5°C。 
+· 发烧超过 38.5°C。
 
 · 腹泻或呕吐物中 带血。
 
@@ -151,10 +152,38 @@ https://youtu.be/GivvqCXp11A
 
 > ·“Oralit untuk diare.” (口服补液盐用于腹泻。)
 
-· "Entrostop(轻度止泻)/Loperamide(应急止泻) untuk diare." (买止泻药)
+> · "Entrostop(轻度止泻)/Loperamide(应急止泻) untuk diare." (买止泻药)
 
-· "Parasetamol untuk demam." (扑热息痛用于发烧。)
+> ·“Parasetamol untuk demam.” (扑热息痛用于发烧。)
 
 **记住: 处理Bali Belly的原则是：补水优先、对症用药、警惕危险信号、及时就医。**
 
 **\*此篇为网络收集信息, 非专业医疗建议. 情况严重还是建议就医以策安全!**
+
+## FAQ
+
+## Bali belly喝宝矿力补充电解质是不是严重不够？
+
+**是的，如果是中重度腹泻或呕吐的 Bali Belly（巴厘岛腹泻／旅行者腹泻），单靠宝矿力水得（Pocari Sweat）确实不够，甚至可能让拉肚子更严重。**
+
+但如果是**极轻微**（只拉 1～2 次、没有呕吐、精神还不错），拿来暂时应急补水还可以，不至于完全没用。
+
+#### 为什么宝矿力不适合拿来救腹泻？
+
+腹泻时流失最多的是**钠**与水分，而小肠吸收水分必须靠「钠＋葡萄糖」的特定比例（共同运输通道）来带动。宝矿力是针对「流汗」设计的运动饮料，和世界卫生组织（WHO）建议的口服补液盐（ORS，Oral Rehydration Salts）配方落差很大：
+
+| 比较项目（每公升） | WHO 标准低渗透压 ORS | 宝矿力水得（Pocari Sweat） | 差异影响 |
+| --- | --- | --- | --- |
+| **钠（Sodium）** | **75 mmol/L**（约 1,725 mg） | **约 21 mmol/L**（约 490 mg） | 宝矿力钠含量只有标准的 **不到 1/3**，补不回腹泻流失的钠 |
+| **钾（Potassium）** | **20 mmol/L**（约 780 mg） | **约 5 mmol/L**（约 200 mg） | 钾含量只有约 **1/4** |
+| **糖分（碳水化合物）** | **约 13.5 g/L**（葡萄糖） | **约 62～66 g/L**（蔗糖、果糖等） | 糖分高出 **将近 5 倍** |
+| **渗透压** | **245 mOsm/L**（低渗透压，利于吸水） | **约 326 mOsm/L**（偏高渗透压） | 高糖、高渗透压会把肠壁水分「拉」进肠道，反而加重渗透性腹泻 |
+
+#### 在印尼／巴厘岛当地怎么买最有效？
+
+1. **直接买 Oralit（印尼国民 ORS 电解质粉）**
+到任何一家 **Kimia Farma、Guardian、Watsons** 或街边药店（Apotek）直接说 **「Oralit」** 店员就懂，一包非常便宜。依照包装说明用**瓶装饮用水**冲泡（通常是 1 包配 200 ml，不要擅自泡太浓或太淡），小口慢慢喝。
+2. **手边只有宝矿力时怎么办？**
+半夜叫不到药店、手边只有宝矿力应急的话，建议**用瓶装水 1：1 稀释**后小口啜饮，先降低糖分浓度与渗透压，等天亮或叫外卖（Gojek / Grab 的药店专区）再换成 Oralit。
+3. **避开常见地雷**
+不要用可乐、果汁或一般高糖运动饮料替代；椰子水虽然有钾，但钠含量比宝矿力更低，同样不能取代 ORS。
