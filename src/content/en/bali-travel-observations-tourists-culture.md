@@ -116,7 +116,7 @@ Some people also mentioned getting scammed when exchanging money. I think travel
 
 {{block:換匯}}
 
-> [Bali Money Exchange & ATM Map](/map/)
+> [Bali Money Exchange & ATM Map](/en/map/)
 
 ## The Smiles of Locals and Our Small Gestures
 

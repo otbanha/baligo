@@ -69,7 +69,7 @@ https://youtu.be/eJ0oL0O5OY8
 
 ## 同场加映
 
-### Wanna Gangga Pool & Bar（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Wanna Gangga Pool & Bar（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 https://www.instagram.com/reel/DeLlvuToBPO/?utm_source=ig_web_copy_link&cplk=NTc4MTIwNjQ2YQ==
 
@@ -79,7 +79,7 @@ https://www.instagram.com/reel/DeLlvuToBPO/?utm_source=ig_web_copy_link&cplk=NTc
 
 > [一日通行证](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1497403&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F240545-wanna-gangga-pool-bar-pass%2F)
 
-### Wanna Valley Pool & Bar（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Wanna Valley Pool & Bar（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 https://www.instagram.com/p/Dd0pIetsN2S/?utm_source=ig_web_copy_link
 

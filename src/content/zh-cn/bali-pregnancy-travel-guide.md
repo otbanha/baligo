@@ -199,7 +199,7 @@ https://youtu.be/JtxZHtijEkE
 **Gigi Susu：网红咖啡面包店**
 接着我们来到网红咖啡店Gigi Susu，这里以特色的面包和咖啡闻名。店内装潢时尚，拍照打卡非常有氛围，咖啡香浓顺滑，搭配当地新鲜烘焙的面包，真是一大享受。
 
-> 延伸阅读：超过50家网友推荐的坎古美食餐厅，请看「[坎古攻略地图](/map/canggu/)」
+> 延伸阅读：超过50家网友推荐的坎古美食餐厅，请看「[坎古攻略地图](/zh-cn/map/canggu/)」
 
 ![第四天行程（长谷区Chill一日游）：](https://images.gobaligo.id/vocus/vocus_e7a6051d70eb94791ccd07270bdcf2e8.png)
 

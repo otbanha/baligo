@@ -241,7 +241,7 @@ Canggu 攻略地圖
 
 ![我們介紹了50多家Canggu的美食餐廳，請點我！](https://images.gobaligo.id/vocus/vocus_36a3c4791af3343f16222c849dcbed08.jpg)
 
-[我哋介紹咗50幾間Canggu嘅美食餐廳，請撳我！](/map/canggu/)
+[我哋介紹咗50幾間Canggu嘅美食餐廳，請撳我！](/zh-hk/map/canggu/)
 
 ### 優惠嘅美食饗宴（👉🏼地圖：[優惠嘅美食饗宴](https://www.google.com/maps/d/u/0/edit?mid=1BZB_5sqY7fAPbfZJkSKFuZI7ar1UTF8U&usp=sharing)）
 

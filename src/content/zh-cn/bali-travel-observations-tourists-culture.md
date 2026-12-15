@@ -112,7 +112,7 @@ https://youtu.be/H5N5_UuK7TI?si=wMuiLQQFIGy8Tsel
 
 {{block:換匯}}
 
-> [巴厘岛换钱、ATM 地图](/map/)
+> [巴厘岛换钱、ATM 地图](/zh-cn/map/)
 
 ## 当地人的笑容与我们的一点心意
 

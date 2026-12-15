@@ -992,11 +992,11 @@ https://www.instagram.com/reel/DgFICOzhUmA/?utm_source=ig_web_copy_link&lqvp=MzR
 
 ## Peta Lokasi
 
-Kami sudah tandai semua lokasi hotel/villa di [peta ini](/map/sanur/), simpan aja ya!
+Kami sudah tandai semua lokasi hotel/villa di [peta ini](/id/map/sanur/), simpan aja ya!
 
 ![請看我們的「沙努爾家庭親子攻略地圖」](https://images.gobaligo.id/vocus/vocus_91e2cc2338270b8c6dacc10d6f57eaf1.png)
 
-[Cek Peta Panduan Keluarga & Anak di Sanur kami](/map/sanur/)
+[Cek Peta Panduan Keluarga & Anak di Sanur kami](/id/map/sanur/)
 
 Mau cari penginapan mewah, liburan keluarga, atau tempat hemat di Sanur? Semua ada kok. Dari villa bintang lima sampai homestay yang cozy, pilihannya beragam banget — dijamin tiap traveler bakal nemu tempat yang pas buat menikmati sinar matahari dan pemandangan indah Bali.
 

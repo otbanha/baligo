@@ -138,7 +138,7 @@ FERRO Grill Restaurant & Bar is open until midnight, where you can enjoy grilled
 - [Ubud Area Guide](https://gobaligo.id/en/blog/ubud-guide/)
 - [Canggu Area Guide](https://gobaligo.id/en/blog/canggu-guide/)
 - [Seminyak Area Guide](https://gobaligo.id/en/blog/seminyak-guide/)
-- Map Center: [Bali Themed Map](/map/)
+- Map Center: [Bali Themed Map](/en/map/)
 - Want to stay in these areas? Check out [Bali Accommodation Recommendations](/en/blog/category/%E4%BD%8F%E5%AE%BF%E6%8E%A8%E8%96%A6/)
 - Essential Reading for Beginners: [The Ultimate Bali Guide](/en/blog/bali-ultimate-guide-2026/)
 

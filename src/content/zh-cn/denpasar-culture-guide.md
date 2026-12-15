@@ -188,9 +188,9 @@ Kaneshiro Resto 是登巴萨知名的日式放题火锅餐厅（All You Can Eat�
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1qf8jdykPPjEIcpg0_e62iM58ye_8dK4&ehbc=2E312F&noprof=1" width="640" height="480"></iframe>
 
-> [登巴萨攻略地图](/map/denpasar/)
+> [登巴萨攻略地图](/zh-cn/map/denpasar/)
 
-以上的景点位置都已经收集在「登巴萨攻略地图」，点击[这里](/map/denpasar/)储存到你的手机吧！
+以上的景点位置都已经收集在「登巴萨攻略地图」，点击[这里](/zh-cn/map/denpasar/)储存到你的手机吧！
 
 [登巴萨文化遗产与街头美食夜间导览](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1256541&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F197385-denpasar-heritage-street-food-evening-tour%2F)
 

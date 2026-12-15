@@ -1,17 +1,24 @@
 ---
 import type { MapArea } from '../data/maps';
-interface Props { area: MapArea; }
-const { area } = Astro.props;
+import { type MapLang, mapUI } from '../data/mapsI18n';
+interface Props { area: MapArea; lang?: MapLang; }
+const { area, lang = 'zh-tw' } = Astro.props;
+const t = mapUI(lang);
+// 前端腳本用的字串（define:vars 只能傳可序列化的值）
+const T = {
+  gpsLabel: t.gpsLabel, navigate: t.navigate, details: t.details, fav: t.fav, addItin: t.addItin,
+  catOther: t.catOther, catDefault: t.catDefault, catAll: t.catAll, catShow: t.catShow, catExpand: t.catExpand,
+};
 ---
 
 <div id="map-container">
   <div id="map"></div>
   <div id="map-loading">
     <div class="spinner"></div>
-    <p>載入地圖中…</p>
+    <p>{t.mapLoading}</p>
   </div>
   <div id="nearby-bar" class="hidden">
-    <span id="nearby-label">附近景點</span>
+    <span id="nearby-label">{t.nearby}</span>
     <div id="radius-pills">
       <button class="radius-pill active" data-km="1">1km</button>
       <button class="radius-pill" data-km="2">2km</button>
@@ -22,22 +29,22 @@ const { area } = Astro.props;
   <div id="cat-bar" class="hidden">
     <div id="cat-pills"></div>
   </div>
-  <button id="layers-btn" class="hidden" aria-label="地圖圖層" aria-expanded="false" aria-controls="layers-panel">
+  <button id="layers-btn" class="hidden" aria-label={t.layersAria} aria-expanded="false" aria-controls="layers-panel">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
       <polygon points="12 2 2 7 12 12 22 7 12 2"/>
       <polyline points="2 17 12 22 22 17"/>
       <polyline points="2 12 12 17 22 12"/>
     </svg>
-    <span class="layers-label">圖層</span>
+    <span class="layers-label">{t.layers}</span>
   </button>
-  <aside id="layers-panel" class="hidden" aria-label="地圖圖層">
+  <aside id="layers-panel" class="hidden" aria-label={t.layersAria}>
     <div class="lp-head">
-      <span class="lp-title">地圖圖層</span>
-      <button id="lp-close" aria-label="關閉圖層面板">✕</button>
+      <span class="lp-title">{t.layersAria}</span>
+      <button id="lp-close" aria-label={t.layersClose}>✕</button>
     </div>
     <div class="lp-actions">
-      <button class="lp-act" data-all="show">全部顯示</button>
-      <button class="lp-act" data-all="hide">全部隱藏</button>
+      <button class="lp-act" data-all="show">{t.showAll}</button>
+      <button class="lp-act" data-all="hide">{t.hideAll}</button>
     </div>
     <div id="lp-list"></div>
   </aside>
@@ -48,8 +55,8 @@ const { area } = Astro.props;
         <line x1="21" y1="21" x2="16.65" y2="16.65"/>
       </svg>
     </span>
-    <input id="search-input" type="search" placeholder="搜尋景點名稱…" autocomplete="off" aria-label="搜尋景點" />
-    <button id="search-clear" class="hidden" aria-label="清除搜尋">✕</button>
+    <input id="search-input" type="search" placeholder={t.searchPh} autocomplete="off" aria-label={t.searchAria} />
+    <button id="search-clear" class="hidden" aria-label={t.searchClear}>✕</button>
   </div>
 </div>
 
@@ -402,7 +409,7 @@ const { area } = Astro.props;
   }
 </style>
 
-<script define:vars={{ area }}>
+<script define:vars={{ area, T }}>
   async function initMap() {
     // Load MapLibre GL UMD
     if (!window.maplibregl) {
@@ -480,7 +487,7 @@ const { area } = Astro.props;
           gpsBtn.classList.remove('active');
           gpsBtn.dataset.state = 'idle';
           const lbl = gpsBtn.querySelector('.gps-label');
-          if (lbl) lbl.textContent = '我的位置';
+          if (lbl) lbl.textContent = T.gpsLabel;
         }
         if (map.getLayer('user-loc-dot')) map.removeLayer('user-loc-dot');
         if (map.getSource('user-loc')) map.removeSource('user-loc');
@@ -679,7 +686,7 @@ const { area } = Astro.props;
         return { emoji: '🤿', color: '#0288d1' };
       if (s.includes('活動') || s.includes('activities') || s.includes('必訪'))
         return { emoji: '🎯', color: '#e74c3c' };
-      if (s.includes('景點') || s.includes('sight') || s.includes('temple'))
+      if (s === T.catDefault.toLowerCase() || s.includes('景點') || s.includes('sight') || s.includes('temple'))
         return { emoji: '🏛️', color: '#2d8653' };
       if (s.includes('秋千') || s.includes('swing'))
         return { emoji: '🎪', color: '#ff5722' };
@@ -947,7 +954,7 @@ const { area } = Astro.props;
       navBtn.href = `https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}&travelmode=driving`;
       navBtn.target = '_blank';
       navBtn.rel = 'noopener';
-      navBtn.textContent = '🧭 使用 Google Maps 導航';
+      navBtn.textContent = T.navigate;
       body.appendChild(navBtn);
 
       // Share row
@@ -967,7 +974,7 @@ const { area } = Astro.props;
       gmapsLink.href = `https://www.google.com/maps/search/?api=1&query=${lat},${lng}`;
       gmapsLink.target = '_blank';
       gmapsLink.rel = 'noopener';
-      gmapsLink.textContent = '查看詳情 →';
+      gmapsLink.textContent = T.details;
       footer.appendChild(gmapsLink);
 
       const actionBtns = document.createElement('div');
@@ -975,7 +982,7 @@ const { area } = Astro.props;
 
       const favBtn = document.createElement('button');
       favBtn.className = 'fav-btn';
-      favBtn.title = '收藏';
+      favBtn.title = T.fav;
       favBtn.textContent = isFaved(props.id) ? '❤️' : '🤍';
       favBtn.addEventListener('click', () => {
         try {
@@ -994,7 +1001,7 @@ const { area } = Astro.props;
 
       const itinBtn = document.createElement('button');
       itinBtn.className = 'itin-btn';
-      itinBtn.title = '加入行程';
+      itinBtn.title = T.addItin;
       itinBtn.textContent = isInItinerary(props.id) ? '✅' : '📋';
       itinBtn.addEventListener('click', () => {
         try {
@@ -1109,13 +1116,13 @@ const { area } = Astro.props;
       }
 
       folders.forEach(folder => {
-        const catName = childText(folder, 'name') || '其他';
+        const catName = childText(folder, 'name') || T.catOther;
         const pms = kids(folder, 'Placemark');
         if (pms.length > 0) parsePlacemarks(pms, catName);
       });
 
       const topPms = kids(docEl, 'Placemark');
-      if (topPms.length > 0) parsePlacemarks(topPms, '景點');
+      if (topPms.length > 0) parsePlacemarks(topPms, T.catDefault);
 
       kmlParsed = true;
       trySetupLayers(); // runs immediately if style is already ready
@@ -1160,7 +1167,7 @@ const { area } = Astro.props;
         catBar?.classList.remove('hidden');
         const allPill = document.createElement('button');
         allPill.className = 'cat-pill active';
-        allPill.textContent = '全部';
+        allPill.textContent = T.catAll;
         catPillsEl.appendChild(allPill);
         categories.forEach(cat => {
           const pill = document.createElement('button');
@@ -1195,7 +1202,7 @@ const { area } = Astro.props;
           cb.type = 'checkbox';
           cb.checked = true;
           cb.dataset.cat = cat.name;
-          cb.setAttribute('aria-label', `顯示${cat.name}`);
+          cb.setAttribute('aria-label', T.catShow.replace('{name}', cat.name));
 
           const dot = document.createElement('span');
           dot.className = 'lp-dot';
@@ -1215,7 +1222,7 @@ const { area } = Astro.props;
           exp.className = 'lp-expand';
           exp.textContent = '›';
           exp.setAttribute('aria-expanded', 'false');
-          exp.setAttribute('aria-label', `展開${cat.name}的地點清單`);
+          exp.setAttribute('aria-label', T.catExpand.replace('{name}', cat.name));
 
           row.append(cb, dot, nm, cnt, exp);
 

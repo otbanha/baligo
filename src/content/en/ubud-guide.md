@@ -49,7 +49,7 @@ What travel activities can you do in Ubud? We've broken it down into major secti
 
 ## 【Ubud Hot Attractions】
 
-### Ubud Center: Ubud Royal Palace & Ubud Market (👉🏼 Map: [Ubud Center](/map/ubud/))
+### Ubud Center: Ubud Royal Palace & Ubud Market (👉🏼 Map: [Ubud Center](/en/map/ubud/))
 
 Stepping into downtown Ubud feels like embarking on a journey through time. The Ubud Royal Palace is like a treasure trove with a thousand years of history, its elegant Balinese architecture showcasing the profound cultural heritage of the region. Within this ancient and mysterious palace, you'll experience the fusion of religion and royalty, and witness the splendor of various ancient artifacts.
 
@@ -65,7 +65,7 @@ Ubud Center map. Take a walking tour with Xiao Jie's video!
 
 Wandering through Ubud Market feels like entering a colorful dream world. The stalls are filled with a dazzling array of handicrafts, textiles, and local specialties that captivate the eyes. This is not only a shopping paradise but also the best place to experience local folk customs.
 
-### Ubud Water Palace (👉🏼 Map: [Ubud Center](/map/ubud/))
+### Ubud Water Palace (👉🏼 Map: [Ubud Center](/en/map/ubud/))
 
 Ubud Water Palace (Pura Taman Saraswati) is located just a three-minute walk from Ubud Royal Palace, tucked away in a corner behind Starbucks. Often overlooked by tourists, it boasts breathtaking beauty. Compared to Ubud Royal Palace, this temple is more serene and mysterious, offering an excellent spot for photography where you can capture unique and exquisite moments.
 
@@ -88,7 +88,7 @@ Ubud Water Palace is renowned for its unique water features, situated at the end
 
 Ubud Water Palace itself is quite compact, so a simple visit won't take long, but photos really depend on lighting and crowds. If you're coming specifically for photos, opting for the photo package saves hassle; if you're just passing by, a regular entry ticket is enough.
 
-### Ubud Royal Palace Kecak Fire Dance (📍Map: [Ubud Center](/map/ubud/))
+### Ubud Royal Palace Kecak Fire Dance (📍Map: [Ubud Center](/en/map/ubud/))
 
 ![烏布皇宮卡恰火舞秀（地圖：烏布中心）](https://images.gobaligo.id/vocus/vocus_71b471a674052df7495db6869ab3fe8f.jpg)
 
@@ -100,7 +100,7 @@ For detailed info on Ubud Royal Palace Kecak fire dance show times, ticket price
 
 > Daily Legong dance performances at Ubud Royal Palace during peak season: [Trip](https://hk.trip.com/things-to-do/detail/108153384?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18620695)
 
-### Monkey Forest (📍Map: [Ubud Center](/map/ubud/))
+### Monkey Forest (📍Map: [Ubud Center](/en/map/ubud/))
 
 Ubud Monkey Forest is a treasure trove where nature and culture blend seamlessly. Step into this lush sea of trees, and monkeys frolic around you, making you feel part of the natural world. Interact with these clever little creatures and experience a wondrous connection with nature.
 
@@ -112,7 +112,7 @@ However, since the monkeys here are quite mischievous, visitors should stay aler
 
 [Ubud Monkey Forest & Hidden Waterfall Tour (with Professional Photography Service)](https://affiliate.klook.com/redirect?aid=116349&aff_adid=772894&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F49143-ubud-monkey-forest-tegalalang-tukad-cepung-waterfall-tour-bali%2F%3Fspm%3DActivity.SearchSuggest_LIST%26clickId%3D748d67cbb5)
 
-### Ubud Art Market (👉🏼 Map: [Ubud Center](/map/ubud/))
+### Ubud Art Market (👉🏼 Map: [Ubud Center](/en/map/ubud/))
 
 ![烏布藝術市集](https://images.gobaligo.id/vocus/vocus_67fb13bc56e5bc20ca5def2d59d70a41.jpg)
 
@@ -120,7 +120,7 @@ Ubud's art scene goes far beyond the famous 'Ubud Art Market'! For those eager t
 
 Check out: [Complete Guide to the Top 5 Ubud Art Markets: Souvenirs & Gifts, Exploring Bali's Cultural Treasures](/en/blog/ubud-art-markets-guide/)
 
-### Sweet Orange Walk Trail (👉🏼 Map: [Ubud Center](/map/ubud/))
+### Sweet Orange Walk Trail (👉🏼 Map: [Ubud Center](/en/map/ubud/))
 
 https://www.tiktok.com/@marlousbrinkman/video/7427773637245127968?is_from_webapp=1&sender_device=pc
 
@@ -144,7 +144,7 @@ To swim at Folk Pool & Garden, a single sun lounger costs IDR 150,000 (about USD
 
 > The video of this place is [here](https://youtu.be/JtxZHtijEkE?si=BRDnMk_1u0E3eheX&t=686).
 
-### World Heritage Rice Terrace Views (👉🏼 Map: [Popular Spots Around Ubud](/map/ubud/))
+### World Heritage Rice Terrace Views (👉🏼 Map: [Popular Spots Around Ubud](/en/map/ubud/))
 
 ![世界遺產梯田景觀（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_b32736a5ef98517bd7b4ebd87af9506f.jpg)
 
@@ -160,7 +160,7 @@ The best time to capture the beauty of the rice terraces is at dawn, just as the
 
 [Jatiluwih Rice Terraces Electric Bike Tour](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773108&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F33428-jatiluwih-rice-terraces-electric-bike-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D3124496931)
 
-### Alas Harum (👉🏼 Map: [Popular Attractions Around Ubud](/map/ubud/))
+### Alas Harum (👉🏼 Map: [Popular Attractions Around Ubud](/en/map/ubud/))
 
 ![Alas Harum （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_bb9942f9c364faf4117fcfd96a564d01.jpg)
 
@@ -172,13 +172,13 @@ Alas Harum is also rich in cultural heritage. The area features many temples, st
 
 > [Alas Harum Activity Options](https://affiliate.klook.com/redirect?aid=116349&aff_adid=775038&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F22845-alas-harum-swing-tegalalang-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D0129827325)
 
-### Ubud Sky Walk (👉🏼 Map: [Popular Attractions Around Ubud](/map/ubud/))
+### Ubud Sky Walk (👉🏼 Map: [Popular Attractions Around Ubud](/en/map/ubud/))
 
 I recommend the Campuhan Ridge Walk, also known as the 'Ubud Sky Walk,' which is easily reachable on foot from the Ubud Palace. It's a hidden gem near central Ubud that offers tranquility and beautiful scenery. This ridge trail provides spectacular 360-degree panoramic views high above the city, away from the hustle and bustle.
 
 How to get to the Sky Walk? How long does it take? What's the best time to visit? Check out [Xiao Jie's detailed guide](/en/blog/ubud-campuhan-ridge-walk/).
 
-### Three Majestic Waterfalls (👉🏼 Map: [Popular Spots Around Ubud](/map/ubud/))
+### Three Majestic Waterfalls (👉🏼 Map: [Popular Spots Around Ubud](/en/map/ubud/))
 
 ![烏布附近三大瀑布探秘](https://images.gobaligo.id/vocus/vocus_e883e487b364bdf8a8aa37988f64462c.png)
 
@@ -194,7 +194,7 @@ Waterfalls are perfect for exploring nature's beauty and capturing Instagram-wor
 
 > [Penglipuran Village & Kanto Lampo Waterfall Day Tour](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773215&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F47655-penglipuran-village-land-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dc4776ba80c)
 
-### Discovering Hidden Holy Springs (👉🏼 Map: [Popular Spots Around Ubud](/map/ubud/))
+### Discovering Hidden Holy Springs (👉🏼 Map: [Popular Spots Around Ubud](/en/map/ubud/))
 
 ![Dalem Pingit聖泉有著圖左的瀑布灌頂/Pura Gunung Kawi聖泉有壯觀的石壁雕刻](https://images.gobaligo.id/vocus/vocus_a66b07d43a02c4b60dec0d83a7177f83.jpg)
 
@@ -220,7 +220,7 @@ These two different holy water temples each have their own unique charm and cult
 
 > Much less crowded holy spring [Ubud Spiritual Journey & Purification Experience](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773108&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F97096-spiritual-journey-purification-healing-ritual-ubud-bali%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3D04bd5eb44f)
 
-### Visit Penglipuran Village (👉🏼 Map: [Popular Attractions Around Ubud](/map/ubud/))
+### Visit Penglipuran Village (👉🏼 Map: [Popular Attractions Around Ubud](/en/map/ubud/))
 
 ![參觀彭里普蘭村 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_52e021ca1f655e109c3a05e03e3df486.jpg)
 
@@ -232,7 +232,7 @@ Stroll through the traditional village of Penglipuran and explore its history an
 
 > [Rice Terraces + Penglipuran Village + Coffee Plantation + Waterfall Day Tour](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773215&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F94994-ubud-penglipuran-village-bali-waterfall-private-muslim-friendly-tour%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D0423584cba)
 
-### Visit Taman Dedari (👉🏼 Map: [Popular Attractions Around Ubud](/map/ubud/))
+### Visit Taman Dedari (👉🏼 Map: [Popular Attractions Around Ubud](/en/map/ubud/))
 
 ![參觀仙女園 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_809bfed2477253b1d4a6dff5862b0b31.png)
 
@@ -244,7 +244,7 @@ The venue is packed with Instagram-worthy spots—feel free to snap plenty of ph
 
 > [Taman Dedari Tickets, Afternoon Tea, and Dining Experience at the Swimming Pool Restaurant](https://affiliate.klook.com/redirect?aid=116349&aff_adid=772796&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F93907-taman-dedari-ubud-dining-experience-bali%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3D18eb8d34de)
 
-### Get Up Close with Elephants (👉🏼 Map: [Popular Attractions Around Ubud](/map/ubud/))
+### Get Up Close with Elephants (👉🏼 Map: [Popular Attractions Around Ubud](/en/map/ubud/))
 
 ![與大象親密接觸 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_471a6d202fac321f8d10bdd75ccfecba.jpg)
 
@@ -258,7 +258,7 @@ Mason Elephant Park takes you on an animal adventure while blending eco-consciou
 
 > [Mason Elephant Park Discount Tickets](https://www.kkday.com/zh-tw/product/141456-mason-elephant-park-admission-ticket-bali-indonesia?cid=25072)
 
-### Bali Safari Park: A Wild Adventure (👉🏼 Map: [Top Attractions Around Ubud](/map/ubud/))
+### Bali Safari Park: A Wild Adventure (👉🏼 Map: [Top Attractions Around Ubud](/en/map/ubud/))
 
 ![Bali Safari動物園的奇幻野生之旅 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_2e404b6b5bbf85614fde2c6d98068eaa.jpg)
 
@@ -272,7 +272,7 @@ Bali Safari Park offers an adventurous safari ride that takes you through the an
 
 [Stay in a Zoo](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=109155) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685834/mara-river-safari-lodge-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/PbKYpC56)
 
-### Marine Safari Bali (📍Map: [Popular Attractions Around Ubud](/map/ubud/))
+### Marine Safari Bali (📍Map: [Popular Attractions Around Ubud](/en/map/ubud/))
 
 ![Marine Safari Bali 峇里島海洋野生動物園（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_7d2f30ebdf8c684b0a79022b574490b5.jpg)
 
@@ -288,7 +288,7 @@ The newly opened Marine Safari Bali in 2025 makes your family vacation even more
 
 > The [Wildlife & Marine 3-Day Pass](https://affiliate.klook.com/redirect?aid=116349&aff_adid=986936&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F142815-marine-safari-bali%2F%3Fspm%3DActivity.TopNavigation.SelectCurrency%26clickId%3D242e58b391) allows unlimited access to both the land-animal Bali Safari Park and the marine-life Marine Safari Bali over three days—a great value ticket
 
-### Serayu Pot Pottery Studio (📍Map: [Popular Attractions Around Ubud](/map/ubud/))
+### Serayu Pot Pottery Studio (📍Map: [Popular Attractions Around Ubud](/en/map/ubud/))
 
 ![陶藝工廠 Serayu Pot （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_92cd13cd6652629a34cb2c497e611615.jpg)
 
@@ -296,7 +296,7 @@ Serayu Pot, located in the heart of Ubud, is a pottery studio and gallery. This 
 
 > [Pottery Making Class](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774153&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F81778-pottery-class-serayu-pottery-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D3d74ec6f17)
 
-### Bali Bird Park (👉🏼 Map: [Popular Attractions Around Ubud](/map/ubud/))
+### Bali Bird Park (👉🏼 Map: [Popular Attractions Around Ubud](/en/map/ubud/))
 
 ![Bali Bird Park（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_37e4c8975e85f934d0d43d1f8d8f3a69.png)
 
@@ -308,7 +308,7 @@ The most exciting part is the many photo opportunities with the birds. Children 
 
 > [Bali Bird Park Tickets](https://affiliate.klook.com/redirect?aid=116349&aff_adid=797474&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F169-bali-bird-park-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D981bbcb9e2)
 
-### Kemenuh Monkey River (👉🏼 Map: [Popular Attractions Around Ubud](/map/ubud/))
+### Kemenuh Monkey River (👉🏼 Map: [Popular Attractions Around Ubud](/en/map/ubud/))
 
 Kemenuh Monkey River is just a 20-minute drive from Ubud, a natural paradise that immerses you in Bali's pristine beauty! The clear Petanu River flows through the forest, and man-made waterfalls add a cool, refreshing atmosphere.
 
@@ -320,7 +320,7 @@ Escape the crowds and experience a unique Melukat water purification ceremony, f
 
 Friendly tip: If you want to take photos with monkeys in Bali, this is the place to go—the monkeys here are gentle and won't attack. In Ubud, monkeys tend to snatch things and are more aggressive.
 
-### Taman Beji Griya Waterfall (📍 Map: [Popular Attractions Around Ubud](/map/ubud/))
+### Taman Beji Griya Waterfall (📍 Map: [Popular Attractions Around Ubud](/en/map/ubud/))
 
 ![Taman Beji Griya Waterfall（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_e6e25f5e73d83736336089f22edff298.jpg)
 
@@ -332,7 +332,7 @@ For those interested in this spiritual experience, you can join a [Klook day tou
 
 > [Join the Taman Beji Griya Waterfall Holy Bathing Ritual](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1065918&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F145098-taman-beji-griya-waterfall-holy-bathing-ritual-in-bali%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D6bfce5cd9a)
 
-### The Firefly Garden (📍 Map: [Popular Attractions Around Ubud](/map/ubud/))
+### The Firefly Garden (📍 Map: [Popular Attractions Around Ubud](/en/map/ubud/))
 
 ✨ Bali's Firefly Garden wins the ecotourism award!
 
@@ -342,7 +342,7 @@ Enjoy the sight of fireflies dancing under the romantic night sky 🌌, while su
 
 > Day tour itinerary: [Firefly Garden Tour with Ubud Highlights and Kintamani Coffee Tour](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1110614&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F148460-fireflies-garden-with-ubud-highlight-kintamani-cafe-tour%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3Ded9d6d5bff)
 
-### Hikaria Immersive Light Art Experience in Ubud (👉🏼 Map: [Popular Attractions Around Ubud](/map/ubud/))
+### Hikaria Immersive Light Art Experience in Ubud (👉🏼 Map: [Popular Attractions Around Ubud](/en/map/ubud/))
 
 ![烏布Hikaria沉浸式光影藝術體驗（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_c6bc3ac263f6d6a9188ed3aa6b2c582d.jpg)
 
@@ -352,7 +352,7 @@ The venue features several prime photo spots, including enchanting light install
 
 This unique nighttime experience is suitable for visitors of all ages—whether for a romantic date or a family outing, you can enjoy an unforgettable journey where light, culture, and nature intertwine in the magical forest under the night sky.
 
-### Wisata Kayu Putih Bayan Ancient Tree Scenic Area (👉🏼 Map: [Popular Attractions Around Ubud](/map/ubud/))
+### Wisata Kayu Putih Bayan Ancient Tree Scenic Area (👉🏼 Map: [Popular Attractions Around Ubud](/en/map/ubud/))
 
 ![Wisata Kayu Putih Bayan 神木風景區（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_2c3bc45f0626ebf69733b0745a47a021.jpg)
 
@@ -556,7 +556,7 @@ In the serene surroundings of Ubud, a yoga class is an excellent way to relax bo
 
 > [The Yoga Barn Yoga Experience & Food Tour](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774210&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F82611-yoga-barn-ubud-food-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dbaa1160502)
 
-### Beji Guwang Hidden Canyon (👉🏼 Map: [Popular Attractions Around Ubud](/map/ubud/))
+### Beji Guwang Hidden Canyon (👉🏼 Map: [Popular Attractions Around Ubud](/en/map/ubud/))
 
 ![Beji Guwang隱秘峽谷 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_9c726e647d3b2567bae6bafd56d02973.png)
 
@@ -564,7 +564,7 @@ Do you love hiking, river trekking, and exploring hidden gems? If so, Bali's Bej
 
 > Join the [Beji Guwang Hidden Canyon Trekking Experience](https://affiliate.klook.com/redirect?aid=116349&aff_adid=821076&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F24324-beji-guwang-hidden-canyon-trekking-experience-bali%2F%3Fspm%3DCity.ActivityList%3Aany%3A%3ACityActivitiesFilter%3ACard_LIST%26clickId%3D92390d6d3d)
 
-### Balerung Stage: A Temple of Traditional Balinese Music & Dance (👉🏼 Map: [Popular Attractions Around Ubud](/map/ubud/))
+### Balerung Stage: A Temple of Traditional Balinese Music & Dance (👉🏼 Map: [Popular Attractions Around Ubud](/en/map/ubud/))
 
 ![峇里島傳統音樂/舞蹈的殿堂 Balerung Stage（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_49ee87d707af9054711f3b8f69d816fb.jpg)
 
@@ -584,7 +584,7 @@ The Ubud E-Bike Tour guides are highly knowledgeable about the attractions aroun
 
 > [Book the E-Bike Tour by Date](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F103447-fat-tire-e-bike-tour-in-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Df60cceb2d4)
 
-### Moonstone Beach Lounge (👉🏼 Map: [Popular Spots Around Ubud](/map/ubud/))
+### Moonstone Beach Lounge (👉🏼 Map: [Popular Spots Around Ubud](/en/map/ubud/))
 
 ![Moonstone Beach Lounge（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_e79080df5037e203cea1b29016b3a72e.png)
 
@@ -621,7 +621,7 @@ Additionally, Klook provides some emerging singing bowl healing services, allowi
 
 [Ubud Sound Yoga And Energy Healing](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1199540&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F171223-ubud-sound-yoga-and-energy-healing-experience%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D5dc5342d17)
 
-### Kintamani Mountain Playground: The Grand Lagunas (👉🏼 Map: [Family-Friendly Playground & Restaurant](/map/ubud/))
+### Kintamani Mountain Playground: The Grand Lagunas (👉🏼 Map: [Family-Friendly Playground & Restaurant](/en/map/ubud/))
 
 ![金塔瑪尼山林遊樂場 The Grand Lagunas（地圖：親子友善遊樂場、餐廳）](https://images.gobaligo.id/vocus/vocus_9a9a882fda8e0d1a069384ba95922dc4.png)
 
@@ -645,7 +645,7 @@ Experience the best of Ubud in a single day! This Klook-rated 4.8/5 UTV off-road
 
 ➡️[Click here for more Bali deals](https://affiliate.klook.com/redirect?aid=116349&aff_adid=793296&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fcity%2F8-bali-things-to-do%2F%3Fspm%3DHome.ChangeDestination.Destination%26clickId%3Dc9bc21abca)⬅️
 
-### Enjoy Unique Waterfall Views at D'Tukad River Club (👉🏼Map: [Scenic Beauty](/map/ubud/))
+### Enjoy Unique Waterfall Views at D'Tukad River Club (👉🏼Map: [Scenic Beauty](/en/map/ubud/))
 
 ![在D'Tukad River Club欣賞瀑布的獨特美景（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_5d0bb25e202668ccbce347399768abd7.jpg)
 
@@ -661,7 +661,7 @@ https://youtube.com/shorts/WdPWlqgn_jY
 
 > [D'Tukad River Club Entry & Dining Package](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F120601-d-tukad-river-club-in-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dc091fb055a)
 
-### Omma Dayclub (👉🏼Map: [Scenic Beauty](/map/ubud/))
+### Omma Dayclub (👉🏼Map: [Scenic Beauty](/en/map/ubud/))
 
 ![Omma Dayclub （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_c23bae83b3bdfa50d92f9c68fff396c5.jpg)
 
@@ -675,7 +675,7 @@ Omma Dayclub provides various packages that let you enjoy delicious food and dri
 
 > [Omma Dayclub Introduction & Official Website](/en/blog/ubud-omma-dayclub-tegenungan-waterfall/)
 
-### Wanna Jungle Pool & Bar (👉🏼 Map: [Immersed in Scenic Beauty](/map/ubud/))
+### Wanna Jungle Pool & Bar (👉🏼 Map: [Immersed in Scenic Beauty](/en/map/ubud/))
 
 https://youtu.be/eJ0oL0O5OY8
 
@@ -683,7 +683,7 @@ Wanna Jungle Pool & Bar is a newly opened day club in Ubud, famous for its uniqu
 
 > [Wanna Jungle Pool & Bar Pass](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773215&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F91999-wanna-jungle-pool-and-bar-ubud%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3Da712e9efb5)
 
-### Wanna Gangga Pool & Bar (👉🏼 Map: [Immersed in Scenic Beauty](/map/ubud/))
+### Wanna Gangga Pool & Bar (👉🏼 Map: [Immersed in Scenic Beauty](/en/map/ubud/))
 
 https://www.instagram.com/reel/DeLlvuToBPO/?utm_source=ig_web_copy_link&cplk=NTc4MTIwNjQ2YQ==
 
@@ -693,7 +693,7 @@ It perfectly continues the group's signature design aesthetic, boasting majestic
 
 > [Day Pass](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1497403&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F240545-wanna-gangga-pool-bar-pass%2F)
 
-### Wanna Valley Pool & Bar (👉🏼 Map: [Immerse in Scenic Beauty](/map/ubud/))
+### Wanna Valley Pool & Bar (👉🏼 Map: [Immerse in Scenic Beauty](/en/map/ubud/))
 
 https://www.instagram.com/p/Dd0pIetsN2S/?utm_source=ig_web_copy_link
 
@@ -701,7 +701,7 @@ Also under the renowned The Kayon group, this property opened brand new in 2026.
 
 Surrounded by Ubud's iconic green river valleys and tropical rainforest, it perfectly continues the group's high-quality design. Besides offering refined poolside relaxation spaces and premium dining and cocktail service, it allows you to easily soak in the healing natural beauty—an excellent choice that balances resort privacy with convenience.
 
-### Cretya Ubud (👉🏼 Map: [Immerse in Scenic Beauty](/map/ubud/))
+### Cretya Ubud (👉🏼 Map: [Immerse in Scenic Beauty](/en/map/ubud/))
 
 ![Cretya Ubud （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_78a4fa73c96848474643868d81d1d4c5.jpg)
 
@@ -713,7 +713,7 @@ Cretya Ubud is open daily from 8 AM to 9 PM. For more details, refer to the "[Cr
 
 > [Official website for seat selection with minimum spend](https://alasharum.com/cretya-ubud/day-club/)
 
-### Savor the Famous Dirty Duck at Bebek Bengil (👉🏼 Map: [Immersed in Scenic Beauty](/map/ubud/))
+### Savor the Famous Dirty Duck at Bebek Bengil (👉🏼 Map: [Immersed in Scenic Beauty](/en/map/ubud/))
 
 ![Bebek Bengil享受美食髒鴨飯 （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_a11ec7ea410bd2d05da624d72bdfc547.jpg)
 
@@ -723,7 +723,7 @@ Among Bali's three signature dishes, one not to miss is "Dirty Duck," locally kn
 
 ###
 
-### Dine at Bebek Tebasari's Bale (👉🏼 Map: [Immersed in Scenic Beauty](/map/ubud/))
+### Dine at Bebek Tebasari's Bale (👉🏼 Map: [Immersed in Scenic Beauty](/en/map/ubud/))
 
 Come dine at Bali's famous bale! Bebek Tebasari is a standout restaurant in Ubud, known for its specialty "bebek betutu," a traditional Balinese roasted duck dish. The restaurant offers a unique dining experience, set in a beautiful environment surrounded by rice paddies and ponds.
 
@@ -731,7 +731,7 @@ At Bebek Tebasari, you can sit in a serene open-air area, enjoying the lush gree
 
 > [Dining at Bebek Tebasari](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773659&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F90448-dining-experience-bebek-tebasari-restaurant-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Daf35424019)
 
-### Dining Experience at The Sayan House (👉🏼 Map: [Immersed in Scenic Beauty](/map/ubud/))
+### Dining Experience at The Sayan House (👉🏼 Map: [Immersed in Scenic Beauty](/en/map/ubud/))
 
 ![The Sayan House 用餐體驗 （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_a63e57cac7591a54734dbb073bffa5eb.jpg)
 
@@ -739,7 +739,7 @@ What’s it like to dine high above the Ayung River valley, watching the jungle 
 
 > [Dining Deals at The Sayan House](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F91296-the-sayan-house-dining-experience-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3De62681fc52)
 
-### Fine Dining at a Five-Star Resort (👉🏼 Map: [Immersed in Scenic Beauty](/map/ubud/))
+### Fine Dining at a Five-Star Resort (👉🏼 Map: [Immersed in Scenic Beauty](/en/map/ubud/))
 
 ![五星級旅館的用餐體驗 （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_44d2c49ec964161c78a680a604d97c75.jpg)
 
@@ -747,7 +747,7 @@ Indulge in a refined dining experience at the five-star Mandapa, a Ritz-Carlton 
 
 > [Fine Dining with a View](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F90666-fine-dining-mandapa-a-ritz-carlton-reserve-ubud%2F%3Fspm%3DActivity.TranslateThisPagePopup%26clickId%3Dbce6538a2e%26translation%3D1)
 
-### Dining in the Serene Rice Fields at Bebek Tepi Sawah (👉🏼 Map: [Immersed in Scenic Beauty](/map/ubud/))
+### Dining in the Serene Rice Fields at Bebek Tepi Sawah (👉🏼 Map: [Immersed in Scenic Beauty](/en/map/ubud/))
 
 ![Bebek Tepi Sawah寧靜的稻田中用餐 （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_291b7dabefee7864dcac47b291c373b6.jpg)
 
@@ -759,7 +759,7 @@ Additionally, the restaurant's interior decor showcases Bali's traditional style
 
 > [Dine at Bebek Tepi Sawah](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F89252-bebek-tepi-sawah-dining-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D6380339e0f)
 
-### Boni Bali Restaurant with Terrace Rice Field Views (👉🏼 Map: [Immerse in Scenic Beauty](/map/ubud/))
+### Boni Bali Restaurant with Terrace Rice Field Views (👉🏼 Map: [Immerse in Scenic Beauty](/en/map/ubud/))
 
 ![Boni Bali Restaurant梯田美景餐廳 （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_5046f26f284c95d89a998876cafa9852.jpg)
 
@@ -771,7 +771,7 @@ Boni Bali Restaurant sits on the edge of the Tegallalang Rice Terraces, serving 
 
 > [Dine at Boni Bali Restaurant](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F90187-dining-experience-boni-bali-restaurant-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D95e0a37ff0)
 
-### The Cafe Lotus Ubud (👉🏼 Map: [Immerse in Scenic Beauty](/map/ubud/))
+### The Cafe Lotus Ubud (👉🏼 Map: [Immerse in Scenic Beauty](/en/map/ubud/))
 
 ![The Cafe Lotus Ubud（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_7fd47ea0a9d53273ba30c43bd4cb8ebe.png)
 
@@ -779,7 +779,7 @@ Enjoy a meal by the lotus pond at the Ubud Water Palace, and start your day with
 
 > [The Cafe Lotus Ubud Dining Voucher](https://affiliate.klook.com/redirect?aid=116349&aff_adid=845943&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F113807-dining-experience-at-the-cafe-lotus-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D0eddafd05b)
 
-### The Jungle Club Ubud (📍 Map: [Immerse in Scenic Beauty](/map/ubud/))
+### The Jungle Club Ubud (📍 Map: [Immerse in Scenic Beauty](/en/map/ubud/))
 
 ![The Jungle Club Ubud（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_ac20347e0b49990e7a03ca914ba83df0.jpg)
 
@@ -787,7 +787,7 @@ Google Rating: 4.9 stars. The Jungle Club Ubud is Bali's newest jungle playgroun
 
 > Klook offers dining credits higher than the ticket price. [Click here](https://affiliate.klook.com/redirect?aid=116349&aff_adid=917160&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F128374-the-jungle-club-ubud-in-ubud-bali%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3Dfb0ad412af)
 
-### Kenran Resort (📍 Map: [Immerse in Scenic Beauty](/map/ubud/))
+### Kenran Resort (📍 Map: [Immerse in Scenic Beauty](/en/map/ubud/))
 
 ![Kenran Resort（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_3aaa84b1e68535e2fe8c12eabf926e27.png)
 
@@ -795,7 +795,7 @@ Google Rating: 4.3 stars. At Grand Kenran Resort in Ubud, Bali, you'll enjoy an 
 
 > [Klook Voucher](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935232&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F124212-grand-kenran-resort-dining-experience-in-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D2a45b1be38)
 
-### Birdhill (📍 Map: [Immerse in Scenic Beauty](/map/ubud/))
+### Birdhill (📍 Map: [Immerse in Scenic Beauty](/en/map/ubud/))
 
 ![Birdhill（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_953a7fbf7ac0d4d69542877b6f3cf991.jpg)
 
@@ -803,7 +803,7 @@ Google Rating: 4.9 stars. Enjoy an extraordinary dining experience at Birdhill R
 
 > [Birdhill Restaurant Dining Voucher](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935268&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F111543-bird-hill-restaurant-dining-voucher-in-ubud%2F)
 
-### Wedja Bali (📍 Map: [Immerse in Scenic Beauty](/map/ubud/))
+### Wedja Bali (📍 Map: [Immerse in Scenic Beauty](/en/map/ubud/))
 
 ![Wedja Bali（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_60dd495f98d0b373ca455ac4f974d9d7.jpg)
 
@@ -811,7 +811,7 @@ With a Google rating of 4.8 stars, Wedja Restaurant is one of Ubud's most Instag
 
 > [Wedja Dining Voucher](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935268&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F126692-dining-voucher-at-wedja-restaurant-in-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D2f28f649ae)
 
-### Sans Indian Cuisine (📍Map: [Immersed in Scenic Beauty](/map/ubud/))
+### Sans Indian Cuisine (📍Map: [Immersed in Scenic Beauty](/en/map/ubud/))
 
 ![餐廳在頂樓，一覽田園風光](https://images.gobaligo.id/vocus/vocus_5aab484d62dc379010831b1a7d94175e.png)
 
@@ -821,7 +821,7 @@ With a Google rating of 4.7 stars, Sans Indian Cuisine is an authentic Indian re
 
 > [Klook 30% Off Voucher](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F110132-sans-thai-ubud-dining-experience-in-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dfd4a775c60)
 
-### Botanist Restaurant Dining & Cooking Class Experience (📍Map: [Immersed in Scenic Beauty](/map/ubud/))
+### Botanist Restaurant Dining & Cooking Class Experience (📍Map: [Immersed in Scenic Beauty](/en/map/ubud/))
 
 ![Botanist 餐廳餐飲和烹飪課程體驗（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_abb2a14f327e01b756e00abc4a5a9ead.jpg)
 
@@ -829,7 +829,7 @@ With a Google rating of 4.5 stars, enjoy exquisite meals at Botanist Restaurant 
 
 > [Klook Multiple Package Options](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F113658-dining-and-cooking-class-experience-at-botanist-restaurant-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D094d1831ad)
 
-### Terracotta Restaurant Ubud (📍Map: [Immersed in Scenic Beauty](/map/ubud/))
+### Terracotta Restaurant Ubud (📍Map: [Immersed in Scenic Beauty](/en/map/ubud/))
 
 ![Terracotta Restaurant Ubud（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_5f14ff93899b6d0ec4ad45063b1834ee.jpg)
 
@@ -837,7 +837,7 @@ Google rating 4.7 stars. At Terracotta Restaurant, guests can escape the hustle 
 
 > [Terracotta Restaurant Voucher](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F113916-dining-and-cooking-class-experience-at-terracotta-restaurant-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dd8fbe3df73)
 
-### The Puhu Restaurant & Lounge @Padma Resort Ubud (👉🏼 Map: [Immerse in Scenic Beauty](/map/ubud/))
+### The Puhu Restaurant & Lounge @Padma Resort Ubud (👉🏼 Map: [Immerse in Scenic Beauty](/en/map/ubud/))
 
 ![The Puhu Restaurant & Lounge @Padma Resort Ubud（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_6292145b559cd7e3df3fa6b8d4c7e707.jpg)
 
@@ -845,7 +845,7 @@ Google rating 4.8 stars. Enjoy a diverse culinary experience at Padma Resort Ubu
 
 > [Scenic Afternoon Tea, Pool Floating Afternoon Tea, or Romantic Couple's Dinner](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fen-AU%2Factivity%2F119144-dining-experience-at-padma-resort-ubud%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D4a0ce12ec0)
 
-### Cretya Sunset by Alas Harum (👉🏼 Map: [Immerse in Scenic Beauty](/map/ubud/))
+### Cretya Sunset by Alas Harum (👉🏼 Map: [Immerse in Scenic Beauty](/en/map/ubud/))
 
 ![Cretya Sunset by Alas Harum（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_ff6e8ddd6aa93c66985c70061af1de0b.jpg)
 
@@ -865,7 +865,7 @@ The stunning landscapes of Ubud's jungle and the tranquil atmosphere of the lake
 
 > [Book Romantic Picnic by Boat](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1017900&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F134451-romantic-picnic-by-boat-in-dua-dari-ubud%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D6c77c6026b)
 
-### Tuju Tropical Club & Dining (👉🏼 Map: [Immersed in Scenic Beauty](/map/ubud/))
+### Tuju Tropical Club & Dining (👉🏼 Map: [Immersed in Scenic Beauty](/en/map/ubud/))
 
 ![Tuju Tropical Club & Dining（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_aa0ec09dc7b0ef531f313d8f5e414273.jpg)
 
@@ -877,7 +877,7 @@ Unlike the typical noisy nightclubs in Ubud, Tuju feels more like a place for qu
 
 > [Klook Voucher](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1051341&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F138909-tuju-tropic-club-lounge-in-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D642cf000dc)
 
-### Sari Timbul By Kubu Bali/ST Glass Factory (👉🏼 Map: [Immersed in Scenic Beauty](/map/ubud/))
+### Sari Timbul By Kubu Bali/ST Glass Factory (👉🏼 Map: [Immersed in Scenic Beauty](/en/map/ubud/))
 
 ![Sari Timbul By Kubu Bali/ST玻璃工廠 （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_e238001fbe0cdbd3b6a7710469c1ab47.jpg)
 
@@ -887,7 +887,7 @@ This place is not only a food paradise but also an immersive natural art space. 
 
 > [Join the value-packed Ubud day tour including Sari Timbul](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1046276&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F94299-instagrammable-glass-factory-taman-dedari-waterfall-tour%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dd57b760724)
 
-### Kamandalu Ubud Couple's Boat Dining (📍Map: [Immersed in Scenic Beauty](/map/ubud/))
+### Kamandalu Ubud Couple's Boat Dining (📍Map: [Immersed in Scenic Beauty](/en/map/ubud/))
 
 ![Kamandalu Ubud 雙人船上用餐（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_3b322acf45856a93b3945c16a107c8ad.jpg)
 
@@ -897,7 +897,7 @@ A professional photography team will capture this precious moment for you, so yo
 
 > [Klook booking discount](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1061065&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F136296-dining-experience-at-kamandalu-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Debd9e9bd14)
 
-### D'Tukad Coffee Club: Ubud's Rice Terrace Paradise (📍Map: [Immersed in Scenic Beauty](/map/ubud/))
+### D'Tukad Coffee Club: Ubud's Rice Terrace Paradise (📍Map: [Immersed in Scenic Beauty](/en/map/ubud/))
 
 ![D'Tukad Coffee Club：烏布峇里的梯田天堂（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_030de012eed182d27698f8168b019df1.jpg)
 
@@ -907,7 +907,7 @@ If you love stunning rice terrace views but find another terrace club too crowde
 
 > [Klook package discount](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1068268&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F120659-d-tukad-coffee-club-in-ubud-bali%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D8f47593caf%26dd_referrer%3Dhttps%3A%2F%2Fwww.klook.com%2Factivity%2F120659-d-tukad-coffee-club-in-ubud-bali%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D1de2f6309a)
 
-### Titi Batu Ubud Club (📍 Map: [Immersed in Scenic Beauty](/map/ubud/))
+### Titi Batu Ubud Club (📍 Map: [Immersed in Scenic Beauty](/en/map/ubud/))
 
 ![Titi Batu Ubud Club（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_a2bf4eb4a96fb28e441b16ba81c0c21e.jpg)
 
@@ -915,7 +915,7 @@ Titi Batu Ubud Club is a lifestyle club that combines fitness, leisure, and fami
 
 > [Day Pass Offer: Access to All Facilities](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1117521&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F141599-titi-batu-ubud-club-day-pass-ticket%2F)
 
-### Poh Gading Cafe (📍 Map: [Immersed in Scenic Beauty](/map/ubud/))
+### Poh Gading Cafe (📍 Map: [Immersed in Scenic Beauty](/en/map/ubud/))
 
 https://www.instagram.com/reel/DcN9PiWT9Ln/?utm_source=ig_web_copy_link&igsi=NTc4MTIwNjQ2YQ==
 
@@ -925,7 +925,7 @@ The menu features freshly brewed Italian coffee, local Indonesian dishes (such a
 
 > [Ubud Day Tour Including Poh Gading, Tirta Empul, Penglipuran Village, and Rice Terraces](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1427491&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F196692-poh-gading-waterfall-tirta-empul-bud-private-day-tour-in-bali%2F%3Fspm%3DLanguageCurrencySelectionPopup.MoreLanguage_LIST%26clickId%3Daffcac7033)
 
-### Tlaga Singha Tropical River Club (📍 Map: [Immersed in Scenic Beauty](/map/ubud/))
+### Tlaga Singha Tropical River Club (📍 Map: [Immersed in Scenic Beauty](/en/map/ubud/))
 
 https://youtu.be/dsFt3WmGHJg?si=rmafCPtvXi2PGjCo
 
@@ -933,7 +933,7 @@ Tlaga Singha Tropical River Club is a secluded pool club in Sukawati, near Ubud,
 
 > [Book Discounted Combo Package](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1435010&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F140817-tlaga-singha-tropical-river-club-pass-in-ubud-bali%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3Df20fbf5522)
 
-### Bambu Indah (📍 Map: [Immerse in Scenic Beauty](/map/ubud/))
+### Bambu Indah (📍 Map: [Immerse in Scenic Beauty](/en/map/ubud/))
 
 https://www.instagram.com/reel/DErqnQQyHfy/?utm_source=ig_web_copy_link&evlk=NTc4MTIwNjQ2YQ==
 
@@ -955,7 +955,7 @@ When hunger strikes, follow the pebble path to River Warung. This open-air resta
 
 Our guide map marks over 20 must-try restaurants recommended by travelers.
 
-Ubud's food scene is truly exciting—not just traditional Indonesian cuisine, but also a wide variety of international dishes waiting to be explored. Our guide map highlights over 20 highly recommended eateries, from cozy cafes to specialty restaurants, each with its own unique charm. Whether you're craving authentic Balinese flavors or seeking exotic international dishes, Ubud has something to satisfy every palate. Check out [our Ubud guide map](/map/ubud/) and embark on a culinary journey!
+Ubud's food scene is truly exciting—not just traditional Indonesian cuisine, but also a wide variety of international dishes waiting to be explored. Our guide map highlights over 20 highly recommended eateries, from cozy cafes to specialty restaurants, each with its own unique charm. Whether you're craving authentic Balinese flavors or seeking exotic international dishes, Ubud has something to satisfy every palate. Check out [our Ubud guide map](/en/map/ubud/) and embark on a culinary journey!
 
 ### Savor Delicious and Affordable Local Food
 
@@ -969,7 +969,7 @@ When in Bali, you have to try the local cuisine! So what are Bali's must-try loc
 
 ## 【Around Pura Ulun Danu Bratan】
 
-### Pura Ulun Danu Bratan (👉🏼 Map: [Popular Attractions Around Ubud](/map/ubud/))
+### Pura Ulun Danu Bratan (👉🏼 Map: [Popular Attractions Around Ubud](/en/map/ubud/))
 
 ![峇里島水神廟 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_0bcbb190a64dc4d8d05b92348d7fda9c.jpg)
 
@@ -989,7 +989,7 @@ Interestingly, this Balinese water temple is also featured on Indonesia's nation
 
 The Kintamani region is famous for its stunning views of Mount Batur and Lake Kintamani, making it a breathtaking highland destination in Bali. With its cool climate and spectacular scenery, Kintamani is the perfect spot to enjoy coffee and unwind! Below, we've handpicked 12 must-visit scenic cafés, each with its own unique charm and signature dishes. Click [here](/en/blog/kintamani-volcano-cafes-restaurants/) to check them out!
 
-### Toya Devasya Hot Spring Water Park (👉🏼 Map: [Popular Attractions Around Ubud](/map/ubud/))
+### Toya Devasya Hot Spring Water Park (👉🏼 Map: [Popular Attractions Around Ubud](/en/map/ubud/))
 
 ![Toya Devasya溫泉水上樂園 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_d938aab64c88210c3c4550474c7836f5.jpg)
 
@@ -1005,7 +1005,7 @@ Toya Devasya Hot Spring Water Park is an ideal destination for exploring the are
 
 [Toya Devasya Hot Spring Ticket](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F24959-toya-devasya-hot-springs-ticket-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D2ee32275de)
 
-### Pura Besakih (Besakih Mother Temple) (👉🏼 Map: [Popular Attractions Around Ubud](/map/ubud/))
+### Pura Besakih (Besakih Mother Temple) (👉🏼 Map: [Popular Attractions Around Ubud](/en/map/ubud/))
 
 Pura Besakih, the largest and holiest Hindu temple in Bali, sits on the slopes of Mount Agung. Revered as the island's spiritual heart, it's often called the 'Mother Temple.' The complex features numerous shrines and altars dedicated to various deities.
 
@@ -1021,7 +1021,7 @@ In 1963, Mount Agung erupted, killing 1,700 people, yet lava flowed just meters 
 
 In eastern Bali, three nearby attractions offer perfect spots for capturing ethereal photos!
 
-### Pura Lempuyang (Gates of Heaven) (👉🏼 Map: [Popular Attractions Around Ubud](/map/ubud/))
+### Pura Lempuyang (Gates of Heaven) (👉🏼 Map: [Popular Attractions Around Ubud](/en/map/ubud/))
 
 https://youtu.be/H-IocbLNpE4
 
@@ -1031,7 +1031,7 @@ However, due to its fame and beauty, this spot attracts a huge number of visitor
 
 > [Optional Chinese-speaking driver-guide Eastern Three Spots Day Tour](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F20722-instagram-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Df1e4f7bc5b) (includes hotel pickup)
 
-### Tirta Gangga Holy Water Garden (👉🏼 Map: [Popular Spots Around Ubud](/map/ubud/))
+### Tirta Gangga Holy Water Garden (👉🏼 Map: [Popular Spots Around Ubud](/en/map/ubud/))
 
 https://youtu.be/ysUVgnICbg0
 
@@ -1041,7 +1041,7 @@ This is an excellent spot for photography enthusiasts. You can toss some fish fo
 
 > [Optional Chinese-speaking driver-guide Eastern Three Spots Day Tour](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F20722-instagram-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Df1e4f7bc5b) (includes hotel pickup)
 
-### Ujung Water Palace (👉🏼 Map: [Popular Spots Around Ubud](/map/ubud/))
+### Ujung Water Palace (👉🏼 Map: [Popular Spots Around Ubud](/en/map/ubud/))
 
 https://youtu.be/zePMt3KSwTo
 
@@ -1049,7 +1049,7 @@ Ujung Water Palace, located in eastern Bali, is an ancient water palace built on
 
 > [Optional Chinese-speaking Driver-Guide East Bali 3-Spot Day Tour](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F20722-instagram-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Df1e4f7bc5b) (includes hotel transfer)
 
-### Lahangan Sweet (👉🏼 Map: [Popular Spots Around Ubud](/map/ubud/))
+### Lahangan Sweet (👉🏼 Map: [Popular Spots Around Ubud](/en/map/ubud/))
 
 ![Lahangan Sweet（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_74598b56d57a7612b9194f61252b5a43.jpg)
 
@@ -1097,7 +1097,7 @@ Many Ubud hotels offer tranquil gardens and lush courtyards where you can stroll
 
 Whether it's the natural symphony of chirping insects and birds or the serene atmosphere enveloped by greenery, Ubud hotels offer a comfortable environment for an intimate connection with nature, letting you experience its beauty and tranquility.
 
-### 14 Recommended Hotels/Resorts – Check out the list below: (👉🏼 Map: [Recommended Hotel Locations](/map/ubud/))
+### 14 Recommended Hotels/Resorts – Check out the list below: (👉🏼 Map: [Recommended Hotel Locations](/en/map/ubud/))
 
 > [Anumana Ubud Bali near Monkey Forest](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fhotels%2Fdetail%2F422740-anumana-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Da027f2ac7d)
 
@@ -1169,7 +1169,7 @@ Newly opened luxury glamping site Toya Ubud, starting from USD$19 per night. Che
 
 {{block:klook}}
 
-## Full Map of 100+ Attractions & Activities in Ubud ([Click to enlarge/save](/map/ubud/))
+## Full Map of 100+ Attractions & Activities in Ubud ([Click to enlarge/save](/en/map/ubud/))
 
 This map shows the geographic locations of all places mentioned in this article, making it easy to plan your Ubud itinerary based on your travel needs and route.
 

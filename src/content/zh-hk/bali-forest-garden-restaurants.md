@@ -133,7 +133,7 @@ FERRO Grill Restaurant & Bar 營業到凌晨12點，夜晚可以食排餐同特�
 - [烏布分區攻略](https://gobaligo.id/zh-hk/blog/ubud-guide/)
 - [坎古分區攻略](https://gobaligo.id/zh-hk/blog/canggu-guide/)
 - [水明漾分區攻略](https://gobaligo.id/zh-hk/blog/seminyak-guide/)
-- 地圖中心：[峇里島主題地圖](/map/)
+- 地圖中心：[峇里島主題地圖](/zh-hk/map/)
 - 想住喺呢幾個區域？睇下 [峇里島住宿推薦](/zh-hk/blog/category/%E4%BD%8F%E5%AE%BF%E6%8E%A8%E8%96%A6/)
 - 新手出發前必讀：[峇里島終極攻略](/zh-hk/blog/bali-ultimate-guide-2026/)
 

@@ -202,7 +202,7 @@ Grapari 是 Telkomsel 的直营服务中心，适合长住旅客或遇到账号�
 
 Gobaligo 整理了巴厘岛各区 Telkomsel、Indosat、XL 的**官方直营门店位置**，含地址、营业时间与路线指引，避免被非官方摊贩宰客。
 
-📍 [巴厘岛电信商官方门店地图](/map/sim-card/)
+📍 [巴厘岛电信商官方门店地图](/zh-cn/map/sim-card/)
 
 ***
 
@@ -428,7 +428,7 @@ Telkomsel 和 Indosat 的预付 SIM 卡，语音通话和短信余额与数据�
 
 ***
 
-📍 [巴厘岛电信商官方门店地图](/map/sim-card/)——各区 Telkomsel / Indosat / XL 直营门店位置、地址与营业时间一览。
+📍 [巴厘岛电信商官方门店地图](/zh-cn/map/sim-card/)——各区 Telkomsel / Indosat / XL 直营门店位置、地址与营业时间一览。
 
 [2026巴厘岛自由行终极指南｜第一次去巴厘岛必看懒人包](/zh-cn/blog/bali-ultimate-guide-2026/)
 

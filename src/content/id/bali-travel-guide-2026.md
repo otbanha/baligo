@@ -180,24 +180,24 @@ Cek di sini: [8 Aplikasi Wajib untuk Travel ke Indonesia/Bali](/id/blog/bali-tra
 
 Kami sudah merapikan/memperbarui selama bertahun-tahun, kamu bisa simpan di HP, tanpa internet pun bisa langsung lihat referensi:
 
-- [Peta Panduan Kuta](/map/kuta/)
-- [Peta Panduan Seminyak](/map/seminyak/)
-- [Peta Panduan Canggu](/map/canggu/)
-- [Peta Panduan Nuanu Creative City](/map/nuanu/)
-- [Peta Panduan Ubud](/map/ubud/)
-- [Peta Panduan Jimbaran](/map/jimbaran/)
-- [Peta Panduan Uluwatu](/map/uluwatu/)
-- [Peta Panduan Nusa Dua](/map/nusa-dua/)
-- [Peta Panduan Sanur](/map/sanur/)
-- [Peta Panduan Amed/Tulamben](/map/amed/)
-- [Peta Panduan Nusa Lembongan/Ceningan](/map/lembongan/)
-- [Peta Panduan Nusa Penida](/map/nusa-penida/)
+- [Peta Panduan Kuta](/id/map/kuta/)
+- [Peta Panduan Seminyak](/id/map/seminyak/)
+- [Peta Panduan Canggu](/id/map/canggu/)
+- [Peta Panduan Nuanu Creative City](/id/map/nuanu/)
+- [Peta Panduan Ubud](/id/map/ubud/)
+- [Peta Panduan Jimbaran](/id/map/jimbaran/)
+- [Peta Panduan Uluwatu](/id/map/uluwatu/)
+- [Peta Panduan Nusa Dua](/id/map/nusa-dua/)
+- [Peta Panduan Sanur](/id/map/sanur/)
+- [Peta Panduan Amed/Tulamben](/id/map/amed/)
+- [Peta Panduan Nusa Lembongan/Ceningan](/id/map/lembongan/)
+- [Peta Panduan Nusa Penida](/id/map/nusa-penida/)
 
 ## Wajib Dibeli di Supermarket
 
 {{video1}}
 
-[Peta Supermarket Besar di Bali](/map/supermarket/)
+[Peta Supermarket Besar di Bali](/id/map/supermarket/)
 
 {{block:klook}}
 

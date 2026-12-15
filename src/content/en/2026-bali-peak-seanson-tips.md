@@ -137,7 +137,7 @@ When peak season hits, tourist numbers surge, and so do rip-off schemes. Here ar
 
 **1. Money Changer Scams** If you see signs like 'No Commission' or 'Best Rate' in a back-alley exchange with rates that seem too good to be true, **nine times out of ten it's a scam**. The classic trick is using sleight of hand to shortchange you by 500,000 or 1,000,000 Indonesian rupiah.
 
-✅ **Only use licensed PT. Central Kuta Money Changer, BMC, or Dirgahayu Valuta Prima** — these have official business licenses and are found across tourist areas. Check our [legal money changer map](/map/money-changer/) on the site for reference.
+✅ **Only use licensed PT. Central Kuta Money Changer, BMC, or Dirgahayu Valuta Prima** — these have official business licenses and are found across tourist areas. Check our [legal money changer map](/en/map/money-changer/) on the site for reference.
 
 > Quick Reference: [The Ultimate Bali Currency Exchange & Money Management Guide](/en/blog/bali-currency-exchange-guide/)
 

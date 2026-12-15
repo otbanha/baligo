@@ -396,7 +396,7 @@ Agoda 住客評分 9.0、Trip.com 9.2，呢個分數對一間開咗冇耐嘅小�
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1BYgJ-BGp8_un1OjN2-zrpxIJm4E3SwM&ehbc=2E312F&noprof=1" width="640" height="480"></iframe>
 
-請參考「[坎古攻略地圖](/map/canggu/)」
+請參考「[坎古攻略地圖](/zh-hk/map/canggu/)」
 
 ## 你一定都想睇：
 

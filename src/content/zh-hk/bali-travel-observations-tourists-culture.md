@@ -111,7 +111,7 @@ https://youtu.be/H5N5_UuK7TI?si=wMuiLQQFIGy8Tsel
 
 {{block:換匯}}
 
-> [峇里島換錢、ATM 地圖](/map/)
+> [峇里島換錢、ATM 地圖](/zh-hk/map/)
 
 ## 當地人嘅笑容同我哋嘅一點心意
 

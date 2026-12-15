@@ -1,6 +1,7 @@
 ---
 import { getMapSlugByBlogUrl } from '../data/mapBlogMapping';
 import { getMapBySlug } from '../data/maps';
+import { type MapLang, MAP_LANGS, mapPrefix, localizeMap, toCn, toHk } from '../data/mapsI18n';
 
 interface Props {
   blogUrl: string;
@@ -16,18 +17,21 @@ if (!mapSlug) return;
 const mapArea = getMapBySlug(mapSlug);
 if (!mapArea) return;
 
-const mapUrl = `/map/${mapSlug}/`;
+const L: MapLang = (MAP_LANGS as string[]).includes(lang ?? '') ? (lang as MapLang) : 'zh-tw';
+const area = localizeMap(mapArea, L);
+const mapUrl = `${mapPrefix(L)}/map/${mapSlug}/`;
 
-const isEn = lang === 'en';
-const isZhCn = lang === 'zh-cn';
+const isEn = L === 'en';
+const isId = L === 'id';
 
-const displayName = isEn ? mapArea.nameEn : mapArea.name;
-const mapSuffix = isEn ? 'Map' : isZhCn ? '互动地图' : '互動地圖';
+const displayName = area.name;
+const zhConv = (s: string) => (L === 'zh-cn' ? toCn(s) : L === 'zh-hk' ? toHk(s) : s);
+const mapSuffix = isEn ? 'Map' : isId ? '(Peta Interaktif)' : zhConv('互動地圖');
 const heroCtaText = isEn
   ? 'Interactive Map: View all locations on the map'
-  : isZhCn
-  ? '互动地图版本：在地图上查看本文所有地点'
-  : '互動地圖版本：在地圖上查看本文所有地點';
+  : isId
+  ? 'Peta interaktif: lihat semua lokasi di peta'
+  : zhConv('互動地圖版本：在地圖上查看本文所有地點');
 
 const anchorText =
   position === 'hero'
@@ -40,7 +44,7 @@ const anchorText =
     <div class="related-map-card__icon">🗺️</div>
     <div class="related-map-card__body">
       <p class="related-map-card__title">{mapArea.emoji} {displayName} {mapSuffix}</p>
-      {!isEn && <p class="related-map-card__desc">{mapArea.description}</p>}
+      <p class="related-map-card__desc">{area.description}</p>
     </div>
     <a href={mapUrl} rel="related" class="related-map-card__cta">
       {anchorText} →

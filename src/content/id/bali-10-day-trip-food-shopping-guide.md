@@ -67,7 +67,7 @@ Orang lokal di sini sering senyum malu-malu. Beberapa kali pas mau belok tapi ng
 
 Masakan Bali penuh rempah, rasanya kuat, dan cocok banget di lidah kami. Kali ini, kami ikut rekomendasi restoran dan tempat wisata dari grup, dan hasilnya nggak ada satu pun yang mengecewakan: enak, pemandangannya juga oke. Kami benar-benar berterima kasih sama admin grup yang rapi ngumpulinnya, bikin perjalanan makin penuh kejutan.
 
-> [Peta kuliner, penukaran uang, dan ATM Bali](https://gobaligo.id/map/)
+> [Peta kuliner, penukaran uang, dan ATM Bali](https://gobaligo.id/id/map/)
 
 ## Peta kuliner yang kami coba kali ini
 

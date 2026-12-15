@@ -40,7 +40,7 @@ _srcHash: 01f09e4819ece81fd8cdd5cb8ef0ad3e
 
 Sampai di Ubud, Bali, selain nikmatin pemandangan terasering sawah dan kunjungi kuil kuno, jangan sampai kelewatan pengalaman kulinernya! Dari masakan tradisional Indonesia sampai restoran Barat yang kreatif, dari kafe yang tersembunyi di antara sawah sampai jajanan kaki lima di pasar yang ramai, Ubud punya budaya kuliner paling keren di Bali. Panduan ini udah pilihkan restoran wajib dan makanan lokal terbaik di Ubud, biar lidahmu juga bisa menikmati liburan Bali yang tak terlupakan!
 
-## Taman Dedari (Google Rating 4.6⭐) 👉🏼 Peta: [Tempat Wisata Populer Sekitar Ubud](/map/ubud/)
+## Taman Dedari (Google Rating 4.6⭐) 👉🏼 Peta: [Tempat Wisata Populer Sekitar Ubud](/id/map/ubud/)
 
 ![仙女園 Taman Dedari (谷歌評價4.6) 地圖：烏布周邊熱門景點](https://images.gobaligo.id/vocus/vocus_809bfed2477253b1d4a6dff5862b0b31.png)
 
@@ -52,7 +52,7 @@ Di dalamnya ada banyak spot foto yang estetik banget, kalian bisa puas foto-foto
 
 > [Tiket Masuk Taman Dedari, Teh Sore, dan Pengalaman Makan di Kolam Renang](https://affiliate.klook.com/redirect?aid=116349&aff_adid=772796&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F93907-taman-dedari-ubud-dining-experience-bali%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3D18eb8d34de)
 
-## D'Tukad River Club (Google Rating 4.5⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/)
+## D'Tukad River Club (Google Rating 4.5⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![在D'Tukad River Club (谷歌評價4.5) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_2a7ca5034237daeaba3bced65f823344.jpg)
 
@@ -68,7 +68,7 @@ https://youtube.com/shorts/WdPWlqgn_jY
 
 > [Tiket Masuk & Paket Makan D'Tukad River Club](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F120601-d-tukad-river-club-in-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dc091fb055a)
 
-## Omma Dayclub (Google Rating 4.7⭐) 👉🏼Map: [Nikmati Pemandangan Alam](/map/ubud/)
+## Omma Dayclub (Google Rating 4.7⭐) 👉🏼Map: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![Omma Dayclub (谷歌評價4.7) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_c23bae83b3bdfa50d92f9c68fff396c5.jpg)
 
@@ -84,7 +84,7 @@ https://youtube.com/shorts/MmqfkXw211k
 
 > [Tiket Promo Omma Day Club](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1209001&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F100356-omma-dayclub-day-pass-ubud-sukawati-gianyar-bali%2F%3Fspm%3DHome.SearchSuggest_LIST%26clickId%3D022b469388)
 
-## Wanna Jungle Pool & Bar (Rating Google 4.4⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/)
+## Wanna Jungle Pool & Bar (Rating Google 4.4⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 https://youtu.be/eJ0oL0O5OY8
 
@@ -92,7 +92,7 @@ Wanna Jungle Pool & Bar adalah day club di Ubud yang terkenal dengan kolam renan
 
 > [Tiket Masuk Wanna Jungle Pool & Bar](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773215&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F91999-wanna-jungle-pool-and-bar-ubud%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3Da712e9efb5)
 
-## Cretya Ubud (Rating Google 4.5⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/)
+## Cretya Ubud (Rating Google 4.5⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![Cretya Ubud (谷歌評價4.5) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_78a4fa73c96848474643868d81d1d4c5.jpg)
 
@@ -104,7 +104,7 @@ Cretya Ubud buka setiap hari dari jam 8 pagi sampai jam 9 malam. Cek juga pandua
 
 > [Pesan tempat duduk langsung di website resmi, ada minimum pembelian](https://alasharum.com/cretya-ubud/day-club/)
 
-## Bebek Bengil (Rating Google 4.3⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/)
+## Bebek Bengil (Rating Google 4.3⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![Bebek Bengil 髒鴨飯 (谷歌評價4.3) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_a11ec7ea410bd2d05da624d72bdfc547.jpg)
 
@@ -112,7 +112,7 @@ Dari tiga kuliner khas Bali yang wajib dicoba, satu yang nggak boleh kamu lewatk
 
 > [Pesan Bebek Bengil](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773659&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F91304-bebek-bengil-dining-experience-bali%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3D77b8965c77)
 
-## Bebek Tebasari Bale Santai (Rating Google 4.8⭐) (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+## Bebek Tebasari Bale Santai (Rating Google 4.8⭐) (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 Yuk, makan di bale santai khas Bali yang terkenal! Bebek Tebasari adalah restoran hits di Ubud yang terkenal dengan menu andalannya 'bebek betutu'—hidangan bebek panggang tradisional Bali. Tempat ini menawarkan pengalaman makan yang unik karena lokasinya yang dikelilingi sawah dan kolam air yang asri.
 
@@ -120,7 +120,7 @@ Di Bebek Tebasari, kamu bisa duduk di area terbuka yang tenang sambil menikmati 
 
 > [Makan di Bebek Tebasari](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773659&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F90448-dining-experience-bebek-tebasari-restaurant-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Daf35424019)
 
-## The Sayan House (Rating Google 4.6⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/)
+## The Sayan House (Rating Google 4.6⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![The Sayan House (谷歌評價4.6) 地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_a63e57cac7591a54734dbb073bffa5eb.jpg)
 
@@ -128,7 +128,7 @@ Bayangin, duduk manis sambil ngelihatin langsung lembah Sungai Ayung dari keting
 
 > [Promo makan di The Sayan House](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F91296-the-sayan-house-dining-experience-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3De62681fc52)
 
-## Makan di Ritz-Carlton Resort (Google Rating 4.7⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/)
+## Makan di Ritz-Carlton Resort (Google Rating 4.7⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![麗思卡爾頓度假村用餐 (谷歌評價4.7) 地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_44d2c49ec964161c78a680a604d97c75.jpg)
 
@@ -136,7 +136,7 @@ Di resort bintang lima di Ubud, Mandapa, Ritz-Carlton Reserve, kamu bisa menikma
 
 > [Makan di Resto Berpemandangan Bintang Lima](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F90666-fine-dining-mandapa-a-ritz-carlton-reserve-ubud%2F%3Fspm%3DActivity.TranslateThisPagePopup%26clickId%3Dbce6538a2e%26translation%3D1)
 
-## Bebek Tepi Sawah (Google Rating 4.6⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/)
+## Bebek Tepi Sawah (Google Rating 4.6⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![Bebek Tepi Sawah (谷歌評價4.6) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_291b7dabefee7864dcac47b291c373b6.jpg)
 
@@ -148,7 +148,7 @@ Terus, dekorasi dalam restonya juga kental dengan nuansa tradisional Bali — pe
 
 > [Makan di Bebek Tepi Sawah](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F89252-bebek-tepi-sawah-dining-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D6380339e0f)
 
-## Boni Bali Restaurant (Google Rating 4.3⭐) 👉🏼 Map: [Nikmati Pemandangan Alam](/map/ubud/)
+## Boni Bali Restaurant (Google Rating 4.3⭐) 👉🏼 Map: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![Boni Bali Restaurant (谷歌評價4.3) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_5046f26f284c95d89a998876cafa9852.jpg)
 
@@ -160,7 +160,7 @@ Boni Bali Restaurant terletak di tepi sawah terasering Tegallalang dan menyajika
 
 > [Makan di Boni Bali Restaurant](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F90187-dining-experience-boni-bali-restaurant-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D95e0a37ff0)
 
-## The Cafe Lotus Ubud (Google Rating 3.9⭐) 👉🏼 Map: [Nikmati Pemandangan Alam](/map/ubud/)
+## The Cafe Lotus Ubud (Google Rating 3.9⭐) 👉🏼 Map: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![The Cafe Lotus Ubud (谷歌評價3.9) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_7fd47ea0a9d53273ba30c43bd4cb8ebe.png)
 
@@ -168,7 +168,7 @@ Nikmati makanan di tepi kolam teratai Istana Air Ubud, awali harimu dengan penga
 
 > [Voucher Makan di The Cafe Lotus Ubud](https://affiliate.klook.com/redirect?aid=116349&aff_adid=845943&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F113807-dining-experience-at-the-cafe-lotus-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D0eddafd05b)
 
-## The Jungle Club Ubud (Google Rating 4.9⭐) 👉🏼 Map: [Nikmati Pemandangan Alam](/map/ubud/)
+## The Jungle Club Ubud (Google Rating 4.9⭐) 👉🏼 Map: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![The Jungle Club Ubud (谷歌評價4.9) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_ac20347e0b49990e7a03ca914ba83df0.jpg)
 
@@ -176,7 +176,7 @@ Rating Google 4.9 bintang. The Jungle Club Ubud adalah taman hutan terbaru di Ba
 
 Klook kasih diskon makanan yang lebih tinggi dari harga tiket, [klik di sini](https://affiliate.klook.com/redirect?aid=116349&aff_adid=917160&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F128374-the-jungle-club-ubud-in-ubud-bali%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3Dfb0ad412af)
 
-## Kenran Resort (Google Rating 4.3⭐) 👉🏼Peta: [Nikmati Pemandangan Alam](/map/ubud/)
+## Kenran Resort (Google Rating 4.3⭐) 👉🏼Peta: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![Kenran Resort (谷歌評價4.3) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_3aaa84b1e68535e2fe8c12eabf926e27.png)
 
@@ -184,7 +184,7 @@ Di Grand Kenran Resort, Ubud, Bali, kamu bakal dapet pengalaman makan yang nggak
 
 > [Kupon Klook](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935232&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F124212-grand-kenran-resort-dining-experience-in-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D2a45b1be38)
 
-## Birdhill (Google Rating 4.8⭐) 👉🏼Peta: [Nikmati Pemandangan Alam](/map/ubud/)
+## Birdhill (Google Rating 4.8⭐) 👉🏼Peta: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![Birdhill (谷歌評價4.8) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_953a7fbf7ac0d4d69542877b6f3cf991.jpg)
 
@@ -192,7 +192,7 @@ Di Restoran Birdhill, nikmatin pengalaman kuliner yang luar biasa, di mana seni 
 
 > [Voucher Makan Birdhill](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935268&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F111543-bird-hill-restaurant-dining-voucher-in-ubud%2F)
 
-## Wedja Bali (Google Rating 4.8⭐) 👉🏼Peta: [Nikmati Pemandangan Alam](/map/ubud/)
+## Wedja Bali (Google Rating 4.8⭐) 👉🏼Peta: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![Wedja Bali (谷歌評價4.8) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_60dd495f98d0b373ca455ac4f974d9d7.jpg)
 
@@ -200,7 +200,7 @@ Rating Google 4.8 bintang. Restoran Wedja adalah salah satu tempat hits di Ubud 
 
 > [Voucher Makan Wedja](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935268&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F126692-dining-voucher-at-wedja-restaurant-in-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D2f28f649ae)
 
-## Sans Indian Cuisine (Google Rating 4.7⭐) 👉🏼 Map: [Nikmati Pemandangan Alam](/map/ubud/)
+## Sans Indian Cuisine (Google Rating 4.7⭐) 👉🏼 Map: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![餐廳在頂樓，一覽田園風光](https://images.gobaligo.id/vocus/vocus_5aab484d62dc379010831b1a7d94175e.png)
 
@@ -210,7 +210,7 @@ Rating Google 4.7 bintang. Sans Indian Cuisine adalah restoran India asli di Ubu
 
 > [Kupon Diskon 30% Klook](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F110132-sans-thai-ubud-dining-experience-in-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dfd4a775c60)
 
-## Botanist by Blue Karma Secrets (Google Rating 4.6⭐) 👉🏼 Map: [Nikmati Pemandangan Alam](/map/ubud/)
+## Botanist by Blue Karma Secrets (Google Rating 4.6⭐) 👉🏼 Map: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![Botanist by Blue Karma Secrets(谷歌評價4.6) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_abb2a14f327e01b756e00abc4a5a9ead.jpg)
 
@@ -218,7 +218,7 @@ Di Botanist Restaurant Ubud, kamu bisa menikmati makanan enak — dari picnic lu
 
 > [Pilihan Paket Klook](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F113658-dining-and-cooking-class-experience-at-botanist-restaurant-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D094d1831ad)
 
-## Terracotta Restaurant (Google Rating 4.7⭐) 👉🏼 Map: [Nikmati Pemandangan Alam](/map/ubud/)
+## Terracotta Restaurant (Google Rating 4.7⭐) 👉🏼 Map: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![Terracotta Restaurant(谷歌評價4.7) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_5f14ff93899b6d0ec4ad45063b1834ee.jpg)
 
@@ -226,7 +226,7 @@ Di Terracotta Restaurant, kamu bisa kabur dari hiruk-pikuk dan masuk ke dunia ya
 
 > [Kupon Diskon Restoran Terracotta](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F113916-dining-and-cooking-class-experience-at-terracotta-restaurant-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dd8fbe3df73)
 
-## Cretya Sunset (Google Rating 4.8⭐) 👉🏼 Map: [Nikmati Pemandangan Alam](/map/ubud/)
+## Cretya Sunset (Google Rating 4.8⭐) 👉🏼 Map: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![Cretya Sunset (谷歌評價4.8) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_ff6e8ddd6aa93c66985c70061af1de0b.jpg)
 
@@ -246,7 +246,7 @@ Pemandangan hutan Ubud yang megah dan suasana danau yang tenang bikin pengalaman
 
 > [Pesan Romantic Picnic by Boat](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1017900&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F134451-romantic-picnic-by-boat-in-dua-dari-ubud%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D6c77c6026b)
 
-## Tuju Tropical Club (Google Rating 4.9⭐) 👉🏼 Map: [Nikmati Pemandangan Alam](/map/ubud/)
+## Tuju Tropical Club (Google Rating 4.9⭐) 👉🏼 Map: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![Tuju Tropical Club (谷歌評價4.9) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_aa0ec09dc7b0ef531f313d8f5e414273.jpg)
 
@@ -258,7 +258,7 @@ Beda sama klub malam di Ubud yang biasanya rame banget, Tuju lebih kayak tempat 
 
 > [Kupon Klook](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1051341&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F138909-tuju-tropic-club-lounge-in-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D642cf000dc)
 
-## Sari Timbul/ST Glass Factory (Google Rating 4.5⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/)
+## Sari Timbul/ST Glass Factory (Google Rating 4.5⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![Sari Timbul/ST玻璃工廠 (谷歌評價4.5) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_e238001fbe0cdbd3b6a7710469c1ab47.jpg)
 
@@ -270,7 +270,7 @@ Ini bukan cuma surga kuliner, tapi juga ruang seni alam yang imersif. Stafnya ra
 
 > [Ikut tur Ubud satu hari yang termasuk Sari Timbul](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1046276&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F94299-instagrammable-glass-factory-taman-dedari-waterfall-tour%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dd57b760724)
 
-## Kamandalu Ubud (Google Rating 4.5⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/)
+## Kamandalu Ubud (Google Rating 4.5⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![Kamandalu Ubud (谷歌評價4.5) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_3b322acf45856a93b3945c16a107c8ad.jpg)
 
@@ -280,7 +280,7 @@ Tim fotografer profesional bakal mengabadikan momen berharga ini tanpa perlu kam
 
 > [Diskon Klook](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1061065&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F136296-dining-experience-at-kamandalu-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Debd9e9bd14)
 
-## D'Tukad Coffee Club (Google Rating 3.8⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/)
+## D'Tukad Coffee Club (Google Rating 3.8⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![D'Tukad Coffee Club (谷歌評價3.8) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_030de012eed182d27698f8168b019df1.jpg)
 
@@ -290,7 +290,7 @@ Kalau kamu suka pemandangan sawah terasering yang epik tapi nggak mau tempatnya 
 
 > [Promo Paket Klook](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1068268&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F120659-d-tukad-coffee-club-in-ubud-bali%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D8f47593caf%26dd_referrer%3Dhttps%3A%2F%2Fwww.klook.com%2Factivity%2F120659-d-tukad-coffee-club-in-ubud-bali%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D1de2f6309a)
 
-## Titi Batu Ubud Club (Google Rating 4.3⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/)
+## Titi Batu Ubud Club (Google Rating 4.3⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 ![Titi Batu Ubud Club (谷歌評價4.3) 地圖：沈浸山水美景](https://images.gobaligo.id/vocus/vocus_a2bf4eb4a96fb28e441b16ba81c0c21e.jpg)
 
@@ -298,7 +298,7 @@ Titi Batu Ubud Club adalah klub lifestyle yang menggabungkan olahraga, relaksasi
 
 > [Tiket Day Pass, akses semua fasilitas](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1117521&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F141599-titi-batu-ubud-club-day-pass-ticket%2F)
 
-# Ely's Kitchen & Sky Lounge Pengalaman Kuliner (Google Rating 4.9⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/)
+# Ely's Kitchen & Sky Lounge Pengalaman Kuliner (Google Rating 4.9⭐) 👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/)
 
 https://www.instagram.com/reel/Dd0lJtuAr2k/?utm_source=ig_web_button_share_sheet
 
@@ -348,7 +348,7 @@ Kelas memasak di Ubud kasih kamu kesempatan seru buat ngerasain langsung budaya 
 
 Peta panduan kami udah menandai **80+** restoran wajib coba, hasil dari探店 langsung dan rekomendasi para traveler.
 
-Kuliner di Ubud emang juara banget! Nggak cuma masakan tradisional Indonesia, tapi juga berbagai hidangan internasional yang siap kamu eksplor. Peta panduan kami udah menandai **80+** restoran wajib coba, mulai dari kafe yang cozy sampai tempat makan khas yang punya pesona unik. Mau cobain cita rasa asli Bali atau mencari hidangan eksotis, Ubud pasti bisa memuaskan lidahmu. Cek [panduan Ubud kami](/map/ubud/) yuk, dan mulai petualangan kuliner! 
+Kuliner di Ubud emang juara banget! Nggak cuma masakan tradisional Indonesia, tapi juga berbagai hidangan internasional yang siap kamu eksplor. Peta panduan kami udah menandai **80+** restoran wajib coba, mulai dari kafe yang cozy sampai tempat makan khas yang punya pesona unik. Mau cobain cita rasa asli Bali atau mencari hidangan eksotis, Ubud pasti bisa memuaskan lidahmu. Cek [panduan Ubud kami](/id/map/ubud/) yuk, dan mulai petualangan kuliner! 
 
 ### Nikmatin Makanan Lokal yang Enak dan Ramah di Kantong
 

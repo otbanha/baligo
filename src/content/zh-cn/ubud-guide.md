@@ -46,7 +46,7 @@ _srcHash: 522a051cc7013d3b3b7a6717e0ad328b
 
 ## 【乌布热门景点】
 
-### 乌布中心：乌布皇宫、乌布市场（👉🏼地图：[乌布中心](/map/ubud/)）
+### 乌布中心：乌布皇宫、乌布市场（👉🏼地图：[乌布中心](/zh-cn/map/ubud/)）
 
 走进乌布市区，仿佛踏上一段穿越时光的旅程。乌布皇宫宛如一座拥有千年历史的宝库，其典雅的巴厘岛建筑风格展现了当地文化的深厚底蕴。在这个古老而神秘的皇宫中，你将感受到宗教与王室的结合，并目睹着各式古老文物的辉煌。
 
@@ -62,7 +62,7 @@ https://youtu.be/JtxZHtijEkE
 
 而漫步于乌布市场，仿佛进入一个色彩缤纷的梦幻世界。摊位上琳琅满目的手工艺品、纺织品和当地特色美食令人目不暇给。这里不仅是购物的天堂，更是感受当地民俗风情的最佳场所。
 
-### 乌布水皇宫（👉🏼地图：[乌布中心](/map/ubud/)）
+### 乌布水皇宫（👉🏼地图：[乌布中心](/zh-cn/map/ubud/)）
 
 乌布水皇宫（Pura Taman Saraswati）坐落在离乌布皇宫仅三分钟的路程，是一个隐藏在星巴克后面的角落，常常被游客忽略，却拥有令人叹为观止的美景。相较于乌布皇宫，这座寺庙更加幽静而神秘，提供了一个绝佳的摄影场所，让你能够捕捉到独特而精致的瞬间。
 
@@ -85,7 +85,7 @@ https://youtu.be/JtxZHtijEkE
 
 乌布水皇宫本身不大，单纯参观停留时间不会太久，但拍照真的很吃光线与人潮。如果你是为了拍照而来，选择含拍照的方案会比较省事；如果只是顺路看看，其实单纯买入场票也足够了。
 
-### 乌布皇宫卡恰火舞秀（👉🏼地图：[乌布中心](/map/ubud/)）
+### 乌布皇宫卡恰火舞秀（👉🏼地图：[乌布中心](/zh-cn/map/ubud/)）
 
 ![乌布皇宫卡恰火舞秀（地图：乌布中心）](https://images.gobaligo.id/vocus/vocus_71b471a674052df7495db6869ab3fe8f.jpg)
 
@@ -97,7 +97,7 @@ https://youtu.be/JtxZHtijEkE
 
 > 乌布皇宫旺季每天的雷贡舞表演：[Trip](https://hk.trip.com/things-to-do/detail/108153384?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18620695)
 
-### 猴子森林（👉🏼地图：[乌布中心](/map/ubud/)）
+### 猴子森林（👉🏼地图：[乌布中心](/zh-cn/map/ubud/)）
 
 乌布的猴子森林（Ubud Monkey Forest）是一个自然与文化交融的宝地。走进这片绿意盎然的树海，猴子们在你周围嬉戏，仿佛成了大自然的一部分。你可以与这些机灵的小动物互动，感受到与自然共生的奇妙体验。
 
@@ -109,7 +109,7 @@ https://youtu.be/JtxZHtijEkE
 
 [> 乌布猴子森林与秘境瀑布之旅（含专业拍摄服务）](https://affiliate.klook.com/redirect?aid=116349&aff_adid=772894&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F49143-ubud-monkey-forest-tegalalang-tukad-cepung-waterfall-tour-bali%2F%3Fspm%3DActivity.SearchSuggest_LIST%26clickId%3D748d67cbb5)
 
-### 乌布艺术市集（👉🏼地图：[乌布中心](/map/ubud/)）
+### 乌布艺术市集（👉🏼地图：[乌布中心](/zh-cn/map/ubud/)）
 
 ![乌布艺术市集](https://images.gobaligo.id/vocus/vocus_67fb13bc56e5bc20ca5def2d59d70a41.jpg)
 
@@ -117,7 +117,7 @@ https://youtu.be/JtxZHtijEkE
 
 请看：[推荐乌布五大艺术市集完整指南：购买纪念品/伴手礼，寻访巴厘岛文化宝藏](/zh-cn/blog/ubud-art-markets-guide/)
 
-### Sweet Orange Walk Trail（👉🏼地图：[乌布中心](/map/ubud/)）
+### Sweet Orange Walk Trail（👉🏼地图：[乌布中心](/zh-cn/map/ubud/)）
 
 https://www.tiktok.com/@marlousbrinkman/video/7427773637245127968?is_from_webapp=1&sender_device=pc
 
@@ -141,7 +141,7 @@ https://www.tiktok.com/@marlousbrinkman/video/7427773637245127968?is_from_webapp
 
 > 这个地方的视频[在这里](https://youtu.be/JtxZHtijEkE?si=BRDnMk_1u0E3eheX&t=686)。
 
-### 世界遗产梯田景观（👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### 世界遗产梯田景观（👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 ![世界遗产梯田景观（地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_b32736a5ef98517bd7b4ebd87af9506f.jpg)
 
@@ -157,7 +157,7 @@ https://www.tiktok.com/@marlousbrinkman/video/7427773637245127968?is_from_webapp
 
 [> Jatiluwih 梯田电动自行车之旅](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773108&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F33428-jatiluwih-rice-terraces-electric-bike-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D3124496931)
 
-### Alas Harum （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### Alas Harum （👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 ![Alas Harum （地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_bb9942f9c364faf4117fcfd96a564d01.jpg)
 
@@ -169,13 +169,13 @@ Alas Harum也拥有丰富的文化遗产。该地区有许多寺庙、雕像和�
 
 [> Alas Harum活动任选](https://affiliate.klook.com/redirect?aid=116349&aff_adid=775038&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F22845-alas-harum-swing-tegalalang-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D0129827325)
 
-### 乌布天空步道 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### 乌布天空步道 （👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 推荐一个从乌布皇宫步行就可以轻易到达，被称为「乌布天空步道」的Campuhan Ridge Walk（詹普汉山脊步道）。它是一个隐藏在乌布市中心附近的宝藏，它给你带来了大自然的宁静和美丽风景。这条步道位于山脊上，提供壮观的360度居高临下的宽阔风景，远离城市的喧嚣。
 
 天空步道如何去？花多少时间？最佳造访时段是什么？请看[小杰的详细介绍](/zh-cn/blog/ubud-campuhan-ridge-walk/)
 
-### 三大瀑布探秘 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### 三大瀑布探秘 （👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 ![乌布附近三大瀑布探秘](https://images.gobaligo.id/vocus/vocus_e883e487b364bdf8a8aa37988f64462c.png)
 
@@ -191,7 +191,7 @@ Alas Harum也拥有丰富的文化遗产。该地区有许多寺庙、雕像和�
 
 > 彭[里普兰村＆Kanto Lampo 瀑布一日游](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773215&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F47655-penglipuran-village-land-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dc4776ba80c)
 
-### 探索隐匿的圣泉寺 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### 探索隐匿的圣泉寺 （👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 ![Dalem Pingit圣泉有著图左的瀑布灌顶/Pura Gunung Kawi圣泉有壮观的石壁雕刻](https://images.gobaligo.id/vocus/vocus_a66b07d43a02c4b60dec0d83a7177f83.jpg)
 
@@ -217,7 +217,7 @@ https://youtube.com/shorts/fiYs5GKdINU
 
 > 人少很多的圣泉[乌布心灵之旅 & 净化体验](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773108&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F97096-spiritual-journey-purification-healing-ritual-ubud-bali%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3D04bd5eb44f)
 
-### 参观彭里普兰村 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### 参观彭里普兰村 （👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 ![参观彭里普兰村 （地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_52e021ca1f655e109c3a05e03e3df486.jpg)
 
@@ -229,7 +229,7 @@ https://youtube.com/shorts/fiYs5GKdINU
 
 > [梯田+彭里普兰村+咖啡种植园+瀑布一日游](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773215&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F94994-ubud-penglipuran-village-bali-waterfall-private-muslim-friendly-tour%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D0423584cba)
 
-### 参观仙女园 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### 参观仙女园 （👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 ![参观仙女园 （地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_809bfed2477253b1d4a6dff5862b0b31.png)
 
@@ -241,7 +241,7 @@ https://youtube.com/shorts/fiYs5GKdINU
 
 > [Taman Dedari 门票、下午茶、游泳餐厅用餐体验](https://affiliate.klook.com/redirect?aid=116349&aff_adid=772796&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F93907-taman-dedari-ubud-dining-experience-bali%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3D18eb8d34de)
 
-### 与大象亲密接触 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### 与大象亲密接触 （👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 ![与大象亲密接触 （地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_471a6d202fac321f8d10bdd75ccfecba.jpg)
 
@@ -255,7 +255,7 @@ https://youtube.com/shorts/fiYs5GKdINU
 
 > Mason Elephant Park[优惠门票](https://www.kkday.com/zh-tw/product/141456-mason-elephant-park-admission-ticket-bali-indonesia?cid=25072)
 
-### Bali Safari动物园的奇幻野生之旅 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### Bali Safari动物园的奇幻野生之旅 （👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 ![Bali Safari动物园的奇幻野生之旅 （地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_2e404b6b5bbf85614fde2c6d98068eaa.jpg)
 
@@ -269,7 +269,7 @@ Bali Safari动物园提供冒险野生游览车，带您穿越动物们的家园
 
 [> [住在动物园里](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=109155) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685834/mara-river-safari-lodge-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/PbKYpC56)
 
-### Marine Safari Bali 巴厘岛海洋野生动物园（👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### Marine Safari Bali 巴厘岛海洋野生动物园（👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 ![Marine Safari Bali 峇里岛海洋野生动物园（地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_7d2f30ebdf8c684b0a79022b574490b5.jpg)
 
@@ -285,7 +285,7 @@ Bali Safari动物园提供冒险野生游览车，带您穿越动物们的家园
 
 > 「「[野生动物和海洋 3 日通行证](https://affiliate.klook.com/redirect?aid=116349&aff_adid=986936&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F142815-marine-safari-bali%2F%3Fspm%3DActivity.TopNavigation.SelectCurrency%26clickId%3D242e58b391)」，在三天期间自由进出陆地动物的「巴厘岛野生动物园」& 海洋生物的「巴厘岛海洋野生动物园」园区，票价十分划算
 
-### 陶艺工厂 Serayu Pot （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### 陶艺工厂 Serayu Pot （👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 ![陶艺工厂 Serayu Pot （地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_92cd13cd6652629a34cb2c497e611615.jpg)
 
@@ -293,7 +293,7 @@ Serayu Pot位于乌布的心脏地带，是一处制陶工作室和画廊。这�
 
 > [陶艺制作课](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774153&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F81778-pottery-class-serayu-pottery-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D3d74ec6f17)
 
-### Bali Bird Park（👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### Bali Bird Park（👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 ![Bali Bird Park（地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_37e4c8975e85f934d0d43d1f8d8f3a69.png)
 
@@ -305,7 +305,7 @@ Bali Bird Park 是乌布地区一个充满活力和知识的地方，特别为�
 
 > [Bali Bird Park门票](https://affiliate.klook.com/redirect?aid=116349&aff_adid=797474&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F169-bali-bird-park-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D981bbcb9e2)
 
-### 巴厘岛新猴子森林 Kemenuh Monkey River（👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### 巴厘岛新猴子森林 Kemenuh Monkey River（👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 Kemenuh Monkey River 距离乌布仅20分钟车程，这个自然天堂让您沉浸在巴厘的原始美景中！清澈的Petanu河流穿越森林，人工瀑布为环境增添凉爽宜人的氛围。
 
@@ -317,7 +317,7 @@ Kemenuh Monkey River 距离乌布仅20分钟车程，这个自然天堂让您沉
 
 温馨提示：去巴厘岛想跟猴子拍照可以选择这里，这里的猴子比较温顺，不会攻击人。如果是去乌布的，猴子会抢东西那些，比较凶
 
-### Taman Beji Griya Waterfall（👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### Taman Beji Griya Waterfall（👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 ![Taman Beji Griya Waterfall（地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_e6e25f5e73d83736336089f22edff298.jpg)
 
@@ -329,7 +329,7 @@ Kemenuh Monkey River 距离乌布仅20分钟车程，这个自然天堂让您沉
 
 > [参加Taman Beji Griya 瀑布神圣沐浴仪式](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1065918&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F145098-taman-beji-griya-waterfall-holy-bathing-ritual-in-bali%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D6bfce5cd9a)
 
-### 萤火虫花园 The Firefly Garden（👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### 萤火虫花园 The Firefly Garden（👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 ✨ 巴厘岛萤火虫花园夺下生态旅游大奖！
 
@@ -339,7 +339,7 @@ Kemenuh Monkey River 距离乌布仅20分钟车程，这个自然天堂让您沉
 
 > 一日游行程：[萤火虫花园之旅，含乌布亮点和金塔玛尼咖啡之旅](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1110614&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F148460-fireflies-garden-with-ubud-highlight-kintamani-cafe-tour%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3Ded9d6d5bff)
 
-### 乌布Hikaria沉浸式光影艺术体验（👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### 乌布Hikaria沉浸式光影艺术体验（👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 ![乌布Hikaria沉浸式光影艺术体验（地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_c6bc3ac263f6d6a9188ed3aa6b2c582d.jpg)
 
@@ -349,7 +349,7 @@ Kemenuh Monkey River 距离乌布仅20分钟车程，这个自然天堂让您沉
 
 这个独特的夜间体验适合各年龄层游客，无论浪漫约会或家庭出游，都能在夜幕下的魔法森林中，享受光、文化与自然交融的难忘旅程。
 
-### Wisata Kayu Putih Bayan 神木风景区（👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### Wisata Kayu Putih Bayan 神木风景区（👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 ![Wisata Kayu Putih Bayan 神木风景区（地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_2c3bc45f0626ebf69733b0745a47a021.jpg)
 
@@ -553,7 +553,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 [> The Yoga Barn 瑜伽体验与美食之旅](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774210&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F82611-yoga-barn-ubud-food-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dbaa1160502)
 
-### Beji Guwang 隐秘峡谷 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### Beji Guwang 隐秘峡谷 （👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 ![Beji Guwang隐秘峡谷 （地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_9c726e647d3b2567bae6bafd56d02973.png)
 
@@ -561,7 +561,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 > 参加[Beji Guwang隐秘峡谷徒步体验](https://affiliate.klook.com/redirect?aid=116349&aff_adid=821076&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F24324-beji-guwang-hidden-canyon-trekking-experience-bali%2F%3Fspm%3DCity.ActivityList%3Aany%3A%3ACityActivitiesFilter%3ACard_LIST%26clickId%3D92390d6d3d)
 
-### 巴厘岛传统音乐/舞蹈的殿堂 Balerung Stage（👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### 巴厘岛传统音乐/舞蹈的殿堂 Balerung Stage（👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 ![峇里岛传统音乐/舞蹈的殿堂 Balerung Stage（地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_49ee87d707af9054711f3b8f69d816fb.jpg)
 
@@ -581,7 +581,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 > [选择日期参加电动自行车之旅](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F103447-fat-tire-e-bike-tour-in-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Df60cceb2d4)
 
-### Moonstone Beach Lounge（👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### Moonstone Beach Lounge（👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 ![Moonstone Beach Lounge（地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_e79080df5037e203cea1b29016b3a72e.png)
 
@@ -618,7 +618,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 [> Ubud Sound Yoga And Energy Healing](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1199540&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F171223-ubud-sound-yoga-and-energy-healing-experience%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D5dc5342d17)
 
-### 金塔马尼山林游乐场 The Grand Lagunas（👉🏼地图：[亲子友好游乐场、餐厅](/map/ubud/)）
+### 金塔马尼山林游乐场 The Grand Lagunas（👉🏼地图：[亲子友好游乐场、餐厅](/zh-cn/map/ubud/)）
 
 ![金塔玛尼山林游乐场 The Grand Lagunas（地图：亲子友善游乐场、餐厅）](https://images.gobaligo.id/vocus/vocus_9a9a882fda8e0d1a069384ba95922dc4.png)
 
@@ -642,7 +642,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 ➡️[更多巴厘岛超值优惠请点我](https://affiliate.klook.com/redirect?aid=116349&aff_adid=793296&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fcity%2F8-bali-things-to-do%2F%3Fspm%3DHome.ChangeDestination.Destination%26clickId%3Dc9bc21abca)⬅️
 
-### 在D'Tukad River Club欣赏瀑布的独特美景（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### 在D'Tukad River Club欣赏瀑布的独特美景（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![在D'Tukad River Club欣赏瀑布的独特美景（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_5d0bb25e202668ccbce347399768abd7.jpg)
 
@@ -658,7 +658,7 @@ https://youtube.com/shorts/WdPWlqgn_jY
 
 > [D'Tukad River Club入场券&餐饮套票](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F120601-d-tukad-river-club-in-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dc091fb055a)
 
-### Omma Dayclub （👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Omma Dayclub （👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![Omma Dayclub （地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_c23bae83b3bdfa50d92f9c68fff396c5.jpg)
 
@@ -672,7 +672,7 @@ Omma Dayclub 提供多种套餐，让您在欣赏瀑布美景的同时享受美�
 
 > [Omma Dayclub介绍 & 官网](/zh-cn/blog/ubud-omma-dayclub-tegenungan-waterfall/)
 
-### Wanna Jungle Pool & Bar （👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Wanna Jungle Pool & Bar （👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 https://youtu.be/eJ0oL0O5OY8
 
@@ -680,7 +680,7 @@ Wanna Jungle Pool & Bar是乌布新开业的日间俱乐部，以其独特的三
 
 > [Wanna Jungle Pool & Bar通票](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773215&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F91999-wanna-jungle-pool-and-bar-ubud%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3Da712e9efb5)
 
-### Wanna Gangga Pool & Bar（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Wanna Gangga Pool & Bar（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 https://www.instagram.com/reel/DeLlvuToBPO/?utm_source=ig_web_copy_link&cplk=NTc4MTIwNjQ2YQ==
 
@@ -690,7 +690,7 @@ https://www.instagram.com/reel/DeLlvuToBPO/?utm_source=ig_web_copy_link&cplk=NTc
 
 > [一日通行证](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1497403&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F240545-wanna-gangga-pool-bar-pass%2F)
 
-### Wanna Valley Pool & Bar（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Wanna Valley Pool & Bar（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 https://www.instagram.com/p/Dd0pIetsN2S/?utm_source=ig_web_copy_link
 
@@ -698,7 +698,7 @@ https://www.instagram.com/p/Dd0pIetsN2S/?utm_source=ig_web_copy_link
 
 这里环绕着乌布标志性的翠绿河谷与热带雨林，完美延续了集团的高质感设计。除了提供精致的池畔休憩空间与优质的餐酒服务外，还能让人轻松沉浸在疗愈的自然美景中，是兼具度假隐秘性与便利性的绝佳去处。
 
-### Cretya Ubud （👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Cretya Ubud （👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![Cretya Ubud （地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_78a4fa73c96848474643868d81d1d4c5.jpg)
 
@@ -710,7 +710,7 @@ Cretya Ubud 开放时间为每天上午 8 点至晚上 9 点。请继续参考�
 
 > [官网自行选位，有低消](https://alasharum.com/cretya-ubud/day-club/)
 
-### Bebek Bengil享受美食脏鸭饭 （👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Bebek Bengil享受美食脏鸭饭 （👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![Bebek Bengil享受美食脏鸭饭 （地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_a11ec7ea410bd2d05da624d72bdfc547.jpg)
 
@@ -720,7 +720,7 @@ Cretya Ubud 开放时间为每天上午 8 点至晚上 9 点。请继续参考�
 
 ###
 
-### Bebek Tebasari发呆亭用餐 （👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Bebek Tebasari发呆亭用餐 （👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 来巴厘岛有名的发呆亭用餐吧！Bebek Tebasari是乌布地区的一家备受瞩目的餐厅，以其特色菜"bebek betutu"而闻名，这是一道传统的巴厘岛烤鸭菜肴。这家餐厅提供了一种独特的用餐体验，因其位于一个被稻田和水池环绕的美丽环境中。
 
@@ -728,7 +728,7 @@ Cretya Ubud 开放时间为每天上午 8 点至晚上 9 点。请继续参考�
 
 [> Bebek Tebasari用餐](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773659&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F90448-dining-experience-bebek-tebasari-restaurant-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Daf35424019)
 
-### The Sayan House 用餐体验 （👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### The Sayan House 用餐体验 （👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![The Sayan House 用餐体验 （地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_a63e57cac7591a54734dbb073bffa5eb.jpg)
 
@@ -736,7 +736,7 @@ Cretya Ubud 开放时间为每天上午 8 点至晚上 9 点。请继续参考�
 
 [> The Sayan House用餐优惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F91296-the-sayan-house-dining-experience-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3De62681fc52)
 
-### 五星级旅馆的用餐体验 （👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### 五星级旅馆的用餐体验 （👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![五星级旅馆的用餐体验 （地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_44d2c49ec964161c78a680a604d97c75.jpg)
 
@@ -744,7 +744,7 @@ Cretya Ubud 开放时间为每天上午 8 点至晚上 9 点。请继续参考�
 
 [> 五星景观餐厅用餐](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F90666-fine-dining-mandapa-a-ritz-carlton-reserve-ubud%2F%3Fspm%3DActivity.TranslateThisPagePopup%26clickId%3Dbce6538a2e%26translation%3D1)
 
-### Bebek Tepi Sawah宁静的稻田中用餐 （👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Bebek Tepi Sawah宁静的稻田中用餐 （👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![Bebek Tepi Sawah宁静的稻田中用餐 （地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_291b7dabefee7864dcac47b291c373b6.jpg)
 
@@ -756,7 +756,7 @@ Bebek Tepi Sawah 是一家位于乌布的知名餐厅，其名字意为「稻田
 
 > [Bebek Tepi Sawah用餐](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F89252-bebek-tepi-sawah-dining-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D6380339e0f)
 
-### Boni Bali Restaurant梯田美景餐厅 （👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Boni Bali Restaurant梯田美景餐厅 （👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![Boni Bali Restaurant梯田美景餐厅 （地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_5046f26f284c95d89a998876cafa9852.jpg)
 
@@ -768,7 +768,7 @@ Boni Bali Restaurant位于德格拉朗梯田的边上，提供印尼传统美食
 
 > [Boni巴厘岛餐厅用餐](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F90187-dining-experience-boni-bali-restaurant-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D95e0a37ff0)
 
-### The Cafe Lotus Ubud（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### The Cafe Lotus Ubud（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![The Cafe Lotus Ubud（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_7fd47ea0a9d53273ba30c43bd4cb8ebe.png)
 
@@ -776,7 +776,7 @@ Boni Bali Restaurant位于德格拉朗梯田的边上，提供印尼传统美食
 
 > [The Cafe Lotus Ubud用餐优惠券](https://affiliate.klook.com/redirect?aid=116349&aff_adid=845943&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F113807-dining-experience-at-the-cafe-lotus-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D0eddafd05b)
 
-### The Jungle Club Ubud（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### The Jungle Club Ubud（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![The Jungle Club Ubud（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_ac20347e0b49990e7a03ca914ba83df0.jpg)
 
@@ -784,7 +784,7 @@ Google评价4.9颗星。The Jungle Club Ubud 是巴厘岛最新的丛林乐园�
 
 > Klook提供比票面价格还高的餐饮抵扣，[点这里](https://affiliate.klook.com/redirect?aid=116349&aff_adid=917160&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F128374-the-jungle-club-ubud-in-ubud-bali%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3Dfb0ad412af)
 
-### Kenran Resort（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Kenran Resort（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![Kenran Resort（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_3aaa84b1e68535e2fe8c12eabf926e27.png)
 
@@ -792,7 +792,7 @@ Google评价4.3颗星。在巴厘岛乌布的 Grand Kenran Resort，您将体验
 
 > [Klook优惠券](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935232&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F124212-grand-kenran-resort-dining-experience-in-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D2a45b1be38)
 
-### Birdhill（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Birdhill（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![Birdhill（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_953a7fbf7ac0d4d69542877b6f3cf991.jpg)
 
@@ -800,7 +800,7 @@ Google评价4.9颗星。在 Birdhill 餐厅享受非凡的美食体验，这里�
 
 > [Birdhill餐厅用餐券](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935268&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F111543-bird-hill-restaurant-dining-voucher-in-ubud%2F)
 
-### Wedja Bali（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Wedja Bali（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![Wedja Bali（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_60dd495f98d0b373ca455ac4f974d9d7.jpg)
 
@@ -808,7 +808,7 @@ Google评价4.8颗星。Wedja 餐厅是乌布最适合拍照打卡的热门餐�
 
 > [Wedja 用餐优惠券](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935268&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F126692-dining-voucher-at-wedja-restaurant-in-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D2f28f649ae)
 
-### Sans Indian Cuisine（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Sans Indian Cuisine（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![餐厅在顶楼，一览田园风光](https://images.gobaligo.id/vocus/vocus_5aab484d62dc379010831b1a7d94175e.png)
 
@@ -818,7 +818,7 @@ Google评价4.7颗星。Sans Indian Cuisine 餐厅是位于乌布的一家正宗
 
 > [Klook七折优惠券](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F110132-sans-thai-ubud-dining-experience-in-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dfd4a775c60)
 
-### Botanist 餐厅餐饮和烹饪课程体验（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Botanist 餐厅餐饮和烹饪课程体验（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![Botanist 餐厅餐饮和烹饪课程体验（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_abb2a14f327e01b756e00abc4a5a9ead.jpg)
 
@@ -826,7 +826,7 @@ Google评价4.5颗星。在 Botanist Restaurant Ubud 尽享美味佳肴，无论
 
 > [Klook多种方案选择](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F113658-dining-and-cooking-class-experience-at-botanist-restaurant-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D094d1831ad)
 
-### Terracotta Restaurant Ubud（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Terracotta Restaurant Ubud（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![Terracotta Restaurant Ubud（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_5f14ff93899b6d0ec4ad45063b1834ee.jpg)
 
@@ -834,7 +834,7 @@ Google评价4.7颗星。在 Terracotta 餐厅，访客可以逃离尘嚣，进�
 
 > [Terracotta餐厅优惠券](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F113916-dining-and-cooking-class-experience-at-terracotta-restaurant-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dd8fbe3df73)
 
-### The Puhu Restaurant & Lounge @Padma Resort Ubud（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### The Puhu Restaurant & Lounge @Padma Resort Ubud（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![The Puhu Restaurant & Lounge @Padma Resort Ubud（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_6292145b559cd7e3df3fa6b8d4c7e707.jpg)
 
@@ -842,7 +842,7 @@ Google评价4.8颗星。在 Padma Resort Ubud 享受多样的美食体验！Puhu
 
 > [景观下午茶、泳池漂浮下午茶、浪漫情侣晚餐任选](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fen-AU%2Factivity%2F119144-dining-experience-at-padma-resort-ubud%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D4a0ce12ec0)
 
-### Cretya Sunset by Alas Harum（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Cretya Sunset by Alas Harum（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![Cretya Sunset by Alas Harum（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_ff6e8ddd6aa93c66985c70061af1de0b.jpg)
 
@@ -862,7 +862,7 @@ Cretya Sunset 坐落于乌布郁郁葱葱的稻田中，面向西边的地理位
 
 > [预约 Romantic Picnic by Boat](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1017900&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F134451-romantic-picnic-by-boat-in-dua-dari-ubud%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D6c77c6026b)
 
-### Tuju Tropical Club & Dining（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Tuju Tropical Club & Dining（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![Tuju Tropical Club & Dining（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_aa0ec09dc7b0ef531f313d8f5e414273.jpg)
 
@@ -874,7 +874,7 @@ Cretya Sunset 坐落于乌布郁郁葱葱的稻田中，面向西边的地理位
 
 > [Klook优惠券](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1051341&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F138909-tuju-tropic-club-lounge-in-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D642cf000dc)
 
-### Sari Timbul By Kubu Bali/ST玻璃工厂 （👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Sari Timbul By Kubu Bali/ST玻璃工厂 （👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![Sari Timbul By Kubu Bali/ST玻璃工厂 （地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_e238001fbe0cdbd3b6a7710469c1ab47.jpg)
 
@@ -884,7 +884,7 @@ Cretya Sunset 坐落于乌布郁郁葱葱的稻田中，面向西边的地理位
 
 > [参加包含 Sari Timbul的超值乌布一日游](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1046276&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F94299-instagrammable-glass-factory-taman-dedari-waterfall-tour%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dd57b760724)
 
-### Kamandalu Ubud 双人船上用餐（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Kamandalu Ubud 双人船上用餐（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![Kamandalu Ubud 双人船上用餐（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_3b322acf45856a93b3945c16a107c8ad.jpg)
 
@@ -894,7 +894,7 @@ Cretya Sunset 坐落于乌布郁郁葱葱的稻田中，面向西边的地理位
 
 > [Klook预订优惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1061065&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F136296-dining-experience-at-kamandalu-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Debd9e9bd14)
 
-### D'Tukad Coffee Club：乌布巴厘的梯田天堂（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### D'Tukad Coffee Club：乌布巴厘的梯田天堂（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![D'Tukad Coffee Club：乌布峇里的梯田天堂（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_030de012eed182d27698f8168b019df1.jpg)
 
@@ -904,7 +904,7 @@ Cretya Sunset 坐落于乌布郁郁葱葱的稻田中，面向西边的地理位
 
 > [Klook套票优惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1068268&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F120659-d-tukad-coffee-club-in-ubud-bali%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D8f47593caf%26dd_referrer%3Dhttps%3A%2F%2Fwww.klook.com%2Factivity%2F120659-d-tukad-coffee-club-in-ubud-bali%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D1de2f6309a)
 
-### Titi Batu Ubud Club（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Titi Batu Ubud Club（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 ![Titi Batu Ubud Club（地图：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_a2bf4eb4a96fb28e441b16ba81c0c21e.jpg)
 
@@ -912,7 +912,7 @@ Titi Batu Ubud Club 是一个结合健身、休闲与亲子娱乐的生活俱乐
 
 > [一日通票优惠，可使用所有设施](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1117521&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F141599-titi-batu-ubud-club-day-pass-ticket%2F)
 
-### Poh Gading Cafe（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Poh Gading Cafe（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 https://www.instagram.com/reel/DcN9PiWT9Ln/?utm_source=ig_web_copy_link&igsi=NTc4MTIwNjQ2YQ==
 
@@ -922,7 +922,7 @@ https://www.instagram.com/reel/DcN9PiWT9Ln/?utm_source=ig_web_copy_link&igsi=NTc
 
 > [包含 Poh Gading、圣泉寺、彭例普兰村、梯田的乌布一日游](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1427491&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F196692-poh-gading-waterfall-tirta-empul-bud-private-day-tour-in-bali%2F%3Fspm%3DLanguageCurrencySelectionPopup.MoreLanguage_LIST%26clickId%3Daffcac7033)
 
-### Tlaga Singha Tropical River Club（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Tlaga Singha Tropical River Club（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 https://youtu.be/dsFt3WmGHJg?si=rmafCPtvXi2PGjCo
 
@@ -930,7 +930,7 @@ Tlaga Singha Tropical River Club是位于乌布近郊苏卡瓦提的隐秘泳池
 
 > [预订优惠套票](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1435010&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F140817-tlaga-singha-tropical-river-club-pass-in-ubud-bali%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3Df20fbf5522)
 
-### Bambu Indah（👉🏼地图：[沉浸山水美景](/map/ubud/)）
+### Bambu Indah（👉🏼地图：[沉浸山水美景](/zh-cn/map/ubud/)）
 
 https://www.instagram.com/reel/DErqnQQyHfy/?utm_source=ig_web_copy_link&evlk=NTc4MTIwNjQ2YQ==
 
@@ -952,7 +952,7 @@ Bambu Indah 在乌布 Sayan 山谷，不住宿也能买 Day Pass 进去。最特
 
 我们的攻略地图标注了20多家网友推荐的必吃美食餐厅
 
-乌布的美食真的很精彩，不仅仅是当地的传统印尼料理，还有各式各样的国际美食等待着你来探索。我们的攻略地图标注了20多家网友推荐的必吃美食餐厅，从舒适的咖啡馆到特色餐饮，每一家都有其独特的魅力。无论你是想品尝地道的巴厘岛风味，还是寻找异国风情的佳肴，乌布都能满足你的味蕾。请参考[我们的乌布攻略地图](/map/ubud/)，一起展开一场美食之旅吧！
+乌布的美食真的很精彩，不仅仅是当地的传统印尼料理，还有各式各样的国际美食等待着你来探索。我们的攻略地图标注了20多家网友推荐的必吃美食餐厅，从舒适的咖啡馆到特色餐饮，每一家都有其独特的魅力。无论你是想品尝地道的巴厘岛风味，还是寻找异国风情的佳肴，乌布都能满足你的味蕾。请参考[我们的乌布攻略地图](/zh-cn/map/ubud/)，一起展开一场美食之旅吧！
 
 ### 品味美味且经济实惠的当地美食
 
@@ -966,7 +966,7 @@ Bambu Indah 在乌布 Sayan 山谷，不住宿也能买 Day Pass 进去。最特
 
 ## 【水神庙周边】
 
-### 巴厘岛水神庙 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### 巴厘岛水神庙 （👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 ![峇里岛水神庙 （地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_0bcbb190a64dc4d8d05b92348d7fda9c.jpg)
 
@@ -986,7 +986,7 @@ Bambu Indah 在乌布 Sayan 山谷，不住宿也能买 Day Pass 进去。最特
 
 金塔玛尼地区以壮丽的巴杜尔火山（Mount Batur）和金塔玛尼湖（Lake Kintamani）景色闻名，是巴厘岛上的绝美高地。这里的凉爽气候与壮观景致，让金塔玛尼成为喝咖啡、放松心情的最佳地点！以下为您精选12家不容错过的景观咖啡厅，每间都有其独特的魅力与招牌美食。点击[这里](/zh-cn/blog/kintamani-volcano-cafes-restaurants/)看看吧！
 
-### Toya Devasya温泉水上乐园 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### Toya Devasya温泉水上乐园 （👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 ![Toya Devasya温泉水上乐园 （地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_d938aab64c88210c3c4550474c7836f5.jpg)
 
@@ -1002,7 +1002,7 @@ Toya Devasya温泉水上乐园是游览巴厘岛乌布以北的理想场所。�
 
 [> [Toya Devasya 温泉乐园门票](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F24959-toya-devasya-hot-springs-ticket-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D2ee32275de)
 
-### Pura Besakih 百沙基母庙 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### Pura Besakih 百沙基母庙 （👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 百沙基母庙（Pura Besakih）是巴厘岛最大和最神圣的印度教寺庙之一，位于阿贡火山的斜坡上。这座寺庙被认为是巴厘岛宗教的核心，也被尊称为“母庙”。寺庙拥有多个神殿和祭坛，主要供奉不同的神祇。
 
@@ -1018,7 +1018,7 @@ Toya Devasya温泉水上乐园是游览巴厘岛乌布以北的理想场所。�
 
 在巴厘岛东部有三个相隔不远的景点，是可以拍出仙气美照的好地方哦！
 
-### Pura Lempuyang 天空之门 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### Pura Lempuyang 天空之门 （👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 https://youtu.be/H-IocbLNpE4
 
@@ -1028,7 +1028,7 @@ https://youtu.be/H-IocbLNpE4
 
 > [可选中文司机导游东部三景点一日游](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F20722-instagram-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Df1e4f7bc5b)（含旅馆接送）
 
-### Tirta Gangga 恒河圣泉花园 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### Tirta Gangga 恒河圣泉花园 （👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 https://youtu.be/ysUVgnICbg0
 
@@ -1038,7 +1038,7 @@ https://youtu.be/ysUVgnICbg0
 
 > [可选中文司机导游东部三景点一日游](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F20722-instagram-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Df1e4f7bc5b)（含旅馆接送）
 
-### Ujung Water Palace 乌戎水宫 （👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### Ujung Water Palace 乌戎水宫 （👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 https://youtu.be/zePMt3KSwTo
 
@@ -1046,7 +1046,7 @@ https://youtu.be/zePMt3KSwTo
 
 > [可选中文司机导游东部三景点一日游](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F20722-instagram-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Df1e4f7bc5b)（含旅馆接送）
 
-### Lahangan Sweet（👉🏼地图：[乌布周边热门景点](/map/ubud/)）
+### Lahangan Sweet（👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
 ![Lahangan Sweet（地图：乌布周边热门景点）](https://images.gobaligo.id/vocus/vocus_74598b56d57a7612b9194f61252b5a43.jpg)
 
@@ -1094,7 +1094,7 @@ https://youtu.be/zePMt3KSwTo
 
 无论是听虫鸣鸟叫的自然交响曲还是环绕着绿色植被的宁静氛围，乌布旅馆提供了一个舒适、与自然亲密接触的环境，让您感受到大自然的美好与宁静。
 
-### 14间旅馆/度假村推荐，请查看底下的旅馆清单：（👉🏼地图：[推荐旅馆位置](/map/ubud/)）
+### 14间旅馆/度假村推荐，请查看底下的旅馆清单：（👉🏼地图：[推荐旅馆位置](/zh-cn/map/ubud/)）
 
 > [猴子森林旁 Anumana Ubud Bali](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fhotels%2Fdetail%2F422740-anumana-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Da027f2ac7d)
 
@@ -1166,7 +1166,7 @@ https://youtu.be/zePMt3KSwTo
 
 {{block:klook}}
 
-## 全部100+景点/活动的「乌布攻略地图」 （[点我放大/收藏](/map/ubud/)）
+## 全部100+景点/活动的「乌布攻略地图」 （[点我放大/收藏](/zh-cn/map/ubud/)）
 
 本篇提到的所有地点地理位置图，方便您依照您的旅行需求与路线，规划您精彩的乌布之旅！
 

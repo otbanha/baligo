@@ -49,7 +49,7 @@ This article has compiled a **'30+ Large Supermarket Map Guide for Bali'** and a
 
 ## 🗺️ Tap to Locate Instantly! How to Use the 30+ Bali Large Supermarket Interactive Map?
 
-With Bali's notorious traffic jams, to avoid taking detours, I recommend using the [GoBaliGo Bali Large Supermarket Map](/map/supermarket/). This tool features over 30 key large supermarkets across the island.
+With Bali's notorious traffic jams, to avoid taking detours, I recommend using the [GoBaliGo Bali Large Supermarket Map](/en/map/supermarket/). This tool features over 30 key large supermarkets across the island.
 
 ### 💡 Core Feature: 'Quick Locate Button' in the Top Left
 
@@ -118,6 +118,6 @@ If you visit a large supermarket (like Bintang Supermarket), you'll often find d
 
 **【Important Reminder: Bring Your Own Shopping Bag】** To promote eco-friendliness, supermarkets and stores across Bali **no longer provide plastic bags**. Remember to bring a reusable bag when you go shopping!
 
-Next time you head to Bali, make your first stop the nearest supermarket using the [GoBaliGo Supermarket Map Guide](/map/supermarket/), then stock up on all these essentials and souvenirs to bring back to your hotel!
+Next time you head to Bali, make your first stop the nearest supermarket using the [GoBaliGo Supermarket Map Guide](/en/map/supermarket/), then stock up on all these essentials and souvenirs to bring back to your hotel!
 
 {{block:住宿}}

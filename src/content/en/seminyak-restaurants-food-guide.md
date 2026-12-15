@@ -188,7 +188,7 @@ You can indulge in chef-crafted delights like Aburi Salmon, Yakiton (pork skewer
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1il-sYTIMNMSVrVWqSnUPgdlsbCfMPP0&ehbc=2E312F" width="640" height="480"></iframe>
 
-Beyond the restaurants highlighted above, we've handpicked 50+ popular eateries, all featured in our carefully crafted [Seminyak Guide Map](/map/seminyak/). From local street food and seaside dining to unique cafes, we've got it all covered! Click to view and save this map to effortlessly plan every meal and never miss a must-try spot.
+Beyond the restaurants highlighted above, we've handpicked 50+ popular eateries, all featured in our carefully crafted [Seminyak Guide Map](/en/map/seminyak/). From local street food and seaside dining to unique cafes, we've got it all covered! Click to view and save this map to effortlessly plan every meal and never miss a must-try spot.
 
 {{block:smk}}
 

@@ -86,7 +86,7 @@ Along the way, you'll taste famous local dishes like suckling pig (Babi Guling) 
 
 ![詳細地圖指引，請點我](https://images.gobaligo.id/vocus/vocus_a852039757cecba9641ddebfeca49539.png)
 
-[Click here for detailed map guide](/map/denpasar/)
+[Click here for detailed map guide](/en/map/denpasar/)
 
 I hope this article inspires your Bali trip and helps you experience the most authentic local Balinese charm.
 

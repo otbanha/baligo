@@ -159,6 +159,8 @@ export default defineConfig({
           !page.includes('/go/') &&
           !page.includes('/bookmarks') &&
           !page.includes('/index-all') &&
+          // 地圖收藏／行程頁是 localStorage 個人頁（noindex）
+          !/\/map\/(favorites|itinerary)\/$/.test(page) &&
           // 行程規劃 V3 預覽頁（noindex），確認後才取代 /trip-planner/
           !page.includes('/trip-planner-v3') &&
           !page.endsWith('/news-sitemap.xml') &&
@@ -189,10 +191,24 @@ export default defineConfig({
           const lastmod = getBlogLastmod(blogLastmodMatch[2]);
           if (lastmod) item.lastmod = lastmod;
         }
-        const mapLastmodMatch = path.match(/^\/map\/([^/]+)\/?$/);
+        const mapLastmodMatch = path.match(/^(?:\/(?:en|zh-cn|zh-hk|id))?\/map\/([^/]+)\/?$/);
         if (mapLastmodMatch) {
           const lm = mapLastmod[mapLastmodMatch[1]];
           if (lm) item.lastmod = lm;
+        }
+
+        // hreflang for /map/ 攻略地圖（2026-12 起五個語系都有：首頁、各區／主題地圖、gojek-fare）
+        const mapHreflangMatch = path.match(/^(?:\/(en|zh-cn|zh-hk|id))?\/map\/(?:([^/]+)\/)?$/);
+        if (mapHreflangMatch) {
+          const sub = mapHreflangMatch[2] ? `map/${mapHreflangMatch[2]}/` : 'map/';
+          item.links = [
+            { lang: 'x-default', url: `https://gobaligo.id/${sub}` },
+            { lang: 'zh-TW',     url: `https://gobaligo.id/${sub}` },
+            { lang: 'zh-HK',     url: `https://gobaligo.id/zh-hk/${sub}` },
+            { lang: 'zh-CN',     url: `https://gobaligo.id/zh-cn/${sub}` },
+            { lang: 'en',        url: `https://gobaligo.id/en/${sub}` },
+            { lang: 'id',        url: `https://gobaligo.id/id/${sub}` },
+          ];
         }
 
         // 加入 hreflang 互連，幫助 Google 理解多語言版本關係

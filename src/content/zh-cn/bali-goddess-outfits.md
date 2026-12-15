@@ -214,7 +214,7 @@ Kebaya 是巴厘岛的传统服饰，上衣多为蕾丝或透纱质地，搭配�
 - 白色、米色、奶黄色这类浅色衣服，容易沾到汗和防晒，每套至少多带一件备用。
 - 鞋子带凉鞋、球鞋、靴子三种，就能涵盖大部分场合。
 - 寺庙行程要遮好肩膀和膝盖，随身带一条薄披肩最方便。
-- 行程怎么排比较顺，可以参考[巴厘岛自由行攻略](https://gobaligo.id/zh-cn/blog/bali-free-travel-guide/)，再依区域决定每天穿哪一套。各区位置也可以在[巴厘岛攻略地图](https://gobaligo.id/map/)上查。
+- 行程怎么排比较顺，可以参考[巴厘岛自由行攻略](https://gobaligo.id/zh-cn/blog/bali-free-travel-guide/)，再依区域决定每天穿哪一套。各区位置也可以在[巴厘岛攻略地图](https://gobaligo.id/zh-cn/map/)上查。
 
 ***
 

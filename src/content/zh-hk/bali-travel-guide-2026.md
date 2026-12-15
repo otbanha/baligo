@@ -177,24 +177,24 @@ https://youtu.be/H5N5_UuK7TI
 
 我哋經過多年整理/持續更新，你可以存落手機度，冇網絡都可以快速參考：
 
-- [庫塔攻略地圖](/map/kuta/)
-- [水明漾攻略地圖](/map/seminyak/)
-- [坎古攻略地圖](/map/canggu/)
-- [努阿努創意城攻略地圖](/map/nuanu/)
-- [烏布攻略地圖](/map/ubud/)
-- [金巴蘭攻略地圖](/map/jimbaran/)
-- [烏魯瓦圖攻略地圖](/map/uluwatu/)
-- [努沙杜瓦攻略地圖](/map/nusa-dua/)
-- [沙努爾攻略地圖](/map/sanur/)
-- [Amed/Tulemben攻略地圖](/map/amed/)
-- [藍夢島/金銀島攻略地圖](/map/lembongan/)
-- [佩尼達島攻略地圖](/map/nusa-penida/)
+- [庫塔攻略地圖](/zh-hk/map/kuta/)
+- [水明漾攻略地圖](/zh-hk/map/seminyak/)
+- [坎古攻略地圖](/zh-hk/map/canggu/)
+- [努阿努創意城攻略地圖](/zh-hk/map/nuanu/)
+- [烏布攻略地圖](/zh-hk/map/ubud/)
+- [金巴蘭攻略地圖](/zh-hk/map/jimbaran/)
+- [烏魯瓦圖攻略地圖](/zh-hk/map/uluwatu/)
+- [努沙杜瓦攻略地圖](/zh-hk/map/nusa-dua/)
+- [沙努爾攻略地圖](/zh-hk/map/sanur/)
+- [Amed/Tulemben攻略地圖](/zh-hk/map/amed/)
+- [藍夢島/金銀島攻略地圖](/zh-hk/map/lembongan/)
+- [佩尼達島攻略地圖](/zh-hk/map/nusa-penida/)
 
 ## 超市必買
 
 {{video1}}
 
-[峇里島大型超市地圖](/map/supermarket/)
+[峇里島大型超市地圖](/zh-hk/map/supermarket/)
 
 {{block:klook}}
 

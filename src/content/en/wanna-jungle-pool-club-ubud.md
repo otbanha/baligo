@@ -75,7 +75,7 @@ Next time you're in Ubud, don't forget to add this hidden jungle terrace pool to
 
 ## More to Explore
 
-### Wanna Gangga Pool & Bar (📍Map: [Immerse in Scenic Beauty](/map/ubud/))
+### Wanna Gangga Pool & Bar (📍Map: [Immerse in Scenic Beauty](/en/map/ubud/))
 
 https://www.instagram.com/reel/DeLlvuToBPO/?utm_source=ig_web_copy_link&cplk=NTc4MTIwNjQ2YQ==
 
@@ -85,7 +85,7 @@ It perfectly continues the group's signature design aesthetic, boasting majestic
 
 > [Day Pass](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1497403&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F240545-wanna-gangga-pool-bar-pass%2F)
 
-### Wanna Valley Pool & Bar (📍Map: [Immerse in Scenic Beauty](/map/ubud/))
+### Wanna Valley Pool & Bar (📍Map: [Immerse in Scenic Beauty](/en/map/ubud/))
 
 https://www.instagram.com/p/Dd0pIetsN2S/?utm_source=ig_web_copy_link
 

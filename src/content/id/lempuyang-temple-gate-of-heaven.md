@@ -29,7 +29,7 @@ _srcHash: c7a7e507a4af807c3d5583d14f2a2317
 
 Artikel ini jawab: Daftar biaya asli (termasuk biaya tersembunyi), cara naik ke enam pura secara lengkap, waktu paling worth it, perbandingan tiga opsi transportasi yang realistis, dan pertanyaan 'siapa sih yang sebaiknya gak usah datang?'. Urusin semua ini sebelum berangkat, perjalananmu ke Sky Gate bakal bebas drama.
 
-👉 Cek posisi Sky Gate di [peta lengkap Bali](/map/) dan spot-spot di sekitarnya dalam satu tampilan.
+👉 Cek posisi Sky Gate di [peta lengkap Bali](/id/map/) dan spot-spot di sekitarnya dalam satu tampilan.
 
 ## Foto Bayangan Itu, Sebenarnya Dibikin Gimana Sih?
 
@@ -77,7 +77,7 @@ Ketinggian 600m terasa 4–6°C lebih sejuk daripada Kuta atau pusat kota Ubud. 
 | Ubud | sekitar 1,5–2 jam | Lewat jalan pegunungan ke timur melewati Klungkung |
 | Amed | sekitar 45 menit | Paling dekat, pilihan utama buat yang nginep di timur |
 
-👉 [Peta dan Ikhtisar Tempat Wisata Bali Timur](/map/ubud/) ｜ [Paket Tur Sehari dari Ubud ke Bali Timur](/id/blog/bali-east-tour-guide/)
+👉 [Peta dan Ikhtisar Tempat Wisata Bali Timur](/id/map/ubud/) ｜ [Paket Tur Sehari dari Ubud ke Bali Timur](/id/blog/bali-east-tour-guide/)
 
 ![地理位置——在峇里島的哪裡？離你住的地方多遠？](https://images.gobaligo.id/images/2026-05/1779103229342-_2026-05-18_18.20.11.png)
 
@@ -362,7 +362,7 @@ Kalau mau atur jadwal sendiri dan fleksibel soal waktu, coba tanya [driver lokal
 
 **Lanjut Rencanain Liburan ke Bali:**
 
-- 📍 [Peta Lengkap Tempat Wisata Bali](/map/) — Lihat semua spot di timur, selatan, dan Ubud dalam satu tampilan
+- 📍 [Peta Lengkap Tempat Wisata Bali](/id/map/) — Lihat semua spot di timur, selatan, dan Ubud dalam satu tampilan
 - 🗺️ [Panduan Lengkap Tur Timur Bali Sehari](/id/blog/bali-east-tour-guide/) — Rute seru: Gerbang Surga + Tirta Gangga + Amed
 - 💱 [Tips Aman Tukar Uang di Bali](/id/blog/bali-currency-exchange-guide/) — Siapin cash dulu sebelum ke timur
 - 🚗 [Panduan Lengkap Sewa Mobil di Bali](/id/blog/bali-private-car-hire-guide/) — Semua soal biaya sopir dan rencana perjalanan beres

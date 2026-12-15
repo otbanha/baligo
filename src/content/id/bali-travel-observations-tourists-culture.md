@@ -116,7 +116,7 @@ Ada juga yang bilang kalau tukar uang bisa kena tipu. Menurutku, pas traveling k
 
 {{block:換匯}}
 
-> [Peta tempat tukar uang & ATM di Bali](/map/)
+> [Peta tempat tukar uang & ATM di Bali](/id/map/)
 
 ## Senyum Lokal dan Sedikit Perhatian dari Kita
 

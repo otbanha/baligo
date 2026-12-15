@@ -159,7 +159,7 @@ Duduk santai di bean bag pantai, pesan minuman favorit, lihat langit perlahan be
 
 Kalau kamu pertama kali ke Bali, saran aku sih sisihin setidaknya satu sore buat Seminyak. Mungkin cuma makan malam sederhana atau segelas cocktail, tapi bisa jadi momen paling berkesan sepanjang perjalanan.
 
-Lokasi lengkapnya cek di sini: [Peta Panduan Seminyak](https://gobaligo.id/map/seminyak/)
+Lokasi lengkapnya cek di sini: [Peta Panduan Seminyak](https://gobaligo.id/id/map/seminyak/)
 
 > Referensi cepat: [【Rekomendasi Kuliner Seminyak】Peta Restoran Seminyak: 50 Kafe Hits, Makan Malam Romantis di Pantai & Jajanan Lokal Wajib Coba](https://gobaligo.id/id/blog/seminyak-restaurants-food-guide/)
 

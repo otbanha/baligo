@@ -318,8 +318,8 @@ This arrangement balances cultural experiences, shopping, dining, and relaxation
 
 ![](https://images.gobaligo.id/vocus/vocus_f2221d446da58c692559cd133adbacab.png)
 
-[Denpasar Travel Map](/map/denpasar/)
+[Denpasar Travel Map](/en/map/denpasar/)
 
-All the above attractions are already collected in the 'Denpasar Travel Map.' Click [here](/map/denpasar/) to save it to your phone!
+All the above attractions are already collected in the 'Denpasar Travel Map.' Click [here](/en/map/denpasar/) to save it to your phone!
 
 {{block:親子}}

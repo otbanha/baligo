@@ -180,24 +180,24 @@ Check here: [8 Essential Apps for Traveling to Indonesia/Bali](/en/blog/bali-tra
 
 After years of curation and continuous updates, you can save these to your phone for quick reference without internet:
 
-- [Kuta Guide Map](/map/kuta/)
-- [Seminyak Guide Map](/map/seminyak/)
-- [Canggu Guide Map](/map/canggu/)
-- [Nuanu Creative City Guide Map](/map/nuanu/)
-- [Ubud Guide Map](/map/ubud/)
-- [Jimbaran Guide Map](/map/jimbaran/)
-- [Uluwatu Guide Map](/map/uluwatu/)
-- [Nusa Dua Guide Map](/map/nusa-dua/)
-- [Sanur Guide Map](/map/sanur/)
-- [Amed/Tulamben Guide Map](/map/amed/)
-- [Lembongan/Ceningan Guide Map](/map/lembongan/)
-- [Nusa Penida Travel Guide Map](/map/nusa-penida/)
+- [Kuta Guide Map](/en/map/kuta/)
+- [Seminyak Guide Map](/en/map/seminyak/)
+- [Canggu Guide Map](/en/map/canggu/)
+- [Nuanu Creative City Guide Map](/en/map/nuanu/)
+- [Ubud Guide Map](/en/map/ubud/)
+- [Jimbaran Guide Map](/en/map/jimbaran/)
+- [Uluwatu Guide Map](/en/map/uluwatu/)
+- [Nusa Dua Guide Map](/en/map/nusa-dua/)
+- [Sanur Guide Map](/en/map/sanur/)
+- [Amed/Tulamben Guide Map](/en/map/amed/)
+- [Lembongan/Ceningan Guide Map](/en/map/lembongan/)
+- [Nusa Penida Travel Guide Map](/en/map/nusa-penida/)
 
 ## Must-Buy at Supermarkets
 
 {{video1}}
 
-[Bali Supermarket Map](/map/supermarket/)
+[Bali Supermarket Map](/en/map/supermarket/)
 
 {{block:klook}}
 

@@ -66,7 +66,7 @@ Kalau mau turun ke air, hati-hati ya. Daerah ini sering ada ombak dan arus, ngga
 
 ## Ada apa aja di sekitar Pantai Berawa?
 
-Ciri khas Berawa itu banyak beach club gede, plus restoran, supermarket, dan tempat olahraga juga dekat-dekat sini. Kalau mau lihat semua tempat makan di area ini sekaligus, buka aja [peta restoran Canggu](https://gobaligo.id/map/canggu/) di situs kami.
+Ciri khas Berawa itu banyak beach club gede, plus restoran, supermarket, dan tempat olahraga juga dekat-dekat sini. Kalau mau lihat semua tempat makan di area ini sekaligus, buka aja [peta restoran Canggu](https://gobaligo.id/id/map/canggu/) di situs kami.
 
 ### Beach Club
 

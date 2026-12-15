@@ -1,0 +1,333 @@
+---
+import BaseHead from '../BaseHead.astro';
+import Header from '../Header.astro';
+import TopStrip from '../TopStrip.astro';
+import Footer from '../Footer.astro';
+import { areaMaps as rawAreaMaps, thematicMaps as rawThematicMaps } from '../../data/maps';
+import { type MapLang, mapPrefix, mapUI, fmt, localizeMap, localizedBlogUrl, mapHreflangs, MAP_HTML_LANG } from '../../data/mapsI18n';
+
+interface Props { lang: MapLang; }
+const { lang } = Astro.props;
+const t = mapUI(lang);
+const P = mapPrefix(lang);
+const areaMaps = rawAreaMaps.map(m => localizeMap(m, lang));
+const thematicMaps = rawThematicMaps.map(m => localizeMap(m, lang));
+
+const areaLinkOverrides: Record<string, string> = {
+  uluwatu: '/blog/uluwatu-guide/',
+  seminyak: '/blog/seminyak-guide/',
+  sanur: '/blog/sanur-guide/',
+  kuta: '/blog/kuta-guide/',
+  canggu: '/blog/canggu-guide/',
+  nuanu: '/blog/nuanu-creative-city-luna-guide/',
+  ubud: '/blog/ubud-guide/',
+  jimbaran: '/blog/jimbaran-guide/',
+  'nusa-dua': '/blog/nusa-dua-guide/',
+  amed: '/blog/amed-tulamben-diving-guide/',
+  'nusa-penida': '/blog/nusa-penida-guide/',
+  lembongan: '/blog/nusa-lembongan-ceningan-guide/',
+  denpasar: '/blog/denpasar-culture-guide/',
+};
+
+const extraThematicLinks = [
+  { href: localizedBlogUrl(lang, '/blog/seminyak-work-cafe/'), emoji: '☕', name: t.workCafeSeminyak, description: t.workCafeSeminyakDesc },
+  { href: localizedBlogUrl(lang, '/blog/sanur-work-cafe/'), emoji: '💻', name: t.workCafeSanur, description: t.workCafeSanurDesc },
+];
+
+// 主題地圖 = 資料檔主題地圖 + 寫死的 Gojek 費用查詢 + 額外連結
+const thematicCount = thematicMaps.length + 1 + extraThematicLinks.length;
+const totalCount = areaMaps.length + thematicCount;
+
+const title = fmt(t.indexTitle, { total: totalCount });
+const description = fmt(t.indexDesc, { area: areaMaps.length, theme: thematicCount });
+
+const siteUrl = 'https://gobaligo.id';
+const homeUrl = `${siteUrl}${P}/blog/`;
+const indexSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": t.indexH1,
+      "description": description,
+      "url": `${siteUrl}${P}/map/`,
+      "inLanguage": MAP_HTML_LANG[lang],
+      "about": { "@type": "TouristDestination", "name": t.bali, "addressCountry": "ID" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": t.home, "item": lang === 'zh-tw' ? `${siteUrl}/` : homeUrl },
+        { "@type": "ListItem", "position": 2, "name": t.mapsHub, "item": `${siteUrl}${P}/map/` }
+      ]
+    }
+  ]
+};
+---
+
+<html lang={MAP_HTML_LANG[lang]}>
+<head>
+  <BaseHead title={title} description={description} hreflangs={mapHreflangs('map/')} />
+  <meta name="robots" content="index, follow" />
+  <script type="application/ld+json" set:html={JSON.stringify(indexSchema)} />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #f7f5f2;
+      font-family: -apple-system, BlinkMacSystemFont, 'Noto Sans TC', sans-serif;
+      min-height: 100dvh;
+    }
+
+    .page-hero {
+      display: block;
+      width: 100%;
+      line-height: 0;
+    }
+
+    .page-hero img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .map-intro {
+      padding: 18px 16px 4px;
+    }
+
+    .map-intro h1 {
+      font-size: clamp(1.25rem, 4.5vw, 1.6rem);
+      color: #1a1a1a;
+      line-height: 1.3;
+      margin: 0 0 6px;
+    }
+
+    .map-intro p {
+      font-size: 13px;
+      line-height: 1.7;
+      color: #666;
+      margin: 0;
+    }
+
+    .section-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: #888;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 20px 16px 10px;
+    }
+
+    .map-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      padding: 0 16px 16px;
+    }
+
+    .map-card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 16px 14px;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: transform 0.15s, box-shadow 0.15s;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .map-card:active {
+      transform: scale(0.97);
+      box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+    }
+
+    .map-card .emoji {
+      font-size: 28px;
+      line-height: 1;
+    }
+
+    .map-card .name {
+      font-size: 15px;
+      font-weight: 700;
+      color: #1a1a1a;
+      line-height: 1.3;
+    }
+
+    .map-card .desc {
+      font-size: 12px;
+      color: #777;
+      line-height: 1.4;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .map-card-thematic {
+      grid-column: 1 / -1;
+      flex-direction: row;
+      align-items: center;
+      gap: 14px;
+      background: linear-gradient(135deg, #fff9f0, #fff);
+      border: 1.5px solid #f0c87a;
+    }
+
+    .map-card-thematic .emoji {
+      font-size: 36px;
+      flex-shrink: 0;
+    }
+
+    .map-card-thematic .text { flex: 1; }
+
+    .arrow {
+      color: #ccc;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 640px) {
+      .map-grid-thematic {
+        grid-template-columns: 1fr 1fr 1fr;
+      }
+      .map-grid-thematic .map-card-thematic {
+        grid-column: auto;
+      }
+    }
+
+    .footer-wrap {
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    .fav-entry {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: #fff;
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin: 12px 16px 0;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .fav-entry .icon { font-size: 24px; flex-shrink: 0; }
+
+    .fav-entry .text { flex: 1; }
+
+    .fav-entry .title {
+      font-size: 15px;
+      font-weight: 700;
+      color: #1a1a1a;
+    }
+
+    .fav-entry .sub {
+      font-size: 12px;
+      color: #999;
+      margin-top: 1px;
+    }
+
+    .fav-entry .arr { color: #ccc; font-size: 16px; }
+  </style>
+</head>
+
+<body>
+  <Header lang={lang} basePath="map" />
+  <TopStrip lang={lang ?? 'zh-tw'} />
+
+  <div class="page-hero">
+    <img src="https://images.gobaligo.id/images/2026-05/1777980867427-maps2.png" alt={t.heroAlt} width="1512" height="630" />
+  </div>
+
+  <!-- 這頁原本整頁沒有任何 <h1>：主題只靠上面那張 hero 圖傳達，搜尋引擎讀不到
+       （2026-11 全站稽核查到 /map/ 與 /atlas/ 都缺 h1）。補一個可見的標題。 -->
+  <header class="map-intro">
+    <h1>{t.indexH1}</h1>
+    <p>{description}</p>
+  </header>
+
+  <a href={`${P}/map/favorites/`} class="fav-entry">
+    <span class="icon">❤️</span>
+    <div class="text">
+      <div class="title">{t.favTitle}</div>
+      <div class="sub" id="fav-count-index">{t.favSub}</div>
+    </div>
+    <span class="arr">›</span>
+  </a>
+
+  <a href={`${P}/map/itinerary/`} class="fav-entry" style="border-left: 3px solid #2d8653;">
+    <span class="icon">📋</span>
+    <div class="text">
+      <div class="title">{t.itinTitle}</div>
+      <div class="sub" id="itin-count-index">{t.itinSub}</div>
+    </div>
+    <span class="arr">›</span>
+  </a>
+
+  <div class="section-label">{t.sectionArea}</div>
+
+  <div class="map-grid">
+    {areaMaps.map(area => (
+      <a href={areaLinkOverrides[area.slug] ? localizedBlogUrl(lang, areaLinkOverrides[area.slug]) : `${P}/map/${area.slug}/`} class="map-card">
+        <span class="emoji">{area.emoji}</span>
+        <span class="name">{area.name}</span>
+        <span class="desc">{area.description}</span>
+      </a>
+    ))}
+  </div>
+
+  <div class="section-label">{t.sectionTheme}</div>
+
+  <div class="map-grid map-grid-thematic" style="padding-bottom: 32px;">
+    <a href={`${P}/map/gojek-fare/`} class="map-card map-card-thematic" style="background: linear-gradient(135deg, #f0fff6, #fff); border-color: #00b14f;">
+      <span class="emoji">🚗</span>
+      <div class="text">
+        <div class="name">{t.gojekName}</div>
+        <div class="desc">{t.gojekDesc}</div>
+      </div>
+      <span class="arrow">›</span>
+    </a>
+    {thematicMaps.map(area => (
+      <a href={`${P}/map/${area.slug}/`} class="map-card map-card-thematic">
+        <span class="emoji">{area.emoji}</span>
+        <div class="text">
+          <div class="name">{area.name}</div>
+          <div class="desc">{area.description}</div>
+        </div>
+        <span class="arrow">›</span>
+      </a>
+    ))}
+    {extraThematicLinks.map(item => (
+      <a href={item.href} class="map-card map-card-thematic">
+        <span class="emoji">{item.emoji}</span>
+        <div class="text">
+          <div class="name">{item.name}</div>
+          <div class="desc">{item.description}</div>
+        </div>
+        <span class="arrow">›</span>
+      </a>
+    ))}
+  </div>
+
+  <div class="footer-wrap">
+    <Footer lang={lang} />
+  </div>
+
+  <script define:vars={{ favCountTpl: t.favCount, itinCountTpl: t.itinCount }}>
+    try {
+      const count = Object.keys(JSON.parse(localStorage.getItem('map_favs') || '{}')).length;
+      const el = document.getElementById('fav-count-index');
+      if (el && count > 0) el.textContent = favCountTpl.replace('{n}', count);
+    } catch {}
+    try {
+      const count = (JSON.parse(localStorage.getItem('map_itinerary') || '[]')).length;
+      const el = document.getElementById('itin-count-index');
+      if (el && count > 0) el.textContent = itinCountTpl.replace('{n}', count);
+    } catch {}
+  </script>
+</body>
+</html>

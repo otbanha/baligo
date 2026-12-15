@@ -985,11 +985,11 @@ https://www.instagram.com/reel/DgFICOzhUmA/?utm_source=ig_web_copy_link&lqvp=MzR
 
 ## 位置地圖
 
-我哋已經將所有酒店/villa嘅位置標晒喺[呢張地圖](/map/sanur/)度，大家可以儲起佢㗎！
+我哋已經將所有酒店/villa嘅位置標晒喺[呢張地圖](/zh-hk/map/sanur/)度，大家可以儲起佢㗎！
 
 ![請看我們的「沙努爾家庭親子攻略地圖」](https://images.gobaligo.id/vocus/vocus_91e2cc2338270b8c6dacc10d6f57eaf1.png)
 
-[請睇我哋嘅「沙努爾家庭親子攻略地圖」](/map/sanur/)
+[請睇我哋嘅「沙努爾家庭親子攻略地圖」](/zh-hk/map/sanur/)
 
 無論你想搵豪華度假、家庭旅遊定係經濟實惠嘅住宿選擇，沙努爾都可以滿足你嘅需求。由高檔嘅五行住宿到溫馨嘅精巧民宿，呢度嘅多元化選擇保證每位旅客都搵到理想嘅住宿，享受峇里島嘅陽光同美景。
 

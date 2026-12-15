@@ -202,7 +202,7 @@ We kicked off the day at The Avocado Factory, a breakfast spot focused on health
 **Gigi Susu – Trendy Coffee & Bakery**
 Next, we hit up the trendy café Gigi Susu, famous for its specialty bread and coffee. The stylish interior made for great photo ops, and the smooth, aromatic coffee paired perfectly with freshly baked local bread—a real treat.
 
-> For more, check out over 50 Canggu restaurant recommendations from travelers: [Canggu Guide Map](/map/canggu/)
+> For more, check out over 50 Canggu restaurant recommendations from travelers: [Canggu Guide Map](/en/map/canggu/)
 
 ![第四天行程（長谷區Chill一日遊）：](https://images.gobaligo.id/vocus/vocus_e7a6051d70eb94791ccd07270bdcf2e8.png)
 

@@ -401,7 +401,7 @@ Hotel apartemen bintang empat yang pas banget buat liburan pantai tapi tetap dek
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1BYgJ-BGp8_un1OjN2-zrpxIJm4E3SwM&ehbc=2E312F&noprof=1" width="640" height="480"></iframe>
 
-Cek juga "[Peta Panduan Canggu](/map/canggu/)"
+Cek juga "[Peta Panduan Canggu](/id/map/canggu/)"
 
 ## Pasti kamu juga mau lihat:
 

@@ -315,8 +315,8 @@ Meiso 係印尼好出名嘅連鎖按摩品牌，以平價、舒服同環境乾�
 
 ![](https://images.gobaligo.id/vocus/vocus_f2221d446da58c692559cd133adbacab.png)
 
-[登巴薩攻略地圖](/map/denpasar/)
+[登巴薩攻略地圖](/zh-hk/map/denpasar/)
 
-以上嘅景點位置都已經收集喺「登巴薩攻略地圖」，撳[呢度](/map/denpasar/)儲存落你嘅手機啦！
+以上嘅景點位置都已經收集喺「登巴薩攻略地圖」，撳[呢度](/zh-hk/map/denpasar/)儲存落你嘅手機啦！
 
 {{block:親子}}

@@ -41,7 +41,7 @@ https://youtu.be/2rvFv04KpAA
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&ehbc=2E312F" width="640" height="480"></iframe>
 
-Bisa disimpan/ditandai [Peta Panduan Jimbaran](/map/jimbaran/)
+Bisa disimpan/ditandai [Peta Panduan Jimbaran](/id/map/jimbaran/)
 
 ## Pantai Cantik di Jimbaran (👉🏼Peta: [Tempat Wajib Kunjungi di Jimbaran](https://www.google.com/maps/d/u/0/edit?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&usp=sharing))
 
@@ -215,7 +215,7 @@ Layanan ini langsung diantar ke depan hotel atau villa tempat kamu nginep, ada s
 
 https://youtu.be/HKMalFa6zMw
 
-## Semua 30 spot yang kami kumpulkan bisa dilihat di 「[Peta Panduan Jimbaran](/map/jimbaran/)」
+## Semua 30 spot yang kami kumpulkan bisa dilihat di 「[Peta Panduan Jimbaran](/id/map/jimbaran/)」
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&ehbc=2E312F" width="640" height="480"></iframe>
 

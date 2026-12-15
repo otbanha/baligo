@@ -49,7 +49,7 @@ Artikel ini udah ngumpulin **"Panduan Peta 30+ Supermarket Besar di Bali"** dan 
 
 ## 🗺️ Klik langsung tahu posisi! Cara pakai Peta Interaktif 30+ Supermarket Besar di Bali?
 
-Macet di Bali parah banget, biar nggak muter-muter, saran pakai [Peta Supermarket Besar Bali GoBaliGo](/map/supermarket/). Tools ini udah ngumpulin lebih dari 30 supermarket besar ikonik di seluruh pulau.
+Macet di Bali parah banget, biar nggak muter-muter, saran pakai [Peta Supermarket Besar Bali GoBaliGo](/id/map/supermarket/). Tools ini udah ngumpulin lebih dari 30 supermarket besar ikonik di seluruh pulau.
 
 ### 💡 Fungsi inti: Tombol "Lokasi Saya" di pojok kiri atas
 
@@ -118,6 +118,6 @@ Kalau mampir ke supermarket besar (misalnya Bintang Supermarket), biasanya ada j
 
 **【Penting! Bawa Tas Belanja Sendiri】** Demi menjaga lingkungan, supermarket dan toko-toko di Bali **sudah tidak menyediakan kantong plastik**. Jadi sebelum jalan-jalan, jangan lupa bawa tas belanja sendiri ya!
 
-Pas liburan ke Bali nanti, jangan lupa mampir dulu ke [GoBaliGo Panduan Peta Supermarket](/map/supermarket/) buat cari supermarket terdekat. Langsung borong semua kebutuhan dan oleh-oleh, bawa pulang ke hotel!
+Pas liburan ke Bali nanti, jangan lupa mampir dulu ke [GoBaliGo Panduan Peta Supermarket](/id/map/supermarket/) buat cari supermarket terdekat. Langsung borong semua kebutuhan dan oleh-oleh, bawa pulang ke hotel!
 
 {{block:住宿}}

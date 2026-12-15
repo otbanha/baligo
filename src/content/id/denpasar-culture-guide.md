@@ -192,9 +192,9 @@ Sebagai ibu kota budaya Bali, Denpasar punya warisan sejarah yang kaya dan suasa
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1qf8jdykPPjEIcpg0_e62iM58ye_8dK4&ehbc=2E312F&noprof=1" width="640" height="480"></iframe>
 
-[Peta Panduan Denpasar](/map/denpasar/)
+[Peta Panduan Denpasar](/id/map/denpasar/)
 
-Semua spot di atas udah dikumpulin di "Peta Panduan Denpasar", klik [di sini](/map/denpasar/) buat simpan ke HP kamu ya!
+Semua spot di atas udah dikumpulin di "Peta Panduan Denpasar", klik [di sini](/id/map/denpasar/) buat simpan ke HP kamu ya!
 
 [Tur Malam Warisan Budaya & Jajanan Kaki Lima Denpasar](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1256541&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F197385-denpasar-heritage-street-food-evening-tour%2F)
 

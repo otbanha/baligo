@@ -139,7 +139,7 @@ This is a private sanctuary designed for couples who value privacy and comfort. 
 
 These room types still maintain the cave-style aesthetic, but are primarily rooms rather than standalone villas. They come equipped with a smart TV, Netflix, refrigerator, coffee/tea set, and hairdryer. The rooms are clean, bright, and feature comfortable beds. Some room options offer lagoon or pool views. Each room receives daily cleaning service, and the overall ambiance is consistent and elegant, suitable for guests with different budgets.
 
-## 📍 Location & Surroundings (Refer to the [Canggu Guide Map](/map/canggu/) for location)
+## 📍 Location & Surroundings (Refer to the [Canggu Guide Map](/en/map/canggu/) for location)
 
 La Mewali is located on **Jl. Raya Canggu**, not far from the liveliest part of Canggu, but cleverly set back from the main traffic flow, making the overall atmosphere much quieter than you might expect.
 

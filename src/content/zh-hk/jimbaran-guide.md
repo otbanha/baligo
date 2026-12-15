@@ -36,7 +36,7 @@ https://youtu.be/2rvFv04KpAA
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&ehbc=2E312F" width="640" height="480"></iframe>
 
-可以定位/保存嘅[金巴蘭攻略地圖](/map/jimbaran/)
+可以定位/保存嘅[金巴蘭攻略地圖](/zh-hk/map/jimbaran/)
 
 ## 金巴蘭嘅美麗海灘 （👉🏼地圖：[金巴蘭必訪景點](https://www.google.com/maps/d/u/0/edit?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&usp=sharing)）
 
@@ -210,7 +210,7 @@ Wanaku 中式料理，餐廳氣氛溫馨，靈感嚟自中國居家美食，點�
 
 https://youtu.be/HKMalFa6zMw
 
-## 我哋收集晒嘅30個景點，請睇「[金巴蘭攻略地圖](/map/jimbaran/)」
+## 我哋收集晒嘅30個景點，請睇「[金巴蘭攻略地圖](/zh-hk/map/jimbaran/)」
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&ehbc=2E312F" width="640" height="480"></iframe>
 

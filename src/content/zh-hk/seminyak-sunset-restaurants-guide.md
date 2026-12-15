@@ -156,7 +156,7 @@ _srcHash: 8a97a2c284737e5d3dd258d98d69bffa
 
 如果你第一次嚟峇里島，我會建議至少安排一個黃昏留畀水明漾。可能只係簡單嘅一餐晚飯、一杯雞尾酒，但好大機會成為成趟旅程最難忘嘅回憶。
 
-詳細位置可以參考我哋整理嘅：[水明漾攻略地圖](https://gobaligo.id/map/seminyak/)
+詳細位置可以參考我哋整理嘅：[水明漾攻略地圖](https://gobaligo.id/zh-hk/map/seminyak/)
 
 > 快速參考：[【水明漾美食推薦】Seminyak 餐廳地圖：精選 50 間必食網美咖啡廳、海濱浪漫晚餐同地道小食](https://gobaligo.id/zh-hk/blog/seminyak-restaurants-food-guide/)
 

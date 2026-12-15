@@ -66,7 +66,7 @@ If you want to get in the water, be aware that this area often has waves and cur
 
 ## What’s Around Berawa Beach?
 
-Berawa is known for its concentration of large beach clubs, with restaurants, supermarkets, and sports venues nearby. To see all the shops in the area at once, check out the [Canggu Food & Restaurant Map](https://gobaligo.id/map/canggu/) on the site.
+Berawa is known for its concentration of large beach clubs, with restaurants, supermarkets, and sports venues nearby. To see all the shops in the area at once, check out the [Canggu Food & Restaurant Map](https://gobaligo.id/en/map/canggu/) on the site.
 
 ### Beach Clubs
 

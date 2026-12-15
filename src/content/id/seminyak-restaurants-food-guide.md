@@ -187,7 +187,7 @@ Kamu bisa puas nikmatin kreasi chef kayak Aburi Salmon, Yakiton (pork skewer), d
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1il-sYTIMNMSVrVWqSnUPgdlsbCfMPP0&ehbc=2E312F" width="640" height="480"></iframe>
 
-Selain restoran yang udah kita bahas di atas, kita juga udah ngumpulin 50+ restoran hits di peta khusus yang kita buat, yaitu [Peta Panduan Seminyak](/map/seminyak/). Mulai dari jajanan lokal, restoran dengan pemandangan laut, sampai kafe-kafe kekinian, semuanya ada! Langsung aja klik dan simpan peta ini biar kamu gak kelewatan satu pun tempat makan wajib coba.
+Selain restoran yang udah kita bahas di atas, kita juga udah ngumpulin 50+ restoran hits di peta khusus yang kita buat, yaitu [Peta Panduan Seminyak](/id/map/seminyak/). Mulai dari jajanan lokal, restoran dengan pemandangan laut, sampai kafe-kafe kekinian, semuanya ada! Langsung aja klik dan simpan peta ini biar kamu gak kelewatan satu pun tempat makan wajib coba.
 
 {{block:smk}}
 

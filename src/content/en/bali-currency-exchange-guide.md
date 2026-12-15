@@ -98,7 +98,7 @@ Authorized Money Changers display a green shield-shaped PVA Berizin (full name: 
 
 In 2026, the Bali Provincial Government, together with Bank Indonesia (BI) and the Bali Tourism Board, launched an official verification platform to combat the long-standing issue of black-market exchange scams targeting tourists through digital means.
 
-You can quickly find all certified, legal, and safe money changers on this map: -> [Bali Legal Money Changer Collection](/map/money-changer/)
+You can quickly find all certified, legal, and safe money changers on this map: -> [Bali Legal Money Changer Collection](/en/map/money-changer/)
 
 ***
 
@@ -142,7 +142,7 @@ Avoid exchanging money at the airport, as rates are typically poor.
 - Check Google reviews—choose places with high ratings and plenty of reviews.
 - Avoid shops offering rates that seem too good to be true—they're 100% scams.
 - **No commission** is another sign of a legitimate operator. Before exchanging, ask "Any commission?" If they say yes, move on.
-- Our thematic map lists 'Authorized Money Changers' licensed by Bank Indonesia. Check it out [here](/map/money-changer/).
+- Our thematic map lists 'Authorized Money Changers' licensed by Bank Indonesia. Check it out [here](/en/map/money-changer/).
 
 ## **5. What should you watch out for when exchanging money?**
 

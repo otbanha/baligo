@@ -93,7 +93,7 @@ _srcHash: 88496e2b0e04e204a40154253fbbc6f5
 
 2026年峇里島省政府（Bali Provincial Government）聯同印尼中央銀行（Bank Indonesia, BI）同埋峇里島旅遊局一齊推出一個官方查驗平台，透過數碼化手段打擊長年困擾遊客嘅黑市兌換商詐騙問題。
 
-可以喺呢個地圖快速搵到被認證、合法、安全嘅所有換匯所：-> [峇里島合法換匯所收集](/map/money-changer/)
+可以喺呢個地圖快速搵到被認證、合法、安全嘅所有換匯所：-> [峇里島合法換匯所收集](/zh-hk/map/money-changer/)
 
 ***
 
@@ -137,7 +137,7 @@ https://youtu.be/KPGb6MmwfZw
 - 睇Google評價，揀評價高同多評論嘅舖頭。
 - 避免揀匯率超優惠嘅舖頭，因為100%係黑店。
 - **唔收手續費（no commission）**，呢個都係辨別正規業者嘅方法之一。換錢前先問一句 "Any commission?" 如果對方話有，建議轉第二間。
-- 我哋嘅主題地圖列出經 **印尼中央銀行（Bank Indonesia）** 發牌嘅「授權外幣兌換商（Authorized Money Changers）」，請睇[呢度](/map/money-changer/)。
+- 我哋嘅主題地圖列出經 **印尼中央銀行（Bank Indonesia）** 發牌嘅「授權外幣兌換商（Authorized Money Changers）」，請睇[呢度](/zh-hk/map/money-changer/)。
 
 ## **5. 換錢嗰陣要注意啲咩？**
 

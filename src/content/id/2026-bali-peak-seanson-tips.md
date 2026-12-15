@@ -137,7 +137,7 @@ Saat musim ramai, turis berdatangan dan bisnis nakal ikut merajalela. Aku rangku
 
 **1. Tempat Penukaran Uang Nakal** Kalau lihat papan 'No Commission', 'Best Rate', atau kurs yang terlalu bagus di tempat penukaran uang di gang-gang kecil, **90% itu tempat nakal**. Modus klasiknya, pas ngitung uang mereka pakai trik sulap buat ngurangin 500 ribu atau 1 juta rupiah.
 
-✅ **Hanya ke PT. Central Kuta Money Changer, BMC, Dirgahayu Valuta Prima yang resmi** — mereka punya izin usaha resmi dan tersebar di semua kawasan wisata. Di website kami ada [peta tempat penukaran uang resmi](/map/money-changer/) yang bisa kamu lihat.
+✅ **Hanya ke PT. Central Kuta Money Changer, BMC, Dirgahayu Valuta Prima yang resmi** — mereka punya izin usaha resmi dan tersebar di semua kawasan wisata. Di website kami ada [peta tempat penukaran uang resmi](/id/map/money-changer/) yang bisa kamu lihat.
 
 > Referensi cepat: [《Panduan Lengkap Penukaran Uang & Manajemen Keuangan di Bali》](/id/blog/bali-currency-exchange-guide/)
 

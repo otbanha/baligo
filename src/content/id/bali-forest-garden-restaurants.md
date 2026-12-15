@@ -138,7 +138,7 @@ FERRO Grill Restaurant & Bar buka sampai tengah malam, pas buat nikmatin steak d
 - [Panduan Zona Ubud](https://gobaligo.id/id/blog/ubud-guide/)
 - [Panduan Zona Canggu](https://gobaligo.id/id/blog/canggu-guide/)
 - [Panduan Zona Seminyak](https://gobaligo.id/id/blog/seminyak-guide/)
-- Peta Pusat: [Peta Tematik Bali](/map/)
+- Peta Pusat: [Peta Tematik Bali](/id/map/)
 - Mau nginep di area ini? Cek [Rekomendasi Akomodasi Bali](/id/blog/category/%E4%BD%8F%E5%AE%BF%E6%8E%A8%E8%96%A6/)
 - Wajib baca sebelum trip: [Panduan Lengkap Bali](/id/blog/bali-ultimate-guide-2026/)
 

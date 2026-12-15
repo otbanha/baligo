@@ -130,7 +130,7 @@ https://youtu.be/lIV-T2jYhVk
 
 **1. 換錢黑店** 見到「No Commission」「Best Rate」招牌、匯率好到唔合理嘅小巷找換店，**九成係黑店**。經典手法就係數錢時用掩眼法少畀你 50 萬、100 萬印尼盾。
 
-✅ **只去合法嘅 PT. Central Kuta Money Changer、BMC、Dirgahayu Valuta Prima**，呢啲有正式營業牌照，遍佈各觀光區。我哋網站上有[合法找換店地圖](/map/money-changer/)可以參考。
+✅ **只去合法嘅 PT. Central Kuta Money Changer、BMC、Dirgahayu Valuta Prima**，呢啲有正式營業牌照，遍佈各觀光區。我哋網站上有[合法找換店地圖](/zh-hk/map/money-changer/)可以參考。
 
 > 快速參考: [《峇里島換匯與錢銀管理終極懶人包》](/zh-hk/blog/bali-currency-exchange-guide/)
 

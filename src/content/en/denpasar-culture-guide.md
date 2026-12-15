@@ -193,9 +193,9 @@ As Bali's cultural capital, Denpasar boasts a rich historical heritage and a vib
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1qf8jdykPPjEIcpg0_e62iM58ye_8dK4&ehbc=2E312F&noprof=1" width="640" height="480"></iframe>
 
-> [Denpasar Travel Map](/map/denpasar/)
+> [Denpasar Travel Map](/en/map/denpasar/)
 
-All the above attractions are collected in the "Denpasar Travel Map." Click [here](/map/denpasar/) to save it to your phone!
+All the above attractions are collected in the "Denpasar Travel Map." Click [here](/en/map/denpasar/) to save it to your phone!
 
 [Denpasar Heritage & Street Food Evening Tour](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1256541&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F197385-denpasar-heritage-street-food-evening-tour%2F)
 

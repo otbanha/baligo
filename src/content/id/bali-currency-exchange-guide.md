@@ -98,7 +98,7 @@ Di pintu kaca money changer resmi (Authorized Money Changer) biasanya ada stiker
 
 Tahun 2026, Pemerintah Provinsi Bali (Bali Provincial Government) bersama Bank Indonesia (BI) dan Dinas Pariwisata Bali meluncurkan platform verifikasi resmi. Lewat cara digital, mereka berusaha memberantas penipuan money changer ilegal yang sudah lama meresahkan wisatawan.
 
-Kamu bisa cari semua tempat penukaran uang yang tersertifikasi, legal, dan aman lewat peta di sini: -> [Kumpulan Money Changer Legal di Bali](/map/money-changer/)
+Kamu bisa cari semua tempat penukaran uang yang tersertifikasi, legal, dan aman lewat peta di sini: -> [Kumpulan Money Changer Legal di Bali](/id/map/money-changer/)
 
 ***
 
@@ -142,7 +142,7 @@ Hindari tukar uang di bandara, karena kursnya biasanya kurang bersahabat.
 - Cek review di Google, pilih yang ratingnya tinggi dan banyak ulasannya.
 - Hindari tempat yang nawarin kurs super murah, karena 100% itu tempat nakal.
 - **No commission (tanpa biaya)**, ini juga salah satu ciri penukaran resmi. Sebelum tukar, tanya dulu "Any commission?" Kalau jawabnya iya, mending cari tempat lain.
-- Peta tematik kami mencantumkan **Penukaran Valuta Asing Resmi (Authorized Money Changers)** yang memiliki izin dari **Bank Indonesia**. Cek di [sini](/map/money-changer/).
+- Peta tematik kami mencantumkan **Penukaran Valuta Asing Resmi (Authorized Money Changers)** yang memiliki izin dari **Bank Indonesia**. Cek di [sini](/id/map/money-changer/).
 
 ## **5. Apa yang perlu diperhatikan saat menukar uang?**
 
