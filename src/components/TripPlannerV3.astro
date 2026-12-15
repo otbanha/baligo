@@ -92,7 +92,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
           </div>
         </fieldset>
         <fieldset>
-          <legend>回程幾點起飛？</legend>
+          <legend>回程起飛時段</legend>
           <div class="tp3-chips">
             {flights.map(([v, l], i) => (
               <label class="tp3-chip"><input type="radio" name="departure" value={v} checked={i === 1} /><span>{l}</span></label>
