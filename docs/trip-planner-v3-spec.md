@@ -87,7 +87,7 @@
 ## 2026-12-05 站長補充
 
 - 步驟 1 加回舊版的「有特定想去的景點嗎？」（熱門快選＋各區景點＋ⓘ 預覽，`src/data/tripPlannerSpotPreview.ts`）。勾的景點排行程時優先決定當天去哪；排不進去的列在步驟 3 最上方，讓使用者選一天排進去。
-- 「加入附近景點」的後台：Atlas → 附近景點（`/admin/trip-spots/`，API `/api/trip-planner-spots`，KV `config:trip-planner-v3-spots`）。可新增景點（名稱、區域、實際位置、停留時間、時段、適合誰、攻略網址），也可隱藏內建景點。
+- 「新增附近景點」的後台：Atlas → 附近景點（`/admin/trip-spots/`，API `/api/trip-planner-spots`，KV `config:trip-planner-v3-spots`）。可新增景點（名稱、區域、實際位置、停留時間、時段、適合誰、攻略網址），也可隱藏內建景點。
 - 住宿推薦改成各區多個主題（飯店、Villa、平價、親子…）：`src/data/accommodationGuides.ts`，另依同行者加主題文（蜜月、親子、包棟）。
 - 前台地名只用網站的大區：庫塔、水明漾、長谷、烏布、東部、北部、金巴蘭、烏魯瓦圖、努沙杜瓦、沙努爾、藍夢島/金銀島、佩尼達島、科摩多島。22 個小區（`baliZones.ts`）只用來算車程，`label` 一律是大區名；小地名只寫在 `detail`，給後台選位置用。巴杜爾火山、巴杜爾湖顯示為「烏布」（站長 2026-12-05）。Bali Farm House（Bedugul 中部山區）也顯示為「烏布」，另有 `bedugul` 小區算車程（烏布出發約 1.5 小時）；「北部」只用在沿海。
 - 回程日一律排「伴手禮採買」（連 `/blog/bali-souvenirs-gift-guide/`）；上午班機排不下就排在前一天。
