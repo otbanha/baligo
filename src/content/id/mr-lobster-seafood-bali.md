@@ -21,7 +21,7 @@ originalUrl: 'https://vocus.cc/article/667ff433fd897800017b331e'
 lang: id
 _srcHash: 093779a4e89df7ced013b4b2ab86fa2f
 ---
-![探索峇里島的美味寶藏：龍蝦先生 Mr. Lobster 海鮮餐廳](https://images.gobaligo.id/vocus/vocus_3dc7be54d646651c0baffd85a2b0e7c2.jpg)
+![Menjelajahi hidden gem kuliner Bali: Mr. Lobster Seafood Restaurant](https://images.gobaligo.id/vocus/vocus_3dc7be54d646651c0baffd85a2b0e7c2.jpg)
 
 **Kesimpulan dulu ya**: Mr. Lobster dikelola oleh bos asal Taiwan, bisnis utamanya distributor seafood di Bali, jadi seafood di sini **lebih segar daripada Pantai Jimbaran** (langsung ditangkap dan dimasak), fokus pada masakan simpel (kukus, rebus, panggang, goreng) yang mempertahankan rasa alami. Menunya meliputi lobster, kepiting, udang mantis, ikan kerapu, dll. Cocok buat kamu yang pengin seafood segar tanpa kena markup harga turis.
 
@@ -49,19 +49,17 @@ Di Mr. Lobster Seafood Restaurant, selain nikmatin seafood segar, kamu juga bisa
 
 > Baca juga: [【Rekomendasi Blogger】Enam Kategori, Lebih dari 20 Pilihan Oleh-Oleh Bali: Pilihan Terbaik untuk Kenangan Berharga](/id/blog/bali-souvenirs-gift-guide/)
 
-###
-
 Kalau kamu lagi rencana ke Bali, Mr. Lobster Seafood Restaurant wajib banget masuk list. Di sini, kamu bakal dapet sensasi rasa seafood segar yang juara, dan nikmatin kelezatan di balik masakan simpel. Pas ke Bali lagi, jangan lupa mampir ke Mr. Lobster buat cobain hidangan seafood kelas satu!
 
 ## Mr Lobster Canggu (Buka Juli 2025, Lagi Renovasi Sekarang)
 
-![Mr Lobster Canggu 分店（2025/7開幕，目前整修中）](https://images.gobaligo.id/vocus/vocus_adc8f803a5987f7d3df34ca6da8de9cb.jpg)
+![Mr Lobster cabang Canggu (dibuka Juli 2025, sedang renovasi)](https://images.gobaligo.id/vocus/vocus_adc8f803a5987f7d3df34ca6da8de9cb.jpg)
 
 Lokasinya di selatan Canggu, dekat Café del Mar Beach Club. Alamat: Jl. Subak sari, tibubeneng, kec. Kuta utara, badung, Bali, 80361
 
 ## Mr Lobster South Bay (Buka September 2025)
 
-![Mr Lobster 南灣店（2025/9開幕）](https://images.gobaligo.id/vocus/vocus_2f5804e7062fa15e6aa013cbd08fcd74.png)
+![Mr Lobster cabang South Bay (dibuka September 2025)](https://images.gobaligo.id/vocus/vocus_2f5804e7062fa15e6aa013cbd08fcd74.png)
 
 Alamat: Jl. Pratama No.83, tanjung, Benoa, Kec. Kuta Sel., Kabupaten Badung, Bali 80361
 
@@ -74,7 +72,7 @@ Line: 082112341224
 Whatsapp: 082112341224
 Facebook: [Xu Binghui](https://www.facebook.com/hsu.dick.7)
 
-![許老闆的賴QRcode，敬請提前預約！](https://images.gobaligo.id/vocus/vocus_ccad95f653a0e70e8cd36b5e2c6cf845.jpg)
+![QR code Line Bos Xu, silakan reservasi dulu!](https://images.gobaligo.id/vocus/vocus_ccad95f653a0e70e8cd36b5e2c6cf845.jpg)
 
 QR code Line-nya Bos Xu, jangan lupa reservasi duluan ya!
 
