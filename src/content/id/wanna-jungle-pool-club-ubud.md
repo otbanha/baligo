@@ -74,7 +74,7 @@ Pas ke Ubud nanti, jangan lupa masukin kolam renang terasering yang tersembunyi 
 
 ## Juga Ada
 
-### Wanna Gangga Pool & Bar (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Wanna Gangga Pool & Bar (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 https://www.instagram.com/reel/DeLlvuToBPO/?utm_source=ig_web_copy_link&cplk=NTc4MTIwNjQ2YQ==
 
@@ -84,7 +84,7 @@ Tempat ini melanjutkan estetika desain khas grup tersebut, dengan pemandangan pe
 
 > [Pass Harian](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1497403&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F240545-wanna-gangga-pool-bar-pass%2F)
 
-### Wanna Valley Pool & Bar (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Wanna Valley Pool & Bar (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 https://www.instagram.com/p/Dd0pIetsN2S/?utm_source=ig_web_copy_link
 

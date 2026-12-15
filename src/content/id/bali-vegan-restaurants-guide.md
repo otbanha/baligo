@@ -101,6 +101,6 @@ Restoran vegan di Bali tersebar di berbagai destinasi wisata, dari Canggu ke Sem
 
 ![峇里島Top 36 素食友善餐廳](https://images.gobaligo.id/vocus/vocus_a5d5b1f2d35fd1fdb7bd8882f8b50f94.png)
 
-Lokasi dan info lengkap 30+ restoran ini bisa kamu lihat [di sini](/map/vegetarian/), yuk kita eksplor pesona restoran ramah vegetarian di Bali yang nggak ada habisnya!
+Lokasi dan info lengkap 30+ restoran ini bisa kamu lihat [di sini](/id/map/vegetarian/), yuk kita eksplor pesona restoran ramah vegetarian di Bali yang nggak ada habisnya!
 
 {{block:klook}}

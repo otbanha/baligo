@@ -25,7 +25,7 @@ _srcHash: c7a7e507a4af807c3d5583d14f2a2317
 
 这篇文章解决：真实的费用清单（含隐藏收费）、六座庙的完整走法、最值得去的时段、三种交通方案的真实比较，以及「什么样的人根本不该来」这个问题。出发前搞定这些，你的天空之门之行就不会踩雷。
 
-👉 天空之门在[巴厘岛完整地图](/map/)上的位置与周边景点一次掌握。
+👉 天空之门在[巴厘岛完整地图](/zh-cn/map/)上的位置与周边景点一次掌握。
 
 ## 那张倒影照，到底是怎么拍出来的？
 
@@ -73,7 +73,7 @@ Lempuyang寺庙群位于巴厘岛东部 **Karangasem县**，行政上属于Abang
 | 乌布 Ubud | 约 1.5–2 小时 | 走山路往东过 Klungkung |
 | 阿湄德 Amed | 约 45 分钟 | 最近，东部住客的首选基地 |
 
-👉 [巴厘岛东部地图与景点总览](/map/ubud/) ｜ [从乌布出发的东部一日游行程](/zh-cn/blog/bali-east-tour-guide/)
+👉 [巴厘岛东部地图与景点总览](/zh-cn/map/ubud/) ｜ [从乌布出发的东部一日游行程](/zh-cn/blog/bali-east-tour-guide/)
 
 ![地理位置——在峇里岛的哪里？离你住的地方多远？](https://images.gobaligo.id/images/2026-05/1779103229342-_2026-05-18_18.20.11.png)
 
@@ -358,7 +358,7 @@ Pura Penataran Agung Lempuyang 是巴厘岛重要的宗教场所，但天空之�
 
 **继续规划巴厘岛行程：**
 
-- 📍 [巴厘岛景点完整地图](/map/) — 东部、南部、乌布所有景点一次看
+- 📍 [巴厘岛景点完整地图](/zh-cn/map/) — 东部、南部、乌布所有景点一次看
 - 🗺️ [巴厘岛东部一日游完整攻略](/zh-cn/blog/bali-east-tour-guide/) — 天空之门 + Tirta Gangga + Amed 串联行程
 - 💱 [巴厘岛换汇避雷指南](/zh-cn/blog/bali-currency-exchange-guide/) — 去东部前先备好现金
 - 🚗 [巴厘岛包车完整攻略](/zh-cn/blog/bali-private-car-hire-guide/) — 司机费用、行程规划一次搞定

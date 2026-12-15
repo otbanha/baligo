@@ -214,7 +214,7 @@ Kebaya 係峇里島嘅傳統服飾，上衣多數係蕾絲或者透紗質地，�
 - 白色、米色、奶黃色呢類淺色衫，容易沾到汗同防曬，每套至少帶多一件後備。
 - 鞋帶涼鞋、波鞋、靴子三種，就涵蓋到大部份場合。
 - 寺廟行程要遮好膊頭同膝頭，隨身帶條薄披肩最方便。
-- 行程點樣排比較順，可以參考[峇里島自由行攻略](https://gobaligo.id/zh-hk/blog/bali-free-travel-guide/)，再按區域決定每日着邊套。各區位置都可以喺[峇里島攻略地圖](https://gobaligo.id/map/)度睇。
+- 行程點樣排比較順，可以參考[峇里島自由行攻略](https://gobaligo.id/zh-hk/blog/bali-free-travel-guide/)，再按區域決定每日着邊套。各區位置都可以喺[峇里島攻略地圖](https://gobaligo.id/zh-hk/map/)度睇。
 
 ***
 

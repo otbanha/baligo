@@ -986,11 +986,11 @@ https://www.instagram.com/reel/DgFICOzhUmA/?utm_source=ig_web_copy_link&lqvp=MzR
 
 ## 位置地图
 
-我们已经把所有旅馆/villa的相关位置都标示在[这份地图](/map/sanur/)，大家可以把它保存起来！
+我们已经把所有旅馆/villa的相关位置都标示在[这份地图](/zh-cn/map/sanur/)，大家可以把它保存起来！
 
 ![请看我们的「沙努尔家庭亲子攻略地图」](https://images.gobaligo.id/vocus/vocus_91e2cc2338270b8c6dacc10d6f57eaf1.png)
 
-[请看我们的「沙努尔家庭亲子攻略地图」](/map/sanur/)
+[请看我们的「沙努尔家庭亲子攻略地图」](/zh-cn/map/sanur/)
 
 无论您是寻求豪华度假、家庭旅游或是经济实惠的住宿选择，沙努尔都能满足您的需求。从高档的五行住宿到温馨的精巧民宿，这里的多样化选择保证每位旅客都能找到理想的住宿，享受巴厘岛的阳光和美景。
 

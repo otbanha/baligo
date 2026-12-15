@@ -156,7 +156,7 @@ _srcHash: 8a97a2c284737e5d3dd258d98d69bffa
 
 如果你第一次来巴厘岛，我会建议至少安排一个傍晚留给水明漾。也许只是简单的一顿晚餐、一杯调酒，却很可能成为整趟旅程最令人难忘的回忆。
 
-详细位置请参考我们整理的：[水明漾攻略地图](https://gobaligo.id/map/seminyak/)
+详细位置请参考我们整理的：[水明漾攻略地图](https://gobaligo.id/zh-cn/map/seminyak/)
 
 > 快速参考：[【水明漾美食推荐】Seminyak 餐厅地图：精选 50 间必吃网红咖啡厅、海滨浪漫晚餐与地道小吃](https://gobaligo.id/zh-cn/blog/seminyak-restaurants-food-guide/)
 

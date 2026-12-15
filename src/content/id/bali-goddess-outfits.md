@@ -218,7 +218,7 @@ Tekstur bikini rajut cantik banget, tapi biasanya kurang cocok dipakai berenang 
 - Baju warna putih, krem, atau kuning susu gampang kena keringat dan sunscreen, setiap set minimal bawa satu cadangan.
 - Bawa tiga jenis sepatu: sandal, sneakers, dan boots — udah cukup buat hampir semua situasi.
 - Kalau ke pura, pastikan bahu dan lutut tertutup. Bawa selendang tipis aja biar praktis.
-- Biar itinerary-nya rapi, cek dulu [panduan liburan bebas ke Bali](https://gobaligo.id/id/blog/bali-free-travel-guide/), terus tentuin outfit harian berdasarkan zona. Lokasi tiap area juga bisa dicek di [peta panduan Bali](https://gobaligo.id/map/).
+- Biar itinerary-nya rapi, cek dulu [panduan liburan bebas ke Bali](https://gobaligo.id/id/blog/bali-free-travel-guide/), terus tentuin outfit harian berdasarkan zona. Lokasi tiap area juga bisa dicek di [peta panduan Bali](https://gobaligo.id/id/map/).
 
 ***
 

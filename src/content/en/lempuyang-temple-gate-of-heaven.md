@@ -29,7 +29,7 @@ _srcHash: c7a7e507a4af807c3d5583d14f2a2317
 
 This article covers: the real cost breakdown (including hidden fees), the complete route for all six temples, the best times to visit, a true comparison of three transport options, and the question of 'who shouldn't even bother coming.' Get these sorted before you depart, and your Gate of Heaven trip will be smooth sailing.
 
-👉 Check the location of the Gate of Heaven on [Bali's Complete Map](/map/) along with nearby attractions.
+👉 Check the location of the Gate of Heaven on [Bali's Complete Map](/en/map/) along with nearby attractions.
 
 ## How Is That Reflection Photo Actually Taken?
 
@@ -77,7 +77,7 @@ At 600m, it's 4–6°C cooler than Kuta or Ubud town, with morning temperatures 
 | Ubud | Approx. 1.5–2 hours | Mountain road east through Klungkung |
 | Amed | Approx. 45 minutes | Closest, ideal base for eastern guests |
 
-👉 [East Bali Map & Attractions Overview](/map/ubud/) ｜ [East Bali Day Trip from Ubud](/en/blog/bali-east-tour-guide/)
+👉 [East Bali Map & Attractions Overview](/en/map/ubud/) ｜ [East Bali Day Trip from Ubud](/en/blog/bali-east-tour-guide/)
 
 ![地理位置——在峇里島的哪裡？離你住的地方多遠？](https://images.gobaligo.id/images/2026-05/1779103229342-_2026-05-18_18.20.11.png)
 
@@ -362,7 +362,7 @@ If you want to plan your own schedule and have flexible timing, ask [locally rec
 
 **Continue Planning Your Bali Trip:**
 
-- 📍 [Complete Bali Attractions Map](/map/) — See all sights in East, South, and Ubud at a glance
+- 📍 [Complete Bali Attractions Map](/en/map/) — See all sights in East, South, and Ubud at a glance
 - 🗺️ [Ultimate East Bali Day Trip Guide](/en/blog/bali-east-tour-guide/) — A combined itinerary of Gates of Heaven + Tirta Gangga + Amed
 - 💱 [Bali Currency Exchange Guide](/en/blog/bali-currency-exchange-guide/) — Prepare cash before heading east
 - 🚗 [Complete Bali Private Car Guide](/en/blog/bali-private-car-hire-guide/) — Driver costs and itinerary planning all in one

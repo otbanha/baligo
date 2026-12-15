@@ -552,16 +552,16 @@ async function translateTexts(texts, lang, strictCount = texts.length) {
 // 但只有「該語言真的有對應路由」時才能補，不然就是 404。所以這張表的值 = 哪些語言有 /{lang}/... 版本，
 // null 代表四個翻譯語言（en / zh-cn / zh-hk / id）全都有；列成陣列則只有陣列裡的語言會加前綴。
 //
-// 已知的坑：/map/ 底下只有 gojek-fare 有語系版本，其餘（/map/ubud/、/map/index 等地區地圖、
-// favorites、itinerary）只有 src/pages/map/ 根路由，千萬不要用 'map' 一併加前綴。
-// /go/ 和 /ask/ 同樣沒有語系版本，不列在這裡即可維持原樣。
+// /map/ 從 2026-12-15 起整個目錄（地圖首頁、各區／主題地圖、favorites、itinerary、gojek-fare）
+// 五個語系都有路由（src/pages/{en,zh-cn,zh-hk,id}/map/），所以直接用 'map' 加前綴。
+// /go/ 和 /ask/ 沒有語系版本，不列在這裡即可維持原樣。
 //
 // 新增路徑前先確認 src/pages/{en,zh-cn,zh-hk,id}/ 底下都有該檔案，缺哪個就把值寫成陣列排除掉。
 const LOCALIZED_PATHS = {
   'blog': null,
   'trip-planner': null,
   'bali-budget-calculator': null,
-  'map/gojek-fare': null,
+  'map': null,      // 整個 /map/ 目錄五語系都有
   'tickets': null,   // src/pages/tickets.astro + en / zh-cn / zh-hk / id 五個路由都在
   'weather': null,   // 同上，天氣頁五個語言路由都在
 };

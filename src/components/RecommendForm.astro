@@ -1,10 +1,15 @@
 ---
+import { type MapLang, mapUI, REC_TYPE_VALUES } from '../data/mapsI18n';
+
 interface Props {
   areaName: string;
   areaSlug: string;
+  lang?: MapLang;
 }
 
-const { areaName, areaSlug } = Astro.props;
+const { areaName, areaSlug, lang = 'zh-tw' } = Astro.props;
+const t = mapUI(lang);
+const T = { notConfigured: t.recNotConfigured, sending: t.recSending, failed: t.recFailed, submit: t.recSubmit };
 
 const APPS_SCRIPT_URL = import.meta.env.PUBLIC_MAP_FORM_URL || '';
 ---
@@ -13,8 +18,8 @@ const APPS_SCRIPT_URL = import.meta.env.PUBLIC_MAP_FORM_URL || '';
   <div class="sheet">
     <div class="sheet-handle"></div>
     <div class="sheet-header">
-      <h2>推薦景點</h2>
-      <button id="close-form" aria-label="關閉">✕</button>
+      <h2>{t.recTitle}</h2>
+      <button id="close-form" aria-label={t.close}>✕</button>
     </div>
 
     <form id="recommend-form">
@@ -22,50 +27,43 @@ const APPS_SCRIPT_URL = import.meta.env.PUBLIC_MAP_FORM_URL || '';
       <input type="hidden" name="areaSlug" value={areaSlug} />
 
       <div class="field">
-        <label for="spot-name">景點名稱 <span class="required">*</span></label>
-        <input type="text" id="spot-name" name="spotName" placeholder="例：Warung Babi Guling Pak Malen" required />
+        <label for="spot-name">{t.recName} <span class="required">*</span></label>
+        <input type="text" id="spot-name" name="spotName" placeholder={t.recNamePh} required />
       </div>
 
       <div class="field">
-        <label for="spot-type">類別 <span class="required">*</span></label>
+        <label for="spot-type">{t.recType} <span class="required">*</span></label>
         <select id="spot-type" name="spotType" required>
-          <option value="" disabled selected>請選擇類別</option>
-          <option>美食餐廳</option>
-          <option>咖啡廳</option>
-          <option>景點活動</option>
-          <option>購物市集</option>
-          <option>住宿</option>
-          <option>水上活動</option>
-          <option>寺廟文化</option>
-          <option>其他</option>
+          <option value="" disabled selected>{t.recTypeChoose}</option>
+          {REC_TYPE_VALUES.map((v, i) => <option value={v}>{t.recTypes[i]}</option>)}
         </select>
       </div>
 
       <div class="field">
-        <label for="gmaps-url">Google Maps 連結</label>
+        <label for="gmaps-url">{t.recGmaps}</label>
         <input type="url" id="gmaps-url" name="gmapsUrl" placeholder="https://maps.app.goo.gl/..." />
       </div>
 
       <div class="field">
-        <label for="note">說明（選填）</label>
-        <textarea id="note" name="note" rows="3" placeholder="推薦理由、開放時間、注意事項…"></textarea>
+        <label for="note">{t.recNote}</label>
+        <textarea id="note" name="note" rows="3" placeholder={t.recNotePh}></textarea>
       </div>
 
-      <button type="submit" class="submit-btn" id="submit-btn">送出推薦</button>
-      <p class="hint">感謝你的貢獻！景點經審核後會加入地圖 🙌</p>
+      <button type="submit" class="submit-btn" id="submit-btn">{t.recSubmit}</button>
+      <p class="hint">{t.recHint}</p>
     </form>
 
     <div id="form-success" class="success-msg hidden">
       <div class="success-icon">✅</div>
-      <h3>已收到，謝謝！</h3>
-      <p>我們會盡快審核並加入地圖</p>
-      <button id="close-success">關閉</button>
+      <h3>{t.recThanks}</h3>
+      <p>{t.recThanksSub}</p>
+      <button id="close-success">{t.close}</button>
     </div>
   </div>
 </div>
 
 <button id="open-recommend" class="fab">
-  <span>＋</span> 推薦景點
+  <span>＋</span> {t.recTitle}
 </button>
 
 <style>
@@ -249,7 +247,7 @@ const APPS_SCRIPT_URL = import.meta.env.PUBLIC_MAP_FORM_URL || '';
   }
 </style>
 
-<script define:vars={{ APPS_SCRIPT_URL }}>
+<script define:vars={{ APPS_SCRIPT_URL, T }}>
   const overlay = document.getElementById('recommend-overlay');
   const openBtn = document.getElementById('open-recommend');
   const closeBtn = document.getElementById('close-form');
@@ -278,12 +276,12 @@ const APPS_SCRIPT_URL = import.meta.env.PUBLIC_MAP_FORM_URL || '';
   form?.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (!APPS_SCRIPT_URL) {
-      alert('表單尚未設定，請聯絡管理員');
+      alert(T.notConfigured);
       return;
     }
 
     submitBtn.disabled = true;
-    submitBtn.textContent = '送出中…';
+    submitBtn.textContent = T.sending;
 
     const data = new FormData(form);
     const payload = Object.fromEntries(data.entries());
@@ -299,9 +297,9 @@ const APPS_SCRIPT_URL = import.meta.env.PUBLIC_MAP_FORM_URL || '';
       form.classList.add('hidden');
       successDiv?.classList.remove('hidden');
     } catch (err) {
-      alert('送出失敗，請稍後再試');
+      alert(T.failed);
       submitBtn.disabled = false;
-      submitBtn.textContent = '送出推薦';
+      submitBtn.textContent = T.submit;
     }
   });
 </script>

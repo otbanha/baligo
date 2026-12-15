@@ -121,7 +121,7 @@ const schemaArticle = {
   ...((() => {
     const canonicalZhTw = `https://gobaligo.id/blog/${slug}/`;
     const mapSlug = getMapSlugByBlogUrl(canonicalZhTw);
-    return mapSlug ? { "relatedLink": `https://gobaligo.id/map/${mapSlug}/` } : {};
+    return mapSlug ? { "relatedLink": `https://gobaligo.id/${langPath}map/${mapSlug}/` } : {};
   })()),
 };
 

@@ -141,7 +141,7 @@ Ini adalah surga pribadi yang dirancang untuk pasangan yang mengutamakan privasi
 
 Tipe kamar ini tetap mempertahankan elemen gaya gua, tapi fokusnya di kamar utama, tanpa vila terpisah. Dilengkapi smart TV, Netflix, kulkas, kopi/teh, dan hair dryer. Kamarnya bersih, terang, dan tempat tidurnya nyaman banget. Beberapa tipe bisa pilih pemandangan laguna atau kolam renang. Setiap kamar dibersihkan setiap hari, suasananya seragam dan elegan, cocok buat tamu dengan budget berbeda.
 
-## 📍 Lokasi dan Sekitar (Cek [Peta Panduan Canggu](/map/canggu/) untuk posisi)
+## 📍 Lokasi dan Sekitar (Cek [Peta Panduan Canggu](/id/map/canggu/) untuk posisi)
 
 La Mewali terletak di **Jl. Raya Canggu**, nggak jauh dari area paling ramai di Canggu, tapi pintar menghindari arus lalu lintas utama, jadi suasananya lebih tenang dari yang kamu bayangkan.
 

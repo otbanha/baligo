@@ -182,7 +182,7 @@ https://www.instagram.com/reel/DVu7dbYjk1i/?utm_source=ig_web_button_share_sheet
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1il-sYTIMNMSVrVWqSnUPgdlsbCfMPP0&ehbc=2E312F" width="640" height="480"></iframe>
 
-除咗以上介紹嘅美食餐廳，我哋仲精選收錄咗50+間人氣餐廳，全部收錄喺我哋精心製作嘅《[水明漾攻略地圖](/map/seminyak/)》入面。無論係地道小食、海景餐廳，定係特色咖啡館，全部一網打盡！歡迎撳入去睇同收藏呢份地圖，等你可以輕鬆計劃每一餐，唔會錯過任何一間必食嘅餐廳。
+除咗以上介紹嘅美食餐廳，我哋仲精選收錄咗50+間人氣餐廳，全部收錄喺我哋精心製作嘅《[水明漾攻略地圖](/zh-hk/map/seminyak/)》入面。無論係地道小食、海景餐廳，定係特色咖啡館，全部一網打盡！歡迎撳入去睇同收藏呢份地圖，等你可以輕鬆計劃每一餐，唔會錯過任何一間必食嘅餐廳。
 
 {{block:smk}}
 

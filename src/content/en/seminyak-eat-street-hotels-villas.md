@@ -223,6 +223,6 @@ Here's where all the accommodations on the food street are marked:
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1ByEwZvgijf9ClsVJ0A6zjGQHj5JTTq4&ehbc=2E312F&noprof=1" width="640" height="480"></iframe>
 
-If you're staying nearby, don't forget to check out our '[Seminyak Eat Street Guide](/map/seminyak-eat-street/)' featuring 50+ restaurants and nightlife spots.
+If you're staying nearby, don't forget to check out our '[Seminyak Eat Street Guide](/en/map/seminyak-eat-street/)' featuring 50+ restaurants and nightlife spots.
 
 {{block:smk}}

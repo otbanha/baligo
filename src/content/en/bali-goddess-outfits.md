@@ -218,7 +218,7 @@ Crochet bikinis have a beautiful texture, but most aren't ideal for prolonged ti
 - Light-colored clothes like white, beige, and cream yellow easily show sweat and sunscreen stains, so bring at least one spare set for each outfit.
 - Bring three types of footwear: sandals, sneakers, and boots—they'll cover most occasions.
 - For temple visits, cover your shoulders and knees; carrying a thin shawl is the most convenient option.
-- To plan your itinerary smoothly, check out the [Bali Free Travel Guide](https://gobaligo.id/en/blog/bali-free-travel-guide/), then decide what to wear each day based on the area. You can also look up locations on the [Bali Guide Map](https://gobaligo.id/map/).
+- To plan your itinerary smoothly, check out the [Bali Free Travel Guide](https://gobaligo.id/en/blog/bali-free-travel-guide/), then decide what to wear each day based on the area. You can also look up locations on the [Bali Guide Map](https://gobaligo.id/en/map/).
 
 ***
 

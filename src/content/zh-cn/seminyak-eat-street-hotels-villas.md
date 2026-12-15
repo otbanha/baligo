@@ -218,6 +218,6 @@ villa 空间够用，一卧室款卧室直接开门就是私人泳池，私密�
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1ByEwZvgijf9ClsVJ0A6zjGQHj5JTTq4&ehbc=2E312F&noprof=1" width="640" height="480"></iframe>
 
-如果你住在这附近，别忘了我们介绍50+美食、夜店的「[水明漾Eat Street指南](/map/seminyak-eat-street/)」
+如果你住在这附近，别忘了我们介绍50+美食、夜店的「[水明漾Eat Street指南](/zh-cn/map/seminyak-eat-street/)」
 
 {{block:smk}}

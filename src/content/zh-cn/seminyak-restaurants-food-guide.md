@@ -182,7 +182,7 @@ https://www.instagram.com/reel/DVu7dbYjk1i/?utm_source=ig_web_button_share_sheet
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1il-sYTIMNMSVrVWqSnUPgdlsbCfMPP0&ehbc=2E312F" width="640" height="480"></iframe>
 
-除了以上介绍的美食餐厅，我们另外精选收录了50+人气餐厅，包含在我们精心制作的《[水明漾攻略地图](/map/seminyak/)》中。不论是在地小吃、海景餐厅，还是特色咖啡馆，全都一网打尽！欢迎点击查看并收藏这份地图，让您轻松规划每一餐，不错过任何一家必吃美食。
+除了以上介绍的美食餐厅，我们另外精选收录了50+人气餐厅，包含在我们精心制作的《[水明漾攻略地图](/zh-cn/map/seminyak/)》中。不论是在地小吃、海景餐厅，还是特色咖啡馆，全都一网打尽！欢迎点击查看并收藏这份地图，让您轻松规划每一餐，不错过任何一家必吃美食。
 
 {{block:smk}}
 

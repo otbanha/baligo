@@ -162,7 +162,7 @@ I'll definitely go back to Bali. Next time, I'll probably still stay in a comfor
 
 If you've been to Bali too—whether it was a resort vacation or a more local-style trip—I'd love to hear your take. Do you feel like **Bali is about 'you adapting to it,' or 'it adapting to you'?**
 
-> [Check out the guide map for different areas of Bali](https://gobaligo.id/map/)
+> [Check out the guide map for different areas of Bali](https://gobaligo.id/en/map/)
 
 ## What Netizens Think: A Summary of the Discussion
 

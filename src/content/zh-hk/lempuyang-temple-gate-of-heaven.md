@@ -25,7 +25,7 @@ _srcHash: c7a7e507a4af807c3d5583d14f2a2317
 
 呢篇文章解決：真正嘅費用清單（連隱藏收費）、六座廟嘅完整行法、最值得去嘅時段、三種交通方案嘅真實比較，同埋「咩人根本唔應該嚟」呢個問題。出發前搞掂呢啲，你嘅天空之門之行就唔會中伏。
 
-👉 天空之門喺[峇里島完整地圖](/map/)上面嘅位置同周邊景點一次過睇晒。
+👉 天空之門喺[峇里島完整地圖](/zh-hk/map/)上面嘅位置同周邊景點一次過睇晒。
 
 ## 嗰張倒影相，到底係點樣影出嚟㗎？
 
@@ -73,7 +73,7 @@ Lempuyang 寺廟群位於峇里島東部 **Karangasem 縣**，行政上屬於 Ab
 | 烏布 Ubud | 約 1.5–2 小時 | 行山路向東過 Klungkung |
 | 阿緬德 Amed | 約 45 分鐘 | 最近，東邊住客嘅首選基地 |
 
-👉 [峇里島東部地圖與景點總覽](/map/ubud/) ｜ [從烏布出發嘅東部一日遊行程](/zh-hk/blog/bali-east-tour-guide/)
+👉 [峇里島東部地圖與景點總覽](/zh-hk/map/ubud/) ｜ [從烏布出發嘅東部一日遊行程](/zh-hk/blog/bali-east-tour-guide/)
 
 ![地理位置——在峇里島的哪裡？離你住的地方多遠？](https://images.gobaligo.id/images/2026-05/1779103229342-_2026-05-18_18.20.11.png)
 
@@ -358,7 +358,7 @@ Pura Penataran Agung Lempuyang 係峇里島重要嘅宗教場所，但天空之�
 
 **繼續規劃峇里島行程：**
 
-- 📍 [峇里島景點完整地圖](/map/) — 東部、南部、烏布所有景點一次睇晒
+- 📍 [峇里島景點完整地圖](/zh-hk/map/) — 東部、南部、烏布所有景點一次睇晒
 - 🗺️ [峇里島東部一日遊完整攻略](/zh-hk/blog/bali-east-tour-guide/) — 天空之門 + Tirta Gangga + Amed 串連行程
 - 💱 [峇里島換匯避雷指南](/zh-hk/blog/bali-currency-exchange-guide/) — 去東部前記得準備定現金
 - 🚗 [峇里島包車完整攻略](/zh-hk/blog/bali-private-car-hire-guide/) — 司機費用、行程規劃一次搞掂

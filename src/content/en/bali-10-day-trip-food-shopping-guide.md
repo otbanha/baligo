@@ -66,7 +66,7 @@ The locals always wear shy smiles on their faces. A few times when our car could
 
 Balinese cuisine is rich in spices and bold in flavor, which perfectly suits our taste. On this trip, we followed restaurant and attraction recommendations shared by the community, and every single place exceeded expectations: delicious food with great views. We sincerely thank the community admins for their thoughtful curation, which added so many surprises to our journey.
 
-> [Bali Food, Money Exchange & ATM Map](https://gobaligo.id/map/)
+> [Bali Food, Money Exchange & ATM Map](https://gobaligo.id/en/map/)
 
 ## Food Map from This Trip
 

@@ -91,7 +91,7 @@ Entah kamu ingin berjemur di pantai, mencoba surfing kelas dunia, atau menjelaja
 
 ZIN Resort & Villas, akomodasi bintang empat ini terletak di pusat Canggu, dengan lokasi yang super strategis—cuma satu menit jalan kaki dari pantai. Jarak sedekat ini bikin kamu bisa dengan mudah menikmati jalan santai di pasir, dan langsung akses ke klub pantai terkenal seperti The Lawn, Echo Beach Club, La Brisa, dan lainnya.
 
-**Lokasi** | ZIN Canggu Resort & Villas hanya satu menit jalan kaki dari Canggu Beach / 200 meter dari Nelayan Beach, dekat dengan banyak klub pantai dan tempat makan terkenal. (🗺️[Petunjuk Peta](/map/canggu/)
+**Lokasi** | ZIN Canggu Resort & Villas hanya satu menit jalan kaki dari Canggu Beach / 200 meter dari Nelayan Beach, dekat dengan banyak klub pantai dan tempat makan terkenal. (🗺️[Petunjuk Peta](/id/map/canggu/)
 
 **Fasilitas** | Kafe ZIN ada di pintu masuk, area resepsionis villa tersembunyi di belakang kafe. Villa ini terdiri dari empat villa pribadi dengan kolam renang dari kayu jati yang elegan, dua villa bambu dengan kolam renang pribadi, 24 kamar mewah, dan enam suite kecil. Setiap unit didekorasi dengan cermat, menawarkan pilihan tempat tidur king atau twin, area duduk atau sofa yang nyaman, AC menyeluruh, kipas angin gantung, TV pintar, Wi-Fi gratis, dan kulkas. Tamu bisa bebas menggunakan ruang kerja bersama ZIN@work dan mencicipi kopi terbaik Bali yang dipanggang di tempat. Restoran menyajikan hidangan perpaduan bahan dan resep internasional serta lokal. Baik menikmati makanan Mediterania di Rooftop atau bersantai di bar kolam renang tepi sungai, semuanya menjamin pengalaman yang menyenangkan bagi tamu.
 
@@ -123,7 +123,7 @@ ZIN Resort & Villas, akomodasi bintang empat ini terletak di pusat Canggu, denga
 
 Villa mewah bintang lima ini memiliki lantai kayu, atap jerami tinggi, dan furnitur kayu, memberikan pengalaman menginap khas Bali yang autentik dengan harga yang sangat terjangkau.
 
-**Lokasi** | Kharista Villas berjarak dua kilometer dari Pantai Batu Bolong. Sebenarnya, dalam radius tiga kilometer ada empat pantai. Dalam jarak 150 meter dari villa, terdapat tiga restoran. (🗺️[Petunjuk Peta](/map/canggu/)
+**Lokasi** | Kharista Villas berjarak dua kilometer dari Pantai Batu Bolong. Sebenarnya, dalam radius tiga kilometer ada empat pantai. Dalam jarak 150 meter dari villa, terdapat tiga restoran. (🗺️[Petunjuk Peta](/id/map/canggu/)
 
 **Fasilitas** | Kharista Villas menyediakan layanan antar-jemput bandara berbayar dan resepsionis 24 jam. Harga villa sudah termasuk sarapan ala carte.
 
@@ -157,7 +157,7 @@ Villa satu dan dua kamar tidur memiliki area duduk indoor dan outdoor, kamar man
 
 Vila modern ini menawarkan ruang dan privasi, dengan harga yang sangat worth it untuk fasilitas yang disediakan!
 
-**Lokasi** | Vila bintang empat ini berjarak 1 km dari Pantai Pererenan dan Pantai Echo. (🗺️[Petunjuk peta](/map/canggu/)
+**Lokasi** | Vila bintang empat ini berjarak 1 km dari Pantai Pererenan dan Pantai Echo. (🗺️[Petunjuk peta](/id/map/canggu/)
 
 **Fasilitas** | Le Paradis Villas menyediakan layanan sewa sepeda dan mobil, serta antar-jemput bandara berbayar. Sarapan ala Amerika sudah termasuk dalam harga vila. Spa di dalam hotel menawarkan pijat dan bak air panas.
 
@@ -191,7 +191,7 @@ Vila satu kamar, dua kamar, dan tiga kamar masing-masing memiliki pintu masuk be
 
 Vila bintang empat khusus dewasa ini memiliki desain modern yang mencolok, dengan atap tinggi miring, tangga terbuka, serta furnitur dan dekorasi modern yang trendi.
 
-**Lokasi** | River Studio berjarak 700 meter dari Pantai Pererenan, dan 13 menit jalan kaki ke Pantai Seseh. Dalam radius 200 meter terdapat beberapa kafe dan restoran. (🗺️[Petunjuk peta](/map/canggu/)
+**Lokasi** | River Studio berjarak 700 meter dari Pantai Pererenan, dan 13 menit jalan kaki ke Pantai Seseh. Dalam radius 200 meter terdapat beberapa kafe dan restoran. (🗺️[Petunjuk peta](/id/map/canggu/)
 
 **Fasilitas** | Vila ini punya satu kamar tidur, ruang tamu besar, kamar mandi dengan shower hujan, dan dapur kecil lengkap dengan oven, pemanggang roti, dan kulkas. Pintu lipatnya terbuka ke kolam renang kecil dan teras yang rindang dengan kursi santai. Ada juga layanan rental mobil di tempat.
 
@@ -221,7 +221,7 @@ Vila bintang empat khusus dewasa ini memiliki desain modern yang mencolok, denga
 
 Vila dengan desain unik ini adalah tempat liburan sempurna untuk pasangan atau keluarga kecil di pusat Canggu yang super hidup.
 
-**Lokasi** | THE WĀVE BALI terletak di lingkungan yang tenang, tapi tetap dekat dengan kafe, restoran, dan spa paling keren di Canggu, plus Pantai Echo yang bisa dijangkau dengan jalan kaki singkat. (🗺️[Petunjuk Peta](/map/canggu/)
+**Lokasi** | THE WĀVE BALI terletak di lingkungan yang tenang, tapi tetap dekat dengan kafe, restoran, dan spa paling keren di Canggu, plus Pantai Echo yang bisa dijangkau dengan jalan kaki singkat. (🗺️[Petunjuk Peta](/id/map/canggu/)
 
 **Fasilitas** | Vila THE WĀVE BALI punya dua kamar tidur dan dua kolam renang pribadi: kolam besar di lantai dasar dan kolam renang hydromassage di atap dengan pemandangan sawah yang kece abis. Ada juga dekorasi mandi bunga, sarapan terapung, pijat di vila, sopir pribadi, layanan belanja, layanan koki, dan instruktur fitness atau surfing pribadi (dengan biaya tambahan).
 
@@ -255,7 +255,7 @@ Interior vila ini memadukan gaya modern dan kontemporer dengan sempurna, ditamba
 
 Resor vila bintang lima ini penuh pesona dan kemewahan. Kalau kamu lagi cari vila dengan kolam renang pribadi di Canggu yang sempurna, Ametis wajib masuk daftar incaranmu.
 
-**Lokasi** | Vila ini cuma 300 meter dari Pantai Batu Bolong, dan 3 menit naik mobil ke Pantai Echo. (🗺️[Petunjuk Peta](/map/canggu/)
+**Lokasi** | Vila ini cuma 300 meter dari Pantai Batu Bolong, dan 3 menit naik mobil ke Pantai Echo. (🗺️[Petunjuk Peta](/id/map/canggu/)
 
 **Fasilitas** | Resor vila pribadi ini menyediakan antar-jemput bandara gratis dan layanan antar-jemput gratis di area Canggu. Ada spa, restoran dengan hidangan kelas atas, dan lobi pusat yang dilengkapi perpustakaan. Setiap vila punya ruang tamu semi-terbuka atau tertutup, kamar tidur dan kamar mandi yang lebih besar dari ukuran standar, dengan shower hujan dan bathtub. Ada juga teras berjemur dengan kursi. Vila yang lebih besar dilengkapi dapur kecil dengan kulkas dan mesin kopi, plus area makan. Semua vila punya layanan butler 24 jam. Kolam renang pribadi tanpa batasnya luas dan privasinya terjaga.
 
@@ -289,7 +289,7 @@ Resor vila bintang lima ini penuh pesona dan kemewahan. Kalau kamu lagi cari vil
 
 Vila butik di Canggu dari Theanna Villa and Spa menawarkan desain interior kelas atas dan layanan pelanggan yang luar biasa.
 
-**Lokasi** | Hotel ini terletak di gang tenang di Canggu, 2 km dari Pantai Batu Bolong, 6 menit naik mobil ke Pantai Echo. Dalam radius 100 meter ada tiga restoran. (🗺️[Petunjuk Peta](/map/canggu/)
+**Lokasi** | Hotel ini terletak di gang tenang di Canggu, 2 km dari Pantai Batu Bolong, 6 menit naik mobil ke Pantai Echo. Dalam radius 100 meter ada tiga restoran. (🗺️[Petunjuk Peta](/id/map/canggu/)
 
 **Fasilitas** | Theanna Villa and Spa punya resepsionis 24 jam, restoran, bar, minimarket, dan ATM. Tersedia layanan laundry dengan biaya tambahan. Spa di hotel menawarkan pijat, dan ada sepeda gratis serta layanan antar-jemput lokal gratis. 17 vila satu dan dua kamar tidur dilengkapi area duduk, area makan outdoor, dan kamar mandi dengan bathtub terpisah dan shower. Kolam renangnya tipe plunge pool, kecuali Vila Kirana yang punya kolam besar.
 
@@ -321,7 +321,7 @@ Vila butik di Canggu dari Theanna Villa and Spa menawarkan desain interior kelas
 
 Clifton Canggu Villas menawarkan vila yang nyaman dan mewah dengan lokasi yang sangat strategis di pusat.
 
-**Lokasi** | Vila ini berjarak 200 meter dari Pantai Nelayan dan 600 meter dari Pantai Batu Bolong. Dalam jarak berjalan kaki, ada banyak pilihan tempat makan. (🗺️[Petunjuk Peta](/map/canggu/)
+**Lokasi** | Vila ini berjarak 200 meter dari Pantai Nelayan dan 600 meter dari Pantai Batu Bolong. Dalam jarak berjalan kaki, ada banyak pilihan tempat makan. (🗺️[Petunjuk Peta](/id/map/canggu/)
 
 **Fasilitas** | Setiap vila pribadi memiliki satu kamar tidur, satu kamar mandi dengan shower hujan, dan area duduk. Sarapan à la carte tersedia setiap hari (dengan biaya tambahan). Ukuran kolam renang pribadi cocok untuk pasangan, dengan dinding tinggi di sekitar kolam dan teras untuk privasi. Vila juga menyediakan layanan antar-jemput bandara berbayar dan resepsionis 24 jam.
 
@@ -353,7 +353,7 @@ Clifton Canggu Villas menawarkan vila yang nyaman dan mewah dengan lokasi yang s
 
 Selain sebagai surga bagi kafe bergaya Instagram, kanvas Canggu telah meluas hingga mencakup serangkaian vila dan hotel yang indah.
 
-**Lokasi** | The Cali Villas cuma 10 menit jalan kaki dari Pantai Canggu. Tempat ini oase yang memesona, menggabungkan pesona Palm Springs dengan keindahan alami pulau. (🗺️[Petunjuk Peta](/map/canggu/)
+**Lokasi** | The Cali Villas cuma 10 menit jalan kaki dari Pantai Canggu. Tempat ini oase yang memesona, menggabungkan pesona Palm Springs dengan keindahan alami pulau. (🗺️[Petunjuk Peta](/id/map/canggu/)
 
 **Fasilitas** | Interior setiap vila seputih awan, dengan dinding putih. Kaktus berdiri seperti penjaga, menambah sentuhan gurun yang unik. Di dalamnya ada tempat tidur empuk yang mengundang tamu untuk bersantai dan bermimpi, plus kolam renang pribadi yang berkilau setiap hari, jadi tempat berteduh di musim panas abadi Bali. Vila tersedia pilihan 2 hingga 3 kamar tidur, semuanya dilengkapi fasilitas modern seperti AC, sistem audio Bose, dapur lengkap, dan minibar yang berlimpah. Selain itu, vila punya keamanan 24 jam, memastikan kenyamanan dan ketenangan semua tamu.
 
@@ -385,7 +385,7 @@ Kamar | Interior vila elegan, setiap kamar tidur punya tempat tidur nyaman dan f
 
 Melihat sawah bergoyang ditiup angin, ditemani kicauan burung, bisikan angin, dan hangatnya matahari, ketenangan kolam renang pribadi benar-benar tak tertandingi.
 
-**Lokasi** | Shore Amora Canggu dekat dengan Pantai Pererenan, dikelilingi banyak kafe kekinian, cocok untuk pasangan yang ingin keluar makan kapan saja sambil berpelukan. (🗺️[Petunjuk Peta](/map/canggu/)
+**Lokasi** | Shore Amora Canggu dekat dengan Pantai Pererenan, dikelilingi banyak kafe kekinian, cocok untuk pasangan yang ingin keluar makan kapan saja sambil berpelukan. (🗺️[Petunjuk Peta](/id/map/canggu/)
 
 **Fasilitas** | Di Shore Amora, pasangan bisa ikut banyak aktivitas santai dan seni, seperti workshop keramik atau parfum, kelas "Sip and Paint", yoga, selancar, atau tinju. Vila punya kolam renang pribadi, plus kursi hammock untuk pasangan menikmati waktu bersama.
 
@@ -419,7 +419,7 @@ Di La Rose Villas and Suites Camp, kamu bakal tenggelam dalam surga tropis bange
 
 Desainnya yang unik, pemandangannya, dan perhatian terhadap detail bikin properti dengan nuansa tradisional Bali ini terasa memorable dan standout.
 
-**Lokasi** | Hotel ini cuma 750 meter dari Pantai Batu Bolong. Dalam radius 100 meter ada beberapa restoran. (🗺️[Petunjuk peta](/map/canggu/)
+**Lokasi** | Hotel ini cuma 750 meter dari Pantai Batu Bolong. Dalam radius 100 meter ada beberapa restoran. (🗺️[Petunjuk peta](/id/map/canggu/)
 
 **Fasilitas** | Hotel punya resepsionis 24 jam, spa, dan layanan antar-jemput bandara berbayar. Vila dengan kolam renang pribadi bisa muat sampai enam orang, dengan tiga kamar tidur dan satu kamar mandi yang dilengkapi shower hujan dan bathtub terpisah. Vila juga punya dapur kecil dengan microwave, kompor, dan kulkas, plus meja makan. Di sampingnya ada area makan outdoor tambahan dan ruang tamu luas yang langsung menghadap kolam renang yang cantik.
 
@@ -451,7 +451,7 @@ Desainnya yang unik, pemandangannya, dan perhatian terhadap detail bikin propert
 
 Villa Canggu by Plataran terletak di tengah sawah hijau Bali, di samping taman tropis dan sungai.
 
-**Lokasi** | Meskipun di pusat kota, suasananya terasa sangat terpencil. Tamu menginap di vila kelas atas, mulai dari satu hingga dua kamar tidur, kebanyakan punya kolam renang pribadi. (🗺️[Petunjuk peta](/map/canggu/)
+**Lokasi** | Meskipun di pusat kota, suasananya terasa sangat terpencil. Tamu menginap di vila kelas atas, mulai dari satu hingga dua kamar tidur, kebanyakan punya kolam renang pribadi. (🗺️[Petunjuk peta](/id/map/canggu/)
 
 **Fasilitas** | Hotel ini punya Padma Spa yang mewah banget, menawarkan berbagai terapi dan perawatan kecantikan yang dirancang buat menyeimbangkan tubuh dan pikiran, serta menyalakan kembali cahaya dalam dirimu. Pilihan tempat makannya termasuk Plataran At Canggu yang populer banget, restoran bintang lima di bangunan Joglo yang menyajikan masakan Indonesia yang lezat.
 
@@ -483,7 +483,7 @@ Villa Canggu by Plataran terletak di tengah sawah hijau Bali, di samping taman t
 
 Kalau kamu lagi cari vila mewah terbaik di Canggu, Bali, coba deh lihat Morning Glory Villa yang baru dibangun. Vila ini dirancang, dibangun, dan didekorasi dengan standar tinggi, menawarkan pengalaman menginap yang mewah.
 
-**Lokasi** | Vila ini jaraknya sedikit lebih dari dua kilometer dari Pantai Pererenan. Dalam radius satu kilometer dari vila, ada tiga restoran, dan toko kelontong terdekat butuh jalan kaki 20 menit. (🗺️[Petunjuk peta](/map/canggu/)
+**Lokasi** | Vila ini jaraknya sedikit lebih dari dua kilometer dari Pantai Pererenan. Dalam radius satu kilometer dari vila, ada tiga restoran, dan toko kelontong terdekat butuh jalan kaki 20 menit. (🗺️[Petunjuk peta](/id/map/canggu/)
 
 **Fasilitas** | Vila dua kamar tidur ini punya kamar mandi dengan shower dan bathtub terpisah, dapur lengkap dengan kompor, kulkas, dan mesin pencuci piring. Ada meja makan untuk enam orang dan ruang tamu terbuka dengan sofa sudut. Balkon melengkung punya kursi teduh dan kipas angin langit-langit, menghadap ke kolam renang besar dan taman yang dilengkapi kursi dan shower hujan. Hotel menyediakan layanan antar-jemput bandara berbayar.
 
@@ -515,7 +515,7 @@ Kalau kamu lagi cari vila mewah terbaik di Canggu, Bali, coba deh lihat Morning 
 
 Kalau kamu suka arsitektur yang keren dan kamar yang penuh cahaya, Villa Yasa yang unik banget ini pilihan yang sempurna.
 
-**Lokasi** | Villa ini cuma 700 meter dari Pantai Batu Bolong. Kalau males masak sendiri, ada tiga restoran dalam radius 200 meter. Toko kelontong terdekat jalan kaki 20 menit. (🗺️[Petunjuk peta](/map/canggu/)
+**Lokasi** | Villa ini cuma 700 meter dari Pantai Batu Bolong. Kalau males masak sendiri, ada tiga restoran dalam radius 200 meter. Toko kelontong terdekat jalan kaki 20 menit. (🗺️[Petunjuk peta](/id/map/canggu/)
 
 **Fasilitas** | Hotel ini menyediakan sewa sepeda dan mobil. Villa tiga kamar tidur ini muat nyaman untuk enam orang. Ada ruang tamu terbuka dua lantai yang luas banget, lengkap dengan sofa dan TV, dapur dengan kompor, kulkas, dan mesin kopi, plus area makan. Kolam renang outdoor ukurannya pas, dikelilingi tanaman hijau dan teras.
 
@@ -547,7 +547,7 @@ Kalau kamu suka arsitektur yang keren dan kamar yang penuh cahaya, Villa Yasa ya
 
 Villa bintang empat modern ini punya ruang yang lega dan fasilitas mandiri yang oke banget.
 
-**Lokasi** | Villa Umami jaraknya sedikit lebih dari satu kilometer dari Pantai Batu Bolong, dan dua kilometer dari Pantai Pererenan. Dalam radius 250 meter ada tiga restoran, dan toko kelontong terdekat jalan kaki 15 menit. (🗺️[Petunjuk peta](/map/canggu/)
+**Lokasi** | Villa Umami jaraknya sedikit lebih dari satu kilometer dari Pantai Batu Bolong, dan dua kilometer dari Pantai Pererenan. Dalam radius 250 meter ada tiga restoran, dan toko kelontong terdekat jalan kaki 15 menit. (🗺️[Petunjuk peta](/id/map/canggu/)
 
 **Fasilitas** | Villa ini bisa muat sampai enam orang, dengan tiga kamar tidur. Ada ruang tamu terbuka besar dengan sofa, dapur kecil lengkap dengan kulkas, kompor, dan oven, plus area makan. Pintu ruang tamu terbuka ke teras sinar matahari yang memanjang, lengkap dengan kursi dan kolam renang ukuran pas. Villa Umami juga menyediakan jemput bandara berbayar.
 
@@ -579,7 +579,7 @@ Villa bintang empat modern ini punya ruang yang lega dan fasilitas mandiri yang 
 
 OXO Townhouses bikin standar baru hidup modern di Canggu, dengan deretan vila pribadi dari satu kamar sampai dua kamar, jadi surga buat pasangan atau grup teman-teman.
 
-**Lokasi** | OXO Townhouses dekat Canggu Shortcut, aksesnya gampang, jalan kaki bisa ke kafe, restoran, tempat santai, dan pantai terbaik di Canggu. (🗺️[Petunjuk Peta](/map/canggu/)
+**Lokasi** | OXO Townhouses dekat Canggu Shortcut, aksesnya gampang, jalan kaki bisa ke kafe, restoran, tempat santai, dan pantai terbaik di Canggu. (🗺️[Petunjuk Peta](/id/map/canggu/)
 **Fasilitas** | Setiap unit studio punya desain terbuka, ruang luas, area kerja khusus, taman pribadi, dan kolam renang. Ruang tamu dengan pintu geser menyatu sama area outdoor, cocok buat招待 tamu atau cari ketenangan pribadi. Dapur terbuka dengan estetika fungsional dan stylish, dilengkapi peralatan premium.
 
 **Kamar** | Kamar luas dan nyaman, bergaya industrial ringan tapi tetap hangat, dengan fasilitas modern buat pengalaman menginap yang nyaman.
@@ -610,7 +610,7 @@ OXO Townhouses bikin standar baru hidup modern di Canggu, dengan deretan vila pr
 
 Domisili Villa Canggu Bali By Fays Hospitality terkenal dengan fasilitas luas, furnitur baru, dan perawatan rapi, punya kolam renang cantik dan area santai. Keunikannya ada di desain vila kamar terpisah yang kasih privasi lebih. Ini adalah kompleks vila butik baru dengan desain minimalis modern dipadu gaya tropis. ([**Rekomendasi Rosie**](https://www.facebook.com/share/p/1E4Y3wDVig/))
 
-**Lokasi** | Vila di Canggu, dikelilingi sawah, bikin suasana tenang dan santai. Jarak sekitar 15 menit naik motor ke Pantai Canggu, jalan kaki 5 menit ke restoran dan laundry. Akses mudah dan dekat jalan utama. (🗺️[Petunjuk Peta](/map/canggu/)
+**Lokasi** | Vila di Canggu, dikelilingi sawah, bikin suasana tenang dan santai. Jarak sekitar 15 menit naik motor ke Pantai Canggu, jalan kaki 5 menit ke restoran dan laundry. Akses mudah dan dekat jalan utama. (🗺️[Petunjuk Peta](/id/map/canggu/)
 
 **Fasilitas** | Setiap kamar punya kolam renang pribadi dan dapur. Seluruh resort punya 10 kolam renang indoor, WiFi dan parkir gratis. Ruang tamu outdoor umum didesain cantik dan nyaman, cocok buat santai bareng teman atau pasangan. Ada juga keamanan 24 jam dan Amolas Cafe.
 

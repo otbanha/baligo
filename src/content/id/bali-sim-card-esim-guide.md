@@ -206,7 +206,7 @@ Grapari adalah pusat layanan langsung milik Telkomsel, cocok buat traveler yang 
 
 Gobaligo udah ngumpulin **lokasi gerai resmi** Telkomsel, Indosat, dan XL di berbagai daerah Bali — lengkap dengan alamat, jam buka, dan petunjuk arah. Biar kamu nggak ketipu pedagang abal-abal.
 
-📍 [Peta Gerai Resmi Provider di Bali](/map/sim-card/)
+📍 [Peta Gerai Resmi Provider di Bali](/id/map/sim-card/)
 
 ***
 
@@ -432,7 +432,7 @@ Di kartu prabayar Telkomsel dan Indosat, saldo telepon dan SMS dihitung terpisah
 
 ***
 
-📍 [Peta Lokasi Resmi Provider Telekomunikasi di Bali](/map/sim-card/)——Lokasi, alamat, dan jam buka gerai resmi Telkomsel / Indosat / XL di setiap daerah.
+📍 [Peta Lokasi Resmi Provider Telekomunikasi di Bali](/id/map/sim-card/)——Lokasi, alamat, dan jam buka gerai resmi Telkomsel / Indosat / XL di setiap daerah.
 
 [Panduan Ultimate Liburan ke Bali 2026｜Wajib Baca buat yang Pertama ke Bali](/id/blog/bali-ultimate-guide-2026/)
 

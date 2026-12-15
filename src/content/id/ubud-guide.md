@@ -51,7 +51,7 @@ Aktivitas apa aja yang bisa dilakukan di Ubud? Kami bagi kontennya menjadi beber
 
 ## 【Tempat Populer di Ubud】
 
-### Pusat Ubud: Puri Ubud, Pasar Ubud (👉🏼 Peta: [Pusat Ubud](/map/ubud/))
+### Pusat Ubud: Puri Ubud, Pasar Ubud (👉🏼 Peta: [Pusat Ubud](/id/map/ubud/))
 
 Begitu masuk ke pusat kota Ubud, rasanya seperti memulai perjalanan menembus waktu. Puri Ubud bagaikan gudang harta karun berusia ribuan tahun, dengan arsitektur khas Bali yang anggun memancarkan kedalaman budaya lokal. Di puri yang kuno dan misterius ini, kamu akan merasakan perpaduan antara agama dan kerajaan, serta menyaksikan kejayaan berbagai peninggalan kuno.
 
@@ -67,7 +67,7 @@ Peta pusat Ubud. Video Xiaojie ajak kamu jalan-jalan keliling!
 
 Sementara itu, berjalan-jalan di Pasar Ubud terasa seperti memasuki dunia mimpi penuh warna. Di kios-kios, beragam kerajinan tangan, tekstil, dan makanan khas lokal bikin mata tak bisa berkedip. Ini bukan cuma surga belanja, tapi juga tempat terbaik untuk merasakan suasana folklor setempat.
 
-### Pura Taman Saraswati Ubud (👉🏼 Peta: [Pusat Ubud](/map/ubud/))
+### Pura Taman Saraswati Ubud (👉🏼 Peta: [Pusat Ubud](/id/map/ubud/))
 
 Pura Taman Saraswati (Pura Taman Saraswati) terletak hanya tiga menit dari Puri Ubud, tersembunyi di sudut belakang Starbucks, sering terlewat wisatawan, tapi punya pemandangan yang bikin takjub. Dibandingkan Puri Ubud, pura ini lebih sepi dan misterius, menyediakan tempat foto yang kece banget, bikin kamu bisa menangkap momen unik dan detail.
 
@@ -90,7 +90,7 @@ Rincian harga tiket & paket foto untuk turis internasional 2026, buat referensi 
 
 Ubud Water Palace (Puri Saren) ukurannya nggak gede, kalau cuma jalan-jalan doang waktunya nggak lama. Tapi soal foto, cahaya dan keramaian bener-bener ngaruh banget. Kalau tujuanmu memang foto-foto, mending ambil paket yang udah include foto — lebih praktis. Tapi kalau cuma mampir lihat-lihat, beli tiket masuk biasa aja udah cukup.
 
-### Pertunjukan Tari Kecak Api di Puri Ubud (👉🏼 Peta: [Pusat Ubud](/map/ubud/))
+### Pertunjukan Tari Kecak Api di Puri Ubud (👉🏼 Peta: [Pusat Ubud](/id/map/ubud/))
 
 ![烏布皇宮卡恰火舞秀（地圖：烏布中心）](https://images.gobaligo.id/vocus/vocus_71b471a674052df7495db6869ab3fe8f.jpg)
 
@@ -102,7 +102,7 @@ Info lengkap soal jadwal pertunjukan Tari Kecak Api di Puri Ubud, harga tiket, d
 
 > Pertunjukan Tari Legong setiap hari saat musim ramai di Puri Ubud: [Trip](https://hk.trip.com/things-to-do/detail/108153384?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18620695)
 
-### Monkey Forest (👉🏼 Peta: [Pusat Ubud](/map/ubud/))
+### Monkey Forest (👉🏼 Peta: [Pusat Ubud](/id/map/ubud/))
 
 Monkey Forest Ubud adalah tempat yang memadukan alam dan budaya dengan sempurna. Saat kamu melangkah ke hutan hijau yang rimbun ini, monyet-monyet bermain di sekitarmu, seolah kamu menjadi bagian dari alam. Kamu bisa berinteraksi dengan hewan-hewan kecil yang cerdik ini dan merasakan pengalaman unik hidup berdampingan dengan alam.
 
@@ -114,7 +114,7 @@ Tapi hati-hati, karena monyet di sini nakal banget. Pengunjung harus tetap waspa
 
 [> [Tur Hutan Monyet Ubud & Air Terjun Tersembunyi (termasuk jasa foto profesional)](https://affiliate.klook.com/redirect?aid=116349&aff_adid=772894&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F49143-ubud-monkey-forest-tegalalang-tukad-cepung-waterfall-tour-bali%2F%3Fspm%3DActivity.SearchSuggest_LIST%26clickId%3D748d67cbb5)
 
-### Pasar Seni Ubud (👉🏼 Peta: [Pusat Ubud](/map/ubud/))
+### Pasar Seni Ubud (👉🏼 Peta: [Pusat Ubud](/id/map/ubud/))
 
 ![烏布藝術市集](https://images.gobaligo.id/vocus/vocus_67fb13bc56e5bc20ca5def2d59d70a41.jpg)
 
@@ -122,7 +122,7 @@ Pasar seni di Ubud nggak cuma yang terkenal 'Ubud Art Market' aja, lho! Kalau ka
 
 Cek: [Panduan Lengkap 5 Pasar Seni Terbaik di Ubud: Cari Oleh-oleh & Suvenir, Jelajahi Harta Karun Budaya Bali](/id/blog/ubud-art-markets-guide/)
 
-### Sweet Orange Walk Trail (👉🏼 Peta: [Pusat Ubud](/map/ubud/))
+### Sweet Orange Walk Trail (👉🏼 Peta: [Pusat Ubud](/id/map/ubud/))
 
 https://www.tiktok.com/@marlousbrinkman/video/7427773637245127968?is_from_webapp=1&sender_device=pc
 
@@ -146,7 +146,7 @@ Kalau mau berenang di Folk Pool & Garden, harga sewa SUN LOUNGER untuk satu oran
 
 > Video tempat ini bisa dilihat [di sini](https://youtu.be/JtxZHtijEkE?si=BRDnMk_1u0E3eheX&t=686).
 
-### Pemandangan Sawah Terasering Warisan Dunia (👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/map/ubud/))
+### Pemandangan Sawah Terasering Warisan Dunia (👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/id/map/ubud/))
 
 ![世界遺產梯田景觀（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_b32736a5ef98517bd7b4ebd87af9506f.jpg)
 
@@ -162,7 +162,7 @@ Waktu terbaik buat menangkap keindahan sawah terasering adalah saat fajar, ketik
 
 [> Tur Sepeda Listrik Jatiluwih Rice Terrace](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773108&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F33428-jatiluwih-rice-terraces-electric-bike-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D3124496931)
 
-### Alas Harum (👉🏼 Peta: [Tempat Hits di Sekitar Ubud](/map/ubud/))
+### Alas Harum (👉🏼 Peta: [Tempat Hits di Sekitar Ubud](/id/map/ubud/))
 
 ![Alas Harum （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_bb9942f9c364faf4117fcfd96a564d01.jpg)
 
@@ -174,13 +174,13 @@ Alas Harum juga punya warisan budaya yang kaya. Banyak pura, patung, dan peningg
 
 [> Pilih Aktivitas di Alas Harum](https://affiliate.klook.com/redirect?aid=116349&aff_adid=775038&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F22845-alas-harum-swing-tegalalang-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D0129827325)
 
-### Ubud Sky Walk (👉🏼 Peta: [Tempat Hits di Sekitar Ubud](/map/ubud/))
+### Ubud Sky Walk (👉🏼 Peta: [Tempat Hits di Sekitar Ubud](/id/map/ubud/))
 
 Rekomendasi tempat yang gampang dijangkau dengan jalan kaki dari Ubud Palace, namanya Campuhan Ridge Walk atau yang sering disebut Ubud Sky Walk. Ini hidden gem di dekat pusat Ubud yang kasih kamu ketenangan alam dan pemandangan cantik. Jalurnya ada di atas punggung bukit, menyuguhkan panorama luas 360 derajat yang bikin kamu lupa sama hiruk-pikuk kota.
 
 Gimana caranya ke Sky Walk? Berapa lama waktu yang dibutuhkan? Kapan waktu terbaik buat ke sini? Cek [penjelasan lengkap dari Xiaojie](/id/blog/ubud-campuhan-ridge-walk/)
 
-### Eksplorasi Tiga Air Terjun (👉🏼 Peta: [Tempat Populer di Sekitar Ubud](/map/ubud/))
+### Eksplorasi Tiga Air Terjun (👉🏼 Peta: [Tempat Populer di Sekitar Ubud](/id/map/ubud/))
 
 ![烏布附近三大瀑布探秘](https://images.gobaligo.id/vocus/vocus_e883e487b364bdf8a8aa37988f64462c.png)
 
@@ -196,7 +196,7 @@ Air terjun ini tempat yang pas buat eksplorasi keindahan alam, sekaligus spot fo
 
 > [Penglipuran Village & Kanto Lampo Waterfall Day Trip](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773215&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F47655-penglipuran-village-land-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dc4776ba80c)
 
-### Menjelajahi Pura Tirta yang Tersembunyi (👉🏼 Peta: [Tempat Populer di Sekitar Ubud](/map/ubud/))
+### Menjelajahi Pura Tirta yang Tersembunyi (👉🏼 Peta: [Tempat Populer di Sekitar Ubud](/id/map/ubud/))
 
 ![Dalem Pingit聖泉有著圖左的瀑布灌頂/Pura Gunung Kawi聖泉有壯觀的石壁雕刻](https://images.gobaligo.id/vocus/vocus_a66b07d43a02c4b60dec0d83a7177f83.jpg)
 
@@ -222,7 +222,7 @@ Kedua pura air suci yang berbeda ini masing-masing punya pesona dan kekayaan bud
 
 > Air suci yang jauh lebih sepi [Perjalanan Spiritual & Pengalaman Penyucian di Ubud](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773108&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F97096-spiritual-journey-purification-healing-ritual-ubud-bali%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3D04bd5eb44f)
 
-### Kunjungi Desa Penglipuran (👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/map/ubud/))
+### Kunjungi Desa Penglipuran (👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/id/map/ubud/))
 
 ![參觀彭里普蘭村 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_52e021ca1f655e109c3a05e03e3df486.jpg)
 
@@ -234,7 +234,7 @@ Jalan-jalan santai di Desa Penglipuran, eksplorasi sejarah dan warisan budayanya
 
 > [Day Trip: Sawah Terasering + Penglipuran Village + Perkebunan Kopi + Air Terjun](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773215&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F94994-ubud-penglipuran-village-bali-waterfall-private-muslim-friendly-tour%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D0423584cba)
 
-### Kunjungi Taman Dedari (👉🏼 Peta: [Tempat Hits di Sekitar Ubud](/map/ubud/))
+### Kunjungi Taman Dedari (👉🏼 Peta: [Tempat Hits di Sekitar Ubud](/id/map/ubud/))
 
 ![參觀仙女園 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_809bfed2477253b1d4a6dff5862b0b31.png)
 
@@ -246,7 +246,7 @@ Di dalamnya banyak banget spot foto yang aesthetic, kalian bisa puas-puasin foto
 
 > [Tiket Masuk, Afternoon Tea, & Dining Experience di Taman Dedari](https://affiliate.klook.com/redirect?aid=116349&aff_adid=772796&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F93907-taman-dedari-ubud-dining-experience-bali%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3D18eb8d34de)
 
-### Interaksi Dekat dengan Gajah (👉🏼 Peta: [Tempat Hits di Sekitar Ubud](/map/ubud/))
+### Interaksi Dekat dengan Gajah (👉🏼 Peta: [Tempat Hits di Sekitar Ubud](/id/map/ubud/))
 
 ![與大象親密接觸 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_471a6d202fac321f8d10bdd75ccfecba.jpg)
 
@@ -260,7 +260,7 @@ Mason Elephant Park bakal bawa kamu ke petualangan satwa sambil menggabungkan ko
 
 > [Tiket diskon Mason Elephant Park](https://www.kkday.com/zh-tw/product/141456-mason-elephant-park-admission-ticket-bali-indonesia?cid=25072)
 
-### Petualangan Safari Liar di Bali Safari & Marine Park (👉🏼 Peta: [Destinasi Populer Sekitar Ubud](/map/ubud/))
+### Petualangan Safari Liar di Bali Safari & Marine Park (👉🏼 Peta: [Destinasi Populer Sekitar Ubud](/id/map/ubud/))
 
 ![Bali Safari動物園的奇幻野生之旅 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_2e404b6b5bbf85614fde2c6d98068eaa.jpg)
 
@@ -274,7 +274,7 @@ Bali Safari & Marine Park menyediakan wahana petualangan safari yang membawa kam
 
 [> [Menginap di Kebun Binatang](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=109155) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685834/mara-river-safari-lodge-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/PbKYpC56)
 
-### Marine Safari Bali (👉🏼 Peta: [Tempat Hits di Sekitar Ubud](/map/ubud/))
+### Marine Safari Bali (👉🏼 Peta: [Tempat Hits di Sekitar Ubud](/id/map/ubud/))
 
 ![Marine Safari Bali 峇里島海洋野生動物園（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_7d2f30ebdf8c684b0a79022b574490b5.jpg)
 
@@ -290,7 +290,7 @@ Baru buka tahun 2025, Marine Safari Bali bikin liburan keluarga kamu makin seru,
 
 [> 「「[Wildlife & Marine 3-Day Pass](https://affiliate.klook.com/redirect?aid=116349&aff_adid=986936&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F142815-marine-safari-bali%2F%3Fspm%3DActivity.TopNavigation.SelectCurrency%26clickId%3D242e58b391)」，bisa bebas keluar masuk kebun binatang darat 'Bali Safari & Marine Park' & taman laut 'Marine Safari Bali' selama 3 hari, harga tiketnya worth it banget
 
-### Serayu Pot (👉🏼 Peta: [Tempat Hits di Sekitar Ubud](/map/ubud/))
+### Serayu Pot (👉🏼 Peta: [Tempat Hits di Sekitar Ubud](/id/map/ubud/))
 
 ![陶藝工廠 Serayu Pot （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_92cd13cd6652629a34cb2c497e611615.jpg)
 
@@ -298,7 +298,7 @@ Serayu Pot terletak di jantung Ubud, sebuah studio keramik dan galeri. Tempat un
 
 [> [Kelas Membuat Keramik](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774153&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F81778-pottery-class-serayu-pottery-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D3d74ec6f17)
 
-### Bali Bird Park (👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/map/ubud/))
+### Bali Bird Park (👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/id/map/ubud/))
 
 ![Bali Bird Park（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_37e4c8975e85f934d0d43d1f8d8f3a69.png)
 
@@ -310,7 +310,7 @@ Yang paling seru, di taman burung ini banyak banget kesempatan buat foto bareng 
 
 > [Tiket Bali Bird Park](https://affiliate.klook.com/redirect?aid=116349&aff_adid=797474&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F169-bali-bird-park-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D981bbcb9e2)
 
-### Hutan Monyet Baru Bali: Kemenuh Monkey River (👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/map/ubud/))
+### Hutan Monyet Baru Bali: Kemenuh Monkey River (👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/id/map/ubud/))
 
 Kemenuh Monkey River cuma 20 menit berkendara dari Ubud. Surga alami ini bikin kamu tenggelam dalam keindahan asli Bali! Sungai Petanu yang jernih mengalir melintasi hutan, dan air terjun buatan menambah suasana sejuk dan nyaman.
 
@@ -322,7 +322,7 @@ Jauh dari keramaian, nikmati pengalaman unik upacara pembersihan melukat, rasaka
 
 Saran: kalau mau foto bareng monyet di Bali, mending pilih tempat ini aja. Monyetnya lebih jinak, nggak suka nyerang. Kalau di Ubud, monyetnya suka rebutan barang dan lebih galak.
 
-### Taman Beji Griya Waterfall（👉🏼 Peta: [Tempat Hits di Sekitar Ubud](/map/ubud/)）
+### Taman Beji Griya Waterfall（👉🏼 Peta: [Tempat Hits di Sekitar Ubud](/id/map/ubud/)）
 
 ![Taman Beji Griya Waterfall（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_e6e25f5e73d83736336089f22edff298.jpg)
 
@@ -334,7 +334,7 @@ Buat yang tertarik sama pengalaman spiritual ini, bisa ikut [tur sehari Klook](h
 
 > [Ikuti Ritual Pemandian Suci di Air Terjun Taman Beji Griya](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1065918&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F145098-taman-beji-griya-waterfall-holy-bathing-ritual-in-bali%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D6bfce5cd9a)
 
-### The Firefly Garden（👉🏼 Peta: [Tempat Hits di Sekitar Ubud](/map/ubud/)）
+### The Firefly Garden（👉🏼 Peta: [Tempat Hits di Sekitar Ubud](/id/map/ubud/)）
 
 ✨ Taman Kunang-Kunang di Bali Raih Penghargaan Ekowisata!
 
@@ -344,7 +344,7 @@ Nikmati pemandangan kunang-kunang yang berkilauan di malam romantis 🌌, sambil
 
 > Paket tur sehari: [Tur Taman Kunang-Kunang, termasuk Spot Hits Ubud dan Kopi Kintamani](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1110614&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F148460-fireflies-garden-with-ubud-highlight-kintamani-cafe-tour%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3Ded9d6d5bff)
 
-### Hikaria Ubud: Pengalaman Seni Cahaya Imersif (👉🏼 Peta: [Tempat Populer di Sekitar Ubud](/map/ubud/))
+### Hikaria Ubud: Pengalaman Seni Cahaya Imersif (👉🏼 Peta: [Tempat Populer di Sekitar Ubud](/id/map/ubud/))
 
 ![烏布Hikaria沉浸式光影藝術體驗（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_c6bc3ac263f6d6a9188ed3aa6b2c582d.jpg)
 
@@ -354,7 +354,7 @@ Di dalam area, ada banyak spot foto kece, termasuk instalasi lampu cantik dan bu
 
 Pengalaman malam yang unik ini cocok untuk semua usia, baik untuk kencan romantis atau liburan keluarga. Di hutan ajaib di bawah gemintang, kamu bakal menikmati perpaduan cahaya, budaya, dan alam yang nggak terlupakan.
 
-### Wisata Kayu Putih Bayan (👉🏼 Peta: [Tempat Populer di Sekitar Ubud](/map/ubud/))
+### Wisata Kayu Putih Bayan (👉🏼 Peta: [Tempat Populer di Sekitar Ubud](/id/map/ubud/))
 
 ![Wisata Kayu Putih Bayan 神木風景區（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_2c3bc45f0626ebf69733b0745a47a021.jpg)
 
@@ -558,7 +558,7 @@ Di suasana Ubud yang tenang, ikut kelas yoga adalah cara paling oke buat rileksi
 
 > [The Yoga Barn: Yoga & Food Tour](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774210&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F82611-yoga-barn-ubud-food-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dbaa1160502)
 
-### Beji Guwang Hidden Canyon (👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/map/ubud/))
+### Beji Guwang Hidden Canyon (👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/id/map/ubud/))
 
 ![Beji Guwang隱秘峽谷 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_9c726e647d3b2567bae6bafd56d02973.png)
 
@@ -566,7 +566,7 @@ Kamu suka hiking, river trekking, atau eksplorasi alam? Kalau iya, Beji Guwang H
 
 > Ikut [Trekking Beji Guwang Hidden Canyon](https://affiliate.klook.com/redirect?aid=116349&aff_adid=821076&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F24324-beji-guwang-hidden-canyon-trekking-experience-bali%2F%3Fspm%3DCity.ActivityList%3Aany%3A%3ACityActivitiesFilter%3ACard_LIST%26clickId%3D92390d6d3d)
 
-### Panggung Tradisional Musik & Tari Bali: Balerung Stage (👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/map/ubud/))
+### Panggung Tradisional Musik & Tari Bali: Balerung Stage (👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/id/map/ubud/))
 
 ![峇里島傳統音樂/舞蹈的殿堂 Balerung Stage（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_49ee87d707af9054711f3b8f69d816fb.jpg)
 
@@ -586,7 +586,7 @@ Pemandu tur sepeda listrik di Ubud punya pengetahuan luas tentang tempat-tempat 
 
 > [Pilih tanggal buat ikut tur sepeda listrik](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F103447-fat-tire-e-bike-tour-in-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Df60cceb2d4)
 
-### Moonstone Beach Lounge (👉🏼 Peta: [Tempat Hits di Sekitar Ubud](/map/ubud/))
+### Moonstone Beach Lounge (👉🏼 Peta: [Tempat Hits di Sekitar Ubud](/id/map/ubud/))
 
 ![Moonstone Beach Lounge（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_e79080df5037e203cea1b29016b3a72e.png)
 
@@ -623,7 +623,7 @@ Selain itu, Klook juga punya beberapa layanan terapi gong yang lagi naik daun, b
 
 [Ubud Sound Yoga And Energy Healing](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1199540&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F171223-ubud-sound-yoga-and-energy-healing-experience%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D5dc5342d17)
 
-### Taman Bermain Kintamani The Grand Lagunas（👉🏼Peta：[Taman Bermain & Restoran Ramah Keluarga](/map/ubud/)）
+### Taman Bermain Kintamani The Grand Lagunas（👉🏼Peta：[Taman Bermain & Restoran Ramah Keluarga](/id/map/ubud/)）
 
 ![金塔瑪尼山林遊樂場 The Grand Lagunas（地圖：親子友善遊樂場、餐廳）](https://images.gobaligo.id/vocus/vocus_9a9a882fda8e0d1a069384ba95922dc4.png)
 
@@ -647,7 +647,7 @@ Dalam satu hari, kamu bisa nikmati inti dari Ubud! Pengalaman UTV ini punya rati
 
 ➡️[Klik di sini untuk lebih banyak penawaran menarik di Bali](https://affiliate.klook.com/redirect?aid=116349&aff_adid=793296&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fcity%2F8-bali-things-to-do%2F%3Fspm%3DHome.ChangeDestination.Destination%26clickId%3Dc9bc21abca)⬅️
 
-### Nikmati Pemandangan Air Terjun Unik di D'Tukad River Club (👉🏼 Peta: [Tempat Makan dengan Pemandangan Alam](/map/ubud/))
+### Nikmati Pemandangan Air Terjun Unik di D'Tukad River Club (👉🏼 Peta: [Tempat Makan dengan Pemandangan Alam](/id/map/ubud/))
 
 ![在D'Tukad River Club欣賞瀑布的獨特美景（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_5d0bb25e202668ccbce347399768abd7.jpg)
 
@@ -663,7 +663,7 @@ https://youtube.com/shorts/WdPWlqgn_jY
 
 > [Tiket Masuk & Paket Makanan D'Tukad River Club](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F120601-d-tukad-river-club-in-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dc091fb055a)
 
-### Omma Dayclub (👉🏼 Peta: [Tempat Makan dengan Pemandangan Alam](/map/ubud/))
+### Omma Dayclub (👉🏼 Peta: [Tempat Makan dengan Pemandangan Alam](/id/map/ubud/))
 
 ![Omma Dayclub （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_c23bae83b3bdfa50d92f9c68fff396c5.jpg)
 
@@ -677,7 +677,7 @@ Omma Dayclub juga nawarin berbagai paket yang bikin kamu bisa nikmatin makanan d
 
 > [Info & Website Omma Dayclub](/id/blog/ubud-omma-dayclub-tegenungan-waterfall/)
 
-### Wanna Jungle Pool & Bar (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Wanna Jungle Pool & Bar (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 https://youtu.be/eJ0oL0O5OY8
 
@@ -685,7 +685,7 @@ Wanna Jungle Pool & Bar adalah day club baru di Ubud yang terkenal dengan kolam 
 
 > [Tiket Masuk Wanna Jungle Pool & Bar](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773215&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F91999-wanna-jungle-pool-and-bar-ubud%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3Da712e9efb5)
 
-### Wanna Gangga Pool & Bar (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Wanna Gangga Pool & Bar (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 https://www.instagram.com/reel/DeLlvuToBPO/?utm_source=ig_web_copy_link&cplk=NTc4MTIwNjQ2YQ==
 
@@ -695,7 +695,7 @@ Tempat ini dengan sempurna melanjutkan estetika desain khas grup ini, dengan pem
 
 > [Day Pass](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1497403&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F240545-wanna-gangga-pool-bar-pass%2F)
 
-### Wanna Valley Pool & Bar (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Wanna Valley Pool & Bar (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 https://www.instagram.com/p/Dd0pIetsN2S/?utm_source=ig_web_copy_link
 
@@ -703,7 +703,7 @@ Juga bagian dari grup The Kayon yang terkenal, tempat ini baru dibuka pada tahun
 
 Tempat ini dikelilingi oleh lembah hijau khas Ubud dan hutan hujan tropis, dengan sempurna melanjutkan desain berkualitas tinggi grup ini. Selain menyediakan ruang santai tepi kolam yang elegan dan layanan makanan serta minuman berkualitas, kamu juga bisa dengan mudah tenggelam dalam keindahan alam yang menenangkan. Ini adalah destinasi sempurna yang menggabungkan privasi resor dengan kemudahan akses.
 
-### Cretya Ubud (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Cretya Ubud (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 ![Cretya Ubud （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_78a4fa73c96848474643868d81d1d4c5.jpg)
 
@@ -715,7 +715,7 @@ Cretya Ubud buka setiap hari dari jam 8 pagi sampai jam 9 malam. Cek juga pandua
 
 > [Pesan langsung dari官网, ada minimum spend](https://alasharum.com/cretya-ubud/day-club/)
 
-### Bebek Bengil: Nikmatin Bebek Goreng Khas Bali (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Bebek Bengil: Nikmatin Bebek Goreng Khas Bali (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 ![Bebek Bengil享受美食髒鴨飯 （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_a11ec7ea410bd2d05da624d72bdfc547.jpg)
 
@@ -725,7 +725,7 @@ Dari tiga makanan khas Bali yang wajib dicoba, satu yang nggak boleh kamu lewatk
 
 ###
 
-### Makan di Bale Santai Bebek Tebasari (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Makan di Bale Santai Bebek Tebasari (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 Yuk, makan di bale santai khas Bali yang hits banget! Bebek Tebasari adalah restoran terkenal di Ubud yang spesialisasi masakan «bebek betutu»—hidangan bebek panggang tradisional Bali. Tempat ini menawarkan pengalaman makan yang unik karena lokasinya yang dikelilingi sawah dan kolam air yang asri.
 
@@ -733,7 +733,7 @@ Di Bebek Tebasari, kamu bisa duduk di area terbuka yang tenang sambil menikmati 
 
 [Makan di Bebek Tebasari](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773659&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F90448-dining-experience-bebek-tebasari-restaurant-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Daf35424019)
 
-### Pengalaman Makan di The Sayan House (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Pengalaman Makan di The Sayan House (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 ![The Sayan House 用餐體驗 （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_a63e57cac7591a54734dbb073bffa5eb.jpg)
 
@@ -741,7 +741,7 @@ Bayangin, duduk di ketinggian sambil memandangi lembah Sungai Ayung, menikmati s
 
 > [Promo Makan di The Sayan House](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F91296-the-sayan-house-dining-experience-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3De62681fc52)
 
-### Pengalaman Makan di Hotel Bintang Lima (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Pengalaman Makan di Hotel Bintang Lima (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 ![五星級旅館的用餐體驗 （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_44d2c49ec964161c78a680a604d97c75.jpg)
 
@@ -749,7 +749,7 @@ Di resor bintang lima Ubud, Mandapa, Ritz-Carlton Reserve, kamu bisa menikmati p
 
 > [Makan di Restoran dengan Pemandangan Bintang Lima](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F90666-fine-dining-mandapa-a-ritz-carlton-reserve-ubud%2F%3Fspm%3DActivity.TranslateThisPagePopup%26clickId%3Dbce6538a2e%26translation%3D1)
 
-### Makan di Tengah Sawah yang Tenang di Bebek Tepi Sawah (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Makan di Tengah Sawah yang Tenang di Bebek Tepi Sawah (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 ![Bebek Tepi Sawah寧靜的稻田中用餐 （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_291b7dabefee7864dcac47b291c373b6.jpg)
 
@@ -761,7 +761,7 @@ Selain itu, dekorasi interior restoran ini juga menampilkan gaya tradisional Bal
 
 > [Makan di Bebek Tepi Sawah](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F89252-bebek-tepi-sawah-dining-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D6380339e0f)
 
-### Boni Bali Restaurant, Restoran dengan Pemandangan Sawah Terasering (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Boni Bali Restaurant, Restoran dengan Pemandangan Sawah Terasering (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 ![Boni Bali Restaurant梯田美景餐廳 （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_5046f26f284c95d89a998876cafa9852.jpg)
 
@@ -773,7 +773,7 @@ Boni Bali Restaurant berada di tepi sawah terasering Tegallalang, menyajikan mak
 
 > [Makan di Boni Bali Restaurant](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F90187-dining-experience-boni-bali-restaurant-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D95e0a37ff0)
 
-### The Cafe Lotus Ubud (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### The Cafe Lotus Ubud (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 ![The Cafe Lotus Ubud（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_7fd47ea0a9d53273ba30c43bd4cb8ebe.png)
 
@@ -781,7 +781,7 @@ Nikmati makanan di tepi kolam teratai Ubud Water Palace, dan mulai harimu dengan
 
 > [Voucher Makan di The Cafe Lotus Ubud](https://affiliate.klook.com/redirect?aid=116349&aff_adid=845943&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F113807-dining-experience-at-the-cafe-lotus-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D0eddafd05b)
 
-### The Jungle Club Ubud (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### The Jungle Club Ubud (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 ![The Jungle Club Ubud（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_ac20347e0b49990e7a03ca914ba83df0.jpg)
 
@@ -789,7 +789,7 @@ Rating Google 4.9 bintang. The Jungle Club Ubud adalah taman hutan terbaru di Ba
 
 > Klook menawarkan kredit makanan dan minuman yang lebih besar dari harga tiket, [klik di sini](https://affiliate.klook.com/redirect?aid=116349&aff_adid=917160&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F128374-the-jungle-club-ubud-in-ubud-bali%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3Dfb0ad412af)
 
-### Kenran Resort (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Kenran Resort (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 ![Kenran Resort（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_3aaa84b1e68535e2fe8c12eabf926e27.png)
 
@@ -797,7 +797,7 @@ Rating Google 4.3 bintang. Di Grand Kenran Resort Ubud, Bali, kamu akan merasaka
 
 > [Kupon Klook](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935232&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F124212-grand-kenran-resort-dining-experience-in-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D2a45b1be38)
 
-### Birdhill (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Birdhill (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 ![Birdhill（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_953a7fbf7ac0d4d69542877b6f3cf991.jpg)
 
@@ -805,7 +805,7 @@ Rating Google 4.9 bintang. Nikmati pengalaman bersantap luar biasa di restoran B
 
 > [Voucher makan di restoran Birdhill](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935268&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F111543-bird-hill-restaurant-dining-voucher-in-ubud%2F)
 
-### Wedja Bali (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Wedja Bali (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 ![Wedja Bali（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_60dd495f98d0b373ca455ac4f974d9d7.jpg)
 
@@ -813,7 +813,7 @@ Google rating 4.8 bintang. Wedja Restaurant adalah salah satu restoran paling In
 
 > [Voucher Makan Wedja](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935268&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F126692-dining-voucher-at-wedja-restaurant-in-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D2f28f649ae)
 
-### Sans Indian Cuisine (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Sans Indian Cuisine (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 ![餐廳在頂樓，一覽田園風光](https://images.gobaligo.id/vocus/vocus_5aab484d62dc379010831b1a7d94175e.png)
 
@@ -823,7 +823,7 @@ Google rating 4.7 bintang. Sans Indian Cuisine adalah restoran India asli di Ubu
 
 > [Voucher Diskon 30% dari Klook](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F110132-sans-thai-ubud-dining-experience-in-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dfd4a775c60)
 
-### Botanist Restaurant: Makan & Kelas Masak (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Botanist Restaurant: Makan & Kelas Masak (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 ![Botanist 餐廳餐飲和烹飪課程體驗（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_abb2a14f327e01b756e00abc4a5a9ead.jpg)
 
@@ -831,7 +831,7 @@ Google rating 4.5 bintang. Di Botanist Restaurant Ubud, kamu bisa menikmati hida
 
 > [Pilihan Paket dari Klook](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F113658-dining-and-cooking-class-experience-at-botanist-restaurant-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D094d1831ad)
 
-### Terracotta Restaurant Ubud (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Terracotta Restaurant Ubud (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 ![Terracotta Restaurant Ubud（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_5f14ff93899b6d0ec4ad45063b1834ee.jpg)
 
@@ -839,7 +839,7 @@ Google rating 4.7 bintang. Di Terracotta Restaurant, pengunjung bisa kabur dari 
 
 > [Kupon Terracotta Restaurant](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F113916-dining-and-cooking-class-experience-at-terracotta-restaurant-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dd8fbe3df73)
 
-### The Puhu Restaurant & Lounge @Padma Resort Ubud (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### The Puhu Restaurant & Lounge @Padma Resort Ubud (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 ![The Puhu Restaurant & Lounge @Padma Resort Ubud（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_6292145b559cd7e3df3fa6b8d4c7e707.jpg)
 
@@ -847,7 +847,7 @@ Google rating 4.8 bintang. Nikmati beragam pengalaman kuliner di Padma Resort Ub
 
 > [Pilih high tea dengan pemandangan, high tea terapung di kolam, atau makan malam romantis untuk pasangan](https://affiliate.klook.com/redirect?aid=116349&aff_adid=935316&k_site=https%3A%2F%2Fwww.klook.com%2Fen-AU%2Factivity%2F119144-dining-experience-at-padma-resort-ubud%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D4a0ce12ec0)
 
-### Cretya Sunset by Alas Harum (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Cretya Sunset by Alas Harum (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 ![Cretya Sunset by Alas Harum（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_ff6e8ddd6aa93c66985c70061af1de0b.jpg)
 
@@ -867,7 +867,7 @@ Pemandangan hutan Ubud yang spektakuler dan suasana danau yang damai bikin penga
 
 > [Pesan Romantic Picnic by Boat](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1017900&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F134451-romantic-picnic-by-boat-in-dua-dari-ubud%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D6c77c6026b)
 
-### Tuju Tropical Club & Dining (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Tuju Tropical Club & Dining (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 ![Tuju Tropical Club & Dining（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_aa0ec09dc7b0ef531f313d8f5e414273.jpg)
 
@@ -879,7 +879,7 @@ Berbeda dengan klub malam Ubud yang biasanya ramai, Tuju lebih kayak tempat buat
 
 > [Kupon Klook](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1051341&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F138909-tuju-tropic-club-lounge-in-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D642cf000dc)
 
-### Sari Timbul By Kubu Bali/ST Glass Factory (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Sari Timbul By Kubu Bali/ST Glass Factory (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 ![Sari Timbul By Kubu Bali/ST玻璃工廠 （地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_e238001fbe0cdbd3b6a7710469c1ab47.jpg)
 
@@ -889,7 +889,7 @@ Di sini bukan cuma surga kuliner, tapi juga ruang seni alami yang bikin betah. S
 
 > [Ikut tur Ubud satu hari yang include Sari Timbul](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1046276&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F94299-instagrammable-glass-factory-taman-dedari-waterfall-tour%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dd57b760724)
 
-### Makan di Atas Perahu Berdua di Kamandalu Ubud (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Makan di Atas Perahu Berdua di Kamandalu Ubud (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 ![Kamandalu Ubud 雙人船上用餐（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_3b322acf45856a93b3945c16a107c8ad.jpg)
 
@@ -899,7 +899,7 @@ Tim fotografer profesional siap mengabadikan momen berharga ini, jadi kamu nggak
 
 > [Diskon booking via Klook](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1061065&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F136296-dining-experience-at-kamandalu-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Debd9e9bd14)
 
-### D'Tukad Coffee Club: Surga Sawah Terasering di Ubud, Bali (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### D'Tukad Coffee Club: Surga Sawah Terasering di Ubud, Bali (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 ![D'Tukad Coffee Club：烏布峇里的梯田天堂（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_030de012eed182d27698f8168b019df1.jpg)
 
@@ -909,7 +909,7 @@ Kalau kamu suka pemandangan sawah terasering yang epik tapi nggak mau tempatnya 
 
 > [Promo tiket Klook](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1068268&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F120659-d-tukad-coffee-club-in-ubud-bali%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D8f47593caf%26dd_referrer%3Dhttps%3A%2F%2Fwww.klook.com%2Factivity%2F120659-d-tukad-coffee-club-in-ubud-bali%2F%3Fspm%3DActivity.TopNavigation.SelectLanguage%26clickId%3D1de2f6309a)
 
-### Titi Batu Ubud Club (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Titi Batu Ubud Club (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 ![Titi Batu Ubud Club（地圖：沈浸山水美景）](https://images.gobaligo.id/vocus/vocus_a2bf4eb4a96fb28e441b16ba81c0c21e.jpg)
 
@@ -917,7 +917,7 @@ Titi Batu Ubud Club adalah klub gaya hidup yang menggabungkan kebugaran, relaksa
 
 > [Diskon tiket day pass, bisa pakai semua fasilitas](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1117521&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F141599-titi-batu-ubud-club-day-pass-ticket%2F)
 
-### Poh Gading Cafe (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Poh Gading Cafe (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 https://www.instagram.com/reel/DcN9PiWT9Ln/?utm_source=ig_web_copy_link&igsi=NTc4MTIwNjQ2YQ==
 
@@ -927,7 +927,7 @@ Mereka menyajikan kopi espresso segar, makanan khas Indonesia (seperti nasi ayam
 
 > [Paket tur Ubud sehari: Poh Gading, Pura Tirta Empul, Desa Penglipuran, dan Sawah Terasering](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1427491&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F196692-poh-gading-waterfall-tirta-empul-bud-private-day-tour-in-bali%2F%3Fspm%3DLanguageCurrencySelectionPopup.MoreLanguage_LIST%26clickId%3Daffcac7033)
 
-### Tlaga Singha Tropical River Club (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Tlaga Singha Tropical River Club (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 https://youtu.be/dsFt3WmGHJg?si=rmafCPtvXi2PGjCo
 
@@ -935,7 +935,7 @@ Tlaga Singha Tropical River Club adalah hidden gem berupa klub kolam renang di S
 
 > [Pesan Paket Promo](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1435010&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F140817-tlaga-singha-tropical-river-club-pass-in-ubud-bali%2F%3Fspm%3DSearchResult.SearchSuggest_LIST%26clickId%3Df20fbf5522)
 
-### Bambu Indah (👉🏼 Peta: [Nikmati Pemandangan Alam](/map/ubud/))
+### Bambu Indah (👉🏼 Peta: [Nikmati Pemandangan Alam](/id/map/ubud/))
 
 https://www.instagram.com/reel/DErqnQQyHfy/?utm_source=ig_web_copy_link&evlk=NTc4MTIwNjQ2YQ==
 
@@ -957,7 +957,7 @@ Kalau lapar, tinggal jalan kaki lewat jalan setapak berbatu menuju River Warung.
 
 Peta panduan kami menandai 20+ restoran wajib coba rekomendasi netizen
 
-Kuliner di Ubud benar-benar seru banget, nggak cuma masakan tradisional Indonesia, tapi juga berbagai makanan internasional yang siap kamu eksplor. Peta panduan kami menandai 20+ restoran rekomendasi netizen, dari kafe yang nyaman sampai tempat makan khas, masing-masing punya pesona unik. Mau cobain cita rasa asli Bali atau cari hidangan eksotis, Ubud pasti memuaskan lidahmu. Cek [peta panduan Ubud kami](/map/ubud/) dan mulai petualangan kuliner!
+Kuliner di Ubud benar-benar seru banget, nggak cuma masakan tradisional Indonesia, tapi juga berbagai makanan internasional yang siap kamu eksplor. Peta panduan kami menandai 20+ restoran rekomendasi netizen, dari kafe yang nyaman sampai tempat makan khas, masing-masing punya pesona unik. Mau cobain cita rasa asli Bali atau cari hidangan eksotis, Ubud pasti memuaskan lidahmu. Cek [peta panduan Ubud kami](/id/map/ubud/) dan mulai petualangan kuliner!
 
 ### Nikmati Makanan Lokal yang Enak dan Terjangkau
 
@@ -971,7 +971,7 @@ Ke Bali ya wajib coba makanan lokal dong! Terus apa aja sih makanan khas Bali?
 
 ## 【Sekitar Pura Ulun Danau】
 
-### Pura Ulun Danau Beratan (👉🏼 Peta: [Tempat Wisata Populer Sekitar Ubud](/map/ubud/))
+### Pura Ulun Danau Beratan (👉🏼 Peta: [Tempat Wisata Populer Sekitar Ubud](/id/map/ubud/))
 
 ![峇里島水神廟 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_0bcbb190a64dc4d8d05b92348d7fda9c.jpg)
 
@@ -991,7 +991,7 @@ Yang spesial, Pura Ulun Danu Bratan di Bali ini bahkan tercetak di uang kertas I
 
 Kawasan Kintamani terkenal dengan pemandangan Gunung Batur dan Danau Kintamani yang megah — ini dataran tinggi super cantik di Bali. Udara sejuk dan panorama epik bikin Kintamani jadi tempat paling oke buat ngopi sambil santai! Berikut 12 kafe pemandangan yang wajib kamu coba, masing-masing punya daya tarik dan menu andalan sendiri. Klik [di sini](/id/blog/kintamani-volcano-cafes-restaurants/) buat lihat selengkapnya!
 
-### Toya Devasya Water Park & Hot Spring (👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/map/ubud/))
+### Toya Devasya Water Park & Hot Spring (👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/id/map/ubud/))
 
 ![Toya Devasya溫泉水上樂園 （地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_d938aab64c88210c3c4550474c7836f5.jpg)
 
@@ -1007,7 +1007,7 @@ Toya Devasya Water Park & Hot Spring adalah tempat ideal buat kamu yang mau eksp
 
 [> Tiket Pemandian Air Panas Toya Devasya](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F24959-toya-devasya-hot-springs-ticket-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D2ee32275de)
 
-### Pura Besakih (Pura Besakih) （👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/map/ubud/)）
+### Pura Besakih (Pura Besakih) （👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/id/map/ubud/)）
 
 Pura Besakih adalah salah satu pura Hindu terbesar dan tersuci di Bali, terletak di lereng Gunung Agung. Pura ini dianggap sebagai pusat keagamaan Bali dan dijuluki sebagai 'Pura Ibu'. Kompleks pura ini memiliki banyak tempat suci dan altar yang didedikasikan untuk berbagai dewa.
 
@@ -1023,7 +1023,7 @@ Pada tahun 1963, Gunung Agung meletus dan menewaskan 1.700 orang, namun aliran l
 
 Di bagian timur Bali, ada tiga tempat wisata yang tidak berjauhan dan cocok banget buat foto-foto cantik ala bidadari!
 
-### Pura Lempuyang (Gerbang Langit) （👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/map/ubud/)）
+### Pura Lempuyang (Gerbang Langit) （👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/id/map/ubud/)）
 
 https://youtu.be/H-IocbLNpE4
 
@@ -1033,7 +1033,7 @@ Tapi, karena kepopuleran dan keindahannya, tempat ini selalu ramai pengunjung. K
 
 > [Pilihan tur satu hari tiga tempat wisata timur dengan sopir pemandu berbahasa Mandarin](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F20722-instagram-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Df1e4f7bc5b) (termasuk antar jemput hotel)
 
-### Taman Air Suci Tirta Gangga (👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/map/ubud/))
+### Taman Air Suci Tirta Gangga (👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/id/map/ubud/))
 
 https://youtu.be/ysUVgnICbg0
 
@@ -1043,7 +1043,7 @@ Ini adalah spot foto yang kece abis buat para pecinta fotografi. Kamu bisa kasih
 
 > [Pilihan tur satu hari tiga tempat wisata timur dengan sopir pemandu berbahasa Mandarin](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F20722-instagram-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Df1e4f7bc5b) (termasuk antar jemput hotel)
 
-### Istana Air Ujung (Ujung Water Palace) (👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/map/ubud/))
+### Istana Air Ujung (Ujung Water Palace) (👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/id/map/ubud/))
 
 https://youtu.be/zePMt3KSwTo
 
@@ -1051,7 +1051,7 @@ Ujung Water Palace (Ujung Water Palace) terletak di Bali timur, sebuah istana ai
 
 > [Pilihan tur satu hari ke tiga tempat wisata timur dengan sopir pemandu berbahasa Mandarin](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F20722-instagram-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Df1e4f7bc5b) (termasuk antar-jemput hotel)
 
-### Lahangan Sweet (👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/map/ubud/))
+### Lahangan Sweet (👉🏼 Peta: [Tempat Wisata Populer di Sekitar Ubud](/id/map/ubud/))
 
 ![Lahangan Sweet（地圖：烏布周邊熱門景點）](https://images.gobaligo.id/vocus/vocus_74598b56d57a7612b9194f61252b5a43.jpg)
 
@@ -1099,7 +1099,7 @@ Banyak hotel di Ubud yang punya taman tenang dan halaman hijau asri, cocok buat 
 
 Entah itu mendengar simfoni alam dari suara serangga dan burung, atau menikmati ketenangan yang dikelilingi pepohonan hijau, hotel-hotel di Ubud kasih kamu suasana nyaman dan dekat banget sama alam. Dijamin bikin kamu merasakan keindahan dan kedamaian alam yang sesungguhnya.
 
-### Rekomendasi 14 Hotel/Resort, cek daftarnya di bawah ini: (👉🏼 Peta: [Lokasi Hotel Rekomendasi](/map/ubud/))
+### Rekomendasi 14 Hotel/Resort, cek daftarnya di bawah ini: (👉🏼 Peta: [Lokasi Hotel Rekomendasi](/id/map/ubud/))
 
 > [Anumana Ubud Bali di dekat Monkey Forest](https://affiliate.klook.com/redirect?aid=116349&aff_adid=774558&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fhotels%2Fdetail%2F422740-anumana-ubud-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Da027f2ac7d)
 
@@ -1171,7 +1171,7 @@ Glamping baru buka 2025 Toya Ubud, mulai USD$19 per malam. Cek [info lengkap](/i
 
 {{block:klook}}
 
-## Peta Panduan Ubud 100+ Tempat Wisata/Aktivitas ([Klik untuk perbesar/simpan](/map/ubud/))
+## Peta Panduan Ubud 100+ Tempat Wisata/Aktivitas ([Klik untuk perbesar/simpan](/id/map/ubud/))
 
 Peta lokasi semua tempat yang disebut di artikel ini, biar kamu bisa rencanain perjalanan seru di Ubud sesuai rute dan kebutuhan!
 

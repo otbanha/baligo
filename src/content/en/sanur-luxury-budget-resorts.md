@@ -992,11 +992,11 @@ https://www.instagram.com/reel/DgFICOzhUmA/?utm_source=ig_web_copy_link&lqvp=MzR
 
 ## Location Map
 
-We've marked all the hotels and villas on [this map](/map/sanur/), so be sure to save it!
+We've marked all the hotels and villas on [this map](/en/map/sanur/), so be sure to save it!
 
 ![請看我們的「沙努爾家庭親子攻略地圖」](https://images.gobaligo.id/vocus/vocus_91e2cc2338270b8c6dacc10d6f57eaf1.png)
 
-[Check out our 'Sanur Family-Friendly Guide Map'](/map/sanur/)
+[Check out our 'Sanur Family-Friendly Guide Map'](/en/map/sanur/)
 
 Whether you're seeking a luxury getaway, a family vacation, or budget-friendly accommodation, Sanur has something for everyone. From upscale five-star stays to cozy boutique guesthouses, the diverse options ensure every traveler finds their ideal place to enjoy Bali's sunshine and scenery.
 

@@ -101,6 +101,6 @@ Vegan restaurants in Bali are scattered across all major tourist hotspots, from 
 
 ![峇里島Top 36 素食友善餐廳](https://images.gobaligo.id/vocus/vocus_a5d5b1f2d35fd1fdb7bd8882f8b50f94.png)
 
-For the locations and detailed introductions of these 30+ restaurants, please [click the map link](/map/vegetarian/). Let's explore the endless charm of Bali's vegetarian-friendly dining scene together!
+For the locations and detailed introductions of these 30+ restaurants, please [click the map link](/en/map/vegetarian/). Let's explore the endless charm of Bali's vegetarian-friendly dining scene together!
 
 {{block:klook}}

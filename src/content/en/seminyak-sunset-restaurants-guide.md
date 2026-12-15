@@ -158,7 +158,7 @@ Find a beanbag on the sand, order your favorite drink, and watch the sky shift f
 
 If it's your first time in Bali, I'd suggest setting aside at least one evening for Seminyak. It might just be a simple dinner or a cocktail, but it could become the most unforgettable memory of your entire trip.
 
-For detailed locations, please refer to our curated [Seminyak Guide Map](https://gobaligo.id/map/seminyak/)
+For detailed locations, please refer to our curated [Seminyak Guide Map](https://gobaligo.id/en/map/seminyak/)
 
 > Quick Reference: [【Seminyak Food Guide】Seminyak Restaurant Map: 50 Must-Try Instagrammable Cafés, Romantic Beachfront Dinners & Local Eateries](https://gobaligo.id/en/blog/seminyak-restaurants-food-guide/)
 

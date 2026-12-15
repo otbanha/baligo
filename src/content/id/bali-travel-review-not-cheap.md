@@ -159,7 +159,7 @@ Bali pasti bakal aku datengin lagi. Mungkin next time tetap nginep di tempat yan
 
 Kalau kamu juga pernah ke Bali, baik liburan dengan nginep di resort atau traveling yang lebih lokal, aku penasaran banget sama perasaan kamu. Menurut kamu, **Bali itu 'kamu yang menyesuaikan diri sama dia', atau 'dia yang menyesuaikan diri sama kamu'?**
 
-> [Lihat peta panduan tiap area di Bali](https://gobaligo.id/map/)
+> [Lihat peta panduan tiap area di Bali](https://gobaligo.id/id/map/)
 
 ## Kata Netizen: Rangkuman Diskusi di Kolom Komentar
 

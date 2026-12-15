@@ -1,0 +1,9 @@
+---
+import MapAreaPage from '../../../components/map/MapAreaPage.astro';
+import { maps } from '../../../data/maps';
+
+export function getStaticPaths() {
+  return maps.map(area => ({ params: { area: area.slug } }));
+}
+---
+<MapAreaPage lang="id" areaSlug={Astro.params.area!} />

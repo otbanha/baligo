@@ -135,7 +135,7 @@ Parents visiting Bali with kids, don't miss this spot! Bali Farm House is a drea
 
 ## Practical Information
 
-**Address**: Located in the Pancasari area of Buleleng Regency, North Bali. While the drive from Kuta in the south takes some time, the scenic route and cooler mountain climate offer a completely different experience! (Location: [Ubud Guide Map > Kid-Friendly Playgrounds/Restaurants](/map/ubud/))
+**Address**: Located in the Pancasari area of Buleleng Regency, North Bali. While the drive from Kuta in the south takes some time, the scenic route and cooler mountain climate offer a completely different experience! (Location: [Ubud Guide Map > Kid-Friendly Playgrounds/Restaurants](/en/map/ubud/))
 
 **Opening Hours**: Daily 09:00 - 17:00 (last entry at 16:00)
 

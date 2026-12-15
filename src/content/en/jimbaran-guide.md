@@ -40,7 +40,7 @@ https://youtu.be/2rvFv04KpAA
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&ehbc=2E312F" width="640" height="480"></iframe>
 
-Savable and shareable [Jimbaran Guide Map](/map/jimbaran/)
+Savable and shareable [Jimbaran Guide Map](/en/map/jimbaran/)
 
 ## Jimbaran's Beautiful Beaches (👉🏼 Map: [Must-Visit Spots in Jimbaran](https://www.google.com/maps/d/u/0/edit?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&usp=sharing))
 
@@ -214,7 +214,7 @@ This service delivers the float directly to your hotel or villa entrance, with s
 
 https://youtu.be/HKMalFa6zMw
 
-Check out all 30 spots on our [Jimbaran Guide Map](/map/jimbaran/)
+Check out all 30 spots on our [Jimbaran Guide Map](/en/map/jimbaran/)
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&ehbc=2E312F" width="640" height="480"></iframe>
 

@@ -202,7 +202,7 @@ Hari ini kita mulai dari The Avocado Factory, tempat sarapan yang fokus pada mak
 **Gigi Susu: Kafe Roti Hits**
 Lanjut ke kafe hits Gigi Susu, yang terkenal dengan roti spesial dan kopinya. Dekorasi dalamnya stylish banget, cocok buat foto-foto. Kopinya wangi dan lembut, dipadu roti panggang lokal yang baru matang — benar-benar nikmat!
 
-> Baca juga: Lebih dari 50 rekomendasi restoran di Canggu dari netizen, cek di「[Peta Panduan Canggu](/map/canggu/)」
+> Baca juga: Lebih dari 50 rekomendasi restoran di Canggu dari netizen, cek di「[Peta Panduan Canggu](/id/map/canggu/)」
 
 ![第四天行程（長谷區Chill一日遊）：](https://images.gobaligo.id/vocus/vocus_e7a6051d70eb94791ccd07270bdcf2e8.png)
 

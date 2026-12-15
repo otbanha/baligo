@@ -223,6 +223,6 @@ Kami tandai semua lokasi akomodasi di sekitar food street di sini:
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1ByEwZvgijf9ClsVJ0A6zjGQHj5JTTq4&ehbc=2E312F&noprof=1" width="640" height="480"></iframe>
 
-Kalau kamu nginep di sekitar sini, jangan lupa cek panduan '50+ Kuliner & Klub Malam di Seminyak Eat Street' kami di [/map/seminyak-eat-street/](/map/seminyak-eat-street/)
+Kalau kamu nginep di sekitar sini, jangan lupa cek panduan '50+ Kuliner & Klub Malam di Seminyak Eat Street' kami di [/map/seminyak-eat-street/](/id/map/seminyak-eat-street/)
 
 {{block:smk}}

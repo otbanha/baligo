@@ -1,43 +1,77 @@
 ---
 import { getMapBlogLink, getAnchorText } from '../data/mapBlogMapping';
+import { type MapLang, localizedBlogUrl, toCn, toHk } from '../data/mapsI18n';
+import matter from 'gray-matter';
+import { readFileSync, existsSync } from 'node:fs';
+import { join } from 'node:path';
 
 interface Props {
   mapSlug: string;
   position: 'hero' | 'inline' | 'footer';
   variant?: 'card' | 'inline' | 'list';
+  lang?: MapLang;
+  /** 該語系的地圖名稱（en / id 組錨文字用） */
+  areaName?: string;
 }
 
-const { mapSlug, position, variant = position === 'hero' ? 'card' : position === 'inline' ? 'inline' : 'list' } = Astro.props;
+const { mapSlug, position, variant = position === 'hero' ? 'card' : position === 'inline' ? 'inline' : 'list', lang = 'zh-tw', areaName = '' } = Astro.props;
 
 const entry = getMapBlogLink(mapSlug);
 if (!entry) return;
 
-const anchorText = getAnchorText(mapSlug, position);
+let anchorText = getAnchorText(mapSlug, position);
 if (!anchorText) return;
+
+let blogUrl = entry.blogUrl!;
+let blogTitle = entry.blogTitle;
+let teaser = entry.teaser;
+
+if (lang === 'zh-cn' || lang === 'zh-hk') {
+  const conv = lang === 'zh-cn' ? toCn : toHk;
+  blogUrl = localizedBlogUrl(lang, blogUrl);
+  blogTitle = conv(blogTitle);
+  teaser = conv(teaser);
+  anchorText = conv(anchorText);
+} else if (lang === 'en' || lang === 'id') {
+  // en / id 沒有人工錨文字：只有翻譯文章存在時才顯示，標題直接讀翻譯檔
+  blogUrl = localizedBlogUrl(lang, blogUrl);
+  const m = blogUrl.match(/\/(?:en|id)\/blog\/([^/]+)\/$/);
+  if (!m) return;
+  const dir = join(process.cwd(), 'src/content', lang);
+  const file = [`${m[1]}.md`, `${m[1]}.mdx`].map(f => join(dir, f)).find(f => existsSync(f));
+  if (!file) return;
+  const fm = matter(readFileSync(file, 'utf-8')).data;
+  blogTitle = typeof fm.title === 'string' ? fm.title : areaName;
+  teaser = typeof fm.description === 'string' ? fm.description : '';
+  const anchors = lang === 'en'
+    ? { hero: 'Read the full guide', inline: `Read our ${areaName} travel guide`, footer: `${areaName} travel tips` }
+    : { hero: 'Baca panduan lengkap', inline: `Baca panduan wisata ${areaName}`, footer: `Tips wisata ${areaName}` };
+  anchorText = anchors[position];
+}
 ---
 
 {variant === 'card' && (
   <div class="related-guide-card">
     <div class="related-guide-card__icon">📖</div>
     <div class="related-guide-card__body">
-      <p class="related-guide-card__title">{entry.blogTitle}</p>
-      <p class="related-guide-card__teaser">{entry.teaser}</p>
+      <p class="related-guide-card__title">{blogTitle}</p>
+      <p class="related-guide-card__teaser">{teaser}</p>
     </div>
-    <a href={entry.blogUrl} rel="related" class="related-guide-card__cta">
+    <a href={blogUrl} rel="related" class="related-guide-card__cta">
       {anchorText} →
     </a>
   </div>
 )}
 
 {variant === 'inline' && (
-  <a href={entry.blogUrl} rel="related" class="related-guide-inline">
+  <a href={blogUrl} rel="related" class="related-guide-inline">
     {anchorText}
   </a>
 )}
 
 {variant === 'list' && (
   <li class="related-guide-list-item">
-    <a href={entry.blogUrl} rel="related">{anchorText}</a>
+    <a href={blogUrl} rel="related">{anchorText}</a>
   </li>
 )}
 

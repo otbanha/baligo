@@ -399,7 +399,7 @@ A four-star apartment-style hotel that perfectly blends beach resort living with
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1BYgJ-BGp8_un1OjN2-zrpxIJm4E3SwM&ehbc=2E312F&noprof=1" width="640" height="480"></iframe>
 
-Check out the [Canggu Guide Map](/map/canggu/)
+Check out the [Canggu Guide Map](/en/map/canggu/)
 
 ## You Might Also Want to See:
 

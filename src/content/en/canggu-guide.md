@@ -246,7 +246,7 @@ The 'Canggu Guide Map' below features over 50 food and café recommendations—d
 
 ![我們介紹了50多家Canggu的美食餐廳，請點我！](https://images.gobaligo.id/vocus/vocus_36a3c4791af3343f16222c849dcbed08.jpg)
 
-[We've introduced over 50 restaurants in Canggu—click here!](/map/canggu/)
+[We've introduced over 50 restaurants in Canggu—click here!](/en/map/canggu/)
 
 ### Great Deals on Dining (👉🏼 Map: [Great Deals on Dining](https://www.google.com/maps/d/u/0/edit?mid=1BZB_5sqY7fAPbfZJkSKFuZI7ar1UTF8U&usp=sharing))
 

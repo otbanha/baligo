@@ -90,7 +90,7 @@ Whether you're looking to soak up the sun on the beach, catch world-class waves,
 
 ZIN Resort & Villas, a four-star property in the heart of Canggu, boasts an unbeatable location just a one-minute walk from the beach. This proximity lets you easily enjoy leisurely beach strolls and seamlessly access famous beach clubs like The Lawn, Echo Beach Club, and La Brisa.
 
-**Location** | ZIN Canggu Resort & Villas is just a one-minute walk from Canggu Beach and 200 meters from Nelayan Beach, close to several renowned beach clubs and dining spots. (🗺️[Map Guide](/map/canggu/)
+**Location** | ZIN Canggu Resort & Villas is just a one-minute walk from Canggu Beach and 200 meters from Nelayan Beach, close to several renowned beach clubs and dining spots. (🗺️[Map Guide](/en/map/canggu/)
 
 **Facilities** | ZIN Café is located at the entrance, with the villa reception area tucked away behind the café. The property includes four exquisite teakwood private pool villas, two private pool bamboo houses, 24 deluxe rooms, and six junior suites. Each unit is meticulously furnished, offering king or twin bed options, a cozy seating or lounge area, full air conditioning, ceiling fans, smart TVs, free Wi-Fi, and a refrigerator. Guests can freely use the co-working space ZIN@work and savor some of Bali's best coffee, roasted on-site. The restaurant serves dishes that blend international and local ingredients and recipes. Whether enjoying Mediterranean cuisine on the Rooftop or relaxing at the riverside pool bar, guests are guaranteed a delightful experience.
 
@@ -122,7 +122,7 @@ ZIN Resort & Villas, a four-star property in the heart of Canggu, boasts an unbe
 
 These five-star luxury villas feature wooden floors, high thatched roofs, and wooden furnishings, offering an authentic Balinese stay at surprisingly affordable prices.
 
-**Location** | Kharista Villas is 2 km from Batu Bolong Beach. In fact, there are four beaches within 3 km. Three restaurants are within 150 meters of the villa. (🗺️[Map Guide](/map/canggu/)
+**Location** | Kharista Villas is 2 km from Batu Bolong Beach. In fact, there are four beaches within 3 km. Three restaurants are within 150 meters of the villa. (🗺️[Map Guide](/en/map/canggu/)
 
 **Facilities** | Kharista Villas offers paid airport transfers and a 24-hour front desk. An à la carte breakfast is included in the villa rate.
 
@@ -156,7 +156,7 @@ One-bedroom and two-bedroom villas feature indoor and outdoor seating areas, a l
 
 These modern villas offer space and privacy, and are a great deal considering the amenities provided!
 
-**Location** | These four-star villas are 1 km from both Pererenan Beach and Echo Beach. (🗺️[Map Guide](/map/canggu/)
+**Location** | These four-star villas are 1 km from both Pererenan Beach and Echo Beach. (🗺️[Map Guide](/en/map/canggu/)
 
 **Amenities** | Le Paradis Villas offers bicycle and car rental services, as well as paid airport transfers. American breakfast is included in the villa price. The on-site spa provides massages and a hot tub.
 
@@ -190,7 +190,7 @@ The one-bedroom, two-bedroom, and three-bedroom villas each feature a Balinese-s
 
 These four-star, adults-only villas boast striking modern design with high sloping ceilings, open staircases, and chic contemporary furniture and decor.
 
-**Location** | The River Studio is 700 meters from Pererenan Beach and a 13-minute walk from Seseh Beach. Several cafes and restaurants are within 200 meters. (🗺️[Map Guide](/map/canggu/)
+**Location** | The River Studio is 700 meters from Pererenan Beach and a 13-minute walk from Seseh Beach. Several cafes and restaurants are within 200 meters. (🗺️[Map Guide](/en/map/canggu/)
 
 **Facilities** | The villa features one bedroom, a spacious living room, a bathroom with a rain shower, and a kitchenette equipped with an oven, toaster, and refrigerator. Folding doors open onto a small pool and a leafy sun terrace with seating. Car rental is available on-site.
 
@@ -220,7 +220,7 @@ These four-star, adults-only villas boast striking modern design with high slopi
 
 This uniquely designed villa is the perfect getaway for couples or small families in the vibrant heart of Canggu.
 
-**Location** | THE WĀVE BALI is set in a peaceful neighborhood, yet just a short walk from Canggu's best and trendiest cafes, restaurants, spas, and Echo Beach. (🗺️[Map Guide](/map/canggu/)
+**Location** | THE WĀVE BALI is set in a peaceful neighborhood, yet just a short walk from Canggu's best and trendiest cafes, restaurants, spas, and Echo Beach. (🗺️[Map Guide](/en/map/canggu/)
 
 **Facilities** | THE WĀVE BALI villa boasts two bedrooms and two private pools: a large ground-floor pool and a jacuzzi pool on the rooftop with stunning rice field views. Petal bath decorations, floating breakfast, in-villa massage, private driver, grocery service, chef service, and private fitness or surf instructors are available for an additional fee.
 
@@ -254,7 +254,7 @@ The villa's interior perfectly blends modern and contemporary styles, incorporat
 
 This five-star villa complex exudes charm and luxury. If you're searching for the perfect private pool villa in Canggu, Ametis should be at the top of your list.
 
-**Location** | The villa is 300 meters from Batu Bolang Beach and a three-minute drive to Echo Beach. (🗺️[Map Guide](/map/canggu/)
+**Location** | The villa is 300 meters from Batu Bolang Beach and a three-minute drive to Echo Beach. (🗺️[Map Guide](/en/map/canggu/)
 
 **Facilities** | This private villa complex offers complimentary airport transfers and free shuttle service within the Canggu area. It features a spa, a restaurant serving fine dining, and a central lobby with a library. Each villa has a partially open or enclosed living area, along with oversized bedrooms and bathrooms equipped with rain showers and bathtubs. There's also a sun terrace with seating. Larger villas include a kitchenette with a refrigerator and coffee machine, plus a dining area. All villas provide 24-hour butler service. The private infinity pools are both spacious and private.
 
@@ -288,7 +288,7 @@ This five-star villa complex exudes charm and luxury. If you're searching for th
 
 Theanna Villa and Spa's boutique villas in Canggu offer high-end interior design and exceptional customer service.
 
-**Location** | The hotel is located on a quiet lane in Canggu, two kilometers from Batu Bolong Beach and a six-minute drive to Echo Beach. There are three restaurants within 100 meters. (🗺️[Map Guide](/map/canggu/)
+**Location** | The hotel is located on a quiet lane in Canggu, two kilometers from Batu Bolong Beach and a six-minute drive to Echo Beach. There are three restaurants within 100 meters. (🗺️[Map Guide](/en/map/canggu/)
 
 **Facilities** | Theanna Villa and Spa features a 24-hour front desk, a restaurant, a bar, a small grocery store, and an ATM. Laundry services are available for an additional fee. The on-site spa offers massage services, and complimentary bicycles and free local area shuttle service are provided. The 17 one-bedroom and two-bedroom villas include a seating area, an outdoor dining area, and a bathroom with a separate bathtub and shower. The pools are plunge pools, except for the Kirana villa, which has a large pool.
 
@@ -320,7 +320,7 @@ Theanna Villa and Spa's boutique villas in Canggu offer high-end interior design
 
 Clifton Canggu Villas offers comfortable and luxurious villas in an excellent central location.
 
-**Location** | The villas are 200 meters from Nelayan Beach and 600 meters from Batu Bolong Beach. Many dining options are within walking distance. (🗺️[Map Guide](/map/canggu/)
+**Location** | The villas are 200 meters from Nelayan Beach and 600 meters from Batu Bolong Beach. Many dining options are within walking distance. (🗺️[Map Guide](/en/map/canggu/)
 
 **Amenities** | Each standalone villa features one bedroom, a bathroom with a rain shower, and a seating area. A daily à la carte breakfast is available (at an extra cost). The private pool is sized for couples, with high walls around the pool and terrace for privacy. The villa also offers paid airport transfers and a 24-hour front desk.
 
@@ -352,7 +352,7 @@ Clifton Canggu Villas offers comfortable and luxurious villas in an excellent ce
 
 Beyond being a haven for Instagram-worthy cafes, Canggu's canvas has expanded to include a range of stylish villas and hotels.
 
-**Location** | The Cali Villas is just a 10-minute walk from Canggu Beach, a charming oasis that perfectly blends Palm Springs allure with the island's natural beauty. (🗺️[Map Guide](/map/canggu/)
+**Location** | The Cali Villas is just a 10-minute walk from Canggu Beach, a charming oasis that perfectly blends Palm Springs allure with the island's natural beauty. (🗺️[Map Guide](/en/map/canggu/)
 
 **Facilities** | The interiors of each villa are as pristine as clouds, with white walls. Cacti stand like guardians, adding a touch of desert whimsy to the environment. Inside, soft bedding invites guests to relax and dream, while a private pool sparkles daily, offering a sanctuary for repose in Bali's eternal summer. The villas range from two to three bedrooms, all equipped with modern amenities including air conditioning, Bose sound systems, fully equipped kitchens, and a well-stocked minibar. Additionally, the villas offer 24-hour gated security, ensuring safety and tranquility for all guests.
 
@@ -384,7 +384,7 @@ Beyond being a haven for Instagram-worthy cafes, Canggu's canvas has expanded to
 
 Watching the rice fields sway in the wind, accompanied by the gentle chirping of birds, the whisper of the breeze, and the warm touch of the sun, the serenity of a private pool is incomparable.
 
-**Location** | Shore Amora Canggu is not far from Pererenan Beach, surrounded by trendy cafes, perfect for couples to step out for a meal between embraces. (🗺️[Map Guide](/map/canggu/)
+**Location** | Shore Amora Canggu is not far from Pererenan Beach, surrounded by trendy cafes, perfect for couples to step out for a meal between embraces. (🗺️[Map Guide](/en/map/canggu/)
 
 **Facilities** | At Shore Amora, couples can enjoy a variety of relaxing and artistic activities, including pottery or perfume workshops, 'Sip and Paint' sessions, yoga classes, surfing, or boxing lessons. The villas feature private pools and hammock chairs for couples to spend quality time together.
 
@@ -418,7 +418,7 @@ At La Rose Villas and Suites Camp, you'll be immersed in a tropical paradise.
 
 Its unique design, landscaping, and attention to detail make this property, with many traditional Balinese features, unforgettable and standout.
 
-**Location** | The hotel is 750 meters from Batu Bolong Beach. Several restaurants are within 100 meters. (🗺️[Map Guide](/map/canggu/)
+**Location** | The hotel is 750 meters from Batu Bolong Beach. Several restaurants are within 100 meters. (🗺️[Map Guide](/en/map/canggu/)
 
 **Facilities** | The hotel offers a 24-hour front desk, spa, and paid airport transfers. The private pool villa accommodates up to six guests with three bedrooms and a bathroom featuring a rain shower and separate bathtub. The villa also includes a kitchenette with a microwave, stove, and refrigerator, plus a dining table. There's additional outdoor dining and a spacious living area right next to the beautiful pool.
 
@@ -450,7 +450,7 @@ Its unique design, landscaping, and attention to detail make this property, with
 
 Villa Canggu by Plataran is nestled in Bali's lush green rice fields, set beside a tropical garden and river.
 
-**Location** | Though centrally located, the hotel feels wonderfully remote. Guests stay in premium villas ranging from one to two bedrooms, most with private pools. (🗺️[Map Guide](/map/canggu/)
+**Location** | Though centrally located, the hotel feels wonderfully remote. Guests stay in premium villas ranging from one to two bedrooms, most with private pools. (🗺️[Map Guide](/en/map/canggu/)
 
 **Facilities** | The hotel boasts the luxurious Padma Spa, offering a range of therapies and beauty treatments designed to balance the mind and body, rekindling your inner glow. Dining options at the villa include the highly popular Plataran At Canggu, a five-star restaurant set within a Joglo building, serving delicious Indonesian cuisine.
 
@@ -482,7 +482,7 @@ Villa Canggu by Plataran is nestled in Bali's lush green rice fields, set beside
 
 If you're searching for the best luxury villas in Canggu, Bali, check out the newly built Morning Glory Villa. Designed, built, and finished to a high standard, it offers a luxurious stay.
 
-**Location** | The villa is just over two kilometers from Pererenan Beach. Within one kilometer, there are three restaurants, and the nearest grocery store is a 20-minute walk away. (🗺️[Map Guide](/map/canggu/)
+**Location** | The villa is just over two kilometers from Pererenan Beach. Within one kilometer, there are three restaurants, and the nearest grocery store is a 20-minute walk away. (🗺️[Map Guide](/en/map/canggu/)
 
 **Facilities** | This two-bedroom villa features a bathroom with a shower and separate bathtub, and a kitchen equipped with a stove, refrigerator, and dishwasher. There's a dining table for six and an open-plan living area with a corner sofa. The arched veranda offers shaded seating and ceiling fans, overlooking a large pool and garden with seating and a rain shower. Paid airport transfers are available.
 
@@ -514,7 +514,7 @@ If you're searching for the best luxury villas in Canggu, Bali, check out the ne
 
 If you love exceptional architecture and light-filled rooms, the one-of-a-kind Villa Yasa is the perfect choice.
 
-**Location** | The villa is 700 meters from Batu Bolong Beach. If you prefer not to use the self-catering facilities, there are three restaurants within 200 meters. The nearest grocery store is a 20-minute walk away. (🗺️[Map Guide](/map/canggu/)
+**Location** | The villa is 700 meters from Batu Bolong Beach. If you prefer not to use the self-catering facilities, there are three restaurants within 200 meters. The nearest grocery store is a 20-minute walk away. (🗺️[Map Guide](/en/map/canggu/)
 
 **Facilities** | The property offers bicycle and car rental services. The three-bedroom villa comfortably accommodates six guests. It features a massive double-height open-plan living area with a sofa and TV, a kitchen equipped with a stove, refrigerator, and coffee machine, and a dining area. The outdoor pool is a good size, surrounded by greenery and a terrace.
 
@@ -546,7 +546,7 @@ If you love exceptional architecture and light-filled rooms, the one-of-a-kind V
 
 This modern four-star villa offers plenty of space and excellent self-catering facilities.
 
-**Location** | Villa Umami is just over a kilometer from Batu Bolong Beach and two kilometers from Pererenan Beach. There are three restaurants within 250 meters, and the nearest grocery store is a 15-minute walk away. (🗺️[Map Guide](/map/canggu/)
+**Location** | Villa Umami is just over a kilometer from Batu Bolong Beach and two kilometers from Pererenan Beach. There are three restaurants within 250 meters, and the nearest grocery store is a 15-minute walk away. (🗺️[Map Guide](/en/map/canggu/)
 
 **Facilities** | The villa can accommodate up to six guests across three bedrooms. It features a large open-plan living room with a sofa, a kitchenette with a refrigerator, stove, and oven, and a dining area. The living room doors open onto a long, narrow sun terrace with seating and a good-sized pool. Villa Umami also offers paid airport transfer services.
 
@@ -578,7 +578,7 @@ This modern four-star villa offers plenty of space and excellent self-catering f
 
 OXO Townhouses sets a new standard for modern living in Canggu, offering a collection of private villas ranging from one to two bedrooms, making them the ultimate retreat for couples and groups of friends.
 
-**Location** | OXO Townhouses is conveniently located near Canggu Shortcut, within walking distance of Canggu's best cafes, restaurants, leisure facilities, and beaches. (🗺️[Map Guide](/map/canggu/)
+**Location** | OXO Townhouses is conveniently located near Canggu Shortcut, within walking distance of Canggu's best cafes, restaurants, leisure facilities, and beaches. (🗺️[Map Guide](/en/map/canggu/)
 **Amenities** | Each studio unit features an open-plan design with spacious interiors, a dedicated work area, and a private garden with a plunge pool. The living room with sliding doors seamlessly blends with the outdoor space, making it ideal for entertaining guests or finding personal tranquility. The open kitchen boasts a stylish and functional aesthetic, complete with top-tier finishes and premium appliances.
 
 **Rooms** | The rooms are spacious and comfortable, blending a light industrial style with warmth, and equipped with modern amenities to ensure a cozy stay for guests.
@@ -609,7 +609,7 @@ OXO Townhouses sets a new standard for modern living in Canggu, offering a colle
 
 Domisili Villa Canggu Bali By Fays Hospitality is renowned for its spacious facilities, brand-new furnishings, and meticulous upkeep, featuring a beautiful swimming pool and lounge area. Its standout feature is the separate guest villa design, offering enhanced privacy. This is a newly built boutique villa complex known for its modern minimalist design blended with tropical style. ([Recommended by **Rosie Lu**](https://www.facebook.com/share/p/1E4Y3wDVig/))
 
-**Location** | The villa is situated in Canggu, surrounded by rice paddies that create a serene and relaxing atmosphere. It's about a 15-minute drive to Canggu Beach, with restaurants and a laundry just a 5-minute walk away, offering convenient access near the main road. (🗺️[Map Guide](/map/canggu/)
+**Location** | The villa is situated in Canggu, surrounded by rice paddies that create a serene and relaxing atmosphere. It's about a 15-minute drive to Canggu Beach, with restaurants and a laundry just a 5-minute walk away, offering convenient access near the main road. (🗺️[Map Guide](/en/map/canggu/)
 
 **Amenities** | Each room features a private pool and kitchen, with a total of 10 indoor pools across the resort. Free WiFi and parking are provided. The public outdoor living area is beautifully designed and comfortable, perfect for relaxing with friends or a partner, along with 24-hour security and Amolas Cafe.
 

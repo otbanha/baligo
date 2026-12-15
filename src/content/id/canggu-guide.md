@@ -247,7 +247,7 @@ Di "Peta Panduan Canggu" di bawah ini ada lebih dari 50 rekomendasi tempat makan
 
 ![我們介紹了50多家Canggu的美食餐廳，請點我！](https://images.gobaligo.id/vocus/vocus_36a3c4791af3343f16222c849dcbed08.jpg)
 
-[Kami sudah memperkenalkan lebih dari 50 restoran di Canggu, klik di sini!](/map/canggu/)
+[Kami sudah memperkenalkan lebih dari 50 restoran di Canggu, klik di sini!](/id/map/canggu/)
 
 ### Santapan Istimewa dengan Harga Spesial (👉🏼Peta: [Santapan Istimewa dengan Harga Spesial](https://www.google.com/maps/d/u/0/edit?mid=1BZB_5sqY7fAPbfZJkSKFuZI7ar1UTF8U&usp=sharing))
 

@@ -319,8 +319,8 @@ Susunan ini bisa mencakup pengalaman budaya, belanja, kuliner, dan relaksasi sek
 
 ![](https://images.gobaligo.id/vocus/vocus_f2221d446da58c692559cd133adbacab.png)
 
-[Peta Panduan Denpasar](/map/denpasar/)
+[Peta Panduan Denpasar](/id/map/denpasar/)
 
-Semua lokasi di atas sudah dikumpulkan di 'Peta Panduan Denpasar'. Klik [di sini](/map/denpasar/) untuk menyimpannya ke HP kamu!
+Semua lokasi di atas sudah dikumpulkan di 'Peta Panduan Denpasar'. Klik [di sini](/id/map/denpasar/) untuk menyimpannya ke HP kamu!
 
 {{block:親子}}

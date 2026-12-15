@@ -133,7 +133,7 @@ FERRO Grill Restaurant & Bar 营业到 00:00，夜晚可品尝排餐与特调酒
 - [乌布分区攻略](https://gobaligo.id/zh-cn/blog/ubud-guide/)
 - [坎古分区攻略](https://gobaligo.id/zh-cn/blog/canggu-guide/)
 - [水明漾分区攻略](https://gobaligo.id/zh-cn/blog/seminyak-guide/)
-- 地图中心：[巴厘岛主题地图](/map/)
+- 地图中心：[巴厘岛主题地图](/zh-cn/map/)
 - 想住在这几个区域？看看 [巴厘岛住宿推荐](/zh-cn/blog/category/%E4%BD%8F%E5%AE%BF%E6%8E%A8%E8%96%A6/)
 - 新手行前必读：[巴厘岛终极攻略](/zh-cn/blog/bali-ultimate-guide-2026/)
 

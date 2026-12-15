@@ -135,7 +135,7 @@ Buat kamu yang liburan ke Bali sama anak, jangan sampai skip tempat ini! Bali Fa
 
 ## Info Praktis Buat Kamu
 
-**Alamat**: Berlokasi di daerah Pancasari, Kabupaten Buleleng, Bali Utara. Kalau naik mobil dari Kuta selatan emang butuh waktu agak lama, tapi pemandangan sepanjang jalan indah banget, dan cuaca di pegunungan jauh lebih sejuk daripada di pantai — benar-benar sensasi yang beda! (Lokasi: [Peta Panduan Ubud > Tempat Bermain/Makan Ramah Anak](/map/ubud/))
+**Alamat**: Berlokasi di daerah Pancasari, Kabupaten Buleleng, Bali Utara. Kalau naik mobil dari Kuta selatan emang butuh waktu agak lama, tapi pemandangan sepanjang jalan indah banget, dan cuaca di pegunungan jauh lebih sejuk daripada di pantai — benar-benar sensasi yang beda! (Lokasi: [Peta Panduan Ubud > Tempat Bermain/Makan Ramah Anak](/id/map/ubud/))
 
 **Jam Buka**: Setiap hari 09:00 - 17:00 (masuk terakhir jam 16:00)
 

@@ -64,7 +64,7 @@ Berawa 海滩（Pantai Berawa）是一片灰黑色的火山沙滩，沿着 Jalan
 
 ## Berawa 海滩这一带有什么？
 
-Berawa 的特色是大型海滩俱乐部集中，餐厅、超市和运动场馆也都在附近。想一次看完整区的店家，可以打开站上的[坎古美食餐厅地图](https://gobaligo.id/map/canggu/)。
+Berawa 的特色是大型海滩俱乐部集中，餐厅、超市和运动场馆也都在附近。想一次看完整区的店家，可以打开站上的[坎古美食餐厅地图](https://gobaligo.id/zh-cn/map/canggu/)。
 
 ### 海滩俱乐部
 

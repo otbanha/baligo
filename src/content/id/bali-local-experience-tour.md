@@ -86,7 +86,7 @@ Di tengah perjalanan, kamu bakal nyobain makanan legendaris kayak Babi Guling at
 
 ![詳細地圖指引，請點我](https://images.gobaligo.id/vocus/vocus_a852039757cecba9641ddebfeca49539.png)
 
-[Petunjuk peta lengkap, klik di sini](/map/denpasar/)
+[Petunjuk peta lengkap, klik di sini](/id/map/denpasar/)
 
 Semoga artikel ini bisa kasih inspirasi buat liburanmu ke Bali, dan bikin kamu juga bisa merasakan suasana lokal Bali yang autentik.
 

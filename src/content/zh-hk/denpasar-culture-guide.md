@@ -188,9 +188,9 @@ Kaneshiro Resto 係登巴薩出名嘅日式放題火鍋餐廳（All You Can Eat�
 
 <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1qf8jdykPPjEIcpg0_e62iM58ye_8dK4&ehbc=2E312F&noprof=1" width="640" height="480"></iframe>
 
-> [登巴薩攻略地圖](/map/denpasar/)
+> [登巴薩攻略地圖](/zh-hk/map/denpasar/)
 
-以上嘅景點位置都已經收集喺「登巴薩攻略地圖」，撳[呢度](/map/denpasar/)儲存到你嘅手機啦！
+以上嘅景點位置都已經收集喺「登巴薩攻略地圖」，撳[呢度](/zh-hk/map/denpasar/)儲存到你嘅手機啦！
 
 [> [登巴薩文化遺產同街頭美食夜間導覽](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1256541&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F197385-denpasar-heritage-street-food-evening-tour%2F)
 

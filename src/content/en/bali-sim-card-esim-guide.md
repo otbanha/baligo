@@ -207,7 +207,7 @@ Grapari is Telkomsel's official service center, ideal for long-term travelers or
 
 Gobaligo has compiled the **official store locations** of Telkomsel, Indosat, and XL across Bali, including addresses, business hours, and directions to help you avoid overpriced street vendors.
 
-📍 [Bali Telecom Official Store Map](/map/sim-card/)
+📍 [Bali Telecom Official Store Map](/en/map/sim-card/)
 
 ***
 
@@ -433,7 +433,7 @@ For Telkomsel and Indosat prepaid SIM cards, voice call and SMS balances are sep
 
 ***
 
-📍 [Bali Telecom Official Store Map](/map/sim-card/) — Locations, addresses, and opening hours of Telkomsel / Indosat / XL flagship stores in each area.
+📍 [Bali Telecom Official Store Map](/en/map/sim-card/) — Locations, addresses, and opening hours of Telkomsel / Indosat / XL flagship stores in each area.
 
 [2026 Bali Ultimate Travel Guide｜First-Timer's Must-Read Cheat Sheet](/en/blog/bali-ultimate-guide-2026/)
 

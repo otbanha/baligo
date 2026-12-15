@@ -198,7 +198,7 @@ https://youtu.be/JtxZHtijEkE
 **Gigi Susu：網紅咖啡麵包店**
 跟住我哋去咗網紅咖啡店Gigi Susu，呢度以特色嘅麵包同咖啡出名。店內裝修好時尚，影相打卡好有氣氛，咖啡香濃順滑，配埋當地新鮮烘焙嘅麵包，真係一大享受。
 
-> 延伸閱讀：超過50家網友推薦嘅Canggu美食餐廳，請睇「[Canggu攻略地圖](/map/canggu/)」
+> 延伸閱讀：超過50家網友推薦嘅Canggu美食餐廳，請睇「[Canggu攻略地圖](/zh-hk/map/canggu/)」
 
 ![第四天行程（長谷區Chill一日遊）：](https://images.gobaligo.id/vocus/vocus_e7a6051d70eb94791ccd07270bdcf2e8.png)
 
