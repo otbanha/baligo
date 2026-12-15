@@ -13,7 +13,7 @@
  * 住在那一區＝從地標出發；換區、往返機場、區與區之間也都是地標到地標。
  *   庫塔 Beachwalk Shopping Center、水明漾 Seminyak Square、長谷 Love Anchor、
  *   烏布 烏布皇宮、東部 Tirta Gangga、北部 Lovina、金巴蘭 GWK、
- *   烏魯瓦圖 downtown、努沙杜瓦 Bali Collection、沙努爾 Icon Bali Mall
+ *   烏魯瓦圖廟、努沙杜瓦 Bali Collection、沙努爾 Icon Bali Mall
  * 離地標很遠的景點（例如巴杜爾火山、Bali Farm House）仍用自己的小區算實際車程。
  *
  * 跳島（佩尼達/藍夢/科摩多）不走公路，不在這裡算，交給行程演算法當整天行程處理。
@@ -78,7 +78,7 @@ export const ZONES: Record<ZoneId, Zone> = {
   'tanah-lot':    { id: 'tanah-lot',     label: '長谷', detail: '長谷（海神廟一帶）',        lat: -8.622, lng: 115.092, road: 'rural',    region: 'canggu' },
   jimbaran:       { id: 'jimbaran',      label: '金巴蘭', detail: '金巴蘭（海灘、海鮮餐廳一帶）',              lat: -8.775, lng: 115.165, road: 'city',     region: 'jimbaran' },
   gwk:            { landmark: 'GWK', id: 'gwk',           label: '金巴蘭', detail: '金巴蘭（地標：GWK 文化公園）',         lat: -8.8104, lng: 115.1676, road: 'town',     region: 'jimbaran' },
-  uluwatu:        { landmark: 'Uluwatu downtown', id: 'uluwatu',       label: '烏魯瓦圖', detail: '烏魯瓦圖（地標：Uluwatu downtown）',            lat: -8.812, lng: 115.106, road: 'town',     region: 'uluwatu' },
+  uluwatu:        { landmark: '烏魯瓦圖廟', id: 'uluwatu',       label: '烏魯瓦圖', detail: '烏魯瓦圖（地標：烏魯瓦圖廟）',            lat: -8.812, lng: 115.106, road: 'town',     region: 'uluwatu' },
   'nusa-dua':     { landmark: 'Bali Collection', id: 'nusa-dua',      label: '努沙杜瓦', detail: '努沙杜瓦（地標：Bali Collection）',            lat: -8.7983, lng: 115.229, road: 'town',     region: 'nusa-dua' },
   benoa:          { id: 'benoa',         label: '努沙杜瓦', detail: '努沙杜瓦（水上活動、海龜島碼頭一帶）',          lat: -8.765, lng: 115.222, road: 'city',     region: 'nusa-dua' },
   sanur:          { landmark: 'Icon Bali Mall', id: 'sanur',         label: '沙努爾', detail: '沙努爾（地標：Icon Bali Mall）',              lat: -8.6905, lng: 115.2622, road: 'city',     region: 'sanur' },
