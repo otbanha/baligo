@@ -4,6 +4,8 @@ title: '[图+文+短片]巴厘岛探险记：从库塔、金巴兰、到乌鲁�
 description: >-
   为期11天的自由行，前往巴厘岛和龙目岛。这次旅途至今让我难以忘怀。在规划这次旅行时，我参考了许多前辈的游记和建议，深知规划旅程并非易事。因此，我希望借此机会分享一些我们游历过的巴厘岛景点推荐，以及各景点的短片，让大家更能感受当地的氛围，帮助大家决定是否将这些景点纳入自己的收藏
 pubDate: 2024-07-15T00:00:00.000Z
+updatedDate: 2026-12-15T00:00:00.000Z
+contentUpdatedAt: '2026-12-15T22:25:03+08:00'
 category:
   - 遊記分享
 tags:
@@ -15,7 +17,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_3ab35a264fd828315cb7d2e460674afd.jpg'
 originalUrl: 'https://vocus.cc/article/668b6804fd89780001a19257'
 lang: zh-cn
-_srcHash: 49235e735f645376e7d9b583c65f3aea
+_srcHash: dd6e74682dd092af47e222ed9dffcddb
 ---
 
 > 以下内容由团友 [叶庭瑜](https://www.facebook.com/share/p/u63ZENzDXGzfCXrR/?mibextid=xfxF2i) 提供
@@ -28,7 +30,7 @@ _srcHash: 49235e735f645376e7d9b583c65f3aea
 
 ### 金巴兰海滩夕阳海鲜大餐
 
-![金巴兰海鲜（叶庭瑜提供）](https://images.gobaligo.id/vocus/vocus_37baf48952137cd3a9cb784f0511bf09.jpg)
+![金巴蘭海鮮（葉庭瑜提供）](https://images.gobaligo.id/vocus/vocus_37baf48952137cd3a9cb784f0511bf09.jpg)
 
 金巴兰海鲜（叶庭瑜提供）
 
@@ -36,7 +38,7 @@ _srcHash: 49235e735f645376e7d9b583c65f3aea
 
 **停留时间：2.5小时**
 
-金巴兰海滩拥有“世界十大夕阳海滩”之一的美誉，这里的美景确实无可挑剔，无论是海景还是夕阳，都美得令人惊叹。然而，这里的餐厅价位却让人有些难以接受。这是我们下飞机后的第一餐，三个人竟然吃到了5000多台币（约合161美元），让人不禁感叹价格之高。
+金巴兰海滩被誉为“世界十大夕阳海滩”之一，这里的美景确实无可挑剔，无论是海景还是夕阳，都美得令人惊叹。然而，这里的餐厅价位却让人有些难以接受。这是我们下飞机后的第一餐，三个人竟然吃到了160多美金，让人不禁感叹价格之高。
 
 坐在沙滩上用餐时，晚上会有乐队在座位周围演奏并要求打赏，这让人感觉有些情感勒索的意味。因此，如果你打算来这里用餐，建议事先查好餐厅的评价再决定是否进入。金巴兰海滩的美景值得一看，但在选择餐厅时需要更加谨慎。
 
@@ -48,7 +50,7 @@ https://www.instagram.com/reel/C6_hnL-J86g/?utm_source=ig_web_button_share_sheet
 
 ### 金巴兰GWK神鹰文化公园
 
-![神鹰广场（叶庭瑜提供）](https://images.gobaligo.id/vocus/vocus_c27b44be953aec6137d489e2f5b0efa3.jpg)
+![神鷹廣場（葉庭瑜提供）](https://images.gobaligo.id/vocus/vocus_c27b44be953aec6137d489e2f5b0efa3.jpg)
 
 神鹰广场（叶庭瑜提供）
 
@@ -56,7 +58,7 @@ https://www.instagram.com/reel/C6_hnL-J86g/?utm_source=ig_web_button_share_sheet
 
 **停留时间：3小时**
 
-GWK神鹰文化公园是一个非常值得一游的景点。从机场就能看到那座雄伟的毗湿奴神像，这座神像比自由女神还高出30米，让人印象深刻。整个公园壮阔庄严，漫步其中，感受到一种宁静与尊崇。在这里，边喝椰子汁边逛公园是一种非常惬意的享受。公园内的纪念品店规模很大，商品丰富，非常适合喜爱购物的游客。此外，公园旁边的厕所装有冷气，让人们在炎热的天气里感到一丝清凉。GWK神鹰文化公园不仅景色壮丽，而且设施齐全，是一个不可错过的旅游胜地。
+GWK神鹰文化公园是一个非常值得一游的景点。从机场就能看到那座雄伟的毗湿奴神像，这座神像比自由女神还高出30米，让人印象深刻。整个公园壮阔庄严，漫步其中，感受到一种宁静与尊崇。在这里，边喝椰子汁边逛公园是一种非常惬意的享受。公园内的纪念品店规模很大，商品丰富，非常适合喜爱购物的游客。此外，公园旁边的厕所装有空调，让人在炎热的天气里感到一丝清凉。GWK神鹰文化公园不仅景色壮丽，而且设施齐全，是一个不可错过的旅游胜地。
 
 https://www.instagram.com/reel/C7mNt6nJPey/?utm_source=ig_web_button_share_sheet
 
@@ -86,12 +88,12 @@ Kecak Fire Dance
 
 https://www.instagram.com/reel/C7oyY74JU3L/?utm_source=ig_web_button_share_sheet
 
-> 延伸阅读：[Kecak Fire Dance卡恰火舞秀 巴厘岛必看的震撼表演（附订票信息）](/zh-cn/blog/kecak-fire-dance-bali/)
-> [巴厘岛六大必看卡恰火舞（Kecak Fire Dance）地点：一场视觉与文化的盛宴](/zh-cn/blog/bali-kecak-fire-dance-locations/)
+> 延伸阅读：[Kecak Fire Dance卡恰火舞秀 巴厘岛必看的震撼表演（附订票资讯）](/zh-cn/blog/kecak-fire-dance-bali/)
+> [巴厘岛六大必看卡恰火舞（Kecak Fire Dance）地点：一场视觉与文化的飨宴](/zh-cn/blog/bali-kecak-fire-dance-locations/)
 
 ### 乌鲁瓦图Oneeighty Club悬崖酒吧
 
-![Oneeighty Day Club（叶庭瑜提供）](https://images.gobaligo.id/vocus/vocus_3895f7963249a801fbac88cd56bf66a4.jpg)
+![Oneeighty Day Club（葉庭瑜提供）](https://images.gobaligo.id/vocus/vocus_3895f7963249a801fbac88cd56bf66a4.jpg)
 
 Oneeighty Day Club（叶庭瑜提供）
 
@@ -115,7 +117,7 @@ https://www.instagram.com/reel/C7MW0hVpkiz/?utm_source=ig_web_button_share_sheet
 
 ### 乌布圣猴森林
 
-![Monkey Forest（叶庭瑜提供）](https://images.gobaligo.id/vocus/vocus_861edde63ee2d4e8aebd1aed3d0f8a43.jpg)
+![Monkey Forest（葉庭瑜提供）](https://images.gobaligo.id/vocus/vocus_861edde63ee2d4e8aebd1aed3d0f8a43.jpg)
 
 Monkey Forest（叶庭瑜提供）
 
@@ -135,7 +137,7 @@ https://www.instagram.com/reel/C7bvX6NpmfO/?utm_source=ig_web_button_share_sheet
 
 ### 乌布彭里普兰村庄
 
-![彭里普兰村庄（叶庭瑜提供）](https://images.gobaligo.id/vocus/vocus_3be9f1e248a2509af6c7a87483488ba1.jpg)
+![彭里普蘭村莊（葉庭瑜提供）](https://images.gobaligo.id/vocus/vocus_3be9f1e248a2509af6c7a87483488ba1.jpg)
 
 彭里普兰村庄（叶庭瑜提供）
 
@@ -163,7 +165,7 @@ https://www.instagram.com/reel/C7WlLcIJ5XA/?utm_source=ig_web_button_share_sheet
 
 ### 乌布德格拉朗梯田
 
-![Tegallalang Rice Field（叶庭瑜提供）](https://images.gobaligo.id/vocus/vocus_273e9bca32d9e28d429843236d543aab.jpg)
+![Tegallalang Rice Field（葉庭瑜提供）](https://images.gobaligo.id/vocus/vocus_273e9bca32d9e28d429843236d543aab.jpg)
 
 Tegallalang Rice Field（叶庭瑜提供）
 
@@ -189,7 +191,7 @@ https://www.instagram.com/reel/C79YeY6plqw/?utm_source=ig_web_button_share_sheet
 
 在乌布，有许多麝香猫咖啡种植园。我们选择了司机推荐的一家种植园，这里提供了一次品尝16杯不同口味的茶和咖啡的体验。当时的品尝体验确实不错，让人能够一次尝试到多种不同风味的饮品。
 
-然而，回国后经过一些资料查询，发现这些种植园存在不少负面评价。主要问题在于他们销售的产品与试喝的产品不一致。因此，建议大家在前往这些咖啡种植园之前，一定要先做好功课，查询相关评价，避免不愉快的购物体验。
+然而，回国后经过一些资料查询，发现这些种植园存在不少差评。主要问题在于他们售卖的产品与试喝的产品不一致。因此，建议大家在前往这些咖啡种植园之前，一定要先做好功课，查询相关评价，避免不愉快的购物体验。
 
 https://www.instagram.com/reel/C7zFZ-8pmny/?utm_source=ig_web_button_share_sheet
 
@@ -229,7 +231,7 @@ https://www.instagram.com/reel/C7eXV6cJzmK/?utm_source=ig_web_button_share_sheet
 
 ## 巴厘岛行程总整理
 
-### 4/15 （4/15-4/17 Uluwatu)（4/15-4/17 乌鲁瓦图）
+### 4/15 （4/15-4/17 乌鲁瓦图)
 
 **DPS机场到达**
 
@@ -289,7 +291,7 @@ https://www.instagram.com/reel/C7eXV6cJzmK/?utm_source=ig_web_button_share_sheet
 
 **卡恰日落火舞**
 
-观看乌鲁瓦图寺庙的传统卡恰舞和火舞表演。
+观看乌鲁瓦图庙的传统卡恰舞和火舞表演。
 
 > 延伸阅读：[卡恰火舞秀 巴厘岛必看的震撼表演（附订票信息）](/zh-cn/blog/kecak-fire-dance-bali/)
 
@@ -377,7 +379,7 @@ https://www.instagram.com/reel/C7eXV6cJzmK/?utm_source=ig_web_button_share_sheet
 
 在这里可以购买到各种手工艺品和纪念品。
 
-延伸阅读：[乌布探索的100个方式](/zh-cn/blog/ubud-guide/)
+延伸阅读：[乌布探索的100种方式](/zh-cn/blog/ubud-guide/)
 
 **乌布猴子森林**
 
@@ -411,7 +413,7 @@ https://www.instagram.com/reel/C7eXV6cJzmK/?utm_source=ig_web_button_share_sheet
 
 地点：Penglipuran Village参观这个保存完好的传统村落，了解当地的生活方式。
 
-> 延伸阅读：[穿越时空的Penglipuran村庄：体验巴厘古老的魅力](/zh-cn/blog/penglipuran-village-bali-experience/)
+> 延伸阅读：[穿越时空的 Penglipuran 村庄：体验巴厘古老的魅力](/zh-cn/blog/penglipuran-village-bali-experience/)
 
 **洞穴感秘境瀑布**
 
@@ -429,7 +431,7 @@ https://www.instagram.com/reel/C7eXV6cJzmK/?utm_source=ig_web_button_share_sheet
 
 **网美秋千拍照**
 
-地点：德格拉朗
+地点：德哥拉朗
 
 **乌布按摩**
 
@@ -453,7 +455,7 @@ https://www.instagram.com/reel/C7eXV6cJzmK/?utm_source=ig_web_button_share_sheet
 
 **抵达港口**
 
-地点：八丹拜 (Ekajaya Fast Ferry)时间：13:30
+地点：八丹拜 (Ekajaya Fast Ferry) 时间：13:30
 
 **午餐**
 
@@ -505,7 +507,7 @@ https://www.instagram.com/reel/C7eXV6cJzmK/?utm_source=ig_web_button_share_sheet
 
 **库塔沙滩**
 
-享受库塔海滩的阳光和沙滩活动。
+享受库塔海滩的阳光和海滩活动。
 
 > 延伸阅读：[巴厘岛库塔冲浪推荐｜小杰的巴厘岛学冲浪初体验](https://youtu.be/gECdNvG16ww)
 
@@ -527,7 +529,7 @@ https://www.instagram.com/reel/C7eXV6cJzmK/?utm_source=ig_web_button_share_sheet
 
 因为Bali Belly，只去了早上的Blue Point Beach，之后就回酒店休息了。
 
-关于巴厘岛自由行有任何问题或是想跟我们要完整行程的朋友，都欢迎私讯我们的IG或留言哦！希望能帮到大家！
+关于巴厘岛自由行有任何问题或是想跟我们拿完整行程的朋友， 都欢迎私讯我们的IG或留言唷! 希望有帮到大家！
 
 你觉得叶庭瑜他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿你的行程哦！
 

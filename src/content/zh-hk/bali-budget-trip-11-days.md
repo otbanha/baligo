@@ -15,16 +15,16 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_fc4cd7d779889b43776f8be643f11145.jpg'
 imageAlt: ''
 originalUrl: 'https://vocus.cc/article/6795d36bfd8978000139ce96'
-updatedDate: 2026-11-17T00:00:00.000Z
-contentUpdatedAt: '2026-11-17T11:10:31+08:00'
+updatedDate: 2026-12-15T00:00:00.000Z
+contentUpdatedAt: '2026-12-15T22:25:03+08:00'
 update: 2026/05/23
 lang: zh-hk
-_srcHash: 125280f871126e9e78f9f878aecd791a
+_srcHash: 70c66c62eed0c2117c000730af778d30
 ---
 
 > 以下內容改編自團友 [高榮繁 分享遊記](https://www.facebook.com/share/p/14kAoJ6sDG/)：
 
-**先講結論**：11日10夜兩個人嘅實際使費——機票約 USD$857、烏布住宿5晚 USD$262、金巴蘭住宿5晚 USD$290、觀光稅+落地簽等雜項約 USD$113，CP值高嘅關鍵係**揀啱住宿地點**（烏布叢林寧靜區＋金巴蘭行5分鐘到海邊）。標題提到嘅「水上活動俾人劏到一頸血」係入園糾紛嘅真實教訓，詳情睇下面行程記錄。
+**先講結論**：11日10夜兩個人嘅實際使費——機票約 USD$857、烏布住宿5晚 USD$262、金巴蘭住宿5晚 USD$290、觀光稅+落地簽等雜項約 USD$113，CP值高嘅關鍵係**揀啱住宿地點**（烏布叢林寧靜區＋金巴蘭行5分鐘到海邊）。標題提到嘅「水上活動俾人劏到一頸血」係入園糾紛嘅真實教訓，詳情請睇下面行程記錄。
 
 ## 峇里島11日10夜自由行深度遊記
 
@@ -34,53 +34,53 @@ _srcHash: 125280f871126e9e78f9f878aecd791a
 - **機票**：中華航空，價格約 USD$857/2人
 - **住宿**：
 - - **烏布**：[Bhuwana Ubud Hotel](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=338070) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-684992/bhuwana-ubud-hotel-and-farm/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/HvLmsISG)，5晚共 USD$262，享受原始叢林嘅寧靜同雀仔叫聲。
-    - **金巴蘭**：[Anja Jimbaran](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=5877670)，5晚共290美金，行5分鐘就到海邊，可以睇到靚到爆嘅黃金日落同海浪聲。
+    - **金巴蘭**：[Anja Jimbaran](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=5877670)，5晚共USD$291，行5分鐘就到海邊，可以睇到靚到爆嘅黃金日落同海浪聲。
 - **其他費用**：
-- - **觀光稅**：2人共21美金
-    - **健康表格申報**：出發嗰日填寫，網址：[健康表格申報](https://sshp.kemkes.go.id/register?travel_mode=Air)
+- - **觀光稅**：2人共USD$21
+    - **健康表格申報**：出發當日填寫，網址：[健康表格申報](https://sshp.kemkes.go.id/register?travel_mode=Air)
     - **海關單**：每個家庭1張，網址：[印尼電子報關單](https://annrt.com.tw/%E5%8D%B0%E5%B0%BC%E9%9B%BB%E5%AD%90%E5%A0%B1%E9%97%9C%E5%96%AE/)
-    - **落地簽（VOA）**：櫃檯辦理，費用68美金/2人，大約等30分鐘
-    - **機場接機**：[Klook預訂](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1009128&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3D%25E5%25B3%2587%25E9%2587%258C%25E5%25B3%25B6%25E6%25A9%259F%25E5%25A0%25B4%25E6%258E%25A5%25E6%25A9%259F%26spm%3DSearchResult.TopNavigation.SearchInput%26clickId%3D16a6e6c57e)，25美金
+    - **落地簽（VOA）**：櫃檯辦理，費用USD$68/2人，大約等30分鐘
+    - **機場接機**：[Klook預訂](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1009128&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3D%25E5%25B3%2587%25E9%2587%258C%25E5%25B3%25B6%25E6%25A9%259F%25E5%25A0%25B4%25E6%258E%25A5%25E6%25A9%259F%26spm%3DSearchResult.TopNavigation.SearchInput%26clickId%3D16a6e6c57e)，USD$25
     - **機場送機**：包車司機免費送去機場
   **快速參考：**
 
-> [一分鐘搞掂：印尼/峇里島入境流程 - 落機/過海關/到拎行李嘅流程](/zh-hk/blog/2025-bali-immigration-process/)
+> [一分鐘搞掂：印尼/峇里島入境流程 - 落機/過關/到拎行李嘅流程](/zh-hk/blog/2025-bali-immigration-process/)
 
 ## 詳細行程
 
-## **第一日（1 月 1 日，三）— 到埗峇里島，開始度假模式**
+## **第一日（1月1號，星期三）— 到達峇里島，開始度假模式**
 
-夜晚 6 點，我哋到達烏布酒店，正式展開呢次旅程。峇里島嘅夜晚充滿熱帶風情，空氣中瀰漫住淡淡嘅花香，令人即刻覺得放鬆同愉快。放低行李之後，我哋行出去熱鬧嘅街道搵食，好多餐廳可以揀。然後早啲休息，準備迎接第二日嘅冒險。
+夜晚6點，我哋到達烏布酒店，正式開始呢次旅程。峇里島嘅夜晚充滿熱帶風情，空氣中散發住淡淡嘅花香，令人即刻覺得放鬆同開心。放低行李之後，我哋行出去熱鬧嘅街道搵食，有好多餐廳可以揀。然後早啲休息，準備迎接第二日嘅冒險。
 
-> 參考我哋嘅住宿：[Bhuwana Ubud Hotel](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=338070) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-684992/bhuwana-ubud-hotel-and-farm/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/HvLmsISG)
+> 參考我哋住嘅地方：[Bhuwana Ubud Hotel](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=338070) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-684992/bhuwana-ubud-hotel-and-farm/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/HvLmsISG)
 
-## **第二日（1 月 2 日，四）— 探索叢林同漂流冒險**
+## **第二日（1月2號，星期四）— 探索叢林同漂流冒險**
 
-### **ATV 越野車同漂流體驗**
+### **ATV越野車同漂流體驗**
 
-- **集合時間**：朝早 9:15
-- **推薦理由**：好啱鍾意冒險嘅旅客！
+- **集合時間**：朝早9:15
+- **推薦原因**：好啱鍾意冒險嘅旅客！
 
-上晝，我哋揸住 ATV 越野車，穿過叢林、稻田同小溪。沿途風景好靚，教練好有耐性咁做安全指導，就算係新手都好快上手。之後，我哋去河流玩漂流，全程大約 2 個鐘。建議着輕便衫或者直接着泳衣，因為一定會濕晒！漂流途中，湛藍河水兩邊嘅熱帶雨林景觀令人睇到唔捨得眨眼，甚至間中見到啲猴子喺樹上跳嚟跳去，真係好驚喜。
+朝早，我哋揸住ATV越野車，穿過叢林、稻田同小溪。沿途風景好靚，教練好有耐性咁做安全指導，就算係新手都好快上手。之後，我哋去河邊玩漂流，全程大約2個鐘。建議着輕便衫或者直接着泳衣，因為一定會濕晒！漂流途中，藍色河水兩邊嘅熱帶雨林景觀令人睇到唔捨得眨眼，甚至間中會見到馬騮喺樹上跳嚟跳去，真係好驚喜。
 
 ![ATV / 漂流泛舟不會翻船](https://images.gobaligo.id/vocus/vocus_5b276745d6b4365ff3e9815a15d51e70.jpg)
 
 ATV / 漂流泛舟唔會反艇
 
-有趣嘅係，我哋同行嘅旅客入面竟然有個外國人着住高踭鞋玩漂流，個場面真係令人忍唔住笑！
+有趣嘅係，我哋同行嘅旅客入面竟然有個外國人著住高踭鞋去玩漂流，個場面真係令人忍唔住笑！
 
 > 🏎️峇里島ATV活動 ▶[Klook優惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=921280&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3D%25E5%25B3%2587%25E9%2587%258C%25E5%25B3%25B6%2520ATV%26spm%3DSearchResult.TopNavigation.SearchInput%26clickId%3D28594dcbf2)
 
 > 🚣峇里島泛舟活動 ▶[Klook優惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=921280&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3D%25E5%25B3%2587%25E9%2587%258C%25E5%25B3%25B6%25E6%25B3%259B%25E8%2588%259F%26spm%3DSearchResult.TopNavigation.SearchInput%26clickId%3D8c8ac92422)
 
-## **第三日（1 月 3 日，五）— 巴杜爾火山日出吉普車之旅**
+## **第三日（1 月 3 日，五）— 巴**杜**爾火山日出吉普車之旅**
 
-### **巴杜爾火山日出吉普車**
+### **巴**杜**爾火山日出吉普車**
 
   **費用**：USD$141/2人（Klook 預訂）
   **集合時間**：凌晨 2:50
 
-呢日嘅亮點係巴杜爾火山日出之旅。我哋坐吉普車穿過崎嶇山路，沿途欣賞滿天繁星。到咗山頂之後，天邊慢慢光咗，太陽緩緩升起嘅時候，成個峇里島俾溫暖嘅晨光罩住，景色震撼到入心。
+呢日嘅亮點係巴杜爾火山日出之旅。我哋搭吉普車穿過崎嶇山路，沿途欣賞滿天繁星。到咗山頂之後，天邊慢慢光咗，太陽緩緩升起嗰陣，成個峇里島俾溫暖嘅晨光罩住，景色震撼到入心。
 
 ![火山看日出 / 黑色火山熔岩](https://images.gobaligo.id/vocus/vocus_69bb14408279f70f308209b359b9bc89.jpg)
 
@@ -88,7 +88,7 @@ ATV / 漂流泛舟唔會反艇
 
 ![巴杜爾火山日出吉普車](https://images.gobaligo.id/vocus/vocus_068e3f341e55646489c9b84c8f8b19f9.jpg)
 
-  **小建議**：記得着長袖外套，山頂嘅清晨氣溫好低。我哋當時只係着短袖短褲，凍到震晒，但呢段經歷反而成為咗我哋難忘嘅回憶。
+  **小建議**：記得著長袖外套，山頂嘅清晨氣溫好低。我哋當時只係著短袖短褲，凍到震晒，但呢段經歷反而成為咗我哋難忘嘅回憶。
 
 > 🌋巴杜爾火山日出 ▶[Klook優惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=921280&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3D%25E5%25B7%25B4%25E6%259D%259C%25E7%2588%25BE%26spm%3DCity.TopNavigation.SearchInput%26clickId%3D0806a38436)
 
@@ -128,16 +128,16 @@ https://youtube.com/shorts/tpPWsvsH-Eo
 
 ### **Bali Safari Zoo**
 
-**門票費用**：每人 USD$98（信用卡找數）
-**行程時間**：朝早 9 點出發，下晝 4 點返到
+**門票費用**：每人 USD$98（刷卡畀錢）
+**行程時間**：朝早 9 點出發，下晝 4 點返
 
 ![野生動物園](https://images.gobaligo.id/vocus/vocus_67233c741fc10e5b047c021c1c9298ee.jpg)
 
 野生動物園
 
-峇里島野生動物園好啱家庭同動物愛好者去玩，我哋喺園區玩足一日。園入面除咗可以見到象、獅子呢啲大型動物之外，仲有好多互動活動，例如餵長頸鹿同同小老虎影相。特別係搭園區嘅遊園車，可以近距離觀察各種動物，體驗好震撼。
+峇里島野生動物園係好啱家庭同動物愛好者嘅景點，我哋喺園區玩足一日。園入面除咗可以見到象、獅子呢啲大型動物之外，仲有好多互動活動，例如餵長頸鹿同埋同小老虎影相。特別係搭園區嘅遊園車，可以近距離觀察各種動物，體驗好震撼。
 
-如果有帶小朋友嘅家庭，建議安排呢個行程，啲細路一定會玩到好開心。動物園嘅餐飲選擇都唔錯，我哋喺園內食完飯之後繼續玩，直到下晝四點先依依不捨咁返酒店休息。
+如果有帶小朋友嘅家庭，建議安排呢個行程，小朋友一定會玩到好開心。動物園嘅餐飲選擇都唔錯，我哋喺園區食完飯之後繼續玩，玩到下午四點先依依不捨返酒店休息。
 
 > 🦒峇里島野生動物園門票▶[Klook優惠](https://affiliate.klook.com/my_ads/text_links?ad_id=988904&type=all)
 
@@ -166,9 +166,9 @@ https://youtube.com/shorts/tpPWsvsH-Eo
 
   **入場費**：100,000 印尼盾
 
-聖泉寺係峇里島好出名嘅宗教聖地，好多當地人會嚟呢度沖涼祈福。雖然我哋冇參與洗聖水，但係淨係睇住當地人嘅儀式，都已經感受到好濃厚嘅宗教氣氛。如果你對宗教文化特別有興趣，呢度值得一去；如果時間唔多，呢個景點可以睇情況安排。
+聖泉寺係峇里島好出名嘅宗教聖地，好多當地人會嚟呢度沖涼祈福。雖然我哋冇參與洗聖水，但係淨係睇住當地人嘅儀式，都已經感受到好濃厚嘅宗教氣氛。如果你對宗教文化特別有興趣，呢度值得去；如果時間唔多，呢個景點可以睇情況安排。
 
-> 🛕💦🙏聖泉寺沖涼祈福，感受自然同文化嘅融合 ▶[Klook優惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=988904&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3D%25E8%2581%2596%25E6%25B3%2589%25E5%25AF%25BA%26spm%3DSearchResult.TopNavigation.SearchInput%26clickId%3D65b018ea8e)
+> 🛕💦🙏聖泉寺沐浴祈福、感受自然同文化嘅融合 ▶[Klook優惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=988904&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3D%25E8%2581%2596%25E6%25B3%2589%25E5%25AF%25BA%26spm%3DSearchResult.TopNavigation.SearchInput%26clickId%3D65b018ea8e)
 
 ### **德哥拉朗梯田**
 
@@ -178,38 +178,38 @@ https://youtube.com/shorts/tpPWsvsH-Eo
 
 德哥拉朗梯田
 
-晏晝我哋去咗德哥拉朗梯田 Alas Harum，呢度係峇里島最有代表性嘅自然景觀之一，一層層嘅稻田好似一幅大自然嘅畫作咁。我哋喺度留咗成個晏晝，影咗好多靚相，仲喺田間小路慢慢行，感受大自然嘅寧靜。因為嗰日落雨，我哋原本計劃玩嘅烏布叢林鞦韆取消咗，但係梯田嘅美景已經令我哋覺得好值得。
+晏晝我哋去咗德哥拉朗梯田 Alas Harum，呢度係峇里島最有代表性嘅自然景觀之一，一層層嘅稻田就好似一幅大自然嘅畫作。我哋喺度留咗成個晏晝，影咗好多靚相，仲喺田間小路慢慢行，感受大自然嘅寧靜。因為嗰日落雨，我哋原本計劃玩嘅烏布叢林鞦韆取消咗，但係梯田嘅美景已經令我哋覺得好值得。
 
-> 🌾🏞️🍃德哥拉朗梯田係峇里島必去景點，層層綠色同日落美景，令人流連忘返！▶[Klook優惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=989114&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3Dalas%2520harum%26spm%3DSearchResult.TopNavigation.SelectCurrency%26clickId%3D499b78ad27)
+> 🌾🏞️🍃德哥拉朗梯田係峇里島必去景點，層層綠意同日落美景，令人流連忘返！▶[Klook優惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=989114&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3Dalas%2520harum%26spm%3DSearchResult.TopNavigation.SelectCurrency%26clickId%3D499b78ad27)
 
 {{block:ubud}}
 
 ### **晚餐：金巴蘭海灘餐廳**
 
-  **使費**：44 美金
+  **使費**：USD$44
 
-完咗梯田之旅之後，我哋就去金巴蘭海灘食晚餐。喺夕陽西下嘅背景下，我哋嘆咗新鮮嘅海鮮料理，呢餐浪漫嘅晚餐成為咗當日嘅完美句號。
+行完梯田之後，我哋就去金巴蘭海灘食晚餐。喺夕陽西下嘅背景下，我哋嘆咗新鮮嘅海鮮料理，呢餐浪漫嘅晚餐成為咗當日嘅完美句號。
   **快速參考：**
 
-> [峇里島金巴蘭20間海鮮餐廳：唔會中伏推介](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
+> [峇里島金巴蘭20間海鮮餐廳：唔會中伏推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
 
 ## **第七日（1 月 7 日，二）— 海神廟同懸崖酒吧嘅絕美日落**
 
 ### **海神廟**
 
-  **門票費用**：150,000 印尼盾
+  **入場費**：150,000 印尼盾
 
 ![海神廟](https://images.gobaligo.id/vocus/vocus_f7365ccab1629758df838b22b7d55cb3.jpg)
 
-朝早，我哋提早出發避開塞車，順利去到海神廟。呢座建築喺海中岩石上面，漲潮嘅時候成個廟俾海水包圍，景觀非常壯麗，獨一無二，係峇里島唔可以錯過嘅地標景點。我哋影咗好多相，感受到自然同宗教結合嘅美。
+朝早，我哋提早出發避開塞車，順利去到海神廟。呢座建築喺海中岩石上面，漲潮嗰陣成個廟俾海水包圍，景觀非常壯麗，獨一無二，係峇里島唔可以錯過嘅地標景點。我哋影咗好多相，感受到自然同宗教結合嘅美。
 
 > [海神廟票價、退潮時間、周邊景點介紹](/zh-hk/blog/bali-tanah-lot-guide/)
 
 ### **午餐：烤豬飯（Babi Guling）**
 
-  **使費**：10 美金
+  **使費**：USD$10
 
-中午，司機帶咗我哋去一間當地人推薦嘅烤豬飯餐廳，豬肉烤到外脆內嫩，配埋峇里島特製辣醬，味道真係好驚喜！呢啲隱藏版美食，得當地人先識，強烈推薦俾大家。
+晏晝，司機帶我哋去咗一間當地人推薦嘅烤豬飯餐廳，豬肉烤到外脆內嫩，配埋峇里島特製辣醬，味道真係好驚喜！呢啲隱藏版美食，得當地人先識得，強烈推薦俾大家。
 
 ### **Rock Bar 岩石酒吧**
 
@@ -217,25 +217,25 @@ https://youtube.com/shorts/tpPWsvsH-Eo
 
 ![Rock Bar 岩石酒吧](https://images.gobaligo.id/vocus/vocus_9e56de4fed9244834cd98822ed579110.jpg)
 
-Rock Bar 係峇里島最出名嘅懸崖酒吧之一，坐落喺海邊懸崖上面，可以俯瞰成個印度洋。我哋下晝5點到，啱啱搵到個好位，一邊欣賞壯麗嘅日落，一邊歎酒吧嘅特調飲品。伴住海浪聲同夕陽美景，呢度嘅氣氛浪漫到令人難忘。
+Rock Bar 係峇里島最出名嘅懸崖酒吧之一，坐落喺海邊懸崖上面，可以俯瞰成個印度洋。我哋下晝五點到，啱啱搵到個好位，一邊欣賞壯麗嘅日落，一邊歎酒吧嘅特調飲品。伴住海浪聲同夕陽美景，呢度嘅氣氛浪漫到令人難忘。
 
 https://youtube.com/shorts/tHRxnJqxqbw
 
 > [峇里島金巴蘭岩石酒吧 Rock Bar 點樣預約？完整體驗攻略！](/zh-hk/blog/bali-rock-bar-reservation-guide/)
 
-## **第八日（1月8日，三）— 南灣水上活動大冒險**
+## **第八日（1 月 8 日，三）— 南灣水上活動大冒險**
 
 ### **南灣水上活動**
 
   **費用**：2,700,000 印尼盾
 
-呢日我哋去南灣玩水上活動，包括浮潛、划船同香蕉船等項目。要特別提一提，我哋冇提前喺Klook預訂飛，搞到現場買貴好多，呢點成為旅程中一個小遺憾。我哋揀咗 **飛魚（Flying Fish）** 同 **拖曳傘（Parasailing），** 我哋兩個人總共使咗2,700,000 印尼盾（約USD$174/兩人）...
+呢日我哋去南灣玩水上活動，包括浮潛、划船同香蕉船等項目。要特別提一提，我哋冇提前喺 Klook 訂飛，搞到現場買貴好多，呢點成為旅程中一個小遺憾。我哋揀咗 **飛魚（Flying Fish）** 同 **拖曳傘（Parasailing）**，我哋兩個人總共使咗 2,700,000 印尼盾（約 USD$174/兩人）...
 
-如果有計劃參加南灣嘅水上活動，千祈唔好學我咁冇事先研究好，結果俾多咗幾倍錢！**一定要提早喺網上訂飛**，唔單止可以慳返一大筆錢，仲可以避免到現場俾人當「水魚」嘅情況。
+如果有計劃參加南灣嘅水上活動，千祈唔好學我咁冇事先研究好，結果俾多咗幾倍錢！**一定要提前喺網上訂飛**，唔單止可以慳返一大筆錢，仲可以避免到現場俾人當「水魚」。
 
 > [【峇里島水上活動指南】15 種必玩體驗：從初階衝浪、沉船潛水到激流泛舟](https://gobaligo.id/zh-hk/blog/2026-bali-water-activities/)
 
-## **第九日（1 月 9 日，四）— 藍色斷崖與烏魯瓦圖廟火舞表演**
+## **第九日（1 月 9 日，四）— 藍色斷崖同烏魯瓦圖廟火舞表演**
 
 ### **藍色公路**
 
@@ -245,17 +245,17 @@ https://youtube.com/shorts/tHRxnJqxqbw
 
 > 🏖️🪨🌊探索藍色公路懸崖之美，劈開嘅壯麗景觀，隨手一拍就係 Instagram 打卡勝地！▶[Klook優惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=988904&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F114124-tanah-barak-cliff-garuda-wisnu-kencana-malini-sunset-tour-in-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D8aad5d46e9)
 
-### **烏魯瓦圖廟與火舞表演**
+### **烏魯瓦圖廟同火舞表演**
 
   **門票費用**：烏魯瓦圖廟 100,000 印尼盾，火舞表演 300,000 印尼盾
 
 ![火舞 . 日落邊看火舞就看到18點那場](https://images.gobaligo.id/vocus/vocus_9bd2836f520a45219a95bab95482d778.jpg)
 
-火舞 . 日落邊睇火舞就睇18點嗰場
+火舞 . 日落邊睇火舞就睇到18點嗰場
 
-下晝我哋去到烏魯瓦圖廟，呢座廟喺高聳嘅懸崖上面，可以俯瞰印度洋嘅壯麗景色。傍晚時分，我哋睇咗傳統嘅火舞表演。舞者着住鮮艷嘅衫，跟住鼓聲同火焰，表演充滿峇里島嘅文化魅力，加上夕陽映照懸崖，成個場景靚到令人屏息。呢個絕對係必去嘅經典景點之一！
+下晝我哋去到烏魯瓦圖廟，呢間廟喺高聳嘅懸崖上面，可以俯瞰印度洋嘅壯麗景色。傍晚時分，我哋睇咗傳統嘅火舞表演。舞者着住鮮艷嘅衫，跟住鼓聲同火焰，表演充滿峇里島嘅文化魅力，加上夕陽映照懸崖，成個場景靚到令人屏息。呢個絕對係必去嘅經典景點之一！
 
-> 🛕🌊🌅 烏魯瓦圖廟，懸崖上面嘅壯麗景點，仲可以睇到傳統火舞表演 ▶[Klook優惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=988904&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fdestination%2Fp50231639-uluwatu%2F1-things-to-do%2F) [Trip優惠](https://tw.trip.com/travel-guide/attraction/bali/kecak-dance-uluwatu-136629489?curr=IDR&locale=zh-TW&poiType=66&Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D17432109)
+> 🛕🌊🌅 烏魯瓦圖廟 ，懸崖上面嘅壯麗景點，仲可以欣賞傳統嘅火舞表演 ▶[Klook優惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=988904&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fdestination%2Fp50231639-uluwatu%2F1-things-to-do%2F) [Trip優惠](https://tw.trip.com/travel-guide/attraction/bali/kecak-dance-uluwatu-136629489?curr=IDR&locale=zh-TW&poiType=66&Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D17432109)
 
 {{block:uluwatu}}
 
@@ -265,8 +265,8 @@ https://youtube.com/shorts/tHRxnJqxqbw
 
 Icon Bali
 
-呢日我哋安排咗個輕鬆嘅行程，上晝 11 點出發去 **Icon Bali** 同 **水明漾區**。雖然我哋購物慾望唔係好強，但係沿住街散步，歎吓咖啡同美食，感受吓當地時尚氣氛，都係好寫意嘅一日。水明漾嘅街區有好多精品店同設計師品牌商店，係購物愛好者嘅天堂！
-  **Icon Bali裏面有啲咩？睇吓小傑嘅介紹：**
+呢日我哋安排咗個輕鬆嘅行程，上晝 11 點出發去 **Icon Bali** 同 **水明漾區**。雖然我哋購物慾望唔係好強，但係沿街散步，享受吓咖啡同美食，感受當地時尚氛圍，都係好寫意嘅一日。水明漾嘅街區有好多精品店同設計師品牌商店，係購物愛好者嘅天堂！
+  **Icon Bali裏面有啲乜？睇吓小傑嘅介紹：**
 
 https://youtu.be/hdIKOX5wghU
 
@@ -281,11 +281,11 @@ https://youtu.be/hdIKOX5wghU
 
 ## 備註
 
-- **按摩體驗**：熱石按摩同精油按摩，司機推介，品質有保證仲要價錢抵。我哋喺旅程入面安排咗兩次按摩，第一次係熱石按摩，第二次係精油按摩，兩次體驗都超正，令我哋完全放鬆晒身心。
+- **按摩體驗**：熱石按摩同精油按摩，司機推薦，品質保證仲要價錢抵。我哋喺旅程入面安排咗兩次按摩，第一次係熱石按摩，第二次係精油按摩，兩次體驗都超正，令我哋完全放鬆晒身心。
 
-> 💆‍♀️🌿🕯️喺峇里島享受一次超放鬆嘅SPA，配埋芳香療法同熱石按摩 😌，令身心徹底舒緩！▶[各區域嘅好評SPA推薦](/zh-hk/blog/spa/)
+> 💆‍♀️🌿🕯️喺峇里島享受一次超放鬆嘅 SPA ，配埋芳香療法同熱石按摩 😌，令身心徹底舒緩！▶[各區域嘅好評SPA推薦](/zh-hk/blog/spa/)
 
-- **包車服務**：推薦用包車司機，可以跟據自己嘅喜好規劃行程，司機會俾最佳路線建議。我哋嘅司機Ok Bali好專業，講普通話好流利，仲會講解峇里島嘅歷史同文化，令我哋對呢個地方有更深嘅了解。
+- **包車服務**：推薦用包車司機，可以跟據自己嘅喜好規劃行程，司機會俾最佳路線建議。我哋嘅司機Ok Bali好專業，中文流利，仲會講解峇里島嘅歷史同文化，令我哋對呢個地方有更深嘅了解。
 
 ![右手邊是我們這幾天的司機，他的名字就叫「Ok」. 體貼.細心.不飆車.不抽煙.守時的Ok司機-其實超多優點](https://images.gobaligo.id/vocus/vocus_4bbde5ad00d0b70f52c5c26a63e888c9.jpg)
 
@@ -299,12 +299,12 @@ https://youtu.be/hdIKOX5wghU
 
 今次峇里島之旅多謝Ok Bali司機兼導遊嘅專業服務，令我哋深入體驗咗峇里島嘅自然美景同文化魅力。峇里島唔單止有壯麗嘅自然景觀，仲有豐富嘅文化底蘊，每個地方都令人流連忘返。希望呢篇遊記可以為計劃去峇里島嘅朋友提供有價值嘅參考，祝大家都可以擁有一段難忘嘅旅程！
 
-你覺得高榮繁佢哋嘅行程好精彩嗎？快啲安排屬於你嘅峇里島自由行啦！亦歡迎大家去社團投稿你嘅行程呀！
+你覺得高榮繁佢哋嘅行程好精彩嗎？快啲安排屬於你嘅峇里島自由行啦！亦歡迎大家去社團投稿你嘅行程㗎！
 
 ![結語](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
 
-㩒呢度睇更多峇里島精彩遊記
+點擊呢度睇更多峇里島精彩遊記
 
-你都好想寫遊記但唔知點開始？可以參考下「[點樣寫一篇精彩嘅峇里島遊記](/zh-hk/blog/how-to-write-bali-travelogue/)」，幫你嘅遊記更加出色！
+你都好想寫遊記但唔知點開始？可以參考下「[點樣寫一篇精彩嘅峇里島遊記](/zh-hk/blog/how-to-write-bali-travelogue/)」，幫你嘅遊記更出色！
 
 {{block:攻略}}

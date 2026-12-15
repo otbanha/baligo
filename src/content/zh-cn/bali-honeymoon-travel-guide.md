@@ -3,7 +3,8 @@ slug: bali-honeymoon-travel-guide
 title: 巴厘岛蜜月游记推荐&分享
 description: 这次去巴厘岛度蜜月，我参考了不少网友的经验分享，现在也整理几个这趟旅程值得分享的事项，希望对即将前往的旅人有所帮助
 pubDate: 2024-06-18T00:00:00.000Z
-updatedDate: 2026-07-20T00:00:00.000Z
+updatedDate: 2026-12-15T00:00:00.000Z
+contentUpdatedAt: '2026-12-15T22:25:03+08:00'
 category:
   - 遊記分享
 tags:
@@ -16,7 +17,7 @@ update: 2026/05/22
 heroImage: 'https://images.gobaligo.id/vocus/vocus_928bcf8de351c2ebc6891979b506e58e.jpg'
 originalUrl: 'https://vocus.cc/article/6658817efd89780001222f04'
 lang: zh-cn
-_srcHash: d419dc8d95937e01e9efd5232f11ffed
+_srcHash: c0f2acc3e42fc86538e2231a9b0e7c29
 ---
 > 以下内容由团友 [Angel Wu](https://www.facebook.com/angel.wu.75491/) 提供，并同意我们改编
 
@@ -28,7 +29,7 @@ _srcHash: d419dc8d95937e01e9efd5232f11ffed
 
 ## 签证/观光税
 
-首先，最重要的就是签证。我们约提前三周办理电子签证，参考了网友及YouTube上的说明，一步步填写表格。填完后马上就收到电子签证，记得要打印出来，过海关时会查验。不要存侥幸心态，观光税也一样要在线上缴费完毕。到达后，从移民局到取行李基本上预留一小时会比较充裕。取完行李后，最后还需要扫描一个事先填写的电子报关单QR Code才能放行。
+首先，最重要的就是签证。我们约提前三周办理电子签证，参考了网友及YouTube上的说明，一步步填写表格。填完后马上就收到电子签证，记得要打印出来，过海关时会查验。不要存侥幸心理，观光税也一样要在线上缴费完毕。到达后，从移民局到取行李基本上预留一小时会比较充裕。取完行李后，最后还需要扫描一个事先填写的电子报关单QR Code才能放行。
 
 > 延伸阅读：[2025最新印尼巴厘岛入境使用「All Indonesia」入境卡｜1分钟搞懂最新流程：下飞机→过海关→取行李全攻略](/zh-cn/blog/bali-all-indonesia-arrival-guide/)
 
@@ -46,7 +47,7 @@ _srcHash: d419dc8d95937e01e9efd5232f11ffed
 
 Budi为人亲切，值得信任。开车途中，对巴厘岛有任何好奇都可以问他。虽然他的英文带有当地口音，但大致上能听懂，沟通过程也很愉快。我们自己用中文聊天，Budi也不会打扰，安静开车，这让我们觉得很自在。机场接送体验不错后，其他天的移动也都选择他，因为已经建立了信任。即使很晚（凌晨）询问，他也总是很快回复并比约定时间提早到。Budi的行程安排得很满，他说只要不是太偏远的地方，他都会接送。
 
-![包车司机 Budi Arnaya / Angel Wu提供](https://images.gobaligo.id/vocus/vocus_88a22ecfd666643437fb6f8f1c80bedf.jpg)
+![包車司機 Budi Arnaya / Angel Wu提供](https://images.gobaligo.id/vocus/vocus_88a22ecfd666643437fb6f8f1c80bedf.jpg)
 
 包车司机 Budi Arnaya / Angel Wu提供
 
@@ -58,7 +59,7 @@ Budi为人亲切，值得信任。开车途中，对巴厘岛有任何好奇都�
 
 ## 餐食
 
-我们这次的用餐安排主要是（饭店）早餐、（饭店）下午茶和晚餐。
+我们这次的用餐安排主要是（酒店）早餐、（酒店）下午茶和晚餐。
 
 **下午茶**：我们选择了水明漾英迪格酒店和四季酒店的下午茶。这两家的下午茶套餐都非常推荐。
 
@@ -76,7 +77,7 @@ Budi为人亲切，值得信任。开车途中，对巴厘岛有任何好奇都�
 
 > [MoonLite Kitchen and Bar 预订优惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=987897&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F141996-moonlite-kitchen-and-bar-at-grand-seminyak%2F%3Fspm%3DActivity.SearchSuggest_LIST%26clickId%3D80a0eacd12)
 
-![金巴兰四季酒店下午茶。Angel Wu提供](https://images.gobaligo.id/vocus/vocus_700244ce804b2ec96bd53bc09096fac6.jpg)
+![金巴蘭四季酒店下午茶。Angel Wu提供](https://images.gobaligo.id/vocus/vocus_700244ce804b2ec96bd53bc09096fac6.jpg)
 
 金巴兰四季酒店下午茶。Angel Wu提供
 
@@ -84,13 +85,13 @@ Budi为人亲切，值得信任。开车途中，对巴厘岛有任何好奇都�
 
 https://youtube.com/shorts/sJxJYXkoAZ0?si=nu2TUMa-dhrcVQXj
 
-> ▶我也想订[金巴兰四季酒店下午茶](https://affiliate.klook.com/redirect?aid=116349&aff_adid=863388&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-CN%2Factivity%2F54271-sundara-day-pass-four-seasons-resort-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D43ab660906)
+> ▶我也想订[金巴兰四季酒店下午茶](https://affiliate.klook.com/redirect?aid=116349&aff_adid=863388&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F54271-sundara-day-pass-four-seasons-resort-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D43ab660906)
 
 {{block:jim}}
 
 **晚餐**：有两天的晚餐我们分别在金巴兰和水明漾海滩随机找餐厅用餐。在印尼，除了标价，通常还会加上最高21%的税收（11%政府餐饮税 + 5%～10%服务费）。有的餐厅标价已含税，有的则没有，所以可以先跟店家确认清楚再用餐。我们在金巴兰吃了一家海滩餐厅，我们选择了最基本的餐点套餐，包括一桶饭、一道蔬菜、一份虾、一条鱼、一份贝类、一份沙嗲、一道小菜和两瓶啤酒，还有多种不同的酱料。这样的套餐价格大约是23美元，对两个人来说非常划算。
 
-![这家金巴兰海鲜餐厅，二人套餐约台币700。Angel Wu提供](https://images.gobaligo.id/vocus/vocus_9808008c1b43d318cb783ff8571ccf53.jpg)
+![這家金巴蘭海鮮餐廳，二人套餐約台幣700。Angel Wu提供](https://images.gobaligo.id/vocus/vocus_9808008c1b43d318cb783ff8571ccf53.jpg)
 
 这家金巴兰海鲜餐厅，二人套餐约23美元。Angel Wu提供
 
@@ -100,23 +101,23 @@ https://youtube.com/shorts/sJxJYXkoAZ0?si=nu2TUMa-dhrcVQXj
 
 ## 小费
 
-查过网络后发现，有人说印尼有小费文化，有人说没有。我们的经验是，有几次给小费时对方反而惊讶，也不太好意思收。当我们表示谢谢他们的服务时，对方才会收下。基本上，坐车、提行李时会给10000印尼盾；用餐结账时也会额外给服务人员10000印尼盾现金。在酒店，有热心的工作人员帮我们拍了很多照片，他们也表示不用收小费。所以，我个人觉得给小费不是必须的，但是一种礼貌。如果要给，尽量避免给硬币，因为这样不太礼貌。（编按：印尼面值最大的硬币是1,000盾，约合0.65美元）
+查过网络后发现，有人说印尼有小费文化，有人说没有。我们的经验是，有几次给小费时对方反而惊讶，也不太好意思收。当我们表示谢谢他们的服务时，对方才会收下。基本上，坐车、提行李时会给予10000印尼盾；用餐结账时也会额外给服务人员10000印尼盾现金。在酒店，有热心的工作人员帮我们拍了很多照片，他们也表示不用收小费。所以，我个人觉得给小费不是必须的，但是一种礼貌。如果要给，尽量避免给硬币，因为这样不太礼貌。（编按：印尼面值最大的硬币是1,000盾，约合0.03美元）
 
 延伸阅读：[巴厘岛旅游要给小费吗？小费怎么给？巴厘岛各种场合的小费要给多少？](/zh-cn/blog/bali-tipping-guide-driver-spa/)
 
 由于是蜜月旅程，虽然是第一次来巴厘岛，我们想去很多地方，但又不想每天累得塞车赶路，所以选择了极为轻松的行程路线。我们享受酒店设施、吃饱饱的下午茶、体验地道按摩、漫步于三个不同的沙滩以及享用晚餐，也玩得很充实。
 
-## Indigo 内的SAVA SPA
+## Indigo内的SAVA SPA
 
-![图左：SAVA Spa / 图右：SPA 结束小小休息区。Angel Wu提供](https://images.gobaligo.id/vocus/vocus_7e6548e1f0331b60456a40ecb933e7c8.jpg)
+![圖左：SAVA Spa / 圖右：SPA 結束小小休息區。Angel Wu提供](https://images.gobaligo.id/vocus/vocus_7e6548e1f0331b60456a40ecb933e7c8.jpg)
 
-图左：SAVA Spa / 图右：SPA 结束小小休息区。Angel Wu提供
+图左：SAVA Spa / 图右：SPA结束小小休息区。Angel Wu提供
 
 在Indigo酒店内，我们选择了SAVA SPA的服务。这里环境优雅、设施完善，尤其是我们体验的90分钟热石按摩，让人印象深刻。
 
-开始热石按摩时，按摩师会不断询问石头的热度是否合适，确保不会让你感到过烫，这一点非常贴心。整个过程中，按摩师技术娴熟，让我们彻底放松，感受到深层的舒缓和放松。
+开始热石按摩时，按摩师会不断询问石头的热度是否适合，确保不会让你感到过烫，这一点非常贴心。整个过程中，按摩师技术娴熟，让我们彻底放松，感受到深层的舒缓和放松。
 
-SAVA SPA只有六间双人按摩室，因此一定要提前预约才能享受到这里的优质服务。这里的水疗服务由屡获殊荣的专业团队提供，每一位按摩师都经过严格培训，确保每位顾客都能享受到最佳的体验。
+SAVA SPA只有六间双人按摩室，因此一定要事先预约才能享受到这里的优质服务。这里的水疗服务由屡获殊荣的专业团队提供，每一位按摩师都经过严格培训，确保每位顾客都能享受到最佳的体验。
 
 除了热石按摩，SAVA SPA还提供各种其他的水疗疗程，如香薰按摩、深层组织按摩和草本疗法等，每一种疗程都能满足不同顾客的需求。无论你是想要释放压力、减轻肌肉紧张，还是单纯想放松身心，SAVA SPA都能提供最合适的选择。
 
@@ -132,7 +133,7 @@ SAVA SPA只有六间双人按摩室，因此一定要提前预约才能享受到
 
 ## 住宿
 
-这次蜜月旅行，我们选择了三间不同的酒店：英迪格（Indigo Seminyak）、凯宾斯基（Apurva Kempinski Bali）和Vivara Bali Private Pool Villas & Spa。这些酒店在Google上的评分都非常高，许多细节和体验在Google评论中也有详细的描述，因此我在这里的重点就针对较少人提及的烛光晚餐做一些分享。
+这次蜜月旅行，我们选择了三家不同的酒店：英迪格（Indigo Seminyak）、凯宾斯基（Apurva Kempinski Bali）和Vivara Bali Private Pool Villas & Spa。这些酒店在Google上的评分都非常高，许多细节和体验在Google评论中也有详细的描述，因此我在这里的重点就针对较少人提及的烛光晚餐做一些分享。
 
 以下仅对住宿做一些简单介绍：
 
@@ -164,7 +165,7 @@ Indigo Seminyak是一家设计感十足的精品酒店，地理位置优越，�
 
 ### 凯宾斯基（Apurva Kempinski Bali）
 
-![左一The Apurva Kempinski Bali，中间及右图英迪格. Angel Wu提供](https://images.gobaligo.id/vocus/vocus_9d96a128f8cf9986a733052ef377c17c.jpg)
+![左一The Apurva Kempinski Bali，中間及右圖英迪格. Angel Wu提供](https://images.gobaligo.id/vocus/vocus_9d96a128f8cf9986a733052ef377c17c.jpg)
 
 左一The Apurva Kempinski Bali，中间及右图英迪格. Angel Wu提供
 
@@ -209,7 +210,7 @@ Vivara Bali Private Pool Villas & Spa的最大特色是每间房间都拥有私�
 
 > ▶[预订Vivara Bali Private Pool Villas & Spa](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=36762751) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-104656334/vivara-bali-private-pool-villas-and-spa-retreat/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/q9wlDejz)
 
-然而我们选择这里还有一个原因是它提供的烛光晚餐，不过这也是我们唯一感到失望的地方。虽然事先知道晚餐是四道菜配一瓶酒，价格不菲，自然期待也较高，但实际体验不尽如人意。开始时间比预计早，我们刚办入住还没准备好，餐点则用保鲜膜包着，感觉放了一阵子，上菜也过于紧凑，尚未吃完前菜，主餐和甜点已经摆在旁边等候。这样的服务与我们的期望和价格都不相符。后来发现当晚酒店有婚宴，怀疑我们的餐点和服务质量是因为婚宴而受到影响。
+然而我们选择这里还有一个原因是它提供的烛光晚餐，不过这也是我们唯一感到失望的地方。虽然事先知道晚餐是四道菜配一瓶酒，价格不菲，自然期待也较高，但实际体验不尽如人意。开始时间比预计早，我们刚办入住还没准备好，餐点则用保鲜膜包着，感觉放了一阵子，上菜也过于紧凑，尚未吃完前菜，主餐和甜点已经摆在一旁等候。这样的服务与我们的期望和价格都不相符。后来发现当晚酒店有婚宴，怀疑我们的餐点和服务质量是因为婚宴而受到影响。
 
 ## 总结
 

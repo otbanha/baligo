@@ -2,8 +2,10 @@
 title: Labuan Bajo 親子一日遊｜科摩多島/科莫多龍、Pink Beach、包船體驗與住宿分享
 slug: labuan-bajo-family-trip-komodo-one-day-tour
 description: >-
-  帶著4歲、5歲幼童從峇里島出發，前往 Labuan Bajo 親子一日遊！分享科莫多龍、Rinca Park、Padar Island、Pink
-  Beach、Kalong Island 包船體驗、Meruorah 飯店住宿、交通與實用注意事項。
+  Bawa anak usia 4 dan 5 tahun dari Bali, lanjut ke Labuan Bajo untuk亲子一日游!
+  Sharing pengalaman sewa kapal ke Komodo Dragon, Rinca Park, Padar Island, Pink
+  Beach, Kalong Island, menginap di Hotel Meruorah, transportasi, dan tips
+  penting yang wajib kamu tahu.
 pubDate: 2027-01-07T00:00:00.000Z
 pubHour: 12
 category:
@@ -32,71 +34,71 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: PENDING_RETRY_ee37025f8f10a6ebd5739faf840679c8
-_translateAttempts: 2
+_srcHash: ee37025f8f10a6ebd5739faf840679c8
+_translateIncomplete: true
 ---
 
 > Konten di bawah ini disediakan oleh anggota grup [Xu Zhiyu](https://www.facebook.com/share/p/1DEksNyyKo/) untuk kami susun ulang:
 
-# Liburan Keluarga Sehari di Labuan Bajo｜Sewa Kapal buat Lihat Komodo, Pink Beach, dan Kelelawar Sunset, Pengalaman Seru 2 Dewasa 2 Anak
+# Liburan Keluarga Sehari di Labuan Bajo｜Sewa Kapal Pribadi buat Lihat Komodo, Pink Beach, dan Kelelawar Sunset, Pengalaman Seru 2 Dewasa 2 Anak
 
-**Tanggal perjalanan:** 7 Desember 2026
-**Peserta:** Dua dewasa dan dua anak (4 tahun, 5 tahun)
-**Titik keberangkatan:** Bali
+**Tanggal Perjalanan:** 7 Desember 2026
+**Teman Perjalanan:** Dua dewasa dan dua anak (4 tahun, 5 tahun)
+**Lokasi Keberangkatan:** Bali
 **Transportasi:** Penerbangan domestik Batik Air, motor lokal
-**Agen kapal sewa:** Pesona Komodo Wisata
+**Agen Kapal Sewaan:** Pesona Komodo Wisata
 
-Informasi wisata Labuan Bajo, dibandingkan dengan daerah wisata populer seperti Bali dan Ubud, memang agak jarang ditemukan dalam bahasa Mandarin di internet. Apalagi kalau kamu bawa anak kecil, referensi pengalaman亲子 yang beneran jadi makin terbatas.
+Informasi wisata Labuan Bajo, dibandingkan dengan daerah wisata populer seperti Bali dan Ubud, memang agak jarang ditemukan dalam bahasa Mandarin di internet. Apalagi kalau kamu bawa anak kecil, referensi pengalaman liburan keluarga yang nyata makin terbatas banget.
 
-Nah, setelah liburan ini selesai, aku mutusin buat nulis pengalaman kita sekeluarga berempat, semoga bisa jadi referensi buat kamu yang lagi merencanakan liburan keluarga ke Labuan Bajo.
+Nah, setelah perjalanan ini selesai, aku mutusin buat nulis pengalaman kami sekeluarga berempat, semoga bisa jadi referensi buat kalian yang lagi merencanakan liburan keluarga ke Labuan Bajo.
 
-Perjalanan kali ini dua dewasa dan dua anak kecil, usianya 4 dan 5 tahun. Dari transportasi, akomodasi, sampai trip ke laut, kami usahakan semuanya nyaman buat liburan keluarga.
+Perjalanan ini berdua plus dua anak kecil, usia mereka 4 dan 5 tahun. Dari transportasi, akomodasi, sampai trip ke laut, kami usahakan semuanya nyaman buat liburan keluarga.
 
-Informasi dan kesan yang aku bagikan di bawah ini semuanya berdasarkan pengalaman langsung kali ini, semoga bisa membantu kalian menghindari jalan yang memutar.
+Informasi dan kesan yang aku bagikan di bawah ini semuanya berdasarkan pengalaman langsung kali ini, semoga bisa membantu kalian menghindari jalan yang salah.
 
 ## 🛵 1. Transportasi: Naik taksi dari bandara nggak semudah yang dibayangkan
 
-Dulu kalau traveling ke Asia Tenggara, kita udah biasa banget pakai Grab buat naik ojek atau taksi. Tapi pas sampai di Bandara Komodo, baru sadar kalau transportasi di Labuan Bajo ternyata beda sama di Bali.
+Dulu kalau traveling ke Asia Tenggara, kita udah biasa banget pakai Grab buat naik ojek atau taksi. Tapi pas mendarat di Bandara Komodo, baru sadar kalau transportasi di Labuan Bajo ternyata beda sama di Bali.
 
-Begitu keluar dari pintu bandara, kalau mau pakai Grab, kamu harus jalan kaki lagi sekitar 500 meter buat sampai ke Pick-up Point yang udah ditentuin.
+Dari pintu keluar bandara, kalau mau pakai Grab, kamu harus jalan lagi sekitar 500 meter ke luar buat sampai ke Pick-up Point (titik jemput) yang udah ditentuin Grab.
 
-Dan yang bikin beda, Grab di sini cuma ada ojek motor, nggak ada layanan mobil.
+Terus, Grab di sini sekarang cuma ada ojek motor aja, nggak ada layanan mobil.
 
-Buat traveler yang cuma berdua dewasa, naik motor sih masih oke. Tapi kalau kayak kita — dua dewasa dan dua anak kecil umur 4 sama 5 tahun — urusan transportasi jadi perlu dipikirin lebih matang.
+Buat traveler yang cuma 1-2 orang dewasa, naik motor sih masih lumayan praktis. Tapi kalau kayak kita—dua dewasa dan dua anak kecil, umur 4 sama 5 tahun—pengaturan transportasinya perlu dipikirin lebih matang.
 
-Di pintu keluar bandara juga banyak supir taksi lokal yang nawarin jasa. Tapi harganya nggak standar, jadi kamu harus pandai-pandai nawar sendiri.
+Di pintu keluar bandara juga banyak supir taksi lokal yang nawarin jasa, tapi harganya nggak standar. Pokoknya kamu harus pandai-pandai nawar sendiri.
 
-Sebelum berangkat, riset kita kurang lengkap. Alhasil, perjalanan pergi-pulang kita naik motor semua.
+Sebelum berangkat, riset kita kurang lengkap. Alhasil, perjalanan pulang-pergi kita naik motor terus.
 
-Anak-anak sih seneng banget, akhirnya kesampaian naik motor! 😂
+Anak-anak malah seneng banget, akhirnya mimpi mereka naik motor kesampaian! 😂
 
-Tapi, harga yang ditawarin supir motor swasta itu kira-kira dua kali lipat dari tarif Grab motor.
+Tapi, harga yang ditawarin supir motor pribadi itu kira-kira dua kali lipat dari harga Grab motor.
 
-Kalau kamu bawa anak kecil, saran gue sih, riset dulu soal jemputan bandara sebelum berangkat. Jangan sampai baru nyampe di bandara baru mikir. Apalagi kalau bawa barang bawaan banyak dan anak masih kecil, transportasi yang udah diatur dari awal bakal bikin liburan lebih santai.
+Kalau kamu bawa anak kecil, saran gue, riset dulu cara jemputan dari bandara sebelum berangkat. Jangan nunggu sampai di bandara baru putusin. Apalagi kalau bawa barang bawaan dan anak-anak yang masih kecil, transportasi yang udah diatur dari awal bakal bikin perjalanan lebih santai.
 
 ## 🏨 二、Akomodasi: Meruorah Komodo Labuan Bajo
 
-Kali ini kita memilih nginep di **Meruorah Komodo Labuan Bajo** yang lokasinya persis di samping dermaga.
+Kali ini kita memilih nginep di **Meruorah Komodo Labuan Bajo** yang letaknya persis di pinggir dermaga.
 
 ![raw-image](https://images.gobaligo.id/images/2026-12/1797208251828-meruorah.jpg)
 
-Alasan utama milih hotel ini ya karena lokasinya yang strategis banget.
+Alasan utama milih hotel ini ya lokasinya sih.
 
-Soalnya besoknya kita mau naik kapal ke laut, jadi nginep dekat pelabuhan bisa ngurangin waktu perjalanan dan nggak perlu bangun kepagian buat kejar kapal. Buat keluarga yang bawa dua bocah, bisa tidur lebih lama tuh bener-bener nilai plus.
+Soalnya besoknya kita mau naik kapal ke laut, jadi nginep dekat pelabuhan bisa ngurangin waktu perjalanan dan nggak perlu bangun kepagian buat kejar kapal. Buat keluarga yang bawa dua bocah, bisa tidur lebih lama itu bener-bener nilai plus banget.
 
 ### Kelebihan Hotel
 
-Pertama, fasilitas hotelnya lumayan baru, lobinya luas dengan pemandangan yang oke — langsung menghadap ke teluk.
+Pertama, fasilitas hotel ini lumayan baru, lobinya luas dengan pemandangan yang oke — langsung menghadap ke pelabuhan.
 
-Kita ambil kamar dengan pemandangan laut, dan dari kamar juga langsung lihat teluk. Pemandangannya keren banget.
+Kita ambil kamar sea view, jendelanya langsung ngadep pelabuhan, pemandangannya juara banget.
 
-Bangun tidur udah bisa lihat pelabuhan dan laut, buat traveler yang liburan ke Labuan Bajo, suasana nginep kayak gini bikin liburan makin terasa.
+Bangun tidur udah bisa lihat pelabuhan dan laut, buat yang liburan ke Labuan Bajo, suasana nginep kayak gini bikin liburan makin terasa.
 
-Terus, hotel ini cuma butuh jalan kaki sekitar 5 menit ke pelabuhan, jadi super praktis buat yang besoknya mau naik kapal.
+Terus, hotel ini cuma jalan kaki sekitar 5 menit ke pelabuhan, super praktis buat yang besoknya mau naik kapal.
 
 Makanan dari Room Service juga ternyata enak banget, patut diacungi jempol! 😋
 
-Di samping hotel ada juga minimarket, jadi kalau tiba-tiba butuh minuman, camilan, atau kebutuhan sehari-hari gampang banget.
+Di samping hotel ada juga minimarket, jadi kalau butuh minum, cemilan, atau kebutuhan mendadak lainnya gampang banget.
 
 ![](https://images.gobaligo.id/vocus/vocus_20b260f562c085f9c2d5386b969891a7.jpg)
 
@@ -106,49 +108,49 @@ Di samping hotel ada juga minimarket, jadi kalau tiba-tiba butuh minuman, camila
 
 Tapi, hotel ini juga nggak sepenuhnya tanpa kekurangan.
 
-Menurut standar hotel bintang lima, secara pribadi aku rasa kualitas pelayanannya masih perlu ditingkatkan, belum sesuai ekspektasi level bintang lima.
+Kalau standar hotel bintang lima, menurutku pelayanannya masih perlu ditingkatkan, belum sesuai ekspektasi level bintang lima.
 
 Kebersihan kamar juga perlu diperbaiki.
 
-Pas check-in, aku nemu lantai yang lengket, ada debu di sudut kamar, bahkan sampah sisa tamu sebelumnya. Detail-detail kayak gini lumayan ganggu kenyamanan nginep.
+Pas check-in, lantainya terasa lengket, ada debu di sudut kamar, bahkan ada sampah sisa tamu sebelumnya. Detail-detail kayak gini cukup mengganggu kenyamanan.
 
-Terus, sarapannya di luar ruangan, lalat lokalnya agak banyak, jadi pas sarapan agak terganggu.
+Terus, sarapannya di luar ruangan, lalat lokalnya lumayan banyak, jadi agak terganggu pas makan pagi.
 
-Secara keseluruhan, keunggulan utama Meruorah ya lokasinya yang strategis, pemandangan pelabuhan, dan fasilitas yang relatif baru. Kalau besoknya mau berangkat dari pelabuhan naik kapal, nginep di sini emang praktis banget. Tapi kalau kamu cukup demanding soal kebersihan kamar dan kualitas pelayanan, mungkin harus agak nurunin ekspektasi.
+Secara keseluruhan, keunggulan utama Meruorah ya lokasinya yang strategis, pemandangan pelabuhan, dan fasilitas yang relatif baru. Kalau besoknya mau naik kapal dari pelabuhan, nginep di sini emang praktis banget. Tapi kalau kamu cukup kritis soal kebersihan kamar dan kualitas pelayanan, mungkin harus agak nurunin ekspektasi.
 
-## 🚤 3. Day Trip: Naik Kapal Bareng Anak Kecil, Pilih Sewa Kapal Pribadi
+## 🚤 3. One Day Trip: Naik Kapal Pribadi, Pilihan Kami Saat Bawa Anak Kecil
 
-Bagian paling penting dari trip ini, ya jelas tur sehari ke Taman Nasional Komodo.
+Bagian paling penting dari trip ini ya pastinya tur sehari ke Taman Nasional Komodo.
 
-Karena ada dua anak kecil yang ikut, dari awal rencana perjalanan kami sudah mutusin untuk pakai kapal sewaan (private charter).
+Karena di rombongan ada dua anak kecil, dari awal rencana perjalanan kami sudah mutusin buat sewa kapal pribadi.
 
-Soalnya bawa anak kecil jalan, yang paling ditakutin itu jadwal terlalu padat, waktu terbatas, atau anak capek tapi nggak bisa fleksibel ngatur waktu kegiatan.
+Soalnya bawa anak kecil tuh paling khawatir kalau jadwalnya terlalu padat, waktu terbatas, atau anak capek tapi nggak bisa fleksibel atur waktu aktivitas.
 
-Dibanding naik kapal bareng turis lain, keuntungan terbesar pakai kapal sewaan adalah bisa jalan sesuai ritme sendiri, nggak perlu terus-terusan ngikutin jadwal rombongan.
+Dibanding naik kapal bareng turis lain, keuntungan terbesar sewa kapal pribadi adalah bisa jalan sesuai ritme sendiri, nggak perlu terus ikutin jadwal rombongan.
 
 ### Pilihan Agen Travel: Pesona Komodo Wisata
 
 Kali ini kami pilih agen travel lokal **Pesona Komodo Wisata**.
 
-Dulu pas bandingin beberapa agen, untuk kapal dan itinerary yang sama, Pesona Komodo Wisata adalah yang kasih harga paling oke menurut pencarian online saya.
+Dulu pas bandingin beberapa agen, untuk kapal dan itinerary yang sama, Pesona Komodo Wisata punya harga paling oke yang kutemukan di internet.
 
-Agen lain kebanyakan mulai dari USD$967 ke atas, dan beberapa bahkan nggak ngembaliin uang muka kalau ada faktor cuaca di luar kendali.
+Kebanyakan agen lain nawarin harga mulai dari USD$967 ke atas, dan beberapa bahkan nggak ngembaliin uang muka kalau ada faktor cuaca di luar kendali.
 
-Sebaliknya, syarat refund dari Pesona Komodo Wisata lebih ramah, itu juga alasan penting kenapa akhirnya kami pilih mereka.
+Sebaliknya, syarat refund dari Pesona Komodo Wisata lebih ramah, itu juga alasan kenapa akhirnya kami pilih mereka.
 
-### Diskusi Sebelum Trip & Cara Pembayaran
+### Diskusi Sebelum Berangkat & Cara Pembayaran
 
-Semua diskusi itinerary dilakukan langsung via WhatsApp dengan agen travel.
+Semua diskusi itinerary dilakukan langsung lewat WhatsApp dengan agen travel.
 
-Kita bisa diskusi custom itinerary, atur destinasi, dan dapetin harga sesuai kebutuhan. Kalau udah cocok, baru lanjut bayar.
+Kita bisa diskusi custom itinerary, atur destinasi, dan dapetin harga sesuai kebutuhan kita. Setelah semuanya oke, baru lanjut bayar.
 
 Untuk DP-nya, aku pribadi pakai transfer Wise.
 
-Tapi pas transfer lewat platform, kali ini kena potongan sekitar 5% buat biaya admin platform. Jadi sebelum bayar, cek dulu biaya pastinya biar nggak salah hitung biaya transfer.
+Tapi pas transfer lewat platform, kali ini kena potongan sekitar 5% buat biaya admin platform. Sebaiknya cek dulu biaya pastinya sebelum bayar, biar nggak salah hitung biaya transfer.
 
 ### Itinerary one day trip kali ini
 
-Destinasi yang aku kunjungi antara lain:
+Destinasi yang kita kunjungi antara lain:
 
 - Taman Nasional Komodo
 - Taman Nasional Rinca
@@ -156,67 +158,67 @@ Destinasi yang aku kunjungi antara lain:
 - Pantai Pink
 - Pulau Kalong
 
-Sebenarnya di itinerary awal ada Monjarite, tapi pas hari H guide bilang daerah itu lagi hujan, jadinya batal ke sana.
+Sebenarnya di itinerary awal ada Monjarite, tapi pas hari H kata guide lagi hujan di area situ, jadinya batal deh.
 
-Secara keseluruhan, itinerary kali ini cukup padat dan hampir semua spot yang pengen dilihat berhasil dikunjungi.
+Secara keseluruhan, itinerary kali ini padat banget, hampir semua spot yang pengen dilihat berhasil dikunjungi.
 
 ### Kelebihan Sewa Kapal Pribadi
 
 ![raw-image](https://images.gobaligo.id/images/2026-12/1797210843311-936119133_29401081989559176_5288230406325749751_n.jpg)
 
-(Foto: Dokumentasi Xu Zhiyu)
+(Foto: Xu Zhiyu)
 
-**① Itinerary Bisa Disesuaikan, Gak Perlu Buru-buru**
+**① Itinerary bisa disesuaikan, nggak perlu buru-buru**
 
-Ini sih kelebihan paling utama dari sewa kapal pribadi.
+Ini sih yang menurutku jadi kelebihan utama sewa kapal pribadi.
 
-Setiap spot bisa kamu atur sendiri lama waktunya, gak perlu terus-terusan lihat jam, juga gak khawatir anggota lain udah mau cabut.
+Setiap spot bisa kamu atur sendiri lama waktunya, nggak perlu terus-terusan lihat jam, juga nggak khawatir anggota lain udah mau pergi.
 
-Contohnya, kali ini kami lihat komodo di dua tempat, di Pink Beach juga nongkrong lebih dari dua jam, dan terakhir sempat mampir ke Kalong Island buat lihat kelelawar terbang pas matahari terbenam.
+Misalnya kali ini kami lihat komodo di dua tempat, di Pink Beach juga ngabisin waktu dua jam lebih, dan terakhir sempat mampir ke Kalong Island buat lihat kelelawar terbang pas sunset.
 
-Setiap tempat bisa dinikmati pelan-pelan, gak perlu buru-buru tinggalin spot cuma karena kejar jadwal.
+Setiap tempat bisa dinikmati pelan-pelan, nggak perlu buru-buru cuma buat kejar spot berikutnya.
 
 Apalagi Pink Beach, anak-anak bisa main di pasir, orang dewasa juga bisa santai nikmatin pemandangan pantai.
 
 Setelah seharian penuh, cuma satu kata yang bisa diucapin: sempurna banget!
 
-Satu-satunya penyesalan adalah, kalau tahu seenak ini, harusnya sewa kapalnya ditambah sehari lagi! 😂
+Satu-satunya penyesalan adalah, kalau tahu seenak ini, harusnya sewa kapal lebih sehari lagi! 😂
 
 **② Pemandu, kapten, dan kru kapal sangat perhatian sama anak-anak**
 
-Kali ini agen perjalanan nyediain pemandu khusus, plus kapten dan kru kapal pesiar.
+Kali ini agen perjalanan menyediakan pemandu khusus, plus kapten dan kru kapal pesiar sendiri.
 
 Pemandu kami namanya Fidelis.
 
 Dia nggak cuma jago banget motret, tapi juga proaktif bantu jagain anak-anak, dan ambil banyak foto keluarga selama perjalanan.
 
-Kapten dan kru juga suka banget interaksi sama anak-anak, bikin seluruh perjalanan terasa santai.
+Kapten dan kru juga suka banget berinteraksi sama anak-anak, bikin seluruh perjalanan terasa santai.
 
-Bawa anak-anak traveling, yang paling ditakutin orang tua adalah semua harus diurus sendiri—selain jagain anak, masih harus motret, ngatur itinerary, dan perhatiin waktu.
+Bawa anak-anak jalan-jalan, yang paling ditakutin orang tua adalah semua harus diurus sendiri—selain jagain anak, juga sibuk motret, cek itinerary, dan perhatiin waktu.
 
-Kali ini dengan bantuan pemandu dan kru, kami bisa lebih tenang nikmatin perjalanan, dan dapet banyak kenangan liburan keluarga berempat.
+Untung ada pemandu dan kru yang bantu, jadi kami bisa lebih tenang nikmatin liburan, dan dapet banyak kenangan perjalanan keluarga berempat.
 
-**③ Yang paling aku suka dari kata-kata pemandu**
+**③ Yang paling aku suka dari kata-kata pemandu ini**
 
-Kayak kata pembuka dari guide Fidelis di awal:
+Kayak kata pembuka dari guide Fidelis:
 
 「Today is private trip, take your time, be relax!」
 
-Kata-kata ini bener-bener ngegambarin pengalaman kami sewa kapal pribadi kali ini.
+Kalimat ini bener-bener ngegambarin pengalaman kita sewa kapal pribadi kali ini.
 
 Hari ini private trip, santai aja, nggak usah buru-buru, nikmatin aja!
 
-Buat keluarga yang bawa anak kecil, gaya traveling tanpa tekanan waktu kayak gini tuh bener-bener nilai plus banget.
+Buat keluarga yang bawa anak kecil, gaya traveling tanpa tekanan waktu kayak gini tuh worth it banget.
 
-### Apa kekurangan sewa kapal pribadi?
+### Ada kekurangan dari sewa kapal pribadi?
 
-Kalo harus cari kekurangannya, mungkin peralatan di kapalnya udah agak tua.
+Kalo harus cari kekurangannya, mungkin peralatan di kapalnya udah agak lawas.
 
-Fasilitasnya agak usang, bantal sofa ada yang bolong, bukan kapal pesiar yang super baru atau mewah.
+Fasilitasnya agak tua, sofa ada yang bolong, bukan kapal pesiar yang super baru atau mewah.
 
-Tapi buat kami, itu semua nggak ganggu pengalaman secara keseluruhan.
+Tapi buat kita, itu semua nggak ganggu pengalaman secara keseluruhan.
 
-Lagipula yang paling penting dari trip ini adalah itinerary, kualitas pelayanan, dan apakah sekeluarga bisa happy atau nggak. Di bagian-bagian itu kami cukup puas.
+Yang paling penting dari trip ini adalah itinerary, kualitas pelayanan, dan apakah keluarga bisa happy. Dan kita puas banget sama semua itu.
 
 ### Referensi Cepat Itinerary
 
@@ -229,27 +231,27 @@ Lagipula yang paling penting dari trip ini adalah itinerary, kualitas pelayanan,
 
 ## 🛍️ 4. Belanja: Kado Bajo Souvenir Store di Seberang Bandara
 
-Untuk tempat belanja terakhir, kami memilih **Kado Bajo Souvenir Store** yang ada di seberang bandara.
+Tempat belanja terakhir kali ini, kita pilih **Kado Bajo Souvenir Store** yang ada di seberang bandara.
 
-Yang dibeli terutama oleh-oleh khas lokal, pastinya nggak ketinggalan ukiran kayu berbentuk komodo yang handmade.
+Yang dibeli mostly oleh-oleh khas lokal, pastinya nggak ketinggalan ukiran kayu berbentuk komodo yang handmade.
 
-Nih, ada info kecil yang kami temuin pas bandingin harga beneran.
+Nih, gue mau spill info kecil yang gue dapet setelah bandingin harga beneran.
 
-Ukuran sama, ukiran kayu Komodo yang handmade:
+Ukuran sama, ukiran kayu Komodo dragon handmade:
 
-- Komodo Park: harga awal IDR 250.000 per ekor.
+- Komodo Park: buka harga IDR 250.000 per ekor.
 - Kado Bajo Souvenir Store: IDR 140.000 per ekor.
-- Pink Beach: kami pernah nawar sampe IDR 100.000 per ekor.
+- Pink Beach: gue pernah nawar sampe IDR 100.000 per ekor.
 
-Barang yang sama, beda tempat, harganya lumayan beda jauh.
+Barang yang sama, beda tempat, beda banget harganya.
 
-Jadi, kalau kamu juga mau beli ukiran kayu Komodo buat oleh-oleh, mending bandingin dulu beberapa tempat, jangan langsung beli pas liat suka.
+Jadi, kalau kamu juga mau beli ukiran Komodo dragon buat oleh-oleh, mending bandingin dulu beberapa tempat, jangan langsung beli pas liat yang cocok.
 
-Tentu aja, ini harga yang kami temuin pas itu, harga asli bisa beda tergantung ukuran barang, detail ukiran, dan hasil tawar-menawar.
+Tentu aja, ini harga yang gue temuin pas trip kali ini, harga asli bisa beda tergantung ukuran, detail, dan hasil tawar-menawar.
 
-Kalau kamu jago nawar, Pink Beach mungkin bisa dicoba! 😆
+Kalau kamu jago nawar, Pink Beach mungkin worth it buat dicoba! 😆
 
-## ✈️ 5. Tips & Catatan: Penerbangan domestik wajib kasih waktu cadangan
+## ✈️ 5. Tips & Catatan: Jangan lupa kasih buffer waktu buat penerbangan domestik
 
 Kali ini kami terbang dari Bali naik Batik Air menuju Labuan Bajo.
 
@@ -257,62 +259,62 @@ Sebelum berangkat, sebenarnya udah baca banyak info di internet soal penerbangan
 
 Awalnya kira cuma peringatan biasa, eh ternyata beneran kejadian sama kami.
 
-Kami awalnya pesen penerbangan jam 13-an, tapi maskapainya tiba-tiba mindahin jadwal ke jam 9 pagi!
+Kami awalnya pesen penerbangan jam 13-an, tapi maskapainya tiba-tiba mengubah jadwal jadi jam 9 pagi!
 
-Untung pas bangun pagi, kami sempat cek Email dan nemu perubahan itu, langsung buru-buru packing dan lari ke bandara.
+Untungnya pas bangun pagi, kami sempat cek Email dan lihat perubahan itu, langsung buru-buru packing dan cabut ke bandara.
 
 Kalau nggak ngecek email hari itu, mungkin beneran ketinggalan pesawat.
 
-Makanya, di sini khusus kasih pengingat buat kalian:
+Makanya, di sini khusus kasih pengingat buat kamu:
 
-**Kalau mau atur paket one day trip boat di Labuan Bajo, saran sih kasih jeda satu hari sebelum dan sesudah jadwal naik boat.**
+**Kalau mau booking paket one day trip boat di Labuan Bajo, saran sih kasih waktu jeda satu hari sebelum dan sesudah trip.**
 
-Jangan jadwalin penerbangan tiba di Labuan Bajo terlalu mepet sama waktu berlayar, apalagi rencanain langsung terbang pulang abis selesai sewa boat.
+Jangan jadwalin penerbangan ke Labuan Bajo terlalu mepet sama waktu出海, juga jangan berencana langsung terbang pulang abis selesai boat trip.
 
 Perubahan jadwal penerbangan kadang di luar kendali penumpang, apalagi kalau bawa anak kecil, lebih baik ada ruang gerak biar lebih tenang.
 
 ## 🌴 Enam, Tempat Wisata di Labuan Bajo yang Worth It? Pengalaman Kami
 
-Pas one day trip kemarin, kami mampir ke beberapa tempat terkenal. Masing-masing punya vibe yang beda. Ini murni opini pribadi, belum tentu semua turis punya selera yang sama.
+Pas one day trip kemarin, kami mampir ke beberapa tempat terkenal. Masing-masing punya vibe yang beda. Ini sih pure opini pribadi, belum tentu semua turis bakal suka hal yang sama.
 
-### 🏝️ Pulau Padar: Pemandangannya cakep banget, tapi naiknya bikin ngos-ngosan
+### 🏝️ Padar Island: Pemandangannya cakep banget, tapi naiknya lumayan nguras tenaga
 
-Pemandangan di Pulau Padar emang juara. Dari atas, kamu bisa lihat teluk dengan gradasi warna laut yang beda-beda. Ini salah satu momen yang paling ditunggu banyak orang pas ke Labuan Bajo.
+Pemandangan di Padar Island emang juara. Dari atas, kamu bisa lihat teluk dengan gradasi warna laut yang beda-beda — ini salah satu momen yang paling dinanti-nanti pas ke Labuan Bajo.
 
-Tapi, menurutku pribadi, tempat ini agak skip aja sih.
+Tapi, jujur aja, menurutku tempat ini agak skip-able.
 
-Alasannya simpel: ongkos naiknya gila berat! 😂
+Alasannya simpel: ongkos naiknya gila-gilaan! 😂
 
-Kami sampai sekitar jam 8 pagi aja udah kena sengatan matahari langsung. Panasnya minta ampun, jalur pendakiannya juga nggak gampang.
+Kami sampai di sana sekitar jam 8 pagi, udah kena sengatan matahari langsung. Panasnya minta ampun, jalur pendakiannya juga nggak gampang.
 
-Kalau kamu bawa anak kecil, mesti pikir-pikir lagi soal tenaga, cuaca, dan beban naik gunungnya.
+Kalau kamu bawa anak kecil, mesti dipikirin lagi soal tenaga, cuaca, dan beban naiknya.
 
-Jelas, dari segi pemandangan, Pulau Padar emang keren banget. Tapi buat aku pribadi, nggak sampai bikin aku rela naik lagi.
+Dari segi pemandangan sih, Padar Island emang cakep banget. Tapi buat aku pribadi, nggak sampai bikin aku rela naik lagi.
 
-### 🐉 Taman Komodo dan Taman Rinca: Cukup Lihat Komodo di Satu Tempat Aja?
+### 🐉 Komodo Park dan Rinca Park: Cukup lihat komodo di satu tempat aja?
 
 ![raw-image](https://images.gobaligo.id/images/2026-12/1797210676990-936119483_29401082036225838_653111603317762703_n.jpg)
 
-(Foto: Xu Zhiyu)
+(Foto: disediakan oleh Xu Zhiyu)
 
 Kali ini kami mengunjungi dua tempat, yaitu Komodo Park dan Rinca Park.
 
-Di kedua tempat kami melihat komodo. Sebenarnya kalau waktu terbatas, menurutku cukup pilih salah satu aja.
+Di kedua tempat kami melihat komodo. Sebenarnya, kalau waktu terbatas, menurutku cukup pilih salah satu aja.
 
-Suamiku lebih merekomendasikan Rinca, katanya jalan-jalannya lebih nyaman.
+Suamiku lebih merekomendasikan Rinca, katanya jalannya lebih nyaman.
 
 Sementara aku pribadi lebih suka Komodo, karena lebih sering ketemu satwa liar lain, kadang ada kejutan seru.
 
-Tapi ada satu hal yang bikin aku agak kurang nyaman di Komodo, yaitu pedagang lokalnya yang super agresif, kadang bikin agak tertekan.
+Tapi di Komodo ada satu hal yang bikin aku agak kurang nyaman, yaitu pedagang lokalnya sangat agresif, kadang bikin agak tertekan.
 
 Jadi kalau ditanya kami berdua rekomendasi mana, jawabannya beda sih.
 
-- Suamiku: Rekomendasi Rinca, jalan-jalannya lebih nyaman.
-- Aku: Lebih suka Komodo, karena lebih banyak kejutan satwa liar.
+- Suamiku: rekomendasi Rinca, jalannya lebih nyaman.
+- Aku: lebih suka Komodo, karena kejutan satwa liarnya lebih banyak.
 
-Kamu bisa pilih sesuai preferensi sendiri, nggak harus ke dua tempat.
+Kalian bisa pilih sesuai preferensi masing-masing, nggak harus ke dua tempat.
 
-### 🩷 Pink Beach：Salah satu tempat paling worth it di trip kali ini
+### 🩷 Pink Beach：Salah satu spot paling recommended kali ini
 
 https://youtu.be/amXkwRbzJTE
 
@@ -322,64 +324,64 @@ Air lautnya cantik banget, selain pasirnya yang unik, ekosistem bawah lautnya ju
 
 Kita di sini selama lebih dari dua jam.
 
-Meski cuma snorkeling sederhana, udah bisa lihat banyak karang dan ikan tropis — ekosistem lautnya cukup kaya.
+Meski cuma snorkeling sederhana, udah bisa lihat banyak karang dan ikan tropis, ekosistem bawah lautnya cukup kaya.
 
-Selama perjalanan, kita juga lihat lumba-lumba dan penyu, makin ngerasa betapa kayanya kehidupan laut di sini.
+Selama perjalanan, kita juga lihat lumba-lumba dan penyu, makin terasa betapa kayanya ekosistem laut di sini.
 
-Buat yang suka laut, snorkeling, dan pemandangan alam, Pink Beach beneran worth it.
+Buat yang suka laut, snorkeling, dan pemandangan alam, Pink Beach benar-benar worth it.
 
-Kalau sewa kapal pribadi, saran jangan buru-buru di spot ini — sisihkan waktu buat nikmatin air dan pasirnya.
+Kalau sewa kapal pribadi, saran jangan buru-buru di tempat ini, sisihkan waktu buat nikmatin air dan pasirnya.
 
-### 🦇 Kalong Island：Jangan Sampai Ketinggalan Kelelawar Saat Matahari Terbenam
+### 🦇 Kalong Island：Jangan sampai kelewatan kelelawar terbang saat matahari terbenam
 
 ![raw-image](https://images.gobaligo.id/images/2026-12/1797210617135-933410121_29401081309559244_9020433809992937869_n.jpg)
 
-(Foto: milik Xu Zhiyu)
+（Foto: milik Xu Zhiyu）
 
-Kalong Island menurutku wajib banget masuk itinerary kamu!
+Kalong Island menurutku wajib banget masuk itinerary! 
 
-Awalnya cuma aku anggap sebagai tempat singgah biasa, tapi ternyata jadi momen paling unforgettable sepanjang trip.
+Awalnya cuma aku anggap sebagai tempat singgah biasa, tapi ternyata malah jadi momen paling unforgettable sepanjang trip.
 
 Yang paling spesial di sini adalah kelelawar raksasa yang beterbangan di langit.
 
-Pas mereka terbang bergerombol, jumlahnya banyak banget dan benar-benar spektakuler.
+Pas mereka terbang bergerombol, jumlahnya luar biasa banyak dan bener-bener spektakuler.
 
 Tour guide Fidelis bilang, satu ekor kelelawar raksasa bisa punya ukuran lebih dari 30 cm.
 
-Jujur, pas pertama lihat mereka terbang, aku kira itu burung laut!
+Jujur, pas pertama lihat mereka terbang, aku kira itu burung laut! 
 
 Semakin banyak kelelawar yang muncul di langit, pemandangannya makin epic, dan benar-benar beda banget sama suasana pulau, pantai, dan laut yang kita lihat di siang hari.
 
-Kalau jadwalmu memungkinkan, aku sangat rekomendasiin Kalong Island masuk ke rute sewa kapal, apalagi buat traveler yang suka alam dan ekosistem, pasti bakal suka spot ini.
+Kalau jadwalmu memungkinkan, aku sangat rekomendasiin buat masukin Kalong Island ke rute sewa kapal, apalagi buat traveler yang suka alam dan ekosistem, pasti bakal suka banget sama spot ini.
 
 ### 🪽 Manta Point: Kami nggak ke sana, tapi denger kabar seru banget
 
-Sebenernya awalnya nggak ada rencana ke Manta Point, tapi pas di perjalanan, ketemu guide dari grup lain ngobrol-ngobrol, denger mereka cerita pengalaman hari itu.
+Sebenernya dari awal gak ada rencana ke Manta Point, tapi pas di tengah perjalanan, ketemu guide dari grup lain ngobrol-ngobrol, denger mereka cerita pengalaman hari itu.
 
 Katanya, mereka sempat ke Manta Point dan nemu ratusan pari manta lewat!
 
-Bahkan dari kapal aja keliatan banget.
+Dan dari kapal aja udah keliatan jelas banget.
 
 Denger cerita itu, jujur iri sih.
 
-Walaupun bukan pemandangan yang kita lihat langsung, tapi ini bikin kita sadar kalau ekosistem laut Labuan Bajo itu kaya banget.
+Walaupun bukan pemandangan yang kami lihat langsung, tapi ini bikin kami sadar kalau ekosistem laut Labuan Bajo itu benar-benar kaya.
 
-Kalau nanti ada kesempatan balik lagi, Manta Point bakal masuk daftar tempat yang pengen aku kunjungi.
+Kalau nanti ada kesempatan lagi ke sini, Manta Point bakal masuk daftar tempat yang pengen aku kunjungi.
 
-> [Cara Liburan Murah ke Labuan Bajo: 4 Spot Hidden Gem dengan Budget Rp 1.000.000](https://gobaligo.id/id/blog/komodo-labuan-bajo-budget-4-spots/)
+> [Cara Liburan Murah ke Komodo Labuan Bajo: 4 Spot Hidden Gem dengan Budget Rp 1.000.000](https://gobaligo.id/id/blog/komodo-labuan-bajo-budget-4-spots/)
 
-## ❤️ 7. Worth It Nggak Sih Liburan Keluarga ke Labuan Bajo?
+## ❤️ 7. Worth It Gak Sih Liburan Keluarga ke Labuan Bajo?
 
 Jawabannya: **Super worth it!**
 
-Kali ini terbang dari Bali ke Labuan Bajo, ambil paket private boat sehari penuh. Meskipun bawa dua anak kecil, pengalaman keseluruhan ternyata lebih oke dari yang dibayangin.
+Kali ini kami terbang dari Bali ke Labuan Bajo, ambil paket private boat sehari penuh. Meskipun bawa dua anak kecil, pengalaman keseluruhannya lebih baik dari yang kami bayangkan.
 
-Apalagi pakai sistem sewa kapal pribadi, kita bisa jalan sesuai ritme sendiri, nggak perlu buru-buru, dan nggak khawatir anak-anak capek bakal ganggu rombongan lain.
+Apalagi pakai sistem sewa kapal pribadi, bikin kita bisa jalan sesuai ritme sendiri, nggak perlu buru-buru, dan nggak khawatir anak-anak capek bakal ganggu rombongan lain.
 
-Bagian paling favorit dari trip ini:
+Bagian paling favorit dari trip kali ini:
 
 - Pink Beach: Snorkeling aja udah bisa lihat karang dan ikan tropis yang melimpah.
-- Kalong Island: Pemandangan ribuan kelelawar terbang di langit itu spektakuler banget.
+- Kalong Island: Pemandangan ribuan kelelawar terbang di langit itu keren banget.
 - Pengalaman sewa kapal: Jadwal fleksibel, waktu berhenti cukup lama.
 - Guide Fidelis: Jago foto, dan perhatian banget sama anak-anak.
 
@@ -387,22 +389,22 @@ Bagian paling favorit dari trip ini:
 
 (Foto: Xu Zhiyu)
 
-Kalau ada yang kurang dari trip ini, mungkin karena nggak nambah satu hari lagi buat sewa kapal.
+Kalau ada yang kurang dari trip ini, mungkin cuma nggak nambah satu hari lagi buat sewa kapal.
 
-Pemandangan, ekosistem, dan cara traveling di Labuan Bajo itu beda banget sama Bali. Kalau waktu memungkinkan, menurutku sih worth it banget buat direncanain khusus.
+Pemandangan, ekosistem, dan cara traveling di Labuan Bajo itu beda banget sama Bali. Kalau waktunya ada, menurutku sih worth it buat direncanain khusus.
 
-Terakhir, semoga pengalaman pribadi ini bisa membantu keluarga yang lagi merencanakan perjalanan ke Labuan Bajo.
+Semoga sharing pengalaman langsung ini bisa bantu keluarga yang lagi rencanain trip ke Labuan Bajo.
 
-Semoga setiap traveler selalu happy berangkat, aman sampai tujuan! ❤️
+Semoga setiap traveler bisa happy berangkat, pulang dengan selamat! ❤️
 
 ![你準備好展開一場史詩級探險了嗎？](https://images.gobaligo.id/vocus/vocus_5a16ff247d244e1682e7443541ba541b.jpg)
 
-> Mau info lebih lengkap soal Komodo Island dan cara ke sana? Cek langsung: [Panduan Komodo Island](/id/blog/komodo-island-labuan-bajo-travel/)
+> Mau info lebih lanjut, gimana cara ke Komodo dan main di sana? Cek: [Panduan Wisata Komodo](/id/blog/komodo-island-labuan-bajo-travel/)
 
 ![](https://images.gobaligo.id/images/2026-04/1775403013880-573914366_1243124144524262_1616867715591804103_n.jpg)
 
-> Paket liburan 5 hari 4 malam Bali + Komodo Island dengan gaya semi-luxury, [klik di sini](https://gobaligo.id/id/blog/bali-komodo-luxury-tour-2026/)
+> Paket wisata 5 hari 4 malam mewah di Bali + Komodo, [klik di sini](https://gobaligo.id/id/blog/bali-komodo-luxury-tour-2026/)
 
 ![](https://images.gobaligo.id/images/2026-07/1785152290007-index.jpg)
 
-> Paket 5 hari 4 malam Komodo + Bali dengan double AYANA, [klik di sini](https://gobaligo.id/id/blog/komodo-bali-double-ayana-luxury-tour/)
+> Tur 5 hari mewah Komodo + Bali dengan double AYANA, [klik di sini](https://gobaligo.id/id/blog/komodo-bali-double-ayana-luxury-tour/)

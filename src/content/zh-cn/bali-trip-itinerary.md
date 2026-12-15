@@ -4,7 +4,8 @@ slug: bali-trip-itinerary
 description: >-
   这趟巴厘岛自由行，从火山日出、滑翔伞、浮潜，到无边泳池与经典美食，行程丰富又节奏刚好。无论是在乌布的稻田秋千拍美照，还是在佩妮达岛与鱼群共游，每一天都有惊喜与感动。住宿涵盖Villas与五星级度假村，让旅程更添质感。文中详细记录每一站行程亮点、注意事项与私藏心得，适合首次规划巴厘岛旅行的你参考！
 pubDate: 2025-07-06T00:00:00.000Z
-updatedDate: 2026-07-20T00:00:00.000Z
+updatedDate: 2026-12-15T00:00:00.000Z
+contentUpdatedAt: '2026-12-15T22:25:03+08:00'
 pubHour: null
 category:
   - 遊記分享
@@ -18,7 +19,7 @@ update: 2026/05/22
 heroImage: 'https://images.gobaligo.id/vocus/vocus_ef958d756346b42708e089df7f0641c3.png'
 originalUrl: 'https://vocus.cc/article/6858f21efd897800011ea956'
 lang: zh-cn
-_srcHash: 5496bc6b4434755cdaec974ab02898d4
+_srcHash: e966dc7217e71e82c7fb91f61757e5bd
 ---
 
 > 以下内容改编自团友 [Yi Chen Lai](https://www.facebook.com/share/p/1AUuB62LBX/) 分享游记：
@@ -41,27 +42,27 @@ Yi Chen Lai 提供
 
 > 延伸阅读：[巴厘岛金巴兰20家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
 
-接着晚上我们便直接前往乌布入住【The Ambengan Villas Ubud by Pramana Villas】，这间Villa我大推五星推荐！🌟🌟🌟🌟🌟
+接着晚上我们便直接前往乌布入住【The Ambengan Villas Ubud by Pramana Villas】，这间 Villa 我大推五星推荐！🌟🌟🌟🌟🌟
 
-![Day 1：海滩夕阳、乌布山林，我们来了！](https://images.gobaligo.id/images/2026-03/1774360355434-69f2625bca68d359eae19ce16c2cd065.jpeg)
+![Day 1：海灘夕陽、烏布山林，我們來了！](https://images.gobaligo.id/images/2026-03/1774360355434-69f2625bca68d359eae19ce16c2cd065.jpeg)
 
-![Day 1：海滩夕阳、乌布山林，我们来了！](https://images.gobaligo.id/images/2026-03/1774360355995-71f8d2ec8c6bf42b8cee817a6fd4c008.jpeg)
+![Day 1：海灘夕陽、烏布山林，我們來了！](https://images.gobaligo.id/images/2026-03/1774360355995-71f8d2ec8c6bf42b8cee817a6fd4c008.jpeg)
 
-![Day 1：海滩夕阳、乌布山林，我们来了！](https://images.gobaligo.id/images/2026-03/1774360356536-182f722c4b1530a8093ee637063ad49a.jpeg)
+![Day 1：海灘夕陽、烏布山林，我們來了！](https://images.gobaligo.id/images/2026-03/1774360356536-182f722c4b1530a8093ee637063ad49a.jpeg)
 
-![Day 1：海滩夕阳、乌布山林，我们来了！](https://images.gobaligo.id/images/2026-03/1774360357094-548958744.jpg)
+![Day 1：海灘夕陽、烏布山林，我們來了！](https://images.gobaligo.id/images/2026-03/1774360357094-548958744.jpg)
 
-![Day 1：海滩夕阳、乌布山林，我们来了！](https://images.gobaligo.id/images/2026-03/1774360357561-558872149.jpg)
+![Day 1：海灘夕陽、烏布山林，我們來了！](https://images.gobaligo.id/images/2026-03/1774360357561-558872149.jpg)
 
-![Day 1：海滩夕阳、乌布山林，我们来了！](https://images.gobaligo.id/images/2026-03/1774360357977-558872169.jpg)
+![Day 1：海灘夕陽、烏布山林，我們來了！](https://images.gobaligo.id/images/2026-03/1774360357977-558872169.jpg)
 
-![Day 1：海滩夕阳、乌布山林，我们来了！](https://images.gobaligo.id/images/2026-03/1774360358349-562314643.jpg)
+![Day 1：海灘夕陽、烏布山林，我們來了！](https://images.gobaligo.id/images/2026-03/1774360358349-562314643.jpg)
 
-![Day 1：海滩夕阳、乌布山林，我们来了！](https://images.gobaligo.id/images/2026-03/1774360358805-562314653.jpg)
+![Day 1：海灘夕陽、烏布山林，我們來了！](https://images.gobaligo.id/images/2026-03/1774360358805-562314653.jpg)
 
-![Day 1：海滩夕阳、乌布山林，我们来了！](https://images.gobaligo.id/images/2026-03/1774360359319-c9c19c0e48144c9e42c8f5cdd5656c7a.jpeg)
+![Day 1：海灘夕陽、烏布山林，我們來了！](https://images.gobaligo.id/images/2026-03/1774360359319-c9c19c0e48144c9e42c8f5cdd5656c7a.jpeg)
 
-![Day 1：海滩夕阳、乌布山林，我们来了！](https://images.gobaligo.id/images/2026-03/1774360359884-d239345d1540ed321f9c749ed1a4279b.jpeg)
+![Day 1：海灘夕陽、烏布山林，我們來了！](https://images.gobaligo.id/images/2026-03/1774360359884-d239345d1540ed321f9c749ed1a4279b.jpeg)
 
 收录在 [乌布20间令人惊艳的巴厘岛villa](/zh-cn/blog/ubud-villa-pool-guide/)
 
@@ -69,7 +70,7 @@ Yi Chen Lai 提供
 
 > [The Ambengan Villas Ubud by Pramana Villas 房价 & 空房查询](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=58284875) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-122096003/the-ambengan-villas-by-genuinehost/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/FCYt5FWA)
 
-如果你也正在找寻一位可靠的中文司机、又想住进价格合理、质感又高的Villa，那这篇游记你一定要存下来！
+如果你也正在找寻一位可靠的中文司机、又想住进价格合理、质感又高的 Villa，那这篇游记你一定要存下来！
 
 ## 🤍 Day 2：挑战刺激极限的一天！泛舟、越野车、还有疗愈按摩 💦🛶🧖‍♀️
 
@@ -81,7 +82,7 @@ Yi Chen Lai 提供
 
 Yi Chen Lai 提供
 
-整段泛舟活动约2小时，沿途穿越热带丛林、峭壁与瀑布，风景超级壮观！不过提醒大家几个小重点：
+整段漂流活动约2小时，沿途穿越热带丛林、峭壁与瀑布，风景超级壮观！不过提醒大家几个小重点：
 
 - **一定会全身湿透**（真的不是「可能」，是「必定」😂）
 - 记得**携带换洗衣物**，店家有提供毛巾，但还是自己准备最安心
@@ -89,7 +90,7 @@ Yi Chen Lai 提供
 
 不过流汗后跳进冰凉河水的那一刻真的太爽了，是一种被自然洗礼的感觉～✨
 
-> 延伸阅读：[巴厘岛泛舟攻略（泛舟常见问题FAQ）](/zh-cn/blog/bali-rafting-ayung-telaga-waja/)
+> 延伸阅读：[巴厘岛漂流攻略（漂流常见问题FAQ）](/zh-cn/blog/bali-rafting-ayung-telaga-waja/)
 
 ### 🔹ATV越野车｜疯狂穿泥林道的快感 🛻💨
 
@@ -107,13 +108,13 @@ Yi Chen Lai 提供
 
 ### 🔹收尾完美｜放松按摩一小时 🧖‍♀️💆‍♂️
 
-在大汗淋漓的一整天后，怎么可以不来场放松按摩？我们直接预约了当地SPA，让疲劳的身体好好被疗愈一下。
+在大汗淋漓的一整天后，怎么可以不來场放松按摩？我们直接预约了当地SPA，让疲劳的身体好好被疗愈一下。
 
 > 延伸阅读：[【精华篇】巴厘岛好评SPA、到府按摩推荐大集合 用区域划分更方便查找](/zh-cn/blog/spa/)
 
 整天活动下来完全无后顾之忧，因为 Jimmi 不仅负责接送，还会**帮忙顾包包、协助沟通、甚至帮忙拍照**，让我们玩得既安全又自在～👏
 
-如果你想省去比价、比行程的麻烦，也可以直接请 Jimmi 帮你预约活动，他有当地人的价格管道，有时候比官网订便宜不少唷！
+如果你想省去比价、比行程的麻烦，也可以直接请 Jimmi 帮你预约活动，他有当地人的价格管道，有时候比官网订便宜不少哟！
 
 ## 🤍 Day 3：追日出、赏梯田、荡秋千！乌布山区经典一日行程 🌄🌾🛖
 
@@ -127,9 +128,9 @@ Yi Chen Lai 提供
 
 Yi Chen Lai 提供
 
-![Yi Chen Lai 提供, 最左边那一位就是 Jimmi](https://images.gobaligo.id/vocus/vocus_5f515baa4c24ad7a411a74fb92364d01.jpg)
+![Yi Chen Lai 提供, 最左邊那一位就是 Jimmi](https://images.gobaligo.id/vocus/vocus_5f515baa4c24ad7a411a74fb92364d01.jpg)
 
-Yi Chen Lai 提供, 最左边那一位就是 Jimmi
+Yi Chen Lai 提供, 最左边那位就是 Jimmi
 
 **小提醒：**
 
@@ -142,15 +143,15 @@ Yi Chen Lai 提供, 最左边那一位就是 Jimmi
 
 ### 🔹 Montana Del Cafe：火山景观咖啡厅 ☕️⛰️
 
-看完日出后，我们接着来到超人气的【Montana Del Cafe】，这间咖啡厅主打火山景观，视野辽阔，一边喝着热拿铁、一边欣赏巴杜尔火山的壮丽山景，根本就是身心灵的三重享受！
+看完日出后，我们接着来到超高人气的【Montana Del Cafe】，这间咖啡厅主打火山景观，视野辽阔，一边喝着热拿铁、一边欣赏巴杜尔火山的壮丽山景，根本就是身心灵的三重享受！
 
-![网路图/Yi Chen Lai 提供](https://images.gobaligo.id/vocus/vocus_9ba541b48258bce06c20876512ae3420.jpg)
+![網路圖/Yi Chen Lai 提供](https://images.gobaligo.id/vocus/vocus_9ba541b48258bce06c20876512ae3420.jpg)
 
 网络图/Yi Chen Lai 提供
 
-咖啡厅的建筑是简约白色风格，户外座位拍照也超美，不过人气很高，建议提早卡位～
+咖啡厅的建筑是简约白色风格，户外座位拍照也超美，不过人气很高，建议提早占位～
 
-> 延伸阅读：[巴厘岛金塔马尼12大景观火山咖啡厅推荐 🌄☕](/zh-cn/blog/kintamani-volcano-cafes-restaurants/)
+> 延伸阅读：[巴厘岛金塔玛尼12大景观火山咖啡厅推荐 🌄☕](/zh-cn/blog/kintamani-volcano-cafes-restaurants/)
 
 ### 🔹 德哥拉朗梯田 & 网红秋千 🌾💃
 
@@ -160,9 +161,9 @@ Yi Chen Lai 提供, 最左边那一位就是 Jimmi
 
 Yi Chen Lai 提供
 
-我们也租了飘逸长裙搭配，租金是 **37万印尼盾（约22美元）**，虽然有点小贵，但照片真的美到炸裂～尤其当秋千荡出去的瞬间，背后就是整片梯田，仿佛自己变成旅游杂志封面人物 😍
+我们也租了飘逸长裙搭配，租金是 **37万印尼盾（约23美元）**，虽然有点小贵，但照片真的美到炸裂～尤其当秋千荡出去的瞬间，背后就是整片梯田，仿佛自己变成旅游杂志封面人物 😍
 
-![德哥拉朗梯田 & 网美秋千](https://images.gobaligo.id/vocus/vocus_6ad3a7d83fdef931866103201d21e5d3.jpg)
+![德哥拉朗梯田 & 網美鞦韆](https://images.gobaligo.id/vocus/vocus_6ad3a7d83fdef931866103201d21e5d3.jpg)
 
 https://youtu.be/e1QnJGYvL0U
 
@@ -172,13 +173,13 @@ https://youtu.be/e1QnJGYvL0U
 
 ### 🔹 Bebek Tebasari Resto 脏鸭饭 🍗✨
 
-行程的最后，我们前往【Bebek Tebasari Resto】享用巴厘岛最有名的在地料理——脏鸭饭。这家餐厅藏在稻田之中，用餐环境优雅，餐点精致又美味，我们点的炸鸭外酥内嫩，配上香料饭和配菜，整个让人吮指回味！这家真心推爆👍👍
+行程的最后，我们前往【Bebek Tebasari Resto】享用巴厘岛最有名的在地料理——脏鸭饭。这家餐厅藏在稻田之中，用餐环境优雅，餐点精致又美味，我们点的炸鸭外酥内嫩，配上香料饭和配菜，整个让人吮指回味！这家真心推荐爆赞👍👍
 
 > [Bebek Tebasari用餐优惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=773659&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F90448-dining-experience-bebek-tebasari-restaurant-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Daf35424019)
 
 ***
 
-这天行程满满又不赶，从壮丽自然景观到在地美食通通体验到，绝对是来乌布不可错过的一日行程！
+这天的行程满满又不赶，从壮丽的自然景观到在地美食通通体验到，绝对是来乌布不可错过的一日行程！
 
 ## 🤍 Day 4：市集血拼、水上宫殿漫游、夕阳海滩俱乐部行程大满足🛍️🏯🌅
 
@@ -190,13 +191,13 @@ https://youtu.be/e1QnJGYvL0U
 
 https://youtu.be/Oh-RNfjhQhM
 
-听说可以**对半砍**，不过我个人的杀价技术只有约 **7折成功率**🤣 但就算没杀到底价，买到喜欢的东西还是最重要啦～
+听说可以**对半砍**，不过我个人的砍价技术只有约 **7折成功率**🤣 但就算没砍到底价，买到喜欢的东西还是最重要啦～
 
 > 延伸阅读：[推荐乌布五大艺术市集/艺术市场完整指南：购买纪念品/伴手礼，寻访巴厘岛文化宝藏](/zh-cn/blog/ubud-art-markets-guide/)
 
 ### 🔹水皇宫（Taman Saraswati Temple）：市集旁的浪漫秘境🌺
 
-就在乌布市集旁边，就是超美的【水皇宫 Taman Saraswati Temple】，是巴厘岛少数几个坐落在莲花池上的寺庙。以前是免费进入的，现在进入前需要购票，每人 **6万印尼盾**（约USD$4），而且需要换穿传统服装才能入内，这点要注意唷！
+就在乌布市集旁边，就是超美的【水皇宫 Taman Saraswati Temple】，是巴厘岛少数几个坐落在莲花池上的寺庙。以前是免费进入的，现在进入前需要购票，每人 **6万印尼盾**（约USD$4），而且需要换穿传统服装才能入内，这点要注意唷!
 
 ![Yi Chen Lai 提供](https://images.gobaligo.id/vocus/vocus_6e005568b614ecaf6aeefba8eb84c817.jpg)
 
@@ -214,13 +215,13 @@ https://youtu.be/hYkf6sjCtqg
 
 https://youtu.be/nm3ufjBsiRU
 
-- **入场采用座位区分低消**，座位不同，低消也不同
+- **入场采座位区分配低消**，座位不同，低消也不同
 - **店内只接受刷卡付款**，不收现金，记得带好信用卡
-- 如果是热门时段（如黄昏前），建议事先订位！
+- 如果是热门时段（如黄昏前），建议提前订位！
 
 > 延伸阅读：[Finns Beach Club攻略](/zh-cn/blog/finns-beach-club-bali-guide/)
 
-这段从乌布南下的路程大约2小时，而且真的**超～堵～车**。不过 Jimmi 很贴心，并不会在固定地点死等我们，而是选择在附近停妥休息，等我们逛完打给他，再快速过来接人，超有效率也很放心 ❤️
+这段从乌布南下的路程大约2小时，而且真的**超～堵～车**。不过 Jimmi 很贴心，并不会在固定地点死等我们，而是选择在附近停好休息，等我们逛完打给他，再快速过来接人，超有效率也很放心 ❤️
 
 ## 🤍 Day 5：奢华度假Day！住进梦幻 Ayana、轻松漫游 Rock Bar 🌴🏨🍸
 
@@ -232,9 +233,9 @@ https://youtu.be/OYCNEaIsrV4
 
 Ayana 占地广大，整个园区里就有 **14个游泳池**，各有不同风格，无论是适合家庭、小孩戏水，还是适合情侣放空打卡的无边泳池，通通都有。光是在园区内走一圈就像在逛一座迷你城市！
 
-我们一整天根本没出饭店大门，完全沉浸在饭店设施中，真正享受什么叫「度假」的感觉。
+我们一整天根本没出酒店大门，完全沉浸在酒店设施中，真正享受什么叫「度假」的感觉。
 
-> 延伸阅读：[【巴厘岛阿雅那】Ayana Bali 住宿懒人包](/zh-cn/blog/ayana-resort-bali-guide/)
+[> 延伸阅读：[【巴厘岛阿雅那】Ayana Bali 住宿懒人包](/zh-cn/blog/ayana-resort-bali-guide/)
 
 ### 🔹 Rock Bar：巴厘岛最经典的夕阳酒吧 🌇🍹
 
@@ -242,7 +243,7 @@ Ayana 占地广大，整个园区里就有 **14个游泳池**，各有不同风�
 
 https://youtu.be/etRRIXwFbQs
 
-Rock Bar 就位在悬崖边上，搭乘特殊的电梯下去，就像来到电影里的秘密基地一样。点一杯鸡尾酒，看着海浪拍打岩石、太阳缓缓落下，这画面真的会烙印在脑海中久久不散，是巴厘岛最难忘的回忆之一！
+Rock Bar 就在悬崖边上，搭乘特殊的电梯下去，就像来到电影里的秘密基地一样。点一杯鸡尾酒，看着海浪拍打岩石、太阳缓缓落下，这画面真的会烙印在脑海中久久不散，是巴厘岛最难忘的回忆之一！
 
 > 延伸阅读：[巴厘岛金巴兰岩石酒吧 Rock Bar 如何预约？完整体验攻略！](/zh-cn/blog/bali-rock-bar-reservation-guide/)
 
@@ -256,14 +257,14 @@ Rock Bar 就位在悬崖边上，搭乘特殊的电梯下去，就像来到电�
 
 https://youtu.be/Tesno0Akf54
 
-- **费用为100万印尼盾**（约USD$65），包含教练陪飞、GoPro录像并现场传档
+- **费用为100万印尼盾**（约65美元），包含教练陪飞、GoPro录像并现场传档
 - 体重超过100公斤的朋友可能无法搭乘，出发前务必确认哦！
 
 > 延伸阅读：[【巴厘岛滑翔翼体验】在乌鲁瓦图飞翔！超美海景+注意事项分享](/zh-cn/blog/uluwatu-paragliding-ocean-view/)
 
 Jimmi 会全程协助你报到，帮忙和教练沟通都一手包办，让你可以全心全意专注在享受飞行乐趣。而且他还会在一旁帮你拍照、录像，记录下整个帅气又震撼的瞬间📸
 
-### 🔹ZEN Family Spa（Nusa Dua）：深层舒压按摩 💆‍♀️🕯️
+### 🔹ZEN Family Spa（努沙杜瓦）：深层舒压按摩 💆‍♀️🕯️
 
 玩完刺激的滑翔伞，接着马上安排一场在【ZEN Family Spa】的舒压按摩。这间位于努沙杜瓦区的家庭式按摩中心，环境干净舒适、服务专业，是当地人也会去的口碑好店。
 
@@ -288,17 +289,17 @@ https://youtu.be/RodQvCZKwD0
 
 如果你是肉食控，这家绝对是巴厘岛必访名单之一，性价比高又气氛轻松。
 
-> [哇哈哈猪肋排（Wahaha Pork Ribs）用餐优惠券](https://affiliate.klook.com/redirect?aid=116349&aff_adid=771410&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F89650-wahaha-pork-ribs-bali-seminyak-jimbaran%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Db2f9ac13a3)
+[> [哇哈哈猪肋排（Wahaha Pork Ribs）用餐优惠券](https://affiliate.klook.com/redirect?aid=116349&aff_adid=771410&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F89650-wahaha-pork-ribs-bali-seminyak-jimbaran%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Db2f9ac13a3)
 
 ### 🔹巴厘岛购物时间 🛍️
 
-行程的尾声安排了一些购物，包含纪念品、伴手礼或是当地保养品等。这时候 Jimmi 真的再次发挥超高价值！全程协助我们**沟通、付款、确认细节**，完全不用担心语言不通，连你要寄放物品、找厕所他都能帮上忙！
+行程的尾声安排了一些购物，包括纪念品、伴手礼或当地保养品等。这时候 Jimmi 真的再次发挥超高价值！全程协助我们**沟通、付款、确认细节**，完全不用担心语言不通，连你要寄存物品、找厕所他都能帮上忙！
 
 有他的陪同真的很安心又有效率～
 
-## 🤍 第7天：佩尼达岛浮潜冒险！海龟、鱼群与爆笑洗澡现场 🐢🌊🚿
+## 🤍 Day 7：佩尼达岛浮潜冒险！海龟、鱼群与爆笑洗澡现场 🐢🌊🚿
 
-旅程来到第七天，当然不能错过近年超夯的离岛行程——我们通过 **Klook 预订佩尼达岛（Nusa Penida）浮潜一日游**，整趟行程含接送、船票与装备租借，算是相对无脑又方便的选择。
+旅程来到第七天，当然不能错过近年超火的离岛行程——我们通过 **Klook 预订佩尼达岛（Nusa Penida）浮潜一日游**，整趟行程含接送、船票与装备租借，算是相对无脑又方便的选择。
 
 ![Yi Chen Lai 提供](https://images.gobaligo.id/vocus/vocus_0a0d6348d1525ce32f65114f3c25985c.jpg)
 
@@ -339,11 +340,11 @@ Klook 提供了多种选择，包括探访Nusa Penida著名景点的行程，以
 
 👉 **超可靠**：我们的 eSIM 在巴厘岛几乎失联，他当下立刻帮忙处理，让我们重新连上网、继续导航人生（笑）
 
-👉 **换汇小帮手**：我们是从台湾先换好美金，到当地后由他带我们去**安全、汇率合理**的换汇所，全程帮我们看好现场状况，超安心！
+👉 **换汇小帮手**：我们从台湾先换好美金，到当地后由他带我们去**安全、汇率合理**的换汇所，全程帮我们看好现场状况，超安心！
 
 Jimmi 不收订金，**采「彼此信任制」**，但也因为如此，他的行程真的很快被订满！**想找他，请务必提前预约，千万不要放鸟喔～**
 
-![Jimmi联络方式，加Line请扫QRcode](https://images.gobaligo.id/vocus/vocus_c884e0cdbf8e3416c468b9ad69eb0fe8.png)
+![Jimmi聯絡方式，加Line請掃QRcode](https://images.gobaligo.id/vocus/vocus_c884e0cdbf8e3416c468b9ad69eb0fe8.png)
 
 Jimmi联系方式，加Line请扫QRcode
 
@@ -357,7 +358,7 @@ Jimmi联系方式，加Line请扫QRcode
 
 您觉得 [Yi Chen Lai](https://www.facebook.com/share/p/1AUuB62LBX/) 他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程喔！
 
-![完美结尾：找对司机，整趟旅程顺顺顺！](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
+![完美結尾：找對司機，整趟旅程順順順！](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
 
 点击这里观看更多巴厘岛精彩游记
 
