@@ -81,7 +81,7 @@ _srcHash: f876f6e4b934d605a4d74cd34669de08
 
 > [巴厘岛德格拉朗、贾提鲁维两大梯田区攻略｜入场门票多少钱？最佳拜访时间/季节？](/zh-cn/blog/bali-rice-terraces-comparison/)
 
-> [巴厘岛金巴兰11家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
+> [巴厘岛金巴兰20家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
 
 > [巴厘岛水明漾的五大夜店推荐：让你嗨翻天的夜生活体验！](/zh-cn/blog/seminyak-nightclubs-guide/)
 

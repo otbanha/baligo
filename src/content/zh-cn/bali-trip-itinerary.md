@@ -39,7 +39,7 @@ _srcHash: 5496bc6b4434755cdaec974ab02898d4
 
 Yi Chen Lai 提供
 
-> 延伸阅读：[巴厘岛金巴兰9家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
+> 延伸阅读：[巴厘岛金巴兰20家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
 
 接着晚上我们便直接前往乌布入住【The Ambengan Villas Ubud by Pramana Villas】，这间Villa我大推五星推荐！🌟🌟🌟🌟🌟
 

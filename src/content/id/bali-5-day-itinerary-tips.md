@@ -271,7 +271,7 @@ Referensi: [Panduan Wisata Jalan Tebing Batu Barak di Bali: Biaya Masuk, Kondisi
 
 > [【Panduan Waktu Terbaik Nonton Sunset di Bali】Tujuh Spot Sunset di Bali, Udah ke Berapa?](/id/blog/bali-sunset-spots-guide/)
 
-[11 Rekomendasi Restoran Seafood di Jimbaran, Bali: Anti Zonk!](/id/blog/jimbaran-seafood-restaurants-list/)
+[20 Rekomendasi Restoran Seafood di Jimbaran, Bali: Anti Zonk!](/id/blog/jimbaran-seafood-restaurants-list/)
 
 **6. Pijat**
 

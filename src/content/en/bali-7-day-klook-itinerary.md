@@ -260,7 +260,7 @@ After the visual feast, head to the beach for a grilled seafood dinner. Listenin
 
 ![19:00 金巴蘭海灘晚餐（Jimbaran Beach）](https://images.gobaligo.id/vocus/vocus_0b8853265196d9f74c4f5461505927dc.jpg)
 
-> [11 Seafood Restaurants in Jimbaran, Bali: No-Fail Recommendations](/en/blog/jimbaran-seafood-restaurants-list/)
+> [20 Seafood Restaurants in Jimbaran, Bali: No-Fail Recommendations](/en/blog/jimbaran-seafood-restaurants-list/)
 
 ### 🛻 8:00 PM: Satisfied Return
 

@@ -45,7 +45,7 @@ The highlight of Day 1 was enjoying a seafood feast at [Jimbaran Bay] in the eve
 
 Photo by Yi Chen Lai
 
-> Further reading: [9 Seafood Restaurants in Jimbaran, Bali: No-Fail Picks](/en/blog/jimbaran-seafood-restaurants-list/)
+> Further reading: [20 Seafood Restaurants in Jimbaran, Bali: No-Fail Picks](/en/blog/jimbaran-seafood-restaurants-list/)
 
 That evening, we headed straight to Ubud to check into The Ambengan Villas Ubud by Pramana Villas. I highly recommend this villa—five stars! 🌟🌟🌟🌟🌟
 

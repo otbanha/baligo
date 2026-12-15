@@ -81,7 +81,7 @@ _srcHash: f876f6e4b934d605a4d74cd34669de08
 
 > [峇里島德格拉朗、賈提魯維兩大梯田區攻略｜入場門票幾多錢？最佳拜訪時間/季節？](/zh-hk/blog/bali-rice-terraces-comparison/)
 
-> [峇里島金巴蘭11間海鮮餐廳：唔會中伏推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
+> [峇里島金巴蘭20間海鮮餐廳：唔會中伏推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
 
 > [峇里島水明漾嘅五大夜店推薦：等你玩到盡嘅夜生活體驗！](/zh-hk/blog/seminyak-nightclubs-guide/)
 

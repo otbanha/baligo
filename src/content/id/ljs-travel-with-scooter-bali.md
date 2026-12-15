@@ -206,7 +206,7 @@ Sore harinya kami kembali ke villa di Jimbaran, memilih untuk tidak melakukan ap
 
 Matahari terbenam di Jimbaran Beach dianggap banyak orang sebagai salah satu momen paling romantis di Bali. Saat matahari perlahan tenggelam, permukaan laut berubah menjadi jingga keemasan, ditemani suara ombak dan angin sepoi-sepoi — suasananya benar-benar memesona. Banyak wisatawan yang suka memesan seafood dinner lilin di atas pasir, sambil menikmati hidangan lezat dan menyaksikan matahari terbenam di Samudra Hindia. Pemandangannya seperti lukisan, bikin Jimbaran jadi destinasi romantis yang sayang dilewatkan buat pasangan maupun keluarga.
 
-> Referensi cepat: [Rekomendasi Seafood Jimbaran Bali: 13 Restoran Seafood Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
+> Referensi cepat: [Rekomendasi Seafood Jimbaran Bali: 20 Restoran Seafood Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
 
 Malam ini kami masih menginap di [**The Jimbaran Villa by Ini Vie Hospitality**](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=5730375) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-23782664/the-jimbaran-beach-villa-by-ini-vie-hospitality/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/LerWcw1j), lanjut menikmati malam yang tenang khas Jimbaran.
 

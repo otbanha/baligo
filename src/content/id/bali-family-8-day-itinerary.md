@@ -88,7 +88,7 @@ Awalnya mau lihat sunset di Pantai Jimbaran, tapi karena terlalu lama nunggu bag
 
 Untuk makan malam, kami pilih Lia Cafe. Tempat ini charge tambahan 10% service fee, bisa bayar pakai kartu juga. Sambil nunggu makanan, ada grup musisi lokal yang nyanyi sesuai negara asal kamu, tapi mereka maksa minta tip. Kalau dikasih dikit, mereka mukanya cemberut, ini bikin pengalaman makan jadi agak kurang nyaman. (Catatan redaksi: Bukan band resmi restoran. Biasanya kalau band keliling nyanyi, kasih tip 50,000 Rupiah aja udah cukup kok!)
 
-> Baca juga: [11 Rekomendasi Restoran Seafood di Jimbaran, Bali](/id/blog/jimbaran-seafood-restaurants-list/)
+> Baca juga: [20 Rekomendasi Restoran Seafood di Jimbaran, Bali](/id/blog/jimbaran-seafood-restaurants-list/)
 
 ### Destinasi yang Terlewat - Cuca Restaurant
 

@@ -37,7 +37,7 @@ Beachwalk Residence
 
 一抵達，我哋就急不及待去金巴蘭沙灘享受美食，仲喺超級市場買咗之後幾日嘅日用品。
 
-> 參考：[峇里島金巴蘭9間海鮮餐廳推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
+> 參考：[峇里島金巴蘭20間海鮮餐廳推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
 
 > 參考：[峇里島超市買咩好？](https://youtu.be/UoGlRyAdyB8)
 

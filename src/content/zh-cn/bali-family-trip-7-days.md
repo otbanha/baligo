@@ -37,7 +37,7 @@ Beachwalk Residence
 
 一抵达，我们迫不及待地前往金巴兰沙滩享受美食，并在超级市场采购接下来几天的民生用品。
 
-> 参考：[巴厘岛金巴兰9家海鲜餐厅推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
+> 参考：[巴厘岛金巴兰20家海鲜餐厅推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
 
 > 参考：[巴厘岛超市买什么？](https://youtu.be/UoGlRyAdyB8)
 

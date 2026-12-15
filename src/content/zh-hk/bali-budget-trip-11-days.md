@@ -191,7 +191,7 @@ https://youtube.com/shorts/tpPWsvsH-Eo
 完咗梯田之旅之後，我哋就去金巴蘭海灘食晚餐。喺夕陽西下嘅背景下，我哋嘆咗新鮮嘅海鮮料理，呢餐浪漫嘅晚餐成為咗當日嘅完美句號。
   **快速參考：**
 
-> [峇里島金巴蘭11間海鮮餐廳：唔會中伏推介](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
+> [峇里島金巴蘭20間海鮮餐廳：唔會中伏推介](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
 
 ## **第七日（1 月 7 日，二）— 海神廟同懸崖酒吧嘅絕美日落**
 

@@ -51,7 +51,7 @@ https://www.instagram.com/reel/C7hDmUmpeU4/?utm_source=ig_web_button_share_sheet
 
 https://www.instagram.com/reel/C6_hnL-J86g/?utm_source=ig_web_button_share_sheet
 
-> Further Reading: [Bali Jimbaran 11 Seafood Restaurants: No Regrets Guide](/en/blog/jimbaran-seafood-restaurants-list/)
+> Further Reading: [Bali Jimbaran 20 Seafood Restaurants: No Regrets Guide](/en/blog/jimbaran-seafood-restaurants-list/)
 
 ### Jimbaran GWK Garuda Wisnu Kencana Cultural Park
 
@@ -252,7 +252,7 @@ Location: Currency exchange counters at the airport
 
 Enjoy a romantic beach sunset and delicious seafood barbecue.
 
-> Read more: [9 Jimbaran Seafood Restaurants in Bali: No Regrets](/en/blog/jimbaran-seafood-restaurants-list/)
+> Read more: [20 Jimbaran Seafood Restaurants in Bali: No Regrets](/en/blog/jimbaran-seafood-restaurants-list/)
 
 **Recommended Massage**
 

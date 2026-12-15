@@ -191,7 +191,7 @@ https://youtube.com/shorts/tpPWsvsH-Eo
 结束梯田之旅后，我们前往金巴兰海滩享用晚餐。在夕阳西下的背景下，我们品尝了新鲜的海鲜料理，这顿浪漫的晚餐成了当天的完美结尾。
   **快速参考：**
 
-> [巴厘岛金巴兰11家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
+> [巴厘岛金巴兰20家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
 
 ## **第七天（1 月 7 日，二）— 海神庙与悬崖酒吧的绝美日落**
 

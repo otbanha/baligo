@@ -73,7 +73,7 @@ Bunga kembang sepatu adalah motif khas Bali, pakai ini jawaban pasti buat libura
 
 Gaun mini putih, bersih, ringan, dan sedikit feminin. Setelah kulit kecokelatan, warna putih bakal makin cerah. Sore-sore jalan-jalan ke pantai, sinar matahari sore menyinari kain putih, seluruh foto jadi bernuansa hangat.
 
-> [【Rekomendasi Seafood Jimbaran】10+ Restoran dengan Pemandangan yang Wajib Dicoba: Makan Udang Bakar Sambil Lihat Sunset, Harga Transparan, dan Tempat Favorit Lokal](https://gobaligo.id/id/blog/jimbaran-seafood-restaurants-list/)
+> [【Rekomendasi Seafood Jimbaran】20 Restoran dengan Pemandangan yang Wajib Dicoba: Makan Udang Bakar Sambil Lihat Sunset, Harga Transparan, dan Tempat Favorit Lokal](https://gobaligo.id/id/blog/jimbaran-seafood-restaurants-list/)
 
 ### 5. Neutral Muse｜Tank Top + Celana Lebar
 

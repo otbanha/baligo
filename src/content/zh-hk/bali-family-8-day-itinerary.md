@@ -82,7 +82,7 @@ Facebook群組網友 [Mei Chen](https://www.facebook.com/mei.co.nz/) 同屋企�
 
 晚餐我哋揀咗Lia Cafe，呢度要另收10%服務費，亦都可以碌卡找數。等緊嘢食嘅時候，有一團當地歌手會根據你嘅國籍唱唔同嘅歌，但佢哋會強迫要小費，俾得太少佢哋會唔高興，呢點令我哋食飯嘅體驗有啲唔愉快。（編按：唔係屬於餐廳嘅樂團。一般樂團獻唱，你哋一行人俾50,000印尼盾小費就皆大歡喜㗎喇！）
 
-> 延伸閱讀：[峇里島金巴蘭11間海鮮餐廳推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
+> 延伸閱讀：[峇里島金巴蘭20間海鮮餐廳推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
 
 ### 未完成嘅行程 - Cuca Restaurant
 

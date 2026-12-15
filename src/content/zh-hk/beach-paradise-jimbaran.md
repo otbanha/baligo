@@ -102,7 +102,7 @@ https://youtu.be/2rvFv04KpAA?si=8QgkoP14muowd6kG
 
 就算唔係住喺金巴蘭，都好多人專程揸車過嚟食晚餐。
 
-> [【金巴蘭海鮮推薦】11 間唔會中伏嘅景觀餐廳：睇夕陽食炭烤龍蝦、價格透明、連地道人都愛嘅私藏清單](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
+> [【金巴蘭海鮮推薦】20 間唔會中伏嘅景觀餐廳：睇夕陽食炭烤龍蝦、價格透明、連地道人都愛嘅私藏清單](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
 
 ***
 

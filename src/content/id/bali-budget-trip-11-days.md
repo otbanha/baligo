@@ -193,7 +193,7 @@ Sore hari kami pergi ke Tegallalang Rice Terrace Alas Harum, ini adalah salah sa
 Setelah puas dengan wisata sawah, kami lanjut ke Pantai Jimbaran buat dinner. Dengan latar matahari terbenam yang cantik banget, kami nikmatin seafood segar. Makan malam romantis ini jadi penutup sempurna hari itu.
   **Referensi Cepat:**
 
-> [11 Rekomendasi Restoran Seafood di Jimbaran Bali: Dijamin Anti Zonk!](/id/blog/jimbaran-seafood-restaurants-list/)
+> [20 Rekomendasi Restoran Seafood di Jimbaran Bali: Dijamin Anti Zonk!](/id/blog/jimbaran-seafood-restaurants-list/)
 
 ## **Hari Ketujuh (7 Januari, Selasa) — Sunset Spektakuler di Tanah Lot & Cliff Bar**
 

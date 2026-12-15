@@ -234,7 +234,7 @@ https://youtube.com/shorts/v7NAvCARzKY?si=lR_9Rr8Hi7_AYL9d
 
 - 在金巴兰海滩品尝美味的海鲜烧烤，欣赏浪漫的夕阳美景。
 
-> 不想被坑必看：[巴厘岛金巴兰9家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
+> 不想被坑必看：[巴厘岛金巴兰20家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
 
 ### **16.看表演：**
 

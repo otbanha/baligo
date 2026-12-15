@@ -26,7 +26,7 @@ _srcHash: 573f09e5ac6c00f117713c3e1bff7eb1
 
 峇里島自由行攻略之六：金巴蘭攻略
 
-**先講結論**：金巴蘭（Jimbaran）位於峇里島機場以南、車程大約 15-20 分鐘，最適合「想睇夕陽、食海鮮、住四五星度假村」嘅旅人。必做三件事：**金巴蘭海灘睇日落**、**海灘海鮮餐廳食烤魚龍蝦**（避雷名單見[11 間海鮮餐廳唔中伏推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)）、行 **Samasta Lifestyle Village** 購物食飯。本文整理 30 個景點同活動，附可儲存嘅 Google Maps 攻略地圖。
+**先講結論**：金巴蘭（Jimbaran）位於峇里島機場以南、車程大約 15-20 分鐘，最適合「想睇夕陽、食海鮮、住四五星度假村」嘅旅人。必做三件事：**金巴蘭海灘睇日落**、**海灘海鮮餐廳食烤魚龍蝦**（避雷名單見[20 間海鮮餐廳唔中伏推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)）、行 **Samasta Lifestyle Village** 購物食飯。本文整理 30 個景點同活動，附可儲存嘅 Google Maps 攻略地圖。
 
 金巴蘭，呢個峇里島嘅天堂，除咗享譽全球嘅沙灘夕陽、海鮮美食之外，仲有咩值得深入旅遊嘅呢？跟住「[小傑印尼](https://bit.ly/youtube-jason)」嘅腳步，喺呢篇部落格入面，我哋會帶你探索金巴蘭，認識可以喺金巴蘭遊覽嘅活動，發現呢個峇里島嘅天堂之旅。
 
@@ -48,7 +48,7 @@ https://youtu.be/2rvFv04KpAA
 
 ![品味美味的海鮮（地圖：海鮮料理夕陽餐廳）](https://images.gobaligo.id/vocus/vocus_f95206ce600cf65cd22d6a6a27db0448.jpg)
 
-金巴蘭以佢嘅美味海鮮聞名，你絕對唔可以錯過呢度嘅特色料理。沙灘上有好多海鮮餐廳，以新鮮嘅海鮮同出色嘅烹飪技巧出名。無論你鍾意烤魚、龍蝦定係各種美味嘅調味料，金巴蘭嘅海鮮餐廳一定可以滿足你嘅味蕾。此外，大部分餐廳都坐擁靚海景，令你喺品嚐美食嘅同時，都可以欣賞到壯觀嘅海洋風光。想享受美食、美景，又唔想踩雷、俾人呃，可以睇吓我哋嘅「[峇里島金巴蘭11間海鮮餐廳：唔踩雷推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)」
+金巴蘭以佢嘅美味海鮮聞名，你絕對唔可以錯過呢度嘅特色料理。沙灘上有好多海鮮餐廳，以新鮮嘅海鮮同出色嘅烹飪技巧出名。無論你鍾意烤魚、龍蝦定係各種美味嘅調味料，金巴蘭嘅海鮮餐廳一定可以滿足你嘅味蕾。此外，大部分餐廳都坐擁靚海景，令你喺品嚐美食嘅同時，都可以欣賞到壯觀嘅海洋風光。想享受美食、美景，又唔想踩雷、俾人呃，可以睇吓我哋嘅「[峇里島金巴蘭20間海鮮餐廳：唔踩雷推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)」
 
 > Klook優惠券：[金巴蘭海灘海鮮晚餐 & 日落觀賞體驗](https://affiliate.klook.com/redirect?aid=116349&aff_adid=771410&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F22060-jimbaran-seafood-dining-experience-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dc20284b94e)
 

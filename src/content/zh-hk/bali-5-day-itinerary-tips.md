@@ -266,7 +266,7 @@ https://youtu.be/MYpBVbJqXL8?si=-t2L2CW-9xyhGRe5
 
 > [【掌握峇里島日落時間最佳觀賞指南】七大峇里島日落觀賞地點，你去過幾個？](/zh-hk/blog/bali-sunset-spots-guide/)
 
-> [峇里島金巴蘭11家海鮮餐廳：唔會中伏推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
+> [峇里島金巴蘭20家海鮮餐廳：唔會中伏推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
 
 **6. 按摩**
 

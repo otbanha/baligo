@@ -271,7 +271,7 @@ Reference: [Bali's Cliffside Road Batu Barak Travel Guide: Entrance Fees, Road C
 
 [【Master the Best Sunset Viewing Guide in Bali】Seven Top Bali Sunset Spots—How Many Have You Visited?](/en/blog/bali-sunset-spots-guide/)
 
-[Top 11 Seafood Restaurants in Jimbaran, Bali: No-Fail Picks](/en/blog/jimbaran-seafood-restaurants-list/)
+[Top 20 Seafood Restaurants in Jimbaran, Bali: No-Fail Picks](/en/blog/jimbaran-seafood-restaurants-list/)
 
 **6. Massage**
 

@@ -240,7 +240,7 @@ https://youtube.com/shorts/v7NAvCARzKY?si=lR_9Rr8Hi7_AYL9d
 
 - Cicipi seafood bakar yang lezat di Pantai Jimbaran sambil menikmati pemandangan sunset romantis banget.
 
-> Biar nggak ketipu, wajib baca: [9 Restoran Seafood di Jimbaran Bali: Rekomendasi Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
+> Biar nggak ketipu, wajib baca: [20 Restoran Seafood di Jimbaran Bali: Rekomendasi Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
 
 ### **16. Nonton Pertunjukan:**
 

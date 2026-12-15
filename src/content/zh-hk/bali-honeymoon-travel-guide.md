@@ -96,7 +96,7 @@ https://youtube.com/shorts/sJxJYXkoAZ0?si=nu2TUMa-dhrcVQXj
 
 呢間餐廳氣氛好好，可以一邊食飯一邊睇海景。喺觀光景點入面，呢個價錢同用餐環境真係好唔錯。
 
-編按：Angel推薦嘅金巴蘭海鮮餐廳已經收錄喺[峇里島金巴蘭11家海鮮餐廳：唔踩雷推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
+編按：Angel推薦嘅金巴蘭海鮮餐廳已經收錄喺[峇里島金巴蘭20家海鮮餐廳：唔踩雷推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
 
 ## 小費
 

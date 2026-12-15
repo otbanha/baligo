@@ -59,7 +59,7 @@ Ini hidangan panggang lambat tradisional Bali. Seluruh ayam atau bebek dimarinas
 
 Pantai Jimbaran terkenal banget sama seafood bakarannya. Seafood segar dipadu sunset yang cantik — benar-benar nikmat duniawi! Ikan, udang, lobster, dan seafood lainnya ditangkap langsung lalu dibakar, disiram saus spesial. Ini sih wajib dicoba kalau ke Bali, romantis banget!
 
-**Referensi Cepat:** [11 Rekomendasi Restoran Seafood Jimbaran di Bali yang Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
+**Referensi Cepat:** [20 Rekomendasi Restoran Seafood Jimbaran di Bali yang Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
 
 {{block:klook}}
 

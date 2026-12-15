@@ -199,7 +199,7 @@ https://youtu.be/FphhiUzB7gM
 
 金巴蘭海灘嘅夕陽，俾好多人視為峇里島最浪漫嘅時刻之一。當太陽慢慢落山，海面染成一片金橘色，伴住海浪聲同微風，氣氛特別迷人。好多遊客鍾意喺沙灘上叫一枱海鮮燭光晚餐，一邊食好嘢，一邊睇夕陽沉落印度洋，畫面如詩如畫，亦令金巴蘭成為情侶同家人旅行時唔可以錯過嘅浪漫體驗。
 
-> 快速參考：[峇里島金巴蘭海鮮推薦：13間海鮮餐廳唔踩雷推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
+> 快速參考：[峇里島金巴蘭海鮮推薦：20間海鮮餐廳唔踩雷推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
 
 呢晚依然入住 [**The Jimbaran Villa by Ini Vie Hospitality**](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=5730375) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-23782664/the-jimbaran-beach-villa-by-ini-vie-hospitality/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/LerWcw1j)，繼續享受屬於金巴蘭嘅寧靜夜色。
 

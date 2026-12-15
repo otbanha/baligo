@@ -102,7 +102,7 @@ https://youtu.be/2rvFv04KpAA?si=8QgkoP14muowd6kG
 
 即使不住在金巴兰，也很多人专程开车过来吃晚餐。
 
-> [【金巴兰海鲜推荐】11 家不踩雷景观餐厅：看夕阳吃炭烤龙虾、价格透明、在地人也爱的私藏清单](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
+> [【金巴兰海鲜推荐】20 家不踩雷景观餐厅：看夕阳吃炭烤龙虾、价格透明、在地人也爱的私藏清单](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
 
 ***
 

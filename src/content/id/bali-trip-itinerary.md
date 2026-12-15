@@ -46,7 +46,7 @@ Highlight hari pertama adalah makan seafood di 【Jimbaran Bay】 pas sore! Temp
 
 Yi Chen Lai
 
-> Baca juga: [9 Restoran Seafood Jimbaran di Bali: Rekomendasi Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
+> Baca juga: [20 Restoran Seafood Jimbaran di Bali: Rekomendasi Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
 
 Malamnya kita langsung menuju Ubu untuk check-in di 【The Ambengan Villas Ubud by Pramana Villas】. Villa ini wajib banget aku kasih bintang lima! 🌟🌟🌟🌟🌟
 

@@ -88,7 +88,7 @@ Bahkan bisa full petualangan: subuh-subuh naik gunung berapi lihat sunrise, pagi
 
 > [Panduan Dua Terasering Besar di Bali: Tegalalang vs Jatiluwih - Berapa Tiket Masuk? Waktu/Musim Terbaik?](/id/blog/bali-rice-terraces-comparison/)
 
-> [11 Restoran Seafood Jimbaran di Bali: Rekomendasi Anti Zonk](/id/blog/jimbaran-seafood-restaurants-list/)
+> [20 Restoran Seafood Jimbaran di Bali: Rekomendasi Anti Zonk](/id/blog/jimbaran-seafood-restaurants-list/)
 
 > [5 Klub Malam Terbaik di Seminyak, Bali: Pengalaman Nightlife yang Bikin Kamu Bergoyang!](/id/blog/seminyak-nightclubs-guide/)
 

@@ -44,7 +44,7 @@ https://www.instagram.com/reel/C7hDmUmpeU4/?utm_source=ig_web_button_share_sheet
 
 https://www.instagram.com/reel/C6_hnL-J86g/?utm_source=ig_web_button_share_sheet
 
-> 延伸閱讀：[峇里島金巴蘭11間海鮮餐廳：唔中伏推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
+> 延伸閱讀：[峇里島金巴蘭20間海鮮餐廳：唔中伏推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
 
 ### 金巴蘭GWK神鷹文化公園
 
@@ -245,7 +245,7 @@ https://www.instagram.com/reel/C7eXV6cJzmK/?utm_source=ig_web_button_share_sheet
 
 享受浪漫嘅海灘日落同美味嘅海鮮燒烤。
 
-> 延伸閱讀：[峇里島金巴蘭9間海鮮餐廳：唔中伏推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
+> 延伸閱讀：[峇里島金巴蘭20間海鮮餐廳：唔中伏推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
 
 **推薦按摩**
 
