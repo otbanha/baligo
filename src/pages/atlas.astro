@@ -42,7 +42,7 @@ const privatePostsJson = JSON.stringify(privatePosts.map(p => ({
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Atlas — gobaligo 後台</title>
   <meta name="robots" content="noindex, nofollow" />
-  <style>
+  <style is:global>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html, body { height: 100%; overflow: hidden; }
     body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -209,23 +209,50 @@ const privatePostsJson = JSON.stringify(privatePosts.map(p => ({
     .private-copy.copied { border-color: #48bb78; color: #48bb78; }
     .private-empty { color: #4a5d72; font-size: 0.9rem; text-align: center; padding: 3rem 0; }
 
-    .sched-dash {
-      background: #fff; border: 1px solid #e5e7eb;
-      border-radius: 12px; padding: 1rem 1.1rem; margin-bottom: 1.8rem;
+    /* ── TBA：排程 dashboard ─────────────────────────────────────── */
+    .sched {
+      --ink: #15294A; --mist: #f4f5f7; --line: #e6e8ec; --gold-d: #8a6a24;
+      background: #fff; color: var(--ink); border-radius: 14px;
+      padding: 1.3rem 1.5rem 0.6rem; margin-bottom: 2rem;
+      box-shadow: 0 1px 0 rgba(255,255,255,.4) inset, 0 10px 30px rgba(0,0,0,.22);
     }
-    .sched-dash .private-header h2 { color: #15294A; }
-    .sched-dash .private-count { background: #f3f4f6; border-color: #e5e7eb; color: #6b7280; }
-    .sched-dash .private-item { background: #f5f6f8; border-color: #eceef1; }
-    .sched-dash .private-item:hover { border-color: #C5A059; }
-    .sched-dash .private-title { color: #1f2937; }
-    .sched-dash .private-title:hover { color: #B8893A; }
-    .sched-dash .private-date { color: #6b7280; }
-    .sched-dash .private-cat { background: #fff; border: 1px solid #e5e7eb; color: #8a6a24; }
-    .sched-dash .sched-cats b { color: #15294A; }
-    .sched-dash .private-empty { color: #9ca3af; }
-    .sched-cats { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .9rem; }
-    .sched-cats .private-cat { margin-top: 0; font-size: .74rem; padding: .25em .7em; }
-    .sched-cats b { color: #F5E6D3; margin-left: .3em; }
+    .sched-head { display: flex; align-items: baseline; gap: .8rem; flex-wrap: wrap; }
+    .sched-head h2 { font-size: 1.15rem; font-weight: 800; color: var(--ink); letter-spacing: .02em; }
+    .sched-count {
+      font-variant-numeric: tabular-nums; font-size: .8rem; font-weight: 700;
+      background: var(--ink); color: #fff; padding: .15em .75em; border-radius: 20px;
+    }
+    .sched-next { margin-left: auto; font-size: .82rem; color: #5b6676; }
+    .sched-next b { color: var(--gold-d); font-weight: 800; }
+
+    .sched-bar { display: flex; height: 10px; border-radius: 6px; overflow: hidden; background: var(--mist); margin: 1.1rem 0 .7rem; gap: 2px; }
+    .sched-bar i { display: block; background: var(--c); min-width: 6px; }
+    .sched-legend { display: flex; flex-wrap: wrap; gap: .35rem 1.1rem; font-size: .8rem; color: #3b4658; }
+    .sched-legend span { display: inline-flex; align-items: center; gap: .4em; }
+    .sched-legend span::before { content: ''; width: .62em; height: .62em; border-radius: 50%; background: var(--c); }
+    .sched-legend b { font-variant-numeric: tabular-nums; color: var(--ink); }
+
+    .sched-days { margin-top: 1.2rem; }
+    .sched-day { display: grid; grid-template-columns: 6.6rem 1fr; gap: 1rem; padding: 1rem 0; border-top: 1px solid var(--line); }
+    .sched-date { text-align: left; line-height: 1.15; }
+    .sched-date .d { font-size: 1.9rem; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--ink); }
+    .sched-date .m { white-space: nowrap; font-size: .74rem; color: #6b7686; margin-top: .25em; font-variant-numeric: tabular-nums; }
+    .sched-date .rel { display: inline-block; margin-top: .45em; font-size: .7rem; font-weight: 800; color: var(--gold-d); background: #faf3e3; padding: .15em .6em; border-radius: 10px; }
+    .sched-day.soon .rel { background: var(--ink); color: #fff; }
+    .sched-posts { display: flex; flex-direction: column; gap: .4rem; min-width: 0; }
+    .sched-post {
+      display: flex; align-items: center; gap: .8rem; background: var(--mist);
+      border-radius: 8px; padding: .65em .9em; text-decoration: none; min-width: 0;
+      border-left: 3px solid var(--c);
+    }
+    .sched-post:hover { background: #eceef2; }
+    .sched-post:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+    .sched-post em { font-style: normal; flex-shrink: 0; font-size: .72rem; font-weight: 700; color: #3b4658; min-width: 4.2em; }
+    .sched-post span { color: var(--ink); font-size: .9rem; font-weight: 600; line-height: 1.45; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .sched-empty { padding: 1.6rem 0 1.2rem; color: #8a93a1; font-size: .9rem; border-top: 1px solid var(--line); margin-top: 1.2rem; }
+
+    .tba-sub { display: flex; align-items: center; gap: 1rem; margin: 0 0 1rem; }
+    .tba-sub h2 { font-size: 1.05rem; font-weight: 800; color: #C5A059; }
 
     /* ── Mobile ───────────────────────────────────────────────────── */
     @media (max-width: 640px) {
@@ -251,6 +278,14 @@ const privatePostsJson = JSON.stringify(privatePosts.map(p => ({
       .private-title { white-space: normal; font-size: .85rem; }
       .private-desc { white-space: normal; -webkit-line-clamp: 2; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; }
       .private-copy { align-self: flex-start; }
+      .sched { padding: 1rem 1rem .4rem; }
+      .sched-next { margin-left: 0; width: 100%; }
+      .sched-day { grid-template-columns: 1fr; gap: .6rem; }
+      .sched-date { display: flex; align-items: baseline; gap: .6rem; }
+      .sched-date .d { font-size: 1.4rem; }
+      .sched-date .rel { margin-top: 0; }
+      .sched-post { flex-wrap: wrap; gap: .2rem .6rem; }
+      .sched-post span { white-space: normal; }
     }
   </style>
 </head>
@@ -331,14 +366,16 @@ const privatePostsJson = JSON.stringify(privatePosts.map(p => ({
     <!-- 🔒 私密文章 -->
     <div class="panel" id="panel-private">
       <div class="private-panel">
-        <div class="sched-dash">
-          <div class="private-header">
-            <h2>🗓️ 已排程・尚未發布</h2>
-            <span class="private-count" id="sched-count">0 篇</span>
+        <section class="sched" aria-labelledby="sched-title">
+          <div class="sched-head">
+            <h2 id="sched-title">已排程・尚未發布</h2>
+            <span class="sched-count" id="sched-count">0 篇</span>
+            <div class="sched-next" id="sched-next"></div>
           </div>
-          <div class="sched-cats" id="sched-cats"></div>
-          <div class="private-list" id="sched-list"></div>
-        </div>
+          <div class="sched-bar" id="sched-bar" role="img" aria-label="各分類篇數比例"></div>
+          <div class="sched-legend" id="sched-cats"></div>
+          <div class="sched-days" id="sched-list"></div>
+        </section>
         <div class="private-header">
           <h2>🔒 私密文章</h2>
           <span class="private-count" id="private-count">0 篇</span>
@@ -368,26 +405,58 @@ const privatePostsJson = JSON.stringify(privatePosts.map(p => ({
 
   function esc(s) { return String(s).replace(/[&<>"]/g, function(c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
 
+  var CAT_COLORS = ['#15294A', '#C5A059', '#2F7F79', '#B4546A', '#6B7FA8', '#8A9A5B', '#9A6FB0'];
+  var WEEK = ['日', '一', '二', '三', '四', '五', '六'];
+
+  function dayDiff(str) {
+    var p = str.split('-');
+    var d = new Date(+p[0], +p[1] - 1, +p[2]);
+    var t = new Date(); t = new Date(t.getFullYear(), t.getMonth(), t.getDate());
+    return Math.round((d - t) / 86400000);
+  }
+  function relLabel(n) { return n <= 0 ? '今天' : n === 1 ? '明天' : n + ' 天後'; }
+
   function renderScheduled() {
-    document.getElementById('sched-count').textContent = scheduledPosts.length + ' 篇';
     var list = document.getElementById('sched-list');
+    document.getElementById('sched-count').textContent = scheduledPosts.length + ' 篇';
     if (!scheduledPosts.length) {
-      list.innerHTML = '<p class="private-empty" style="padding:1rem 0">目前沒有已排程的文章</p>';
+      document.getElementById('sched-bar').style.display = 'none';
+      list.innerHTML = '<p class="sched-empty">目前沒有已排程的文章。在 CMS 設定未來的發布日期後，會出現在這裡。</p>';
       return;
     }
     var counts = {};
     scheduledPosts.forEach(function(p) { counts[p.category] = (counts[p.category] || 0) + 1; });
-    document.getElementById('sched-cats').innerHTML = Object.keys(counts).map(function(c) {
-      return '<span class="private-cat">' + esc(c) + '<b>' + counts[c] + '</b></span>';
+    var cats = Object.keys(counts).sort(function(a, b) { return counts[b] - counts[a]; });
+    var color = {};
+    cats.forEach(function(c, i) { color[c] = CAT_COLORS[i % CAT_COLORS.length]; });
+
+    document.getElementById('sched-bar').innerHTML = cats.map(function(c) {
+      return '<i style="--c:' + color[c] + ';flex:' + counts[c] + '" title="' + esc(c) + ' ' + counts[c] + '"></i>';
     }).join('');
-    list.innerHTML = scheduledPosts.map(function(p) {
-      return '<div class="private-item">' +
-        '<div class="private-meta">' +
-          '<div class="private-date">' + p.pubDate + '</div>' +
-          '<div class="private-cat">' + esc(p.category) + '</div>' +
-        '</div>' +
-        '<div class="private-body"><a class="private-title" href="' + p.url + '" target="_blank">' + esc(p.title) + '</a></div>' +
-      '</div>';
+    document.getElementById('sched-cats').innerHTML = cats.map(function(c) {
+      return '<span style="--c:' + color[c] + '">' + esc(c) + ' <b>' + counts[c] + '</b></span>';
+    }).join('');
+
+    var first = scheduledPosts[0], n0 = dayDiff(first.pubDate);
+    document.getElementById('sched-next').innerHTML = '下一篇：<b>' + relLabel(n0) + '</b>・' + first.pubDate.slice(5).replace('-', '/');
+
+    var groups = [];
+    scheduledPosts.forEach(function(p) {
+      var g = groups[groups.length - 1];
+      if (!g || g.date !== p.pubDate) { g = { date: p.pubDate, items: [] }; groups.push(g); }
+      g.items.push(p);
+    });
+    list.innerHTML = groups.map(function(g) {
+      var p = g.date.split('-'), n = dayDiff(g.date);
+      var wd = WEEK[new Date(+p[0], +p[1] - 1, +p[2]).getDay()];
+      return '<div class="sched-day' + (n <= 1 ? ' soon' : '') + '">' +
+        '<div class="sched-date"><div class="d">' + p[2] + '</div>' +
+        '<div class="m">' + p[0] + '/' + p[1] + '・週' + wd + '</div>' +
+        '<span class="rel">' + relLabel(n) + '</span></div>' +
+        '<div class="sched-posts">' + g.items.map(function(it) {
+          return '<a class="sched-post" style="--c:' + color[it.category] + '" href="' + it.url + '" target="_blank" rel="noopener">' +
+            '<em>' + esc(it.category) + '</em><span>' + esc(it.title) + '</span></a>';
+        }).join('') + '</div></div>';
     }).join('');
   }
 
