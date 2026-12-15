@@ -210,9 +210,19 @@ const privatePostsJson = JSON.stringify(privatePosts.map(p => ({
     .private-empty { color: #4a5d72; font-size: 0.9rem; text-align: center; padding: 3rem 0; }
 
     .sched-dash {
-      background: rgba(197,160,89,.06); border: 1px solid rgba(197,160,89,0.25);
+      background: #fff; border: 1px solid #e5e7eb;
       border-radius: 12px; padding: 1rem 1.1rem; margin-bottom: 1.8rem;
     }
+    .sched-dash .private-header h2 { color: #15294A; }
+    .sched-dash .private-count { background: #f3f4f6; border-color: #e5e7eb; color: #6b7280; }
+    .sched-dash .private-item { background: #f5f6f8; border-color: #eceef1; }
+    .sched-dash .private-item:hover { border-color: #C5A059; }
+    .sched-dash .private-title { color: #1f2937; }
+    .sched-dash .private-title:hover { color: #B8893A; }
+    .sched-dash .private-date { color: #6b7280; }
+    .sched-dash .private-cat { background: #fff; border: 1px solid #e5e7eb; color: #8a6a24; }
+    .sched-dash .sched-cats b { color: #15294A; }
+    .sched-dash .private-empty { color: #9ca3af; }
     .sched-cats { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .9rem; }
     .sched-cats .private-cat { margin-top: 0; font-size: .74rem; padding: .25em .7em; }
     .sched-cats b { color: #F5E6D3; margin-left: .3em; }
