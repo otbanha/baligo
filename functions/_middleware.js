@@ -93,6 +93,23 @@ function buildRedirectUrl(lang, pathname) {
   return null;
 }
 
+/**
+ * 是否為站內導覽：Sec-Fetch-Site（現代瀏覽器都會送）優先，Referer 為後備。
+ * Referrer-Policy 是 strict-origin-when-cross-origin，同源導覽會帶完整 Referer。
+ */
+function isSameSiteNavigation(request, url) {
+  const site = request.headers.get('sec-fetch-site');
+  if (site === 'same-origin') return true;
+  if (site) return false; // cross-site / none（網址列直接輸入、書籤）→ 視為站外
+  const referer = request.headers.get('referer');
+  if (!referer) return false;
+  try {
+    return new URL(referer).host === url.host;
+  } catch {
+    return false;
+  }
+}
+
 export async function onRequest({ request, next }) {
   const url = new URL(request.url);
   const pathname = url.pathname;
@@ -236,8 +253,14 @@ export async function onRequest({ request, next }) {
     return next();
   }
 
+  // 站內點擊（Header logo、麵包屑「首頁」、分類清單、內文連結……）一律照連結走，不做語言導向。
+  // 原本只要 cookie 曾被寫成 zh-cn（看過任何一頁簡中就會寫入），在繁中文章點 logo
+  // 連到 /blog/ 就會被 302 到 /zh-cn/blog/：使用者人在繁中頁，卻被丟進簡中首頁。
+  // 語言導向只該發生在「從站外進來」的第一跳；站內導覽則把 cookie 改記成目前語系（見最後分支）。
+  const internalNav = isSameSiteNavigation(request, url);
+
   // ?lang=tw：使用者主動選擇繁中（見 blog/index.astro 同款邏輯），略過 cookie／Accept-Language 導向
-  const forceZhTw = url.searchParams.get('lang') === 'tw';
+  const forceZhTw = internalNav || url.searchParams.get('lang') === 'tw';
 
   // 已有語言 cookie → 尊重使用者選擇
   const cookies = request.headers.get('cookie') ?? '';
@@ -271,6 +294,11 @@ export async function onRequest({ request, next }) {
         },
       });
     }
+  }
+
+  // 站內導覽到語系共用頁（/map/、/forum/ 等不分語系的頁面）：不改寫使用者原本的語言 cookie
+  if (internalNav && cookieMatch && !/^\/blog(\/|$)/.test(pathname)) {
+    return next();
   }
 
   // zh-tw 路徑：設定 cookie 並放行

@@ -36,7 +36,7 @@ const htmlLang = currentLang === 'zh-cn' ? 'zh-CN'
     <main class="biz-main">
       <slot />
     </main>
-    <Footer />
+    <Footer lang={currentLang === 'blog' ? 'zh-tw' : currentLang} />
   </body>
 </html>
 
