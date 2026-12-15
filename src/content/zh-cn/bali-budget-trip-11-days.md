@@ -15,26 +15,26 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_fc4cd7d779889b43776f8be643f11145.jpg'
 imageAlt: ''
 originalUrl: 'https://vocus.cc/article/6795d36bfd8978000139ce96'
-updatedDate: 2026-11-17T00:00:00.000Z
-contentUpdatedAt: '2026-11-17T11:10:31+08:00'
+updatedDate: 2026-12-15T00:00:00.000Z
+contentUpdatedAt: '2026-12-15T22:25:03+08:00'
 update: 2026/05/23
 lang: zh-cn
-_srcHash: 125280f871126e9e78f9f878aecd791a
+_srcHash: 70c66c62eed0c2117c000730af778d30
 ---
 
 > 以下内容改编自团友 [高荣繁 分享游记](https://www.facebook.com/share/p/14kAoJ6sDG/)：
 
-**先讲结论**：11 天 10 夜两人行实际花费——机票约 USD$858、乌布住宿 5 晚 USD$262、金巴兰住宿 5 晚 USD$290、观光税+落地签等杂项约 USD$113，性价比高的关键是**选对住宿地点**（乌布丛林宁静区＋金巴兰步行 5 分钟到海边）。标题提到的「水上活动被宰」是入园纠纷的真实教训，详见下方行程记录。
+**先讲结论**：11 天 10 夜两人行实际花费——机票约 USD$858、乌布住宿 5 晚 USD$262、金巴兰住宿 5 晚 USD$291、观光税+落地签等杂项约 USD$113，性价比高的关键是**选对住宿地点**（乌布丛林宁静区＋金巴兰步行 5 分钟到海边）。标题提到的「水上活动被宰」是入园纠纷的真实教训，详见下方行程记录。
 
 ## 巴厘岛11天10夜自由行深度游记
 
 ## 行程概览
 
-- **日期**：2025年1月1日（周三）至2025年1月11日（周六）
+- **日期**：2025年1月1日（三）至2025年1月11日（六）
 - **机票**：中华航空，价格约USD$858/2人
 - **住宿**：
 - - **乌布**：[Bhuwana Ubud Hotel](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=338070) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-684992/bhuwana-ubud-hotel-and-farm/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/HvLmsISG)，5晚共262美元，享受原始丛林的宁静与鸟鸣。
-    - **金巴兰**：[Anja Jimbaran](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=5877670)，5晚共291美元，步行5分钟即可到达海边，感受黄金夕阳与海浪声的魅力。
+    - **金巴兰**：[Anja Jimbaran](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=5877670)，5晚共290美元，步行5分钟即可到达海边，感受金色夕阳与海浪声的魅力。
 - **其他费用**：
 - - **观光税**：2人共21美元
     - **健康表格申报**：出发当天填写，网址：[健康表格申报](https://sshp.kemkes.go.id/register?travel_mode=Air)
@@ -63,7 +63,7 @@ _srcHash: 125280f871126e9e78f9f878aecd791a
 
 上午，我们驾驶着 ATV 越野车，穿越丛林、稻田和小溪。沿途风景壮丽，教练耐心地进行安全指导，即使是新手也能快速上手。接着，我们前往河流进行漂流，全程约 2 小时。建议穿轻便衣物或直接着泳衣，因为肯定会湿身！漂流途中，湛蓝河水两岸的热带雨林景观让人目不暇接，甚至偶尔还能见到猴子在树上跳跃，令人惊喜。
 
-![ATV / 漂流泛舟不会翻船](https://images.gobaligo.id/vocus/vocus_5b276745d6b4365ff3e9815a15d51e70.jpg)
+![ATV / 漂流泛舟不會翻船](https://images.gobaligo.id/vocus/vocus_5b276745d6b4365ff3e9815a15d51e70.jpg)
 
 ATV / 漂流泛舟不会翻船
 
@@ -71,7 +71,7 @@ ATV / 漂流泛舟不会翻船
 
 > 🏎️巴厘岛ATV活动 ▶[Klook优惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=921280&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3D%25E5%25B3%2587%25E9%2587%258C%25E5%25B3%25B6%2520ATV%26spm%3DSearchResult.TopNavigation.SearchInput%26clickId%3D28594dcbf2)
 
-> 🚣巴厘岛漂流活动 ▶[Klook优惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=921280&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3D%25E5%25B3%2587%25E9%2587%258C%25E5%25B3%25B6%25E6%25B3%259B%25E8%2588%259F%26spm%3DSearchResult.TopNavigation.SearchInput%26clickId%3D8c8ac92422)
+> 🚣巴厘岛泛舟活动 ▶[Klook优惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=921280&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fsearch%2Fresult%2F%3Fquery%3D%25E5%25B3%2587%25E9%2587%258C%25E5%25B3%25B6%25E6%25B3%259B%25E8%2588%259F%26spm%3DSearchResult.TopNavigation.SearchInput%26clickId%3D8c8ac92422)
 
 ## **第三天（1 月 3 日，五）— 巴杜尔火山日出吉普车之旅**
 
@@ -86,7 +86,7 @@ ATV / 漂流泛舟不会翻船
 
 火山看日出 / 黑色火山熔岩
 
-![巴杜尔火山日出吉普车](https://images.gobaligo.id/vocus/vocus_068e3f341e55646489c9b84c8f8b19f9.jpg)
+![巴杜爾火山日出吉普車](https://images.gobaligo.id/vocus/vocus_068e3f341e55646489c9b84c8f8b19f9.jpg)
 
   **小建议**：记得穿长袖外套，山顶的清晨气温相当低。我们当时只穿短袖短裤，冷到直发抖，但这段经历却成了我们的难忘回忆。
 
@@ -94,7 +94,7 @@ ATV / 漂流泛舟不会翻船
 
 ## **第四天（1月4日，六）— 乌布文化与市集探索**
 
-![圣猴公园](https://images.gobaligo.id/vocus/vocus_a5d878122e2993e138a29dc7b0cc9935.jpg)
+![聖猴公園](https://images.gobaligo.id/vocus/vocus_a5d878122e2993e138a29dc7b0cc9935.jpg)
 
 圣猴公园
 
@@ -102,7 +102,7 @@ ATV / 漂流泛舟不会翻船
 
 https://youtu.be/JtxZHtijEkE
 
-车费约USD$4，游览20分钟，感受巴厘岛传统建筑的艺术之美。
+车费约4美元，游览20分钟，感受巴厘岛传统建筑的艺术之美。
 
 ### **乌布市集**
 
@@ -110,7 +110,7 @@ https://youtu.be/JtxZHtijEkE
 
 ### **乌布水皇宫**
 
-门票约USD$45，湖面倒映着传统建筑，画面美如明信片。
+门票约9美元，湖面倒映着传统建筑，画面美如明信片。
 
 > 💰 想知道更多景点的参考票价吗？[巴厘岛门票票价总表](/zh-cn/tickets/) 整理了49个热门景点的即时参考价，并附Klook／Trip.com比价链接。
 
@@ -131,21 +131,21 @@ https://youtube.com/shorts/tpPWsvsH-Eo
   **门票费用**：每人 98 美元（刷卡支付）
   **行程时间**：早上 9 点出发，下午 4 点返回
 
-![野生动物园](https://images.gobaligo.id/vocus/vocus_67233c741fc10e5b047c021c1c9298ee.jpg)
+![野生動物園](https://images.gobaligo.id/vocus/vocus_67233c741fc10e5b047c021c1c9298ee.jpg)
 
 野生动物园
 
 巴厘岛野生动物园非常适合家庭与动物爱好者，我们在园区里玩了一整天。园内除了可以看到大象、狮子等大型动物外，还有许多互动活动，例如喂食长颈鹿和与小老虎合影。尤其是搭乘园区内的游园车，能近距离观察各种动物，体验非常震撼。
 
-如果有带小朋友的家庭，建议安排这个行程，孩子一定会玩得非常开心。动物园的餐饮选择也不错，我们在园内用餐后继续游玩，直到下午四点才意犹未尽地返回酒店休息。
+如果带小朋友的家庭，建议安排这个行程，孩子一定会玩得非常开心。动物园的餐饮选择也不错，我们在园内用餐后继续游玩，直到下午四点才意犹未尽地返回酒店休息。
 
 > 🦒巴厘岛野生动物园门票▶[Klook优惠](https://affiliate.klook.com/my_ads/text_links?ad_id=988904&type=all)
 
 > 编按：在巴厘岛野生动物园隔壁，有一个2025新开幕的海洋公园，详细介绍请看[这里](/zh-cn/blog/marine-safari-bali-guide/)
 
-![游客可以近距离触摸鲨鱼和𫚉鱼。除此之外还有企鹅、食人鱼、水豚君...等，看看我们的介绍喔！](https://images.gobaligo.id/vocus/vocus_d1f018ab990e090d0f3afd49608a82a8.png)
+![遊客可以近距離觸摸鯊魚和魟魚。除此之外還有企鵝、食人魚、水豚君...等，看看我們的介紹喔！](https://images.gobaligo.id/vocus/vocus_d1f018ab990e090d0f3afd49608a82a8.png)
 
-[游客可以近距离触摸鲨鱼和𫚉鱼。除此之外还有企鹅、食人鱼、水豚君...等，看看我们的介绍喔！](/zh-cn/blog/marine-safari-bali-guide/)
+[游客可以近距离触摸鲨鱼和魟鱼。除此之外还有企鹅、食人鱼、水豚君...等，看看我们的介绍喔！](/zh-cn/blog/marine-safari-bali-guide/)
 
 ## **第六天（1 月 6 日，一）— 自然与文化之旅：水神庙、圣泉寺与德哥拉朗梯田**
 
@@ -154,7 +154,7 @@ https://youtube.com/shorts/tpPWsvsH-Eo
   **门票费用**：150,000 印尼盾
   **行车时间**：从乌布酒店开车约 1 小时 30 分钟
 
-![水神庙 / 超软超可爱的麝香猫](https://images.gobaligo.id/vocus/vocus_677e8fafd966063cdb53b173ed3256d0.jpg)
+![水神廟 / 超軟超可愛的麝香貓](https://images.gobaligo.id/vocus/vocus_677e8fafd966063cdb53b173ed3256d0.jpg)
 
 水神庙 / 超软超可爱的麝香猫
 
@@ -199,7 +199,7 @@ https://youtube.com/shorts/tpPWsvsH-Eo
 
   **门票费用**：150,000 印尼盾
 
-![海神庙](https://images.gobaligo.id/vocus/vocus_f7365ccab1629758df838b22b7d55cb3.jpg)
+![海神廟](https://images.gobaligo.id/vocus/vocus_f7365ccab1629758df838b22b7d55cb3.jpg)
 
 早上，我们提早出发以避开交通堵塞，顺利抵达海神庙。这座建筑位于海中岩石上，涨潮时整个寺庙被海水包围，景观非常壮丽，独一无二，是巴厘岛不可错过的地标景点。我们拍了许多照片，感受到了自然与宗教的结合之美。
 
@@ -209,7 +209,7 @@ https://youtube.com/shorts/tpPWsvsH-Eo
 
   **花费**：10美元
 
-中午，司机带我们去了一家当地人推荐的烤猪饭餐厅，猪肉烤得外酥内嫩，搭配巴厘岛特制辣酱，味道非常惊艳！这样的隐藏版美食，只有当地人才知道，强烈推荐给大家。
+中午，司机带我们去了一家当地人推荐的烤猪饭餐厅，猪肉烤得外酥里嫩，搭配巴厘岛特制辣酱，味道非常惊艳！这样的隐藏版美食，只有当地人才知道，强烈推荐给大家。
 
 ### **Rock Bar 岩石酒吧**
 
@@ -241,7 +241,7 @@ https://youtube.com/shorts/tHRxnJqxqbw
 
 这段公路两侧是高耸的岩壁，景色壮丽无比，是巴厘岛最美的景点之一，令人叹为观止。
 
-![蓝色公路](https://images.gobaligo.id/vocus/vocus_dfb4281a0aa43733669ec08ef1cb4e0b.jpg)
+![藍色公路](https://images.gobaligo.id/vocus/vocus_dfb4281a0aa43733669ec08ef1cb4e0b.jpg)
 
 > 🏖️🪨🌊探索蓝色公路悬崖之美，劈开的壮丽景观，随手一拍就是 Instagram 打卡胜地！▶[Klook优惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=988904&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F114124-tanah-barak-cliff-garuda-wisnu-kencana-malini-sunset-tour-in-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D8aad5d46e9)
 
@@ -249,13 +249,13 @@ https://youtube.com/shorts/tHRxnJqxqbw
 
   **门票费用**：乌鲁瓦图庙 100,000 印尼盾，火舞表演 300,000 印尼盾
 
-![火舞 . 日落边看火舞就看到18点那场](https://images.gobaligo.id/vocus/vocus_9bd2836f520a45219a95bab95482d778.jpg)
+![火舞 . 日落邊看火舞就看到18點那場](https://images.gobaligo.id/vocus/vocus_9bd2836f520a45219a95bab95482d778.jpg)
 
 火舞 . 日落边看火舞就看到18点那场
 
 下午我们抵达乌鲁瓦图庙，这座寺庙位于高耸的悬崖上，能俯瞰印度洋的壮丽景色。傍晚时分，我们观赏了传统的火舞表演。舞者们身穿鲜艳的服饰，伴随着鼓声与火焰，表演充满巴厘岛的文化魅力，加上夕阳映照悬崖，整个场景美得让人屏息。这绝对是必去的经典景点之一！
 
-[> 🛕🌊🌅 乌鲁瓦图庙，悬崖之上的壮丽景点，还能欣赏传统的火舞表演 ▶[Klook优惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=988904&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fdestination%2Fp50231639-uluwatu%2F1-things-to-do%2F) [Trip优惠](https://tw.trip.com/travel-guide/attraction/bali/kecak-dance-uluwatu-136629489?curr=IDR&locale=zh-TW&poiType=66&Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D17432109)
+> 🛕🌊🌅 乌鲁瓦图庙，悬崖之上的壮丽景点，还能欣赏传统的火舞表演 ▶[Klook优惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=988904&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Fdestination%2Fp50231639-uluwatu%2F1-things-to-do%2F) [Trip优惠](https://tw.trip.com/travel-guide/attraction/bali/kecak-dance-uluwatu-136629489?curr=IDR&locale=zh-TW&poiType=66&Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D17432109)
 
 {{block:uluwatu}}
 
@@ -287,7 +287,7 @@ https://youtu.be/hdIKOX5wghU
 
 - **包车服务**：推荐使用包车司机，可根据个人喜好规划行程，司机会提供最佳路线建议。我们的司机Ok Bali非常专业，中文流利，还会讲解巴厘岛的历史和文化，让我们对这个地方有了更深的了解。
 
-![右手边是我们这几天的司机，他的名字就叫「Ok」. 体贴.细心.不飙车.不抽烟.守时的Ok司机-其实超多优点](https://images.gobaligo.id/vocus/vocus_4bbde5ad00d0b70f52c5c26a63e888c9.jpg)
+![右手邊是我們這幾天的司機，他的名字就叫「Ok」. 體貼.細心.不飆車.不抽煙.守時的Ok司機-其實超多優點](https://images.gobaligo.id/vocus/vocus_4bbde5ad00d0b70f52c5c26a63e888c9.jpg)
 
 {{block:戶外}}
 
@@ -301,7 +301,7 @@ https://youtu.be/hdIKOX5wghU
 
 您觉得高荣繁他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程喔！
 
-![结语](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
+![結語](https://images.gobaligo.id/vocus/vocus_17998a2e7852d50a5c777bd5e2d24f54.jpg)
 
 点击这里观看更多巴厘岛精彩游记
 

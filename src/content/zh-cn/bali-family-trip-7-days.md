@@ -3,7 +3,8 @@ slug: bali-family-trip-7-days
 title: 【5大2小家庭亲子游】七天六夜巴厘岛旅游计划分享
 description: 这是一个五大二小家庭亲子游巴厘岛的精彩游记，这趟旅程不仅拥有美食美景，更是一段充满温馨和欢笑的家庭时光。
 pubDate: '2024-02-28'
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-15T00:00:00.000Z
+contentUpdatedAt: '2026-12-15T22:25:03+08:00'
 update: 2026/05/22
 heroImage: 'https://images.gobaligo.id/vocus/vocus_f33a68fe346796af3ae1eba57944a396.jpg'
 tags:
@@ -17,7 +18,7 @@ category:
   - 家庭親子
   - 遊記分享
 lang: zh-cn
-_srcHash: cdd97a19c1428397aa1a69113110d811
+_srcHash: 90e466d777708f4ad3eccbdedda8fdc9
 ---
 这篇游记是由团友[Serena](https://www.facebook.com/100004740466944/)提供，记录了一个带着两个小朋友，五大二小家庭的亲子游巴厘岛之旅。在这次旅程中，他们与导游兼司机小钟Pacung Bali共度了七天的美好时光。通过详细的行程安排和景点推荐，他们探索了巴厘岛的各个角落，品尝了当地的美食，体验了丰富的水上活动，并留下了许多珍贵的回忆和美丽的照片。
 
@@ -33,7 +34,7 @@ Beachwalk Residence
 
 ▶[Beachwalk Residence](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=25918345) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-78158227/hai-tan-man-bu-gong-yu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/Smp4FEqy) 订房链接
 
-住在这里楼下就是库塔区最时髦的 Beachwalk Shopping Center（见底下视频）。
+住在这里楼下就是库塔区最时髦的 Beachwalk Shopping Center（见下方视频）。
 
 一抵达，我们迫不及待地前往金巴兰沙滩享受美食，并在超级市场采购接下来几天的民生用品。
 
@@ -45,7 +46,7 @@ Beachwalk Residence
 
 清晨，我们前往南湾进行令人兴奋的水上活动，下午去乌鲁瓦图寺庙，并观赏了震撼的火舞表演。
 
-![图：乌鲁瓦图，Serena提供](https://images.gobaligo.id/vocus/vocus_7ea981bc8d71577a55817effc59b080a.jpg)
+![圖：烏魯瓦圖，Serena提供](https://images.gobaligo.id/vocus/vocus_7ea981bc8d71577a55817effc59b080a.jpg)
 
 图：乌鲁瓦图，Serena提供
 
@@ -71,15 +72,15 @@ Hilton bali resort
 
 我们继续探索巴厘岛的美景，早上参观了乌布皇宫并逛了市集。下午，我们前往乌布秋千体验，并欣赏了附近的瀑布景色。
 
-![图：乌布，Serena提供](https://images.gobaligo.id/vocus/vocus_40e7a2906141b454a41f642ac3543259.jpg)
+![圖：烏布，Serena提供](https://images.gobaligo.id/vocus/vocus_40e7a2906141b454a41f642ac3543259.jpg)
 
 图：乌布，Serena提供
 
-> 乌布皇宫、市集、秋千、瀑布的介绍，请参考：[巴厘岛乌布完整攻略：100种深入了解乌布的方式｜探索乌布的魅力](/zh-cn/blog/ubud-guide/)
+> 乌布皇宫、市集、秋千、瀑布的介绍，请参考：[巴厘岛乌布完整攻略：100种深入认识乌布的方式｜探索乌布的魅力](/zh-cn/blog/ubud-guide/)
 
 ### 2/17 水明漾/金巴兰
 
-今天，我们移至[Amarin Seminyak](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2802663) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-11152669/amarin-seminyak/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/ioA64iQT)（水明漾）入住，这是一间拥有3/4间卧室的大别墅。我们[这里](/zh-cn/blog/bali-group-villa-stay/)有介绍哦！
+今天，我们移至[Amarin Seminyak](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2802663) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-11152669/amarin-seminyak/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/ioA64iQT)（水明漾）入住，这是一间拥有3/4间卧室的大别墅。我们[这里](/zh-cn/blog/bali-group-villa-stay/)有介绍喔！
 
 ![Amarin Seminyak](https://images.gobaligo.id/vocus/vocus_05d5cd9100ad596b8c6b70a1813fac15.jpg)
 
@@ -87,9 +88,9 @@ Amarin Seminyak
 
 ▶[Amarin Seminyak](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2802663) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-11152669/amarin-seminyak/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/ioA64iQT) 订房链接
 
-早上，我们驾车沿着蓝色公路欣赏两旁高耸岩壁的壮丽景色，下午则参观了神鹰广场，并在酒店附近逛街购物。
+早上，我们驾车沿着蓝色公路欣赏两旁高耸岩壁的壮丽景色，下午则参观了神鹰广场，并在饭店附近逛街购物。
 
-![图：神鹰广场/蓝色公路，Serena提供](https://images.gobaligo.id/vocus/vocus_48f30b409636c83a4c8d0dfa404070cd.jpg)
+![圖：神鷹廣場/藍色公路，Serena提供](https://images.gobaligo.id/vocus/vocus_48f30b409636c83a4c8d0dfa404070cd.jpg)
 
 图：神鹰广场/蓝色公路，Serena提供
 
@@ -101,15 +102,15 @@ Amarin Seminyak
 
 我们的巴厘岛之旅来到尾声，早上前往海神庙参拜和被赞誉为【巴厘岛最美夕阳餐厅】的 La Brisa，今天刚好有一个Sunday Market，卖的东西多属文创类，且商品都是不能砍价的。
 
-![图：海神庙，Serena提供](https://images.gobaligo.id/vocus/vocus_d218d5a06aea6129c79cf14d22919513.jpg)
+![圖：海神廟，Serena提供](https://images.gobaligo.id/vocus/vocus_d218d5a06aea6129c79cf14d22919513.jpg)
 
 图：海神庙，Serena提供
 
-![图：La Brisa，Serena提供](https://images.gobaligo.id/vocus/vocus_c87da2aec3db8cdc173544b68f59b997.jpg)
+![圖：La Brisa，Serena提供](https://images.gobaligo.id/vocus/vocus_c87da2aec3db8cdc173544b68f59b997.jpg)
 
 图：La Brisa，Serena提供
 
-> 参考：[被誉为是「巴厘岛最漂亮的餐厅」：La Brisa在数以万计的美食餐厅之中如何脱颖而出？](/zh-cn/blog/canggu-la-brisa-restaurant-guide/)
+> 参考：[被誉为是「巴厘岛最漂亮的餐厅」：La Brisa在数以万计的美食餐厅之中如何脱瘾而出？](/zh-cn/blog/canggu-la-brisa-restaurant-guide/)
 
 下午则在库塔和水明漾进行最后的购物和逛街。
 
@@ -127,14 +128,14 @@ Amarin Seminyak
 以下是几个巴厘岛必吃必去避雷的热门推荐：
 
 1. **Natys美式餐厅**：这里的海鲜拼盘和红酒炖牛肉绝对不能错过！近日在许多地方都有分店，品质有保证。
-2. **南湾水上活动**：特别推荐潜水新手参加海底漫步活动。虽然是人造景点，但绝对是一次独特的体验。切记不要前往海龟岛，那里相当无聊且缺乏特色动物。另外，一定要善于砍价，可以享受6-8折的优惠。  
+2. **南湾水上活动**：特别推荐潜水新手参加海底漫步活动。虽然是人造景点，但绝对是一次独特的体验。切记不要前往海龟岛，那里相当无聊且缺乏特色动物。另外，一定要善于杀价，可以享受6-8折的优惠。  
    **线上预订避免被骗：**  
    [预约南湾水上活动（多种组合）](https://affiliate.klook.com/redirect?aid=116349&aff_adid=804752&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F71411-tanjung-benoa-watersports-bali-bintang-dive-watersport-trip%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dee5cfca3a7)  
    [预约南湾香蕉船组合](https://affiliate.klook.com/redirect?aid=116349&aff_adid=804752&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F9106-banana-boat-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D461f80f005)
 3. **乌鲁瓦图的岩壁公路**：这里景色迷人，非常适合拍照留念。建议早上前往，人流相对较少。
 4. **乌鲁瓦图庙、海神庙、神鹰广场**：这几个地方都值得一游。乌鲁瓦图庙和海神庙景色优美，拍照效果绝佳。至于神鹰广场，如果预算充足，建议搭乘接驳车前往雕像区，避免中暑。
 5. **乌布秋千**：这里有各种娱乐设施，包括溜索和天空自行车等。另外，附近还有一家超好吃的猪肋排炒面餐厅，但地点稍微隐秘，建议请我的包车司机带路。
-6. **La Brisa**：如果要进到最里面的酒吧消费，记得不要带水下车，餐厅会要求水要全部倒掉。
+6. **La Brisa**：如果要进到最里面的酒吧消费，记得不要带水下車，餐厅会要求水要全部倒掉。
 7. **Beachwalk Residence**：如果家庭出游，建议考虑住宿在[Beachwalk Residence](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=25918345) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-78158227/hai-tan-man-bu-gong-yu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/Smp4FEqy)。这里提供家庭式整层公寓房型，步行即可抵达购物商场，距离海滩也相当近，整体性价比非常高。
 8. **春节期间蛮塞车的**，车程都比司机原先用Google地图计算的预计时间多30分钟至1个半小时。尤其是到乌布距离比较远，抵达的时间更是跟预计的时间差更多！另外皇宫附近路比较小条，因此塞车情况非常严重。
 9. **雨季的应变**：因为每年农历春节期间都还算巴厘岛雨季的高峰，怕会碰到下雨的朋友这一篇收藏起来：[巴厘岛雨季：旅游巴厘岛碰到下雨天怎么办？巴厘岛下雨天的60个备案攻略](/zh-cn/blog/2026-bali-indoor-activities/)
@@ -142,7 +143,7 @@ Amarin Seminyak
 > 编按：建议农历新年要去巴厘岛的朋友参阅：
 
 - [农历新年巴厘岛家庭旅游攻略：机票、签证、交通、景点全攻略](/zh-cn/blog/2026-bali-lunar-new-year-guide/)
-- [【不塞车的巴厘岛自由行攻略】如何避开巴厘岛的混乱交通，享有悠闲的假期？](/zh-cn/blog/bali-traffic-free-travel-tips/)
+- [【不堵车的巴厘岛自由行攻略】如何避开巴厘岛的混乱交通，享受悠闲假期？](/zh-cn/blog/bali-traffic-free-travel-tips/)
 
 ## 包车司机
 
@@ -150,7 +151,7 @@ Amarin Seminyak
 
 小钟不仅中英文沟通无障碍，而且非常愿意聆听客人的需求，提供合适的建议和安排。他会根据客人的喜好和预算，提供不同的景点选择和路线安排，以确保客人能够有一个愉快而充实的旅程。
 
-除此之外，小钟之前是摄影师，对于拍照和录像有着丰富的经验和技巧。在旅途中，他不仅是一位专业的导游，还能够帮助客人拍摄美丽的照片和录制珍贵的影片。
+除此之外，小钟之前是摄影师，对于拍照和录像有着丰富的经验和技巧。在旅途中，他不仅是一位专业的导游，还能够帮助客人拍摄美丽的照片和录制珍贵的视频。
 
 如果您正在计划前往巴厘岛旅行，我强烈推荐您联系小钟Pacung Bali作为您的导游兼司机。他的联系方式在[这里](/zh-cn/blog/bali-private-car-drivers-guide/)。他的专业服务和丰富经验将为您的旅程增添许多美好的回忆！
 

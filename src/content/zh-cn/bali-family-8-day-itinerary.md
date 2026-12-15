@@ -3,7 +3,8 @@ slug: bali-family-8-day-itinerary
 title: 【巴厘岛亲子8日游攻略游记分享】八天玩遍大半个巴厘岛
 description: 巴厘岛亲子八天七夜游记，玩遍金巴兰、乌鲁瓦图、蓝梦岛、沙努尔、乌布、巴杜尔日出、海神庙、水明漾...
 pubDate: 2025-11-10T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+updatedDate: 2026-12-15T00:00:00.000Z
+contentUpdatedAt: '2026-12-15T22:25:03+08:00'
 category:
   - 家庭親子
   - 遊記分享
@@ -20,7 +21,7 @@ update: 2026/05/22
 heroImage: 'https://images.gobaligo.id/vocus/vocus_92c1c3c6353fec567c863e536302c897.jpg'
 originalUrl: 'https://vocus.cc/article/66551cfefd897800011f9d5e'
 lang: zh-cn
-_srcHash: c9575cb555bb563e84934c2b41d6613c
+_srcHash: 37ac284b062ad1b74faa7d20eebde31a
 ---
 脸书社团团友 [Mei Chen](https://www.facebook.com/mei.co.nz/) 跟家人的巴厘岛八天七夜游记，特此提供给我们编辑/转载：
 
@@ -42,13 +43,13 @@ _srcHash: c9575cb555bb563e84934c2b41d6613c
 
 ### 签证
 
-我们选择了落地签证，使用刷卡支付需额外多付2%的手续费。原本考虑办理电子签证，但需填写大量资料，且出发前看到有人因填写TAIWAN而被罚款，担心填错所以决定直接办理落地签。巴厘岛的落地签证办理过程相对简便，现场有很多排队柜台，每排约有五人。我们很幸运，大概等了十来分钟就完成了签证手续。不过，取行李的时候运气就没那么好了，我们等了将近两个小时才拿到行李，结果错过了在金巴兰观赏夕阳的机会。
+我们选择了落地签证，使用刷卡支付需额外多付2%的手续费。原本考虑办理电子签证，但需填写大量资料，且出发前看到有人因填写TAIWAN而被罚款，担心填错所以决定直接办理落地签证。巴厘岛的落地签证办理过程相对简便，现场有很多排队柜台，每排约有五人。我们很幸运，大概等了十来分钟就完成了签证手续。不过，取行李的时候运气就没那么好了，我们等了将近两个小时才拿到行李，结果错过了在金巴兰观赏夕阳的机会。
 
 > [1分钟搞懂最新流程：下飞机→过海关→领行李全攻略](/zh-cn/blog/bali-all-indonesia-arrival-guide/)
 
 ### 网卡
 
-我们提前在虾皮上选择了评价最高的卖家，购买了两张XL电信的网卡。但据说XL电信的信号普遍不好，所以我们决定在当地再保留部分预算购买其他网卡。结果发现XL电信的信号果然非常差，几乎无法使用网络。后来我们在当地购买了Telkomsel的网卡，24GB约12美元，这才获得稳定的网络连接。
+我们提前在虾皮上选择了评价最高的卖家，购买了两张XL电信的网卡。但据说XL电信的信号普遍不好，所以我们决定在当地再保留部分预算购买其他网卡。结果发现XL电信的信号果然非常差，几乎无法使用网络。后来我们在当地购买了Telkomsel的网卡，24GB约360新台币，这才获得稳定的网络连接。
 
 ### 换汇
 
@@ -58,7 +59,7 @@ _srcHash: c9575cb555bb563e84934c2b41d6613c
 
 ### 机场至金巴兰酒店
 
-我们使用Grab叫了两辆车，等候时间大约20分钟。当场搜索价格发现Grab比Gojek便宜，也比事先在Klook订的机场接送便宜（海狮车型约23美元）。考虑到落地签可能会延误时间，因此选择现场叫车。Grab两辆车的费用大约是13美元，但需要现场等车，自行斟酌。相比之下，机场接机如果选择包车是最贵的选项，因为司机只跑一趟还要租车，并且不能接其他行程，除非当天还有其他地点需要前往，否则不推荐包车。
+我们使用Grab叫了两台车，等候时间大约20分钟。当场搜索价格发现Grab比Gojek便宜，也比事先在Klook订的机场接送便宜（海狮车型约23美元）。考虑到落地签可能会延误时间，因此选择现场叫车。Grab两台车的费用大约是13美元，但需要现场等车，自行斟酌。相比之下，机场接机如果选择包车是最贵的选择，因为司机只载一趟还要租车，并且不能接其他行程，除非当天还有其他地点需要前往，否则不推荐包车。
 
 ### 行程
 
@@ -72,7 +73,7 @@ _srcHash: c9575cb555bb563e84934c2b41d6613c
 
 ### FOX Hotel Jimbaran Beach 酒店
 
-到达后，我们直接前往FOX Hotel Jimbaran Beach酒店放置行李，这家酒店距离金巴兰沙滩很近，步行即可到达。酒店顶楼有无边泳池，还有儿童戏水区，环境非常适合家庭旅游。
+到达后，我们直接前往FOX Hotel Jimbaran Beach酒店放置行李，这家酒店距离金巴兰沙滩很近，步行即可到达。酒店顶楼有无边际泳池，还有儿童戏水区，环境非常适合家庭旅游。
 
 ### 金巴兰沙滩
 
@@ -80,7 +81,7 @@ _srcHash: c9575cb555bb563e84934c2b41d6613c
 
 ### 晚餐 - Lia Cafe
 
-晚餐我们选择了Lia Cafe，这里需要另收10%的服务费，也可以刷卡支付。等餐的时候，有一组当地歌手会根据你的国籍唱不同的歌，但他们强迫要求小费，给得太少他们会表现得不高兴，这点让我们的用餐体验有些不愉快。（编按：不是属于餐厅的乐队。一般乐队献唱，你们一行人给个50,000印尼盾的小费就皆大欢喜了！）
+晚餐我们选择了Lia Cafe，这里需要另收10%的服务费，也可以刷卡支付。等餐的时候，有一团当地歌手会根据你的国籍唱不同的歌，但他们强迫要求小费，给得太少他们会表现得不高兴，这点让我们的用餐体验有些不愉快。（编按：不是属于餐厅的乐队。一般乐队献唱，你们一行人给个50,000印尼盾的小费就皆大欢喜了！）
 
 > 延伸阅读：[巴厘岛金巴兰20家海鲜餐厅推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
 
@@ -92,7 +93,7 @@ _srcHash: c9575cb555bb563e84934c2b41d6613c
 
 ### Coco Supermarket Jimbaran
 
-晚餐后，我们去了附近的Coco Supermarket Jimbaran，购买了一些零食和水果。在去超市的路上，看到很多卖网卡的店家，我们找了一间最便宜的店买了网卡，还顺便在一家换汇所换了一点钱。
+晚餐后，我们去了附近的Coco Supermarket Jimbaran，购买了一些零食和水果。去超市的路上，看到很多卖网卡的店家，我们找了一间最便宜的店买了网卡，还顺便在一家换汇所换了一点钱。
 
 ### 住宿 - FOX Hotel Jimbaran Beach
 
@@ -105,7 +106,7 @@ _srcHash: c9575cb555bb563e84934c2b41d6613c
 ![住宿 - FOX Hotel Jimbaran Beach](https://images.gobaligo.id/images/2026-04/1776002659835-mixcollage-28-may-2024-09-07-am-8761.jpg)
 ![住宿 - FOX Hotel Jimbaran Beach](https://images.gobaligo.id/images/2026-04/1776002660296-206614677.jpeg)
 ![住宿 - FOX Hotel Jimbaran Beach](https://images.gobaligo.id/images/2026-04/1776002660718-231354323.jpeg)
-![住宿 - FOX Hotel Jimbaran Beach](https://images.gobaligo.id/images/2026-04/1776002661166-231354923.jpeg)”,“▶[FOX Hotel Jimbaran Beach订房链接](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=3121957) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-6371074/fox-hotel-jimbaran-beach-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)”,“## 5月19日 星期日 DAY 2 乌鲁瓦图之旅”,“### 早餐 - Bull's Coffee Jimbaran”,“我们的第一站是Bull's Coffee Jimbaran，想吃他们著名的牛油果三明治，但不巧当天没有供应。这家咖啡厅可以刷卡支付，环境舒适，很适合开始一天的行程。”,“### 早餐 - Warung Nasi Ayam Ibu Oki”,“之后，我们去吃了另一顿早餐——巴厘岛的鸡饭，在Warung Nasi Ayam Ibu Oki。这里的鸡饭美味又地道，给我们留下了深刻的印象。”,“Mei Chen提供，左至右：Pantai Batu Barak/Pandawa Beach/Oneeighty”,“### Pantai Batu Barak”,“早餐后，我们来到Pantai Batu Barak，这是一个拍照的好地方。这里的自然风光非常美丽，适合拍照打卡。”]}  
+![住宿 - FOX Hotel Jimbaran Beach](https://images.gobaligo.id/images/2026-04/1776002661166-231354923.jpeg)
 
 ▶[FOX Hotel Jimbaran Beach订房链接](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=3121957) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-6371074/fox-hotel-jimbaran-beach-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
 
@@ -115,23 +116,23 @@ _srcHash: c9575cb555bb563e84934c2b41d6613c
 
 ### 早餐 - Bull's Coffee Jimbaran
 
-我们的第一站是Bull's Coffee Jimbaran，想吃他们著名的牛油果三明治，但不巧当天没有供应。这家咖啡馆可以刷卡支付，环境舒适，很适合开始一天的行程。
+我们的第一站是Bull's Coffee Jimbaran，想吃他们著名的牛油果三明治，但不巧当天没有供应。这家咖啡厅可以刷卡支付，环境舒适，很适合开始一天的行程。
 
 ### 早餐 - Warung Nasi Ayam Ibu Oki
 
-之后，我们又去吃了另一顿早餐——巴厘岛的鸡饭，在Warung Nasi Ayam Ibu Oki。这里的鸡饭美味又地道，给我们留下了深刻的印象。
+之后，我们去吃了另一顿早餐——巴厘岛的鸡饭，在Warung Nasi Ayam Ibu Oki。这里的鸡饭美味又地道，给我们留下了深刻的印象。
 
 ![Mei Chen提供，左至右：Pantai Batu Barak/Pandawa Beach/Oneeighty](https://images.gobaligo.id/vocus/vocus_80fde13911e7805a8faa34c5e34bfc1d.jpg)
 
-Mei Chen提供，从左至右：Pantai Batu Barak/Pandawa Beach/Oneeighty
+Mei Chen提供，左至右：Pantai Batu Barak/Pandawa Beach/Oneeighty
 
-### 巴图巴拉克海滩
+### Pantai Batu Barak
 
 早餐后，我们来到Pantai Batu Barak，这是一个拍照的好地方。这里的自然风光非常美丽，适合拍照打卡。
 
-### Pandawa海滩
+### Pandawa Beach
 
-接着，我们前往Pandawa海滩。虽然这里的海滩没有特别美，但可以体验划独木舟的乐趣，增添了不少趣味。
+接着，我们前往Pandawa Beach。虽然这里的海滩没有特别美，但可以体验划独木舟的乐趣，增添了不少趣味。
 
 ### One Eighty Bali 悬崖酒吧
 
@@ -141,9 +142,9 @@ Mei Chen提供，从左至右：Pantai Batu Barak/Pandawa Beach/Oneeighty
 
 ### 乌鲁瓦图庙/火舞表演
 
-![Mei Chen提供：乌鲁瓦图庙和卡洽火舞表演](https://images.gobaligo.id/vocus/vocus_9fa7169092dff9f357a2a5ebfed8f6d6.jpg)
+![Mei Chen提供：烏魯瓦圖廟和卡洽火舞表演](https://images.gobaligo.id/vocus/vocus_9fa7169092dff9f357a2a5ebfed8f6d6.jpg)
 
-Mei Chen提供：乌鲁瓦图庙和卡恰火舞表演
+Mei Chen提供：乌鲁瓦图庙和卡洽火舞表演
 
 下午，我们前往乌鲁瓦图庙观看夕阳和火舞表演。建议先在Klook或KKday购买门票，否则现场排队不一定能看到六点的表演。这里的猴子非常活跃，要特别小心自己的帽子和眼镜，防止被猴子抢走。
 
@@ -155,7 +156,7 @@ Mei Chen提供：乌鲁瓦图庙和卡恰火舞表演
 
 **乌鲁瓦图VW敞篷车观光之旅**
 
-![编辑推荐](https://images.gobaligo.id/images/2026-04/1775996096488-vw.jpeg)
+![編輯推薦](https://images.gobaligo.id/images/2026-04/1775996096488-vw.jpeg)
 
 乘坐VW敞篷车游览南巴厘岛！途中停留Padang-Padang和Pandawa海滩，欣赏美景，抵达乌鲁瓦图寺观赏日落，享受金巴兰海鲜晚餐。套餐含接送、司机及燃料，无后顾之忧，尽情沉浸在巴厘岛的美好中！
 
@@ -181,7 +182,7 @@ Mei Chen提供：乌鲁瓦图庙和卡恰火舞表演
 
 ![住宿 - Prime Plaza Hotel Sanur](https://images.gobaligo.id/images/2026-04/1775996239850-60089430.jpeg)
 
-晚上，我们入住Prime Plaza Hotel Sanur - Bali。这家酒店非常适合隔天要跳岛的人，步行几分钟就可以抵达沙努尔的新港口。泳池设有儿童戏水区，适合带孩子的家庭。不过，我们退房时把泳圈遗留在房间，三个小时后询问时被告知没看到，这点让我们有些失望，酒店在这方面的服务有待改进。
+晚上，我们入住Prime Plaza Hotel Sanur - Bali。这家酒店非常适合隔天要跳岛的人，步行几分钟就可以抵达Sanur的新港口。泳池设有儿童戏水区，适合带孩子的家庭。不过，我们退房时把泳圈遗留在房间，三个小时后询问时被告知没看到，这点让我们有些失望，酒店在这方面的服务有待改进。
 
 > ▶[Prime Plaza Hotel Sanur订房链接](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1251) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-840723/prime-plaza-hotel-sanur-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/KPN8NJqU)
 
@@ -195,11 +196,11 @@ Mei Chen提供：乌鲁瓦图庙和卡恰火舞表演
 
 我们今天分成两组行动：
 
-![Mei Chen提供：蓝梦岛浮潜](https://images.gobaligo.id/vocus/vocus_38be435f57f96f8f4e2f2e0915a6c236.jpg)
+![Mei Chen提供：藍夢島浮潛](https://images.gobaligo.id/vocus/vocus_38be435f57f96f8f4e2f2e0915a6c236.jpg)
 
 Mei Chen提供：蓝梦岛浮潜
 
-1. **蓝梦岛跳岛浮潜**第一组前往蓝梦岛跳岛浮潜，早上步行至港口，浮潜时间是08:45至15:15。我们在KKday预约了这个行程，因为价格比Klook便宜，且5月的周年庆有优惠券，还有免费的拍摄照片和视频。
+1. **蓝梦岛跳岛浮潜**第一组前往蓝梦岛跳岛浮潜，早上步行至港口，浮潜时间是08:45至15:15。我们在KKday预约了这个行程，因为价格比Klook便宜，且5月的周年庆有折价券，还有免费的拍摄照片和视频。
 2. **酒店休息**不参加浮潜的第二组人则在酒店休息，享受懒觉和玩水的乐趣。中午十二点退房后，他们寄存行李，然后前往沙努尔沙滩散步。
 
 ▶[订购KKday的蓝梦岛行程](https://www.kkday.com/zh-tw/product/productlist?page=1&keyword=%E8%97%8D%E5%A4%A2%E5%B3%B6&sort=prec&cid=25072)
@@ -236,13 +237,13 @@ https://youtu.be/SpcgZ4iK7qs
 
 ![住宿 - RV Hotel Kutus Kutus](https://images.gobaligo.id/images/2026-04/1775996483008-478166879.jpeg)
 
-今晚我们入住乌布的RV Hotel Kutus Kutus，每间房价约13美金，不包含早餐，因为加早餐的费用比住宿费还贵，这让我们忍俊不禁。房间很新，顶楼有无边际泳池，还有儿童戏水区。唯一的缺点是房间隔音不好，但以这个价格来说，还是非常划算。浅眠的人可能需要注意这一点。
+今晚我们入住乌布的RV Hotel Kutus Kutus，每间房价约13美元，不包含早餐，因为加早餐的费用比住宿费还贵，这让我们忍俊不禁。房间很新，顶楼有无边际泳池，还有儿童戏水区。唯一的缺点是房间隔音不好，但以这个价格来说，还是非常划算。浅眠的人可能需要注意这一点。
 
 > ▶[RV Hotel Kutus Kutus订房链接](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=45418503)
 
 ### 晚餐 - Pasar Senggol Gianyar夜市
 
-晚上，我们前往Pasar Senggol Gianyar夜市，这是当地人常去的夜市，规模相当大，非常有趣。我们搭乘六人座的Gojek前往，费用约1美金。在夜市里，我们品尝了各种当地美食，体验了真正的「巴厘岛夜生活」。
+晚上，我们前往Pasar Senggol Gianyar夜市，这是当地人常去的夜市，规模相当大，非常有趣。我们搭乘六人座的Gojek前往，费用约1美元。在夜市里，我们品尝了各种当地美食，体验了真正的「巴厘岛夜生活」。
 
 小杰去过另一个巴厘岛最大的夜市：
 
@@ -250,7 +251,7 @@ https://youtu.be/FphhiUzB7gM
 
 ## 5月21日 星期二 DAY 4 探索乌布
 
-![Mei Chen提供。由左至右：Tegenungan瀑布/Penglipuran村/百沙基母庙](https://images.gobaligo.id/vocus/vocus_4592f154b99afdb70a8a7ec6ed72678d.jpg)
+![Mei Chen提供。由左至右：Tegenungan瀑布/Penglipuran村/百沙基母廟](https://images.gobaligo.id/vocus/vocus_4592f154b99afdb70a8a7ec6ed72678d.jpg)
 
 Mei Chen提供。由左至右：Tegenungan瀑布/Penglipuran村/百沙基母庙
 
@@ -272,11 +273,11 @@ https://youtube.com/shorts/sVxycGvyT9w
 
 ### 百沙基母庙
 
-我们参观了百沙基母庙，门票价格蛮贵的，要10美元（因为包含一定要的导游解说费用）。导游会在介绍完后要求小费，但实际上门票已经包含了导游的小费。在这里，我们还看到了各种贩卖山竹的摊位，价格相当便宜，外面超市卖的大约35k一公斤，这里的摊商看到我们不买，喊到10k一公斤！
+我们参观了百沙基母庙，门票价格蛮贵的，要10美元（因为包含一定要的导游解说费用）。导游会在介绍完后要求小费，但实际上门票已经含了导游的小费。在这里，我们还看到了各种贩卖山竹的摊位，价格相当便宜，外面超市卖的约35k一公斤，这里的摊商看到我们不买，喊到10k一公斤！
 
 ### 晚餐 - AKASA Specialty Coffee
 
-晚餐我们去了金塔玛尼的 AKASA Specialty Coffee，这是一家景观餐厅，食物价格相对来说还是比较平价的，而且可以刷卡支付。在这里，我们可以享受美食的同时，欣赏着美丽的景色。
+晚餐我们去了金塔玛尼的 AKASA Specialty Coffee，这是一家景观餐厅，食物价格相对来说还是挺平价的，而且可以刷卡支付。在这里，我们可以享受美食的同时，欣赏着美丽的景色。
 
 > [巴厘岛金塔玛尼13大景观火山咖啡厅/餐厅推荐 🌄☕](/zh-cn/blog/kintamani-volcano-cafes-restaurants/)
 
@@ -300,9 +301,9 @@ https://youtube.com/shorts/sVxycGvyT9w
 
 > ▶[Batur view Homestay订房链接](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=8927154)
 
-今晚我们住在Batur view Homestay，这里的房间阳台是山景第一排，景色超美。由于这是一间民宿，所以房间的设备相对基础，每间房价约 USD$32。如果你对酒店设备有较高的要求，可以考虑Oculus Bali，但据说那里的阳台景观没有这么漂亮，需要到楼顶才能看到。
+今晚我们住在Batur view Homestay，这里的房间阳台是山景第一排，景色超美。由于这是一间民宿，所以房间的设备相对基础，每间房价约32美元。如果你对酒店设备有较高的要求，可以考虑Oculus Bali，但据说那里的阳台景观没有这么漂亮，需要到楼顶才能看到。
 
-![Oculus Bali 的 view 也不错啊！](https://images.gobaligo.id/vocus/vocus_0ec49bc00a52aa3cae7c5b4bf4a9bb21.png)
+![Oculus Bali 的 view 也不錯啊！](https://images.gobaligo.id/vocus/vocus_0ec49bc00a52aa3cae7c5b4bf4a9bb21.png)
 
 Oculus Bali 的 view 也不错啊！
 
@@ -312,11 +313,11 @@ Oculus Bali 的 view 也不错啊！
 
 ### 巴杜尔火山日出
 
-![Mei Chen提供：民宿的云海](https://images.gobaligo.id/vocus/vocus_306755b27e346d34805e3a4972f5c538.jpg)
+![Mei Chen提供：民宿的雲海](https://images.gobaligo.id/vocus/vocus_306755b27e346d34805e3a4972f5c538.jpg)
 
 Mei Chen提供：民宿的云海
 
-我们一大早就在住宿的阳台欣赏巴杜尔火山，目睹了壮丽的日出和美丽的云海景观。这是整个行程中最推荐的景点之一，绝对值得一看。
+我们一大早在住宿的阳台欣赏巴杜尔火山，目睹了壮丽的日出和美丽的云海景观。这是整个行程中最推荐的景点之一，绝对值得一看。
 
 您也可以参加：
 
@@ -346,7 +347,7 @@ https://youtube.com/shorts/NEnIZjZnrTk
 
 ### 德哥拉朗梯田
 
-虽然对于中国人来说可能没有太大的惊喜，但作为文化遗产还是值得一去，我们特地前往拍了一些照片。
+虽然对于台湾人来说可能没有太大的惊喜，但作为文化遗产还是值得一去，我们特地前往拍了一些照片。
 
 [> [【巴厘岛梯田攻略】德格拉朗 vs. 贾提鲁维：门票、最佳季节与拍照位全解析（附行程建议）](/zh-cn/blog/bali-rice-terraces-comparison/)
 
@@ -362,9 +363,9 @@ https://youtube.com/shorts/NEnIZjZnrTk
 
 ▶[KKday 的 Tebasari Resto 套餐优惠](https://www.kkday.com/zh-tw/product/165113?qs=Tebasari%20Resto&cid=25072)
 
-### 酒店checkin玩水+下午茶
+### 酒店checkin玩水＋下午茶
 
-回到酒店后，我们进行了check-in，享受了酒店的设施，包括泳池和下午茶。我们入住了这次旅行中最超值的酒店之一，提供了许多免费的服务和设施，绝对值得推荐。
+回到酒店后，我们办理了入住，享受了酒店的设施，包括泳池和下午茶。我们入住了这次旅行中最超值的酒店之一，提供了许多免费的服务和设施，绝对值得推荐。
 
 ### 晚餐 - Warung Makan Bu Rus
 
@@ -381,7 +382,7 @@ https://youtube.com/shorts/NEnIZjZnrTk
 ![住宿 - Dwaraka The Royal Villas](https://images.gobaligo.id/images/2026-04/1776001207455-174101622.jpeg)
 ![住宿 - Dwaraka The Royal Villas](https://images.gobaligo.id/images/2026-04/1776001208052-54688182.jpeg)
 
-今晚我们入住Dwaraka The Royal Villas，这里的房价含早餐、下午茶、免费足部按摩、每小时一趟市区接送，房间内还有饼干、水果和免费饮料。这是一个非常超值的酒店，提供了各种设施和服务，好像就住在乌布的皇宫里！绝对是这趟旅行中最值得推荐的住宿地点。房价约两千出头，如果选择四人房两层villa含私人泳池则约USD$129。这里还有两个大众泳池，儿童戏水区和kids club，是个适合家庭的好选择。
+今晚我们入住Dwaraka The Royal Villas，这里的房价含早餐、下午茶、免费足部按摩、每小时一趟市区接送，房间内还有饼干、水果和免费饮料。这是一个非常超值的酒店，提供了各种设施和服务，好像就住在乌布的皇宫里！绝对是这趟旅行中最值得推荐的住宿地点。房价约两千出头，如果选择四人房两层villa含私人泳池则约USD$129。这里还有两个公共泳池，儿童戏水区和kids club，是个适合家庭的好选择。
 
 ▶[Dwaraka The Royal Villas订房链接](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1030641) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-3913616/dwaraka-the-royal-villas/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/48vW2DzN)
 
@@ -405,7 +406,7 @@ https://youtube.com/shorts/NEnIZjZnrTk
 
 ### 乌布传统市集、艺术市集
 
-我们逛了乌布的传统市集和艺术市集，这里的商品开价都超夸张，不过可以尝试杀价，有时候可以打到两三折。
+我们逛了乌布的传统市集和艺术市集，这里的商品开价都超夸张，不过可以尝试砍价，有时候可以打到两三折。
 
 https://youtube.com/shorts/Oh-RNfjhQhM
 
@@ -415,7 +416,7 @@ https://youtu.be/JtxZHtijEkE
 
 ### Yeh Pulu Spa
 
-下午我们去了Yeh Pulu Spa，选择了巴厘岛式按摩，90分钟约13美金，可以使用信用卡支付。虽然这里不是豪华的SPA，但评价还不错，而且就在市区附近，我们提前一天预订了按摩。
+下午我们去了Yeh Pulu Spa，选择了巴厘岛式按摩，90分钟约13美元，可以使用信用卡支付。虽然这里不是豪华的SPA，但评价还不错，而且就在市区附近，我们提前一天预订了按摩。
 
 **预约乌布的其他中价位SPA：**
 
@@ -429,7 +430,7 @@ https://youtu.be/JtxZHtijEkE
 
 **预约乌布五星级SPA：**
 
-* [Spa Experience](https://affiliate.klook.com/redirect?aid=116349&aff_adid=814458&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F104817-spa-experience-tanah-gajah-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D5d3c532587)at Tanah Gajah
+* [Spa Experience](https://affiliate.klook.com/redirect?aid=116349&aff_adid=814458&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F104817-spa-experience-tanah-gajah-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D5d3c532587) at Tanah Gajah
 * [Radha Spa](https://affiliate.klook.com/redirect?aid=116349&aff_adid=814458&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F95733-radha-spa-at-the-sankara-suites-villa-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D7714086322) at The Sankara Suites & Villas
 * [Serayu Spa](https://affiliate.klook.com/redirect?aid=116349&aff_adid=814458&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F94005-serayu-spa-at-the-kayon-jungle-resort-ubud%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D1996e8ee57) at The Kayon Jungle Resort
 * [Mekar Ubud Jungle Spa](https://affiliate.klook.com/redirect?aid=116349&aff_adid=814458&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F87616-mekar-ubud-jungle-spa-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D24dcb28ae7) Experience
@@ -448,7 +449,7 @@ https://youtu.be/JtxZHtijEkE
 
 今天的早餐在CLV Hotel享用，是以buffet形式供应的。这或许是这家饭店唯一还可以的地方了……
 
-![Mei Chen提供。左：布拉坦水神庙；右：海神庙](https://images.gobaligo.id/vocus/vocus_a81faba5c271d98cc3e68e89b483eb22.jpg)
+![Mei Chen提供。左：布拉坦水神廟；右：海神廟](https://images.gobaligo.id/vocus/vocus_a81faba5c271d98cc3e68e89b483eb22.jpg)
 
 Mei Chen提供。左：布拉坦水神庙；右：海神庙
 
@@ -458,7 +459,7 @@ Mei Chen提供。左：布拉坦水神庙；右：海神庙
 
 ### 路边吃榴莲
 
-途中我们在路边品尝了当地的榴莲，吃起来是那种不会觉得味道很重的类型，满顺口的。虽然价格不便宜（一颗三公斤约15美金），但是体验当地的美食也是一大乐趣。
+途中我们在路边品尝了当地的榴莲，吃起来是那种不会觉得味道很重的类型，满顺口的。虽然价格不便宜（一颗三公斤约USD$15），但是体验当地的美食也是一大乐趣。
 
 > [🥥巴厘岛榴莲产季全攻略｜什么时候最香、最便宜？](/zh-cn/blog/2026-04-07-065104/)
 
@@ -478,7 +479,7 @@ Mei Chen提供。左：布拉坦水神庙；右：海神庙
 
 ### Potato Head Suites & Studios
 
-晚上我们入住了Potato Head Suites & Studios，这是全世界排名第四十的酒店，我们特地选择来体验一下。房间的大小和高级酒店相比稍嫌小了一些，但是可能是因为酒店都是用环保材质打造的，这也是它得名的原因之一吧。入住时赠送了保温瓶，退房时送了手链。这个酒店更适合年轻人，喜欢去club享受热闹气氛的人，因为附近就有著名的Potato Head Beach Club。如果是家庭旅行，也许可以考虑其他选择，不过这里有无边泳池和小孩戏水区，对一些家庭来说也是不错的选择。
+晚上我们入住了Potato Head Suites & Studios，这是全世界排名第四十的酒店，我们特地选择来体验一下。房间的大小和高档酒店相比稍嫌小了一些，但是可能是因为酒店都是用环保材质打造的，这也是它得名的原因之一吧。入住时赠送了保温瓶，退房时送了手链。这个酒店更适合年轻人，喜欢去club享受热闹气氛的人，因为附近就有著名的Potato Head Beach Club。如果是家庭旅行，也许可以考虑其他选择，不过这里有无边泳池和小孩戏水区，对一些家庭来说也是不错的选择。
 
 ![Potato Head Suites & Studios](https://images.gobaligo.id/images/2026-04/1776001753497-387638706.jpeg)
 ![Potato Head Suites & Studios](https://images.gobaligo.id/images/2026-04/1776001753970-471283622.jpeg)
@@ -511,7 +512,7 @@ Mei Chen提供
 
 离开巴厘岛的最后一天，我们选择搭乘Grab前往机场。我们叫了两台车，每台等待时间约为10分钟。下午12点半左右出发，大约1点40分左右到达机场，路上交通不算太拥挤，两台车的总费用还不到13美元。相比之下，Klook的价格与包车前往金巴兰的价格相当。
 
-![Mei Chen提供，水明漾沙滩的父子俩](https://images.gobaligo.id/vocus/vocus_d85b6fe42e11ab0550715b7817cd1e94.jpg)
+![Mei Chen提供，水明漾沙灘的父子倆](https://images.gobaligo.id/vocus/vocus_d85b6fe42e11ab0550715b7817cd1e94.jpg)
 
 Mei Chen提供，水明漾沙滩的父子俩
 
@@ -523,23 +524,23 @@ Mei Chen提供，水明漾沙滩的父子俩
 
 ## 行程后记与心得
 
-此次行程主要依大人为主，但每天还是有安排给小孩和大人玩水的时间。我们没有选择入住高级的villa或度假村，因为行程安排得很紧凑，没时间好好享受，所以就不多花钱啦！我们主要选择的是评价好、性价比高的饭店入住。
+此次行程主要依大人为主，但每天还是有安排给小孩和大人玩水的时间。我们没有选择入住高级的villa或度假村，因为行程安排得很紧凑，没时间好好享受，所以就不多花钱啦！我们主要选择的是评价好、性价比高的酒店入住。
 
 如果对寺庙不是特别感兴趣，可以考虑删减一些相关行程，这样就会有更多的时间去享受按摩、玩水和逛街的乐趣。不过，我们这次是抱着可能一生只来一次的心态，硬是把所有知名景点都安排得满满的，整体而言是一次非常丰富而难忘的旅程。😆
 
-**同行家人感受**：巴厘岛的交通真的非常壅塞，虽然这次几乎把所有知名景点都游览了一遍，但行程不能排得太紧密。此次行程除了住到「鬼屋」以外，其他安排都还不错。未来可以考虑删减一些寺庙的行程，改为更放松的活动。至于购物的部分，感觉开价过高再让人杀价的体验并不太好。
+**同行家人感受**：巴厘岛的交通真的非常拥堵，虽然这次几乎把所有知名景点都游览了一遍，但行程不能排得太紧密。此次行程除了住到「鬼屋」以外，其他安排都还不错。未来可以考虑删减一些寺庙的行程，改为更放松的活动。至于购物的部分，感觉开价过高再让人砍价的体验并不太好。
 
 **是否再访巴厘岛**：巴厘岛的沙滩虽然美，但相比其他海岛的沙滩还是略逊一筹。不过，巴厘岛独具一格的人文风景还是非常值得一游！然而，世界这么大，我们想去探索世界各个角落，或许不会再访巴厘岛，但是巴厘岛的回忆将永远留在我们心中。
 
 最后补上一张我们去过的景点地图：
 
-![Mei Chen 提供的景点地图](https://images.gobaligo.id/vocus/vocus_99c54e60fb93d0e6a3dc9b989881ed30.jpg)
+![Mei Chen 提供的景點地圖](https://images.gobaligo.id/vocus/vocus_99c54e60fb93d0e6a3dc9b989881ed30.jpg)
 
 {{block:親子}}
 
 本篇改编自「[Go Bali Go 巴厘岛旅游](https://www.facebook.com/groups/baligo/)」脸书社团分享文，原文链接在[这里](https://www.facebook.com/groups/baligo/permalink/1548615585685681/)
 
-您觉得 Mei Chen 他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程哦！
+您觉得 Mei Chen 他们的行程很精彩吗？赶快安排属于你的巴厘岛自由行吧！也欢迎大家到社团投稿您的行程喔！
 
 {{block:遊記}}
 
