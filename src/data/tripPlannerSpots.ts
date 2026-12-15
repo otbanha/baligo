@@ -65,6 +65,8 @@ export interface Spot {
   closeTime?: string;
   /** 雨天備案：勾了會列在住這區那幾天的「雨天備案」（後台 Atlas → 附近景點） */
   rainy?: boolean;
+  /** 用餐：勾了當成一餐（午餐／晚餐的參考），後台 Atlas → 附近景點可勾；沒設定時由 id 判斷 */
+  meal?: boolean;
   /** 站內深入攻略連結（部分為 YouTube / Klook 外連） */
   blogUrl?: string;
   /** Klook 搜尋關鍵字（預留欄位，目前多為空） */
