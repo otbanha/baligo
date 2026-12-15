@@ -209,7 +209,9 @@ const isSouvenirName = (name: string) => name.includes('伴手禮');
 
 /** 本身就是一餐的景點（排了就不再另外排晚餐） */
 const MEAL_SPOTS = new Set(['cg_labrisa', 'se_sunset', 'ji_hightea', 'se_sugarsand']);
-const isMeal = (s: Spot) => MEAL_SPOTS.has(s.id) || /food|eatstreet|buffet|lobster|seafood|kidsrest/.test(s.id);
+const isMeal = (s: Spot) => s.meal ?? (MEAL_SPOTS.has(s.id) || /food|eatstreet|buffet|lobster|seafood|kidsrest/.test(s.id));
+/** 給後台頁面：這個景點目前算不算「用餐」 */
+export const isMealSpot = isMeal;
 const isSpa = (s: Spot) => /spa/.test(s.id);
 /** 多個大區都有的同類 SPA，只當補位，不要每天都排 */
 const GENERIC_SPA = new Set(['k_spa', 'se_spa', 'cg_spa', 'ji_spa', 'ul_spa', 'nd_spa', 'sa_spa']);
@@ -1335,7 +1337,7 @@ export function placeSpot(day: PlannedDay, near: NearbySpot, allDays: PlannedDay
   // 原本就不在時段內的景點不算；新加的景點不能把別的景點擠出它們的時段
   const outOfSlot = (items: TimelineItem[]) => new Set(items.filter((i) => i.kind === 'spot' && i.spotId && spotById[i.spotId] && !fitsSlot(spotById[i.spotId], i.start)).map((i) => i.spotId!));
   const before = outOfSlot(retimeDay(day, allDays, input).items);
-  let best: { day: PlannedDay; alerts: number; dist: number } | null = null;
+  let best: { day: PlannedDay; alerts: number; dist: number; start: number } | null = null;
   for (const pos of positions) {
     const items = [...base];
     items.splice(pos, 0, item);
@@ -1347,9 +1349,16 @@ export function placeSpot(day: PlannedDay, near: NearbySpot, allDays: PlannedDay
     if ([...outOfSlot(r.items)].some((id) => id !== near.spot.id && !before.has(id))) continue;
     const alerts = r.alerts.filter((a) => a.level !== 'info').length;
     const dist = Math.abs(pos - firstIdx);
-    if (!best || alerts < best.alerts || (alerts === best.alerts && dist < best.dist)) best = { day: cand, alerts, dist };
+    if (!best || alerts < best.alerts || (alerts === best.alerts && dist < best.dist)) best = { day: cand, alerts, dist, start: placed.start };
   }
-  return best?.day ?? null;
+  if (!best) return null;
+  // 勾了「用餐」的景點本身就是一餐：拿掉同時段那一格泛用的「午餐／晚餐」，不會一天吃兩次
+  if (isMeal(near.spot)) {
+    const title = best.start < hm(15, 30) ? '午餐' : '晚餐';
+    const at = best.day.items.findIndex((i) => i.kind === 'meal' && i.title === title);
+    if (at >= 0) return { ...best.day, items: best.day.items.filter((_, k) => k !== at) };
+  }
+  return best.day;
 }
 
 /** 「沙灘騎馬只適合下午、夕陽」這類說明 */
@@ -1374,6 +1383,7 @@ export interface ExtraSpot {
   openTime?: string;
   closeTime?: string;
   rainy?: boolean;
+  meal?: boolean;
   enabled?: boolean;
   /** 後台手動填的車程：離各區地標幾分鐘（key 是地標小區 id） */
   drive?: Record<string, number>;
@@ -1396,6 +1406,7 @@ export interface SpotOverride {
   openTime?: string;
   closeTime?: string;
   rainy?: boolean;
+  meal?: boolean;
   drive?: Record<string, number>;
 }
 
@@ -1419,6 +1430,8 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
     s.openTime = o.openTime || undefined;
     s.closeTime = o.closeTime || undefined;
     s.rainy = !!o.rainy || undefined;
+    // 內建景點：後台有明確勾或不勾就照後台；沒存過 meal 欄位就維持內建判斷
+    if (typeof o.meal === 'boolean') s.meal = o.meal;
   }
   for (const x of data.spots ?? []) {
     if (x.enabled !== false && x.name && isSouvenirName(x.name)) {
@@ -1439,6 +1452,7 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
       blogUrl: x.blogUrl || undefined, notes: x.notes || undefined,
       openTime: x.openTime || undefined, closeTime: x.closeTime || undefined,
       rainy: !!x.rainy || undefined,
+      meal: x.meal === true || undefined,
     };
     tripPlannerSpots.push(spot);
     spotById[spot.id] = spot;
