@@ -13,6 +13,19 @@ const privatePosts = (await getCollection('blog'))
   .filter(p => p.data.private === true)
   .sort((a, b) => getPublishTime(b) - getPublishTime(a));
 
+const nowMs = Date.now();
+const scheduledPosts = (await getCollection('blog'))
+  .filter(p => p.data.private !== true && p.data.pubDate && getPublishTime(p) > nowMs)
+  .sort((a, b) => getPublishTime(a) - getPublishTime(b));
+
+const scheduledPostsJson = JSON.stringify(scheduledPosts.map(p => ({
+  id: p.id,
+  title: p.data.title,
+  pubDate: new Date(p.data.pubDate).toISOString().split('T')[0],
+  category: Array.isArray(p.data.category) ? p.data.category[0] : (p.data.category || '未分類'),
+  url: `/blog/${p.id}/`,
+})));
+
 const privatePostsJson = JSON.stringify(privatePosts.map(p => ({
   id: p.id,
   title: p.data.title,
@@ -196,6 +209,14 @@ const privatePostsJson = JSON.stringify(privatePosts.map(p => ({
     .private-copy.copied { border-color: #48bb78; color: #48bb78; }
     .private-empty { color: #4a5d72; font-size: 0.9rem; text-align: center; padding: 3rem 0; }
 
+    .sched-dash {
+      background: rgba(197,160,89,.06); border: 1px solid rgba(197,160,89,0.25);
+      border-radius: 12px; padding: 1rem 1.1rem; margin-bottom: 1.8rem;
+    }
+    .sched-cats { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .9rem; }
+    .sched-cats .private-cat { margin-top: 0; font-size: .74rem; padding: .25em .7em; }
+    .sched-cats b { color: #F5E6D3; margin-left: .3em; }
+
     /* ── Mobile ───────────────────────────────────────────────────── */
     @media (max-width: 640px) {
       /* Tab bar: smaller height, icon-only labels */
@@ -251,7 +272,7 @@ const privatePostsJson = JSON.stringify(privatePosts.map(p => ({
     <button class="tab"        data-tab="videos">   <span class="icon">🎬</span><span class="tab-label"> 視頻</span></button>
     <button class="tab"        data-tab="triplinks"><span class="icon">🗺️</span><span class="tab-label"> 行程規劃</span></button>
     <button class="tab"        data-tab="tripspots"><span class="icon">📍</span><span class="tab-label"> 附近景點</span></button>
-    <button class="tab"        data-tab="private"> <span class="icon">🔒</span><span class="tab-label"> 私密</span></button>
+    <button class="tab"        data-tab="private"> <span class="icon">🔒</span><span class="tab-label"> TBA</span></button>
     <button class="tab"        data-tab="comments"><span class="icon">💬</span><span class="tab-label"> 留言</span></button>
   </nav>
 
@@ -301,6 +322,14 @@ const privatePostsJson = JSON.stringify(privatePosts.map(p => ({
     <!-- 🔒 私密文章 -->
     <div class="panel" id="panel-private">
       <div class="private-panel">
+        <div class="sched-dash">
+          <div class="private-header">
+            <h2>🗓️ 已排程・尚未發布</h2>
+            <span class="private-count" id="sched-count">0 篇</span>
+          </div>
+          <div class="sched-cats" id="sched-cats"></div>
+          <div class="private-list" id="sched-list"></div>
+        </div>
         <div class="private-header">
           <h2>🔒 私密文章</h2>
           <span class="private-count" id="private-count">0 篇</span>
@@ -325,7 +354,7 @@ const privatePostsJson = JSON.stringify(privatePosts.map(p => ({
   </div><!-- /content -->
 </div><!-- /shell -->
 
-<script is:inline define:vars={{ privatePostsJson }}>
+<script is:inline define:vars={{ privatePostsJson, scheduledPostsJson }}>
   var TAB_URLS = {
     index:     '/index-all/',
     upload:    '/admin/upload/',
@@ -338,6 +367,32 @@ const privatePostsJson = JSON.stringify(privatePosts.map(p => ({
   };
 
   var privatePosts = JSON.parse(privatePostsJson);
+  var scheduledPosts = JSON.parse(scheduledPostsJson);
+
+  function esc(s) { return String(s).replace(/[&<>"]/g, function(c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+  function renderScheduled() {
+    document.getElementById('sched-count').textContent = scheduledPosts.length + ' 篇';
+    var list = document.getElementById('sched-list');
+    if (!scheduledPosts.length) {
+      list.innerHTML = '<p class="private-empty" style="padding:1rem 0">目前沒有已排程的文章</p>';
+      return;
+    }
+    var counts = {};
+    scheduledPosts.forEach(function(p) { counts[p.category] = (counts[p.category] || 0) + 1; });
+    document.getElementById('sched-cats').innerHTML = Object.keys(counts).map(function(c) {
+      return '<span class="private-cat">' + esc(c) + '<b>' + counts[c] + '</b></span>';
+    }).join('');
+    list.innerHTML = scheduledPosts.map(function(p) {
+      return '<div class="private-item">' +
+        '<div class="private-meta">' +
+          '<div class="private-date">' + p.pubDate + '</div>' +
+          '<div class="private-cat">' + esc(p.category) + '</div>' +
+        '</div>' +
+        '<div class="private-body"><a class="private-title" href="' + p.url + '" target="_blank">' + esc(p.title) + '</a></div>' +
+      '</div>';
+    }).join('');
+  }
 
   function renderPrivate() {
     var list = document.getElementById('private-list');
@@ -388,6 +443,7 @@ const privatePostsJson = JSON.stringify(privatePosts.map(p => ({
     }
     if (tabId === 'private' && !loaded['private']) {
       renderPrivate();
+      renderScheduled();
       loaded['private'] = true;
     }
     if (tabId === 'comments') {
