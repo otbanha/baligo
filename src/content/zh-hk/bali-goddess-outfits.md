@@ -69,7 +69,7 @@ _srcHash: 71d37e7d567b7939c752bff7972cf2b4
 
 白色短洋裝，乾淨、輕盈、帶少少少女感。曬成小麥膚色之後再着，白色會更顯眼。傍晚去海邊散步，夕陽打喺白色布料上面，成張相都係暖色調。
 
-> [【金巴蘭海鮮推薦】10+唔會中伏景觀餐廳：睇夕陽食炭燒龍蝦、價格透明、在地人都愛嘅私藏清單](https://gobaligo.id/zh-hk/blog/jimbaran-seafood-restaurants-list/)
+> [【金巴蘭海鮮推薦】20 間唔會中伏景觀餐廳：睇夕陽食炭燒龍蝦、價格透明、在地人都愛嘅私藏清單](https://gobaligo.id/zh-hk/blog/jimbaran-seafood-restaurants-list/)
 
 ### 5. Neutral Muse｜Tank Top + 寬褲
 

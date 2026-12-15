@@ -102,7 +102,7 @@ Although the zoo entrance fee is steep—over USD$32 per person—once inside, w
 
 Beachfront dining in Jimbaran is usually pricey, but our guide recommended Menega Cafe, which offers more reasonable rates. Though clouds blocked the sunset that evening, sharing a meal abroad with three generations of family made for a precious, unforgettable moment.
 
-> [10 Best Jimbaran Seafood Restaurants in Bali: No-Fail Picks](/en/blog/jimbaran-seafood-restaurants-list/)
+> [20 Best Jimbaran Seafood Restaurants in Bali: No-Fail Picks](/en/blog/jimbaran-seafood-restaurants-list/)
 
 ## Souvenir Shopping
 

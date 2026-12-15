@@ -234,7 +234,7 @@ https://youtube.com/shorts/v7NAvCARzKY?si=lR_9Rr8Hi7_AYL9d
 
 - 喺金巴蘭海灘品嚐美味嘅海鮮燒烤，欣賞浪漫嘅夕陽美景。
 
-> 唔想俾人呃必睇：[峇里島金巴蘭9間海鮮餐廳：唔中伏推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
+> 唔想俾人呃必睇：[峇里島金巴蘭20間海鮮餐廳：唔中伏推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
 
 ### **16.睇表演：**
 

@@ -87,7 +87,7 @@ We originally planned to watch the sunset at Jimbaran Beach, but a long wait for
 
 For dinner, we chose Lia Cafe, which charges an additional 10% service fee and accepts credit cards. While waiting for our food, a local band came by and sang songs based on our nationality. However, they aggressively demanded tips and seemed unhappy when we didn't give enough, which soured the dining experience a bit. (Editor's note: This band is not affiliated with the restaurant. A tip of around 50,000 Indonesian Rupiah for your group would have been more than enough to keep everyone happy!)
 
-> Read more: [11 Seafood Restaurant Recommendations in Jimbaran, Bali](/en/blog/jimbaran-seafood-restaurants-list/)
+> Read more: [20 Seafood Restaurant Recommendations in Jimbaran, Bali](/en/blog/jimbaran-seafood-restaurants-list/)
 
 ### Unfinished Itinerary - Cuca Restaurant
 

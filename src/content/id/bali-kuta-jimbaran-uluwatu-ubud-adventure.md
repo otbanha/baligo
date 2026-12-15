@@ -52,7 +52,7 @@ https://www.instagram.com/reel/C7hDmUmpeU4/?utm_source=ig_web_button_share_sheet
 
 https://www.instagram.com/reel/C6_hnL-J86g/?utm_source=ig_web_button_share_sheet
 
-> Baca Juga: [11 Restoran Seafood di Jimbaran, Bali: Rekomendasi Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
+> Baca Juga: [20 Restoran Seafood di Jimbaran, Bali: Rekomendasi Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
 
 ### GWK Garuda Wisnu Kencana Cultural Park, Jimbaran
 
@@ -253,7 +253,7 @@ Lokasi: Tempat penukaran uang di dalam bandara
 
 Nikmati sunset romantis di pantai sambil makan seafood bakar yang enak banget.
 
-> Baca juga: [9 Restoran Seafood di Jimbaran, Bali: Rekomendasi Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
+> Baca juga: [20 Restoran Seafood di Jimbaran, Bali: Rekomendasi Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
 
 **Rekomendasi Pijat**
 

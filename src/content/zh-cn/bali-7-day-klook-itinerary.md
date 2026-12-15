@@ -252,7 +252,7 @@ https://youtu.be/hQbBTktqEqY
 
 ![19:00 金巴兰海滩晚餐（Jimbaran Beach）](https://images.gobaligo.id/vocus/vocus_0b8853265196d9f74c4f5461505927dc.jpg)
 
-> [巴厘岛金巴兰11家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
+> [巴厘岛金巴兰20家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
 
 ### 🛻 20:00 满足回程
 

@@ -107,7 +107,7 @@ Kombinasi 'matahari terbenam + makan malam seafood' ini udah kayak jadi wishlist
 
 Bahkan yang nggak nginep di Jimbaran pun, banyak yang sengaja nyetir jauh-jauh cuma buat makan malam di sini.
 
-> [【Rekomendasi Seafood Jimbaran】11 Restoran dengan Pemandangan yang Nggak Bakal Nyesel: Lihat Sunset Sambil Makan Lobster Bakar, Harga Transparan, Hidden Gem Favorit Lokal](/id/blog/jimbaran-seafood-restaurants-list/)
+> [【Rekomendasi Seafood Jimbaran】20 Restoran dengan Pemandangan yang Nggak Bakal Nyesel: Lihat Sunset Sambil Makan Lobster Bakar, Harga Transparan, Hidden Gem Favorit Lokal](/id/blog/jimbaran-seafood-restaurants-list/)
 
 ***
 

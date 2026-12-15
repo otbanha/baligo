@@ -96,7 +96,7 @@ https://youtube.com/shorts/sJxJYXkoAZ0?si=nu2TUMa-dhrcVQXj
 
 这家餐厅的气氛很棒，可以边用餐边看海景。在观光景点里，这样的价格和用餐环境真的很不错。
 
-编按：Angel推荐的金巴兰海鲜餐厅已收录在[巴厘岛金巴兰11家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
+编按：Angel推荐的金巴兰海鲜餐厅已收录在[巴厘岛金巴兰20家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
 
 ## 小费
 

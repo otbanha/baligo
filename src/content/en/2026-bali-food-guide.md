@@ -58,7 +58,7 @@ A traditional Balinese slow-cooked dish, where a whole chicken or duck is marina
 
 Jimbaran Beach is famous for its seafood barbecue—fresh catches paired with sunset views make for an absolutely heavenly experience! Freshly caught and grilled fish, prawns, lobster, and other seafood, drizzled with special sauces, offer a romantic dining experience you must try in Bali.
 
-**Quick Reference:** [11 Best Jimbaran Seafood Restaurants in Bali (No Fail Picks)](/en/blog/jimbaran-seafood-restaurants-list/)
+**Quick Reference:** [20 Best Jimbaran Seafood Restaurants in Bali (No Fail Picks)](/en/blog/jimbaran-seafood-restaurants-list/)
 
 {{block:klook}}
 

@@ -108,7 +108,7 @@ This combination of 'sunset + seafood dinner' has become a must-do on many peopl
 
 Even those not staying in Jimbaran often make a special trip by car just to have dinner here.
 
-> [【Jimbaran Seafood Guide】11 Must-Visit Restaurants with a View: Grilled Lobster at Sunset, Transparent Pricing, and Local Favorites](/en/blog/jimbaran-seafood-restaurants-list/)
+> [【Jimbaran Seafood Guide】20 Must-Visit Restaurants with a View: Grilled Lobster at Sunset, Transparent Pricing, and Local Favorites](/en/blog/jimbaran-seafood-restaurants-list/)
 
 ***
 

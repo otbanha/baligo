@@ -73,7 +73,7 @@ Hibiscus is Bali's signature print—wearing it is the ultimate tropical vacatio
 
 A white mini dress—clean, light, with a touch of girlish charm. It looks even brighter against sun-kissed skin. Stroll along the beach at dusk, and as the sunset hits the white fabric, every photo glows in warm tones.
 
-> [Top 10+ Jimbaran Seafood Restaurants: Sunset Views, Grilled Lobster, Transparent Prices & Local Favorites](https://gobaligo.id/en/blog/jimbaran-seafood-restaurants-list/)
+> [Top 20 Jimbaran Seafood Restaurants: Sunset Views, Grilled Lobster, Transparent Prices & Local Favorites](https://gobaligo.id/en/blog/jimbaran-seafood-restaurants-list/)
 
 ### 5. Neutral Muse｜Tank Top + Wide-Leg Pants
 

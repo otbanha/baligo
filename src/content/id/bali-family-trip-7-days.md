@@ -42,7 +42,7 @@ Menginap di sini, di bawahnya langsung ada Beachwalk Shopping Center paling hits
 
 Begitu sampai, kami langsung gas ke Pantai Jimbaran buat nikmatin seafood, lalu mampir ke supermarket buat belanja kebutuhan sehari-hari selama beberapa hari ke depan.
 
-> Referensi: [9 Rekomendasi Restoran Seafood di Jimbaran, Bali](/id/blog/jimbaran-seafood-restaurants-list/)
+> Referensi: [20 Rekomendasi Restoran Seafood di Jimbaran, Bali](/id/blog/jimbaran-seafood-restaurants-list/)
 
 > Referensi: [Apa yang Dibeli di Supermarket Bali?](https://youtu.be/UoGlRyAdyB8)
 

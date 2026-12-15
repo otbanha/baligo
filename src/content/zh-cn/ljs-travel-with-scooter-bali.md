@@ -199,7 +199,7 @@ https://youtu.be/FphhiUzB7gM
 
 金巴兰海滩的夕阳，被许多人视为巴厘岛最浪漫的时刻之一。当太阳缓缓落下，海面被染成一片金橘色，伴随着海浪声与微风，气氛特别迷人。许多游客喜欢在沙滩上点一桌海鲜烛光晚餐，一边享受美食，一边看夕阳沉入印度洋，画面如诗如画，也让金巴兰成为情侣和家人旅行时不可错过的浪漫体验。
 
-> 快速参考：[巴厘岛金巴兰海鲜推荐：13家海鲜餐厅不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
+> 快速参考：[巴厘岛金巴兰海鲜推荐：20家海鲜餐厅不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
 
 这晚依然入住 [**The Jimbaran Villa by Ini Vie Hospitality**](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=5730375) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-23782664/the-jimbaran-beach-villa-by-ini-vie-hospitality/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/LerWcw1j)，继续享受属于金巴兰的宁静夜色。
 

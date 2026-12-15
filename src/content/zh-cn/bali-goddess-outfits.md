@@ -69,7 +69,7 @@ _srcHash: 71d37e7d567b7939c752bff7972cf2b4
 
 白色短连衣裙，干净、轻盈、带一点少女感。晒成小麦肤色之后再穿，白色会更显亮。傍晚去海边散步，夕阳打在白色布料上，整张照片都是暖色调。
 
-> [【金巴兰海鲜推荐】10+不踩雷景观餐厅：看夕阳吃炭烤龙虾、价格透明、在地人也爱的私藏清单](https://gobaligo.id/zh-cn/blog/jimbaran-seafood-restaurants-list/)
+> [【金巴兰海鲜推荐】20 家不踩雷景观餐厅：看夕阳吃炭烤龙虾、价格透明、在地人也爱的私藏清单](https://gobaligo.id/zh-cn/blog/jimbaran-seafood-restaurants-list/)
 
 ### 5. Neutral Muse｜吊带背心 + 阔腿裤
 

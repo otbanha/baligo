@@ -73,7 +73,7 @@ Ayana Resort adalah resor mewah terkenal di Bali dengan pemandangan tebing yang 
 
 Pantai Jimbaran terkenal dengan makan malam seafood cahaya lilin. Meja-meja berjejer di sepanjang pasir, jadi kamu bisa menikmati ikan bakar segar, udang, dan hidangan lezat lainnya di bawah sinar senja yang romantis. Dengan suara ombak dan cahaya senja, suasananya cocok banget buat pasangan atau keluarga yang ingin makan malam tak terlupakan.
 
-> [Rekomendasi Seafood Jimbaran Bali: 11 Restoran Seafood Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
+> [Rekomendasi Seafood Jimbaran Bali: 20 Restoran Seafood Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
 
 ### **Garuda Wisnu Kencana Cultural Park (GWK Plaza)**
 
@@ -250,7 +250,7 @@ Kalau masih ada waktu, mampir ke spot hits di Uluwatu sekarang, namanya **Batu B
 
 Sampai di Jimbaran, pas matahari mau tenggelam, jangan sampai kelewatan makan malam romantis di pinggir pantai. Sembari matahari perlahan turun ke cakrawala, kamu bisa menikmati makan malam seafood dengan lilin di restoran tepi pantai, mencicipi lobster, ikan, dan kerang paling segar khas lokal. Ditambah suara ombak dan pemandangan sunset yang cantik banget, ini bakal jadi salah satu momen makan malam paling berkesan di Bali.
 
-Biar dapet makanan enak, pemandangan kece, tanpa zonk atau kena tipu harga, cek aja daftar kami: "[11 Restoran Seafood Jimbaran di Bali: Rekomendasi Anti Zonk](/id/blog/jimbaran-seafood-restaurants-list/)"
+Biar dapet makanan enak, pemandangan kece, tanpa zonk atau kena tipu harga, cek aja daftar kami: "[20 Restoran Seafood Jimbaran di Bali: Rekomendasi Anti Zonk](/id/blog/jimbaran-seafood-restaurants-list/)"
 
 {{block:klook}}
 

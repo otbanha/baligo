@@ -275,7 +275,7 @@ Magic Garden 最令人驚艷嘅係佢多樣化嘅植物群，包括嚟自印尼�
 
 如果係帶長輩/親子同行，想安全、輕鬆又唔悶、全家一齊享用夕陽海鮮大餐，呢度真係一個好穩定、幾乎唔會出錯嘅選擇。
 
-**快速參考：**[峇里島金巴蘭海鮮推薦：10間海鮮餐廳唔中伏推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
+**快速參考：**[峇里島金巴蘭海鮮推薦：20間海鮮餐廳唔中伏推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
 
 附近仲有咩景點？請睇[金巴蘭攻略：推薦30個玩樂景點全攻略｜2027旅遊指南](/zh-hk/blog/jimbaran-guide/)
 

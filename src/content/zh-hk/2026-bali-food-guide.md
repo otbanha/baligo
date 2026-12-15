@@ -54,7 +54,7 @@ _srcHash: 32203733fb81fd3d8f39df29a9023f5d
 
 金巴蘭海灘以海鮮燒烤出名，新鮮海鮮配日落景致簡直係人間享受！現撈現烤嘅魚、蝦、龍蝦等海鮮，淋上特製醬料，係去峇里島一定要試嘅浪漫用餐方式。
 
-**快速參考：**[峇里島金巴蘭海鮮推薦：11間海鮮餐廳唔會中伏指南](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
+**快速參考：**[峇里島金巴蘭海鮮推薦：20間海鮮餐廳唔會中伏指南](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
 
 {{block:klook}}
 

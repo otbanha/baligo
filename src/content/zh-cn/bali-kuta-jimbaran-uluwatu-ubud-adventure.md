@@ -44,7 +44,7 @@ https://www.instagram.com/reel/C7hDmUmpeU4/?utm_source=ig_web_button_share_sheet
 
 https://www.instagram.com/reel/C6_hnL-J86g/?utm_source=ig_web_button_share_sheet
 
-> 延伸阅读：[巴厘岛金巴兰11家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
+> 延伸阅读：[巴厘岛金巴兰20家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
 
 ### 金巴兰GWK神鹰文化公园
 
@@ -245,7 +245,7 @@ https://www.instagram.com/reel/C7eXV6cJzmK/?utm_source=ig_web_button_share_sheet
 
 享受浪漫的海滩日落和美味的海鲜烧烤。
 
-> 延伸阅读：[巴厘岛金巴兰9家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
+> 延伸阅读：[巴厘岛金巴兰20家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
 
 **推荐按摩**
 

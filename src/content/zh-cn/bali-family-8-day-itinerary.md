@@ -82,7 +82,7 @@ _srcHash: c9575cb555bb563e84934c2b41d6613c
 
 晚餐我们选择了Lia Cafe，这里需要另收10%的服务费，也可以刷卡支付。等餐的时候，有一组当地歌手会根据你的国籍唱不同的歌，但他们强迫要求小费，给得太少他们会表现得不高兴，这点让我们的用餐体验有些不愉快。（编按：不是属于餐厅的乐队。一般乐队献唱，你们一行人给个50,000印尼盾的小费就皆大欢喜了！）
 
-> 延伸阅读：[巴厘岛金巴兰11家海鲜餐厅推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
+> 延伸阅读：[巴厘岛金巴兰20家海鲜餐厅推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
 
 ### 未完成的行程 - Cuca Restaurant
 

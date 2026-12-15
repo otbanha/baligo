@@ -88,7 +88,7 @@ You can even go all-in on adventure: hike a volcano at dawn to catch the sunrise
 
 > [Bali's Two Major Rice Terrace Areas: Tegalalang vs. Jatiluwih Guide – Entrance Fees, Best Time to Visit/Season?](/en/blog/bali-rice-terraces-comparison/)
 
-> [11 Jimbaran Seafood Restaurants in Bali: No-Fail Recommendations](/en/blog/jimbaran-seafood-restaurants-list/)
+> [20 Jimbaran Seafood Restaurants in Bali: No-Fail Recommendations](/en/blog/jimbaran-seafood-restaurants-list/)
 
 > [Top 5 Nightclubs in Seminyak, Bali: Nightlife Experiences That'll Keep You Party All Night!](/en/blog/seminyak-nightclubs-guide/)
 

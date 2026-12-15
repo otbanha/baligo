@@ -99,7 +99,7 @@ https://youtube.com/shorts/NEnIZjZnrTk
 
 金巴蘭嘅海灘餐廳一般價錢比較貴，但導遊介紹咗Menega Cafe，價錢相對親民。雖然當日多雲，我哋睇唔到日落，但可以三代同堂喺國外一齊食飯，呢啲珍貴嘅時光令我哋好珍惜。
 
-> [峇里島金巴蘭10間海鮮餐廳：唔中伏推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
+> [峇里島金巴蘭20間海鮮餐廳：唔中伏推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
 
 ## 紀念品購買
 

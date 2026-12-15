@@ -192,9 +192,9 @@ In the afternoon, we headed to the Tegalalang Rice Terrace at Alas Harum, one of
 
 After finishing the rice terrace tour, we headed to Jimbaran Beach for dinner. Against the backdrop of the setting sun, we savored fresh seafood, and this romantic meal became the perfect end to the day.
 
-[11 Jimbaran Seafood Restaurants in Bali: No-Fail Recommendations](/en/blog/jimbaran-seafood-restaurants-list/)
+[20 Jimbaran Seafood Restaurants in Bali: No-Fail Recommendations](/en/blog/jimbaran-seafood-restaurants-list/)
 
-> [11 Best Seafood Restaurants in Jimbaran, Bali: No-Fail Picks](/en/blog/jimbaran-seafood-restaurants-list/)
+> [20 Best Seafood Restaurants in Jimbaran, Bali: No-Fail Picks](/en/blog/jimbaran-seafood-restaurants-list/)
 
 ## **Day 7 (Tuesday, January 7) — Stunning Sunset at Tanah Lot Temple and a Cliffside Bar**
 

@@ -99,7 +99,7 @@ Restoran seafood Jimbaran ini, paket untuk dua orang sekitar USD$23. — Angel W
 
 Suasana restoran ini keren banget, bisa makan sambil lihat pemandangan laut. Di tempat wisata, harga dan suasana makan seperti ini udah oke banget.
 
-Catatan Redaksi: Restoran seafood Jimbaran rekomendasi Angel udah masuk di [Daftar 11 Restoran Seafood Jimbaran di Bali: Rekomendasi Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
+Catatan Redaksi: Restoran seafood Jimbaran rekomendasi Angel udah masuk di [Daftar 20 Restoran Seafood Jimbaran di Bali: Rekomendasi Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
 
 ## Tips
 

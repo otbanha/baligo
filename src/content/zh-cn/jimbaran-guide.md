@@ -26,7 +26,7 @@ _srcHash: 573f09e5ac6c00f117713c3e1bff7eb1
 
 巴厘岛自由行攻略之六：金巴兰攻略
 
-**先讲结论**：金巴兰（Jimbaran）位于巴厘岛机场以南、车程约 15-20 分钟，最适合「想看夕阳、吃海鲜、住四五星度假村」的旅人。必做三件事：**金巴兰海滩看日落**、**海滩海鲜餐厅吃烤鱼龙虾**（避雷名单见[11 家海鲜餐厅不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)）、逛 **Samasta Lifestyle Village** 购物用餐。本文整理 30 个景点与活动，附可储存的 Google Maps 攻略地图。
+**先讲结论**：金巴兰（Jimbaran）位于巴厘岛机场以南、车程约 15-20 分钟，最适合「想看夕阳、吃海鲜、住四五星度假村」的旅人。必做三件事：**金巴兰海滩看日落**、**海滩海鲜餐厅吃烤鱼龙虾**（避雷名单见[20 家海鲜餐厅不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)）、逛 **Samasta Lifestyle Village** 购物用餐。本文整理 30 个景点与活动，附可储存的 Google Maps 攻略地图。
 
 金巴兰，这个巴厘岛的天堂，除了享誉全球的沙滩夕阳、海鲜美食之外，还有什么值得深入旅游的吗？来跟随「[小杰印尼](https://bit.ly/youtube-jason)」的脚步，在这篇部落格中，我们将带您探索金巴兰，认识可以在金巴兰游览的活动，发现这个巴厘岛的天堂之旅。
 
@@ -48,7 +48,7 @@ https://youtu.be/2rvFv04KpAA
 
 ![品味美味的海鮮（地圖：海鮮料理夕陽餐廳）](https://images.gobaligo.id/vocus/vocus_f95206ce600cf65cd22d6a6a27db0448.jpg)
 
-金巴兰以其美味的海鲜而闻名，您绝不能错过这里的特色料理。海滩上有许多海鲜餐厅，以其新鲜的海鲜和出色的烹饪技巧而著名。无论您是喜欢烤鱼、龙虾还是各种美味的调味料，金巴兰的海鲜餐厅一定能满足您的味蕾。此外，大多数餐厅都坐拥美丽的海景，让您在品味美食的同时，也能欣赏到壮观的海洋风光。想要享受美食、美景、又要不踩雷、不被敲竹杠，可以看看我们的「[巴厘岛金巴兰11家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)」
+金巴兰以其美味的海鲜而闻名，您绝不能错过这里的特色料理。海滩上有许多海鲜餐厅，以其新鲜的海鲜和出色的烹饪技巧而著名。无论您是喜欢烤鱼、龙虾还是各种美味的调味料，金巴兰的海鲜餐厅一定能满足您的味蕾。此外，大多数餐厅都坐拥美丽的海景，让您在品味美食的同时，也能欣赏到壮观的海洋风光。想要享受美食、美景、又要不踩雷、不被敲竹杠，可以看看我们的「[巴厘岛金巴兰20家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)」
 
 > Klook优惠券：[金巴兰海滩海鲜晚餐 & 日落观赏体验](https://affiliate.klook.com/redirect?aid=116349&aff_adid=771410&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F22060-jimbaran-seafood-dining-experience-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dc20284b94e)
 

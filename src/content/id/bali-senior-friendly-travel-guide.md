@@ -282,7 +282,7 @@ Salah satu kelebihan terbesar Pantai Jimbaran adalah garis pantainya yang landai
 
 Buat yang bawa orang tua atau anak-anak, pengin aman, santai tapi nggak bosen, dan bisa kumpul keluarga sambil makan seafood bareng pas sunset — tempat ini pilihan yang stabil banget, hampir nggak pernah salah pilih.
 
-**Referensi cepat:** [Rekomendasi 10 Restoran Seafood Jimbaran Bali yang Nggak Bikin Kecewa](/id/blog/jimbaran-seafood-restaurants-list/)
+**Referensi cepat:** [Rekomendasi 20 Restoran Seafood Jimbaran Bali yang Nggak Bikin Kecewa](/id/blog/jimbaran-seafood-restaurants-list/)
 
 Ada tempat lain di dekat sini? Cek [Panduan Jimbaran: 30 Tempat Wisata Wajib Dikunjungi｜Panduan Wisata 2027](/id/blog/jimbaran-guide/)
 

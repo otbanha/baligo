@@ -99,7 +99,7 @@ This Jimbaran seafood restaurant's two-person set meal costs about USD$23. Photo
 
 The atmosphere at this restaurant was fantastic—we could enjoy the sea view while eating. For a tourist spot, the price and dining environment were really impressive.
 
-Editor's note: The Jimbaran seafood restaurant recommended by Angel has been included in [11 Best Jimbaran Seafood Restaurants in Bali: No-Fail Picks](/en/blog/jimbaran-seafood-restaurants-list/)
+Editor's note: The Jimbaran seafood restaurant recommended by Angel has been included in [20 Best Jimbaran Seafood Restaurants in Bali: No-Fail Picks](/en/blog/jimbaran-seafood-restaurants-list/)
 
 ## Tipping
 

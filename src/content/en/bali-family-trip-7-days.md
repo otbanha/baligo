@@ -40,7 +40,7 @@ Staying here, you're right above Kuta's trendiest spot, Beachwalk Shopping Cente
 
 As soon as we arrived, we couldn't wait to head to Jimbaran Beach for some delicious food and then hit the supermarket to stock up on daily essentials for the next few days.
 
-> Reference: [9 Recommended Seafood Restaurants in Jimbaran, Bali](/en/blog/jimbaran-seafood-restaurants-list/)
+> Reference: [20 Recommended Seafood Restaurants in Jimbaran, Bali](/en/blog/jimbaran-seafood-restaurants-list/)
 
 > Reference: [What to Buy at Bali Supermarkets?](https://youtu.be/UoGlRyAdyB8)
 

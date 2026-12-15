@@ -99,7 +99,7 @@ https://youtube.com/shorts/NEnIZjZnrTk
 
 金巴兰的海滩餐厅一般价格较高，但导游介绍了Menega Cafe，价格相对亲民。虽然当天云多，我们没能看到夕阳，但能三代同堂在国外一起用餐，这种珍贵的时光让我们非常珍惜。
 
-> [巴厘岛金巴兰10家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
+> [巴厘岛金巴兰20家海鲜餐厅：不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
 
 ## 纪念品购买
 

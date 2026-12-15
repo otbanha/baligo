@@ -72,7 +72,7 @@ Ayana Resort is a renowned luxury resort in Bali, featuring dramatic cliffside v
 
 Jimbaran Beach is famous for its seafood candlelight dinners. Tables set along the sand allow visitors to enjoy fresh grilled fish, prawns, and other delicacies under the romantic sunset. Accompanied by the sound of waves and the glow of twilight, the atmosphere is perfect for couples or families to share an unforgettable meal.
 
-> [Bali Jimbaran Seafood Guide: 11 Seafood Restaurants Without the Hassle](/en/blog/jimbaran-seafood-restaurants-list/)
+> [Bali Jimbaran Seafood Guide: 20 Seafood Restaurants Without the Hassle](/en/blog/jimbaran-seafood-restaurants-list/)
 
 ### **Garuda Wisnu Kencana Cultural Park (GWK Plaza)**
 
@@ -249,7 +249,7 @@ If you still have time, head over to the hot new spot in Uluwatu tourism—"Batu
 
 When you arrive in Jimbaran, you simply can't miss the chance to enjoy a romantic dinner on the beach as the sun sets. As the sun slowly sinks into the horizon, you can savor a candlelit seafood dinner at a beachfront restaurant, tasting the freshest local lobster, fish, and shellfish. Accompanied by the sound of the waves and the stunning sunset views, this will be one of your most unforgettable dinners in Bali.
 
-To enjoy great food and scenery without falling into tourist traps or getting overcharged, check out our guide: [11 Jimbaran Seafood Restaurants in Bali: No-Fail Picks](/en/blog/jimbaran-seafood-restaurants-list/)
+To enjoy great food and scenery without falling into tourist traps or getting overcharged, check out our guide: [20 Jimbaran Seafood Restaurants in Bali: No-Fail Picks](/en/blog/jimbaran-seafood-restaurants-list/)
 
 {{block:klook}}
 

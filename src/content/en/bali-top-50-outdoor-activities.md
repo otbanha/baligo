@@ -239,7 +239,7 @@ https://youtube.com/shorts/v7NAvCARzKY?si=lR_9Rr8Hi7_AYL9d
 
 - Savor delicious seafood barbecue on Jimbaran Beach while enjoying a romantic sunset.
 
-> Don't get ripped off: [9 Jimbaran Seafood Restaurants in Bali: No-Fail Picks](/en/blog/jimbaran-seafood-restaurants-list/)
+> Don't get ripped off: [20 Jimbaran Seafood Restaurants in Bali: No-Fail Picks](/en/blog/jimbaran-seafood-restaurants-list/)
 
 ### **16. Watch a Performance:**
 

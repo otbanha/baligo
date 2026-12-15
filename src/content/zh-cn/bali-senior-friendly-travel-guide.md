@@ -275,7 +275,7 @@ Magic Garden 最令人惊艳的是其多样化的植物群，包括来自印尼�
 
 如果是带长辈/亲子同行，想要安全、轻松又不无聊、全家聚在一起享用夕阳海鲜大餐，这里真的是一个相当稳定、几乎不会出错的选择。
 
-**快速参考：**[巴厘岛金巴兰海鲜推荐：10家海鲜餐厅不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
+**快速参考：**[巴厘岛金巴兰海鲜推荐：20家海鲜餐厅不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)
 
 附近还有什么景点？请看[金巴兰攻略：推荐30个玩乐景点全攻略｜2027旅游指南](/zh-cn/blog/jimbaran-guide/)
 

@@ -253,7 +253,7 @@ https://youtu.be/hQbBTktqEqY
 
 ![19:00 金巴蘭海灘晚餐（Jimbaran Beach）](https://images.gobaligo.id/vocus/vocus_0b8853265196d9f74c4f5461505927dc.jpg)
 
-> [峇里島金巴蘭11間海鮮餐廳：唔中伏推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
+> [峇里島金巴蘭20間海鮮餐廳：唔中伏推薦](/zh-hk/blog/jimbaran-seafood-restaurants-list/)
 
 ### 🛻 20:00 滿足回程
 

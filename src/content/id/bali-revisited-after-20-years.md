@@ -104,7 +104,7 @@ Walaupun tiket masuknya lumayan mahal, sekitar USD$32 per orang, pas masuk kita 
 
 Restoran di pinggir pantai Jimbaran biasanya mahal-mahal, tapi tour guide kita rekomendasiin Menega Cafe yang harganya lebih ramah di kantong. Walaupun hari itu mendung dan kita nggak bisa lihat sunset, bisa makan bareng tiga generasi di luar negeri — momen berharga kayak gini bener-bener kita syukuri.
 
-> [10 Restoran Seafood Jimbaran Bali: Rekomendasi Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
+> [20 Restoran Seafood Jimbaran Bali: Rekomendasi Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
 
 ## Belanja Oleh-Oleh
 
