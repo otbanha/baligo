@@ -40,6 +40,16 @@ const builtIn = tripPlannerSpots.map((s) => ({
     .panel h2 { font-size: .98rem; margin-bottom: .7rem; color: #444; }
     .hint { font-size: .78rem; color: #888; margin-bottom: .7rem; line-height: 1.5; }
     .group h3 { font-size: .85rem; color: #5D4037; margin: .9rem 0 .4rem; }
+    details.group { margin: .5rem 0; border: 1px solid #e5d9cf; border-radius: 8px; background: #fff; }
+    details.group > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: .5rem; padding: .6rem .8rem; font-size: .88rem; font-weight: 700; color: #5D4037; min-height: 44px; }
+    details.group > summary::-webkit-details-marker { display: none; }
+    details.group > summary::before { content: '▸'; transition: transform .15s; }
+    details.group[open] > summary::before { transform: rotate(90deg); }
+    details.group > summary .cnt { margin-left: auto; font-weight: 600; font-size: .78rem; color: #8a7466; }
+    details.group[open] > summary { border-bottom: 1px solid #efe6dd; }
+    details.group > .group-body { padding: .3rem .6rem .6rem; }
+    .fold-bar { display: flex; gap: .4rem; margin-bottom: .4rem; }
+    .fold-bar button { padding: .35rem .7rem; font-size: .8rem; border: 1px solid #ccc; border-radius: 6px; background: #fff; cursor: pointer; min-height: 36px; }
     .item { display: flex; align-items: center; gap: .6rem; padding: .55rem .7rem; background: #f9f9f9; border: 1px solid #e5e5e5; border-radius: 7px; margin-bottom: .35rem; }
     .item.off { opacity: .5; }
     .item-body { flex: 1; min-width: 0; overflow-wrap: anywhere; }
@@ -106,12 +116,14 @@ const builtIn = tripPlannerSpots.map((s) => ({
       <div>
         <div class="panel">
           <h2>我新增的景點</h2>
+          <div class="fold-bar"><button type="button" data-fold="list" data-open="1">全部展開</button><button type="button" data-fold="list" data-open="0">全部收合</button></div>
           <div id="list"></div>
         </div>
         <div class="panel">
           <h2>內建景點</h2>
           <p class="hint">按「編輯」在右邊修改，改過的會標「已修改」，可以按「還原」回到原本的設定。勾選「隱藏」＝不出現在「加入附近景點」清單。</p>
           <input type="text" id="bi-search" placeholder="搜尋景點名稱" style="width:100%;padding:.45rem .6rem;border:1px solid #ccc;border-radius:6px;font-size:.88rem;margin-bottom:.4rem" />
+          <div class="fold-bar"><button type="button" data-fold="builtin" data-open="1">全部展開</button><button type="button" data-fold="builtin" data-open="0">全部收合</button></div>
           <div id="builtin"></div>
         </div>
       </div>
@@ -265,11 +277,12 @@ const builtIn = tripPlannerSpots.map((s) => ({
       : `離各區地標都超過 60 分（最近：${esc(regionLabel(rows[0].r))}（${esc(rows[0].lm)}）${rows[0].m} 分），只有當天行程經過附近時才會列出。`;
   }
 
+  const openGroups = new Set<string>();
   function renderList() {
     const el = document.getElementById('list')!;
     if (!data.spots.length) { el.innerHTML = '<p class="hint">還沒有新增景點，從右邊新增。</p>'; return; }
     const groups = REGIONS.map((r) => ({ r, items: data.spots.map((s, i) => ({ s, i })).filter((x) => x.s.region === r.id) })).filter((g) => g.items.length);
-    el.innerHTML = groups.map((g) => `<div class="group"><h3>${esc(g.r.label)}（${g.items.length}）</h3>${g.items.map(({ s, i }) => `
+    el.innerHTML = groups.map((g) => `<details class="group" data-fold-key="x:${g.r.id}"${openGroups.has('x:' + g.r.id) || (editing >= 0 && data.spots[editing]?.region === g.r.id) ? ' open' : ''}><summary>${esc(g.r.label)}<span class="cnt">${g.items.length} 個</span></summary><div class="group-body">${g.items.map(({ s, i }) => `
       <div class="item${s.enabled === false ? ' off' : ''}">
         <div class="item-body">
           <div class="item-name">${esc(s.name)}</div>
@@ -278,7 +291,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
         <button class="btn-icon" data-act="toggle" data-i="${i}">${s.enabled === false ? '啟用' : '停用'}</button>
         <button class="btn-icon" data-act="edit" data-i="${i}">編輯</button>
         <button class="btn-icon del" data-act="del" data-i="${i}">刪除</button>
-      </div>`).join('')}</div>`).join('');
+      </div>`).join('')}</div></details>`).join('');
   }
   document.getElementById('list')!.addEventListener('click', (e) => {
     const b = (e.target as HTMLElement).closest<HTMLElement>('[data-act]');
@@ -299,14 +312,35 @@ const builtIn = tripPlannerSpots.map((s) => ({
     document.getElementById('builtin')!.innerHTML = REGIONS.map((r) => {
       const items = all.filter((s) => s.region === r.id);
       if (!items.length) return '';
-      return `<div class="group"><h3>${esc(r.label)}（${items.length}）</h3>${items.map((s) => `<div class="bi${editingBuiltIn === s.id ? ' editing' : ''}">
+      const open = openGroups.has('bi:' + r.id) || !!q || items.some((s) => s.id === editingBuiltIn);
+      return `<details class="group" data-fold-key="bi:${r.id}"${open ? ' open' : ''}><summary>${esc(r.label)}<span class="cnt">${items.length} 個</span></summary><div class="group-body">${items.map((s) => `<div class="bi${editingBuiltIn === s.id ? ' editing' : ''}">
         <span class="bi-name">${esc(s.name)}${data.overrides[s.id] ? '<span class="tag">已修改</span>' : ''}<br><small>${s.zone ? esc(zoneLabel(s.zone)) : '跳島／外島'}${s.drive && Object.keys(s.drive).length ? '・手動車程' : ''}・停留 ${s.durationHours} 小時${s.openTime ? `・營業 ${s.openTime}–${s.closeTime}` : ''}${s.rainy ? '・🔆☔ 躲太陽/雨天備案' : ''}${s.meal ? '・🍽 用餐' : ''}${s.blogUrl ? '・' + esc(s.blogUrl) : ''}</small></span>
         ${s.zone && !s.fullDay ? `<label><input type="checkbox" data-hide="${s.id}" ${hidden.has(s.id) ? 'checked' : ''}/>隱藏</label>` : ''}
         <button class="btn-icon" data-bi="edit" data-id="${s.id}">編輯</button>
         ${data.overrides[s.id] ? `<button class="btn-icon del" data-bi="reset" data-id="${s.id}">還原</button>` : ''}
-      </div>`).join('')}</div>`;
+      </div>`).join('')}</div></details>`;
     }).join('') || '<p class="hint">找不到符合的景點。</p>';
   }
+  // 各區景點摺疊：記住展開的區域，重畫清單（搜尋、編輯、儲存）後不會又全部收起來
+  // 只記使用者自己點開／收起的（搜尋或編輯時自動展開的不算）
+  for (const id of ['list', 'builtin']) {
+    document.getElementById(id)!.addEventListener('click', (e) => {
+      const sum = (e.target as HTMLElement).closest('summary');
+      const d = sum?.parentElement as HTMLDetailsElement | null;
+      const k = d?.dataset?.foldKey;
+      if (!d || !k) return;
+      // 點下去時 details 還沒切換：現在是開的，點完就變收起
+      if (d.open) openGroups.delete(k); else openGroups.add(k);
+    });
+  }
+  document.querySelectorAll<HTMLButtonElement>('[data-fold]').forEach((b) => b.addEventListener('click', () => {
+    const open = b.dataset.open === '1';
+    document.getElementById(b.dataset.fold!)!.querySelectorAll<HTMLDetailsElement>('details.group').forEach((d) => {
+      d.open = open;
+      const k = d.dataset.foldKey!;
+      if (open) openGroups.add(k); else openGroups.delete(k);
+    });
+  }));
   $('bi-search').addEventListener('input', renderBuiltIn);
   document.getElementById('builtin')!.addEventListener('click', (e) => {
     const b = (e.target as HTMLElement).closest<HTMLElement>('[data-bi]');
