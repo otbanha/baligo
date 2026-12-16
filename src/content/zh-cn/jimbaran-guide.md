@@ -21,13 +21,12 @@ source: ''
 sourceUrl: ''
 updatedDate: 2026-12-15T00:00:00.000Z
 lang: zh-cn
-_srcHash: PENDING_RETRY_d4e97efea91db9412107beb6cfb5e17d
-_translateAttempts: 1
+_srcHash: d4e97efea91db9412107beb6cfb5e17d
 ---
 
 巴厘岛自由行攻略之六：金巴兰攻略
 
-**先说结论**：金巴兰（Jimbaran）位于巴厘岛机场以南、车程约 15-20 分钟，最适合「想看夕阳、吃海鲜、住四五星度假村」的旅人。必做三件事：**金巴兰海滩看日落**、**海滩海鲜餐厅吃烤鱼龙虾**（避雷名单见[20 家海鲜餐厅不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)）、逛 **Samasta Lifestyle Village** 购物用餐。本文整理 30 个景点与活动，附可储存的 Google Maps 攻略地图。
+**先讲结论**：金巴兰（Jimbaran）位于巴厘岛机场以南、车程约 15-20 分钟，最适合「想看夕阳、吃海鲜、住四五星度假村」的旅人。必做三件事：**金巴兰海滩看日落**、**海滩海鲜餐厅吃烤鱼龙虾**（避雷名单见[20 家海鲜餐厅不踩雷推荐](/zh-cn/blog/jimbaran-seafood-restaurants-list/)）、逛 **Samasta Lifestyle Village** 购物用餐。本文整理 30 个景点与活动，附可储存的 Google Maps 攻略地图。
 
 金巴兰，这个巴厘岛的天堂，除了享誉全球的沙滩夕阳、海鲜美食之外，还有什么值得深入旅游的吗？来跟随「[小杰印尼](https://bit.ly/youtube-jason)」的脚步，在这篇部落格中，我们将带您探索金巴兰，认识可以在金巴兰游览的活动，发现这个巴厘岛的天堂之旅。
 
@@ -73,7 +72,7 @@ https://youtu.be/qZKnpUnqu3Y
 
 ![GWK Culture Park：峇里島的文化寶庫（地圖：金巴蘭必訪景點）](https://images.gobaligo.id/vocus/vocus_b7bbdc8f5e366d675157e3db28abb0c6.jpg)
 
-GWK Culture Park（神鹰广场/神鹰文化公园）是巴厘岛上一个引人注目的景点，位于金巴兰附近。这个文化公园以其宏伟的雕塑、壮观的建筑和巴厘文化的融合而闻名。当您步入这个文化公园时，您将被一系列壮观的雕塑和建筑所包围，它们展现了巴厘文化的深厚底蕴。公园中最著名的雕塑是高达121米的巨大印度教湿婆神和印尼神鹰Garuda融合的雕像，它是世界上排名第四高的巨型雕塑。在水明漾、坎古的海边看到的高塔状建筑物就是这个雕像哦！
+GWK Culture Park（神鹰广场/神鹰文化公园）是巴厘岛上一个引人注目的景点，位于金巴兰附近。这个文化公园以其宏伟的雕塑、壮观的建筑和巴厘文化的融合而闻名。当您步入这个文化公园时，您将被一系列壮观的雕塑和建筑所包围，它们展现了巴厘文化的深厚底蕴。公园中最著名的雕塑是高达121米的巨大印度教湿婆神和印尼神鹰Garuda融合的雕像，它是世界上排名第四高的巨型雕塑。在水明漾、坎古的海边看到的高塔状建筑物就是这个雕像喔！
 
 GWK Culture Park不仅是一个艺术和文化的宝库，还是举办各种文化活动和表演的场所。您可以欣赏当地的传统舞蹈、音乐表演和戏剧，这些表演将带您深入了解巴厘文化的美丽。此外，公园内还有一个文化中心，提供有关巴厘文化的深入信息，让游客更好地理解这个巴厘岛的瑰宝。详细的介绍攻略请看[这里](/zh-cn/blog/gwk-cultural-park-bali/)
 
@@ -113,7 +112,7 @@ Locca Sea House 提供多种座位与套餐方案，像是双人 Chill Pass、�
 
 Rock Bar是金巴兰一个著名的餐厅和酒吧，坐拥壮观的海景。这个地方以其独特的岩石位置而闻名，位于悬崖边缘，环绕着大海。在这里，您可以享受美味的国际和印尼美食，同时欣赏日落时大海变换的美丽景色。Rock Bar也是一个流行的夜生活场所，提供各种美味的鸡尾酒和音乐表演，为您的夜晚增添乐趣。
 
-> 需先预订，预订方式[请参考这里](/zh-cn/blog/ayana-resort-bali-guide/)
+> 需提前预订，预订方式[请参考这里](/zh-cn/blog/ayana-resort-bali-guide/)
 
 ## 骑骆驼看海景，享受悠闲时光（👉🏼地图：[金巴兰必访景点](https://www.google.com/maps/d/u/0/edit?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&usp=sharing)）
 
@@ -129,7 +128,7 @@ Rock Bar是金巴兰一个著名的餐厅和酒吧，坐拥壮观的海景。这
 
 在巴厘岛最受欢迎的海滨目的地——金巴兰海滩，享受一场难忘的海边骑马冒险。这项活动专为所有经验程度的骑士设计，提供温驯且经过良好训练的马匹，让初学者也能轻松上手。
 
-骑行期间，您将沿着宁静的海滩漫步，欣赏壮丽的海景，感受清爽的海风拂过面庞。专业的马匹管理员全程陪同，引导马匹确保安全。活动开始前会有简短的安全说明，让您放心享受体验。
+骑行期间，您将沿着宁静的海滩漫步，欣赏壮丽的海景，感受清爽的海风拂过脸庞。专业的马匹管理员全程陪同，引导马匹确保安全。活动开始前会有简短的安全说明，让您放心享受体验。
 
 **活动详情：**
 
@@ -161,29 +160,29 @@ Rock Bar是金巴兰一个著名的餐厅和酒吧，坐拥壮观的海景。这
 
 ![](https://images.gobaligo.id/images/2026-04/1775894049815-mixcollage-11-apr-2026-02-50-pm-6422.jpg)
 
-[ANN Spa](https://www.facebook.com/share/p/1BoYBoxhnF/) 2025/10 新开业，台湾老板娘，中文可通
+> [ANN Spa](https://www.facebook.com/share/p/1BoYBoxhnF/) 2025/10 新开业，台湾老板娘，中文可通
 
 > Klook优惠券：[金巴兰Hua Spa](https://affiliate.klook.com/redirect?aid=116349&aff_adid=771472&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F73137-hua-spa-jimbaran-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dd2a20e8022)
 > [Sekar Jepun Spa](https://affiliate.klook.com/redirect?aid=116349&aff_adid=771472&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F84346-sekar-jepun-spa-jimbaran-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dbdce49c54a)
 > [Ayutaya 花浴 Spa](https://affiliate.klook.com/redirect?aid=116349&aff_adid=771472&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F87655-ayutaya-spa-jimbaran-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D96e7764301)
-> [上门服务 Spa](https://affiliate.klook.com/redirect?aid=116349&aff_adid=771472&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F32944-home-service-spa-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Da9ea51fe1b)
+> [到府服务 Spa](https://affiliate.klook.com/redirect?aid=116349&aff_adid=771472&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F32944-home-service-spa-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Da9ea51fe1b)
 > [莱佛士SPA](https://affiliate.klook.com/redirect?aid=116349&aff_adid=816438&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F167025-balinese-healing-massage-at-raffles-spa-jimbaran%2F)
 
-巴厘岛超越五星的莱佛士酒店，是度过悠闲午后的理想之选。这里供应经典英式下午茶，搭配精选咖啡或茶品与精致咸甜小点，每人仅需Rp 427,900就能享受这份优雅。
+## 五星下午茶/用餐
 
 ![五星下午茶/用餐](https://images.gobaligo.id/vocus/vocus_e41e33ca4611cfd69a5a3d28eb35176f.png)
 
-> ▶[预订巴厘岛莱佛士用餐](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1117521&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F167012-dining-experience-at-raffles-bali%2F)
+巴厘岛超越五星的莱佛士酒店，是度过悠闲午后的理想之选。这里供应经典英式下午茶，搭配精选咖啡或茶品与精致咸甜小点，每人仅需Rp 427,900就能享受这份优雅。
 
-> ▶[預訂峇里島萊佛士用餐](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1117521&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F167012-dining-experience-at-raffles-bali%2F)
+> ▶[预订巴厘岛莱佛士用餐](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1117521&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F167012-dining-experience-at-raffles-bali%2F)
 
 ## Wanaku 中式料理（👉🏼地图：[其他美食餐厅](https://www.google.com/maps/d/u/0/edit?mid=1D3sjMfTtG3_4I3AR2Ljl4Hh2bQFn9-U&usp=sharing)）
 
 ![raw-image](https://images.gobaligo.id/images/2026-10/1791690611469-67.png)
 
-Wanaku 中式料理，餐厅气氛温馨，灵感来自中国居家美食，点心每日新鲜烹制，饺子、包子、烧卖等经典款一应俱全，每道都经过精心蒸制，口感柔软细腻。想吃得更丰盛，也有海鲜搭配点心的套餐可选，由专业厨师精心烹调。无论是家人聚餐、朋友小聚还是情侣约会，这里的氛围都很合适。通过 Klook 预订，点心方案 USD$12 起，24 小时前还能免费取消，安排行程更自在。
+Wanaku 中式料理位于 Sidewalk Jimbaran 里，是金巴兰的中型购物中心，位于 Jalan Raya Uluwatu 主干道旁，集休闲餐饮、轻松购物与电影院于一身，吃完午餐再前往 Ayana 很顺手。
 
-Wanaku 中式料理，餐厅气氛温馨，灵感来自中国居家美食，点心每日新鲜烹制，饺子、包子、烧卖等经典款一应俱全，每道都经过精心蒸制，口感柔软细腻。想吃得更丰盛，也有海鲜搭配点心的套餐可选，由专业厨师精心烹调。无论是家人聚餐、朋友小聚还是情侣约会，这里的氛围都很合适。透过 Klook 预订，点心方案 USD$12 起，24 小时前还能免费取消，安排行程更自在。
+Wanaku 中式料理，餐厅气氛温馨，灵感来自中国居家美食，点心每日新鲜烹制，饺子、包子、烧卖等经典款一应俱全，每道都经过精心蒸制，口感柔软细腻。想吃得更丰盛，也有海鲜搭配点心的套餐可选，由专业厨师精心烹调。无论是家人聚餐、朋友小聚还是情侣约会，这里的氛围都很合适。通过 Klook 预订，点心方案 USD$12 起，24 小时前还能免费取消，安排行程更自在。
 
 [> 预订 Wanaku 中式料理优惠套餐](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1491675&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F143414-wanaku-chinese-food-seafood-dimsum-in-jimbaran-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D4ddd894f6e)
 
