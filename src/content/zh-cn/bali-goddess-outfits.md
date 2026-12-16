@@ -1,7 +1,7 @@
 ---
 title: 巴厘岛穿搭推荐：20 套女神系造型，海滩、寺庙、跳岛照着穿
 slug: bali-goddess-outfits
-description: 巴厘岛穿搭看这篇就够了！整理 20 套女神系造型，涵盖白色亚麻、钩织、大红花朵连衣裙、比基尼、寺庙 Kebaya 与跳岛探险风，附场景搭配与拍照重点。
+description: 巴厘岛穿搭看这篇就够了！整理 20 套女神系造型，涵盖白色亚麻、钩织、大红花连衣裙、比基尼、寺庙 Kebaya 与跳岛探险风，附场景搭配与拍照重点。
 pubDate: 2026-12-11T00:00:00.000Z
 updatedDate: 2026-12-15T00:00:00.000Z
 contentUpdatedAt: '2026-12-15T22:25:03+08:00'
@@ -26,8 +26,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: PENDING_RETRY_c569ed26f8674170aab09ba327bc4439
-_translateAttempts: 1
+_srcHash: c569ed26f8674170aab09ba327bc4439
 ---
 
 行李箱只有一个，景点却从海滩、梯田排到寺庙，每天都想换一套不一样的样子，这是很多人打包巴厘岛行李时的共同烦恼。
@@ -44,7 +43,7 @@ _translateAttempts: 1
 
 ![raw-image](https://images.gobaligo.id/images/2026-12/1796832263276-1_2.jpeg)
 
-白色亚麻上衣配同色短裤，整套透气、不闷热，坐车、逛街、吃早午餐都自在。亚麻皱一点反而有度假感，不用刻意熨平。适合去水明漾逛街、咖啡厅吃早午餐。
+白色亚麻上衣配同色短裤，整套透气、不闷热，坐车、逛街、吃早午餐都自在。亚麻皱一点反而有度假感，不用刻意烫平。适合去水明漾逛街、咖啡厅吃早午餐。
 
 > [巴厘岛要带外套吗？巴厘岛穿搭攻略：旅行中必带的8件衣物](https://gobaligo.id/zh-cn/blog/bali-packing-essentials/)
 
@@ -70,7 +69,7 @@ _translateAttempts: 1
 
 白色短连衣裙，干净、轻盈、带一点少女感。晒成小麦肤色之后再穿，白色会更显亮。傍晚去海边散步，夕阳打在白色布料上，整张照片都是暖色调。
 
-> [【金巴兰海鲜推荐】20 家不踩雷景观餐厅：看夕阳吃炭烤龙虾、价格透明、在地人也爱的私藏清单](https://gobaligo.id/zh-cn/blog/jimbaran-seafood-restaurants-list/)
+> [【金巴兰海鲜推荐】20家不踩雷景观餐厅：看夕阳吃炭烤龙虾、价格透明、在地人也爱的私藏清单](https://gobaligo.id/zh-cn/blog/jimbaran-seafood-restaurants-list/)
 
 ### 5. Neutral Muse｜Tank Top + 宽裤
 
@@ -110,7 +109,7 @@ _translateAttempts: 1
 
 海蓝、湖水绿、浅青色，把大海的颜色穿在身上。站在海边会有融进风景的效果，站在白墙或沙滩边则能跳出来。布料选轻薄的，风一吹整件裙子都在动。
 
-[> Berawa Sunset Market 与坎古 Berawa 海滩周边攻略](https://gobaligo.id/zh-cn/blog/berawa-sunset-market-canggu/)
+> [Berawa Sunset Market 与坎古 Berawa 海滩周边攻略](https://gobaligo.id/zh-cn/blog/berawa-sunset-market-canggu/)
 
 ### 10. Sunset Orange｜夕阳橘长连衣裙
 
@@ -118,7 +117,7 @@ _translateAttempts: 1
 
 大红或大橘色的长连衣裙，是为日落准备的。傍晚的天空染成橘红色时，穿同色系站在海边，人和天空会连在一起。想要存在感强烈的照片，这套最合适。
 
-[> 巴厘岛金巴兰海景秘境 🌅 Locca Sea House：一边看日落、一边微醺放空的梦幻午后](https://gobaligo.id/zh-cn/blog/Locca-Sea-House/)
+> [巴厘岛金巴兰海景秘境 🌅 Locca Sea House：一边看日落、一边微醺放空的梦幻午后](https://gobaligo.id/zh-cn/blog/Locca-Sea-House/)
 
 ***
 
@@ -138,7 +137,7 @@ _translateAttempts: 1
 
 挺一点的宽裤配简洁上衣，是休闲里带一点职场气场的造型。适合去精品餐厅、下午茶或饭店酒吧，不用露太多也很有气质。这套给想走利落路线的人。
 
-> [努沙杜瓦住宿推荐｜16 间 Nusa Dua 五星度假村完整攻略](https://gobaligo.id/zh-cn/blog/nusa-dua-resorts-guide/)
+> [努沙杜瓦住宿推荐 ｜16 间 Nusa Dua 五星度假村完整攻略](https://gobaligo.id/zh-cn/blog/nusa-dua-resorts-guide/)
 
 ### 13. Linen Resort｜白 / 米色 Maxi
 
@@ -154,13 +153,13 @@ _translateAttempts: 1
 
 到了晚上，换上深色洋装，气氛马上不一样。黑色、深蓝或墨绿都可以，适合海滩餐厅晚餐、酒吧或看夜景。耳环戴大一点，整体就有重点。
 
-[【水明漾日落餐厅】MoonLite Kitchen and Bar：坐拥印度洋夕阳的屋顶酒吧、必吃亚洲融合料理与约会建议](https://gobaligo.id/zh-cn/blog/moonlite-kitchen-bar-seminyak-sunset/)
+[> 【水明漾日落餐厅】MoonLite Kitchen and Bar：坐拥印度洋夕阳的屋顶酒吧、必吃亚洲融合料理与约会建议](https://gobaligo.id/zh-cn/blog/moonlite-kitchen-bar-seminyak-sunset/)
 
-### 15. Sunrise Goddess｜米白色阔腿裤 + 运动鞋
+### 15. Sunrise Goddess｜米白色阔腿裤 + 球鞋
 
 ![raw-image](https://images.gobaligo.id/images/2026-12/1796832545616-15_2.jpeg)
 
-米白色阔腿裤配运动鞋，是为早起行程设计的。去看日出、逛市集、走梯田，需要走很多路，这套舒服又好看。上衣选简单的短款或背心，整体会很清爽。
+米白色阔腿裤配球鞋，是为早起行程设计的。去看日出、逛市集、走梯田，需要走很多路，这套舒服又好看。上衣选简单的短款或背心，整体会很清爽。
 
 > [Alas Harum Guide 乌布梯田乐园、Cretya Ubud、Cretya Sunset 完整指南](https://gobaligo.id/zh-cn/blog/alas-harum/)
 
@@ -223,7 +222,7 @@ Kebaya 是巴厘岛的传统服饰，上衣多为蕾丝或透纱质地，搭配�
 
 20 套穿搭，其实就是 20 种不同的心情：想当海边的度假女王、稻田里的文艺少女，还是寺庙里的优雅旅人，都可以在这份清单里找到对应的造型。
 
-> 哪裡買？請看我們的「[購物指南](https://gobaligo.id/zh-cn/blog/category/%E8%B3%BC%E7%89%A9%E6%8C%87%E5%8D%97/)」
+> 哪里买？请看我们的「[购物指南](https://gobaligo.id/zh-cn/blog/category/%E8%B3%BC%E7%89%A9%E6%8C%87%E5%8D%97/)」
 
 你这趟巴厘岛之旅，最想穿哪一套？
 

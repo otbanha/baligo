@@ -1,16 +1,16 @@
 ---
 slug: bali-kuta-jimbaran-uluwatu-ubud-adventure
 title: >-
-  [Foto+Video+Pendek] Petualangan di Bali: Pengalaman Trip Bebas dari Kuta,
-  Jimbaran, sampai Uluwatu dan Ubud
+  [Gambar+Video+Pendek] Petualangan di Bali: Pengalaman Liburan Mandiri dari
+  Kuta, Jimbaran, hingga Uluwatu dan Ubud
 description: >-
-  Trip bebas 11 hari ke Bali dan Lombok. Perjalanan ini sampai sekarang masih
-  nggak terlupakan buatku. Waktu rencanain trip ini, aku baca banyak catatan
-  perjalanan dan saran dari senior-senior, jadi tahu banget kalau rencanain
-  perjalanan itu nggak gampang. Makanya, aku mau bagi-bagi rekomendasi tempat
-  wisata di Bali yang udah kita kunjungi, plus video pendek tiap tempat biar
-  kalian bisa lebih ngerasain suasananya, dan bantu kalian mutusin mau masukin
-  tempat-tempat ini ke wishlist atau nggak.
+  Liburan mandiri selama 11 hari ke Bali dan Lombok. Perjalanan ini sampai
+  sekarang masih membekas di ingatanku. Saat merencanakan perjalanan ini, aku
+  banyak merujuk pada catatan perjalanan dan saran dari para senior, dan aku
+  sangat paham kalau merencanakan perjalanan itu nggak gampang. Makanya, aku mau
+  berbagi rekomendasi tempat wisata di Bali yang sudah kami kunjungi, lengkap
+  dengan video pendeknya biar kalian bisa lebih ngerasain suasananya, dan bantu
+  kalian mutusin mau masukin tempat-tempat ini ke wishlist atau nggak.
 pubDate: 2024-07-15T00:00:00.000Z
 updatedDate: 2026-12-15T00:00:00.000Z
 contentUpdatedAt: '2026-12-15T22:25:03+08:00'
@@ -26,18 +26,18 @@ heroImage: 'https://images.gobaligo.id/vocus/vocus_3ab35a264fd828315cb7d2e460674
 originalUrl: 'https://vocus.cc/article/668b6804fd89780001a19257'
 lang: id
 _srcHash: PENDING_RETRY_dd6e74682dd092af47e222ed9dffcddb
-_translateAttempts: 1
+_translateAttempts: 2
 ---
 
 > Konten di bawah ini disediakan oleh anggota grup [Ye Tingyu](https://www.facebook.com/share/p/u63ZENzDXGzfCXrR/?mibextid=xfxF2i)
 
-Akhir April kemarin, kita jalan-jalan bebas 11 hari ke Bali dan Lombok. Perjalanan ini sampai sekarang masih nggak terlupakan. Waktu rencanain trip ini, aku baca banyak catatan perjalanan dan saran dari senior-senior, jadi tahu banget kalau rencanain perjalanan itu nggak gampang. Makanya, aku mau bagi-bagi rekomendasi tempat wisata yang udah kita kunjungi, plus video pendek tiap tempat biar kalian bisa lebih ngerasain suasananya, dan bantu kalian mutusin mau masukin tempat-tempat ini ke itinerary atau nggak.
+Di akhir April, kami memulai liburan mandiri selama 11 hari ke Bali dan Lombok. Perjalanan ini sampai sekarang masih membekas di ingatanku. Saat merencanakan perjalanan ini, aku banyak merujuk pada catatan perjalanan dan saran dari para senior, dan aku sangat paham kalau merencanakan perjalanan itu nggak gampang. Makanya, aku mau berbagi rekomendasi tempat wisata yang sudah kami kunjungi, lengkap dengan video pendeknya biar kalian bisa lebih ngerasain suasananya, dan bantu kalian mutusin mau masukin tempat-tempat ini ke itinerary atau nggak.
 
-Kita selama perjalanan ini explore lima area utama: Jimbaran, Uluwatu, Ubud, Gili Islands, dan Kuta. Di artikel ini, aku bakal fokus bahas tiga area pertama—rekomendasi tempat wisata di Jimbaran, Uluwatu, dan Ubud plus komentar pribadi (rekomendasi dan komentar ini murni opini pribadi, kalau ada pendapat beda, silakan diskusi ya).
+Dalam perjalanan kali ini, kami menjelajahi lima area utama: Jimbaran, Uluwatu, Ubud, Gili Islands, dan Kuta. Di artikel ini, aku bakal fokus bahas tiga area pertama — rekomendasi tempat wisata di Jimbaran, Uluwatu, dan Ubud beserta komentar pribadi (rekomendasi dan komentar ini murni opini pribadi, kalau ada pendapat beda, silakan diskusi ya).
 
 ## Rekomendasi Tempat Wisata di Bali
 
-### Makan Malam Seafood Sambil Nikmatin Sunset di Pantai Jimbaran
+### Makan Malam Seafood di Pantai Jimbaran Saat Matahari Terbenam
 
 ![金巴蘭海鮮（葉庭瑜提供）](https://images.gobaligo.id/vocus/vocus_37baf48952137cd3a9cb784f0511bf09.jpg)
 
@@ -47,37 +47,37 @@ Seafood Jimbaran (disediakan oleh Ye Tingyu)
 
 **Durasi: 2,5 jam**
 
-Pantai Jimbaran terkenal sebagai salah satu dari '10 Pantai Matahari Terbenam Terbaik di Dunia'. Pemandangannya memang nggak ada duanya — baik laut maupun sunset-nya, cantik banget bikin speechless. Tapi, harga restoran di sini lumayan bikin kantong menjerit. Ini makanan pertama kami setelah turun pesawat, bertiga aja bisa habis lebih dari 160 dolar AS, bikin geleng-geleng kepala sama mahalnya.
+Pantai Jimbaran terkenal sebagai salah satu dari '10 Pantai Matahari Terbenam Terbaik di Dunia'. Pemandangannya memang nggak ada obatnya — baik laut maupun sunset-nya, cantik banget bikin speechless. Tapi, harga restoran di sini lumayan bikin kantong menjerit. Ini makanan pertama kita setelah turun pesawat, bertiga aja bisa abis lebih dari 160 dolar AS. Nggak heran banyak yang ngeluh soal mahalnya.
 
-Waktu makan di pinggir pantai, malam hari ada band yang main di sekitar meja dan minta tip. Rasanya agak kayak pemerasan emosi gitu. Jadi, kalau kamu mau makan di sini, saran sih cek dulu review restorannya sebelum mutusin masuk. Pemandangan Pantai Jimbaran emang worth it buat dilihat, tapi milih restorannya harus lebih hati-hati.
+Waktu makan di pinggir pantai, malam-malam ada band yang main di sekitar meja dan minta tip. Rasanya agak kayak pemerasan emosi, sih. Jadi kalau kamu mau makan di sini, saran aku cek dulu review restorannya sebelum masuk. Pemandangan Pantai Jimbaran emang worth it buat dilihat, tapi milih restorannya harus lebih hati-hati.
 
 https://www.instagram.com/reel/C7hDmUmpeU4/?utm_source=ig_web_button_share_sheet
 
 https://www.instagram.com/reel/C6_hnL-J86g/?utm_source=ig_web_button_share_sheet
 
-> Baca juga: [20 Restoran Seafood di Jimbaran, Bali: Rekomendasi Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
+> Baca juga: [20 Restoran Seafood Jimbaran Bali: Rekomendasi Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
 
-### GWK Garuda Wisnu Kencana Cultural Park, Jimbaran
+### GWK Garuda Wisnu Kencana Cultural Park Jimbaran
 
 ![神鷹廣場（葉庭瑜提供）](https://images.gobaligo.id/vocus/vocus_c27b44be953aec6137d489e2f5b0efa3.jpg)
 
-GWK Garuda Wisnu Kencana Plaza (foto oleh Ye Tingyu)
+GWK Garuda Wisnu Kencana Cultural Park (foto oleh Ye Tingyu)
 
 **Rating: 🌟🌟🌟🌟**
 
 **Durasi: 3 jam**
 
-GWK Garuda Wisnu Kencana Cultural Park adalah destinasi yang wajib banget dikunjungi. Dari bandara aja udah keliatan patung Wisnu yang megah, tingginya 30 meter lebih dari Patung Liberty, bikin terkesan. Seluruh taman terasa megah dan khidmat, pas jalan-jalan di sini, ada rasa tenang dan hormat. Nikmatin kelapa muda sambil keliling taman tuh beneran asyik. Toko souvenir di dalamnya juga gede banget, barangnya lengkap, cocok buat kamu yang suka belanja. Plus, toilet di samping taman ada AC-nya, bikin adem di cuaca panas. GWK Garuda Wisnu Kencana Cultural Park nggak cuma pemandangannya keren, tapi fasilitasnya juga oke punya — destinasi yang nggak boleh dilewatkan.
+GWK Garuda Wisnu Kencana Cultural Park adalah destinasi yang sangat worth it buat dikunjungi. Dari bandara aja udah keliatan patung Wisnu yang megah, tingginya 30 meter lebih dari Patung Liberty, bikin kita langsung terkesima. Seluruh taman terasa megah dan khidmat, jalan-jalan di sini bikin hati tenang dan penuh rasa hormat. Sambil minum es kelapa dan keliling taman, rasanya benar-benar nikmat. Toko souvenir di dalam taman juga besar banget, barangnya lengkap, cocok buat kamu yang suka belanja. Selain itu, toilet di samping taman ada AC-nya, bikin sejuk di tengah cuaca panas. GWK Garuda Wisnu Kencana Cultural Park nggak cuma pemandangannya spektakuler, tapi fasilitasnya juga oke punya. Pokoknya destinasi yang nggak boleh kamu lewatkan.
 
 https://www.instagram.com/reel/C7mNt6nJPey/?utm_source=ig_web_button_share_sheet
 
-> Baca juga: Panduan 30 tempat wisata di [Panduan Jimbaran 2026](/id/blog/jimbaran-guide/)
+> Baca juga: Panduan 30 tempat wisata di [Jimbaran 2026](/id/blog/jimbaran-guide/)
 
-> Panduan GWK: [Panduan Lengkap Garuda Wisnu Kencana GWK Cultural Park Bali](/id/blog/gwk-cultural-park-bali/)
+> Pand lengkap GWK: [Garuda Wisnu Kencana Cultural Park Bali – Panduan Lengkap](/id/blog/gwk-cultural-park-bali/)
 
 > Tiket diskon Klook: [Tiket Masuk GWK Cultural Park](https://affiliate.klook.com/redirect?aid=116349&aff_adid=881953&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F13234-garuda-wisnu-kencana-cultural-park-admission-ticket-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D29f498eeaf)
 
-> Mau bandingin harga tiket tempat wisata lain? Cek **[Daftar Harga Tiket Masuk Bali](/id/tickets/)** aja, ada 49 tempat populer lengkap dengan link pemesanan Klook/Agoda/Trip.com.
+> Mau bandingin harga tiket tempat wisata lain? Cek **[Daftar Harga Tiket Masuk Bali](/id/tickets/)** — ada 49 tempat populer lengkap dengan link booking Klook/Agoda/Trip.com.
 
 ### Tari Kecak Api di Pura Uluwatu
 
@@ -89,16 +89,16 @@ Kecak Fire Dance
 
 **Durasi: 1,5 jam**
 
-Pertunjukan Tari Kecak Api di Pura Uluwatu menceritakan kisah mitologi Bali. Pertunjukan ini menarik hampir 2.000 penonton, suasananya benar-benar spektakuler. Sambil nonton tarian yang keren, kamu juga bisa menikmati pemandangan matahari terbenam yang dramatis—pengalaman visual dan budaya yang sulit dilupakan.
+Pertunjukan Tari Kecak Api di Pura Uluwatu menceritakan kisah mitologi Bali. Acara ini bisa menarik hampir 2.000 penonton, suasananya benar-benar spektakuler. Sambil nonton, kamu bisa menikmati tarian yang keren dan pemandangan matahari terbenam yang dramatis — kombinasi visual dan budaya yang bikin nagih banget.
 
-Saran sebelum nonton, luangkan waktu buat baca sinopsis ceritanya dulu biar lebih gampang masuk ke suasana. Kalau nggak, bisa-bisa lo bingung dan malah bosen. Oh iya, bagian fire dance-nya cuma muncul di klimaks akhir sekitar 5 menit aja, jangan sampe lo bayangin kayak atraksi api ala street performer di Taiwan ya.
+Saran sebelum nonton, mending baca dulu sinopsis ceritanya biar lebih gampang masuk ke suasana. Kalau nggak, bisa bosen karena nggak ngerti. Yang perlu dicatat, bagian fire dance-nya cuma sekitar 5 menit di bagian klimaks aja. Jangan sampe disamain sama pertunjukan api ala street performer di Taiwan ya.
 
-Pertunjukan Kecak Fire Dance di Pura Uluwatu itu benar-benar pesta visual yang menggabungkan budaya dan keindahan alam. Meskipun bagian api nggak banyak, suasananya secara keseluruhan dan kualitas pertunjukannya worth it banget buat ditonton.
+Pertunjukan Kecak Fire Dance di Pura Uluwatu itu benar-benar pesta visual yang menggabungkan budaya dan keindahan alam. Meskipun bagian api nggak banyak, suasananya dan kualitas pertunjukannya tetap worth it banget buat ditonton.
 
 https://www.instagram.com/reel/C7oyY74JU3L/?utm_source=ig_web_button_share_sheet
 
-> Baca juga: [Kecak Fire Dance: Pertunjukan Spektakuler Wajib Nonton di Bali (Lengkap Info Tiket)](/id/blog/kecak-fire-dance-bali/)
-> [6 Lokasi Terbaik Nonton Kecak Fire Dance di Bali: Perpaduan Budaya dan Pemandangan Epik](/id/blog/bali-kecak-fire-dance-locations/)
+> Baca juga: [Kecak Fire Dance: Pertunjukan Spektakuler Wajib Ditonton di Bali (Lengkap Info Tiket)](/id/blog/kecak-fire-dance-bali/)
+> [6 Tempat Terbaik Nonton Kecak Fire Dance di Bali: Perpaduan Budaya dan Pemandangan Epik](/id/blog/bali-kecak-fire-dance-locations/)
 
 ### Oneeighty Club Cliff Bar Uluwatu
 
@@ -110,17 +110,17 @@ Oneeighty Day Club (foto oleh Ye Tingyu)
 
 **Durasi: 3,5 jam**
 
-Oneeighty Club Cliff Bar ini tempat yang super keren banget, dibangun di atas tebing. Kolam renang khasnya jadi spot foto favorit—lo bisa habisin 2 jam cuma buat foto-foto. Biaya masuknya juga bisa dipakai buat belanja di dalam, jadi lumayan worth it. Makanan di sini termasuk salah satu yang paling enak di kawasan Uluwatu, wajib coba deh.
+Oneeighty Club Cliff Bar ini tempat yang super keren banget, dibangun di atas tebing. Kolam renangnya yang unik cocok banget buat foto-foto, bahkan bisa habis 2 jam cuma buat berfoto. Biaya masuknya juga bisa dipake buat belanja, jadi terasa worth it. Makanan di sini termasuk salah satu yang paling enak di kawasan Uluwatu, wajib coba!
 
-Tapi inget, setelah berenang cuci tangan dulu sebelum pegang makanan, kalau nggak gampang kena 'Bali Belly' (diare khas Bali). Ini pengalaman pribadi gue di sini, pelajaran berharga banget.
+Tapi, setelah berenang jangan lupa cuci tangan dulu sebelum pegang makanan, kalau nggak gampang kena 'Bali Belly' (diare khas Bali). Ini pengalaman pribadi saya di sini, pelajaran yang nggak bakal terlupakan.
 
-Oneeighty Club Cliff Bar punya lokasi yang unik banget dan makanannya enak, jadi tempat ini cocok buat santai sambil foto-foto kece. Tapi, kamu juga harus jaga kebersihan biar liburan tetap nyaman.
+Oneeighty Club Cliff Bar punya lokasi yang unik banget dan makanan enak, jadi tempat yang pas buat santai sambil foto-foto kece. Tapi harus jaga kebersihan juga biar liburan tetap nyaman.
 
 https://www.instagram.com/reel/C7MW0hVpkiz/?utm_source=ig_web_button_share_sheet
 
-> Baca juga: [Jelajahi Oneeighty Day Club: Kolam Renang Tepi Tebing Bali dengan Pemandangan Super Indah](/id/blog/oneeighty-dayclub-uluwatu-pool/)
+> Baca juga: [Jelajahi Oneeighty Day Club: Kolam Renang Tepi Tebing Bali yang Super Indah](/id/blog/oneeighty-dayclub-uluwatu-pool/)
 
-> Klook punya [Oneeighty Pass](https://affiliate.klook.com/redirect?aid=116349&aff_adid=782859&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F52229-oneeighty-pass-edge-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D92cc562df8)
+> Tiket [Oneeighty Pass dari Klook](https://affiliate.klook.com/redirect?aid=116349&aff_adid=782859&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F52229-oneeighty-pass-edge-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D92cc562df8)
 
 > Baca juga: [Tips Kesehatan Liburan di Bali: Panduan Air Minum dan Diare](/id/blog/bali-travel-health-tips/)
 
@@ -132,11 +132,11 @@ Monkey Forest (foto oleh Ye Tingyu)
 
 **Rating: 🌟🌟🌟🌟**
 
-**Waktu Kunjungan: 2 jam**
+**Durasi: 2 jam**
 
-Monkey Forest adalah tempat yang penuh nuansa klasik, dengan berbagai patung seni, gua, dan totem di seluruh area. Rasanya kayak lagi petualangan seru. Jumlah monyet di sini bahkan lebih banyak dari turis, dan mereka super bebas bergerak. Kami sendiri lihat langsung monyet merokok, monyet minum cola, dan monyet yang kayak lagi mabuk — pemandangan unik banget!
+Monkey Forest itu tempat yang penuh nuansa klasik, di dalamnya ada banyak patung seni, gua, dan totem yang bikin kamu serasa lagi petualangan. Jumlah monyet di sini bahkan lebih banyak dari turis, mereka bebas banget bergerak. Kami juga lihat langsung pemandangan unik: monyet merokok, monyet minum cola, dan monyet yang kayak lagi mabuk.
 
-Pas lagi jalan-jalan ke Monkey Forest, kamu wajib banget ikutin aturan yang ada di sana biar nggak kena serangan monyet. Selain itu, ada juga layanan seru, kamu bisa bayar USD$3 biar monyet pegangin HP buat selfie — emang sih efeknya tipu-tipu, tapi hasil fotonya kelihatan super realistis dan bikin liburan makin seru.
+Pas lagi jalan-jalan ke Monkey Forest, wajib banget ikutin aturan main di kawasan itu biar nggak kena serang monyet. Selain itu, ada juga layanan seru di sini — kamu bisa bayar USD$3 biar monyet pegangin HP buat selfie. Meskipun efeknya cuma tipuan jarak, hasil fotonya keliatan super realistis dan bikin perjalanan makin asik.
 
 Monkey Forest itu tempat yang penuh budaya dan kejutan, cocok banget buat kamu yang suka binatang dan petualangan.
 
@@ -148,27 +148,27 @@ https://www.instagram.com/reel/C7bvX6NpmfO/?utm_source=ig_web_button_share_sheet
 
 ![彭里普蘭村莊（葉庭瑜提供）](https://images.gobaligo.id/vocus/vocus_3be9f1e248a2509af6c7a87483488ba1.jpg)
 
-Desa Penglipuran (foto oleh Ye Tingyu)
+Desa Penglipuran (dokumentasi Ye Tingyu)
 
 **Rating: 🌟🌟🌟🌟🌟**
 
-**Waktu yang disarankan: 2 jam**
+**Durasi: 2 jam**
 
-Desa Penglipuran dijuluki sebagai desa terbersih di dunia. Setiap rumah di sini terbuka untuk umum, jadi kamu bisa masuk dan lihat langsung kehidupan sehari-hari penduduk lokal yang masih tradisional dan sederhana. Bangunan dan pemandangan di desa ini super khas, setiap sudut jadi spot foto yang kece — apalagi pintu khas 'Candi Bentar' yang wajib banget kamu abadikan.
+Desa Penglipuran dijuluki sebagai desa terbersih di dunia. Setiap rumah di sini terbuka untuk umum, jadi kamu bisa masuk dan lihat langsung keseharian warga serta suasana yang masih alami. Bangunan dan pemandangan di desa ini unik banget, setiap sudut jadi spot foto yang instagramable — apalagi pintu khas (candi bentar) di desa ini, wajib banget diabadikan.
 
-Karena yang datang kebanyakan turis lokal, suasananya nggak terlalu komersil, masih asli dan alami. Penduduknya ramah dan bersahabat, bikin kamu ngerasa diterima banget.
+Karena mayoritas pengunjungnya adalah warga lokal, desa ini nggak terlalu komersil dan tetap mempertahankan nuansa asli. Warga di sini ramah dan bersahabat, bikin kamu ngerasa diterima dengan hangat.
 
-Desa Penglipuran itu bener-bener tempat yang wajib kamu kunjungi. Selain bisa menikmati pemandangan alam yang indah banget, kamu juga bisa merasakan budaya lokal yang autentik. Pokoknya pengalaman yang kaya dan nggak terlupakan!
+Desa Penglipuran itu tempat yang wajib banget dikunjungi, selain bisa menikmati pemandangan alam yang indah, kamu juga bisa merasakan budaya lokal yang autentik. Pokoknya pengalaman traveling yang berkesan dan seru banget!
 
 https://www.instagram.com/reel/C7WlLcIJ5XA/?utm_source=ig_web_button_share_sheet
 
 > Baca juga: [Menembus Waktu di Desa Penglipuran: Rasakan Pesona Kuno Bali](/id/blog/penglipuran-village-bali-experience/)
 
-**Promo Spesial Klook**
+**Paket Spesial Klook**
 
 > [Tur Sehari ke Desa Penglipuran & Air Terjun Kanto Lampo di Bali](https://affiliate.klook.com/redirect?aid=116349&aff_adid=778386&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F47655-penglipuran-village-land-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dc65c11c688)
 
-> [Tur Sehari ke Desa Penglipuran (Termasuk Kelas Memasak Gratis)](https://affiliate.klook.com/redirect?aid=116349&aff_adid=778386&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F76095-penglipuran-village-day-tour-bali-free-cooking-class-trip-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D9b0cdd5f69)
+> [Tur Sehari ke Desa Penglipuran (Termasuk Kelas Masak Gratis)](https://affiliate.klook.com/redirect?aid=116349&aff_adid=778386&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F76095-penglipuran-village-day-tour-bali-free-cooking-class-trip-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D9b0cdd5f69)
 
 > [Tur Sehari ke Desa Penglipuran, Ubud, Alam & Pura di Bali](https://affiliate.klook.com/redirect?aid=116349&aff_adid=778386&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F17126-ubud-swing-tirta-empul-tegalalang-penglipuran%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D97451c61b9)
 
@@ -180,13 +180,13 @@ Tegallalang Rice Field (foto oleh Ye Tingyu)
 
 **Rekomendasi: 🌟🌟🌟🌟**
 
-**Durasi: 2,5 jam**
+**Lama tinggal: 2,5 jam**
 
-Terasering Tegalalang cuma 20 menit dari pusat Ubud, dan ini adalah spot spektakuler yang masuk Warisan Dunia UNESCO. Selain bisa menikmati pemandangan sawah bertingkat yang indah banget, kamu juga bisa nyobain aktivitas ayunan yang seru. Meskipun pengalaman ayunannya cuma 2 menit dengan harga sekitar USD$13, tapi kalau pakai dress panjang, foto yang dihasilkan benar-benar worth it banget.
+Terasering Tegalalang cuma 20 menit dari pusat Ubud, dan termasuk Situs Warisan Dunia UNESCO yang super keren. Selain bisa menikmati pemandangan sawah bertingkat yang indah banget, kamu juga bisa coba wahana ayunan yang seru. Meskipun harga ayunan 2 menit sekitar USD$13, pakai dress panjang di sini hasil fotonya cantik banget, beneran worth it sih.
 
-Selain itu, ada banyak spot foto lain kayak sarang burung dan dekorasi hati yang pas banget buat foto-foto. Tapi perlu diingat, karena kelembapan di sini cukup tinggi, jalan-jalan lama bisa bikin pusing, jadi saran aku istirahat secukupnya dan jaga hidrasi ya.
+Selain itu, ada banyak spot foto lain kayak sarang burung dan hiasan hati, cocok banget buat foto-foto. Tapi perlu diingat, karena kelembapan di sini tinggi, kalau kelamaan bisa bikin pusing. Makanya saran aku, istirahat secukupnya dan jaga hidrasi ya.
 
-Terasering Tegalalang nggak cuma indah, tapi juga menawarkan banyak aktivitas seru. Ini adalah perjalanan yang menggabungkan alam dan petualangan, wajib banget dicoba!
+Terasering Tegalalang nggak cuma pemandangannya yang spektakuler, tapi juga menawarkan banyak aktivitas seru. Ini benar-benar perjalanan yang menggabungkan alam dan petualangan, wajib banget dicoba!
 
 https://www.instagram.com/reel/C79YeY6plqw/?utm_source=ig_web_button_share_sheet
 
@@ -196,11 +196,11 @@ https://www.instagram.com/reel/C79YeY6plqw/?utm_source=ig_web_button_share_sheet
 
 **Rating: 🌟🌟🌟**
 
-**Durasi: 1 jam**
+**Lama tinggal: 1 jam**
 
-Di Ubud, ada banyak perkebunan kopi luwak. Kami pilih salah satu yang direkomendasikan sopir, dan di sini kami bisa mencicipi 16 jenis teh dan kopi yang berbeda. Pengalaman mencicipinya memang oke, bikin kamu bisa cobain berbagai macam minuman dalam satu waktu.
+Di Ubud, ada banyak perkebunan kopi luwak. Kami pilih perkebunan yang direkomendasikan sopir, dan di sini kami bisa mencicipi 16 jenis teh dan kopi yang berbeda. Pengalaman mencicipinya lumayan seru, bisa cobain banyak varian minuman dalam satu waktu.
 
-Tapi setelah pulang ke rumah dan cari info lebih lanjut, ternyata banyak review negatif tentang perkebunan-perkebunan ini. Masalah utamanya adalah produk yang dijual nggak sesuai sama yang dicoba pas tasting. Jadi saran gue, sebelum kamu mampir ke perkebunan kopi mana pun, wajib riset dulu ya — cek review-review biar nggak kecewa pas belanja.
+Tapi setelah pulang dan cari info lebih lanjut, ternyata banyak review negatif tentang perkebunan-perkebunan ini. Masalah utamanya adalah produk yang dijual nggak sesuai sama yang dicoba pas tasting. Makanya saran gue, sebelum kamu mampir ke coffee plantation mana pun di Bali, wajib riset dulu ya — cek review-review biar nggak zonk dan pengalaman belanjanya tetap asyik.
 
 https://www.instagram.com/reel/C7zFZ-8pmny/?utm_source=ig_web_button_share_sheet
 
@@ -210,31 +210,31 @@ https://www.instagram.com/reel/C7zFZ-8pmny/?utm_source=ig_web_button_share_sheet
 
 **Rating: 🌟🌟🌟🌟**
 
-**Durasi: 1,5 Jam**
+**Durasi: 1,5 jam**
 
-Gym di tengah hutan yang ada di Hotel Wapa Di Ubud ini kasih pengalaman fitness yang super unik, dengan pemandangan alam Ubud 360 derajat. Tersembunyi di antara sawah dan hutan, kamu bisa olahraga sambil menikmati keindahan alam — menurutku sih pengalaman langka banget!
+Gym di tengah hutan yang ada di Hotel Wapa Di Ubed ini kasih pengalaman olahraga yang super unik, dengan pemandangan alam Ubud 360 derajat. Tersembunyi di antara sawah dan hutan, kamu bisa olahraga sambil menikmati keindahan alam — menurut gue, pengalaman kayak gini jarang banget ada!
 
-Walaupun alat fitnesnya nggak banyak, karena pengunjungnya sepi, kamu bisa hampir private sendiri. Nikmatin ruang gym yang tenang dan privat. Suasana unik ini bikin seluruh sesi olahraga jadi lebih nyaman dan fokus.
+Walaupun alat fitnesnya nggak banyak, karena pengunjungnya sepi, kamu hampir bisa 'private gym' — punya ruang olahraga sendiri yang tenang dan privat. Suasana unik ini bikin seluruh sesi olahraga jadi lebih nyaman dan fokus.
 
-Gym hutan di Hotel Wapa Di Ubud ini nggak cuma kasih fasilitas fitness, tapi juga bikin kamu rileks di tengah alam. Tempat yang pas banget buat kabur dari keramaian dan cari ketenangan.
+Gym hutan di Hotel Wapa Di Ubud nggak cuma kasih fasilitas olahraga, tapi juga bikin kamu rileks di alam terbuka. Tempat yang pas banget buat kabur dari keramaian dan cari ketenangan.
 
 https://www.instagram.com/reel/C7rTe1ypa9_/?utm_source=ig_web_button_share_sheet
 
 ##  Cerita Sampingan & Penutup
 
-Ngomong-ngomong, selama perjalanan kita ada beberapa kejadian tak terduga yang kita potong jadi video pendek buat dibagi ke kalian:
+Ngomong-ngomong, selama perjalanan kami ada beberapa kejadian tak terduga yang kami potong jadi video pendek buat dibagi ke kalian:
 
 **1. Modus Grab yang bikin kesel:**
 
 https://www.instagram.com/reel/C7UJZKbp4lZ/?utm_source=ig_web_button_share_sheet
 
-> Baca juga: [Tips Hindari Jebakan Driver Ojek Online di Bali: Cara Aman Pakai Grab/Gojek](/id/blog/bali-grab-gojek-scam-tips/)
+> Baca juga: [Tips Menghindari Modus Sopir Ojol di Bali: Cara Aman dari Jebakan Grab/Gojek](/id/blog/bali-grab-gojek-scam-tips/)
 
 **2. Barang Wajib Bawa Saat Jalan Sendiri ke Ubud, Bali:**
 
 https://www.instagram.com/reel/C7eXV6cJzmK/?utm_source=ig_web_button_share_sheet
 
-> Baca juga: Apakah hair dryer dari Taiwan bisa dipakai di Bali? Cek [Panduan Lengkap Tegangan & Colokan Listrik untuk Liburan ke Bali!](/id/blog/bali-voltage-adapter-tips/)
+> Baca juga: Apakah hair dryer dari Taiwan bisa dipakai di Bali? Cek [Panduan Lengkap Voltase & Colokan Listrik untuk Liburan di Bali!](/id/blog/bali-voltage-adapter-tips/)
 
 ***
 
@@ -246,35 +246,35 @@ https://www.instagram.com/reel/C7eXV6cJzmK/?utm_source=ig_web_button_share_sheet
 
 Waktu: 09:10-14:40
 
-**Penukaran Uang**
+**Tukar Uang**
 
 Lokasi: Tempat penukaran uang di dalam bandara
 
-> Baca juga: [Panduan Lengkap Penukaran Uang di Indonesia/Bali](/id/blog/bali-currency-exchange-guide/)
+> Baca juga: [Panduan Lengkap Tukar Uang di Indonesia/Bali](/id/blog/bali-currency-exchange-guide/)
 
-**Makan Malam Sambil Menikmati Sunset di Pantai Jimbaran**
+**Makan Malam Sunset di Pantai Jimbaran**
 
-Nikmati sunset romantis di pantai dan barbekyu seafood yang lezat.
+Nikmati sunset romantis di pantai dan seafood bakar yang lezat.
 
-> Baca juga: [20 Restoran Seafood di Jimbaran, Bali: Rekomendasi Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
+> Baca juga: [20 Restoran Seafood Jimbaran di Bali: Rekomendasi Anti Gagal](/id/blog/jimbaran-seafood-restaurants-list/)
 
 **Rekomendasi Pijat**
 
-Lokasi: The Calma Spa — di sini kamu bisa menikmati pijat relaksasi yang bikin capek perjalanan langsung ilang.
+Lokasi: The Calma Spa — nikmati pijat relaksasi di sini, bikin badan segar lagi setelah perjalanan.
 
-> Baca juga: [【Rangkuman】Kumpulan Rekomendasi SPA Terbaik di Bali — Dibagi per Area Biar Gampang Cari](/id/blog/spa/)
+> Baca juga: [【Pilihan Lengkap】Rekomendasi SPA Terbaik di Bali — Dibagi per Area Biar Gampang Cari](/id/blog/spa/)
 
 **Belanja di Supermarket**
 
-Lokasi: Supermarket terdekat buat beli kebutuhan sehari-hari dan camilan.
+Lokasi: supermarket terdekat buat beli kebutuhan sehari-hari dan camilan.
 
-> Baca juga: [【Wisata Indonesia/Bali】Apa yang Dibeli di Supermarket/Mini Market?](https://youtu.be/UoGlRyAdyB8)
+> Baca juga: [【Wisata Indonesia/Bali】Apa yang Dibeli di Supermarket/Minimarket?](https://youtu.be/UoGlRyAdyB8)
 
 **Check-in Hotel**
 
 Lokasi: Khaiyyara Jimbaran Bali Hotel
 
-> [Pesan Kamar via Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&city=17193)
+> [Pesan Kamar di Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&city=17193)
 
 ***
 
@@ -282,7 +282,7 @@ Lokasi: Khaiyyara Jimbaran Bali Hotel
 
 **Sarapan**
 
-Lokasi: Di hotel
+Lokasi: Di dalam hotel
 
 **Taman Budaya Garuda Wisnu Kencana**
 
@@ -292,7 +292,7 @@ Kunjungi Taman Budaya Garuda Wisnu Kencana yang terkenal, nikmati patung megah d
 
 Lokasi: One eighty Day Club. Pemandangan tebing di sini bikin kamu bisa menikmati makanan sambil melihat pemandangan laut yang spektakuler.
 
-> Baca juga: [Eksplorasi Oneeighty Day Club](/id/blog/oneeighty-dayclub-uluwatu-pool/)
+> Baca juga: [Eksplor Oneeighty Day Club](/id/blog/oneeighty-dayclub-uluwatu-pool/)
 
 **Pura Uluwatu**
 
@@ -302,7 +302,7 @@ Kunjungi pura tebing terkenal di Bali, rasakan budaya religius lokal.
 
 Nonton pertunjukan Tari Kecak dan Tari Api tradisional di Pura Uluwatu.
 
-> Baca juga: [Tari Kecak Api — Pertunjukan Wajib di Bali yang Bikin Merinding (Lengkap Info Tiket)](/id/blog/kecak-fire-dance-bali/)
+> Baca juga: [Kecak Fire Dance Bali, Pertunjukan Spektakuler yang Wajib Ditonton (Info Tiket)](/id/blog/kecak-fire-dance-bali/)
 
 **Makan Malam**
 
@@ -316,7 +316,7 @@ Lokasi: Khaiyyara Jimbaran Bali Hotel
 
 ***
 
-### 4/17
+### 17 April
 
 **Sarapan**
 
@@ -326,13 +326,13 @@ Lokasi: di dalam hotel
 
 Lokasi: Blue Point Beach — tempat yang pas banget buat pemula maupun peselancar profesional.
 
-> Baca juga: [Pantai Tersembunyi Uluwatu Bali — Blue Point Beach](https://youtu.be/hQbBTktqEqY)
+> Baca juga: [Spot Tersembunyi di Uluwatu, Pantai Eksotis Blue Point Bali](https://youtu.be/hQbBTktqEqY)
 
 **Pemandangan Pantai**
 
-Lokasi: Thomas Beach — pantainya cocok banget buat santai dan foto-foto.
+Lokasi: Thomas Beach — pantai ini cocok banget buat santai dan foto-foto.
 
-> Baca juga: [6 Pantai Tersembunyi di Bali & Cara Cek Pasang Surut](/id/blog/bali-hidden-beaches-guide/)
+> Baca juga: [6 Pantai Tersembunyi di Bali & Cara Cek Pasang Surut Air Laut](/id/blog/bali-hidden-beaches-guide/)
 
 **Makan Siang**
 
@@ -340,7 +340,7 @@ Lokasi: Alchemy Uluwatu
 
 **Pemandangan Tebing**
 
-Lokasi: Happy Sunset Batujaran — nikmatin pemandangan laut dan sunset yang spektakuler.
+Lokasi: Happy Sunset Batujaran — nikmati pemandangan laut dan sunset yang spektakuler.
 
 **Cable Car Beach Club**
 
@@ -356,7 +356,7 @@ Lokasi: Greenbowl Beach
 
 **Makan Malam**
 
-Lokasi: fleksibel aja
+Lokasi: fleksibel
 
 **Kembali ke Hotel**
 
@@ -392,13 +392,13 @@ Baca juga: [100 Cara Eksplorasi Ubud](/id/blog/ubud-guide/)
 
 **Hutan Monyet Ubud**
 
-Kunjungi hutan monyet dan interaksi sama monyet-monyet lokal.
+Kunjungi Hutan Monyet dan berinteraksi dengan monyet-monyet lokal.
 
 **Istana Ubud**
 
 Lokasi: Peliatan Royal Palace
 
-> Baca juga: [【Wajib Kunjungi di Ubud】Istana Ubud: Permata Budaya dan Sejarah Bali｜Jam Buka, Tiket, Jam Pertunjukan, Tempat Sekitar, Rekomendasi Tur Sehari](/id/blog/ubud-royal-palace-tour-guide/)
+> Baca juga: [【Destinasi Wajib di Ubud】Istana Ubud: Permata Budaya dan Sejarah Bali｜Jam Buka, Tiket, Jadwal Pertunjukan, Tempat Sekitar, Rekomendasi Tur Sehari](/id/blog/ubud-royal-palace-tour-guide/)
 
 **Makan Malam**
 
@@ -408,7 +408,7 @@ Lokasi: Kagemusha
 
 Lokasi: Kidem Ubud Villas
 
-> [Pesan Kamar via Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&city=17193)
+> [Pesan Kamar di Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&city=17193)
 
 ***
 
@@ -420,23 +420,23 @@ Lokasi: Di dalam hotel
 
 **Desa Tradisional Bali**
 
-Lokasi: Penglipuran Village – kunjungi desa tradisional yang terawat baik ini dan lihat langsung gaya hidup lokal.
+Lokasi: Desa Penglipuran — kunjungi desa tradisional yang terawat banget ini, dan lihat langsung gaya hidup lokal.
 
-> Baca juga: [Penglipuran Village: Menjelajah Pesona Bali yang Abadi](/id/blog/penglipuran-village-bali-experience/)
+> Baca juga: [Penglipuran Village: Menjelajah Pesona Bali Zaman Dulu](/id/blog/penglipuran-village-bali-experience/)
 
-**Air Terjun Hidden Gem ala Gua**
+**Air Terjun Misterius di Gua**
 
 Lokasi: Tukad Cepung Waterfall
 
-> Baca juga: [Air Terjun Kayangan di Bali Ini Worth It Gak Sih? Tukad Cepung Waterfall](https://youtu.be/Z7yPLNwrOrQ)
+> Baca juga: [Air Terjun Kayak Surga di Bali Ini Worth It Gak Sih? Tukad Cepung Waterfall](https://youtu.be/Z7yPLNwrOrQ)
 
 **Makan Siang**
 
-Lokasi: Fleksibel, sesuaikan aja
+Lokasi: fleksibel, sesuaikan aja
 
 **Terasering Tegalalang**
 
-Lokasi: Tegalalang Rice Terrace – nikmati pemandangan terasering yang cantik dan jangan lupa foto-foto.
+Lokasi: Tegalalang Rice Terrace — nikmati pemandangan terasering sawah yang cantik banget, dan jangan lupa foto-foto.
 
 **Foto di Ayunan Estetik**
 
@@ -446,7 +446,7 @@ Lokasi: Tegallalang
 
 Lokasi: Jaens Spa Santhi (Area Ubud)
 
-> Baca juga: [【Intisari】Kumpulan Rekomendasi SPA Terbaik di Bali, Dibagi per Area Biar Lebih Gampang Cari](/id/blog/spa/)
+> Baca juga: [【Kumpulan Lengkap】Rekomendasi SPA Terbaik di Bali — Dibagi per Area Biar Lebih Gampang Cari](/id/blog/spa/)
 
 **Makan Malam**
 
@@ -460,7 +460,7 @@ Lokasi: Wapa di Ume Ubud
 
 ***
 
-### 4/24 (Padang Bai Kuta)
+### 24 April (Padang Bai ke Kuta)
 
 **Sampai di Pelabuhan**
 
@@ -476,21 +476,21 @@ Lokasi: Goa Lawah Temple (Goa Kelelawar)
 
 **Big Garden Corner**
 
-Kunjungi taman besar ini, nikmati berbagai patung dan pemandangan taman yang cantik.
+Mampir ke taman besar ini, lihat-lihat berbagai patung dan pemandangan taman yang cantik.
 
-> Baca juga: [50 Rekomendasi Makan, Main, dan Nongkrong di Sanur](/id/blog/sanur-guide/)
+> Baca juga: [50 Rekomendasi Makan & Main di Sanur](/id/blog/sanur-guide/)
 
 **Makan Malam**
 
 Lokasi: Naughty Nuri's Warung, Sanur
 
-> [Pengalaman Kuliner Naughty Nuri's Warung Sanur](https://affiliate.klook.com/redirect?aid=116349&aff_adid=813166&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F89220-naughty-nuris-sanur-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D781924f20c)
+> [Pengalaman Kuliner Naughty Nuri's Warung di Sanur](https://affiliate.klook.com/redirect?aid=116349&aff_adid=813166&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F89220-naughty-nuris-sanur-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D781924f20c)
 
 **Upside Down World Bali**
 
-Kunjungi dunia terbalik yang seru ini, jangan lupa foto-foto.
+Kunjungi dunia terbalik yang seru ini, jangan lupa foto-foto ya.
 
-> Baca juga: [50 Tempat Wajib Dikunjungi di Kuta](/id/blog/kuta-guide/)
+> Baca juga: [50 Tempat Wajib Kunjungi di Kuta](/id/blog/kuta-guide/)
 
 **Check-in Hotel**
 
@@ -504,7 +504,7 @@ Lokasi: Mal Bali Galeria
 
 ***
 
-### 4/25
+### 25 April
 
 **Sarapan**
 
@@ -518,7 +518,7 @@ Coba serunya naik kuda di Pantai Kuta.
 
 Nikmati sinar matahari dan aktivitas pantai di Pantai Kuta.
 
-> Baca juga: [Rekomendasi Surfing di Kuta, Bali｜Pengalaman Pertama Belajar Surfing ala Xiaojie di Bali](https://youtu.be/gECdNvG16ww)
+> Baca juga: [Rekomendasi Surfing di Kuta, Bali｜Pengalaman Pertama Belajar Surfing Bareng Xiao Jie di Bali](https://youtu.be/gECdNvG16ww)
 
 **Pusat Perbelanjaan**
 
@@ -534,13 +534,13 @@ Waktu: Penerbangan kembali pukul 15:40, mengakhiri perjalanan seru di Bali.
 
 ### Catatan Perjalanan
 
-**Catatan 17 April**
+**Catatan 17/4**
 
-Karena kena Bali Belly, cuma sempat ke Blue Point Beach pagi, terus balik ke hotel buat istirahat.
+Karena Bali Belly, cuma sempat ke Blue Point Beach pagi hari, setelah itu balik ke hotel istirahat.
 
-Kalau ada pertanyaan soal liburan mandiri ke Bali atau mau minta itinerary lengkap dari kita, langsung aja DM IG atau komen ya! Semoga membantu semuanya!
+Kalau ada pertanyaan soal liburan mandiri ke Bali atau mau minta itinerary lengkap dari kami, boleh banget DM IG atau komen ya! Semoga membantu semuanya!
 
-Kamu merasa itinerary-nya Ye Tingyu dan tim seru banget? Yuk, buruan atur liburan seru ke Bali versi kamu sendiri! Jangan lupa juga kirim itinerary kamu ke grup ya!
+Kamu pikir itinerary-nya Ye Tingyu dan teman-teman seru banget? Yuk, buruan atur liburan seru ke Bali versi kamu sendiri! Jangan lupa juga kirim itinerary-mu ke grup ya!
 
 {{block:遊記}}
 
