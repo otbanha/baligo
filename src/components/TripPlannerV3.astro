@@ -25,6 +25,7 @@ const GROUP_TITLE: Record<string, string> = {
   jimbaran: '🦞 金巴蘭必訪景點', uluwatu: '🌅 烏魯瓦圖必訪景點', 'nusa-dua': '🏨 努沙杜瓦必訪景點', sanur: '⛵ 沙努爾必訪景點',
   'east-bali': '⛩️ 東部', 'nusa-penida': '🤿 佩尼達島', lembongan: '🏝️ 藍夢島/金銀島', komodo: '🦎 科摩多島',
 };
+const groupTitlesJson = JSON.stringify(GROUP_TITLE);
 const spotGroups = Object.keys(GROUP_TITLE).map((r) => ({
   region: r,
   title: GROUP_TITLE[r],
@@ -124,8 +125,8 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
           </div>
         </div>
         {spotGroups.map((g, i) => (
-          <details class="tp3-group" open={i === 0}>
-            <summary>{g.title}<span class="tp3-count" data-count={g.region}></span><span class="tp3-more" aria-hidden="true"><span class="tp3-more-open">展開 {g.spots.length} 個景點 ▾</span><span class="tp3-more-close">收起 ▴</span></span></summary>
+          <details class="tp3-group" open={i === 0} data-group={g.region}>
+            <summary>{g.title}<span class="tp3-count" data-count={g.region}></span><span class="tp3-more" aria-hidden="true"><span class="tp3-more-open">展開 <span data-group-n>{g.spots.length}</span> 個景點 ▾</span><span class="tp3-more-close">收起 ▴</span></span></summary>
             <div class="tp3-chips">
               {g.spots.map((s) => (
                 <span class="tp3-chip tp3-chip-i">
@@ -234,6 +235,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
     <button type="button" class="tp3-pop-x" data-pop-close aria-label="關閉">✕</button>
   </div>
   <script id="tp3-preview" type="application/json" set:html={previewJson}></script>
+<script type="application/json" id="tp3-group-titles" set:html={groupTitlesJson}></script>
 </div>
 
 <style is:global>
@@ -534,6 +536,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
   } from '../data/tripPlannerV3';
   import { REGION_HOME_ZONE, ZONES, driveTime, formatMinutes, formatDrive } from '../data/baliZones';
   import type { RegionId, Audience } from '../data/tripPlannerSpots';
+  import { tripPlannerSpots } from '../data/tripPlannerSpots';
   import { ACCOMMODATION_GUIDES, COMPANION_GUIDES, guideUrl } from '../data/accommodationGuides';
 
   const STORE_KEY = 'gobaligo.tripPlannerV3';
@@ -1339,7 +1342,31 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
       if (res.ok) registerExtraSpots(await res.json());
     } catch { /* 沒有也能用 */ }
   }
+  /** 後台新增的景點：第 1 步「想去的景點」也列出來（各區清單裡，沒有的區就新增一組） */
+  function addExtraChips() {
+    const titles: Record<string, string> = JSON.parse($('#tp3-group-titles').textContent || '{}');
+    const fieldset = form.querySelector('.tp3-must')!;
+    for (const s of tripPlannerSpots) {
+      if (s.id === SOUVENIR_ID || form.querySelector(`input[name=must][value="${CSS.escape(s.id)}"]`)) continue;
+      let group = fieldset.querySelector<HTMLDetailsElement>(`details[data-group="${CSS.escape(s.region)}"]`);
+      if (!group) {
+        group = document.createElement('details');
+        group.className = 'tp3-group';
+        group.dataset.group = s.region;
+        group.innerHTML = `<summary>${esc(titles[s.region] ?? REGION_INFO[s.region].label)}<span class="tp3-count" data-count="${esc(s.region)}"></span><span class="tp3-more" aria-hidden="true"><span class="tp3-more-open">展開 <span data-group-n>0</span> 個景點 ▾</span><span class="tp3-more-close">收起 ▴</span></span></summary><div class="tp3-chips"></div>`;
+        fieldset.appendChild(group);
+      }
+      const chip = document.createElement('span');
+      chip.className = 'tp3-chip tp3-chip-i';
+      chip.innerHTML = `<label><input type="checkbox" name="must" value="${esc(s.id)}" /><span>${esc(s.name)}</span></label><button type="button" class="tp3-i" data-preview="${esc(s.id)}" aria-label="${esc(s.name)}介紹" aria-haspopup="dialog">ⓘ</button>`;
+      group.querySelector('.tp3-chips')!.appendChild(chip);
+      const n = group.querySelector('[data-group-n]');
+      if (n) n.textContent = String(group.querySelectorAll('input[name=must]').length);
+      PREVIEW[s.id] = { name: s.name, title: s.notes ? `${s.name}：${s.notes}` : s.name, tag: REGION_INFO[s.region].label, image: '', url: s.blogUrl ?? '' };
+    }
+  }
   loadExtraSpots().finally(() => {
+    addExtraChips();
     // 後台改過名稱的內建景點：第 1 步的選項也跟著改
     form.querySelectorAll<HTMLInputElement>('input[name=must]').forEach((el) => {
       const s = spotById[el.value];
