@@ -1,10 +1,8 @@
 ---
-title: 2027年印尼国定假日＆巴厘岛节庆日历：安宁日、Galungan、艺术节日期一次看
+title: 2027年印尼国定假日＆巴厘岛节庆行事历：安宁日、Galungan、艺术节日期一次看
 slug: bali-festival-calendar-2027
 description: 整理2027年印尼国定假日、连休与巴厘岛节庆日期：安宁日3月8日、佳隆节1月13日与8月11日，并标示哪些活动尚未公布。
 pubDate: 2026-12-16T00:00:00.000Z
-updatedDate: 2026-12-13T00:00:00.000Z
-contentUpdatedAt: '2026-12-13T14:12:47+08:00'
 pubHour: 20
 category:
   - 旅遊專題
@@ -27,8 +25,10 @@ author: 小傑爸
 private: false
 shuffle_h2: false
 embeds: []
+contentUpdatedAt: '2026-12-17T18:25:28+08:00'
+updatedDate: 2026-12-17T00:00:00.000Z
 lang: zh-cn
-_srcHash: 07df4ca19cda1afe8a6f388a769188ef
+_srcHash: 09d2c5aa953502652b76a118cb602017
 ---
 
 # 2027年印尼国定假日＆巴厘岛节庆一整年完整指南
@@ -48,18 +48,7 @@ _srcHash: 07df4ca19cda1afe8a6f388a769188ef
 - 🔶 依传统习俗推定，主办单位尚未公告
 - ⏳ 尚未查到2027年公告
 
-## 2027年重点日期速览
-
-| 日期 | 节日／活动 |
-| --- | --- |
-| 1月13日、1月23日 | Galungan 佳隆节、Kuningan 库尼安节 |
-| 2月6日 | 农历新年 |
-| 3月8日 | Nyepi 宁静日 |
-| 3月10日至11日 | 开斋节 |
-| 4月22日至25日 | Bali Spirit Festival |
-| 6月12日至7月10日 | 巴厘岛艺术节 |
-| 8月11日、8月21日 | Galungan、Kuningan（本年第二次） |
-| 10月20日至24日 | 乌布作家与读者节 |
+![raw-image](https://images.gobaligo.id/images/2026-12/1797503022912-_2027_2.jpeg)
 
 ## 2027年印尼国定假日与连休总表 ✅
 
@@ -338,11 +327,11 @@ https://youtu.be/hYkf6sjCtqg?si=rRUYtN17Tp571zrF
 ![raw-image](https://images.gobaligo.id/vocus/vocus_d209e48a8c78b2a2d0f4cd43b2017d1e.jpg)
 
 - **日期：** ⏳ 尚未公布（2026年版在7月）
-- **说明：** 彭丽普兰村以保存完好的传统建筑和文化习俗闻名，一年一度的文化节有传统舞蹈和音乐表演、手工艺品展览、当地美食摊位与文化工作坊。（延伸阅读：[穿越时空的 Penglipuran 村庄：体验巴厘古老的魅力](/zh-cn/blog/penglipuran-village-bali-experience/)）
+- **说明：** 彭丽普兰村以保存完好的传统建筑和文化习俗闻名，一年一度的文化节有传统舞蹈和音乐表演、手工艺品展览、当地美食摊位与文化工作坊。（延伸阅读：[穿越时空的 Penglipuran 村庄：体验巴厘岛古老的魅力](/zh-cn/blog/penglipuran-village-bali-experience/)）
 
 ### **Festival Bali Jani (巴厘岛当代艺术节)**
 
-- **日期：** ⏳ 尚未公布（2026年版接在艺术节之后）
+- **日期：** ⏳ 尚未公布（2026年版在艺术节之后）
 - **说明：** 聚焦当代巴厘岛艺术的节庆，呈现新形式与合作。
 
 ### **Bali Kite Festival (巴厘岛风筝节)**
@@ -358,7 +347,7 @@ https://youtu.be/hYkf6sjCtqg?si=rRUYtN17Tp571zrF
 ### **Bali International Choir Festival (巴厘岛国际合唱节)**
 
 - **日期：** ⏳ 尚未公布（2026年版在7月）
-- **说明：** 国际合唱节，包含比赛、音乐会和工作坊。
+- **说明：** 国际合唱节，包含比赛、音乐会和研讨会。
 
 ### **Makepung Buffalo Race (传统水牛赛)**
 
@@ -399,7 +388,7 @@ Ubud Village Jazz Festival（简称UVJF）是亚洲重要的爵士音乐盛事�
 
 ### **Maybank Marathon (马来亚银行马拉松)**
 
-- **日期：** ⏳ 主办单位表示2027年续办，日期尚未公布（2026年版在8月）
+- **日期：** ⏳ 主办方表示2027年续办，日期尚未公布（2026年版在8月）
 - **说明：** 巴厘岛大型路跑赛事，设有全马等多种距离。
 
 ### **Tanah Lot Art and Food Festival (海神庙艺术与美食节)**
@@ -443,7 +432,7 @@ Ubud Village Jazz Festival（简称UVJF）是亚洲重要的爵士音乐盛事�
 - **日期：** ⏳ 尚未公布
 - **说明：** 在蓝梦岛举办，结合冲浪活动与音乐舞台。
 
-> [【伦邦岸岛/蓝梦岛景点攻略】探索蓝梦岛/金银岛景点、美食、交通：巴厘岛的邻近天堂](/zh-cn/blog/nusa-lembongan-ceningan-guide/)
+[> 【伦邦岸岛/蓝梦岛景点攻略】探索蓝梦岛/金银岛景点、美食、交通：巴厘岛的邻近天堂](/zh-cn/blog/nusa-lembongan-ceningan-guide/)
 
 ### **Buleleng Fashion Festival (布勒伦时尚节)**
 
@@ -498,14 +487,14 @@ Nyepi Laut，巴厘岛三大离岛的「海洋宁静日」，要往返佩尼达�
 - **日期：** ⏳ 尚未公布（2026年版在10月）
 - **说明：** 在卡朗阿森举办，以传统仪式格斗「Gebug Seraya」（棍棒战斗）为主题的节庆。
 
-### **Tulamben Ocean Harmony Festival (图蓝本海洋和谐节)**
+### **Tulamben Ocean Harmony Festival (图兰奔海洋和谐节)**
 
 - **日期：** ⏳ 尚未公布
-- **说明：** 在潜水胜地图蓝本举办的海洋主题节日，结合社区与水上活动。
+- **说明：** 在潜水胜地图兰奔举办的海洋主题节日，结合社区与水上活动。
 
 ![raw-image](https://images.gobaligo.id/vocus/vocus_c2ef082fb20b5470203d5c2269a6fa5d.jpg)
 
-> [巴厘岛东北角秘境：艾眉 Amed 与图蓝本 Tulamben 完整攻略](/zh-cn/blog/amed-tulamben-diving-guide/)
+> [巴厘岛东北角秘境：艾眉 Amed 与图兰奔 Tulamben 完整攻略](/zh-cn/blog/amed-tulamben-diving-guide/)
 
 ### **Bali Hockey Festival (巴厘岛曲棍球节)**
 
@@ -546,7 +535,7 @@ Nyepi Laut，巴厘岛三大离岛的「海洋宁静日」，要往返佩尼达�
 ![raw-image](https://images.gobaligo.id/vocus/vocus_edb9e9b9954eccd208e6c1001d793309.png)
 
 - **日期：** ⏳ 尚未公布
-- **说明：** 每年举行的活动，庆祝艺术、食品、文化、时尚、瑜伽和环境，有传统船只比赛、水上运动、冲浪比赛、摄影展、风筝飞行、集市、珊瑚种植、小海龟释放、美食节、音乐表演等。（延伸阅读：[沙努尔攻略地图｜50项吃喝玩乐，还有SPA和住宿推荐哦！](/zh-cn/blog/sanur-guide/)）
+- **说明：** 每年举行的活动，庆祝艺术、食品、文化、时尚、瑜伽和环境，有传统船只比赛、水上运动、冲浪比赛、摄影展、风筝飞行、集市、珊瑚种植、小海龟释放、美食节、音乐表演等。（延伸阅读：[沙努尔攻略地图｜50项吃喝玩乐，还有SPA和住宿推荐喔！](/zh-cn/blog/sanur-guide/)）
 
 ### **Goa Lawah Festival (哥亚拉瓦蝙蝠洞节)**
 
@@ -564,7 +553,7 @@ Nyepi Laut，巴厘岛三大离岛的「海洋宁静日」，要往返佩尼达�
 ![raw-image](https://images.gobaligo.id/vocus/vocus_601fcd7028841bd9bfdec12156d64e54.jpg)
 
 - **日期：** 2027年12月25日（国定假日），12月24日连休 ✅
-- **说明：** 圣诞节和元旦相隔不远，许多印尼人会请假把两个假期连成长假。印尼人甚至发明了「Nataru」这个字，由Natal（圣诞节）和Tahun Baru（新年）组成，代表圣诞到新年的假期。
+- **说明：** 圣诞节和元旦相隔不远，许多印尼人会请假把两个假期连成长假。印尼人甚至发明了「Nataru」这个词，由Natal（圣诞节）和Tahun Baru（新年）组成，代表圣诞到新年的假期。
 
 ### **Saraswati & Pagerwesi（本年第二次）**
 
@@ -581,12 +570,12 @@ Nyepi Laut，巴厘岛三大离岛的「海洋宁静日」，要往返佩尼达�
 
 ### **Bali Rockin' Blues Festival (巴厘岛摇滚蓝调音乐节)**
 
-- **日期：** ⏳ 尚未公布（通常于十二月）
+- **日期：** ⏳ 尚未公布（通常在十二月）
 - **说明：** 融合摇滚和蓝调的音乐盛会，海滩上设有食品和饮料集市。
 
 ### **Denpasar Festival (登巴萨节)** [**官网**](https://denpasarfestival.id/)
 
-- **日期：** ⏳ 尚未公布（通常于十二月）
+- **日期：** ⏳ 尚未公布（通常在十二月）
 - **说明：** 年终登巴萨主要城市节庆，包含音乐会、集市和文化节目。
 
 ### **Besakih Festival (贝萨基节)**
@@ -596,7 +585,7 @@ Nyepi Laut，巴厘岛三大离岛的「海洋宁静日」，要往返佩尼达�
 
 以上就是印尼/巴厘岛2027年的节庆列表。巴厘岛是热门的旅游目的地，在旺季时人潮众多。如果您不喜欢人挤人，可以避开我们介绍的「[巴厘岛五大旅游旺季](/zh-cn/blog/bali-peak-season-travel-tips/)」，再结合上面提到的巴厘岛节庆活动，「**看好日期来巴厘岛玩**」，会让你的假期更多元、更精彩喔！
 
-\*以上日期依最后政府公布为准
+*以上日期依最后政府公布为准
 
 ## FAQ (常见问题)
 
