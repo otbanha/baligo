@@ -5,6 +5,8 @@ description: >-
   带着4岁、5岁幼童从巴厘岛出发，前往 Labuan Bajo 亲子一日游！分享科莫多龙、Rinca Park、Padar Island、Pink
   Beach、Kalong Island 包船体验、Meruorah 酒店住宿、交通与实用注意事项。
 pubDate: 2027-01-07T00:00:00.000Z
+updatedDate: 2026-12-17T00:00:00.000Z
+contentUpdatedAt: '2026-12-17T22:45:48+08:00'
 pubHour: 12
 category:
   - 遊記分享
@@ -32,10 +34,10 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: ee37025f8f10a6ebd5739faf840679c8
+_srcHash: e66cace23f0d228d0a162aadcd4de3d4
 ---
 
-> 以下内容由团友 [徐志瑜](https://www.facebook.com/share/p/1DEksNyyKo/) 提供给我们重新编排：
+> 以下内容由团友 [Cathleen](https://www.facebook.com/share/p/1EgCX2wvsq/) 提供给我们重新编排：
 
 # Labuan Bajo 亲子一日游分享｜包船玩科莫多龙、粉红沙滩、落日飞蝠，两大两小实际体验
 
@@ -45,7 +47,7 @@ _srcHash: ee37025f8f10a6ebd5739faf840679c8
 **交通方式：** Batik Air 国内航班、当地摩托车
 **包船旅行社：** Pesona Komodo Wisata
 
-Labuan Bajo（拉布安巴焦）的旅游信息，相较于巴厘岛、乌布等热门旅游地区，在网络上能找到的中文分享相对少一些，尤其是带着年纪还小的孩子前往，能参考的亲子实际经验就更有限了。
+Labuan Bajo（拉不安巴焦）的旅游信息，相较于巴厘岛、乌布等热门旅游地区，在网络上能找到的中文分享相对少一些，尤其是带着年纪还小的孩子前往，能参考的亲子实际经验就更有限了。
 
 因此，这次旅行结束后，决定把我们一家四口的经验整理出来，希望能给正在规划 Labuan Bajo 家庭旅行的朋友一些参考。
 
@@ -55,7 +57,7 @@ Labuan Bajo（拉布安巴焦）的旅游信息，相较于巴厘岛、乌布等
 
 ## 🛵 一、交通：机场叫车没有想象中方便
 
-过去到东南亚旅游，我们已经很习惯使用Grab叫车，不过这次抵达Komodo机场后，才发现Labuan Bajo的交通方式和巴厘岛有些不同。
+过去到东南亚旅游，我们已经很习惯使用Grab叫车，不过这次抵达科莫多机场后，才发现拉布安巴焦的交通方式和巴厘岛有些不同。
 
 从机场出口出来后，如果想使用Grab，需要再往外走大约500米，才能抵达Grab指定的Pick-up Point（上车点）。
 
@@ -79,13 +81,13 @@ Labuan Bajo（拉布安巴焦）的旅游信息，相较于巴厘岛、乌布等
 
 ![raw-image](https://images.gobaligo.id/images/2026-12/1797208251828-meruorah.jpg)
 
-选择这家酒店，主要考量是地理位置。
+选择这家酒店，主要考虑的是地理位置。
 
-因为第二天要搭船出海，住在港口附近可以省去不少交通时间，也不用为了赶船而太早起床。对带着两个小朋友的家庭来说，能多睡一点真的是很实际的优点。
+因为第二天要坐船出海，住在港口附近可以省去不少交通时间，也不用为了赶船而太早起床。对带着两个小朋友的家庭来说，能多睡一会儿真的是很实际的优点。
 
 ### 酒店优点
 
-首先，酒店的硬件设备算新，大厅空间开阔，视野也相当不错，正面就是港湾。
+首先，酒店的硬件设施比较新，大厅空间开阔，视野也相当不错，正面就是港湾。
 
 我们入住的是海景房，房间同样直接面对港湾，景色真的很棒。
 
@@ -99,7 +101,7 @@ Room Service 的餐点也出乎意料地好吃，这点值得给个好评！😋
 
 ![](https://images.gobaligo.id/vocus/vocus_20b260f562c085f9c2d5386b969891a7.jpg)
 
-[> Meruorah Komodo Labuan Bajo 订房 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=30045141) [Trip](https://hk.trip.com/hotels/labuan-bajo-hotel-detail-49371018/inaya-bay-komodo/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/IgCotnMI)
+> Meruorah Komodo Labuan Bajo 订房 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=30045141) [Trip](https://hk.trip.com/hotels/labuan-bajo-hotel-detail-49371018/inaya-bay-komodo/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/IgCotnMI)
 
 ### 酒店缺点
 
@@ -129,9 +131,9 @@ Room Service 的餐点也出乎意料地好吃，这点值得给个好评！😋
 
 这次我们选择的是当地旅行社 **Pesona Komodo Wisata**。
 
-当初比较了几家旅行社，针对相同船只与行程，Pesona Komodo Wisata 是我在网上找到报价最漂亮的一家。
+当初比较了几家旅行社，针对相同船只与行程，Pesona Komodo Wisata 是我在网络上找到报价最漂亮的一家。
 
-其他旅行社的报价大多从新台币 3 万元起跳，换算约 USD$968，而且有些即使遇到不可控的天气因素，也不会退还订金。
+其他旅行社的报价大多从新台币 3 万元起跳，而且有些即使遇到不可控的天气因素，也不会退还订金。
 
 相比之下，Pesona Komodo Wisata 的退款条件比较友善，这也是我们最后选择他们的重要原因。
 
@@ -139,9 +141,9 @@ Room Service 的餐点也出乎意料地好吃，这点值得给个好评！😋
 
 整个行程的讨论都是通过 WhatsApp 直接和旅行社联系。
 
-我们可以根据自己的需求讨论定制行程、景点安排及报价，确认内容后再进行付款。
+我们可以根据自己的需求讨论定制化行程、景点安排及报价，确认内容后再进行付款。
 
-订金部分，我个人是使用 Wise 转账。
+订金的部分，我个人是使用 Wise 转账。
 
 不过，通过平台转账时，这次大约被扣除了 5% 的平台相关手续费，大家在付款前可以先确认实际费用，避免低估转账成本。
 
@@ -163,7 +165,7 @@ Room Service 的餐点也出乎意料地好吃，这点值得给个好评！😋
 
 ![raw-image](https://images.gobaligo.id/images/2026-12/1797210843311-936119133_29401081989559176_5288230406325749751_n.jpg)
 
-（图：徐志瑜提供）
+（图：Cathleen提供）
 
 **① 客制化行程，完全不用赶时间**
 
@@ -185,7 +187,7 @@ Room Service 的餐点也出乎意料地好吃，这点值得给个好评！😋
 
 这次旅行社安排了一位专属导游，另外还有游艇本身的船长及船员。
 
-我们的导游叫Fidelis。
+我们的导游叫 Fidelis。
 
 他不仅非常会拍照，还会主动协助照顾小朋友，帮忙拍下不少家庭旅行的照片。
 
@@ -209,7 +211,7 @@ Room Service 的餐点也出乎意料地好吃，这点值得给个好评！😋
 
 ### 包船有没有缺点？
 
-如果真的要挑缺点，大概就是船只本身的设备已经有些年头了。
+如果真的要挑缺点，大概就是船只本身的设备已经有些年纪了。
 
 整体设备偏旧，沙发垫也有破洞，并不是非常新颖或豪华的游艇。
 
@@ -230,7 +232,7 @@ Room Service 的餐点也出乎意料地好吃，这点值得给个好评！😋
 
 这次最后的购物地点，我们选择了机场对面的 **Kado Bajo Souvenir Store**。
 
-主要购买的是当地特色纪念品，当然少不了科莫多龙造型的手工木雕。
+主要购买的是当地特色纪念品，当然少不了科莫多龙造型的手作木雕。
 
 这里分享一个我们实际比价后发现的小信息。
 
@@ -238,7 +240,7 @@ Room Service 的餐点也出乎意料地好吃，这点值得给个好评！😋
 
 - Komodo Park：开价一只 IDR 250,000。
 - Kado Bajo Souvenir Store：一只 IDR 140,000。
-- Pink Beach：我们曾经杀价到一只 IDR 100,000。
+- Pink Beach：我们曾经砍价到一只 IDR 100,000。
 
 同样的商品，在不同地点的价格差异还挺明显的。
 
@@ -246,11 +248,11 @@ Room Service 的餐点也出乎意料地好吃，这点值得给个好评！😋
 
 当然，这些都是我们这次遇到的价格，实际售价仍可能依商品大小、做工及当时的议价结果有所不同。
 
-如果你很会杀价，Pink Beach 或许可以试试看！😆
+如果你很会砍价，Pink Beach 或许可以试试看！😆
 
 ## ✈️ 五、心得与注意事项：国内航班真的要预留缓冲时间
 
-这次我们从巴厘岛搭乘 Batik Air 前往 Labuan Bajo。
+这次我们是从巴厘岛搭乘 Batik Air 前往 Labuan Bajo。
 
 出发前其实已经在网上看过不少信息，提到印尼国内航班可能容易遇到延误或航班时间变动。
 
@@ -258,7 +260,7 @@ Room Service 的餐点也出乎意料地好吃，这点值得给个好评！😋
 
 我们原本预订的是下午 13 点多的航班，结果航空公司竟然把航班时间改到了上午 9 点多！
 
-幸好当天早上起床时，我们顺手查看了 Email，才发现这个变动，赶紧收拾东西冲去机场。
+幸好当天早上起床时，我们有顺手查看 Email，才发现这个变动，赶紧收拾东西冲去机场。
 
 如果当天没有查看信箱，可能真的会错过航班。
 
@@ -292,7 +294,7 @@ Room Service 的餐点也出乎意料地好吃，这点值得给个好评！😋
 
 ![raw-image](https://images.gobaligo.id/images/2026-12/1797210676990-936119483_29401082036225838_653111603317762703_n.jpg)
 
-（图：徐志瑜提供）
+（图：Cathleen提供）
 
 这次我们安排了科莫多公园和林卡公园两个地方。
 
@@ -333,7 +335,7 @@ https://youtu.be/amXkwRbzJTE
 
 ![raw-image](https://images.gobaligo.id/images/2026-12/1797210617135-933410121_29401081309559244_9020433809992937869_n.jpg)
 
-（图：徐志瑜提供）
+（图：Cathleen提供）
 
 Kalong Island 是我认为一定要加进行程的景点！
 
@@ -353,25 +355,25 @@ Kalong Island 是我认为一定要加进行程的景点！
 
 ### 🪽 Manta Point：我们没去，但听到一个很精彩的消息
 
-这次原本没有安排 Manta Point，不过航行途中，遇到其他团的导游聊天，听他们分享当天的经历。
+这次原本没有安排Manta Point，不过航行途中，遇到其他团的导游聊天，听他们分享当天的经历。
 
-他们说，当天有前往 Manta Point，竟然遇到上百只蝠鲼过境！
+他们说，当天有前往Manta Point，竟然遇到上百只蝠鲼过境！
 
 而且从船上就能看得非常清楚。
 
 听到这个消息，真的有点羡慕。
 
-虽然这不是我们亲眼看到的景象，但也让我们发现，Labuan Bajo 的海洋生态真的非常丰富。
+虽然这不是我们亲眼看到的景象，但也让我们发现，Labuan Bajo的海洋生态真的非常丰富。
 
-如果未来还有机会再来，Manta Point 也是我想列入考虑的景点之一。
+如果未来还有机会再来，Manta Point也是我想列入考虑的景点之一。
 
-> [科莫多岛 Labuan Bajo 预算玩法：4 个 Rp 1,000,000 内就能安排的秘境景点](https://gobaligo.id/zh-cn/blog/komodo-labuan-bajo-budget-4-spots/)
+> [科莫多岛 Labuan Bajo 预算玩法：4个Rp 1,000,000内就能安排的秘境景点](https://gobaligo.id/zh-cn/blog/komodo-labuan-bajo-budget-4-spots/)
 
-## ❤️ 七、这趟 Labuan Bajo 亲子旅行值得吗？
+## ❤️ 七、这趟Labuan Bajo亲子旅行值得吗？
 
 答案是：**非常值得！**
 
-这次从巴厘岛飞往 Labuan Bajo，安排了一天的私人包船行程，虽然带着两个年纪还小的孩子，但整体体验比原本预期的还要好。
+这次从巴厘岛飞往Labuan Bajo，安排了一天的私人包船行程，虽然带着两个年纪还小的孩子，但整体体验比原本预期的还要好。
 
 尤其是包船的方式，让我们可以按照自己的步调旅行，不需要赶时间，也不用担心孩子累了会影响其他团员。
 
@@ -384,7 +386,7 @@ Kalong Island 是我认为一定要加进行程的景点！
 
 ![raw-image](https://images.gobaligo.id/images/2026-12/1797210734370-934732174_29401078136226228_5339983793389525542_n.jpg)
 
-（图：徐志瑜提供）
+（图：Cathleen提供）
 
 如果要说这趟旅行有什么遗憾，大概就是没有多安排一天包船。
 
