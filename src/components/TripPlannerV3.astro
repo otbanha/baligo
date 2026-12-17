@@ -772,10 +772,61 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
   const PREVIEW: Record<string, { name: string; title: string; tag: string; image: string; url: string }> = JSON.parse($('#tp3-preview').textContent || '{}');
   const pop = $('#tp3-pop');
   let popFor: HTMLElement | null = null;
+  const thumbTried = new Set<string>();
+  const thumbCache = new Map<string, Promise<string>>();
+  function articleThumb(url: string): Promise<string> {
+    if (!thumbCache.has(url)) thumbCache.set(url, findThumb(url).catch(() => ''));
+    return thumbCache.get(url)!;
+  }
+  async function findThumb(url: string): Promise<string> {
+    const yt = /(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|shorts\/|embed\/))([\w-]{11})/.exec(url);
+    if (yt) return `https://i.ytimg.com/vi/${yt[1]}/hqdefault.jpg`;
+    const u = new URL(url, location.origin);
+    if (u.origin !== location.origin) return '';
+    const res = await fetch(u.pathname);
+    if (!res.ok) return '';
+    const doc = new DOMParser().parseFromString(await res.text(), 'text/html');
+    const abs = (img: Element) => {
+      const s = img.getAttribute('src') || img.getAttribute('data-src') || '';
+      return s && !s.startsWith('data:') ? new URL(s, u).href : '';
+    };
+    const id = decodeURIComponent(u.hash.slice(1));
+    const head = id ? doc.getElementById(id) : null;
+    if (head) {
+      const inside = head.querySelector('img');
+      if (inside && abs(inside)) return abs(inside);
+      // 錨點那一段：到下一個同級（或更大）的標題為止，第一張圖
+      const level = Number(/^H(\d)$/.exec(head.tagName)?.[1] ?? 9);
+      for (let el = head.nextElementSibling; el; el = el.nextElementSibling) {
+        const lv = /^H(\d)$/.exec(el.tagName)?.[1];
+        if (lv && Number(lv) <= level) break;
+        const img = el.tagName === 'IMG' ? el : el.querySelector('img');
+        if (img && abs(img)) return abs(img);
+      }
+    }
+    // 沒有錨點、或那一段沒有圖：用文章封面
+    const og = doc.querySelector('meta[property="og:image"]')?.getAttribute('content');
+    if (og) return new URL(og, u).href;
+    const first = doc.querySelector('article img, main img');
+    return first ? abs(first) : '';
+  }
   function closePop() { pop.hidden = true; popFor?.setAttribute('aria-expanded', 'false'); popFor = null; }
   function openPop(btn: HTMLElement) {
     const info = PREVIEW[btn.dataset.preview!];
     if (!info) return;
+    // 沒有縮圖：去攻略文章抓（有錨點就抓那一段的第一張圖），抓到再補上
+    if (!info.image && info.url && !thumbTried.has(btn.dataset.preview!)) {
+      thumbTried.add(btn.dataset.preview!);
+      articleThumb(info.url).then((src) => {
+        if (!src) return;
+        info.image = src;
+        if (popFor === btn && !pop.hidden) {
+          const im = $<HTMLImageElement>('#tp3-pop-img');
+          im.src = src; im.alt = info.name;
+          pop.classList.remove('noimg');
+        }
+      });
+    }
     if (popFor === btn) { closePop(); return; }
     popFor?.setAttribute('aria-expanded', 'false');
     popFor = btn;
@@ -1372,7 +1423,10 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
       const s = spotById[el.value];
       const span = el.nextElementSibling;
       if (s && span && !el.hasAttribute('data-label-fixed') && span.textContent !== s.name) span.textContent = s.name;
-      if (s && PREVIEW[s.id]) PREVIEW[s.id].name = s.name;
+      if (s && PREVIEW[s.id]) {
+        PREVIEW[s.id].name = s.name;
+        if ((s.blogUrl ?? '') !== PREVIEW[s.id].url) { PREVIEW[s.id].url = s.blogUrl ?? ''; PREVIEW[s.id].image = ''; }
+      }
     });
     const shared = fromHash();
     if (shared) { restore(shared); history.replaceState(null, '', location.pathname); }
