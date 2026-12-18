@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Paket B 司機專屬優惠刊登</title>
+<meta name="claude:search" content="Mobile page in Chinese, English and Indonesian for Paket B, where drivers pay to list exclusive shop offers valid only for travelers who go with them. It shows prices by driver language, steps, offer rules and a WhatsApp contact bar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&display=swap" rel="stylesheet">
+<style>
+:root{--indigo:#1D2A5B;--ink:#12183A;--gold:#F5B82E;--paper:#F5F6FA;--stone:#5F6485;--rule:#D5D8E6;
+--disp:"Bricolage Grotesque","PingFang TC","Noto Sans TC",system-ui,sans-serif;
+--body:system-ui,-apple-system,"PingFang TC","Noto Sans TC","Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--body);padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+.wrap{max-width:480px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* hero */
+.hero{background:var(--indigo);color:#fff;padding:14px 0 40px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.bar a{font-size:.85rem;text-decoration:none;opacity:.85;min-height:44px;display:flex;align-items:center}
+.lang{display:flex;border:1px solid rgba(255,255,255,.4);border-radius:10px;overflow:hidden}
+.lang button{min-width:52px;min-height:40px;padding:0 12px;border:0;background:transparent;color:#fff;font:600 .9rem var(--body);cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--gold);color:var(--ink)}
+h1{font:700 clamp(1.75rem,7.2vw,2.25rem)/1.15 var(--disp);letter-spacing:-.012em;margin:30px 0 14px}
+:lang(zh) h1{line-height:1.32;letter-spacing:0}
+.lead{margin:0;color:rgba(255,255,255,.84);max-width:34em}
+
+/* ticket */
+.ticket{position:relative;display:grid;grid-template-columns:1fr 96px;margin-top:28px;background:var(--gold);color:var(--ink);border-radius:6px}
+.ticket::before,.ticket::after{content:"";position:absolute;right:86px;width:20px;height:20px;border-radius:50%;background:var(--indigo)}
+.ticket::before{top:-10px}.ticket::after{bottom:-10px}
+.tk-main{padding:18px 16px 20px}
+.tk-label{font-size:.85rem;font-weight:700}
+.tk-shop{font:700 1.45rem/1.2 var(--disp);margin-top:12px}
+.tk-offer{margin-top:6px;color:rgba(18,24,58,.72);font-size:.95rem}
+.tk-stub{border-left:2px dashed rgba(18,24,58,.5);padding:16px 8px;display:flex;flex-direction:column;justify-content:center;text-align:center;font-size:.8rem;line-height:1.35}
+.tk-name{font:700 1rem/1.25 var(--disp);margin-top:6px;overflow-wrap:anywhere}
+
+/* sections */
+section{padding-top:34px}
+h2{font:700 1.3rem/1.25 var(--disp);margin:0 0 14px}
+:lang(zh) h2{line-height:1.35}
+p{margin:0}
+
+.price{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 0;border-top:1px solid var(--rule)}
+.price:last-of-type{border-bottom:1px solid var(--rule)}
+.price span{color:var(--stone)}
+.price b{font:700 1.65rem/1.1 var(--disp);font-variant-numeric:tabular-nums;white-space:nowrap}
+dl{margin:18px 0 0}
+.row{display:grid;grid-template-columns:7.2em 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--rule)}
+dt{color:var(--stone)}dd{margin:0}
+
+ol{list-style:none;margin:0;padding:0;counter-reset:s}
+ol li{counter-increment:s;position:relative;padding:0 0 22px 46px}
+ol li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--indigo);color:#fff;font:700 .95rem/30px var(--disp);text-align:center}
+ol li::after{content:"";position:absolute;left:14px;top:34px;bottom:4px;width:2px;background:var(--rule)}
+ol li:last-child{padding-bottom:0}ol li:last-child::after{display:none}
+
+ul{list-style:none;margin:14px 0 0;padding:0}
+ul li{position:relative;padding:0 0 12px 36px}
+ul li::before{content:"✓";position:absolute;left:0;top:2px;width:22px;height:22px;border-radius:4px;background:var(--gold);color:var(--ink);font:800 .8rem/22px var(--body);text-align:center}
+
+.note{padding:14px 0;border-top:1px solid var(--rule)}
+.note:last-child{border-bottom:1px solid var(--rule)}
+.note b{color:var(--indigo)}
+
+/* sticky contact */
+.cta{position:fixed;left:0;right:0;bottom:0;background:var(--ink);padding:10px 0 calc(10px + env(safe-area-inset-bottom))}
+.cta .wrap{display:flex}
+.cta a{flex:1;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:52px;padding:0 16px;border-radius:10px;background:var(--gold);color:var(--ink);text-decoration:none;font-weight:700}
+.cta small{font-weight:600;font-size:.85rem;opacity:.8;white-space:nowrap}
+</style></head><body>
+
+<header class="hero"><div class="wrap">
+<div class="bar"><a href="../index.html">Portal Sopir 司機合作</a>
+<div class="lang" role="group" aria-label="Language">
+<button type="button" data-l="zh" aria-pressed="true">中文</button>
+<button type="button" data-l="en" aria-pressed="false">EN</button>
+<button type="button" data-l="id" aria-pressed="false">ID</button></div></div>
+<h1 id="h1"></h1>
+<p class="lead" id="lead"></p>
+<div class="ticket" aria-hidden="true">
+<div class="tk-main"><div class="tk-label" id="tkLabel"></div><div class="tk-shop" id="tkShop"></div><div class="tk-offer" id="tkOffer"></div></div>
+<div class="tk-stub"><span id="tkOnly"></span><span class="tk-name" id="tkName"></span></div>
+</div>
+</div></header>
+
+<main class="wrap">
+<section><h2 id="hPrice"></h2><div id="prices"></div><dl id="facts"></dl></section>
+<section><h2 id="hSteps"></h2><ol id="steps"></ol></section>
+<section><h2 id="hRules"></h2><p id="rulesLead"></p><ul id="rules"></ul></section>
+<section><h2 id="hNotes"></h2><div id="notes"></div></section>
+</main>
+
+<div class="cta"><div class="wrap"><a href="https://wa.me/628567458588" target="_blank" rel="noopener"><span id="ctaText"></span><small>+62-856-7458588</small></a></div></div>
+
+<script>
+(function(){
+var D={
+zh:{lang:"zh-Hant",title:"Paket B 司機專屬優惠刊登",
+h1:"你談好的店家優惠，旅客選司機之前就看得到",
+lead:"B 方案把你和店家談好的專屬優惠刊登出來。優惠只限跟你一起到店的旅客使用。你親自帶客人到店，店家一看就知道是誰帶來的。",
+tkLabel:"店家專屬優惠",tkShop:"店名",tkOffer:"優惠內容寫在這裡",tkOnly:"只限同行",tkName:"你的名字",
+hPrice:"價格與刊登內容",
+prices:[["說中文的司機","Rp 1.100.000"],["說英文的司機","Rp 800.000"]],
+facts:[["期間","2 個月"],["社團貼文","6 次，每 10 天一次"],["貼文位置","Facebook 社團「Indonesia, Bali Travel Guide」和「Go Bali Go」"],["網站","你的優惠同時列在網站上"],["付款對象","司機直接付給我們"]],
+hSteps:"怎麼開始",
+steps:["向你熟悉的店家談一個專屬優惠，限跟你一起到店的旅客使用。","把店名和優惠內容傳給我們，內容要和店家確認的完全一致。","支付刊登費。","我們依照上面的刊登時程，在社團和網站發布你的優惠。","旅客想使用優惠時，你親自帶他們到店。"],
+hRules:"店家優惠的要求",rulesLead:"優惠必須先經店家同意才能刊登，內容也要讓旅客一眼就看懂。",
+rules:["優惠由店家提供，並已經店家確認。","只限跟你一起到店的旅客使用。","條件寫清楚，例如旅客可以得到什麼、什麼時候可以使用。","任何店家都可以，不需要是在我們這裡刊登廣告的店家。"],
+hNotes:"請先知道",
+notes:[["讀者是誰。","我們的社團以中文讀者為主，是最大的中文峇里島 Facebook 社團之一，讀者也包含中國和新加坡的旅客。"],["我們是協助曝光的平台。","我們幫你的優惠被看見，但不保證會有多少旅客來找你。"],["付款後不退款。","刊登費一經付款，恕不退還。"],["你是窗口。","你是店家和旅客的聯絡人，店家有問題會先問你，需要時再由你轉達給我們。"]],
+cta:"用 WhatsApp 聯絡我們"},
+en:{lang:"en",title:"Paket B Driver Exclusive Offer Listing",
+h1:"Your shop deal, seen by travelers before they pick a driver",
+lead:"Paket B lists the exclusive offers you arrange with local shops. Each offer is valid only for travelers who go to the shop with you. You bring the customer yourself, so the shop always knows who sent them.",
+tkLabel:"Exclusive shop offer",tkShop:"Shop name",tkOffer:"The offer is written here",tkOnly:"Valid only with",tkName:"Your name",
+hPrice:"Price and what you get",
+prices:[["English-speaking drivers","Rp 800.000"],["Chinese-speaking drivers","Rp 1.100.000"]],
+facts:[["Period","2 months"],["Group posts","6 posts, one every 10 days"],["Where","Facebook groups \"Indonesia, Bali Travel Guide\" and \"Go Bali Go\""],["Website","Your offer is also listed on the website"],["Who pays","The driver, directly to us"]],
+hSteps:"How to start",
+steps:["Talk to a shop you know and agree on an exclusive offer for travelers who come with you.","Send us the shop name and the offer, exactly as the shop confirmed it.","Pay the listing fee.","We publish the offer in the groups and on the website, following the posting schedule above.","When a traveler wants the offer, you take them to the shop yourself."],
+hRules:"What the shop offer must be",rulesLead:"The shop must agree to the offer before it is listed, and a traveler should understand it at a glance.",
+rules:["The offer comes from the shop, and the shop has confirmed it.","It is valid only for travelers who come with you.","The conditions are stated plainly, such as what the traveler receives and when it can be used.","Any shop is fine. It does not need to advertise with us."],
+hNotes:"Good to know",
+notes:[["Who reads the posts.","Our groups are mainly Chinese-language communities, and one of them is among the largest Chinese-language Bali Facebook groups. Our readers also include travelers from China and Singapore."],["We are a platform for exposure.","We help your offer get seen. We do not guarantee how many travelers will contact you."],["No refunds.","Once the listing fee is paid, it is not refunded."],["You are the contact.","Questions from the shop come to you, and you pass them on to us if needed."]],
+cta:"Message us on WhatsApp"},
+id:{lang:"id",title:"Paket B Listing Penawaran Eksklusif Pengemudi",
+h1:"Penawaran toko Anda, dilihat wisatawan sebelum memilih pengemudi",
+lead:"Paket B menampilkan penawaran eksklusif yang Anda sepakati dengan toko lokal. Setiap penawaran hanya berlaku untuk wisatawan yang datang ke toko bersama Anda. Anda sendiri yang mengantar pelanggan, jadi toko selalu tahu siapa yang membawanya.",
+tkLabel:"Penawaran eksklusif toko",tkShop:"Nama toko",tkOffer:"Isi penawaran ditulis di sini",tkOnly:"Hanya bersama",tkName:"Nama Anda",
+hPrice:"Harga dan isi listing",
+prices:[["Pengemudi berbahasa Inggris","Rp 800.000"],["Pengemudi berbahasa Mandarin","Rp 1.100.000"]],
+facts:[["Periode","2 bulan"],["Postingan grup","6 postingan, satu setiap 10 hari"],["Lokasi","Grup Facebook \"Indonesia, Bali Travel Guide\" dan \"Go Bali Go\""],["Website","Penawaran Anda juga ditampilkan di website"],["Pembayar","Pengemudi, langsung kepada kami"]],
+hSteps:"Cara memulai",
+steps:["Bicara dengan toko yang Anda kenal dan sepakati satu penawaran eksklusif untuk wisatawan yang datang bersama Anda.","Kirim nama toko dan penawaran kepada kami, persis seperti yang sudah dikonfirmasi toko.","Bayar biaya listing.","Kami menerbitkan penawaran di grup dan website sesuai jadwal posting di atas.","Saat wisatawan ingin memakai penawaran, Anda sendiri yang mengantar mereka ke toko."],
+hRules:"Syarat penawaran toko",rulesLead:"Toko harus menyetujui penawaran sebelum dipublikasikan, dan wisatawan harus bisa memahaminya sekali baca.",
+rules:["Penawaran berasal dari toko dan sudah dikonfirmasi oleh toko.","Hanya berlaku untuk wisatawan yang datang bersama Anda.","Ketentuan ditulis jelas, misalnya apa yang diterima wisatawan dan kapan bisa dipakai.","Toko apa pun boleh. Tidak harus toko yang beriklan di tempat kami."],
+hNotes:"Perlu diketahui",
+notes:[["Siapa pembacanya.","Grup kami terutama berisi pembaca berbahasa Mandarin, dan salah satunya termasuk grup Facebook Bali berbahasa Mandarin terbesar. Pembaca kami juga mencakup wisatawan dari Tiongkok dan Singapura."],["Kami adalah platform untuk eksposur.","Kami membantu penawaran Anda terlihat. Kami tidak menjamin berapa banyak wisatawan yang akan menghubungi Anda."],["Tidak ada pengembalian dana.","Setelah biaya listing dibayar, biaya tidak dikembalikan."],["Anda adalah kontaknya.","Pertanyaan dari toko datang kepada Anda, lalu Anda teruskan kepada kami jika perlu."]],
+cta:"Hubungi lewat WhatsApp"}
+};
+function $(id){return document.getElementById(id)}
+function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+function fill(box,items,make){box.textContent="";items.forEach(function(it){box.appendChild(make(it))})}
+function show(l){
+ if(!D[l])l="zh";var t=D[l];
+ document.documentElement.lang=t.lang;document.title=t.title;
+ ["h1","lead","tkLabel","tkShop","tkOffer","tkOnly","tkName","hPrice","hSteps","hRules","rulesLead","hNotes"].forEach(function(k){$(k).textContent=t[k]});
+ $("ctaText").textContent=t.cta;
+ fill($("prices"),t.prices,function(p){var d=el("div","price");d.appendChild(el("span",null,p[0]));d.appendChild(el("b",null,p[1]));return d});
+ fill($("facts"),t.facts,function(f){var d=el("div","row");d.appendChild(el("dt",null,f[0]));d.appendChild(el("dd",null,f[1]));return d});
+ fill($("steps"),t.steps,function(s){return el("li",null,s)});
+ fill($("rules"),t.rules,function(s){return el("li",null,s)});
+ fill($("notes"),t.notes,function(n){var d=el("p","note");d.appendChild(el("b",null,n[0]));d.appendChild(document.createTextNode(" "+n[1]));return d});
+ document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-l")===l?"true":"false")});
+ try{localStorage.setItem("paketB_lang",l)}catch(e){}
+}
+document.querySelectorAll(".lang button").forEach(function(b){b.addEventListener("click",function(){show(b.getAttribute("data-l"))})});
+var q=(location.search.match(/[?&]l=(zh|en|id)/)||[])[1],s=null;
+try{s=localStorage.getItem("paketB_lang")}catch(e){}
+show(q||s||"zh");
+})();
+</script>
+</body></html>
