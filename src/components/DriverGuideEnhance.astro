@@ -1,0 +1,405 @@
+---
+// 司機名人榜（line_qr_guide: true 的文章）的呈現層。
+// 文章 Markdown 不動：每位司機原本是「標題 + QR 名片圖 + 一長串 網友推薦N 連結」，
+// 這裡在瀏覽器端把它整理成一張卡片，並在最上方加一列司機快速跳轉。
+// 純漸進增強：JS 沒跑時讀者仍看到原本的內文，連結也都還在 DOM 裡（SEO 不受影響）。
+interface Props { lang?: string }
+const { lang = 'zh-tw' } = Astro.props;
+
+const STRINGS = {
+  'zh-tw': {
+    recs: '則網友推薦', hint: '點數字開啟 Facebook 原文', indexTitle: '司機一覽',
+    indexNote: '順序每次重新排列，不代表排名', recLabel: '網友推薦',
+  },
+  'zh-cn': {
+    recs: '条网友推荐', hint: '点数字打开 Facebook 原文', indexTitle: '司机一览',
+    indexNote: '顺序每次重新排列，不代表排名', recLabel: '网友推荐',
+  },
+  en: {
+    recs: 'member reviews', hint: 'Tap a number to open the Facebook post', indexTitle: 'Drivers at a glance',
+    indexNote: 'The order shuffles on every visit. It is not a ranking.', recLabel: 'Review',
+  },
+  id: {
+    recs: 'rekomendasi anggota', hint: 'Ketuk angka untuk membuka postingan Facebook', indexTitle: 'Daftar sopir',
+    indexNote: 'Urutan diacak setiap kunjungan. Ini bukan peringkat.', recLabel: 'Rekomendasi',
+  },
+} as const;
+const key = lang === 'zh-cn' ? 'zh-cn' : lang === 'en' ? 'en' : lang === 'id' ? 'id' : 'zh-tw';
+const L = STRINGS[key];
+---
+
+<script is:inline define:vars={{ L }}>
+(function () {
+  function start() {
+    var body = document.getElementById('article-body');
+    if (!body || body.dataset.qrGuide !== 'true') return;
+    // 等洗牌、燈箱包裝、QR 按鈕都跑完（它們分別在 module script / rAF 裡執行）
+    requestAnimationFrame(function () { requestAnimationFrame(function () { build(body); }); });
+  }
+
+  function isFbPara(el) {
+    if (el.tagName !== 'P') return false;
+    var links = el.querySelectorAll('a');
+    if (!links.length) return false;
+    for (var i = 0; i < links.length; i++) {
+      if ((links[i].getAttribute('href') || '').indexOf('facebook.com') === -1) return false;
+    }
+    return true;
+  }
+
+  function isCardPart(el) {
+    var t = el.tagName;
+    if (t === 'P') return !/^\s*▼/.test(el.textContent || '');
+    if (t === 'BUTTON' || t === 'SPAN') return true;
+    return el.classList.contains('carousel');
+  }
+
+  function build(body) {
+    var heads = Array.prototype.filter.call(body.children, function (n) { return n.tagName === 'H2'; });
+    var cards = [];
+
+    heads.forEach(function (h2) {
+      var name = (h2.textContent || '').replace(/[*_]/g, '').trim();
+      if (!name) { h2.classList.add('drv-hidden'); return; }
+
+      var parts = [];
+      var sib = h2.nextElementSibling;
+      while (sib && isCardPart(sib)) { parts.push(sib); sib = sib.nextElementSibling; }
+
+      var hasImg = parts.some(function (p) { return p.querySelector('img'); });
+      var hasProof = parts.some(isFbPara);
+      if (!hasImg && !hasProof) return;
+
+      var card = document.createElement('section');
+      card.className = 'drv-card';
+      var head = document.createElement('header');
+      head.className = 'drv-head';
+      var media = document.createElement('div');
+      media.className = 'drv-media';
+      var actions = document.createElement('div');
+      actions.className = 'drv-actions';
+      var proofs = [];
+
+      parts.forEach(function (p) {
+        if (isFbPara(p)) {
+          Array.prototype.forEach.call(p.querySelectorAll('a'), function (a) { proofs.push(a); });
+          p.remove();
+        } else if (p.tagName === 'P' && !p.querySelector('img') && p.querySelector('a') && (p.textContent || '').trim().length < 80) {
+          p.classList.add('drv-intro');
+          actions.appendChild(p);
+        } else if (p.tagName === 'BUTTON' || p.tagName === 'SPAN') {
+          actions.insertBefore(p, actions.firstChild && actions.firstChild.classList && actions.firstChild.classList.contains('drv-intro') ? actions.firstChild : null);
+        } else {
+          media.appendChild(p);
+        }
+      });
+
+      // 「（中文司機）Name」→ 標籤 + 名字（文字內容不變，目錄與錨點照舊）
+      var m = name.match(/^[（(]([^）)]+)[）)]\s*(.*)$/);
+      h2.classList.add('drv-name');
+      if (m && m[2]) {
+        h2.textContent = '';
+        var tag = document.createElement('span');
+        tag.className = 'drv-tag';
+        tag.textContent = m[1];
+        h2.appendChild(tag);
+        h2.appendChild(document.createTextNode(m[2]));
+      }
+
+      body.insertBefore(card, h2);
+      head.appendChild(h2);
+      card.appendChild(head);
+      if (media.childNodes.length) card.appendChild(media);
+      if (actions.childNodes.length) card.appendChild(actions);
+
+      if (proofs.length) {
+        var details = document.createElement('details');
+        details.className = 'drv-proofs';
+        var sum = document.createElement('summary');
+        var num = document.createElement('span');
+        num.className = 'drv-sum-num';
+        num.textContent = proofs.length;
+        var label = document.createElement('span');
+        label.className = 'drv-sum-label';
+        label.textContent = L.recs;
+        sum.appendChild(num); sum.appendChild(label);
+        details.appendChild(sum);
+
+        var hint = document.createElement('p');
+        hint.className = 'drv-hint';
+        hint.textContent = L.hint;
+        details.appendChild(hint);
+
+        var ol = document.createElement('ol');
+        ol.className = 'drv-chips';
+        proofs.forEach(function (a, idx) {
+          var original = (a.textContent || '').replace(/^[^\p{L}\p{N}]+/u, '').trim() || (L.recLabel + ' ' + (idx + 1));
+          a.setAttribute('aria-label', original);
+          a.setAttribute('title', original);
+          a.textContent = String(idx + 1);
+          var li = document.createElement('li');
+          li.appendChild(a);
+          ol.appendChild(li);
+        });
+        details.appendChild(ol);
+        card.appendChild(details);
+      }
+
+      cards.push({ card: card, h2: h2, name: m && m[2] ? m[2] : name, n: proofs.length });
+    });
+
+    if (!cards.length) return;
+
+    // 卡片之間的 *** 分隔線不再需要
+    Array.prototype.forEach.call(body.querySelectorAll(':scope > hr'), function (hr) {
+      var p = hr.previousElementSibling, n = hr.nextElementSibling;
+      if ((p && p.classList.contains('drv-card')) || (n && n.classList.contains('drv-card'))) hr.classList.add('drv-hidden');
+    });
+
+    // 開頭那排重複 8 次的「⚠️注意」標題 → 隱藏，改由提示框的圖示承擔
+    Array.prototype.forEach.call(body.querySelectorAll(':scope > h6'), function (h6) {
+      if ((h6.textContent || '').indexOf('⚠') !== -1) {
+        h6.classList.add('drv-hidden');
+        var bq = h6.nextElementSibling;
+        if (bq && bq.tagName === 'BLOCKQUOTE') bq.classList.add('drv-callout');
+      }
+    });
+
+    // 司機一覽：點名字直接跳到該司機
+    var nav = document.createElement('nav');
+    nav.className = 'drv-index';
+    nav.setAttribute('aria-label', L.indexTitle);
+    var title = document.createElement('p');
+    title.className = 'drv-index-title';
+    title.textContent = L.indexTitle;
+    nav.appendChild(title);
+    if (body.dataset.shuffle === 'true') {
+      var note = document.createElement('p');
+      note.className = 'drv-index-note';
+      note.textContent = L.indexNote;
+      nav.appendChild(note);
+    }
+    var ul = document.createElement('ul');
+    cards.forEach(function (c) {
+      if (!c.h2.id) return;
+      var li = document.createElement('li');
+      var a = document.createElement('a');
+      a.href = '#' + c.h2.id;
+      a.appendChild(document.createTextNode(c.name));
+      li.appendChild(a);
+      ul.appendChild(li);
+    });
+    nav.appendChild(ul);
+    body.insertBefore(nav, cards[0].card);
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
+</script>
+
+<style is:global>
+/* 司機卡片：用 #article-body 的 id 特異性壓過 .prose h2 / .prose img 的既有樣式 */
+#article-body .drv-hidden { display: none; }
+
+#article-body .drv-card {
+  margin: 1.5em 0;
+  background: #fff;
+  border: 1px solid rgba(15, 40, 60, 0.14);
+  border-radius: 14px;
+  overflow: hidden;
+  scroll-margin-top: 84px;
+}
+
+#article-body .drv-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5em 0.7em;
+  padding: 0.8em 1.1em;
+}
+
+#article-body .drv-card .drv-head h2.drv-name {
+  flex: 1 1 12em;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  font-size: 1.25em;
+  line-height: 1.3;
+  letter-spacing: 0;
+  color: var(--ocean, #1a365d);
+}
+
+#article-body .drv-tag {
+  display: inline-block;
+  margin-right: 0.55em;
+  padding: 0.1em 0.65em;
+  vertical-align: 0.12em;
+  font-size: 0.6em;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #14575f;
+  background: #e3f1f0;
+  border-radius: 99px;
+}
+
+#article-body .drv-media p,
+#article-body .drv-media .carousel { margin: 0; }
+#article-body .drv-media .carousel { border-radius: 0; }
+#article-body .drv-media img { border-radius: 0; }
+
+#article-body .drv-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em 0.9em;
+  padding: 0.75em 1.1em;
+}
+#article-body .drv-actions .qr-dl-btn {
+  margin: 0;
+  min-height: 40px;
+  background: #057a37;
+  border-radius: 8px;
+}
+#article-body .drv-actions .qr-dl-toast { margin: 0; min-height: 0; }
+#article-body .drv-actions .drv-intro {
+  margin: 0;
+  font-size: 0.92em;
+  line-height: 1.5;
+}
+#article-body .drv-actions .drv-intro a { font-weight: 600; }
+
+/* 網友推薦：收進摘要列，點開才看編號 */
+#article-body .drv-proofs { border-top: 1px solid rgba(15, 40, 60, 0.1); }
+#article-body .drv-proofs summary {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  min-height: 48px;
+  padding: 0.5em 1.1em;
+  cursor: pointer;
+  list-style: none;
+  color: var(--text, #222);
+}
+#article-body .drv-proofs summary::-webkit-details-marker { display: none; }
+#article-body .drv-proofs summary::after {
+  content: '';
+  flex: none;
+  width: 0.55em;
+  height: 0.55em;
+  margin-left: auto;
+  border-right: 2px solid #14575f;
+  border-bottom: 2px solid #14575f;
+  transform: translateY(-0.12em) rotate(45deg);
+}
+#article-body .drv-proofs[open] summary::after { transform: translateY(0.1em) rotate(-135deg); }
+#article-body .drv-proofs summary:focus-visible,
+#article-body .drv-chips a:focus-visible,
+#article-body .drv-index a:focus-visible {
+  outline: 3px solid #1f8f9a;
+  outline-offset: 2px;
+}
+#article-body .drv-sum-num { font-size: 1.15em; font-weight: 800; color: #14575f; }
+#article-body .drv-sum-label { font-weight: 600; font-size: 0.92em; }
+#article-body .drv-hint {
+  margin: 0;
+  padding: 0 1.1em 0.6em;
+  font-size: 0.82em;
+  color: var(--text-light, #666);
+}
+#article-body .drv-chips {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(46px, 1fr));
+  gap: 6px;
+  margin: 0;
+  padding: 0 1.1em 1.1em;
+  list-style: none;
+}
+#article-body .drv-chips li { margin: 0; padding: 0; }
+#article-body .drv-chips a {
+  display: grid;
+  place-items: center;
+  min-height: 42px;
+  font-weight: 700;
+  color: #14575f;
+  text-decoration: none;
+  background: #f1f8f8;
+  border: 1px solid #cfe5e4;
+  border-radius: 8px;
+}
+#article-body .drv-chips a:hover { background: #e3f1f0; border-color: #1f8f9a; }
+
+/* 司機一覽 */
+#article-body .drv-index {
+  margin: 1.6em 0 1.2em;
+  padding: 1em 1.1em 1.1em;
+  background: #f1f8f8;
+  border: 1px solid #cfe5e4;
+  border-radius: 14px;
+}
+#article-body .drv-index p { margin: 0; line-height: 1.5; }
+#article-body .drv-index-title { font-weight: 800; font-size: 1.05em; color: var(--ocean, #1a365d); }
+#article-body .drv-index-note { margin-top: 0.15em; font-size: 0.85em; color: var(--text-light, #666); }
+#article-body .drv-index ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45em;
+  margin: 0.85em 0 0;
+  padding: 0;
+  list-style: none;
+}
+#article-body .drv-index li { margin: 0; padding: 0; }
+#article-body .drv-index a {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.45em;
+  min-height: 38px;
+  padding: 0.4em 0.85em;
+  font-size: 0.9em;
+  color: var(--ocean, #1a365d);
+  text-decoration: none;
+  background: #fff;
+  border: 1px solid #cfe5e4;
+  border-radius: 99px;
+}
+#article-body .drv-index a:hover { border-color: #1f8f9a; }
+
+/* 「Line 跨區不能用 ID 加好友」提示框 */
+#article-body blockquote.drv-callout {
+  position: relative;
+  margin: 1.2em 0;
+  padding: 0.9em 1.1em 0.9em 3.2em;
+  background: #fff6e0;
+  border: 1px solid #f0d58a;
+  border-left: 4px solid #e0a31a;
+  border-radius: 10px;
+  color: var(--text, #222);
+}
+#article-body blockquote.drv-callout::before {
+  content: '!';
+  position: absolute;
+  left: 0.95em;
+  top: 0.95em;
+  display: grid;
+  place-items: center;
+  width: 1.5em;
+  height: 1.5em;
+  font-weight: 800;
+  color: #fff;
+  background: #c47f00;
+  border-radius: 50%;
+}
+#article-body blockquote.drv-callout p { margin: 0; }
+
+@media (max-width: 600px) {
+  #article-body .drv-head { padding: 0.7em 0.9em; }
+  #article-body .drv-actions { padding: 0.7em 0.9em; }
+  #article-body .drv-proofs summary { padding-left: 0.9em; padding-right: 0.9em; }
+  #article-body .drv-hint,
+  #article-body .drv-chips { padding-left: 0.9em; padding-right: 0.9em; }
+  #article-body .drv-chips { grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); }
+}
+</style>
