@@ -1542,12 +1542,25 @@ hr { margin: 1.2em 0 1.8em; }
 .prose :global(:is(h1, h2, h3, h4)[id]) { scroll-margin-top: 84px; }
 
 .prose :global(h2:not(.tp-banner-title)) {
-  font-size: 1.2em; font-weight: 700; color: var(--ocean);
-  border-left: 4px solid var(--gold); padding-left: 0.7em;
-  margin-top: 2em; margin-bottom: 0.8em; line-height: 1.4;
+  font-size: 1.45em; font-weight: 800; color: var(--ocean);
+  line-height: 1.35; letter-spacing: 0.02em;
+  margin-top: 2.6em; margin-bottom: 1em;
+  padding: 0.55em 0.8em 0.55em 0.9em;
+  background: linear-gradient(90deg, var(--gold-pale) 0%, rgba(240,224,184,0) 100%);
+  border-left: 6px solid var(--gold);
+  border-radius: 0 8px 8px 0;
 }
 
-.prose :global(h3) { font-size: 1.05em; font-weight: 700; color: var(--ocean-light); margin-top: 1.5em; margin-bottom: 0.5em; }
+.prose :global(h3) {
+  font-size: 1.2em; font-weight: 700; color: var(--ocean);
+  line-height: 1.4; margin-top: 1.9em; margin-bottom: 0.6em;
+  padding-bottom: 0.3em; border-bottom: 2px dashed var(--gold-light);
+  display: flex; align-items: baseline; gap: 0.5em;
+}
+.prose :global(h3)::before {
+  content: ""; flex: none; width: 0.55em; height: 0.55em;
+  background: var(--gold); transform: translateY(-0.05em) rotate(45deg);
+}
 .prose :global(h4) { font-size: 1em; font-weight: 700; color: var(--text); margin-top: 1.2em; }
 
 /* 影片嵌入 */
@@ -2171,8 +2184,8 @@ hr { margin: 1.2em 0 1.8em; }
   main { padding: 1em 0.9em; }
   .title h1 { font-size: 1.25em; }
   .prose { font-size: 0.97em; line-height: 1.8; }
-  .prose :global(h2:not(.tp-banner-title)) { font-size: 1.1em; }
-  .prose :global(h3) { font-size: 1em; }
+  .prose :global(h2:not(.tp-banner-title)) { font-size: 1.3em; }
+  .prose :global(h3) { font-size: 1.1em; }
   .related-grid { grid-template-columns: 1fr; }
 
   /* 表格在小螢幕加水平捲動 */
