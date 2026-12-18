@@ -9,6 +9,7 @@ import { getPublishTime } from '../lib/pubTime';
 import Header from '../components/Header.astro';
 import TopStrip from '../components/TopStrip.astro';
 import ChatBot from '../components/ChatBot.astro';
+import DriverGuideEnhance from '../components/DriverGuideEnhance.astro';
 import TripPlannerBanner from '../components/TripPlannerBanner.astro';
 import ForumLatestTopics from '../components/ForumLatestTopics.astro';
 import StageBridge, { type Stage } from '../components/StageBridge.astro';
@@ -905,6 +906,7 @@ window.addEventListener('load', () => {
 })();
 </script>
 
+  {lineQrGuide && <DriverGuideEnhance lang={lang ?? 'zh-tw'} />}
   <ChatBot lang={lang} />
   <Footer lang={lang} />
 
