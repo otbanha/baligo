@@ -1,7 +1,7 @@
 <!DOCTYPE html>
-<html lang="zh-Hant"><head><meta charset="utf-8">
+<html lang="id"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Paket B 司機專屬優惠刊登</title>
+<title>Paket B Listing Penawaran Eksklusif Pengemudi</title>
 <meta name="claude:search" content="Mobile page in Chinese, English and Indonesian for Paket B, where drivers pay to list exclusive shop offers valid only for travelers who go with them. It shows prices by driver language, steps, offer rules and a WhatsApp contact bar.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -77,9 +77,9 @@ ul li::before{content:"✓";position:absolute;left:0;top:2px;width:22px;height:2
 <header class="hero"><div class="wrap">
 <div class="bar"><a href="../index.html">Portal Sopir 司機合作</a>
 <div class="lang" role="group" aria-label="Language">
-<button type="button" data-l="zh" aria-pressed="true">中文</button>
+<button type="button" data-l="zh" aria-pressed="false">中文</button>
 <button type="button" data-l="en" aria-pressed="false">EN</button>
-<button type="button" data-l="id" aria-pressed="false">ID</button></div></div>
+<button type="button" data-l="id" aria-pressed="true">ID</button></div></div>
 <h1 id="h1"></h1>
 <p class="lead" id="lead"></p>
 <div class="ticket" aria-hidden="true">
@@ -147,7 +147,7 @@ function $(id){return document.getElementById(id)}
 function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
 function fill(box,items,make){box.textContent="";items.forEach(function(it){box.appendChild(make(it))})}
 function show(l){
- if(!D[l])l="zh";var t=D[l];
+ if(!D[l])l="id";var t=D[l];
  document.documentElement.lang=t.lang;document.title=t.title;
  ["h1","lead","tkLabel","tkShop","tkOffer","tkOnly","tkName","hPrice","hSteps","hRules","rulesLead","hNotes"].forEach(function(k){$(k).textContent=t[k]});
  $("ctaText").textContent=t.cta;
@@ -162,7 +162,7 @@ function show(l){
 document.querySelectorAll(".lang button").forEach(function(b){b.addEventListener("click",function(){show(b.getAttribute("data-l"))})});
 var q=(location.search.match(/[?&]l=(zh|en|id)/)||[])[1],s=null;
 try{s=localStorage.getItem("paketB_lang")}catch(e){}
-show(q||s||"zh");
+show(q||s||"id");
 })();
 </script>
 </body></html>
