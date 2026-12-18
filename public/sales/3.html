@@ -23,7 +23,7 @@ body{margin:0;background:var(--sand);color:var(--ink);font-family:'Plus Jakarta 
 #bm a small{display:block;font-weight:500;font-size:12px;opacity:.8}
 #bm a:hover,#bm a:focus-visible,#bm a[aria-current]{background:rgba(233,217,166,.14)}
 @media print{#bm{display:none}}
-</style><details id="bm"><summary>☰ Menu｜選單</summary><a href="index.html"><span aria-hidden="true">🏠</span><span>Beranda<small>回首頁</small></span></a><a href="1.html"><span aria-hidden="true">📣</span><span>Promosikan Bisnis<small>推廣店家</small></span></a><a href="2.html"><span aria-hidden="true">🧮</span><span>Kalkulator Komisi<small>佣金計算</small></span></a><a href="3.html" aria-current="page"><span aria-hidden="true">📝</span><span>Formulir Data Pelanggan<small>客戶資料表單</small></span></a><a href="4.html"><span aria-hidden="true">💼</span><span>Skrip Penjualan Sopir<small>業務用（司機銷售話術）</small></span></a><a href="5.pdf" target="_blank" rel="noopener"><span aria-hidden="true">🖨️</span><span>Unduh &amp; Cetak (PDF)<small>下載與列印</small></span></a></details><!--/bm-->
+</style><details id="bm"><summary>☰ Menu｜選單</summary><a href="index.html"><span aria-hidden="true">🏠</span><span>Beranda<small>回首頁</small></span></a><a href="1.html"><span aria-hidden="true">📣</span><span>Promosikan Bisnis<small>推廣店家</small></span></a><a href="2.html"><span aria-hidden="true">🧮</span><span>Kalkulator Komisi<small>佣金計算</small></span></a><a href="3.html" aria-current="page"><span aria-hidden="true">📝</span><span>Formulir Data Pelanggan<small>客戶資料表單</small></span></a><a href="4.html"><span aria-hidden="true">💼</span><span>Skrip Penjualan Sopir<small>業務用（司機銷售話術）</small></span></a><a href="6.html"><span aria-hidden="true">❓</span><span>FAQ Sopir<small>司機常見問題</small></span></a><a href="5.pdf" target="_blank" rel="noopener"><span aria-hidden="true">🖨️</span><span>Unduh &amp; Cetak (PDF)<small>下載與列印</small></span></a></details><!--/bm-->
 
 <style>
 header{background:var(--green);color:var(--sand);padding:28px 0 24px}
@@ -78,6 +78,48 @@ button.go:hover{background:#C25F2C}
 <div class="err" id="e-maps"></div>
 </div>
 <div>
+<label for="owner">Nama pemilik usaha <span class="z">店家老闆稱呼</span></label>
+<input id="owner" name="owner" autocomplete="off" required>
+<div class="err" id="e-owner"></div>
+</div>
+<div>
+<label for="wa">WhatsApp pemilik usaha <span class="z">店家 WhatsApp 號碼</span></label>
+<input id="wa" name="wa" type="tel" inputmode="tel" placeholder="+62" required>
+<div class="hint">Kami kirim bukti pembayaran langsung ke nomor ini.<br>收款證明會直接寄到這個號碼。</div>
+<div class="err" id="e-wa"></div>
+</div>
+<div>
+<label for="plan">Paket <span class="z">方案</span></label>
+<select id="plan" name="plan" required>
+<option value="">Pilih｜請選擇</option>
+<option value="6 bulan｜6 個月">6 bulan｜6 個月</option>
+<option value="1 tahun｜一年（含四語介紹頁）">1 tahun｜一年（含四語介紹頁）</option>
+</select>
+<div class="err" id="e-plan"></div>
+</div>
+<div>
+<label for="status">Status pembayaran <span class="z">收款狀態</span></label>
+<select id="status" name="status" required>
+<option value="">Pilih｜請選擇</option>
+<option value="Belum bayar｜尚未收款（請先確認資格）">Belum bayar｜尚未收款（請先確認資格）</option>
+<option value="Sudah bayar｜已收款">Sudah bayar｜已收款</option>
+</select>
+<div class="hint">Kirim dulu dengan &quot;Belum bayar&quot;. Setelah kami konfirmasi syarat, terima pembayaran, lalu kirim lagi dengan &quot;Sudah bayar&quot;.<br>請先選「尚未收款」送出；我確認資格後再收款，收款後再送一次，選「已收款」。</div>
+<div class="err" id="e-status"></div>
+</div>
+<div id="paidWrap">
+<div>
+<label for="amount">Jumlah yang diterima (Rp) <span class="z">實收金額</span></label>
+<input id="amount" name="amount" inputmode="numeric" placeholder="3.600.000">
+<div class="err" id="e-amount"></div>
+</div>
+<div>
+<label for="paid">Tanggal terima uang <span class="z">收款日期</span></label>
+<input id="paid" name="paid" type="date">
+<div class="err" id="e-paid"></div>
+</div>
+</div>
+<div>
 <label for="promo">Info diskon <span class="o">(jika ada｜如果有)</span> <span class="z">優惠資訊</span></label>
 <textarea id="promo" name="promo"></textarea>
 </div>
@@ -120,9 +162,13 @@ pre{white-space:pre-wrap;word-break:break-word;background:var(--mint);border-rad
   var WA="628567458588";
   var EMAIL="otbanha@gmail.com"; // 填入收件 email 後，會顯示「寄 email」按鈕
   var f=document.getElementById('f'), done=document.getElementById('done');
-  var ids=['driver','type','shop','maps','date'];
+  var ids=['driver','type','shop','maps','owner','wa','plan','status','amount','paid','date'];
   var ID=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
   var sel=document.getElementById('date'), wrap=document.getElementById('dateWrap');
+  function isPaid(){return v('status').indexOf('Sudah bayar')===0;}
+  var pw=document.getElementById('paidWrap');
+  function syncPaid(){pw.style.display=isPaid()?'':'none'; if(!isPaid()){document.getElementById('amount').value='';document.getElementById('paid').value='';setErr('amount','');setErr('paid','');}}
+  document.getElementById('status').addEventListener('change',syncPaid);
   function isNew(){return v('type').indexOf('Klien baru')===0;}
   (function(){
     var o=document.createElement('option');o.value='';o.textContent='Pilih bulan｜請選擇月份';sel.appendChild(o);
@@ -137,6 +183,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:var(--mint);border-rad
   })();
   function syncDate(){var show=v('type')!=='Klien perpanjang｜續約客戶'; wrap.style.display=show?'':'none'; if(!show){sel.value='';setErr('date','');}}
   document.getElementById('type').addEventListener('change',syncDate);
+  syncPaid();
   function v(id){return document.getElementById(id).value.trim();}
   function setErr(id,msg){document.getElementById('e-'+id).textContent=msg||'';}
   function build(){
@@ -144,6 +191,12 @@ pre{white-space:pre-wrap;word-break:break-word;background:var(--mint);border-rad
       "Sopir｜司機: "+v('driver')+"\n"+
       "Jenis｜類型: "+v('type')+"\n"+
       "Nama usaha｜店名: "+v('shop')+"\n"+
+      "Pemilik｜老闆: "+v('owner')+"\n"+
+      "WhatsApp usaha｜店家WA: "+v('wa')+"\n"+
+      "Paket｜方案: "+v('plan')+"\n"+
+      "Status｜收款狀態: "+v('status')+"\n"+
+      (isPaid()?"Jumlah｜實收金額: Rp "+v('amount')+"\n"+"Tanggal terima｜收款日: "+v('paid')+"\n":"")+
+      "Waktu kirim｜送出時間: "+new Date().toLocaleString('id-ID',{timeZone:'Asia/Makassar'})+"\n"+
       "Google Maps: "+v('maps')+"\n"+
       "Diskon｜優惠: "+(v('promo')||"-")+
       (isNew()?"\nIngin tayang mulai｜預定開始刊登月份: "+document.getElementById('date').selectedOptions[0].text:"");
@@ -153,8 +206,11 @@ pre{white-space:pre-wrap;word-break:break-word;background:var(--mint);border-rad
     var ok=true;
     ids.forEach(function(id){
       if(id==='date' && !isNew()){setErr('date','');return;}
+      if((id==='amount'||id==='paid') && !isPaid()){setErr(id,'');return;}
       var val=v(id), msg='';
       if(!val){msg='Wajib diisi｜必填';}
+      else if(id==='wa' && val.replace(/\D/g,'').length<8){msg='Nomor tidak valid｜號碼不正確';}
+      else if(id==='amount' && !/\d/.test(val)){msg='Isi angka｜請填數字';}
       else if(id==='maps' && !/^https?:\/\//i.test(val)){msg='Link harus diawali https://｜連結需以 https:// 開頭';}
       setErr(id,msg); if(msg) ok=false;
     });
@@ -173,7 +229,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:var(--mint);border-rad
     catch(err){btn.textContent='Salin manual｜請手動複製下方文字';}
   });
   document.getElementById('again').addEventListener('click',function(){
-    f.reset(); syncDate(); done.style.display='none'; f.parentNode.parentNode.style.display='block';
+    f.reset(); syncDate(); syncPaid(); done.style.display='none'; f.parentNode.parentNode.style.display='block';
     document.getElementById('copy').textContent='Salin data｜複製資料'; window.scrollTo(0,0);
   });
 })();
