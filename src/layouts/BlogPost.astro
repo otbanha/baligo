@@ -1168,6 +1168,27 @@ window.addEventListener('load', () => {
       const url   = bar.dataset.url   || location.href;
       const title = bar.dataset.title || document.title;
 
+      // 收成一顆「分享」按鈕：點開才顯示各平台（事件已綁在原按鈕上，搬移節點不影響）
+      const labelEl = bar.querySelector('.share-label');
+      const optsEl = document.createElement('div');
+      optsEl.className = 'share-options';
+      optsEl.hidden = true;
+      bar.querySelectorAll('.share-btn').forEach(b => optsEl.appendChild(b));
+      const toggleEl = document.createElement('button');
+      toggleEl.type = 'button';
+      toggleEl.className = 'share-toggle';
+      toggleEl.setAttribute('aria-expanded', 'false');
+      toggleEl.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span></span>';
+      toggleEl.querySelector('span')!.textContent = (labelEl?.textContent || 'Share').replace(/[：:]\s*$/, '');
+      toggleEl.addEventListener('click', () => {
+        const open = optsEl.hidden;
+        optsEl.hidden = !open;
+        toggleEl.setAttribute('aria-expanded', String(open));
+      });
+      labelEl?.setAttribute('hidden', '');
+      bar.append(toggleEl, optsEl);
+      bar.classList.add('share-ready');
+
       // 複製連結
       bar.querySelectorAll<HTMLButtonElement>('[data-action="copy"]').forEach(btn => {
         btn.addEventListener('click', async () => {
@@ -1827,6 +1848,37 @@ hr { margin: 1.2em 0 1.8em; }
   margin-top: 2em;
   margin-bottom: 0.5em;
 }
+:global(.share-bar.share-ready) {
+  display: block;
+  padding: 0;
+  background: none;
+}
+:global(.share-toggle) {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  min-height: 40px;
+  padding: 0.35em 1em;
+  font: inherit;
+  font-weight: 700;
+  color: var(--ocean, #1a365d);
+  background: #fff;
+  border: 1px solid rgba(26, 54, 93, 0.3);
+  border-radius: 99px;
+  cursor: pointer;
+}
+:global(.share-toggle:hover) { background: rgba(26, 54, 93, 0.06); }
+:global(.share-toggle:focus-visible) { outline: 3px solid #1f8f9a; outline-offset: 2px; }
+:global(.share-options) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em;
+  margin-top: 0.6em;
+  padding: 0.7em 0.9em;
+  background: var(--gray-light, #f4f6f8);
+  border-radius: 10px;
+}
+:global(.share-options[hidden]) { display: none; }
 :global(.share-label) {
   color: var(--text-muted, #888);
   font-size: 0.95em;
