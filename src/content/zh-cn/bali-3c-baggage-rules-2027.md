@@ -1,7 +1,7 @@
 ---
-title: 巴厘岛移动电源、电子烟怎么带？2027 新规定与印尼法规
+title: 巴厘岛移动电源、电子烟怎么带？2027新规定与印尼法规
 slug: bali-3c-baggage-rules-2027
-description: 去巴厘岛前先看：移动电源、蓝牙耳机、无人机能不能托运，加上印尼的移动电源、电子烟、加热烟、手机 IMEI 与无人机规定。
+description: 去巴厘岛前先看：移动电源、蓝牙耳机、无人机能不能托运，加上印尼的移动电源、电子烟、加热烟、手机IMEI与无人机规定。
 pubDate: 2026-12-21T00:00:00.000Z
 updatedDate: 2026-12-17T00:00:00.000Z
 contentUpdatedAt: '2026-12-17T19:21:21+08:00'
@@ -38,11 +38,10 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: PENDING_RETRY_927fe183af185de8fe2f9071a3ecb3bc
-_translateAttempts: 2
+_srcHash: 927fe183af185de8fe2f9071a3ecb3bc
 ---
 
-移动电源、备用锂电池、蓝牙耳机一律放随身行李，不要塞进托运行李箱。去巴厘岛还要多留意四件事：移动电源的容量和数量、电子烟与加热烟、手机 IMEI、无人机。
+移动电源、备用锂电池、蓝牙耳机一律放随身行李，不要塞进托运行李箱。去巴厘岛还要多留意四件事：移动电源的容量和数量、电子烟与加热烟、手机IMEI、无人机。
 
 下面先放一张打包时可以直接对照的表，再讲印尼这边的规定。
 
@@ -50,25 +49,25 @@ _translateAttempts: 2
 
 各国安检标准和各家航空公司的规定不完全一样，出发前请再向航空公司确认。
 
-## 2027 年起的移动电源航空新规定
+## 2027年起的移动电源航空新规定
 
-2027 年 1 月 1 日起，国际航空运输协会（IATA）第 68 版《危险品规则》生效，[超过 100 Wh 的移动电源一律不能带上飞机](https://deeparrival.com/news/power-banks-over-100-wh-banned-flights-january-1-2027/)，向航空公司申请也不行。
+2027年1月1日起，国际航空运输协会（IATA）第68版《危险品规则》上路，[超过100 Wh的移动电源一律不能带上飞机](https://deeparrival.com/news/power-banks-over-100-wh-banned-flights-january-1-2027/)，向航空公司申请也不行。
 
-| 项目 | 2026 年 12 月 31 日前 | 2027 年 1 月 1 日起 |
+| 项目 | 2026年12月31日前 | 2027年1月1日起 |
 | --- | --- | --- |
-| 100 Wh 以下 | 可带 | 可带 |
-| 超过 100 到 160 Wh | 航空公司同意后可带 | 禁止 |
-| 超过 160 Wh | 禁止 | 禁止 |
-| 数量 | 每人 2 颗 | 每人 2 颗 |
+| 100 Wh以下 | 可带 | 可带 |
+| 超过100到160 Wh | 航空公司同意后可带 | 禁止 |
+| 超过160 Wh | 禁止 | 禁止 |
+| 数量 | 每人2颗 | 每人2颗 |
 | 机上给移动电源充电 | 禁止 | 禁止 |
 
-数量上限和机上禁止充电，[国际民航组织（ICAO）在 2026 年 3 月 27 日就已实施](https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation)。IATA 也要求旅客[不要在机上用移动电源给手机充电](https://www.ana.co.jp/en/id/special-notice/001380.html)。
+数量上限和机上禁止充电，[国际民航组织（ICAO）在2026年3月27日就已实施](https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation)。IATA也要求旅客[不要在机上用移动电源给手机充电](https://www.ana.co.jp/en/id/special-notice/001380.html)。
 
-跨年出游要特别注意回程：2026 年底带得出门的大容量移动电源，2027 年回台时可能带不上飞机。
+跨年出游要特别注意回程：2026年底带得出门的大容量移动电源，2027年回台时可能带不上飞机。
 
-## 印尼的充电宝规定
+## 印尼的移动电源规定
 
-印尼交通部的依据是民航总局通函 SE 015/2018，2026 年再以部长指令 IM 3/2026 要求加强查验。[印尼机场公告](https://hubud.kemenhub.go.id/upbu/kepi/kategori/informasi-publik/berita/tindak-lanjuti-im-no-3-tahun-2026-bandara-kepi-masifkan-edukasi-aturan-powerbank-kepada-penumpang-lyeoh)目前列出的标准如下。其中 100 到 160 Wh 的申请渠道和 IATA 2027 年新制不一致，我们没有查到印尼官方的 2027 年修订公告，请以 100 Wh 为上限准备。
+印尼交通部的依据是民航总局通函 SE 015/2018，2026 年再以部长指令 IM 3/2026 要求加强查验。[印尼机场公告](https://hubud.kemenhub.go.id/upbu/kepi/kategori/informasi-publik/berita/tindak-lanjuti-im-no-3-tahun-2026-bandara-kepi-masifkan-edukasi-aturan-powerbank-kepada-penumpang-lyeoh)目前列出的标准如下。其中 100 到 160 Wh 的申请管道和 IATA 2027 年新制不一致，我们没有查到印尼官方的 2027 年修订公告，请以 100 Wh 为上限准备。
 
 | 容量 | 能不能带上机 |
 | --- | --- |
@@ -78,7 +77,7 @@ _translateAttempts: 2
 
 - 每人最多 2 颗。
 - 只能随身，不能托运。
-- 飞行途中不要用充电宝充电，也不要帮充电宝充电。
+- 飞行途中不要用移动电源充电，也不要帮移动电源充电。
 
 要搭印尼国内线去科莫多或爪哇的话，同样带 100 Wh 以下、标示清楚的最省事。
 
@@ -92,35 +91,35 @@ _translateAttempts: 2
 | 开放式烟油 | 30 ml |
 | 封闭式烟油 | 12 ml |
 
-台湾旅客要特别注意，台湾禁止电子烟，带回国有[海关可以开罚](https://www.ctee.com.tw/news/20260828701869-430503)。
+台湾旅客要特别注意，台湾禁止电子烟，带回台湾[海关可以开罚](https://www.ctee.com.tw/news/20260828701869-430503)。
 
 在巴厘岛更要小心来路不明的烟油。印尼卫生部规定 [Permenkes 15/2025](https://www.cna.id/indonesia/vape-etomidate-narkotika-dilarang-42026) 已把依托咪酯（etomidate）列为第二级毒品，使用含这种成分的烟弹会依毒品法办。
 
-另外，印尼伊斯兰学者理事会（MUI）在2026年11月[发布教令认定电子烟违反教义](https://www.antaranews.com/berita/5848999/mui-resmi-tetapkan-vape-haram-ini-isi-fatwa-nomor-131-tahun-2026)。教令属于宗教见解，不等于刑事禁令，但法规之后可能调整，出发前再查一次。
+另外，印尼伊斯兰学者理事会（MUI）在 2026 年 11 月[发布教令认定电子烟违反教义](https://www.antaranews.com/berita/5848999/mui-resmi-tetapkan-vape-haram-ini-isi-fatwa-nomor-131-tahun-2026)。教令属于宗教见解，不等于刑事禁令，但法规之后可能调整，出发前再查一次。
 
 ## 加热烟：到印尼再买，别带回台湾
 
 要抽加热烟的人，建议到印尼再买。烟弹（例如 IQOS ILUMA 用的 TEREA）一包约 30,000 印尼盾，实际价格依口味和店家而定。
 
-剩下的烟弹不要带回台湾。从国外带加热烟入境属于违法，自用或少量也一样，[可罚美金 1,613 到 161,290 元](https://www.ctwant.com/article/467667/)。台湾旅客能入境的，只有经卫福部核定、在台湾购买的指定品项。
+剩下的烟弹不要带回台湾。从国外带加热烟入境属于违法，自用或少量也一样，[可罚新台币 5 万到 500 万元](https://www.ctwant.com/article/467667/)。台湾旅客能带入境的，只有经卫福部核定、在台湾购买的指定品项。
 
 ## 手机 IMEI：一般游客不用理会
 
-一般遊客不用理會 IMEI，手機在 90 天之內使用沒有問題。如果改用印尼 SIM 卡，買卡時請電信門市[協助處理外國人 IMEI](https://soetta.beacukai.go.id/berita/baru-pulang-dari-luar-negeri-dan-membawa-handphone-simak-informasi-registrasi-imei-berikut)就可以。
+一般游客不用理会 IMEI，手机在 90 天之内使用没有问题。如果改用印尼 SIM 卡，买卡时请电信门市[协助处理外国人 IMEI](https://soetta.beacukai.go.id/berita/baru-pulang-dari-luar-negeri-dan-membawa-handphone-simak-informasi-registrasi-imei-berikut)就可以。
 
 > SIM 卡和 eSIM 怎么选，可以看站内的[巴厘岛 SIM 卡与 eSIM 完整指南](https://gobaligo.id/zh-cn/blog/bali-sim-card-esim-guide/)。
 
-## 无人机：能带，但不是到处都能飞
+## 空拍机：能带，但不是到处都能飞
 
-印尼无人机主要依据交通部 PM 37/2020 和 PM 63/2021 管理。一般空域的高度上限是 120 米，机场周边等管制空域要事先取得许可。巴厘岛机场就在热门的南部海滩区旁边，起飞前先查禁飞范围。
+印尼无人机主要依据交通部 PM 37/2020 和 PM 63/2021 管理。一般空域的高度上限是 120 米，机场周边等管制空域需事先取得许可。巴厘岛机场就在热门南部海滩区旁边，起飞前先查禁飞范围。
 
 寺庙和祭典现场先问过管理人员再飞。去科莫多国家公园要另外申请[园区许可](https://www.komodoguide.org/travel-guide/drone-regulations-2026/)。
 
-> [【巴厘岛无人机指南】最新空拍规定、禁飞区查询与注册申请流程全攻略](https://gobaligo.id/zh-cn/blog/bali-drone-regulations/)
+> [【巴厘岛无人机指南】最新航拍规定、禁飞区查询与注册申请流程全攻略](https://gobaligo.id/zh-cn/blog/bali-drone-regulations/)
 
 ## 出门前检查一次
 
-- ☐ 充电宝不超过 2 个，每个 100 Wh 以下且标示清楚，放随身包
+- ☐ 充电宝不超过 2 块，每块 100 Wh 以下且标示清楚，放随身包
 - ☐ 蓝牙耳机、备用电池、相机和无人机电池都从托运行李箱拿出来
 - ☐ 电子烟和加热烟都不带回台湾
 - ☐ 用印尼 SIM 卡的话，请门店顺便处理 IMEI
