@@ -548,6 +548,21 @@ interface DayCtx {
   used: Set<string>;
   /** 整趟已排的同類型次數（SPA、購物）：沒勾那個興趣就別一直排 */
   kinds?: Record<string, number>;
+  /** 這天星期幾（0＝日）；沒填出發日就不知道 */
+  weekday?: number;
+}
+
+/** 第 n 天（1 起算）是星期幾：沒填出發日回 undefined */
+export function weekdayOf(input: TripInput, dayNumber: number): number | undefined {
+  if (!input.startDate) return undefined;
+  const d = new Date(`${input.startDate}T00:00:00`);
+  if (Number.isNaN(d.getTime())) return undefined;
+  d.setDate(d.getDate() + dayNumber - 1);
+  return d.getDay();
+}
+/** 這天公休 */
+export function closedOn(s: Spot | undefined, weekday: number | undefined): boolean {
+  return !!s && weekday !== undefined && !!s.closedDays?.includes(weekday);
 }
 
 /** 景點類型：SPA、購物（其他不分類） */
@@ -590,6 +605,7 @@ function poolNear(zone: ZoneId, maxMinutes: number, ctx: DayCtx, opts: { allowFu
     (s) =>
       !!s.zone &&
       !ctx.used.has(s.id) &&
+      !closedOn(s, ctx.weekday) &&
       (opts.allowFullDay || (!s.isFullDay && !isDayTour(s))) &&
       suitable(s, ctx.input) &&
       driveTime(zone, s.zone).normal <= maxMinutes,
@@ -839,7 +855,7 @@ function pickFocusZone(ctx: DayCtx, hotelZone: ZoneId, otherStays: Set<RegionId>
   // 使用者勾的景點還沒排：優先去那裡（單程上限放寬 20 分）
   const must = (ctx.input.mustSpotIds ?? [])
     .map((id) => spotById[id])
-    .filter((s): s is Spot => !!s && !!s.zone && !s.isFullDay && !isDayTour(s) && !ctx.used.has(s.id) && suitable(s, ctx.input) && !elsewhere(s))
+    .filter((s): s is Spot => !!s && !!s.zone && !s.isFullDay && !isDayTour(s) && !ctx.used.has(s.id) && suitable(s, ctx.input) && !elsewhere(s) && !closedOn(s, ctx.weekday))
     .map((s) => ({ s, m: driveTime(hotelZone, s.zone!).normal }))
     .filter((x) => x.m <= ctx.pace.maxReach + 20)
     .sort((x, y) => x.m - y.m)[0];
@@ -939,6 +955,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
 
   for (let i = 0; i < input.days; i++) {
     const dayNumber = i + 1;
+    ctx.weekday = weekdayOf(input, dayNumber);
     const tonight = nightRegion[i];
     const lastNight = i > 0 ? nightRegion[i - 1] : undefined;
     const items: TimelineItem[] = [];
@@ -1074,7 +1091,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
         const detour = (s: Spot) => driveTime(moveFrom, s.zone!).normal + driveTime(s.zone!, hotel).normal - direct;
         const mustOnTheWay = (input.mustSpotIds ?? [])
           .map((id) => spotById[id])
-          .filter((s): s is Spot => !!s && !!s.zone && !s.isFullDay && !isDayTour(s) && !ctx.used.has(s.id) && suitable(s, input))
+          .filter((s): s is Spot => !!s && !!s.zone && !s.isFullDay && !isDayTour(s) && !ctx.used.has(s.id) && suitable(s, input) && !closedOn(s, ctx.weekday))
           .filter((s) => s.zone !== hotel && detour(s) <= 60 && canStartSoon(s))
           .sort((a, b) => detour(a) - detour(b))[0];
         // 從沙努爾換區、又勾了離島一日遊：早上退房從碼頭出發，16:00 回來再去新飯店
@@ -1088,7 +1105,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
           t = DAY_TOUR_END;
         }
         const enRoute = islandTour ? undefined : mustOnTheWay ?? tripPlannerSpots
-          .filter((s) => s.zone && !s.isFullDay && !isDayTour(s) && !isMeal(s) && !ctx.used.has(s.id) && suitable(s, input) && !kindFull(s, ctx))
+          .filter((s) => s.zone && !s.isFullDay && !isDayTour(s) && !isMeal(s) && !ctx.used.has(s.id) && suitable(s, input) && !kindFull(s, ctx) && !closedOn(s, ctx.weekday))
           .filter((s) => driveTime(from, s.zone!).normal + driveTime(s.zone!, hotel).normal <= direct + 30)
           .filter((s) => s.zone !== hotel && s.zone !== from)
           .filter((s) => {
@@ -1222,7 +1239,7 @@ export function rainyPlans(day: PlannedDay, allDays: PlannedDay[], input: TripIn
   const title = ZONES[home].landmark ?? `${REGION_INFO[region].label}飯店`;
   const span = daySpan(day, allDays, input);
   return tripPlannerSpots
-    .filter((s) => s.rainy && s.zone && !here.has(s.id) && !isDayTour(s) && s.id !== SOUVENIR_ID && suitable(s, input))
+    .filter((s) => s.rainy && s.zone && !here.has(s.id) && !isDayTour(s) && s.id !== SOUVENIR_ID && suitable(s, input) && !closedOn(s, weekdayOf(input, day.dayNumber)))
     .map((s) => {
       const other = allDays.find((d) => d !== day && d.items.some((i) => i.spotId === s.id));
       return { spot: s, minutes: home === s.zone ? 10 : driveTime(home, s.zone!).normal, fromTitle: title, onDay: other?.dayNumber };
@@ -1273,7 +1290,7 @@ export function nearbySpots(
 
   const out: NearbySpot[] = [];
   for (const s of tripPlannerSpots) {
-    if (!s.zone || s.isFullDay || isDayTour(s) || used.has(s.id) || hiddenNearby.has(s.id) || !suitable(s, input)) continue;
+    if (!s.zone || s.isFullDay || isDayTour(s) || used.has(s.id) || hiddenNearby.has(s.id) || !suitable(s, input) || closedOn(s, weekdayOf(input, day.dayNumber))) continue;
     let best: NearbySpot | null = null;
     for (const a of anchors) {
       const m = a.zone === s.zone ? 10 : driveTime(a.zone, s.zone).normal;
@@ -1425,6 +1442,8 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
     let start = t;
     const spot = st.spotId ? spotById[st.spotId] : undefined;
     if (spot) {
+      const wd = weekdayOf(input, day.dayNumber);
+      if (closedOn(spot, wd)) alerts.push({ level: 'error', message: `${st.title}星期${'日一二三四五六'[wd!]}公休，這天去不了，請移到別天或刪掉。` });
       const s = startTimeFor(spot, t);
       const lastStart = Math.max(...windowsOf(spot).map((w) => w[1]));
       const h = hoursOf(spot);
@@ -1521,6 +1540,7 @@ export function fitsSlot(spot: Spot, start: number): boolean {
  * 都排不進允許的時段就回傳 null（例如只能下午／夕陽的沙灘騎馬，不會被排到晚上）。
  */
 export function placeSpot(day: PlannedDay, near: NearbySpot, allDays: PlannedDay[], input: TripInput): PlannedDay | null {
+  if (closedOn(near.spot, weekdayOf(input, day.dayNumber))) return null;
   const first = insertSpot(day, near);
   if (isDayTour(near.spot)) return first;
   const base = day.items.filter((i) => i.kind !== 'drive');
@@ -1580,6 +1600,7 @@ export interface ExtraSpot {
   notes?: string;
   openTime?: string;
   closeTime?: string;
+  closedDays?: number[];
   rainy?: boolean;
   meal?: boolean;
   enabled?: boolean;
@@ -1603,6 +1624,7 @@ export interface SpotOverride {
   notes?: string;
   openTime?: string;
   closeTime?: string;
+  closedDays?: number[];
   rainy?: boolean;
   meal?: boolean;
   drive?: Record<string, number>;
@@ -1626,6 +1648,7 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
     s.blogUrl = o.blogUrl || undefined;
     s.notes = o.notes || undefined;
     s.openTime = o.openTime || undefined;
+    s.closedDays = o.closedDays?.length ? o.closedDays : undefined;
     s.closeTime = o.closeTime || undefined;
     s.rainy = !!o.rainy || undefined;
     // 內建景點：後台有明確勾或不勾就照後台；沒存過 meal 欄位就維持內建判斷
@@ -1649,6 +1672,7 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
       allowedTimes: x.allowedTimes?.length ? x.allowedTimes : undefined,
       blogUrl: x.blogUrl || undefined, notes: x.notes || undefined,
       openTime: x.openTime || undefined, closeTime: x.closeTime || undefined,
+      closedDays: x.closedDays?.length ? x.closedDays : undefined,
       rainy: !!x.rainy || undefined,
       meal: x.meal === true || undefined,
     };
