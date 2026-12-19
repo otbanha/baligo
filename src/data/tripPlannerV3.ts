@@ -698,12 +698,19 @@ function eveningValue(s: Spot, input: TripInput): number {
   return interestScore(s, input) + (daytimeOk ? 0 : 1.5) + (lateNight(s, input) ? 2 : 0);
 }
 
+/** 同名的已經排過（庫塔、沙努爾各有一間「海龜中心」）：一趟只去一次 */
+function usedName(s: Spot, ctx: DayCtx): boolean {
+  for (const id of ctx.used) if (id !== s.id && spotById[id]?.name === s.name) return true;
+  return false;
+}
+
 /** 某小區附近（車程 maxMinutes 內）可排的景點 */
 function poolNear(zone: ZoneId, maxMinutes: number, ctx: DayCtx, opts: { allowFullDay?: boolean } = {}): Spot[] {
   return tripPlannerSpots.filter(
     (s) =>
       !!s.zone &&
       !ctx.used.has(s.id) &&
+      !usedName(s, ctx) &&
       !closedOn(s, ctx.weekday) &&
       (opts.allowFullDay || (!s.isFullDay && !isDayTour(s))) &&
       suitable(s, ctx.input) &&
@@ -798,7 +805,7 @@ function routeDay(
 
     let best: { s: Spot; start: number; value: number } | null = null;
     for (const s of daytime) {
-      if (ctx.used.has(s.id) || (!relaxed && kindFull(s, ctx))) continue;
+      if (ctx.used.has(s.id) || usedName(s, ctx) || (!relaxed && kindFull(s, ctx))) continue;
       if (kindOf(s) && kindsToday.has(kindOf(s))) continue;
       const d = drive(zone, s.zone!, t).minutes;
       const start = startTimeFor(s, t + d);
@@ -977,6 +984,8 @@ function pickFocusZone(ctx: DayCtx, hotelZone: ZoneId, otherStays: Set<RegionId>
   const cluster = (x: { s: Spot }) => cands.filter((y) => driveTime(x.s.zone!, y.s.zone!).normal <= 35).length;
   const must = cands.sort((x, y) => cluster(y) - cluster(x) || x.m - y.m)[0];
   if (must) return must.s.zone!;
+  // 住的地方附近還有夠多可玩的：就在附近玩，不為了填一站專程跑去別區（烏布日跑去沙努爾看海龜）
+  if (poolNear(hotelZone, 35, ctx).filter((s) => !isMeal(s) && !elsewhere(s)).length >= ctx.pace.maxStops + 2) return hotelZone;
   let best: { z: ZoneId; v: number } = { z: hotelZone, v: -Infinity };
   for (const z of Object.keys(ZONES) as ZoneId[]) {
     if (z === 'airport') continue;

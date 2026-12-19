@@ -28,6 +28,7 @@ const CASES: Case[] = [
   ['8 朋友14天', { companion: 'friends', days: 14, arrival: 'eve', departure: 'am', interests: [] }, null],
   ['9 情侶5天', { companion: 'couple', days: 5, arrival: 'pm', departure: 'pm', interests: ['photo', 'snorkel'], mustSpotIds: ['eb_lempuyang', 'np_snorkel', 'ko_tour', 'nl_tour'] }, null],
   ['10 情侶4天', { companion: 'couple', days: 4, arrival: 'am', departure: 'pm', interests: [], mustSpotIds: ['u_palace', 'u_tirta', 'u_terraces', 'u_monkey', 'u_swing', 'cg_tanah', 'ul_temple', 'ul_kecak', 'ji_gwk', 'ji_seafood', 'k_waterbom', 'se_sunset', 'cg_beachclub', 'eb_lempuyang', 'atv', 'rafting', 'u_jeep', 'k_azul'] }, [{ region: 'seminyak', nights: 3 }]],
+  ['11 親子5天 （烏布日別跑去沙努爾看海龜）', { companion: 'family', days: 5, arrival: 'pm', departure: 'pm', interests: [], mustSpotIds: ['k_trans'] }, [{ region: 'ubud', nights: 2 }, { region: 'kuta', nights: 2 }]],
 ];
 
 const fail: string[] = [];
