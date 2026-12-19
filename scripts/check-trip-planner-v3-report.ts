@@ -8,6 +8,7 @@ import { readFileSync } from 'node:fs';
 import { driveTime, ZONES, type ZoneId } from '../src/data/baliZones';
 import {
   buildItinerary, checkStays, suggestStays, formatClock, registerExtraSpots, retimeDay, spotById, isMealSpot,
+  addDayFor, switchStayFor, nearestStayRegion,
   type TripInput, type Stay, type PlannedDay,
 } from '../src/data/tripPlannerV3';
 
@@ -64,3 +65,27 @@ for (const a of zs) for (const c of zs) {
   if (via) console.log(`  車程表：${a}→${c} ${ac} 分，繞 ${via} 只要 ${driveTime(a, via).normal + driveTime(via, c).normal} 分`);
 }
 console.log(fail.length ? `\n✗ ${fail.length} 個問題\n${fail.join('\n')}` : '\n✓ 硬限制都過了');
+
+// ── 加一天／換住宿區：用第 10 組（住水明漾 3 晚、烏布景點排不進） ──
+{
+  const [, input, stays] = CASES[9];
+  const add = addDayFor(input, stays!, 'u_monkey');
+  const sw = switchStayFor(input, stays!, 'u_monkey');
+  const fmt = (s: Stay[]) => s.map((x) => `${x.region}${x.nights}`).join('→');
+  console.log(`\n加一天：${add && `${add.days} 天 ${fmt(add.stays)}`}｜換住宿區：${sw && fmt(sw.stays)}`);
+  console.assert(add && add.days === 5 && add.stays.reduce((n, s) => n + s.nights, 0) === 4 && add.region === 'ubud', 'addDayFor');
+  console.assert(sw && sw.stays.reduce((n, s) => n + s.nights, 0) === 3 && sw.stays.some((s) => s.region === 'ubud'), 'switchStayFor');
+  for (const [label, s, inp] of [['加一天', add!.stays, { ...input, days: add!.days }], ['換住宿區', sw!.stays, input]] as const) {
+    const days = buildItinerary(inp, s);
+    const placed = new Set(days.flatMap((d) => d.items.map((i) => i.spotId)));
+    console.log(`  ${label}後，烏布的指定景點排進 ${['u_palace', 'u_tirta', 'u_terraces', 'u_monkey', 'u_swing'].filter((id) => placed.has(id)).length}/5`);
+  }
+  console.assert(addDayFor({ ...input, days: 14 }, stays!, 'u_monkey') === null, '14 天上限');
+  console.assert(nearestStayRegion(spotById.ko_tour) === null, '科摩多');
+  // 建議的做法一定要真的排得進去
+  const in5 = { ...input, days: add!.days };
+  const lemp = switchStayFor(in5, add!.stays, 'eb_lempuyang');
+  const lempAdd = addDayFor(in5, add!.stays, 'eb_lempuyang');
+  console.log(`  再排天空之門：換住宿區 ${lemp ? fmt(lemp.stays) : '排不進，不顯示'}｜加一天 ${lempAdd ? fmt(lempAdd.stays) : '排不進，不顯示'}`);
+  if (lemp) console.assert(buildItinerary(in5, lemp.stays).some((d) => d.items.some((i) => i.spotId === 'eb_lempuyang')), 'lempuyang placed');
+}

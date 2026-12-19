@@ -516,6 +516,75 @@ export function suggestStays(input: TripInput): Stay[] {
   out.splice(out.length === 1 ? 0 : out.length - 1, 0, { region: 'sanur', nights: 1 });
   return out.filter((s) => s.nights > 0);
 }
+// ── 指定景點排不進去：幫你加一天／換住宿區（實測報告 2026-12-19） ──────
+
+/** 離這個景點最近的住宿區（離島一日遊從沙努爾碼頭出發） */
+export function nearestStayRegion(spot: Spot): RegionId | null {
+  if (spot.region === 'komodo') return null;
+  const zone = spot.zone ?? (isIslandTour(spot) ? 'sanur' : REGION_HOME_ZONE[spot.region]);
+  if (!zone) return null;
+  let best: { r: RegionId; m: number } | null = null;
+  for (const [r, z] of Object.entries(REGION_HOME_ZONE) as [RegionId, ZoneId][]) {
+    if (OFFSHORE.has(r) || !REGION_INFO[r].stayable) continue;
+    const m = driveTime(z, zone).normal;
+    if (!best || m < best.m) best = { r, m };
+  }
+  return best?.r ?? null;
+}
+
+/** 把新的住宿區插在「機場 → 各區 → 機場」總車程最短的位置；一樣短就讓最後一晚靠機場 */
+function insertStay(stays: Stay[], add: Stay): Stay[] {
+  const z = (s: Stay) => homeZone(s.region);
+  const cost = (list: Stay[]) => list.reduce((n, s, i) => n + driveTime(i ? z(list[i - 1]) : AIRPORT, z(s)).normal, 0) + 1.5 * driveTime(z(list[list.length - 1]), AIRPORT).normal;
+  let best: Stay[] = [...stays, add];
+  for (let i = 0; i < stays.length; i++) {
+    const cand = [...stays.slice(0, i), add, ...stays.slice(i)];
+    if (cost(cand) < cost(best)) best = cand;
+  }
+  return best;
+}
+
+/** 照新的天數／住宿試排一次，確定這個景點真的排得進去才建議（不然按了也白按） */
+function placesSpot(input: TripInput, stays: Stay[], spotId: string): boolean {
+  return buildItinerary(input, stays).some((d) => d.items.some((i) => i.spotId === spotId));
+}
+
+/** 多玩一天：多的那晚住離景點最近的區（已經有住就多住一晚，沒住就新增）。超過 14 天或試排還是排不進回傳 null */
+export function addDayFor(input: TripInput, stays: Stay[], spotId: string): { days: number; stays: Stay[]; region: RegionId } | null {
+  const spot = spotById[spotId];
+  const region = spot && nearestStayRegion(spot);
+  if (!region || input.days >= 14) return null;
+  const out = stays.map((s) => ({ ...s }));
+  const at = out.findIndex((s) => s.region === region);
+  let next: Stay[];
+  if (at >= 0) {
+    out[at].nights++;
+    next = out;
+  } else {
+    // 新的區至少住 2 晚：住最久的那區有 3 晚以上就挪 1 晚過來，免得只住 1 晚就換
+    const big = out.reduce((bi, s, i) => (s.nights > out[bi].nights ? i : bi), 0);
+    const borrow = out[big].nights >= 3 ? 1 : 0;
+    out[big].nights -= borrow;
+    next = insertStay(out, { region, nights: 1 + borrow });
+  }
+  const days = input.days + 1;
+  return placesSpot({ ...input, days }, next, spotId) ? { days, stays: next, region } : null;
+}
+
+/** 天數不變、改住離景點近的區：從住最久的那區挪最多 2 晚過去。已經住那區或挪不出來回傳 null */
+export function switchStayFor(input: TripInput, stays: Stay[], spotId: string): { stays: Stay[]; region: RegionId } | null {
+  const spot = spotById[spotId];
+  const region = spot && nearestStayRegion(spot);
+  if (!region || stays.some((s) => s.region === region)) return null;
+  const out = stays.map((s) => ({ ...s }));
+  const big = out.reduce((bi, s, i) => (s.nights > out[bi].nights ? i : bi), 0);
+  if (out[big].nights < 2) return null;
+  const move = Math.min(2, out[big].nights - 1);
+  out[big].nights -= move;
+  const next = insertStay(out, { region, nights: move });
+  return placesSpot(input, next, spotId) ? { stays: next, region } : null;
+}
+
 /** 住這區，早上直接去沙努爾碼頭搭船（45 分內） */
 function nearPort(r: RegionId): boolean {
   const z = REGION_HOME_ZONE[r];
@@ -1162,7 +1231,8 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
           .map((id) => spotById[id])
           .filter((s): s is Spot => !!s && !!s.zone && !s.isFullDay && !isDayTour(s) && !ctx.used.has(s.id) && suitable(s, input) && !closedOn(s, ctx.weekday))
           .filter((s) => s.zone !== hotel && detour(s) <= 60 && canStartSoon(s))
-          .sort((a, b) => detour(a) - detour(b))[0];
+          // 離新飯店越遠的越要今天去（例：東部 → 烏布，先去天空之門；聖泉寺住烏布時再去）
+          .sort((a, b) => driveTime(b.zone!, hotel).normal - driveTime(a.zone!, hotel).normal || detour(a) - detour(b))[0];
         // 從沙努爾換區、又勾了離島一日遊：早上退房從碼頭出發，16:00 回來再去新飯店
         const islandTour = lastNight === 'sanur'
           ? (input.mustSpotIds ?? []).map((id) => spotById[id]).find((s) => isIslandTour(s) && !ctx.used.has(s.id) && !nightRegion.includes(s!.region))

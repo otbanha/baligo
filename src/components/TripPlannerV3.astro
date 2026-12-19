@@ -508,6 +508,9 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
 .tp3-must-box h3{margin:0 0 4px;font-size:17px;font-family:var(--serif)}
 .tp3-must-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px 0;border-top:1px solid #EBC98E}
 .tp3-must-row span{flex:1 1 240px;font-size:14px;line-height:1.6}
+.tp3-must-fix{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px 0 2px;border-top:1px dashed #D9A85C}
+.tp3-must-fix span{flex:1 1 100%;font-size:14px;line-height:1.6}
+.tp3-must-fix .tp3-btn{white-space:normal;text-align:left}
 .tp3-accom-group{margin-top:12px}
 .tp3-accom-group h4{margin:0 0 2px;font-size:14px;font-family:var(--serif)}
 .tp3-accom-link{display:flex;gap:10px;align-items:center;padding:12px;border-radius:14px;background:var(--soft);text-decoration:none;color:var(--ink)!important;margin-top:8px;min-height:44px}
@@ -538,6 +541,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
   import {
     REGION_INFO, INTEREST_SPOTS, accommodationArticle, checkStays, suggestStays, buildItinerary,
     retimeDay, weekdayOf, closedOn, nearbySpots, nearbyFullCount, rainyPlans, NEARBY_MINUTES, isDayTour, canHostDayTour, currentDayTitle, placeSpot, slotText, isEditable, formatClock, spotById, registerExtraSpots, isMealSpot,
+    addDayFor, switchStayFor, nearestStayRegion,
     SOUVENIR_ID, SOUVENIR_ZONE, souvenirItem,
     type TripInput, type Stay, type PlannedDay, type TimelineItem, type InterestId, type NearbySpot,
   } from '../data/tripPlannerV3';
@@ -1236,13 +1240,36 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
     });
     return best;
   }
+  /** 排不進的指定景點，依最近的住宿區分組：每組給「幫我加一天」「換住宿區」 */
+  function mustFixes(missing: string[]): string {
+    const groups = new Map<RegionId, string[]>();
+    for (const id of missing) {
+      const r = nearestStayRegion(spotById[id]);
+      if (r) groups.set(r, [...(groups.get(r) ?? []), id]);
+    }
+    const staysText = (list: Stay[]) => list.map((x) => `${label(x.region)} ${x.nights} 晚`).join(' → ');
+    return [...groups].map(([r, ids]) => {
+      const add = addDayFor(state.input, state.stays, ids[0]);
+      const sw = switchStayFor(state.input, state.stays, ids[0]);
+      if (!add && !sw) return '';
+      return `<div class="tp3-must-fix"><span>${esc(ids.map((id) => spotById[id].name).join('、'))}在<b>${esc(label(r))}</b>附近，想排進去可以：</span>
+        ${add ? `<button type="button" class="tp3-btn tp3-btn-primary" data-action="must-fix" data-mode="add" data-id="${ids[0]}">幫我加一天（變 ${add.days} 天，${esc(staysText(add.stays))}）</button>` : ''}
+        ${sw ? `<button type="button" class="tp3-btn tp3-btn-ghost" data-action="must-fix" data-mode="switch" data-id="${ids[0]}">換住宿區（${esc(staysText(sw.stays))}）</button>` : ''}</div>`;
+    }).join('');
+  }
+  /** 使用者改過逐日行程（刪、加、移動景點） */
+  function daysEdited(): boolean {
+    if (!state.days || !state.built) return false;
+    const base = buildItinerary(state.built.input, state.built.stays);
+    return JSON.stringify(encodeDays(state.days, base)) !== JSON.stringify(encodeDays(base, base));
+  }
   function renderMust() {
     const used = new Set(state.days!.flatMap((d) => d.items.map((i) => i.spotId)));
     const missing = (state.input.mustSpotIds ?? []).filter((id) => spotById[id] && !used.has(id));
     const box = $('#tp3-must');
     if (!missing.length) { box.innerHTML = ''; return; }
     box.innerHTML = `<div class="tp3-must-box"><h3>你想去、但還沒排進去的景點</h3>
-      <p class="tp3-muted" style="margin:0 0 6px">離住宿區太遠或時段排不下。選一天排進去，時間和車程會自動重算。</p>
+      <p class="tp3-muted" style="margin:0 0 6px">離住宿區太遠或時段排不下。選一天排進去，時間和車程會自動重算；也可以用最下面的按鈕加一天或換住宿區。</p>
       ${missing.map((id) => {
         const s = spotById[id];
         const bd = bestDayFor(id);
@@ -1254,7 +1281,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
         return `<div class="tp3-must-row"><span><b>${esc(s.name)}</b>・${esc(where)}${isDayTour(s) ? '・一日遊 09:00–16:00，會佔掉那一天' : `・停留約 ${formatMinutes(s.durationHours * 60)}${s.isFullDay ? '（整天行程）' : ''}${s.openTime ? `・營業 ${s.openTime}–${s.closeTime}` : ''}`}</span>
           ${opts ? `<select data-must-day="${id}" aria-label="把${esc(s.name)}排在哪一天">${opts}</select>
           <button type="button" class="tp3-btn tp3-btn-primary" data-action="must-add" data-id="${id}">排進去</button>` : '<span class="tp3-muted">沒有完整的一天可以排，可回上一步多住一晚。</span>'}</div>`;
-      }).join('')}</div>`;
+      }).join('')}${mustFixes(missing)}</div>`;
   }
 
   function editDay(di: number, fn: (stops: TimelineItem[]) => void) {
@@ -1356,6 +1383,22 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
         });
         renderStep3();
         root.querySelector<HTMLElement>(`#tp3-day-${d} [data-action="${a}"]:not([disabled])`)?.focus();
+        break;
+      }
+      case 'must-fix': {
+        const id = el.dataset.id!;
+        const add = el.dataset.mode === 'add' ? addDayFor(state.input, state.stays, id) : null;
+        const fix = add ?? switchStayFor(state.input, state.stays, id);
+        if (!fix) break;
+        const apply = () => {
+          if (add) setDays(add.days);
+          state.stays = fix.stays;
+          state.aiNote = undefined;
+          regenerate();
+          toast(add ? `已加一天，多住${label(fix.region)}一晚，行程重新排好了` : `已改成住${label(fix.region)}，行程重新排好了`);
+        };
+        if (daysEdited()) ask('會依新的天數和住宿重新排行程，你對每天行程的修改會清掉，確定嗎？', apply);
+        else apply();
         break;
       }
       case 'must-add': {
