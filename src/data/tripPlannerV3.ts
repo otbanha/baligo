@@ -633,6 +633,11 @@ function routeDay(
   const pool = [...new Set([...poolNear(opts.focus, opts.radius, ctx), ...near])].filter((s) => !kindFull(s, ctx));
   const nearHotel = (s: Spot) => opts.focus !== opts.hotelZone && driveTime(opts.hotelZone, s.zone!).normal <= 20;
 
+  // 白天會逛到的那一組（烏布皇宮一帶）：晚上的表演、餐廳也優先排同一組
+  const walkBonus = (s: Spot) => {
+    const g = walkGroup(s);
+    return g >= 0 && pool.some((x) => x !== s && walkGroup(x) === g && isWalkSight(x)) ? 2 : 0;
+  };
   // 傍晚主角：夕陽景點或晚餐（含表演）
   const eveningPick = opts.skipDinner || opts.simpleDinner
     ? undefined
@@ -641,7 +646,7 @@ function routeDay(
         .filter((s) => eveningWindowOf(s) !== null)
         .filter((s) => !s.allowedTimes?.includes('afternoon') || s.allowedTimes.includes('sunset'))
         // 只能傍晚去的（火舞、夕陽餐廳）優先：白天能去的留給白天
-        .sort((a, b) => eveningValue(b, ctx.input) + (nearHotel(b) ? 1 : 0) - eveningValue(a, ctx.input) - (nearHotel(a) ? 1 : 0))[0];
+        .sort((a, b) => eveningValue(b, ctx.input) + (nearHotel(b) ? 1 : 0) + walkBonus(b) - eveningValue(a, ctx.input) - (nearHotel(a) ? 1 : 0) - walkBonus(a))[0];
 
   const pushDrive = (to: ZoneId, label: string) => {
     if (to === zone) return;
@@ -668,6 +673,8 @@ function routeDay(
   while (stops < opts.maxStops) {
     // 傍晚主角需要的出發時間
     const eveningStart = eveningPick ? eveningWindowOf(eveningPick)![0] : limit;
+    // 晚上 7 點以後的表演：前面要留吃晚餐的時間
+    const showDinner = eveningPick && !isMeal(eveningPick) && eveningStart >= hm(19) ? 90 : 0;
 
     let best: { s: Spot; start: number; value: number } | null = null;
     for (const s of daytime) {
@@ -680,7 +687,7 @@ function routeDay(
       // 排完這站還要趕得上傍晚主角／最後回飯店
       const next = pre ? pre.zone! : eveningPick ? eveningPick.zone! : endZone;
       const after = end + driveTime(s.zone!, next).normal;
-      if (after > (eveningPick ? eveningStart + 15 - preMinutes : limit)) continue;
+      if (after > (eveningPick ? (showDinner ? eveningStart - showDinner : eveningStart + 15) - preMinutes : limit)) continue;
       if (driveTotal + d > ctx.pace.maxDrive) continue;
       const value = interestScore(s, ctx.input) + coverBonus(s, ctx) + (nearHotel(s) ? 0.8 : 0) + 1 - d / 25 - (start - t - d) / 60;
       if (!best || value > best.value) best = { s, start, value };
@@ -712,6 +719,30 @@ function routeDay(
     countKind(best.s, ctx);
     if (isSpa(best.s)) spaUsed = true;
     t = end;
+    // 走路就到的同一組：接著排（整組算一站）
+    const g = walkGroup(best.s);
+    if (g >= 0) {
+      for (const m of daytime.filter((x) => walkGroup(x) === g && isWalkSight(x) && !ctx.used.has(x.id))) {
+        let st = startTimeFor(m, t + WALK_MINUTES);
+        if (st === null || st - (t + WALK_MINUTES) > 90) continue;
+        // 要等到下午才開放：先在附近吃午餐
+        if (st - (t + WALK_MINUTES) > MAX_WAIT || (!hadLunch && st >= hm(12))) {
+          if (hadLunch || st < hm(12)) continue;
+          items.push({ kind: 'meal', start: t, end: t + 60, title: '午餐', zone });
+          t += 60;
+          hadLunch = true;
+          st = startTimeFor(m, t + WALK_MINUTES);
+          if (st === null) continue;
+        }
+        const e = st + m.durationHours * 60;
+        const next = pre ? pre.zone! : eveningPick ? eveningPick.zone! : endZone;
+        if (e + driveTime(m.zone!, next).normal > (eveningPick ? (showDinner ? eveningStart - showDinner : eveningStart + 15) - preMinutes : limit)) continue;
+        items.push({ kind: 'spot', start: st, end: e, title: m.name, spotId: m.id, zone: m.zone, blogUrl: m.blogUrl });
+        ctx.used.add(m.id);
+        zone = m.zone!;
+        t = e;
+      }
+    }
     // 親子、長輩：3 小時以上的大景點（動物園、水上樂園）算兩站，一天別塞太滿
     stops += (ctx.input.companion === 'family' || ctx.input.companion === 'elderly') && best.s.durationHours >= 3 ? 2 : 1;
   }
@@ -724,7 +755,7 @@ function routeDay(
   // 白天排完離傍晚還很久、又不在飯店附近：先回飯店休息
   const restUntil = pre
     ? eveningWindowOf(eveningPick!)![0] - preMinutes - driveTime(opts.hotelZone, pre.zone!).normal
-    : eveningPick ? eveningWindowOf(eveningPick)![0] - driveTime(opts.hotelZone, eveningPick.zone!).normal : hm(18, 30);
+    : eveningPick ? eveningWindowOf(eveningPick)![0] - driveTime(opts.hotelZone, eveningPick.zone!).normal - (!isMeal(eveningPick) && eveningWindowOf(eveningPick)![0] >= hm(19) ? 90 : 0) : hm(18, 30);
   if (!opts.skipDinner && !opts.hardEnd && restUntil - t - (zone === opts.hotelZone ? 0 : driveTime(zone, opts.hotelZone).normal) >= 90) {
     pushDrive(opts.hotelZone, '回飯店休息');
     items.push({ kind: 'hotel', start: t, end: Math.max(t, restUntil), title: '飯店休息、泳池時間', zone: opts.hotelZone });
@@ -751,7 +782,31 @@ function routeDay(
     const start = arrive <= hi ? Math.max(arrive, lo) : null;
     const back = driveTime(eveningPick.zone!, endZone).peak;
     // 晚餐類（例如龍蝦先生）本來就吃到 20 點多，回飯店時間放寬一點
-    if (start !== null && start + eveningPick.durationHours * 60 + back <= limit + (isMeal(eveningPick) ? 90 : 30)) {
+    // 晚上 7 點以後的表演要先吃晚餐：來不及吃（例如 19:00 才入住）就不排表演
+    const showNeedsDinner = start !== null && !isMeal(eveningPick) && start >= hm(19);
+    if (start !== null && start + eveningPick.durationHours * 60 + back <= limit + (isMeal(eveningPick) ? 90 : 30) && !(showNeedsDinner && start - t < 75)) {
+      // 晚上 7 點以後的表演：先吃晚餐（同一組有餐廳就吃那裡）
+      if (!isMeal(eveningPick) && start >= hm(19) && start - t >= 75) {
+        const g = walkGroup(eveningPick);
+        // 同組的餐廳要能在開演前吃完、走過去
+        const cafeStart = (x: Spot) => startTimeFor(x, Math.max(t, start - x.durationHours * 60 - WALK_MINUTES));
+        const cafe = g >= 0
+          ? pool.find((x) => walkGroup(x) === g && isMeal(x) && !ctx.used.has(x.id) && (cafeStart(x) ?? Infinity) + x.durationHours * 60 + WALK_MINUTES <= start)
+          : undefined;
+        const ms = cafe ? cafeStart(cafe)! : Math.max(t, start - 75 - 15);
+        if (cafe) {
+          pushDrive(cafe.zone!, `前往 ${cafe.name}`);
+          items.push({ kind: 'spot', start: ms, end: ms + cafe.durationHours * 60, title: cafe.name, spotId: cafe.id, zone: cafe.zone, blogUrl: cafe.blogUrl });
+          ctx.used.add(cafe.id);
+          t = ms + cafe.durationHours * 60;
+        } else {
+          // 先到表演附近再吃，免得吃完塞車趕不上開演
+          pushDrive(eveningPick.zone!, `前往 ${ZONES[eveningPick.zone!].label}`);
+          const s2 = Math.max(t, ms);
+          items.push({ kind: 'meal', start: s2, end: s2 + 75, title: '晚餐', zone, note: SHOW_DINNER_NOTE });
+          t = s2 + 75;
+        }
+      }
       pushDrive(eveningPick.zone!, `前往 ${eveningPick.name}`);
       const s = Math.max(t, start);
       const e = s + eveningPick.durationHours * 60;
@@ -857,6 +912,16 @@ export function currentDayTitle(day: PlannedDay): string {
   const region = day.hotelRegion ? REGION_INFO[day.hotelRegion].label : day.title;
   return dayTitle(day.items.filter((i) => !i.spotId || !isSouvenir(i)), region);
 }
+
+/** 走路就到的一組（烏布皇宮、烏布市場、烏布水皇宮彼此步行 10 分內，站長 2026-12-19）：排到其中一個，其他的接著走過去 */
+const WALK_GROUPS: RegExp[] = [/^烏布(皇宮|市場|水皇宮)/];
+const WALK_MINUTES = 10;
+const SHOW_DINNER_NOTE = '在表演附近吃，吃完走過去';
+function walkGroup(s?: Spot): number {
+  return s ? WALK_GROUPS.findIndex((re) => re.test(s.name)) : -1;
+}
+/** 同組裡白天參觀的（不含用餐、夜間表演） */
+const isWalkSight = (s: Spot) => walkGroup(s) >= 0 && !isMeal(s) && !s.allowedTimes?.every((x) => x === 'evening' || x === 'sunset');
 
 /** 綁在一起排的景點：下午先去前一個，傍晚接著看後一個（烏魯瓦圖廟 → 火舞，站長 2026-12-19） */
 const PAIRED: Record<string, string> = { ul_kecak: 'ul_temple' };
@@ -1304,8 +1369,9 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
       return;
     }
     // 餐在當下所在的區吃；飯店、景點各有自己的位置
-    const target = st.kind === 'meal' ? zone : st.zone ?? (st.kind === 'hotel' ? hotelZone : zone);
-    const label = st.kind === 'hotel' ? (st.title.startsWith('入住') ? `前往${st.title.slice(2)}` : '回飯店') : `前往 ${st.title}`;
+    // 晚餐一般在當下的位置吃；表演前的晚餐要先到表演那裡（吃完走過去）
+    const target = st.kind === 'meal' ? (st.note === SHOW_DINNER_NOTE && st.zone ? st.zone : zone) : st.zone ?? (st.kind === 'hotel' ? hotelZone : zone);
+    const label = st.kind === 'hotel' ? (st.title.startsWith('入住') ? `前往${st.title.slice(2)}` : '回飯店') : st.kind === 'meal' ? `前往${ZONES[target].label}吃晚餐` : `前往 ${st.title}`;
     const spotDef = st.spotId ? spotById[st.spotId] : undefined;
     const nextStop = stops[idx + 1];
     if (isSouvenir(st) && day.type === 'departure' && nextStop?.kind === 'flight') {
@@ -1342,7 +1408,14 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
       t = start + (DAY_TOUR_END - DAY_TOUR_START);
       return;
     }
-    if (target === zone && idx > 0 && st.kind === 'spot' && stops[idx - 1].kind === 'spot') {
+    // 上一個景點（中間只隔一頓飯也算）跟這個同一組：走路過去
+    const prevStop = idx > 0 && stops[idx - 1].kind === 'meal' ? stops[idx - 2] : stops[idx - 1];
+    const prevDef = prevStop?.spotId ? spotById[prevStop.spotId] : undefined;
+    if (idx > 0 && st.kind === 'spot' && walkGroup(spotDef) >= 0 && walkGroup(spotDef) === walkGroup(prevDef)) {
+      out.push({ kind: 'drive', start: t, end: t + WALK_MINUTES, title: '步行', peak: false, zone: target });
+      t += WALK_MINUTES;
+      zone = target;
+    } else if (target === zone && idx > 0 && st.kind === 'spot' && stops[idx - 1].kind === 'spot') {
       out.push({ kind: 'drive', start: t, end: t + 10, title: '同區移動', peak: false, zone: target });
       t += 10;
       driveTotal += 10;
@@ -1363,7 +1436,9 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
     } else if (st.kind === 'meal' && st.title === '午餐') {
       start = Math.max(t, hm(11, 30));
     } else if (st.kind === 'meal' && st.title === '晚餐') {
-      start = t < hm(17, 30) ? hm(18, 30) : t;
+      // 表演前的晚餐 18:00 開始，吃完剛好走去看 19:30 的表演
+      const dinnerAt = st.note === SHOW_DINNER_NOTE ? hm(18) : hm(18, 30);
+      start = t < hm(17, 30) ? dinnerAt : t;
     } else if (st.kind === 'hotel' && st.end > t && !st.title.startsWith('入住') && idx > 0) {
       start = t; // 飯店休息：延長到原本的結束時間
       out.push({ ...st, zone: target, start, end: Math.max(st.end, t + 30) });
