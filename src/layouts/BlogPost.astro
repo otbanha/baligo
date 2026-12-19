@@ -1564,6 +1564,15 @@ hr { margin: 1.2em 0 1.8em; }
 /* 從區域頁、目錄跳到文章某一段時，標題不要被 sticky header 蓋住 */
 .prose :global(:is(h1, h2, h3, h4)[id]) { scroll-margin-top: 84px; }
 
+.prose :global(h1) {
+  font-size: 1.9em; font-weight: 800; color: var(--ocean);
+  line-height: 1.3; letter-spacing: 0.03em;
+  margin: 2.8em 0 1.2em; padding: 0 0 0.55em;
+  border-bottom: 1px solid var(--gold-pale);
+  background: linear-gradient(var(--gold), var(--gold)) left bottom / 4.5em 4px no-repeat;
+}
+.prose :global(h1:first-child) { margin-top: 0.4em; }
+
 .prose :global(h2:not(.tp-banner-title)) {
   font-size: 1.45em; font-weight: 800; color: var(--ocean);
   line-height: 1.35; letter-spacing: 0.02em;
@@ -2238,6 +2247,7 @@ hr { margin: 1.2em 0 1.8em; }
   main { padding: 1em 0.9em; }
   .title h1 { font-size: 1.25em; }
   .prose { font-size: 0.97em; line-height: 1.8; }
+  .prose :global(h1) { font-size: 1.5em; }
   .prose :global(h2:not(.tp-banner-title)) { font-size: 1.3em; }
   .prose :global(h3) { font-size: 1.1em; }
   .related-grid { grid-template-columns: 1fr; }
