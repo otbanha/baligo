@@ -1552,4 +1552,7 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
     tripPlannerSpots.push(spot);
     spotById[spot.id] = spot;
   }
+  // 火舞是傍晚的表演：不管後台勾了哪些時段，一律只排傍晚（站長 2026-12-19）
+  for (const s of tripPlannerSpots) if (SUNSET_ONLY.test(s.name)) s.allowedTimes = ['sunset'];
 }
+const SUNSET_ONLY = /火舞|kecak/i;
