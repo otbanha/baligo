@@ -532,7 +532,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
 <script>
   import {
     REGION_INFO, INTEREST_SPOTS, accommodationArticle, checkStays, suggestStays, buildItinerary,
-    retimeDay, nearbySpots, rainyPlans, NEARBY_MINUTES, isDayTour, canHostDayTour, currentDayTitle, placeSpot, slotText, isEditable, formatClock, spotById, registerExtraSpots,
+    retimeDay, nearbySpots, nearbyFullCount, rainyPlans, NEARBY_MINUTES, isDayTour, canHostDayTour, currentDayTitle, placeSpot, slotText, isEditable, formatClock, spotById, registerExtraSpots,
     SOUVENIR_ID, SOUVENIR_ZONE, souvenirItem,
     type TripInput, type Stay, type PlannedDay, type TimelineItem, type InterestId, type NearbySpot,
   } from '../data/tripPlannerV3';
@@ -1088,6 +1088,8 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
     for (const it of r.items) {
       if (it.kind === 'drive') {
         const m = it.end - it.start;
+        // 同一區走 15 分以內：不另外列一行，時間接在下一站前面就好
+        if (it.title === '同區移動' && m <= 15) continue;
         if (prevEnd !== null && it.start - prevEnd >= 45) {
           rows.push(`<li class="tp3-gap">${formatClock(prevEnd)} 自由時間 ${formatMinutes(it.start - prevEnd)}：${d.type === 'departure' ? (d.items.some((x) => x.kind === 'hotel' && x.title.includes('車上')) ? '找間咖啡店坐坐、自由逛逛' : '回飯店休息、整理行李') : '可回飯店休息或自由逛逛'}</li>`);
         }
@@ -1138,10 +1140,11 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
     let near = '';
     if (state.nearOpen === di) {
       const list = nearbySpots(d, all, state.input);
+      const nearCandidates = nearbyFullCount;
       const elsewhere = nearbyElsewhere(di, all);
       near = `<div class="tp3-near" id="tp3-near-${di}">
         <p class="tp3-muted" style="margin:0 0 4px">列出離這天行程${hotelR && ZONES[REGION_HOME_ZONE[hotelR]!]?.landmark ? `（含${esc(ZONES[REGION_HOME_ZONE[hotelR]!].landmark)}）` : ''}<b>${NEARBY_MINUTES} 分鐘車程內</b>、還沒排進去的景點，由近到遠${list.length ? `，共 ${list.length} 個` : ''}。</p>
-        ${list.length ? list.map((n, j) => `<div class="tp3-near-row"><em>${n.minutes} 分</em><div><b>${esc(n.spot.name)}${PREVIEW[n.spot.id] ? `<button type="button" class="tp3-i tp3-i-near" data-preview="${esc(n.spot.id)}" aria-label="${esc(n.spot.name)}介紹" aria-haspopup="dialog">ⓘ</button>` : ''}</b><small>${n.spot.name.includes(n.fromTitle) ? `就在${esc(n.fromTitle)}` : `離${esc(n.fromTitle)} ${n.minutes} 分`}・停留約 ${formatMinutes(n.spot.durationHours * 60)}${n.spot.openTime ? `・營業 ${n.spot.openTime}–${n.spot.closeTime}` : ''}</small>${n.spot.blogUrl ? `<a class="tp3-near-guide" href="${esc(n.spot.blogUrl)}">看攻略</a>` : ''}</div><button type="button" data-action="near-add" data-d="${di}" data-j="${j}">新增</button></div>`).join('') : elsewhere.length ? '' : '<p>附近沒有還沒排進去的景點了。</p>'}
+        ${list.length ? list.map((n, j) => `<div class="tp3-near-row"><em>${n.minutes} 分</em><div><b>${esc(n.spot.name)}${PREVIEW[n.spot.id] ? `<button type="button" class="tp3-i tp3-i-near" data-preview="${esc(n.spot.id)}" aria-label="${esc(n.spot.name)}介紹" aria-haspopup="dialog">ⓘ</button>` : ''}</b><small>${n.spot.name.includes(n.fromTitle) ? `就在${esc(n.fromTitle)}` : `離${esc(n.fromTitle)} ${n.minutes} 分`}・停留約 ${formatMinutes(n.spot.durationHours * 60)}${n.spot.openTime ? `・營業 ${n.spot.openTime}–${n.spot.closeTime}` : ''}</small>${n.spot.blogUrl ? `<a class="tp3-near-guide" href="${esc(n.spot.blogUrl)}">看攻略</a>` : ''}</div><button type="button" data-action="near-add" data-d="${di}" data-j="${j}">新增</button></div>`).join('') : nearCandidates ? '<p>今天已經排滿了，先刪掉一個景點，這裡就會列出排得進去的。</p>' : elsewhere.length ? '' : '<p>附近沒有還沒排進去的景點了。</p>'}
         ${elsewhere.length ? `<p class="tp3-muted tp3-near-sub"><b>已排在其他天的景點</b>：按「移到這天」會從原本那天拿掉，排到這天。</p>
         ${elsewhere.map(({ n, from, fit }, j) => `<div class="tp3-near-row"><em>${n.minutes} 分</em><div><b>${esc(n.spot.name)}${PREVIEW[n.spot.id] ? `<button type="button" class="tp3-i tp3-i-near" data-preview="${esc(n.spot.id)}" aria-label="${esc(n.spot.name)}介紹" aria-haspopup="dialog">ⓘ</button>` : ''}</b><span class="tp3-near-from">目前在 D${all[from].dayNumber}</span><small>${n.spot.name.includes(n.fromTitle) ? `就在${esc(n.fromTitle)}` : `離${esc(n.fromTitle)} ${n.minutes} 分`}・停留約 ${formatMinutes(n.spot.durationHours * 60)}${n.spot.openTime ? `・營業 ${n.spot.openTime}–${n.spot.closeTime}` : ''}</small>${fit ? '' : `<small class="tp3-near-full">這天排不下（只適合${esc(slotText(n.spot))}），先刪掉別的景點才排得進來</small>`}${n.spot.blogUrl ? `<a class="tp3-near-guide" href="${esc(n.spot.blogUrl)}">看攻略</a>` : ''}</div>${fit ? `<button type="button" data-action="near-move" data-d="${di}" data-j="${j}">移到這天</button>` : ''}</div>`).join('')}` : ''}
       </div>`;
