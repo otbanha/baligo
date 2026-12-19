@@ -652,7 +652,12 @@ function routeDay(
     zone = to;
   };
 
+  // 傍晚主角有綁定的景點（火舞 ← 烏魯瓦圖廟）：留到傍晚前一站，接著看
+  const preId = eveningPick ? PAIRED[eveningPick.id] : undefined;
+  const pre = preId && !ctx.used.has(preId) && spotById[preId]?.zone && suitable(spotById[preId], ctx.input) ? spotById[preId] : undefined;
+  const preMinutes = pre ? pre.durationHours * 60 + driveTime(pre.zone!, eveningPick!.zone!).normal : 0;
   const daytimeOf = (list: Spot[]) => list
+    .filter((s) => s !== pre)
     .filter((s) => s !== eveningPick && !isMeal(s) && !s.allowedTimes?.every((x) => x === 'evening' || x === 'sunset'))
     .filter((s) => !s.allowedTimes?.includes('sunrise') || s.allowedTimes.includes('morning'));
   let daytime = daytimeOf(pool);
@@ -673,9 +678,9 @@ function routeDay(
       if (start === null || start - (t + d) > MAX_WAIT) continue;
       const end = start + s.durationHours * 60;
       // 排完這站還要趕得上傍晚主角／最後回飯店
-      const next = eveningPick ? eveningPick.zone! : endZone;
+      const next = pre ? pre.zone! : eveningPick ? eveningPick.zone! : endZone;
       const after = end + driveTime(s.zone!, next).normal;
-      if (after > (eveningPick ? eveningStart + 15 : limit)) continue;
+      if (after > (eveningPick ? eveningStart + 15 - preMinutes : limit)) continue;
       if (driveTotal + d > ctx.pace.maxDrive) continue;
       const value = interestScore(s, ctx.input) + coverBonus(s, ctx) + (nearHotel(s) ? 0.8 : 0) + 1 - d / 25 - (start - t - d) / 60;
       if (!best || value > best.value) best = { s, start, value };
@@ -717,11 +722,26 @@ function routeDay(
   }
 
   // 白天排完離傍晚還很久、又不在飯店附近：先回飯店休息
-  const restUntil = eveningPick ? eveningWindowOf(eveningPick)![0] - driveTime(opts.hotelZone, eveningPick.zone!).normal : hm(18, 30);
+  const restUntil = pre
+    ? eveningWindowOf(eveningPick!)![0] - preMinutes - driveTime(opts.hotelZone, pre.zone!).normal
+    : eveningPick ? eveningWindowOf(eveningPick)![0] - driveTime(opts.hotelZone, eveningPick.zone!).normal : hm(18, 30);
   if (!opts.skipDinner && !opts.hardEnd && restUntil - t - (zone === opts.hotelZone ? 0 : driveTime(zone, opts.hotelZone).normal) >= 90) {
     pushDrive(opts.hotelZone, '回飯店休息');
     items.push({ kind: 'hotel', start: t, end: Math.max(t, restUntil), title: '飯店休息、泳池時間', zone: opts.hotelZone });
     t = Math.max(t, restUntil);
+  }
+
+  if (pre) {
+    // 綁定的前一站：抓好時間，結束後剛好接傍晚主角
+    const d = drive(zone, pre.zone!, t).minutes;
+    const s0 = Math.max(t + d, eveningWindowOf(eveningPick!)![0] - preMinutes);
+    if (startTimeFor(pre, s0) !== null) {
+      pushDrive(pre.zone!, `前往 ${pre.name}`);
+      const s = Math.max(t, s0);
+      items.push({ kind: 'spot', start: s, end: s + pre.durationHours * 60, title: pre.name, spotId: pre.id, zone: pre.zone, blogUrl: pre.blogUrl });
+      ctx.used.add(pre.id);
+      t = s + pre.durationHours * 60;
+    }
   }
 
   if (eveningPick) {
@@ -838,7 +858,15 @@ export function currentDayTitle(day: PlannedDay): string {
   return dayTitle(day.items.filter((i) => !i.spotId || !isSouvenir(i)), region);
 }
 
+/** 綁在一起排的景點：下午先去前一個，傍晚接著看後一個（烏魯瓦圖廟 → 火舞，站長 2026-12-19） */
+const PAIRED: Record<string, string> = { ul_kecak: 'ul_temple' };
+const PAIR_OF: Record<string, string> = Object.fromEntries(Object.entries(PAIRED).flatMap(([a, b]) => [[a, b], [b, a]]));
+
 export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
+  // 勾了其中一個，另一個也一起排
+  const must = input.mustSpotIds ?? [];
+  const extra = must.map((id) => PAIR_OF[id]).filter((id) => id && !must.includes(id) && spotById[id]);
+  if (extra.length) input = { ...input, mustSpotIds: [...must, ...extra] };
   const ctx: DayCtx = { input, pace: paceOf(input.companion), used: new Set() };
   // 每晚住哪
   const nightRegion: RegionId[] = stays.flatMap((s) => Array(s.nights).fill(s.region));
