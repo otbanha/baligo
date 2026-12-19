@@ -532,12 +532,12 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
 <script>
   import {
     REGION_INFO, INTEREST_SPOTS, accommodationArticle, checkStays, suggestStays, buildItinerary,
-    retimeDay, nearbySpots, nearbyFullCount, rainyPlans, NEARBY_MINUTES, isDayTour, canHostDayTour, currentDayTitle, placeSpot, slotText, isEditable, formatClock, spotById, registerExtraSpots,
+    retimeDay, weekdayOf, closedOn, nearbySpots, nearbyFullCount, rainyPlans, NEARBY_MINUTES, isDayTour, canHostDayTour, currentDayTitle, placeSpot, slotText, isEditable, formatClock, spotById, registerExtraSpots,
     SOUVENIR_ID, SOUVENIR_ZONE, souvenirItem,
     type TripInput, type Stay, type PlannedDay, type TimelineItem, type InterestId, type NearbySpot,
   } from '../data/tripPlannerV3';
   import { REGION_HOME_ZONE, ZONES, driveTime, formatMinutes, formatDrive } from '../data/baliZones';
-  import type { RegionId, Audience } from '../data/tripPlannerSpots';
+  import type { RegionId, Audience, Spot } from '../data/tripPlannerSpots';
   import { tripPlannerSpots } from '../data/tripPlannerSpots';
   import { ACCOMMODATION_GUIDES, COMPANION_GUIDES, guideUrl } from '../data/accommodationGuides';
 
@@ -1344,7 +1344,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
           const tour = isDayTour(spotById[id]);
           if (tour && state.days![di].items.some((x) => x.kind === 'spot') && !confirm(`${spotById[id].name}是 09:00–16:00 的一日遊，D${di + 1} 原本的景點會被拿掉，確定嗎？`)) break;
           const placed = placeSpot(state.days![di], { spot: spotById[id], minutes: 0, fromTitle: '' }, state.days!, state.input);
-          if (!placed) { toast(`D${di + 1} 排不進 ${spotById[id].name}（只適合${slotText(spotById[id])}），換一天或先刪掉別的景點`); break; }
+          if (!placed) { toast(`D${di + 1} 排不進 ${spotById[id].name}（${whyNot(spotById[id], di)}），換一天或先刪掉別的景點`); break; }
           state.days![di] = placed;
           toast(tour ? `D${di + 1} 改成 ${spotById[id].name}（09:00–16:00）` : `已把 ${spotById[id].name} 排進 D${di + 1}`);
           renderStep3();
@@ -1360,7 +1360,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
         // 別天先拿掉這個景點（重算用的副本），再排進這天；排不進去就什麼都不動
         const others = state.days!.map((x, j) => (j === d ? x : { ...x, items: x.items.filter((i) => !(i.kind === 'spot' && i.spotId)) }));
         const placed = placeSpot(state.days![d], n, others, state.input);
-        if (!placed) { toast(`這天排不進 ${n.spot.name}（只適合${slotText(n.spot)}），可以先刪掉別的景點`); break; }
+        if (!placed) { toast(`這天排不進 ${n.spot.name}（${whyNot(n.spot, d)}），可以先刪掉別的景點`); break; }
         editDay(from, (st) => { const k = st.findIndex((x) => x.spotId === n.spot.id); if (k >= 0) st.splice(k, 1); });
         state.days![d] = placed;
         toast(`已把 ${n.spot.name} 從 D${state.days![from].dayNumber} 移到 D${state.days![d].dayNumber}`);
@@ -1374,7 +1374,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
         if (!n) break;
         const placed = placeSpot(state.days![d], n, state.days!, state.input);
         if (placed) { state.days![d] = placed; toast(`已加入 ${n.spot.name}`); }
-        else { toast(`這天排不進 ${n.spot.name}（只適合${slotText(n.spot)}），可以先刪掉別的景點`); break; }
+        else { toast(`這天排不進 ${n.spot.name}（${whyNot(n.spot, d)}），可以先刪掉別的景點`); break; }
         renderStep3();
         break;
       }
@@ -1384,7 +1384,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
         if (n) {
           const placed = placeSpot(state.days![d], n, state.days!, state.input);
           if (placed) { state.days![d] = placed; toast(`已加入 ${n.spot.name}`); }
-          else { toast(`這天排不進 ${n.spot.name}（只適合${slotText(n.spot)}），可以先刪掉別的景點`); break; }
+          else { toast(`這天排不進 ${n.spot.name}（${whyNot(n.spot, d)}），可以先刪掉別的景點`); break; }
         }
         state.nearOpen = -1;
         renderStep3();
@@ -1440,6 +1440,11 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
       if (n) n.textContent = String(group.querySelectorAll('input[name=must]').length);
       PREVIEW[s.id] = { name: s.name, title: s.notes ? `${s.name}：${s.notes}` : s.name, tag: REGION_INFO[s.region].label, image: '', url: s.blogUrl ?? '' };
     }
+  }
+  /** 排不進的原因：公休或時段不合 */
+  function whyNot(s: Spot, di: number): string {
+    const wd = weekdayOf(state.input, di + 1);
+    return closedOn(s, wd) ? `星期${'日一二三四五六'[wd!]}公休` : `只適合${slotText(s)}`;
   }
   loadExtraSpots().finally(() => {
     addExtraChips();

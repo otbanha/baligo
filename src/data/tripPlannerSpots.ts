@@ -63,6 +63,8 @@ export interface Spot {
   /** 營業時間（"HH:MM"，選填）。關門早於開門＝營業到隔天凌晨。排程時整段停留都要在營業時間內 */
   openTime?: string;
   closeTime?: string;
+  /** 公休日：0＝星期日 … 6＝星期六（後台設定） */
+  closedDays?: number[];
   /** 雨天備案：勾了會列在住這區那幾天的「雨天備案」（後台 Atlas → 附近景點） */
   rainy?: boolean;
   /** 用餐：勾了當成一餐（午餐／晚餐的參考），後台 Atlas → 附近景點可勾；沒設定時由 id 判斷 */

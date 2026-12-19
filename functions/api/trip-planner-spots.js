@@ -24,6 +24,11 @@ function cleanDrive(d) {
 
 // 營業時間（選填）："HH:MM"，開門、關門都要填；關門早於開門＝營業到隔天
 const HM = /^([01]?\d|2[0-3]):[0-5]\d$/;
+/** 公休日：0＝星期日 … 6＝星期六 */
+function cleanDays(v) {
+  return Array.isArray(v) ? [...new Set(v.map(Number).filter((d) => Number.isInteger(d) && d >= 0 && d <= 6))].sort() : [];
+}
+
 function cleanHours(o, name) {
   const open = str(o.openTime, 5);
   const close = str(o.closeTime, 5);
@@ -58,6 +63,7 @@ function clean(body) {
       notes: str(s.notes, 200),
       drive: cleanDrive(s.drive),
       ...cleanHours(s, name),
+      closedDays: cleanDays(s.closedDays),
       rainy: s.rainy === true,
       meal: s.meal === true,
       enabled: s.enabled !== false,
@@ -87,6 +93,7 @@ function clean(body) {
       notes: str(o.notes, 200),
       drive: o.zone ? cleanDrive(o.drive) : {},
       ...cleanHours(o, name),
+      closedDays: cleanDays(o.closedDays),
       rainy: o.rainy === true,
       ...(typeof o.meal === 'boolean' ? { meal: o.meal } : {}),
     };
