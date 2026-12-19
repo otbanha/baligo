@@ -332,18 +332,21 @@ interface Pace {
   maxDrive: number;
   /** 一日遊最遠可以開多遠（單程，分鐘） */
   maxReach: number;
+  /** 晚餐開始時間：長輩、親子早一點吃，早點回飯店 */
+  dinner: number;
 }
 
 function paceOf(companion: Audience): Pace {
   switch (companion) {
     case 'elderly':
-      return { start: hm(9, 30), end: hm(19, 30), maxStops: 3, maxDrive: 150, maxReach: 75 };
+      return { start: hm(9, 30), end: hm(19), maxStops: 2, maxDrive: 150, maxReach: 75, dinner: hm(17, 30) };
     case 'family':
-      return { start: hm(9), end: hm(20), maxStops: 3, maxDrive: 180, maxReach: 90 };
+      return { start: hm(9), end: hm(19, 30), maxStops: 3, maxDrive: 180, maxReach: 90, dinner: hm(18) };
     case 'group':
-      return { start: hm(8, 30), end: hm(21), maxStops: 4, maxDrive: 210, maxReach: 100 };
+      return { start: hm(8, 30), end: hm(21), maxStops: 4, maxDrive: 210, maxReach: 90, dinner: hm(18, 30) };
     default:
-      return { start: hm(8, 30), end: hm(21, 30), maxStops: 4, maxDrive: 240, maxReach: 110 };
+      // 單日車程上限含回飯店那段（實測報告 2026-12-19：超過 4 小時的日子要拆）
+      return { start: hm(8, 30), end: hm(21, 30), maxStops: 4, maxDrive: 240, maxReach: 95, dinner: hm(18, 30) };
   }
 }
 
@@ -420,6 +423,13 @@ export function checkStays(input: TripInput, stays: Stay[]): StayWarning[] {
   const first = stays[0].region;
   if (!OFFSHORE.has(first)) {
     const toFirst = driveTime(AIRPORT, homeZone(first));
+    const gentle = input.companion === 'elderly' || input.companion === 'family';
+    if (gentle && input.arrival === 'pm' && toFirst.normal >= 75) {
+      w.push({
+        level: 'warn',
+        message: `下午抵達後還要開${formatDrive(toFirst)}到${REGION_INFO[first].label}，帶${input.companion === 'elderly' ? '長輩' : '小孩'}會很累、第一天也玩不到。可以第一晚先住庫塔、金巴蘭或沙努爾，隔天再過去。`,
+      });
+    }
     if (input.arrival === 'eve' && toFirst.normal >= 75) {
       w.push({
         level: 'warn',
@@ -455,8 +465,19 @@ function regionScores(input: TripInput): Map<RegionId, number> {
     if (!spot.zone || OFFSHORE.has(spot.region) || !suitable(spot, input)) continue;
     const home = ZONES[spot.zone].region;
     if (!home) continue;
-    const s = interestScore(spot, input);
+    // 指定景點另外算（下面依車程給附近每一區加分），這裡只算興趣
+    const s = interestScore(spot, input) - (input.mustSpotIds?.includes(spot.id) ? 10 : 0);
     if (s > 0) scores.set(home, (scores.get(home) ?? 0) + s);
+  }
+  // 指定景點：離哪一區近就替哪一區加分（例：Waterbom＋野生動物園＋海洋公園 → 沙努爾比烏布順，實測報告 2026-12-19）
+  for (const id of input.mustSpotIds ?? []) {
+    const spot = spotById[id];
+    if (!spot?.zone || OFFSHORE.has(spot.region) || !suitable(spot, input)) continue;
+    for (const [r, z] of Object.entries(REGION_HOME_ZONE) as [RegionId, ZoneId][]) {
+      const m = driveTime(z, spot.zone).normal;
+      const add = m <= 45 ? 10 : m <= 75 ? 5 : 0;
+      if (add) scores.set(r, (scores.get(r) ?? 0) + add);
+    }
   }
   const bonus: Partial<Record<Audience, Partial<Record<RegionId, number>>>> = {
     family: { 'nusa-dua': 6, sanur: 4, kuta: 2 },
@@ -484,6 +505,12 @@ export function suggestStays(input: TripInput): Stay[] {
   // 已經住在沙努爾附近（努沙杜瓦、庫塔…）：當天去碼頭就好，不用為了搭船多換一次飯店
   if (base.some((s) => nearPort(s.region))) return base;
   const out = base.map((s) => ({ ...s }));
+  // 天數短：不要為了搭船多換一次飯店（會變成各住 1 晚），直接把海邊那區換成沙努爾
+  const beach = out.findIndex((s) => s.region !== 'ubud');
+  if (beach >= 0 && out[beach].nights <= 2 && out.length > 1) {
+    out[beach].region = 'sanur';
+    return out;
+  }
   const donor = out[out.length - 1].nights > 1 ? out.length - 1 : out.reduce((bi, s, i) => (s.nights > out[bi].nights ? i : bi), 0);
   out[donor].nights--;
   out.splice(out.length === 1 ? 0 : out.length - 1, 0, { region: 'sanur', nights: 1 });
@@ -565,14 +592,16 @@ export function closedOn(s: Spot | undefined, weekday: number | undefined): bool
   return !!s && weekday !== undefined && !!s.closedDays?.includes(weekday);
 }
 
-/** 景點類型：SPA、購物（其他不分類） */
-function kindOf(s: Spot): 'spa' | 'shop' | '' {
+/** 景點類型：SPA、購物、衝浪（其他不分類）；同類型一天只排一次 */
+type Kind = 'spa' | 'shop' | 'surf' | '';
+function kindOf(s: Spot): Kind {
   if (isSpa(s) || /SPA|按摩/i.test(s.name)) return 'spa';
+  if (/衝浪/.test(s.name) || /surf/.test(s.id)) return 'surf';
   if (/購物|逛街|商場|Outlet|Mall|Beachwalk|Collection|天堂/i.test(s.name)) return 'shop';
   return '';
 }
 /** 這類型整趟最多幾次：有勾對應興趣 2 次，沒勾 1 次 */
-function kindCap(kind: 'spa' | 'shop' | '', input: TripInput): number {
+function kindCap(kind: Kind, input: TripInput): number {
   if (!kind) return Infinity;
   return input.interests.includes(kind) ? 2 : 1;
 }
@@ -596,7 +625,8 @@ function coverBonus(s: Spot, ctx: DayCtx): number {
 
 function eveningValue(s: Spot, input: TripInput): number {
   const daytimeOk = s.allowedTimes?.some((x) => x === 'morning' || x === 'afternoon') ?? false;
-  return interestScore(s, input) + (daytimeOk ? 0 : 1.5);
+  // 勾了夜生活：晚上優先排夜店、酒吧（不然常被夕陽海灘俱樂部搶走）
+  return interestScore(s, input) + (daytimeOk ? 0 : 1.5) + (lateNight(s, input) ? 2 : 0);
 }
 
 /** 某小區附近（車程 maxMinutes 內）可排的景點 */
@@ -679,13 +709,18 @@ function routeDay(
   const preMinutes = pre ? pre.durationHours * 60 + driveTime(pre.zone!, eveningPick!.zone!).normal : 0;
   const daytimeOf = (list: Spot[]) => list
     .filter((s) => s !== pre)
+    // 晚上要去同一個場地（水皇宮夜間表演）：白天就不再另外參觀一次
+    .filter((s) => !(eveningPick && sameVenue(s, eveningPick)))
     .filter((s) => s !== eveningPick && !isMeal(s) && !s.allowedTimes?.every((x) => x === 'evening' || x === 'sunset'))
     .filter((s) => !s.allowedTimes?.includes('sunrise') || s.allowedTimes.includes('morning'));
   let daytime = daytimeOf(pool);
   // 附近的景點都排過了：放寬範圍、也不限 SPA／購物次數，別讓整天只剩「飯店休息」
   let relaxed = false;
 
-  let spaUsed = false;
+  const kindsToday = new Set<Kind>();
+  const dayTrip = opts.focus !== opts.hotelZone && driveTime(opts.hotelZone, opts.focus).normal > opts.radius;
+  // 一日遊：來回那段躲不掉，上限是「來回＋當地移動 75 分」，不讓去程尖峰把當地景點吃光
+  const driveCap = dayTrip ? Math.max(ctx.pace.maxDrive, driveTime(opts.hotelZone, opts.focus).peak + driveTime(opts.focus, opts.hotelZone).normal + 75) : ctx.pace.maxDrive;
   while (stops < opts.maxStops) {
     // 傍晚主角需要的出發時間
     const eveningStart = eveningPick ? eveningWindowOf(eveningPick)![0] : limit;
@@ -695,7 +730,7 @@ function routeDay(
     let best: { s: Spot; start: number; value: number } | null = null;
     for (const s of daytime) {
       if (ctx.used.has(s.id) || (!relaxed && kindFull(s, ctx))) continue;
-      if (spaUsed && isSpa(s)) continue;
+      if (kindOf(s) && kindsToday.has(kindOf(s))) continue;
       const d = drive(zone, s.zone!, t).minutes;
       const start = startTimeFor(s, t + d);
       if (start === null || start - (t + d) > MAX_WAIT) continue;
@@ -704,8 +739,11 @@ function routeDay(
       const next = pre ? pre.zone! : eveningPick ? eveningPick.zone! : endZone;
       const after = end + driveTime(s.zone!, next).normal;
       if (after > (eveningPick ? (showDinner ? eveningStart - showDinner : eveningStart + 15) - preMinutes : limit)) continue;
-      if (driveTotal + d > ctx.pace.maxDrive) continue;
-      const value = interestScore(s, ctx.input) + coverBonus(s, ctx) + (nearHotel(s) ? 0.8 : 0) + 1 - d / 25 - (start - t - d) / 60;
+      // 單日車程上限：含排完這站回飯店那段
+      if (driveTotal + d + driveTime(s.zone!, endZone).normal > driveCap) continue;
+      // 一日遊那天：指定景點只在目的地那一帶才優先，別先在飯店附近把時間用掉
+      const mustElsewhere = dayTrip && ctx.input.mustSpotIds?.includes(s.id) && driveTime(opts.focus, s.zone!).normal > opts.radius ? 10 : 0;
+      const value = interestScore(s, ctx.input) - mustElsewhere + coverBonus(s, ctx) + (nearHotel(s) ? 0.8 : 0) + 1 - d / 25 - (start - t - d) / 60;
       if (!best || value > best.value) best = { s, start, value };
     }
     if (!best) {
@@ -733,7 +771,12 @@ function routeDay(
     items.push({ kind: 'spot', start, end, title: best.s.name, spotId: best.s.id, zone: best.s.zone, blogUrl: best.s.blogUrl });
     ctx.used.add(best.s.id);
     countKind(best.s, ctx);
-    if (isSpa(best.s)) spaUsed = true;
+    kindsToday.add(kindOf(best.s));
+    // 動物園、水上樂園這種一待好幾小時、跨過中午的：午餐在園區裡吃
+    if (!hadLunch && start <= hm(12) && end >= hm(13, 30)) {
+      hadLunch = true;
+      items[items.length - 1].note = '午餐在園區內吃';
+    }
     t = end;
     // 走路就到的同一組：接著排（整組算一站）
     const g = walkGroup(best.s);
@@ -771,7 +814,7 @@ function routeDay(
   // 白天排完離傍晚還很久、又不在飯店附近：先回飯店休息
   const restUntil = pre
     ? eveningWindowOf(eveningPick!)![0] - preMinutes - driveTime(opts.hotelZone, pre.zone!).normal
-    : eveningPick ? eveningWindowOf(eveningPick)![0] - driveTime(opts.hotelZone, eveningPick.zone!).normal - (!isMeal(eveningPick) && eveningWindowOf(eveningPick)![0] >= hm(19) ? 90 : 0) : hm(18, 30);
+    : eveningPick ? eveningWindowOf(eveningPick)![0] - driveTime(opts.hotelZone, eveningPick.zone!).normal - (!isMeal(eveningPick) && eveningWindowOf(eveningPick)![0] >= hm(19) ? 90 : 0) : ctx.pace.dinner;
   if (!opts.skipDinner && !opts.hardEnd && restUntil - t - (zone === opts.hotelZone ? 0 : driveTime(zone, opts.hotelZone).normal) >= 90) {
     pushDrive(opts.hotelZone, '回飯店休息');
     items.push({ kind: 'hotel', start: t, end: Math.max(t, restUntil), title: '飯店休息、泳池時間', zone: opts.hotelZone });
@@ -800,7 +843,10 @@ function routeDay(
     // 晚餐類（例如龍蝦先生）本來就吃到 20 點多，回飯店時間放寬一點
     // 晚上 7 點以後的表演要先吃晚餐：來不及吃（例如 19:00 才入住）就不排表演
     const showNeedsDinner = start !== null && !isMeal(eveningPick) && start >= hm(19);
-    if (start !== null && start + eveningPick.durationHours * 60 + back <= limit + (isMeal(eveningPick) ? 90 : 30) && !(showNeedsDinner && start - t < 75)) {
+    // 勾了夜生活：夜店、酒吧可以玩到午夜
+    const latest = lateNight(eveningPick, ctx.input) ? hm(24) : limit + (isMeal(eveningPick) ? 90 : 30);
+    const tooMuchDriving = driveTotal + d.minutes + back > driveCap + 30;
+    if (start !== null && !tooMuchDriving && start + eveningPick.durationHours * 60 + back <= latest && !(showNeedsDinner && start - t < 75)) {
       // 晚上 7 點以後的表演：先吃晚餐（同一組有餐廳就吃那裡）
       if (!isMeal(eveningPick) && start >= hm(19) && start - t >= 75) {
         const g = walkGroup(eveningPick);
@@ -836,13 +882,13 @@ function routeDay(
       }
     } else if (t <= hm(20, 30)) {
       // 傍晚主角排不進（例如晚上才入住）：還是要吃晚餐，在附近吃
-      const s = Math.max(t, hm(18, 30));
+      const s = Math.max(t, ctx.pace.dinner);
       items.push({ kind: 'meal', start: s, end: s + 75, title: '晚餐', zone, note: zone === opts.hotelZone ? '在飯店附近吃' : '在附近吃' });
       t = s + 75;
     }
   } else if (!opts.skipDinner && t <= hm(20, 30)) {
-    items.push({ kind: 'meal', start: Math.max(t, hm(18, 30)), end: Math.max(t, hm(18, 30)) + 75, title: '晚餐', zone });
-    t = Math.max(t, hm(18, 30)) + 75;
+    items.push({ kind: 'meal', start: Math.max(t, ctx.pace.dinner), end: Math.max(t, ctx.pace.dinner) + 75, title: '晚餐', zone });
+    t = Math.max(t, ctx.pace.dinner) + 75;
   }
 
   return { items, zone, t, drive: driveTotal };
@@ -853,12 +899,14 @@ function pickFocusZone(ctx: DayCtx, hotelZone: ZoneId, otherStays: Set<RegionId>
   // 別晚會住的區，留到住那裡的日子玩，不要從這區專程跑回去（例：烏布 → 長谷，住長谷那天不排回烏布）
   const elsewhere = (s: Spot) => otherStays.has(s.region) || (!!s.zone && !!ZONES[s.zone].region && otherStays.has(ZONES[s.zone].region!));
   // 使用者勾的景點還沒排：優先去那裡（單程上限放寬 20 分）
-  const must = (ctx.input.mustSpotIds ?? [])
+  const cands = (ctx.input.mustSpotIds ?? [])
     .map((id) => spotById[id])
     .filter((s): s is Spot => !!s && !!s.zone && !s.isFullDay && !isDayTour(s) && !ctx.used.has(s.id) && suitable(s, ctx.input) && !elsewhere(s) && !closedOn(s, ctx.weekday))
     .map((s) => ({ s, m: driveTime(hotelZone, s.zone!).normal }))
-    .filter((x) => x.m <= ctx.pace.maxReach + 20)
-    .sort((x, y) => x.m - y.m)[0];
+    .filter((x) => x.m <= ctx.pace.maxReach + 20);
+  // 先去「指定景點最多」的那一帶（例：住水明漾、勾了一堆烏布景點 → 整天排烏布），同樣多再挑近的
+  const cluster = (x: { s: Spot }) => cands.filter((y) => driveTime(x.s.zone!, y.s.zone!).normal <= 35).length;
+  const must = cands.sort((x, y) => cluster(y) - cluster(x) || x.m - y.m)[0];
   if (must) return must.s.zone!;
   let best: { z: ZoneId; v: number } = { z: hotelZone, v: -Infinity };
   for (const z of Object.keys(ZONES) as ZoneId[]) {
@@ -936,6 +984,11 @@ const SHOW_DINNER_NOTE = '在表演附近吃，吃完走過去';
 function walkGroup(s?: Spot): number {
   return s ? WALK_GROUPS.findIndex((re) => re.test(s.name)) : -1;
 }
+/** 同一個場地的不同體驗（白天參觀、園內餐廳、夜間表演）：一天只去一趟（實測報告 2026-12-19） */
+const VENUES: RegExp[] = [/^烏布水皇宮/];
+const sameVenue = (a: Spot, b: Spot) => VENUES.some((re) => re.test(a.name) && re.test(b.name));
+/** 勾了夜生活：夜店、酒吧排在晚上，可以晚回飯店 */
+const lateNight = (s: Spot, input: TripInput) => input.interests.includes('night') && NIGHTLIFE.test(s.name);
 /** 同組裡白天參觀的（不含用餐、夜間表演） */
 const isWalkSight = (s: Spot) => walkGroup(s) >= 0 && !isMeal(s) && !s.allowedTimes?.every((x) => x === 'evening' || x === 'sunset');
 
@@ -1010,8 +1063,10 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
       let shopped = false;
       if (leaveForShop - t >= 150) {
         items.push({ kind: 'hotel', start: t - 30, end: t, title: '退房，行李放車上', zone: hotel, note: '包車的話行李整天放車上，最後在庫塔買完伴手禮直接去機場' });
+        // 還有指定景點沒排、在飯店 60 分內：回程日也去（之後趕不上飛機會自動拿掉）
+        const mustNear = (input.mustSpotIds ?? []).some((id) => !ctx.used.has(id) && spotById[id]?.zone && driveTime(hotel, spotById[id].zone!).normal <= 60);
         const r = routeDay(ctx, {
-          startZone: hotel, hotelZone: hotel, t, focus: hotel, radius: 25,
+          startZone: hotel, hotelZone: hotel, t, focus: hotel, radius: mustNear ? 60 : 25,
           maxStops: leaveForShop - t >= 300 ? 2 : 1, hardEnd: leaveForShop - 15, skipDinner: true,
         });
         items.push(...r.items);
@@ -1038,6 +1093,20 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
         items.push({ kind: 'drive', start, end: start + toAirport.peak, title: '前往機場', peak: true, zone: AIRPORT, note: `車程${formatDrive(toAirport)}，已用尖峰時間估算` });
       }
       items.push({ kind: 'flight', start: fly - 180, end: fly, title: '辦理登機、起飛', note: '國際線建議起飛前 3 小時抵達機場' });
+      // 硬限制：重算後趕不上起飛前 3 小時，就從最後一個景點開始拿掉（實測報告 2026-12-19）
+      for (let trimmed = false; ;) {
+        const probe: PlannedDay = { dayNumber, type, title: '', focusZone: hotel, items, totalDriveMinutes: 0, notes: [] };
+        const r = retimeDay(probe, [...days, probe], input);
+        const late = r.alerts.some((a) => a.level === 'error' && a.message.includes('到機場'));
+        const k = items.map((x) => x.kind === 'spot' && !isSouvenir(x)).lastIndexOf(true);
+        if (!late || k < 0) {
+          if (trimmed) items.splice(0, items.length, ...r.items);
+          break;
+        }
+        ctx.used.delete(items[k].spotId!);
+        items.splice(k, 1);
+        trimmed = true;
+      }
       title = `回程日・${REGION_INFO[region].label}出發`;
     } else if (OFFSHORE.has(tonight) || (lastNight && OFFSHORE.has(lastNight) && lastNight === tonight)) {
       // ── 離島 ──
@@ -1236,13 +1305,20 @@ export function rainyPlans(day: PlannedDay, allDays: PlannedDay[], input: TripIn
   const home = region ? REGION_HOME_ZONE[region] : undefined;
   if (!region || !home) return [];
   const here = new Set(day.items.map((i) => i.spotId).filter(Boolean));
-  const title = ZONES[home].landmark ?? `${REGION_INFO[region].label}飯店`;
+  // 距離以「當天行程裡最近的一站或住宿區地標」計（實測報告 2026-12-19：不要拿當天沒去的 GWK 當基準）
+  const anchors = [
+    { zone: home, title: ZONES[home].landmark ?? `${REGION_INFO[region].label}飯店` },
+    ...(day.type === 'departure' ? [] : day.items.filter((i) => i.kind === 'spot' && i.zone && !isSouvenir(i)).map((i) => ({ zone: i.zone!, title: i.title }))),
+  ];
   const span = daySpan(day, allDays, input);
   return tripPlannerSpots
     .filter((s) => s.rainy && s.zone && !here.has(s.id) && !isDayTour(s) && s.id !== SOUVENIR_ID && suitable(s, input) && !closedOn(s, weekdayOf(input, day.dayNumber)))
     .map((s) => {
       const other = allDays.find((d) => d !== day && d.items.some((i) => i.spotId === s.id));
-      return { spot: s, minutes: home === s.zone ? 10 : driveTime(home, s.zone!).normal, fromTitle: title, onDay: other?.dayNumber };
+      const near = anchors
+        .map((a) => ({ a, m: a.zone === s.zone ? 10 : driveTime(a.zone, s.zone!).normal }))
+        .reduce((x, y) => (y.m < x.m ? y : x));
+      return { spot: s, minutes: near.m, fromTitle: near.a.title, onDay: other?.dayNumber };
     })
     // 同一區的，或離這區地標 40 分鐘內的（例如住水明漾也列庫塔的室內景點）
     .filter((n) => n.spot.region === region || n.minutes <= RAINY_MINUTES)
@@ -1456,8 +1532,8 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
       start = Math.max(t, hm(11, 30));
     } else if (st.kind === 'meal' && st.title === '晚餐') {
       // 表演前的晚餐 18:00 開始，吃完剛好走去看 19:30 的表演
-      const dinnerAt = st.note === SHOW_DINNER_NOTE ? hm(18) : hm(18, 30);
-      start = t < hm(17, 30) ? dinnerAt : t;
+      const dinnerAt = st.note === SHOW_DINNER_NOTE ? hm(18) : pace.dinner;
+      start = t < dinnerAt - 60 ? dinnerAt : t;
     } else if (st.kind === 'hotel' && st.end > t && !st.title.startsWith('入住') && idx > 0) {
       start = t; // 飯店休息：延長到原本的結束時間
       out.push({ ...st, zone: target, start, end: Math.max(st.end, t + 30) });
@@ -1470,7 +1546,8 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
 
   if (day.type !== 'departure' && day.hotelRegion) {
     goTo(hotelZone, `回${REGION_INFO[day.hotelRegion].label}飯店`);
-    if (day.type !== 'arrival' && t > pace.end + 60) alerts.push({ level: 'warn', message: `今天 ${formatClock(t)} 才回到飯店，比較累，建議刪掉一個景點。` });
+    const night = stops.some((x) => x.spotId && spotById[x.spotId] && lateNight(spotById[x.spotId], input));
+    if (day.type !== 'arrival' && !night && t > pace.end + 60) alerts.push({ level: 'warn', message: `今天 ${formatClock(t)} 才回到飯店，比較累，建議刪掉一個景點。` });
   }
   if (driveTotal >= 180) alerts.push({ level: 'info', message: `今天坐車合計約 ${formatMinutes(driveTotal)}，建議包車。` });
   const endTime = day.type === 'departure' ? (stops.find((s) => s.kind === 'flight')?.start ?? t) : t;
@@ -1481,7 +1558,8 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
 export const DAY_TOUR_START = hm(9);
 export const DAY_TOUR_END = hm(16);
 export function isDayTour(s?: Spot): boolean {
-  return !!s && (s.name.includes('一日遊') || (!!s.isFullDay && !s.zone));
+  // 科摩多要搭飛機、至少 2 天 1 夜，不是一日遊
+  return !!s && s.region !== 'komodo' && (s.name.includes('一日遊') || (!!s.isFullDay && !s.zone));
 }
 /** 離島一日遊（佩尼達、藍夢島…）：從沙努爾碼頭出發 */
 export function isIslandTour(s?: Spot): boolean {
