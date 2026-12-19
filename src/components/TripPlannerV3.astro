@@ -811,7 +811,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
     return first ? abs(first) : '';
   }
   function closePop() { pop.hidden = true; popFor?.setAttribute('aria-expanded', 'false'); popFor = null; }
-  function openPop(btn: HTMLElement) {
+  function openPop(btn: HTMLElement, hover = false) {
     const info = PREVIEW[btn.dataset.preview!];
     if (!info) return;
     // 沒有縮圖：去攻略文章抓（有錨點就抓那一段的第一張圖），抓到再補上
@@ -827,7 +827,8 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
         }
       });
     }
-    if (popFor === btn) { closePop(); return; }
+    if (popFor === btn) { if (!hover && !openedByHover) closePop(); openedByHover = false; return; }
+    openedByHover = hover;
     popFor?.setAttribute('aria-expanded', 'false');
     popFor = btn;
     btn.setAttribute('aria-expanded', 'true');
@@ -847,13 +848,32 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
     const top = r.bottom + 8 + h > innerHeight - 8 ? r.top - h - 8 : r.bottom + 8;
     pop.style.left = `${left}px`;
     pop.style.top = `${Math.max(8, top)}px`;
-    link.focus();
+    if (!hover) link.focus();
   }
   root.addEventListener('click', (e) => {
     const b = (e.target as HTMLElement).closest<HTMLElement>('[data-preview]');
     if (b) { e.preventDefault(); openPop(b); return; }
     if ((e.target as HTMLElement).closest('[data-pop-close]') || (!pop.hidden && !pop.contains(e.target as Node))) closePop();
   });
+  // 桌機（有滑鼠）：滑過 ⓘ 就顯示介紹；滑出 ⓘ 和介紹框一下子後收起（可以把滑鼠移進框裡點「看攻略」）
+  let openedByHover = false;
+  let hoverTimer = 0;
+  const canHover = matchMedia('(hover: hover) and (pointer: fine)');
+  const keepPop = () => clearTimeout(hoverTimer);
+  const leavePop = () => { clearTimeout(hoverTimer); hoverTimer = window.setTimeout(() => { if (openedByHover) { closePop(); openedByHover = false; } }, 250); };
+  root.addEventListener('mouseover', (e) => {
+    if (!canHover.matches) return;
+    const b = (e.target as HTMLElement).closest<HTMLElement>('[data-preview]');
+    if (!b) return;
+    keepPop();
+    if (popFor !== b) openPop(b, true);
+  });
+  root.addEventListener('mouseout', (e) => {
+    if (!canHover.matches) return;
+    if ((e.target as HTMLElement).closest('[data-preview]') && !pop.contains(e.relatedTarget as Node)) leavePop();
+  });
+  pop.addEventListener('mouseenter', keepPop);
+  pop.addEventListener('mouseleave', leavePop);
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !pop.hidden) { const b = popFor; closePop(); b?.focus(); } });
   addEventListener('scroll', () => { if (!pop.hidden) closePop(); }, { passive: true });
 
