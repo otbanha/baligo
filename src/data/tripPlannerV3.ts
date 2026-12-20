@@ -1752,6 +1752,32 @@ export function fitsSlot(spot: Spot, start: number): boolean {
  * 加入景點並找一個合時段的位置：先試 insertSpot 建議的位置，再試當天其他空檔，
  * 都排不進允許的時段就回傳 null（例如只能下午／夕陽的沙灘騎馬，不會被排到晚上）。
  */
+/**
+ * Plan B（躲太陽/雨天）：同一天的戶外景點換成室內備案，其他（飯店、航班、用餐、伴手禮、已是室內的）不動。
+ * 一日遊、離島日不做（遇雨通常照常出團或改期）。這天本來就沒有戶外景點就回傳 null。
+ */
+export function isOutdoorStop(i: TimelineItem): boolean {
+  if (i.kind !== 'spot' || !i.spotId || isSouvenir(i)) return false;
+  const s = spotById[i.spotId];
+  return !!s && !s.rainy && !isMealSpot(s);
+}
+export function buildPlanB(day: PlannedDay, allDays: PlannedDay[], input: TripInput, avoid: Set<string> = new Set()): PlannedDay | null {
+  if (day.type === 'island' || day.items.some((i) => i.kind === 'boat')) return null;
+  if (day.items.some((i) => i.kind === 'spot' && isDayTour(i.spotId ? spotById[i.spotId] : undefined))) return null;
+  const outdoor = day.items.filter(isOutdoorStop);
+  if (!outdoor.length) return null;
+  let b: PlannedDay = { ...day, items: day.items.filter((i) => i.kind !== 'drive' && !isOutdoorStop(i)) };
+  let added = 0;
+  // 先挑別天沒排過的，再由近到遠
+  const cands = rainyPlans(b, allDays, input).filter((n) => !avoid.has(n.spot.id)).sort((x, y) => Number(!!x.onDay) - Number(!!y.onDay) || x.minutes - y.minutes);
+  for (const n of cands) {
+    if (added >= outdoor.length) break;
+    const placed = placeSpot(b, n, allDays, input);
+    if (placed) { b = placed; added++; }
+  }
+  return b;
+}
+
 export function placeSpot(day: PlannedDay, near: NearbySpot, allDays: PlannedDay[], input: TripInput): PlannedDay | null {
   if (closedOn(near.spot, weekdayOf(input, day.dayNumber))) return null;
   const first = insertSpot(day, near);
