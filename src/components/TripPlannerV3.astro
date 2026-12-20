@@ -298,6 +298,7 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
 .tp3-warn.warn{background:#FFF1CC;color:#5E3A00;border-left:5px solid #C9951A}
 .tp3-warn.info{background:#E7F1F3;color:var(--ink);border-left:5px solid var(--sea)}
 .tp3-warn b{margin-right:6px}
+.tp3-warn a{font-weight:700;color:inherit;text-decoration:underline;white-space:nowrap}
 
 /* 步驟 1：表單 */
 .tp3-form{display:flex;flex-direction:column;gap:26px}
@@ -1023,7 +1024,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
 
     const warnings = state.stays.length ? [...checkStays(state.input, state.stays), ...mustWarnings()] : [];
     const tag = { error: '無法排', warn: '注意', info: '建議' } as const;
-    $('#tp3-warnings').innerHTML = warnings.map((w) => `<div class="tp3-warn ${w.level}"><b>${tag[w.level]}</b>${esc(w.message)}</div>`).join('');
+    $('#tp3-warnings').innerHTML = warnings.map((w) => `<div class="tp3-warn ${w.level}"><b>${tag[w.level]}</b>${esc(w.message)}${w.url ? ` <a href="${esc(w.url)}">攻略</a>` : ''}</div>`).join('');
     const blocked = !state.stays.length || warnings.some((w) => w.level === 'error');
     root.querySelectorAll<HTMLButtonElement>('#tp3-step2 [data-action="build"]').forEach((b) => { b.disabled = blocked; });
     const total = state.input.days - 1, picked = state.stays.reduce((n, x) => n + x.nights, 0);

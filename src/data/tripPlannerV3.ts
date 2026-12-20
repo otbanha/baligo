@@ -90,6 +90,8 @@ export interface PlannedDay {
 export interface StayWarning {
   level: 'error' | 'warn' | 'info';
   message: string;
+  /** 附在訊息後的攻略連結 */
+  url?: string;
 }
 
 // ── 區域資料（步驟 2 選區卡片用） ───────────────────────────────────
@@ -426,6 +428,7 @@ export function checkStays(input: TripInput, stays: Stay[]): StayWarning[] {
     w.push({
       level: 'info',
       message: `${REGION_INFO[r].label}不一定要住：參加離島一日團（含飯店接送、來回快艇、島上包車），從南部各區當天來回就能玩到主要景點，不用拖行李搭船，也不怕快艇延誤影響換飯店。想在島上看日出日落、慢慢玩再住。`,
+      url: spotById[r === 'lembongan' ? 'nl_tour' : 'np_tour']?.blogUrl,
     });
   }
 
