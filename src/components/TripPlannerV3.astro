@@ -13,7 +13,6 @@ const companions = [
   ['solo', '一個人'], ['elderly', '帶長輩'], ['group', '團體'],
 ];
 const flights = [['am', '上午'], ['pm', '下午'], ['eve', '晚上']];
-const budgets = [['budget', '省錢'], ['mid', '中等'], ['luxury', '享受']];
 const interests = Object.entries(INTEREST_LABEL);
 
 // 「有特定想去的景點嗎？」：舊版的熱門快選＋各區景點全部搬過來
@@ -169,15 +168,6 @@ const FAQ: [string, string][] = [
             </div>
           </details>
         ))}
-      </fieldset>
-
-      <fieldset>
-        <legend>住宿預算</legend>
-        <div class="tp3-chips">
-          {budgets.map(([v, l], i) => (
-            <label class="tp3-chip"><input type="radio" name="budget" value={v} checked={i === 1} /><span>{l}</span></label>
-          ))}
-        </div>
       </fieldset>
 
       <div class="tp3-actions">
@@ -674,7 +664,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
 
   interface State {
     step: 1 | 2 | 3;
-    input: TripInput & { budget?: string };
+    input: TripInput;
     stays: Stay[];
     days: PlannedDay[] | null;
     nearOpen: number;
@@ -686,7 +676,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
 
   const state: State = {
     step: 1,
-    input: { companion: 'couple', days: 5, arrival: 'pm', departure: 'pm', interests: [], budget: 'mid' },
+    input: { companion: 'couple', days: 5, arrival: 'pm', departure: 'pm', interests: [] },
     stays: [],
     days: null,
     nearOpen: -1,
@@ -801,7 +791,6 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       `${i.startDate ? `${i.startDate} 出發・` : ''}${i.days} 天 ${i.days - 1} 夜`,
       optLabel('companion', i.companion),
       `${optLabel('arrival', i.arrival)}抵達・${optLabel('departure', i.departure)}回程`,
-      i.budget ? `預算${optLabel('budget', i.budget)}` : '',
       i.interests.length ? `想玩：${i.interests.map((x) => optLabel('interests', x)).join('、')}` : '',
       i.mustSpotIds?.length ? `想去：${i.mustSpotIds.map((id) => spotById[id]?.name ?? id).join('、')}` : '',
     ].filter(Boolean);
@@ -1037,7 +1026,6 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       interests: fd.getAll('interests') as InterestId[],
       mustSpotIds: [...new Set(fd.getAll('must') as string[])],
       startDate: (fd.get('startDate') as string) || undefined,
-      budget: fd.get('budget') as string,
     };
     if (prevDays !== state.input.days) state.aiNote = undefined;
   }
@@ -1500,7 +1488,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       case 'restart': {
         ask('重新規劃會清掉目前的旅行資料、住宿區域和行程，確定嗎？', () => {
         try { localStorage.removeItem(STORE_KEY); } catch { /* ignore */ }
-        state.input = { companion: 'couple', days: 5, arrival: 'pm', departure: 'pm', interests: [], mustSpotIds: [], budget: 'mid' };
+        state.input = { companion: 'couple', days: 5, arrival: 'pm', departure: 'pm', interests: [], mustSpotIds: [] };
         state.stays = [];
         state.days = null;
         state.built = null;
