@@ -5,7 +5,7 @@
  */
 import { driveTime, estimateMinutes, formatDrive, ZONES, type ZoneId } from '../src/data/baliZones';
 import {
-  buildItinerary, checkStays, suggestStays, nearbySpots, formatClock,
+  buildItinerary, initSpotGeo, checkStays, suggestStays, nearbySpots, formatClock,
   type TripInput, type Stay,
 } from '../src/data/tripPlannerV3';
 
@@ -86,6 +86,7 @@ void ZONES;
 
 
 // ── 範例行程 ──
+initSpotGeo();
 function show(label: string, input: TripInput, stays: Stay[]) {
   console.log(`\n════ ${label} ════`);
   console.log('住宿：' + stays.map((s) => `${s.region}×${s.nights}`).join(' → '));

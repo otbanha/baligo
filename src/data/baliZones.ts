@@ -248,6 +248,19 @@ export function registerCustomZone(id: string, base: ZoneId, minutes: Partial<Re
   return zid;
 }
 
+/** 直接設定兩個小區之間的平常車程（景點座標換算用，見 spotGeo.ts） */
+export function setPairMinutes(a: string, b: string, minutes: number): void {
+  known.set(pairKey(a as ZoneId, b as ZoneId), Math.max(5, Math.round(minutes)));
+  cache.clear();
+}
+/** 改一個（自訂）小區的座標：沒有直接車程資料時，估算才會用到實際位置 */
+export function setZoneCoords(id: string, lat: number, lng: number): void {
+  const z = (ZONES as Record<string, Zone>)[id];
+  if (z) { z.lat = lat; z.lng = lng; cache.clear(); }
+}
+/** 同一小區內移動的分鐘數 */
+export const SAME_ZONE_MINUTES = SAME_ZONE_MIN;
+
 /** 105 → 「1 小時 45 分」 */
 export function formatMinutes(m: number): string {
   if (m < 60) return `${m} 分`;
