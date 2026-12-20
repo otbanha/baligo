@@ -3,15 +3,16 @@ title: Ubud
 type: normal
 randomCount: 5
 lang: zh-cn
-_srcHash: 01655bfa2ffc576a07b13e002d65ff1e
+_srcHash: ac970a8eada64deffe71b43139b0e59b
 ---
+
 ## 更多乌布吃喝玩乐介绍
 
 ![更多烏布吃喝玩樂介紹](https://images.gobaligo.id/images/2026-03/1774669107965-index.jpg)
 
 乌布（Ubud）是巴厘岛的文化与艺术中心，以绿意盎然的梯田、静谧的丛林以及深厚的传统文化吸引着无数旅人。这里是放松身心的理想之地。无论是探索当地传统、享受自然美景、还是各种有趣刺激的户外活动美食+美景的独特体验，乌布都能带给您独特的感动！想了解更多乌布攻略？请点击[这里](/zh-cn/blog/ubud-guide/)
 
-## 乌布的住宿主题介绍
+### 乌布的住宿主题介绍
 
 - [【巴厘岛乌布住宿】乌布特色住宿推荐30+，体验巴厘岛山林美景中的奇幻之旅！](/zh-cn/blog/ubud-resorts-guide/)
 - [【乌布住宿推荐】乌布villa泳池别墅私密天堂: 20+令人惊艳的巴厘岛villa推荐](/zh-cn/blog/ubud-villa-pool-guide/)

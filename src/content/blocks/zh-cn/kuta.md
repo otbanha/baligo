@@ -3,7 +3,7 @@ title: kuta
 type: normal
 randomCount: 5
 lang: zh-cn
-_srcHash: 78c234defd5b596537b1b2b185718ff9
+_srcHash: 7587aa8d7513f6ea4eec3cc91e5a200b
 ---
 
 ## 更多库塔吃喝玩乐介绍
@@ -13,7 +13,7 @@ _srcHash: 78c234defd5b596537b1b2b185718ff9
 库塔（Kuta）是巴厘岛上最具活力的旅游热点，以其热闹的夜生活、繁华的街道以及适合冲浪的新手海滩吸引着世界各地的旅人。这里聚集了琳琅满目的商店、餐厅和娱乐场所，是寻求刺激与购物的绝佳去处。无论是体验热情的派对氛围还是享受日落美景，库塔都能让您的假期充满精彩回忆！
 想了解更多库塔攻略？请点击[这里](/zh-cn/blog/kuta-guide/)
 
-## 库塔住宿主题介绍
+### 库塔住宿主题介绍
 
 - [库塔海滩旁精选酒店 18 家](/admin/)
 - [库塔 12 间精选市区酒店](/zh-cn/blog/best-kuta-hotels-list/)
