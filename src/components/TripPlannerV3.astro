@@ -256,7 +256,7 @@ const FAQ: [string, string][] = [
   <div class="tp3-toast" id="tp3-toast" role="status" aria-live="polite"></div>
   <dialog class="tp3-ask" id="tp3-ask" aria-labelledby="tp3-ask-msg"><form method="dialog"><p id="tp3-ask-msg"></p><div><button type="submit" value="no" class="tp3-btn tp3-btn-ghost">取消</button><button type="submit" value="ok" class="tp3-btn tp3-btn-primary">確定</button></div></form></dialog>
   <div class="tp3-pop" id="tp3-pop" role="dialog" aria-modal="false" aria-labelledby="tp3-pop-title" hidden>
-    <img id="tp3-pop-img" alt="" loading="lazy" />
+    <img id="tp3-pop-img" alt="" width="240" height="130" decoding="async" />
     <div class="tp3-pop-body">
       <span class="tp3-pop-tag" id="tp3-pop-tag"></span>
       <b id="tp3-pop-title"></b>
@@ -575,6 +575,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{border-c
     SOUVENIR_ID, SOUVENIR_ZONE, souvenirItem,
     type TripInput, type Stay, type PlannedDay, type TimelineItem, type InterestId, type NearbySpot,
   } from '../data/tripPlannerV3';
+  import { cfImg } from '../lib/cfImage';
   import { REGION_HOME_ZONE, ZONES, driveTime, formatMinutes, formatDrive } from '../data/baliZones';
   import type { RegionId, Audience, Spot } from '../data/tripPlannerSpots';
   import { tripPlannerSpots } from '../data/tripPlannerSpots';
@@ -874,7 +875,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{border-c
         info.image = src;
         if (popFor === btn && !pop.hidden) {
           const im = $<HTMLImageElement>('#tp3-pop-img');
-          im.src = src; im.alt = info.name;
+          im.src = cfImg(src, 480) ?? src; im.alt = info.name;
           pop.classList.remove('noimg');
         }
       });
@@ -886,7 +887,8 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{border-c
     btn.setAttribute('aria-expanded', 'true');
     const img = $<HTMLImageElement>('#tp3-pop-img');
     pop.classList.toggle('noimg', !info.image);
-    if (info.image) { img.src = info.image; img.alt = info.name; }
+    // 介紹框 240px 寬：用 480 寬（2 倍螢幕）WebP/AVIF，不載原圖
+    if (info.image) { img.src = cfImg(info.image, 480) ?? info.image; img.alt = info.name; }
     $('#tp3-pop-tag').textContent = info.tag;
     $('#tp3-pop-title').textContent = info.title;
     const link = $<HTMLAnchorElement>('#tp3-pop-link');
