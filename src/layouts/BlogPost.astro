@@ -93,6 +93,16 @@ if (heroImage && heroImage === extractFirstImage(body)) {
   }
 }
 
+// 英文版 Travelpayouts 廣告插在內文約 2/3 處：優先放在最接近 2/3 的 H2 前，沒有 H2 就放在 2/3 之後第一段結尾
+if (lang === 'en') {
+  const tpAd = '<script async src="https://tpwidg.com/content?trs=519937&shmarker=654252&place=bali&items=3&locale=en-US&powered_by=true&campaign_id=108&promo_id=4039" charset="utf-8"></script>';
+  const target = bodyHtml.length * 2 / 3;
+  const h2s = [...bodyHtml.matchAll(/<h2\b/g)].map(m => m.index!).filter(i => i > 0);
+  let at = h2s.length ? h2s.reduce((a, b) => Math.abs(b - target) < Math.abs(a - target) ? b : a) : -1;
+  if (at < 0) { const p = bodyHtml.indexOf('</p>', target); at = p < 0 ? bodyHtml.length : p + 4; }
+  bodyHtml = bodyHtml.slice(0, at) + tpAd + bodyHtml.slice(at);
+}
+
 // Keyword-enhanced title & description for <meta> tags
 const cats = Array.isArray(category) ? category : (category ? [category] : []);
 const metaTitle = enhancedTitle(title, cats, lang ?? 'zh-tw');
@@ -624,9 +634,6 @@ const spaFaqSchema = isSpaGuide ? {
 
           <div class="title">
             {category && <span class="article-category" data-pagefind-meta="category">{getCatLabel(Array.isArray(category) ? category[0] : category)}</span>}
-            {lang === 'en' && (
-              <script async src="https://tpwidg.com/content?trs=519937&shmarker=654252&place=bali&items=3&locale=en-US&powered_by=true&campaign_id=108&promo_id=4039" charset="utf-8"></script>
-            )}
             <h1>{title}</h1>
             <div class="author-byline">
               {isZhTw && authorPersona.avatar ? (
