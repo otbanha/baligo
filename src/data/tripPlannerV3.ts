@@ -317,10 +317,30 @@ function isPeak(t: number): boolean {
   return (t >= hm(7) && t < hm(9, 30)) || (t >= hm(16) && t < hm(19));
 }
 
+/** 海神廟一帶（含座標在那附近的景點） */
+const isTanahLot = (z: ZoneId) => z === 'tanah-lot' || (ZONES[z]?.detail === ZONES['tanah-lot'].detail);
+/** 海神廟傍晚回南部塞車嚴重：16:30–19:00 出發，平常車程 ×2（站長 2026-12-20） */
+const TANAH_JAM_REGIONS = new Set<string>(['canggu', 'seminyak', 'kuta', 'jimbaran', 'uluwatu', 'nusa-dua', 'sanur']);
+function tanahLotJam(from: ZoneId, to: ZoneId, at: number): number | null {
+  if (!isTanahLot(from) || isTanahLot(to) || to === from) return null;
+  if (at < hm(16, 30) || at >= hm(19)) return null;
+  if (to !== AIRPORT && !TANAH_JAM_REGIONS.has(ZONES[to]?.region ?? '')) return null;
+  const t = driveTime(from, to);
+  return Math.max(t.normal * 2, t.peak);
+}
+
 function drive(from: ZoneId, to: ZoneId, at: number): { minutes: number; peak: boolean } {
   const t = driveTime(from, to);
+  const jam = tanahLotJam(from, to, at);
+  if (jam !== null) return { minutes: jam, peak: true };
   const peak = isPeak(at);
   return { minutes: from === to ? 10 : peak ? t.peak : t.normal, peak };
+}
+
+/** 回程日去庫塔買伴手禮的尖峰車程：從長谷出發一律 2 小時（站長 2026-12-20） */
+function souvenirLegPeak(from: ZoneId, to: ZoneId): number {
+  const p = driveTime(from, to).peak;
+  return ZONES[from]?.region === 'canggu' && to === SOUVENIR_ZONE ? Math.max(120, p) : p;
 }
 
 export function formatClock(m: number): string {
@@ -1155,7 +1175,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
       let t = paceOf(input.companion).start;
       const SHOP = souvenirMinutes();
       // 最後一天的伴手禮一律在庫塔買（站長 2026-12-05）：飯店 → 庫塔 → 機場，行李放車上
-      const toShop = hotel === SOUVENIR_ZONE ? 0 : driveTime(hotel, SOUVENIR_ZONE).peak;
+      const toShop = hotel === SOUVENIR_ZONE ? 0 : souvenirLegPeak(hotel, SOUVENIR_ZONE);
       const shopToAirport = driveTime(SOUVENIR_ZONE, AIRPORT).peak;
       const shopStart = fly - 180 - shopToAirport - SHOP;
       const leaveForShop = shopStart - toShop;
@@ -1537,10 +1557,10 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
   let driveTotal = 0;
   const hotelZone = day.hotelRegion ? homeZone(day.hotelRegion) : zone;
 
-  const goTo = (to: ZoneId, title: string, forcePeak = false) => {
+  const goTo = (to: ZoneId, title: string, forcePeak = false, fixed?: number) => {
     if (to === zone) return;
     const d = drive(zone, to, t);
-    const minutes = forcePeak ? driveTime(zone, to).peak : d.minutes;
+    const minutes = fixed ?? (forcePeak ? driveTime(zone, to).peak : d.minutes);
     out.push({ kind: 'drive', start: t, end: t + minutes, title, peak: forcePeak || d.peak, zone: to });
     t += minutes;
     driveTotal += minutes;
@@ -1576,8 +1596,9 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
       const startZone = zone;
       // 回程日的伴手禮：盡量晚一點去庫塔，買完直接去機場
       const latest = nextStop.start - driveTime(target, AIRPORT).peak - len;
-      t = Math.max(t, latest - (target === zone ? 0 : driveTime(zone, target).peak));
-      goTo(target, target === hotelZone ? '前往伴手禮店' : `前往${ZONES[target].label}買伴手禮`, true);
+      const leg = target === zone ? 0 : souvenirLegPeak(zone, target);
+      t = Math.max(t, latest - leg);
+      goTo(target, target === hotelZone ? '前往伴手禮店' : `前往${ZONES[target].label}買伴手禮`, true, leg || undefined);
       const start = Math.max(t, Math.min(latest, t));
       // 從烏布（或更遠）出發：路上塞車很難說，到了庫塔再看時間夠不夠
       const far = startZone !== target && driveTime(startZone, target).peak >= driveTime(homeZone('ubud'), target).peak - 5;
