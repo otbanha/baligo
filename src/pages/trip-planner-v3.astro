@@ -10,9 +10,16 @@ import TripPlannerV3 from '../components/TripPlannerV3.astro';
 <html lang="zh-TW">
 <head>
   <BaseHead
-    title="峇里島行程規劃工具（新版預覽）"
-    description="先填旅行資料、自己選住宿區域，再排出含真實車程的每日行程。"
+    title="峇里島行程規劃工具：免費排出含車程的每日行程"
+    description="輸入天數、同行者和想去的景點，選好住烏布、水明漾、庫塔等哪幾區，自動排出峇里島每日行程，每段車程含尖峰時間，可加入附近景點、雨天備案，分享給旅伴。"
   />
+  <script type="application/ld+json" set:html={JSON.stringify([
+    { '@context': 'https://schema.org', '@type': 'WebApplication', name: '峇里島行程規劃工具', url: 'https://gobaligo.id/trip-planner-v3/', applicationCategory: 'TravelApplication', operatingSystem: 'Any', inLanguage: 'zh-TW', offers: { '@type': 'Offer', price: '0', priceCurrency: 'TWD' }, description: '輸入天數、同行者和想去的景點，選好住宿區域，自動排出含車程的峇里島每日行程。', publisher: { '@type': 'Organization', name: 'Go Bali Go', url: 'https://gobaligo.id/' } },
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首頁', item: 'https://gobaligo.id/' },
+      { '@type': 'ListItem', position: 2, name: '峇里島行程規劃工具', item: 'https://gobaligo.id/trip-planner-v3/' },
+    ] },
+  ])} />
   <meta name="robots" content="noindex, nofollow" />
 </head>
 <body>
