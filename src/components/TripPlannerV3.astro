@@ -101,7 +101,8 @@ const FAQ: [string, string][] = [
       <div class="tp3-row">
         <label class="tp3-field">
           <span>出發日期（選填）</span>
-          <input type="date" name="startDate" />
+          <input type="date" name="startDate" aria-describedby="tp3-date-err" />
+          <small id="tp3-date-err" class="tp3-date-err" hidden>出發日期已經過了，請選今天以後的日期。</small>
         </label>
         <div class="tp3-field">
           <span id="tp3-days-label">總天數（含搭機日）</span>
@@ -359,6 +360,8 @@ const FAQ: [string, string][] = [
 .tp3-chip input:focus-visible+span{outline:3px solid var(--blue);outline-offset:2px}
 .tp3-field input[type=date]{min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;font:inherit;color:inherit;background:#fff;width:100%;max-width:260px}
 .tp3-field small{display:block;margin-top:6px;color:var(--muted)}
+.tp3-field small.tp3-date-err{color:var(--red);font-weight:700}
+.tp3-field input[aria-invalid=true]{border-color:var(--red)}
 .tp3-stepper{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
 .tp3-stepper button{width:48px;height:46px;border:0;background:var(--ground);font-size:20px;color:var(--ink);cursor:pointer}
 .tp3-stepper output{min-width:56px;text-align:center;font-weight:700;font-size:18px;font-variant-numeric:tabular-nums}
@@ -882,7 +885,11 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     form.querySelectorAll<HTMLInputElement>('input[name=interests]').forEach((el) => { el.checked = i.interests.includes(el.value as InterestId); });
     form.querySelectorAll<HTMLInputElement>('input[name=must]').forEach((el) => { el.checked = !!i.mustSpotIds?.includes(el.value); });
     updateMustCounts();
-    (form.elements.namedItem('startDate') as HTMLInputElement).value = i.startDate ?? '';
+    const dateEl = form.elements.namedItem('startDate') as HTMLInputElement;
+    dateEl.min = todayIso();
+    // 存下來的日期已經過了：清掉，讓使用者重選
+    dateEl.value = i.startDate && i.startDate >= dateEl.min ? i.startDate : '';
+    showDateErr(false);
     setDays(i.days);
   }
   function setDays(n: number) {
@@ -1034,8 +1041,25 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     };
     if (prevDays !== state.input.days) state.aiNote = undefined;
   }
+  function todayIso(): string {
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  }
+  function showDateErr(on: boolean) {
+    const el = form.elements.namedItem('startDate') as HTMLInputElement;
+    $('#tp3-date-err').hidden = !on;
+    el.setAttribute('aria-invalid', String(on));
+  }
+  // 不能選已經過去的日期（日曆上灰掉；手動打字也擋）
+  form.elements.namedItem('startDate')!.addEventListener('change', (e) => {
+    const el = e.target as HTMLInputElement;
+    el.min = todayIso();
+    showDateErr(!!el.value && el.value < el.min);
+  });
   form.addEventListener('submit', (e) => {
     e.preventDefault();
+    const dateEl = form.elements.namedItem('startDate') as HTMLInputElement;
+    if (dateEl.value && dateEl.value < todayIso()) { showDateErr(true); dateEl.focus(); return; }
     readForm();
     if ((e as SubmitEvent).submitter?.hasAttribute('data-regen')) { regenerate(); return; }
     go(2);
