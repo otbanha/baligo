@@ -293,7 +293,13 @@ const FAQ: [string, string][] = [
 .tp3-steps li:not([aria-current]) button:not(:disabled):hover{color:var(--ink)}
 @media (max-width:479px){.tp3-steps button{flex-direction:column;gap:4px;text-align:center;font-size:13px}}
 .tp3-h1{font-weight:800;font-size:clamp(24px,4.6vw,32px);line-height:1.3;margin:0 0 6px;letter-spacing:.01em}
-.tp3-lead{margin:0;font-size:15px;line-height:1.7;max-width:640px;color:var(--muted)}
+.tp3-lead{margin:0;font-size:15px;line-height:1.8;max-width:640px;color:var(--muted)}
+.tp3-lead mark{background:linear-gradient(var(--sun),var(--sun)) no-repeat 0 88%/100% 45%;color:var(--ink);font-weight:700;padding:0 2px}
+.tp3-lead-in span{display:inline-block;animation:tp3-lead-in .45s ease-out both;animation-delay:calc(var(--i) * .28s)}
+.tp3-lead-in mark{animation:tp3-mark .55s ease-out both;animation-delay:calc(var(--i) * .28s + .4s)}
+@keyframes tp3-lead-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes tp3-mark{from{background-size:0% 45%}to{background-size:100% 45%}}
+@media (prefers-reduced-motion:reduce){.tp3-lead-in span,.tp3-lead-in mark{animation:none}}
 .tp3-body{margin-top:16px}
 
 /* 前面步驟摘要、修改提示 */
@@ -832,6 +838,17 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     toast('已依新的資料重新生成行程');
   }
 
+  let leadKey = '';
+  function setLead(parts: [string, boolean][]) {
+    const lead = $('#tp3-lead');
+    const key = parts.map((x) => x[0]).join('');
+    if (key === leadKey) return; // 同一段文字不重播
+    leadKey = key;
+    lead.innerHTML = parts.map(([s, hot], i) => `<span style="--i:${i}">${hot ? `<mark>${esc(s)}</mark>` : esc(s)}</span>`).join('');
+    lead.classList.remove('tp3-lead-in');
+    void lead.offsetWidth; // 重新觸發動畫
+    lead.classList.add('tp3-lead-in');
+  }
   function go(step: 1 | 2 | 3) {
     state.step = step;
     root.querySelectorAll<HTMLElement>('[data-step]').forEach((el) => { el.hidden = el.dataset.step !== String(step); });
@@ -843,10 +860,10 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     });
     const nights = state.input.days - 1;
     $('#tp3-title').textContent = step === 1 ? '峇里島行程規劃' : `峇里島 ${state.input.days} 天 ${nights} 夜`;
-    $('#tp3-lead').textContent =
-      step === 1 ? '先填旅行資料，再自己選要住哪幾區，最後排出每天行程。每一段車程都算進時間。'
-      : step === 2 ? `${state.input.days} 天要住 ${nights} 晚。選好住哪幾區、各住幾晚，不會選再按「幫我建議」。`
-      : '每天的行程都從飯店出發、算進車程。可以刪除、調整順序，或加入當天附近的景點。';
+    // 提醒文字：一句一句出現，重點再用螢光筆劃過（[文字, 是否重點]）
+    setLead(step === 1 ? [['先填旅行資料，', false], ['再自己選要住哪幾區，', false], ['最後排出每天行程。', false], ['每一段車程都算進時間。', true]]
+      : step === 2 ? [[`${state.input.days} 天要住 ${nights} 晚。`, true], ['選好住哪幾區、各住幾晚，', false], ['不會選再按「幫我建議」。', true]]
+      : [['每天的行程都從飯店出發、', false], ['算進車程。', true], ['可以刪除、調整順序，', false], ['或加入當天附近的景點。', false]]);
     if (step === 1) fillForm();
     if (step === 2) renderStep2();
     if (step === 3) renderStep3();
