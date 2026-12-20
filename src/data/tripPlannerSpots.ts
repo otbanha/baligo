@@ -205,11 +205,11 @@ export const tripPlannerSpots: Spot[] = [
   { id: 'sa_sira', name: 'Sira Village Outlet', region: 'sanur', zone: 'sanur', durationHours: 2.5, bestTime: 'afternoon', audience: ['solo', 'couple', 'family', 'friends', 'elderly', 'group'], intensity: 1, allowedTimes: ['morning', 'afternoon', 'sunset'], blogUrl: '/blog/sira-village-grand-outlet-bali/' },
 
   // ── Nusa Penida（整天跳島） ────────────────────────────────────────
-  { id: 'np_snorkel', name: '佩尼達浮潛一日遊', region: 'nusa-penida', durationHours: 9, bestTime: 'morning', audience: ['solo', 'couple', 'friends', 'group'], intensity: 3, isFullDay: true, blogUrl: '/blog/nusa-penida-snorkeling-guide/', notes: '需搭快艇，建議整天，請見跳島攻略' },
-  { id: 'np_tour', name: '佩尼達景點一日遊', region: 'nusa-penida', durationHours: 9, bestTime: 'morning', audience: ['solo', 'couple', 'family', 'friends', 'group'], intensity: 3, isFullDay: true, blogUrl: '/blog/nusa-penida-guide/', notes: '惡魔的眼淚、Kelingking 等需搭快艇整天' },
+  { id: 'np_snorkel', name: '佩尼達浮潛一日遊', region: 'nusa-penida', durationHours: 9, bestTime: 'morning', audience: ['solo', 'couple', 'friends', 'group'], intensity: 3, isFullDay: true, blogUrl: '/blog/nusa-penida-snorkeling-guide/', notes: '建議參加離島一日團（含飯店接送、來回快艇、島上包車），不用自己買船票、找島上司機；浮潛裝備通常也包含' },
+  { id: 'np_tour', name: '佩尼達景點一日遊', region: 'nusa-penida', durationHours: 9, bestTime: 'morning', audience: ['solo', 'couple', 'family', 'friends', 'group'], intensity: 3, isFullDay: true, blogUrl: '/blog/nusa-penida-guide/', notes: '建議參加離島一日團（含飯店接送、來回快艇、島上包車），不用自己買船票、找島上司機；惡魔的眼淚、Kelingking 一天跑得完' },
 
   // ── Nusa Lembongan（整天跳島） ────────────────────────────────────
-  { id: 'nl_tour', name: '藍夢島一日遊', region: 'lembongan', durationHours: 9, bestTime: 'morning', audience: ['solo', 'couple', 'family', 'friends', 'group'], intensity: 2, isFullDay: true, blogUrl: '/blog/nusa-lembongan-ceningan-guide/', notes: '需搭快艇，建議整天' },
+  { id: 'nl_tour', name: '藍夢島一日遊', region: 'lembongan', durationHours: 9, bestTime: 'morning', audience: ['solo', 'couple', 'family', 'friends', 'group'], intensity: 2, isFullDay: true, blogUrl: '/blog/nusa-lembongan-ceningan-guide/', notes: '建議參加離島一日團（含飯店接送、來回快艇、島上包車），不用自己買船票、找島上司機，常見行程含浮潛、黃橋、惡魔的眼淚' },
 
   // ── East Bali（多為一日遊，車程遠） ───────────────────────────────
   { id: 'eb_lempuyang', name: '天空之門 Lempuyang', region: 'east-bali', zone: 'karangasem', durationHours: 2, bestTime: 'morning', audience: ['solo', 'couple', 'family', 'friends', 'group'], intensity: 3, allowedTimes: ['sunrise', 'morning'], blogUrl: '/blog/lempuyang-temple-gate-of-heaven/', notes: '需早起，排隊久' },

@@ -420,6 +420,15 @@ export function checkStays(input: TripInput, stays: Stay[]): StayWarning[] {
     }
   }
 
+  // 選了住離島：大多數人參加一日團就夠，不用拖行李搭船
+  for (const r of new Set(stays.map((s) => s.region))) {
+    if (r !== 'nusa-penida' && r !== 'lembongan') continue;
+    w.push({
+      level: 'info',
+      message: `${REGION_INFO[r].label}不一定要住：參加離島一日團（含飯店接送、來回快艇、島上包車），從南部各區當天來回就能玩到主要景點，不用拖行李搭船，也不怕快艇延誤影響換飯店。想在島上看日出日落、慢慢玩再住。`,
+    });
+  }
+
   const first = stays[0].region;
   if (!OFFSHORE.has(first)) {
     const toFirst = driveTime(AIRPORT, homeZone(first));
@@ -1205,7 +1214,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
       const spot = onIsland.find((s) => suitable(s, input)) ?? onIsland[0];
       if (spot && !suitable(spot, input)) notes.push('離島道路顛簸、景點多要走階梯，長輩與小小孩請斟酌體力，可改為在飯店與海灘放鬆。');
       if (spot) {
-        items.push({ kind: 'spot', start: t + 15, end: t + 15 + Math.min(spot.durationHours, 7) * 60, title: spot.name, spotId: spot.id, blogUrl: spot.blogUrl, note: spot.notes });
+        items.push({ kind: 'spot', start: t + 15, end: t + 15 + Math.min(spot.durationHours, 7) * 60, title: spot.name, spotId: spot.id, blogUrl: spot.blogUrl, note: isIslandTour(spot) ? '住在島上：島上包車或浮潛行程可以請飯店代訂' : spot.notes });
         ctx.used.add(spot.id);
       }
       focus = 'sanur';
