@@ -10,7 +10,7 @@ randomCount: 5
 
 水明漾是峇里島上結合時尚與傳統的迷人地區，擁有頂級餐廳、精品店與活力四射的夜生活，是度假者的天堂！想知道更多精彩娛樂美食介紹的資訊？請點擊[這裡](/blog/seminyak-guide/)
 
-## 水明漾住宿主題介紹
+### 水明漾住宿主題介紹
 
 - [峇里島住宿推薦：水明漾10+ 濱海精緻主題住宿指南](/blog/seminyak-beach-resorts-guide/)
 - [水明漾](/blog/seminyak-private-villas-guide/)[VILLA泳池別墅私密天堂:水明漾22間令人驚艷的峇里島villa](/blog/seminyak-private-villas-guide/)
