@@ -20,6 +20,7 @@ import { getAvailableLangs } from '../utils/lang-availability';
 import { AUTHOR } from '../data/author';
 import { getAuthorPersona } from '../data/authors';
 import { cfImg, cfSrcset } from '../lib/cfImage';
+import heroDims from '../data/hero-dimensions.json';
 import { catUrlSlug } from '../lib/categoryConfig';
 import bridgeEnabledSlugs from '../data/bridge-enabled.json';
 import { readFileSync } from 'fs';
@@ -76,6 +77,8 @@ let bodyHtml = await Astro.slots.render('default');
 let showHero = !!heroImage;
 // hero 圖縮圖：preload 與 <img> 要用同一組 srcset/sizes，否則會重複下載
 const HERO_SIZES = '(max-width: 820px) 100vw, 800px';
+// 寬高來自 scripts/fetch-hero-dimensions.mjs；讓瀏覽器先保留圖的位置，避免圖載入後把標題往下推（CLS）
+const heroWH = (heroImage && (heroDims as Record<string, [number, number]>)[heroImage]) || undefined;
 if (heroImage && heroImage === extractFirstImage(body)) {
   const normalizeUrl = (u: string) => {
     const s = u.replace(/&(amp|#38|#x26);/gi, '&');
@@ -633,7 +636,7 @@ const spaFaqSchema = isSpaGuide ? {
         <div class="prose">
           {showHero && (
             <div class="hero-image">
-              <img src={cfImg(heroImage, 800)} srcset={cfSrcset(heroImage)} sizes={HERO_SIZES} alt={title} loading="eager" fetchpriority="high" />
+              <img src={cfImg(heroImage, 800)} srcset={cfSrcset(heroImage)} sizes={HERO_SIZES} width={heroWH?.[0]} height={heroWH?.[1]} alt={title} loading="eager" fetchpriority="high" />
             </div>
           )}
 
