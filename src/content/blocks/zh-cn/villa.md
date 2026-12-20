@@ -3,10 +3,9 @@ title: villa
 type: random-list
 randomCount: 8
 lang: zh-cn
-_srcHash: 56149ceef1f29a6e0660480bf54912dd
+_srcHash: 2e653186f59f712ad429fc20d2a807a5
 ---
-
-#### 其他地区/villa的住宿推荐
+### 其他地区/villa的住宿推荐
 
 - [【竹屋villa】探索乌布10+大自然环抱的树屋/竹屋别墅](/zh-cn/blog/ubud-treehouse-bamboo-villa-stays/)
 - [【乌布villa住宿推荐】20+泳池别墅私密天堂](/zh-cn/blog/ubud-villa-pool-guide/)

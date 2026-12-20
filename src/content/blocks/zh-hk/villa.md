@@ -3,13 +3,13 @@ title: villa
 type: random-list
 randomCount: 8
 lang: zh-hk
-_srcHash: 56149ceef1f29a6e0660480bf54912dd
+_srcHash: 2e653186f59f712ad429fc20d2a807a5
 ---
-#### 其他地區/villa嘅住宿推薦
+### 其他地區/villa嘅住宿推薦
 
 - [【竹屋villa】探索烏布10+大自然環抱嘅樹屋/竹屋別墅](/zh-hk/blog/ubud-treehouse-bamboo-villa-stays/)
 - [【烏布villa住宿推薦】20+泳池別墅私密天堂](/zh-hk/blog/ubud-villa-pool-guide/)
-- [【水明漾villa住宿推薦】20+令人驚艷嘅峇里島祕密花園villa](/zh-hk/blog/seminyak-private-villas-guide/)
+- [【水明漾villa住宿推薦】20+令人驚艷嘅峇里島秘密花園villa](/zh-hk/blog/seminyak-private-villas-guide/)
 - [【水明漾平價villa】唔超過100美元嘅平價峇里島villa推薦](/zh-hk/blog/seminyak-budget-villas-guide/)
 - [峇里島飛機別墅（Private Jet Villa）全攻略](/zh-hk/blog/bali-private-jet-villa-guide/)
 - [【Family Villa】三房/四房/五房六房以上嘅家庭別墅包棟推薦](/zh-hk/blog/bali-group-villa-stay/)

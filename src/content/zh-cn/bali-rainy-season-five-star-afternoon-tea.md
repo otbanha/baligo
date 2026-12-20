@@ -5,6 +5,8 @@ description: >-
   2027 年巴厘岛雨季比往年晚到，南部预计 12
   月中才正式开始，但雨季一来雨势可能更集中。整理努沙杜瓦、乌鲁瓦图、水明漾、金巴兰、乌布的五星酒店下午茶与雨天备选方案。
 pubDate: 2026-11-24T00:00:00.000Z
+updatedDate: 2026-12-20T00:00:00.000Z
+contentUpdatedAt: '2026-12-20T23:44:49+08:00'
 pubHour: 20
 category:
   - 美食景點活動
@@ -26,12 +28,12 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: 54cdfe856f2753c24622101d8a9adc86
+_srcHash: 40510aac019951a524a94937d0d2dcb0
 ---
 
 # 巴厘岛雨季不怕下雨！五星酒店下午茶推荐，午后阵雨就来场优雅的室内时光
 
-我们在另一篇文章整理过：[巴厘岛雨季延后！南部12月中才来，11月初强降雨别误会!](https://gobaligo.id/zh-cn/blog/bali-rainy-season-2026-delayed/) 南部（登巴萨、库塔、坎古、乌鲁瓦图）预计 12 月 11 日到 20 日之间才正式进入雨季，如果你现在在巴厘岛遇到几场又急又猛的大雨，更像是季节转换期的局部对流，不代表雨季已经来了。
+我们在另一篇文章整理过：[巴厘岛雨季延后！南部12月中才来，11月初强降雨别误会!](https://gobaligo.id/zh-cn/blog/bali-rainy-season-2026-delayed/) 南部（登巴萨、库塔、坎古、乌鲁瓦图）预计 12 月 11 日到 20 日之间才正式进入雨季，如果你现在在巴厘岛遇到几场又急又猛的大雨，更像是季节转换期的局部对流，不代表雨季已经到了。
 
 延后的主因是很强的厄尔尼诺现象，整个印尼的雨季都比常年晚了大约 20 到 30 天。
 
@@ -53,7 +55,7 @@ _srcHash: 54cdfe856f2753c24622101d8a9adc86
 
 努沙杜瓦的 The Apurva Kempinski Bali（凯宾斯基酒店）是依山而建的度假村，下午茶在 Selasar Deli 享用。
 
-大厅和用餐空间是挑高的木结构，搭配巴厘岛雕刻，中央水池还养着锦鲤，光是走进去就很有氛围。周末的下午茶是 3 小时内无限享用甜咸点心，咖啡、茶和果汁也一起包含。我们的作者推荐松露芝士三明治、印尼沙嗲串、椰子慕斯和芒果百香果塔。换到露台座位的话，还能看见层叠的泳池、热带花园和印度洋海景。
+大厅和用餐空间是挑高的木结构，搭配巴厘岛雕刻，中央水池还养着锦鲤，光是走进去就很有氛围。周末的下午茶是 3 小时内无限享用甜咸点心，咖啡、茶和果汁也一起包含。我们的作者推荐松露芝士三明治、印尼沙爹串、椰子慕斯和芒果百香果塔。换到露台座位的话，还能看见层叠的泳池、热带花园和印度洋海景。
 
 > 完整心得在这篇：[凯宾斯基下午茶游记：Selasar Deli的梦幻午后时光](https://gobaligo.id/zh-cn/blog/kempinski-selasar-deli-afternoon-tea/)
 
@@ -63,22 +65,22 @@ _srcHash: 54cdfe856f2753c24622101d8a9adc86
 
 > [努沙杜瓦岛丽思卡尔顿酒店用餐/下午茶](https://mn-tz.com/re?campaign_id=137&marker=654252&p=4110&trs=519937&u=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F94002-the-ritz-carlton-dining-experience-nusa-dua-bali%2F%3FclickId%3D8d0ca29aa8%26spm%3DSearchResult.SearchResult_LIST&product_type=linkswitcher&journey_id=A_63blCPOtE5IanTILEXK&trace_id=Zz82e523b98b2c444ebc82e3a-654252&promo_kind=tp_long_with_tooltip_widget&page_url=https%3A%2F%2Fgobaligo.id%2Fblog%2F2026-bali-indoor-activities%2F&install_type=partner&is_tooltip=true&tooltip_subtype=activity&promo_subkind=tooltip_desktop_general)
 
-## 乌鲁瓦图｜Alila Villas Uluwatu，周日限定的 Brisa Brunch
+## 乌鲁瓦图｜Alila Villas Uluwatu，无敌海景的下午茶
 
-坐落在乌鲁瓦图悬崖上的 Alila Villas Uluwatu，面向印度洋，在酒店的 CIRE 餐厅推出每周日 12:00 到 16:00 的 Brisa Brunch，不用住酒店也能通过 Klook 预订。
+坐落在乌鲁瓦图悬崖上的 Alila Villas Uluwatu，面向印度洋，在酒店的餐厅推出周六～周三 12:00 到 16:00 的下午茶，不用住酒店也能通过 Klook 预订。
 
 菜色很有特色：海鲜区有生鲜金枪鱼、金巴兰虾，还有搭配烟熏红椒酱的章鱼；主厨还会端出菜单外的迷你巴东牛肉汉堡，汉堡胚用竹炭制作。甜点则是淋上热百香果酱的巧克力球，和融入东南亚香草的斑斓叶提拉米苏。用餐时有萨克斯风现场演奏，服务人员会准备冰毛巾和姜茶。
 
 预留 2 小时以上，慢慢吃才过瘾。详细内容看这篇：
 
-> [【周日限定】Alila Villas Uluwatu Brisa Brunch](https://gobaligo.id/zh-cn/blog/alila-uluwatu-brisa-brunch/)
+> [【食记】Alila Villas Uluwatu Brisa Brunch](https://gobaligo.id/zh-cn/blog/alila-uluwatu-brisa-brunch/)
 
 ## 水明漾｜Alila Seminyak 与 Moonlite，离住宿近的悠闲选择
 
 水明漾餐厅多、交通方便，要在午后临时决定去哪也不用跑太远。
 
-- **阿丽拉酒店 Seasalt**：Klook 上有用餐/下午茶体验可以预订。
-- **Moonlite Kitchen & Bar**：同样在水明漾，有用餐/下午茶选择。
+- **阿丽拉酒店 Seasalt**：Klook 上有用餐／下午茶体验可以预订。
+- **Moonlite Kitchen & Bar**：同样在水明漾，有用餐／下午茶选择。
 
 > [水明漾阿丽拉酒店Seasalt用餐/下午茶体验](https://mn-tz.com/re?campaign_id=137&marker=654252&p=4110&trs=519937&u=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F94283-seasalt-alila-seminyak-dining-experience-bali%2F%3FclickId%3Db64e6a75ec%26spm%3DSearchResult.SearchResult_LIST&product_type=linkswitcher&journey_id=Lyn12OGHuuBdkSAKJGOZf&trace_id=Zz82e523b98b2c444ebc82e3a-654252&promo_kind=tp_long_with_tooltip_widget&page_url=https%3A%2F%2Fgobaligo.id%2Fblog%2F2026-bali-indoor-activities%2F&install_type=partner&is_tooltip=true&tooltip_subtype=activity&promo_subkind=tooltip_desktop_general)
 
@@ -100,7 +102,7 @@ _srcHash: 54cdfe856f2753c24622101d8a9adc86
 
 乌布的雨又是另一种风景。梯田和丛林被雨洗得特别绿，这时候窝在酒店里喝下午茶，是很多旅人心中的雨季奢侈。
 
-乌布的塔娜伽嘉酒店（Tanah Gajah）有下午茶、烹饪课程和美食体验可以选。想要边吃边玩的人，烹饪课程是个不错的下午安排。
+乌布的塔娜伽嘉酒店（Tanah Gajah）有下午茶、烹饪课程和美食体验可选。想要边吃边玩的人，烹饪课程是个不错的下午安排。
 
 > [乌布塔娜伽嘉酒店下午茶 & 烹饪课程 & 美食体验](https://mn-tz.com/re?campaign_id=137&marker=654252&p=4110&trs=519937&u=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F16268-afternoon-tea-tanah-gajah-ubud%2F%3FclickId%3D8d9603c503%26spm%3DSearchResult.SearchResult_LIST&product_type=linkswitcher&journey_id=aVyVHxpfVwK7-aWn7kQcb&trace_id=Zz82e523b98b2c444ebc82e3a-654252&promo_kind=tp_long_with_tooltip_widget&page_url=https%3A%2F%2Fgobaligo.id%2Fblog%2F2026-bali-indoor-activities%2F&install_type=partner&is_tooltip=true&tooltip_subtype=activity&promo_subkind=tooltip_desktop_general)
 

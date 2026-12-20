@@ -5,6 +5,8 @@ description: >-
   乌布水皇宫（Pura Taman Saraswati）2026 最新攻略：门票、拍照方案、开放时间、舞蹈表演，还能在园区一角的 The Cafe Lotus
   边用餐边赏莲花池美景。
 pubDate: 2026-12-25T00:00:00.000Z
+updatedDate: 2026-12-20T00:00:00.000Z
+contentUpdatedAt: '2026-12-20T10:28:52+08:00'
 pubHour: 20
 category:
   - 美食景點活動
@@ -31,7 +33,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: 33241bc6c5c98803c52de48f78a164ab
+_srcHash: a3192d526719abc0e7822a70af281d1a
 ---
 
 - 乌布水皇宫的正式名称是 Pura Taman Kemuda Saraswati，走路到乌布皇宫只要几分钟，很适合安排在同一趟。
@@ -43,15 +45,13 @@ _srcHash: 33241bc6c5c98803c52de48f78a164ab
 
 ## 乌布水皇宫是什么地方？
 
-https://youtu.be/hYkf6sjCtqg?si=rjPkLbr2krqyZPCQ
-
 乌布水皇宫离乌布皇宫只有三分钟左右的步行路程，藏在星巴克后面的角落，常被路过的游客忽略。
 
 它的特色是莲花池。池水沿着步道一路延伸，尽头就是寺庙入口。建筑处处是巴厘岛风格的石雕与细节，比起乌布皇宫，这里更安静，也更适合慢慢拍照。
 
 ## 乌布水皇宫的由来
 
-这座寺庙供奉的是知识与艺术女神 Saraswati，所以和艺术之都乌布特别相衬。乌布水皇宫的正式名称是 Pura Taman Kemuda Saraswati，由 I Gusti Nyoman Lempad 设计，受乌布王子 Cokorda Gede Agung Sukawati 委托兴建，1951 年动工，1952 年完工。寺庙供奉的 Dewi Saraswati 是印度教的知识女神，传说中是梵天的妻子，守护并赐予知识、意识与文学，形象多半是四只手、坐在莲花上，有时伴着天鹅，天鹅象征分辨善恶，莲花象征神圣。这也难怪莲花池会成为水皇宫最有代表性的画面。
+这座寺庙供奉的是知识与艺术女神 Saraswati，所以和艺术之都乌布特别相衬。乌布水皇宫的正式名称是 Pura Taman Kemuda Saraswati，由 I Gusti Nyoman Lempad 设计，受乌布王子 Cokorda Gede Agung Sukawati 委托兴建，1951 年动工，1952 年完工。寺庙供奉的 Dewi Saraswati 是印度教的知识女神，传说是梵天的妻子，守护并赐予知识、意识与文学，形象多半是四只手、坐在莲花上，有时伴着天鹅，天鹅象征分辨善恶，莲花象征神圣。这也难怪莲花池会成为水皇宫最有代表性的画面。
 
 ## 位置与交通
 
@@ -67,19 +67,19 @@ https://youtu.be/hYkf6sjCtqg?si=rjPkLbr2krqyZPCQ
 - 周五：08:00–21:30
 - 宁静日（Nyepi）与园内举行私人仪式时不开放
 
-网上也有来源写到18:30、19:00关门，各家说法不一，行前以现场公告为准。
+网上也有来源写到 18:30、19:00 关门，各家说法不一，行前以现场公告为准。
 
 ## 2027 门票与拍照方案
 
 **入场门票（国际旅客）**
 
-- 成人：约IDR 60,000
-- 儿童：约IDR 45,000
-- 近期有游客回报实付IDR 65,000左右，现场可能略有出入。
+- 成人：约 IDR 60,000
+- 儿童：约 IDR 45,000
+- 近期有游客回报实付 IDR 65,000 左右，现场可能略有出入。
 
 门票已包含园内提供的沙龙与紫色罩衫，不用另外租借。
 
-**入场+拍照方案**
+**入场＋拍照方案**
 
 - 入场+拍照1次：每人IDR 100,000
 - 拍照套餐（3张照片）：IDR 100,000
@@ -127,7 +127,7 @@ The Cafe Lotus 可以俯瞰 Pura Taman Kemuda Saraswati 寺庙和荷花池，是
 
 Klook 上目前有四种用餐体验：
 
-- **早晨咖啡**：时段为早上 7 点到上午 11 点，提供热卡布奇诺、咖啡拿铁、玛奇朵和长黑咖啡。 
+- **早晨咖啡**：时段为早上 7 点到上午 11 点，提供热卡布奇诺、咖啡拿铁、玛奇朵和长黑咖啡。
 - **下午茶**
 - **漂浮早餐**：早餐为「精选菜单」。
 - **皇家 Rijsttafel 和巴厘岛表演**
@@ -135,6 +135,8 @@ Klook 上目前有四种用餐体验：
 四个方案都是 24 小时前可免费取消、所选日期当天有效、立即确认。
 
 > [The Cafe Lotus 用餐优惠](https://affiliate.klook.com/redirect?aid=116349&aff_adid=1652918&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F113807-dining-experience-at-the-cafe-lotus-ubud%2F)
+
+https://youtu.be/hYkf6sjCtqg?si=rjPkLbr2krqyZPCQ
 
 {{block:ubud}}
 
