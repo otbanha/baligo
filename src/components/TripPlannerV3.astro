@@ -245,6 +245,7 @@ const FAQ: [string, string][] = [
     <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a.replace(/<[^>]+>/g, '') } })) })} />
   </div>
   <div class="tp3-toast" id="tp3-toast" role="status" aria-live="polite"></div>
+  <div class="tp3-print" id="tp3-print" aria-hidden="true"></div>
   <dialog class="tp3-ask" id="tp3-ask" aria-labelledby="tp3-ask-msg"><form method="dialog"><p id="tp3-ask-msg"></p><div><button type="submit" value="no" class="tp3-btn tp3-btn-ghost">取消</button><button type="submit" value="ok" class="tp3-btn tp3-btn-primary">確定</button></div></form></dialog>
   <div class="tp3-pop" id="tp3-pop" role="dialog" aria-modal="false" aria-labelledby="tp3-pop-title" hidden>
     <img id="tp3-pop-img" alt="" width="240" height="130" decoding="async" />
@@ -668,10 +669,50 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   .tp3-plan-b{margin:8px 12px 0;border-radius:12px}
   .tp3-plan-b .tp3-plan-note{padding-top:10px}
 }
+/* ── 列印／存成 PDF：只印 #tp3-print 的精簡行程表 ── */
+.tp3-print{display:none}
+@page{size:A4;margin:12mm 11mm}
 @media print{
-  .tp3-plans .tp3-plan-a,.tp3-plans .tp3-plan-b{display:block!important}
-  .tp3-bar,.tp3-hero .tp3-steps,.tp3-toolbar,.tp3-side,.tp3-day-foot,.tp3-stop-ctrl,.tp3-edit-btn,.tp3-rain,.tp3-plan-tabs,.tp3-faq,header,footer,nav{display:none!important}
-  .tp3-card{break-inside:avoid}
+  html,body{background:#fff!important}
+  body>*:not(#tp3){display:none!important}
+  #tp3{display:block!important;margin:0!important;padding:0!important}
+  #tp3>*:not(#tp3-print){display:none!important}
+  #tp3>#tp3-print{display:block!important}
+  .tp3-print{font-size:9pt;line-height:1.45;color:#1D2B2A;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .pp-head{border-bottom:2pt solid #24674B;padding-bottom:6pt;margin-bottom:8pt}
+  .pp-brand{margin:0;font-size:8pt;font-weight:700;color:#24674B;letter-spacing:.04em}
+  .pp-head h1{margin:2pt 0 4pt;font-size:20pt;line-height:1.2}
+  .pp-meta{margin:0 0 2pt;font-size:9pt}
+  .pp-sep{margin-left:12pt}
+  .pp-legend{margin:5pt 0 0;font-size:8pt;color:#55615F}
+  .pp-overview{width:100%;border-collapse:collapse;margin:0 0 10pt;font-size:8.5pt}
+  .pp-overview th,.pp-overview td{text-align:left;padding:3pt 6pt;border-bottom:.5pt solid #C9D2CE;vertical-align:top}
+  .pp-overview th{background:#EEF3EF;font-weight:700}
+  .pp-overview td:first-child{font-weight:700;color:#24674B;white-space:nowrap}
+  .pp-overview td:nth-child(2),.pp-overview td:nth-child(4){white-space:nowrap}
+  .pp-day{break-inside:avoid;page-break-inside:avoid;margin:0 0 9pt;border:.75pt solid #C9D2CE;border-radius:5pt;overflow:hidden}
+  .pp-day-h{display:flex;align-items:baseline;gap:7pt;padding:5pt 8pt;background:#EEF3EF;border-bottom:.75pt solid #C9D2CE}
+  .pp-day-h>b{font-size:11pt;color:#fff;background:#24674B;border-radius:3pt;padding:0 5pt}
+  .pp-date{font-weight:700}
+  .pp-title{font-weight:700;font-size:10.5pt;flex:1}
+  .pp-day-h small{font-size:8pt;color:#55615F;white-space:nowrap}
+  .pp-alert{margin:4pt 8pt 0;font-size:8pt;color:#A3321B}
+  .pp-cols{display:grid;grid-template-columns:1fr 1fr}
+  .pp-col{padding:5pt 8pt 6pt}
+  .pp-col h3{margin:0 0 3pt;font-size:8.5pt;color:#24674B}
+  .pp-b{background:#EAF4F8;border-left:.75pt solid #9CC7DA}
+  .pp-b h3{color:#0F4C63}
+  .pp-col ol{list-style:none;margin:0;padding:0}
+  .pp-item{display:grid;grid-template-columns:54pt 1fr;gap:4pt;padding:2pt 0;border-top:.5pt solid #DDE4E1}
+  .pp-col ol>.pp-item:first-child{border-top:0}
+  .pp-item time{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .pp-item b{font-weight:700}
+  .pp-item small{display:block;font-size:7.5pt;color:#55615F}
+  .pp-meal b{color:#8A5A00}
+  .pp-flight b,.pp-boat b,.pp-hotel b{color:#3E4C59}
+  .pp-drive{padding:0 0 1pt 58pt;font-size:7.5pt;color:#1B6D8C}
+  .pp-none{margin:0;font-size:8pt;color:#2F5E70}
+  .pp-foot{margin-top:8pt;padding-top:4pt;border-top:.5pt solid #C9D2CE;font-size:7.5pt;color:#55615F}
 }
 </style>
 
@@ -1453,6 +1494,62 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     </article>`;
     return { html, drive: r.totalDriveMinutes };
   }
+  // ── 存成 PDF：另外產生一份精簡的列印版，每天左右兩欄（正常行程／Plan B） ──
+  function printRows(d: PlannedDay, all: PlannedDay[]): string {
+    const r = retimeDay(d, all, state.input);
+    return r.items.map((it) => {
+      if (it.kind === 'drive') {
+        const m = it.end - it.start;
+        if (it.title === '同區移動' && m <= 15) return '';
+        return `<li class="pp-drive">↓ ${esc(it.title)}・${formatMinutes(m)}${it.peak ? '（尖峰）' : ''}</li>`;
+      }
+      const spot = it.spotId ? spotById[it.spotId] : undefined;
+      const meta = it.kind === 'spot' && it.zone ? `${ZONES[it.zone].label}・停留 ${formatMinutes(it.end - it.start)}` : it.kind === 'meal' && it.zone ? ZONES[it.zone]?.label ?? '' : '';
+      const sn = spot?.notes ? spot.notes.split(/[。！!]/)[0] : '';
+      const note = it.note ?? (sn.length > 46 ? sn.slice(0, 45) + '…' : sn);
+      return `<li class="pp-item pp-${it.kind}"><time>${formatClock(it.start)}${it.end > it.start ? `–${formatClock(it.end)}` : ''}</time><span><b>${esc(it.title)}</b>${meta ? `<small>${esc(meta)}</small>` : ''}${note && note !== meta ? `<small>${esc(note)}</small>` : ''}</span></li>`;
+    }).join('');
+  }
+  function buildPrint() {
+    const all = state.days;
+    const host = $('#tp3-print');
+    if (!all) { host.innerHTML = ''; return; }
+    syncPlanB(all);
+    const i = state.input;
+    let total = 0;
+    const days = all.map((d, di) => {
+      const r = retimeDay(d, all, state.input);
+      total += r.totalDriveMinutes;
+      const B = state.planB[di];
+      const island = d.items.some((x) => x.kind === 'boat');
+      const tour = d.items.some((x) => x.kind === 'spot' && isDayTour(x.spotId ? spotById[x.spotId] : undefined));
+      const bNote = island || tour ? '一日遊、離島日照原定行程；遇到大雨請先和業者確認是否照常出發。' : '這天沒有戶外景點，不用換。';
+      const alerts = r.alerts.filter((a) => a.level !== 'info');
+      return `<section class="pp-day">
+        <div class="pp-day-h"><b>D${d.dayNumber}</b><span class="pp-date">${esc(d.dateLabel ?? '')}</span><span class="pp-title">${esc(currentDayTitle(d))}</span><small>坐車 ${formatMinutes(r.totalDriveMinutes)}${d.hotelRegion ? `・今晚住${esc(label(d.hotelRegion))}` : ''}</small></div>
+        ${alerts.map((a) => `<p class="pp-alert">${esc(a.message)}</p>`).join('')}
+        <div class="pp-cols">
+          <div class="pp-col"><h3>☀️ 正常行程</h3><ol>${printRows(d, all)}</ol></div>
+          <div class="pp-col pp-b"><h3>☔ Plan B：躲太陽/雨天</h3>${B ? `<ol>${printRows(B, all)}</ol>` : `<p class="pp-none">${bNote}</p>`}</div>
+        </div>
+      </section>`;
+    }).join('');
+    const today = new Date();
+    host.innerHTML = `<header class="pp-head">
+        <p class="pp-brand">Go Bali Go・峇里島行程表</p>
+        <h1>峇里島 ${i.days} 天 ${i.days - 1} 夜</h1>
+        <p class="pp-meta">${esc(recapTrip())}</p>
+        <p class="pp-meta"><b>住宿</b>：${esc(recapStays())}<b class="pp-sep">坐車合計</b>${formatMinutes(total)}</p>
+        <p class="pp-legend">每天左欄是正常行程，右欄 Plan B 是太熱或下雨時可以直接換的室內行程。車程以各區地標估算（例如烏布皇宮），尖峰時段已加計，實際依飯店位置與路況。</p>
+      </header>
+      <table class="pp-overview"><thead><tr><th>天</th><th>日期</th><th>行程</th><th>今晚住</th></tr></thead><tbody>
+        ${all.map((d) => `<tr><td>D${d.dayNumber}</td><td>${esc(d.dateLabel ?? '')}</td><td>${esc(currentDayTitle(d))}</td><td>${d.hotelRegion ? esc(label(d.hotelRegion)) : '—'}</td></tr>`).join('')}
+      </tbody></table>
+      ${days}
+      <footer class="pp-foot">由 gobaligo.id 峇里島行程規劃工具產生（${today.getFullYear()}/${today.getMonth() + 1}/${today.getDate()}）・gobaligo.id/trip-planner-v3/</footer>`;
+  }
+  window.addEventListener('beforeprint', buildPrint);
+
   function renderStep3() {
     if (!state.days) { state.days = buildItinerary(state.input, state.stays); resetPlanB(); markBuilt(); }
     const all = state.days;
@@ -1602,7 +1699,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         toast('已取消修改，回到原本的行程');
         break;
       case 'reset-days': ask('重排會清掉你對每天行程的修改，確定嗎？', () => { state.days = null; state.nearOpen = -1; renderStep3(); }); break;
-      case 'print': window.print(); break;
+      case 'print': buildPrint(); window.print(); break;
       case 'restart': {
         ask('重頭來過會清掉目前的旅行資料、住宿區域和行程，確定嗎？', () => {
         try { localStorage.removeItem(STORE_KEY); } catch { /* ignore */ }
