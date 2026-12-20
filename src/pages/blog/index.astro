@@ -1,4 +1,5 @@
 ---
+import { cfImg } from '../../lib/cfImage';
 import BaseHead from '../../components/BaseHead.astro';
 import Header from '../../components/Header.astro';
 import TopStrip from '../../components/TopStrip.astro';
@@ -408,7 +409,7 @@ const socialLinks = [
               {accomCards.map((a, i) => (
                 <a href="#" id={`accom-link${i ? `-${i + 1}` : ''}`} class="accom-card">
                   <div class="accom-image">
-                    <img id={`accom-img${i ? `-${i + 1}` : ''}`} src={a.heroImage} alt="" loading="lazy" />
+                    <img id={`accom-img${i ? `-${i + 1}` : ''}`} src={cfImg(a.heroImage, 640)} alt="" loading="lazy" />
                   </div>
                   <div class="accom-body">
                     <p id={`accom-title${i ? `-${i + 1}` : ''}`}>{a.title}</p>
@@ -691,6 +692,8 @@ const socialLinks = [
 </body>
 
 <script is:inline define:vars={{ featuredData, allPostsData, youtubeVideos, accommodations, accommodationPins, top5Posts, blogBase, qaData }}>
+  // 卡片縮圖走 CF Image Transformations，規則同 src/lib/cfImage.ts
+  const cfImg = (s, w) => s && s.startsWith('https://images.gobaligo.id/') && !s.includes('/cdn-cgi/') ? 'https://images.gobaligo.id/cdn-cgi/image/width=' + w + ',quality=75,format=auto,fit=scale-down/' + s.slice(27) : s;
   window.addEventListener('DOMContentLoaded', () => {
 
     // Sidebar 收合（手機版）
@@ -755,7 +758,7 @@ const socialLinks = [
         const img = document.getElementById('accom-img' + suffix);
         const title = document.getElementById('accom-title' + suffix);
         if (link) link.href = `${blogBase}/${item.slug}/`;
-        if (img) { img.src = item.heroImage; img.alt = item.title; }
+        if (img) { img.src = cfImg(item.heroImage, 640); img.alt = item.title; }
         if (title) title.textContent = item.title;
       };
       ['', '-2', '-3', '-4'].forEach((suffix, i) => fillAccom(suffix, picks[i]));
@@ -846,7 +849,7 @@ const socialLinks = [
           if (img) {
             img.removeAttribute('loading'); // Safari: remove lazy attr before setting src
             img.alt = shuffled[i].title;
-            img.src = shuffled[i].heroImage;
+            img.src = cfImg(shuffled[i].heroImage, 640);
           }
           card.style.display = 'flex';
         } else {
@@ -874,7 +877,7 @@ const socialLinks = [
         const catList = post.category || [];
         const badgeCat = catList[0] || '';
         const imgHtml = post.heroImage
-          ? `<img src="${escapeHtml(post.heroImage)}" alt="${escapeHtml(post.title)}" loading="lazy" />`
+          ? `<img src="${escapeHtml(cfImg(post.heroImage, 640))}" alt="${escapeHtml(post.title)}" loading="lazy" />`
           : `<div class="card-image-placeholder"><img src="/apple-touch-icon.png" alt="Go Bali Go" /></div>`;
         const badgeHtml = badgeCat ? `<span class="category-badge">${escapeHtml(badgeCat)}</span>` : '';
         return `<a href="${blogBase}/${escapeHtml(post.slug)}/" class="card fade-in">

@@ -1,4 +1,5 @@
 ---
+import { cfImg, cfSrcset } from '../lib/cfImage';
 // 首頁「最新文章」輪播燈箱（取代原本的「峇里島旅遊一站通」區塊）
 // 選文邏輯在 src/lib/carouselPosts.ts；這裡只負責呈現與輪播。
 export interface CarouselPost {
@@ -45,7 +46,9 @@ const {
             aria-label={`${i + 1} / ${posts.length}`}
           >
             <img
-              src={p.heroImage}
+              src={cfImg(p.heroImage, 800)}
+              srcset={cfSrcset(p.heroImage)}
+              sizes="(max-width: 1200px) 100vw, 1200px"
               alt=""
               loading={i === 0 ? 'eager' : 'lazy'}
               fetchpriority={i === 0 ? 'high' : 'auto'}

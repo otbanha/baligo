@@ -1,6 +1,7 @@
 ---
 // en / id 部落格首頁共用版型（/en/blog/、/id/blog/）。兩語言只有文案不同，文案在 src/lib/blogIndexCopy.ts。
 // 原本兩份頁面各自複製一份，連分頁 bug（filteredCards）都一起複製；改成共用避免再分岔。
+import { cfImg } from '../lib/cfImage';
 import BaseHead from './BaseHead.astro';
 import Header from './Header.astro';
 import TopStrip from './TopStrip.astro';
@@ -289,7 +290,7 @@ const socialLinks = [
               {accomCards.map((a, i) => (
                 <a href="#" id={`accom-link${i ? `-${i + 1}` : ''}`} class="accom-card">
                   <div class="accom-image">
-                    <img id={`accom-img${i ? `-${i + 1}` : ''}`} src={a.heroImage} alt={a.title} loading="lazy" />
+                    <img id={`accom-img${i ? `-${i + 1}` : ''}`} src={cfImg(a.heroImage, 640)} alt={a.title} loading="lazy" />
                   </div>
                   <div class="accom-body">
                     <p id={`accom-title${i ? `-${i + 1}` : ''}`}>{a.title}</p>
@@ -413,7 +414,7 @@ const socialLinks = [
             <a href={`${blogBase}/${post.slug}/`} class="card">
               <div class="card-image">
                 {post.heroImage
-                  ? <img src={post.heroImage} alt={post.title} loading="lazy" />
+                  ? <img src={cfImg(post.heroImage, 640)} alt={post.title} loading="lazy" />
                   : <div class="card-image-placeholder"><img src="/apple-touch-icon.png" alt="Go Bali Go" /></div>}
                 {badgeCat && <span class="category-badge">{CAT_LABEL[badgeCat] ?? badgeCat}</span>}
               </div>
@@ -459,6 +460,8 @@ const socialLinks = [
 </body>
 
 <script is:inline define:vars={{ featuredData, postsUrl, initialTotal, youtubeVideos, accommodations, accommodationPins, top5Posts, blogBase, CAT_LABEL, qaData, POSTS_PER_PAGE, pagerText }}>
+  // 卡片縮圖走 CF Image Transformations，規則同 src/lib/cfImage.ts
+  const cfImg = (s, w) => s && s.startsWith('https://images.gobaligo.id/') && !s.includes('/cdn-cgi/') ? 'https://images.gobaligo.id/cdn-cgi/image/width=' + w + ',quality=75,format=auto,fit=scale-down/' + s.slice(27) : s;
   window.addEventListener('DOMContentLoaded', () => {
     // 完整文章清單另存 posts.json（原本內嵌在 HTML 裡約 580KB），載入後非同步取得。
     // 第一頁已在靜態 HTML，分頁總數用 initialTotal 先顯示；篩選／換頁等 JSON 到了再執行。
@@ -536,7 +539,7 @@ const socialLinks = [
         const img = document.getElementById('accom-img' + suffix);
         const title = document.getElementById('accom-title' + suffix);
         if (link) link.href = `${blogBase}/${item.slug}/`;
-        if (img) { img.src = item.heroImage; img.alt = item.title; }
+        if (img) { img.src = cfImg(item.heroImage, 640); img.alt = item.title; }
         if (title) title.textContent = item.title;
       };
       ['', '-2', '-3', '-4'].forEach((suffix, i) => fillAccom(suffix, picks[i]));
@@ -593,7 +596,7 @@ const socialLinks = [
           card.href = `${blogBase}/${shuffled[i].id}/`;
           card.querySelector('h3').textContent = shuffled[i].title;
           const img = card.querySelector('img');
-          if (img) { img.src = shuffled[i].heroImage; img.alt = shuffled[i].title; }
+          if (img) { img.src = cfImg(shuffled[i].heroImage, 640); img.alt = shuffled[i].title; }
           card.style.display = 'flex';
         } else { card.style.display = 'none'; }
       });
@@ -619,7 +622,7 @@ const socialLinks = [
         const badgeCat = catList[0] || '';
         const badgeLabel = CAT_LABEL[badgeCat] ?? badgeCat;
         const imgHtml = post.heroImage
-          ? `<img src="${escapeHtml(post.heroImage)}" alt="${escapeHtml(post.title)}" loading="lazy" />`
+          ? `<img src="${escapeHtml(cfImg(post.heroImage, 640))}" alt="${escapeHtml(post.title)}" loading="lazy" />`
           : `<div class="card-image-placeholder"><img src="/apple-touch-icon.png" alt="Go Bali Go" /></div>`;
         const badgeHtml = badgeCat ? `<span class="category-badge">${escapeHtml(badgeLabel)}</span>` : '';
         return `<a href="${blogBase}/${escapeHtml(post.slug)}/" class="card fade-in">

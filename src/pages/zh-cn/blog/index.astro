@@ -1,4 +1,5 @@
 ---
+import { cfImg } from '../../../lib/cfImage';
 export const prerender = true;
 import BaseHead from '../../../components/BaseHead.astro';
 import Header from '../../../components/Header.astro';
@@ -245,7 +246,7 @@ const socialLinks = [
               {accomCards.map((a, i) => (
                 <a href="#" id={`accom-link${i ? `-${i + 1}` : ''}`} class="accom-card">
                   <div class="accom-image">
-                    <img id={`accom-img${i ? `-${i + 1}` : ''}`} src={a.heroImage} alt="" loading="lazy" />
+                    <img id={`accom-img${i ? `-${i + 1}` : ''}`} src={cfImg(a.heroImage, 640)} alt="" loading="lazy" />
                   </div>
                   <div class="accom-body">
                     <p id={`accom-title${i ? `-${i + 1}` : ''}`}>{a.title}</p>
@@ -506,6 +507,8 @@ const socialLinks = [
 </body>
 
 <script is:inline define:vars={{ featuredData, allPostsData, youtubeVideos, accommodations, accommodationPins, top5Posts, blogBase, qaData, CAT_ZH_CN }}>
+  // 卡片縮圖走 CF Image Transformations，規則同 src/lib/cfImage.ts
+  const cfImg = (s, w) => s && s.startsWith('https://images.gobaligo.id/') && !s.includes('/cdn-cgi/') ? 'https://images.gobaligo.id/cdn-cgi/image/width=' + w + ',quality=75,format=auto,fit=scale-down/' + s.slice(27) : s;
   window.addEventListener('DOMContentLoaded', () => {
     const sidebarToggle = document.getElementById('sidebar-toggle');
     const sidebarInner = document.getElementById('sidebar-inner');
@@ -567,7 +570,7 @@ const socialLinks = [
         const img = document.getElementById('accom-img' + suffix);
         const title = document.getElementById('accom-title' + suffix);
         if (link) link.href = `${blogBase}/${item.slug}/`;
-        if (img) { img.src = item.heroImage; img.alt = item.title; }
+        if (img) { img.src = cfImg(item.heroImage, 640); img.alt = item.title; }
         if (title) title.textContent = item.title;
       };
       ['', '-2', '-3', '-4'].forEach((suffix, i) => fillAccom(suffix, picks[i]));
@@ -625,7 +628,7 @@ const socialLinks = [
           card.href = `${blogBase}/${shuffled[i].id}/`;
           card.querySelector('h3').textContent = shuffled[i].title;
           const img = card.querySelector('img');
-          if (img) { img.src = shuffled[i].heroImage; img.alt = shuffled[i].title; }
+          if (img) { img.src = cfImg(shuffled[i].heroImage, 640); img.alt = shuffled[i].title; }
           card.style.display = 'flex';
         } else { card.style.display = 'none'; }
       });
@@ -650,7 +653,7 @@ const socialLinks = [
         const badgeCat = catList[0] || '';
         const badgeLabel = CAT_ZH_CN[badgeCat] ?? badgeCat;
         const imgHtml = post.heroImage
-          ? `<img src="${escapeHtml(post.heroImage)}" alt="${escapeHtml(post.title)}" loading="lazy" />`
+          ? `<img src="${escapeHtml(cfImg(post.heroImage, 640))}" alt="${escapeHtml(post.title)}" loading="lazy" />`
           : `<div class="card-image-placeholder"><img src="/apple-touch-icon.png" alt="Go Bali Go" /></div>`;
         const badgeHtml = badgeCat ? `<span class="category-badge">${escapeHtml(badgeLabel)}</span>` : '';
         return `<a href="${blogBase}/${escapeHtml(post.slug)}/" class="card fade-in">
