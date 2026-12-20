@@ -225,6 +225,8 @@ const GENERIC_SPA = new Set(['k_spa', 'se_spa', 'cg_spa', 'ji_spa', 'ul_spa', 'n
  * 分數高於一般興趣、低於使用者自己勾的必去景點；附近有排到那一帶就會優先放進去。
  */
 const FEATURED = new Set(['nd_lobster', 'ji_annspa']);
+/** 後台可以勾「⭐ 優先推薦」（站長 2026-12-20）；沒存過這個欄位的內建景點照上面的預設 */
+export const isFeatured = (s: Spot) => s.featured ?? FEATURED.has(s.id);
 
 function interestScore(spot: Spot, input: TripInput): number {
   let score = 0;
@@ -233,7 +235,7 @@ function interestScore(spot: Spot, input: TripInput): number {
   const k = kindOf(spot);
   if (k && input.interests.includes(k) && !INTEREST_SPOTS[k]?.includes(spot.id)) score += 2;
   if (SIGNATURE.has(spot.id)) score += 1.5;
-  if (FEATURED.has(spot.id)) score += 4;
+  if (isFeatured(spot)) score += 8; // 權重最高一級，只低於使用者自己勾的必去（+10）
   if (input.mustSpotIds?.includes(spot.id)) score += 10;
   if (GENERIC_SPA.has(spot.id)) score -= 1;
   return score;
@@ -765,7 +767,12 @@ function routeDay(
   const limit = opts.hardEnd ?? ctx.pace.end;
   // 去別區玩的日子，也把飯店附近的景點放進來（下午回到住的區玩，不要整天都在外面）
   const near = opts.focus !== opts.hotelZone ? poolNear(opts.hotelZone, 20, ctx) : [];
-  const pool = [...new Set([...poolNear(opts.focus, opts.radius, ctx), ...near])].filter((s) => !kindFull(s, ctx));
+  // 站長勾「⭐ 優先推薦」的：離住的地方 60 分鐘內（餐廳 30 分鐘內）就一起考慮，不限今天的重點小區
+  const away0 = opts.away ?? new Set<RegionId>();
+  const featured = poolNear(opts.hotelZone, Math.min(60, ctx.pace.maxReach), ctx)
+    // 餐廳只在 30 分鐘內才拉進來：不要為了一頓飯晚上開一小時車
+    .filter((s) => isFeatured(s) && (!isMeal(s) || driveTime(opts.hotelZone, s.zone!).normal <= 30) && !away0.has(s.region) && !(s.zone && ZONES[s.zone].region && away0.has(ZONES[s.zone].region!)));
+  const pool = [...new Set([...poolNear(opts.focus, opts.radius, ctx), ...near, ...featured])].filter((s) => !kindFull(s, ctx));
   const nearHotel = (s: Spot) => opts.focus !== opts.hotelZone && driveTime(opts.hotelZone, s.zone!).normal <= 20;
 
   // 白天會逛到的那一組（烏布皇宮一帶）：晚上的表演、餐廳也優先排同一組
@@ -779,7 +786,7 @@ function routeDay(
     : pool
         .filter((s) => (s.allowedTimes?.some((x) => x === 'sunset' || x === 'evening') ?? false) || isMeal(s))
         .filter((s) => eveningWindowOf(s) !== null)
-        .filter((s) => !s.allowedTimes?.includes('afternoon') || s.allowedTimes.includes('sunset'))
+        .filter((s) => isFeatured(s) || !s.allowedTimes?.includes('afternoon') || s.allowedTimes.includes('sunset'))
         // 只能傍晚去的（火舞、夕陽餐廳）優先：白天能去的留給白天
         .sort((a, b) => eveningValue(b, ctx.input) + (nearHotel(b) ? 1 : 0) + walkBonus(b) - eveningValue(a, ctx.input) - (nearHotel(a) ? 1 : 0) - walkBonus(a))[0];
 
@@ -1782,6 +1789,8 @@ export interface ExtraSpot {
   closedDays?: number[];
   rainy?: boolean;
   meal?: boolean;
+  /** 後台勾「⭐ 優先推薦」 */
+  featured?: boolean;
   enabled?: boolean;
   /** 後台手動填的車程：離各區地標幾分鐘（key 是地標小區 id） */
   drive?: Record<string, number>;
@@ -1809,6 +1818,8 @@ export interface SpotOverride {
   closedDays?: number[];
   rainy?: boolean;
   meal?: boolean;
+  /** 後台勾「⭐ 優先推薦」 */
+  featured?: boolean;
   drive?: Record<string, number>;
   /** 後台貼的實際座標 */
   lat?: number;
@@ -1845,6 +1856,7 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
     s.rainy = !!o.rainy || undefined;
     // 內建景點：後台有明確勾或不勾就照後台；沒存過 meal 欄位就維持內建判斷
     if (typeof o.meal === 'boolean') s.meal = o.meal;
+    if (typeof o.featured === 'boolean') s.featured = o.featured;
   }
   for (const x of data.spots ?? []) {
     if (x.enabled !== false && x.name && isSouvenirName(x.name)) {
@@ -1867,6 +1879,7 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
       closedDays: x.closedDays?.length ? x.closedDays : undefined,
       rainy: !!x.rainy || undefined,
       meal: x.meal === true || undefined,
+      featured: x.featured === true || undefined,
     };
     setManualDrive(spot.id, hasDrive(x.drive) ? x.drive : undefined);
     setAdminCoords(spot.id, x.lat, x.lng);

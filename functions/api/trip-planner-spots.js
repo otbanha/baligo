@@ -76,6 +76,7 @@ function clean(body) {
       closedDays: cleanDays(s.closedDays),
       rainy: s.rainy === true,
       meal: s.meal === true,
+      featured: s.featured === true,
       enabled: s.enabled !== false,
     };
   });
@@ -107,6 +108,7 @@ function clean(body) {
       closedDays: cleanDays(o.closedDays),
       rainy: o.rainy === true,
       ...(typeof o.meal === 'boolean' ? { meal: o.meal } : {}),
+      ...(typeof o.featured === 'boolean' ? { featured: o.featured } : {}),
     };
   }
   const hidden = Array.isArray(body.hidden) ? body.hidden.filter((h) => typeof h === 'string' && /^[a-z0-9_]{1,40}$/.test(h)).slice(0, 300) : [];
