@@ -16,7 +16,8 @@
 import type { Audience, RegionId, SlotTime, Spot } from './tripPlannerSpots';
 import { tripPlannerSpots, spotById } from './tripPlannerSpots';
 import { AREA_PILLARS } from './accommodationPillars';
-import { ZONES, REGION_HOME_ZONE, driveTime, formatDrive, formatMinutes, registerCustomZone, type ZoneId } from './baliZones';
+import { ZONES, REGION_HOME_ZONE, driveTime, formatDrive, formatMinutes, type ZoneId } from './baliZones';
+import { applySpotGeo, setManualDrive } from './spotGeo';
 
 // ── 型別 ────────────────────────────────────────────────────────────
 
@@ -690,7 +691,7 @@ function routeDay(
     // 傍晚主角需要的出發時間
     const eveningStart = eveningPick ? eveningWindowOf(eveningPick)![0] : limit;
     // 晚上 7 點以後的表演：前面要留吃晚餐的時間
-    const showDinner = eveningPick && !isMeal(eveningPick) && eveningStart >= hm(19) ? 90 : 0;
+    const showDinner = eveningPick && !isMeal(eveningPick) && eveningStart >= hm(19) ? 100 : 0; // 晚餐 90 分＋走到表演 10 分
 
     let best: { s: Spot; start: number; value: number } | null = null;
     for (const s of daytime) {
@@ -807,14 +808,16 @@ function routeDay(
         // 同組的餐廳要能在開演前吃完、走過去
         const cafeStart = (x: Spot) => startTimeFor(x, Math.max(t, start - x.durationHours * 60 - WALK_MINUTES));
         const cafe = g >= 0
-          ? pool.find((x) => walkGroup(x) === g && isMeal(x) && !ctx.used.has(x.id) && (cafeStart(x) ?? Infinity) + x.durationHours * 60 + WALK_MINUTES <= start)
+          ? tripPlannerSpots.find((x) => walkGroup(x) === g && isMeal(x) && !!x.zone && !ctx.used.has(x.id) && suitable(x, ctx.input) && !closedOn(x, ctx.weekday) && (cafeStart(x) ?? Infinity) + 75 + WALK_MINUTES <= start)
           : undefined;
         const ms = cafe ? cafeStart(cafe)! : Math.max(t, start - 75 - 15);
         if (cafe) {
           pushDrive(cafe.zone!, `前往 ${cafe.name}`);
-          items.push({ kind: 'spot', start: ms, end: ms + cafe.durationHours * 60, title: cafe.name, spotId: cafe.id, zone: cafe.zone, blogUrl: cafe.blogUrl });
+          // 時間緊就吃短一點（至少 75 分），一定要趕上開演
+          const len = Math.min(cafe.durationHours * 60, start - WALK_MINUTES - ms);
+          items.push({ kind: 'spot', start: ms, end: ms + len, title: cafe.name, spotId: cafe.id, zone: cafe.zone, blogUrl: cafe.blogUrl });
           ctx.used.add(cafe.id);
-          t = ms + cafe.durationHours * 60;
+          t = ms + len;
         } else {
           // 先到表演附近再吃，免得吃完塞車趕不上開演
           pushDrive(eveningPick.zone!, `前往 ${ZONES[eveningPick.zone!].label}`);
@@ -862,7 +865,7 @@ function pickFocusZone(ctx: DayCtx, hotelZone: ZoneId, otherStays: Set<RegionId>
   if (must) return must.s.zone!;
   let best: { z: ZoneId; v: number } = { z: hotelZone, v: -Infinity };
   for (const z of Object.keys(ZONES) as ZoneId[]) {
-    if (z === 'airport') continue;
+    if (z === 'airport' || z.includes(':')) continue;
     const zr = ZONES[z].region;
     if (zr && otherStays.has(zr)) continue;
     const reach = driveTime(hotelZone, z).normal;
@@ -1464,8 +1467,15 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
       t = Math.max(st.end, t + 30);
       return;
     }
-    out.push({ ...st, zone: st.kind === 'meal' ? target : st.zone ?? target, start, end: start + len });
-    t = start + len;
+    // 表演前同一組的餐廳：吃短一點（至少 60 分），走過去剛好趕上開演
+    let useLen = len;
+    const nextDef = stops[idx + 1]?.spotId ? spotById[stops[idx + 1].spotId!] : undefined;
+    if (spot && isMeal(spot) && nextDef && walkGroup(nextDef) >= 0 && walkGroup(nextDef) === walkGroup(spot)) {
+      const open = hoursOf(nextDef)?.[0];
+      if (open !== undefined && open >= hm(19) && start + len + WALK_MINUTES > open) useLen = Math.max(60, open - WALK_MINUTES - start);
+    }
+    out.push({ ...st, zone: st.kind === 'meal' ? target : st.zone ?? target, start, end: start + useLen });
+    t = start + useLen;
   });
 
   if (day.type !== 'departure' && day.hotelRegion) {
@@ -1632,6 +1642,11 @@ export interface SpotOverride {
 
 const hasDrive = (d?: Record<string, number>) => !!d && Object.values(d).some((m) => typeof m === 'number' && m > 0);
 
+/** 依景點實際座標修正車程（前台呼叫；後台頁面不要呼叫，它要顯示原本選的小區） */
+export function initSpotGeo(): void {
+  applySpotGeo(tripPlannerSpots);
+}
+
 export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[]; overrides?: Record<string, SpotOverride> }): void {
   for (const h of data.hidden ?? []) hiddenNearby.add(h);
   // 內建景點的修改：直接改景點庫裡那一筆（tripPlannerSpots 與 spotById 是同一個物件）
@@ -1641,7 +1656,8 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
     if (o.zone && !ZONES[o.zone]) continue;
     s.name = o.name;
     s.region = o.region;
-    s.zone = o.zone ? (hasDrive(o.drive) ? registerCustomZone(`c:${id}`, o.zone, o.drive!) : o.zone) : undefined;
+    s.zone = o.zone || undefined;
+    setManualDrive(id, hasDrive(o.drive) ? o.drive : undefined);
     s.durationHours = o.durationHours || s.durationHours;
     s.allowedTimes = o.allowedTimes?.length ? o.allowedTimes : undefined;
     if (o.audience?.length) s.audience = o.audience;
@@ -1665,7 +1681,7 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
     }
     if (x.enabled === false || !x.name || !ZONES[x.zone] || !REGION_INFO[x.region] || spotById[x.id]) continue;
     const spot: Spot = {
-      id: x.id, name: x.name, region: x.region, zone: hasDrive(x.drive) ? registerCustomZone(`c:${x.id}`, x.zone, x.drive!) : x.zone,
+      id: x.id, name: x.name, region: x.region, zone: x.zone,
       durationHours: x.durationHours || 1.5, bestTime: 'any',
       audience: x.audience?.length ? x.audience : ['solo', 'couple', 'family', 'friends', 'elderly', 'group'],
       intensity: 1,
@@ -1676,10 +1692,12 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
       rainy: !!x.rainy || undefined,
       meal: x.meal === true || undefined,
     };
+    setManualDrive(spot.id, hasDrive(x.drive) ? x.drive : undefined);
     tripPlannerSpots.push(spot);
     spotById[spot.id] = spot;
   }
   // 火舞是傍晚的表演：不管後台勾了哪些時段，一律只排傍晚（站長 2026-12-19）
   for (const s of tripPlannerSpots) if (SUNSET_ONLY.test(s.name)) s.allowedTimes = ['sunset'];
+  applySpotGeo(tripPlannerSpots);
 }
 const SUNSET_ONLY = /火舞|kecak/i;
