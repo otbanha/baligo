@@ -9,7 +9,6 @@
  *   新手指南
  *   旅遊專題      → Article + FAQPage (Q from every H2 heading)
  *   所有分類      → FAQPage：「常見問題」區塊的每一題 + 問句式 H2（見 src/lib/faqSchema.ts）
- *   美食景點活動   → Article + LocalBusiness
  *   新聞存檔      → NewsArticle
  *   家庭親子 / 叫車包車 / 遊記分享 → Article only
  *
@@ -381,28 +380,6 @@ if (festival) {
       "endDate": festival.eve.end,
     });
   }
-}
-
-// ── [美食景點活動] LocalBusiness ─────────────────────────────────────────────
-if (cats.includes('美食景點活動') || cats.includes('美食景点活动')) {
-  extraSchemas.push({
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": seoTitle,
-    "description": seoDesc,
-    "image": ogImage,
-    "url": articleUrl,
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Bali",
-      "addressCountry": "ID",
-    },
-    "areaServed": {
-      "@type": "AdministrativeArea",
-      "name": "Bali",
-    },
-    "sameAs": ["https://gobaligo.id"],
-  });
 }
 
 const allSchemas = [articleAbout ? { ...schemaArticle, about: articleAbout } : schemaArticle, schemaBreadcrumb, ...extraSchemas];

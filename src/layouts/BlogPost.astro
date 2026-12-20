@@ -651,7 +651,6 @@ const spaFaqSchema = isSpaGuide ? {
               {updatedDate && (
                 <span class="last-updated-on">· {i18n.updatedOn} <FormattedDate date={updatedDate} locale={i18n.dateLocale} /></span>
               )}
-              <a href={`/admin/#/collections/blog/entries/${Astro.params.slug}`} class="edit-link" target="_blank" rel="noopener">✏️ 編輯文章</a>
             </div>
 
             {cats.includes('新聞存檔') && source && (
@@ -1567,8 +1566,6 @@ main {
 .author-name:hover { text-decoration: underline; }
 .author-tagline { font-size: 0.76em; color: var(--text-light); }
 .date { font-size: 0.85em; color: var(--text-light); margin-bottom: 1em; display: flex; align-items: center; gap: 0.8em; flex-wrap: wrap; }
-.edit-link { font-size: 0.8em; color: var(--text-light); text-decoration: none; border: 1px solid rgba(0,0,0,0.15); border-radius: 6px; padding: 0.1em 0.5em; }
-.edit-link:hover { color: var(--ocean); border-color: var(--ocean); }
 .news-byline { display: flex; flex-direction: column; gap: 0.3em; font-size: 0.82em; color: var(--text-light); background: rgba(197,160,89,0.08); border-radius: 8px; padding: 0.6em 0.9em; margin-bottom: 1em; }
 .news-byline a { color: var(--ocean); text-decoration: none; }
 .news-byline a:hover { text-decoration: underline; }
