@@ -337,10 +337,12 @@ function drive(from: ZoneId, to: ZoneId, at: number): { minutes: number; peak: b
   return { minutes: from === to ? 10 : peak ? t.peak : t.normal, peak };
 }
 
-/** 回程日去庫塔買伴手禮的尖峰車程：從長谷出發一律 2 小時（站長 2026-12-20） */
+/** 回程日去庫塔買伴手禮的尖峰車程：從長谷出發 2 小時、從水明漾出發 1.5 小時（站長 2026-12-20） */
+const SOUVENIR_LEG_PEAK: Record<string, number> = { canggu: 120, seminyak: 90 };
 function souvenirLegPeak(from: ZoneId, to: ZoneId): number {
   const p = driveTime(from, to).peak;
-  return ZONES[from]?.region === 'canggu' && to === SOUVENIR_ZONE ? Math.max(120, p) : p;
+  const fixed = to === SOUVENIR_ZONE ? SOUVENIR_LEG_PEAK[ZONES[from]?.region ?? ''] : undefined;
+  return fixed ? Math.max(fixed, p) : p;
 }
 
 export function formatClock(m: number): string {
