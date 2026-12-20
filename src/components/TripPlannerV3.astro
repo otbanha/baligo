@@ -1326,8 +1326,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{backgrou
       }
       case 'add-region': {
         const r = el.dataset.region as RegionId;
-        const used = state.stays.reduce((n, s) => n + s.nights, 0);
-        state.stays.push({ region: r, nights: Math.max(1, Math.min(2, state.input.days - 1 - used)) });
+        state.stays.push({ region: r, nights: 1 }); // 預設先住一晚（站長 2026-12-20），再用「＋ 多住一晚」加
         state.aiNote = undefined;
         renderStep2();
         break;
