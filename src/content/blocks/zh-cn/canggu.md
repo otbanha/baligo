@@ -3,7 +3,7 @@ title: canggu
 type: normal
 randomCount: 5
 lang: zh-cn
-_srcHash: b8bcb3c70091ec13c73c21420a28e322
+_srcHash: 776beeefbcce23cf8905c99016dba937
 ---
 
 ## 更多坎古吃喝玩乐介绍
@@ -12,7 +12,7 @@ _srcHash: b8bcb3c70091ec13c73c21420a28e322
 
 坎古（Canggu）是巴厘岛上结合悠闲氛围与时尚潮流的热点，不仅拥有迷人的海滩，还聚集了许多特色咖啡厅、创意餐厅与精品小店，深受冲浪爱好者与年轻旅行者喜爱。无论是追求自然风光还是探索当地文化，坎古都能满足您的期待！想了解更多坎古攻略？[请点击这里](/zh-cn/blog/canggu-guide/)。
 
-## 坎古住宿主题介绍
+### 坎古住宿主题介绍
 
 - [巴厘岛住宿推荐：Canggu Top 20+ 你不能错过的住宿推荐](/zh-cn/blog/canggu-top-hotels-guide/)
 - [坎古区 10+ 私人泳池别墅推荐 Canggu Villa 你不能错过的巴厘岛别墅](/zh-cn/blog/canggu-villas-guide/)
