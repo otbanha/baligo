@@ -17,7 +17,7 @@ import type { Audience, RegionId, SlotTime, Spot } from './tripPlannerSpots';
 import { tripPlannerSpots, spotById } from './tripPlannerSpots';
 import { AREA_PILLARS } from './accommodationPillars';
 import { ZONES, REGION_HOME_ZONE, driveTime, formatDrive, formatMinutes, type ZoneId } from './baliZones';
-import { applySpotGeo, setManualDrive } from './spotGeo';
+import { applySpotGeo, setManualDrive, setAdminCoords } from './spotGeo';
 
 // ── 型別 ────────────────────────────────────────────────────────────
 
@@ -1785,6 +1785,9 @@ export interface ExtraSpot {
   enabled?: boolean;
   /** 後台手動填的車程：離各區地標幾分鐘（key 是地標小區 id） */
   drive?: Record<string, number>;
+  /** 後台貼的實際座標 */
+  lat?: number;
+  lng?: number;
 }
 
 /** 後台設定「不要出現在附近景點」的內建景點 */
@@ -1807,6 +1810,9 @@ export interface SpotOverride {
   rainy?: boolean;
   meal?: boolean;
   drive?: Record<string, number>;
+  /** 後台貼的實際座標 */
+  lat?: number;
+  lng?: number;
 }
 
 const hasDrive = (d?: Record<string, number>) => !!d && Object.values(d).some((m) => typeof m === 'number' && m > 0);
@@ -1827,6 +1833,7 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
     s.region = o.region;
     s.zone = o.zone || undefined;
     setManualDrive(id, hasDrive(o.drive) ? o.drive : undefined);
+    setAdminCoords(id, o.lat, o.lng);
     s.durationHours = o.durationHours || s.durationHours;
     s.allowedTimes = o.allowedTimes?.length ? o.allowedTimes : undefined;
     if (o.audience?.length) s.audience = o.audience;
@@ -1862,6 +1869,7 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
       meal: x.meal === true || undefined,
     };
     setManualDrive(spot.id, hasDrive(x.drive) ? x.drive : undefined);
+    setAdminCoords(spot.id, x.lat, x.lng);
     tripPlannerSpots.push(spot);
     spotById[spot.id] = spot;
   }

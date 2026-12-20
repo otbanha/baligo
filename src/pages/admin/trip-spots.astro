@@ -60,6 +60,12 @@ const builtIn = tripPlannerSpots.map((s) => ({
     .btn-icon.del:hover { background: #fff0f0; border-color: #fca5a5; color: #c53030; }
     .form { position: sticky; top: 3.2rem; max-height: calc(100vh - 4rem); overflow-y: auto; }
     @media (max-width: 860px) { .form { position: static; max-height: none; } }
+    .coord-info { margin: .3rem 0 0; font-size: .78rem; }
+    .coord-info a { color: #2d6a4f; }
+    .coord-info.bad { color: #b42318; }
+    .item-name .tag { border-radius: 4px; padding: 0 .35rem; font-size: .72rem; margin-left: .3rem; font-weight: 500; }
+    .tag.miss { background: #fef3c7; color: #92400e; }
+    .bi .tag.ok, .tag.ok { background: #dcfce7; color: #166534; }
     .drive summary { cursor: pointer; font-size: .8rem; font-weight: 600; color: #2d6a4f; margin-top: .6rem; }
     .drive-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .35rem .6rem; }
     .drive-grid label { display: flex; align-items: center; gap: .35rem; font-size: .78rem; color: #555; }
@@ -136,6 +142,9 @@ const builtIn = tripPlannerSpots.map((s) => ({
         <select id="f-region"></select>
         <label class="f" for="f-zone">實際位置（算車程用；前台只顯示大區名）</label>
         <select id="f-zone"></select>
+        <label class="f" for="f-coord">座標（選填：貼 Google 地圖連結，或「緯度, 經度」）</label>
+        <input type="text" id="f-coord" placeholder="例：https://maps.app.goo.gl/…　或　-8.50690, 115.26250" />
+        <p class="hint coord-info" id="f-coord-info"></p>
         <details class="drive" id="f-drive-box">
           <summary>手動填車程（分鐘，選填）</summary>
           <p class="hint" style="margin:.4rem 0">從各區地標開車到這個景點要幾分鐘（離峰）。空白＝依上面的實際位置自動估算（灰字）。填了就以你填的為準，尖峰時間會自動加乘。</p>
@@ -189,6 +198,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
 <script id="seed" type="application/json" set:html={JSON.stringify({ regions, zones, builtIn, landmarks })}></script>
 <script>
   import { driveTime, REGION_HOME_ZONE, ZONES, type ZoneId } from '../../data/baliZones';
+  import AUTO_COORDS from '../../data/spotCoords.json';
 
   const seed = JSON.parse(document.getElementById('seed')!.textContent!);
   const REGIONS: { id: string; label: string }[] = seed.regions;
@@ -200,7 +210,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
   const zoneLabel = (id: string) => ZONE_LIST.find((z) => z.id === id)?.label ?? id;
   const TIME_LABEL: Record<string, string> = { sunrise: '日出', morning: '上午', afternoon: '下午', sunset: '夕陽', evening: '晚上' };
 
-  interface Extra { id: string; name: string; region: string; zone: string; durationHours: number; allowedTimes: string[]; audience: string[]; blogUrl: string; notes: string; openTime?: string; closeTime?: string; closedDays?: number[]; rainy?: boolean; meal?: boolean; enabled: boolean; drive?: Record<string, number> }
+  interface Extra { id: string; name: string; region: string; zone: string; durationHours: number; allowedTimes: string[]; audience: string[]; blogUrl: string; notes: string; openTime?: string; closeTime?: string; closedDays?: number[]; rainy?: boolean; meal?: boolean; enabled: boolean; drive?: Record<string, number>; lat?: number; lng?: number }
   let token = '';
   type Override = Omit<Extra, 'id' | 'enabled'>;
   let data: { spots: Extra[]; hidden: string[]; overrides: Record<string, Override> } = { spots: [], hidden: [], overrides: {} };
@@ -210,6 +220,64 @@ const builtIn = tripPlannerSpots.map((s) => ({
   const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
   const esc = (s: unknown) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
   const markDirty = () => { $('dirty').hidden = false; };
+
+  // ── 座標：貼 Google 地圖連結或「緯度, 經度」 ──
+  type LatLng = { lat: number; lng: number };
+  const AUTO = AUTO_COORDS as Record<string, LatLng & { name: string }>;
+  const inBali = (c: LatLng) => c.lat > -9.5 && c.lat < -7.8 && c.lng > 114.3 && c.lng < 120.5;
+  function parseCoords(text: string): LatLng | null {
+    const s = decodeURIComponent(text.trim());
+    const pats = [/!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)/, /@(-?\d+\.\d+),\s*(-?\d+\.\d+)/, /[?&](?:q|ll|query|center|destination)=(-?\d+\.\d+),\s*\+?(-?\d+\.\d+)/, /^(-?\d+\.\d+)\s*[,，\s]\s*(-?\d+\.\d+)$/];
+    for (const p of pats) {
+      const m = s.match(p);
+      if (m) { const c = { lat: Number(m[1]), lng: Number(m[2]) }; if (inBali(c)) return c; }
+    }
+    return null;
+  }
+  const mapLink = (c: LatLng) => `<a href="https://www.google.com/maps?q=${c.lat},${c.lng}" target="_blank" rel="noopener">在 Google 地圖確認位置 ↗</a>`;
+  const fmt = (c: LatLng) => `${c.lat.toFixed(5)}, ${c.lng.toFixed(5)}`;
+  let coordState: LatLng | null = null;
+  let coordAutoId = '';
+  let coordSeq = 0;
+  function showCoordInfo(msg?: string, bad = false) {
+    const el = $('f-coord-info');
+    el.classList.toggle('bad', bad);
+    if (msg) { el.innerHTML = msg; return; }
+    const auto = coordAutoId ? AUTO[coordAutoId] : undefined;
+    el.innerHTML = coordState ? `✓ ${fmt(coordState)}・${mapLink(coordState)}`
+      : auto ? `目前用自動找到的座標 ${fmt(auto)}（OpenStreetMap）・${mapLink(auto)}。位置不對就貼上正確的。`
+      : '還沒有座標：車程照上面選的實際位置那一區算。';
+  }
+  async function readCoordInput() {
+    const text = $('f-coord').value.trim();
+    const seq = ++coordSeq;
+    if (!text) { coordState = null; showCoordInfo(); return; }
+    let c = parseCoords(text);
+    if (!c && /^https:\/\//.test(text)) {
+      showCoordInfo('讀取連結中…');
+      try {
+        const res = await fetch('/api/trip-planner-spots?resolve=' + encodeURIComponent(text));
+        const j = await res.json();
+        if (j.url) c = parseCoords(j.url);
+      } catch { /* 下面顯示讀不到 */ }
+      if (seq !== coordSeq) return;
+    }
+    coordState = c;
+    if (c) showCoordInfo();
+    else showCoordInfo('讀不到座標。請在 Google 地圖上對景點按右鍵，點第一行的數字複製「緯度, 經度」貼上，或貼完整的地圖網址。', true);
+  }
+  function setCoordForm(c: LatLng | null, autoId: string) {
+    coordSeq++;
+    coordState = c;
+    coordAutoId = autoId;
+    $('f-coord').value = c ? fmt(c) : '';
+    showCoordInfo();
+  }
+  const hasLatLng = (s: { lat?: number; lng?: number }) => typeof s.lat === 'number' && typeof s.lng === 'number';
+  // 內建景點裡自動找不到座標的（其他內建景點用所在小區就夠準，或是「想吃 XX 美食」這類沒有單一地點的）
+  const NEED_COORDS = new Set(['u_farmhouse', 'cg_wheel', 'sa_marine', 'sa_sira']);
+  const coordTag = (id: string, s: { lat?: number; lng?: number; zone?: string }) =>
+    !s.zone ? '' : hasLatLng(s) ? '<span class="tag ok">📍 座標</span>' : AUTO[id] || !(id.startsWith('x_') || NEED_COORDS.has(id)) ? '' : '<span class="tag miss">缺座標</span>';
 
   // ── 登入（與其他後台共用 sl-token） ──
   async function verify(t: string) {
@@ -254,6 +322,8 @@ const builtIn = tripPlannerSpots.map((s) => ({
   }
   $('f-region').addEventListener('change', syncZone);
   $('f-zone').addEventListener('change', () => { renderDriveInputs(); showNear(); });
+  $('f-coord').addEventListener('change', readCoordInput);
+  $('f-coord').addEventListener('paste', () => setTimeout(readCoordInput, 0));
   function renderDriveInputs(values: Record<string, number> = readDrive()) {
     const z = $('f-zone').value as ZoneId;
     $('f-drive-box').hidden = !z;
@@ -289,7 +359,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
     el.innerHTML = groups.map((g) => `<details class="group" data-fold-key="x:${g.r.id}"${openGroups.has('x:' + g.r.id) || (editing >= 0 && data.spots[editing]?.region === g.r.id) ? ' open' : ''}><summary>${esc(g.r.label)}<span class="cnt">${g.items.length} 個</span></summary><div class="group-body">${g.items.map(({ s, i }) => `
       <div class="item${s.enabled === false ? ' off' : ''}">
         <div class="item-body">
-          <div class="item-name">${esc(s.name)}</div>
+          <div class="item-name">${esc(s.name)}${coordTag(s.id, s)}</div>
           <div class="item-meta">${esc(zoneLabel(s.zone))}${s.drive && Object.keys(s.drive).length ? '・手動車程' : ''}・停留 ${s.durationHours} 小時${s.openTime ? `・營業 ${s.openTime}–${s.closeTime}` : ''}${s.closedDays?.length ? `・星期${s.closedDays.map((d) => '日一二三四五六'[d]).join('、')}公休` : ''}${s.rainy ? '・🔆☔ 躲太陽/雨天備案' : ''}${s.meal ? '・🍽 用餐' : ''}${s.allowedTimes?.length ? '・' + s.allowedTimes.map((t) => TIME_LABEL[t]).join('/') : ''}${s.blogUrl ? '・' + esc(s.blogUrl) : ''}</div>
         </div>
         <button class="btn-icon" data-act="toggle" data-i="${i}">${s.enabled === false ? '啟用' : '停用'}</button>
@@ -318,7 +388,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
       if (!items.length) return '';
       const open = openGroups.has('bi:' + r.id) || !!q || items.some((s) => s.id === editingBuiltIn);
       return `<details class="group" data-fold-key="bi:${r.id}"${open ? ' open' : ''}><summary>${esc(r.label)}<span class="cnt">${items.length} 個</span></summary><div class="group-body">${items.map((s) => `<div class="bi${editingBuiltIn === s.id ? ' editing' : ''}">
-        <span class="bi-name">${esc(s.name)}${data.overrides[s.id] ? '<span class="tag">已修改</span>' : ''}<br><small>${s.zone ? esc(zoneLabel(s.zone)) : '跳島／外島'}${s.drive && Object.keys(s.drive).length ? '・手動車程' : ''}・停留 ${s.durationHours} 小時${s.openTime ? `・營業 ${s.openTime}–${s.closeTime}` : ''}${s.closedDays?.length ? `・星期${s.closedDays.map((d) => '日一二三四五六'[d]).join('、')}公休` : ''}${s.rainy ? '・🔆☔ 躲太陽/雨天備案' : ''}${s.meal ? '・🍽 用餐' : ''}${s.blogUrl ? '・' + esc(s.blogUrl) : ''}</small></span>
+        <span class="bi-name">${esc(s.name)}${data.overrides[s.id] ? '<span class="tag">已修改</span>' : ''}${coordTag(s.id, s)}<br><small>${s.zone ? esc(zoneLabel(s.zone)) : '跳島／外島'}${s.drive && Object.keys(s.drive).length ? '・手動車程' : ''}・停留 ${s.durationHours} 小時${s.openTime ? `・營業 ${s.openTime}–${s.closeTime}` : ''}${s.closedDays?.length ? `・星期${s.closedDays.map((d) => '日一二三四五六'[d]).join('、')}公休` : ''}${s.rainy ? '・🔆☔ 躲太陽/雨天備案' : ''}${s.meal ? '・🍽 用餐' : ''}${s.blogUrl ? '・' + esc(s.blogUrl) : ''}</small></span>
         ${s.zone && !s.fullDay ? `<label><input type="checkbox" data-hide="${s.id}" ${hidden.has(s.id) ? 'checked' : ''}/>隱藏</label>` : ''}
         <button class="btn-icon" data-bi="edit" data-id="${s.id}">編輯</button>
         ${data.overrides[s.id] ? `<button class="btn-icon del" data-bi="reset" data-id="${s.id}">還原</button>` : ''}
@@ -374,7 +444,8 @@ const builtIn = tripPlannerSpots.map((s) => ({
   const checked = (box: string) => [...document.querySelectorAll<HTMLInputElement>(`#${box} input:checked`)].map((x) => x.value);
   const setChecked = (box: string, vals: string[]) => document.querySelectorAll<HTMLInputElement>(`#${box} input`).forEach((x) => { x.checked = vals.includes(x.value); });
 
-  function fillForm(s: { name: string; region: string; zone: string; durationHours: number; allowedTimes?: string[]; audience?: string[]; blogUrl?: string; notes?: string; openTime?: string; closeTime?: string; closedDays?: number[]; rainy?: boolean; meal?: boolean; drive?: Record<string, number> }) {
+  function fillForm(s: { name: string; region: string; zone: string; durationHours: number; allowedTimes?: string[]; audience?: string[]; blogUrl?: string; notes?: string; openTime?: string; closeTime?: string; closedDays?: number[]; rainy?: boolean; meal?: boolean; drive?: Record<string, number>; lat?: number; lng?: number }, id = '') {
+    setCoordForm(hasLatLng(s) ? { lat: s.lat!, lng: s.lng! } : null, id);
     $('f-name').value = s.name;
     $('f-region').value = s.region;
     $('f-zone').value = s.zone ?? '';
@@ -400,7 +471,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
     const c = current(s);
     $('form-title').textContent = `修改內建景點：${c.name}`;
     $('f-submit').textContent = '更新這個內建景點';
-    fillForm(c);
+    fillForm(c, s.id);
     $('f-hours').max = '12';
     document.querySelector('.form')!.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
@@ -409,6 +480,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
     editing = i;
     editingBuiltIn = '';
     $('form-title').textContent = `編輯：${s.name}`;
+    setCoordForm(hasLatLng(s) ? { lat: s.lat!, lng: s.lng! } : null, s.id);
     $('f-name').value = s.name;
     $('f-region').value = s.region;
     $('f-zone').value = s.zone;
@@ -438,6 +510,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
     ($('f-drive-box') as unknown as HTMLDetailsElement).open = false;
     syncZone();
     $('form-title').textContent = '新增景點';
+    setCoordForm(null, '');
     ['f-name', 'f-url', 'f-notes', 'f-open', 'f-close'].forEach((id) => { $(id).value = ''; });
     $('f-hours').value = '1.5';
     setChecked('f-times', []);
@@ -457,6 +530,8 @@ const builtIn = tripPlannerSpots.map((s) => ({
     const openTime = $('f-open').value, closeTime = $('f-close').value;
     if (!!openTime !== !!closeTime) { alert('營業時間請填開門和關門兩個時間，或兩個都留空'); return; }
     if (openTime && openTime === closeTime) { alert('開門和關門時間不能一樣（24 小時營業請留空）'); return; }
+    if ($('f-coord').value.trim() && !coordState) { alert('座標讀不到，請重新貼上或清空'); return; }
+    const coordOut = coordState ? { lat: Math.round(coordState.lat * 1e6) / 1e6, lng: Math.round(coordState.lng * 1e6) / 1e6 } : {};
     if (editingBuiltIn) {
       const id = editingBuiltIn;
       data.overrides[id] = {
@@ -465,6 +540,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
         allowedTimes: checked('f-times'), audience: checked('f-aud'),
         blogUrl: url, notes: $('f-notes').value.trim(), openTime, closeTime, closedDays: checked('f-closed').map(Number), rainy: ($('f-rainy') as HTMLInputElement).checked, meal: ($('f-meal') as HTMLInputElement).checked,
         drive: $('f-zone').value ? readDrive() : {},
+        ...coordOut,
       };
       markDirty();
       resetForm();
@@ -479,6 +555,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
       allowedTimes: checked('f-times'), audience: checked('f-aud'),
       blogUrl: url, notes: $('f-notes').value.trim(), openTime, closeTime, closedDays: checked('f-closed').map(Number), rainy: ($('f-rainy') as HTMLInputElement).checked, meal: ($('f-meal') as HTMLInputElement).checked,
       drive: readDrive(),
+      ...coordOut,
       enabled: editing >= 0 ? data.spots[editing].enabled : true,
     };
     if (editing >= 0) data.spots[editing] = spot; else data.spots.push(spot);

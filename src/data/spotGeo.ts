@@ -20,11 +20,35 @@ const idx = new Map<string, number>((matrix as { ids: string[] }).ids.map((id, i
 const m = (matrix as { m: number[][] }).m;
 const baseZones = (matrix as { ids: string[] }).ids.filter((id) => id in ZONES && !id.includes(':')) as ZoneId[];
 
+/** 後台貼的座標（優先於 spotCoords.json；改過座標的景點不用預先算好的 OSRM 車程） */
+const adminCoords = new Map<string, { lat: number; lng: number }>();
+export function setAdminCoords(id: string, lat?: number, lng?: number): void {
+  if (typeof lat === 'number' && typeof lng === 'number' && isFinite(lat) && isFinite(lng)) adminCoords.set(id, { lat, lng });
+  else adminCoords.delete(id);
+}
+const jsonCoords = coords as Record<string, { lat: number; lng: number }>;
+function coordsOf(id: string): { lat: number; lng: number } | undefined {
+  if (adminCoords.has(id)) return adminCoords.get(id);
+  if (jsonCoords[id]) return jsonCoords[id];
+  const z = (ZONES as Record<string, { lat: number; lng: number }>)[id];
+  return z && !id.includes(':') ? { lat: z.lat, lng: z.lng } : undefined;
+}
+function km(a: { lat: number; lng: number }, b: { lat: number; lng: number }): number {
+  const rad = Math.PI / 180;
+  const h = Math.sin(((b.lat - a.lat) * rad) / 2) ** 2 + Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin(((b.lng - a.lng) * rad) / 2) ** 2;
+  return 2 * 6371 * Math.asin(Math.sqrt(h));
+}
+/** 沒有預先算好的 OSRM 車程時，用直線距離估不塞車的分鐘數（照 5,000 組 OSRM 結果擬合） */
+const freeFlow = (d: number) => 1.5 + 1.1 * d + 5 * (1 - Math.exp(-d / 4));
+
 function osrm(a: string, b: string): number | null {
   const i = idx.get(a), j = idx.get(b);
-  if (i === undefined || j === undefined) return null;
-  const v = m[i][j];
-  return v < 0 ? null : v;
+  if (i !== undefined && j !== undefined && !adminCoords.has(a) && !adminCoords.has(b)) {
+    const v = m[i][j];
+    if (v >= 0) return v;
+  }
+  const ca = coordsOf(a), cb = coordsOf(b);
+  return ca && cb ? freeFlow(km(ca, cb)) : null;
 }
 const round5 = (x: number) => Math.round(x / 5) * 5;
 
@@ -39,7 +63,11 @@ export function setManualDrive(id: string, drive?: Record<string, number>): void
 }
 
 export function hasCoords(id: string): boolean {
-  return id in (coords as Record<string, unknown>);
+  return adminCoords.has(id) || id in jsonCoords;
+}
+/** 自動找到的座標（OpenStreetMap），給後台顯示 */
+export function autoCoordsOf(id: string): { lat: number; lng: number } | undefined {
+  return jsonCoords[id];
 }
 
 /**
@@ -53,7 +81,7 @@ export function applySpotGeo(spots: Spot[]): void {
     const base = (s.zone.includes(':') ? baseOf.get(s.id) : s.zone) as ZoneId | undefined;
     if (!base || !ZONES[base] || base.includes(':')) continue;
     baseOf.set(s.id, base);
-    const c = (coords as Record<string, { lat: number; lng: number }>)[s.id];
+    const c = adminCoords.get(s.id) ?? jsonCoords[s.id];
     const own = osrm(s.id, base);
     const manual = manualOf.get(s.id);
     // 沒座標、或就在小區中心（例：烏布皇宮＝烏布的地標）：照小區算，有手動車程才建自訂小區

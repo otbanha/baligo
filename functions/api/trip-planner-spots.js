@@ -38,6 +38,15 @@ function cleanHours(o, name) {
   return { openTime: open, closeTime: close };
 }
 
+// 實際座標（選填，只收峇里島附近的範圍；排行程用來修正車程）
+function cleanCoords(o, name) {
+  if (o.lat === undefined && o.lng === undefined) return {};
+  if (o.lat === '' || o.lat === null) return {};
+  const lat = Number(o.lat), lng = Number(o.lng);
+  if (!Number.isFinite(lat) || !Number.isFinite(lng) || lat < -9.5 || lat > -7.8 || lng < 114.3 || lng > 120.5) throw new Error(`${name}：座標不在峇里島附近，請重新貼上`);
+  return { lat: Math.round(lat * 1e6) / 1e6, lng: Math.round(lng * 1e6) / 1e6 };
+}
+
 const str = (v, max) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
 
 function clean(body) {
@@ -62,6 +71,7 @@ function clean(body) {
       blogUrl,
       notes: str(s.notes, 200),
       drive: cleanDrive(s.drive),
+      ...cleanCoords(s, name),
       ...cleanHours(s, name),
       closedDays: cleanDays(s.closedDays),
       rainy: s.rainy === true,
@@ -92,6 +102,7 @@ function clean(body) {
       blogUrl,
       notes: str(o.notes, 200),
       drive: o.zone ? cleanDrive(o.drive) : {},
+      ...cleanCoords(o, name),
       ...cleanHours(o, name),
       closedDays: cleanDays(o.closedDays),
       rainy: o.rainy === true,
@@ -102,7 +113,30 @@ function clean(body) {
   return { spots, hidden, overrides };
 }
 
-export async function onRequestGet({ env }) {
+// 後台貼 Google 地圖短網址（maps.app.goo.gl）時，幫忙跟著轉址拿到完整網址，好從裡面讀座標
+const MAP_HOSTS = /^(maps\.app\.goo\.gl|goo\.gl|g\.co|maps\.google\.[a-z.]+|www\.google\.[a-z.]+|google\.[a-z.]+)$/;
+async function resolveMapLink(raw) {
+  let url;
+  try { url = new URL(raw); } catch { return null; }
+  for (let i = 0; i < 6; i++) {
+    if (url.protocol !== 'https:' || !MAP_HOSTS.test(url.hostname)) return null;
+    if (/@-?\d|!3d-?\d|[?&](q|ll|query|center)=-?\d/.test(url.href)) return url.href;
+    const res = await fetch(url.href, { redirect: 'manual', headers: { 'User-Agent': 'Mozilla/5.0' } });
+    const loc = res.headers.get('Location');
+    if (!loc) {
+      // 有些短網址回 200 的頁面，座標在內容裡
+      const html = res.ok ? (await res.text()).slice(0, 200000) : '';
+      const m = html.match(/@(-?\d+\.\d+),(-?\d+\.\d+)/) || html.match(/center=(-?\d+\.\d+)%2C(-?\d+\.\d+)/);
+      return m ? `https://www.google.com/maps/@${m[1]},${m[2]},17z` : url.href;
+    }
+    url = new URL(loc, url);
+  }
+  return url.href;
+}
+
+export async function onRequestGet({ request, env }) {
+  const resolve = new URL(request.url).searchParams.get('resolve');
+  if (resolve) return Response.json({ url: (await resolveMapLink(resolve)) || '' });
   if (!env.RATE_LIMIT) return Response.json(EMPTY);
   const raw = await env.RATE_LIMIT.get(KV_KEY);
   return Response.json(raw ? JSON.parse(raw) : EMPTY, { headers: { 'Cache-Control': 'public, max-age=60' } });
