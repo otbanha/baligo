@@ -561,6 +561,76 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{border-c
 .tp3-ask p{margin:0 0 16px;line-height:1.6}
 .tp3-ask div{display:flex;gap:8px;justify-content:flex-end}
 @media (prefers-reduced-motion:reduce){.tp3-toast,.tp3-region{transition:none}}
+/* ── 色塊分類：同一套淡色，一種顏色代表一種類別 ──
+   綠＝景點／抵達　黃＝用餐／換區　藍＝交通（飛機、船、車程）／離島　珊瑚＝一日遊　灰藍＝飯店／回程 */
+.tp3{--coral:#C2502E;--coral-l:#FCEBE4;--slate:#4A5C78;--slate-l:#EBEFF5}
+/* 第 1 步：每一類問題一個淡底色塊 */
+.tp3-form>fieldset,.tp3-form>.tp3-row>*,.tp3-form>label{background:var(--ground);border-radius:14px;padding:16px}
+.tp3-form>.tp3-row{gap:12px}
+.tp3-form{gap:12px}
+.tp3-form>fieldset.tp3-must{background:var(--sun-l)}
+.tp3-form>fieldset>legend,.tp3-form>.tp3-row>fieldset>legend{float:left;width:100%}
+.tp3-form>fieldset>legend+*,.tp3-form>.tp3-row>fieldset>legend+*{clear:both}
+.tp3-form>.tp3-actions{background:transparent;padding:4px 0 0}
+.tp3-hot{background:#fff;border-radius:12px;padding:12px 12px 4px;margin-bottom:10px}
+.tp3-group{background:#fff;border:0;border-radius:12px;padding:0 12px;margin-top:6px}
+.tp3-group:last-of-type{border-bottom:0}
+.tp3-group[open]{box-shadow:inset 0 0 0 1.5px var(--green)}
+/* 第 2 步：區域卡頂端一條區域色塊 */
+.tp3-region{padding:0 16px 16px;overflow:hidden}
+.tp3-region::before{content:'';display:block;height:8px;margin:0 -16px 6px;background:var(--rc)}
+.tp3-region h3::before{display:none}
+.tp3-region.on{padding:0 15px 15px;background:var(--green-l)}
+.tp3-region.on::before{margin:0 -15px 6px}
+.tp3-added{background:#fff;border-radius:8px;padding:6px 10px;align-self:flex-start}
+.tp3-side>.tp3-card:first-child{background:var(--ground);border-color:var(--ground)}
+.tp3-stay{border-bottom-color:#DCE2DD}
+.tp3-recap{border-top:0;background:var(--green-l);border-radius:12px;padding:2px 14px}
+.tp3-recap-row{border-bottom:1px solid #CFE2D6}
+.tp3-recap-row:last-child{border-bottom:0}
+/* 第 3 步：日型＝標題整塊底色 */
+.tp3-day-head{background:var(--kbg);border-bottom:0}
+.tp3-day--normal{--kbg:var(--ground)}
+.tp3-day--move{--k:#7A5A00;--kbg:var(--sun-l)}
+.tp3-day--tour{--k:var(--coral);--kbg:var(--coral-l)}
+.tp3-day--departure{--k:var(--slate);--kbg:var(--slate-l)}
+.tp3-day-tag{background:var(--k);color:#fff;border-radius:12px;min-width:52px;height:52px;display:flex;align-items:center;justify-content:center;font-size:20px}
+.tp3-day--normal .tp3-day-tag{background:var(--green);color:#fff}
+.tp3-day--move .tp3-day-tag{background:var(--sun);color:var(--ink)}
+.tp3-kind{background:#fff}
+@media (max-width:519px){.tp3-day-drive{margin-left:66px}}
+/* 時間軸：每一站一個淡色塊，顏色＝類別 */
+.tp3-tl{padding:12px 12px 8px}
+.tp3-tl>li{padding-left:72px}
+.tp3-tl>li::before{left:59px}
+.tp3-dot{left:53px;top:18px}
+.tp3-stop{--sb:var(--green-l);--sc:var(--green);background:var(--sb);border-radius:10px;padding:10px 12px;margin:4px 0}
+.tp3-stop-time{top:12px}
+.tp3-stop.k-meal{--sb:var(--sun-l);--sc:#B88A00}
+.tp3-stop.k-hotel{--sb:var(--slate-l);--sc:var(--slate)}
+.tp3-stop.k-flight,.tp3-stop.k-boat{--sb:var(--blue-l);--sc:var(--blue)}
+.tp3-stop.tour{--sb:var(--coral-l);--sc:var(--coral)}
+.tp3-dot{border-color:var(--green);background:var(--green)}
+li:has(>.tp3-stop.k-meal) .tp3-dot{border-color:var(--sun);background:var(--sun)}
+li:has(>.tp3-stop.tour) .tp3-dot{border-color:var(--coral);background:var(--coral)}
+li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--slate)}
+.tp3-day.editing .tp3-stop.edit{background:var(--sb);box-shadow:inset 0 0 0 1.5px var(--sc);padding:10px 12px}
+.tp3-tl>li.tp3-port::after{left:66px}
+.tp3-tl>li.tp3-port{padding-left:80px}
+/* 備案、今晚入住、附近景點：各一個色塊 */
+.tp3-rain{margin:8px 12px 0;border-top:0;background:var(--blue-l);border-radius:12px;padding:0 12px}
+.tp3-rain[open]{padding-bottom:8px}
+.tp3-rain .tp3-near-row{border-bottom-color:#CFE1EA}
+.tp3-accom-day{margin:8px 12px 0;border-top:0;background:var(--slate-l);border-radius:12px;padding:10px 12px}
+.tp3-accom-day .tp3-topics a{border-color:#fff}
+.tp3-day-foot{padding:8px 12px 14px}
+.tp3-near{background:var(--ground);border:0}
+.tp3-near-row{border-bottom-color:#DCE2DD}
+/* 右欄：包車卡用淡黃塊 */
+.tp3-dark{background:var(--sun-l);border-color:var(--sun-l)}
+.tp3-kicker{color:#6B4F00!important}
+.tp3-faq details{border-top:0;background:var(--ground);border-radius:12px;padding:0 16px;margin-bottom:8px}
+.tp3-faq details:last-child{border-bottom:0}
 @media print{
   .tp3-bar,.tp3-hero .tp3-steps,.tp3-toolbar,.tp3-side,.tp3-day-foot,.tp3-stop-ctrl,.tp3-edit-btn,.tp3-rain,.tp3-faq,header,footer,nav{display:none!important}
   .tp3-card{break-inside:avoid}
