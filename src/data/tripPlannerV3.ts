@@ -93,6 +93,8 @@ export interface StayWarning {
   message: string;
   /** 附在訊息後的攻略連結 */
   url?: string;
+  /** 住幾區、換幾次飯店這類建議：只在使用者按「幫我建議」後顯示，自己選時不顯示（站長 2026-12-20） */
+  advice?: boolean;
 }
 
 // ── 區域資料（步驟 2 選區卡片用） ───────────────────────────────────
@@ -398,6 +400,7 @@ export function checkStays(input: TripInput, stays: Stay[]): StayWarning[] {
   if (changes > maxChanges) {
     w.push({
       level: 'warn',
+      advice: true,
       message: `${input.days} 天建議最多換 ${maxChanges} 次飯店，目前換 ${changes} 次。每換一次大約會用掉半天在退房、搬行李和坐車。`,
     });
   }
@@ -405,7 +408,7 @@ export function checkStays(input: TripInput, stays: Stay[]): StayWarning[] {
   stays.forEach((s, i) => {
     const middle = i > 0 && i < stays.length - 1;
     if (s.nights === 1 && middle && !OFFSHORE.has(s.region) && !isIslandStopover(input, s)) {
-      w.push({ level: 'warn', message: `${REGION_INFO[s.region].label}只住 1 晚就換，等於隔天一早又要退房，實際能玩的時間只有半天。` });
+      w.push({ level: 'warn', advice: true, message: `${REGION_INFO[s.region].label}只住 1 晚就換，等於隔天一早又要退房，實際能玩的時間只有半天。` });
     }
   });
 
@@ -418,6 +421,7 @@ export function checkStays(input: TripInput, stays: Stay[]): StayWarning[] {
     if (near) {
       w.push({
         level: 'info',
+        advice: true,
         message: `${REGION_INFO[a].label}和${REGION_INFO[b].label}只差 ${t.text}，可以不用換飯店，住一區、另一區當天來回就好。`,
       });
     } else if (t.minutes >= 140 && t.minutes < 999) {

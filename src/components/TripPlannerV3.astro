@@ -1142,7 +1142,8 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     if (!state.stays.length) parts.push('<p class="tp3-muted">還沒選。從左邊加入住宿區域。</p>');
     $('#tp3-stays').innerHTML = parts.join('');
 
-    const warnings = state.stays.length ? [...checkStays(state.input, state.stays), ...mustWarnings()] : [];
+    // 自己選住宿時完全開放：住幾區、換幾次飯店的建議只在按「幫我建議」後才出現
+    const warnings = state.stays.length ? [...checkStays(state.input, state.stays).filter((w) => !w.advice || state.aiNote), ...mustWarnings()] : [];
     const tag = { error: '無法排', warn: '注意', info: '建議' } as const;
     $('#tp3-warnings').innerHTML = warnings.map((w) => `<div class="tp3-warn ${w.level}"><b>${tag[w.level]}</b>${esc(w.message)}${w.url ? ` <a href="${esc(w.url)}">攻略</a>` : ''}</div>`).join('');
     const blocked = !state.stays.length || warnings.some((w) => w.level === 'error');
