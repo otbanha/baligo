@@ -4,7 +4,7 @@ type: random-list
 randomCount: 8
 ---
 
-#### 其他地區/villa的住宿推薦
+### 其他地區/villa的住宿推薦
 
 - [【竹屋villa】探索烏布10+大自然環抱的樹屋/竹屋別墅](/blog/ubud-treehouse-bamboo-villa-stays/)
 - [【烏布villa住宿推薦】20+泳池別墅私密天堂](/blog/ubud-villa-pool-guide/)
