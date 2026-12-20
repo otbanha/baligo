@@ -474,6 +474,9 @@ const FAQ: [string, string][] = [
 .tp3-tl>li.tp3-drive::before{background:repeating-linear-gradient(180deg,var(--blue) 0 3px,transparent 3px 7px)}
 .tp3-drive time{position:absolute;left:0;width:50px;text-align:right;color:var(--muted);font-size:12px}
 .tp3-drive b{color:var(--blue)}
+.tp3-tl>li.tp3-start{color:var(--ink);font-size:13px}
+.tp3-tl>li.tp3-start b{color:var(--blue)}
+.tp3-drive .tp3-lm{flex:1 1 100%;font-size:12px;color:var(--muted);line-height:1.5}
 .tp3-drive.long,.tp3-drive.long b{color:var(--red)}
 .tp3-tl>li.tp3-drive.long::before{background:repeating-linear-gradient(180deg,var(--red) 0 3px,transparent 3px 7px)}
 .tp3-peak{background:var(--red-l);color:#8A2A15;border-radius:6px;padding:1px 6px;font-size:12px;font-weight:700}
@@ -861,7 +864,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     // 提醒文字：一句一句出現，重點再用螢光筆劃過（[文字, 是否重點]）
     setLead(step === 1 ? [['先填旅行資料，', false], ['再自己選要住哪幾區，', false], ['最後排出每天行程。', false], ['每一段車程都算進時間。', true]]
       : step === 2 ? [[`${state.input.days} 天要住 ${nights} 晚。`, true], ['選好住哪幾區、各住幾晚，', false], ['不會選再按「幫我建議」。', true]]
-      : [['每天的行程都從飯店出發、', false], ['算進車程。', true], ['可以刪除、調整順序，', false], ['或加入當天附近的景點。', false]]);
+      : [['每天的行程都從飯店出發、', false], ['算進車程。', true], ['你住的飯店以該區地標估算（例如烏布皇宮），', false], ['可以刪除、調整順序，', false], ['或加入當天附近的景點。', false]]);
     if (step === 1) fillForm();
     if (step === 2) renderStep2();
     if (step === 3) renderStep3();
@@ -1247,6 +1250,10 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     let si = 0;
     const rows: string[] = [];
     let prevEnd: number | null = null;
+    // 每天開頭寫清楚從哪裡出發：不知道使用者住哪間飯店，以住宿區地標估算
+    const startRegion = d.type === 'arrival' ? undefined : all[di - 1]?.hotelRegion;
+    const startLm = startRegion ? ZONES[REGION_HOME_ZONE[startRegion]!]?.landmark : undefined;
+    if (startRegion && startLm) rows.push(`<li class="tp3-gap tp3-start">📍 從${esc(label(startRegion))}飯店出發。車程以<b>${esc(startLm)}</b>估算，實際依你的飯店位置</li>`);
     for (const it of r.items) {
       if (it.kind === 'drive') {
         const m = it.end - it.start;
@@ -1255,7 +1262,11 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         if (prevEnd !== null && it.start - prevEnd >= 45) {
           rows.push(`<li class="tp3-gap">${formatClock(prevEnd)} 自由時間 ${formatMinutes(it.start - prevEnd)}：${d.type === 'departure' ? (d.items.some((x) => x.kind === 'hotel' && x.title.includes('車上')) ? '找間咖啡店坐坐、自由逛逛' : '回飯店休息、整理行李') : '可回飯店休息或自由逛逛'}</li>`);
         }
-        rows.push(`<li class="tp3-drive${m >= 60 ? ' long' : ''}"><time>${formatClock(it.start)}</time><span>${esc(it.title)}・<b>${formatMinutes(m)}</b></span>${it.peak ? '<span class="tp3-peak">尖峰</span>' : ''}</li>`);
+        // 不知道使用者住哪間飯店：從飯店出發、回飯店的車程都以住宿區地標估算，寫清楚
+        const lmOf = (rg?: RegionId) => (rg ? ZONES[REGION_HOME_ZONE[rg]!]?.landmark : undefined);
+        const toLm = /^回.+飯店$/.test(it.title) ? lmOf(d.hotelRegion ?? all[di - 1]?.hotelRegion) : undefined;
+        const lmNote = toLm ? `估算到${toLm}，實際依你的飯店位置` : '';
+        rows.push(`<li class="tp3-drive${m >= 60 ? ' long' : ''}"><time>${formatClock(it.start)}</time><span>${esc(it.title)}・<b>${formatMinutes(m)}</b></span>${it.peak ? '<span class="tp3-peak">尖峰</span>' : ''}${lmNote ? `<small class="tp3-lm">📍 ${esc(lmNote)}</small>` : ''}</li>`);
         prevEnd = it.end;
         continue;
       }
