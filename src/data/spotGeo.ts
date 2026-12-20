@@ -41,9 +41,10 @@ function km(a: { lat: number; lng: number }, b: { lat: number; lng: number }): n
 /** 沒有預先算好的 OSRM 車程時，用直線距離估不塞車的分鐘數（照 5,000 組 OSRM 結果擬合） */
 const freeFlow = (d: number) => 1.5 + 1.1 * d + 5 * (1 - Math.exp(-d / 4));
 
-function osrm(a: string, b: string): number | null {
+/** est＝true：一律用直線距離估（跟估算的那一邊比，才不會一邊實際道路、一邊估算而算偏） */
+function osrm(a: string, b: string, est = false): number | null {
   const i = idx.get(a), j = idx.get(b);
-  if (i !== undefined && j !== undefined && !adminCoords.has(a) && !adminCoords.has(b)) {
+  if (!est && i !== undefined && j !== undefined && !adminCoords.has(a) && !adminCoords.has(b)) {
     const v = m[i][j];
     if (v >= 0) return v;
   }
@@ -94,7 +95,7 @@ export function applySpotGeo(spots: Spot[]): void {
     setZoneCoords(zid, c.lat, c.lng);
     for (const x of baseZones) {
       if (x === base) { setPairMinutes(zid, x, Math.max(10, round5(5 + f * own))); continue; }
-      const sx = osrm(s.id, x), zx = osrm(base, x);
+      const sx = osrm(s.id, x), zx = osrm(base, x, adminCoords.has(s.id));
       const t = driveTime(base, x).normal;
       setPairMinutes(zid, x, sx === null || zx === null ? t : Math.max(5, round5(t + f * (sx - zx))));
     }
@@ -112,7 +113,7 @@ export function applySpotGeo(spots: Spot[]): void {
       const f = (factorOf(a.base) + factorOf(b.base)) / 2;
       if (a.base === b.base) v = Math.max(10, round5(5 + f * ab));
       else {
-        const zz = osrm(a.base, b.base);
+        const zz = osrm(a.base, b.base, adminCoords.has(a.s.id) || adminCoords.has(b.s.id));
         const t = driveTime(a.base, b.base).normal;
         v = zz === null ? t : Math.max(5, round5(t + f * (ab - zz)));
       }
