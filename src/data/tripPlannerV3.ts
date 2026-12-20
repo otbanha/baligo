@@ -1153,7 +1153,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
       const d = drive(AIRPORT, hotel, t);
       items.push({ kind: 'drive', start: t, end: t + d.minutes, title: `前往${REGION_INFO[tonight].label}飯店`, peak: d.peak, zone: hotel });
       t += d.minutes;
-      items.push({ kind: 'hotel', start: t, end: t + 45, title: `入住${REGION_INFO[tonight].label}飯店`, zone: hotel, note: '多數飯店 14:00 後才能進房，可先寄放行李' });
+      items.push({ kind: 'hotel', start: t, end: t + 45, title: `入住${REGION_INFO[tonight].label}飯店`, zone: hotel, note: '多數飯店 15:00 後才能進房，可先寄放行李' });
       t += 45;
       focus = hotel;
       if (t < hm(20)) {
@@ -1542,6 +1542,9 @@ export interface RetimeResult {
  * 景點的時段窗只在「排不進去就提醒」時使用，不會自動刪除使用者加的景點。
  * 離島日（含快艇）不重算，原樣回傳。
  */
+/** 多數飯店的入住時間 */
+export const CHECK_IN_TIME = hm(15);
+
 export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInput): RetimeResult {
   if (day.items.some((i) => i.kind === 'boat')) {
     const end = day.items.length ? day.items[day.items.length - 1].end : 0;
@@ -1666,6 +1669,13 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
       start = t; // 飯店休息：延長到原本的結束時間
       out.push({ ...st, zone: target, start, end: Math.max(st.end, t + 30) });
       t = Math.max(st.end, t + 30);
+      return;
+    }
+    // 飯店多半 15:00 才能入住（站長 2026-12-20）：太早到就改成寄放行李，繼續玩
+    if (st.kind === 'hotel' && st.title.startsWith('入住') && start < CHECK_IN_TIME) {
+      const name = st.title.slice(2);
+      out.push({ ...st, zone: st.zone ?? target, start, end: start + 20, title: `到${name}寄放行李`, note: `飯店多半 15:00 後才能入住，先寄放行李再出門；晚上回來再辦入住` });
+      t = start + 20;
       return;
     }
     // 表演前同一組的餐廳：吃短一點（至少 60 分），走過去剛好趕上開演
