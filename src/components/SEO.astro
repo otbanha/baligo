@@ -5,7 +5,7 @@
  * Generates JSON-LD Schema.org markup based on article category:
  *   住宿推薦      → Article + ItemList[Hotel + AggregateRating]（單間飯店評測文：Article.about → Hotel）
  *   峇里島分區攻略 → Article + TouristDestination
- *   簽證通關      → Article + HowTo (steps from H2 headings)
+ *   簽證通關      → Article（HowTo 已移除：Google 2023-09 起不再顯示 HowTo 複合式結果）
  *   新手指南
  *   旅遊專題      → Article + FAQPage (Q from every H2 heading)
  *   所有分類      → FAQPage：「常見問題」區塊的每一題 + 問句式 H2（見 src/lib/faqSchema.ts）
@@ -81,8 +81,7 @@ const modIso  = updatedDate ? new Date(updatedDate).toISOString() : pubIso;
 
 // H2 headings for step-based schemas。
 // rehype-demote-h1 把內文開頭重複的 H1 降成 H2（見該檔說明），所以這裡要把
-// 「和文章標題同一句」的那個標題排掉，否則它會變成 HowTo 的第一個步驟、
-// TouristDestination 的第一個景點，或 FAQ 的第一個問題。
+// 「和文章標題同一句」的那個標題排掉，否則它會變成 Guide 的第一段或 FAQ 的第一個問題。
 const normalizeHeading = (s: string) =>
   s.replace(/\s+/g, '').replace(/[！！?？。．，、：；｜|~～\-—–]/gu, '').toLowerCase();
 const titleKey = normalizeHeading(title ?? '');
@@ -223,16 +222,12 @@ if (cats.includes('峇里島分區攻略') || cats.includes('峇里岛分区攻�
       "@type": "Audience",
       "audienceType": lang === 'en' ? "Tourists" : lang === 'id' ? "Wisatawan" : "旅遊者",
     },
-    "geo": {
-      "@type": "GeoCoordinates",
+    // 文章沒有座標，用地址；小標題多半是「交通」「住宿」這類段落，不是景點，所以不產生 includesAttraction
+    "address": {
+      "@type": "PostalAddress",
       "addressCountry": "ID",
       "addressRegion": "Bali",
     },
-    "includesAttraction": h2s.slice(0, 8).map(h => ({
-      "@type": "TouristAttraction",
-      "name": h.text,
-      "url": `${articleUrl}#${h.slug}`,
-    })),
   });
   // Guide schema signals topical authority for area guides
   if (h2s.length >= 2) {
@@ -255,31 +250,6 @@ if (cats.includes('峇里島分區攻略') || cats.includes('峇里岛分区攻�
       })),
     });
   }
-}
-
-// ── [簽證通關] HowTo ──────────────────────────────────────────────────────────
-if ((cats.includes('簽證通關') || cats.includes('签证通关')) && h2s.length > 0) {
-  extraSchemas.push({
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    "name": seoTitle,
-    "description": seoDesc,
-    "image": ogImage,
-    "totalTime": "PT30M",
-    "estimatedCost": { "@type": "MonetaryAmount", "currency": "USD", "value": "0" },
-    "supply": [
-      { "@type": "HowToSupply", "name": lang === 'en' ? "Valid passport (≥6 months)" : lang === 'id' ? "Paspor berlaku (≥6 bulan)" : "有效護照（剩餘效期≥6個月）" },
-      { "@type": "HowToSupply", "name": lang === 'en' ? "Return flight ticket" : lang === 'id' ? "Tiket pesawat pulang-pergi" : "來回機票" },
-      { "@type": "HowToSupply", "name": lang === 'en' ? "Hotel reservation" : lang === 'id' ? "Reservasi hotel" : "住宿訂單" },
-    ],
-    "step": h2s.filter(h => h.text?.trim()).map((h, i) => ({
-      "@type": "HowToStep",
-      "position": i + 1,
-      "name": h.text.trim(),
-      "url": `${articleUrl}#${h.slug}`,
-      "image": ogImage,
-    })),
-  });
 }
 
 // ── FAQPage（所有分類）────────────────────────────────────────────────────────

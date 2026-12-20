@@ -20,6 +20,18 @@ const categories = [...categoryOrder.filter(c => allCats.includes(c)), ...allCat
 <html lang="zh-TW">
 <head>
   <BaseHead title={title} description={description} />
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": title,
+    "description": description,
+    "url": "https://gobaligo.id/bali-budget-calculator/",
+    "applicationCategory": "TravelApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "zh-TW",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TWD" },
+    "provider": { "@type": "Organization", "name": "Go Bali Go", "url": "https://gobaligo.id" }
+  })} />
 </head>
 
 <body>

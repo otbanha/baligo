@@ -14,6 +14,18 @@ const description = 'Kalkulator anggaran perjalanan Bali gratis. Masukkan hari, 
 <html lang="id">
 <head>
   <BaseHead title={title} description={description} />
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": title,
+    "description": description,
+    "url": "https://gobaligo.id/id/bali-budget-calculator/",
+    "applicationCategory": "TravelApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "id",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "provider": { "@type": "Organization", "name": "Go Bali Go", "url": "https://gobaligo.id" }
+  })} />
 </head>
 
 <body>

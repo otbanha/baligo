@@ -14,6 +14,18 @@ const basePath = 'bali-budget-calculator';
 <html lang="zh-CN">
 <head>
   <BaseHead title={title} description={description} />
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": title,
+    "description": description,
+    "url": "https://gobaligo.id/zh-cn/bali-budget-calculator/",
+    "applicationCategory": "TravelApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "zh-CN",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" },
+    "provider": { "@type": "Organization", "name": "Go Bali Go", "url": "https://gobaligo.id" }
+  })} />
 </head>
 
 <body>

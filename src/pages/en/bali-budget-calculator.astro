@@ -14,6 +14,18 @@ const description = 'Free Bali trip budget calculator. Enter days, group size, a
 <html lang="en">
 <head>
   <BaseHead title={title} description={description} />
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": title,
+    "description": description,
+    "url": "https://gobaligo.id/en/bali-budget-calculator/",
+    "applicationCategory": "TravelApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "en",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "provider": { "@type": "Organization", "name": "Go Bali Go", "url": "https://gobaligo.id" }
+  })} />
 </head>
 
 <body>
