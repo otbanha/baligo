@@ -196,7 +196,7 @@ const FAQ: [string, string][] = [
             <div id="tp3-stays"></div>
             <div id="tp3-warnings"></div>
             <div class="tp3-actions">
-              <button type="button" class="tp3-btn tp3-btn-ghost" data-action="restart">重新規劃</button>
+              <button type="button" class="tp3-btn tp3-btn-ghost" data-action="restart">重頭來過</button>
               <button type="button" class="tp3-btn tp3-btn-ghost" data-goto="1">上一步</button>
               <button type="button" class="tp3-btn tp3-btn-primary" data-action="build">排出逐日行程</button>
             </div>
@@ -213,7 +213,7 @@ const FAQ: [string, string][] = [
     <section id="tp3-step3" data-step="3" hidden>
       <div class="tp3-toolbar">
         <div class="tp3-toolbar-btns">
-          <button type="button" class="tp3-btn tp3-btn-ghost" data-action="restart">重新規劃</button>
+          <button type="button" class="tp3-btn tp3-btn-ghost" data-action="restart">重頭來過</button>
           <button type="button" class="tp3-btn tp3-btn-ghost" data-action="reset-days">重排行程</button>
           <button type="button" class="tp3-btn tp3-btn-ghost" data-action="print">存成 PDF</button>
           <button type="button" class="tp3-btn tp3-btn-primary" data-action="share">分享連結</button>
@@ -1492,7 +1492,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       case 'reset-days': ask('重排會清掉你對每天行程的修改，確定嗎？', () => { state.days = null; state.nearOpen = -1; renderStep3(); }); break;
       case 'print': window.print(); break;
       case 'restart': {
-        ask('重新規劃會清掉目前的旅行資料、住宿區域和行程，確定嗎？', () => {
+        ask('重頭來過會清掉目前的旅行資料、住宿區域和行程，確定嗎？', () => {
         try { localStorage.removeItem(STORE_KEY); } catch { /* ignore */ }
         state.input = { companion: 'couple', days: 5, arrival: 'pm', departure: 'pm', interests: [], mustSpotIds: [] };
         state.stays = [];
@@ -1503,7 +1503,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         fillForm();
         go(1);
         scrollTo({ top: 0, behavior: 'smooth' });
-        toast('已清空，可以重新規劃');
+        toast('已清空，可以重頭來過');
         });
         break;
       }
