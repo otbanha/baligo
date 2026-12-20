@@ -679,9 +679,16 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   #tp3>*:not(#tp3-print){display:none!important}
   #tp3>#tp3-print{display:block!important}
   .tp3-print{font-size:9pt;line-height:1.45;color:#1D2B2A;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .pp-head{border-bottom:2pt solid #24674B;padding-bottom:6pt;margin-bottom:8pt}
-  .pp-brand{margin:0;font-size:8pt;font-weight:700;color:#24674B;letter-spacing:.04em}
-  .pp-head h1{margin:2pt 0 4pt;font-size:20pt;line-height:1.2}
+  /* 品牌：港灣藏青 #1A365D、雞蛋花金 #D4B47A、花心黃 #F5C518（取自網站頁首與主視覺） */
+  .pp-frame{width:100%;border-collapse:collapse}
+  .pp-frame>thead>tr>td,.pp-frame>tbody>tr>td{padding:0}
+  .pp-frame>thead>tr>td{padding-bottom:8pt}
+  .pp-run{display:flex;align-items:center;gap:7pt;padding:4pt 10pt 4pt 5pt;background:#1A365D;border-radius:4pt;border-bottom:2.5pt solid #F5C518;text-decoration:none}
+  .pp-flower{width:22pt;height:22pt;border-radius:50%;background:#fff;flex:none}
+  .pp-name{flex:1;font-family:'Playfair Display','Noto Serif TC',serif;font-size:13pt;font-weight:700;color:#D4B47A;letter-spacing:.01em}
+  .pp-url{font-size:8.5pt;font-weight:700;color:#fff}
+  .pp-head{border-bottom:1pt solid #C9D2CE;padding-bottom:6pt;margin-bottom:8pt}
+  .pp-head h1{margin:0 0 4pt;font-size:20pt;line-height:1.2;color:#1A365D}
   .pp-meta{margin:0 0 2pt;font-size:9pt}
   .pp-sep{margin-left:12pt}
   .pp-legend{margin:5pt 0 0;font-size:8pt;color:#55615F}
@@ -712,7 +719,16 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   .pp-flight b,.pp-boat b,.pp-hotel b{color:#3E4C59}
   .pp-drive{padding:0 0 1pt 58pt;font-size:7.5pt;color:#1B6D8C}
   .pp-none{margin:0;font-size:8pt;color:#2F5E70}
-  .pp-foot{margin-top:8pt;padding-top:4pt;border-top:.5pt solid #C9D2CE;font-size:7.5pt;color:#55615F}
+  .pp-end{break-inside:avoid;page-break-inside:avoid;margin-top:12pt;padding:12pt 14pt;background:#1A365D;border-radius:5pt;border-top:3pt solid #F5C518;color:#fff}
+  .pp-end a{color:inherit}
+  .pp-end-brand{display:flex;align-items:center;gap:10pt;text-decoration:none}
+  .pp-end-brand .pp-flower{width:34pt;height:34pt}
+  .pp-end-brand b{display:block;font-family:'Playfair Display','Noto Serif TC',serif;font-size:16pt;color:#D4B47A}
+  .pp-end-brand small{display:block;font-size:8.5pt;color:#DCE4EE;margin-top:1pt}
+  .pp-end-cta{margin:9pt 0 0;font-size:10pt;font-weight:700}
+  .pp-end-cta a{display:inline-block;margin-left:8pt;padding:2pt 9pt;border-radius:99pt;background:#F5C518;color:#1A365D;text-decoration:none}
+  .pp-end-meta{margin:7pt 0 0;font-size:7.5pt;color:#B9C6D6}
+  .pp-end-meta a{color:#fff}
 }
 </style>
 
@@ -1535,8 +1551,12 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       </section>`;
     }).join('');
     const today = new Date();
-    host.innerHTML = `<header class="pp-head">
-        <p class="pp-brand">Go Bali Go・峇里島行程表</p>
+    const home = 'https://gobaligo.id/';
+    const mark = `<img class="pp-flower" src="/android-chrome-192x192.png" alt="" width="40" height="40" />`;
+    host.innerHTML = `<table class="pp-frame"><thead><tr><td>
+      <a class="pp-run" href="${home}">${mark}<span class="pp-name">Go Bali Go 峇里島旅遊攻略</span><span class="pp-url">gobaligo.id</span></a>
+    </td></tr></thead><tbody><tr><td>
+      <header class="pp-head">
         <h1>峇里島 ${i.days} 天 ${i.days - 1} 夜</h1>
         <p class="pp-meta">${esc(recapTrip())}</p>
         <p class="pp-meta"><b>住宿</b>：${esc(recapStays())}<b class="pp-sep">坐車合計</b>${formatMinutes(total)}</p>
@@ -1546,7 +1566,12 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         ${all.map((d) => `<tr><td>D${d.dayNumber}</td><td>${esc(d.dateLabel ?? '')}</td><td>${esc(currentDayTitle(d))}</td><td>${d.hotelRegion ? esc(label(d.hotelRegion)) : '—'}</td></tr>`).join('')}
       </tbody></table>
       ${days}
-      <footer class="pp-foot">由 gobaligo.id 峇里島行程規劃工具產生（${today.getFullYear()}/${today.getMonth() + 1}/${today.getDate()}）・gobaligo.id/trip-planner-v3/</footer>`;
+      <footer class="pp-end">
+        <a class="pp-end-brand" href="${home}">${mark}<span><b>Go Bali Go 峇里島旅遊攻略</b><small>住宿、交通、景點、簽證，出發前看這裡</small></span></a>
+        <p class="pp-end-cta">回首頁看更多峇里島攻略<a href="${home}">gobaligo.id</a></p>
+        <p class="pp-end-meta">這份行程由 gobaligo.id 峇里島行程規劃工具產生（${today.getFullYear()}/${today.getMonth() + 1}/${today.getDate()}）。想修改行程，到 <a href="${home}trip-planner-v3/">gobaligo.id/trip-planner-v3</a> 重新排。</p>
+      </footer>
+    </td></tr></tbody></table>`;
   }
   window.addEventListener('beforeprint', buildPrint);
 
