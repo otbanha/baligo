@@ -1667,7 +1667,9 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   }
   function renderMust() {
     const used = new Set(state.days!.flatMap((d) => d.items.map((i) => i.spotId)));
-    const missing = (state.input.mustSpotIds ?? []).filter((id) => spotById[id] && !used.has(id));
+    // 「享受SPA」沒住長谷時會換成住的區的 SPA：行程裡有 SPA 就算排到了
+    const hasSpa = state.days!.some((d) => d.items.some((i) => i.kind === 'spot' && /SPA/i.test(i.title)));
+    const missing = (state.input.mustSpotIds ?? []).filter((id) => spotById[id] && !used.has(id) && !(id === 'cg_spa2' && hasSpa && !state.stays.some((s) => s.region === 'canggu')));
     const box = $('#tp3-must');
     if (!missing.length) { box.innerHTML = ''; return; }
     box.innerHTML = `<div class="tp3-must-box"><h3>你想去、但還沒排進去的景點</h3>
