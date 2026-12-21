@@ -1549,6 +1549,8 @@ export interface RetimeResult {
 /** 夕陽用餐：16:30 前入座 */
 const SUNSET_SEAT_BY = hm(16, 30);
 const isSunsetMeal = (s: Spot) => isMeal(s) && (s.allowedTimes ?? [s.bestTime]).includes('sunset');
+/** 晚餐最晚 19:00 開始 */
+const DINNER_LATEST = hm(19);
 /** 晚餐最早 17:30 開始 */
 const DINNER_EARLIEST = hm(17, 30);
 
@@ -1571,7 +1573,15 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
     prevEnd = it.end;
   }
   const shift = Math.min(idle, LATEST_CHECKOUT - co.start);
-  return shift >= 30 ? retimeCore(day, allDays, input, shift) : r;
+  if (shift >= 30) return retimeCore(day, allDays, input, shift);
+  // 第一站是要一開門就排隊的景點（Trans Studio）：提早退房，剛好開門時到（最早 08:00）
+  const firstStop = r.items.slice(1).find((i) => i.kind !== 'drive');
+  const rush = firstStop?.spotId ? OPEN_RUSH[firstStop.spotId] : undefined;
+  if (rush !== undefined && firstStop!.start > rush + 5) {
+    const back = Math.min(firstStop!.start - rush, co.start - hm(8));
+    if (back > 0) return retimeCore(day, allDays, input, -back);
+  }
+  return r;
 }
 
 function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, startShift: number): RetimeResult {
@@ -1724,7 +1734,7 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
       const open = hoursOf(nextDef)?.[0];
       if (open !== undefined && open >= hm(19) && start + len + WALK_MINUTES > open) useLen = Math.max(60, open - WALK_MINUTES - start);
     }
-    out.push({ ...st, zone: st.kind === 'meal' ? target : st.zone ?? target, start, end: start + useLen, ...(sunsetSeat ? { note: start > SUNSET_SEAT_BY ? '夕陽位熱門，建議 16:30 前入座；這天到得比較晚，先訂位' : '夕陽位熱門，建議 16:30 前入座' } : {}) });
+    out.push({ ...st, zone: st.kind === 'meal' ? target : st.zone ?? target, start, end: start + useLen, ...(sunsetSeat ? { note: start > SUNSET_SEAT_BY ? '夕陽位熱門，建議 16:30 前入座；這天到得比較晚，先訂位' : '夕陽位熱門，建議 16:30 前入座' } : {}), ...(spot && OPEN_RUSH[spot.id] !== undefined ? { note: `建議 ${formatClock(OPEN_RUSH[spot.id])} 一開門就去排隊${start + useLen >= hm(13, 30) && start <= hm(12) ? '；午餐在園區內吃' : ''}` } : {}) });
     t = start + useLen;
   });
 
@@ -1878,6 +1888,7 @@ const LUNCH_OK: [number, number] = [hm(11, 30), hm(14)];
 export function mealRoleOf(it: TimelineItem): '午餐' | '晚餐' | null {
   const s = it.kind === 'spot' && it.spotId ? spotById[it.spotId] : undefined;
   if (!s || !isMeal(s) || isSouvenir(it)) return null;
+  if (isSunsetMeal(s) && it.start >= hm(15)) return '晚餐';
   if (it.start < LUNCH_COVER[1] && it.end > LUNCH_COVER[0]) return '午餐';
   if (it.start >= hm(16, 30)) return '晚餐';
   return null;
@@ -1888,13 +1899,104 @@ export function mealRoleOf(it: TimelineItem): '午餐' | '晚餐' | null {
  * 用餐景點已經是那一餐就拿掉泛用的「午餐／晚餐」；午餐要在 11:30–14:00 之間開始，
  * 跨過中午的日子沒有午餐就補一格。一日遊、離島、回程日照原本的安排。
  */
+/** 一開門就去排隊的景點（站長 2026-12-21） */
+const OPEN_RUSH: Record<string, number> = { k_trans: hm(11) };
+
+/** 夕陽用餐晚於 16:30、晚餐晚於 19:00 的扣分（挪午餐、挪景點時不要把它們往後推） */
+function mealPenalty(items: TimelineItem[]): number {
+  let p = 0;
+  for (const i of items) {
+    const s = i.kind === 'spot' && i.spotId ? spotById[i.spotId] : undefined;
+    if (s && isSunsetMeal(s) && i.start > SUNSET_SEAT_BY) p += (i.start - SUNSET_SEAT_BY) * 10;
+    else if (((i.kind === 'meal' && i.title === '晚餐') || (s && isMeal(s) && i.start >= hm(15, 30))) && i.start > DINNER_LATEST) p += (i.start - DINNER_LATEST) * 10;
+  }
+  return p;
+}
+
+/** 把某一站移到時間最合適的位置：開始時間落在 [lo, hi]、警告最少、最接近 ideal */
+function reposition(day: PlannedDay, items: TimelineItem[], it: TimelineItem, lo: number, hi: number, ideal: number, allDays: PlannedDay[], input: TripInput): TimelineItem[] {
+  const rest = items.filter((x) => x !== it);
+  const firstOk = Math.max(0, rest.findIndex((i) => i.kind !== 'hotel' && i.kind !== 'flight'));
+  const arrivalHotel = day.type === 'arrival' ? rest.findIndex((i) => i.kind === 'hotel') : -1;
+  const same = (x: TimelineItem) => (it.spotId ? x.spotId === it.spotId : x.kind === it.kind && x.title === it.title);
+  let best: { items: TimelineItem[]; score: number } | null = null;
+  for (let pos = Math.min(firstOk, rest.length); pos <= rest.length; pos++) {
+    if (arrivalHotel >= 0 && pos <= arrivalHotel) continue;
+    const cand = [...rest];
+    cand.splice(pos, 0, it);
+    const r = retimeDay({ ...day, items: cand }, allDays, input);
+    const at = r.items.find(same);
+    if (!at) continue;
+    const off = at.start < lo ? lo - at.start : at.start > hi ? at.start - hi : 0;
+    const score = r.alerts.filter((a) => a.level !== 'info').length * 1000 + off * 10 + Math.abs(at.start - ideal) + mealPenalty(r.items.filter((x) => !same(x)));
+    if (!best || score < best.score) best = { items: cand, score };
+  }
+  return best ? best.items : items;
+}
+
+/**
+ * 夕陽用餐要 16:30 前入座：挪動它的位置；挪了之後別的景點跑出它的時段，就把那個景點也挪一下
+ * （例如下午的景點改到早上），去夕陽餐廳是為了看夕陽，不能排到晚上（站長 2026-12-21）
+ */
+function placeSunset(day: PlannedDay, items: TimelineItem[], it: TimelineItem, allDays: PlannedDay[], input: TripInput): TimelineItem[] {
+  const count = (x: TimelineItem[]) => retimeDay({ ...day, items: x }, allDays, input).alerts.filter((a) => a.level !== 'info').length;
+  const startOf = (x: TimelineItem[], o: TimelineItem) => retimeDay({ ...day, items: x }, allDays, input).items.find((y) => (o.spotId ? y.spotId === o.spotId : y.kind === o.kind && y.title === o.title))?.start;
+  const rest = items.filter((x) => x !== it);
+  const firstOk = Math.max(0, rest.findIndex((i) => i.kind !== 'hotel' && i.kind !== 'flight'));
+  const arrivalHotel = day.type === 'arrival' ? rest.findIndex((i) => i.kind === 'hotel') : -1;
+  const before = count(items);
+  let best: { items: TimelineItem[]; score: number } | null = null;
+  for (let pos = Math.min(firstOk, rest.length); pos <= rest.length; pos++) {
+    if (arrivalHotel >= 0 && pos <= arrivalHotel) continue;
+    let c = [...rest];
+    c.splice(pos, 0, it);
+    let alerts = count(c);
+    if (alerts > before) {
+      const seat = startOf(c, it) ?? hm(24);
+      for (const o of c.filter((x) => x.kind === 'spot' && x !== it && !(x.spotId && isMeal(spotById[x.spotId])))) {
+        const c2 = reposition(day, c, o, 0, hm(24), startOf(c, o) ?? 0, allDays, input);
+        const a2 = count(c2);
+        // 挪別的景點時不能把夕陽用餐又往後推
+        if (a2 < alerts && (startOf(c2, it) ?? hm(24)) <= Math.max(seat, SUNSET_SEAT_BY)) { c = c2; alerts = a2; }
+        if (alerts <= before) break;
+      }
+    }
+    const s = startOf(c, it);
+    if (s === undefined) continue;
+    const off = s > SUNSET_SEAT_BY ? s - SUNSET_SEAT_BY : s < hm(15) ? hm(15) - s : 0;
+    const score = alerts * 1000 + off * 10 + Math.abs(s - SUNSET_SEAT_BY);
+    if (!best || score < best.score) best = { items: c, score };
+  }
+  return best ? best.items : items;
+}
+
 export function normalizeMeals(day: PlannedDay, allDays: PlannedDay[], input: TripInput): PlannedDay {
   if (day.type === 'island' || day.type === 'departure' || day.items.some((i) => i.kind === 'boat')) return day;
   if (day.items.some((i) => i.kind === 'spot' && isDayTour(i.spotId ? spotById[i.spotId] : undefined))) return day;
-  const base = day.items.filter((i) => i.kind !== 'drive');
+  const orig = day.items.filter((i) => i.kind !== 'drive');
+  let work = orig;
+  const timeOf = (items: TimelineItem[], it: TimelineItem) => retimeDay({ ...day, items }, allDays, input).items.find((x) => (it.spotId ? x.spotId === it.spotId : x.kind === it.kind && x.title === it.title));
+  // 1. 一開門就去排隊的景點（Trans Studio 11:00）
+  for (const it of work.filter((i) => i.spotId && OPEN_RUSH[i.spotId] !== undefined)) {
+    const at = timeOf(work, it);
+    const open = OPEN_RUSH[it.spotId!];
+    if (at && Math.abs(at.start - open) > 15) work = reposition(day, work, it, open, open + 15, open, allDays, input);
+  }
+  // 2. 夕陽用餐 16:30 前入座；晚餐 17:30–19:00 開始（站長 2026-12-21）
+  for (const it of work.filter((i) => i.kind === 'spot' && i.spotId && spotById[i.spotId] && isSunsetMeal(spotById[i.spotId]))) {
+    const at = timeOf(work, it);
+    if (at && at.start >= hm(15, 30) && at.start > SUNSET_SEAT_BY) work = placeSunset(day, work, it, allDays, input);
+  }
+  for (const it of work.filter((i) => (i.kind === 'meal' && i.title === '晚餐') || (i.kind === 'spot' && i.spotId && spotById[i.spotId] && isMeal(spotById[i.spotId]) && !isSunsetMeal(spotById[i.spotId])))) {
+    const at = timeOf(work, it);
+    if (at && at.start > DINNER_LATEST && (it.kind === 'meal' || at.start >= hm(15, 30))) work = reposition(day, work, it, DINNER_EARLIEST, DINNER_LATEST, paceOf(input.companion).dinner, allDays, input);
+  }
+  const base = work;
   const timed = retimeDay({ ...day, items: base }, allDays, input).items.filter((i) => i.kind !== 'drive');
   const roles = timed.map(mealRoleOf);
-  const lunchCovered = roles.includes('午餐');
+  // 長時間的園區（例如 Trans Studio 11:00–17:00）中午在裡面吃
+  const parkLunch = timed.some((i) => i.kind === 'spot' && i.end - i.start >= 240 && i.start <= hm(12) && i.end >= hm(13, 30));
+  const lunchCovered = roles.includes('午餐') || parkLunch;
   const dinnerCovered = roles.includes('晚餐');
   const lunchItem = base.find((i) => i.kind === 'meal' && i.title === '午餐');
   let items = base.filter((i) => !(i.kind === 'meal' && i.title === '午餐'));
@@ -1908,7 +2010,7 @@ export function normalizeMeals(day: PlannedDay, allDays: PlannedDay[], input: Tr
   });
   const busy = timed.filter((i) => i.kind !== 'flight');
   const spansNoon = busy.some((i) => i.start < hm(12)) && busy.some((i) => i.end > hm(13, 30));
-  const same = (x: TimelineItem[]) => x.length === base.length && x.every((v, k) => v === base[k]);
+  const same = (x: TimelineItem[]) => x.length === orig.length && x.every((v, k) => v === orig[k]);
   if (lunchCovered || (!lunchItem && !spansNoon)) return same(items) ? day : { ...day, items };
   const lunch: TimelineItem = lunchItem ?? { kind: 'meal', start: 0, end: 60, title: '午餐' };
   // 午餐放哪一格：開始時間在 11:30–14:00 之間、警告最少、最接近 12:30
@@ -1923,7 +2025,7 @@ export function normalizeMeals(day: PlannedDay, allDays: PlannedDay[], input: Tr
     const at = r.items.find((i) => i.kind === 'meal' && i.title === '午餐');
     if (!at) continue;
     const off = at.start < LUNCH_OK[0] ? LUNCH_OK[0] - at.start : at.start > LUNCH_OK[1] ? at.start - LUNCH_OK[1] : 0;
-    const score = r.alerts.filter((a) => a.level !== 'info').length * 1000 + off * 10 + Math.abs(at.start - hm(12, 30));
+    const score = r.alerts.filter((a) => a.level !== 'info').length * 1000 + off * 10 + Math.abs(at.start - hm(12, 30)) + mealPenalty(r.items);
     if (!best || score < best.score) best = { items: cand, score };
   }
   if (!best) return same(items) ? day : { ...day, items };
