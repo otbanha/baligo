@@ -721,7 +721,7 @@ function groupedConfig(strings: RichStrings, rules: { key: string; emoji: string
 
 // ── 家庭親子：依主題自動分組（slug 關鍵字，順序即優先序）＋各語言文案 ─────────
 const FAMILY_GROUP_RULES: { key: string; emoji: string; re: RegExp }[] = [
-  { key: 'start', emoji: '🧭', re: /^(bali-family-travel-guide|family|top-10-kids-attractions-in-bali|bali-family-travel-tips|bali-travel-with-kids-faq|bali-family-travel-guide-2|bali-nanny-hiring-guide)$/ },
+  { key: 'start', emoji: '🧭', re: /^(family|top-10-kids-attractions-in-bali|bali-family-travel-tips|bali-travel-with-kids-faq|bali-family-travel-guide-2|bali-nanny-hiring-guide)$/ },
   { key: 'animals', emoji: '🦁', re: /safari|zoo|reptile|marine-park|alpaca|farm|pet-|kids-education|varuna/i },
   { key: 'stay', emoji: '🏨', re: /resort|kids-club|room|villa|westin/ },
   { key: 'water', emoji: '💦', re: /waterbom|water-park|mookiland|tubing/ },
@@ -730,7 +730,7 @@ const FAMILY_GROUP_RULES: { key: string; emoji: string; re: RegExp }[] = [
   { key: 'trips', emoji: '📝', re: /itinerary|trip|summer|highlights/ },
   { key: 'elderly', emoji: '👵', re: /elderly/ },
 ];
-const FAMILY_FEATURED = ['bali-family-travel-guide', 'family', 'top-10-kids-attractions-in-bali', 'bali-family-resorts-kids-club', 'bali-family-resorts-water-slides', 'bali-family-room-resorts', 'bali-safari-night-experience', 'waterbom-bali-water-park-guide', 'bali-travel-with-kids-faq', 'bali-family-travel-tips'];
+const FAMILY_FEATURED = ['top-10-kids-attractions-in-bali', 'family', 'bali-family-resorts-kids-club', 'bali-family-resorts-water-slides', 'bali-family-room-resorts', 'bali-safari-night-experience', 'waterbom-bali-water-park-guide', 'bali-travel-with-kids-faq', 'bali-family-travel-tips'];
 
 const FAMILY: Record<Lang, RichStrings> = {
   'zh-tw': {
@@ -738,11 +738,11 @@ const FAMILY: Record<Lang, RichStrings> = {
     h1: (n) => `峇里島親子旅遊 ${SEO_YEAR}｜帶小孩、長輩出遊 ${n} 篇攻略`,
     description: `帶小孩去峇里島怎麼玩？親子度假村與 Kids Club、四人房、滑水道飯店，Bali Safari 動物園、Waterbom 水上樂園、雨天室內遊樂場，加上沙努爾、努沙杜瓦、烏布分區親子攻略與真實行程，${SEO_YEAR} 持續更新。`,
     ogDescription: `親子飯店、Kids Club、動物園、水上樂園、雨天備案與分區行程，帶小孩和長輩玩峇里島的完整攻略，${SEO_YEAR} 持續更新。`,
-    pillarSlug: 'bali-family-travel-guide',
-    pillarEyebrow: '親子必讀 · 全島總整理',
-    pillarTitle: '第一次帶小孩去峇里島？從這篇開始',
-    pillarText: '讀「峇里島親子遊 100+ 景點與活動大全」→',
-    pillarDesc: '動物園、水上樂園、室內遊樂場、親子餐廳到適合小孩的海灘，全島親子友善景點按區域整理。',
+    pillarSlug: 'top-10-kids-attractions-in-bali',
+    pillarEyebrow: '親子必讀 · 十大親子樂園',
+    pillarTitle: '帶小孩去峇里島玩什麼？先看這篇',
+    pillarText: '讀「峇里島十大親子樂園完全攻略」→',
+    pillarDesc: '野生動物園、海豚樂園、水上樂園一次比較：門票、適合年齡、怎麼排行程與避雷重點。',
     introHtml: '峇里島很適合親子旅遊：飯店普遍有<strong>兒童俱樂部（Kids Club）</strong>和淺水泳池，<strong>Villa</strong>一家人住整棟也不貴。想讓小孩玩水，選海浪平靜的<strong>沙努爾、努沙杜瓦</strong>；想看動物有 <strong>Bali Safari</strong>、海豚樂園和爬蟲公園；遇到下雨或太熱，還有好幾間冷氣<strong>室內遊樂場</strong>可以放電。下面依主題整理親子飯店、景點、雨天備案、分區攻略和其他家庭的真實行程，帶長輩出遊的注意事項也在這裡。',
     relatedTitle: '📚 親子出遊好用工具',
     relatedItems: [
@@ -764,11 +764,11 @@ const FAMILY: Record<Lang, RichStrings> = {
     h1: (n) => `峇里島親子遊 ${SEO_YEAR}｜帶小朋友、長輩出遊 ${n} 篇攻略`,
     description: `帶小朋友去峇里島點玩？親子度假村同 Kids Club、四人房、滑水梯酒店，Bali Safari 動物園、Waterbom 水上樂園、落雨天室內遊樂場，再加沙努爾、努沙杜瓦、烏布分區親子攻略同真實行程，${SEO_YEAR} 持續更新。`,
     ogDescription: `親子酒店、Kids Club、動物園、水上樂園、落雨備案同分區行程，帶小朋友同長輩玩峇里島嘅完整攻略，${SEO_YEAR} 持續更新。`,
-    pillarSlug: 'bali-family-travel-guide',
-    pillarEyebrow: '親子必讀 · 全島總整理',
-    pillarTitle: '第一次帶小朋友去峇里島？由呢篇開始',
-    pillarText: '睇「峇里島親子遊 100+ 景點同活動大全」→',
-    pillarDesc: '動物園、水上樂園、室內遊樂場、親子餐廳到啱小朋友嘅海灘，全島親子友善景點按區域整理。',
+    pillarSlug: 'top-10-kids-attractions-in-bali',
+    pillarEyebrow: '親子必讀 · 十大親子樂園',
+    pillarTitle: '帶小朋友去峇里島玩咩？先睇呢篇',
+    pillarText: '睇「峇里島十大親子樂園完全攻略」→',
+    pillarDesc: '野生動物園、海豚樂園、水上樂園一次比較：門票、啱咩年齡、點排行程同避雷重點。',
     introHtml: '峇里島好啱親子遊：酒店普遍有<strong>兒童俱樂部（Kids Club）</strong>同淺水泳池，<strong>Villa</strong>一家人住成棟都唔貴。想俾小朋友玩水，揀海浪平靜嘅<strong>沙努爾、努沙杜瓦</strong>；想睇動物有 <strong>Bali Safari</strong>、海豚樂園同爬蟲公園；遇到落雨或者太熱，仲有幾間冷氣<strong>室內遊樂場</strong>可以放電。下面按主題整理親子酒店、景點、落雨備案、分區攻略同其他家庭嘅真實行程，帶長輩出遊嘅注意事項都喺度。',
     relatedTitle: '📚 親子出遊實用工具',
     relatedItems: [
@@ -790,11 +790,11 @@ const FAMILY: Record<Lang, RichStrings> = {
     h1: (n) => `巴厘岛亲子游 ${SEO_YEAR}｜带孩子、长辈出游 ${n} 篇攻略`,
     description: `带孩子去巴厘岛怎么玩？亲子度假村与 Kids Club、四人房、滑水道酒店，Bali Safari 动物园、Waterbom 水上乐园、雨天室内游乐场，加上沙努尔、努沙杜瓦、乌布分区亲子攻略与真实行程，${SEO_YEAR} 持续更新。`,
     ogDescription: `亲子酒店、Kids Club、动物园、水上乐园、雨天备案与分区行程，带孩子和长辈玩巴厘岛的完整攻略，${SEO_YEAR} 持续更新。`,
-    pillarSlug: 'bali-family-travel-guide',
-    pillarEyebrow: '亲子必读 · 全岛总整理',
-    pillarTitle: '第一次带孩子去巴厘岛？从这篇开始',
-    pillarText: '读「巴厘岛亲子游 100+ 景点与活动大全」→',
-    pillarDesc: '动物园、水上乐园、室内游乐场、亲子餐厅到适合孩子的海滩，全岛亲子友好景点按区域整理。',
+    pillarSlug: 'top-10-kids-attractions-in-bali',
+    pillarEyebrow: '亲子必读 · 十大亲子乐园',
+    pillarTitle: '带孩子去巴厘岛玩什么？先看这篇',
+    pillarText: '读「巴厘岛十大亲子乐园完全攻略」→',
+    pillarDesc: '野生动物园、海豚乐园、水上乐园一次比较：门票、适合年龄、怎么排行程与避坑重点。',
     introHtml: '巴厘岛很适合亲子游：酒店普遍有<strong>儿童俱乐部（Kids Club）</strong>和浅水泳池，<strong>Villa</strong>一家人住整栋也不贵。想让孩子玩水，选海浪平静的<strong>沙努尔、努沙杜瓦</strong>；想看动物有 <strong>Bali Safari</strong>、海豚乐园和爬虫公园；遇到下雨或太热，还有好几家空调<strong>室内游乐场</strong>可以放电。下面按主题整理亲子酒店、景点、雨天备案、分区攻略和其他家庭的真实行程，带长辈出游的注意事项也在这里。',
     relatedTitle: '📚 亲子出游好用工具',
     relatedItems: [
@@ -816,11 +816,11 @@ const FAMILY: Record<Lang, RichStrings> = {
     h1: (n) => `Bali with Kids ${SEO_YEAR}: ${n} Family Travel Guides`,
     description: `Planning Bali with kids? Family resorts with kids clubs, family rooms and water slides, Bali Safari, Waterbom, air-conditioned indoor playgrounds for rainy days, family guides to Sanur, Nusa Dua and Ubud, and real family itineraries, updated for ${SEO_YEAR}.`,
     ogDescription: `Family resorts, kids clubs, Bali Safari, water parks, rainy-day plans and area guides: everything for Bali with kids and grandparents, updated for ${SEO_YEAR}.`,
-    pillarSlug: 'bali-family-travel-guide',
-    pillarEyebrow: 'Read first · Island-wide roundup',
-    pillarTitle: 'First family trip to Bali? Start here',
-    pillarText: 'Read "100+ Family-Friendly Things to Do in Bali" →',
-    pillarDesc: 'Zoos, water parks, indoor playgrounds, family restaurants and kid-friendly beaches, organised by area.',
+    pillarSlug: 'top-10-kids-attractions-in-bali',
+    pillarEyebrow: 'Read first · Top 10 kids’ attractions',
+    pillarTitle: 'What to do in Bali with kids? Start here',
+    pillarText: 'Read "Bali’s Top 10 Kids’ Attractions" →',
+    pillarDesc: 'Safari park, dolphin park and water parks compared: tickets, best ages, how to fit them into your itinerary and what to avoid.',
     introHtml: 'Bali works well with children: most resorts have a <strong>kids club</strong> and a shallow pool, and a whole <strong>villa</strong> for the family is affordable. For gentle swimming, base yourself in <strong>Sanur or Nusa Dua</strong>, where the water is calm. For animals there is <strong>Bali Safari</strong>, the dolphin park and the reptile park, and when it rains or gets too hot, several air-conditioned <strong>indoor playgrounds</strong> let kids burn off energy. Below, the guides are grouped by theme: family hotels, attractions, rainy-day ideas, area guides and real itineraries from other families, plus tips for travelling with grandparents.',
     relatedTitle: '📚 Family trip-planning tools',
     relatedItems: [
@@ -842,11 +842,11 @@ const FAMILY: Record<Lang, RichStrings> = {
     h1: (n) => `Liburan Keluarga ke Bali ${SEO_YEAR}: ${n} Panduan Bersama Anak`,
     description: `Liburan ke Bali bersama anak? Resort keluarga dengan kids club, kamar keluarga, dan seluncuran air, Bali Safari, Waterbom, playground indoor untuk hari hujan, panduan keluarga di Sanur, Nusa Dua, dan Ubud, serta itinerary nyata, diperbarui ${SEO_YEAR}.`,
     ogDescription: `Resort keluarga, kids club, Bali Safari, taman air, rencana hari hujan, dan panduan per kawasan untuk liburan ke Bali bersama anak dan orang tua, diperbarui ${SEO_YEAR}.`,
-    pillarSlug: 'bali-family-travel-guide',
-    pillarEyebrow: 'Wajib baca · Rangkuman se-Bali',
-    pillarTitle: 'Pertama kali ke Bali bersama anak? Mulai di sini',
-    pillarText: 'Baca "100+ Tempat Wisata Ramah Anak di Bali" →',
-    pillarDesc: 'Kebun binatang, taman air, playground indoor, restoran keluarga, dan pantai ramah anak, disusun per kawasan.',
+    pillarSlug: 'top-10-kids-attractions-in-bali',
+    pillarEyebrow: 'Wajib baca · 10 wisata anak terbaik',
+    pillarTitle: 'Liburan ke Bali bersama anak, mau ke mana? Mulai di sini',
+    pillarText: 'Baca "10 Tempat Wisata Anak Terbaik di Bali" →',
+    pillarDesc: 'Taman safari, taman lumba-lumba, dan taman air dibandingkan: harga tiket, usia yang cocok, cara menyusun jadwal, dan hal yang perlu dihindari.',
     introHtml: 'Bali cocok untuk liburan keluarga: kebanyakan resor punya <strong>kids club</strong> dan kolam dangkal, dan menyewa <strong>vila</strong> utuh untuk sekeluarga tidak mahal. Untuk main air dengan tenang, pilih <strong>Sanur atau Nusa Dua</strong> yang ombaknya kecil. Untuk melihat hewan ada <strong>Bali Safari</strong>, taman lumba-lumba, dan taman reptil, dan saat hujan atau terlalu panas ada beberapa <strong>playground indoor</strong> ber-AC. Di bawah ini panduan dikelompokkan per tema: hotel keluarga, tempat wisata, rencana hari hujan, panduan per kawasan, dan itinerary nyata dari keluarga lain, termasuk tips liburan bersama orang tua.',
     relatedTitle: '📚 Alat untuk liburan keluarga',
     relatedItems: [
