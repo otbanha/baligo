@@ -1006,7 +1006,10 @@ function routeDay(
   const restUntil = pre
     ? eveningWindowOf(eveningPick!)![0] - preMinutes - driveTime(opts.hotelZone, pre.zone!).normal
     : eveningPick ? eveningWindowOf(eveningPick)![0] - driveTime(opts.hotelZone, eveningPick.zone!).normal - (!isMeal(eveningPick) && eveningWindowOf(eveningPick)![0] >= hm(19) ? 90 : 0) : ctx.pace.dinner;
-  if (!opts.skipDinner && !opts.hardEnd && restUntil - t - (zone === opts.hotelZone ? 0 : driveTime(zone, opts.hotelZone).normal) >= 90) {
+  // 傍晚要去的地方跟飯店不同方向（例：庫塔 → 回水明漾飯店 → 金巴蘭）：不回頭，直接往下一站（站長 2026-12-21）
+  const nextZone = pre ? pre.zone! : eveningPick ? eveningPick.zone! : opts.hotelZone;
+  const detour = nextZone === opts.hotelZone ? 0 : driveTime(zone, opts.hotelZone).normal + driveTime(opts.hotelZone, nextZone).normal - driveTime(zone, nextZone).normal;
+  if (!opts.skipDinner && !opts.hardEnd && detour <= 25 && restUntil - t - (zone === opts.hotelZone ? 0 : driveTime(zone, opts.hotelZone).normal) >= 90) {
     pushDrive(opts.hotelZone, '回飯店休息');
     items.push({ kind: 'hotel', start: t, end: Math.max(t, restUntil), title: '飯店休息、泳池時間', zone: opts.hotelZone });
     t = Math.max(t, restUntil);
