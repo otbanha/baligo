@@ -160,7 +160,10 @@ function isActive(url: string, l: string): boolean {
 
 function renderRow(items: readonly any[]) {
   return items.map(item => {
-    const href = item.noLocalize ? item.url : localizedUrl(item.url, normalizedLang);
+    // en/id 沒有 /news/ 頁，新聞改連該語言首頁的新聞篩選
+    const href = item.id === 'news' && (normalizedLang === 'en' || normalizedLang === 'id')
+      ? `/${normalizedLang}/blog/?cat=%E6%96%B0%E8%81%9E%E5%AD%98%E6%AA%94`
+      : item.noLocalize ? item.url : localizedUrl(item.url, normalizedLang);
     const active = isActive(item.url, normalizedLang);
     const showNew = isNew(item.publishedAt);
     return { item, href, active, showNew };

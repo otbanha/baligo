@@ -104,7 +104,7 @@ const fireBannerUrl = lang === 'en' ? '/en/tickets/' :
     <nav class="footer-links" aria-label={catTitle}>
       <h4>{catTitle}</h4>
       <ul>
-        <li><a href="/news/">{newsLabel}</a></li>
+        <li><a href={lang === 'en' || lang === 'id' ? `${blogBase}/?cat=%E6%96%B0%E8%81%9E%E5%AD%98%E6%AA%94` : '/news/'}>{newsLabel}</a></li>
         <li><a href={aboutUrl} rel="author">{aboutLabel}</a></li>
         {categories.map(c => (
           <li><a href={catUrl(c.slug)}>{getCatName(c.slug)}</a></li>
