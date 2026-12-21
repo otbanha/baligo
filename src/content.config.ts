@@ -102,23 +102,6 @@ const id = defineCollection({
   schema: translatedSchema,
 });
 
-const qa = defineCollection({
-  loader: glob({ base: './src/content/qa', pattern: '**/*.{md,mdx}' }),
-  schema: z.object({
-    title: z.string(),
-    category: z.string(),
-    relatedSlug: z.string().optional(),
-    relatedLabel: z.string().optional(),
-    relatedLinks: z.array(z.object({
-      slug: z.string(),
-      label: z.string(),
-    })).optional(),
-    featured: z.boolean().optional(),
-    order: z.number().optional(),
-    pubDate: safeDate,
-  }),
-});
-
 const tickets = defineCollection({
   loader: glob({ base: './src/content/tickets', pattern: '**/*.md' }),
   schema: z.object({
@@ -137,7 +120,7 @@ const tickets = defineCollection({
 });
 
 export const collections = {
-  blog, blocks, promotions, qa, tickets,
+  blog, blocks, promotions, tickets,
   'zh-cn': zhcn,
   'zh-hk': zhhk,
   'en': en,

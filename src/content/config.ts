@@ -114,20 +114,6 @@ const translatedSchema = z.object({
   })).optional(),
 });
 
-const qa = defineCollection({
-  type: 'content',
-  schema: z.object({
-    title: z.string(),
-    title_en: z.string().optional(),
-    title_zh_cn: z.string().optional(),
-    title_zh_hk: z.string().optional(),
-    category: z.string().optional(),
-    relatedLinks: z.array(z.object({ slug: z.string(), label: z.string() })).optional(),
-    featured: z.boolean().optional(),
-    pubDate: z.coerce.date().optional(),
-  }),
-});
-
 // 翻譯文章集合 — 使用 glob loader 支援連字號目錄名稱
 const zhcn = defineCollection({
   loader: glob({ pattern: ['**/*.md', '**/*.mdx'], base: './src/content/zh-cn' }),
@@ -162,7 +148,7 @@ const tickets = defineCollection({
 });
 
 export const collections = {
-  blog, blocks, promotions, qa, tickets,
+  blog, blocks, promotions, tickets,
   'zh-cn': zhcn,
   'zh-hk': zhhk,
   'en': en,

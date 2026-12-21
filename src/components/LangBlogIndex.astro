@@ -19,7 +19,6 @@ import { getLangBlogPosts, getCategories, type IndexLang } from '../lib/langBlog
 import { BLOG_INDEX_COPY } from '../lib/blogIndexCopy';
 import featuredData from '../featured.json';
 import top5Data from '../top5.json';
-import qaI18n from '../qa-i18n.json';
 
 interface Props { lang: IndexLang; }
 const { lang } = Astro.props;
@@ -193,8 +192,6 @@ const top5Posts = top5Data.articles
   .filter(Boolean)
   .map(p => ({ id: p!.id, slug: p!.data.slug || p!.id, title: p!.data.title }));
 
-const qaCollection = await getCollection('qa');
-const qaData = qaCollection.map(q => ({ title: (qaI18n as any)[q.id]?.[lang] ?? (qaI18n as any)[q.id]?.en ?? q.data.title, id: q.id }));
 
 const youtubeVideos = [
   '0fqEvAzAy9A','GivvqCXp11A','H5N5_UuK7TI','EotdDxXHFwE','7JIqxDIyDF0','ePutHL_Ob1Q'
@@ -459,7 +456,7 @@ const socialLinks = [
   <Footer lang={lang} />
 </body>
 
-<script is:inline define:vars={{ featuredData, postsUrl, initialTotal, youtubeVideos, accommodations, accommodationPins, top5Posts, blogBase, CAT_LABEL, qaData, POSTS_PER_PAGE, pagerText }}>
+<script is:inline define:vars={{ featuredData, postsUrl, initialTotal, youtubeVideos, accommodations, accommodationPins, top5Posts, blogBase, CAT_LABEL, POSTS_PER_PAGE, pagerText }}>
   // 卡片縮圖走 CF Image Transformations，規則同 src/lib/cfImage.ts
   const cfImg = (s, w) => s && s.startsWith('https://images.gobaligo.id/') && !s.includes('/cdn-cgi/') ? 'https://images.gobaligo.id/cdn-cgi/image/width=' + w + ',quality=75,format=auto,fit=scale-down/' + s.slice(27) : s;
   window.addEventListener('DOMContentLoaded', () => {
@@ -731,20 +728,6 @@ const socialLinks = [
     applyState(catParam, pageParam, qParam, isInitialLoad);
   });
 
-  // Randomise Ask Bali questions
-  (function() {
-    const list = document.getElementById('qa-widget-list');
-    if (!list || !qaData || !qaData.length) return;
-    const shuffled = [...qaData].sort(() => Math.random() - 0.5).slice(0, 4);
-    shuffled.forEach(q => {
-      const li = document.createElement('li');
-      const a = document.createElement('a');
-      a.href = '/ask/' + q.id + '/';
-      a.textContent = q.title;
-      li.appendChild(a);
-      list.appendChild(li);
-    });
-  })();
 
   // Bali News 框高度對齊右側堆疊（Accommodations + 討論區 + YouTube），超出則捲動
   (function() {
@@ -838,18 +821,6 @@ main { width: 100%; max-width: 100%; margin: 0; padding: 2em 2em 4em; overflow-x
 .youtube-section { margin-bottom: 0; }
 .youtube-player { position: relative; width: 100%; aspect-ratio: 16/9; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(93,64,55,0.15); background: var(--ocean); }
 .youtube-player iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
-.qa-widget { background: #f8f5f0; border: 1px solid #e0ddd6; border-radius: 12px; padding: 18px 20px; margin-bottom: 24px; }
-.qa-widget-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
-.qa-widget-title { font-size: 17px; font-weight: 700; color: var(--ocean, #5D4037); margin: 0; }
-.qa-widget-desc { font-size: 13px; color: #888; margin: 0 0 10px; }
-.qa-widget-more { font-size: 13px; color: var(--gold, #C5A059); font-weight: 600; text-decoration: none; }
-.qa-widget-more:hover { text-decoration: underline; }
-.qa-widget-list { list-style: none; margin: 0 0 14px; padding: 0; display: flex; flex-direction: column; gap: 2px; }
-.qa-widget-list li a { display: block; padding: 8px 12px; border-radius: 8px; font-size: 14px; color: #333; text-decoration: none; background: #fff; border: 1px solid #e8e4dc; transition: border-color 0.15s, background 0.15s; }
-.qa-widget-list li a:hover { border-color: var(--gold, #C5A059); background: #fffdf8; color: var(--ocean, #5D4037); }
-.qa-widget-list li a::before { content: "❓ "; }
-.qa-widget-cta { display: inline-block; font-size: 13px; font-weight: 600; color: #fff; background: var(--accent, #E63946); padding: 8px 18px; border-radius: 8px; text-decoration: none; transition: background 0.2s; }
-.qa-widget-cta:hover { background: var(--accent-hover, #C9303D); color: #fff; }
 .social-section { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6em; margin-bottom: 2em; }
 .social-btn { display: flex; align-items: center; justify-content: center; gap: 0.45em; padding: 0.55em 0.8em; border-radius: 10px; text-decoration: none; font-size: 0.82em; font-weight: 600; color: white !important; transition: opacity 0.2s, transform 0.2s; }
 .social-btn:hover { opacity: 0.85; transform: translateY(-2px); }
