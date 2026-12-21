@@ -885,6 +885,155 @@ const FAMILY: Record<Lang, RichStrings> = {
   },
 };
 
+// ── 美食景點活動：依主題自動分組（slug 關鍵字，順序即優先序）＋各語言文案 ─────────
+const FOOD_GROUP_RULES: { key: string; emoji: string; re: RegExp }[] = [
+  { key: 'start', emoji: '🧭', re: /^(bali-top-500-attractions|bali-top-landmarks-guide|2026-bali-food-guide|bali-top-10-foods|top-10-bali-indonesian-food|bali-attraction-ticket-prices-2026)$/ },
+  { key: 'news', emoji: '📢', re: /closure|alert|restoration|policy|elevator|fees|award|covid/i },
+  { key: 'family', emoji: '🦁', re: /kids|family|zoo|safari|reptile|marine|bird-park|alpaca|farm|playground|kokoloko|trans-studio|waterbom|clip-n-climb|turtle|pet-|puppy|zone-out|pondok/i },
+  { key: 'culture', emoji: '🎭', re: /festival|kecak|show|mystic|balerung|ogoh|nyepi|lunar-new-year|christmas|new-year|carnival|religious|museum|chinese-temples|cultur/i },
+  { key: 'wellness', emoji: '🧘', re: /spa|healing|yoga|wellness/i },
+  { key: 'clubs', emoji: '🍹', re: /beach-club|dayclub|day-club|day-pass|rock-bar|rooftop-bar|nightclub|ku-de-ta|temptation|locca|beer-on|manarai|wanna-jungle|cretya|bambu-indah/i },
+  { key: 'shopping', emoji: '🛍️', re: /(?<!night-)market|mall|shopping|outlet|living-world|souvenir|banana|collection|silver|workshop/i },
+  { key: 'food', emoji: '🍜', re: /food|restaurant|seafood|buffet|eat-street|cafe|durian|petai|mangosteen|kreneng|bbq|bumbu|lobster|brunch|afternoon-tea|dining|kitchen|dedari|la-brisa|culinary/i },
+  { key: 'newspots', emoji: '✨', re: /nuanu|earth-sentinels|labyrinth|thk-tower|aurora|hikaria|toya|firefly|kerthi/i },
+  { key: 'adventure', emoji: '🏄', re: /atv|utv|rafting|zipline|swing|balloon|paraglid|surf|diving|snorkel|kayak|jet-car|jungle-cart|camel|cruise|hik|jeep|water-activities|trekking|alas-harum/i },
+  { key: 'sights', emoji: '🏞️', re: /waterfall|temple|pura-|tirta|beach|rice-terrace|campuhan|walk|lempuyang|tanah-lot|lahangan|batu-barak|penglipuran|palace|monkey-forest|taman-tukad|tour|landmark|maluku|nusa-tenggara|bale-udang/i },
+];
+const FOOD_FEATURED = ['bali-top-500-attractions', '2026-bali-food-guide', '2026-bali-water-activities', '2026-bali-beach-club-guide', 'bali-best-buffets-2026', 'bali-rice-terraces-comparison', 'uluwatu-temple-travel-guide', 'bali-tanah-lot-guide', 'bali-kecak-fire-dance-locations', 'bali-atv-rafting-comparison'];
+
+const FOOD: Record<Lang, RichStrings> = {
+  'zh-tw': {
+    title: (n) => `峇里島景點美食推薦 ${SEO_YEAR}｜必去景點、必吃餐廳、海灘俱樂部與活動 ${n} 篇攻略 - Go Bali Go`,
+    h1: (n) => `峇里島景點、美食與活動 ${SEO_YEAR}｜${n} 篇吃喝玩樂攻略`,
+    description: `峇里島去哪玩、吃什麼？必去景點與神廟、梯田瀑布，必吃餐廳與海鮮燒烤，海灘俱樂部、Day Pass，ATV、泛舟、潛水等活動，加上表演節慶與親子景點，${SEO_YEAR} 最新門票與攻略持續更新。`,
+    ogDescription: `必去景點、必吃美食、海灘俱樂部、水上活動、表演節慶與親子景點，峇里島吃喝玩樂 ${SEO_YEAR} 完整攻略。`,
+    pillarSlug: 'bali-top-50-outdoor-activities',
+    pillarEyebrow: '玩樂必讀 · 50 種戶外活動',
+    pillarTitle: '不知道在峇里島玩什麼？先看這篇',
+    pillarText: '讀「峇里島戶外活動 50 種必玩清單」→',
+    pillarDesc: '泛舟、ATV、浮潛、火山日出等 50 種活動，附適合年齡與預訂避坑重點。',
+    introHtml: '峇里島好玩的不只海灘：<strong>海神廟、烏魯瓦圖廟</strong>看夕陽和卡恰火舞，<strong>德格拉朗梯田</strong>和烏布周邊的<strong>瀑布</strong>拍照，<strong>巴杜爾火山</strong>看日出；吃的有<strong>髒鴨飯、烤乳豬、金巴蘭海鮮燒烤</strong>和五星飯店自助餐；白天去<strong>海灘俱樂部</strong>或用 Day Pass 玩飯店泳池，想刺激就排 <strong>ATV、泛舟、潛水、衝浪</strong>。下面依主題整理景點、美食、活動、表演節慶、購物和最新景點異動，門票與營業資訊以文章更新日期為準。',
+    relatedTitle: '📚 排行程好用工具',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 峇里島行程規劃工具', desc: '依天數與興趣產生行程' },
+      { path: 'map/', label: '🗺️ 峇里島地圖', desc: '景點、餐廳位置一次看' },
+      { path: 'blog/category/峇里島分區攻略/', label: '📍 峇里島分區攻略', desc: '各區景點、美食與交通' },
+      { path: 'blog/category/家庭親子/', label: '👨‍👩‍👧 峇里島親子旅遊', desc: '親子景點、飯店與雨天備案' },
+    ],
+    faqs: [
+      { q: '第一次去峇里島必去哪些景點？', a: '經典行程通常包含海神廟（Tanah Lot）、烏魯瓦圖廟看夕陽與卡恰火舞、烏布皇宮與聖猴森林、德格拉朗梯田、聖泉寺（Tirta Empul），體力好可以排巴杜爾火山日出。東部的天空之門（Lempuyang）很熱門，但排隊拍照常要等上一兩個小時，建議清晨出發。' },
+      { q: '峇里島必吃的美食有哪些？', a: '最具代表性的是髒鴨飯（Bebek Bengil）、烤乳豬飯（Babi Guling）、沙嗲、印尼炒飯炒麵，以及金巴蘭海灘的海鮮燒烤。想吃道地小吃可以逛登巴薩的 Kreneng 夜市；預算充足則可以試五星飯店的自助餐或下午茶。' },
+      { q: '峇里島海灘俱樂部要錢嗎？', a: '大多數海灘俱樂部可以免費入場，但沙發床或泳池邊座位通常有最低消費，熱門時段（傍晚看夕陽）要提早訂位。也有不少是完全免門票、只要點餐就能坐的平價選擇。' },
+      { q: '峇里島有哪些刺激的戶外活動？', a: '最熱門的是烏布的 ATV 越野車和阿勇河泛舟，常被排成同一天的套裝行程；南灣（Tanjung Benoa）是水上活動大本營，有拖曳傘、香蕉船、水上摩托車；佩尼達島可以浮潛或潛水看魔鬼魚；庫塔和長谷適合新手學衝浪。' },
+    ],
+    names: { start: '必看總整理：景點、美食與門票', news: '景點最新消息與異動', family: '親子・動物・室內樂園', culture: '文化・表演・節慶活動', wellness: 'SPA・療癒・瑜伽', clubs: '海灘俱樂部・Day Pass・夜生活', shopping: '購物・市集・手作', food: '美食・餐廳・咖啡廳', newspots: '新景點與藝術空間', adventure: '戶外活動・水上活動', sights: '景點・神廟・瀑布・梯田' },
+  },
+  'zh-hk': {
+    title: (n) => `峇里島景點美食推介 ${SEO_YEAR}｜必去景點、必食餐廳、海灘俱樂部同活動 ${n} 篇攻略 - Go Bali Go`,
+    h1: (n) => `峇里島景點、美食同活動 ${SEO_YEAR}｜${n} 篇吃喝玩樂攻略`,
+    description: `峇里島去邊玩、食咩好？必去景點同神廟、梯田瀑布，必食餐廳同海鮮燒烤，海灘俱樂部、Day Pass，ATV、激流、潛水等活動，再加表演節慶同親子景點，${SEO_YEAR} 最新門票同攻略持續更新。`,
+    ogDescription: `必去景點、必食美食、海灘俱樂部、水上活動、表演節慶同親子景點，峇里島吃喝玩樂 ${SEO_YEAR} 完整攻略。`,
+    pillarSlug: 'bali-top-50-outdoor-activities',
+    pillarEyebrow: '玩樂必讀 · 50 種戶外活動',
+    pillarTitle: '唔知喺峇里島玩咩？先睇呢篇',
+    pillarText: '睇「峇里島戶外活動 50 種必玩清單」→',
+    pillarDesc: '激流、ATV、浮潛、火山日出等 50 種活動，附啱咩年齡同預訂避伏重點。',
+    introHtml: '峇里島好玩嘅唔止海灘：<strong>海神廟、烏魯瓦圖廟</strong>睇日落同卡恰火舞，<strong>德格拉朗梯田</strong>同烏布附近嘅<strong>瀑布</strong>影相，<strong>巴杜爾火山</strong>睇日出；食嘅有<strong>髒鴨飯、燒乳豬、金巴蘭海鮮燒烤</strong>同五星酒店自助餐；日頭去<strong>海灘俱樂部</strong>或者用 Day Pass 玩酒店泳池，想刺激就排 <strong>ATV、激流、潛水、衝浪</strong>。下面按主題整理景點、美食、活動、表演節慶、購物同最新景點異動，門票同營業資訊以文章更新日期為準。',
+    relatedTitle: '📚 排行程實用工具',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 峇里島行程規劃工具', desc: '按日數同興趣整行程' },
+      { path: 'map/', label: '🗺️ 峇里島地圖', desc: '景點、餐廳位置一次睇' },
+      { path: 'blog/category/峇里島分區攻略/', label: '📍 峇里島分區攻略', desc: '各區景點、美食同交通' },
+      { path: 'blog/category/家庭親子/', label: '👨‍👩‍👧 峇里島親子遊', desc: '親子景點、酒店同落雨備案' },
+    ],
+    faqs: [
+      { q: '第一次去峇里島必去邊啲景點？', a: '經典行程通常包括海神廟（Tanah Lot）、烏魯瓦圖廟睇日落同卡恰火舞、烏布皇宮同聖猴森林、德格拉朗梯田、聖泉寺（Tirta Empul），體力好可以排巴杜爾火山日出。東部嘅天空之門（Lempuyang）好熱門，但排隊影相成日要等一兩個鐘，建議朝早出發。' },
+      { q: '峇里島必食嘅美食有邊啲？', a: '最有代表性嘅係髒鴨飯（Bebek Bengil）、燒乳豬飯（Babi Guling）、沙嗲、印尼炒飯炒麵，同埋金巴蘭海灘嘅海鮮燒烤。想食地道小食可以行登巴薩嘅 Kreneng 夜市；預算充足就可以試五星酒店嘅自助餐或者下午茶。' },
+      { q: '峇里島海灘俱樂部要唔要錢？', a: '大部分海灘俱樂部都係免費入場，但梳化床或者泳池邊座位通常有最低消費，熱門時段（傍晚睇日落）要提早訂位。亦有唔少係完全免門票、叫嘢食就可以坐嘅平價選擇。' },
+      { q: '峇里島有咩刺激嘅戶外活動？', a: '最熱門係烏布嘅 ATV 越野車同阿勇河激流，成日排埋同一日嘅套裝行程；南灣（Tanjung Benoa）係水上活動大本營，有拖曳傘、香蕉船、水上電單車；佩尼達島可以浮潛或者潛水睇魔鬼魚；庫塔同長谷啱新手學衝浪。' },
+    ],
+    names: { start: '必睇總整理：景點、美食同門票', news: '景點最新消息同異動', family: '親子・動物・室內樂園', culture: '文化・表演・節慶活動', wellness: 'SPA・療癒・瑜伽', clubs: '海灘俱樂部・Day Pass・夜生活', shopping: '購物・市集・手作', food: '美食・餐廳・咖啡店', newspots: '新景點同藝術空間', adventure: '戶外活動・水上活動', sights: '景點・神廟・瀑布・梯田' },
+  },
+  'zh-cn': {
+    title: (n) => `巴厘岛景点美食推荐 ${SEO_YEAR}｜必去景点、必吃餐厅、海滩俱乐部与活动 ${n} 篇攻略 - Go Bali Go`,
+    h1: (n) => `巴厘岛景点、美食与活动 ${SEO_YEAR}｜${n} 篇吃喝玩乐攻略`,
+    description: `巴厘岛去哪玩、吃什么？必去景点与神庙、梯田瀑布，必吃餐厅与海鲜烧烤，海滩俱乐部、Day Pass，ATV、漂流、潜水等活动，加上表演节庆与亲子景点，${SEO_YEAR} 最新门票与攻略持续更新。`,
+    ogDescription: `必去景点、必吃美食、海滩俱乐部、水上活动、表演节庆与亲子景点，巴厘岛吃喝玩乐 ${SEO_YEAR} 完整攻略。`,
+    pillarSlug: 'bali-top-50-outdoor-activities',
+    pillarEyebrow: '玩乐必读 · 50 种户外活动',
+    pillarTitle: '不知道在巴厘岛玩什么？先看这篇',
+    pillarText: '读「巴厘岛户外活动 50 种必玩清单」→',
+    pillarDesc: '漂流、ATV、浮潜、火山日出等 50 种活动，附适合年龄与预订避坑要点。',
+    introHtml: '巴厘岛好玩的不只海滩：<strong>海神庙、乌鲁瓦图庙</strong>看日落和卡恰火舞，<strong>德格拉朗梯田</strong>和乌布周边的<strong>瀑布</strong>拍照，<strong>巴图尔火山</strong>看日出；吃的有<strong>脏鸭饭、烤乳猪、金巴兰海鲜烧烤</strong>和五星酒店自助餐；白天去<strong>海滩俱乐部</strong>或用 Day Pass 玩酒店泳池，想刺激就安排 <strong>ATV、漂流、潜水、冲浪</strong>。下面按主题整理景点、美食、活动、表演节庆、购物和最新景点变动，门票与营业信息以文章更新日期为准。',
+    relatedTitle: '📚 排行程好用工具',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 巴厘岛行程规划工具', desc: '按天数与兴趣生成行程' },
+      { path: 'map/', label: '🗺️ 巴厘岛地图', desc: '景点、餐厅位置一次看' },
+      { path: 'blog/category/峇里島分區攻略/', label: '📍 巴厘岛分区攻略', desc: '各区景点、美食与交通' },
+      { path: 'blog/category/家庭親子/', label: '👨‍👩‍👧 巴厘岛亲子游', desc: '亲子景点、酒店与雨天备案' },
+    ],
+    faqs: [
+      { q: '第一次去巴厘岛必去哪些景点？', a: '经典行程通常包括海神庙（Tanah Lot）、乌鲁瓦图庙看日落与卡恰火舞、乌布皇宫与圣猴森林、德格拉朗梯田、圣泉寺（Tirta Empul），体力好可以安排巴图尔火山日出。东部的天空之门（Lempuyang）很热门，但排队拍照常要等一两个小时，建议清晨出发。' },
+      { q: '巴厘岛必吃的美食有哪些？', a: '最有代表性的是脏鸭饭（Bebek Bengil）、烤乳猪饭（Babi Guling）、沙爹、印尼炒饭炒面，以及金巴兰海滩的海鲜烧烤。想吃地道小吃可以逛登巴萨的 Kreneng 夜市；预算充足可以试试五星酒店的自助餐或下午茶。' },
+      { q: '巴厘岛海滩俱乐部要钱吗？', a: '大多数海滩俱乐部可以免费入场，但沙发床或泳池边座位通常有最低消费，热门时段（傍晚看日落）要提前订位。也有不少完全免门票、点餐就能坐的平价选择。' },
+      { q: '巴厘岛有哪些刺激的户外活动？', a: '最热门的是乌布的 ATV 越野车和阿勇河漂流，常被安排成同一天的套餐行程；南湾（Tanjung Benoa）是水上活动大本营，有拖曳伞、香蕉船、水上摩托；佩尼达岛可以浮潜或潜水看蝠鲼；库塔和长谷适合新手学冲浪。' },
+    ],
+    names: { start: '必看总整理：景点、美食与门票', news: '景点最新消息与变动', family: '亲子・动物・室内乐园', culture: '文化・表演・节庆活动', wellness: 'SPA・疗愈・瑜伽', clubs: '海滩俱乐部・Day Pass・夜生活', shopping: '购物・市集・手作', food: '美食・餐厅・咖啡馆', newspots: '新景点与艺术空间', adventure: '户外活动・水上活动', sights: '景点・神庙・瀑布・梯田' },
+  },
+  'en': {
+    title: (n) => `Things to Do in Bali ${SEO_YEAR}: Top Attractions, Food, Beach Clubs & Activities (${n} Guides) - Go Bali Go`,
+    h1: (n) => `Things to Do in Bali ${SEO_YEAR}: ${n} Guides to Sights, Food & Activities`,
+    description: `What to see, eat and do in Bali: temples, rice terraces and waterfalls, must-try food and seafood dinners, beach clubs and day passes, ATV, rafting, diving and surfing, plus shows, festivals and family attractions. Ticket prices and tips updated for ${SEO_YEAR}.`,
+    ogDescription: `Top sights, must-try food, beach clubs, water sports, shows, festivals and family attractions: the complete Bali things-to-do guide, updated for ${SEO_YEAR}.`,
+    pillarSlug: 'bali-top-50-outdoor-activities',
+    pillarEyebrow: 'Read first · 50 outdoor activities',
+    pillarTitle: 'Not sure what to do in Bali? Start here',
+    pillarText: 'Read "50 Outdoor Activities in Bali" →',
+    pillarDesc: 'Rafting, ATV, snorkelling, volcano sunrise and more, with age suitability and booking tips for each.',
+    introHtml: 'There is a lot more to Bali than beaches. Watch the sunset and the Kecak fire dance at <strong>Tanah Lot and Uluwatu Temple</strong>, photograph the <strong>Tegallalang rice terraces</strong> and the <strong>waterfalls</strong> around Ubud, and catch sunrise on <strong>Mount Batur</strong>. Eat <strong>crispy duck, babi guling and Jimbaran seafood</strong> or a five-star buffet. Spend the day at a <strong>beach club</strong> or a hotel pool on a day pass, or book <strong>ATV, rafting, diving or surfing</strong> for something more active. The guides below are grouped by theme: sights, food, activities, shows and festivals, shopping and the latest attraction news. Ticket prices and opening details are as of each article’s update date.',
+    relatedTitle: '📚 Trip-planning tools',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 Bali Trip Planner', desc: 'An itinerary for your days and interests' },
+      { path: 'map/', label: '🗺️ Bali Maps', desc: 'Sights and restaurants on a map' },
+      { path: `blog/category/${CAT_SLUG_EN['峇里島分區攻略']}/`, label: '📍 Bali Area Guides', desc: 'Sights, food and transport by area' },
+      { path: `blog/category/${CAT_SLUG_EN['家庭親子']}/`, label: '👨‍👩‍👧 Bali with Kids', desc: 'Family attractions, hotels and rainy-day ideas' },
+    ],
+    faqs: [
+      { q: 'What are the must-see attractions in Bali for first-timers?', a: 'A classic itinerary covers Tanah Lot, Uluwatu Temple at sunset with the Kecak dance, Ubud Palace and the Monkey Forest, the Tegallalang rice terraces and Tirta Empul; if you are up for it, add a Mount Batur sunrise. The Lempuyang “Gates of Heaven” in the east are popular, but the photo queue can take one to two hours, so go early.' },
+      { q: 'What food should I try in Bali?', a: 'The classics are crispy duck (bebek), babi guling (roast suckling pig), satay, nasi goreng and mie goreng, and a seafood dinner on Jimbaran beach. For local street food, try the Kreneng night market in Denpasar; with a bigger budget, a five-star buffet or afternoon tea.' },
+      { q: 'Do Bali beach clubs charge an entry fee?', a: 'Most beach clubs are free to enter, but daybeds and poolside seats usually have a minimum spend, and sunset slots should be booked ahead. Plenty of others have no entry fee or minimum at all; you just order food and drinks.' },
+      { q: 'What adventurous activities can I do in Bali?', a: 'The most popular are ATV rides and Ayung River rafting near Ubud, often sold together as one day trip. Tanjung Benoa is the water-sports hub, with parasailing, banana boats and jet skis. Nusa Penida is good for snorkelling or diving with manta rays, and Kuta and Canggu suit beginner surfers.' },
+    ],
+    names: { start: 'Start here: top sights, food & ticket prices', news: 'Attraction news & changes', family: 'Kids, animals & indoor play', culture: 'Culture, shows & festivals', wellness: 'Spa, healing & yoga', clubs: 'Beach clubs, day passes & nightlife', shopping: 'Shopping, markets & workshops', food: 'Food, restaurants & cafes', newspots: 'New attractions & art spaces', adventure: 'Outdoor & water activities', sights: 'Sights, temples, waterfalls & rice terraces' },
+  },
+  'id': {
+    title: (n) => `Tempat Wisata & Kuliner Bali ${SEO_YEAR}: Objek Wisata, Restoran, Beach Club & Aktivitas (${n} Panduan) - Go Bali Go`,
+    h1: (n) => `Wisata, Kuliner & Aktivitas di Bali ${SEO_YEAR}: ${n} Panduan`,
+    description: `Ke mana dan makan apa di Bali? Pura, sawah terasering, dan air terjun, kuliner wajib dan seafood Jimbaran, beach club dan day pass, ATV, rafting, diving, dan surfing, plus pertunjukan, festival, dan wisata anak. Harga tiket dan tips diperbarui ${SEO_YEAR}.`,
+    ogDescription: `Tempat wisata, kuliner wajib, beach club, olahraga air, pertunjukan, festival, dan wisata anak: panduan lengkap wisata Bali, diperbarui ${SEO_YEAR}.`,
+    pillarSlug: 'bali-top-50-outdoor-activities',
+    pillarEyebrow: 'Wajib baca · 50 aktivitas luar ruang',
+    pillarTitle: 'Bingung mau ngapain di Bali? Mulai di sini',
+    pillarText: 'Baca "50 Aktivitas Luar Ruang di Bali" →',
+    pillarDesc: 'Rafting, ATV, snorkeling, sunrise di gunung, dan lainnya, lengkap dengan usia yang cocok dan tips pemesanan.',
+    introHtml: 'Bali bukan cuma pantai. Nikmati sunset dan tari Kecak di <strong>Tanah Lot dan Pura Uluwatu</strong>, berfoto di <strong>sawah Tegallalang</strong> dan <strong>air terjun</strong> sekitar Ubud, dan lihat sunrise di <strong>Gunung Batur</strong>. Cicipi <strong>bebek goreng, babi guling, dan seafood Jimbaran</strong> atau buffet hotel bintang lima. Habiskan siang di <strong>beach club</strong> atau kolam hotel dengan day pass, atau pesan <strong>ATV, rafting, diving, atau surfing</strong> untuk yang lebih menantang. Panduan di bawah dikelompokkan per tema: tempat wisata, kuliner, aktivitas, pertunjukan dan festival, belanja, serta kabar terbaru objek wisata. Harga tiket dan jam buka mengikuti tanggal pembaruan tiap artikel.',
+    relatedTitle: '📚 Alat untuk menyusun itinerary',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 Perencana Perjalanan Bali', desc: 'Itinerary sesuai hari dan minatmu' },
+      { path: 'map/', label: '🗺️ Peta Bali', desc: 'Lokasi tempat wisata dan restoran' },
+      { path: `blog/category/${CAT_SLUG_ID['峇里島分區攻略']}/`, label: '📍 Panduan Area Bali', desc: 'Tempat wisata, kuliner, dan transportasi per kawasan' },
+      { path: `blog/category/${CAT_SLUG_ID['家庭親子']}/`, label: '👨‍👩‍👧 Liburan Keluarga ke Bali', desc: 'Wisata anak, hotel, dan rencana hari hujan' },
+    ],
+    faqs: [
+      { q: 'Tempat wisata apa yang wajib dikunjungi saat pertama kali ke Bali?', a: 'Itinerary klasik biasanya mencakup Tanah Lot, Pura Uluwatu saat sunset dengan tari Kecak, Puri Ubud dan Monkey Forest, sawah Tegallalang, dan Tirta Empul; kalau kuat, tambahkan sunrise di Gunung Batur. Gerbang Surga Lempuyang di timur sangat populer, tapi antrean fotonya bisa satu sampai dua jam, jadi berangkatlah pagi-pagi.' },
+      { q: 'Kuliner apa yang wajib dicoba di Bali?', a: 'Yang paling khas adalah bebek goreng atau bebek betutu, babi guling, sate, nasi goreng dan mie goreng, serta makan seafood di Pantai Jimbaran. Untuk jajanan lokal, coba Pasar Malam Kreneng di Denpasar; kalau budget lebih, coba buffet atau afternoon tea di hotel bintang lima.' },
+      { q: 'Apakah masuk beach club di Bali bayar?', a: 'Kebanyakan beach club gratis masuk, tapi daybed dan kursi tepi kolam biasanya ada minimum spend, dan slot sunset sebaiknya dipesan dulu. Banyak juga yang tanpa tiket masuk maupun minimum spend; cukup pesan makan dan minum.' },
+      { q: 'Aktivitas seru apa saja yang bisa dilakukan di Bali?', a: 'Yang paling populer adalah ATV dan rafting Sungai Ayung di sekitar Ubud, sering dijual sebagai paket satu hari. Tanjung Benoa adalah pusat olahraga air dengan parasailing, banana boat, dan jet ski. Nusa Penida cocok untuk snorkeling atau diving melihat manta, dan Kuta serta Canggu cocok untuk belajar surfing.' },
+    ],
+    names: { start: 'Mulai di sini: tempat wisata, kuliner & harga tiket', news: 'Kabar & perubahan objek wisata', family: 'Wisata anak, hewan & taman bermain indoor', culture: 'Budaya, pertunjukan & festival', wellness: 'Spa, healing & yoga', clubs: 'Beach club, day pass & hiburan malam', shopping: 'Belanja, pasar & workshop', food: 'Kuliner, restoran & kafe', newspots: 'Objek wisata baru & ruang seni', adventure: 'Aktivitas luar ruang & olahraga air', sights: 'Tempat wisata, pura, air terjun & sawah' },
+  },
+};
+
 /**
  * 取得指定語言＋分類的分類頁設定。
  * - 住宿推薦：富設定（分區＋主題分組、FAQ、精選 schema）
@@ -907,6 +1056,7 @@ export function getCategoryConfig(lang: Lang, cat: string, count: number, allSlu
 
   if (cat === '峇里島分區攻略') return groupedConfig(AREA_GUIDE[lang], AREA_GROUP_RULES, AREA_FEATURED, count, allSlugs);
   if (cat === '家庭親子') return groupedConfig(FAMILY[lang], FAMILY_GROUP_RULES, FAMILY_FEATURED, count, allSlugs);
+  if (cat === '美食景點活動') return groupedConfig(FOOD[lang], FOOD_GROUP_RULES, FOOD_FEATURED, count, allSlugs);
 
   const g = GENERIC[lang];
   return {
