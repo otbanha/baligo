@@ -229,8 +229,10 @@ const GENERIC_SPA = new Set(['k_spa', 'se_spa', 'cg_spa', 'ji_spa', 'ul_spa', 'n
  * 分數高於一般興趣、低於使用者自己勾的必去景點；附近有排到那一帶就會優先放進去。
  */
 const FEATURED = new Set(['nd_lobster', 'ji_annspa']);
-/** 權重調低：可以手動加，自動排很少排到（炸彈紀念碑，站長 2026-12-21） */
+/** 權重調低：可以手動加，自動排很少排到 */
 const LOW_PRIORITY = /炸彈紀念碑/;
+/** 完全不自動排：勾成必去或自己從「新增附近景點」加才會有（炸彈紀念碑，站長 2026-12-21） */
+const NO_AUTO = /炸彈紀念碑/;
 /** 後台可以勾「⭐ 優先推薦」（站長 2026-12-20）；沒存過這個欄位的內建景點照上面的預設 */
 export const isFeatured = (s: Spot) => s.featured ?? FEATURED.has(s.id);
 
@@ -766,6 +768,8 @@ function poolNear(zone: ZoneId, maxMinutes: number, ctx: DayCtx, opts: { allowFu
       !closedOn(s, ctx.weekday) &&
       (opts.allowFullDay || (!s.isFullDay && !isDayTour(s))) &&
       suitable(s, ctx.input) &&
+      // 不自動排的：勾成必去才排（可以從「新增附近景點」手動加）
+      (!NO_AUTO.test(s.name) || !!ctx.input.mustSpotIds?.includes(s.id)) &&
       driveTime(zone, s.zone).normal <= maxMinutes,
   );
 }
