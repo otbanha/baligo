@@ -16,6 +16,7 @@ import Header from '../../../components/Header.astro';
 import TopStrip from '../../../components/TopStrip.astro';
 import Footer from '../../../components/Footer.astro';
 import { getCollection } from 'astro:content';
+import { primaryNewsTopic } from '../../../lib/newsTopics';
 
 export async function getStaticPaths() {
   function getPublishTime(p: any): Date {
@@ -74,7 +75,7 @@ const posts = allNews
     slug: p.data.slug || p.id,
     title: p.data.title,
     date: getPublishTime(p).toISOString().slice(0, 10),
-    newsCategory: p.data.newsCategory,
+    newsCategory: primaryNewsTopic(p),
     excerpt: p.data.description || firstExcerpt(p.body),
     heroImage: p.data.heroImage || extractFirstImage(p.body),
     imageAlt: p.data.imageAlt || p.data.title,

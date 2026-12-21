@@ -5,6 +5,7 @@ import TopStrip from '../../components/TopStrip.astro';
 import Footer from '../../components/Footer.astro';
 import ChatBot from '../../components/ChatBot.astro';
 import { getCollection } from 'astro:content';
+import { newsTopicsOf, primaryNewsTopic, type NewsTopic } from '../../lib/newsTopics';
 import type { GetStaticPathsOptions } from 'astro';
 
 function extractFirstImage(body: string): string {
@@ -85,7 +86,7 @@ const posts = page.data.map((p: any) => ({
   excerpt: p.data.description || firstExcerpt(p.body),
   heroImage: p.data.heroImage || extractFirstImage(p.body),
   imageAlt: p.data.imageAlt || p.data.title,
-  newsCategory: p.data.newsCategory,
+  newsCategory: primaryNewsTopic(p),
 }));
 
 const isFirstPage = page.currentPage === 1;
@@ -97,7 +98,7 @@ const allNewsForCats = (await getCollection('blog'))
   .filter(p => getCategories(p.data.category).includes('新聞存檔'));
 const categoryCounts: Record<string, number> = {};
 for (const cat of NEWS_CATEGORIES) {
-  categoryCounts[cat] = allNewsForCats.filter(p => p.data.newsCategory === cat).length;
+  categoryCounts[cat] = allNewsForCats.filter(p => newsTopicsOf(p).includes(cat as NewsTopic)).length;
 }
 const availableCategories = NEWS_CATEGORIES.filter(c => categoryCounts[c] > 0);
 

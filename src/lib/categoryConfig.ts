@@ -305,14 +305,18 @@ function accomAreaTable(lang: Lang): AreaTable {
   };
 }
 
+// 標題年份：11–12 月就換成下一年（旅客這時查的是明年的住宿，競品也已改年份）；每天 build 會自動跟著換。
+const _now = new Date();
+export const SEO_YEAR = _now.getFullYear() + (_now.getMonth() >= 10 ? 1 : 0);
+
 // 住宿推薦：各語言文案（除分組名稱外）
 type AccomStrings = Omit<ResolvedConfig, 'groups' | 'featuredSlugs' | 'isRich' | 'areaTable'>;
 
 const ACCOM: Record<Lang, AccomStrings> = {
   'zh-tw': {
-    title: '峇里島住宿推薦 2026｜100+ 飯店 Villa 分區精選與訂房攻略 - Go Bali Go',
-    description: '峇里島住哪一區好？水明漾、烏布、長谷、烏魯瓦圖、努沙杜瓦、金巴蘭、沙努爾、庫塔分區精選 100+ 飯店與私人泳池 Villa：親子度假村、蜜月奢華、平價高 CP、訂房省錢技巧一次看，2026 最新評測。',
-    ogDescription: '峇里島住哪一區好？8 大熱門區域 100+ 飯店與 Villa 精選：親子、蜜月、奢華、平價與訂房省錢攻略，2026 最新評測。',
+    title: `峇里島住宿推薦 ${SEO_YEAR}｜100+ 飯店 Villa 分區精選與訂房攻略 - Go Bali Go`,
+    description: `峇里島住哪一區好？水明漾、烏布、長谷、烏魯瓦圖、努沙杜瓦、金巴蘭、沙努爾、庫塔分區精選 100+ 飯店與私人泳池 Villa：親子度假村、蜜月奢華、平價高 CP、訂房省錢技巧一次看，${SEO_YEAR} 最新評測。`,
+    ogDescription: `峇里島住哪一區好？8 大熱門區域 100+ 飯店與 Villa 精選：親子、蜜月、奢華、平價與訂房省錢攻略，${SEO_YEAR} 最新評測。`,
     pillarSlug: 'bali-accommodation-area-guide',
     pillarEyebrow: '選區必讀 · 五大區域比較',
     pillarTitle: '不知道住哪一區？先看這篇分區比較',
@@ -336,9 +340,9 @@ const ACCOM: Record<Lang, AccomStrings> = {
     ],
   },
   'zh-hk': {
-    title: '峇里島住宿推薦 2026｜100+ 酒店 Villa 分區精選＋訂房攻略 - Go Bali Go',
-    description: '峇里島住邊區好？水明漾、烏布、長谷、烏魯瓦圖、努沙杜瓦、金巴蘭、沙努爾、庫塔分區精選 100+ 酒店同私人泳池 Villa：親子度假村、蜜月奢華、抵玩高 CP、訂房慳錢貼士一次睇晒，2026 最新評測。',
-    ogDescription: '峇里島住邊區好？8 大熱門區域 100+ 酒店同 Villa 精選：親子、蜜月、奢華、抵玩同訂房慳錢攻略，2026 最新評測。',
+    title: `峇里島住宿推薦 ${SEO_YEAR}｜100+ 酒店 Villa 分區精選＋訂房攻略 - Go Bali Go`,
+    description: `峇里島住邊區好？水明漾、烏布、長谷、烏魯瓦圖、努沙杜瓦、金巴蘭、沙努爾、庫塔分區精選 100+ 酒店同私人泳池 Villa：親子度假村、蜜月奢華、抵玩高 CP、訂房慳錢貼士一次睇晒，${SEO_YEAR} 最新評測。`,
+    ogDescription: `峇里島住邊區好？8 大熱門區域 100+ 酒店同 Villa 精選：親子、蜜月、奢華、抵玩同訂房慳錢攻略，${SEO_YEAR} 最新評測。`,
     pillarSlug: 'bali-accommodation-area-guide',
     pillarEyebrow: '揀區必讀 · 五大區域比較',
     pillarTitle: '唔知住邊區好？先睇呢篇分區比較',
@@ -362,9 +366,9 @@ const ACCOM: Record<Lang, AccomStrings> = {
     ],
   },
   'zh-cn': {
-    title: '巴厘岛住宿推荐 2026｜100+ 酒店 Villa 分区精选与订房攻略 - Go Bali Go',
-    description: '巴厘岛住哪一区好？水明漾、乌布、长谷、乌鲁瓦图、努沙杜瓦、金巴兰、沙努尔、库塔分区精选 100+ 酒店与私人泳池 Villa：亲子度假村、蜜月奢华、平价高 CP、订房省钱技巧一次看，2026 最新评测。',
-    ogDescription: '巴厘岛住哪一区好？8 大热门区域 100+ 酒店与 Villa 精选：亲子、蜜月、奢华、平价与订房省钱攻略，2026 最新评测。',
+    title: `巴厘岛住宿推荐 ${SEO_YEAR}｜100+ 酒店 Villa 分区精选与订房攻略 - Go Bali Go`,
+    description: `巴厘岛住哪一区好？水明漾、乌布、长谷、乌鲁瓦图、努沙杜瓦、金巴兰、沙努尔、库塔分区精选 100+ 酒店与私人泳池 Villa：亲子度假村、蜜月奢华、平价高 CP、订房省钱技巧一次看，${SEO_YEAR} 最新评测。`,
+    ogDescription: `巴厘岛住哪一区好？8 大热门区域 100+ 酒店与 Villa 精选：亲子、蜜月、奢华、平价与订房省钱攻略，${SEO_YEAR} 最新评测。`,
     pillarSlug: 'bali-accommodation-area-guide',
     pillarEyebrow: '选区必读 · 五大区域比较',
     pillarTitle: '不知道住哪一区？先看这篇分区比较',
@@ -388,9 +392,9 @@ const ACCOM: Record<Lang, AccomStrings> = {
     ],
   },
   'en': {
-    title: 'Bali Accommodation Guide 2026 | 100+ Hotels & Villas by Area + Booking Tips - Go Bali Go',
-    description: 'Where to stay in Bali? 100+ hand-picked hotels and private pool villas across Seminyak, Ubud, Canggu, Uluwatu, Nusa Dua, Jimbaran, Sanur & Kuta — family resorts, honeymoon luxury, budget value and money-saving booking tips. Updated for 2026.',
-    ogDescription: 'Where to stay in Bali? 100+ hotels & villas across 8 top areas — family, honeymoon, luxury, budget and booking tips. Updated for 2026.',
+    title: `Bali Accommodation Guide ${SEO_YEAR} | 100+ Hotels & Villas by Area + Booking Tips - Go Bali Go`,
+    description: `Where to stay in Bali? 100+ hand-picked hotels and private pool villas across Seminyak, Ubud, Canggu, Uluwatu, Nusa Dua, Jimbaran, Sanur & Kuta — family resorts, honeymoon luxury, budget value and money-saving booking tips. Updated for ${SEO_YEAR}.`,
+    ogDescription: `Where to stay in Bali? 100+ hotels & villas across 8 top areas — family, honeymoon, luxury, budget and booking tips. Updated for ${SEO_YEAR}.`,
     pillarSlug: 'bali-accommodation-area-guide',
     pillarEyebrow: 'Start here · Compare the 5 areas',
     pillarTitle: 'Not sure which area to stay in? Start with this comparison',
@@ -414,9 +418,9 @@ const ACCOM: Record<Lang, AccomStrings> = {
     ],
   },
   'id': {
-    title: 'Panduan Akomodasi Bali 2026 | 100+ Hotel & Vila per Area + Tips Booking - Go Bali Go',
-    description: 'Menginap di mana saat ke Bali? 100+ hotel pilihan dan vila kolam pribadi di Seminyak, Ubud, Canggu, Uluwatu, Nusa Dua, Jimbaran, Sanur & Kuta — resor keluarga, bulan madu mewah, pilihan hemat, dan tips hemat booking. Diperbarui untuk 2026.',
-    ogDescription: 'Menginap di mana saat ke Bali? 100+ hotel & vila di 8 area teratas — keluarga, bulan madu, mewah, hemat, dan tips booking. Update 2026.',
+    title: `Panduan Akomodasi Bali ${SEO_YEAR} | 100+ Hotel & Vila per Area + Tips Booking - Go Bali Go`,
+    description: `Menginap di mana saat ke Bali? 100+ hotel pilihan dan vila kolam pribadi di Seminyak, Ubud, Canggu, Uluwatu, Nusa Dua, Jimbaran, Sanur & Kuta — resor keluarga, bulan madu mewah, pilihan hemat, dan tips hemat booking. Diperbarui untuk ${SEO_YEAR}.`,
+    ogDescription: `Menginap di mana saat ke Bali? 100+ hotel & vila di 8 area teratas — keluarga, bulan madu, mewah, hemat, dan tips booking. Update ${SEO_YEAR}.`,
     pillarSlug: 'bali-accommodation-area-guide',
     pillarEyebrow: 'Mulai di sini · Bandingkan 5 area',
     pillarTitle: 'Bingung pilih area? Mulai dari perbandingan ini',

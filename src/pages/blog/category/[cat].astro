@@ -9,7 +9,7 @@ import { buildBrowse, areaAnchor } from '../../../lib/accomBrowse';
 import { loadUi } from '../../../lib/accomUi';
 import { pageAreaMap } from '../../../lib/accomAreaPages';
 import { getCollection } from 'astro:content';
-import { catUrlSlug } from '../../../lib/categoryConfig';
+import { catUrlSlug, SEO_YEAR } from '../../../lib/categoryConfig';
 import { readFileSync, existsSync } from 'node:fs';
 import { hotelAnchor } from '../../../lib/articleAnchors';
 
@@ -249,11 +249,11 @@ const CAT_CONFIG: Record<string, {
   '住宿推薦': {
     // 標題數字一律由實際資料算出。原本寫死的「600+」是全站文章總數，不是本分類的量
     // （本分類實際 100+ 篇），對搜尋者是假訊號；而且少了「年份＋間數」這個
-    // 第一頁競品共通的標題結構（例：2026 峇里島住宿推薦｜嚴選 10 間…）。
-    title: `2026 峇里島住宿推薦｜8 大區域${hotelPickCount > 0 ? ` ${hotelPickCount} 間` : ''}飯店 Villa 精選評比 - Go Bali Go`,
-    h1: `2026 峇里島住宿推薦｜8 大區域${hotelPickCount > 0 ? ` ${hotelPickCount} 間` : ''}飯店 Villa．${allPosts.length} 篇實測攻略`,
+    // 第一頁競品共通的標題結構（例：2027 峇里島住宿推薦｜嚴選 10 間…）。
+    title: `${SEO_YEAR} 峇里島住宿推薦｜8 大區域${hotelPickCount > 0 ? ` ${hotelPickCount} 間` : ''}飯店 Villa 精選評比 - Go Bali Go`,
+    h1: `${SEO_YEAR} 峇里島住宿推薦｜8 大區域${hotelPickCount > 0 ? ` ${hotelPickCount} 間` : ''}飯店 Villa．${allPosts.length} 篇實測攻略`,
     description: `峇里島住哪一區？水明漾、長谷、烏布、烏魯瓦圖、金巴蘭、努沙杜瓦、沙努爾、庫塔 8 大區比較，附${hotelPickCount > 0 ? ` ${hotelPickCount} 間` : ''}人氣飯店 Villa 參考房價與評分、親子蜜月平價推薦與訂房避雷。`,
-    ogDescription: '峇里島住哪一區？8 大區域比較＋人氣飯店 Villa 房價評分、親子蜜月平價推薦與訂房避雷，2026 最新實測。',
+    ogDescription: `峇里島住哪一區？8 大區域比較＋人氣飯店 Villa 房價評分、親子蜜月平價推薦與訂房避雷，${SEO_YEAR} 最新實測。`,
     pillarSlug: 'bali-accommodation-area-guide',
     pillarEyebrow: '選區必讀 · 五大區域比較',
     pillarTitle: '不知道住哪一區？先看這篇分區比較',

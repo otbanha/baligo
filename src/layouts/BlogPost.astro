@@ -21,6 +21,7 @@ import { AUTHOR } from '../data/author';
 import { getAuthorPersona } from '../data/authors';
 import { cfImg, cfSrcset } from '../lib/cfImage';
 import heroDims from '../data/hero-dimensions.json';
+import { primaryNewsTopic } from '../lib/newsTopics';
 import { catUrlSlug } from '../lib/categoryConfig';
 import bridgeEnabledSlugs from '../data/bridge-enabled.json';
 import { readFileSync } from 'fs';
@@ -565,7 +566,7 @@ const spaFaqSchema = isSpaGuide ? {
     pubHour={pubHour}
     updatedDate={updatedDate}
     heroImage={ogImage}
-    newsCategory={newsCategory}
+    newsCategory={primaryNewsTopic({ data: { title, newsCategory } })}
     suppressFaq={isSpaGuide}
   />}
 

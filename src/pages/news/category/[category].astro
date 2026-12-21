@@ -5,6 +5,8 @@ import TopStrip from '../../../components/TopStrip.astro';
 import Footer from '../../../components/Footer.astro';
 import ChatBot from '../../../components/ChatBot.astro';
 import { getCollection } from 'astro:content';
+import { newsTopicsOf, type NewsTopic } from '../../../lib/newsTopics';
+import { cfImg } from '../../../lib/cfImage';
 
 const NEWS_CATEGORIES = ['政策', '交通', '天氣', '景點', '簽證', '治安', '活動'];
 
@@ -52,7 +54,7 @@ export async function getStaticPaths() {
     .filter(p => getCategories(p.data.category).includes('新聞存檔'));
 
   return categories
-    .filter(cat => newsPosts.some(p => p.data.newsCategory === cat))
+    .filter(cat => newsPosts.some(p => newsTopicsOf(p).includes(cat)))
     .map(category => ({ params: { category } }));
 }
 
@@ -62,7 +64,7 @@ const allPosts = await getCollection('blog');
 const posts = allPosts
   .filter(isPublished)
   .filter(p => getCategories(p.data.category).includes('新聞存檔'))
-  .filter(p => p.data.newsCategory === category)
+  .filter(p => newsTopicsOf(p).includes(category as NewsTopic))
   .map(p => ({
     id: p.id,
     slug: p.data.slug || p.id,
@@ -75,9 +77,62 @@ const posts = allPosts
   }))
   .sort((a, b) => b.sortTime.valueOf() - a.sortTime.valueOf());
 
+
+// 各主題的 SEO 文案＋長期攻略連結。導言只寫不會過期的通則，時效性內容交給下面的新聞列表。
+// guides 的 slug 若被改名或刪除，build 時會自動略過（見 guideLinks）。
+const TOPIC: Record<string, { kw: string; hook: string; intro: string; guides: [string, string][] }> = {
+  '政策': {
+    kw: '旅遊新規定', hook: '觀光稅、遊客禁令、罰款新制',
+    intro: '峇里島的入境與旅遊規定變動頻繁：觀光稅、遊客行為準則、行李與電子產品限制、違規罰款，常常公告後很快就上路。這裡整理政府新公告與實際執行狀況，出發前看最新幾則，就不會被新規定嚇到。',
+    guides: [['tourists-rules-2026', '遊客禁令與行為規範'], ['bali-customs-restrictions', '海關禁帶物品與罰則'], ['bali-3c-baggage-rules-2027', '行動電源、電子菸怎麼帶'], ['bali-drone-regulations', '無人機空拍規定'], ['ubud-etle-parking', '烏布電子罰單與停車']],
+  },
+  '交通': {
+    kw: '交通', hook: '機場、包車、網約車、跳島船班',
+    intro: '峇里島交通的變化直接影響行程安排：機場動線、網約車限制、包車行情、跳島船班、塞車路段，以及電車、水上計程車等新計畫。這裡收錄會影響旅客的交通新聞；要決定包車還是叫車、怎麼去離島，請看下方整理好的交通攻略。',
+    guides: [['bali-transportation-guide-car-rental', '包車 vs 叫車：交通全攻略'], ['2026-03-18-bali-gojek-grab-guide', 'Gojek / Grab 叫車教學'], ['bali-private-car-drivers-guide', '包車司機推薦名單'], ['bali-island-hopping-guide', '跳島快艇船票怎麼買'], ['bali-motorbike-rental-tips', '租機車安全與罰款']],
+  },
+  '天氣': {
+    kw: '天氣', hook: '雨季、火山、海象示警',
+    intro: '峇里島大致分為乾季（約 4–10 月）與雨季（約 11–3 月），但每年雨季開始的時間、火山活動與海象都不一樣。這裡整理氣象局（BMKG）示警、火山與巨浪等會影響行程的天氣消息；出發前也可以直接查看本站的峇里島天氣頁。',
+    guides: [['/weather/', '峇里島天氣與 7 日預報'], ['bali-rainy-season-forecast-2026-2027', '雨季預測：11、12 月會一直下雨嗎'], ['bali-weather-festivals-2026', '3～6 月氣候與節慶'], ['october-in-bali', '10 月去峇里島天氣如何']],
+  },
+  '景點': {
+    kw: '景點', hook: '門票調漲、暫停開放、新景點',
+    intro: '景點門票調漲、暫停開放、整修或新景點開幕，是最常讓行程臨時變卦的消息。這裡整理峇里島各大景點的最新動態；完整的門票、交通與拍照攻略請看下方的長期文章。',
+    guides: [['bali-hidden-gems-travel-formula', '景點怎麼排：行程公式與秘境'], ['bali-top-50-outdoor-activities', '50 種戶外活動清單'], ['pura-ulun-danu-bratan-guide', '水神廟門票與拍照時間'], ['ubud-water-palace-saraswati-temple-guide', '烏布水皇宮攻略']],
+  },
+  '簽證': {
+    kw: '簽證入境', hook: '電子落地簽、入境申報、通關',
+    intro: '印尼的簽證與入境流程近年多次調整：電子落地簽（e-VOA）、All Indonesia 入境申報、機場自動通關、海關申報與延簽規定。這裡追蹤官方公告與實際通關狀況；第一次去或想確認流程，先看下方的簽證入境攻略。',
+    guides: [['bali-official-visa-guide', '峇里島入境與簽證指南'], ['bali-visa-on-arrival-vs-evisa', '落地簽 vs 電子簽怎麼選'], ['bali-airport-autogate-arrival-guide-2026', '機場入境流程與自動通關'], ['bali-customs-restrictions', '海關禁帶物品'], ['bali-visa-extent-locations', '延簽去哪間移民局']],
+  },
+  '治安': {
+    kw: '治安', hook: '詐騙、事故、旅客安全提醒',
+    intro: '峇里島整體對旅客算友善，但機車事故、換錢與網約車詐騙、扒竊與狗咬等事件仍時有所聞。這裡整理影響旅客安全的新聞事件，幫你知道最近要注意什麼；防詐與自保方法整理在下方攻略。',
+    guides: [['bali-tourist-scams-2026', '6 大觀光詐騙怎麼防'], ['bali-grab-gojek-scam-tips', '網約車司機常見套路'], ['bali-motorbike-rental-tips', '租機車安全檢查清單'], ['indonesia-evoa-scam-alert', '假電子簽詐騙信'], ['bali-chinese-dog-bite', '被狗咬怎麼處理']],
+  },
+  '活動': {
+    kw: '活動節慶', hook: '節慶、音樂祭、跨年活動',
+    intro: '寧靜日（Nyepi）、Galungan、峇里島藝術節、跨年煙火與各式音樂祭，都會影響交通、店家營業與訂房。這裡整理即將舉辦的活動與節慶資訊；全年日期請看下方的節慶行事曆。',
+    guides: [['bali-festival-calendar-2027', '國定假日與節慶行事曆'], ['bali-christmas-new-year-2026-2027-guide', '聖誕跨年攻略'], ['Penjor-Festival-2026', 'Penjor Festival 文化節']],
+  },
+};
+
 const canonicalUrl = `https://gobaligo.id/news/category/${encodeURIComponent(category)}/`;
-const pageTitle = `峇里島${category}新聞 | ${posts.length} 則整理 - 小傑印尼`;
-const pageDescription = `峇里島${category}相關新聞整理，收錄 ${posts.length} 則最新消息，由長住峇里島的台灣人「小傑」每日彙編更新。`;
+const topic = TOPIC[category];
+const latest = posts[0]?.pubDate.toISOString().split('T')[0];
+const pageTitle = topic
+  ? `峇里島${topic.kw}最新消息｜${topic.hook} - 小傑印尼`
+  : `峇里島${category}新聞 | ${posts.length} 則整理 - 小傑印尼`;
+const pageDescription = topic
+  ? `峇里島${topic.kw}新聞整理：${topic.hook}，共 ${posts.length} 則${latest ? `，最新更新 ${latest}` : ''}。長住峇里島的台灣人「小傑」每日彙編，附相關長期攻略。`
+  : `峇里島${category}相關新聞整理，收錄 ${posts.length} 則最新消息，由長住峇里島的台灣人「小傑」每日彙編更新。`;
+
+// 長期攻略連結：slug 要對得上已發布的非新聞文章，對不上就略過，避免死連結
+const evergreen = new Map(allPosts.filter(isPublished).map(p => [p.data.slug || p.id, p]));
+const guideLinks = (topic?.guides ?? [])
+  .filter(([slug]) => slug.startsWith('/') || evergreen.has(slug))
+  .map(([slug, label]) => ({ href: slug.startsWith('/') ? slug : `/blog/${slug}/`, label }));
 
 const collectionPageSchema = {
   "@context": "https://schema.org",
@@ -88,7 +143,16 @@ const collectionPageSchema = {
   "url": canonicalUrl,
   "inLanguage": "zh-TW",
   "numberOfItems": posts.length,
+  ...(posts[0] ? { "dateModified": posts[0].sortTime.toISOString() } : {}),
   "publisher": { "@type": "Organization", "name": "Go Bali Go 峇里島旅遊攻略", "url": "https://gobaligo.id", "logo": { "@type": "ImageObject", "url": "https://gobaligo.id/android-chrome-512x512.png", "width": 512, "height": 512 } },
+};
+
+const itemListSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "itemListElement": posts.slice(0, 20).map((p, i) => ({
+    "@type": "ListItem", "position": i + 1, "url": `https://gobaligo.id/blog/${p.slug}/`, "name": p.title,
+  })),
 };
 
 const breadcrumbSchema = {
@@ -108,6 +172,7 @@ const breadcrumbSchema = {
   <BaseHead title={pageTitle} description={pageDescription} noSuffix={true} />
   <script type="application/ld+json" set:html={JSON.stringify(collectionPageSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(itemListSchema)} />
 </head>
 <body>
   <Header basePath={`news/category/${encodeURIComponent(category)}`} hideLangSwitcher={true} />
@@ -124,15 +189,24 @@ const breadcrumbSchema = {
         <span>{category}</span>
       </nav>
 
-      <h1 class="news-cat-h1">峇里島{category}新聞</h1>
-      <p class="news-cat-count">共 {posts.length} 則</p>
+      <h1 class="news-cat-h1">峇里島{topic ? topic.kw : category}新聞</h1>
+      <p class="news-cat-count">共 {posts.length} 則{latest && <>・最新更新 <time datetime={latest}>{latest}</time></>}</p>
+      {topic && <p class="news-cat-intro">{topic.intro}</p>}
+      {guideLinks.length > 0 && (
+        <nav class="news-cat-guides" aria-label="相關長期攻略">
+          <span class="news-cat-guides-label">📚 相關長期攻略</span>
+          <ul>
+            {guideLinks.map(g => <li><a href={g.href}>{g.label}</a></li>)}
+          </ul>
+        </nav>
+      )}
 
       <ul class="news-cat-list">
         {posts.map(p => (
           <li class="news-cat-item">
             <a href={`/blog/${p.slug}/`} class="news-cat-link">
               {p.heroImage && (
-                <img class="news-cat-thumb" src={p.heroImage} alt={p.imageAlt} loading="lazy" />
+                <img class="news-cat-thumb" src={cfImg(p.heroImage, 192)} alt={p.imageAlt} width="96" height="72" loading="lazy" decoding="async" />
               )}
               <div class="news-cat-text">
                 <span class="news-cat-date">{p.pubDate.toISOString().split('T')[0]}</span>
@@ -176,6 +250,12 @@ const breadcrumbSchema = {
   }
   .news-cat-count { color: #888; font-size: 0.85em; margin: 0 0 1.4em; padding-left: 0.6em; }
 
+  .news-cat-intro { color: #445; font-size: 0.95em; line-height: 1.8; margin: 0 0 1.1em; }
+  .news-cat-guides { background: rgba(197,160,89,0.08); border: 1px solid rgba(197,160,89,0.25); border-radius: 10px; padding: 0.8em 1em; margin: 0 0 1.4em; }
+  .news-cat-guides-label { display: block; font-weight: 700; font-size: 0.9em; color: var(--ocean, #0a3d6b); margin-bottom: 0.4em; }
+  .news-cat-guides ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4em 0.6em; }
+  .news-cat-guides a { display: inline-block; font-size: 0.88em; color: var(--ocean, #0a3d6b); background: #fff; border: 1px solid rgba(197,160,89,0.35); border-radius: 999px; padding: 0.25em 0.8em; text-decoration: none; }
+  .news-cat-guides a:hover { border-color: var(--ocean, #0a3d6b); }
   .news-cat-list { list-style: none; margin: 0 0 1.6em; padding: 0; }
   .news-cat-item { border-bottom: 1px solid rgba(197,160,89,0.15); padding: 0.9em 0; }
   .news-cat-item:last-child { border-bottom: none; }
