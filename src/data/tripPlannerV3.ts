@@ -1542,6 +1542,12 @@ export interface RetimeResult {
  * 景點的時段窗只在「排不進去就提醒」時使用，不會自動刪除使用者加的景點。
  * 離島日（含快艇）不重算，原樣回傳。
  */
+/** 夕陽用餐：16:30 前入座 */
+const SUNSET_SEAT_BY = hm(16, 30);
+const isSunsetMeal = (s: Spot) => isMeal(s) && (s.allowedTimes ?? [s.bestTime]).includes('sunset');
+/** 晚餐最早 17:30 開始 */
+const DINNER_EARLIEST = hm(17, 30);
+
 /** 多數飯店的入住時間 */
 export const CHECK_IN_TIME = hm(15);
 
@@ -1597,7 +1603,7 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
     const nextZone = stops.slice(idx + 1).find((x) => x.zone)?.zone;
     const mealAt = st.kind === 'meal' && st.title === '午餐' && idx > 0 && stops[idx - 1].kind === 'hotel' && !stops[idx - 1].title.startsWith('入住') && nextZone ? nextZone : zone;
     const target = st.kind === 'meal' ? (st.note === SHOW_DINNER_NOTE && st.zone ? st.zone : mealAt) : st.zone ?? (st.kind === 'hotel' ? hotelZone : zone);
-    const label = st.kind === 'hotel' ? (st.title.startsWith('入住') ? `前往${st.title.slice(2)}` : '回飯店') : st.kind === 'meal' ? `前往${ZONES[target].label}吃晚餐` : `前往 ${st.title}`;
+    const label = st.kind === 'hotel' ? (st.title.startsWith('入住') ? `前往${st.title.slice(2)}` : '回飯店') : st.kind === 'meal' ? `前往${ZONES[target].label}吃${st.title === "午餐" ? "午餐" : "晚餐"}` : `前往 ${st.title}`;
     const spotDef = st.spotId ? spotById[st.spotId] : undefined;
     const nextStop = stops[idx + 1];
     if (isSouvenir(st) && day.type === 'departure' && nextStop?.kind === 'flight') {
@@ -1650,6 +1656,7 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
       goTo(target, label);
     }
     let start = t;
+    let sunsetSeat = false;
     const spot = st.spotId ? spotById[st.spotId] : undefined;
     if (spot) {
       const wd = weekdayOf(input, day.dayNumber);
@@ -1660,6 +1667,12 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
       // 晚餐類、只能傍晚／晚上去的：一律等到那個時段（不要被往前拉到早上）
       const eveningOnly = isMeal(spot) || windowsOf(spot).every(([lo]) => lo >= SLOT_WINDOW.sunset[0]);
       if (s !== null && (s - t <= 150 || eveningOnly)) start = s; // 等開門／等傍晚時段
+      // 晚餐不早於 17:30（站長 2026-12-21）：下午 3 點半以後的用餐景點就是晚餐；
+      // 例外：後台有勾「夕陽」的用餐景點，夕陽位熱門，16:30 前入座
+      if (isMeal(spot) && start >= hm(15, 30)) {
+        if (isSunsetMeal(spot)) { start = Math.max(t, Math.min(start, SUNSET_SEAT_BY)); sunsetSeat = true; }
+        else if (start < DINNER_EARLIEST) start = DINNER_EARLIEST;
+      }
       else if (h && (s === null || s - t > 150)) alerts.push({ level: 'warn', message: `${st.title}營業時間 ${spot.openTime}–${spot.closeTime}，現在 ${formatClock(t)} 到、停留到 ${formatClock(t + len)}，不在營業時間內，請調整或刪掉。` });
       else if (s === null && t > lastStart + 30) alerts.push({ level: 'warn', message: `${st.title}只適合${slotText(spot)}，現在 ${formatClock(t)} 才到，請往前移或刪掉。` });
     } else if (st.kind === 'meal' && st.title === '午餐') {
@@ -1667,7 +1680,7 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
     } else if (st.kind === 'meal' && st.title === '晚餐') {
       // 表演前的晚餐 18:00 開始，吃完剛好走去看 19:30 的表演
       const dinnerAt = st.note === SHOW_DINNER_NOTE ? hm(18) : pace.dinner;
-      start = t < dinnerAt - 60 ? dinnerAt : t;
+      start = Math.max(t < dinnerAt - 60 ? dinnerAt : t, DINNER_EARLIEST);
     } else if (st.kind === 'hotel' && st.end > t && !st.title.startsWith('入住') && idx > 0) {
       start = t; // 飯店休息：延長到原本的結束時間
       out.push({ ...st, zone: target, start, end: Math.max(st.end, t + 30) });
@@ -1688,7 +1701,7 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
       const open = hoursOf(nextDef)?.[0];
       if (open !== undefined && open >= hm(19) && start + len + WALK_MINUTES > open) useLen = Math.max(60, open - WALK_MINUTES - start);
     }
-    out.push({ ...st, zone: st.kind === 'meal' ? target : st.zone ?? target, start, end: start + useLen });
+    out.push({ ...st, zone: st.kind === 'meal' ? target : st.zone ?? target, start, end: start + useLen, ...(sunsetSeat ? { note: start > SUNSET_SEAT_BY ? '夕陽位熱門，建議 16:30 前入座；這天到得比較晚，先訂位' : '夕陽位熱門，建議 16:30 前入座' } : {}) });
     t = start + useLen;
   });
 

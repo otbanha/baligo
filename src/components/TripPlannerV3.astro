@@ -1727,7 +1727,12 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         go(3);
         toast('已取消修改，回到原本的行程');
         break;
-      case 'reset-days': ask('重排會清掉你對每天行程的修改，確定嗎？', () => { state.days = null; state.nearOpen = -1; renderStep3(); }); break;
+      case 'reset-days': ask('重排會清掉目前的逐日行程，回到第 2 步重新選住宿區域，確定嗎？', () => {
+        state.days = null; state.built = null; state.nearOpen = -1; resetPlanB(); state.editDays.clear();
+        go(2); save();
+        $('#tp3-step2').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        toast('已清空逐日行程，選好住宿後按「排出逐日行程」');
+      }); break;
       case 'print': buildPrint(); window.print(); break;
       case 'restart': {
         ask('重頭來過會清掉目前的旅行資料、住宿區域和行程，確定嗎？', () => {
