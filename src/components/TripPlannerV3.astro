@@ -664,11 +664,6 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
 .tp3-blist li:last-child{border-bottom:0}
 .tp3-blist-name{display:inline-flex;align-items:center;gap:4px;font-weight:600;color:#0F2F3C}
 .tp3-blist small{flex:none;color:#3E6A7C;font-size:13px}
-@media (hover:hover){
-  .tp3-stop .tp3-guide{opacity:0;transition:opacity .15s}
-  .tp3-stop:hover .tp3-guide,.tp3-stop:focus-within .tp3-guide{opacity:1}
-}
-@media (prefers-reduced-motion:reduce){.tp3-stop .tp3-guide{transition:none}}
 .tp3-nofit{font-size:12px;white-space:nowrap}
 .tp3-linkbtn{background:none;border:0;padding:10px 0;min-height:44px;color:var(--blue);font:inherit;font-size:13px;text-decoration:underline;cursor:pointer}
 @media (min-width:860px){
@@ -1111,11 +1106,12 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   }
   function closePop() { pop.hidden = true; popFor?.setAttribute('aria-expanded', 'false'); popFor = null; }
   function openPop(btn: HTMLElement, hover = false) {
-    const info = PREVIEW[btn.dataset.preview!];
+    const pid = (btn.dataset.preview ?? btn.dataset.hoverPreview)!;
+    const info = PREVIEW[pid];
     if (!info) return;
     // 沒有縮圖：去攻略文章抓（有錨點就抓那一段的第一張圖），抓到再補上
-    if (!info.image && info.url && !thumbTried.has(btn.dataset.preview!)) {
-      thumbTried.add(btn.dataset.preview!);
+    if (!info.image && info.url && !thumbTried.has(pid)) {
+      thumbTried.add(pid);
       articleThumb(info.url).then((src) => {
         if (!src) return;
         info.image = src;
@@ -1163,14 +1159,15 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   const leavePop = () => { clearTimeout(hoverTimer); hoverTimer = window.setTimeout(() => { if (openedByHover) { closePop(); openedByHover = false; } }, 250); };
   root.addEventListener('mouseover', (e) => {
     if (!canHover.matches) return;
-    const b = (e.target as HTMLElement).closest<HTMLElement>('[data-preview]');
+    // 「看攻略」連結：滑過顯示縮圖，按下去照常開攻略
+    const b = (e.target as HTMLElement).closest<HTMLElement>('[data-preview], [data-hover-preview]');
     if (!b) return;
     keepPop();
     if (popFor !== b) openPop(b, true);
   });
   root.addEventListener('mouseout', (e) => {
     if (!canHover.matches) return;
-    if ((e.target as HTMLElement).closest('[data-preview]') && !pop.contains(e.relatedTarget as Node)) leavePop();
+    if ((e.target as HTMLElement).closest('[data-preview], [data-hover-preview]') && !pop.contains(e.relatedTarget as Node)) leavePop();
   });
   pop.addEventListener('mouseenter', keepPop);
   pop.addEventListener('mouseleave', leavePop);
@@ -1446,7 +1443,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         const meta = it.kind === 'spot' && it.zone ? `${ZONES[it.zone].label}・停留 ${formatMinutes(it.end - it.start)}${mealRoleOf(it) ? `・這一站就是${mealRoleOf(it)}` : ''}` : it.note ?? (it.zone ? ZONES[it.zone].label : '');
         const foodZone = it.kind === 'meal' && it.zone ? ZONES[it.zone]?.label : '';
         const links = [
-          it.blogUrl ? `<a class="tp3-guide" href="${esc(it.blogUrl)}">看攻略</a>` : '',
+          it.blogUrl ? `<a class="tp3-guide" href="${esc(it.blogUrl)}"${it.spotId && PREVIEW[it.spotId] ? ` data-hover-preview="${esc(it.spotId)}"` : ''}>看攻略</a>` : '',
           foodZone && FOOD_GUIDE[foodZone] ? `<a class="tp3-guide" href="${esc(FOOD_GUIDE[foodZone])}" aria-label="看攻略：${esc(foodZone)}美食">看攻略</a>` : '',
           spot?.klookKeyword ? `<a href="https://www.klook.com/zh-TW/search/result/?query=${encodeURIComponent(spot.klookKeyword)}" rel="nofollow sponsored noopener" target="_blank">Klook 票券</a>` : '',
         ].join('');
