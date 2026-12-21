@@ -1623,9 +1623,13 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     save();
   }
 
+  const VILLA_URL = '/blog/bali-group-villa-stay/';
   function topicLinks(r: RegionId): string {
     const g = ACCOMMODATION_GUIDES[r] ?? [];
     const list = g.length ? g.map((x) => ({ tag: x.tag, title: x.title, url: guideUrl(x) })) : [{ tag: '住宿推薦', ...accommodationArticle(r) }];
+    // 親子、朋友、帶長輩、團體：多人一起住，每一區都加「包棟 Villa」（站長 2026-12-21）
+    if (['family', 'friends', 'elderly', 'group'].includes(state.input.companion) && !list.some((x) => x.url.includes(VILLA_URL)))
+      list.push({ tag: '包棟 Villa', title: '峇里島包棟 Villa 推薦', url: VILLA_URL });
     return `<div class="tp3-topics" style="flex-basis:100%">${list.map((x) => `<a href="${esc(x.url)}" title="${esc(x.title)}">${esc(x.tag)}</a>`).join('')}</div>`;
   }
 
