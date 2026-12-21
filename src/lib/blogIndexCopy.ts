@@ -170,9 +170,9 @@ export const BLOG_INDEX_COPY: Record<IndexLang, BlogIndexCopy> = {
 
   id: {
     htmlLang: 'id',
-    pageTitle: (y) => `Panduan Wisata Bali ${y}: Transportasi, Hotel & Tips Liburan`,
-    pageDescription: (y, n) => `${n}+ panduan wisata Bali dari lapangan: waktu terbaik, sewa mobil vs Gojek, area menginap di Seminyak, Ubud & Canggu, harga tiket, dan itinerary liburan ${y}.`,
-    h1: (y) => `Blog & Panduan Wisata Bali ${y}`,
+    pageTitle: (y) => `Panduan Wisata Bali ${y}: Itinerary, Hotel, Transportasi & Tips Liburan`,
+    pageDescription: (y, n) => `${n}+ panduan liburan ke Bali dari lapangan: tempat wisata & harga tiket ${y}, itinerary, sewa mobil vs Gojek, dan area menginap terbaik di Seminyak, Ubud & Canggu.`,
+    h1: (y) => `Panduan Wisata & Liburan ke Bali ${y}`,
     tagline: (n) => `${n}+ panduan lengkap seputar transportasi, area menginap, kuliner, tempat wisata, dan itinerary Bali, plus kurs harian, tools perencanaan gratis, dan rekomendasi sopir terpercaya`,
     bullets: (total) => [
       `${total} panduan mendalam, terus diperbarui`,

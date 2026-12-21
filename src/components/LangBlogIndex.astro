@@ -14,7 +14,7 @@ import ForumLatestTopics from './ForumLatestTopics.astro';
 import BaliWeather from './BaliWeather.astro';
 import { getCollection } from 'astro:content';
 import { ACCOMMODATION_PINS } from '../lib/accommodationPins';
-import { catUrlSlug } from '../lib/categoryConfig';
+import { catUrlSlug, SEO_YEAR } from '../lib/categoryConfig';
 import { getLangBlogPosts, getCategories, type IndexLang } from '../lib/langBlogPosts';
 import { BLOG_INDEX_COPY } from '../lib/blogIndexCopy';
 import featuredData from '../featured.json';
@@ -60,7 +60,7 @@ const categoryCounts = categories.reduce((acc, cat) => {
 }, {} as Record<string, number>);
 
 // ── SEO ──────────────────────────────────────────────────────────────────────
-const year = now.getFullYear();
+const year = SEO_YEAR; // 11 月起跳下一年，與分類頁一致
 const SITE = 'https://gobaligo.id';
 const pageUrl = `${SITE}${blogBase}/`;
 const pageTitle = T.pageTitle(year);
