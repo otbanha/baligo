@@ -214,7 +214,7 @@ const isSouvenirName = (name: string) => name.includes('伴手禮');
 
 /** 本身就是一餐的景點（排了就不再另外排晚餐） */
 const MEAL_SPOTS = new Set(['cg_labrisa', 'se_sunset', 'ji_hightea', 'se_sugarsand']);
-const isMeal = (s: Spot) => s.meal ?? (MEAL_SPOTS.has(s.id) || /food|eatstreet|buffet|lobster|seafood|kidsrest/.test(s.id));
+const isMeal = (s: Spot) => (s.meal ?? (MEAL_SPOTS.has(s.id) || /food|eatstreet|buffet|lobster|seafood|kidsrest/.test(s.id))) || /用餐|餐廳/.test(s.name);
 /** 給後台頁面：這個景點目前算不算「用餐」 */
 export const isMealSpot = isMeal;
 const isSpa = (s: Spot) => /spa/.test(s.id);
@@ -1593,7 +1593,10 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
     }
     // 餐在當下所在的區吃；飯店、景點各有自己的位置
     // 晚餐一般在當下的位置吃；表演前的晚餐要先到表演那裡（吃完走過去）
-    const target = st.kind === 'meal' ? (st.note === SHOW_DINNER_NOTE && st.zone ? st.zone : zone) : st.zone ?? (st.kind === 'hotel' ? hotelZone : zone);
+    // 剛退房要換區：午餐在目的地吃，不要在原本那區等中午
+    const nextZone = stops.slice(idx + 1).find((x) => x.zone)?.zone;
+    const mealAt = st.kind === 'meal' && st.title === '午餐' && idx > 0 && stops[idx - 1].kind === 'hotel' && !stops[idx - 1].title.startsWith('入住') && nextZone ? nextZone : zone;
+    const target = st.kind === 'meal' ? (st.note === SHOW_DINNER_NOTE && st.zone ? st.zone : mealAt) : st.zone ?? (st.kind === 'hotel' ? hotelZone : zone);
     const label = st.kind === 'hotel' ? (st.title.startsWith('入住') ? `前往${st.title.slice(2)}` : '回飯店') : st.kind === 'meal' ? `前往${ZONES[target].label}吃晚餐` : `前往 ${st.title}`;
     const spotDef = st.spotId ? spotById[st.spotId] : undefined;
     const nextStop = stops[idx + 1];
@@ -1780,12 +1783,14 @@ export function buildPlanB(day: PlannedDay, allDays: PlannedDay[], input: TripIn
   let added = 0;
   // 先挑別天沒排過的，再由近到遠
   const cands = rainyPlans(b, allDays, input).filter((n) => !avoid.has(n.spot.id)).sort((x, y) => Number(!!x.onDay) - Number(!!y.onDay) || x.minutes - y.minutes);
+  // Plan B 不要比正常行程晚太多結束（站長 2026-12-21：長輩 21:00 才吃晚餐不行）
+  const aEnd = Math.max(retimeDay(day, allDays, input).endTime, paceOf(input.companion).end - 60);
   for (const n of cands) {
     if (added >= outdoor.length) break;
     const placed = placeSpot(b, n, allDays, input);
-    if (placed) { b = placed; added++; }
+    if (placed && retimeDay(normalizeMeals(placed, allDays, input), allDays, input).endTime <= aEnd + 30) { b = placed; added++; }
   }
-  return b;
+  return normalizeMeals(b, allDays, input);
 }
 
 export function placeSpot(day: PlannedDay, near: NearbySpot, allDays: PlannedDay[], input: TripInput): PlannedDay | null {
@@ -1826,6 +1831,67 @@ export function placeSpot(day: PlannedDay, near: NearbySpot, allDays: PlannedDay
     if (at >= 0) return { ...best.day, items: best.day.items.filter((_, k) => k !== at) };
   }
   return best.day;
+}
+
+/** 用餐景點落在這段時間就算午餐 */
+const LUNCH_COVER: [number, number] = [hm(11), hm(14, 30)];
+/** 午餐希望開始的時段 */
+const LUNCH_OK: [number, number] = [hm(11, 30), hm(14)];
+
+/** 這個用餐景點當天算午餐還是晚餐（給畫面標示） */
+export function mealRoleOf(it: TimelineItem): '午餐' | '晚餐' | null {
+  const s = it.kind === 'spot' && it.spotId ? spotById[it.spotId] : undefined;
+  if (!s || !isMeal(s) || isSouvenir(it)) return null;
+  if (it.start < LUNCH_COVER[1] && it.end > LUNCH_COVER[0]) return '午餐';
+  if (it.start >= hm(16, 30)) return '晚餐';
+  return null;
+}
+
+/**
+ * 一天的午餐、晚餐理順（站長 2026-12-21）：
+ * 用餐景點已經是那一餐就拿掉泛用的「午餐／晚餐」；午餐要在 11:30–14:00 之間開始，
+ * 跨過中午的日子沒有午餐就補一格。一日遊、離島、回程日照原本的安排。
+ */
+export function normalizeMeals(day: PlannedDay, allDays: PlannedDay[], input: TripInput): PlannedDay {
+  if (day.type === 'island' || day.type === 'departure' || day.items.some((i) => i.kind === 'boat')) return day;
+  if (day.items.some((i) => i.kind === 'spot' && isDayTour(i.spotId ? spotById[i.spotId] : undefined))) return day;
+  const base = day.items.filter((i) => i.kind !== 'drive');
+  const timed = retimeDay({ ...day, items: base }, allDays, input).items.filter((i) => i.kind !== 'drive');
+  const roles = timed.map(mealRoleOf);
+  const lunchCovered = roles.includes('午餐');
+  const dinnerCovered = roles.includes('晚餐');
+  const lunchItem = base.find((i) => i.kind === 'meal' && i.title === '午餐');
+  let items = base.filter((i) => !(i.kind === 'meal' && i.title === '午餐'));
+  // 晚餐：用餐景點就是晚餐時拿掉泛用的；重複的只留一格
+  let seenDinner = false;
+  items = items.filter((i) => {
+    if (!(i.kind === 'meal' && i.title === '晚餐')) return true;
+    if (dinnerCovered || seenDinner) return false;
+    seenDinner = true;
+    return true;
+  });
+  const busy = timed.filter((i) => i.kind !== 'flight');
+  const spansNoon = busy.some((i) => i.start < hm(12)) && busy.some((i) => i.end > hm(13, 30));
+  const same = (x: TimelineItem[]) => x.length === base.length && x.every((v, k) => v === base[k]);
+  if (lunchCovered || (!lunchItem && !spansNoon)) return same(items) ? day : { ...day, items };
+  const lunch: TimelineItem = lunchItem ?? { kind: 'meal', start: 0, end: 60, title: '午餐' };
+  // 午餐放哪一格：開始時間在 11:30–14:00 之間、警告最少、最接近 12:30
+  const firstOk = Math.max(0, items.findIndex((i) => i.kind !== 'hotel' && i.kind !== 'flight'));
+  const arrivalHotel = day.type === 'arrival' ? items.findIndex((i) => i.kind === 'hotel') : -1;
+  let best: { items: TimelineItem[]; score: number } | null = null;
+  for (let pos = Math.min(firstOk, items.length); pos <= items.length; pos++) {
+    if (arrivalHotel >= 0 && pos <= arrivalHotel) continue;
+    const cand = [...items];
+    cand.splice(pos, 0, lunch);
+    const r = retimeDay({ ...day, items: cand }, allDays, input);
+    const at = r.items.find((i) => i.kind === 'meal' && i.title === '午餐');
+    if (!at) continue;
+    const off = at.start < LUNCH_OK[0] ? LUNCH_OK[0] - at.start : at.start > LUNCH_OK[1] ? at.start - LUNCH_OK[1] : 0;
+    const score = r.alerts.filter((a) => a.level !== 'info').length * 1000 + off * 10 + Math.abs(at.start - hm(12, 30));
+    if (!best || score < best.score) best = { items: cand, score };
+  }
+  if (!best) return same(items) ? day : { ...day, items };
+  return same(best.items) ? day : { ...day, items: best.items };
 }
 
 /** 「沙灘騎馬只適合下午、夕陽」這類說明 */
