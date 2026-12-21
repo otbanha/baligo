@@ -9,7 +9,7 @@ import { buildBrowse, areaAnchor } from '../../../lib/accomBrowse';
 import { loadUi } from '../../../lib/accomUi';
 import { pageAreaMap } from '../../../lib/accomAreaPages';
 import { getCollection } from 'astro:content';
-import { catUrlSlug, SEO_YEAR } from '../../../lib/categoryConfig';
+import { catUrlSlug, SEO_YEAR, getCategoryConfig } from '../../../lib/categoryConfig';
 import { buildHotelPicks, agodaUrl, type HotelPicks } from '../../../lib/hotelPicks';
 
 export async function getStaticPaths() {
@@ -111,7 +111,7 @@ const CAT_CONFIG: Record<string, {
     description: '第一次去峇里島？完整收錄簽證、換匯、住宿、交通、禁忌等25篇深度攻略。新手不踩雷的峇里島自由行寶典，2026最新版資訊一次看。',
     ogDescription: '第一次去峇里島？完整收錄簽證、換匯、住宿、交通、禁忌等25篇深度攻略。2026最新版資訊。',
     pillarSlug: 'bali-ultimate-guide-2026',
-    pillarText: '讀「2026 峇里島自由行終極指南」→',
+    pillarText: `讀「${SEO_YEAR} 峇里島自由行終極指南」→`,
     pillarDesc: '26 項行前準備、現地實用知識、真實踩雷經驗與省錢技巧全收錄。一篇看完，新手變老手。',
     introHtml: '第一次去峇里島，你可能會問：簽證怎麼辦？現金帶多少？住哪一區最安全？會不會被詐騙？這裡集結了所有新手最常見的疑問，從出發前 2 個月的準備清單，到抵達後的第一天懶人包。不管你在<strong>水明漾</strong>喝椰子看夕陽、在<strong>烏布</strong>找隱藏瀑布，還是在<strong>長谷</strong>（Canggu）跟衝浪客混在一起，這份<strong>峇里島新手指南</strong>都是你的後盾。',
     groups: [
@@ -306,6 +306,12 @@ const CAT_CONFIG: Record<string, {
 
 const postMap = new Map(allPosts.map(p => [p.data.slug || p.id, p]));
 
+// 峇里島分區攻略：與其他語系共用 categoryConfig 的分區設定（依 slug 自動歸區）
+if (cat === '峇里島分區攻略') {
+  const c = getCategoryConfig('zh-tw', cat, allPosts.length, allPosts.map(p => p.data.slug || p.id));
+  CAT_CONFIG[cat] = { ...c, relatedItems: c.relatedItems.map(r => ({ href: encodeURI('/' + r.path), label: r.label, desc: r.desc })) };
+}
+
 // 沒有手動精選分組的分類，採用通用設定：直接列出該分類下所有文章
 const config = CAT_CONFIG[cat] ?? {
   title: `峇里島${cat}｜${allPosts.length} 篇完整攻略 - Go Bali Go`,
@@ -314,7 +320,7 @@ const config = CAT_CONFIG[cat] ?? {
   pillarSlug: 'bali-ultimate-guide-2026',
   pillarEyebrow: '熱門推薦 · 終極指南',
   pillarTitle: '第一次去峇里島？從這裡開始',
-  pillarText: '讀「2026 峇里島自由行終極指南」→',
+  pillarText: `讀「${SEO_YEAR} 峇里島自由行終極指南」→`,
   pillarDesc: '26 項行前準備、現地實用知識、真實踩雷經驗與省錢技巧全收錄。一篇看完，新手變老手。',
   introHtml: `這裡集結了峇里島${cat}相關的所有文章，持續更新最新資訊。`,
   relatedTitle: '📚 相關實用工具',

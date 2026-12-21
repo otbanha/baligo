@@ -472,7 +472,7 @@ const GENERIC: Record<Lang, {
 }> = {
   'zh-tw': {
     pillarEyebrow: '熱門推薦 · 終極指南', pillarTitle: '第一次去峇里島？從這裡開始',
-    pillarText: '讀「2026 峇里島自由行終極指南」→',
+    pillarText: `讀「${SEO_YEAR} 峇里島自由行終極指南」→`,
     pillarDesc: '26 項行前準備、現地實用知識、真實踩雷經驗與省錢技巧全收錄。一篇看完，新手變老手。',
     intro: (l) => `這裡集結了峇里島${l}相關的所有文章，持續更新最新資訊。`,
     title: (l, c) => `峇里島${l}｜${c} 篇完整攻略 - Go Bali Go`,
@@ -488,7 +488,7 @@ const GENERIC: Record<Lang, {
   },
   'zh-hk': {
     pillarEyebrow: '熱門推薦 · 終極指南', pillarTitle: '第一次去峇里島？由呢度開始',
-    pillarText: '睇「2026 峇里島自由行終極指南」→',
+    pillarText: `睇「${SEO_YEAR} 峇里島自由行終極指南」→`,
     pillarDesc: '26 項行前準備、現地實用知識、真實中伏經驗同慳錢貼士全收錄。一篇睇完，新手變老手。',
     intro: (l) => `呢度集合咗峇里島${l}相關嘅所有文章，持續更新最新資訊。`,
     title: (l, c) => `峇里島${l}｜${c} 篇完整攻略 - Go Bali Go`,
@@ -504,7 +504,7 @@ const GENERIC: Record<Lang, {
   },
   'zh-cn': {
     pillarEyebrow: '热门推荐 · 终极指南', pillarTitle: '第一次去巴厘岛？从这里开始',
-    pillarText: '读「2026 巴厘岛自由行终极指南」→',
+    pillarText: `读「${SEO_YEAR} 巴厘岛自由行终极指南」→`,
     pillarDesc: '26 项行前准备、现地实用知识、真实踩雷经验与省钱技巧全收录。一篇看完，新手变老手。',
     intro: (l) => `这里集结了巴厘岛${l}相关的所有文章，持续更新最新资讯。`,
     title: (l, c) => `巴厘岛${l}｜${c} 篇完整攻略 - Go Bali Go`,
@@ -520,7 +520,7 @@ const GENERIC: Record<Lang, {
   },
   'en': {
     pillarEyebrow: 'Editor’s pick · Ultimate guide', pillarTitle: 'First time in Bali? Start here',
-    pillarText: 'Read "The Ultimate 2026 Bali Travel Guide" →',
+    pillarText: `Read "The Ultimate ${SEO_YEAR} Bali Travel Guide" →`,
     pillarDesc: '26 pre-trip essentials, on-the-ground know-how, real pitfalls and money-saving tips — everything in one read to take you from newbie to pro.',
     intro: (l) => `Every article on Bali ${l}, gathered in one place and kept up to date.`,
     title: (l, c) => `Bali ${l} | ${c} In-Depth Guides - Go Bali Go`,
@@ -536,7 +536,7 @@ const GENERIC: Record<Lang, {
   },
   'id': {
     pillarEyebrow: 'Pilihan editor · Panduan utama', pillarTitle: 'Pertama kali ke Bali? Mulai di sini',
-    pillarText: 'Baca "Panduan Lengkap Wisata Bali 2026" →',
+    pillarText: `Baca "Panduan Lengkap Wisata Bali ${SEO_YEAR}" →`,
     pillarDesc: '26 persiapan sebelum berangkat, pengetahuan praktis di lokasi, jebakan nyata, dan tips hemat — semua dalam satu bacaan, dari pemula jadi mahir.',
     intro: (l) => `Semua artikel ${l} Bali, terkumpul di satu tempat dan terus diperbarui.`,
     title: (l, c) => `${l} Bali | ${c} Panduan Lengkap - Go Bali Go`,
@@ -551,6 +551,179 @@ const GENERIC: Record<Lang, {
     ],
   },
 };
+
+// ── 峇里島分區攻略：依區域自動分組（slug 關鍵字，新文章自動歸區）＋各語言文案 ─────────
+const AREA_GROUP_RULES: { key: string; emoji: string; re: RegExp }[] = [
+  { key: 'start', emoji: '🧭', re: /^(bali-accommodation-area-guide|bali-top-attractions-guide|bali-top-500-attractions)$/ },
+  { key: 'kuta', emoji: '🛍️', re: /kuta|legian/ },
+  { key: 'seminyak', emoji: '🍸', re: /seminyak/ },
+  { key: 'canggu', emoji: '🏄', re: /canggu|nuanu/ },
+  { key: 'ubud', emoji: '🌿', re: /ubud/ },
+  { key: 'uluwatu', emoji: '🌊', re: /uluwatu|bukit/ },
+  { key: 'jimbaran', emoji: '🦞', re: /jimbaran/ },
+  { key: 'nusadua', emoji: '🏝️', re: /nusa-dua/ },
+  { key: 'sanur', emoji: '🐢', re: /sanur/ },
+  { key: 'denpasar', emoji: '🏛️', re: /denpasar/ },
+  { key: 'eastnorth', emoji: '🌋', re: /east|amed|tulamben|north|batur/ },
+  { key: 'islands', emoji: '⛵', re: /nusa-penida|lembongan|gili|komodo|island-hopping/ },
+];
+const AREA_FEATURED = ['bali-accommodation-area-guide', 'kuta-guide', 'seminyak-guide', 'canggu-guide', 'ubud-guide', 'uluwatu-guide', 'jimbaran-guide', 'nusa-dua-guide', 'sanur-guide', 'nusa-penida-guide'];
+
+type AreaStrings = Omit<ResolvedConfig, 'groups' | 'featuredSlugs' | 'isRich' | 'areaTable' | 'title' | 'h1' | 'description'> & {
+  names: Record<string, string>;
+  title: (n: number) => string; h1: (n: number) => string; description: string;
+};
+
+const AREA_GUIDE: Record<Lang, AreaStrings> = {
+  'zh-tw': {
+    title: (n) => `峇里島分區攻略 ${SEO_YEAR}｜庫塔、水明漾、長谷、烏布、烏魯瓦圖怎麼玩？${n} 篇區域指南 - Go Bali Go`,
+    h1: (n) => `峇里島分區攻略 ${SEO_YEAR}｜${n} 篇區域旅遊指南`,
+    description: `峇里島各區怎麼玩、住哪區好？庫塔、水明漾、長谷、烏布、烏魯瓦圖、金巴蘭、努沙杜瓦、沙努爾，到佩尼達島、吉利群島，依區域整理景點、美食、交通與住宿攻略，${SEO_YEAR} 持續更新。`,
+    ogDescription: `庫塔、水明漾、長谷、烏布、烏魯瓦圖到離島，依區域整理的峇里島景點、美食與住宿攻略，${SEO_YEAR} 持續更新。`,
+    pillarSlug: 'bali-accommodation-area-guide',
+    pillarEyebrow: '選區必讀 · 五大區域比較',
+    pillarTitle: '還沒決定住哪區？先看這篇',
+    pillarText: '讀「峇里島五大住宿區域比較」→',
+    pillarDesc: '庫塔、水明漾、長谷、烏布、努沙杜瓦各適合誰、價位多少、離機場多遠，一篇看懂再排行程。',
+    introHtml: '峇里島每一區的個性差很多：<strong>庫塔</strong>離機場最近、好買好逛；<strong>水明漾</strong>餐廳酒吧最密集；<strong>長谷</strong>是衝浪客和數位遊牧的大本營；<strong>烏布</strong>有梯田、森林和藝術；<strong>烏魯瓦圖</strong>看斷崖夕陽；<strong>金巴蘭</strong>吃海鮮燒烤；<strong>努沙杜瓦、沙努爾</strong>海浪平靜，最適合親子。離島則有<strong>佩尼達島、藍夢島、吉利群島</strong>。下面依區域整理每一區的景點、美食、交通與住宿攻略，排行程時直接挑區域看就好。',
+    relatedTitle: '📚 排行程好用工具',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 峇里島行程規劃工具', desc: '依天數與興趣產生分區行程' },
+      { path: 'map/', label: '🗺️ 峇里島地圖', desc: '各區景點、餐廳位置一次看' },
+      { path: 'blog/category/住宿推薦/', label: '🏨 峇里島住宿推薦', desc: '8 大區域飯店與 Villa 精選' },
+      { path: 'bali-budget-calculator/', label: '💰 峇里島預算計算機', desc: '估算 5/7/10 天要多少錢' },
+    ],
+    faqs: [
+      { q: '第一次去峇里島要住哪一區？', a: '想方便購物、離機場近選庫塔或水明漾；想要海灘慢活、帶小孩選沙努爾或努沙杜瓦；想要梯田森林、文化體驗選烏布。很多人會把行程拆成「海邊 3～4 晚＋烏布 2～3 晚」，兩種氣氛都能體驗。' },
+      { q: '峇里島各區之間交通要多久？', a: '峇里島南部塞車嚴重，距離不遠也常花很久。以機場出發為例：庫塔約 15～20 分鐘、水明漾約 30～45 分鐘、長谷與烏魯瓦圖約 45～60 分鐘、烏布約 1～1.5 小時。尖峰時段要再多抓時間，跨區移動建議包車或用 Gojek／Grab。' },
+      { q: '烏布和長谷差在哪？', a: '烏布在內陸，主打梯田、森林、瑜伽、藝術與傳統文化，沒有海灘；長谷在西海岸，以衝浪、海灘俱樂部、咖啡廳和數位遊牧聞名，氣氛年輕熱鬧。' },
+      { q: '佩尼達島、藍夢島值得去嗎？怎麼去？', a: '值得。佩尼達島有精靈墜崖等經典斷崖海景，藍夢島適合浮潛與悠閒住一晚。從沙努爾搭快艇約 30～45 分鐘，可一日遊，但佩尼達島路況差、景點分散，時間充裕建議住一晚。' },
+    ],
+    names: { start: '新手先看：選區與全島景點', kuta: '庫塔 Kuta', seminyak: '水明漾 Seminyak', canggu: '長谷 Canggu', ubud: '烏布 Ubud', uluwatu: '烏魯瓦圖・武吉半島', jimbaran: '金巴蘭 Jimbaran', nusadua: '努沙杜瓦 Nusa Dua', sanur: '沙努爾 Sanur', denpasar: '登巴薩 Denpasar', eastnorth: '東部・北部・火山', islands: '離島：佩尼達、藍夢、吉利、科摩多' },
+  },
+  'zh-hk': {
+    title: (n) => `峇里島分區攻略 ${SEO_YEAR}｜庫塔、水明漾、長谷、烏布、烏魯瓦圖點玩？${n} 篇區域指南 - Go Bali Go`,
+    h1: (n) => `峇里島分區攻略 ${SEO_YEAR}｜${n} 篇區域旅遊指南`,
+    description: `峇里島每區點玩、住邊區好？庫塔、水明漾、長谷、烏布、烏魯瓦圖、金巴蘭、努沙杜瓦、沙努爾，到佩尼達島、吉利群島，按區域整理景點、美食、交通同住宿攻略，${SEO_YEAR} 持續更新。`,
+    ogDescription: `庫塔、水明漾、長谷、烏布、烏魯瓦圖到離島，按區域整理嘅峇里島景點、美食同住宿攻略，${SEO_YEAR} 持續更新。`,
+    pillarSlug: 'bali-accommodation-area-guide',
+    pillarEyebrow: '揀區必讀 · 五大區域比較',
+    pillarTitle: '未決定住邊區？先睇呢篇',
+    pillarText: '睇「峇里島五大住宿區域比較」→',
+    pillarDesc: '庫塔、水明漾、長谷、烏布、努沙杜瓦各啱邊類人、價位幾多、離機場幾遠，一篇睇晒先排行程。',
+    introHtml: '峇里島每一區嘅性格差好遠：<strong>庫塔</strong>離機場最近、好買好行；<strong>水明漾</strong>餐廳酒吧最密集；<strong>長谷</strong>係衝浪客同數碼遊牧嘅大本營；<strong>烏布</strong>有梯田、森林同藝術；<strong>烏魯瓦圖</strong>睇斷崖日落；<strong>金巴蘭</strong>食海鮮燒烤；<strong>努沙杜瓦、沙努爾</strong>海浪平靜，最啱親子。離島就有<strong>佩尼達島、藍夢島、吉利群島</strong>。下面按區域整理每區嘅景點、美食、交通同住宿攻略，排行程時直接揀區域睇就得。',
+    relatedTitle: '📚 排行程實用工具',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 峇里島行程規劃工具', desc: '按日數同興趣整分區行程' },
+      { path: 'map/', label: '🗺️ 峇里島地圖', desc: '各區景點、餐廳位置一次睇' },
+      { path: 'blog/category/住宿推薦/', label: '🏨 峇里島住宿推薦', desc: '8 大區域酒店同 Villa 精選' },
+      { path: 'bali-budget-calculator/', label: '💰 峇里島預算計算機', desc: '估算 5/7/10 日要幾多錢' },
+    ],
+    faqs: [
+      { q: '第一次去峇里島住邊區好？', a: '想方便購物、近機場揀庫塔或水明漾；想海灘慢活、帶小朋友揀沙努爾或努沙杜瓦；想要梯田森林、文化體驗揀烏布。好多人會將行程拆做「海邊 3～4 晚＋烏布 2～3 晚」，兩種氣氛都體驗到。' },
+      { q: '峇里島各區之間交通要幾耐？', a: '峇里島南部塞車好嚴重，距離唔遠都成日要好耐。由機場出發：庫塔約 15～20 分鐘、水明漾約 30～45 分鐘、長谷同烏魯瓦圖約 45～60 分鐘、烏布約 1～1.5 小時。繁忙時間要預多啲時間，跨區移動建議包車或者用 Gojek／Grab。' },
+      { q: '烏布同長谷有咩分別？', a: '烏布喺內陸，主打梯田、森林、瑜伽、藝術同傳統文化，冇海灘；長谷喺西岸，以衝浪、海灘俱樂部、咖啡店同數碼遊牧出名，氣氛年輕熱鬧。' },
+      { q: '佩尼達島、藍夢島值唔值得去？點去？', a: '值得。佩尼達島有精靈墜崖等經典斷崖海景，藍夢島啱浮潛同悠閒住一晚。由沙努爾搭快艇約 30～45 分鐘，可以即日來回，但佩尼達島路況差、景點分散，時間充裕建議住一晚。' },
+    ],
+    names: { start: '新手先睇：揀區同全島景點', kuta: '庫塔 Kuta', seminyak: '水明漾 Seminyak', canggu: '長谷 Canggu', ubud: '烏布 Ubud', uluwatu: '烏魯瓦圖・武吉半島', jimbaran: '金巴蘭 Jimbaran', nusadua: '努沙杜瓦 Nusa Dua', sanur: '沙努爾 Sanur', denpasar: '登巴薩 Denpasar', eastnorth: '東部・北部・火山', islands: '離島：佩尼達、藍夢、吉利、科摩多' },
+  },
+  'zh-cn': {
+    title: (n) => `巴厘岛分区攻略 ${SEO_YEAR}｜库塔、水明漾、长谷、乌布、乌鲁瓦图怎么玩？${n} 篇区域指南 - Go Bali Go`,
+    h1: (n) => `巴厘岛分区攻略 ${SEO_YEAR}｜${n} 篇区域旅游指南`,
+    description: `巴厘岛各区怎么玩、住哪个区好？库塔、水明漾、长谷（仓古）、乌布、乌鲁瓦图、金巴兰、努沙杜瓦、沙努尔，到佩尼达岛、吉利群岛，按区域整理景点、美食、交通与住宿攻略，${SEO_YEAR} 持续更新。`,
+    ogDescription: `库塔、水明漾、长谷、乌布、乌鲁瓦图到离岛，按区域整理的巴厘岛景点、美食与住宿攻略，${SEO_YEAR} 持续更新。`,
+    pillarSlug: 'bali-accommodation-area-guide',
+    pillarEyebrow: '选区必读 · 五大区域比较',
+    pillarTitle: '还没决定住哪个区？先看这篇',
+    pillarText: '读「巴厘岛五大住宿区域比较」→',
+    pillarDesc: '库塔、水明漾、长谷、乌布、努沙杜瓦各适合谁、价位多少、离机场多远，一篇看懂再排行程。',
+    introHtml: '巴厘岛每一区的个性差别很大：<strong>库塔</strong>离机场最近、好买好逛；<strong>水明漾</strong>餐厅酒吧最密集；<strong>长谷（仓古）</strong>是冲浪客和数字游民的大本营；<strong>乌布</strong>有梯田、森林和艺术；<strong>乌鲁瓦图</strong>看断崖日落；<strong>金巴兰</strong>吃海鲜烧烤；<strong>努沙杜瓦、沙努尔</strong>海浪平静，最适合亲子。离岛则有<strong>佩尼达岛、蓝梦岛、吉利群岛</strong>。下面按区域整理每一区的景点、美食、交通与住宿攻略，排行程时直接挑区域看就好。',
+    relatedTitle: '📚 排行程好用工具',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 巴厘岛行程规划工具', desc: '按天数与兴趣生成分区行程' },
+      { path: 'map/', label: '🗺️ 巴厘岛地图', desc: '各区景点、餐厅位置一次看' },
+      { path: 'blog/category/住宿推薦/', label: '🏨 巴厘岛住宿推荐', desc: '8 大区域酒店与 Villa 精选' },
+      { path: 'bali-budget-calculator/', label: '💰 巴厘岛预算计算器', desc: '估算 5/7/10 天要多少钱' },
+    ],
+    faqs: [
+      { q: '第一次去巴厘岛住哪个区好？', a: '想方便购物、离机场近选库塔或水明漾；想要海滩慢生活、带孩子选沙努尔或努沙杜瓦；想要梯田森林、文化体验选乌布。很多人会把行程拆成「海边 3～4 晚＋乌布 2～3 晚」，两种氛围都能体验。' },
+      { q: '巴厘岛各区之间交通要多久？', a: '巴厘岛南部堵车严重，距离不远也常要很久。从机场出发：库塔约 15～20 分钟、水明漾约 30～45 分钟、长谷与乌鲁瓦图约 45～60 分钟、乌布约 1～1.5 小时。高峰时段要多预留时间，跨区移动建议包车或用 Gojek／Grab。' },
+      { q: '乌布和长谷有什么区别？', a: '乌布在内陆，主打梯田、森林、瑜伽、艺术与传统文化，没有海滩；长谷在西海岸，以冲浪、海滩俱乐部、咖啡馆和数字游民闻名，氛围年轻热闹。' },
+      { q: '佩尼达岛、蓝梦岛值得去吗？怎么去？', a: '值得。佩尼达岛有精灵坠崖等经典断崖海景，蓝梦岛适合浮潜与悠闲住一晚。从沙努尔坐快艇约 30～45 分钟，可以一日游，但佩尼达岛路况差、景点分散，时间充裕建议住一晚。' },
+    ],
+    names: { start: '新手先看：选区与全岛景点', kuta: '库塔 Kuta', seminyak: '水明漾 Seminyak', canggu: '长谷 Canggu', ubud: '乌布 Ubud', uluwatu: '乌鲁瓦图・武吉半岛', jimbaran: '金巴兰 Jimbaran', nusadua: '努沙杜瓦 Nusa Dua', sanur: '沙努尔 Sanur', denpasar: '登巴萨 Denpasar', eastnorth: '东部・北部・火山', islands: '离岛：佩尼达、蓝梦、吉利、科莫多' },
+  },
+  'en': {
+    title: (n) => `Bali Area Guide ${SEO_YEAR}: Kuta, Seminyak, Canggu, Ubud, Uluwatu & More (${n} Guides) - Go Bali Go`,
+    h1: (n) => `Bali Area Guide ${SEO_YEAR}: ${n} Guides, Area by Area`,
+    description: `Which part of Bali suits you? Area-by-area guides to Kuta, Seminyak, Canggu, Ubud, Uluwatu, Jimbaran, Nusa Dua, Sanur and the islands (Nusa Penida, Gili): things to do, food, getting around and where to stay, updated for ${SEO_YEAR}.`,
+    ogDescription: `Area-by-area Bali guides: Kuta, Seminyak, Canggu, Ubud, Uluwatu and the islands. Things to do, food and where to stay, updated for ${SEO_YEAR}.`,
+    pillarSlug: 'bali-accommodation-area-guide',
+    pillarEyebrow: 'Read first · 5 areas compared',
+    pillarTitle: 'Not sure which area to base yourself in?',
+    pillarText: 'Read "Bali’s 5 Best Areas to Stay, Compared" →',
+    pillarDesc: 'Kuta, Seminyak, Canggu, Ubud and Nusa Dua side by side: who each area suits, typical prices and how far it is from the airport.',
+    introHtml: 'Every part of Bali has its own character. <strong>Kuta</strong> is closest to the airport and best for shopping; <strong>Seminyak</strong> has the densest mix of restaurants and bars; <strong>Canggu</strong> is the surf and digital-nomad hub; <strong>Ubud</strong> is rice terraces, jungle and art; <strong>Uluwatu</strong> is clifftop sunsets; <strong>Jimbaran</strong> is seafood on the sand; <strong>Nusa Dua and Sanur</strong> have calm water that suits families. Offshore you have <strong>Nusa Penida, Nusa Lembongan and the Gili Islands</strong>. The guides below are grouped by area, so you can jump straight to the part of the island you are planning.',
+    relatedTitle: '📚 Trip-planning tools',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 Bali Trip Planner', desc: 'An area-by-area itinerary for your days and interests' },
+      { path: 'map/', label: '🗺️ Bali Maps', desc: 'Sights and restaurants for each area on a map' },
+      { path: `blog/category/${CAT_SLUG_EN['住宿推薦']}/`, label: '🏨 Where to Stay in Bali', desc: 'Top-rated hotels and villas in 8 areas' },
+      { path: 'bali-budget-calculator/', label: '💰 Bali Budget Calculator', desc: 'Estimate a 5/7/10-day trip' },
+    ],
+    faqs: [
+      { q: 'Which area of Bali is best for first-timers?', a: 'For shopping and a short airport transfer, pick Kuta or Seminyak. For calm beaches and travelling with kids, pick Sanur or Nusa Dua. For rice terraces, jungle and culture, pick Ubud. Many visitors split the trip: 3–4 nights by the beach and 2–3 nights in Ubud.' },
+      { q: 'How long does it take to travel between areas in Bali?', a: 'Traffic in south Bali is heavy, so short distances can take a while. From the airport, allow about 15–20 minutes to Kuta, 30–45 minutes to Seminyak, 45–60 minutes to Canggu or Uluwatu, and 1–1.5 hours to Ubud, more at peak times. A private driver or Gojek/Grab is the easiest way to move between areas.' },
+      { q: 'What is the difference between Ubud and Canggu?', a: 'Ubud is inland: rice terraces, jungle, yoga, art and traditional culture, with no beach. Canggu is on the west coast and known for surfing, beach clubs, cafes and digital nomads, with a younger, livelier feel.' },
+      { q: 'Are Nusa Penida and Nusa Lembongan worth visiting, and how do I get there?', a: 'Yes. Nusa Penida has the famous clifftop views such as Kelingking, and Nusa Lembongan is good for snorkelling and a relaxed overnight stay. Fast boats from Sanur take about 30–45 minutes. A day trip works, but Penida’s roads are rough and sights are spread out, so stay a night if you can.' },
+    ],
+    names: { start: 'Start here: choosing an area & top sights', kuta: 'Kuta', seminyak: 'Seminyak', canggu: 'Canggu', ubud: 'Ubud', uluwatu: 'Uluwatu & the Bukit', jimbaran: 'Jimbaran', nusadua: 'Nusa Dua', sanur: 'Sanur', denpasar: 'Denpasar', eastnorth: 'East & North Bali, volcanoes', islands: 'Islands: Nusa Penida, Lembongan, Gili, Komodo' },
+  },
+  'id': {
+    title: (n) => `Panduan Area Bali ${SEO_YEAR}: Kuta, Seminyak, Canggu, Ubud, Uluwatu & Lainnya (${n} Panduan) - Go Bali Go`,
+    h1: (n) => `Panduan Area Bali ${SEO_YEAR}: ${n} Panduan per Kawasan`,
+    description: `Area Bali mana yang cocok untukmu? Panduan per kawasan: Kuta, Seminyak, Canggu, Ubud, Uluwatu, Jimbaran, Nusa Dua, Sanur sampai Nusa Penida dan Gili — tempat wisata, kuliner, transportasi, dan tempat menginap, diperbarui ${SEO_YEAR}.`,
+    ogDescription: `Panduan Bali per kawasan: Kuta, Seminyak, Canggu, Ubud, Uluwatu sampai pulau-pulau sekitarnya. Tempat wisata, kuliner, dan penginapan, diperbarui ${SEO_YEAR}.`,
+    pillarSlug: 'bali-accommodation-area-guide',
+    pillarEyebrow: 'Wajib baca · 5 area dibandingkan',
+    pillarTitle: 'Belum tahu mau menginap di area mana?',
+    pillarText: 'Baca "Perbandingan 5 Area Menginap Terbaik di Bali" →',
+    pillarDesc: 'Kuta, Seminyak, Canggu, Ubud, dan Nusa Dua dibandingkan: cocok untuk siapa, kisaran harga, dan jarak dari bandara.',
+    introHtml: 'Setiap kawasan di Bali punya karakter sendiri. <strong>Kuta</strong> paling dekat bandara dan enak untuk belanja; <strong>Seminyak</strong> paling padat restoran dan bar; <strong>Canggu</strong> pusat peselancar dan digital nomad; <strong>Ubud</strong> sawah terasering, hutan, dan seni; <strong>Uluwatu</strong> sunset dari tebing; <strong>Jimbaran</strong> seafood bakar di pantai; <strong>Nusa Dua dan Sanur</strong> ombaknya tenang, cocok untuk keluarga. Di seberang laut ada <strong>Nusa Penida, Nusa Lembongan, dan Kepulauan Gili</strong>. Panduan di bawah dikelompokkan per kawasan, jadi kamu bisa langsung buka area yang sedang kamu rencanakan.',
+    relatedTitle: '📚 Alat untuk menyusun itinerary',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 Perencana Perjalanan Bali', desc: 'Itinerary per kawasan sesuai hari dan minatmu' },
+      { path: 'map/', label: '🗺️ Peta Bali', desc: 'Lokasi tempat wisata dan restoran per kawasan' },
+      { path: `blog/category/${CAT_SLUG_ID['住宿推薦']}/`, label: '🏨 Rekomendasi Penginapan Bali', desc: 'Hotel dan vila pilihan di 8 kawasan' },
+      { path: 'bali-budget-calculator/', label: '💰 Kalkulator Budget Bali', desc: 'Perkirakan biaya 5/7/10 hari' },
+    ],
+    faqs: [
+      { q: 'Area mana di Bali yang paling cocok untuk pertama kali?', a: 'Untuk belanja dan dekat bandara, pilih Kuta atau Seminyak. Untuk pantai tenang dan liburan bersama anak, pilih Sanur atau Nusa Dua. Untuk sawah, hutan, dan budaya, pilih Ubud. Banyak wisatawan membagi perjalanan: 3–4 malam di pantai dan 2–3 malam di Ubud.' },
+      { q: 'Berapa lama perjalanan antar kawasan di Bali?', a: 'Lalu lintas di Bali selatan padat, jadi jarak dekat pun bisa lama. Dari bandara: Kuta sekitar 15–20 menit, Seminyak 30–45 menit, Canggu atau Uluwatu 45–60 menit, Ubud 1–1,5 jam, lebih lama di jam sibuk. Sewa mobil dengan sopir atau Gojek/Grab paling praktis untuk pindah kawasan.' },
+      { q: 'Apa beda Ubud dan Canggu?', a: 'Ubud ada di pedalaman: sawah terasering, hutan, yoga, seni, dan budaya tradisional, tanpa pantai. Canggu di pesisir barat, terkenal dengan selancar, beach club, kafe, dan digital nomad, suasananya muda dan ramai.' },
+      { q: 'Apakah Nusa Penida dan Nusa Lembongan layak dikunjungi? Bagaimana ke sana?', a: 'Layak. Nusa Penida punya pemandangan tebing terkenal seperti Kelingking, sedangkan Nusa Lembongan cocok untuk snorkeling dan menginap santai. Fast boat dari Sanur sekitar 30–45 menit. Bisa sehari pulang-pergi, tapi jalan di Penida rusak dan objek wisatanya berjauhan, jadi sebaiknya menginap semalam.' },
+    ],
+    names: { start: 'Mulai di sini: memilih area & tempat wisata utama', kuta: 'Kuta', seminyak: 'Seminyak', canggu: 'Canggu', ubud: 'Ubud', uluwatu: 'Uluwatu & Bukit', jimbaran: 'Jimbaran', nusadua: 'Nusa Dua', sanur: 'Sanur', denpasar: 'Denpasar', eastnorth: 'Bali Timur & Utara, gunung berapi', islands: 'Pulau: Nusa Penida, Lembongan, Gili, Komodo' },
+  },
+};
+
+function areaGuideConfig(lang: Lang, count: number, allSlugs: string[]): ResolvedConfig {
+  const { names, title, h1, ...s } = AREA_GUIDE[lang];
+  const taken = new Set<string>();
+  const groups = AREA_GROUP_RULES.map(r => {
+    const slugs = allSlugs.filter(sl => !taken.has(sl) && r.re.test(sl));
+    slugs.forEach(sl => taken.add(sl));
+    return { emoji: r.emoji, name: names[r.key], slugs };
+  }).filter(g => g.slugs.length > 0);
+  return {
+    ...s,
+    title: title(count),
+    h1: h1(count),
+    groups,
+    featuredSlugs: AREA_FEATURED.filter(sl => allSlugs.includes(sl)),
+    isRich: true, // 沒歸到區域的主題文（海灘俱樂部、浮潛、SPA…）會補進「更多文章」
+  };
+}
 
 /**
  * 取得指定語言＋分類的分類頁設定。
@@ -571,6 +744,8 @@ export function getCategoryConfig(lang: Lang, cat: string, count: number, allSlu
       isRich: true,
     };
   }
+
+  if (cat === '峇里島分區攻略') return areaGuideConfig(lang, count, allSlugs);
 
   const g = GENERIC[lang];
   return {
