@@ -339,10 +339,14 @@ function drive(from: ZoneId, to: ZoneId, at: number): { minutes: number; peak: b
 
 /** 回程日去庫塔買伴手禮的尖峰車程：從長谷出發 2 小時、從水明漾出發 1.5 小時（站長 2026-12-20） */
 const SOUVENIR_LEG_PEAK: Record<string, number> = { canggu: 120, seminyak: 90 };
+const SOUVENIR_LEG_CAP: Record<string, number> = { jimbaran: 30 };
 function souvenirLegPeak(from: ZoneId, to: ZoneId): number {
   const p = driveTime(from, to).peak;
   const fixed = to === SOUVENIR_ZONE ? SOUVENIR_LEG_PEAK[ZONES[from]?.region ?? ''] : undefined;
-  return fixed ? Math.max(fixed, p) : p;
+  if (fixed) return Math.max(fixed, p);
+  // 上限：金巴蘭到庫塔頂多 30 分（站長 2026-12-21）
+  const cap = to === SOUVENIR_ZONE ? SOUVENIR_LEG_CAP[ZONES[from]?.region ?? ''] : undefined;
+  return cap ? Math.min(cap, p) : p;
 }
 
 export function formatClock(m: number): string {
@@ -1551,7 +1555,26 @@ const DINNER_EARLIEST = hm(17, 30);
 /** 多數飯店的入住時間 */
 export const CHECK_IN_TIME = hm(15);
 
+/** 換區日最晚 11:00 退房 */
+const LATEST_CHECKOUT = hm(11);
+
 export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInput): RetimeResult {
+  const r = retimeCore(day, allDays, input, 0);
+  // 換區日退房後到下一個行程（景點、午餐、入住）之間空太久：晚一點退房，最晚 11:00（站長 2026-12-21）
+  const co = r.items[0];
+  if (day.type !== 'move' || !co || co.kind !== 'hotel' || !co.title.endsWith('退房')) return r;
+  let prevEnd = co.end;
+  let idle = 0;
+  for (const it of r.items.slice(1)) {
+    idle += Math.max(0, it.start - prevEnd);
+    if (it.kind !== 'drive' && !(it.kind === 'hotel' && it.title.includes('寄放行李'))) break;
+    prevEnd = it.end;
+  }
+  const shift = Math.min(idle, LATEST_CHECKOUT - co.start);
+  return shift >= 30 ? retimeCore(day, allDays, input, shift) : r;
+}
+
+function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, startShift: number): RetimeResult {
   if (day.items.some((i) => i.kind === 'boat')) {
     const end = day.items.length ? day.items[day.items.length - 1].end : 0;
     return { items: day.items, totalDriveMinutes: sumDrive(day.items), endTime: end, alerts: [] };
@@ -1563,7 +1586,7 @@ export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInp
   let zone = dayStartZone(day, allDays);
   const first = stops[0];
   let t = first && (first.kind === 'hotel' || (first.kind === 'flight' && day.type === 'arrival'))
-    ? first.start
+    ? first.start + (first.kind === 'hotel' ? startShift : 0)
     : first?.kind === 'flight' ? hm(4) : day.type === 'departure' && first && isSouvenir(first) ? hm(2) : pace.start;
   let driveTotal = 0;
   const hotelZone = day.hotelRegion ? homeZone(day.hotelRegion) : zone;
