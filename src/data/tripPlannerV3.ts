@@ -935,6 +935,30 @@ function routeDay(
         t = e;
       }
     }
+    // 綁在一起的（松根遊輪＋火山咖啡，有時間再去溫泉樂園）：接著排，整組算一站
+    for (const m of g >= 0 ? [] : bundleMates(best.s)) {
+      if (ctx.used.has(m.id) || !suitable(m, ctx.input) || closedOn(m, ctx.weekday)) continue;
+      const d = driveTime(zone, m.zone!).normal;
+      let st = startTimeFor(m, t + d);
+      if (st === null || st - (t + d) > MAX_WAIT) continue;
+      if (!hadLunch && st >= hm(12)) {
+        items.push({ kind: 'meal', start: t, end: t + 60, title: '午餐', zone });
+        t += 60;
+        hadLunch = true;
+        st = startTimeFor(m, t + d);
+        if (st === null) continue;
+      }
+      const e = st + m.durationHours * 60;
+      const next = pre ? pre.zone! : eveningPick ? eveningPick.zone! : endZone;
+      if (e + driveTime(m.zone!, next).normal > (eveningPick ? (showDinner ? eveningStart - showDinner : eveningStart + 15) - preMinutes : limit)) continue;
+      if (driveTotal + d + driveTime(m.zone!, endZone).normal > driveCap + 30) continue;
+      pushDrive(m.zone!, `前往 ${m.name}`);
+      const s2 = Math.max(t, st);
+      items.push({ kind: 'spot', start: s2, end: s2 + m.durationHours * 60, title: m.name, spotId: m.id, zone: m.zone, blogUrl: m.blogUrl });
+      ctx.used.add(m.id);
+      countKind(m, ctx);
+      t = s2 + m.durationHours * 60;
+    }
     // 白天跑到夕陽餐廳附近了（例：去金巴蘭做 SPA）：傍晚就在那裡吃夕陽晚餐（站長 2026-12-21）
     if (!pre && !(eveningPick && (isSunsetMeal(eveningPick) || ctx.input.mustSpotIds?.includes(eveningPick.id)))) {
       const sm = tripPlannerSpots.find((x) => isSunsetMeal(x) && !!x.zone && !ctx.used.has(x.id) && suitable(x, ctx.input) && !closedOn(x, ctx.weekday)
@@ -1139,12 +1163,27 @@ const isWalkSight = (s: Spot) => walkGroup(s) >= 0 && !isMeal(s) && !s.allowedTi
 
 /** 綁在一起排的景點：下午先去前一個，傍晚接著看後一個（烏魯瓦圖廟 → 火舞，站長 2026-12-19） */
 const PAIRED: Record<string, string> = { ul_kecak: 'ul_temple' };
+/** 同一趟一起去的（京打馬尼：松根遊輪＋火山咖啡，有時間再加溫泉樂園，站長 2026-12-21） */
+const BUNDLES: { together: RegExp[]; ifTime: RegExp[] }[] = [
+  { together: [/松根遊輪/, /^火山咖啡$/], ifTime: [/溫泉(水上)?樂園/] },
+];
+function bundleOf(s?: Spot) {
+  return s ? BUNDLES.find((b) => [...b.together, ...b.ifTime].some((re) => re.test(s.name))) : undefined;
+}
+/** 同一組的其他景點（先必去的、再有時間才去的） */
+function bundleMates(s: Spot): Spot[] {
+  const b = bundleOf(s);
+  if (!b) return [];
+  const find = (re: RegExp) => tripPlannerSpots.find((x) => x !== s && re.test(x.name) && !!x.zone);
+  return [...b.together, ...b.ifTime].filter((re) => !re.test(s.name)).map(find).filter((x): x is Spot => !!x);
+}
 const PAIR_OF: Record<string, string> = Object.fromEntries(Object.entries(PAIRED).flatMap(([a, b]) => [[a, b], [b, a]]));
 
 export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
   // 勾了其中一個，另一個也一起排
   const must = input.mustSpotIds ?? [];
-  const extra = must.map((id) => PAIR_OF[id]).filter((id) => id && !must.includes(id) && spotById[id]);
+  const bundled = must.flatMap((id) => { const s = spotById[id]; const b = bundleOf(s); return s && b ? tripPlannerSpots.filter((x) => x !== s && b.together.some((re) => re.test(x.name)) && suitable(x, input)).map((x) => x.id) : []; });
+  const extra = [...must.map((id) => PAIR_OF[id]), ...bundled].filter((id, k, a) => id && !must.includes(id) && spotById[id] && a.indexOf(id) === k);
   if (extra.length) input = { ...input, mustSpotIds: [...must, ...extra] };
   const ctx: DayCtx = { input, pace: paceOf(input.companion), used: new Set() };
   // 每晚住哪
