@@ -54,7 +54,7 @@ export interface AboutCopy {
   breadcrumbSelf: string;
 }
 
-const ARTICLE_COUNT = '950';
+const ARTICLE_COUNT = '1000';
 
 export const ABOUT_COPY: Record<AboutLang, AboutCopy> = {
   'zh-tw': {
