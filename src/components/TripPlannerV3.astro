@@ -1405,6 +1405,8 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       const r = retimeDay(d, all, state.input);
       const editIdx: number[] = [];
       d.items.forEach((it, k) => { if (it.kind !== 'drive' && isEditable(it)) editIdx.push(k); });
+      // 可以上下移的：泛用的午餐、晚餐會自動排回用餐時間，不給移
+      const moveIdx = editIdx.filter((k) => d.items[k].kind !== 'meal');
       // retime 的非車程項目與 d.items 的非車程項目一一對應
       const srcStops = d.items.map((it, k) => ({ it, k })).filter((x) => x.it.kind !== 'drive');
       let si = 0;
@@ -1438,7 +1440,6 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         const src = island ? null : srcStops[si++];
         const k = src ? src.k : -1;
         const edit = !island && isEditable(it);
-        const pos = editIdx.indexOf(k);
         const spot = it.spotId ? spotById[it.spotId] : undefined;
         const meta = it.kind === 'spot' && it.zone ? `${ZONES[it.zone].label}・停留 ${formatMinutes(it.end - it.start)}${mealRoleOf(it) ? `・這一站就是${mealRoleOf(it)}` : ''}` : it.note ?? (it.zone ? ZONES[it.zone].label : '');
         const foodZone = it.kind === 'meal' && it.zone ? ZONES[it.zone]?.label : '';
@@ -1455,8 +1456,8 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
           <span class="tp3-stop-time">${formatClock(it.start)}<i>–${formatClock(it.end)}</i></span>
           <div class="tp3-stop-main"><b>${esc(it.title)}</b>${meta ? `<small>${esc(meta)}</small>` : ''}${it.kind === 'spot' && it.zone && it.note ? `<small class="tp3-stop-note">${esc(it.note)}</small>` : ''}${links ? `<div>${links}</div>` : ''}</div>
           ${edit && planB ? `<div class="tp3-stop-ctrl"><button type="button" class="tp3-icon" data-action="planb-del" data-d="${di}" data-k="${k}" aria-label="從 Plan B 刪除${esc(it.title)}">✕</button></div>` : edit ? `<div class="tp3-stop-ctrl">
-            <button type="button" class="tp3-icon" data-action="item-up" data-d="${di}" data-k="${k}" aria-label="${esc(it.title)}往前" ${pos <= 0 ? 'disabled' : ''}>↑</button>
-            <button type="button" class="tp3-icon" data-action="item-down" data-d="${di}" data-k="${k}" aria-label="${esc(it.title)}往後" ${pos === editIdx.length - 1 ? 'disabled' : ''}>↓</button>
+            ${it.kind === 'meal' ? '' : `<button type="button" class="tp3-icon" data-action="item-up" data-d="${di}" data-k="${k}" aria-label="${esc(it.title)}往前" ${moveIdx.indexOf(k) <= 0 ? 'disabled' : ''}>↑</button>
+            <button type="button" class="tp3-icon" data-action="item-down" data-d="${di}" data-k="${k}" aria-label="${esc(it.title)}往後" ${moveIdx.indexOf(k) === moveIdx.length - 1 ? 'disabled' : ''}>↓</button>`}
             ${it.kind === 'spot' && it.spotId !== SOUVENIR_ID ? `<select data-action="item-move" data-d="${di}" data-k="${k}" aria-label="把${esc(it.title)}移到別天"><option value="">移到…</option>${moveOpts}</select>` : ''}
             <button type="button" class="tp3-icon" data-action="item-del" data-d="${di}" data-k="${k}" aria-label="刪除${esc(it.title)}">✕</button>
           </div>` : ''}
@@ -1780,14 +1781,21 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       case 'item-del': editDay(d, (s) => { s.splice(stopIndex(d, k), 1); }); renderStep3(); break;
       case 'item-up':
       case 'item-down': {
+        const order = () => state.days![d].items.filter((i) => i.kind !== 'drive').map((i) => i.spotId ?? i.title).join('|');
+        const before = order();
+        let moved = false;
         editDay(d, (s) => {
           const from = stopIndex(d, k);
           let to = from;
-          do { to += a === 'item-up' ? -1 : 1; } while (to >= 0 && to < s.length && !isEditable(s[to]));
+          // 跳過泛用的午餐、晚餐：它們會自動排回用餐時間，跟它對調等於沒動（實測 2026-12-21）
+          do { to += a === 'item-up' ? -1 : 1; } while (to >= 0 && to < s.length && (!isEditable(s[to]) || (s[from].kind !== 'meal' && s[to].kind === 'meal')));
           if (to < 0 || to >= s.length) return;
-          [s[from], s[to]] = [s[to], s[from]];
+          const [x] = s.splice(from, 1);
+          s.splice(to, 0, x);
+          moved = true;
         });
         renderStep3();
+        if (moved && order() === before) toast('這樣調整時間對不上（營業時間或用餐時間），已維持原本的順序');
         root.querySelector<HTMLElement>(`#tp3-day-${d} [data-action="${a}"]:not([disabled])`)?.focus();
         break;
       }

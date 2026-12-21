@@ -2195,7 +2195,9 @@ export function normalizeMeals(day: PlannedDay, allDays: PlannedDay[], input: Tr
     const at = r.items.find((i) => i.kind === 'meal' && i.title === '午餐');
     if (!at) continue;
     const off = at.start < LUNCH_OK[0] ? LUNCH_OK[0] - at.start : at.start > LUNCH_OK[1] ? at.start - LUNCH_OK[1] : 0;
-    const score = r.alerts.filter((a) => a.level !== 'info').length * 1000 + off * 10 + Math.abs(at.start - hm(12, 30)) + mealPenalty(r.items);
+    // 同分時選結束得早的（午餐不要排在早上第一站、白白空等到 11:30）
+    const dayEnd = Math.max(0, ...r.items.filter((i) => i.kind === 'spot').map((i) => i.end));
+    const score = r.alerts.filter((a) => a.level !== 'info').length * 1000 + off * 10 + Math.abs(at.start - hm(12, 30)) + mealPenalty(r.items) + dayEnd * 0.2;
     if (!best || score < best.score) best = { items: cand, score };
   }
   if (!best) return same(items) ? day : { ...day, items };
