@@ -85,6 +85,9 @@ const builtIn = tripPlannerSpots.map((s) => ({
     .savebar { position: sticky; top: 0; z-index: 5; background: #f5f5f5; padding: .5rem 0 .8rem; display: flex; align-items: center; gap: .8rem; }
     #save-status { font-size: .85rem; }
     .dirty { color: #b45309; font-size: .82rem; }
+    .import-box { margin-bottom: 1rem; }
+    .import-box summary { cursor: pointer; font-weight: 700; }
+    .import-box textarea { width: 100%; font-family: monospace; font-size: .8rem; padding: .5rem; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; }
     details.builtin summary { cursor: pointer; font-size: .9rem; font-weight: 600; color: #444; }
     .bi { display: flex; align-items: center; gap: .5rem; font-size: .84rem; padding: .3rem .2rem; border-bottom: 1px solid #f0f0f0; }
     .bi .bi-name { flex: 1; min-width: 0; overflow-wrap: anywhere; }
@@ -118,6 +121,12 @@ const builtIn = tripPlannerSpots.map((s) => ({
       <span id="save-status"></span>
       <span class="dirty" id="dirty" hidden>有修改還沒儲存</span>
     </div>
+    <details class="panel import-box">
+      <summary>匯入修改（貼上整理好的資料）</summary>
+      <p class="hint">把整理好的資料整段貼進下面，按「套用」。只會改資料裡列出的景點和欄位，其他不動。套用後檢查一下，再按上方「儲存全部」才會存進資料庫。</p>
+      <textarea id="import-text" rows="6" placeholder='[{"id":"u_monkey","set":{"durationHours":1.5}}]'></textarea>
+      <div style="margin-top:.5rem;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap"><button type="button" class="btn btn-brown" id="import-btn">套用</button><span id="import-status" class="hint" style="margin:0"></span></div>
+    </details>
     <div class="layout">
       <div>
         <div class="panel">
@@ -566,6 +575,37 @@ const builtIn = tripPlannerSpots.map((s) => ({
     markDirty();
     resetForm();
     renderList();
+  });
+
+  // 匯入修改：[{ id, set: { 欄位: 值 } }]，內建景點沒改過的會先用原本的設定建一筆修改
+  const IMPORT_KEYS = new Set(['name', 'durationHours', 'rainy', 'meal', 'featured', 'lat', 'lng']);
+  $('import-btn').addEventListener('click', () => {
+    const st = $('import-status');
+    let list: { id: string; set: Record<string, unknown> }[];
+    try {
+      list = JSON.parse(($('import-text') as HTMLTextAreaElement).value);
+      if (!Array.isArray(list)) throw new Error();
+    } catch { st.textContent = '❌ 資料格式不對，請整段重新貼上'; st.style.color = '#c53030'; return; }
+    let ok = 0; const missing: string[] = [];
+    for (const row of list) {
+      if (!row || typeof row.id !== 'string' || !row.set || typeof row.set !== 'object') continue;
+      const set = Object.fromEntries(Object.entries(row.set).filter(([k]) => IMPORT_KEYS.has(k)));
+      const extra = data.spots.find((s) => s.id === row.id);
+      if (extra) { Object.assign(extra, set); ok++; continue; }
+      const b = BUILT_IN.find((s) => s.id === row.id);
+      if (!b) { missing.push(row.id); continue; }
+      const base = data.overrides[b.id] ?? {
+        name: b.name, region: b.region, zone: b.zone, durationHours: b.durationHours, allowedTimes: b.allowedTimes, audience: b.audience,
+        blogUrl: b.blogUrl, notes: b.notes, openTime: b.openTime ?? '', closeTime: b.closeTime ?? '', closedDays: b.closedDays ?? [],
+        rainy: !!b.rainy, meal: !!b.meal, featured: !!(b as { featured?: boolean }).featured, drive: {},
+      };
+      data.overrides[b.id] = { ...base, ...set } as Override;
+      ok++;
+    }
+    if (ok) markDirty();
+    renderList(); renderBuiltIn();
+    st.textContent = `✅ 已套用 ${ok} 個景點${missing.length ? `；找不到 ${missing.length} 個：${missing.join('、')}` : ''}。檢查後請按「儲存全部」。`;
+    st.style.color = missing.length ? '#b45309' : '#276749';
   });
 
   $('save-btn').addEventListener('click', async () => {
