@@ -229,6 +229,8 @@ const GENERIC_SPA = new Set(['k_spa', 'se_spa', 'cg_spa', 'ji_spa', 'ul_spa', 'n
  * 分數高於一般興趣、低於使用者自己勾的必去景點；附近有排到那一帶就會優先放進去。
  */
 const FEATURED = new Set(['nd_lobster', 'ji_annspa']);
+/** 權重調低：可以手動加，自動排很少排到（炸彈紀念碑，站長 2026-12-21） */
+const LOW_PRIORITY = /炸彈紀念碑/;
 /** 後台可以勾「⭐ 優先推薦」（站長 2026-12-20）；沒存過這個欄位的內建景點照上面的預設 */
 export const isFeatured = (s: Spot) => s.featured ?? FEATURED.has(s.id);
 
@@ -242,6 +244,7 @@ function interestScore(spot: Spot, input: TripInput): number {
   if (isFeatured(spot)) score += 8; // 權重最高一級，只低於使用者自己勾的必去（+10）
   if (input.mustSpotIds?.includes(spot.id)) score += 10;
   if (GENERIC_SPA.has(spot.id)) score -= 1;
+  if (LOW_PRIORITY.test(spot.name)) score -= 6;
   return score;
 }
 
@@ -1658,7 +1661,7 @@ const SUNSET_SEAT_BY = hm(16, 30);
 // 夕陽餐廳：看的是「最佳時段＝夕陽」或名字有夕陽，不是後台勾了夕陽時段就算（站長 2026-12-21：Cafe Lotus 不是夕陽餐廳）
 const isSunsetMeal = (s: Spot) => isMeal(s) && (s.bestTime === 'sunset' || /夕陽|sunset/i.test(s.name));
 /** 白天去比較好的用餐景點 */
-const DAY_MEAL = /Titi Batu/i;
+const DAY_MEAL = /Titi Batu|Alas Harum/i;
 /** 景點到景點：其中一個沒有座標，就不知道實際多遠，一律算 30 分（站長 2026-12-21） */
 const NO_COORD_MIN = 30;
 /** 晚餐最晚 19:00 開始 */
@@ -2328,7 +2331,8 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
   // 火舞是傍晚的表演：不管後台勾了哪些時段，一律只排傍晚（站長 2026-12-19）
   for (const s of tripPlannerSpots) if (SUNSET_ONLY.test(s.name)) s.allowedTimes = ['sunset'];
   // 白天去比較好的用餐景點：後台沒勾時段就當白天（午餐）
-  for (const s of tripPlannerSpots) if (DAY_MEAL.test(s.name) && !s.allowedTimes?.length) s.allowedTimes = ['morning', 'afternoon'];
+  // 白天的用餐景點（Titi Batu、Alas Harum）：只排上午、下午，不當晚餐（站長 2026-12-21）
+  for (const s of tripPlannerSpots) if (DAY_MEAL.test(s.name)) { const day = (s.allowedTimes ?? []).filter((x) => x === 'morning' || x === 'afternoon'); s.allowedTimes = day.length ? day : ['morning', 'afternoon']; }
   applySpotGeo(tripPlannerSpots);
 }
 const SUNSET_ONLY = /火舞|kecak/i;
