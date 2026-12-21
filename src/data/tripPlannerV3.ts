@@ -1783,6 +1783,7 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
     }
     let start = t;
     let sunsetSeat = false;
+    let closeTrim: number | undefined;
     const spot = st.spotId ? spotById[st.spotId] : undefined;
     if (spot) {
       const wd = weekdayOf(input, day.dayNumber);
@@ -1801,6 +1802,8 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
         if (isSunsetMeal(spot)) { start = Math.max(t, Math.min(start, SUNSET_SEAT_BY)); sunsetSeat = true; }
         else if (start < DINNER_EARLIEST) start = DINNER_EARLIEST;
       }
+      // 只差一點就關門（例：烏布市場 15:40 到、17:00 關門）：停留縮短到關門，不用整站刪掉
+      else if (h && s === null && h[1] > h[0] && t >= h[0] && h[1] - t >= Math.min(len, Math.max(45, len * 0.6))) closeTrim = h[1] - t;
       else if (h && (s === null || s - t > 150)) alerts.push({ level: 'warn', message: `${st.title}營業時間 ${spot.openTime}–${spot.closeTime}，現在 ${formatClock(t)} 到、停留到 ${formatClock(t + len)}，不在營業時間內，請調整或刪掉。` });
       else if (s === null && t > lastStart + 30) alerts.push({ level: 'warn', message: `${st.title}只適合${slotText(spot)}，現在 ${formatClock(t)} 才到，請往前移或刪掉。` });
     } else if (st.kind === 'meal' && st.title === '午餐') {
@@ -1824,13 +1827,14 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
     }
     // 表演前同一組的餐廳：吃短一點（至少 60 分），走過去剛好趕上開演
     if (st.minStart !== undefined && start < st.minStart) start = st.minStart;
-    let useLen = len;
+    let useLen = closeTrim !== undefined && start === t ? Math.min(len, closeTrim) : len;
+    const trimNote = useLen < len && closeTrim !== undefined ? `${spot!.closeTime} 關門，停留縮短為 ${formatMinutes(useLen)}` : undefined;
     const nextDef = stops[idx + 1]?.spotId ? spotById[stops[idx + 1].spotId!] : undefined;
     if (spot && isMeal(spot) && nextDef && walkGroup(nextDef) >= 0 && walkGroup(nextDef) === walkGroup(spot)) {
       const open = hoursOf(nextDef)?.[0];
       if (open !== undefined && open >= hm(19) && start + len + WALK_MINUTES > open) useLen = Math.max(60, open - WALK_MINUTES - start);
     }
-    out.push({ ...st, zone: st.kind === 'meal' ? target : st.zone ?? target, start, end: start + useLen, ...(sunsetSeat ? { note: start > SUNSET_SEAT_BY ? '夕陽位熱門，建議 16:30 前入座；這天到得比較晚，先訂位' : '夕陽位熱門，建議 16:30 前入座' } : {}), ...(spot && OPEN_RUSH[spot.id] !== undefined ? { note: `建議 ${formatClock(OPEN_RUSH[spot.id])} 一開門就去排隊${start + useLen >= hm(13, 30) && start <= hm(12) ? '；午餐在園區內吃' : ''}` } : {}) });
+    out.push({ ...st, zone: st.kind === 'meal' ? target : st.zone ?? target, start, end: start + useLen, ...(trimNote ? { note: trimNote } : {}), ...(sunsetSeat ? { note: start > SUNSET_SEAT_BY ? '夕陽位熱門，建議 16:30 前入座；這天到得比較晚，先訂位' : '夕陽位熱門，建議 16:30 前入座' } : {}), ...(spot && OPEN_RUSH[spot.id] !== undefined ? { note: `建議 ${formatClock(OPEN_RUSH[spot.id])} 一開門就去排隊${start + useLen >= hm(13, 30) && start <= hm(12) ? '；午餐在園區內吃' : ''}` } : {}) });
     t = start + useLen;
   });
 
