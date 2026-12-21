@@ -144,6 +144,9 @@ export type AreaTable = { caption: string; headers: string[]; rows: AreaRow[] };
 
 export type ResolvedConfig = {
   title: string;
+  h1?: string;            // 有填就取代共用的 ui.h1；可用 {n}（精選飯店數）、{posts}（文章數）
+  picksH?: string;        // 住宿推薦：編輯精選飯店表標題，{n}（飯店數）
+  picksIntro?: string;
   description: string;
   ogDescription: string;
   pillarSlug: string;
@@ -340,7 +343,10 @@ const ACCOM: Record<Lang, AccomStrings> = {
     ],
   },
   'zh-hk': {
-    title: `峇里島住宿推薦 ${SEO_YEAR}｜100+ 酒店 Villa 分區精選＋訂房攻略 - Go Bali Go`,
+    title: `${SEO_YEAR} 峇里島住宿推薦｜8 大區域 {n} 間酒店 Villa 精選評比 - Go Bali Go`,
+    h1: `${SEO_YEAR} 峇里島住宿推薦｜8 大區域 {n} 間酒店 Villa．{posts} 篇實測攻略`,
+    picksH: "🏨 編輯精選：8 大區域 {n} 間高評分酒店 Villa",
+    picksIntro: "每間我哋都寫過評測或深入介紹：㩒酒店名睇文章，或者直接去 Agoda 查你日子嘅即時房價。只收錄評論 200 則以上、按住客評分排序。",
     description: `峇里島住邊區好？水明漾、烏布、長谷、烏魯瓦圖、努沙杜瓦、金巴蘭、沙努爾、庫塔分區精選 100+ 酒店同私人泳池 Villa：親子度假村、蜜月奢華、抵玩高 CP、訂房慳錢貼士一次睇晒，${SEO_YEAR} 最新評測。`,
     ogDescription: `峇里島住邊區好？8 大熱門區域 100+ 酒店同 Villa 精選：親子、蜜月、奢華、抵玩同訂房慳錢攻略，${SEO_YEAR} 最新評測。`,
     pillarSlug: 'bali-accommodation-area-guide',
@@ -366,7 +372,10 @@ const ACCOM: Record<Lang, AccomStrings> = {
     ],
   },
   'zh-cn': {
-    title: `巴厘岛住宿推荐 ${SEO_YEAR}｜100+ 酒店 Villa 分区精选与订房攻略 - Go Bali Go`,
+    title: `${SEO_YEAR} 巴厘岛住宿推荐｜8 大区域 {n} 间酒店 Villa 精选评比 - Go Bali Go`,
+    h1: `${SEO_YEAR} 巴厘岛住宿推荐｜8 大区域 {n} 间酒店 Villa．{posts} 篇实测攻略`,
+    picksH: "🏨 编辑精选：8 大区域 {n} 间高评分酒店 Villa",
+    picksIntro: "每一间我们都写过评测或深度介绍：点酒店名看文章，或直接到 Agoda 查你日期的实时房价。只收录评论 200 则以上，按住客评分排序。",
     description: `巴厘岛住哪一区好？水明漾、乌布、长谷、乌鲁瓦图、努沙杜瓦、金巴兰、沙努尔、库塔分区精选 100+ 酒店与私人泳池 Villa：亲子度假村、蜜月奢华、平价高 CP、订房省钱技巧一次看，${SEO_YEAR} 最新评测。`,
     ogDescription: `巴厘岛住哪一区好？8 大热门区域 100+ 酒店与 Villa 精选：亲子、蜜月、奢华、平价与订房省钱攻略，${SEO_YEAR} 最新评测。`,
     pillarSlug: 'bali-accommodation-area-guide',
@@ -392,7 +401,10 @@ const ACCOM: Record<Lang, AccomStrings> = {
     ],
   },
   'en': {
-    title: `Bali Accommodation Guide ${SEO_YEAR} | 100+ Hotels & Villas by Area + Booking Tips - Go Bali Go`,
+    title: `Where to Stay in Bali ${SEO_YEAR}: 8 Best Areas & {n} Top-Rated Hotels and Villas - Go Bali Go`,
+    h1: `Where to Stay in Bali ${SEO_YEAR}: 8 Areas, {n} Top-Rated Hotels & Villas, {posts} Reviews`,
+    picksH: "🏨 Editor's Picks: {n} Top-Rated Hotels & Villas in 8 Areas",
+    picksIntro: "We have reviewed or written in depth about every property below. Tap a name to read our review, or check live rates for your dates on Agoda. Only properties with 200+ reviews, sorted by guest rating.",
     description: `Where to stay in Bali? 100+ hand-picked hotels and private pool villas across Seminyak, Ubud, Canggu, Uluwatu, Nusa Dua, Jimbaran, Sanur & Kuta — family resorts, honeymoon luxury, budget value and money-saving booking tips. Updated for ${SEO_YEAR}.`,
     ogDescription: `Where to stay in Bali? 100+ hotels & villas across 8 top areas — family, honeymoon, luxury, budget and booking tips. Updated for ${SEO_YEAR}.`,
     pillarSlug: 'bali-accommodation-area-guide',
@@ -418,7 +430,10 @@ const ACCOM: Record<Lang, AccomStrings> = {
     ],
   },
   'id': {
-    title: `Panduan Akomodasi Bali ${SEO_YEAR} | 100+ Hotel & Vila per Area + Tips Booking - Go Bali Go`,
+    title: `Penginapan di Bali ${SEO_YEAR}: 8 Area Terbaik & {n} Hotel dan Vila Rating Tertinggi - Go Bali Go`,
+    h1: `Penginapan di Bali ${SEO_YEAR}: 8 Area, {n} Hotel & Vila Terbaik, {posts} Ulasan`,
+    picksH: "🏨 Pilihan Editor: {n} Hotel & Vila Rating Tertinggi di 8 Area",
+    picksIntro: "Setiap properti di bawah sudah kami ulas. Klik nama untuk membaca ulasan, atau cek harga langsung untuk tanggal Anda di Agoda. Hanya properti dengan 200+ ulasan, diurutkan menurut rating tamu.",
     description: `Menginap di mana saat ke Bali? 100+ hotel pilihan dan vila kolam pribadi di Seminyak, Ubud, Canggu, Uluwatu, Nusa Dua, Jimbaran, Sanur & Kuta — resor keluarga, bulan madu mewah, pilihan hemat, dan tips hemat booking. Diperbarui untuk ${SEO_YEAR}.`,
     ogDescription: `Menginap di mana saat ke Bali? 100+ hotel & vila di 8 area teratas — keluarga, bulan madu, mewah, hemat, dan tips booking. Update ${SEO_YEAR}.`,
     pillarSlug: 'bali-accommodation-area-guide',

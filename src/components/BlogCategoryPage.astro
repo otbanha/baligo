@@ -8,7 +8,8 @@ import Footer from './Footer.astro';
 import ChatBot from './ChatBot.astro';
 import AccomBrowse from './AccomBrowse.astro';
 import { buildBrowse, areaAnchor } from '../lib/accomBrowse';
-import { loadUi } from '../lib/accomUi';
+import { loadUi, areaName } from '../lib/accomUi';
+import { buildHotelPicks, agodaUrl } from '../lib/hotelPicks';
 import { pageAreaMap } from '../lib/accomAreaPages';
 import { getCollection } from 'astro:content';
 import {
@@ -60,6 +61,13 @@ const postMap = new Map(allPosts.map(p => [p.data.slug || p.id, p]));
 const allSlugs = allPosts.map(p => p.data.slug || p.id);
 
 const config = getCategoryConfig(lang, cat, allPosts.length, allSlugs);
+
+// 住宿推薦：編輯精選飯店表（與繁中頁同一份資料），標題／H1 的 {n} 用精選飯店數
+const hotelPicks = cat === '住宿推薦' && config.picksH ? buildHotelPicks(allPosts) : { areas: [], snapshot: '' };
+const hotelPickCount = hotelPicks.areas.reduce((n, a) => n + a.rows.length, 0);
+const fillN = (s: string) => s.replaceAll('{n}', String(hotelPickCount)).replaceAll('{posts}', String(allPosts.length));
+// shortcut: hotel-cache.json 缺檔時 {n} 會變 0；檔案在 repo 裡，真缺了再改回不帶數字的標題
+config.title = fillN(config.title);
 
 // 區域比較表的「全部文章」連結文字、以及依預算／區域區塊，都來自翻譯流程（accomUi）；沒譯文就不顯示
 const accomUi = loadUi(lang);
@@ -189,7 +197,7 @@ const basePathMap: Record<string, string> = {
         <span>{label}</span>
       </nav>
 
-      <h1 class="cat-page-h1">{ui.h1(label, allPosts.length)}</h1>
+      <h1 class="cat-page-h1">{config.h1 ? fillN(config.h1) : ui.h1(label, allPosts.length)}</h1>
 
       <div class="pillar-recommendation-card">
         <div class="pillar-card-inner">
@@ -237,6 +245,43 @@ const basePathMap: Record<string, string> = {
       )}
 
       <AccomBrowse items={browse.items} ui={accomUi} blogBase={blogBase} checked={browse.checked} areaPages={areaPages} part="lists" />
+
+      {hotelPicks.areas.length > 0 && accomUi && (
+        <section class="cat-hotel-picks">
+          <h2 class="cat-group-title">{fillN(config.picksH!)}</h2>
+          <p class="cat-hotel-intro">{config.picksIntro}</p>
+          {hotelPicks.areas.map(area => {
+            const aName = areaName(accomUi, area.area);
+            return (
+              <div class="cat-hotel-area">
+                <h3 class="cat-hotel-area-title">{area.emoji} {areaPages[area.area] ? <a href={areaPages[area.area]}>{aName} →</a> : aName}</h3>
+                <div class="cat-area-table-scroll">
+                  <table class="cat-area-table cat-hotel-table">
+                    <thead>
+                      <tr>
+                        <th>{accomUi['ar.colHotel']}</th><th>{accomUi['ar.colStars']}</th><th>{accomUi['ar.colRating']}</th>
+                        <th>{accomUi['ar.colPrice']}</th><th>{accomUi['ar.colCheck']}</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {area.rows.map(h => (
+                        <tr>
+                          <th scope="row" class="area-cell"><a href={`${blogBase}/${h.slug}/${h.anchor ? '#' + h.anchor : ''}`} class="hotel-name-link" title={h.title}>{h.name}</a></th>
+                          <td data-label={accomUi['ar.colStars']}>{h.stars ? `${h.stars}★` : '—'}</td>
+                          <td class="rating-cell" data-label={accomUi['ar.colRating']}>{h.rating}<span class="rating-max">/10</span> ({h.reviews.toLocaleString('en-US')} {accomUi['hf.reviews']})</td>
+                          <td class="price-cell" data-label={accomUi['ar.colPrice']}>{`US$${h.rate}`}{accomUi['hf.night']}</td>
+                          <td data-label={accomUi['ar.colCheck']}><a href={agodaUrl(h.hid)} class="hotel-rate-btn" rel="sponsored noopener" target="_blank">{accomUi['ar.checkRates']}</a></td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            );
+          })}
+          <p class="cat-hotel-note">{accomUi['ar.hotelsNote']}</p>
+        </section>
+      )}
 
       {displayGroups.map(group => {
         const groupPosts = group.slugs
@@ -409,4 +454,32 @@ const basePathMap: Record<string, string> = {
     .pillar-card-inner { flex-direction: column; gap: 0.8em; padding: 1.1em 1.2em; }
     .cat-article-thumb { width: 50px; height: 38px; }
   }
+  /* 住宿推薦：編輯精選飯店表（同繁中 [cat].astro） */
+  .cat-hotel-picks { margin-bottom: 2.6em; }
+  .cat-hotel-intro {
+    font-size: 0.88em;
+    color: #4a5a6a;
+    line-height: 1.7;
+    margin: 0 0 1.2em;
+  }
+  .cat-hotel-area { margin-bottom: 1.4em; }
+  .cat-hotel-area-title {
+    font-size: 0.97em;
+    font-weight: 700;
+    color: #0a1628;
+    margin: 0 0 0.5em;
+  }
+  .cat-hotel-table { min-width: 660px; }
+  .cat-hotel-table .area-cell { white-space: normal; min-width: 15em; }
+  .hotel-name-link { color: var(--ocean, #0a3d6b); text-decoration: underline; text-decoration-color: rgba(10,61,107,0.3); text-underline-offset: 3px; }
+  .hotel-name-link:hover { text-decoration: underline; }
+  .cat-hotel-table .rating-cell { white-space: nowrap; font-weight: 600; color: #1a6b4a; }
+  .cat-hotel-table .rating-max { font-weight: 400; color: #8a98a5; }
+  .cat-hotel-note {
+    font-size: 0.78em;
+    color: #7a8794;
+    line-height: 1.7;
+    margin: 0.6em 0 0;
+  }
+
 </style>

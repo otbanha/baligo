@@ -8,13 +8,14 @@ import Header from './Header.astro';
 import TopStrip from './TopStrip.astro';
 import Footer from './Footer.astro';
 import ChatBot from './ChatBot.astro';
-import { LANG_META, HREFLANG_LANGS, categoryUrl, catLabel, lp, type Lang } from '../lib/categoryConfig';
+import { LANG_META, HREFLANG_LANGS, categoryUrl, catLabel, lp, SEO_YEAR, type Lang } from '../lib/categoryConfig';
 import { buildBrowse, areaLabel } from '../lib/accomBrowse';
 import {
   ACCOM_CAT, AREA_GUIDE, areaSlug, areaPagePath, areaPageUrl, areasWithPages, loadAccomPosts, areaText, type AreaStats,
 } from '../lib/accomAreaPages';
 import { loadUi } from '../lib/accomUi';
 import { hotelAnchor } from '../lib/articleAnchors';
+import { agodaUrl } from '../lib/hotelPicks';
 import { hotelIdsFromBody, hotelsFor, offerValidUntil, checkedDate, baliAreaFor, type HotelEntry } from '../lib/hotelFacts';
 
 interface Props { lang: Lang; area: string; }
@@ -77,7 +78,6 @@ const guideSlug = AREA_GUIDE[area];
 const guidePost = guideSlug ? postBySlug.get(guideSlug) : undefined;
 
 const money = (h: HotelEntry) => `US$${Math.round(h.lowestRate as number)}`;
-const agodaUrl = (id: string) => `https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=${id}`;
 const metaLine = (i: typeof areaItems[number]) => {
   const parts: string[] = [];
   if (i.priceMin != null) parts.push(i.priceMax != null && Math.round(i.priceMax) !== Math.round(i.priceMin) ? `US$${Math.round(i.priceMin)}–${Math.round(i.priceMax)}` : `US$${Math.round(i.priceMin)}`);
@@ -86,7 +86,7 @@ const metaLine = (i: typeof areaItems[number]) => {
 };
 
 const canonicalUrl = areaPageUrl(lang, slug);
-const title = t.title(aLabel, areaPosts.length);
+const title = `${SEO_YEAR} ${t.title(aLabel, areaPosts.length)}`;
 const description = t.description(aLabel, stats);
 const hreflangs = [
   { hreflang: 'x-default', href: areaPageUrl('zh-tw', slug) },
@@ -121,6 +121,23 @@ const itemListSchema = {
     '@type': 'ListItem', position: i + 1, name: item.title, url: `https://gobaligo.id${blogBase}/${item.slug}/`,
   })),
 };
+// 頁內飯店表的實體清單：不放 url（飯店官網不在快取裡，指向本站文章會把文章誤標成飯店）、
+// 不放 aggregateRating（Agoda 評分屬第三方，Google 評論摘要規範不允許）
+const hotelListSchema = hotelRows.length > 0 ? {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: t.hotelsH(aLabel).replace(/^\P{L}+/u, ''),
+  numberOfItems: hotelRows.length,
+  itemListElement: hotelRows.map((r, i) => ({
+    '@type': 'ListItem', position: i + 1,
+    item: {
+      '@type': 'Hotel', name: r.h.name,
+      ...(r.h.stars ? { starRating: { '@type': 'Rating', ratingValue: r.h.stars } } : {}),
+      ...(offerValidUntil(r.h) ? { priceRange: `${money(r.h)}+` } : {}),
+      address: { '@type': 'PostalAddress', addressLocality: area, addressRegion: 'Bali', addressCountry: 'ID' },
+    },
+  })),
+} : null;
 const breadcrumbSchema = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
@@ -142,6 +159,7 @@ const breadcrumbSchema = {
   <script type="application/ld+json" set:html={JSON.stringify(collectionSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(itemListSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+  {hotelListSchema && <script type="application/ld+json" set:html={JSON.stringify(hotelListSchema)} />}
 </head>
 <body>
   <Header lang={lang} basePathMap={basePathMap} />
@@ -181,12 +199,12 @@ const breadcrumbSchema = {
               <tbody>
                 {hotelRows.map(r => (
                   <tr>
-                    <th scope="row">{r.h.name}</th>
+                    <th scope="row"><a href={`${blogBase}/${r.slug}/${r.anchor ? "#" + r.anchor : ""}`}>{r.h.name}</a></th>
                     <td data-label={t.cols.stars}>{r.h.stars ? `${r.h.stars}★` : '—'}</td>
                     <td data-label={t.cols.rating}>{r.h.rating}/10{r.h.reviews ? ` (${r.h.reviews.toLocaleString('en-US')} ${t.reviews})` : ''}</td>
                     <td data-label={t.cols.price}>{offerValidUntil(r.h) ? `${money(r.h)}${t.night}` : '—'}</td>
                     <td data-label={t.cols.article}><a href={`${blogBase}/${r.slug}/${r.anchor ? "#" + r.anchor : ""}`}>{t.viewArticle}</a></td>
-                    <td data-label={t.cols.check}><a href={agodaUrl(r.h.id)} rel="sponsored noopener" target="_blank">{t.checkRates}</a></td>
+                    <td data-label={t.cols.check}><a href={agodaUrl(r.h.id)} class="hotel-rate-btn" rel="sponsored noopener" target="_blank">{t.checkRates}</a></td>
                   </tr>
                 ))}
               </tbody>

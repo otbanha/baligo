@@ -10,8 +10,7 @@ import { loadUi } from '../../../lib/accomUi';
 import { pageAreaMap } from '../../../lib/accomAreaPages';
 import { getCollection } from 'astro:content';
 import { catUrlSlug, SEO_YEAR } from '../../../lib/categoryConfig';
-import { readFileSync, existsSync } from 'node:fs';
-import { hotelAnchor } from '../../../lib/articleAnchors';
+import { buildHotelPicks, agodaUrl, type HotelPicks } from '../../../lib/hotelPicks';
 
 export async function getStaticPaths() {
   // 為每個真實分類產生獨立 SSR 靜態頁面，讓爬蟲/AI 工具（NotebookLM、Gemini 等）
@@ -81,106 +80,7 @@ const lastUpdated = allPosts.reduce<Date | null>((newest, p) => {
 const lastUpdatedIso = lastUpdated.toISOString().split('T')[0];
 const lastUpdatedLabel = lastUpdatedIso.replace(/-/g, '/');
 
-// ── 住宿推薦：頁內「編輯精選飯店」表 ────────────────────────────────────
-// 這個分類頁原本只有文章標題清單，頁面本身幾乎沒有任何「飯店實體」；但
-// 「峇里島住宿推薦」的搜尋結果第一頁清一色是逐間點名飯店的清單文。這裡把站上
-// 已有的兩份資料接起來補上實體，不新增任何外部請求：
-//   1. src/data/hotel-cache.json（scripts/fetch-hotel-data.mjs 從 Agoda 抓的快照）
-//   2. 各住宿文內文的 Agoda 連結 hid → 對應回我們自己的評測文
-// 區域用座標取最近的區域中心點判定（比對標題關鍵字會把 Potato Head 之類
-// 跨篇提及的飯店分到錯的區）；超過 MAX_AREA_DEG 就整筆略過——快取裡混有
-// 離島（佩尼達、藍夢島）甚至芭達雅的飯店，硬分進八大區會是錯的。
-type HotelPick = {
-  name: string; stars: number | null; rating: number; reviews: number;
-  rate: number; slug: string; title: string; anchor: string | null;
-};
-type HotelPicks = { areas: { emoji: string; name: string; rows: HotelPick[] }[]; snapshot: string };
-
-const HOTEL_AREAS = [
-  { key: 'seminyak', emoji: '🏖️', name: '水明漾 Seminyak', lat: -8.6900, lng: 115.1600 },
-  { key: 'canggu',   emoji: '🏄', name: '長谷 Canggu',      lat: -8.6478, lng: 115.1385 },
-  { key: 'ubud',     emoji: '🌴', name: '烏布 Ubud',        lat: -8.5069, lng: 115.2625 },
-  { key: 'uluwatu',  emoji: '🌅', name: '烏魯瓦圖 Uluwatu', lat: -8.8290, lng: 115.0880 },
-  { key: 'jimbaran', emoji: '🐟', name: '金巴蘭 Jimbaran',  lat: -8.7830, lng: 115.1650 },
-  { key: 'nusadua',  emoji: '🏨', name: '努沙杜瓦 Nusa Dua', lat: -8.8000, lng: 115.2280 },
-  { key: 'sanur',    emoji: '🌊', name: '沙努爾 Sanur',     lat: -8.6900, lng: 115.2620 },
-  { key: 'kuta',     emoji: '🛍️', name: '庫塔 Kuta',        lat: -8.7200, lng: 115.1720 },
-];
-const MAX_AREA_DEG = 0.06;   // 約 6.6 公里；再遠就不算屬於該區
-const MIN_REVIEWS  = 200;    // 評論數太少的評分不具代表性
-const PER_AREA     = 5;
-
-const HOTEL_CACHE_FILE = './src/data/hotel-cache.json';
-
-function buildHotelPicks(): HotelPicks {
-  if (!existsSync(HOTEL_CACHE_FILE)) return { areas: [], snapshot: '' };
-  let hotels: Record<string, any> = {};
-  let updatedAt: Record<string, number> = {};
-  try {
-    const raw = JSON.parse(readFileSync(HOTEL_CACHE_FILE, 'utf-8'));
-    hotels = raw.hotels ?? {};
-    updatedAt = raw.updatedAt ?? {};
-  } catch {
-    return { areas: [], snapshot: '' };
-  }
-
-  // hid → 最適合連過去的住宿文：優先「只介紹這一間」的單篇評測；
-  // 只有集合式文章（一篇介紹多間）提到時，連到該飯店所在的段落，而不是文章開頭
-  const hidPost = new Map<string, { slug: string; title: string; anchor: string | null }>();
-  const hidRe = /agoda\.com[^)'"\s]*[?&]hid=(\d+)/g;
-  const idsOf = (body: string) => [...new Set([...body.matchAll(hidRe)].map(m => m[1]))];
-  for (const pass of ['single', 'multi'] as const) {
-    for (const p of allPosts) {
-      const ids = idsOf(p.body ?? '');
-      if ((pass === 'single') !== (ids.length === 1)) continue;
-      for (const id of ids) {
-        if (hidPost.has(id)) continue;
-        hidPost.set(id, {
-          slug: p.data.slug || p.id, title: p.data.title,
-          anchor: ids.length > 1 ? hotelAnchor(p.body ?? '', id) : null,
-        });
-      }
-    }
-  }
-
-  const byArea = new Map<string, HotelPick[]>();
-  for (const [hid, post] of hidPost) {
-    const h = hotels[hid];
-    if (!h || h.latitude == null || h.longitude == null) continue;
-    if (h.rating == null || h.lowestRate == null) continue;
-    if ((h.reviews ?? 0) < MIN_REVIEWS) continue;
-
-    let best = ''; let bestDist = Infinity;
-    for (const a of HOTEL_AREAS) {
-      const d = Math.hypot(h.latitude - a.lat, h.longitude - a.lng);
-      if (d < bestDist) { bestDist = d; best = a.key; }
-    }
-    if (bestDist > MAX_AREA_DEG) continue;
-
-    const list = byArea.get(best) ?? [];
-    list.push({
-      name: h.name, stars: h.stars ?? null, rating: h.rating, reviews: h.reviews,
-      rate: Math.round(h.lowestRate), slug: post.slug, title: post.title, anchor: post.anchor,
-    });
-    byArea.set(best, list);
-  }
-
-  const areas = HOTEL_AREAS.map(a => ({
-    emoji: a.emoji,
-    name: a.name,
-    rows: (byArea.get(a.key) ?? [])
-      .sort((x, y) => y.rating - x.rating || y.reviews - x.reviews)
-      .slice(0, PER_AREA),
-  })).filter(a => a.rows.length > 0);
-
-  const stamps = Object.values(updatedAt).filter(v => typeof v === 'number');
-  const snapshot = stamps.length
-    ? new Date(Math.max(...stamps)).toISOString().slice(0, 7).replace('-', '/')
-    : '';
-  return { areas, snapshot };
-}
-
-const hotelPicks: HotelPicks = cat === '住宿推薦' ? buildHotelPicks() : { areas: [], snapshot: '' };
+const hotelPicks: HotelPicks = cat === '住宿推薦' ? buildHotelPicks(allPosts) : { areas: [], snapshot: '' };
 const hotelPickCount = hotelPicks.areas.reduce((n, a) => n + a.rows.length, 0);
 
 // 分類設定（可擴展到其他分類）
@@ -630,12 +530,12 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
         <section class="cat-hotel-picks">
           <h2 class="cat-group-title">🏨 編輯精選：{hotelPicks.areas.length} 大區域 {hotelPickCount} 間人氣飯店 Villa</h2>
           <p class="cat-hotel-intro">
-            下面每一間我們都寫過實地評測或深度介紹，點飯店名可以直接看該篇。
+            下面每一間我們都寫過實地評測或深度介紹，點飯店名可以直接看該篇，或直接到 Agoda 查你日期的即時房價。
             排序依房客評分，只收錄評論數 200 則以上的住宿。
           </p>
           {hotelPicks.areas.map(area => (
             <div class="cat-hotel-area">
-              <h3 class="cat-hotel-area-title">{area.emoji} {area.name}</h3>
+              <h3 class="cat-hotel-area-title">{area.emoji} {areaPages[area.area] ? <a href={areaPages[area.area]}>{area.name} 住宿推薦 →</a> : area.name}</h3>
               <div class="cat-area-table-scroll">
                 <table class="cat-area-table cat-hotel-table">
                   <thead>
@@ -644,19 +544,19 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
                       <th>星級</th>
                       <th>房客評分</th>
                       <th>每晚參考價</th>
-                      <th>我們的介紹</th>
+                      <th>查房價</th>
                     </tr>
                   </thead>
                   <tbody>
                     {area.rows.map(h => (
                       <tr>
                         <th scope="row" class="area-cell">
-                          <a href={`/blog/${h.slug}/${h.anchor ? "#" + h.anchor : ""}`} class="hotel-name-link">{h.name}</a>
+                          <a href={`/blog/${h.slug}/${h.anchor ? "#" + h.anchor : ""}`} class="hotel-name-link" title={h.title}>{h.name}</a>
                         </th>
                         <td data-label="星級">{h.stars ? `${h.stars}★` : '—'}</td>
                         <td class="rating-cell" data-label="房客評分">{h.rating}<span class="rating-max">/10</span>（{h.reviews.toLocaleString('en-US')} 則）</td>
                         <td class="price-cell" data-label="每晚參考價">{`US$${h.rate} 起`}</td>
-                        <td><a href={`/blog/${h.slug}/${h.anchor ? "#" + h.anchor : ""}`} class="area-link" title={h.title}>看評測 →</a></td>
+                        <td data-label="查房價"><a href={agodaUrl(h.hid)} class="hotel-rate-btn" rel="sponsored noopener" target="_blank">Agoda 查價</a></td>
                       </tr>
                     ))}
                   </tbody>
@@ -849,7 +749,7 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
   }
   .cat-hotel-table { min-width: 660px; }
   .cat-hotel-table .area-cell { white-space: normal; min-width: 15em; }
-  .hotel-name-link { color: var(--ocean, #0a3d6b); text-decoration: none; }
+  .hotel-name-link { color: var(--ocean, #0a3d6b); text-decoration: underline; text-decoration-color: rgba(10,61,107,0.3); text-underline-offset: 3px; }
   .hotel-name-link:hover { text-decoration: underline; }
   .cat-hotel-table .rating-cell { white-space: nowrap; font-weight: 600; color: #1a6b4a; }
   .cat-hotel-table .rating-max { font-weight: 400; color: #8a98a5; }
