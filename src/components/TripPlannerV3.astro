@@ -735,7 +735,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
 <script>
   import {
     REGION_INFO, INTEREST_SPOTS, accommodationArticle, checkStays, suggestStays, buildItinerary,
-    retimeDay, weekdayOf, closedOn, nearbySpots, nearbyFullCount, rainyPlans, NEARBY_MINUTES, isDayTour, canHostDayTour, currentDayTitle, placeSpot, slotText, isEditable, formatClock, buildPlanB, spotById, registerExtraSpots, isMealSpot, initSpotGeo,
+    retimeDay, weekdayOf, closedOn, nearbySpots, nearbyFullCount, rainyPlans, NEARBY_MINUTES, isDayTour, canHostDayTour, currentDayTitle, placeSpot, slotText, isEditable, formatClock, buildPlanB, normalizeMeals, mealRoleOf, spotById, registerExtraSpots, isMealSpot, initSpotGeo,
     addDayFor, switchStayFor, nearestStayRegion,
     SOUVENIR_ID, SOUVENIR_ZONE, souvenirItem,
     type TripInput, type Stay, type PlannedDay, type TimelineItem, type InterestId, type NearbySpot,
@@ -827,7 +827,8 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         }
       }
       // 固定項目（航班、飯店）一定要在
-      if (fixed.some((f) => !items.includes(f))) return d;
+      // 「飯店休息」不是必要項目：排程規則改了、分享連結裡沒有它也照樣打開
+      if (fixed.some((f) => !items.includes(f) && !(f.kind === 'hotel' && f.title.includes('休息')))) return d;
       return { ...d, items };
     });
   }
@@ -1403,7 +1404,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         const edit = !island && isEditable(it);
         const pos = editIdx.indexOf(k);
         const spot = it.spotId ? spotById[it.spotId] : undefined;
-        const meta = it.kind === 'spot' && it.zone ? `${ZONES[it.zone].label}・停留 ${formatMinutes(it.end - it.start)}` : it.note ?? (it.zone ? ZONES[it.zone].label : '');
+        const meta = it.kind === 'spot' && it.zone ? `${ZONES[it.zone].label}・停留 ${formatMinutes(it.end - it.start)}${mealRoleOf(it) ? `・這一站就是${mealRoleOf(it)}` : ''}` : it.note ?? (it.zone ? ZONES[it.zone].label : '');
         const foodZone = it.kind === 'meal' && it.zone ? ZONES[it.zone]?.label : '';
         const links = [
           it.blogUrl ? `<a href="${esc(it.blogUrl)}">看攻略</a>` : '',
@@ -1520,7 +1521,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         return `<li class="pp-drive">↓ ${esc(it.title)}・${formatMinutes(m)}${it.peak ? '（尖峰）' : ''}</li>`;
       }
       const spot = it.spotId ? spotById[it.spotId] : undefined;
-      const meta = it.kind === 'spot' && it.zone ? `${ZONES[it.zone].label}・停留 ${formatMinutes(it.end - it.start)}` : it.kind === 'meal' && it.zone ? ZONES[it.zone]?.label ?? '' : '';
+      const meta = it.kind === 'spot' && it.zone ? `${ZONES[it.zone].label}・停留 ${formatMinutes(it.end - it.start)}${mealRoleOf(it) ? `・這一站就是${mealRoleOf(it)}` : ''}` : it.kind === 'meal' && it.zone ? ZONES[it.zone]?.label ?? '' : '';
       const sn = spot?.notes ? spot.notes.split(/[。！!]/)[0] : '';
       const note = it.note ?? (sn.length > 46 ? sn.slice(0, 45) + '…' : sn);
       return `<li class="pp-item pp-${it.kind}"><time>${formatClock(it.start)}${it.end > it.start ? `–${formatClock(it.end)}` : ''}</time><span><b>${esc(it.title)}</b>${meta ? `<small>${esc(meta)}</small>` : ''}${note && note !== meta ? `<small>${esc(note)}</small>` : ''}</span></li>`;
@@ -1578,7 +1579,10 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   function renderStep3() {
     if (!state.days) { state.days = buildItinerary(state.input, state.stays); resetPlanB(); markBuilt(); }
     const all = state.days;
+    // 午餐、晚餐理順：用餐景點就是那一餐、午餐在中午（舊的分享連結打開也一起修正）
+    all.forEach((d, di) => { all[di] = normalizeMeals(d, all, state.input); });
     syncPlanB(all);
+    state.planB.forEach((b, di) => { if (b) state.planB[di] = normalizeMeals(b, all, state.input); });
     let total = 0;
     $('#tp3-days-list').innerHTML = all.map((d, di) => { const x = renderDay(d, di, all); total += x.drive; return x.html; }).join('');
     $('#tp3-trip-drive').textContent = `這份行程坐車合計 ${formatMinutes(total)}`;
