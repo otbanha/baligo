@@ -17,7 +17,7 @@ import type { Audience, RegionId, SlotTime, Spot } from './tripPlannerSpots';
 import { tripPlannerSpots, spotById } from './tripPlannerSpots';
 import { AREA_PILLARS } from './accommodationPillars';
 import { ZONES, REGION_HOME_ZONE, driveTime, formatDrive, formatMinutes, type ZoneId } from './baliZones';
-import { applySpotGeo, setManualDrive, setAdminCoords } from './spotGeo';
+import { applySpotGeo, setManualDrive, setAdminCoords, hasCoords } from './spotGeo';
 
 // ── 型別 ────────────────────────────────────────────────────────────
 
@@ -50,6 +50,8 @@ export interface Stay {
 
 export interface TimelineItem {
   kind: 'flight' | 'drive' | 'boat' | 'spot' | 'meal' | 'hotel';
+  /** 最早幾點開始（Plan B 的晚餐不能被往前拉到下午） */
+  minStart?: number;
   /** 從午夜起算的分鐘數 */
   start: number;
   end: number;
@@ -1551,7 +1553,10 @@ export interface RetimeResult {
  */
 /** 夕陽用餐：16:30 前入座 */
 const SUNSET_SEAT_BY = hm(16, 30);
-const isSunsetMeal = (s: Spot) => isMeal(s) && (s.allowedTimes ?? [s.bestTime]).includes('sunset');
+// 夕陽餐廳：看的是「最佳時段＝夕陽」或名字有夕陽，不是後台勾了夕陽時段就算（站長 2026-12-21：Cafe Lotus 不是夕陽餐廳）
+const isSunsetMeal = (s: Spot) => isMeal(s) && (s.bestTime === 'sunset' || /夕陽|sunset/i.test(s.name));
+/** 景點到景點：其中一個沒有座標，就不知道實際多遠，一律算 30 分（站長 2026-12-21） */
+const NO_COORD_MIN = 30;
 /** 晚餐最晚 19:00 開始 */
 const DINNER_LATEST = hm(19);
 /** 晚餐最早 17:30 開始 */
@@ -1680,14 +1685,23 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
     // 上一個景點（中間只隔一頓飯也算）跟這個同一組：走路過去
     const prevStop = idx > 0 && stops[idx - 1].kind === 'meal' ? stops[idx - 2] : stops[idx - 1];
     const prevDef = prevStop?.spotId ? spotById[prevStop.spotId] : undefined;
+    const prevItem = idx > 0 ? stops[idx - 1] : undefined;
+    const uncoord = st.kind === 'spot' && !!st.spotId && prevItem?.kind === 'spot' && !!prevItem.spotId && !isSouvenir(st) && !isSouvenir(prevItem)
+      && (!hasCoords(st.spotId) || !hasCoords(prevItem.spotId));
     if (idx > 0 && st.kind === 'spot' && walkGroup(spotDef) >= 0 && walkGroup(spotDef) === walkGroup(prevDef)) {
       out.push({ kind: 'drive', start: t, end: t + WALK_MINUTES, title: '步行', peak: false, zone: target });
       t += WALK_MINUTES;
       zone = target;
+    } else if (uncoord && target === zone) {
+      out.push({ kind: 'drive', start: t, end: t + NO_COORD_MIN, title: label, peak: false, zone: target });
+      t += NO_COORD_MIN;
+      driveTotal += NO_COORD_MIN;
     } else if (target === zone && idx > 0 && st.kind === 'spot' && stops[idx - 1].kind === 'spot') {
       out.push({ kind: 'drive', start: t, end: t + 10, title: '同區移動', peak: false, zone: target });
       t += 10;
       driveTotal += 10;
+    } else if (uncoord) {
+      goTo(target, label, false, Math.max(drive(zone, target, t).minutes, NO_COORD_MIN));
     } else {
       goTo(target, label);
     }
@@ -1731,6 +1745,7 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
       return;
     }
     // 表演前同一組的餐廳：吃短一點（至少 60 分），走過去剛好趕上開演
+    if (st.minStart !== undefined && start < st.minStart) start = st.minStart;
     let useLen = len;
     const nextDef = stops[idx + 1]?.spotId ? spotById[stops[idx + 1].spotId!] : undefined;
     if (spot && isMeal(spot) && nextDef && walkGroup(nextDef) >= 0 && walkGroup(nextDef) === walkGroup(spot)) {
@@ -1832,7 +1847,7 @@ export function buildPlanB(day: PlannedDay, allDays: PlannedDay[], input: TripIn
   let added = 0;
   // 先挑別天沒排過的，再由近到遠
   // 補的是戶外景點的空位：只補活動，不補餐廳（不會吃完夕陽海鮮又去吃中式料理）
-  const cands = rainyPlans(b, allDays, input).filter((n) => !avoid.has(n.spot.id) && !isMeal(n.spot)).sort((x, y) => Number(!!x.onDay) - Number(!!y.onDay) || x.minutes - y.minutes);
+  const cands = rainyPlans(b, allDays, input).filter((n) => !avoid.has(n.spot.id) && !isMeal(n.spot) && !/下午茶|high tea|afternoon tea/i.test(n.spot.name)).sort((x, y) => Number(!!x.onDay) - Number(!!y.onDay) || x.minutes - y.minutes);
   // Plan B 不要比正常行程晚太多結束（站長 2026-12-21：長輩 21:00 才吃晚餐不行）
   const aEnd = Math.max(retimeDay(day, allDays, input).endTime, paceOf(input.companion).end - 60);
   for (const n of cands) {
@@ -1852,6 +1867,15 @@ export function buildPlanB(day: PlannedDay, allDays: PlannedDay[], input: TripIn
     if (!at || mealRoleOf(at) !== '晚餐') {
       const sunset = !!it.spotId && isSunsetMeal(spotById[it.spotId]);
       items = reposition(b, items, it, sunset ? hm(15, 30) : DINNER_EARLIEST, sunset ? SUNSET_SEAT_BY : DINNER_LATEST, sunset ? SUNSET_SEAT_BY : paceOf(input.companion).dinner, allDays, input);
+      // 前面排不滿：晚餐照樣等到晚餐時間，中間是空檔
+      const at2 = retimeDay({ ...b, items }, allDays, input).items.find(same);
+      if (!at2 || mealRoleOf(at2) !== '晚餐') {
+        const rest = items.filter((x) => x !== it);
+        const flightAt = rest.findIndex((x) => x.kind === 'flight');
+        const dinner = { ...it, minStart: sunset ? hm(15, 30) : DINNER_EARLIEST };
+        rest.splice(flightAt >= 0 ? flightAt : rest.length, 0, dinner);
+        items = rest;
+      }
     }
     b = { ...b, items };
   }
