@@ -1034,6 +1034,155 @@ const FOOD: Record<Lang, RichStrings> = {
   },
 };
 
+// ── 旅遊專題：依主題自動分組（slug 關鍵字，順序即優先序）＋各語言文案 ─────────
+const TIPS_GROUP_RULES: { key: string; emoji: string; re: RegExp }[] = [
+  { key: 'start', emoji: '🧭', re: /^(bali-travel-faqs-guide|first-time-bali-travel-tips|rc-is-bali-worth-visiting|bali-travel-experience-expectations|bali-travel-mistakes|bali-travel-mistakes-tips|bali-packing-checklist|bali-travel-tips|bali-travel-tips-guide|2026-bali-trip-planning-guide)$/ },
+  { key: 'people', emoji: '👨‍👩‍👧', re: /solo|kids|family|baby|elderly|senior|group-travel/i },
+  { key: 'safety', emoji: '🛡️', re: /scam|safety|safe-|theft|rabies|dog-bite|belly|health|doctor|emergency|insurance|heat-stroke|monkeypox|mpox|water-of-bali|water-filter|medicine|earthquake|tsunami|drug|waterproof|immigration-patrol|oils|tolak-angin|allergy/i },
+  { key: 'flights', emoji: '🧳', re: /flight|starlux|scoot|^ticket$|luggage|baggage|power-bank|customs|food-entry|noodles|herbal|medication|betel|packing|essentials|voltage|2026-06-23-111141/i },
+  { key: 'money', emoji: '💳', re: /qris|payment|gopay|exchange|currency|usd|credit-card|tax-refund|sim-|esim|starlink|wifi|budget|expense|money-saving|tipping|k-explained|apps/i },
+  { key: 'weather', emoji: '🌦️', re: /rainy|weather|dry-season|best-time|season|october-in|september-in|december|typhoon|haze/i },
+  { key: 'holidays', emoji: '🎉', re: /holiday|festival|nyepi|new-year|christmas|events|leave-plan|ogoh|carnival|lunar|ocean-peace|valentines/i },
+  { key: 'rules', emoji: '📜', re: /rules|regulations|do-and-dont|tourism-tax|etle|google-maps|toilet|phrase|bad-english|canang|candi-bentar|name-meaning|drone/i },
+  { key: 'shopping', emoji: '🎁', re: /souvenir|shopping|handicraft|home-decor|furniture|amigoo|postcard|bargain|gosend|art-market/i },
+  { key: 'transport', emoji: '🚗', re: /transport|transfer|motor|traffic|luggage-storage|shuttle|goboat|gojek/i },
+  { key: 'news', emoji: '📰', re: /award|best-island|honeymoon|visitor|stats|record|tourism|infrastructure|lrt|mrt|tram|sea-highway|airport|construction|policy|visa|entry-system|closure|demolition|power-outage|waste|plastic|litter|casino|investment|destination|photogenic|paradise|forum|volcano|fire|komodo|unesco|restoration|hotels|resorts|financial/i },
+];
+const TIPS_FEATURED = ['bali-travel-faqs-guide', 'first-time-bali-travel-tips', 'rc-is-bali-worth-visiting', 'bali-packing-checklist', 'best-time-to-travel-indonesia', '2027-indonesia-bali-public-holiday', 'QRIS', 'bali-sim-card-esim-roaming-guide', 'bali-tourist-scams-2026', 'bali-customs-restrictions'];
+
+const TIPS: Record<Lang, RichStrings> = {
+  'zh-tw': {
+    title: (n) => `峇里島旅遊攻略 ${SEO_YEAR}｜天氣雨季、機票行李、換錢網卡、安全須知 ${n} 篇專題 - Go Bali Go`,
+    h1: (n) => `峇里島旅遊專題 ${SEO_YEAR}｜行前須知、實用攻略與旅遊新聞 ${n} 篇`,
+    description: `去峇里島前要知道的事：幾月去最好、雨季會不會一直下雨、機票怎麼買、行李與海關禁帶物品、換錢與 QRIS 付款、SIM 卡 eSIM、詐騙與 Bali Belly 等安全健康須知，加上國定假日與最新旅遊新聞，${SEO_YEAR} 持續更新。`,
+    ogDescription: `天氣雨季、機票行李、海關規定、換錢付款、網卡、安全健康與假期節慶，峇里島行前須知 ${SEO_YEAR} 完整整理。`,
+    pillarSlug: 'bali-travel-faqs-guide',
+    pillarEyebrow: '行前必讀 · 41 個常見問題',
+    pillarTitle: '那些不好意思問的問題，這篇都有答案',
+    pillarText: '讀「峇里島旅遊 41 個超尷尬問題」→',
+    pillarDesc: '能不能喝生水、要不要給小費、廁所有沒有衛生紙、穿什麼進廟⋯⋯出發前最常偷偷搜尋的問題一次解答。',
+    introHtml: '出發去峇里島前，最常卡住的往往不是景點，而是這些細節：<strong>幾月去天氣最好</strong>、雨季會不會整天下雨，<strong>機票什麼時候買最便宜</strong>、行動電源和泡麵能不能帶，<strong>換錢、刷卡、QRIS 掃碼付款</strong>怎麼用，<strong>SIM 卡還是 eSIM</strong>，遇到<strong>換錢詐騙、Bali Belly 拉肚子、被狗咬</strong>怎麼辦。下面依主題整理行前準備、天氣、假期節慶、遊客規定、購物伴手禮和最新旅遊新聞；規定與價格會變動，請以文章更新日期為準。',
+    relatedTitle: '📚 行前準備好用工具',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 峇里島行程規劃工具', desc: '依天數與興趣產生行程' },
+      { path: 'bali-budget-calculator/', label: '💰 峇里島預算計算機', desc: '估算 5/7/10 天要多少錢' },
+      { path: 'blog/category/簽證通關/', label: '🛂 簽證通關攻略', desc: '落地簽、電子簽與入境流程' },
+      { path: 'blog/category/新手指南/', label: '🔰 峇里島新手指南', desc: '第一次去峇里島從這裡開始' },
+    ],
+    faqs: [
+      { q: '峇里島幾月去最好？', a: '一般建議乾季（約 4～10 月）去，天氣穩定、適合海灘與戶外活動；7～8 月和年底是旺季，機票住宿最貴。雨季（約 11～3 月）多半是午後或傍晚陣雨，不會整天下，價格也比較便宜，行程把戶外活動排在上午就好。' },
+      { q: '去峇里島要怎麼付錢？要換多少印尼盾？', a: '當地用印尼盾（IDR）。大型餐廳、飯店、商場多半能刷卡，小吃攤、市場和計程車還是以現金為主，越來越多店家支援 QRIS 掃碼付款。換錢請找有執照的正規換匯所，當面點清再離開，匯率明顯比別家好很多的通常有詐。' },
+      { q: '峇里島安全嗎？', a: '整體來說峇里島對旅客算安全，主要風險是小偷、換錢詐騙、騎機車的意外，以及猴子搶東西。被狗或猴子咬傷要立刻就醫評估狂犬病疫苗；喝水用瓶裝水，降低 Bali Belly（旅行者腹瀉）的機會。建議出發前投保含海外醫療的旅遊險。' },
+      { q: '入境峇里島有哪些東西不能帶？', a: '毒品在印尼是重罪，絕對不要碰；處方藥要帶醫師證明與原包裝；攜帶現金等值 1 億印尼盾以上要申報；無人機需要事先申請。行動電源只能隨身不能託運。食品和其他物品的細節規定請看海關禁帶物品專題。' },
+    ],
+    names: { start: '新手先看：常見問題與行前清單', people: '獨旅・親子・帶長輩', safety: '安全・健康・醫療保險', flights: '機票・行李・海關規定', money: '換錢・支付・網卡・預算', weather: '天氣・雨季・最佳旅遊時間', holidays: '假期・節慶・請假攻略', rules: '遊客規定・禮儀・文化', shopping: '伴手禮・購物・寄送', transport: '交通・機場接送・塞車', news: '旅遊新聞・政策・獲獎' },
+  },
+  'zh-hk': {
+    title: (n) => `峇里島旅遊攻略 ${SEO_YEAR}｜天氣雨季、機票行李、找換上網、安全須知 ${n} 篇專題 - Go Bali Go`,
+    h1: (n) => `峇里島旅遊專題 ${SEO_YEAR}｜行前須知、實用攻略同旅遊新聞 ${n} 篇`,
+    description: `去峇里島前要知嘅事：幾月去最好、雨季會唔會成日落雨、機票點買、行李同海關禁帶物品、找換同 QRIS 付款、SIM 卡 eSIM、騙案同 Bali Belly 等安全健康須知，再加公眾假期同最新旅遊新聞，${SEO_YEAR} 持續更新。`,
+    ogDescription: `天氣雨季、機票行李、海關規定、找換付款、上網、安全健康同假期節慶，峇里島行前須知 ${SEO_YEAR} 完整整理。`,
+    pillarSlug: 'bali-travel-faqs-guide',
+    pillarEyebrow: '行前必讀 · 41 個常見問題',
+    pillarTitle: '嗰啲唔好意思問嘅問題，呢篇都有答案',
+    pillarText: '睇「峇里島旅遊 41 個超尷尬問題」→',
+    pillarDesc: '飲唔飲得生水、使唔使俾貼士、廁所有冇廁紙、著咩入廟⋯⋯出發前最多人偷偷搜尋嘅問題一次解答。',
+    introHtml: '出發去峇里島前，最常卡住嘅往往唔係景點，而係呢啲細節：<strong>幾月去天氣最好</strong>、雨季會唔會成日落雨，<strong>機票幾時買最平</strong>、尿袋同即食麵帶唔帶得，<strong>找換、碌卡、QRIS 掃碼付款</strong>點用，<strong>SIM 卡定 eSIM</strong>，遇到<strong>找換騙案、Bali Belly 肚屙、俾狗咬</strong>點算。下面按主題整理行前準備、天氣、假期節慶、遊客規定、購物手信同最新旅遊新聞；規定同價錢會變，請以文章更新日期為準。',
+    relatedTitle: '📚 行前準備實用工具',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 峇里島行程規劃工具', desc: '按日數同興趣整行程' },
+      { path: 'bali-budget-calculator/', label: '💰 峇里島預算計算機', desc: '估算 5/7/10 日要幾多錢' },
+      { path: 'blog/category/簽證通關/', label: '🛂 簽證通關攻略', desc: '落地簽、電子簽同入境流程' },
+      { path: 'blog/category/新手指南/', label: '🔰 峇里島新手指南', desc: '第一次去峇里島由呢度開始' },
+    ],
+    faqs: [
+      { q: '峇里島幾月去最好？', a: '一般建議乾季（約 4～10 月）去，天氣穩定、啱海灘同戶外活動；7～8 月同年尾係旺季，機票住宿最貴。雨季（約 11～3 月）多數係下晝或者傍晚驟雨，唔會成日落，價錢亦比較平，行程將戶外活動排喺上晝就得。' },
+      { q: '去峇里島點俾錢？要找換幾多印尼盾？', a: '當地用印尼盾（IDR）。大型餐廳、酒店、商場多數碌得卡，小食檔、街市同的士仍然以現金為主，愈來愈多店舖支援 QRIS 掃碼付款。找換要搵有牌嘅正規找換店，當面點清先走，匯率明顯好過其他店好多嘅通常有古惑。' },
+      { q: '峇里島安唔安全？', a: '整體嚟講峇里島對旅客算安全，主要風險係小偷、找換騙案、揸電單車意外，同埋馬騮搶嘢。俾狗或者馬騮咬傷要即刻睇醫生評估狂犬病疫苗；飲樽裝水，減低 Bali Belly（旅行者肚屙）嘅機會。建議出發前買包海外醫療嘅旅遊保險。' },
+      { q: '入境峇里島有咩嘢唔帶得？', a: '毒品喺印尼係重罪，絕對唔好掂；處方藥要帶醫生證明同原包裝；攜帶現金等值 1 億印尼盾以上要申報；無人機要事先申請。尿袋只可以手提唔可以寄艙。食物同其他物品嘅詳細規定請睇海關禁帶物品專題。' },
+    ],
+    names: { start: '新手先睇：常見問題同行前清單', people: '獨遊・親子・帶長輩', safety: '安全・健康・醫療保險', flights: '機票・行李・海關規定', money: '找換・付款・上網・預算', weather: '天氣・雨季・最佳旅遊時間', holidays: '假期・節慶・請假攻略', rules: '遊客規定・禮儀・文化', shopping: '手信・購物・寄送', transport: '交通・機場接送・塞車', news: '旅遊新聞・政策・獲獎' },
+  },
+  'zh-cn': {
+    title: (n) => `巴厘岛旅游攻略 ${SEO_YEAR}｜天气雨季、机票行李、换钱流量卡、安全须知 ${n} 篇专题 - Go Bali Go`,
+    h1: (n) => `巴厘岛旅游专题 ${SEO_YEAR}｜行前须知、实用攻略与旅游新闻 ${n} 篇`,
+    description: `去巴厘岛前要知道的事：几月去最好、雨季会不会一直下雨、机票怎么买、行李与海关禁带物品、换钱与 QRIS 付款、SIM 卡 eSIM、诈骗与 Bali Belly 等安全健康须知，加上法定假日与最新旅游新闻，${SEO_YEAR} 持续更新。`,
+    ogDescription: `天气雨季、机票行李、海关规定、换钱付款、流量卡、安全健康与假期节庆，巴厘岛行前须知 ${SEO_YEAR} 完整整理。`,
+    pillarSlug: 'bali-travel-faqs-guide',
+    pillarEyebrow: '行前必读 · 41 个常见问题',
+    pillarTitle: '那些不好意思问的问题，这篇都有答案',
+    pillarText: '读「巴厘岛旅游 41 个超尴尬问题」→',
+    pillarDesc: '能不能喝生水、要不要给小费、厕所有没有卫生纸、穿什么进庙……出发前最常偷偷搜索的问题一次解答。',
+    introHtml: '出发去巴厘岛前，最常卡住的往往不是景点，而是这些细节：<strong>几月去天气最好</strong>、雨季会不会整天下雨，<strong>机票什么时候买最便宜</strong>、充电宝和泡面能不能带，<strong>换钱、刷卡、QRIS 扫码付款</strong>怎么用，<strong>SIM 卡还是 eSIM</strong>，遇到<strong>换钱诈骗、Bali Belly 拉肚子、被狗咬</strong>怎么办。下面按主题整理行前准备、天气、假期节庆、游客规定、购物伴手礼和最新旅游新闻；规定与价格会变动，请以文章更新日期为准。',
+    relatedTitle: '📚 行前准备好用工具',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 巴厘岛行程规划工具', desc: '按天数与兴趣生成行程' },
+      { path: 'bali-budget-calculator/', label: '💰 巴厘岛预算计算器', desc: '估算 5/7/10 天要多少钱' },
+      { path: 'blog/category/簽證通關/', label: '🛂 签证通关攻略', desc: '落地签、电子签与入境流程' },
+      { path: 'blog/category/新手指南/', label: '🔰 巴厘岛新手指南', desc: '第一次去巴厘岛从这里开始' },
+    ],
+    faqs: [
+      { q: '巴厘岛几月去最好？', a: '一般建议旱季（约 4～10 月）去，天气稳定、适合海滩与户外活动；7～8 月和年底是旺季，机票住宿最贵。雨季（约 11～3 月）多是午后或傍晚阵雨，不会整天下，价格也比较便宜，把户外活动安排在上午就好。' },
+      { q: '去巴厘岛怎么付钱？要换多少印尼盾？', a: '当地使用印尼盾（IDR）。大型餐厅、酒店、商场大多能刷卡，小吃摊、市场和出租车仍以现金为主，越来越多商家支持 QRIS 扫码付款。换钱请找有执照的正规兑换点，当面点清再离开，汇率明显比别家好很多的通常有诈。' },
+      { q: '巴厘岛安全吗？', a: '总体来说巴厘岛对游客算安全，主要风险是小偷、换钱诈骗、骑摩托车的意外，以及猴子抢东西。被狗或猴子咬伤要立刻就医评估狂犬疫苗；喝瓶装水，降低 Bali Belly（旅行者腹泻）的几率。建议出发前买含境外医疗的旅游保险。' },
+      { q: '入境巴厘岛有哪些东西不能带？', a: '毒品在印尼是重罪，绝对不要碰；处方药要带医生证明和原包装；携带现金等值 1 亿印尼盾以上需要申报；无人机需要事先申请。充电宝只能随身不能托运。食品和其他物品的详细规定请看海关禁带物品专题。' },
+    ],
+    names: { start: '新手先看：常见问题与行前清单', people: '独旅・亲子・带长辈', safety: '安全・健康・医疗保险', flights: '机票・行李・海关规定', money: '换钱・支付・流量卡・预算', weather: '天气・雨季・最佳旅游时间', holidays: '假期・节庆・请假攻略', rules: '游客规定・礼仪・文化', shopping: '伴手礼・购物・寄送', transport: '交通・机场接送・堵车', news: '旅游新闻・政策・获奖' },
+  },
+  'en': {
+    title: (n) => `Bali Travel Tips ${SEO_YEAR}: Weather, Flights, Money, SIM Cards & Safety (${n} Guides) - Go Bali Go`,
+    h1: (n) => `Bali Travel Tips ${SEO_YEAR}: ${n} Guides to Know Before You Go`,
+    description: `What to know before you go to Bali: the best time to visit and the rainy season, booking flights, luggage and customs rules, money, card payments and QRIS, SIM cards and eSIMs, scams, Bali Belly and other safety tips, plus public holidays and the latest travel news. Updated for ${SEO_YEAR}.`,
+    ogDescription: `Weather, flights, customs rules, money, SIM cards, safety, holidays and travel news: everything to know before your Bali trip, updated for ${SEO_YEAR}.`,
+    pillarSlug: 'bali-travel-faqs-guide',
+    pillarEyebrow: 'Read first · 41 common questions',
+    pillarTitle: 'The questions you were too shy to ask',
+    pillarText: 'Read "41 Awkward Questions About Bali, Answered" →',
+    pillarDesc: 'Can you drink the tap water, should you tip, is there toilet paper, what to wear to a temple: the questions people quietly search before they go.',
+    introHtml: 'Before a Bali trip, the sticking points are usually the practical ones: <strong>the best month to go</strong> and whether the rainy season means rain all day, <strong>when to book flights</strong> and whether you can pack power banks or instant noodles, how <strong>cash, cards and QRIS payments</strong> work, <strong>SIM card or eSIM</strong>, and what to do about <strong>money-changer scams, Bali Belly or a dog bite</strong>. The guides below are grouped by theme: trip prep, weather, holidays and festivals, visitor rules, shopping and souvenirs, and the latest travel news. Rules and prices change, so check each article’s update date.',
+    relatedTitle: '📚 Trip-prep tools',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 Bali Trip Planner', desc: 'An itinerary for your days and interests' },
+      { path: 'bali-budget-calculator/', label: '💰 Bali Budget Calculator', desc: 'Estimate a 5/7/10-day trip' },
+      { path: `blog/category/${CAT_SLUG_EN['簽證通關']}/`, label: '🛂 Visa & Entry Guides', desc: 'Visa on arrival, e-visa and arrival steps' },
+      { path: `blog/category/${CAT_SLUG_EN['新手指南']}/`, label: '🔰 Bali Beginner’s Guide', desc: 'Start here for your first trip' },
+    ],
+    faqs: [
+      { q: 'What is the best time of year to visit Bali?', a: 'The dry season (roughly April to October) has the most settled weather for beaches and outdoor trips; July–August and the end of the year are peak season, with the highest flight and hotel prices. In the rainy season (roughly November to March) rain usually comes as afternoon or evening showers rather than all day, and prices are lower; just plan outdoor activities for the morning.' },
+      { q: 'How do I pay in Bali, and how much cash should I bring?', a: 'The currency is the Indonesian rupiah (IDR). Larger restaurants, hotels and malls take cards, while street stalls, markets and taxis still mostly want cash, and more and more shops accept QRIS QR payments. Change money only at licensed money changers and count it before you leave; a rate far better than everyone else’s is usually a scam.' },
+      { q: 'Is Bali safe for tourists?', a: 'Overall Bali is safe for visitors. The main risks are petty theft, money-changer scams, scooter accidents and monkeys grabbing belongings. If a dog or monkey bites you, see a doctor straight away about rabies shots; drink bottled water to lower the chance of Bali Belly. Travel insurance with overseas medical cover is strongly recommended.' },
+      { q: 'What can’t I bring into Bali?', a: 'Drug offences are punished very severely in Indonesia, so never carry anything illegal. Bring prescriptions and original packaging for medication, declare cash worth IDR 100 million or more, and get a permit before flying a drone. Power banks must go in hand luggage, not checked bags. See the customs guide for food and other items.' },
+    ],
+    names: { start: 'Start here: common questions & packing list', people: 'Solo, family & travelling with parents', safety: 'Safety, health & insurance', flights: 'Flights, luggage & customs rules', money: 'Money, payments, SIM cards & budget', weather: 'Weather, rainy season & when to go', holidays: 'Holidays, festivals & leave planning', rules: 'Visitor rules, etiquette & culture', shopping: 'Souvenirs, shopping & shipping', transport: 'Transport, airport transfers & traffic', news: 'Travel news, policy & awards' },
+  },
+  'id': {
+    title: (n) => `Tips Wisata Bali ${SEO_YEAR}: Cuaca, Tiket Pesawat, Uang, SIM Card & Keamanan (${n} Panduan) - Go Bali Go`,
+    h1: (n) => `Tips Wisata Bali ${SEO_YEAR}: ${n} Panduan Sebelum Berangkat`,
+    description: `Yang perlu kamu tahu sebelum ke Bali: waktu terbaik berkunjung dan musim hujan, tiket pesawat, aturan bagasi dan bea cukai, uang, pembayaran kartu dan QRIS, SIM card dan eSIM, penipuan, Bali Belly, dan tips keamanan lain, plus hari libur nasional dan berita wisata terbaru. Diperbarui ${SEO_YEAR}.`,
+    ogDescription: `Cuaca, tiket pesawat, aturan bea cukai, uang, SIM card, keamanan, hari libur, dan berita wisata: semua yang perlu diketahui sebelum ke Bali, diperbarui ${SEO_YEAR}.`,
+    pillarSlug: 'bali-travel-faqs-guide',
+    pillarEyebrow: 'Wajib baca · 41 pertanyaan umum',
+    pillarTitle: 'Pertanyaan yang malu kamu tanyakan, semua dijawab di sini',
+    pillarText: 'Baca "41 Pertanyaan Canggung Seputar Bali" →',
+    pillarDesc: 'Boleh minum air keran? Perlu kasih tip? Ada tisu di toilet? Pakai apa ke pura? Pertanyaan yang diam-diam dicari sebelum berangkat.',
+    introHtml: 'Sebelum ke Bali, yang sering bikin bingung biasanya hal praktis: <strong>bulan terbaik untuk berkunjung</strong> dan apakah musim hujan berarti hujan seharian, <strong>kapan beli tiket pesawat</strong> dan boleh bawa power bank atau mi instan, cara pakai <strong>uang tunai, kartu, dan QRIS</strong>, <strong>SIM card atau eSIM</strong>, serta apa yang harus dilakukan soal <strong>penipuan money changer, Bali Belly, atau digigit anjing</strong>. Panduan di bawah dikelompokkan per tema: persiapan, cuaca, hari libur dan festival, aturan wisatawan, oleh-oleh, dan berita wisata terbaru. Aturan dan harga bisa berubah, jadi cek tanggal pembaruan tiap artikel.',
+    relatedTitle: '📚 Alat persiapan perjalanan',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 Perencana Perjalanan Bali', desc: 'Itinerary sesuai hari dan minatmu' },
+      { path: 'bali-budget-calculator/', label: '💰 Kalkulator Budget Bali', desc: 'Perkirakan biaya 5/7/10 hari' },
+      { path: `blog/category/${CAT_SLUG_ID['簽證通關']}/`, label: '🛂 Panduan Visa & Imigrasi', desc: 'Visa on arrival, e-visa, dan proses kedatangan' },
+      { path: `blog/category/${CAT_SLUG_ID['新手指南']}/`, label: '🔰 Panduan Pemula Bali', desc: 'Mulai di sini untuk perjalanan pertamamu' },
+    ],
+    faqs: [
+      { q: 'Kapan waktu terbaik berlibur ke Bali?', a: 'Musim kemarau (sekitar April–Oktober) cuacanya paling stabil untuk pantai dan aktivitas luar ruang; Juli–Agustus dan akhir tahun adalah musim ramai dengan harga tiket dan hotel tertinggi. Di musim hujan (sekitar November–Maret) hujan biasanya turun sore atau malam, bukan seharian, dan harga lebih murah; cukup jadwalkan aktivitas luar ruang di pagi hari.' },
+      { q: 'Bagaimana cara membayar di Bali?', a: 'Restoran besar, hotel, dan mal menerima kartu, sementara warung, pasar, dan sebagian taksi masih mengutamakan tunai, dan makin banyak toko menerima QRIS. Kalau menukar valuta asing, pakai money changer berizin dan hitung uangnya sebelum pergi; kurs yang jauh lebih bagus dari tempat lain biasanya penipuan.' },
+      { q: 'Apakah Bali aman untuk wisatawan?', a: 'Secara umum Bali aman. Risiko utamanya pencurian kecil, penipuan money changer, kecelakaan motor, dan monyet yang merebut barang. Kalau digigit anjing atau monyet, segera ke dokter untuk vaksin rabies; minum air kemasan untuk mengurangi risiko Bali Belly. Asuransi perjalanan dengan perlindungan medis sangat disarankan.' },
+      { q: 'Barang apa yang tidak boleh dibawa ke Bali?', a: 'Pelanggaran narkoba dihukum sangat berat di Indonesia. Bawa resep dan kemasan asli untuk obat-obatan, laporkan uang tunai senilai Rp100 juta atau lebih, dan urus izin sebelum menerbangkan drone. Power bank harus di bagasi kabin, bukan bagasi tercatat. Lihat panduan bea cukai untuk makanan dan barang lain.' },
+    ],
+    names: { start: 'Mulai di sini: pertanyaan umum & daftar bawaan', people: 'Solo, keluarga & bersama orang tua', safety: 'Keamanan, kesehatan & asuransi', flights: 'Tiket pesawat, bagasi & bea cukai', money: 'Uang, pembayaran, SIM card & budget', weather: 'Cuaca, musim hujan & waktu terbaik', holidays: 'Hari libur, festival & cuti', rules: 'Aturan wisatawan, etika & budaya', shopping: 'Oleh-oleh, belanja & pengiriman', transport: 'Transportasi, antar-jemput bandara & macet', news: 'Berita wisata, kebijakan & penghargaan' },
+  },
+};
+
 /**
  * 取得指定語言＋分類的分類頁設定。
  * - 住宿推薦：富設定（分區＋主題分組、FAQ、精選 schema）
@@ -1057,6 +1206,7 @@ export function getCategoryConfig(lang: Lang, cat: string, count: number, allSlu
   if (cat === '峇里島分區攻略') return groupedConfig(AREA_GUIDE[lang], AREA_GROUP_RULES, AREA_FEATURED, count, allSlugs);
   if (cat === '家庭親子') return groupedConfig(FAMILY[lang], FAMILY_GROUP_RULES, FAMILY_FEATURED, count, allSlugs);
   if (cat === '美食景點活動') return groupedConfig(FOOD[lang], FOOD_GROUP_RULES, FOOD_FEATURED, count, allSlugs);
+  if (cat === '旅遊專題') return groupedConfig(TIPS[lang], TIPS_GROUP_RULES, TIPS_FEATURED, count, allSlugs);
 
   const g = GENERIC[lang];
   return {
