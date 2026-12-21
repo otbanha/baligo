@@ -33,7 +33,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: 62a313dab1dceaaf57ca9969bb69a6f2
+_srcHash: 5220fc18caadf1c3dcc1cc23ac041340
 ---
 
 Living in Indonesia, I often hear friends from Taiwan say, 'I really want to go, but I can't get time off.'
@@ -75,7 +75,7 @@ Bali is buzzing at the end of the year, with a festive New Year's vibe everywher
 
 ## 📌 The one that's easiest to overlook
 
-If you're aiming to welcome New Year's Day 2027, pay attention here.
+If you're aiming to welcome New Year's Day 2028, pay attention here.
 
 If you take leave from **2026/12/28 to 12/31**, combined with the 2026 Constitution Day holiday, you can enjoy a break from **2026/12/25 to 2027/1/3 — a total of 10 days**.
 

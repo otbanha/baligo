@@ -32,7 +32,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: 62a313dab1dceaaf57ca9969bb69a6f2
+_srcHash: 5220fc18caadf1c3dcc1cc23ac041340
 ---
 Aku tinggal di Indonesia, dan sering denger teman-teman dari Taiwan bilang: 'Pengen banget, tapi cutinya gak bisa.'
 
@@ -73,7 +73,7 @@ Bali pas akhir tahun rame banget, pantai dan restoran di mana-mana udah bernuans
 
 ## 📌 Yang paling sering kelewat
 
-Buat yang mau sambut tahun baru 2027, perhatiin ini.
+Buat yang mau sambut tahun baru 2028, perhatiin ini.
 
 Kalau ambil cuti **28–31 Desember 2026**, digabung sama libur Hari Konstitusi 2026, kamu bisa libur dari **25 Desember 2026 sampai 3 Januari 2027, total 10 hari**.
 
