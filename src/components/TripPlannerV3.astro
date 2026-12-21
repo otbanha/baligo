@@ -659,6 +659,16 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
 .tp3-foot2{display:grid;gap:10px}
 .tp3-add-b{border-color:#9CC7DA!important;color:#0F4C63!important;background:#EAF4F8!important}
 .tp3-near-b{background:#F3F9FB}
+.tp3-blist{list-style:none;margin:0;padding:4px 16px 16px;display:grid;gap:2px}
+.tp3-blist li{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:40px;border-bottom:1px solid #CFE1EA}
+.tp3-blist li:last-child{border-bottom:0}
+.tp3-blist-name{display:inline-flex;align-items:center;gap:4px;font-weight:600;color:#0F2F3C}
+.tp3-blist small{flex:none;color:#3E6A7C;font-size:13px}
+@media (hover:hover){
+  .tp3-stop .tp3-guide{opacity:0;transition:opacity .15s}
+  .tp3-stop:hover .tp3-guide,.tp3-stop:focus-within .tp3-guide{opacity:1}
+}
+@media (prefers-reduced-motion:reduce){.tp3-stop .tp3-guide{transition:none}}
 .tp3-nofit{font-size:12px;white-space:nowrap}
 .tp3-linkbtn{background:none;border:0;padding:10px 0;min-height:44px;color:var(--blue);font:inherit;font-size:13px;text-decoration:underline;cursor:pointer}
 @media (min-width:860px){
@@ -726,6 +736,8 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   .pp-flight b,.pp-boat b,.pp-hotel b{color:#3E4C59}
   .pp-drive{padding:0 0 1pt 58pt;font-size:7.5pt;color:#1B6D8C}
   .pp-none{margin:0;font-size:8pt;color:#2F5E70}
+  .pp-blist{margin:0;padding:0 0 0 14px;font-size:8.5pt;line-height:1.55}
+  .pp-blist small{margin-left:6px;color:#2F5E70;font-size:7.5pt}
   .pp-end{break-inside:avoid;page-break-inside:avoid;margin-top:12pt;padding:12pt 14pt;background:#1A365D;border-radius:5pt;border-top:3pt solid #F5C518;color:#fff}
   .pp-end a{color:inherit}
   .pp-end-brand{display:flex;align-items:center;gap:10pt;text-decoration:none}
@@ -851,6 +863,9 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   const planSig = (d: PlannedDay) => d.items.filter((i) => i.kind !== 'drive').map((i) => i.spotId ?? i.title).join('|');
   function resetPlanB() { state.planB = []; state.planBSig = []; state.planBEdited = new Set(); state.rainOpen = -1; state.showB = new Set(); }
   /** 正常行程改了而 Plan B 沒手動改過的天，重新排 Plan B；各天的 Plan B 盡量不重複 */
+  function planBOf(d: PlannedDay, all: PlannedDay[]) {
+    return rainyPlans(d, all, state.input).filter((n) => n.onDay === undefined).slice(0, 10);
+  }
   function syncPlanB(all: PlannedDay[]) {
     const avoid = new Set<string>();
     all.forEach((d, di) => {
@@ -1431,8 +1446,8 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         const meta = it.kind === 'spot' && it.zone ? `${ZONES[it.zone].label}・停留 ${formatMinutes(it.end - it.start)}${mealRoleOf(it) ? `・這一站就是${mealRoleOf(it)}` : ''}` : it.note ?? (it.zone ? ZONES[it.zone].label : '');
         const foodZone = it.kind === 'meal' && it.zone ? ZONES[it.zone]?.label : '';
         const links = [
-          it.blogUrl ? `<a href="${esc(it.blogUrl)}">看攻略</a>` : '',
-          foodZone && FOOD_GUIDE[foodZone] ? `<a href="${esc(FOOD_GUIDE[foodZone])}" aria-label="看攻略：${esc(foodZone)}美食">看攻略</a>` : '',
+          it.blogUrl ? `<a class="tp3-guide" href="${esc(it.blogUrl)}">看攻略</a>` : '',
+          foodZone && FOOD_GUIDE[foodZone] ? `<a class="tp3-guide" href="${esc(FOOD_GUIDE[foodZone])}" aria-label="看攻略：${esc(foodZone)}美食">看攻略</a>` : '',
           spot?.klookKeyword ? `<a href="https://www.klook.com/zh-TW/search/result/?query=${encodeURIComponent(spot.klookKeyword)}" rel="nofollow sponsored noopener" target="_blank">Klook 票券</a>` : '',
         ].join('');
         const tour = isDayTour(it.spotId ? spotById[it.spotId] : undefined);
@@ -1459,21 +1474,8 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     const spots = d.items.filter((i) => i.kind === 'spot' && !(i.spotId && spotById[i.spotId] && isMealSpot(spotById[i.spotId]))).length;
     const endText = d.type === 'departure' ? `${formatClock(r.endTime)} 抵達機場` : `${formatClock(r.items[r.items.length - 1]?.end ?? r.endTime)} 回到飯店`;
     const hotelR = hotelLabelFor(d, all);
-    const B = state.planB[di] ?? null;
-    const rowsB = B ? tl(B, true).rows : [];
-    let rainList = '';
-    if (B && state.rainOpen === di) {
-      const inB = new Set(B.items.map((i) => i.spotId).filter(Boolean));
-      const cands = rainyPlans(B, all, state.input).filter((n) => !inB.has(n.spot.id));
-      rainList = `<div class="tp3-near tp3-near-b" id="tp3-rain-${di}">
-        <p class="tp3-muted" style="margin:0 0 4px">${hotelR ? esc(label(hotelR)) : ''}附近的室內行程。按「加入 Plan B」會排進右欄的 Plan B，正常行程不變。</p>
-        ${cands.length ? cands.map((n) => {
-          const fit = placeSpot(B, n, all, state.input) !== null;
-          return `<div class="tp3-near-row"><em>${n.minutes} 分</em><div><b>${esc(n.spot.name)}${PREVIEW[n.spot.id] ? `<button type="button" class="tp3-i tp3-i-near" data-preview="${esc(n.spot.id)}" aria-label="${esc(n.spot.name)}介紹" aria-haspopup="dialog">i</button>` : ''}</b><small>停留約 ${n.spot.durationHours} 小時${n.onDay !== undefined ? `・正常行程排在 D${n.onDay + 1}` : ''}</small></div>${fit ? `<button type="button" class="tp3-btn tp3-btn-sm" data-action="planb-add" data-d="${di}" data-id="${esc(n.spot.id)}">加入 Plan B</button>` : '<span class="tp3-muted tp3-nofit">排不下</span>'}</div>`;
-        }).join('') : '<p class="tp3-muted" style="margin:0">這一區目前沒有其他躲太陽/雨天的行程。</p>'}
-        ${state.planBEdited.has(di) ? `<button type="button" class="tp3-linkbtn" data-action="planb-reset" data-d="${di}">恢復自動排的 Plan B</button>` : ''}
-      </div>`;
-    }
+    // Plan B：不排時間，只列適合這組旅伴、離這天行程近的躲太陽/雨天景點（最多 10 個）
+    const planBList = planBOf(d, all);
     let near = '';
     if (state.nearOpen === di) {
       const list = nearbySpots(d, all, state.input);
@@ -1515,8 +1517,9 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         </section>
         <section class="tp3-plan tp3-plan-b" aria-label="D${d.dayNumber} Plan B">
           <h4 class="tp3-plan-h">🔆☔ Plan B：躲太陽/雨天</h4>
-          ${B ? `<p class="tp3-plan-note">太熱或下雨，這天就照這欄走：戶外景點換成室內行程，用餐和飯店不變。</p><ol class="tp3-tl">${rowsB.join('')}</ol>`
-            : `<p class="tp3-plan-note">${island || hasTour ? '一日遊、離島日照原定行程；遇到大雨請先和業者確認是否照常出發。' : '這天沒有戶外景點，不用換。'}</p>`}
+          ${island || hasTour ? '<p class="tp3-plan-note">一日遊、離島日照原定行程；遇到大雨請先和業者確認是否照常出發。</p>'
+            : planBList.length ? `<p class="tp3-plan-note">太熱或下雨時，可以把戶外景點換成這些室內行程，由近到遠：</p><ul class="tp3-blist">${planBList.map((n) => `<li><span class="tp3-blist-name">${esc(n.spot.name)}${PREVIEW[n.spot.id] ? `<button type="button" class="tp3-i tp3-i-near" data-preview="${esc(n.spot.id)}" aria-label="${esc(n.spot.name)}介紹" aria-haspopup="dialog">i</button>` : ''}</span></li>`).join('')}</ul>`
+            : '<p class="tp3-plan-note">這一帶目前沒有適合的躲太陽/雨天景點。</p>'}
         </section>
       </div>
       ${d.accommodation && d.hotelRegion ? `<div class="tp3-accom-day"><span><b>今晚入住${esc(label(d.hotelRegion))}</b>・還沒訂飯店？看本站整理的${esc(label(d.hotelRegion))}住宿</span>${topicLinks(d.hotelRegion)}</div>` : ''}
@@ -1526,10 +1529,6 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
             <button type="button" class="tp3-add" data-action="near-toggle" data-d="${di}" aria-expanded="${state.nearOpen === di}" aria-controls="tp3-near-${di}">新增${hotelR ? esc(label(hotelR)) : ''}附近景點</button>
             ${near}
           </div>
-          ${B ? `<div class="tp3-foot-b">
-            <button type="button" class="tp3-add tp3-add-b" data-action="rain-toggle" data-d="${di}" aria-expanded="${state.rainOpen === di}" aria-controls="tp3-rain-${di}">新增躲太陽/雨天備案</button>
-            ${rainList}
-          </div>` : ''}
         </div>
       </div>`}
     </article>`;
@@ -1555,23 +1554,22 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     const all = state.days;
     const host = $('#tp3-print');
     if (!all) { host.innerHTML = ''; return; }
-    syncPlanB(all);
     const i = state.input;
     let total = 0;
     const days = all.map((d, di) => {
       const r = retimeDay(d, all, state.input);
       total += r.totalDriveMinutes;
-      const B = state.planB[di];
+      const B = planBOf(d, all);
       const island = d.items.some((x) => x.kind === 'boat');
       const tour = d.items.some((x) => x.kind === 'spot' && isDayTour(x.spotId ? spotById[x.spotId] : undefined));
-      const bNote = island || tour ? '一日遊、離島日照原定行程；遇到大雨請先和業者確認是否照常出發。' : '這天沒有戶外景點，不用換。';
+      const bNote = island || tour ? '一日遊、離島日照原定行程；遇到大雨請先和業者確認是否照常出發。' : '這一帶目前沒有適合的躲太陽/雨天景點。';
       const alerts = r.alerts.filter((a) => a.level !== 'info');
       return `<section class="pp-day">
         <div class="pp-day-h"><b>D${d.dayNumber}</b><span class="pp-date">${esc(d.dateLabel ?? '')}</span><span class="pp-title">${esc(currentDayTitle(d))}</span><small>坐車 ${formatMinutes(r.totalDriveMinutes)}${d.hotelRegion ? `・今晚住${esc(label(d.hotelRegion))}` : ''}</small></div>
         ${alerts.map((a) => `<p class="pp-alert">${esc(a.message)}</p>`).join('')}
         <div class="pp-cols">
           <div class="pp-col"><h3>☀️ 正常行程</h3><ol>${printRows(d, all)}</ol></div>
-          <div class="pp-col pp-b"><h3>☔ Plan B：躲太陽/雨天</h3>${B ? `<ol>${printRows(B, all)}</ol>` : `<p class="pp-none">${bNote}</p>`}</div>
+          <div class="pp-col pp-b"><h3>☔ Plan B：躲太陽/雨天</h3>${!island && !tour && B.length ? `<ul class="pp-blist">${B.map((n) => `<li>${esc(n.spot.name)}</li>`).join('')}</ul>` : `<p class="pp-none">${bNote}</p>`}</div>
         </div>
       </section>`;
     }).join('');
@@ -1605,8 +1603,6 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     const all = state.days;
     // 午餐、晚餐理順：用餐景點就是那一餐、午餐在中午（舊的分享連結打開也一起修正）
     all.forEach((d, di) => { all[di] = normalizeMeals(d, all, state.input); });
-    syncPlanB(all);
-    state.planB.forEach((b, di) => { if (b) state.planB[di] = normalizeMeals(b, all, state.input); });
     let total = 0;
     $('#tp3-days-list').innerHTML = all.map((d, di) => { const x = renderDay(d, di, all); total += x.drive; return x.html; }).join('');
     $('#tp3-trip-drive').textContent = `這份行程坐車合計 ${formatMinutes(total)}`;
@@ -1835,30 +1831,6 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       }
       case 'day-edit': { if (state.editDays.has(d)) state.editDays.delete(d); else state.editDays.add(d); renderStep3(); root.querySelector<HTMLElement>(`#tp3-day-${d} [data-action="day-edit"]`)?.focus(); break; }
       case 'plan-tab': { if (el.dataset.b === '1') state.showB.add(d); else state.showB.delete(d); renderStep3(); root.querySelector<HTMLElement>(`#tp3-day-${d} [data-action="plan-tab"][data-b="${el.dataset.b}"]`)?.focus(); break; }
-      case 'rain-toggle': state.rainOpen = state.rainOpen === d ? -1 : d; renderStep3(); root.querySelector<HTMLElement>(`#tp3-day-${d} [data-action="rain-toggle"]`)?.focus(); break;
-      case 'planb-add': {
-        const B = state.planB[d];
-        const sp = spotById[el.dataset.id ?? ''];
-        const n = B && sp && rainyPlans(B, state.days!, state.input).find((x) => x.spot.id === sp.id);
-        if (!B || !n) break;
-        const placed = placeSpot(B, n, state.days!, state.input);
-        if (!placed) { toast(`Plan B 排不進 ${n.spot.name}（${whyNot(n.spot, d)}），可以先從 Plan B 刪掉一個`); break; }
-        state.planB[d] = placed; state.planBEdited.add(d); state.showB.add(d);
-        toast(`已把 ${n.spot.name} 加進 D${d + 1} 的 Plan B`);
-        renderStep3();
-        break;
-      }
-      case 'planb-del': {
-        const B = state.planB[d]; const k = Number(el.dataset.k);
-        if (!B || !B.items[k]) break;
-        const title = B.items[k].title;
-        state.planB[d] = { ...B, items: B.items.filter((_, j) => j !== k && B.items[j].kind !== 'drive') };
-        state.planBEdited.add(d);
-        toast(`已從 Plan B 刪掉 ${title}`);
-        renderStep3();
-        break;
-      }
-      case 'planb-reset': state.planBEdited.delete(d); state.planBSig[d] = ''; renderStep3(); toast(`D${d + 1} 的 Plan B 已重新自動排`); break;
       case 'near-toggle': state.nearOpen = state.nearOpen === d ? -1 : d; renderStep3(); root.querySelector<HTMLElement>(`#tp3-day-${d} [data-action="near-toggle"]`)?.focus(); break;
       case 'near-move': {
         const item = nearbyElsewhere(d, state.days!)[Number(el.dataset.j)];
