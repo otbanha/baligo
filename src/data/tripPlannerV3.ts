@@ -866,6 +866,8 @@ function routeDay(
       const start = startTimeFor(s, t + d);
       if (start === null || start - (t + d) > MAX_WAIT) continue;
       const end = start + s.durationHours * 60;
+      // 只為了一個短景點跨區（例：水明漾去庫塔看 30 分鐘的炸彈紀念碑）不划算：車程比停留還久就不排（站長 2026-12-21）
+      if (d >= 25 && s.durationHours * 60 < d * 1.5 && !ctx.input.mustSpotIds?.includes(s.id)) continue;
       // 排完這站還要趕得上傍晚主角／最後回飯店
       const next = pre ? pre.zone! : eveningPick ? eveningPick.zone! : endZone;
       const after = end + driveTime(s.zone!, next).normal;
@@ -1729,6 +1731,8 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
       if (s !== null && (s - t <= 150 || eveningOnly)) start = s; // 等開門／等傍晚時段
       // 晚餐不早於 17:30（站長 2026-12-21）：下午 3 點半以後的用餐景點就是晚餐；
       // 例外：後台有勾「夕陽」的用餐景點，夕陽位熱門，16:30 前入座
+      // 夕陽餐廳排在下午（例：La Brisa 14:00）：等到 16:00 再去，一路待到看完夕陽、吃完晚餐（站長 2026-12-21）
+      if (isSunsetMeal(spot) && start < hm(15, 30) && start >= hm(12)) start = hm(16);
       if (isMeal(spot) && start >= hm(15, 30)) {
         if (isSunsetMeal(spot)) { start = Math.max(t, Math.min(start, SUNSET_SEAT_BY)); sunsetSeat = true; }
         else if (start < DINNER_EARLIEST) start = DINNER_EARLIEST;
@@ -1846,7 +1850,8 @@ export function fitsSlot(spot: Spot, start: number): boolean {
 export function isOutdoorStop(i: TimelineItem): boolean {
   if (i.kind !== 'spot' || !i.spotId || isSouvenir(i)) return false;
   const s = spotById[i.spotId];
-  return !!s && !s.rainy && !isMealSpot(s);
+  // 夕陽餐廳在海邊、看的就是夕陽：下雨不適合，Plan B 換成一般晚餐（站長 2026-12-21：La Brisa 不適合當 Plan B）
+  return !!s && !s.rainy && (!isMealSpot(s) || isSunsetMeal(s));
 }
 export function buildPlanB(day: PlannedDay, allDays: PlannedDay[], input: TripInput, avoid: Set<string> = new Set()): PlannedDay | null {
   if (day.type === 'island' || day.items.some((i) => i.kind === 'boat')) return null;
@@ -1881,7 +1886,7 @@ export function buildPlanB(day: PlannedDay, allDays: PlannedDay[], input: TripIn
       const at2 = retimeDay({ ...b, items }, allDays, input).items.find(same);
       if (!at2 || mealRoleOf(at2) !== '晚餐') {
         const rest = items.filter((x) => x !== it);
-        const flightAt = rest.findIndex((x) => x.kind === 'flight');
+        const flightAt = b.type === 'departure' ? rest.findIndex((x) => x.kind === 'flight') : -1;
         const dinner = { ...it, minStart: sunset ? hm(15, 30) : DINNER_EARLIEST };
         rest.splice(flightAt >= 0 ? flightAt : rest.length, 0, dinner);
         items = rest;
@@ -2053,6 +2058,12 @@ export function normalizeMeals(day: PlannedDay, allDays: PlannedDay[], input: Tr
   for (const it of work.filter((i) => (i.kind === 'meal' && i.title === '晚餐') || (i.kind === 'spot' && i.spotId && spotById[i.spotId] && isMeal(spotById[i.spotId]) && !isSunsetMeal(spotById[i.spotId])))) {
     const at = timeOf(work, it);
     if (at && at.start > DINNER_LATEST && (it.kind === 'meal' || at.start >= hm(15, 30))) work = reposition(day, work, it, DINNER_EARLIEST, DINNER_LATEST, paceOf(input.companion).dinner, allDays, input);
+  }
+  // 傍晚的「飯店休息」被擠到晚餐後面（例：La Brisa 待到 19:00）：拿掉
+  {
+    const tm = retimeDay({ ...day, items: work }, allDays, input).items;
+    const late = new Set(work.filter((i) => i.kind === 'hotel' && i.title.startsWith('飯店休息') && (tm.find((x) => x.kind === 'hotel' && x.title === i.title)?.start ?? 0) >= hm(18)));
+    if (late.size) work = work.filter((i) => !late.has(i));
   }
   const base = work;
   const timed = retimeDay({ ...day, items: base }, allDays, input).items.filter((i) => i.kind !== 'drive');
