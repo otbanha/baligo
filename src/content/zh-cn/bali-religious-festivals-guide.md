@@ -1,7 +1,7 @@
 ---
 slug: bali-religious-festivals-guide
-title: 巴厘岛传统节日：2025/2027年的巴厘岛宗教节庆指南
-description: 巴厘岛被誉为全球最具文化魅力的旅游地之一，拥有深厚的文化传统。我们为你准备了2025年和2027年巴厘岛上主要的宗教传统节日，让你一窥神秘的巴厘岛之美！
+title: 巴厘岛传统节日：2025/2026年的巴厘岛宗教节庆指南
+description: 巴厘岛被誉为全球最具文化魅力的旅游地之一，拥有深厚的文化传统。我们为你准备了2025年和2026年巴厘岛上主要的宗教传统节日，让你一窥神秘的巴厘岛之美！
 pubDate: 2024-11-06T00:00:00.000Z
 category:
   - 美食景點活動
@@ -10,7 +10,7 @@ tags: []
 heroImage: 'https://images.gobaligo.id/vocus/vocus_df7277c453c8b1a8c3ddff02812adae5.jpg'
 originalUrl: 'https://vocus.cc/article/672b4440fd897800011d66b2'
 lang: zh-cn
-_srcHash: 1c328c8adc11e49a4997d0f34b9d4ff7
+_srcHash: 66a6e7a50d3286b9bb5d9b872752e6c5
 ---
 
 ![峇里岛传统节日：2025/2026年的峇里岛宗教节庆指南](https://images.gobaligo.id/vocus/vocus_7fe2ad940dc8947435d192f8fe2e8ec3.jpg)

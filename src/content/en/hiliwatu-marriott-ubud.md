@@ -4,7 +4,7 @@ title: >-
   Ubud's New Landmark Opens: Hiliwatu, a Marriott Tribute Portfolio Hotel,
   Debuts a Luxurious New Experience in Bali
 description: >-
-  On January 15, 2027, Ubud, Bali welcomed a striking new landmark—Hiliwatu,
+  On January 15, 2026, Ubud, Bali welcomed a striking new landmark—Hiliwatu,
   Bali Ubud, the latest addition to Marriott International's Tribute Portfolio
   in Indonesia. Nestled in the village of Bresela, about 9 kilometers north of
   Ubud, this hotel redefines boutique luxury in Bali with its unique
@@ -21,7 +21,7 @@ tags:
   - '#烏布新開幕'
   - '#峇里島新開幕'
   - '#hiliwatu'
-  - '#2027新酒店'
+  - '#2026新酒店'
   - '#峇里島新酒店'
 update: 2026/05/22
 heroImage: 'https://images.gobaligo.id/vocus/vocus_d26f0f468448e4b6550783d8ef58ae35.jpg'
@@ -32,7 +32,7 @@ agoda_star_rating: 0
 latitude: -8.425267219543457
 longitude: 115.27593994140625
 lang: en
-_srcHash: 759d6b50b98c92dc9e34a47cabd6316e
+_srcHash: cc9ecf0f5f965b8a3fe228a12303b62a
 ---
 
 On January 15, 2026, Ubud, Bali welcomed a striking new landmark—**Hiliwatu, Bali Ubud**, the latest addition to Marriott International's Tribute Portfolio in Indonesia. Nestled in the village of Bresela, about 9 kilometers north of Ubud, this hotel redefines boutique luxury in Bali with its unique architectural design, deep cultural connections, and commitment to sustainability.

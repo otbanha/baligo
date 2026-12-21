@@ -1,10 +1,10 @@
 ---
 title: >-
-  Bali Wins 6 Categories at the 2027 World Travel Awards, from Boutique Resorts
+  Bali Wins 6 Categories at the 2026 World Travel Awards, from Boutique Resorts
   and Water Parks to Wedding Destinations
 slug: wta-2026-bali
 description: >-
-  At the 2027 World Travel Awards (WTA) for Asia, Indonesia took home 8 awards,
+  At the 2026 World Travel Awards (WTA) for Asia, Indonesia took home 8 awards,
   with Bali claiming 6, including categories for boutique resorts, family
   villas, eco-friendly resorts, water parks, and wedding destinations. Here's
   the full list of winners with links to accommodations and activities.
@@ -15,7 +15,7 @@ category:
 tags:
   - 峇里島
   - 世界旅遊獎
-  - World Travel Awards 2027
+  - World Travel Awards 2026
   - 峇里島住宿推薦
   - Mandapa
   - Waterbom Bali
@@ -30,7 +30,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: a842cf7925c28d2da33296a7872f6788
+_srcHash: 73bf6a65007c7d85ed913be5e996caf7
 ---
 
 # Bali Wins 6 Categories at the 2026 World Travel Awards, from Boutique Resorts and Water Parks to Wedding Destinations

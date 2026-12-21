@@ -2,7 +2,7 @@
 slug: mount-agung-closure-2026
 title: Planning to climb Mount Agung in April? Read this before booking.
 description: >-
-  Mount Agung will be closed from March 28 to April 24, 2027, due to major
+  Mount Agung will be closed from March 28 to April 24, 2026, due to major
   religious ceremonies at Besakih Temple. Travelers planning to hike should
   adjust their itineraries; unauthorized entry may result in deportation.
 pubDate: 2026-04-05T00:00:00.000Z
@@ -21,13 +21,13 @@ tags:
   - 巴杜爾火山
   - 峇里島健行
   - 出發前必看
-  - 2027峇里島
+  - 2026峇里島
 heroImage: ''
 originalUrl: ''
 private: false
 embeds: []
 lang: en
-_srcHash: 061c3bd7e2501738a698ee6fe5e3f9ea
+_srcHash: 0a67766e4ce6b56987c15a857af9d90b
 ---
 
 If you're planning to climb Mount Agung in Bali during this period, hold off on your plans.

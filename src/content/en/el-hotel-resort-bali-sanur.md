@@ -1,8 +1,8 @@
 ---
-title: 'New Hotel in Sanur, Bali | éL Hotel & Resort Bali Opening in 2027'
+title: 'New Hotel in Sanur, Bali | éL Hotel & Resort Bali Opening in 2026'
 slug: el-hotel-resort-bali-sanur
 description: >-
-  Opening in April 2027, this brand-new oceanfront hotel in Sanur features 109
+  Opening in April 2026, this brand-new oceanfront hotel in Sanur features 109
   rooms, direct access to Karang Beach, and unique water sports experiences. An
   ideal choice for family vacations, honeymoons, and long-stay travelers.
 pubDate: 2026-08-21T00:00:00.000Z
@@ -15,7 +15,7 @@ tags:
   - Sanur海灘度假
   - Karang Beach
   - Sanur住宿推薦
-  - 峇里島新飯店2027
+  - 峇里島新飯店2026
   - 家庭度假飯店
   - Sanur最新開幕飯店
   - Sanur海景飯店
@@ -32,7 +32,7 @@ embeds: []
 contentUpdatedAt: '2026-10-14T19:20:11+08:00'
 updatedDate: 2026-12-09T00:00:00.000Z
 lang: en
-_srcHash: 769f45483b7c266449ee90ad63c38bf3
+_srcHash: b4a0488c1d8e1a7d4101a30682351bc2
 ---
 
 # 🆕 New Opening April 2026 | A Fresh Beachfront Escape in Sanur - éL Hotel & Resort Bali

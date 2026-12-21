@@ -1,10 +1,10 @@
 ---
 title: >-
-  Bali December 2027 Event Roundup: Festivals, Christmas & New Year, Rainy
+  Bali December 2026 Event Roundup: Festivals, Christmas & New Year, Rainy
   Season Guide
 slug: bali-events-december-2026
 description: >-
-  A must-read for Bali in December 2027! Covers Balinese ceremonies, Christmas
+  A must-read for Bali in December 2026! Covers Balinese ceremonies, Christmas
   and New Year holidays, Pandawa Beach Festival, school holidays, traffic and
   rainy season tips to help you plan your year-end trip.
 pubDate: 2026-11-30T00:00:00.000Z
@@ -14,7 +14,7 @@ category:
   - 旅遊專題
 tags:
   - • 峇里島12月
-  - • 2027峇里島活動
+  - • 2026峇里島活動
   - • 峇里島節慶
   - • 峇里島聖誕節
   - • 峇里島跨年
@@ -28,7 +28,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: 3a9a62a166f29a088f4bf4d32e1d0efd
+_srcHash: 333e97c76a431d07f3d0c61c9201bfeb
 ---
 December in Bali starts quietly in the low season and builds up to Christmas and New Year festivities! Beach festivals, temple ceremonies, and Indonesian long holidays mostly fall in the second half of the month. To make the most of your trip, get the dates, crowds, and weather straight first.
 

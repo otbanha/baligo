@@ -1,15 +1,15 @@
 ---
-title: ⭐⭐【2027 峇里島親子遊推薦】六日五夜早鳥 USD$769 起：入住野生動物園酒店、私人泳池 Villa 同無購物純玩行程
+title: ⭐⭐【2026 峇里島親子遊推薦】六日五夜早鳥 USD$769 起：入住野生動物園酒店、私人泳池 Villa 同無購物純玩行程
 slug: bali-family-tour-2026
 description: >-
-  計劃一場唔會中伏嘅峇里島家族旅行？2027-2027 限時早鳥優惠開跑！每位 USD$769 起，尊享入住野生動物園酒店同烏布星空
+  計劃一場唔會中伏嘅峇里島家族旅行？2026-2027 限時早鳥優惠開跑！每位 USD$769 起，尊享入住野生動物園酒店同烏布星空
   Villa。行程包括水神廟、世界遺產梯田，全程無自費、唔入購物站。由在地專家規劃，帶畀小朋友海洋同動物嘅震撼，俾你最放鬆嘅療癒假期。
 pubDate: 2026-03-29T00:00:00.000Z
 pubHour: null
 category:
   - 套裝行程
 tags:
-  - 峇里島親子旅遊推薦 2027
+  - 峇里島親子旅遊推薦 2026
   - 野生動物園飯店 (Bali Safari Lodge) 住宿
   - 峇里島私人泳池 Villa 推薦
   - 2027 峇里島早鳥旅遊促銷
@@ -17,7 +17,7 @@ tags:
   - 巴厘岛亲子游路线建议
   - 巴厘岛私人别墅家庭入住
   - 布拉坦水神庙 (Ulun Danu Beratan) 攻略
-  - Bali family tour packages 2027
+  - Bali family tour packages 2026
   - Best kids-friendly resorts in Bali
 heroImage: /images/2026-03-29-family-bali.png
 imageAlt: ''
@@ -27,7 +27,7 @@ sourceUrl: ''
 embeds: []
 updatedDate: 2026-12-09T00:00:00.000Z
 lang: zh-hk
-_srcHash: d234a9d28db483e5f897a303827d404d
+_srcHash: 05cc90c848f31d1810338a0b0b27708a
 ---
 
 **先講結論**：呢個係一個**六日五夜峇里島親子早鳥團**，每位 USD$769 起（二人成行現金價，適用即日起至 2027 年 12 月），主打**入住野生動物園酒店、烏布私人泳池 Villa**，行程包括布拉坦水神廟、世界遺產梯田，**全程無購物站、無自費行程**，適合想帶小朋友接觸動物同大自然、又唔想俾購物團綁住行程嘅家庭。

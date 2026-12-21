@@ -1,10 +1,10 @@
 ---
 title: >-
-  Bali Penjor Festival 2027｜Free GWK Cultural Festival, Event Dates &
+  Bali Penjor Festival 2026｜Free GWK Cultural Festival, Event Dates &
   Performance Times
 slug: Penjor-Festival-2026
 description: >-
-  The Bali GWK Penjor Festival 2027 will take place from November 5 to 8 at
+  The Bali GWK Penjor Festival 2026 will take place from November 5 to 8 at
   Lotus Pond, free of charge! Enjoy traditional Penjor bamboo decorations,
   Balinese music performances, cultural workshops, and a local food market.
   Here's everything you need to know.
@@ -15,7 +15,7 @@ pubHour: 14
 category:
   - 美食景點活動
 tags:
-  - 峇里島 Penjor Festival 2027
+  - 峇里島 Penjor Festival 2026
   - GWK Cultural Park
   - 峇里島免費活動
   - 峇里島文化節
@@ -32,7 +32,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: b511179060f29b68c3b805ecc79af91e
+_srcHash: ae7ee1420a51fe750c8110d73b3789b6
 ---
 
 # Bali GWK Penjor Festival 2026: Free Entry! Enjoy Traditional Bamboo Decorations, Cultural Performances & Local Market from November 5 to 8

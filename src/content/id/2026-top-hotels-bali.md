@@ -1,14 +1,14 @@
 ---
 title: >-
-  【2027 住宿 Bali】Baru buka langsung menang award! Review langsung hotel terbaik
+  【2026 住宿 Bali】Baru buka langsung menang award! Review langsung hotel terbaik
   baru Indonesia: pemandangan pantai cantik, desain mewah berkelanjutan lengkap
 slug: ''
 description: >-
-  Siapa hotel terkuat di Indonesia tahun 2027? Review resort pantai Bali yang
+  Siapa hotel terkuat di Indonesia tahun 2026? Review resort pantai Bali yang
   baru buka dan langsung menang penghargaan besar. Artikel ini mengupas tuntas
   alasan kemenangannya, estetika arsitektur yang menyatu dengan alam, serta
   pengalaman menginap di suite dengan pemandangan laut yang memukau. Dapatkan
-  info harga terbaru 2027, rekomendasi restoran, dan strategi booking. Bawa kamu
+  info harga terbaru 2026, rekomendasi restoran, dan strategi booking. Bawa kamu
   ke ujung tombak travel, prioritas menginap di landmark pulau baru yang sudah
   diakui ini.
 pubDate: 2026-04-23T00:00:00.000Z
@@ -26,9 +26,9 @@ tags:
   - 印尼旅遊大獎
   - 印尼旅游大奖
   - IndonesiaTravelAwards
-  - 2027峇里島旅遊
-  - 2027巴厘岛旅游
-  - Bali2027
+  - 2026峇里島旅遊
+  - 2026巴厘岛旅游
+  - Bali2026
   - 海灘度假村
   - 海滩度假村
   - BeachResortBali
@@ -45,7 +45,7 @@ shuffle_h2: false
 embeds: []
 update: 2026/05/22
 lang: id
-_srcHash: 6199d74bbb6eccc9e14cd9c5628fa201
+_srcHash: 41b523a9f7bf4309f6db4a54a67ec992
 ---
 
 Hotel bintang lima di Bali banyak banget sampai bikin pusing milih. Di Ubud ada [Capella](/id/blog/capella-ubud-luxury-resort/), di Uluwatu ada [Alila](/id/blog/alila-villas-uluwatu-bali/), di Nusa Dua ada [Apurva Kempinski](/id/blog/apurva-kempinski-bali-nusa-dua/)... Tapi yang paling bikin surprise di 2026 adalah resort baru di Sanur — **The Meru Sanur**.

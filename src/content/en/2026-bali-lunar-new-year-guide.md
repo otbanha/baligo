@@ -1,12 +1,12 @@
 ---
 slug: 2026-bali-lunar-new-year-guide
 title: >-
-  [2027 Edition] Chinese New Year Bali Family Travel Guide: Spring Festival
+  [2026 Edition] Chinese New Year Bali Family Travel Guide: Spring Festival
   Flights, Visas, Transportation, Attractions, and Tips — All You Need to Know
 description: >-
   What are the tricks for traveling to Bali during Chinese New Year? Prepare
   well in advance, understand the traffic conditions, and be fully ready for the
-  rainy season to enjoy this charming holiday island during the 2027 Lunar New
+  rainy season to enjoy this charming holiday island during the 2026 Lunar New
   Year!
 pubDate: 2024-01-13T00:00:00.000Z
 category:
@@ -20,7 +20,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_1cd864d35a9c59653bd10f1073ea58ac.png'
 originalUrl: 'https://vocus.cc/article/65a211a1fd89780001cfcd58'
 lang: en
-_srcHash: 0f479e09afceebbf263ee9a5d589c482
+_srcHash: 791c075abde39aaa48611ca605ab3965
 ---
 Chinese New Year is a peak travel season in Bali, attracting tourists from around the world, especially from East Asian countries where it is the only long holiday of the year.
 

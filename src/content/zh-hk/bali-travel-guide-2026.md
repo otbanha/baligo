@@ -1,7 +1,7 @@
 ---
 title: 2027年峇里島自由行｜行前終極指南：出發前必睇 7 大重點！簽證、換錢、住宿、電壓/轉接器...一次搞掂
 slug: bali-travel-guide-2026
-description: "2027 年 Tripadvisor 網友評選第一嘅度假勝地——峇里島，你準備好未？\U0001F3DD️ 無論係想去烏布感受梯田寧靜，定係喺坎古體驗衝浪派對，呢條片幫你整理咗「2027 峇里島行前終極指南」！  我哋幫你將最複雜嘅入境流程、交通選擇、住宿分區、甚至係最新規定嘅「旅遊稅」全部講清楚。記得睇到最"
+description: "2026 年 Tripadvisor 網友評選第一嘅度假勝地——峇里島，你準備好未？\U0001F3DD️ 無論係想去烏布感受梯田寧靜，定係喺坎古體驗衝浪派對，呢條片幫你整理咗「2026 峇里島行前終極指南」！  我哋幫你將最複雜嘅入境流程、交通選擇、住宿分區、甚至係最新規定嘅「旅遊稅」全部講清楚。記得睇到最"
 pubDate: 2026-02-15T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
@@ -15,7 +15,7 @@ embeds:
     platform: youtube
     url: 'https://youtu.be/UoGlRyAdyB8'
 lang: zh-hk
-_srcHash: cda1d8e147cc6229e0fc7b20ad80d083
+_srcHash: a693650b9c3bb9268f56b7a45c308f4c
 ---
 ![2026年峇里島自由行｜行前終極指南：出發前必看 7 大重點！簽證、換匯、住宿、電壓/轉接器...一次搞定](https://images.gobaligo.id/vocus/vocus_5ec06768be3729d47ff16e75a3e87684.jpg)
 

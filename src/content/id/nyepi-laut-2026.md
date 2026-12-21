@@ -1,10 +1,10 @@
 ---
 title: >-
-  Perhatian wisatawan! Pada 27 September 2027, Bali dan pulau-pulau sekitarnya
+  Perhatian wisatawan! Pada 27 September 2026, Bali dan pulau-pulau sekitarnya
   akan memasuki status blokade 'Hari Lautan Sepi'!
 slug: nyepi-laut-2026
 description: >-
-  Pada 27 September 2027, 'Hari Lautan Sepi (Nyepi Laut)' akan tiba, artinya
+  Pada 27 September 2026, 'Hari Lautan Sepi (Nyepi Laut)' akan tiba, artinya
   wisatawan yang berencana ke Bali, Nusa Penida, Nusa Ceningan, dan Nusa
   Lembongan perlu cek ulang jadwal mereka biar nggak kena masalah.
 pubDate: 2026-09-16T00:00:00.000Z
@@ -14,7 +14,7 @@ pubHour: 20
 category:
   - 旅遊專題
 tags:
-  - Sea Silience Day 2027
+  - Sea Silience Day 2026
   - 海洋寧靜日
   - Nyepi Laut
   - 峇里島旅遊
@@ -46,7 +46,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: ace24affa1732d468f72ea01afd998d6
+_srcHash: 0ce479fe9eb985ee080608e8cee104f0
 ---
 
 ## Festival Budaya Bali Bisa Pengaruhi Rencana Liburan 27 September

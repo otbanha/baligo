@@ -1,10 +1,10 @@
 ---
 title: >-
   Biaya Masuk Tempat Wisata Nusa Penida Naik! Panduan Tiket Pantai & Viewpoint
-  2027 & Pembayaran QRIS
+  2026 & Pembayaran QRIS
 slug: Nusa-Penida-Entry-Fees=Expand
 description: >-
-  Mulai 12 Agustus 2027, pantai dan viewpoint populer di Nusa Penida akan
+  Mulai 12 Agustus 2026, pantai dan viewpoint populer di Nusa Penida akan
   memberlakukan tiket masuk. Berikut ringkasan harga terbaru, tempat berbayar,
   perbedaan biaya masuk pulau, dan cara pembayaran QRIS — baca dulu sebelum
   berangkat!
@@ -38,7 +38,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: d132de528da2927bbdc38b0d0d43ea8f
+_srcHash: 175e22dc6a1dac8cf470ca0391f8692c
 ---
 
 # Nusa Penida Bali Kena Biaya Lagi! Mulai 12 Agustus, Pantai & Tempat Wisata Populer Wajib Tiket

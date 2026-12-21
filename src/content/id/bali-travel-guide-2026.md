@@ -3,7 +3,7 @@ title: >-
   Panduan Liburan ke Bali 2027｜7 Hal Penting yang Wajib Kamu Tahu Sebelum
   Berangkat! Visa, Penukaran Uang, Akomodasi, Listrik/Adaptor... Semua Beres!
 slug: bali-travel-guide-2026
-description: "2027 Tripadvisor netizen pilih juara pertama tempat liburan — Bali, kamu siap belum? \U0001F3DD️ Mau ke Ubud nikmatin sawah terasering yang tenang, atau di Canggu cobain surfing party, video ini udah siapin \"Panduan Ultimate Sebelum ke Bali 2027\" buat kamu!  Kami bantu jelasin proses masuk yang paling ribet, pilihan transportasi, zona penginapan, bahkan \"pajak turis\" terbaru semuanya tuntas. Jangan lupa tonton sampai habis"
+description: "2026 Tripadvisor netizen pilih juara pertama tempat liburan — Bali, kamu siap belum? \U0001F3DD️ Mau ke Ubud nikmatin sawah terasering yang tenang, atau di Canggu cobain surfing party, video ini udah siapin \"Panduan Ultimate Sebelum ke Bali 2026\" buat kamu!  Kami bantu jelasin proses masuk yang paling ribet, pilihan transportasi, zona penginapan, bahkan \"pajak turis\" terbaru semuanya tuntas. Jangan lupa tonton sampai habis"
 pubDate: 2026-02-15T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
@@ -17,7 +17,7 @@ embeds:
     platform: youtube
     url: 'https://youtu.be/UoGlRyAdyB8'
 lang: id
-_srcHash: cda1d8e147cc6229e0fc7b20ad80d083
+_srcHash: a693650b9c3bb9268f56b7a45c308f4c
 _translateIncomplete: true
 ---
 ![2026年峇里島自由行｜行前終極指南：出發前必看 7 大重點！簽證、換匯、住宿、電壓/轉接器...一次搞定](https://images.gobaligo.id/vocus/vocus_5ec06768be3729d47ff16e75a3e87684.jpg)

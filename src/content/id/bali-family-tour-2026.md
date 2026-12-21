@@ -1,12 +1,12 @@
 ---
 title: >-
-  ⭐⭐【2027 Bali Liburan Keluarga Rekomendasi】Enam Hari Lima Malam Early Bird
+  ⭐⭐【2026 Bali Liburan Keluarga Rekomendasi】Enam Hari Lima Malam Early Bird
   Mulai USD$769: Menginap di Hotel Kebun Binatang, Villa Kolam Renang Pribadi &
   Trip Murni Tanpa Belanja
 slug: bali-family-tour-2026
 description: >-
   Mau rencanakan liburan keluarga ke Bali tanpa drama? Promo early bird terbatas
-  2027-2027 sudah dimulai! Mulai USD$769 per orang, nikmati menginap di hotel
+  2026-2027 sudah dimulai! Mulai USD$769 per orang, nikmati menginap di hotel
   kebun binatang dan Villa bintang di Ubud. Perjalanan mencakup Pura Ulun Danu
   Beratan, sawah terasering warisan dunia, tanpa biaya tambahan dan tanpa toko
   oleh-oleh. Dirancang oleh ahli lokal, berikan anak-anak pengalaman laut dan
@@ -16,7 +16,7 @@ pubHour: null
 category:
   - 套裝行程
 tags:
-  - 峇里島親子旅遊推薦 2027
+  - 峇里島親子旅遊推薦 2026
   - 野生動物園飯店 (Bali Safari Lodge) 住宿
   - 峇里島私人泳池 Villa 推薦
   - 2027 峇里島早鳥旅遊促銷
@@ -24,7 +24,7 @@ tags:
   - 巴厘岛亲子游路线建议
   - 巴厘岛私人别墅家庭入住
   - 布拉坦水神庙 (Ulun Danu Beratan) 攻略
-  - Bali family tour packages 2027
+  - Bali family tour packages 2026
   - Best kids-friendly resorts in Bali
 heroImage: /images/2026-03-29-family-bali.png
 imageAlt: ''
@@ -34,7 +34,7 @@ sourceUrl: ''
 embeds: []
 updatedDate: 2026-12-09T00:00:00.000Z
 lang: id
-_srcHash: d234a9d28db483e5f897a303827d404d
+_srcHash: 05cc90c848f31d1810338a0b0b27708a
 ---
 
 **Kesimpulan dulu**: Ini adalah **paket early bird enam hari lima malam Bali untuk keluarga**, mulai USD$769 per orang (harga cash untuk dua orang, berlaku dari sekarang hingga Desember 2027), dengan fitur utama **menginap di hotel kebun binatang, Villa kolam renang pribadi di Ubud**, perjalanan mencakup Pura Ulun Danu Beratan, sawah terasering warisan dunia, **tanpa toko oleh-oleh dan tanpa biaya tambahan**, cocok untuk keluarga yang ingin mengajak anak-anak berinteraksi dengan satwa dan alam, tanpa terjebak tur belanja.

@@ -1,10 +1,10 @@
 ---
 slug: 2026-bali-lunar-new-year-guide
-title: 【2027版】農曆新年峇里島家庭旅遊攻略：春節的機票、簽證、交通、景點、注意事項全攻略
+title: 【2026版】農曆新年峇里島家庭旅遊攻略：春節的機票、簽證、交通、景點、注意事項全攻略
 description: >-
   Liburan Imlek di Bali ada tipsnya nggak sih? Yang penting sih persiapan
   matang, paham kondisi lalu lintas, dan siap-siap menghadapi musim hujan, biar
-  kamu bisa menikmati pulau liburan yang penuh pesona ini saat Imlek 2027 nanti!
+  kamu bisa menikmati pulau liburan yang penuh pesona ini saat Imlek 2026 nanti!
 pubDate: 2024-01-13T00:00:00.000Z
 category:
   - 旅遊專題
@@ -17,7 +17,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_1cd864d35a9c59653bd10f1073ea58ac.png'
 originalUrl: 'https://vocus.cc/article/65a211a1fd89780001cfcd58'
 lang: id
-_srcHash: 0f479e09afceebbf263ee9a5d589c482
+_srcHash: 791c075abde39aaa48611ca605ab3965
 _translateIncomplete: true
 ---
 Tahun Baru Imlek adalah musim liburan paling ramai di Bali, setiap tahunnya menarik wisatawan dari seluruh dunia untuk berlibur, terutama di kawasan Asia Timur, negara-negara yang menjadikan Tahun Baru Imlek sebagai satu-satunya liburan panjang dalam setahun.

@@ -1,11 +1,11 @@
 ---
 title: >-
-  【2027 Bali Rice Festival】Jatiluwih Festival Guide: Hands-On World Heritage
+  【2026 Bali Rice Festival】Jatiluwih Festival Guide: Hands-On World Heritage
   Harvest Season and Rice Terrace Cycling
 slug: jatiluwih-festival-2026
 description: >-
   Step into the golden harvest celebration of a World Heritage site! The latest
-  on-site guide to the 2027 Bali Jatiluwih Rice Festival (Festival Jatiluwih).
+  on-site guide to the 2026 Bali Jatiluwih Rice Festival (Festival Jatiluwih).
   This one-stop guide covers: hands-on traditional rice harvesting and
   threshing, ancient Subak irrigation rituals, terrace concerts by local
   artists, and tips on chartering transport to the Bedugul highlands, along with
@@ -15,9 +15,9 @@ pubHour: 9
 category:
   - 美食景點活動
 tags:
-  - 峇里島 稻米節 2027
+  - 峇里島 稻米節 2026
   - 嘉蒂盧維 稻米節 攻略
-  - Festival Jatiluwih 2027 時間
+  - Festival Jatiluwih 2026 時間
   - 嘉蒂盧維 梯田 門票 交通
   - 峇里島 世界文化遺產 蘇巴克
   - 峇里島 傳統 農業 體驗
@@ -31,7 +31,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: 60b9b09d6f4283664e4a5a71c5a4a710
+_srcHash: b3cfe282e252b46f412d8c92b133dc0d
 ---
 
 This summer, there's a Bali event worth noting: the Jatiluwih Festival. It's not your typical sightseeing tour—it invites visitors to join farmers in the rice fields for harvesting. This kind of hands-on experience is quite rare in Bali.

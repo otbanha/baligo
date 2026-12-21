@@ -1,10 +1,10 @@
 ---
 title: >-
-  Bali Penjor Festival 2027｜Festival Budaya Gratis di GWK, Jadwal Acara & Waktu
+  Bali Penjor Festival 2026｜Festival Budaya Gratis di GWK, Jadwal Acara & Waktu
   Pertunjukan
 slug: Penjor-Festival-2026
 description: >-
-  Bali GWK Penjor Festival 2027 bakal digelar gratis di Lotus Pond pada 5-8
+  Bali GWK Penjor Festival 2026 bakal digelar gratis di Lotus Pond pada 5-8
   November! Nikmati hiasan bambu Penjor tradisional, pertunjukan musik Bali,
   workshop budaya, dan pasar kuliner lokal. Info lengkap ada di sini.
 pubDate: 2026-11-05T00:00:00.000Z
@@ -14,7 +14,7 @@ pubHour: 14
 category:
   - 美食景點活動
 tags:
-  - 峇里島 Penjor Festival 2027
+  - 峇里島 Penjor Festival 2026
   - GWK Cultural Park
   - 峇里島免費活動
   - 峇里島文化節
@@ -31,7 +31,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: b511179060f29b68c3b805ecc79af91e
+_srcHash: ae7ee1420a51fe750c8110d73b3789b6
 ---
 
 # Bali GWK Penjor Festival 2026 Hadir Gratis! 5-8 November, Nikmati Hiasan Bambu Tradisional, Pertunjukan Budaya & Pasar Lokal

@@ -2,7 +2,7 @@
 slug: bali-financial-check-policy
 title: 峇里島計劃對外國旅客進行財力審查 | 旅客去峇里島前要知嘅重點一次睇晒
 description: >-
-  2027年啱啱踏入第一個工作週，峇里島省政府就拋出一個可能會影響全球旅客嘅新政策方向，為新一年定咗個唔同以往嘅基調。長期以來，峇里島一直致力吸引「高質素旅遊客群」。最近，峇里島省長瓦揚・科斯特（Wayan
+  2026年啱啱踏入第一個工作週，峇里島省政府就拋出一個可能會影響全球旅客嘅新政策方向，為新一年定咗個唔同以往嘅基調。長期以來，峇里島一直致力吸引「高質素旅遊客群」。最近，峇里島省長瓦揚・科斯特（Wayan
   Koster）公開講明，未來會透過更嚴謹嘅審核機制，確保入到峇里島嘅外國旅客有足夠嘅經濟能力。
 pubDate: '2026-01-06'
 heroImage: 'https://images.gobaligo.id/vocus/vocus_afd42cf139065e0e8a25ea218b299422.jpg'
@@ -16,7 +16,7 @@ originalUrl: 'https://vocus.cc/article/695d282afd89780001d7d607'
 category:
   - 旅遊專題
 lang: zh-hk
-_srcHash: dff6c8c8fcb6f43fb25918a00f25cf9f
+_srcHash: 98d208d414f7cf798cbd21cd612a88f1
 ---
 
 2026年啱啱踏入第一個工作週，峇里島省政府就拋出一個可能會影響全球旅客嘅新政策方向，為新一年定咗個唔同以往嘅基調。

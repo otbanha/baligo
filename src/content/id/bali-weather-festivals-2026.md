@@ -1,12 +1,12 @@
 ---
 slug: bali-weather-festivals-2026
 title: >-
-  Panduan Lengkap Liburan ke Bali 2027: Analisis Cuaca Maret–Juni & Festival
+  Panduan Lengkap Liburan ke Bali 2026: Analisis Cuaca Maret–Juni & Festival
   Wajib Dilihat
 description: >-
-  【Prospek Liburan Bali 2027】Dari Akhir Musim Hujan ke Langit Biru Cerah:
+  【Prospek Liburan Bali 2026】Dari Akhir Musim Hujan ke Langit Biru Cerah:
   Panduan Lengkap Festival & Cuaca Maret–Juni  Mau terbang ke Bali di paruh
-  pertama 2027? Periode ini adalah momen paling 'dramatis' di pulau ini. Kamu
+  pertama 2026? Periode ini adalah momen paling 'dramatis' di pulau ini. Kamu
   bisa mengalami momen magis saat seluruh pulau berhenti, atau tanpa sengaja
   terjebak di macet paling bikin stres yang ditakuti penduduk lokal.  Biar
   liburanmu makin jago, kami gabungin data cuaca sama festival lokal, dan
@@ -34,7 +34,7 @@ embeds:
     platform: youtube
     url: 'https://youtu.be/H5N5_UuK7TI'
 lang: id
-_srcHash: bbcfb455ee73498d078154a0ca0a1833
+_srcHash: 4d578be98e2011edb4509f865aa5dcd4
 ---
 ### 【Prospek Liburan Bali 2026】Dari Akhir Musim Hujan ke Langit Biru Cerah: Panduan Lengkap Festival & Cuaca Maret–Juni
 

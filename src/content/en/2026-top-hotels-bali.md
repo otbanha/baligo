@@ -1,14 +1,14 @@
 ---
 title: >-
-  [2027 Bali Accommodation] Fresh off the Opening, Already Award-Winning! A
+  [2026 Bali Accommodation] Fresh off the Opening, Already Award-Winning! A
   First Look at Indonesia's Best New Hotel: Stunning Beach Views and Sustainable
   Luxury Design Unveiled
 slug: ''
 description: >-
-  Who is Indonesia's top new hotel in 2027? We unbox a Bali beach resort that
+  Who is Indonesia's top new hotel in 2026? We unbox a Bali beach resort that
   won a major award right after its opening. This in-depth review explores its
   award-winning reasons, nature-integrated architectural aesthetics, and the
-  breathtaking ocean-view suite experience. Get the latest 2027 pricing,
+  breathtaking ocean-view suite experience. Get the latest 2026 pricing,
   restaurant recommendations, and booking tips. Stay ahead of the travel curve
   and be among the first to stay at this award-winning new island landmark.
 pubDate: 2026-04-23T00:00:00.000Z
@@ -26,9 +26,9 @@ tags:
   - 印尼旅遊大獎
   - 印尼旅游大奖
   - IndonesiaTravelAwards
-  - 2027峇里島旅遊
-  - 2027巴厘岛旅游
-  - Bali2027
+  - 2026峇里島旅遊
+  - 2026巴厘岛旅游
+  - Bali2026
   - 海灘度假村
   - 海滩度假村
   - BeachResortBali
@@ -45,7 +45,7 @@ shuffle_h2: false
 embeds: []
 update: 2026/05/22
 lang: en
-_srcHash: 6199d74bbb6eccc9e14cd9c5628fa201
+_srcHash: 41b523a9f7bf4309f6db4a54a67ec992
 ---
 
 Bali's five-star hotels are so plentiful they make choosing a headache. Ubud has [Capella](/en/blog/capella-ubud-luxury-resort/), Uluwatu has [Alila](/en/blog/alila-villas-uluwatu-bali/), Nusa Dua has [Apurva Kempinski](/en/blog/apurva-kempinski-bali-nusa-dua/)... But the biggest surprise of 2026 is a brand-new resort built in Sanur—**The Meru Sanur**.

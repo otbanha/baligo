@@ -1,9 +1,9 @@
 ---
 slug: 2026-bali-holiday-planning
 title: >-
-  Rekap Libur Nasional 2027: 3 Long Weekend di Semester Awal + Tips Cuti,
+  Rekap Libur Nasional 2026: 3 Long Weekend di Semester Awal + Tips Cuti,
   Terbang ke Bali Main 9 Hari!
-description: "Masih penasaran sama liburan Imlek bulan Februari? Tenang, strategi cuti semester awal 2027 udah kami hitungin! Bukan cuma cuti di hari yang tepat, tapi juga harus nyambung sama ritme festival lokal di Bali. Dari tiga rencana liburan dadakan ini, mana yang paling bikin kamu tertarik? \U0001F5D3️ Tips Cuti Semester Awal 2027 Libur Qingming: Cuti 3 hari (31/3-2/4), main 9 hari! Hari Buruh: Cuti 4 hari (4"
+description: "Masih penasaran sama liburan Imlek bulan Februari? Tenang, strategi cuti semester awal 2026 udah kami hitungin! Bukan cuma cuti di hari yang tepat, tapi juga harus nyambung sama ritme festival lokal di Bali. Dari tiga rencana liburan dadakan ini, mana yang paling bikin kamu tertarik? \U0001F5D3️ Tips Cuti Semester Awal 2026 Libur Qingming: Cuti 3 hari (31/3-2/4), main 9 hari! Hari Buruh: Cuti 4 hari (4"
 pubDate: 2026-02-23T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-08-08T21:51:45+08:00'
@@ -13,7 +13,7 @@ tags: []
 heroImage: 'https://images.gobaligo.id/vocus/vocus_cb9447e2f26e0a7d8a3078de03ad4620.png'
 originalUrl: 'https://vocus.cc/article/6995d6f6fd89780001575756'
 lang: id
-_srcHash: 42fa289ac7cbf31dd347e4b09fc58539
+_srcHash: 887dc8e31f470ed2a2faeec44fb63bd1
 ---
 **Kesimpulan Awal**: Masing-masing dari tiga long weekend punya keunggulan — **Libur Qingming bulan April** (cuti 3 hari main 9 hari) menghindari keramaian Idul Fitri, cuaca mulai kering, value for money paling oke; **Hari Buruh bulan Mei** (cuti 4 hari main 9 hari) masuk musim kemarau, ombak cocok buat surfing; **Libur Peh Cun bulan Juni** (cuti 4 hari main 9 hari) adalah golden period awal musim kemarau. Ketiga long weekend cuma perlu cuti 3-4 hari buat dapetin liburan 9 hari.
 

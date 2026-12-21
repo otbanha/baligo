@@ -1,7 +1,7 @@
 ---
 slug: 2026-bali-lunar-new-year
-title: Informasi Lengkap Perayaan Tahun Baru Imlek 2027 di Bali
-description: "Tahun 2027 adalah Tahun Kuda Api dalam kalender Imlek. Perayaan Tahun Baru Imlek (disebut Imlek di Indonesia) di Bali sangat meriah, terutama berpusat pada tanggal 16 Februari (Malam Tahun Baru) dan 17 Februari (Hari Pertama Tahun Baru). Beberapa perayaan bahkan berlangsung hingga Festival Lampion di awal Maret. Berikut panduan lengkap acara Tahun Baru Imlek di Bali: \U0001F3EE Pertunjukan Wajib Ditonton: Barongsai (Tarian Singa & Naga)"
+title: Informasi Lengkap Perayaan Tahun Baru Imlek 2026 di Bali
+description: "Tahun 2026 adalah Tahun Kuda Api dalam kalender Imlek. Perayaan Tahun Baru Imlek (disebut Imlek di Indonesia) di Bali sangat meriah, terutama berpusat pada tanggal 16 Februari (Malam Tahun Baru) dan 17 Februari (Hari Pertama Tahun Baru). Beberapa perayaan bahkan berlangsung hingga Festival Lampion di awal Maret. Berikut panduan lengkap acara Tahun Baru Imlek di Bali: \U0001F3EE Pertunjukan Wajib Ditonton: Barongsai (Tarian Singa & Naga)"
 pubDate: '2026-02-04'
 updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/05/23
@@ -16,7 +16,7 @@ originalUrl: 'https://vocus.cc/article/698202dcfd89780001016bf7'
 category:
   - 美食景點活動
 lang: id
-_srcHash: 28c220b3d2fe7ee92f43923666fa363c
+_srcHash: f201bb0c989651e02b75c7a80aa3e31a
 ---
 Tahun 2026 adalah Tahun Kuda Api dalam kalender Imlek. Perayaan Tahun Baru Imlek (disebut Imlek di Indonesia) di **Bali** sangat meriah, terutama berpusat pada **16 Februari (Malam Tahun Baru)** dan **17 Februari (Hari Pertama Tahun Baru)**. Beberapa perayaan bahkan berlangsung hingga Festival Lampion di awal Maret.
 

@@ -1,10 +1,10 @@
 ---
 title: >-
-  Rangkuman Aktivitas Bali Desember 2027｜Tanggal Festival, Natal & Tahun Baru,
+  Rangkuman Aktivitas Bali Desember 2026｜Tanggal Festival, Natal & Tahun Baru,
   Tips Musim Hujan
 slug: bali-events-december-2026
 description: >-
-  Wajib lihat kalau ke Bali Desember 2027! Rangkuman upacara adat Bali, liburan
+  Wajib lihat kalau ke Bali Desember 2026! Rangkuman upacara adat Bali, liburan
   Natal & Tahun Baru, Pandawa Beach Festival, liburan sekolah, peringatan macet
   & musim hujan, bantu kamu atur jadwal akhir tahun.
 pubDate: 2026-11-30T00:00:00.000Z
@@ -14,7 +14,7 @@ category:
   - 旅遊專題
 tags:
   - • 峇里島12月
-  - • 2027峇里島活動
+  - • 2026峇里島活動
   - • 峇里島節慶
   - • 峇里島聖誕節
   - • 峇里島跨年
@@ -28,7 +28,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: 3a9a62a166f29a088f4bf4d32e1d0efd
+_srcHash: 333e97c76a431d07f3d0c61c9201bfeb
 ---
 
 Bali di bulan Desember, dari awal bulan yang sepi, sampai ramai menjelang Natal dan Tahun Baru! Festival pantai, upacara pura, dan libur panjang Indonesia biasanya terkonsentrasi di paruh kedua. Biar liburanmu makin lancar, cek dulu tanggal, keramaian, dan cuacanya.

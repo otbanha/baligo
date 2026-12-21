@@ -1,11 +1,11 @@
 ---
 title: >-
-  【2027 Bali Liburan Mandiri】Panduan Lengkap Travel Paruh Kedua (Juli-Desember):
+  【2026 Bali Liburan Mandiri】Panduan Lengkap Travel Paruh Kedua (Juli-Desember):
   Cuaca Musim Kemarau Emas, Festival Musim Panas-Gugur yang Wajib Dilihat, Tips
   Hindari Scam & Rencana Perjalanan
 slug: bali-travel-guide-2026-h2
 description: >-
-  Lagi siap-siap rencanain liburan ke Pulau Dewata di paruh kedua 2027? Artikel
+  Lagi siap-siap rencanain liburan ke Pulau Dewata di paruh kedua 2026? Artikel
   ini jujur-jujuran ngebahas panduan lengkap terbaru liburan ke Bali dari Juli
   sampai Desember! Dijelasin tuntas perbedaan cuaca antara musim kemarau yang
   adem seger sama musim hujan yang sunset-nya ungu-merah kece badai. Juga
@@ -18,23 +18,23 @@ category:
   - 旅遊專題
   - 新手指南
 tags:
-  - 2027 峇里島 7月 8月 天氣
+  - 2026 峇里島 7月 8月 天氣
   - 峇里島 9月 10月 11月 12月 氣候解析
-  - 峇里島下半年節慶活動 2027
+  - 峇里島下半年節慶活動 2026
   - 峇里島雨季月份幾點看日落
-  - 2027 峇里島 夏季節慶預告
+  - 2026 峇里島 夏季節慶預告
   - 峇里島年底跨年住宿 推薦
   - 峇里島 10月 適合去嗎
   - 峇里島最涼爽的月份
   - 峇里島下半年避雷防坑指南
-  - Bali weather and festivals July to December 2027
+  - Bali weather and festivals July to December 2026
 heroImage: 'https://images.gobaligo.id/images/2026-06/1780917120547-7-12.jpg'
 originalUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: 32540a93aeb76fd852dd89c8f32980f4
+_srcHash: 4a0c5d00f4a8a82d909c034adc3058b3
 _translateIncomplete: true
 ---
 # 【2026 Bali Travel Outlook】Dari Puncak Musim Kemarau hingga Musim Hujan Tiba: Panduan Lengkap Festival & Cuaca Juli–Desember

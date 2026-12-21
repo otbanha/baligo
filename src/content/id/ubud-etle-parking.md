@@ -1,7 +1,7 @@
 ---
 title: >-
   Parkir Sembarangan di Ubud Bali? Hati-hati! Sistem Tilang Elektronik (ETLE)
-  Resmi Berlaku 2027: Denda, Lokasi Razia & Panduan Parkir
+  Resmi Berlaku 2026: Denda, Lokasi Razia & Panduan Parkir
 slug: ubud-etle-parking
 description: >-
   Ubud Benahi Lalu Lintas! Pemerintah Bali resmi mengaktifkan Sistem Tilang
@@ -15,7 +15,7 @@ pubHour: 10
 category:
   - 旅遊專題
 tags:
-  - 烏布交通違規罰單 2027
+  - 烏布交通違規罰單 2026
   - 峇里島電子罰款系統 ETLE
   - 烏布停車規定教學
   - 烏布皇宮附近停車場
@@ -32,7 +32,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: ee09ab497fa834298a7218f9129e4bf1
+_srcHash: a2c2dc7932efa073900cabc3d21e9dc8
 ---
 
 Yang pernah main ke Ubud pasti tahu, jalannya sempit banget. Turis banyak, kendaraan banyak, tapi banyak juga yang suka parkir sembarangan di pinggir jalan — nah mulai 28 April, polisi mulai serius nindak.

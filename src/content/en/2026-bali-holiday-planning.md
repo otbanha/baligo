@@ -1,9 +1,9 @@
 ---
 slug: 2026-bali-holiday-planning
 title: >-
-  2027 National Holidays Breakdown: Top 3 Long Weekends in the First Half of the
+  2026 National Holidays Breakdown: Top 3 Long Weekends in the First Half of the
   Year with Leave Hacks for a 9-Day Bali Getaway!
-description: "Still reminiscing about the February Lunar New Year break? Don't worry—we've already mapped out the leave strategy for the first half of 2027! It's not just about taking the right days off, but also syncing with Bali's local festival rhythm. Which of these three spontaneous getaways tempts you the most? \U0001F5D3️ 2027 First Half Leave Hacks: Qingming Festival: Take 3 days off (March 31–April 2) for a 9-day blast! Labor Day: Take 4 days off (April"
+description: "Still reminiscing about the February Lunar New Year break? Don't worry—we've already mapped out the leave strategy for the first half of 2026! It's not just about taking the right days off, but also syncing with Bali's local festival rhythm. Which of these three spontaneous getaways tempts you the most? \U0001F5D3️ 2026 First Half Leave Hacks: Qingming Festival: Take 3 days off (March 31–April 2) for a 9-day blast! Labor Day: Take 4 days off (April"
 pubDate: 2026-02-23T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-08-08T21:51:45+08:00'
@@ -13,7 +13,7 @@ tags: []
 heroImage: 'https://images.gobaligo.id/vocus/vocus_cb9447e2f26e0a7d8a3078de03ad4620.png'
 originalUrl: 'https://vocus.cc/article/6995d6f6fd89780001575756'
 lang: en
-_srcHash: 42fa289ac7cbf31dd347e4b09fc58539
+_srcHash: 887dc8e31f470ed2a2faeec44fb63bd1
 ---
 **Bottom line**: Each of the three long weekends has its perks—**April's Qingming Festival** (3 days off for 9 days of fun) avoids the Idul Fitri crowds and enjoys transitioning dry weather, offering the best value; **May's Labor Day** (4 days off for 9 days) marks the start of the dry season with ideal surf conditions; **June's Dragon Boat Festival** (4 days off for 9 days) falls in the prime early dry season. All three require just 3–4 days of leave for a full 9-day vacation.
 

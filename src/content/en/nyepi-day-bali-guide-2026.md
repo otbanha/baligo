@@ -1,10 +1,10 @@
 ---
 slug: nyepi-day-bali-guide-2026
-title: '[Nyepi Day Guide] 2027 Bali Nyepi Day (Day of Silence) | Ogoh-Ogoh Parade Tips'
+title: '[Nyepi Day Guide] 2026 Bali Nyepi Day (Day of Silence) | Ogoh-Ogoh Parade Tips'
 description: >-
   Bali's Nyepi Day is one of the island's most unique and sacred festivals,
   transforming the bustling island into 'the quietest day in the world' with
-  incredible ceremonial significance. A complete guide to Bali's 2027 Nyepi Day:
+  incredible ceremonial significance. A complete guide to Bali's 2026 Nyepi Day:
   From the Ogoh-Ogoh revelry to 24 hours of silence. Nyepi (pronounced Neh-pee)
   is the Balinese Hindu New Year (Saka calendar), also known as the 'Day of
   Silence' or 'Day of Peace.'
@@ -20,7 +20,7 @@ originalUrl: 'https://vocus.cc/article/698f077efd89780001e7294f'
 category:
   - 美食景點活動
 lang: en
-_srcHash: f4ec7794aa286a9e6a4d158d40203a19
+_srcHash: 13685e2272668fe0b4c833d6d1540f75
 ---
 
 Bali's Nyepi Day is one of the island's most unique and sacred festivals, transforming the bustling island into 'the quietest day in the world' with incredible ceremonial significance.

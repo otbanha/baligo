@@ -1,17 +1,17 @@
 ---
-title: 【2027 巴厘岛稻米节】Jatiluwih Festival 嘉蒂卢维攻略：亲手体验世界遗产收割季与梯田单车指南
+title: 【2026 巴厘岛稻米节】Jatiluwih Festival 嘉蒂卢维攻略：亲手体验世界遗产收割季与梯田单车指南
 slug: jatiluwih-festival-2026
 description: >-
-  走进世界文化遗产的黄金收割庆典！2027 巴厘岛嘉蒂卢维稻米节（Festival
+  走进世界文化遗产的黄金收割庆典！2026 巴厘岛嘉蒂卢维稻米节（Festival
   Jatiluwih）最新现场指南。一文打包：亲手体验传统稻米收割与打谷、古老苏巴克（Subak）灌溉祭祀仪式、在地艺术家梯田音乐会，以及前往百度库山区的包车交通与防晒避雨自保心法。
 pubDate: 2026-06-14T00:00:00.000Z
 pubHour: 9
 category:
   - 美食景點活動
 tags:
-  - 峇里島 稻米節 2027
+  - 峇里島 稻米節 2026
   - 嘉蒂盧維 稻米節 攻略
-  - Festival Jatiluwih 2027 時間
+  - Festival Jatiluwih 2026 時間
   - 嘉蒂盧維 梯田 門票 交通
   - 峇里島 世界文化遺產 蘇巴克
   - 峇里島 傳統 農業 體驗
@@ -25,7 +25,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: 60b9b09d6f4283664e4a5a71c5a4a710
+_srcHash: b3cfe282e252b46f412d8c92b133dc0d
 ---
 
 今年夏天，有个巴厘岛活动值得关注：嘉蒂卢维节庆（Festival Jatiluwih）。这不是一般的景点观光，而是邀请游客进田里跟着农民一起收割稻米。在巴厘岛，这种体验还蛮少见的。

@@ -1,8 +1,8 @@
 ---
 slug: bali-entry-financial-proof-2026
-title: Bukti Deposito/Keuangan Masuk Bali Mulai Berlaku Ketat Maret 2027 & FAQ
+title: Bukti Deposito/Keuangan Masuk Bali Mulai Berlaku Ketat Maret 2026 & FAQ
 description: >-
-  Analisis Kebijakan 'Wisata Berkualitas' Bali 2027: Aturan Baru Bukti Keuangan
+  Analisis Kebijakan 'Wisata Berkualitas' Bali 2026: Aturan Baru Bukti Keuangan
   dan Verifikasi Itinerary Mulai Maret
 pubDate: 2026-02-27T00:00:00.000Z
 category:
@@ -11,7 +11,7 @@ tags: []
 heroImage: 'https://images.gobaligo.id/vocus/vocus_7a78f011275d20f15cdca6f46448e958.png'
 originalUrl: 'https://vocus.cc/article/69a10819fd897800019c4849'
 lang: id
-_srcHash: f29d3e4815816f21db39655a347829c8
+_srcHash: 9649e924980e051716eb99788bc03c2b
 ---
 Analisis Kebijakan 'Wisata Berkualitas' Bali 2026: Aturan Baru Bukti Keuangan & Pemeriksaan Rute Perjalanan Mulai Maret
 

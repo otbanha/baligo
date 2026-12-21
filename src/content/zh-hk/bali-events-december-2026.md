@@ -1,7 +1,7 @@
 ---
-title: 2027年12月峇里島活動總整理｜節慶日期、聖誕跨年、雨季攻略
+title: 2026年12月峇里島活動總整理｜節慶日期、聖誕跨年、雨季攻略
 slug: bali-events-december-2026
-description: 2027年12月去峇里島必睇！整理峇里曆祭儀、聖誕節同跨年假期、Pandawa Beach Festival、學校假期、塞車同雨季提醒，幫你排好年尾行程。
+description: 2026年12月去峇里島必睇！整理峇里曆祭儀、聖誕節同跨年假期、Pandawa Beach Festival、學校假期、塞車同雨季提醒，幫你排好年尾行程。
 pubDate: 2026-11-30T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 16
@@ -9,7 +9,7 @@ category:
   - 旅遊專題
 tags:
   - • 峇里島12月
-  - • 2027峇里島活動
+  - • 2026峇里島活動
   - • 峇里島節慶
   - • 峇里島聖誕節
   - • 峇里島跨年
@@ -23,7 +23,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-hk
-_srcHash: 3a9a62a166f29a088f4bf4d32e1d0efd
+_srcHash: 333e97c76a431d07f3d0c61c9201bfeb
 ---
 
 12月嘅峇里島，由月頭嘅靜靜淡季，一路熱鬧到聖誕同跨年！海灘節、寺廟祭儀、印尼連假大多集中喺下半月。想玩得順，先睇清楚日期、人潮同天氣。

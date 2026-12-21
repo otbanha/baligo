@@ -1,10 +1,10 @@
 ---
 title: >-
-  【2027 Bali Transport Notice】Private Car Service Price Adjustment Effective
+  【2026 Bali Transport Notice】Private Car Service Price Adjustment Effective
   July 1: Latest Driver Team Rates and Billing Methods
 slug: bali-car-charter-rates-2026
 description: >-
-  Official announcement from Bali's local driver team. Starting July 1, 2027,
+  Official announcement from Bali's local driver team. Starting July 1, 2026,
   island-wide private car service prices will see a minor adjustment. This
   article fully discloses the latest vehicle rates (budget 5-seater, spacious
   comfort, group minibus), overtime charges, and cross-zone surcharges.
@@ -14,23 +14,23 @@ pubHour: 18
 category:
   - 叫車包車
 tags:
-  - 峇里島包車價格 2027
+  - 峇里島包車價格 2026
   - 峇里島司機推薦 報價
   - 峇里島包車服務 價格調整
   - 峇里島租車 帶司機 費用
-  - 2027 峇里島交通 費用
+  - 2026 峇里島交通 費用
   - 峇里島 包車 跨區加價
   - 峇里島 7月 旅遊交通 公告
   - 峇里島 機場接送 價格表
   - 峇里島 租車 一日遊 防坑
-  - Bali private driver rates 2027
+  - Bali private driver rates 2026
 heroImage: 'https://images.gobaligo.id/images/2026-06/1781346713081-index.jpg'
 originalUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: ea15cfcfebc3b63b65c5bd0dcdfebddb
+_srcHash: cc97113547da646067c5977d5fdf6181
 ---
 **Bottom Line**: From July 1, 2026 (applicable to trips on or after this date), Bali private car **base rates remain unchanged**, with a fixed 'fuel surcharge' added per trip—**IDR 50,000 for half-day, IDR 100,000 for full-day**. This ensures short trips and airport transfers aren't disproportionately affected, and the surcharge can be flexibly reduced if fuel prices drop in the future.
 

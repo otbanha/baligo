@@ -1,7 +1,7 @@
 ---
 title: >-
   Don't Park Just Anywhere in Ubud, Bali! Electronic Fine System (ETLE) Goes
-  Live in 2027: Violation Penalties, Targeted Streets, and Parking Guide
+  Live in 2026: Violation Penalties, Targeted Streets, and Parking Guide
 slug: ubud-etle-parking
 description: >-
   Ubud's Traffic Gets a Major Overhaul! Bali's authorities have officially
@@ -16,7 +16,7 @@ pubHour: 10
 category:
   - 旅遊專題
 tags:
-  - 烏布交通違規罰單 2027
+  - 烏布交通違規罰單 2026
   - 峇里島電子罰款系統 ETLE
   - 烏布停車規定教學
   - 烏布皇宮附近停車場
@@ -33,7 +33,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: ee09ab497fa834298a7218f9129e4bf1
+_srcHash: a2c2dc7932efa073900cabc3d21e9dc8
 ---
 
 Anyone who's been to Ubud knows how narrow the roads are. With tons of tourists and vehicles, many still insist on parking right on the street—well, that's about to change. Starting April 28, the police are getting serious.

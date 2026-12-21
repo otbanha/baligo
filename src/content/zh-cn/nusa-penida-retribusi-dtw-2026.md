@@ -1,8 +1,8 @@
 ---
-title: 巴厘岛佩尼达岛/蓝梦岛景点税攻略｜2027年9月起每个景点都要收费  如何使用数字支付?
+title: 巴厘岛佩尼达岛/蓝梦岛景点税攻略｜2026年9月起每个景点都要收费  如何使用数字支付?
 slug: nusa-penida-retribusi-dtw-2026
 description: >-
-  2027年9月1日起，佩尼达岛/蓝梦岛每个观光景点都要另外收取景点税，成人2万5千印尼盾、儿童1万5千印尼盾。整理收费标准、数字付款方式、Starlink网络布建，出发前必看的最新规定。
+  2026年9月1日起，佩尼达岛/蓝梦岛每个观光景点都要另外收取景点税，成人2万5千印尼盾、儿童1万5千印尼盾。整理收费标准、数字付款方式、Starlink网络布建，出发前必看的最新规定。
 pubDate: 2026-08-31T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-08-31T14:39:40+08:00'
@@ -14,7 +14,7 @@ tags:
   - Nusa Penida 門票
   - Nusa Penida 觀光稅
   - 峇里島景點收費
-  - Nusa Penida 2027
+  - Nusa Penida 2026
   - 藍夢島 景點稅
   - Nusa Ceningan 收費
 heroImage: >-
@@ -27,7 +27,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: 865c34311ed988075246f84061fecfcf
+_srcHash: 2152dd874aeffbbcc054c53680239ab4
 ---
 
 # 巴厘岛 Nusa Penida 明天开始收「景点税」！每个景点都要另外付钱，出发前一定要知道

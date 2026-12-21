@@ -1,7 +1,7 @@
 ---
 slug: 2026-bali-lunar-new-year
-title: 2027 Bali Chinese New Year Celebration Guide
-description: "2027 is the Lunar 'Fire Horse Year,' and Bali's Chinese New Year (locally called Imlek) celebrations are vibrant, centering on February 16 (New Year's Eve) and February 17 (New Year's Day), with some festivities extending into early March for the Lantern Festival. Here's your guide to Bali's Chinese New Year events: \U0001F3EE Must-See Performances: Lion and Dragon Dances (Barongsai)"
+title: 2026 Bali Chinese New Year Celebration Guide
+description: "2026 is the Lunar 'Fire Horse Year,' and Bali's Chinese New Year (locally called Imlek) celebrations are vibrant, centering on February 16 (New Year's Eve) and February 17 (New Year's Day), with some festivities extending into early March for the Lantern Festival. Here's your guide to Bali's Chinese New Year events: \U0001F3EE Must-See Performances: Lion and Dragon Dances (Barongsai)"
 pubDate: '2026-02-04'
 updatedDate: 2026-12-09T00:00:00.000Z
 update: 2026/05/23
@@ -16,7 +16,7 @@ originalUrl: 'https://vocus.cc/article/698202dcfd89780001016bf7'
 category:
   - 美食景點活動
 lang: en
-_srcHash: 28c220b3d2fe7ee92f43923666fa363c
+_srcHash: f201bb0c989651e02b75c7a80aa3e31a
 ---
 2026 is the Lunar 'Fire Horse Year,' and **Bali**'s Chinese New Year (locally called Imlek) celebrations are vibrant, centering on **February 16 (New Year's Eve)** and **February 17 (New Year's Day)**, with some festivities extending into early March for the Lantern Festival.
 

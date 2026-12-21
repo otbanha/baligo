@@ -1,10 +1,10 @@
 ---
 slug: bali-religious-festivals-guide
-title: 'Tradisi & Festival Bali: Panduan Hari Raya Keagamaan Bali 2025/2027'
+title: 'Tradisi & Festival Bali: Panduan Hari Raya Keagamaan Bali 2025/2026'
 description: >-
   Bali dikenal sebagai salah satu destinasi wisata paling memesona di dunia,
   dengan tradisi budaya yang kental banget. Kami udah siapin panduan hari raya
-  tradisional utama di Bali untuk tahun 2025 dan 2027, biar kamu bisa ngintip
+  tradisional utama di Bali untuk tahun 2025 dan 2026, biar kamu bisa ngintip
   keindahan mistis Bali!
 pubDate: 2024-11-06T00:00:00.000Z
 category:
@@ -14,7 +14,7 @@ tags: []
 heroImage: 'https://images.gobaligo.id/vocus/vocus_df7277c453c8b1a8c3ddff02812adae5.jpg'
 originalUrl: 'https://vocus.cc/article/672b4440fd897800011d66b2'
 lang: id
-_srcHash: 1c328c8adc11e49a4997d0f34b9d4ff7
+_srcHash: 66a6e7a50d3286b9bb5d9b872752e6c5
 ---
 
 ![峇里島傳統節日：2025/2026年的峇里島宗教節慶指南](https://images.gobaligo.id/vocus/vocus_7fe2ad940dc8947435d192f8fe2e8ec3.jpg)

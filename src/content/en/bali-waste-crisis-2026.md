@@ -1,6 +1,6 @@
 ---
 title: >-
-  【2027 Bali Travel Alert】Garbage Crisis Escalates: What Happens After the Major
+  【2026 Bali Travel Alert】Garbage Crisis Escalates: What Happens After the Major
   Landfill Closes—Street Conditions, Impact on Travelers, and Eco-Friendly
   Travel Tips
 slug: bali-waste-crisis-2026
@@ -16,11 +16,11 @@ pubHour: 18
 category:
   - 旅遊專題
 tags:
-  - 峇里島垃圾危機 2027
+  - 峇里島垃圾危機 2026
   - 峇里島環保旅遊建議
   - Suwung 垃圾場關閉影響
   - 峇里島街道垃圾現況
-  - 峇里島減塑政策 2027
+  - 峇里島減塑政策 2026
   - 峇里島永續旅遊飯店
   - 峇里島觀光區衛生狀況
   - 旅人如何保護峇里島環境
@@ -33,7 +33,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: d98059991f82e8479a786b8f55ad7220
+_srcHash: d02ad24dfa5b6bac230ad9c1028ec777
 ---
 If you’ve been searching for Bali news lately, you might have seen scenes like this: waist-high piles of trash bags along the roads, foul-smelling rivers, locals burning waste in open fields, and hundreds of garbage trucks parked in protest outside the governor’s office.
 

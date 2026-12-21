@@ -1,8 +1,8 @@
 ---
-title: 峇里島佩尼達島/藍夢島景點稅懶人包｜2027年9月起每個景點都要收費  點樣用數位支付？
+title: 峇里島佩尼達島/藍夢島景點稅懶人包｜2026年9月起每個景點都要收費  點樣用數位支付？
 slug: nusa-penida-retribusi-dtw-2026
 description: >-
-  2027年9月1日起，佩尼達島/藍夢島每個觀光景點都要另外收景點稅，大人2萬5千印尼盾、細路1萬5千印尼盾。整理收費標準、數位付款方式、Starlink網絡鋪設，出發前必睇嘅最新規定。
+  2026年9月1日起，佩尼達島/藍夢島每個觀光景點都要另外收景點稅，大人2萬5千印尼盾、細路1萬5千印尼盾。整理收費標準、數位付款方式、Starlink網絡鋪設，出發前必睇嘅最新規定。
 pubDate: 2026-08-31T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
 contentUpdatedAt: '2026-08-31T14:39:40+08:00'
@@ -14,7 +14,7 @@ tags:
   - Nusa Penida 門票
   - Nusa Penida 觀光稅
   - 峇里島景點收費
-  - Nusa Penida 2027
+  - Nusa Penida 2026
   - 藍夢島 景點稅
   - Nusa Ceningan 收費
 heroImage: >-
@@ -27,7 +27,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-hk
-_srcHash: 865c34311ed988075246f84061fecfcf
+_srcHash: 2152dd874aeffbbcc054c53680239ab4
 ---
 
 # 峇里島 Nusa Penida 聽日開始收「景點稅」！每個景點都要另外俾錢，出發前一定要知

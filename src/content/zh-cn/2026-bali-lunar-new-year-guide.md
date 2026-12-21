@@ -1,7 +1,7 @@
 ---
 slug: 2026-bali-lunar-new-year-guide
-title: 【2027版】农历新年巴厘岛家庭旅游攻略：春节的机票、签证、交通、景点、注意事项全攻略
-description: 巴厘岛农历新年旅游有什么窍门呢？提前做好充分准备，了解交通情况，并为雨季做好充足准备，才能在2027农历新年期间享受这个富有魅力的度假岛屿喔！
+title: 【2026版】农历新年巴厘岛家庭旅游攻略：春节的机票、签证、交通、景点、注意事项全攻略
+description: 巴厘岛农历新年旅游有什么窍门呢？提前做好充分准备，了解交通情况，并为雨季做好充足准备，才能在2026农历新年期间享受这个富有魅力的度假岛屿喔！
 pubDate: 2024-01-13T00:00:00.000Z
 category:
   - 旅遊專題
@@ -14,7 +14,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_1cd864d35a9c59653bd10f1073ea58ac.png'
 originalUrl: 'https://vocus.cc/article/65a211a1fd89780001cfcd58'
 lang: zh-cn
-_srcHash: 0f479e09afceebbf263ee9a5d589c482
+_srcHash: 791c075abde39aaa48611ca605ab3965
 ---
 
 农历新年是巴厘岛的热门旅游旺季，每年都会吸引来自世界各地的游客前来度假，尤其是在东亚这一带，将农历新年当作一年之中唯一长假的的国家。

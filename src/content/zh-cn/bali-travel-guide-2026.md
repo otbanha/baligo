@@ -1,7 +1,7 @@
 ---
 title: 2027年巴厘岛自由行｜行前终极指南：出发前必看7大重点！签证、换汇、住宿、电压/转换器...一次搞定
 slug: bali-travel-guide-2026
-description: "2027年Tripadvisor网友评选第一名的度假胜地——巴厘岛，你准备好了吗？\U0001F3DD️ 无论想去乌布感受梯田宁静，还是在坎古体验冲浪派对，这支视频为你整理了「2027巴厘岛行前终极指南」！我们帮你把最复杂的入境流程、交通选择、住宿分区、甚至是最新规定的「旅游税」全部讲清楚。记得看到最"
+description: "2026年Tripadvisor网友评选第一名的度假胜地——巴厘岛，你准备好了吗？\U0001F3DD️ 无论想去乌布感受梯田宁静，还是在坎古体验冲浪派对，这支视频为你整理了「2026巴厘岛行前终极指南」！我们帮你把最复杂的入境流程、交通选择、住宿分区、甚至是最新规定的「旅游税」全部讲清楚。记得看到最"
 pubDate: 2026-02-15T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: null
@@ -15,7 +15,7 @@ embeds:
     platform: youtube
     url: 'https://youtu.be/UoGlRyAdyB8'
 lang: zh-cn
-_srcHash: cda1d8e147cc6229e0fc7b20ad80d083
+_srcHash: a693650b9c3bb9268f56b7a45c308f4c
 ---
 ![2026年峇里岛自由行｜行前终极指南：出发前必看 7 大重点！签证、换汇、住宿、电压/转接器...一次搞定](https://images.gobaligo.id/vocus/vocus_5ec06768be3729d47ff16e75a3e87684.jpg)
 

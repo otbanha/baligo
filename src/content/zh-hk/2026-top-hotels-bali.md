@@ -1,9 +1,9 @@
 ---
-title: 【2027 峇里島住宿】啱啱開幕就攞獎！直擊印尼最佳新酒店：絕美沙灘景觀、永續奢華設計全開箱
+title: 【2026 峇里島住宿】啱啱開幕就攞獎！直擊印尼最佳新酒店：絕美沙灘景觀、永續奢華設計全開箱
 slug: ''
 description: >-
-  邊個係 2027 年印尼最強新酒店？開箱啱啱開幕就攞大獎嘅峇里島沙灘度假村。呢篇深度拆解佢攞獎原因、融合自然嘅建築美學、同埋令人嘩一聲嘅海景套房體驗。提供
-  2027 最新房價資訊、餐廳推薦同訂房攻略。帶你行喺旅遊尖端，優先入住呢座獲獎肯定嘅海島新地標。
+  邊個係 2026 年印尼最強新酒店？開箱啱啱開幕就攞大獎嘅峇里島沙灘度假村。呢篇深度拆解佢攞獎原因、融合自然嘅建築美學、同埋令人嘩一聲嘅海景套房體驗。提供
+  2026 最新房價資訊、餐廳推薦同訂房攻略。帶你行喺旅遊尖端，優先入住呢座獲獎肯定嘅海島新地標。
 pubDate: 2026-04-23T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
 pubHour: 10
@@ -19,9 +19,9 @@ tags:
   - 印尼旅遊大獎
   - 印尼旅游大奖
   - IndonesiaTravelAwards
-  - 2027峇里島旅遊
-  - 2027巴厘岛旅游
-  - Bali2027
+  - 2026峇里島旅遊
+  - 2026巴厘岛旅游
+  - Bali2026
   - 海灘度假村
   - 海滩度假村
   - BeachResortBali
@@ -38,7 +38,7 @@ shuffle_h2: false
 embeds: []
 update: 2026/05/22
 lang: zh-hk
-_srcHash: 6199d74bbb6eccc9e14cd9c5628fa201
+_srcHash: 41b523a9f7bf4309f6db4a54a67ec992
 ---
 
 峇里島嘅五星酒店多到令人選擇困難。 烏布有 [Capella](/zh-hk/blog/capella-ubud-luxury-resort/)、烏魯瓦圖有 [Alila](/zh-hk/blog/alila-villas-uluwatu-bali/)、努沙杜瓦有 [Apurva Kempinski](/zh-hk/blog/apurva-kempinski-bali-nusa-dua/)…… 但 2026 年最令人驚喜嘅，係一間起喺沙努爾嘅全新度假村——**The Meru Sanur**。

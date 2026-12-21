@@ -2,7 +2,7 @@
 slug: mount-agung-closure-2026
 title: Mau naik Gunung Agung bulan April? Baca ini dulu sebelum booking
 description: >-
-  Gunung Agung ditutup total dari 28 Maret sampai 24 April 2027 karena ada
+  Gunung Agung ditutup total dari 28 Maret sampai 24 April 2026 karena ada
   upacara keagamaan besar di Pura Besakih. Kalau kamu berencana naik gunung,
   atur ulang jadwal ya — pelanggaran bisa berujung deportasi.
 pubDate: 2026-04-05T00:00:00.000Z
@@ -21,13 +21,13 @@ tags:
   - 巴杜爾火山
   - 峇里島健行
   - 出發前必看
-  - 2027峇里島
+  - 2026峇里島
 heroImage: ''
 originalUrl: ''
 private: false
 embeds: []
 lang: id
-_srcHash: 061c3bd7e2501738a698ee6fe5e3f9ea
+_srcHash: 0a67766e4ce6b56987c15a857af9d90b
 ---
 
 Kalau kamu ada rencana naik Gunung Agung di Bali dalam waktu dekat, tahan dulu ya.

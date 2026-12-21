@@ -1,11 +1,11 @@
 ---
 title: >-
-  【2027 Bali Arteri Lalu Lintas】Ucapkan Selamat Tinggal pada Kekacauan! Kawasan
+  【2026 Bali Arteri Lalu Lintas】Ucapkan Selamat Tinggal pada Kekacauan! Kawasan
   Kuta Ditingkatkan Besar-besaran: Trotoar Diperlebar, Parkir Tepi Jalan Dihapus
   Total, Ciptakan Surga Pejalan Kaki
 slug: 2026-kuta-upgrade
 description: >-
-  Kuta bakal jadi cantik! Tahun 2027, pemerintah Bali meluncurkan proyek
+  Kuta bakal jadi cantik! Tahun 2026, pemerintah Bali meluncurkan proyek
   perbaikan lingkungan di kawasan Kuta. Dengan memperlebar trotoar dan menghapus
   parkir tepi jalan secara ketat, mereka berusaha mengatasi mimpi buruk
   kemacetan yang sudah bertahun-tahun. Artikel ini akan membahas langsung aturan
@@ -18,7 +18,7 @@ pubHour: 13
 category:
   - 峇里島分區攻略
 tags:
-  - 峇里島庫塔交通整頓 2027
+  - 峇里島庫塔交通整頓 2026
   - Kuta Beach 路邊停車規定
   - 庫塔人行道拓寬工程
   - 峇里島庫塔步行者天堂
@@ -35,7 +35,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: 6efd7e722cc6a37af3ef84ce0bbd7fa8
+_srcHash: 1c48501f482f70d05cb1418a2685fe97
 ---
 **Ringkasan Penting**: Pada 2026, pemerintah Badung memulai perbaikan lingkungan Kuta — **trotoar diperlebar hingga 4 meter, kabel ditanam di bawah tanah, parkir tepi jalan dihapus total di jalan utama** (diganti dengan tempat parkir terpusat), memperkenalkan transportasi umum listrik, dan menambah jalur tepi pantai selebar 8 meter di sepanjang garis pantai. Dampak nyata bagi wisatawan: Kuta akan lebih ramah untuk berjalan kaki, tetapi **yang menyetir sendiri/nyewa motor tidak bisa lagi parkir sembarangan di tepi jalan**, silakan parkir di area parkir terpusat.
 

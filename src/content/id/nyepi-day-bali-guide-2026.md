@@ -1,12 +1,12 @@
 ---
 slug: nyepi-day-bali-guide-2026
 title: >-
-  【Hari Raya Nyepi】Panduan Nyepi 2027 di Bali｜Yang Perlu Kamu Tahu soal Pawai
+  【Hari Raya Nyepi】Panduan Nyepi 2026 di Bali｜Yang Perlu Kamu Tahu soal Pawai
   Ogoh-ogoh
 description: >-
   Hari Raya Nyepi di Bali, ini salah satu hari raya paling unik dan sakral di
   Bali. Pulau yang biasanya super ramai tiba-tiba berubah jadi 'hari paling sepi
-  di dunia', penuh makna banget! Panduan lengkap Nyepi 2027 di Bali: dari pawai
+  di dunia', penuh makna banget! Panduan lengkap Nyepi 2026 di Bali: dari pawai
   Ogoh-ogoh yang meriah sampai hening total 24 jam. Nyepi (dibaca: nepi) adalah
   Tahun Baru Hindu Bali (kalender Saka), juga disebut 'Hari Raya Nyepi' atau
   'Hari Hening'.
@@ -22,7 +22,7 @@ originalUrl: 'https://vocus.cc/article/698f077efd89780001e7294f'
 category:
   - 美食景點活動
 lang: id
-_srcHash: f4ec7794aa286a9e6a4d158d40203a19
+_srcHash: 13685e2272668fe0b4c833d6d1540f75
 ---
 
 Hari Raya Nyepi di Bali, ini salah satu hari raya paling unik dan sakral di Bali. Pulau yang biasanya super ramai tiba-tiba berubah jadi 'hari paling sepi di dunia', penuh makna banget!

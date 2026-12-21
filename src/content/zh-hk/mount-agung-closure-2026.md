@@ -1,7 +1,7 @@
 ---
 slug: mount-agung-closure-2026
 title: 4月想爬阿貢火山？睇咗呢篇先好訂行程
-description: 阿貢火山2027年3月28日至4月24日封山，因為貝薩基神廟搞大型宗教儀式。計劃登山嘅旅客請調整行程，違規入山最嚴重可以俾人趕出境。
+description: 阿貢火山2026年3月28日至4月24日封山，因為貝薩基神廟搞大型宗教儀式。計劃登山嘅旅客請調整行程，違規入山最嚴重可以俾人趕出境。
 pubDate: 2026-04-05T00:00:00.000Z
 pubHour: 10
 tags:
@@ -18,13 +18,13 @@ tags:
   - 巴杜爾火山
   - 峇里島健行
   - 出發前必看
-  - 2027峇里島
+  - 2026峇里島
 heroImage: ''
 originalUrl: ''
 private: false
 embeds: []
 lang: zh-hk
-_srcHash: 061c3bd7e2501738a698ee6fe5e3f9ea
+_srcHash: 0a67766e4ce6b56987c15a857af9d90b
 ---
 
 如果你呢段時間有計劃去爬峇里島嘅阿貢火山（Mount Agung），行程要停一停先。

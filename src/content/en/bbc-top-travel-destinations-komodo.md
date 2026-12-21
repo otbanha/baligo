@@ -1,12 +1,12 @@
 ---
 title: >-
-  [2027 Best Places to Travel in the World] BBC's Top 20 Must-Visit
+  [2026 Best Places to Travel in the World] BBC's Top 20 Must-Visit
   Destinations: Komodo Islands Makes the List! Pink Beaches and Komodo
   Dragons—Explore a Paradise on Earth
 slug: bbc-top-travel-destinations-komodo
 description: >-
   The Komodo Islands have been named one of BBC's top 20 global travel
-  destinations for 2027, renowned for its rare romantic pink beaches and
+  destinations for 2026, renowned for its rare romantic pink beaches and
   prehistoric endangered Komodo dragon ecosystem. It's a must-visit island
   paradise for independent travelers who love world-class diving, island
   hopping, and nature adventures.
@@ -15,7 +15,7 @@ pubHour: 10
 category:
   - 峇里島分區攻略
 tags:
-  - 2027 全球20大最佳旅遊地 BBC
+  - 2026 全球20大最佳旅遊地 BBC
   - 科摩多群島 自由行 攻略
   - 科摩多國家公園 門票 船票 價格
   - 粉紅沙灘 Pink Beach 拍照打卡
@@ -23,8 +23,8 @@ tags:
   - 印尼 避世秘境 跳島一日遊
   - 帕達爾島 Padar Island 徒步 健行
   - 科摩多 潛水 路線 推薦
-  - Komodo island travel guide 2027
-  - BBC best places to visit 2027 Komodo
+  - Komodo island travel guide 2026
+  - BBC best places to visit 2026 Komodo
 heroImage: 'https://images.gobaligo.id/images/2026-07/1784429881238-bbc.jpg'
 imageAlt: ''
 private: false
@@ -37,7 +37,7 @@ source: BBC
 sourceUrl: >-
   https://www.bbc.com/travel/article/20251209-the-20-best-places-to-travel-in-2026
 lang: en
-_srcHash: 4dba85648cccbd1f415ea6261d0a0e1c
+_srcHash: e928f9b76902e5a427780f288717d5ff
 ---
 
 Around this time each year, travel media outlets start rolling out their 'must-visit lists.' This time, BBC's 2026 edition of '[The 20 best places to travel in 2026](https://www.bbc.com/travel/article/20251209-the-20-best-places-to-travel-in-2026)' features a main image of Komodo Island, and it instantly lifts the spirits. After all, having spent so much time in Bali, seeing a nearby destination get the nod from international media naturally catches the eye.

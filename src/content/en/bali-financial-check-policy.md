@@ -4,7 +4,7 @@ title: >-
   Bali Plans Financial Screening for Foreign Tourists | Key Points to Know
   Before Traveling to Bali
 description: >-
-  Just entering the first work week of 2027, the Bali provincial government has
+  Just entering the first work week of 2026, the Bali provincial government has
   introduced a new policy direction that could impact global travelers, setting
   a different tone for the new year. For a long time, Bali has been committed to
   attracting 'high-quality tourism clientele.' Recently, Bali Governor Wayan
@@ -23,7 +23,7 @@ originalUrl: 'https://vocus.cc/article/695d282afd89780001d7d607'
 category:
   - 旅遊專題
 lang: en
-_srcHash: dff6c8c8fcb6f43fb25918a00f25cf9f
+_srcHash: 98d208d414f7cf798cbd21cd612a88f1
 ---
 Just entering the first work week of 2026, the Bali provincial government has introduced a new policy direction that could impact global travelers, setting a different tone for the new year.
 

@@ -1,11 +1,11 @@
 ---
 title: >-
-  【2027 Festival Seni Bali】Panduan Lengkap Bali Arts Festival (PKB 2027): Waktu
+  【2026 Festival Seni Bali】Panduan Lengkap Bali Arts Festival (PKB 2026): Waktu
   Pawai Pembukaan, Transportasi ke Lokasi Utama, dan Tips Hindari Jebakan Budaya
 slug: Bali-art-festival-2026
 description: >-
   Masuk ke pesta budaya tahunan paling spektakuler di Pulau Dewata! Panduan
-  lengkap resmi untuk Festival Seni Bali 2027 (Bali Arts Festival, PKB). Artikel
+  lengkap resmi untuk Festival Seni Bali 2026 (Bali Arts Festival, PKB). Artikel
   ini membahas tuntas: pertunjukan tari tradisional dan gamelan bergiliran dari
   Juni hingga Juli di Pusat Seni Denpasar, titik terbaik untuk menyaksikan pawai
   pembukaan raksasa, serta tips menghindari kemacetan parah dan jebakan wisata
@@ -16,8 +16,8 @@ pubHour: 10
 category:
   - 美食景點活動
 tags:
-  - 2027 峇里島藝術節 時間
-  - Bali Arts Festival 2027 攻略
+  - 2026 峇里島藝術節 時間
+  - Bali Arts Festival 2026 攻略
   - 登巴薩 藝術中心 Taman Werdhi Budaya
   - 峇里島藝術節 開幕遊行 卡位
   - 峇里島 6月 7月 節慶活動
@@ -25,15 +25,15 @@ tags:
   - 登巴薩 文化景點 自由行避雷
   - 峇里島藝術節 門票 價格
   - 峇里島 人文深度旅遊 推薦
-  - Pesta Kesenian Bali 2027 guide
-  - PKB 2027
+  - Pesta Kesenian Bali 2026 guide
+  - PKB 2026
 heroImage: 'https://images.gobaligo.id/images/2026-06/1781317713426-index_2026.jpg'
 originalUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: 330d389280bfa088b8e571239e998c90
+_srcHash: 85ad251ec188d92ecd909af145f04dd1
 ---
 **Kesimpulan Awal**: Festival Seni Bali 2026 (Bali Arts Festival, PKB) berlangsung dari **Juni hingga Juli** di Pusat Seni Denpasar (Taman Werdhi Budaya). Acara mencakup pertunjukan tari tradisional dan gamelan. Pada hari pembukaan ada pawai besar, disarankan datang lebih awal untuk dapat posisi bagus dan sisihkan waktu perjalanan untuk mengantisipasi macet parah.
 

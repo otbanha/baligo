@@ -6,7 +6,7 @@ title: >-
 description: >-
   Bali bagian barat bakal punya taman hiburan baru — Kerthi Bali Semesta Park.
   Dibangun oleh Paramount Pictures, menggabungkan Hollywood dengan budaya Bali,
-  plus jalan tol Gilimanuk-Mengwi, dijadwalkan buka tahun 2027, jadi ikon
+  plus jalan tol Gilimanuk-Mengwi, dijadwalkan buka tahun 2026, jadi ikon
   pariwisata berkelanjutan Indonesia.
 pubDate: 2025-11-02T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
@@ -16,7 +16,7 @@ tags: []
 heroImage: 'https://images.gobaligo.id/vocus/vocus_213915c8980abeaf3106c8b0c9114d11.jpg'
 originalUrl: 'https://vocus.cc/article/68f9ad45fd897800017798ec'
 lang: id
-_srcHash: ef0b85008ce2cdaafec7d54d3feaff78
+_srcHash: d337fe22811791c92cad4ae0773e5813
 ---
 ## **Paramount Pictures Masuk Bali｜Kerthi Bali Semesta Park Dijadwalkan Buka 2026**
 

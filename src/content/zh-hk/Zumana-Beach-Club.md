@@ -1,5 +1,5 @@
 ---
-title: Zumana Beach Club 庫塔海灘夜店開幕｜Savaya 集團新場館 2027
+title: Zumana Beach Club 庫塔海灘夜店開幕｜Savaya 集團新場館 2026
 slug: Zumana-Beach-Club
 description: >-
   Zumana Beach Club 海灘夜店喺庫塔盛大開幕！由亞洲排名第一嘅 Savaya
@@ -16,7 +16,7 @@ tags:
   - 峇里島夜生活
   - 庫塔海灘
   - DJ派對
-  - 2027開幕
+  - 2026開幕
   - 峇里島新場館
 heroImage: 'https://images.gobaligo.id/images/2026-08/1787550002506-zumana.jpg'
 imageAlt: ''
@@ -27,7 +27,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-hk
-_srcHash: cc8f415a5727e0ffec93769b621187eb
+_srcHash: 0438a59b2aa161a433cc0eef1b60ca77
 ---
 
 ## 庫塔海灘大變身！Zumana 夜店開幕，夜生活又升級

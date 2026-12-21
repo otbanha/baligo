@@ -1,10 +1,10 @@
 ---
 title: >-
-  Attention travelers! On September 27, 2027, Bali and its surrounding islands
+  Attention travelers! On September 27, 2026, Bali and its surrounding islands
   will enter a lockdown for "Ocean Silence Day"!
 slug: nyepi-laut-2026
 description: >-
-  On September 27, 2027, "Nyepi Laut" (Ocean Silence Day) is approaching,
+  On September 27, 2026, "Nyepi Laut" (Ocean Silence Day) is approaching,
   meaning travelers planning to visit Bali, Nusa Penida, Nusa Ceningan, and Nusa
   Lembongan need to carefully check their itineraries to avoid unnecessary
   hassles.
@@ -15,7 +15,7 @@ pubHour: 20
 category:
   - 旅遊專題
 tags:
-  - Sea Silience Day 2027
+  - Sea Silience Day 2026
   - 海洋寧靜日
   - Nyepi Laut
   - 峇里島旅遊
@@ -47,7 +47,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: ace24affa1732d468f72ea01afd998d6
+_srcHash: 0ce479fe9eb985ee080608e8cee104f0
 ---
 
 ## Bali Cultural Festivals May Affect Travel Plans on September 27

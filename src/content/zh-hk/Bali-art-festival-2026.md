@@ -1,8 +1,8 @@
 ---
-title: 【2027 峇里島藝術節】Bali Arts Festival（PKB 2027）完整指南：開幕遊行時間、主會場交通同文化避雷全攻略
+title: 【2026 峇里島藝術節】Bali Arts Festival（PKB 2026）完整指南：開幕遊行時間、主會場交通同文化避雷全攻略
 slug: Bali-art-festival-2026
 description: >-
-  行入諸神之島最震撼嘅年度文化盛宴！2027 峇里島藝術節（Bali Arts Festival,
+  行入諸神之島最震撼嘅年度文化盛宴！2026 峇里島藝術節（Bali Arts Festival,
   PKB）官方終極全攻略。一文詳解：橫跨6月至7月位於登巴薩藝術中心嘅傳統歌舞同甘美朗樂團輪流演出、最盛大嘅巨型踩街開幕遊行卡位點，同埋旺季塞車交通接駁同周邊行程防坑指南。
 pubDate: 2026-06-13T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
@@ -10,8 +10,8 @@ pubHour: 10
 category:
   - 美食景點活動
 tags:
-  - 2027 峇里島藝術節 時間
-  - Bali Arts Festival 2027 攻略
+  - 2026 峇里島藝術節 時間
+  - Bali Arts Festival 2026 攻略
   - 登巴薩 藝術中心 Taman Werdhi Budaya
   - 峇里島藝術節 開幕遊行 卡位
   - 峇里島 6月 7月 節慶活動
@@ -19,15 +19,15 @@ tags:
   - 登巴薩 文化景點 自由行避雷
   - 峇里島藝術節 門票 價格
   - 峇里島 人文深度旅遊 推薦
-  - Pesta Kesenian Bali 2027 guide
-  - PKB 2027
+  - Pesta Kesenian Bali 2026 guide
+  - PKB 2026
 heroImage: 'https://images.gobaligo.id/images/2026-06/1781317713426-index_2026.jpg'
 originalUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
 lang: zh-hk
-_srcHash: 330d389280bfa088b8e571239e998c90
+_srcHash: 85ad251ec188d92ecd909af145f04dd1
 ---
 **先講結論**：2026 峇里島藝術節（Bali Arts Festival, PKB）喺 **6 月至 7 月**喺登巴薩藝術中心（Taman Werdhi Budaya）舉行，內容涵蓋傳統歌舞、甘美朗樂團演出，開幕當日有大型踩街遊行，建議提早到場霸定位同預留交通時間應付旺季塞車。
 

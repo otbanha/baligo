@@ -1,9 +1,9 @@
 ---
 slug: bali-best-honeymoon-2026
-title: "\U0001F334 Bali Jadi Juara 1 Destinasi Bulan Madu Terbaik Dunia 2027! Kenapa Bisa Kalahin Maladewa?"
+title: "\U0001F334 Bali Jadi Juara 1 Destinasi Bulan Madu Terbaik Dunia 2026! Kenapa Bisa Kalahin Maladewa?"
 description: >-
   Pilihan Surga Bulan Madu Impian dari Wisatawan Asli  Berdasarkan daftar
-  Tripadvisor 2027 Travelers' Choice Awards – Best of the Best Honeymoon, Bali
+  Tripadvisor 2026 Travelers' Choice Awards – Best of the Best Honeymoon, Bali
   berhasil mengalahkan Maladewa, Mauritius, dan destinasi pulau kelas dunia
   lainnya dengan keunggulan mutlak, dan meraih peringkat global
 pubDate: '2026-01-22'
@@ -18,7 +18,7 @@ originalUrl: 'https://vocus.cc/article/697230c8fd8978000122a606'
 category:
   - 旅遊專題
 lang: id
-_srcHash: a1666644d818579cef820bf934f9c686
+_srcHash: 9edd33dc7e0594b5d24d2cd8b6501e00
 ---
 
 ## Surga Bulan Madu Impian Pilihan Wisatawan Asli

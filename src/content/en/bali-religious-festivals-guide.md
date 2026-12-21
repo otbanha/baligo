@@ -1,10 +1,10 @@
 ---
 slug: bali-religious-festivals-guide
-title: 'Bali Traditional Festivals: A Guide to Religious Celebrations in 2025/2027'
+title: 'Bali Traditional Festivals: A Guide to Religious Celebrations in 2025/2026'
 description: >-
   Bali is renowned as one of the world's most culturally captivating travel
   destinations, boasting a rich tapestry of traditions. We've put together a
-  guide to the island's major religious festivals in 2025 and 2027, offering you
+  guide to the island's major religious festivals in 2025 and 2026, offering you
   a glimpse into the mystical beauty of Bali!
 pubDate: 2024-11-06T00:00:00.000Z
 category:
@@ -14,7 +14,7 @@ tags: []
 heroImage: 'https://images.gobaligo.id/vocus/vocus_df7277c453c8b1a8c3ddff02812adae5.jpg'
 originalUrl: 'https://vocus.cc/article/672b4440fd897800011d66b2'
 lang: en
-_srcHash: 1c328c8adc11e49a4997d0f34b9d4ff7
+_srcHash: 66a6e7a50d3286b9bb5d9b872752e6c5
 ---
 
 ![峇里島傳統節日：2025/2026年的峇里島宗教節慶指南](https://images.gobaligo.id/vocus/vocus_7fe2ad940dc8947435d192f8fe2e8ec3.jpg)

@@ -7,7 +7,7 @@ description: >-
   A brand-new theme park, Kerthi Bali Semesta Park, is set to emerge in West
   Bali. Developed by Paramount Pictures, it blends Hollywood with Balinese
   culture and is linked to the Gilimanuk-Mengwi highway project. Expected to
-  open in 2027, it will become a new landmark for sustainable tourism in
+  open in 2026, it will become a new landmark for sustainable tourism in
   Indonesia.
 pubDate: 2025-11-02T00:00:00.000Z
 updatedDate: 2026-12-09T00:00:00.000Z
@@ -17,7 +17,7 @@ tags: []
 heroImage: 'https://images.gobaligo.id/vocus/vocus_213915c8980abeaf3106c8b0c9114d11.jpg'
 originalUrl: 'https://vocus.cc/article/68f9ad45fd897800017798ec'
 lang: en
-_srcHash: ef0b85008ce2cdaafec7d54d3feaff78
+_srcHash: d337fe22811791c92cad4ae0773e5813
 ---
 ## **Paramount Pictures Expands to Bali｜Kerthi Bali Semesta Park Expected to Open in 2026**
 

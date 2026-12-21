@@ -1,10 +1,10 @@
 ---
 title: >-
-  Resor Terbaik Dunia 2027｜Travel + Leisure Pilih: 7 Resor di Bali, 8 di
+  Resor Terbaik Dunia 2026｜Travel + Leisure Pilih: 7 Resor di Bali, 8 di
   Indonesia Masuk 15 Besar Global
 slug: world-best-resorts-bali
 description: >-
-  Travel + Leisure baru aja ngeluarin daftar resor terbaik dunia 2027. Indonesia
+  Travel + Leisure baru aja ngeluarin daftar resor terbaik dunia 2026. Indonesia
   masuk 8 besar, 7 di antaranya ada di Bali, termasuk Capella Ubud, Raffles
   Bali, The Mulia, Alila Villas Uluwatu, dan lainnya. Ini dia daftar resor mewah
   kelas dunia yang wajib kamu tahu.
@@ -15,7 +15,7 @@ category:
   - 住宿推薦
 tags:
   - 世界最佳度假村
-  - World's Best Resorts 2027
+  - World's Best Resorts 2026
   - Travel + Leisure World Best Awards
   - 烏布飯店推薦
   - 烏魯瓦圖飯店推薦
@@ -41,7 +41,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: 75589f1db2f3f11f9463b465ea7e6442
+_srcHash: bf50e95ab1d84bee453efb8207b212e4
 ---
 
 # Resor Terbaik Dunia 2026｜8 dari 15 Besar Ada di Indonesia! Resor Mewah di Bali dan Komodo Sekalian Dilihat

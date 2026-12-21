@@ -1,11 +1,11 @@
 ---
 title: >-
-  【2027 Destinasi Wisata Terbaik Global】BBC Pilih 20 Tempat Wajib Dikunjungi:
+  【2026 Destinasi Wisata Terbaik Global】BBC Pilih 20 Tempat Wajib Dikunjungi:
   Kepulauan Komodo Masuk Daftar! Pantai Pink & Komodo, Surga Petualangan
 slug: bbc-top-travel-destinations-komodo
 description: >-
   Kepulauan Komodo masuk dalam daftar 20 destinasi wisata terbaik global versi
-  BBC tahun 2027, terkenal dengan Pantai Pink yang langka dan ekosistem komodo
+  BBC tahun 2026, terkenal dengan Pantai Pink yang langka dan ekosistem komodo
   purba yang terancam punah. Ini surga pulau yang wajib dikunjungi bagi traveler
   yang suka diving kelas atas, island hopping, dan petualangan alam.
 pubDate: 2026-07-19T00:00:00.000Z
@@ -13,7 +13,7 @@ pubHour: 10
 category:
   - 峇里島分區攻略
 tags:
-  - 2027 全球20大最佳旅遊地 BBC
+  - 2026 全球20大最佳旅遊地 BBC
   - 科摩多群島 自由行 攻略
   - 科摩多國家公園 門票 船票 價格
   - 粉紅沙灘 Pink Beach 拍照打卡
@@ -21,8 +21,8 @@ tags:
   - 印尼 避世秘境 跳島一日遊
   - 帕達爾島 Padar Island 徒步 健行
   - 科摩多 潛水 路線 推薦
-  - Komodo island travel guide 2027
-  - BBC best places to visit 2027 Komodo
+  - Komodo island travel guide 2026
+  - BBC best places to visit 2026 Komodo
 heroImage: 'https://images.gobaligo.id/images/2026-07/1784429881238-bbc.jpg'
 imageAlt: ''
 private: false
@@ -35,7 +35,7 @@ source: BBC
 sourceUrl: >-
   https://www.bbc.com/travel/article/20251209-the-20-best-places-to-travel-in-2026
 lang: id
-_srcHash: 4dba85648cccbd1f415ea6261d0a0e1c
+_srcHash: e928f9b76902e5a427780f288717d5ff
 ---
 
 Setiap tahun di waktu begini, media travel mulai ngeluarin 'daftar wajib kunjung tahun ini'. Kali ini BBC edisi 2026 '[The 20 best places to travel in 2026](https://www.bbc.com/travel/article/20251209-the-20-best-places-to-travel-in-2026)', foto utamanya pakai gambar Pulau Komodo, langsung bikin semangat. Soalnya udah lama di Bali, liat tempat deket sini disebut media internasional, pasti agak lirik-lirik.

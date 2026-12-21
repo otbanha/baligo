@@ -1,11 +1,11 @@
 ---
 title: >-
-  【2027 Festival Padi Bali】Panduan Festival Jatiluwih: Panen Raya Warisan Dunia
+  【2026 Festival Padi Bali】Panduan Festival Jatiluwih: Panen Raya Warisan Dunia
   & Bersepeda Sawah Terasering Langsung
 slug: jatiluwih-festival-2026
 description: >-
   Masuk ke perayaan panen emas Warisan Budaya Dunia! Panduan terbaru Festival
-  Padi Jatiluwih (Festival Jatiluwih) Bali 2027. Satu artikel lengkap: ikut
+  Padi Jatiluwih (Festival Jatiluwih) Bali 2026. Satu artikel lengkap: ikut
   langsung panen padi tradisional dan merontokkan gabah, ritual irigasi Subak
   kuno, konser musik di sawah terasering oleh seniman lokal, serta tips
   transportasi sewa mobil ke daerah Bedugul, perlindungan dari sinar matahari
@@ -15,9 +15,9 @@ pubHour: 9
 category:
   - 美食景點活動
 tags:
-  - 峇里島 稻米節 2027
+  - 峇里島 稻米節 2026
   - 嘉蒂盧維 稻米節 攻略
-  - Festival Jatiluwih 2027 時間
+  - Festival Jatiluwih 2026 時間
   - 嘉蒂盧維 梯田 門票 交通
   - 峇里島 世界文化遺產 蘇巴克
   - 峇里島 傳統 農業 體驗
@@ -31,7 +31,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: 60b9b09d6f4283664e4a5a71c5a4a710
+_srcHash: b3cfe282e252b46f412d8c92b133dc0d
 ---
 
 Musim panas ini, ada satu acara di Bali yang patut diperhatikan: Festival Jatiluwih. Ini bukan sekadar wisata biasa, tapi mengajak pengunjung turun ke sawah ikut petani memanen padi. Di Bali, pengalaman seperti ini masih cukup langka.

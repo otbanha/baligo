@@ -1,12 +1,12 @@
 ---
 title: >-
   Uluwatu Traffic Gets a Major Upgrade! Southern Ring Road and Jimbaran
-  Underpass to Begin Construction in 2027
+  Underpass to Begin Construction in 2026
 slug: uluwatu-south-ring-road
 description: >-
   Bali's 12-kilometer Southern Ring Road along the coastline is nearing
   completion, and the Jimbaran underpass aims to solve the eternal traffic jams.
-  A new transportation plan set for June 2027 will significantly cut travel
+  A new transportation plan set for June 2026 will significantly cut travel
   times for tourists and locals. Here's the latest progress.
 pubDate: 2026-08-20T00:00:00.000Z
 pubHour: 21
@@ -17,9 +17,9 @@ tags:
   - '- 南環路'
   - '- 峇里島基礎設施'
   - '- 金巴蘭地下道'
-  - '- 烏魯瓦圖2027'
+  - '- 烏魯瓦圖2026'
   - '- 金巴蘭到烏魯瓦圖要多久'
-  - '- 2027峇里島基礎設施計劃'
+  - '- 2026峇里島基礎設施計劃'
   - '- Uluwatu traffic jam solution'
   - '- 峇里島南環路進度'
   - uluwatu south ring road
@@ -33,7 +33,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: 56a3294ad9010f3565d4ef00eb0dab29
+_srcHash: 60be932457fd62db15601db3eb18ac04
 ---
 
 # Uluwatu Infrastructure Overhaul: The Southern Ring Road Set to Reshape Bali's Traffic Landscape

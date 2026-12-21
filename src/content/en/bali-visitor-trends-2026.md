@@ -1,12 +1,12 @@
 ---
 title: >-
-  [2027 Bali Tourism Data] Tourism Landscape Shaken Up: Malaysia Takes the Top
+  [2026 Bali Tourism Data] Tourism Landscape Shaken Up: Malaysia Takes the Top
   Spot for the First Time, Chinese Tourists Return, and Australian Visitors Drop
   to...
 slug: bali-visitor-trends-2026
 description: >-
   Bali's tourism scene is undergoing a major shift! The latest official data for
-  2027 shows that Malaysia has dethroned long-time champion Australia as the
+  2026 shows that Malaysia has dethroned long-time champion Australia as the
   largest source of tourists, while Chinese tourists are making a stunning
   comeback, clinching the growth award. This article delves into how the
   changing tourist demographics are impacting Bali's prices, popular areas, and
@@ -17,11 +17,11 @@ pubHour: 9
 category:
   - 旅遊專題
 tags:
-  - 2027 峇里島觀光統計
+  - 2026 峇里島觀光統計
   - 峇里島遊客來源國排名
   - 峇里島馬來西亞遊客增加原因
   - 峇里島中國客回流趨勢
-  - 峇里島旅遊市場分析 2027
+  - 峇里島旅遊市場分析 2026
   - 澳洲遊客在峇里島的變化
   - 峇里島旅遊景氣復甦情況
   - 峇里島觀光版圖洗牌影響
@@ -34,7 +34,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: b7f18901c3217e8bb5860c78f1813aa2
+_srcHash: 0cebdf694fa613628ff714605a5d1a19
 ---
 
 ## Bali Tourism Landscape Shaken Up: Chinese Tourists Win Award, Malaysia Ousts Australia from the Top!

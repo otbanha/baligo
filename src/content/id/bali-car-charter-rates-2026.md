@@ -1,10 +1,10 @@
 ---
 title: >-
-  【Pengumuman Transportasi Bali 2027】Mulai 1 Juli, Tarif Sewa Mobil Pribadi
+  【Pengumuman Transportasi Bali 2026】Mulai 1 Juli, Tarif Sewa Mobil Pribadi
   Naik: Harga Terbaru Tim Driver & Cara Hitung Biaya
 slug: bali-car-charter-rates-2026
 description: >-
-  Pengumuman resmi dari tim driver lokal Bali. Mulai 1 Juli 2027, tarif layanan
+  Pengumuman resmi dari tim driver lokal Bali. Mulai 1 Juli 2026, tarif layanan
   sewa mobil di seluruh pulau akan mengalami penyesuaian kecil. Artikel ini
   memuat lengkap harga terbaru berdasarkan tipe mobil (5-seater worth it, nyaman
   besar, bus grup), biaya lembur, dan detail biaya tambahan antar zona.
@@ -14,23 +14,23 @@ pubHour: 18
 category:
   - 叫車包車
 tags:
-  - 峇里島包車價格 2027
+  - 峇里島包車價格 2026
   - 峇里島司機推薦 報價
   - 峇里島包車服務 價格調整
   - 峇里島租車 帶司機 費用
-  - 2027 峇里島交通 費用
+  - 2026 峇里島交通 費用
   - 峇里島 包車 跨區加價
   - 峇里島 7月 旅遊交通 公告
   - 峇里島 機場接送 價格表
   - 峇里島 租車 一日遊 防坑
-  - Bali private driver rates 2027
+  - Bali private driver rates 2026
 heroImage: 'https://images.gobaligo.id/images/2026-06/1781346713081-index.jpg'
 originalUrl: ''
 private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: ea15cfcfebc3b63b65c5bd0dcdfebddb
+_srcHash: cc97113547da646067c5977d5fdf6181
 ---
 **Kesimpulan dulu**: Mulai 1 Juli 2026 (berlaku untuk perjalanan setelah tanggal itu), **harga asli sewa mobil di Bali tetap**, tapi setiap perjalanan dikenakan **tambahan 'subsidi bensin' tetap** — **setengah hari IDR 50.000, sehari penuh IDR 100.000**. Tujuannya biar tamu yang sewa jarak dekat / antar-jemput bandara nggak kena dampak kenaikan harga, dan kalau harga bensin turun nanti, subsidi ini bisa fleksibel diturunkan.
 

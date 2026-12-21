@@ -1,12 +1,12 @@
 ---
 title: >-
   Transportasi Uluwatu Naik Level! Jalan Lingkar Selatan & Underpass Jimbaran
-  Mulai Dibangun 2027
+  Mulai Dibangun 2026
 slug: uluwatu-south-ring-road
 description: >-
   Jalan Lingkar Selatan Bali sepanjang 12 km di pesisir segera rampung,
   underpass Jimbaran jadi solusi macet abadi. Skema transportasi baru mulai
-  berlaku Juni 2027, waktu tempuh wisatawan dan warga bakal jauh lebih singkat.
+  berlaku Juni 2026, waktu tempuh wisatawan dan warga bakal jauh lebih singkat.
   Simak progres terbarunya.
 pubDate: 2026-08-20T00:00:00.000Z
 pubHour: 21
@@ -17,9 +17,9 @@ tags:
   - '- 南環路'
   - '- 峇里島基礎設施'
   - '- 金巴蘭地下道'
-  - '- 烏魯瓦圖2027'
+  - '- 烏魯瓦圖2026'
   - '- 金巴蘭到烏魯瓦圖要多久'
-  - '- 2027峇里島基礎設施計劃'
+  - '- 2026峇里島基礎設施計劃'
   - '- Uluwatu traffic jam solution'
   - '- 峇里島南環路進度'
   - uluwatu south ring road
@@ -33,7 +33,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: 56a3294ad9010f3565d4ef00eb0dab29
+_srcHash: 60be932457fd62db15601db3eb18ac04
 ---
 
 # Infrastruktur Uluwatu Naik Level: Jalan Lingkar Selatan Siap Ubah Peta Lalu Lintas Bali

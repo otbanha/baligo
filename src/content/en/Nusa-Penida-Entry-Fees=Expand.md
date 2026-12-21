@@ -1,10 +1,10 @@
 ---
 title: >-
-  Nusa Penida Attractions Now Charge Entry Fees! 2027 Beach and Viewpoint
+  Nusa Penida Attractions Now Charge Entry Fees! 2026 Beach and Viewpoint
   Tickets & QRIS Payment Guide
 slug: Nusa-Penida-Entry-Fees=Expand
 description: >-
-  Starting August 12, 2027, popular beaches and viewpoints on Nusa Penida will
+  Starting August 12, 2026, popular beaches and viewpoints on Nusa Penida will
   implement entry fees. Here's a rundown of the latest ticket prices, charged
   attractions, differences from the island entry fee, and QRIS payment
   methods—read this before you go!
@@ -38,7 +38,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: d132de528da2927bbdc38b0d0d43ea8f
+_srcHash: 175e22dc6a1dac8cf470ca0391f8692c
 ---
 
 # Bali's Nusa Penida Charges Again! Entry Fees for Popular Beaches and Attractions Effective August 12

@@ -3,7 +3,7 @@ title: 'Mount Ijen Closure Update｜Forest Fire Spreads, Ijen Temporarily Closed
 slug: mt-ijen-shut-down
 description: >-
   Mount Ijen (Kawah Ijen) has suspended all tourism activities since September
-  4, 2027, due to a forest fire that is still being managed. Here’s the latest
+  4, 2026, due to a forest fire that is still being managed. Here’s the latest
   official updates, reasons for the closure, and travel tips for those planning
   a visit.
 pubDate: 2026-09-05T00:00:00.000Z
@@ -32,7 +32,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: 67d3df3c905c6c310d54cb00cb845a7c
+_srcHash: c71bd22be8c3624b473549bbbbc625ab
 ---
 
 ### 🔥 Ijen Volcano Fully Closed to Visitors Since 9/4

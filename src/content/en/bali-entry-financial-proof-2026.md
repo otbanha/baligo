@@ -2,9 +2,9 @@
 slug: bali-entry-financial-proof-2026
 title: >-
   Proof of Funds for Entering Bali / Financial Evidence: Strict Enforcement from
-  March 2027 & FAQs
+  March 2026 & FAQs
 description: >-
-  2027 Bali 'High-Quality Tourism' Policy Analysis: New Financial Proof and
+  2026 Bali 'High-Quality Tourism' Policy Analysis: New Financial Proof and
   Itinerary Checks Starting March — In a Nutshell: This new policy is not about
   conducting a 'blanket check' on all travelers at customs. Instead, it
   formalizes existing immigration officer authority into written regulations and
@@ -18,7 +18,7 @@ tags: []
 heroImage: 'https://images.gobaligo.id/vocus/vocus_7a78f011275d20f15cdca6f46448e958.png'
 originalUrl: 'https://vocus.cc/article/69a10819fd897800019c4849'
 lang: en
-_srcHash: f29d3e4815816f21db39655a347829c8
+_srcHash: 9649e924980e051716eb99788bc03c2b
 ---
 2026 Bali 'High-Quality Tourism' Policy Analysis: New Financial Proof and Itinerary Checks Starting March
 
