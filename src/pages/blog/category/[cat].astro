@@ -306,8 +306,8 @@ const CAT_CONFIG: Record<string, {
 
 const postMap = new Map(allPosts.map(p => [p.data.slug || p.id, p]));
 
-// 峇里島分區攻略：與其他語系共用 categoryConfig 的分區設定（依 slug 自動歸區）
-if (cat === '峇里島分區攻略') {
+// 峇里島分區攻略、家庭親子：與其他語系共用 categoryConfig 的設定（依 slug 自動分組）
+if (cat === '峇里島分區攻略' || cat === '家庭親子') {
   const c = getCategoryConfig('zh-tw', cat, allPosts.length, allPosts.map(p => p.data.slug || p.id));
   CAT_CONFIG[cat] = { ...c, relatedItems: c.relatedItems.map(r => ({ href: encodeURI('/' + r.path), label: r.label, desc: r.desc })) };
 }

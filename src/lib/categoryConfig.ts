@@ -569,12 +569,12 @@ const AREA_GROUP_RULES: { key: string; emoji: string; re: RegExp }[] = [
 ];
 const AREA_FEATURED = ['bali-accommodation-area-guide', 'kuta-guide', 'seminyak-guide', 'canggu-guide', 'ubud-guide', 'uluwatu-guide', 'jimbaran-guide', 'nusa-dua-guide', 'sanur-guide', 'nusa-penida-guide'];
 
-type AreaStrings = Omit<ResolvedConfig, 'groups' | 'featuredSlugs' | 'isRich' | 'areaTable' | 'title' | 'h1' | 'description'> & {
+type RichStrings = Omit<ResolvedConfig, 'groups' | 'featuredSlugs' | 'isRich' | 'areaTable' | 'title' | 'h1' | 'description'> & {
   names: Record<string, string>;
   title: (n: number) => string; h1: (n: number) => string; description: string;
 };
 
-const AREA_GUIDE: Record<Lang, AreaStrings> = {
+const AREA_GUIDE: Record<Lang, RichStrings> = {
   'zh-tw': {
     title: (n) => `峇里島分區攻略 ${SEO_YEAR}｜庫塔、水明漾、長谷、烏布、烏魯瓦圖怎麼玩？${n} 篇區域指南 - Go Bali Go`,
     h1: (n) => `峇里島分區攻略 ${SEO_YEAR}｜${n} 篇區域旅遊指南`,
@@ -707,23 +707,163 @@ const AREA_GUIDE: Record<Lang, AreaStrings> = {
   },
 };
 
-function areaGuideConfig(lang: Lang, count: number, allSlugs: string[]): ResolvedConfig {
-  const { names, title, h1, ...s } = AREA_GUIDE[lang];
+// 依 slug 關鍵字自動分組的富設定（分區攻略、家庭親子）；沒歸到組的文章會補進「更多文章」
+function groupedConfig(strings: RichStrings, rules: { key: string; emoji: string; re: RegExp }[], featured: string[], count: number, allSlugs: string[]): ResolvedConfig {
+  const { names, title, h1, ...s } = strings;
   const taken = new Set<string>();
-  const groups = AREA_GROUP_RULES.map(r => {
+  const groups = rules.map(r => {
     const slugs = allSlugs.filter(sl => !taken.has(sl) && r.re.test(sl));
     slugs.forEach(sl => taken.add(sl));
     return { emoji: r.emoji, name: names[r.key], slugs };
   }).filter(g => g.slugs.length > 0);
-  return {
-    ...s,
-    title: title(count),
-    h1: h1(count),
-    groups,
-    featuredSlugs: AREA_FEATURED.filter(sl => allSlugs.includes(sl)),
-    isRich: true, // 沒歸到區域的主題文（海灘俱樂部、浮潛、SPA…）會補進「更多文章」
-  };
+  return { ...s, title: title(count), h1: h1(count), groups, featuredSlugs: featured.filter(sl => allSlugs.includes(sl)), isRich: true };
 }
+
+// ── 家庭親子：依主題自動分組（slug 關鍵字，順序即優先序）＋各語言文案 ─────────
+const FAMILY_GROUP_RULES: { key: string; emoji: string; re: RegExp }[] = [
+  { key: 'start', emoji: '🧭', re: /^(bali-family-travel-guide|family|top-10-kids-attractions-in-bali|bali-family-travel-tips|bali-travel-with-kids-faq|bali-family-travel-guide-2|bali-nanny-hiring-guide)$/ },
+  { key: 'animals', emoji: '🦁', re: /safari|zoo|reptile|marine-park|alpaca|farm|pet-|kids-education|varuna/i },
+  { key: 'stay', emoji: '🏨', re: /resort|kids-club|room|villa|westin/ },
+  { key: 'water', emoji: '💦', re: /waterbom|water-park|mookiland|tubing/ },
+  { key: 'indoor', emoji: '🌧️', re: /indoor|playground|peek-a-boo|milky|trans-studio|clip-n-climb|jungle-kids|magic-garden/ },
+  { key: 'areas', emoji: '📍', re: /ubud|sanur|seminyak|nusa-dua|canggu/ },
+  { key: 'trips', emoji: '📝', re: /itinerary|trip|summer|highlights/ },
+  { key: 'elderly', emoji: '👵', re: /elderly/ },
+];
+const FAMILY_FEATURED = ['bali-family-travel-guide', 'family', 'top-10-kids-attractions-in-bali', 'bali-family-resorts-kids-club', 'bali-family-resorts-water-slides', 'bali-family-room-resorts', 'bali-safari-night-experience', 'waterbom-bali-water-park-guide', 'bali-travel-with-kids-faq', 'bali-family-travel-tips'];
+
+const FAMILY: Record<Lang, RichStrings> = {
+  'zh-tw': {
+    title: (n) => `峇里島親子旅遊 ${SEO_YEAR}｜親子飯店、Kids Club、動物園與雨天備案 ${n} 篇攻略 - Go Bali Go`,
+    h1: (n) => `峇里島親子旅遊 ${SEO_YEAR}｜帶小孩、長輩出遊 ${n} 篇攻略`,
+    description: `帶小孩去峇里島怎麼玩？親子度假村與 Kids Club、四人房、滑水道飯店，Bali Safari 動物園、Waterbom 水上樂園、雨天室內遊樂場，加上沙努爾、努沙杜瓦、烏布分區親子攻略與真實行程，${SEO_YEAR} 持續更新。`,
+    ogDescription: `親子飯店、Kids Club、動物園、水上樂園、雨天備案與分區行程，帶小孩和長輩玩峇里島的完整攻略，${SEO_YEAR} 持續更新。`,
+    pillarSlug: 'bali-family-travel-guide',
+    pillarEyebrow: '親子必讀 · 全島總整理',
+    pillarTitle: '第一次帶小孩去峇里島？從這篇開始',
+    pillarText: '讀「峇里島親子遊 100+ 景點與活動大全」→',
+    pillarDesc: '動物園、水上樂園、室內遊樂場、親子餐廳到適合小孩的海灘，全島親子友善景點按區域整理。',
+    introHtml: '峇里島很適合親子旅遊：飯店普遍有<strong>兒童俱樂部（Kids Club）</strong>和淺水泳池，<strong>Villa</strong>一家人住整棟也不貴。想讓小孩玩水，選海浪平靜的<strong>沙努爾、努沙杜瓦</strong>；想看動物有 <strong>Bali Safari</strong>、海豚樂園和爬蟲公園；遇到下雨或太熱，還有好幾間冷氣<strong>室內遊樂場</strong>可以放電。下面依主題整理親子飯店、景點、雨天備案、分區攻略和其他家庭的真實行程，帶長輩出遊的注意事項也在這裡。',
+    relatedTitle: '📚 親子出遊好用工具',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 峇里島行程規劃工具', desc: '依天數與興趣產生親子行程' },
+      { path: 'blog/category/住宿推薦/', label: '🏨 峇里島住宿推薦', desc: '8 大區域飯店與 Villa 精選' },
+      { path: 'blog/category/峇里島分區攻略/', label: '📍 峇里島分區攻略', desc: '各區景點、美食與交通' },
+      { path: 'bali-budget-calculator/', label: '💰 峇里島預算計算機', desc: '估算一家人 5/7/10 天要多少錢' },
+    ],
+    faqs: [
+      { q: '帶小孩去峇里島住哪一區最好？', a: '沙努爾和努沙杜瓦海浪平靜、步調慢，最適合帶小小孩戲水；金巴蘭也有平緩的海灘和親子度假村。庫塔、水明漾、長谷的浪比較大，比較適合大一點的孩子。想看梯田、動物和手作，可以再排 2～3 晚烏布。' },
+      { q: '峇里島親子飯店怎麼挑？', a: '先看有沒有 Kids Club、淺水池或滑水道，再看房型：一家四口可找四人房、家庭房或兩房 Villa。很多度假村有兩大兩小同住的方案，訂房時記得確認小孩年齡與加床規定。' },
+      { q: '峇里島下雨或太熱時，帶小孩可以去哪？', a: '可以去冷氣室內遊樂場，例如登巴薩的 Peek A Boo Reborn、Milky Verse、Trans Studio Bali，庫塔的 KOKOLOKO，沙努爾的 AeroXSpace 和 Clip ’n Climb 攀岩。雨季（約 11～3 月）多半是午後陣雨，戶外行程排上午比較保險。' },
+      { q: '帶嬰兒去峇里島要注意什麼？', a: '峇里島人行道窄又不平，推車不太好推，建議帶揹巾。生水不能喝，泡奶要用瓶裝水或煮沸的水。紙尿布、副食品在大型超市都買得到；需要的話也能請飯店或保母協助照顧。' },
+    ],
+    names: { start: '新手爸媽先看：總整理與行前準備', animals: '動物園・海豚・農場', stay: '親子飯店・Kids Club・Villa', water: '水上樂園・玩水', indoor: '雨天備案：室內遊樂場', areas: '分區親子攻略', trips: '親子行程與遊記', elderly: '帶長輩出遊' },
+  },
+  'zh-hk': {
+    title: (n) => `峇里島親子遊 ${SEO_YEAR}｜親子酒店、Kids Club、動物園同落雨備案 ${n} 篇攻略 - Go Bali Go`,
+    h1: (n) => `峇里島親子遊 ${SEO_YEAR}｜帶小朋友、長輩出遊 ${n} 篇攻略`,
+    description: `帶小朋友去峇里島點玩？親子度假村同 Kids Club、四人房、滑水梯酒店，Bali Safari 動物園、Waterbom 水上樂園、落雨天室內遊樂場，再加沙努爾、努沙杜瓦、烏布分區親子攻略同真實行程，${SEO_YEAR} 持續更新。`,
+    ogDescription: `親子酒店、Kids Club、動物園、水上樂園、落雨備案同分區行程，帶小朋友同長輩玩峇里島嘅完整攻略，${SEO_YEAR} 持續更新。`,
+    pillarSlug: 'bali-family-travel-guide',
+    pillarEyebrow: '親子必讀 · 全島總整理',
+    pillarTitle: '第一次帶小朋友去峇里島？由呢篇開始',
+    pillarText: '睇「峇里島親子遊 100+ 景點同活動大全」→',
+    pillarDesc: '動物園、水上樂園、室內遊樂場、親子餐廳到啱小朋友嘅海灘，全島親子友善景點按區域整理。',
+    introHtml: '峇里島好啱親子遊：酒店普遍有<strong>兒童俱樂部（Kids Club）</strong>同淺水泳池，<strong>Villa</strong>一家人住成棟都唔貴。想俾小朋友玩水，揀海浪平靜嘅<strong>沙努爾、努沙杜瓦</strong>；想睇動物有 <strong>Bali Safari</strong>、海豚樂園同爬蟲公園；遇到落雨或者太熱，仲有幾間冷氣<strong>室內遊樂場</strong>可以放電。下面按主題整理親子酒店、景點、落雨備案、分區攻略同其他家庭嘅真實行程，帶長輩出遊嘅注意事項都喺度。',
+    relatedTitle: '📚 親子出遊實用工具',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 峇里島行程規劃工具', desc: '按日數同興趣整親子行程' },
+      { path: 'blog/category/住宿推薦/', label: '🏨 峇里島住宿推薦', desc: '8 大區域酒店同 Villa 精選' },
+      { path: 'blog/category/峇里島分區攻略/', label: '📍 峇里島分區攻略', desc: '各區景點、美食同交通' },
+      { path: 'bali-budget-calculator/', label: '💰 峇里島預算計算機', desc: '估算一家人 5/7/10 日要幾多錢' },
+    ],
+    faqs: [
+      { q: '帶小朋友去峇里島住邊區最好？', a: '沙努爾同努沙杜瓦海浪平靜、節奏慢，最啱帶細路仔玩水；金巴蘭都有平緩嘅海灘同親子度假村。庫塔、水明漾、長谷浪比較大，比較啱大啲嘅小朋友。想睇梯田、動物同手作，可以再排 2～3 晚烏布。' },
+      { q: '峇里島親子酒店點揀？', a: '先睇有冇 Kids Club、淺水池或者滑水梯，再睇房型：一家四口可以搵四人房、家庭房或者兩房 Villa。好多度假村有兩大兩小同住嘅方案，訂房時記得確認小朋友年齡同加床規定。' },
+      { q: '峇里島落雨或者太熱，帶小朋友可以去邊？', a: '可以去冷氣室內遊樂場，例如登巴薩嘅 Peek A Boo Reborn、Milky Verse、Trans Studio Bali，庫塔嘅 KOKOLOKO，沙努爾嘅 AeroXSpace 同 Clip ’n Climb 攀石。雨季（約 11～3 月）多數係午後驟雨，戶外行程排上晝比較穩陣。' },
+      { q: '帶 BB 去峇里島要注意咩？', a: '峇里島行人路窄又唔平，BB 車唔太好推，建議帶孭帶。生水唔飲得，沖奶要用樽裝水或者煲滾嘅水。尿片、BB 食品喺大型超市都買到；有需要都可以請酒店或者保姆幫手照顧。' },
+    ],
+    names: { start: '新手爸媽先睇：總整理同行前準備', animals: '動物園・海豚・農場', stay: '親子酒店・Kids Club・Villa', water: '水上樂園・玩水', indoor: '落雨備案：室內遊樂場', areas: '分區親子攻略', trips: '親子行程同遊記', elderly: '帶長輩出遊' },
+  },
+  'zh-cn': {
+    title: (n) => `巴厘岛亲子游 ${SEO_YEAR}｜亲子酒店、Kids Club、动物园与雨天备案 ${n} 篇攻略 - Go Bali Go`,
+    h1: (n) => `巴厘岛亲子游 ${SEO_YEAR}｜带孩子、长辈出游 ${n} 篇攻略`,
+    description: `带孩子去巴厘岛怎么玩？亲子度假村与 Kids Club、四人房、滑水道酒店，Bali Safari 动物园、Waterbom 水上乐园、雨天室内游乐场，加上沙努尔、努沙杜瓦、乌布分区亲子攻略与真实行程，${SEO_YEAR} 持续更新。`,
+    ogDescription: `亲子酒店、Kids Club、动物园、水上乐园、雨天备案与分区行程，带孩子和长辈玩巴厘岛的完整攻略，${SEO_YEAR} 持续更新。`,
+    pillarSlug: 'bali-family-travel-guide',
+    pillarEyebrow: '亲子必读 · 全岛总整理',
+    pillarTitle: '第一次带孩子去巴厘岛？从这篇开始',
+    pillarText: '读「巴厘岛亲子游 100+ 景点与活动大全」→',
+    pillarDesc: '动物园、水上乐园、室内游乐场、亲子餐厅到适合孩子的海滩，全岛亲子友好景点按区域整理。',
+    introHtml: '巴厘岛很适合亲子游：酒店普遍有<strong>儿童俱乐部（Kids Club）</strong>和浅水泳池，<strong>Villa</strong>一家人住整栋也不贵。想让孩子玩水，选海浪平静的<strong>沙努尔、努沙杜瓦</strong>；想看动物有 <strong>Bali Safari</strong>、海豚乐园和爬虫公园；遇到下雨或太热，还有好几家空调<strong>室内游乐场</strong>可以放电。下面按主题整理亲子酒店、景点、雨天备案、分区攻略和其他家庭的真实行程，带长辈出游的注意事项也在这里。',
+    relatedTitle: '📚 亲子出游好用工具',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 巴厘岛行程规划工具', desc: '按天数与兴趣生成亲子行程' },
+      { path: 'blog/category/住宿推薦/', label: '🏨 巴厘岛住宿推荐', desc: '8 大区域酒店与 Villa 精选' },
+      { path: 'blog/category/峇里島分區攻略/', label: '📍 巴厘岛分区攻略', desc: '各区景点、美食与交通' },
+      { path: 'bali-budget-calculator/', label: '💰 巴厘岛预算计算器', desc: '估算一家人 5/7/10 天要多少钱' },
+    ],
+    faqs: [
+      { q: '带孩子去巴厘岛住哪个区最好？', a: '沙努尔和努沙杜瓦海浪平静、节奏慢，最适合带小小孩玩水；金巴兰也有平缓的海滩和亲子度假村。库塔、水明漾、长谷浪比较大，更适合大一点的孩子。想看梯田、动物和手作，可以再安排 2～3 晚乌布。' },
+      { q: '巴厘岛亲子酒店怎么挑？', a: '先看有没有 Kids Club、浅水池或滑水道，再看房型：一家四口可以找四人房、家庭房或两房 Villa。很多度假村有两大两小同住的方案，订房时记得确认孩子年龄与加床规定。' },
+      { q: '巴厘岛下雨或太热时，带孩子可以去哪？', a: '可以去空调室内游乐场，例如登巴萨的 Peek A Boo Reborn、Milky Verse、Trans Studio Bali，库塔的 KOKOLOKO，沙努尔的 AeroXSpace 和 Clip ’n Climb 攀岩。雨季（约 11～3 月）多是午后阵雨，户外行程排在上午比较稳妥。' },
+      { q: '带婴儿去巴厘岛要注意什么？', a: '巴厘岛人行道窄又不平，婴儿车不太好推，建议带背带。生水不能喝，冲奶要用瓶装水或烧开的水。纸尿裤、辅食在大型超市都买得到；需要的话也能请酒店或保姆帮忙照顾。' },
+    ],
+    names: { start: '新手爸妈先看：总整理与行前准备', animals: '动物园・海豚・农场', stay: '亲子酒店・Kids Club・Villa', water: '水上乐园・玩水', indoor: '雨天备案：室内游乐场', areas: '分区亲子攻略', trips: '亲子行程与游记', elderly: '带长辈出游' },
+  },
+  'en': {
+    title: (n) => `Bali with Kids ${SEO_YEAR}: Family Resorts, Kids Clubs, Attractions & Rainy-Day Ideas (${n} Guides) - Go Bali Go`,
+    h1: (n) => `Bali with Kids ${SEO_YEAR}: ${n} Family Travel Guides`,
+    description: `Planning Bali with kids? Family resorts with kids clubs, family rooms and water slides, Bali Safari, Waterbom, air-conditioned indoor playgrounds for rainy days, family guides to Sanur, Nusa Dua and Ubud, and real family itineraries, updated for ${SEO_YEAR}.`,
+    ogDescription: `Family resorts, kids clubs, Bali Safari, water parks, rainy-day plans and area guides: everything for Bali with kids and grandparents, updated for ${SEO_YEAR}.`,
+    pillarSlug: 'bali-family-travel-guide',
+    pillarEyebrow: 'Read first · Island-wide roundup',
+    pillarTitle: 'First family trip to Bali? Start here',
+    pillarText: 'Read "100+ Family-Friendly Things to Do in Bali" →',
+    pillarDesc: 'Zoos, water parks, indoor playgrounds, family restaurants and kid-friendly beaches, organised by area.',
+    introHtml: 'Bali works well with children: most resorts have a <strong>kids club</strong> and a shallow pool, and a whole <strong>villa</strong> for the family is affordable. For gentle swimming, base yourself in <strong>Sanur or Nusa Dua</strong>, where the water is calm. For animals there is <strong>Bali Safari</strong>, the dolphin park and the reptile park, and when it rains or gets too hot, several air-conditioned <strong>indoor playgrounds</strong> let kids burn off energy. Below, the guides are grouped by theme: family hotels, attractions, rainy-day ideas, area guides and real itineraries from other families, plus tips for travelling with grandparents.',
+    relatedTitle: '📚 Family trip-planning tools',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 Bali Trip Planner', desc: 'A family itinerary for your days and interests' },
+      { path: `blog/category/${CAT_SLUG_EN['住宿推薦']}/`, label: '🏨 Where to Stay in Bali', desc: 'Top-rated hotels and villas in 8 areas' },
+      { path: `blog/category/${CAT_SLUG_EN['峇里島分區攻略']}/`, label: '📍 Bali Area Guides', desc: 'Sights, food and transport by area' },
+      { path: 'bali-budget-calculator/', label: '💰 Bali Budget Calculator', desc: 'Estimate a 5/7/10-day family trip' },
+    ],
+    faqs: [
+      { q: 'Which area of Bali is best for families with young kids?', a: 'Sanur and Nusa Dua have calm water and a slower pace, which suits small children best; Jimbaran also has gentle beaches and family resorts. The surf in Kuta, Seminyak and Canggu is stronger and better for older kids. Add 2–3 nights in Ubud for rice terraces, animals and craft workshops.' },
+      { q: 'How do I choose a family hotel in Bali?', a: 'Check for a kids club, a shallow pool or water slides first, then the room type: families of four can look for quad rooms, family rooms or two-bedroom villas. Many resorts let two adults and two children share a room, but confirm the age limits and extra-bed rules when you book.' },
+      { q: 'Where can I take kids in Bali when it rains or is too hot?', a: 'Try an air-conditioned indoor playground such as Peek A Boo Reborn, Milky Verse or Trans Studio Bali in Denpasar, KOKOLOKO in Kuta, or AeroXSpace and Clip ’n Climb in Sanur. In the rainy season (roughly November to March) showers usually come in the afternoon, so plan outdoor activities for the morning.' },
+      { q: 'What should I know about bringing a baby to Bali?', a: 'Pavements are narrow and uneven, so a baby carrier is easier than a stroller. Don’t drink tap water; use bottled or boiled water for formula. Nappies and baby food are sold in the big supermarkets, and hotels or nannies can help with childcare if you need it.' },
+    ],
+    names: { start: 'Start here: roundups & trip prep', animals: 'Zoos, dolphins & farms', stay: 'Family hotels, kids clubs & villas', water: 'Water parks', indoor: 'Rainy days: indoor playgrounds', areas: 'Family guides by area', trips: 'Family itineraries & trip reports', elderly: 'Travelling with grandparents' },
+  },
+  'id': {
+    title: (n) => `Liburan ke Bali Bersama Anak ${SEO_YEAR}: Resort Keluarga, Kids Club & Wisata Anak (${n} Panduan) - Go Bali Go`,
+    h1: (n) => `Liburan Keluarga ke Bali ${SEO_YEAR}: ${n} Panduan Bersama Anak`,
+    description: `Liburan ke Bali bersama anak? Resort keluarga dengan kids club, kamar keluarga, dan seluncuran air, Bali Safari, Waterbom, playground indoor untuk hari hujan, panduan keluarga di Sanur, Nusa Dua, dan Ubud, serta itinerary nyata, diperbarui ${SEO_YEAR}.`,
+    ogDescription: `Resort keluarga, kids club, Bali Safari, taman air, rencana hari hujan, dan panduan per kawasan untuk liburan ke Bali bersama anak dan orang tua, diperbarui ${SEO_YEAR}.`,
+    pillarSlug: 'bali-family-travel-guide',
+    pillarEyebrow: 'Wajib baca · Rangkuman se-Bali',
+    pillarTitle: 'Pertama kali ke Bali bersama anak? Mulai di sini',
+    pillarText: 'Baca "100+ Tempat Wisata Ramah Anak di Bali" →',
+    pillarDesc: 'Kebun binatang, taman air, playground indoor, restoran keluarga, dan pantai ramah anak, disusun per kawasan.',
+    introHtml: 'Bali cocok untuk liburan keluarga: kebanyakan resor punya <strong>kids club</strong> dan kolam dangkal, dan menyewa <strong>vila</strong> utuh untuk sekeluarga tidak mahal. Untuk main air dengan tenang, pilih <strong>Sanur atau Nusa Dua</strong> yang ombaknya kecil. Untuk melihat hewan ada <strong>Bali Safari</strong>, taman lumba-lumba, dan taman reptil, dan saat hujan atau terlalu panas ada beberapa <strong>playground indoor</strong> ber-AC. Di bawah ini panduan dikelompokkan per tema: hotel keluarga, tempat wisata, rencana hari hujan, panduan per kawasan, dan itinerary nyata dari keluarga lain, termasuk tips liburan bersama orang tua.',
+    relatedTitle: '📚 Alat untuk liburan keluarga',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 Perencana Perjalanan Bali', desc: 'Itinerary keluarga sesuai hari dan minatmu' },
+      { path: `blog/category/${CAT_SLUG_ID['住宿推薦']}/`, label: '🏨 Rekomendasi Penginapan Bali', desc: 'Hotel dan vila pilihan di 8 kawasan' },
+      { path: `blog/category/${CAT_SLUG_ID['峇里島分區攻略']}/`, label: '📍 Panduan Area Bali', desc: 'Tempat wisata, kuliner, dan transportasi per kawasan' },
+      { path: 'bali-budget-calculator/', label: '💰 Kalkulator Budget Bali', desc: 'Perkirakan biaya keluarga 5/7/10 hari' },
+    ],
+    faqs: [
+      { q: 'Area mana di Bali yang paling cocok untuk keluarga dengan anak kecil?', a: 'Sanur dan Nusa Dua ombaknya tenang dan suasananya santai, paling cocok untuk anak kecil; Jimbaran juga punya pantai landai dan resor keluarga. Ombak di Kuta, Seminyak, dan Canggu lebih besar, lebih cocok untuk anak yang lebih besar. Tambahkan 2–3 malam di Ubud untuk sawah, hewan, dan workshop kerajinan.' },
+      { q: 'Bagaimana memilih hotel keluarga di Bali?', a: 'Cek dulu apakah ada kids club, kolam dangkal, atau seluncuran air, lalu tipe kamarnya: keluarga berempat bisa cari kamar quad, family room, atau vila dua kamar. Banyak resor membolehkan dua dewasa dan dua anak dalam satu kamar, tapi pastikan batas usia anak dan aturan extra bed saat memesan.' },
+      { q: 'Ke mana membawa anak di Bali saat hujan atau terlalu panas?', a: 'Coba playground indoor ber-AC seperti Peek A Boo Reborn, Milky Verse, atau Trans Studio Bali di Denpasar, KOKOLOKO di Kuta, atau AeroXSpace dan Clip ’n Climb di Sanur. Di musim hujan (sekitar November–Maret) hujan biasanya turun sore hari, jadi jadwalkan aktivitas luar ruang di pagi hari.' },
+      { q: 'Apa yang perlu diperhatikan saat membawa bayi ke Bali?', a: 'Trotoar sempit dan tidak rata, jadi gendongan lebih praktis daripada stroller. Jangan minum air keran; pakai air kemasan atau air matang untuk susu formula. Popok dan makanan bayi dijual di supermarket besar, dan hotel atau pengasuh bisa membantu menjaga anak bila perlu.' },
+    ],
+    names: { start: 'Mulai di sini: rangkuman & persiapan', animals: 'Kebun binatang, lumba-lumba & peternakan', stay: 'Hotel keluarga, kids club & vila', water: 'Taman air', indoor: 'Hari hujan: playground indoor', areas: 'Panduan keluarga per kawasan', trips: 'Itinerary & cerita liburan keluarga', elderly: 'Liburan bersama orang tua' },
+  },
+};
 
 /**
  * 取得指定語言＋分類的分類頁設定。
@@ -745,7 +885,8 @@ export function getCategoryConfig(lang: Lang, cat: string, count: number, allSlu
     };
   }
 
-  if (cat === '峇里島分區攻略') return areaGuideConfig(lang, count, allSlugs);
+  if (cat === '峇里島分區攻略') return groupedConfig(AREA_GUIDE[lang], AREA_GROUP_RULES, AREA_FEATURED, count, allSlugs);
+  if (cat === '家庭親子') return groupedConfig(FAMILY[lang], FAMILY_GROUP_RULES, FAMILY_FEATURED, count, allSlugs);
 
   const g = GENERIC[lang];
   return {
