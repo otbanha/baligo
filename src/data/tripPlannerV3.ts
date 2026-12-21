@@ -1242,6 +1242,13 @@ export function attachCompanions(day: PlannedDay, allDays: PlannedDay[], input: 
 const PAIR_OF: Record<string, string> = Object.fromEntries(Object.entries(PAIRED).flatMap(([a, b]) => [[a, b], [b, a]]));
 
 export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
+  // 「享受SPA」是泛指做 SPA：沒住長谷就換成住的區的 SPA，不專程跑去長谷（站長 2026-12-21）
+  if (input.mustSpotIds?.includes('cg_spa2') && !stays.some((s) => s.region === 'canggu')) {
+    const regions = new Set(stays.map((s) => s.region));
+    const spa = INTEREST_SPOTS.spa!.map((id) => spotById[id]).filter((s): s is Spot => !!s && regions.has(s.region) && s.id !== 'u_singing' && suitable(s, input))
+      .sort((x, y) => Number(isFeatured(y)) - Number(isFeatured(x)))[0];
+    input = { ...input, mustSpotIds: input.mustSpotIds.filter((id) => id !== 'cg_spa2').concat(spa && !input.mustSpotIds.includes(spa.id) ? [spa.id] : []) };
+  }
   // 勾了其中一個，另一個也一起排
   const must = input.mustSpotIds ?? [];
   const bundled = must.flatMap((id) => { const s = spotById[id]; const b = bundleOf(s); return s && b ? tripPlannerSpots.filter((x) => x !== s && b.together.some((re) => re.test(x.name)) && suitable(x, input)).map((x) => x.id) : []; });
