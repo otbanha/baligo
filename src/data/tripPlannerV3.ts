@@ -785,6 +785,8 @@ function routeDay(
     simpleDinner?: boolean;
     /** 別晚住的區：放寬範圍時也不跑回去 */
     away?: Set<RegionId>;
+    /** 換區日入住後：只排新住宿區的景點（或離飯店 20 分內），不往回跑（站長 2026-12-21：到金巴蘭又跑回庫塔） */
+    keepRegion?: RegionId;
   },
 ): { items: TimelineItem[]; zone: ZoneId; t: number; drive: number } {
   const items: TimelineItem[] = [];
@@ -802,7 +804,8 @@ function routeDay(
   const featured = poolNear(opts.hotelZone, Math.min(60, ctx.pace.maxReach), ctx)
     // 餐廳只在 30 分鐘內才拉進來：不要為了一頓飯晚上開一小時車
     .filter((s) => isFeatured(s) && (!isMeal(s) || driveTime(opts.hotelZone, s.zone!).normal <= 30) && !away0.has(s.region) && !(s.zone && ZONES[s.zone].region && away0.has(ZONES[s.zone].region!)));
-  const pool = [...new Set([...poolNear(opts.focus, opts.radius, ctx), ...near, ...featured])].filter((s) => !kindFull(s, ctx));
+  const inKeep = (s: Spot) => !opts.keepRegion || s.region === opts.keepRegion || (!!s.zone && driveTime(opts.hotelZone, s.zone).normal <= 20);
+  const pool = [...new Set([...poolNear(opts.focus, opts.radius, ctx), ...near, ...featured])].filter((s) => !kindFull(s, ctx) && inKeep(s));
   const nearHotel = (s: Spot) => opts.focus !== opts.hotelZone && driveTime(opts.hotelZone, s.zone!).normal <= 20;
 
   // 白天會逛到的那一組（烏布皇宮一帶）：晚上的表演、餐廳也優先排同一組
@@ -877,7 +880,7 @@ function routeDay(
         relaxed = true;
         const away = opts.away ?? new Set<RegionId>();
         daytime = daytimeOf(poolNear(opts.hotelZone, ctx.pace.maxReach, ctx)
-          .filter((s) => !away.has(s.region) && !(s.zone && ZONES[s.zone].region && away.has(ZONES[s.zone].region!))));
+          .filter((s) => inKeep(s) && !away.has(s.region) && !(s.zone && ZONES[s.zone].region && away.has(ZONES[s.zone].region!))));
         continue;
       }
       break;
@@ -1334,8 +1337,8 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
         // 先只排新飯店同一小區（同區移動 10–15 分）；排不出任何景點才放寬到 30 分，免得換到庫塔卻跑去金巴蘭
         // 一日遊回來（一早 7 點多就出門）：親子、長輩晚上在飯店附近吃就好，不再加景點
         const tired = !!islandTour && (input.companion === 'family' || input.companion === 'elderly');
-        let r = routeDay(ctx, { startZone: hotel, hotelZone: hotel, t, focus: hotel, radius: 15, maxStops: tired ? 0 : 2, simpleDinner: tired });
-        if (!tired && !r.items.some((x) => x.kind === 'spot')) r = routeDay(ctx, { startZone: hotel, hotelZone: hotel, t, focus: hotel, radius: 30, maxStops: 2 });
+        let r = routeDay(ctx, { startZone: hotel, hotelZone: hotel, t, focus: hotel, radius: 15, maxStops: tired ? 0 : 2, simpleDinner: tired, keepRegion: tonight });
+        if (!tired && !r.items.some((x) => x.kind === 'spot')) r = routeDay(ctx, { startZone: hotel, hotelZone: hotel, t, focus: hotel, radius: 30, maxStops: 2, keepRegion: tonight });
         items.push(...r.items);
         if (r.items.some((x) => x.kind === 'drive')) backToHotel(items, r.zone, hotel, r.t, tonight);
         focus = hotel;
@@ -1828,13 +1831,29 @@ export function buildPlanB(day: PlannedDay, allDays: PlannedDay[], input: TripIn
   let b: PlannedDay = { ...day, items: day.items.filter((i) => i.kind !== 'drive' && !isOutdoorStop(i)) };
   let added = 0;
   // 先挑別天沒排過的，再由近到遠
-  const cands = rainyPlans(b, allDays, input).filter((n) => !avoid.has(n.spot.id)).sort((x, y) => Number(!!x.onDay) - Number(!!y.onDay) || x.minutes - y.minutes);
+  // 補的是戶外景點的空位：只補活動，不補餐廳（不會吃完夕陽海鮮又去吃中式料理）
+  const cands = rainyPlans(b, allDays, input).filter((n) => !avoid.has(n.spot.id) && !isMeal(n.spot)).sort((x, y) => Number(!!x.onDay) - Number(!!y.onDay) || x.minutes - y.minutes);
   // Plan B 不要比正常行程晚太多結束（站長 2026-12-21：長輩 21:00 才吃晚餐不行）
   const aEnd = Math.max(retimeDay(day, allDays, input).endTime, paceOf(input.companion).end - 60);
   for (const n of cands) {
     if (added >= outdoor.length) break;
     const placed = placeSpot(b, n, allDays, input);
     if (placed && retimeDay(normalizeMeals(placed, allDays, input), allDays, input).endTime <= aEnd + 30) { b = placed; added++; }
+  }
+  // 正常行程裡的晚餐在 Plan B 也要是晚餐：戶外景點拿掉後，晚餐餐廳不能被往前拉到早上；沒有晚餐就補一格
+  const aTimed = retimeDay(day, allDays, input).items;
+  const aDinner = aTimed.find((i) => mealRoleOf(i) === '晚餐');
+  if (aDinner) {
+    let items = b.items.filter((i) => i.kind !== 'drive');
+    const same = (x: TimelineItem) => (aDinner.spotId ? x.spotId === aDinner.spotId : x.kind === aDinner.kind && x.title === aDinner.title);
+    let it = items.find(same);
+    if (!it) { it = { kind: 'meal', start: 0, end: 60, title: '晚餐' }; items = [...items, it]; }
+    const at = retimeDay({ ...b, items }, allDays, input).items.find(same);
+    if (!at || mealRoleOf(at) !== '晚餐') {
+      const sunset = !!it.spotId && isSunsetMeal(spotById[it.spotId]);
+      items = reposition(b, items, it, sunset ? hm(15, 30) : DINNER_EARLIEST, sunset ? SUNSET_SEAT_BY : DINNER_LATEST, sunset ? SUNSET_SEAT_BY : paceOf(input.companion).dinner, allDays, input);
+    }
+    b = { ...b, items };
   }
   return normalizeMeals(b, allDays, input);
 }
