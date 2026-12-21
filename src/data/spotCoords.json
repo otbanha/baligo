@@ -1,614 +1,700 @@
 {
- "cg_labrisa": {
-  "name": "La Brisa 最美餐廳",
-  "lat": -8.65458,
-  "lng": 115.12481,
-  "osm": "La Brisa, Jalan Pantai Batu Mejan, Canggu, Kuta Utara, Badung, Bali, 8"
- },
- "cg_nuanu": {
-  "name": "Nuanu Creative City",
-  "lat": -8.62722,
-  "lng": 115.0991,
-  "osm": "Nuanu Creative City, Tahan Lot, Beraban, Kediri, Tabanan, Bali, 82121,"
- },
- "cg_tanah": {
-  "name": "海神廟（Tanah Lot）",
-  "lat": -8.62123,
-  "lng": 115.08688,
-  "osm": "Tanah Lot, Jalan Enjung Pura, Batugaing, Beraban, Kediri, Tabanan, Bal"
- },
- "eb_lempuyang": {
-  "name": "天空之門 Lempuyang",
-  "lat": -8.39519,
-  "lng": 115.64806,
-  "osm": "Pura Lempuyang Luhur, Temple Path Steps, Tri Buana, Abang, Karangasem,"
- },
- "eb_tirta": {
-  "name": "恆河聖泉 Tirta Gangga",
-  "lat": -8.41132,
-  "lng": 115.58805,
-  "osm": "Taman tirta gangga parkir area, 1, Padang Kerta, Ababi, Abang, Karanga"
- },
- "ji_gwk": {
-  "name": "神鷹文化廣場（GWK）",
-  "lat": -8.80895,
-  "lng": 115.16466,
-  "osm": "Garuda Wisnu Kencana, Jalan Pura Pengulapan, Ungasan, Kuta Selatan, Ba"
- },
- "ji_rockbar": {
-  "name": "預約 Rock Bar",
-  "lat": -8.78445,
-  "lng": 115.13818,
-  "osm": "Rock Bar, Jalan Ritz Carlton, Jimbaran, Kuta Selatan, Badung, Bali, 80"
- },
- "ji_samasta": {
-  "name": "購物用餐天堂",
-  "lat": -8.7851,
-  "lng": 115.16398,
-  "osm": "Samasta Lifestyle Village, 1, Jalan Wana Giri, Jimbaran, Kuta Selatan,"
- },
- "k_azul": {
-  "name": "Azul Beach Club下午茶",
-  "lat": -8.70721,
-  "lng": 115.16651,
-  "osm": "Azul beach club, Jalan Pantai Legian, Legian, Kuta, Badung, Bali, 8036"
- },
- "k_beachwalk": {
-  "name": "Beachwalk 購物中心",
-  "lat": -8.71655,
-  "lng": 115.16931,
-  "osm": "Beachwalk Bali, Jalan Pantai Kuta, Kuta, Badung, Bali, 80361, Indonesi"
- },
- "k_trans": {
-  "name": "Trans Studio Bali",
-  "lat": -8.70249,
-  "lng": 115.18438,
-  "osm": "Trans Studio Bali, 440, Jalan Imam Bonjol, Pemecutan Kelod, Denpasar B"
- },
- "k_turtle": {
-  "name": "海龜中心",
-  "lat": -8.72307,
-  "lng": 115.16982,
-  "osm": "Bali Sea Turtle Society, Jalan Pantai Kuta, Kuta, Badung, Bali, 80361,"
- },
- "k_waterbom": {
-  "name": "Waterbom 水上樂園",
-  "lat": -8.72826,
-  "lng": 115.17051,
-  "osm": "Waterbom Bali, Jalan Kartika Plaza, Kuta, Badung, Bali, 80361, Indones"
- },
- "nd_bali_collection": {
-  "name": "Bali Collection 購物",
-  "lat": -8.7972,
-  "lng": 115.23081,
-  "osm": "The Laguna, a Luxury Collection Resort & Spa, Nusa Dua, Bali, Beach Ac"
- },
- "nd_devdan": {
-  "name": "Devdan Show 天譚秀",
-  "lat": -8.80065,
-  "lng": 115.2341,
-  "osm": "Bali Nusa Dua Theatre, 1, Benoa, Kuta Selatan, Badung, Bali, 80362, In"
- },
- "nd_watersport": {
-  "name": "水上活動大本營",
-  "lat": -8.76574,
-  "lng": 115.22326,
-  "osm": "Tanjung Benoa, Gang Guntur, Benoa, Kuta Selatan, Badung, Bali, 80362, "
- },
- "sa_biggarden": {
-  "name": "Big Garden Corner",
-  "lat": -8.65694,
-  "lng": 115.25317,
-  "osm": "Big Garden Corner, Jalan Bypass Ngurah Rai, Kesiman Petilan, Denpasar "
- },
- "sa_icon": {
-  "name": "Icon Bali 購物中心",
-  "lat": -8.68693,
-  "lng": 115.26331,
-  "osm": "Ciputra SMG Eye Clinic Bali, 27, Jalan Danau Tamblingan, Sanur, Denpas"
- },
- "sa_turtle": {
-  "name": "海龜中心",
-  "lat": -8.7241,
-  "lng": 115.23811,
-  "osm": "Turtle Conservation And Education Center, Gang Kokak, Serangan, Denpas"
- },
- "se_eatstreet": {
-  "name": "美食一條街",
-  "lat": -8.68477,
-  "lng": 115.15687,
-  "osm": "Jalan Kayu Aya, Seminyak, Kuta, Badung, Bali, 80361, Indonesia"
- },
- "se_sugarsand": {
-  "name": "SugarSand泳池餐廳",
-  "lat": -8.6958,
-  "lng": 115.1608,
-  "osm": "Sugarsand Hotel Indigo Seminyak, Jalan Double Six, Seminyak, Kuta, Bad"
- },
- "su_bird_park": {
-  "name": "峇里島鳥園",
-  "lat": -8.60002,
-  "lng": 115.25152,
-  "osm": "Bali Bird Park, Batubulan, Sukawati, Gianyar, Bali, 80582, Indonesia"
- },
- "su_reptile_park": {
-  "name": "峇里島爬蟲公園",
-  "lat": -8.59961,
-  "lng": 115.25174,
-  "osm": "Bali Reptile Park, Jalan Piakan I, Batubulan, Sukawati, Gianyar, Bali,"
- },
- "u_marine": {
-  "name": "海洋公園",
-  "lat": -8.5805,
-  "lng": 115.34389,
-  "osm": "Bali Safari & Marine Park, Profesor Ida Bagus Mantra Bypass, Medahan, "
- },
- "u_market": {
-  "name": "烏布市場",
-  "lat": -8.50654,
-  "lng": 115.26165,
-  "osm": "Art market, Jalan Raya Ubud, Ubud, Gianyar, Bali, 80571, Indonesia"
- },
- "u_monkey": {
-  "name": "聖猴森林",
-  "lat": -8.51873,
-  "lng": 115.25832,
-  "osm": "Mandala Wisata Wenara Wana, Ubud, Mas, Ubud, Gianyar, Bali, 80571, Ind"
- },
- "u_palace": {
-  "name": "烏布皇宮",
-  "lat": -8.50672,
-  "lng": 115.26271,
-  "osm": "Puri Saren Agung, Jalan Raya Ubud, Ubud, Gianyar, Bali, 80571, Indones"
- },
- "u_penglipuran": {
-  "name": "Penglipuran 傳統村落",
-  "lat": -8.42216,
-  "lng": 115.35892,
-  "osm": "Penglipuran, Kubu, Bangli, Bali, 80611, Indonesia"
- },
- "u_skywalk": {
-  "name": "烏布天空步道",
-  "lat": -8.50348,
-  "lng": 115.25476,
-  "osm": "Campuhan Ridge Walk, Keliki, Tegallalang, Gianyar, Bali, 80561, Indone"
- },
- "u_terraces": {
-  "name": "烏布梯田",
-  "lat": -8.42855,
-  "lng": 115.27988,
-  "osm": "Mupu Rice Terrace, Jalan I Wayan Lunga, Apuh, Kedisan, Tegallalang, Gi"
- },
- "u_tirta": {
-  "name": "聖泉寺",
-  "lat": -8.41439,
-  "lng": 115.316,
-  "osm": "Tirta Empul, Jalan Mawar, Mancingan, Manukaya, Tampaksiring, Gianyar, "
- },
- "u_zoo": {
-  "name": "峇里島野生動物園",
-  "lat": -8.59127,
-  "lng": 115.26454,
-  "osm": "Bali Zoo, Jalan Raya Singapadu, Singapadu, Sukawati, Gianyar, Bali, 80"
- },
- "ul_oneeighty": {
-  "name": "Oneeighty 懸崖泳池",
-  "lat": -8.84615,
-  "lng": 115.1254,
-  "osm": "Oneeighty Dayclub, Jalan Goa Lempeh, Pecatu, Kuta Selatan, Badung, Bal"
- },
- "ul_temple": {
-  "name": "烏魯瓦圖廟",
-  "lat": -8.82937,
-  "lng": 115.08434,
-  "osm": "Pura Luhur Uluwatu, Jalan Raya Uluwatu, Pecatu, Kuta Selatan, Badung, "
- },
- "volcano": {
-  "name": "火山健行",
-  "lat": -8.23942,
-  "lng": 115.37796,
-  "osm": "Gunung Batur, Kintamani, Bangli, Bali, 80256, Indonesia"
- },
- "x_mxbaabjn": {
-  "name": "沙努爾港口搭船",
-  "lat": -8.6696,
-  "lng": 115.26086,
-  "osm": "Pelabuhan Sanur, Jalan Sanur Beach Street Walk, Sanur Kaja, Denpasar S"
- },
- "x_mxjyd3ek": {
-  "name": "炸彈紀念碑 (Ground Zero)",
-  "lat": -8.71732,
-  "lng": 115.17449,
-  "osm": "Tugu Peringatan Bom Bali, Jalan Raya Legian, Kuta, Badung, Bali, 80361"
- },
- "x_mxjymhbv": {
-  "name": "5GX Bali",
-  "lat": -8.71779,
-  "lng": 115.17443,
-  "osm": "5GX, Jalan Raya Legian, Kuta, Badung, Bali, 80361, Indonesia"
- },
- "x_mxjz9rjb": {
-  "name": "夜店狂歡 Sky Garden",
-  "lat": -8.71779,
-  "lng": 115.17499,
-  "osm": "Sky garden, Gang Samuan Tiga, Kuta, Badung, Bali, 80361, Indonesia"
- },
- "x_mxkj1ord": {
-  "name": "購物 Seminyak Square/Seminyak Village",
-  "lat": -8.68359,
-  "lng": 115.15652,
-  "osm": "Seminyak Square, Gang Pandu, Seminyak, Kuta, Badung, Bali, 80361, Indo"
- },
- "x_mxkki0qd": {
-  "name": "Finns Beach Club",
-  "lat": -8.66678,
-  "lng": 115.13936,
-  "osm": "Mumbai Kitchen, Jalan Pantai Berawa, Tibubeneng, Kuta Utara, Badung, B"
- },
- "x_mxkkqkyz": {
-  "name": "Atlas Super Club 夜店",
-  "lat": -8.66432,
-  "lng": 115.13907,
-  "osm": "Atlas Super Club, Jalan Segara Perancak, Tibubeneng, Kuta Utara, Badun"
- },
- "x_mxknrstn": {
-  "name": "金巴蘭海灘烤玉米",
-  "lat": -8.78089,
-  "lng": 115.16392,
-  "osm": "Jimbaran Beach, Jimbaran, Kuta Selatan, Badung, Bali, 80361, Indonesia"
- },
- "x_mxobhj7i": {
-  "name": "Suluban Beach秘境沙灘",
-  "lat": -8.81555,
-  "lng": 115.08832,
-  "osm": "Suluban Beach, Jalan Pantai Suluban, Pecatu, Kuta Selatan, Badung, Bal"
- },
- "x_mxobkxcz": {
-  "name": "Padang Padang Beach 秘境沙灘",
-  "lat": -8.81122,
-  "lng": 115.10364,
-  "osm": "Pantai Padang Padang, Pecatu, Kuta Selatan, Badung, Bali, 80361, Indon"
- },
- "x_mxoboio9": {
-  "name": "Green Bowl Beach 秘境沙灘",
-  "lat": -8.84863,
-  "lng": 115.17105,
-  "osm": "Green bowl beach, Jalan Raya Bali Cliff, Ungasan, Kuta Selatan, Badung"
- },
- "x_mxoc4clp": {
-  "name": "Balangan Viewpoint",
-  "lat": -8.79233,
-  "lng": 115.1232,
-  "osm": "Pantai Balangan, Jimbaran, Pecatu, Kuta Selatan, Badung, Bali, 80362, "
- },
- "x_mxpr35r5": {
-  "name": "Mulia 五星自助餐",
-  "lat": -8.81681,
-  "lng": 115.2235,
-  "osm": "The Mulia Bali, Benoa, Kuta Selatan, Badung, Bali, 80363, Indonesia"
- },
- "x_mxpr8eds": {
-  "name": "五星五星麗思卡爾頓酒店用餐",
-  "lat": -8.83047,
-  "lng": 115.21515,
-  "osm": "The Ritz-Carlton Bali, Benoa, Kuta Selatan, Badung, Bali, 80363, Indon"
- },
- "x_mxprckd1": {
-  "name": "海灘洞穴晚餐 Samabe Cave Dining",
-  "lat": -8.83325,
-  "lng": 115.21161,
-  "osm": "Samabe Bali Suites & Villas, Benoa, Kuta Selatan, Badung, Bali, 80362,"
- },
- "x_mxpri1vo": {
-  "name": "凱賓斯基飯店 Koral 海底餐廳用餐",
-  "lat": -8.82908,
-  "lng": 115.21647,
-  "osm": "The Apurva Kempinski Bali, Benoa, Kuta Selatan, Badung, Bali, 80362, I"
- },
- "x_mxprlq5r": {
-  "name": "Canna Bali的懸崖餐廳",
-  "lat": -8.8334,
-  "lng": 115.2136,
-  "osm": "Canna, Jalan Nusa Dua Selatan, Benoa, Kuta Selatan, Badung, Bali, 8036"
- },
- "x_mxprqszo": {
-  "name": "Dapur Bali 烹飪課程",
-  "lat": -8.81681,
-  "lng": 115.2235,
-  "osm": "The Mulia Bali, Benoa, Kuta Selatan, Badung, Bali, 80363, Indonesia"
- },
- "x_mxprud5y": {
-  "name": "Kekeb Cooking Class",
-  "lat": -8.8014,
-  "lng": 115.23605,
-  "osm": "Kekeb Restaurant by Anika, 1, Benoa, Kuta Selatan, Badung, Bali, 80362"
- },
- "x_mxq83vbv": {
-  "name": "巴杜爾湖皇家松根遊輪體驗",
-  "lat": -8.28588,
-  "lng": 115.36859,
-  "osm": "Kedisan, Kintamani, Bangli, Bali, 80652, Indonesia"
- },
- "x_mxq89fc6": {
-  "name": "巴杜爾湖畔泡溫泉",
-  "lat": -8.25138,
-  "lng": 115.40039,
-  "osm": "Batur Natural Hot Spring, Entrance to Rejeng Bali, Batur Tengah, Kinta"
- },
- "x_mxq8h3ee": {
-  "name": "Tegenungan Waterfall",
-  "lat": -8.57523,
-  "lng": 115.2907,
-  "osm": "Tegenungan Blangsinga, Saba, Blahbatuh, Gianyar, Bali, 80581, Indonesi"
- },
- "x_mxq8mk2e": {
-  "name": "Omma Dayclub賞瀑布",
-  "lat": -8.5761,
-  "lng": 115.28931,
-  "osm": "Omma Dayclub Bali, Gang Pandan I, Kemenuh, Sukawati, Gianyar, Bali, 80"
- },
- "x_mxqbezhn": {
-  "name": "Tukad Cepung 瀑布",
-  "lat": -8.44232,
-  "lng": 115.3879,
-  "osm": "Air Terjun Tukad Cepung, Yangapi, Tembuku, Bangli, Bali, 80671, Indone"
- },
- "x_mxqbucyt": {
-  "name": "水神廟 Ulun Danu Beratan Temple",
-  "lat": -8.27498,
-  "lng": 115.16572,
-  "osm": "Ulun Danu Bratan, Bukitcatu, Candikuning, Baturiti, Tabanan, Bali, 821"
- },
- "x_mxqc039m": {
-  "name": "郵輪半日海上行程 Sunset Cruise",
-  "lat": -8.74243,
-  "lng": 115.21254,
-  "osm": "Pelabuhan Benoa, Jalan Dermaga II, Terminal Penumpang Benoa, Pedungan,"
- },
- "x_mxr60ier": {
-  "name": "Hard Rock Cafe",
-  "lat": -8.72188,
-  "lng": 115.17003,
-  "osm": "Hard Rock Cafe, Jalan Pantai Kuta, Kuta, Badung, Bali, 80361, Indonesi"
- },
- "x_mxr63b55": {
-  "name": "Bene Italian Kitchen",
-  "lat": -8.71851,
-  "lng": 115.16913,
-  "osm": "Sheraton Bali Kuta Resort, Jalan Pantai Kuta, Kuta, Badung, Bali, 8036"
- },
- "x_mxr6akqh": {
-  "name": "Bale Udang Mang Engking 發呆亭",
-  "lat": -8.69964,
-  "lng": 115.18264,
-  "osm": "Bale Udang Mang Engking, 88, Jalan Nakula, Pemecutan Kelod, Denpasar B"
- },
- "x_mxr6fq3r": {
-  "name": "Bebek Tepi Sawah",
-  "lat": -8.74193,
-  "lng": 115.17917,
-  "osm": "Bebek Tepi Sawah, Jalan Raya Tuban, Tuban, Kuta, Badung, Bali, 80362, "
- },
- "x_mxr75d96": {
-  "name": "Jamie Oliver Kitchen",
-  "lat": -8.72254,
-  "lng": 115.1708,
-  "osm": "Jamie Oliver Kitchen, 47, Jalan Pantai Kuta, Kuta, Badung, Bali, 80361"
- },
- "x_mxr7dlwb": {
-  "name": "TAKE Authentic Japanese Cuisine",
-  "lat": -8.70988,
-  "lng": 115.17539,
-  "osm": "Take Japanese Restaurant, Jalan Patih Jelantik, Legian, Kuta, Badung, "
- },
- "x_mxr7mig3": {
-  "name": "Jackson Lily's by Ginger Moon",
-  "lat": -8.68913,
-  "lng": 115.16752,
-  "osm": "Jackson Lily, Jalan Raya Basangkasa, Seminyak, Kuta, Badung, Bali, 803"
- },
- "x_mxr7rl6u": {
-  "name": "Moonlite Kitchen & Bar",
-  "lat": -8.69237,
-  "lng": 115.15888,
-  "osm": "Moonlite Kitchen & Bar, Jalan Camplung Tanduk, Seminyak, Kuta, Badung,"
- },
- "x_mxr8euxa": {
-  "name": "Wahaha Pork Ribs",
-  "lat": -8.68541,
-  "lng": 115.16941,
-  "osm": "Wahaha Pork Ribs Seminyak, 1689, Sunset Road, Seminyak, Kuta, Badung, "
- },
- "x_mxr8iejz": {
-  "name": "Naughty Nuris豬肋排",
-  "lat": -8.67751,
-  "lng": 115.16771,
-  "osm": "Naughty Nuri's Warung, 62, Jalan Mertanadi, Perumahan Kuta Family, Ker"
- },
- "x_mxr8qtqc": {
-  "name": "Seasalt Seminyak",
-  "lat": -8.68035,
-  "lng": 115.15053,
-  "osm": "Alila Seminyak, 9, Jalan Petitenget, Kerobokan Kelod, Kuta Utara, Badu"
- },
- "x_mxr8ztni": {
-  "name": "SugarSand海濱泳池餐廳",
-  "lat": -8.6958,
-  "lng": 115.1608,
-  "osm": "Sugarsand Hotel Indigo Seminyak, Jalan Double Six, Seminyak, Kuta, Bad"
- },
- "x_mxr9jpxx": {
-  "name": "Breeze by The Samaya Seminyak",
-  "lat": -8.68472,
-  "lng": 115.15341,
-  "osm": "The Samaya, Jalan Kayu Aya, Seminyak, Kuta, Badung, Bali, 80361, Indon"
- },
- "x_mxtvz17w": {
-  "name": "烏布水皇宮",
-  "lat": -8.50586,
-  "lng": 115.26152,
-  "osm": "Pura Taman Saraswati, Jalan Kajeng, Ubud, Gianyar, Bali, 80571, Indone"
- },
- "x_mxtw2qnm": {
-  "name": "烏布水皇宮夜間表演",
-  "lat": -8.50586,
-  "lng": 115.26152,
-  "osm": "Pura Taman Saraswati, Jalan Kajeng, Ubud, Gianyar, Bali, 80571, Indone"
- },
- "x_mxtw6dl2": {
-  "name": "烏布水皇宮 The Cafe Lotus",
-  "lat": -8.50624,
-  "lng": 115.26129,
-  "osm": "Cafe Lotus, Jalan Raya Ubud, Ubud, Gianyar, Bali, 80571, Indonesia"
- },
- "x_mxu41crs": {
-  "name": "Shotgun Social Bali",
-  "lat": -8.68428,
-  "lng": 115.26235,
-  "osm": "Shotgun Social, Jalan Pantai Sindu, Sanur, Denpasar Selatan, Denpasar,"
- },
- "x_mxu56ado": {
-  "name": "沙努爾沙灘騎駱駝",
-  "lat": -8.69093,
-  "lng": 115.26487,
-  "osm": "Bali Sanur Beach Villas, Jalan Danau Tamblingan, Sanur, Denpasar Selat"
- },
- "x_mxu5riym": {
-  "name": "Byrd House Bali/Kids Club",
-  "lat": -8.68348,
-  "lng": 115.26403,
-  "osm": "Byrd House Bali, Jalan Segara Ayu, Sanur, Denpasar Selatan, Denpasar, "
- },
- "x_mxu6nj5y": {
-  "name": "Massimo Italian Restaurant",
-  "lat": -8.70476,
-  "lng": 115.26071,
-  "osm": "Massimo, 228, Jalan Danau Tamblingan, Sanur, Denpasar Selatan, Denpasa"
- },
- "x_mxu8ydqz": {
-  "name": "Tugu Canggu五星飯店文化晚宴",
-  "lat": -8.65815,
-  "lng": 115.13026,
-  "osm": "Tugu, Jalan Pantai Batu Bolong, Canggu, Kuta Utara, Badung, Bali, 8036"
- },
- "x_mxu9tkjr": {
-  "name": "Magic Garden",
-  "lat": -8.62669,
-  "lng": 115.09789,
-  "osm": "Magic Garden, Jalan Kayangan, Beraban, Kediri, Tabanan, Bali, 82121, I"
- },
- "x_mxu9z3cq": {
-  "name": "Aurora Media Park",
-  "lat": -8.6286,
-  "lng": 115.09636,
-  "osm": "Aurora Media Garden, Beraban, Kediri, Tabanan, Bali, 82121, Indonesia"
- },
- "x_mxua4f36": {
-  "name": "Pacha Alpaca 羊駝互動",
-  "lat": -8.62711,
-  "lng": 115.09755,
-  "osm": "Pacha Alpaca, Jalan Kayangan, Beraban, Kediri, Tabanan, Bali, 82121, I"
- },
- "x_mxuauhmv": {
-  "name": "Luna Beach Club",
-  "lat": -8.62967,
-  "lng": 115.09421,
-  "osm": "Luna Beach Club, Jalan Kayangan, Beraban, Kediri, Tabanan, Bali, 82121"
- },
- "x_mxub7j1n": {
-  "name": "Nuanu Creative City",
-  "lat": -8.62722,
-  "lng": 115.0991,
-  "osm": "Nuanu Creative City, Tahan Lot, Beraban, Kediri, Tabanan, Bali, 82121,"
- },
- "x_mxuht5v8": {
-  "name": "烏布皇宮夜間火舞表演",
-  "lat": -8.50672,
-  "lng": 115.26271,
-  "osm": "Puri Saren Agung, Jalan Raya Ubud, Ubud, Gianyar, Bali, 80571, Indones"
- },
- "x_mxuhwn1j": {
-  "name": "烏布購物：五大藝術市場指南",
-  "lat": -8.50654,
-  "lng": 115.26165,
-  "osm": "Art market, Jalan Raya Ubud, Ubud, Gianyar, Bali, 80571, Indonesia"
- },
- "x_mxui3hhh": {
-  "name": "Alas Harum 梯田樂園",
-  "lat": -8.43961,
-  "lng": 115.28029,
-  "osm": "alas harum, Jalan I Wayan Lunga, Apuh, Tegallalang, Gianyar, Bali, 805"
- },
- "x_mxuiadvu": {
-  "name": "Kanto Lampo 瀑布",
-  "lat": -8.53234,
-  "lng": 115.33298,
-  "osm": "Kanto Lampo, Gianyar, Bali, 80512, Indonesia"
- },
- "x_mxva6yfe": {
-  "name": "Cretya Ubud",
-  "lat": -8.44011,
-  "lng": 115.28059,
-  "osm": "Cretya Ubud, Jalan I Wayan Lunga, Apuh, Tegallalang, Gianyar, Bali, 80"
- },
- "x_mxvatwl9": {
-  "name": "Toya Devasya溫泉水上樂園",
-  "lat": -8.25016,
-  "lng": 115.3998,
-  "osm": "Toya Devasya Resort, 6, Dalem, Batur Tengah, Kintamani, Bangli, Bali, "
- },
- "x_mxvb097x": {
-  "name": "Pura Besakih 百沙基母廟",
-  "lat": -8.37536,
-  "lng": 115.45071,
-  "osm": "Pura Besakih, Trail Besakih - Gunung Agung, Kedulingkretek, Besakih, R"
- },
- "x_mxvb5r0k": {
-  "name": "Ujung Water Palace 烏戎水宮",
-  "lat": -8.46266,
-  "lng": 115.62948,
-  "osm": "Villa Taman Ujung, Jalan Seraya Karangasem, Ujung Tengah, Tumbu, Karan"
- },
- "x_mxvbb6p6": {
-  "name": "Lahangan Sweet 拍美照",
-  "lat": -8.37195,
-  "lng": 115.63708,
-  "osm": "Lahangan Sweet, Jalan Bunutan, Bunutan, Abang, Karangasem, Bali, 80852"
- },
- "x_mxvbj7g8": {
-  "name": "土蘭奔水肺潛水",
-  "lat": -8.27391,
-  "lng": 115.59261,
-  "osm": "USAT Liberty Wreck, Jalan Raya Amlapura-Singaraja, Tulamben, Kubu, Kar"
- },
- "x_mxvbnqd0": {
-  "name": "Amed 浮潛",
-  "lat": -8.33881,
-  "lng": 115.65998,
-  "osm": "Jemeluk, Purwa Kerthi, Abang, Karangasem, Bali, 80852, Indonesia"
- },
- "x_mxvbxpz4": {
-  "name": "Sunset Point Amed Bali",
-  "lat": -8.33458,
-  "lng": 115.64094,
-  "osm": "Amed, Purwa Kerthi, Abang, Karangasem, Bali, 80852, Indonesia"
- },
- "x_mxvd9bx8": {
-  "name": "Jungle Fish Pool & Restaurant 親子同樂",
-  "lat": -8.47884,
-  "lng": 115.26076,
-  "osm": "Jungle Fish, Jalan Raya Sebali, Sebali, Pacung, Keliki, Tegallalang, G"
- },
- "x_mxvde90w": {
-  "name": "Titi Batu Ubud Club",
-  "lat": -8.53653,
-  "lng": 115.2668,
-  "osm": "Titi Batu, Jalan Cempaka, Mas, Ubud, Gianyar, Bali, 80571, Indonesia"
- },
- "x_mxvf2krj": {
-  "name": "浪漫雙人船上用餐",
-  "lat": -8.49573,
-  "lng": 115.27604,
-  "osm": "Kamandalu, Jalan Lanyahan, Petulu, Ubud, Gianyar, Bali, 80571, Indones"
- }
+"nd_bali_collection": {
+"lat": -8.7972,
+"lng": 115.23081
+},
+"sa_marine": {
+"lat": -8.723533,
+"lng": 115.216546
+},
+"x_mxps573r": {
+"lat": -8.723564,
+"lng": 115.216471
+},
+"x_mxprlq5r": {
+"lat": -8.8334,
+"lng": 115.2136
+},
+"x_mxpry635": {
+"lat": -8.833275,
+"lng": 115.213623
+},
+"x_mxprqszo": {
+"lat": -8.81681,
+"lng": 115.2235
+},
+"nd_devdan": {
+"lat": -8.80065,
+"lng": 115.2341
+},
+"x_mxprud5y": {
+"lat": -8.8014,
+"lng": 115.23605
+},
+"x_mxpq99y3": {
+"lat": -8.791035,
+"lng": 115.231087
+},
+"x_mxpr35r5": {
+"lat": -8.81681,
+"lng": 115.2235
+},
+"x_mxpqx7ab": {
+"lat": -8.794284,
+"lng": 115.227804
+},
+"sa_sira": {
+"lat": -8.736426,
+"lng": 115.22263
+},
+"x_mxpr8eds": {
+"lat": -8.83047,
+"lng": 115.21515
+},
+"x_mxw0bdx0": {
+"lat": -8.828367,
+"lng": 115.215616
+},
+"x_mxpri1vo": {
+"lat": -8.82908,
+"lng": 115.21647
+},
+"nd_watersport": {
+"lat": -8.76574,
+"lng": 115.22326
+},
+"x_mxprckd1": {
+"lat": -8.83325,
+"lng": 115.21161
+},
+"nd_lobster": {
+"lat": -8.772598,
+"lng": 115.222469
+},
+"x_mxjymhbv": {
+"lat": -8.71779,
+"lng": 115.174477
+},
+"k_azul": {
+"lat": -8.70721,
+"lng": 115.16651
+},
+"x_mxr6akqh": {
+"lat": -8.699702,
+"lng": 115.182778
+},
+"x_mxjyqxgf": {
+"lat": -8.723064,
+"lng": 115.183174
+},
+"k_beachwalk": {
+"lat": -8.71655,
+"lng": 115.16931
+},
+"x_mxr6fq3r": {
+"lat": -8.716293,
+"lng": 115.16966
+},
+"x_mxr63b55": {
+"lat": -8.717823,
+"lng": 115.169161
+},
+"x_mxrk4n2m": {
+"lat": -8.709415,
+"lng": 115.167483
+},
+"x_mxr60ier": {
+"lat": -8.721713,
+"lng": 115.169927
+},
+"x_mxr75d96": {
+"lat": -8.722266,
+"lng": 115.170677
+},
+"x_mxjyvl57": {
+"lat": -8.72285,
+"lng": 115.183224
+},
+"x_mxr7dlwb": {
+"lat": -8.70937,
+"lng": 115.175388
+},
+"x_mxr79teg": {
+"lat": -8.727131,
+"lng": 115.169737
+},
+"k_trans": {
+"lat": -8.70249,
+"lng": 115.18438
+},
+"k_waterbom": {
+"lat": -8.72826,
+"lng": 115.17051
+},
+"k_vr": {
+"lat": -8.700647,
+"lng": 115.177638
+},
+"x_mxjz9rjb": {
+"lat": -8.717662,
+"lng": 115.174594
+},
+"k_surf": {
+"lat": -8.720533,
+"lng": 115.169209
+},
+"k_turtle": {
+"lat": -8.72307,
+"lng": 115.16982
+},
+"x_mxjyd3ek": {
+"lat": -8.717235,
+"lng": 115.174494
+},
+"x_mxvbnqd0": {
+"lat": -8.33881,
+"lng": 115.65998
+},
+"x_mxvc119r": {
+"lat": -8.334038,
+"lng": 115.645952
+},
+"x_mxvbb6p6": {
+"lat": -8.37195,
+"lng": 115.63708
+},
+"x_mxvb097x": {
+"lat": -8.37536,
+"lng": 115.45071
+},
+"x_mxvbxpz4": {
+"lat": -8.33458,
+"lng": 115.64094
+},
+"x_mxvb5r0k": {
+"lat": -8.46266,
+"lng": 115.62948
+},
+"x_mxva1475": {
+"lat": -8.403279,
+"lng": 115.59586
+},
+"x_mxvbj7g8": {
+"lat": -8.27391,
+"lng": 115.59261
+},
+"eb_lempuyang": {
+"lat": -8.39519,
+"lng": 115.64806
+},
+"eb_tirta": {
+"lat": -8.41132,
+"lng": 115.58805
+},
+"x_mxw1djv5": {
+"lat": -8.680139,
+"lng": 115.150653
+},
+"x_mxr93nu8": {
+"lat": -8.691543,
+"lng": 115.167418
+},
+"x_mxr8urlo": {
+"lat": -8.696782,
+"lng": 115.161488
+},
+"x_mxr9jpxx": {
+"lat": -8.68472,
+"lng": 115.15341
+},
+"x_mxr7w22i": {
+"lat": -8.679189,
+"lng": 115.153436
+},
+"x_mxr7mig3": {
+"lat": -8.68913,
+"lng": 115.16752
+},
+"se_mookiland": {
+"lat": -8.665414,
+"lng": 115.172477
+},
+"x_mxr7rl6u": {
+"lat": -8.69237,
+"lng": 115.15888
+},
+"x_mxr8iejz": {
+"lat": -8.67751,
+"lng": 115.16771
+},
+"x_mxk01bim": {
+"lat": -8.691184,
+"lng": 115.173535
+},
+"x_mxr8qtqc": {
+"lat": -8.68035,
+"lng": 115.15053
+},
+"x_mxr8nqob": {
+"lat": -8.681203,
+"lng": 115.172156
+},
+"se_shooter": {
+"lat": -8.674106,
+"lng": 115.157158
+},
+"se_sugarsand": {
+"lat": -8.6958,
+"lng": 115.1608
+},
+"x_mxr8ztni": {
+"lat": -8.6958,
+"lng": 115.1608
+},
+"x_mxr9f2yz": {
+"lat": -8.696235,
+"lng": 115.161549
+},
+"x_mxr8euxa": {
+"lat": -8.68541,
+"lng": 115.16941
+},
+"x_mxkjkur2": {
+"lat": -8.693594,
+"lng": 115.159013
+},
+"se_eatstreet": {
+"lat": -8.68477,
+"lng": 115.15687
+},
+"x_mxkj1ord": {
+"lat": -8.68359,
+"lng": 115.15652
+},
+"sa_aerox": {
+"lat": -8.712736,
+"lng": 115.228975
+},
+"sa_biggarden": {
+"lat": -8.65694,
+"lng": 115.25317
+},
+"x_mxu5riym": {
+"lat": -8.68348,
+"lng": 115.26403
+},
+"x_mxu6zq1p": {
+"lat": -8.709749,
+"lng": 115.258191
+},
+"x_mxu6fc6b": {
+"lat": -8.682108,
+"lng": 115.259861
+},
+"x_mxu6uold": {
+"lat": -8.68929,
+"lng": 115.263584
+},
+"sa_climbing": {
+"lat": -8.703705,
+"lng": 115.251799
+},
+"sa_icon": {
+"lat": -8.68693,
+"lng": 115.26331
+},
+"x_mxu6iq6j": {
+"lat": -8.699135,
+"lng": 115.250722
+},
+"x_mxu5wlbu": {
+"lat": -8.691262,
+"lng": 115.252738
+},
+"x_mxu6nj5y": {
+"lat": -8.70476,
+"lng": 115.26071
+},
+"x_mxu41crs": {
+"lat": -8.68428,
+"lng": 115.26235
+},
+"x_mxpqredu": {
+"lat": -8.641958,
+"lng": 115.255116
+},
+"x_mxu56ado": {
+"lat": -8.69093,
+"lng": 115.26487
+},
+"x_mxbaabjn": {
+"lat": -8.6696,
+"lng": 115.26086
+},
+"sa_turtle": {
+"lat": -8.7241,
+"lng": 115.23811
+},
+"x_mxui3hhh": {
+"lat": -8.43961,
+"lng": 115.28029
+},
+"x_mxw31qir": {
+"lat": -8.482298,
+"lng": 115.258244
+},
+"su_bird_park": {
+"lat": -8.60002,
+"lng": 115.25152
+},
+"x_mxvd2mwk": {
+"lat": -8.516893,
+"lng": 115.250202
+},
+"u_farmhouse": {
+"lat": -8.236584,
+"lng": 115.150634
+},
+"su_reptile_park": {
+"lat": -8.59961,
+"lng": 115.25174
+},
+"x_mxva6yfe": {
+"lat": -8.44011,
+"lng": 115.28059
+},
+"x_mxv8wqs4": {
+"lat": -8.575349,
+"lng": 115.291848
+},
+"x_mxveuuye": {
+"lat": -8.608887,
+"lng": 115.286698
+},
+"x_mxvd9bx8": {
+"lat": -8.47884,
+"lng": 115.26076
+},
+"u_waterfall": {
+"lat": -8.532285,
+"lng": 115.332883
+},
+"x_mxq8mk2e": {
+"lat": -8.5761,
+"lng": 115.28931
+},
+"u_penglipuran": {
+"lat": -8.42216,
+"lng": 115.35892
+},
+"u_cave_rafting": {
+"lat": -8.475262,
+"lng": 115.279074
+},
+"x_mxuikkje": {
+"lat": -8.501763,
+"lng": 115.219004
+},
+"x_mxw2v8bd": {
+"lat": -8.523112,
+"lng": 115.282831
+},
+"x_mxq8h3ee": {
+"lat": -8.57523,
+"lng": 115.2907
+},
+"x_mxvde90w": {
+"lat": -8.53653,
+"lng": 115.2668
+},
+"x_mxvatwl9": {
+"lat": -8.25016,
+"lng": 115.3998
+},
+"x_mxqbezhn": {
+"lat": -8.44232,
+"lng": 115.3879
+},
+"x_mxveqen3": {
+"lat": -8.51517,
+"lng": 115.265629
+},
+"u_varuna": {
+"lat": -8.581724,
+"lng": 115.345809
+},
+"u_fairy": {
+"lat": -8.474956,
+"lng": 115.244986
+},
+"u_mario": {
+"lat": -8.485637,
+"lng": 115.247293
+},
+"u_zoo": {
+"lat": -8.59127,
+"lng": 115.26454
+},
+"x_mxq89fc6": {
+"lat": -8.25138,
+"lng": 115.40039
+},
+"x_mxq83vbv": {
+"lat": -8.28588,
+"lng": 115.36859
+},
+"x_mxqbucyt": {
+"lat": -8.27498,
+"lng": 115.16572
+},
+"x_mxvf2krj": {
+"lat": -8.49573,
+"lng": 115.27604
+},
+"u_marine": {
+"lat": -8.5805,
+"lng": 115.34389
+},
+"volcano": {
+"lat": -8.23942,
+"lng": 115.37796
+},
+"u_junglepool": {
+"lat": -8.422818,
+"lng": 115.275092
+},
+"u_skywalk": {
+"lat": -8.50348,
+"lng": 115.25476
+},
+"u_market": {
+"lat": -8.50654,
+"lng": 115.26165
+},
+"u_terraces": {
+"lat": -8.42855,
+"lng": 115.27988
+},
+"x_mxtvz17w": {
+"lat": -8.50586,
+"lng": 115.26152
+},
+"x_mxtw6dl2": {
+"lat": -8.50624,
+"lng": 115.26129
+},
+"x_mxtw2qnm": {
+"lat": -8.50586,
+"lng": 115.26152
+},
+"u_palace": {
+"lat": -8.50672,
+"lng": 115.26271
+},
+"x_mxuht5v8": {
+"lat": -8.50672,
+"lng": 115.26271
+},
+"x_mxuhwn1j": {
+"lat": -8.50654,
+"lng": 115.26165
+},
+"u_tirta": {
+"lat": -8.41439,
+"lng": 115.316
+},
+"u_monkey": {
+"lat": -8.51873,
+"lng": 115.25832
+},
+"x_mxw14tot": {
+"lat": -8.842681,
+"lng": 115.138369
+},
+"x_mxoc4clp": {
+"lat": -8.79233,
+"lng": 115.1232
+},
+"x_mxoboio9": {
+"lat": -8.84863,
+"lng": 115.17105
+},
+"ul_oneeighty": {
+"lat": -8.84615,
+"lng": 115.1254
+},
+"x_mxobkxcz": {
+"lat": -8.81122,
+"lng": 115.10364
+},
+"ul_puppyyoga": {
+"lat": -8.828545,
+"lng": 115.121163
+},
+"x_mxobhj7i": {
+"lat": -8.81555,
+"lng": 115.08832
+},
+"ul_temple": {
+"lat": -8.82937,
+"lng": 115.08434
+},
+"ul_paraglide": {
+"lat": -8.842128,
+"lng": 115.190596
+},
+"ul_highway": {
+"lat": -8.844793,
+"lng": 115.174365
+},
+"ul_kecak": {
+"lat": -8.830371,
+"lng": 115.085452
+},
+"ji_beachclub": {
+"lat": -8.755196,
+"lng": 115.166772
+},
+"x_mxw1qe4q": {
+"lat": -8.78368,
+"lng": 115.158555
+},
+"ji_shopping": {
+"lat": -8.785132,
+"lng": 115.164531
+},
+"ji_samasta": {
+"lat": -8.785818,
+"lng": 115.164087
+},
+"x_mxoao3fk": {
+"lat": -8.791932,
+"lng": 115.160997
+},
+"ji_annspa": {
+"lat": -8.783771,
+"lng": 115.177359
+},
+"ji_seafood": {
+"lat": -8.763984,
+"lng": 115.169521
+},
+"ji_camel": {
+"lat": -8.752073,
+"lng": 115.163381
+},
+"x_mxoajaef": {
+"lat": -8.754876,
+"lng": 115.166534
+},
+"ji_gokart": {
+"lat": -8.792373,
+"lng": 115.148977
+},
+"ji_gwk": {
+"lat": -8.80895,
+"lng": 115.16466
+},
+"ji_hightea": {
+"lat": -8.786311,
+"lng": 115.158158
+},
+"x_mxqc039m": {
+"lat": -8.74243,
+"lng": 115.21254
+},
+"x_mxknrstn": {
+"lat": -8.78089,
+"lng": 115.16392
+},
+"ji_rockbar": {
+"lat": -8.78445,
+"lng": 115.13818
+},
+"x_mxkketvz": {
+"lat": -8.665427,
+"lng": 115.138126
+},
+"x_mxkkqkyz": {
+"lat": -8.66432,
+"lng": 115.13907
+},
+"x_mxu9z3cq": {
+"lat": -8.6286,
+"lng": 115.09636
+},
+"x_mxkklq25": {
+"lat": -8.670562,
+"lng": 115.14453
+},
+"x_mxkki0qd": {
+"lat": -8.66678,
+"lng": 115.13936
+},
+"cg_holywings": {
+"lat": -8.664876,
+"lng": 115.139509
+},
+"cg_labrisa": {
+"lat": -8.65458,
+"lng": 115.12481
+},
+"x_mxuauhmv": {
+"lat": -8.62967,
+"lng": 115.09421
+},
+"x_mxu9tkjr": {
+"lat": -8.62669,
+"lng": 115.09789
+},
+"x_mxu9naib": {
+"lat": -8.637253,
+"lng": 115.141799
+},
+"cg_kids": {
+"lat": -8.665393,
+"lng": 115.172444
+},
+"cg_nuanu": {
+"lat": -8.62722,
+"lng": 115.0991
+},
+"x_mxub7j1n": {
+"lat": -8.62722,
+"lng": 115.0991
+},
+"x_mxua4f36": {
+"lat": -8.62711,
+"lng": 115.09755
+},
+"cg_puppyyoga": {
+"lat": -8.65208,
+"lng": 115.124734
+},
+"cg_wheel": {
+"lat": -8.664216,
+"lng": 115.142756
+},
+"x_mxu8ydqz": {
+"lat": -8.65815,
+"lng": 115.13026
+},
+"x_mxu96lhf": {
+"lat": -8.600975,
+"lng": 115.076495
+},
+"x_mxu9d602": {
+"lat": -8.600975,
+"lng": 115.076495
+},
+"cg_tanah": {
+"lat": -8.62123,
+"lng": 115.08688
+},
+"x_mxuiadvu": {
+"name": "Kanto Lampo 瀑布",
+"lat": -8.53234,
+"lng": 115.33298,
+"osm": "Kanto Lampo, Gianyar, Bali, 80512, Indonesia"
+}
 }

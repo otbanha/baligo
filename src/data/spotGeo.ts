@@ -21,12 +21,14 @@ const m = (matrix as { m: number[][] }).m;
 const baseZones = (matrix as { ids: string[] }).ids.filter((id) => id in ZONES && !id.includes(':')) as ZoneId[];
 
 /** 後台貼的座標（優先於 spotCoords.json；改過座標的景點不用預先算好的 OSRM 車程） */
+const jsonCoords = coords as Record<string, { lat: number; lng: number }>;
 const adminCoords = new Map<string, { lat: number; lng: number }>();
 export function setAdminCoords(id: string, lat?: number, lng?: number): void {
-  if (typeof lat === 'number' && typeof lng === 'number' && isFinite(lat) && isFinite(lng)) adminCoords.set(id, { lat, lng });
+  const j = jsonCoords[id];
+  // 後台座標和算 OSRM 時用的一樣（例：從 Excel 匯入後重算過），就照道路車程，不用直線估
+  if (typeof lat === 'number' && typeof lng === 'number' && isFinite(lat) && isFinite(lng) && !(j && Math.abs(j.lat - lat) < 2e-5 && Math.abs(j.lng - lng) < 2e-5)) adminCoords.set(id, { lat, lng });
   else adminCoords.delete(id);
 }
-const jsonCoords = coords as Record<string, { lat: number; lng: number }>;
 function coordsOf(id: string): { lat: number; lng: number } | undefined {
   if (adminCoords.has(id)) return adminCoords.get(id);
   if (jsonCoords[id]) return jsonCoords[id];
@@ -97,7 +99,8 @@ export function applySpotGeo(spots: Spot[]): void {
       if (x === base) { setPairMinutes(zid, x, Math.max(10, round5(5 + f * own))); continue; }
       const sx = osrm(s.id, x), zx = osrm(base, x, adminCoords.has(s.id));
       const t = driveTime(base, x).normal;
-      setPairMinutes(zid, x, sx === null || zx === null ? t : Math.max(5, round5(t + f * (sx - zx))));
+      // 下限：景點自己到那裡的道路車程 × 路況倍數（小區中心的 OSRM 路線繞遠時，相減會算得太短，例：仙女園到烏布皇宮變 5 分）
+      setPairMinutes(zid, x, sx === null || zx === null ? t : Math.max(10, round5(f * sx), round5(t + f * (sx - zx))));
     }
     for (const [z, v] of Object.entries(manual ?? {})) setPairMinutes(zid, z, v);
     s.zone = zid;
@@ -115,7 +118,7 @@ export function applySpotGeo(spots: Spot[]): void {
       else {
         const zz = osrm(a.base, b.base, adminCoords.has(a.s.id) || adminCoords.has(b.s.id));
         const t = driveTime(a.base, b.base).normal;
-        v = zz === null ? t : Math.max(5, round5(t + f * (ab - zz)));
+        v = zz === null ? t : Math.max(10, round5(f * ab), round5(t + f * (ab - zz)));
       }
       setPairMinutes(a.s.zone!, b.s.zone!, v);
     }
