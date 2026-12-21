@@ -889,7 +889,7 @@ function routeDay(
       const after = end + driveTime(s.zone!, next).normal;
       // 必去景點優先於傍晚主角：趕不上傍晚那站就不去那站，改在附近吃晚餐
       const mustHere = !!ctx.input.mustSpotIds?.includes(s.id) && !(dayTrip && driveTime(opts.focus, s.zone!).normal > opts.radius);
-      if (mustHere ? end + driveTime(s.zone!, endZone).normal > limit + 60 : after > (eveningPick ? (showDinner ? eveningStart - showDinner : eveningStart + 15) - preMinutes : limit)) continue;
+      if (mustHere ? end + driveTime(s.zone!, endZone).normal > limit + 60 : after > (eveningPick ? (showDinner ? eveningStart - showDinner : eveningStart + 15) - preMinutes - companionMinutes(eveningPick) : limit)) continue;
       // 單日車程上限：含排完這站回飯店那段
       // 傍晚主角在別的地方（例：海神廟看夕陽）：要算上去那裡、再回飯店的車程，免得白天跑太遠、傍晚去不了
       if (driveTotal + d + (next === endZone ? driveTime(s.zone!, endZone).normal : driveTime(s.zone!, next).normal + driveTime(next, endZone).peak) > driveCap) continue;
@@ -949,7 +949,7 @@ function routeDay(
         }
         const e = st + m.durationHours * 60;
         const next = pre ? pre.zone! : eveningPick ? eveningPick.zone! : endZone;
-        if (e + driveTime(m.zone!, next).normal > (eveningPick ? (showDinner ? eveningStart - showDinner : eveningStart + 15) - preMinutes : limit)) continue;
+        if (e + driveTime(m.zone!, next).normal > (eveningPick ? (showDinner ? eveningStart - showDinner : eveningStart + 15) - preMinutes - companionMinutes(eveningPick) : limit)) continue;
         items.push({ kind: 'spot', start: st, end: e, title: m.name, spotId: m.id, zone: m.zone, blogUrl: m.blogUrl });
         ctx.used.add(m.id);
         zone = m.zone!;
@@ -971,7 +971,7 @@ function routeDay(
       }
       const e = st + m.durationHours * 60;
       const next = pre ? pre.zone! : eveningPick ? eveningPick.zone! : endZone;
-      if (e + driveTime(m.zone!, next).normal > (eveningPick ? (showDinner ? eveningStart - showDinner : eveningStart + 15) - preMinutes : limit)) continue;
+      if (e + driveTime(m.zone!, next).normal > (eveningPick ? (showDinner ? eveningStart - showDinner : eveningStart + 15) - preMinutes - companionMinutes(eveningPick) : limit)) continue;
       if (driveTotal + d + driveTime(m.zone!, endZone).normal > driveCap + 30) continue;
       pushDrive(m.zone!, `前往 ${m.name}`, m);
       const s2 = Math.max(t, st);
@@ -1172,7 +1172,7 @@ export function currentDayTitle(day: PlannedDay): string {
 }
 
 /** 走路就到的一組（烏布皇宮、烏布市場、烏布水皇宮彼此步行 10 分內，站長 2026-12-19）：排到其中一個，其他的接著走過去 */
-const WALK_GROUPS: RegExp[] = [/^烏布(皇宮|市場|水皇宮)/];
+const WALK_GROUPS: RegExp[] = [/^烏布(皇宮|市場|水皇宮)/, /^(夕陽海鮮餐廳|金巴蘭海灘烤玉米)$/];
 const WALK_MINUTES = 10;
 const SHOW_DINNER_NOTE = '在表演附近吃，吃完走過去';
 function walkGroup(s?: Spot): number {
@@ -1201,6 +1201,33 @@ function bundleMates(s: Spot): Spot[] {
   if (!b) return [];
   const find = (re: RegExp) => tripPlannerSpots.find((x) => x !== s && re.test(x.name) && !!x.zone);
   return [...b.together, ...b.ifTime].filter((re) => !re.test(s.name)).map(find).filter((x): x is Spot => !!x);
+}
+/** 排到 A 就順便排 B，算步行（金巴蘭夕陽海鮮餐廳 → 海灘烤玉米，站長 2026-12-21） */
+const COMPANIONS: [RegExp, RegExp][] = [[/^夕陽海鮮餐廳$/, /^金巴蘭海灘烤玉米$/]];
+/** 晚上那站綁了 B：白天要先留 B 的時間（停留＋步行），夕陽位才趕得上 */
+function companionMinutes(s?: Spot | null): number {
+  const pair = s ? COMPANIONS.find(([a]) => a.test(s.name)) : undefined;
+  const mate = pair ? tripPlannerSpots.find((x) => pair[1].test(x.name) && !!x.zone) : undefined;
+  return mate ? Math.round(mate.durationHours * 60) + WALK_MINUTES : 0;
+}
+/** 這天有 A、還沒有 B：把 B 插在 A 前面或後面，選提醒最少的；兩邊都會多出提醒就不加 */
+export function attachCompanions(day: PlannedDay, allDays: PlannedDay[], input: TripInput): PlannedDay {
+  let out = day;
+  for (const [a, b] of COMPANIONS) {
+    const at = out.items.findIndex((i) => i.kind === 'spot' && !!i.spotId && a.test(spotById[i.spotId]?.name ?? ''));
+    if (at < 0) continue;
+    const mate = tripPlannerSpots.find((x) => b.test(x.name) && !!x.zone);
+    if (!mate || !suitable(mate, input) || closedOn(mate, weekdayOf(input, out.dayNumber))) continue;
+    if (allDays.some((d) => d.items.some((i) => i.spotId === mate.id)) || out.items.some((i) => i.spotId === mate.id)) continue;
+    const item: TimelineItem = { kind: 'spot', start: 0, end: Math.round(mate.durationHours * 60), title: mate.name, spotId: mate.id, zone: mate.zone, blogUrl: mate.blogUrl };
+    const warn = (d: PlannedDay) => retimeDay(d, allDays, input).alerts.filter((x) => x.level !== 'info').length;
+    const base = warn(out);
+    const tries = [at, at + 1].map((k) => { const items = [...out.items]; items.splice(k, 0, item); const cand = { ...out, items }; return { cand, w: warn(cand) }; })
+      .filter((x) => { const it = retimeDay(x.cand, allDays, input).items.find((i) => i.spotId === mate.id); return !!it && fitsSlot(mate, it.start); })
+      .sort((x, y) => x.w - y.w);
+    if (tries[0] && tries[0].w <= base) out = tries[0].cand;
+  }
+  return out;
 }
 const PAIR_OF: Record<string, string> = Object.fromEntries(Object.entries(PAIRED).flatMap(([a, b]) => [[a, b], [b, a]]));
 
@@ -1484,6 +1511,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
   if (last && prev && input.departure === 'am') {
     days[days.length - 2] = { ...prev, notes: [...(prev.notes ?? []), '明天是上午的班機，伴手禮今天先買，或到機場再買。'] };
   }
+  days.forEach((d, k) => { const x = attachCompanions(d, days, input); if (x !== d) { const rr = retimeDay(x, days, input); days[k] = { ...x, items: rr.items, totalDriveMinutes: rr.totalDriveMinutes }; } });
   return days;
 }
 
@@ -2000,9 +2028,9 @@ export function placeSpot(day: PlannedDay, near: NearbySpot, allDays: PlannedDay
   if (isMeal(near.spot)) {
     const title = best.start < hm(15, 30) ? '午餐' : '晚餐';
     const at = best.day.items.findIndex((i) => i.kind === 'meal' && i.title === title);
-    if (at >= 0) return { ...best.day, items: best.day.items.filter((_, k) => k !== at) };
+    if (at >= 0) return attachCompanions({ ...best.day, items: best.day.items.filter((_, k) => k !== at) }, allDays, input);
   }
-  return best.day;
+  return attachCompanions(best.day, allDays, input);
 }
 
 /** 用餐景點落在這段時間就算午餐 */
