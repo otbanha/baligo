@@ -816,7 +816,7 @@ function routeDay(
     return g >= 0 && pool.some((x) => x !== s && walkGroup(x) === g && isWalkSight(x)) ? 2 : 0;
   };
   // 傍晚主角：夕陽景點或晚餐（含表演）
-  const eveningPick = opts.skipDinner || opts.simpleDinner
+  let eveningPick = opts.skipDinner || opts.simpleDinner
     ? undefined
     : pool
         .filter((s) => (s.allowedTimes?.some((x) => x === 'sunset' || x === 'evening') ?? false) || isMeal(s))
@@ -842,7 +842,7 @@ function routeDay(
     .filter((s) => s !== pre)
     // 晚上要去同一個場地（水皇宮夜間表演）：白天就不再另外參觀一次
     .filter((s) => !(eveningPick && sameVenue(s, eveningPick)))
-    .filter((s) => s !== eveningPick && !isMeal(s) && !s.allowedTimes?.every((x) => x === 'evening' || x === 'sunset'))
+    .filter((s) => s !== eveningPick && (!isMeal(s) || DAY_MEAL.test(s.name)) && !s.allowedTimes?.every((x) => x === 'evening' || x === 'sunset'))
     .filter((s) => !s.allowedTimes?.includes('sunrise') || s.allowedTimes.includes('morning'));
   let daytime = daytimeOf(pool);
   // 附近的景點都排過了：放寬範圍、也不限 SPA／購物次數，別讓整天只剩「飯店休息」
@@ -933,6 +933,12 @@ function routeDay(
         t = e;
       }
     }
+    // 白天跑到夕陽餐廳附近了（例：去金巴蘭做 SPA）：傍晚就在那裡吃夕陽晚餐（站長 2026-12-21）
+    if (!pre && !(eveningPick && (isSunsetMeal(eveningPick) || ctx.input.mustSpotIds?.includes(eveningPick.id)))) {
+      const sm = tripPlannerSpots.find((x) => isSunsetMeal(x) && !!x.zone && !ctx.used.has(x.id) && suitable(x, ctx.input) && !closedOn(x, ctx.weekday)
+        && driveTime(zone, x.zone).normal <= 20 && t + driveTime(zone, x.zone).normal <= SUNSET_SEAT_BY);
+      if (sm) eveningPick = sm;
+    }
     // 親子、長輩：3 小時以上的大景點（動物園、水上樂園）算兩站，一天別塞太滿
     stops += (ctx.input.companion === 'family' || ctx.input.companion === 'elderly') && best.s.durationHours >= 3 ? 2 : 1;
   }
@@ -965,6 +971,8 @@ function routeDay(
     }
   }
 
+  // 夕陽餐廳 16:30 前要入座：趕不到（例如下午才抵達）就不排，改在附近吃晚餐（站長 2026-12-21）
+  if (eveningPick && isSunsetMeal(eveningPick) && t + driveTime(zone, eveningPick.zone!).normal > SUNSET_SEAT_BY + 30) eveningPick = undefined;
   if (eveningPick) {
     const d = drive(zone, eveningPick.zone!, t);
     const [lo, hi] = eveningWindowOf(eveningPick)!;
@@ -1555,6 +1563,8 @@ export interface RetimeResult {
 const SUNSET_SEAT_BY = hm(16, 30);
 // 夕陽餐廳：看的是「最佳時段＝夕陽」或名字有夕陽，不是後台勾了夕陽時段就算（站長 2026-12-21：Cafe Lotus 不是夕陽餐廳）
 const isSunsetMeal = (s: Spot) => isMeal(s) && (s.bestTime === 'sunset' || /夕陽|sunset/i.test(s.name));
+/** 白天去比較好的用餐景點 */
+const DAY_MEAL = /Titi Batu/i;
 /** 景點到景點：其中一個沒有座標，就不知道實際多遠，一律算 30 分（站長 2026-12-21） */
 const NO_COORD_MIN = 30;
 /** 晚餐最晚 19:00 開始 */
@@ -2019,6 +2029,16 @@ export function normalizeMeals(day: PlannedDay, allDays: PlannedDay[], input: Tr
   const orig = day.items.filter((i) => i.kind !== 'drive');
   let work = orig;
   const timeOf = (items: TimelineItem[], it: TimelineItem) => retimeDay({ ...day, items }, allDays, input).items.find((x) => (it.spotId ? x.spotId === it.spotId : x.kind === it.kind && x.title === it.title));
+  // 0. 白天去比較好的用餐景點（Titi Batu Ubud Club）：被排成晚餐、這天又有泛用的午餐，就對調成午餐（站長 2026-12-21）
+  for (const it of work.filter((i) => i.kind === 'spot' && i.spotId && spotById[i.spotId] && DAY_MEAL.test(spotById[i.spotId].name))) {
+    const at = timeOf(work, it);
+    const lunch = work.find((i) => i.kind === 'meal' && i.title === '午餐');
+    if (!at || at.start < hm(15) || !lunch) continue;
+    const cand = work.map((i) => (i === lunch ? it : i === it ? ({ kind: 'meal', start: 0, end: 75, title: '晚餐' } as TimelineItem) : i));
+    // 「盡量」：對調後不能讓別的景點排不進（警告變多就維持原樣）
+    const warns = (items: TimelineItem[]) => retimeDay({ ...day, items }, allDays, input).alerts.filter((a) => a.level !== 'info').length;
+    if (warns(cand) <= warns(work)) work = cand;
+  }
   // 1. 一開門就去排隊的景點（Trans Studio 11:00）
   for (const it of work.filter((i) => i.spotId && OPEN_RUSH[i.spotId] !== undefined)) {
     const at = timeOf(work, it);
@@ -2198,6 +2218,8 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
   }
   // 火舞是傍晚的表演：不管後台勾了哪些時段，一律只排傍晚（站長 2026-12-19）
   for (const s of tripPlannerSpots) if (SUNSET_ONLY.test(s.name)) s.allowedTimes = ['sunset'];
+  // 白天去比較好的用餐景點：後台沒勾時段就當白天（午餐）
+  for (const s of tripPlannerSpots) if (DAY_MEAL.test(s.name) && !s.allowedTimes?.length) s.allowedTimes = ['morning', 'afternoon'];
   applySpotGeo(tripPlannerSpots);
 }
 const SUNSET_ONLY = /火舞|kecak/i;
