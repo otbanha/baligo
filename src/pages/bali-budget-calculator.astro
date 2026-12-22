@@ -88,9 +88,9 @@ const categories = [...categoryOrder.filter(c => allCats.includes(c)), ...allCat
           交通方式
         </h2>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;" id="bbc-t-opts">
-          <div onclick="bbcSelT(this,'van5')" data-v="van5" style="padding:10px 12px;border-radius:8px;border:2px solid #1a6fa8;background:#eef5fb;cursor:pointer;box-sizing:border-box;">
+          <div onclick="bbcSelT(this,'van5')" data-v="van5" style="padding:10px 12px;border-radius:8px;border:2px solid #1A365D;background:#EEF2F8;cursor:pointer;box-sizing:border-box;">
             <div style="font-size:13px;font-weight:500;color:#1a1a1a;">包車 5人座</div>
-            <div style="font-size:11px;color:#1a6fa8;margin-top:3px;">$40 / 天</div>
+            <div style="font-size:11px;color:#1A365D;margin-top:3px;">$40 / 天</div>
           </div>
           <div onclick="bbcSelT(this,'van10')" data-v="van10" style="padding:10px 12px;border-radius:8px;border:1px solid #e0ddd6;background:#fafaf8;cursor:pointer;box-sizing:border-box;">
             <div style="font-size:13px;font-weight:500;color:#1a1a1a;">包車 10人座</div>
@@ -158,9 +158,9 @@ const categories = [...categoryOrder.filter(c => allCats.includes(c)), ...allCat
             <div style="font-size:13px;font-weight:500;color:#1a1a1a;">享受型</div>
             <div style="font-size:11px;color:#999;margin-top:3px;">$100～$200 / 天</div>
           </div>
-          <div onclick="bbcSelM(this,'balanced')" data-v="balanced" style="padding:10px 12px;border-radius:8px;border:2px solid #1a6fa8;background:#eef5fb;cursor:pointer;box-sizing:border-box;">
+          <div onclick="bbcSelM(this,'balanced')" data-v="balanced" style="padding:10px 12px;border-radius:8px;border:2px solid #1A365D;background:#EEF2F8;cursor:pointer;box-sizing:border-box;">
             <div style="font-size:13px;font-weight:500;color:#1a1a1a;">均衡型</div>
-            <div style="font-size:11px;color:#1a6fa8;margin-top:3px;">$30～$60 / 天</div>
+            <div style="font-size:11px;color:#1A365D;margin-top:3px;">$30～$60 / 天</div>
           </div>
           <div onclick="bbcSelM(this,'local')" data-v="local" style="padding:10px 12px;border-radius:8px;border:1px solid #e0ddd6;background:#fafaf8;cursor:pointer;box-sizing:border-box;">
             <div style="font-size:13px;font-weight:500;color:#1a1a1a;">精省型</div>
@@ -215,7 +215,7 @@ const categories = [...categoryOrder.filter(c => allCats.includes(c)), ...allCat
       position: sticky;
       top: 64px;
       z-index: 90;
-      background: #5D4037;
+      background: #1A365D;
       border-bottom: 2px solid rgba(197,160,89,0.25);
       box-shadow: 0 2px 10px rgba(0,0,0,0.3);
       overflow: hidden;
@@ -376,7 +376,7 @@ const BBC_ACTS = [
 ];
 
 const CS_OFF = 'padding:10px 12px;border-radius:8px;border:1px solid #e0ddd6;background:#fafaf8;cursor:pointer;box-sizing:border-box;';
-const CS_ON  = 'padding:10px 12px;border-radius:8px;border:2px solid #1a6fa8;background:#eef5fb;cursor:pointer;box-sizing:border-box;';
+const CS_ON  = 'padding:10px 12px;border-radius:8px;border:2px solid #1A365D;background:#EEF2F8;cursor:pointer;box-sizing:border-box;';
 
 function bbcSelT(el, val) {
   document.querySelectorAll('#bbc-t-opts > div').forEach(d => {
@@ -384,7 +384,7 @@ function bbcSelT(el, val) {
     d.querySelectorAll('div')[1].style.color = '#999';
   });
   el.style.cssText = CS_ON;
-  el.querySelectorAll('div')[1].style.color = '#1a6fa8';
+  el.querySelectorAll('div')[1].style.color = '#1A365D';
   document.getElementById('bbc-vd-row').style.display = (val==='van5'||val==='van10'||val==='unsure') ? 'flex' : 'none';
   bbcCalc();
 }
@@ -395,7 +395,7 @@ function bbcSelM(el, val) {
     d.querySelectorAll('div')[1].style.color = '#999';
   });
   el.style.cssText = CS_ON;
-  el.querySelectorAll('div')[1].style.color = '#1a6fa8';
+  el.querySelectorAll('div')[1].style.color = '#1A365D';
   bbcCalc();
 }
 
@@ -423,7 +423,7 @@ function bbcActPrice(item) {
 }
 
 const CHIP_OFF = 'display:flex;align-items:flex-start;gap:8px;padding:10px 12px;border-radius:8px;border:1px solid #e0ddd6;background:#fafaf8;cursor:pointer;box-sizing:border-box;';
-const CHIP_ON  = 'display:flex;align-items:flex-start;gap:8px;padding:10px 12px;border-radius:8px;border:2px solid #1a6fa8;background:#eef5fb;cursor:pointer;box-sizing:border-box;';
+const CHIP_ON  = 'display:flex;align-items:flex-start;gap:8px;padding:10px 12px;border-radius:8px;border:2px solid #1A365D;background:#EEF2F8;cursor:pointer;box-sizing:border-box;';
 
 function bbcBuildList(items, cid, priceFn) {
   const c = document.getElementById(cid);
@@ -433,7 +433,7 @@ function bbcBuildList(items, cid, priceFn) {
     const wrap = document.createElement('div');
     wrap.style.cssText = CHIP_OFF;
     wrap.innerHTML = `
-      <input type="checkbox" id="${item.id}" style="width:15px;height:15px;flex-shrink:0;margin-top:2px;accent-color:#1a6fa8;cursor:pointer;" />
+      <input type="checkbox" id="${item.id}" style="width:15px;height:15px;flex-shrink:0;margin-top:2px;accent-color:#1A365D;cursor:pointer;" />
       <div style="flex:1;min-width:0;">
         <div style="font-size:13px;font-weight:500;color:#1a1a1a;line-height:1.4;">${item.name}</div>
         <div class="bbc-sub-price" style="font-size:11px;color:#999;margin-top:3px;">${noteStr}${priceFn(item)}</div>
@@ -444,7 +444,7 @@ function bbcBuildList(items, cid, priceFn) {
       }
       const on = wrap.querySelector('input').checked;
       wrap.style.cssText = on ? CHIP_ON : CHIP_OFF;
-      wrap.querySelector('.bbc-sub-price').style.color = on ? '#1a6fa8' : '#999';
+      wrap.querySelector('.bbc-sub-price').style.color = on ? '#1A365D' : '#999';
       bbcCalc();
     };
     c.appendChild(wrap);
@@ -545,12 +545,12 @@ function bbcReset() {
     d.style.cssText=CS_OFF; d.querySelectorAll('div')[1].style.color='#999';
   });
   const van5=document.querySelector('#bbc-t-opts > div[data-v="van5"]');
-  van5.style.cssText=CS_ON; van5.querySelectorAll('div')[1].style.color='#1a6fa8';
+  van5.style.cssText=CS_ON; van5.querySelectorAll('div')[1].style.color='#1A365D';
   document.querySelectorAll('#bbc-meal-opts > div').forEach(d=>{
     d.style.cssText=CS_OFF; d.querySelectorAll('div')[1].style.color='#999';
   });
   const bal=document.querySelector('#bbc-meal-opts > div[data-v="balanced"]');
-  bal.style.cssText=CS_ON; bal.querySelectorAll('div')[1].style.color='#1a6fa8';
+  bal.style.cssText=CS_ON; bal.querySelectorAll('div')[1].style.color='#1A365D';
   document.querySelectorAll('#bbc-attr-list > div, #bbc-act-list > div').forEach(wrap=>{
     const cb=wrap.querySelector('input');
     if(cb) cb.checked=false;
@@ -607,7 +607,7 @@ function bbcPDF() {
       bottom: 0;
       left: 0;
       right: 0;
-      background: #5D4037;
+      background: #1A365D;
       padding: 16px 32px;
       display: flex;
       align-items: center;
@@ -637,15 +637,15 @@ function bbcPDF() {
 <body>
 
   <div class="page-body">
-    <h1 style="font-size:20px;font-weight:600;margin:0 0 6px;color:#5D4037;">峇里島旅費預算估算</h1>
+    <h1 style="font-size:20px;font-weight:600;margin:0 0 6px;color:#1A365D;">峇里島旅費預算估算</h1>
     <div style="font-size:12px;color:#999;margin-bottom:6px;">此預算表未包含機票及住宿</div>
     <div style="font-size:12px;color:#888;margin-bottom:20px;">${days} 天・${ppl} 人・一個人需準備的估算美金</div>
-    <div style="font-size:38px;font-weight:700;color:#5D4037;margin-bottom:6px;">${total} <span style="font-size:18px;font-weight:500;color:#888;">USD</span></div>
+    <div style="font-size:38px;font-weight:700;color:#1A365D;margin-bottom:6px;">${total} <span style="font-size:18px;font-weight:500;color:#888;">USD</span></div>
     <div style="font-size:11px;color:#aaa;margin-bottom:24px;">粗估金額，實際費用依個人消費習慣而異</div>
 
     <div style="font-size:11px;font-weight:600;color:#888;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px;">費用明細</div>
     <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">${rowsHTML}</table>
-    <div style="display:flex;justify-content:space-between;font-size:15px;font-weight:700;padding:12px 0;border-top:2px solid #5D4037;border-bottom:1px solid #eee;margin-bottom:28px;color:#5D4037;">
+    <div style="display:flex;justify-content:space-between;font-size:15px;font-weight:700;padding:12px 0;border-top:2px solid #1A365D;border-bottom:1px solid #eee;margin-bottom:28px;color:#1A365D;">
       <span>合計</span><span>${total} USD</span>
     </div>
 

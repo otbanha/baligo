@@ -171,27 +171,27 @@ const CAT_LABEL = {
 };
 
 const CAT_ACCENT = {
-  temple:      '#7c3aed',
-  nature:      '#16a34a',
-  island:      '#0891b2',
-  park:        '#ea580c',
+  temple:      '#1A365D',
+  nature:      '#1A365D',
+  island:      '#1A365D',
+  park:        '#1A365D',
   activity:    '#2563eb',
   adventure:   '#dc2626',
   course:      '#0d9488',
-  watersports: '#0284c7',
-  leisure:     '#7c3aed',
+  watersports: '#1A365D',
+  leisure:     '#1A365D',
 };
 
 const CAT_PILL = {
-  temple:      'background:#f3e8ff;color:#6d28d9;',
-  nature:      'background:#dcfce7;color:#15803d;',
-  island:      'background:#cffafe;color:#0e7490;',
-  park:        'background:#ffedd5;color:#c2410c;',
-  activity:    'background:#dbeafe;color:#E63946;',
+  temple:      'background:#E8EDF5;color:#1A365D;',
+  nature:      'background:#E8EDF5;color:#1A365D;',
+  island:      'background:#E8EDF5;color:#1A365D;',
+  park:        'background:#E8EDF5;color:#1A365D;',
+  activity:    'background:#FBE9EB;color:#E63946;',
   adventure:   'background:#fee2e2;color:#b91c1c;',
   course:      'background:#ccfbf1;color:#0f766e;',
   watersports: 'background:#FDE8D8;color:#C0392B;',
-  leisure:     'background:#ede9fe;color:#6d28d9;',
+  leisure:     'background:#E8EDF5;color:#1A365D;',
 };
 
 function formatIDR(n) {
@@ -199,7 +199,7 @@ function formatIDR(n) {
 }
 
 function buildCard(item) {
-  const accent = CAT_ACCENT[item.cat] || '#5D4037';
+  const accent = CAT_ACCENT[item.cat] || '#1A365D';
   const pill   = CAT_PILL[item.cat]   || '';
   const label  = CAT_LABEL[item.cat]  || item.cat;
 
