@@ -1183,6 +1183,152 @@ const TIPS: Record<Lang, RichStrings> = {
   },
 };
 
+// ── 遊記分享：依旅伴與主題自動分組（slug 關鍵字，順序即優先序）＋各語言文案 ─────────
+const STORY_GROUP_RULES: { key: string; emoji: string; re: RegExp }[] = [
+  { key: 'start', emoji: '🧭', re: /^(rc-is-bali-worth-visiting|bali-travel-review-not-cheap|bali-travel-observations-tourists-culture|first-time-bali-trip|bali-8-day-trip-highlights)$/ },
+  { key: 'family', emoji: '👨‍👩‍👧', re: /kids|family|mother-daughter|elderly|pregnan/i },
+  { key: 'couple', emoji: '💑', re: /honeymoon|romantic|valentines|birthday/i },
+  { key: 'solo', emoji: '🧘', re: /solo|healing|soul|spiritual|girls-trip/i },
+  { key: 'islands', emoji: '🏝️', re: /nusa-penida|gili|komodo|lombok|lovina/i },
+  { key: 'experiences', emoji: '🐬', re: /safari|marine|coffee|luwak|spa-|surf|parasailing|photography|local-experience|agency|ayana|le-cliff|varuna|things-to-do/i },
+  { key: 'budget', emoji: '💸', re: /budget|cash|mistakes|not-cheap|beauty-and-dark|how-to-write|tips-recommendations|trip-review|traffic/i },
+  { key: 'itinerary', emoji: '🗓️', re: /\d+-?days?|d4n|itinerary|travelogue|trip|adventure|revisited|kummel|independent|free-travel|hidden-gems|landmarks|scooter|alas-harum/i },
+];
+const STORY_FEATURED = ['rc-is-bali-worth-visiting', 'bali-9-day-family-trip-driver-villa-seminyak', 'bali-nusa-penida-gili-itinerary', 'bali-10-day-trip-food-shopping-guide', 'bali-solo-travel-tanah-lot-uluwatu-one-day', 'bali-budget-trip-11-days', 'Bali-with-kids-lovina-waterbom', 'bali-travel-review-not-cheap', 'bali-honeymoon-travel-guide', '5d4n-bali-jimbaran-seminyak-ubud'];
+
+const STORY: Record<Lang, RichStrings> = {
+  'zh-tw': {
+    title: (n) => `峇里島遊記 ${SEO_YEAR}｜自由行行程分享：親子、蜜月、獨旅、跳島 5～12 天真實心得 ${n} 篇 - Go Bali Go`,
+    h1: (n) => `峇里島遊記分享 ${SEO_YEAR}｜${n} 篇旅人真實行程與心得`,
+    description: `看別人怎麼玩峇里島：親子、家族、蜜月、獨旅的真實遊記，5 天到 12 天的自由行行程、包車與住宿安排、花費公開、踩雷心得，還有佩尼達島、吉利島、科摩多跳島紀錄，${SEO_YEAR} 持續更新。`,
+    ogDescription: `親子、蜜月、獨旅、跳島的峇里島真實遊記：行程天數、包車住宿、花費與踩雷心得，${SEO_YEAR} 持續更新。`,
+    pillarSlug: 'bali-ultimate-guide-2026',
+    pillarEyebrow: '看完遊記 · 開始規劃',
+    pillarTitle: '想照著遊記排行程？先看這篇總整理',
+    pillarText: `讀「${SEO_YEAR} 峇里島自由行終極指南」→`,
+    pillarDesc: '26 項行前準備、現地實用知識、真實踩雷經驗與省錢技巧全收錄。一篇看完，新手變老手。',
+    introHtml: '規劃峇里島最好的參考，往往是別人真的走過的行程。這裡收錄旅人的<strong>峇里島自由行遊記</strong>：<strong>帶小孩和長輩的家族旅行</strong>、<strong>蜜月與情侶旅行</strong>、<strong>一個人的獨旅與療癒之旅</strong>，以及<strong>佩尼達島、吉利島、科摩多</strong>的跳島紀錄。每篇都有實際的天數安排、包車或叫車的經驗、住在哪一區，不少還公開了花費和踩雷心得。依旅伴類型找最接近你的那一篇，再按天數往下看。',
+    relatedTitle: '📚 看完遊記，開始規劃',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 峇里島行程規劃工具', desc: '依天數與興趣產生行程' },
+      { path: 'blog/category/峇里島分區攻略/', label: '🗺️ 峇里島分區攻略', desc: '各區特色與適合誰' },
+      { path: 'blog/category/家庭親子/', label: '👨‍👩‍👧 峇里島親子旅遊', desc: '親子飯店、樂園與雨天備案' },
+      { path: 'blog/category/住宿推薦/', label: '🏨 峇里島住宿推薦', desc: '8 大區域飯店 Villa 比較' },
+    ],
+    faqs: [
+      { q: '峇里島自由行玩幾天比較剛好？', a: '這裡的遊記多半是 5～10 天。第一次去排 5～7 天，大約能玩南部海灘區加烏布；想加佩尼達島、吉利島或火山日出，就要排到 8～10 天以上。峇里島塞車嚴重，天數太少會把時間花在路上。' },
+      { q: '峇里島旅遊大概要花多少錢？', a: '差距主要在住宿等級和交通方式：住平價飯店、多用叫車 App，和住私人泳池 Villa、天天包車，花費可以差好幾倍。想抓預算可以先看公開花費的遊記，再用預算計算機依天數試算。' },
+      { q: '帶小孩去峇里島要怎麼安排？', a: '親子遊記多半會選努沙杜瓦、沙努爾或有 Kids Club 的度假村當基地，搭配動物園、海豚、水上樂園，行程排鬆一點、中午回飯店休息。移動建議包車，比叫車方便放推車和行李。' },
+      { q: '蜜月去峇里島怎麼排？', a: '常見的安排是前段住烏布的叢林 Villa、後段住烏魯瓦圖或金巴蘭看海和夕陽，加上 SPA、懸崖餐廳和海灘俱樂部。蜜月遊記和浪漫行程整理在上方的「蜜月・情侶」分組。' },
+    ],
+    names: { start: '先看：值得去嗎？真實心得', family: '親子・家族・帶長輩遊記', couple: '蜜月・情侶・浪漫旅行', solo: '獨旅・療癒・閨蜜之旅', islands: '跳島遊記：佩尼達、吉利、科摩多、羅威納', experiences: '體驗開箱：動物園、海豚、咖啡、衝浪', budget: '花費公開・踩雷・旅後心得', itinerary: '依天數看行程：5～12 天自由行遊記' },
+  },
+  'zh-hk': {
+    title: (n) => `峇里島遊記 ${SEO_YEAR}｜自由行行程分享：親子、蜜月、獨遊、跳島 5～12 日真實心得 ${n} 篇 - Go Bali Go`,
+    h1: (n) => `峇里島遊記分享 ${SEO_YEAR}｜${n} 篇旅人真實行程同心得`,
+    description: `睇吓人哋點玩峇里島：親子、家族、蜜月、獨遊嘅真實遊記，5 日到 12 日嘅自由行行程、包車同住宿安排、使費公開、中伏心得，仲有佩尼達島、吉利島、科摩多跳島紀錄，${SEO_YEAR} 持續更新。`,
+    ogDescription: `親子、蜜月、獨遊、跳島嘅峇里島真實遊記：行程日數、包車住宿、使費同中伏心得，${SEO_YEAR} 持續更新。`,
+    pillarSlug: 'bali-ultimate-guide-2026',
+    pillarEyebrow: '睇完遊記 · 開始規劃',
+    pillarTitle: '想跟住遊記排行程？先睇呢篇總整理',
+    pillarText: `睇「${SEO_YEAR} 峇里島自由行終極指南」→`,
+    pillarDesc: '26 項行前準備、當地實用知識、真實中伏經驗同慳錢技巧全收錄。一篇睇晒，新手變老手。',
+    introHtml: '規劃峇里島最好嘅參考，往往係人哋真係行過嘅行程。呢度收錄旅人嘅<strong>峇里島自由行遊記</strong>：<strong>帶小朋友同長輩嘅家族旅行</strong>、<strong>蜜月同情侶旅行</strong>、<strong>一個人嘅獨遊同療癒之旅</strong>，同埋<strong>佩尼達島、吉利島、科摩多</strong>嘅跳島紀錄。每篇都有實際嘅日數安排、包車或者叫車嘅經驗、住喺邊區，唔少仲公開咗使費同中伏心得。按旅伴類型搵最接近你嗰篇，再按日數往下睇。',
+    relatedTitle: '📚 睇完遊記，開始規劃',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 峇里島行程規劃工具', desc: '按日數同興趣整行程' },
+      { path: 'blog/category/峇里島分區攻略/', label: '🗺️ 峇里島分區攻略', desc: '各區特色同啱邊類人' },
+      { path: 'blog/category/家庭親子/', label: '👨‍👩‍👧 峇里島親子旅遊', desc: '親子酒店、樂園同落雨備案' },
+      { path: 'blog/category/住宿推薦/', label: '🏨 峇里島住宿推薦', desc: '8 大區域酒店 Villa 比較' },
+    ],
+    faqs: [
+      { q: '峇里島自由行玩幾多日啱啱好？', a: '呢度嘅遊記多數係 5～10 日。第一次去排 5～7 日，大約玩到南部海灘區加烏布；想加佩尼達島、吉利島或者火山日出，就要排到 8～10 日以上。峇里島塞車好嚴重，日數太少會將時間嘥喺路上。' },
+      { q: '去峇里島旅行大概要幾多錢？', a: '差距主要喺住宿級數同交通方式：住平價酒店、多用叫車 App，同住私人泳池 Villa、日日包車，使費可以差好幾倍。想估預算可以先睇公開使費嘅遊記，再用預算計算機按日數試算。' },
+      { q: '帶小朋友去峇里島點安排？', a: '親子遊記多數會揀努沙杜瓦、沙努爾或者有 Kids Club 嘅度假村做基地，配合動物園、海豚、水上樂園，行程排鬆啲、中午返酒店休息。移動建議包車，比叫車方便放 BB 車同行李。' },
+      { q: '蜜月去峇里島點排？', a: '常見安排係前段住烏布嘅叢林 Villa、後段住烏魯瓦圖或者金巴蘭睇海同日落，加埋 SPA、懸崖餐廳同海灘俱樂部。蜜月遊記同浪漫行程整理喺上面「蜜月・情侶」分組。' },
+    ],
+    names: { start: '先睇：值唔值得去？真實心得', family: '親子・家族・帶長輩遊記', couple: '蜜月・情侶・浪漫旅行', solo: '獨遊・療癒・姊妹之旅', islands: '跳島遊記：佩尼達、吉利、科摩多、羅威納', experiences: '體驗開箱：動物園、海豚、咖啡、衝浪', budget: '使費公開・中伏・旅後心得', itinerary: '按日數睇行程：5～12 日自由行遊記' },
+  },
+  'zh-cn': {
+    title: (n) => `巴厘岛游记 ${SEO_YEAR}｜自由行行程分享：亲子、蜜月、独旅、跳岛 5～12 天真实心得 ${n} 篇 - Go Bali Go`,
+    h1: (n) => `巴厘岛游记分享 ${SEO_YEAR}｜${n} 篇旅人真实行程与心得`,
+    description: `看别人怎么玩巴厘岛：亲子、家族、蜜月、独旅的真实游记，5 天到 12 天的自由行行程、包车与住宿安排、花费公开、踩坑心得，还有佩尼达岛、吉利岛、科莫多跳岛记录，${SEO_YEAR} 持续更新。`,
+    ogDescription: `亲子、蜜月、独旅、跳岛的巴厘岛真实游记：行程天数、包车住宿、花费与踩坑心得，${SEO_YEAR} 持续更新。`,
+    pillarSlug: 'bali-ultimate-guide-2026',
+    pillarEyebrow: '看完游记 · 开始规划',
+    pillarTitle: '想照着游记排行程？先看这篇总整理',
+    pillarText: `读「${SEO_YEAR} 巴厘岛自由行终极指南」→`,
+    pillarDesc: '26 项行前准备、当地实用知识、真实踩坑经验与省钱技巧全收录。一篇看完，新手变老手。',
+    introHtml: '规划巴厘岛最好的参考，往往是别人真正走过的行程。这里收录旅人的<strong>巴厘岛自由行游记</strong>：<strong>带孩子和老人的家族旅行</strong>、<strong>蜜月与情侣旅行</strong>、<strong>一个人的独旅与疗愈之旅</strong>，以及<strong>佩尼达岛、吉利岛、科莫多</strong>的跳岛记录。每篇都有实际的天数安排、包车或打车的经验、住在哪个区，不少还公开了花费和踩坑心得。按旅伴类型找最接近你的那一篇，再按天数往下看。',
+    relatedTitle: '📚 看完游记，开始规划',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 巴厘岛行程规划工具', desc: '按天数与兴趣生成行程' },
+      { path: 'blog/category/峇里島分區攻略/', label: '🗺️ 巴厘岛分区攻略', desc: '各区特色与适合谁' },
+      { path: 'blog/category/家庭親子/', label: '👨‍👩‍👧 巴厘岛亲子旅游', desc: '亲子酒店、乐园与雨天备案' },
+      { path: 'blog/category/住宿推薦/', label: '🏨 巴厘岛住宿推荐', desc: '8 大区域酒店 Villa 比较' },
+    ],
+    faqs: [
+      { q: '巴厘岛自由行玩几天比较合适？', a: '这里的游记大多是 5～10 天。第一次去安排 5～7 天，大约能玩南部海滩区加乌布；想加佩尼达岛、吉利岛或火山日出，就要排到 8～10 天以上。巴厘岛堵车严重，天数太少会把时间花在路上。' },
+      { q: '巴厘岛旅游大概要花多少钱？', a: '差距主要在住宿档次和出行方式：住平价酒店、多用打车 App，和住私人泳池 Villa、天天包车，花费可以差好几倍。想估预算可以先看公开花费的游记，再用预算计算器按天数试算。' },
+      { q: '带孩子去巴厘岛怎么安排？', a: '亲子游记大多选努沙杜瓦、沙努尔或有 Kids Club 的度假村当基地，搭配动物园、海豚、水上乐园，行程排松一点、中午回酒店休息。出行建议包车，比打车方便放推车和行李。' },
+      { q: '蜜月去巴厘岛怎么安排？', a: '常见安排是前段住乌布的丛林 Villa、后段住乌鲁瓦图或金巴兰看海和日落，加上 SPA、悬崖餐厅和海滩俱乐部。蜜月游记和浪漫行程整理在上方「蜜月・情侣」分组。' },
+    ],
+    names: { start: '先看：值得去吗？真实心得', family: '亲子・家族・带老人游记', couple: '蜜月・情侣・浪漫旅行', solo: '独旅・疗愈・闺蜜之旅', islands: '跳岛游记：佩尼达、吉利、科莫多、罗威纳', experiences: '体验开箱：动物园、海豚、咖啡、冲浪', budget: '花费公开・踩坑・旅后心得', itinerary: '按天数看行程：5～12 天自由行游记' },
+  },
+  en: {
+    title: (n) => `Bali Travel Stories ${SEO_YEAR}: Real Itineraries from Families, Couples & Solo Travellers (5–12 Days) - Go Bali Go`,
+    h1: (n) => `Bali Travel Stories ${SEO_YEAR}: ${n} Real Trips and Itineraries`,
+    description: `See how other travellers did Bali: real trip reports from families, couples, honeymooners and solo travellers — 5- to 12-day itineraries, drivers and where they stayed, what it cost, what went wrong, plus island-hopping to Nusa Penida, the Gilis and Komodo. Updated for ${SEO_YEAR}.`,
+    ogDescription: `Real Bali trip reports from families, couples, solo travellers and island-hoppers: itineraries, where to stay, costs and lessons learned — ${SEO_YEAR}.`,
+    pillarSlug: 'bali-ultimate-guide-2026',
+    pillarEyebrow: 'From stories to plans',
+    pillarTitle: 'Want to plan a trip like these? Start here',
+    pillarText: `Read "The Ultimate Bali Travel Guide ${SEO_YEAR}" →`,
+    pillarDesc: '26 things to prepare, practical on-the-ground know-how, real mistakes and money-saving tips in one read.',
+    introHtml: 'The best way to plan Bali is often to follow a trip someone has actually taken. These are real <strong>Bali trip reports</strong>: <strong>families with kids and grandparents</strong>, <strong>honeymoons and couples’ getaways</strong>, <strong>solo and healing trips</strong>, and <strong>island-hopping to Nusa Penida, the Gili Islands and Komodo</strong>. Each one shows how many days they spent where, how they got around and which area they stayed in, and many share what it cost and what they would do differently. Find the trip closest to yours by who you’re travelling with, then browse by trip length.',
+    relatedTitle: '📚 From stories to planning',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 Bali Trip Planner', desc: 'An itinerary for your days and interests' },
+      { path: `blog/category/${CAT_SLUG_EN['峇里島分區攻略']}/`, label: '🗺️ Bali Area Guides', desc: 'What each area is like and who it suits' },
+      { path: `blog/category/${CAT_SLUG_EN['家庭親子']}/`, label: '👨‍👩‍👧 Bali with Kids', desc: 'Family resorts, attractions and rainy-day ideas' },
+      { path: `blog/category/${CAT_SLUG_EN['住宿推薦']}/`, label: '🏨 Where to Stay in Bali', desc: 'Hotels and villas across 8 areas' },
+    ],
+    faqs: [
+      { q: 'How many days are enough for Bali?', a: 'Most trips here run 5–10 days. Five to seven days covers the southern beach areas plus Ubud on a first visit; add Nusa Penida, the Gilis or a volcano sunrise and you need 8–10 days or more. Traffic is heavy, so a very short trip ends up spent on the road.' },
+      { q: 'How much does a trip to Bali cost?', a: 'The big differences are where you stay and how you get around: a budget hotel and ride-hailing apps versus a private pool villa and a daily driver can differ several times over. Start with the trip reports that share their spending, then estimate yours with the budget calculator.' },
+      { q: 'How should I plan Bali with kids?', a: 'Families here often base themselves in Nusa Dua, Sanur or a resort with a kids club, mix in the zoo, dolphins and a water park, keep days loose and head back to the hotel at midday. A private driver is easier than ride-hailing with a stroller and bags.' },
+      { q: 'How should I plan a honeymoon in Bali?', a: 'A popular split is a jungle villa in Ubud first, then Uluwatu or Jimbaran for the sea and sunsets, with spa days, a cliffside dinner and a beach club. Honeymoon trip reports and romantic ideas are grouped under “Honeymoons and couples” above.' },
+    ],
+    names: { start: 'Start here: is Bali worth it? Honest takes', family: 'Families, kids and grandparents', couple: 'Honeymoons and couples', solo: 'Solo, healing and girls’ trips', islands: 'Island-hopping: Nusa Penida, Gilis, Komodo, Lovina', experiences: 'Experiences: safari, dolphins, coffee, surfing', budget: 'Costs, mistakes and lessons learned', itinerary: 'Itineraries by length: 5 to 12 days' },
+  },
+  id: {
+    title: (n) => `Cerita Liburan ke Bali ${SEO_YEAR}: Itinerary Nyata Keluarga, Pasangan & Solo Traveler (5–12 Hari) - Go Bali Go`,
+    h1: (n) => `Cerita Traveling Bali ${SEO_YEAR}: ${n} Kisah dan Itinerary Nyata`,
+    description: `Lihat cara wisatawan lain liburan ke Bali: cerita nyata keluarga, pasangan, bulan madu dan solo traveler — itinerary 5 sampai 12 hari, sewa mobil dan area menginap, rincian biaya, pengalaman salah langkah, plus island hopping ke Nusa Penida, Gili dan Komodo. Diperbarui ${SEO_YEAR}.`,
+    ogDescription: `Cerita nyata liburan ke Bali dari keluarga, pasangan, solo traveler dan island hopping: itinerary, penginapan, biaya dan pelajaran — ${SEO_YEAR}.`,
+    pillarSlug: 'bali-ultimate-guide-2026',
+    pillarEyebrow: 'Dari cerita ke rencana',
+    pillarTitle: 'Ingin liburan seperti mereka? Mulai dari sini',
+    pillarText: `Baca "Panduan Lengkap Liburan ke Bali ${SEO_YEAR}" →`,
+    pillarDesc: '26 hal yang perlu disiapkan, tips praktis di lapangan, pengalaman salah langkah dan cara hemat dalam satu artikel.',
+    introHtml: 'Referensi terbaik untuk merencanakan liburan ke Bali sering kali adalah perjalanan yang benar-benar dijalani orang lain. Di sini ada <strong>cerita traveling ke Bali</strong>: <strong>liburan keluarga bersama anak dan orang tua</strong>, <strong>bulan madu dan liburan pasangan</strong>, <strong>solo traveling dan perjalanan healing</strong>, serta <strong>island hopping ke Nusa Penida, Gili dan Komodo</strong>. Setiap cerita menunjukkan berapa hari di mana, cara berkeliling dan area menginap, dan banyak yang membagikan biaya serta pelajaran dari perjalanannya. Cari cerita yang paling mirip dengan rencanamu berdasarkan teman perjalanan, lalu lihat berdasarkan lama liburan.',
+    relatedTitle: '📚 Dari cerita ke rencana',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 Perencana Itinerary Bali', desc: 'Itinerary sesuai jumlah hari dan minat' },
+      { path: `blog/category/${CAT_SLUG_ID['峇里島分區攻略']}/`, label: '🗺️ Panduan Area Bali', desc: 'Karakter tiap area dan cocok untuk siapa' },
+      { path: `blog/category/${CAT_SLUG_ID['家庭親子']}/`, label: '👨‍👩‍👧 Liburan Keluarga di Bali', desc: 'Resort keluarga, wahana dan ide saat hujan' },
+      { path: `blog/category/${CAT_SLUG_ID['住宿推薦']}/`, label: '🏨 Rekomendasi Penginapan', desc: 'Hotel dan villa di 8 area' },
+    ],
+    faqs: [
+      { q: 'Berapa hari ideal liburan ke Bali?', a: 'Sebagian besar cerita di sini 5–10 hari. Lima sampai tujuh hari cukup untuk area pantai selatan plus Ubud; kalau ingin ke Nusa Penida, Gili atau sunrise di gunung, siapkan 8–10 hari atau lebih. Macet di Bali cukup parah, jadi liburan terlalu singkat banyak habis di jalan.' },
+      { q: 'Berapa biaya liburan ke Bali?', a: 'Perbedaan terbesar ada di jenis penginapan dan cara berkeliling: hotel hemat dengan ojek online dibanding villa private pool dengan sewa mobil harian bisa beda berkali-kali lipat. Lihat dulu cerita yang membagikan rincian biaya, lalu hitung perkiraanmu dengan kalkulator budget.' },
+      { q: 'Bagaimana mengatur liburan ke Bali bersama anak?', a: 'Keluarga di sini sering memilih Nusa Dua, Sanur atau resort dengan kids club sebagai basis, dipadukan kebun binatang, lumba-lumba dan waterpark, dengan jadwal santai dan istirahat siang di hotel. Sewa mobil plus sopir lebih praktis daripada ojek online kalau membawa stroller dan banyak barang.' },
+      { q: 'Bagaimana merencanakan bulan madu di Bali?', a: 'Pembagian yang populer: awal di villa hutan Ubud, lalu Uluwatu atau Jimbaran untuk laut dan sunset, ditambah spa, makan malam di tebing dan beach club. Cerita bulan madu dan ide romantis dikumpulkan di bagian “Bulan madu dan pasangan” di atas.' },
+    ],
+    names: { start: 'Mulai di sini: apakah Bali layak dikunjungi?', family: 'Keluarga, anak dan orang tua', couple: 'Bulan madu dan pasangan', solo: 'Solo traveling, healing dan girls trip', islands: 'Island hopping: Nusa Penida, Gili, Komodo, Lovina', experiences: 'Pengalaman: safari, lumba-lumba, kopi, surfing', budget: 'Biaya, kesalahan dan pelajaran', itinerary: 'Itinerary berdasarkan lama liburan: 5–12 hari' },
+  },
+};
+
 // ── 叫車包車：依主題自動分組（slug 關鍵字，順序即優先序）＋各語言文案 ─────────
 const TRANSPORT_GROUP_RULES: { key: string; emoji: string; re: RegExp }[] = [
   { key: 'start', emoji: '🧭', re: /^(bali-private-car-hire-guide|bali-transportation-guide-car-rental|bali-transport-quiz|bali-airport-transfer-guide)$/ },
@@ -1645,6 +1791,7 @@ export function getCategoryConfig(lang: Lang, cat: string, count: number, allSlu
   if (cat === '新手指南') return groupedConfig(BEGIN[lang], BEGIN_GROUP_RULES, BEGIN_FEATURED, count, allSlugs);
   if (cat === '簽證通關') return groupedConfig(VISA[lang], VISA_GROUP_RULES, VISA_FEATURED, count, allSlugs);
   if (cat === '叫車包車') return groupedConfig(TRANSPORT[lang], TRANSPORT_GROUP_RULES, TRANSPORT_FEATURED, count, allSlugs);
+  if (cat === '遊記分享') return groupedConfig(STORY[lang], STORY_GROUP_RULES, STORY_FEATURED, count, allSlugs);
 
   const g = GENERIC[lang];
   return {
