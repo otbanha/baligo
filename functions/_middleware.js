@@ -247,6 +247,7 @@ export async function onRequest({ request, next }) {
     pathname.startsWith('/index-all') ||
     pathname.startsWith('/pagefind/') ||
     pathname.startsWith('/share') ||
+    pathname.startsWith('/t/') ||        // 行程分享短網址
     pathname.startsWith('/tools/') ||
     pathname.includes('.')  // 有副檔名的靜態檔案
   ) {

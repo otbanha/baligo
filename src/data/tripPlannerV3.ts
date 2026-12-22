@@ -698,6 +698,8 @@ interface DayCtx {
   kinds?: Record<string, number>;
   /** 這天星期幾（0＝日）；沒填出發日就不知道 */
   weekday?: number;
+  /** 這天開始前已經排過的景點 */
+  usedBefore?: Set<string>;
   /** 已經當過哪天重點的必去景點 */
   focusTried?: Set<string>;
 }
@@ -755,6 +757,8 @@ function eveningValue(s: Spot, input: TripInput): number {
 /** 同名的已經排過（庫塔、沙努爾各有一間「海龜中心」）：一趟只去一次 */
 function usedName(s: Spot, ctx: DayCtx): boolean {
   for (const id of ctx.used) if (id !== s.id && spotById[id]?.name === s.name) return true;
+  // 同一個場地（烏布水皇宮的白天參觀、Cafe Lotus、夜間表演）：前幾天去過，就不再排到別天（站長 2026-12-22）
+  if (ctx.usedBefore) for (const id of ctx.usedBefore) { const o = spotById[id]; if (o && sameVenue(o, s)) return true; }
   return false;
 }
 
@@ -1050,7 +1054,7 @@ function routeDay(
         // 同組的餐廳要能在開演前吃完、走過去
         const cafeStart = (x: Spot) => startTimeFor(x, Math.max(t, start - x.durationHours * 60 - WALK_MINUTES));
         const cafe = g >= 0
-          ? tripPlannerSpots.find((x) => walkGroup(x) === g && isMeal(x) && !!x.zone && !ctx.used.has(x.id) && suitable(x, ctx.input) && !closedOn(x, ctx.weekday) && (cafeStart(x) ?? Infinity) + 75 + WALK_MINUTES <= start)
+          ? tripPlannerSpots.find((x) => walkGroup(x) === g && isMeal(x) && !!x.zone && !ctx.used.has(x.id) && !usedName(x, ctx) && suitable(x, ctx.input) && !closedOn(x, ctx.weekday) && (cafeStart(x) ?? Infinity) + 75 + WALK_MINUTES <= start)
           : undefined;
         const ms = cafe ? cafeStart(cafe)! : Math.max(t, start - 75 - 15);
         if (cafe) {
@@ -1262,6 +1266,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
   for (let i = 0; i < input.days; i++) {
     const dayNumber = i + 1;
     ctx.weekday = weekdayOf(input, dayNumber);
+    ctx.usedBefore = new Set(ctx.used);
     const tonight = nightRegion[i];
     const lastNight = i > 0 ? nightRegion[i - 1] : undefined;
     const items: TimelineItem[] = [];

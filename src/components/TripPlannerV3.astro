@@ -221,6 +221,7 @@ const FAQ: [string, string][] = [
           <button type="button" class="tp3-btn tp3-btn-ghost" data-action="restart">重頭來過</button>
           <button type="button" class="tp3-btn tp3-btn-ghost" data-action="reset-days">重排行程</button>
           <button type="button" class="tp3-btn tp3-btn-ghost" data-action="print">存成 PDF</button>
+          <button type="button" class="tp3-btn tp3-btn-ghost" data-action="ics">加入行事曆</button>
           <button type="button" class="tp3-btn tp3-btn-primary" data-action="share">分享連結</button>
         </div>
       </div>
@@ -911,11 +912,25 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     return new Uint8Array(await new Response(s).arrayBuffer());
   }
   let shortUrl = '';
+  const shortCache = new Map<string, string>();
+  /** 分享連結：先壓縮成 #z=，再換成 gobaligo.id/t/xxxxxxxx 短網址；換不到就用壓縮過的長連結 */
   async function refreshShortUrl(): Promise<string> {
+    let z = '';
     try {
       if (typeof CompressionStream === 'undefined') throw new Error();
-      shortUrl = `${location.origin}${location.pathname}#z=${b64url(await zip(JSON.stringify(snapshot()), 'c'))}`;
-    } catch { shortUrl = shareUrl(); }
+      z = b64url(await zip(JSON.stringify(snapshot()), 'c'));
+      shortUrl = `${location.origin}${location.pathname}#z=${z}`;
+    } catch { shortUrl = shareUrl(); return shortUrl; }
+    const hit = shortCache.get(z);
+    if (hit) return (shortUrl = hit);
+    try {
+      const ctl = new AbortController();
+      const timer = setTimeout(() => ctl.abort(), 4000);
+      const res = await fetch('/api/trip-share', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ z }), signal: ctl.signal });
+      clearTimeout(timer);
+      const { url } = await res.json();
+      if (res.ok && typeof url === 'string' && url.startsWith('https://gobaligo.id/t/')) { shortCache.set(z, url); shortUrl = url; }
+    } catch { /* 用壓縮過的長連結 */ }
     return shortUrl;
   }
   async function fromHashAsync(): Promise<any> {
@@ -1573,6 +1588,68 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     const way = stops.slice(0, -1);
     return `https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=${encodeURIComponent(dest)}${way.length ? `&waypoints=${encodeURIComponent(way.join('|'))}` : ''}`;
   }
+  // ── 行事曆檔（.ics）：每一站一個行程，峇里島時間（UTC+8，沒有夏令時間） ──
+  function icsText(): string {
+    const all = state.days ?? [];
+    const [y, mo, da] = (state.input.startDate ?? '').split('-').map(Number);
+    const stamp = (day: number, min: number) => new Date(Date.UTC(y, mo - 1, da + day - 1, 0, 0) + (min - 480) * 60000)
+      .toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+    const esc2 = (s: string) => s.replace(/\\/g, '\\\\').replace(/\n/g, '\\n').replace(/([,;])/g, '\\$1');
+    // 每行最多 75 bytes（行事曆檔的規定），中文一個字 3 bytes
+    const fold = (line: string) => {
+      const out: string[] = []; let cur = ''; let n = 0;
+      for (const ch of line) {
+        const b = new TextEncoder().encode(ch).length;
+        if (n + b > (out.length ? 74 : 75)) { out.push(cur); cur = ''; n = 0; }
+        cur += ch; n += b;
+      }
+      out.push(cur);
+      return out.join('\r\n ');
+    };
+    const now = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+    const uidBase = `${state.input.startDate}-${Math.random().toString(36).slice(2, 8)}`;
+    const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//gobaligo.id//Trip Planner//ZH', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+      `X-WR-CALNAME:峇里島 ${state.input.days} 天 ${state.input.days - 1} 夜`, 'X-WR-TIMEZONE:Asia/Makassar'];
+    let seq = 0;
+    for (const d of all) {
+      const items = retimeDay(d, all, state.input).items;
+      let drive = '';
+      let first = true;
+      for (const it of items) {
+        if (it.kind === 'drive') { const m = it.end - it.start; if (m > 0) drive = `出發前車程：${it.title}・${formatMinutes(m)}${it.peak ? '（尖峰）' : ''}`; continue; }
+        const spot = it.spotId ? spotById[it.spotId] : undefined;
+        const c = it.spotId ? spotLatLng(it.spotId) : undefined;
+        const zone = it.zone ? ZONES[it.zone]?.label : '';
+        // 有座標就只放座標：Google、Apple 行事曆點地點都能直接導航
+        const loc = c ? `${c.lat},${c.lng}` : zone ? `${zone}, Bali` : 'Bali';
+        const map = c ? `https://www.google.com/maps/search/?api=1&query=${c.lat},${c.lng}` : '';
+        const url = it.blogUrl ? abs(it.blogUrl) : '';
+        const desc = [`D${d.dayNumber} ${currentDayTitle(d)}`, it.note ?? (spot?.notes ? spot.notes.split(/[。！!]/)[0] : ''), drive,
+          url ? `攻略：${url}` : '', map ? `地圖：${map}` : '', shortUrl ? `線上行程（可修改）：${shortUrl}` : ''].filter(Boolean).join('\n');
+        const end = Math.max(it.end, it.start + 15);
+        lines.push('BEGIN:VEVENT', `UID:${uidBase}-${++seq}@gobaligo.id`, `DTSTAMP:${now}`,
+          `DTSTART:${stamp(d.dayNumber, it.start)}`, `DTEND:${stamp(d.dayNumber, end)}`,
+          `SUMMARY:${esc2(it.title)}`, `LOCATION:${esc2(loc)}`, `DESCRIPTION:${esc2(desc)}`);
+        if (c) lines.push(`GEO:${c.lat};${c.lng}`);
+        if (url) lines.push(`URL:${url}`);
+        // 提醒：每天第一站前 1 小時，搭飛機、搭船前 2 小時
+        const alarm = it.kind === 'flight' || it.kind === 'boat' ? 120 : first ? 60 : 0;
+        if (alarm) lines.push('BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${esc2(it.title)}`, `TRIGGER:-PT${alarm}M`, 'END:VALARM');
+        lines.push('END:VEVENT');
+        drive = ''; first = false;
+      }
+    }
+    lines.push('END:VCALENDAR');
+    return lines.map(fold).join('\r\n') + '\r\n';
+  }
+  function downloadIcs() {
+    const blob = new Blob([icsText()], { type: 'text/calendar;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `bali-trip-${state.input.startDate}.ics`;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  }
   function printRows(d: PlannedDay, all: PlannedDay[]): string {
     const r = retimeDay(d, all, state.input);
     return r.items.map((it) => {
@@ -1819,9 +1896,25 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         });
         break;
       }
+      case 'ics': {
+        if (!state.input.startDate) {
+          ask('加入行事曆需要出發日期。要回第 1 步填出發日期嗎？', () => { go(1); setTimeout(() => (form.elements.namedItem('startDate') as HTMLInputElement | null)?.focus(), 50); });
+          break;
+        }
+        refreshShortUrl().then(() => { downloadIcs(); toast('已下載行事曆檔，打開它就能加入手機或電腦的行事曆'); });
+        break;
+      }
       case 'share': {
-        const url = shareUrl();
-        (navigator.clipboard?.writeText(url) ?? Promise.reject()).then(() => toast('已複製分享連結'), () => { prompt('複製這個連結分享給旅伴', url); });
+        // Safari 要在按下當下就呼叫剪貼簿：用 ClipboardItem 包住還在產生的短網址
+        const make = refreshShortUrl();
+        const done = (url: string) => toast(url.includes('/t/') ? '已複製分享連結（短網址）' : '已複製分享連結');
+        const fallback = () => make.then((url) => prompt('複製這個連結分享給旅伴', url));
+        try {
+          if (typeof ClipboardItem !== 'undefined' && navigator.clipboard?.write) {
+            navigator.clipboard.write([new ClipboardItem({ 'text/plain': make.then((u) => new Blob([u], { type: 'text/plain' })) })])
+              .then(() => make.then(done), () => make.then((url) => navigator.clipboard.writeText(url).then(() => done(url), fallback)));
+          } else make.then((url) => (navigator.clipboard?.writeText(url) ?? Promise.reject()).then(() => done(url), fallback));
+        } catch { fallback(); }
         break;
       }
       case 'item-del': editDay(d, (s) => { s.splice(stopIndex(d, k), 1); }); renderStep3(); break;
@@ -1989,6 +2082,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         if ((s.blogUrl ?? '') !== PREVIEW[s.id].url) { PREVIEW[s.id].url = s.blogUrl ?? ''; PREVIEW[s.id].image = ''; }
       }
     });
+    if (new URLSearchParams(location.search).get('shared') === 'missing') { history.replaceState(null, '', location.pathname); setTimeout(() => toast('找不到這個分享連結，請對方重新分享一次'), 300); }
     const shared = await fromHashAsync();
     if (shared) { restore(shared); history.replaceState(null, '', location.pathname); }
     else { try { restore(JSON.parse(localStorage.getItem(STORE_KEY) ?? 'null')); } catch { /* ignore */ } }
