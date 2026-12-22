@@ -16,7 +16,7 @@
 import type { Audience, RegionId, SlotTime, Spot } from './tripPlannerSpots';
 import { tripPlannerSpots, spotById } from './tripPlannerSpots';
 import { AREA_PILLARS } from './accommodationPillars';
-import { ZONES, REGION_HOME_ZONE, driveTime, formatDrive, formatMinutes, type ZoneId } from './baliZones';
+import { ZONES, REGION_HOME_ZONE, driveTime, driveTimeTo, formatDrive, formatMinutes, type ZoneId } from './baliZones';
 import { applySpotGeo, setManualDrive, setAdminCoords, hasCoords } from './spotGeo';
 
 // ── 型別 ────────────────────────────────────────────────────────────
@@ -348,12 +348,15 @@ function tanahLotJam(from: ZoneId, to: ZoneId, at: number): number | null {
   return Math.max(t.normal * 2, t.peak);
 }
 
+/** 尖峰車程（有方向：從其他區域進長谷 ×2，見 driveTimeTo） */
+const peakMinutes = (from: ZoneId, to: ZoneId): number => driveTimeTo(from, to).peak;
+
 function drive(from: ZoneId, to: ZoneId, at: number): { minutes: number; peak: boolean } {
   const t = driveTime(from, to);
   const jam = tanahLotJam(from, to, at);
   if (jam !== null) return { minutes: jam, peak: true };
   const peak = isPeak(at);
-  return { minutes: from === to ? 10 : peak ? t.peak : t.normal, peak };
+  return { minutes: from === to ? 10 : peak ? peakMinutes(from, to) : t.normal, peak };
 }
 
 /** 回程日去庫塔買伴手禮的尖峰車程：從長谷出發 2 小時、從水明漾出發 1.5 小時（站長 2026-12-20） */
@@ -876,7 +879,7 @@ function routeDay(
         .filter((s) => !PREFER_DAY.test(s.name) || !!ctx.input.mustSpotIds?.includes(s.id) && !s.allowedTimes?.some((x) => x === 'morning' || x === 'afternoon'))
         // 傍晚去會太晚回飯店（例：親子住庫塔，海神廟看完夕陽塞車回來 20:30）：白天能去的就留給白天
         .filter((s) => isMeal(s) || lateNight(s, ctx.input) || !s.allowedTimes?.some((x) => x === 'morning' || x === 'afternoon')
-          || eveningWindowOf(s)![0] + s.durationHours * 60 + driveTime(s.zone!, endZone).peak <= limit + 30)
+          || eveningWindowOf(s)![0] + s.durationHours * 60 + peakMinutes(s.zone!, endZone) <= limit + 30)
         .filter((s) => isFeatured(s) || !s.allowedTimes?.includes('afternoon') || s.allowedTimes.includes('sunset'))
         // 只能傍晚去的（火舞、夕陽餐廳）優先：白天能去的留給白天
         .sort((a, b) => evBoost(b) + eveningValue(b, ctx.input) + (nearHotel(b) ? 1 : 0) + walkBonus(b) - evBoost(a) - eveningValue(a, ctx.input) - (nearHotel(a) ? 1 : 0) - walkBonus(a))[0];
@@ -916,7 +919,7 @@ function routeDay(
   const kindsToday = new Set<Kind>();
   const dayTrip = opts.focus !== opts.hotelZone && driveTime(opts.hotelZone, opts.focus).normal > opts.radius;
   // 一日遊：來回那段躲不掉，上限是「來回＋當地移動 75 分」，不讓去程尖峰把當地景點吃光
-  const driveCap = dayTrip ? Math.max(ctx.pace.maxDrive, driveTime(opts.hotelZone, opts.focus).peak + driveTime(opts.focus, opts.hotelZone).normal + 75) : ctx.pace.maxDrive;
+  const driveCap = dayTrip ? Math.max(ctx.pace.maxDrive, peakMinutes(opts.hotelZone, opts.focus) + driveTime(opts.focus, opts.hotelZone).normal + 75) : ctx.pace.maxDrive;
   while (stops < opts.maxStops) {
     // 傍晚主角需要的出發時間
     const eveningStart = eveningPick ? eveningWindowOf(eveningPick)![0] : limit;
@@ -943,7 +946,7 @@ function routeDay(
       if (mustHere ? end + driveTime(s.zone!, endZone).normal > limit + 60 : after > (eveningPick ? (showDinner ? eveningStart - showDinner : eveningStart + 15) - preMinutes - companionMinutes(eveningPick) : limit)) continue;
       // 單日車程上限：含排完這站回飯店那段
       // 傍晚主角在別的地方（例：海神廟看夕陽）：要算上去那裡、再回飯店的車程，免得白天跑太遠、傍晚去不了
-      if (driveTotal + d + (next === endZone ? driveTime(s.zone!, endZone).normal : driveTime(s.zone!, next).normal + driveTime(next, endZone).peak) > driveCap) continue;
+      if (driveTotal + d + (next === endZone ? driveTime(s.zone!, endZone).normal : driveTime(s.zone!, next).normal + peakMinutes(next, endZone)) > driveCap) continue;
       // 一日遊那天：指定景點只在目的地那一帶才優先，別先在飯店附近把時間用掉
       const mustElsewhere = dayTrip && ctx.input.mustSpotIds?.includes(s.id) && driveTime(opts.focus, s.zone!).normal > opts.radius ? 10 : 0;
       // 使用者勾的必去景點：一定比「⭐ 優先推薦」優先，車程遠一點也先排（站長 2026-12-21：勾了火山咖啡卻沒排）
@@ -1086,7 +1089,7 @@ function routeDay(
     const [lo, hi] = eveningWindowOf(eveningPick)!;
     const arrive = t + d.minutes;
     const start = arrive <= hi ? Math.max(arrive, lo) : null;
-    const back = driveTime(eveningPick.zone!, endZone).peak;
+    const back = peakMinutes(eveningPick.zone!, endZone);
     // 晚餐類（例如龍蝦先生）本來就吃到 20 點多，回飯店時間放寬一點
     // 晚上 7 點以後的表演要先吃晚餐：來不及吃（例如 19:00 才入住）就不排表演
     const showNeedsDinner = start !== null && !isMeal(eveningPick) && start >= hm(19);
@@ -1516,7 +1519,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
           from = enRoute.zone!;
         }
         const d2 = drive(from, hotel, t);
-        items.push({ kind: 'drive', start: t, end: t + d2.minutes, title: `前往${REGION_INFO[tonight].label}飯店`, peak: d2.peak, zone: hotel, note: `換區車程${formatDrive(driveTime(from, hotel))}` });
+        items.push({ kind: 'drive', start: t, end: t + d2.minutes, title: `前往${REGION_INFO[tonight].label}飯店`, peak: d2.peak, zone: hotel, note: `換區車程${formatDrive(driveTimeTo(from, hotel))}` });
         t += d2.minutes;
         items.push({ kind: 'hotel', start: t, end: t + 45, title: `入住${REGION_INFO[tonight].label}飯店`, zone: hotel });
         t += 45;
@@ -1829,7 +1832,7 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
   const goTo = (to: ZoneId, title: string, forcePeak = false, fixed?: number) => {
     if (to === zone) return;
     const d = drive(zone, to, t);
-    const minutes = fixed ?? (forcePeak ? driveTime(zone, to).peak : d.minutes);
+    const minutes = fixed ?? (forcePeak ? peakMinutes(zone, to) : d.minutes);
     out.push({ kind: 'drive', start: t, end: t + minutes, title, peak: forcePeak || d.peak, zone: to });
     t += minutes;
     driveTotal += minutes;
@@ -1873,7 +1876,7 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
       goTo(target, target === hotelZone ? '前往伴手禮店' : `前往${ZONES[target].label}買伴手禮`, true, leg || undefined);
       const start = Math.max(t, Math.min(latest, t));
       // 從烏布（或更遠）出發：路上塞車很難說，到了庫塔再看時間夠不夠
-      const far = startZone !== target && driveTime(startZone, target).peak >= driveTime(homeZone('ubud'), target).peak - 5;
+      const far = startZone !== target && peakMinutes(startZone, target) >= peakMinutes(homeZone('ubud'), target) - 5;
       const farNote = '建議到達庫塔區後，再詢問司機有沒有時間';
       out.push({ ...st, zone: target, start, end: start + len, note: far ? `${farNote}。${st.note ?? ''}` : st.note });
       t = start + len;
@@ -1884,7 +1887,7 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
       const early = portEarly(spotDef!.region) ? PORT_EARLY_MIN : 0;
       const arriveBy = DAY_TOUR_START - early;
       // 先用尖峰估，再用那個出門時間的實際車程修正，到港口時間剛好
-      let lead = arriveBy - (target === zone ? 0 : driveTime(zone, target).peak);
+      let lead = arriveBy - (target === zone ? 0 : peakMinutes(zone, target));
       if (target !== zone) {
         const later = arriveBy - drive(zone, target, lead).minutes;
         if (later + drive(zone, target, later).minutes <= arriveBy) lead = later;

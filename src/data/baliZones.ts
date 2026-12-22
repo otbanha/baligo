@@ -220,6 +220,16 @@ export function driveTime(from: ZoneId, to: ZoneId): DriveTime {
   return result;
 }
 
+/** 從其他區域進入長谷：尖峰時間一律是平常車程 ×2（站長 2026-12-22） */
+export function intoCanggu(from: ZoneId, to: ZoneId): boolean {
+  return ZONES[to]?.region === 'canggu' && ZONES[from]?.region !== 'canggu';
+}
+/** 有方向的車程：進長谷的尖峰比離開長谷塞 */
+export function driveTimeTo(from: ZoneId, to: ZoneId): DriveTime {
+  const t = driveTime(from, to);
+  return intoCanggu(from, to) ? { normal: t.normal, peak: Math.max(t.normal * 2, t.peak) } : t;
+}
+
 /** 住宿大區之間的車程（以飯店所在小區計） */
 export function regionDriveTime(from: RegionId, to: RegionId): DriveTime | null {
   const a = REGION_HOME_ZONE[from];

@@ -816,7 +816,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   import { cfImg } from '../lib/cfImage';
   import { renderSVG } from 'uqr';
   import { spotLatLng } from '../data/spotGeo';
-  import { REGION_HOME_ZONE, ZONES, driveTime, formatMinutes, formatDrive } from '../data/baliZones';
+  import { REGION_HOME_ZONE, ZONES, driveTime, driveTimeTo, formatMinutes, formatDrive } from '../data/baliZones';
   import type { RegionId, Audience, Spot } from '../data/tripPlannerSpots';
   import { tripPlannerSpots } from '../data/tripPlannerSpots';
   import { ACCOMMODATION_GUIDES, COMPANION_GUIDES, guideUrl } from '../data/accommodationGuides';
@@ -1380,14 +1380,14 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     const z = REGION_HOME_ZONE[r];
     if (r === 'nusa-penida' || r === 'lembongan') return '機場到沙努爾碼頭約 40 分＋快艇';
     if (!z) return '';
-    return `離機場${formatDrive(driveTime('airport', z))}`;
+    return `離機場${formatDrive(driveTimeTo('airport', z))}`;
   }
   function transferText(a: RegionId, b: RegionId): { text: string; long: boolean } {
     const off = (r: RegionId) => r === 'nusa-penida' || r === 'lembongan';
     if (off(a) || off(b)) return { text: '經沙努爾碼頭搭快艇', long: false };
     const za = REGION_HOME_ZONE[a], zb = REGION_HOME_ZONE[b];
     if (!za || !zb) return { text: '', long: false };
-    const t = driveTime(za, zb);
+    const t = driveTimeTo(za, zb);
     return { text: `換區車程${formatDrive(t)}`, long: t.normal >= 120 };
   }
   // 區域卡片頂端色帶（純裝飾，文字不靠它辨識）
