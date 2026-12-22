@@ -912,11 +912,25 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     return new Uint8Array(await new Response(s).arrayBuffer());
   }
   let shortUrl = '';
+  const shortCache = new Map<string, string>();
+  /** 分享連結：先壓縮成 #z=，再換成 gobaligo.id/t/xxxxxxxx 短網址；換不到就用壓縮過的長連結 */
   async function refreshShortUrl(): Promise<string> {
+    let z = '';
     try {
       if (typeof CompressionStream === 'undefined') throw new Error();
-      shortUrl = `${location.origin}${location.pathname}#z=${b64url(await zip(JSON.stringify(snapshot()), 'c'))}`;
-    } catch { shortUrl = shareUrl(); }
+      z = b64url(await zip(JSON.stringify(snapshot()), 'c'));
+      shortUrl = `${location.origin}${location.pathname}#z=${z}`;
+    } catch { shortUrl = shareUrl(); return shortUrl; }
+    const hit = shortCache.get(z);
+    if (hit) return (shortUrl = hit);
+    try {
+      const ctl = new AbortController();
+      const timer = setTimeout(() => ctl.abort(), 4000);
+      const res = await fetch('/api/trip-share', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ z }), signal: ctl.signal });
+      clearTimeout(timer);
+      const { url } = await res.json();
+      if (res.ok && typeof url === 'string' && url.startsWith('https://gobaligo.id/t/')) { shortCache.set(z, url); shortUrl = url; }
+    } catch { /* 用壓縮過的長連結 */ }
     return shortUrl;
   }
   async function fromHashAsync(): Promise<any> {
@@ -1891,8 +1905,16 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         break;
       }
       case 'share': {
-        const url = shareUrl();
-        (navigator.clipboard?.writeText(url) ?? Promise.reject()).then(() => toast('已複製分享連結'), () => { prompt('複製這個連結分享給旅伴', url); });
+        // Safari 要在按下當下就呼叫剪貼簿：用 ClipboardItem 包住還在產生的短網址
+        const make = refreshShortUrl();
+        const done = (url: string) => toast(url.includes('/t/') ? '已複製分享連結（短網址）' : '已複製分享連結');
+        const fallback = () => make.then((url) => prompt('複製這個連結分享給旅伴', url));
+        try {
+          if (typeof ClipboardItem !== 'undefined' && navigator.clipboard?.write) {
+            navigator.clipboard.write([new ClipboardItem({ 'text/plain': make.then((u) => new Blob([u], { type: 'text/plain' })) })])
+              .then(() => make.then(done), () => make.then((url) => navigator.clipboard.writeText(url).then(() => done(url), fallback)));
+          } else make.then((url) => (navigator.clipboard?.writeText(url) ?? Promise.reject()).then(() => done(url), fallback));
+        } catch { fallback(); }
         break;
       }
       case 'item-del': editDay(d, (s) => { s.splice(stopIndex(d, k), 1); }); renderStep3(); break;
@@ -2060,6 +2082,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         if ((s.blogUrl ?? '') !== PREVIEW[s.id].url) { PREVIEW[s.id].url = s.blogUrl ?? ''; PREVIEW[s.id].image = ''; }
       }
     });
+    if (new URLSearchParams(location.search).get('shared') === 'missing') { history.replaceState(null, '', location.pathname); setTimeout(() => toast('找不到這個分享連結，請對方重新分享一次'), 300); }
     const shared = await fromHashAsync();
     if (shared) { restore(shared); history.replaceState(null, '', location.pathname); }
     else { try { restore(JSON.parse(localStorage.getItem(STORE_KEY) ?? 'null')); } catch { /* ignore */ } }
