@@ -6,6 +6,7 @@
 
 import type { WeatherLang } from './baliClimate';
 import { BEST_MONTHS, WORST_MONTH, WORST_SCORE } from './baliClimate';
+import { SEO_YEAR } from '../lib/categoryConfig';
 
 export interface FaqItem {
   q: string;
@@ -28,12 +29,16 @@ export interface WeatherCopy {
   breadcrumbHome: string;
   breadcrumbSelf: string;
   placeName: string;
-  title: (year: number) => string;
+  title: string;
   description: string;
   h1: string;
   subtitle: string;
   /** 導言，含 <strong> 標記，以 set:html 輸出 */
   ledeHtml: string;
+
+  /** 「未來 30 天」段落，數值由 WeatherPageBody 帶入本月與下月 */
+  outlookH2: string;
+  outlookIntro: string;
 
   monthNames: string[];
   monthlyH2: string;
@@ -102,11 +107,14 @@ const COPY: Record<WeatherLang, WeatherCopy> = {
     breadcrumbHome: '首頁',
     breadcrumbSelf: '峇里島天氣',
     placeName: '峇里島',
-    title: (y) => `峇里島天氣${y}｜即時氣溫・7天預報・逐月指南 - Gobaligo`,
-    description: `峇里島即時天氣與 7 天預報（庫塔、烏布、努沙杜瓦），並附逐月對照表，包括降雨機率、降雨日數、平均氣溫與適合旅遊指數。${BEST.join('、')} 月指數最高，${WORST_MONTH} 月最需要備案；另有乾季與雨季比較、最佳旅遊月份與穿著建議。`,
-    h1: '峇里島天氣',
-    subtitle: '即時氣溫・相對濕度・降雨・紫外線指數・未來 7 天預報，資料來源 Open-Meteo，每 10 分鐘更新',
+    title: `峇里島天氣預報 15 天｜即時氣溫、10 天預報、穿著與 ${SEO_YEAR} 逐月雨季指南 - Go Bali Go`,
+    description: `峇里島即時天氣與 15 天預報（庫塔、烏布、努沙杜瓦），並附逐月對照表，包括降雨機率、降雨日數、平均氣溫與適合旅遊指數。${BEST.join('、')} 月指數最高，${WORST_MONTH} 月最需要備案；另有乾季與雨季比較、最佳旅遊月份與穿著建議。`,
+    h1: '峇里島天氣預報：即時氣溫與未來 15 天',
+    subtitle: '即時氣溫・相對濕度・降雨・紫外線指數・未來 15 天預報，資料來源 Open-Meteo，每 10 分鐘更新',
     ledeHtml: `<strong>簡短結論：</strong>峇里島全年氣溫維持在 <strong>24–32°C</strong>，季節差異主要在降雨，而非氣溫。<strong>乾季（4–10 月）</strong>晴朗少雨；<strong>雨季（11–3 月）</strong>多為午後短時間陣雨，很少整天下雨。綜合降雨機率與舒適度，<strong>${BEST.join(' 月與 ')} 月指數最高</strong>（100%），<strong>${WORST_MONTH} 月最低</strong>（${WORST_SCORE}%，雨量最多，又逢假期旺季）。以下為逐月對照表與即時天氣。`,
+
+    outlookH2: '峇里島 30 天天氣預報：本月與下個月會怎樣？',
+    outlookIntro: '沒有任何預報能準確到 30 天後的某一天。超過 15 天，看歷年月平均比看逐日預報可靠：',
 
     monthNames: ['1 月', '2 月', '3 月', '4 月', '5 月', '6 月', '7 月', '8 月', '9 月', '10 月', '11 月', '12 月'],
     monthlyH2: '峇里島逐月天氣一覽：降雨機率、降雨日數、氣溫與適合旅遊指數',
@@ -134,7 +142,7 @@ const COPY: Record<WeatherLang, WeatherCopy> = {
     ],
     seasonsOutroHtml: '常被忽略的一點是：<strong>峇里島很少全島同時下雨</strong>。中部山區、東部與北部的降雨量遠多於南部平地，庫塔下雨時，努沙杜瓦可能仍是晴天。所以看到「峇里島在下雨」的資訊時，請先確認是哪一區。',
 
-    wearH2: '峇里島該穿什麼？',
+    wearH2: '峇里島天氣穿著：該穿什麼、帶什麼？',
     wearPointsHtml: [
       '<strong>白天海邊</strong>：T 恤、短褲與涼鞋即可；務必擦防曬（SPF 50+），紫外線指數常超過 10，中午盡量找遮蔭',
       '<strong>烏布與山區</strong>：比海邊低 2–4°C，早晚建議帶一件薄外套',
@@ -155,7 +163,10 @@ const COPY: Record<WeatherLang, WeatherCopy> = {
 
     faqH2: '峇里島天氣常見問題',
     faqs: [
-      { q: '峇里島現在天氣如何？', a: '本頁上方的即時天氣區塊會顯示庫塔、烏布與努沙杜瓦三區的目前氣溫、體感溫度、相對濕度、降雨與紫外線指數。資料來自 Open-Meteo，每 10 分鐘更新一次，並提供未來 7 天預報。' },
+      { q: '峇里島現在天氣如何？', a: '本頁上方的即時天氣區塊會顯示庫塔、烏布與努沙杜瓦三區的目前氣溫、體感溫度、相對濕度、降雨與紫外線指數。資料來自 Open-Meteo，每 10 分鐘更新一次，並提供未來 15 天預報。' },
+      { q: '峇里島 10 天、15 天天氣預報準嗎？', a: '前 3 天最可靠，第 4 到 7 天可參考，第 8 到 15 天只能看趨勢。熱帶的雨多半是局部午後對流，很難提前精準預測。本頁的 15 天預報會隨時更新，建議出發前 2 到 3 天再看一次，決定哪天排戶外行程。' },
+      { q: '為什麼峇里島天氣預報每天都顯示下雨？', a: '降雨機率指的是當天任一時段下雨的可能性，不是整天下雨。雨季時預報常連續多天顯示 80% 以上，實際上多半是一場短暫的午後陣雨。不必因為看到連續的雨圖示就取消行程，把戶外活動排在上午即可。' },
+      { q: '12 月和 1 月的峇里島天氣如何？', a: '這兩個月都在雨季，平均降雨機率 60–80%，每月約 10 到 15 個雨天，氣溫 24–31°C。多為短時間強降雨，建議上午安排戶外、下午保留室內備案。' },
       { q: '峇里島幾月去最好？', a: `綜合降雨機率、降雨日數與舒適度，${BEST.join(' 月與 ')} 月的適合旅遊指數達 100%：乾燥少雨，且遊客比 7、8 月暑假旺季少。5 月（95%）以及 4 月、10 月（85%）也很適合。${WORST_MONTH} 月指數最低（${WORST_SCORE}%），是雨量最多的月份，也恰逢聖誕與跨年旺季。` },
       { q: '峇里島乾季與雨季分別是幾月？', a: '乾季大約為 4 月至 10 月，以晴天為主、相對濕度較低；雨季大約為 11 月至隔年 3 月，以午後雷陣雨為主。4 月與 10 月為過渡月份，天氣介於兩者之間。' },
       { q: '峇里島雨季會整天下雨嗎？', a: '通常不會。雨季的典型模式是午後或傍晚的短時間強降雨，通常一小時內停止，早上與夜間多半晴朗。全島同時下雨的情況也很少見——山區、東部與北部比南部平地更容易下雨，南部海岸下雨時，烏布或努沙杜瓦不一定也在下雨。' },
@@ -172,6 +183,8 @@ const COPY: Record<WeatherLang, WeatherCopy> = {
     readMoreH2: '延伸閱讀：峇里島天氣與雨季攻略',
     bannerAlt: '峇里島 1–12 月適合旅遊指數一覽',
     links: [
+      { slug: 'bali-rainy-season-forecast-2026-2027', text: '峇里島 2026–2027 雨季預測｜11 月、12 月會一直下雨嗎？' },
+      { slug: 'bali-december-rainy-season', text: '峇里島雨季 12 月–2 月攻略' },
       { slug: 'bali-weather-tips', text: '為什麼別再問峇里島的天氣？下雨又如何？' },
       { slug: 'bali-best-time-to-visit', text: '峇里島最佳旅遊時間？深入了解乾季、雨季／優缺點解析' },
       { slug: 'bali-south-rainy-season', text: '峇里島雨季降雨分析 - 南部地區的雨季體驗' },
@@ -191,11 +204,14 @@ const COPY: Record<WeatherLang, WeatherCopy> = {
     breadcrumbHome: '首页',
     breadcrumbSelf: '巴厘岛天气',
     placeName: '巴厘岛',
-    title: (y) => `巴厘岛天气${y}｜实时气温・7天预报・逐月指南 - Gobaligo`,
-    description: `巴厘岛实时天气与 7 天预报（库塔、乌布、努沙杜瓦），并附逐月对照表，包括降水概率、降水天数、平均气温与适合旅游指数。${BEST.join('、')} 月指数最高，${WORST_MONTH} 月最需要备选方案；另有旱季与雨季比较、最佳旅游月份与穿衣建议。`,
-    h1: '巴厘岛天气',
-    subtitle: '实时气温・相对湿度・降水・紫外线指数・未来 7 天预报，数据来源 Open-Meteo，每 10 分钟更新',
+    title: `巴厘岛天气预报 15 天｜实时气温、10 天预报、穿衣与 ${SEO_YEAR} 逐月雨季指南 - Go Bali Go`,
+    description: `巴厘岛实时天气与 15 天预报（库塔、乌布、努沙杜瓦），并附逐月对照表，包括降水概率、降水天数、平均气温与适合旅游指数。${BEST.join('、')} 月指数最高，${WORST_MONTH} 月最需要备选方案；另有旱季与雨季比较、最佳旅游月份与穿衣建议。`,
+    h1: '巴厘岛天气预报：实时气温与未来 15 天',
+    subtitle: '实时气温・相对湿度・降水・紫外线指数・未来 15 天预报，数据来源 Open-Meteo，每 10 分钟更新',
     ledeHtml: `<strong>简短结论：</strong>巴厘岛全年气温维持在 <strong>24–32°C</strong>，季节差异主要体现在降水，而非气温。<strong>旱季（4–10 月）</strong>晴朗少雨；<strong>雨季（11–3 月）</strong>多为午后短时阵雨，很少整天下雨。综合降水概率与舒适度，<strong>${BEST.join(' 月与 ')} 月指数最高</strong>（100%），<strong>${WORST_MONTH} 月最低</strong>（${WORST_SCORE}%，降水最多，又逢假期旺季）。下方为逐月对照表与实时天气。`,
+
+    outlookH2: '巴厘岛 30 天天气预报：本月与下个月会怎样？',
+    outlookIntro: '没有任何预报能准确到 30 天后的某一天。超过 15 天，看历年月平均比看逐日预报可靠：',
 
     monthNames: ['1 月', '2 月', '3 月', '4 月', '5 月', '6 月', '7 月', '8 月', '9 月', '10 月', '11 月', '12 月'],
     monthlyH2: '巴厘岛逐月天气一览：降水概率、降水天数、气温与适合旅游指数',
@@ -223,7 +239,7 @@ const COPY: Record<WeatherLang, WeatherCopy> = {
     ],
     seasonsOutroHtml: '一个常被忽略的要点：<strong>巴厘岛很少全岛同时下雨</strong>。中部山区、东部和北部的降水量远多于南部低地，库塔下雨时，努沙杜瓦可能仍是晴天。所以看到“巴厘岛在下雨”的消息时，要先确认是哪一个区域。',
 
-    wearH2: '巴厘岛该穿什么？',
+    wearH2: '巴厘岛天气穿衣指南：该穿什么、带什么？',
     wearPointsHtml: [
       '<strong>白天海边</strong>：T 恤、短裤加凉鞋即可；务必涂抹 SPF 50+ 防晒霜，紫外线指数常超过 10，中午尽量找阴凉处',
       '<strong>乌布与山区</strong>：比海边低 2–4°C，早晚建议带一件薄外套',
@@ -244,7 +260,10 @@ const COPY: Record<WeatherLang, WeatherCopy> = {
 
     faqH2: '巴厘岛天气常见问题',
     faqs: [
-      { q: '巴厘岛现在天气如何？', a: '本页上方的实时天气区块会显示库塔、乌布和努沙杜瓦三个区域的当前气温、体感温度、相对湿度、降水与紫外线指数。数据来自 Open-Meteo，每 10 分钟更新一次，并提供未来 7 天预报。' },
+      { q: '巴厘岛现在天气如何？', a: '本页上方的实时天气区块会显示库塔、乌布和努沙杜瓦三个区域的当前气温、体感温度、相对湿度、降水与紫外线指数。数据来自 Open-Meteo，每 10 分钟更新一次，并提供未来 15 天预报。' },
+      { q: '巴厘岛 10 天、15 天天气预报准吗？', a: '前 3 天最可靠，第 4 到 7 天可参考，第 8 到 15 天只能看趋势。热带的雨多半是局部午后对流，很难提前精准预测。本页的 15 天预报会随时更新，建议出发前 2 到 3 天再看一次，决定哪天安排户外行程。' },
+      { q: '为什么巴厘岛天气预报每天都显示下雨？', a: '降水概率指的是当天任一时段下雨的可能性，不是整天下雨。雨季时预报常连续多天显示 80% 以上，实际上多半是一场短暂的午后阵雨。不必因为看到连续的雨图标就取消行程，把户外活动安排在上午即可。' },
+      { q: '12 月和 1 月的巴厘岛天气如何？', a: '这两个月都在雨季，平均降水概率 60–80%，每月约 10 到 15 个雨天，气温 24–31°C。多为短时强降水，建议上午安排户外、下午保留室内备选。' },
       { q: '巴厘岛几月去最好？', a: `综合降水概率、降水天数与舒适度，${BEST.join(' 月与 ')} 月的适合旅游指数达到 100%：干燥少雨，且游客比 7、8 月暑假旺季少。5 月（95%）以及 4 月、10 月（85%）也很适合。${WORST_MONTH} 月指数最低（${WORST_SCORE}%），是降水最多的月份，也正逢圣诞与新年旺季。` },
       { q: '巴厘岛旱季和雨季分别是几月？', a: '旱季大约为 4 月至 10 月，以晴天为主、相对湿度较低；雨季大约为 11 月至次年 3 月，以午后雷阵雨为主。4 月和 10 月为过渡月份，天气介于两者之间。' },
       { q: '巴厘岛雨季会整天下雨吗？', a: '通常不会。雨季的典型情况是午后或傍晚的短时强降水，一般一小时内停止，早晨和夜间多为晴朗。全岛同时下雨的情况也很少见——山区、东部和北部比南部低地更容易降水，南部海岸下雨时，乌布或努沙杜瓦不一定在下雨。' },
@@ -261,6 +280,8 @@ const COPY: Record<WeatherLang, WeatherCopy> = {
     readMoreH2: '延伸阅读：巴厘岛天气与雨季攻略',
     bannerAlt: '巴厘岛 1–12 月适合旅游指数一览',
     links: [
+      { slug: 'bali-rainy-season-forecast-2026-2027', text: '巴厘岛 2026–2027 雨季预测｜11 月、12 月会一直下雨吗？' },
+      { slug: 'bali-december-rainy-season', text: '巴厘岛雨季 12 月–2 月攻略' },
       { slug: 'bali-weather-tips', text: '为什么别再问巴厘岛的天气？下雨又如何？' },
       { slug: 'bali-best-time-to-visit', text: '巴厘岛最佳旅游时间？深入了解干季、雨季／优缺点解析' },
       { slug: 'bali-south-rainy-season', text: '巴厘岛雨季降雨分析 - 南部地区的雨季体验' },
@@ -280,11 +301,14 @@ const COPY: Record<WeatherLang, WeatherCopy> = {
     breadcrumbHome: '首頁',
     breadcrumbSelf: '峇里島天氣',
     placeName: '峇里島',
-    title: (y) => `峇里島天氣${y}｜即時氣溫・7天預報・逐月指南 - Gobaligo`,
-    description: `峇里島即時天氣及 7 天預報（庫塔、烏布、努沙杜瓦），並附逐月對照表，包括降雨機率、有雨日數、平均氣溫及適合旅遊指數。${BEST.join('、')} 月指數最高，${WORST_MONTH} 月最需要後備方案；另載乾季與雨季分別、最佳旅遊月份及穿衣建議。`,
-    h1: '峇里島天氣',
-    subtitle: '即時氣溫・相對濕度・降雨・紫外線指數・未來 7 天預報，資料來源 Open-Meteo，每 10 分鐘更新',
+    title: `峇里島天氣預報 15 天｜即時氣溫、10 天預報、衣著與 ${SEO_YEAR} 逐月雨季指南 - Go Bali Go`,
+    description: `峇里島即時天氣及 15 天預報（庫塔、烏布、努沙杜瓦），並附逐月對照表，包括降雨機率、有雨日數、平均氣溫及適合旅遊指數。${BEST.join('、')} 月指數最高，${WORST_MONTH} 月最需要後備方案；另載乾季與雨季分別、最佳旅遊月份及穿衣建議。`,
+    h1: '峇里島天氣預報：即時氣溫及未來 15 天',
+    subtitle: '即時氣溫・相對濕度・降雨・紫外線指數・未來 15 天預報，資料來源 Open-Meteo，每 10 分鐘更新',
     ledeHtml: `<strong>先說結論：</strong>峇里島全年氣溫維持在 <strong>24–32°C</strong>，季節差異主要在雨量，而非氣溫。<strong>乾季（4–10 月）</strong>天晴少雨；<strong>雨季（11–3 月）</strong>以午後短暫驟雨為主，很少整日下雨。綜合降雨機率與舒適度，<strong>${BEST.join(' 月及 ')} 月指數最高</strong>（100%），<strong>${WORST_MONTH} 月最低</strong>（${WORST_SCORE}%，雨量最多，又正值假期旺季）。以下為逐月對照表及即時天氣。`,
+
+    outlookH2: '峇里島 30 天天氣預報：本月及下個月會怎樣？',
+    outlookIntro: '沒有任何預報能準確到 30 天後的某一天。超過 15 天，參考歷年月平均比逐日預報可靠：',
 
     monthNames: ['1 月', '2 月', '3 月', '4 月', '5 月', '6 月', '7 月', '8 月', '9 月', '10 月', '11 月', '12 月'],
     monthlyH2: '峇里島逐月天氣一覽：降雨機率、有雨日數、氣溫及適合旅遊指數',
@@ -312,7 +336,7 @@ const COPY: Record<WeatherLang, WeatherCopy> = {
     ],
     seasonsOutroHtml: '另一個常被忽略的重點：<strong>峇里島很少全島同時下雨</strong>。中部山區、東部及北部的雨量遠多於南部平地，庫塔下雨時，努沙杜瓦可能仍然天晴。因此看到「峇里島在下雨」的消息，應先確認是哪一區。',
 
-    wearH2: '峇里島應該穿什麼？',
+    wearH2: '峇里島天氣衣著：應該穿什麼、帶什麼？',
     wearPointsHtml: [
       '<strong>日間海邊</strong>：T 恤、短褲加涼鞋即可；必須使用 SPF 50+ 防曬產品，紫外線指數經常超過 10，午間宜盡量找陰涼處',
       '<strong>烏布及山區</strong>：較海邊低 2–4°C，早晚建議帶一件薄外套',
@@ -333,7 +357,10 @@ const COPY: Record<WeatherLang, WeatherCopy> = {
 
     faqH2: '峇里島天氣常見問題',
     faqs: [
-      { q: '峇里島而家天氣如何？', a: '本頁上方的即時天氣區塊會顯示庫塔、烏布及努沙杜瓦三區的現時氣溫、體感溫度、相對濕度、降雨及紫外線指數。資料來自 Open-Meteo，每 10 分鐘更新一次，並提供未來 7 天預報。' },
+      { q: '峇里島而家天氣如何？', a: '本頁上方的即時天氣區塊會顯示庫塔、烏布及努沙杜瓦三區的現時氣溫、體感溫度、相對濕度、降雨及紫外線指數。資料來自 Open-Meteo，每 10 分鐘更新一次，並提供未來 15 天預報。' },
+      { q: '峇里島 10 天、15 天天氣預報準確嗎？', a: '首 3 天最可靠，第 4 至 7 天可作參考，第 8 至 15 天只能看趨勢。熱帶的雨多屬局部午後對流，很難提前準確預測。本頁的 15 天預報會隨時更新，建議出發前 2 至 3 天再看一次，決定哪天安排戶外行程。' },
+      { q: '為什麼峇里島天氣預報每天都顯示下雨？', a: '降雨機率是指當日任何時段下雨的可能性，並非整日下雨。雨季時預報經常連續多天顯示 80% 以上，實際上多數只是一場短暫的午後驟雨。毋須因為看到連續的下雨圖示而取消行程，把戶外活動安排在上午即可。' },
+      { q: '12 月及 1 月的峇里島天氣如何？', a: '這兩個月都在雨季，平均降雨機率 60–80%，每月約 10 至 15 日有雨，氣溫 24–31°C。以短暫大驟雨為主，建議上午安排戶外、下午預留室內後備方案。' },
       { q: '峇里島幾月去最好？', a: `綜合降雨機率、有雨日數及舒適度，${BEST.join(' 月及 ')} 月的適合旅遊指數達 100%：乾爽少雨，而且遊客比 7、8 月暑假旺季少。5 月（95%）及 4 月、10 月（85%）亦十分適合。${WORST_MONTH} 月指數最低（${WORST_SCORE}%），是雨量最多的月份，亦正值聖誕及新年旺季。` },
       { q: '峇里島乾季與雨季分別是幾月？', a: '乾季約為 4 月至 10 月，以天晴為主、相對濕度較低；雨季約為 11 月至翌年 3 月，主要為午後雷暴。4 月及 10 月屬過渡期，天氣介乎兩者之間。' },
       { q: '峇里島雨季會整日下雨嗎？', a: '通常不會。雨季的典型情況是午後或傍晚的短暫驟雨，多數一小時內停止，早上及夜間經常天晴。全島同時下雨的情況亦很少見——山區、東部及北部比南部平地更易下雨，南部海岸下雨時，烏布或努沙杜瓦未必下雨。' },
@@ -350,6 +377,8 @@ const COPY: Record<WeatherLang, WeatherCopy> = {
     readMoreH2: '延伸閱讀：峇里島天氣及雨季攻略',
     bannerAlt: '峇里島 1–12 月適合旅遊指數一覽',
     links: [
+      { slug: 'bali-rainy-season-forecast-2026-2027', text: '峇里島 2026–2027 雨季預測｜11 月、12 月會一直下雨嗎？' },
+      { slug: 'bali-december-rainy-season', text: '峇里島雨季 12 月–2 月攻略' },
       { slug: 'bali-weather-tips', text: '為咩唔好再問峇里島嘅天氣？落雨又點？' },
       { slug: 'bali-best-time-to-visit', text: '峇里島最佳旅遊時間？旱季、雨季深入了解／優缺點解析' },
       { slug: 'bali-south-rainy-season', text: '峇里島雨季降雨分析 - 南部地區嘅雨季體驗' },
@@ -369,11 +398,14 @@ const COPY: Record<WeatherLang, WeatherCopy> = {
     breadcrumbHome: 'Home',
     breadcrumbSelf: 'Bali Weather',
     placeName: 'Bali',
-    title: (y) => `Bali Weather ${y} | Live Temperature, 7-Day Forecast & Month-by-Month Guide - Gobaligo`,
-    description: `Live Bali weather and 7-day forecast for Kuta, Ubud and Nusa Dua, plus a month-by-month table of rain probability, rainy days, average temperature and travel-suitability index. ${EN_BEST} score highest; ${EN_WORST} needs the most backup plans. Includes dry vs wet season, best time to visit and what to wear.`,
-    h1: 'Bali Weather',
-    subtitle: 'Live temperature · humidity · rain · UV index · 7-day forecast. Data from Open-Meteo, updated every 10 minutes.',
+    title: `Bali Weather Forecast: Live Now, 10 & 15-Day Outlook + ${SEO_YEAR} Rainy Season by Month - Go Bali Go`,
+    description: `Live Bali weather and 15-day forecast for Kuta, Ubud and Nusa Dua, plus a month-by-month table of rain probability, rainy days, average temperature and travel-suitability index. ${EN_BEST} score highest; ${EN_WORST} needs the most backup plans. Includes dry vs wet season, best time to visit and what to wear.`,
+    h1: 'Bali Weather Forecast: Live Now and Next 15 Days',
+    subtitle: 'Live temperature · humidity · rain · UV index · 15-day forecast. Data from Open-Meteo, updated every 10 minutes.',
     ledeHtml: `<strong>Short answer:</strong> Bali sits at <strong>24–32°C</strong> all year — the seasons differ in rain, not temperature. The <strong>dry season (April–October)</strong> is sunny with little rain; the <strong>wet season (November–March)</strong> brings short afternoon downpours that rarely last all day. Weighing rain probability against comfort, <strong>${EN_BEST} score highest</strong> (100%), while <strong>${EN_WORST} scores lowest</strong> (${WORST_SCORE}% — wettest, and peak holiday season). The month-by-month table and live conditions are below.`,
+
+    outlookH2: 'Bali 30-Day Weather Outlook: This Month and Next',
+    outlookIntro: 'No forecast can tell you what one particular day will be like 30 days out. Beyond 15 days, long-term monthly averages are a better guide than any day-by-day forecast:',
 
     monthNames: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
     monthlyH2: 'Bali Weather by Month: Rain Probability, Rainy Days, Temperature and Travel Index',
@@ -401,7 +433,7 @@ const COPY: Record<WeatherLang, WeatherCopy> = {
     ],
     seasonsOutroHtml: 'One thing people routinely miss: <strong>it rarely rains across the whole island at once</strong>. The central highlands, east and north get far more rain than the southern lowlands — it can be pouring in Kuta while Nusa Dua stays sunny. So when you read "it is raining in Bali", check which part.',
 
-    wearH2: 'What to Wear in Bali',
+    wearH2: 'What to Wear and Pack for Bali’s Weather',
     wearPointsHtml: [
       '<strong>Beaches during the day</strong>: T-shirt, shorts and sandals; SPF 50+ is essential — the UV index regularly passes 10, so find shade around midday',
       '<strong>Ubud and the highlands</strong>: 2–4°C cooler than the coast; bring a light layer for mornings and evenings',
@@ -422,7 +454,10 @@ const COPY: Record<WeatherLang, WeatherCopy> = {
 
     faqH2: 'Bali Weather FAQ',
     faqs: [
-      { q: 'What is the weather in Bali right now?', a: 'The live panel at the top of this page shows current temperature, feels-like, humidity, rain and UV index for Kuta, Ubud and Nusa Dua. Data comes from Open-Meteo, refreshes every 10 minutes, and includes a 7-day forecast.' },
+      { q: 'What is the weather in Bali right now?', a: 'The live panel at the top of this page shows current temperature, feels-like, humidity, rain and UV index for Kuta, Ubud and Nusa Dua. Data comes from Open-Meteo, refreshes every 10 minutes, and includes a 15-day forecast.' },
+      { q: 'How accurate is a 10-day or 15-day Bali weather forecast?', a: 'The first 3 days are the most reliable, days 4–7 are a useful guide, and days 8–15 only show the trend. Tropical rain mostly comes from local afternoon storms that are hard to pin down early. The 15-day forecast on this page keeps updating, so check it again 2–3 days before you go and then choose your outdoor days.' },
+      { q: 'Why does the Bali forecast show rain every day?', a: 'The rain percentage is the chance of rain at any time that day, not rain all day. In the wet season forecasts often show 80% or more for days in a row, yet most of it falls as one short afternoon shower. There is no need to cancel plans over a row of rain icons — schedule outdoor activities for the morning.' },
+      { q: 'What is the weather like in Bali in December and January?', a: 'Both months are in the wet season: an average rain probability of 60–80%, around 10–15 rainy days a month and 24–31°C. Rain tends to come in short, heavy bursts, so plan outdoor activities for the morning and keep an indoor option for the afternoon.' },
       { q: 'What is the best month to visit Bali?', a: `Weighing rain probability, rainy days and overall comfort, ${EN_BEST} score 100% on our travel index: dry, comfortable, and quieter than the July–August summer peak. May (95%), plus April and October (85%), are also strong. ${EN_WORST} scores lowest at ${WORST_SCORE}% — the wettest month, and it coincides with Christmas and New Year crowds.` },
       { q: 'When exactly are the wet and dry seasons in Bali?', a: 'The dry season runs roughly April to October, mostly sunny with lower humidity. The wet season runs roughly November to March, dominated by afternoon thunderstorms. April and October are shoulder months that sit between the two.' },
       { q: 'Does it rain all day during Bali’s wet season?', a: 'Usually not. The typical pattern is a short, heavy downpour in the afternoon or evening that clears within an hour, with sunny mornings and nights. It also rarely rains island-wide at once — the highlands, east and north are wetter than the southern lowlands, so rain on the south coast does not mean rain in Ubud or Nusa Dua.' },
@@ -439,6 +474,8 @@ const COPY: Record<WeatherLang, WeatherCopy> = {
     readMoreH2: 'Further Reading: Bali Weather and Wet Season Guides',
     bannerAlt: 'Bali travel-suitability index by month, January to December',
     links: [
+      { slug: 'bali-rainy-season-forecast-2026-2027', text: 'Bali 2026–2027 Rainy Season Forecast: Will It Rain Nonstop in November and December?' },
+      { slug: 'bali-december-rainy-season', text: 'Bali Rainy Season Guide: December to February' },
       { slug: 'bali-weather-tips', text: "Why Stop Worrying About Bali's Weather? Rain or Shine, Bali is Worth It" },
       { slug: 'bali-best-time-to-visit', text: 'Best Time to Visit Bali? Dry Season vs Wet Season Explained' },
       { slug: 'bali-south-rainy-season', text: 'Bali Wet Season Rainfall Analysis — South Bali Experience' },
@@ -458,11 +495,14 @@ const COPY: Record<WeatherLang, WeatherCopy> = {
     breadcrumbHome: 'Beranda',
     breadcrumbSelf: 'Cuaca Bali',
     placeName: 'Bali',
-    title: (y) => `Cuaca Bali ${y} | Suhu Terkini, Prakiraan 7 Hari & Panduan Bulanan - Gobaligo`,
-    description: `Cuaca Bali terkini dan prakiraan 7 hari untuk Kuta, Ubud, dan Nusa Dua, lengkap dengan tabel bulanan: peluang hujan, hari hujan, suhu rata-rata, dan indeks kelayakan wisata. ${ID_BEST} paling ideal; ${ID_WORST} paling butuh rencana cadangan. Termasuk beda musim kemarau dan hujan serta panduan pakaian.`,
-    h1: 'Cuaca Bali',
-    subtitle: 'Suhu terkini · kelembaban · hujan · indeks UV · prakiraan 7 hari. Data dari Open-Meteo, diperbarui setiap 10 menit.',
+    title: `Prakiraan Cuaca Bali Hari Ini & 15 Hari ke Depan, Plus Musim Hujan ${SEO_YEAR} per Bulan - Go Bali Go`,
+    description: `Cuaca Bali terkini dan prakiraan 15 hari untuk Kuta, Ubud, dan Nusa Dua, lengkap dengan tabel bulanan: peluang hujan, hari hujan, suhu rata-rata, dan indeks kelayakan wisata. ${ID_BEST} paling ideal; ${ID_WORST} paling butuh rencana cadangan. Termasuk beda musim kemarau dan hujan serta panduan pakaian.`,
+    h1: 'Prakiraan Cuaca Bali: Hari Ini dan 15 Hari ke Depan',
+    subtitle: 'Suhu terkini · kelembaban · hujan · indeks UV · prakiraan 15 hari. Data dari Open-Meteo, diperbarui setiap 10 menit.',
     ledeHtml: `<strong>Ringkasnya:</strong> suhu Bali sepanjang tahun ada di <strong>24–32°C</strong> — yang berbeda antar musim adalah hujannya, bukan suhunya. <strong>Musim kemarau (April–Oktober)</strong> cerah dan minim hujan; <strong>musim hujan (November–Maret)</strong> didominasi hujan deras singkat di sore hari yang jarang berlangsung seharian. Dari peluang hujan dan kenyamanan, <strong>${ID_BEST} paling ideal</strong> (indeks 100%), sedangkan <strong>${ID_WORST} paling rendah</strong> (${WORST_SCORE}% — paling basah dan bertepatan dengan puncak liburan). Tabel bulanan dan kondisi terkini ada di bawah.`,
+
+    outlookH2: 'Cuaca Bali 30 Hari ke Depan: Bulan Ini dan Bulan Depan',
+    outlookIntro: 'Tidak ada prakiraan yang bisa memastikan cuaca pada satu hari tertentu 30 hari ke depan. Lewat dari 15 hari, rata-rata bulanan lebih bisa diandalkan daripada prakiraan harian:',
 
     monthNames: ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'],
     monthlyH2: 'Cuaca Bali per Bulan: Peluang Hujan, Hari Hujan, Suhu, dan Indeks Wisata',
@@ -490,7 +530,7 @@ const COPY: Record<WeatherLang, WeatherCopy> = {
     ],
     seasonsOutroHtml: 'Satu hal yang sering terlewat: <strong>jarang sekali seluruh Bali hujan bersamaan</strong>. Pegunungan tengah, timur, dan utara jauh lebih basah daripada dataran selatan — Kuta bisa hujan deras sementara Nusa Dua tetap cerah. Jadi kalau membaca "Bali sedang hujan", pastikan dulu daerah mana yang dimaksud.',
 
-    wearH2: 'Sebaiknya Pakai Apa di Bali?',
+    wearH2: 'Pakaian untuk Cuaca Bali: Pakai Apa dan Bawa Apa?',
     wearPointsHtml: [
       '<strong>Pantai di siang hari</strong>: kaus, celana pendek, sandal; SPF 50+ wajib — indeks UV sering menembus 10, cari tempat teduh saat tengah hari',
       '<strong>Ubud dan pegunungan</strong>: 2–4°C lebih sejuk dari pesisir; bawa lapisan tipis untuk pagi dan malam',
@@ -511,7 +551,10 @@ const COPY: Record<WeatherLang, WeatherCopy> = {
 
     faqH2: 'Pertanyaan Umum soal Cuaca Bali',
     faqs: [
-      { q: 'Bagaimana cuaca Bali sekarang?', a: 'Panel cuaca terkini di bagian atas halaman ini menampilkan suhu, suhu terasa, kelembaban, hujan, dan indeks UV untuk Kuta, Ubud, dan Nusa Dua. Datanya dari Open-Meteo, diperbarui setiap 10 menit, lengkap dengan prakiraan 7 hari.' },
+      { q: 'Bagaimana cuaca Bali sekarang?', a: 'Panel cuaca terkini di bagian atas halaman ini menampilkan suhu, suhu terasa, kelembaban, hujan, dan indeks UV untuk Kuta, Ubud, dan Nusa Dua. Datanya dari Open-Meteo, diperbarui setiap 10 menit, lengkap dengan prakiraan 15 hari.' },
+      { q: 'Seberapa akurat prakiraan cuaca Bali 10 atau 15 hari?', a: 'Tiga hari pertama paling bisa diandalkan, hari ke-4 sampai ke-7 cukup untuk acuan, dan hari ke-8 sampai ke-15 hanya menunjukkan tren. Hujan tropis umumnya berasal dari awan lokal di sore hari yang sulit diprediksi jauh hari. Prakiraan 15 hari di halaman ini terus diperbarui, jadi cek lagi 2–3 hari sebelum berangkat.' },
+      { q: 'Kenapa prakiraan cuaca Bali menunjukkan hujan setiap hari?', a: 'Persentase hujan adalah peluang hujan kapan saja di hari itu, bukan hujan seharian. Saat musim hujan, prakiraan sering menunjukkan 80% lebih selama beberapa hari berturut-turut, padahal umumnya hanya hujan singkat di sore hari. Tidak perlu membatalkan rencana, cukup jadwalkan aktivitas outdoor di pagi hari.' },
+      { q: 'Bagaimana cuaca Bali di bulan Desember dan Januari?', a: 'Keduanya masuk musim hujan: peluang hujan rata-rata 60–80%, sekitar 10–15 hari hujan per bulan, dan suhu 24–31°C. Hujannya umumnya deras tetapi singkat, jadi jadwalkan aktivitas outdoor di pagi hari dan siapkan pilihan indoor untuk sore.' },
       { q: 'Bulan terbaik untuk ke Bali?', a: `Dengan mempertimbangkan peluang hujan, jumlah hari hujan, dan kenyamanan, ${ID_BEST} meraih indeks 100%: kering, nyaman, dan lebih sepi dibanding puncak liburan Juli–Agustus. Mei (95%) serta April dan Oktober (85%) juga bagus. ${ID_WORST} paling rendah di ${WORST_SCORE}% — paling basah sekaligus bertepatan dengan liburan Natal dan Tahun Baru.` },
       { q: 'Kapan tepatnya musim hujan dan kemarau di Bali?', a: 'Musim kemarau kira-kira April sampai Oktober, umumnya cerah dengan kelembaban lebih rendah. Musim hujan kira-kira November sampai Maret, didominasi hujan petir sore hari. April dan Oktober adalah bulan peralihan di antara keduanya.' },
       { q: 'Apakah musim hujan di Bali hujan seharian?', a: 'Umumnya tidak. Polanya adalah hujan deras singkat pada sore atau petang yang reda dalam sejam, dengan pagi dan malam yang sering cerah. Selain itu jarang sekali hujan merata di seluruh pulau — pegunungan, timur, dan utara lebih basah daripada dataran selatan, jadi hujan di pesisir selatan tidak berarti Ubud atau Nusa Dua ikut hujan.' },
@@ -528,6 +571,8 @@ const COPY: Record<WeatherLang, WeatherCopy> = {
     readMoreH2: 'Bacaan Lanjutan: Cuaca dan Musim Hujan Bali',
     bannerAlt: 'Indeks kelayakan wisata Bali per bulan, Januari sampai Desember',
     links: [
+      { slug: 'bali-rainy-season-forecast-2026-2027', text: 'Prediksi Musim Hujan Bali 2026–2027' },
+      { slug: 'bali-december-rainy-season', text: 'Panduan Musim Hujan Bali (Desember–Februari)' },
       { slug: 'bali-weather-tips', text: 'Kenapa Tidak Perlu Khawatir Soal Cuaca Bali? Hujan atau Cerah, Bali Tetap Seru' },
       { slug: 'bali-best-time-to-visit', text: 'Kapan Waktu Terbaik ke Bali? Musim Kemarau vs Musim Hujan' },
       { slug: 'bali-south-rainy-season', text: 'Analisis Curah Hujan Musim Hujan Bali — Pengalaman Bali Selatan' },

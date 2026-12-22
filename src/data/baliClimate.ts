@@ -43,7 +43,7 @@ export const BALI_CLIMATE: ClimateMonth[] = [
 
 export const SEASON_LABEL: Record<WeatherLang, Record<Season, string>> = {
   'zh-tw': { wet: '雨季',   dry: '乾季',      shoulder: '過渡期' },
-  'zh-cn': { wet: '雨季',   dry: '干季',      shoulder: '过渡期' },
+  'zh-cn': { wet: '雨季',   dry: '旱季',      shoulder: '过渡期' },
   'zh-hk': { wet: '雨季',   dry: '乾季',      shoulder: '過渡期' },
   'en':    { wet: 'Wet',    dry: 'Dry',       shoulder: 'Shoulder' },
   'id':    { wet: 'Hujan',  dry: 'Kemarau',   shoulder: 'Peralihan' },
@@ -69,7 +69,7 @@ export const CLIMATE_ADVICE: Record<WeatherLang, string[]> = {
     '降雨较频繁，规划户外活动需有备案',
     '仍然潮湿，但有间歇晴天，适合短途出游',
     '雨势渐减，适合适当规划户外行程',
-    '转干季，气候宜人，适合各种户外活动',
+    '转旱季，气候宜人，适合各种户外活动',
     '天气稳定，干爽宜人，适合各种活动',
     '干爽舒适，适合户外探险与海滩活动',
     '巴厘岛最干爽的月份之一，但暑假人较多',

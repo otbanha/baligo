@@ -18,6 +18,9 @@ const { lang } = Astro.props;
 const c = getWeatherCopy(lang);
 const seasonLabel = SEASON_LABEL[lang];
 const advice = CLIMATE_ADVICE[lang];
+// 「未來 30 天」用本月＋下月的歷年平均；新聞每天觸發 build，所以月份會自己更新
+const thisMonth = Number(new Intl.DateTimeFormat('en', { month: 'numeric', timeZone: 'Asia/Makassar' }).format(new Date()));
+const outlook = [thisMonth, (thisMonth % 12) + 1].map((m) => BALI_CLIMATE[m - 1]);
 
 // 即時攝影機用「點擊才載入」的封面圖（facade）。原本兩支 autoplay iframe
 // 一進頁面就開始播，是這頁行動版 LCP / INP 最大的負擔。
@@ -42,6 +45,16 @@ const scoreColor = (s: number) =>
   </div>
 
   <BaliWeather lang={lang} />
+
+  <h2 id="outlook">{c.outlookH2}</h2>
+  <p>{c.outlookIntro}</p>
+  <div class="weather-tips">
+    <ul>
+      {outlook.map((m) => (
+        <li><strong>{c.monthNames[m.month - 1]}</strong> — {c.th.rainChance} {m.rainChance[0]}–{m.rainChance[1]}% · {c.th.rainDays} {m.rainDays[0]}–{m.rainDays[1]}{c.daysUnit} · {c.th.temp} {m.temp[0]}–{m.temp[1]}°C<br />{advice[m.month - 1]}</li>
+      ))}
+    </ul>
+  </div>
 
   <h2 id="monthly">{c.monthlyH2}</h2>
   <p>{c.monthlyIntro}</p>

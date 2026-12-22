@@ -1,5 +1,5 @@
 ---
-// BaliWeather.astro — 峇里島即時天氣 + 7天預報（Open-Meteo，無需 API Key）
+// BaliWeather.astro — 峇里島即時天氣 + 15天預報（Open-Meteo，無需 API Key）
 const { lang = 'zh-tw', compact = false } = Astro.props;
 
 const isEn = lang === 'en';
@@ -18,13 +18,13 @@ const t = {
   title:   isEn ? 'Bali Weather' : isCn ? '巴厘岛天气' : isId ? 'Cuaca Bali' : '峇里島天氣',
   loading: isEn ? 'Loading…'    : isCn ? '加载中…'    : isId ? 'Memuat…'    : '載入中…',
   humidity:isEn ? 'Humidity'    : isCn ? '湿度'       : isId ? 'Kelembaban' : '濕度',
-  wind:    isEn ? 'Wind'        : isId ? 'Angin'      : '風速',
+  wind:    isEn ? 'Wind'        : isCn ? '风速' : isId ? 'Angin'      : '風速',
   precip:  isEn ? 'Rain'        : isId ? 'Hujan'      : '降雨',
   updated: isEn ? 'Updated: '   : isId ? 'Diperbarui: ' : '更新：',
   source:  isEn ? 'Source: '    : isCn ? '数据来源：'  : isId ? 'Sumber: ' : '資料來源：',
   error:   isEn ? 'Unable to load weather data' : isCn ? '无法加载天气数据' : isId ? 'Gagal memuat data cuaca' : '無法載入天氣資料',
   today:   isEn ? 'Today'       : isId ? 'Hari ini'   : '今天',
-  hintForecast: isEn ? '7-Day Forecast' : isCn ? '七日预报' : isId ? 'Prakiraan 7 Hari' : '七日預報',
+  hintForecast: isEn ? '15-Day Forecast' : isCn ? '15 天预报' : isId ? 'Prakiraan 15 Hari' : '15 天預報',
   hintPrefix:   isEn ? 'Click for' : isCn ? '点击查看' : isId ? 'Klik untuk' : '點擊查看',
   dayLabel:  isEn ? 'Daytime: ' : isCn ? '今天白天：' : isId ? 'Siang: '    : '今天白天：',
   nightLabel:isEn ? 'Tonight: ' : isCn ? '入夜后：'   : isId ? 'Malam: '    : '入夜後：',
@@ -35,6 +35,11 @@ const t = {
   briefChance: isEn ? ', brief showers possible' : isCn ? '，局部偶有短暂降雨' : isId ? ', kemungkinan hujan sebentar' : '，局部偶有短暫降雨',
   feelsLike:   isEn ? 'Feels Like' : isCn ? '体感温度' : isId ? 'Terasa'    : '體感溫度',
   uvIndex:     isEn ? 'UV Index'   : isCn ? '紫外线'   : isId ? 'Indeks UV' : '紫外線',
+  forecastNote: isEn ? '💧 = chance of rain at any time that day, not rain all day. Days 8–15 show the trend only.'
+    : isCn ? '💧 指当天任一时段下雨的概率，不代表整天下雨。第 8–15 天仅供参考趋势。'
+    : isId ? '💧 = peluang hujan kapan saja di hari itu, bukan hujan seharian. Hari ke-8 sampai ke-15 hanya gambaran tren.'
+    : lang === 'zh-hk' ? '💧 指當日任何時段下雨的機率，不代表整日下雨。第 8–15 天只供參考趨勢。'
+    : '💧 指當天任一時段下雨的機率，不代表整天下雨。第 8–15 天僅供參考趨勢。',
   days: isEn
     ? ['Sun','Mon','Tue','Wed','Thu','Fri','Sat']
     : isId
@@ -201,10 +206,10 @@ const codeMapId: Record<string, [string, string]> = {
     </div>
   )}
 
-  <!-- 7天預報 -->
+  <!-- 15天預報 -->
   {!compact && (
     <div class="bw-forecast" id="bw-forecast">
-      {[0,1,2,3,4,5,6].map(i => (
+      {Array.from({ length: 15 }, (_, i) => (
         <div class="bw-fday" id={`bw-fday-${i}`}>
           <span class="bw-fday-name" id={`bw-fname-${i}`}>--</span>
           <span class="bw-fday-icon" id={`bw-ficon-${i}`}>--</span>
@@ -215,6 +220,7 @@ const codeMapId: Record<string, [string, string]> = {
       ))}
     </div>
   )}
+  {!compact && <p class="bw-fnote">{t.forecastNote}</p>}
 
   {!compact && (
     <div class="bw-footer">
@@ -362,9 +368,10 @@ const codeMapId: Record<string, [string, string]> = {
 .bw-stat-label { font-size: 0.54em; opacity: 0.75; margin: 0.06em 0 0.08em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
 .bw-stat-val { font-size: 0.76em; font-weight: 700; white-space: nowrap; }
 
-/* ── 7天預報 ── */
+/* ── 15天預報 ── */
 .bw-forecast {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
   margin: 0 0.75em 0.9em;
   background: rgba(255,255,255,0.1);
   border-radius: 12px;
@@ -379,20 +386,23 @@ const codeMapId: Record<string, [string, string]> = {
   align-items: center;
   padding: 0.45em 0.1em;
   border-right: 1px solid rgba(255,255,255,0.12);
+  border-bottom: 1px solid rgba(255,255,255,0.12);
   gap: 0.1em;
 }
-.bw-fday:last-child { border-right: none; }
+.bw-fday:nth-child(5n) { border-right: none; }
+.bw-fday:nth-last-child(-n+5) { border-bottom: none; }
+.bw-fnote { margin: 0 1.1em 0.8em; font-size: 0.75em; line-height: 1.5; opacity: 0.9; }
 .bw-fday-name {
-  font-size: 0.58em;
+  font-size: 0.75em;
   font-weight: 700;
   opacity: 0.85;
   letter-spacing: 0.01em;
 }
 .bw-fday.is-today .bw-fday-name { color: #ffd166; }
 .bw-fday-icon { font-size: 1.1em; line-height: 1.2; }
-.bw-fday-precip { font-size: 0.5em; opacity: 0.6; white-space: nowrap; }
-.bw-fday-hi { font-size: 0.72em; font-weight: 700; }
-.bw-fday-lo { font-size: 0.65em; opacity: 0.6; }
+.bw-fday-precip { font-size: 0.72em; opacity: 0.9; white-space: nowrap; }
+.bw-fday-hi { font-size: 0.85em; font-weight: 700; }
+.bw-fday-lo { font-size: 0.75em; opacity: 0.75; }
 
 /* ── footer ── */
 .bw-footer {
@@ -472,10 +482,6 @@ const codeMapId: Record<string, [string, string]> = {
   .bw-header { padding: 0.65em 0.85em 0.15em; }
   .bw-condition { padding: 0 0.85em; font-size: 0.82em; }
   .bw-footer { padding: 0 0.85em; }
-  .bw-fday-name { font-size: 0.52em; }
-  .bw-fday-icon { font-size: 0.95em; }
-  .bw-fday-hi, .bw-fday-lo { font-size: 0.62em; }
-  .bw-fday-precip { font-size: 0.46em; }
   .bw-stat-label { font-size: 0.54em; }
   .bw-stat-val { font-size: 0.75em; }
   .bw-summary-text { font-size: 0.7em; }
@@ -522,9 +528,10 @@ const codeMapId: Record<string, [string, string]> = {
 
   function getDayName(dateStr: string, idx: number): string {
     if (idx === 0) return t.today as string;
-    const d = new Date(dateStr + 'T12:00:00+08:00');
-    const days = t.days as string[];
-    return days[d.getDay()];
+    // 用 UTC 解析，避免美洲訪客的本地時區把日期往前推一天
+    const d = new Date(dateStr + 'T00:00:00Z');
+    const day = (t.days as string[])[d.getUTCDay()];
+    return isEn || isId ? `${day} ${d.getUTCDate()}` : `${day} ${d.getUTCMonth() + 1}/${d.getUTCDate()}`;
   }
 
   // 從 hourly 資料取某時段的天氣資訊
@@ -630,9 +637,9 @@ const codeMapId: Record<string, [string, string]> = {
       `https://api.open-meteo.com/v1/forecast` +
       `?latitude=${region.lat}&longitude=${region.lon}` +
       `&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,precipitation,uv_index` +
-      `&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_sum` +
+      `&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max` +
       `&hourly=temperature_2m,weather_code,precipitation_probability` +
-      `&timezone=Asia%2FMakassar&forecast_days=7`;
+      `&timezone=Asia%2FMakassar&forecast_days=${root.dataset.href ? 1 : 15}`;
     const res = await fetch(url);
     const data = await res.json();
     cache[region.id] = { ts: now, data };
@@ -665,7 +672,7 @@ const codeMapId: Record<string, [string, string]> = {
       set('bw-precip', c.precipitation + ' mm');
       set('bw-feels', Math.round(c.apparent_temperature) + '°C');
       const uv = Math.round(c.uv_index ?? 0);
-      const uvLabel = uv <= 2 ? `${uv} 低` : uv <= 5 ? `${uv} 中` : uv <= 7 ? `${uv} 高` : uv <= 10 ? `${uv} 很高` : `${uv} 極高`;
+      const uvLabel = uv <= 2 ? `${uv} 低` : uv <= 5 ? `${uv} 中` : uv <= 7 ? `${uv} 高` : uv <= 10 ? `${uv} 很高` : `${uv} ${isCn ? '极高' : '極高'}`;
       const uvLabelEn = uv <= 2 ? `${uv} Low` : uv <= 5 ? `${uv} Mod` : uv <= 7 ? `${uv} High` : uv <= 10 ? `${uv} V.High` : `${uv} Extreme`;
       const uvLabelId = uv <= 2 ? `${uv} Rendah` : uv <= 5 ? `${uv} Sedang` : uv <= 7 ? `${uv} Tinggi` : uv <= 10 ? `${uv} Sangat Tinggi` : `${uv} Ekstrem`;
       set('bw-uv', isEn ? uvLabelEn : isId ? uvLabelId : uvLabel);
@@ -684,8 +691,8 @@ const codeMapId: Record<string, [string, string]> = {
         );
       }
 
-      // 7天預報
-      for (let i = 0; i < 7; i++) {
+      // 15天預報
+      for (let i = 0; i < 15; i++) {
         if (!daily.time[i]) continue;
         const [, ficon] = getDesc(daily.weather_code[i]);
         const fdayEl = q(`bw-fday-${i}`);
@@ -696,7 +703,7 @@ const codeMapId: Record<string, [string, string]> = {
         set(`bw-fname-${i}`, getDayName(daily.time[i], i));
         const fi = q(`bw-ficon-${i}`);
         if (fi) { fi.textContent = ficon; fi.title = getDesc(daily.weather_code[i])[0]; }
-        set(`bw-fprecip-${i}`, (daily.precipitation_sum[i] ?? 0).toFixed(1) + 'mm');
+        set(`bw-fprecip-${i}`, daily.precipitation_probability_max[i] == null ? '--' : `💧${daily.precipitation_probability_max[i]}%`);
         set(`bw-fhi-${i}`, Math.round(daily.temperature_2m_max[i]) + '°');
         set(`bw-flo-${i}`, Math.round(daily.temperature_2m_min[i]) + '°');
       }

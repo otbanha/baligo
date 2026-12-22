@@ -12,7 +12,7 @@ const SITE_URL = 'https://gobaligo.id';
 const lang = 'id' as const;
 const c = getWeatherCopy(lang);
 
-const title = c.title(new Date().getFullYear());
+const title = c.title;
 const description = c.description;
 const pageUrl = `${SITE_URL}${c.path}`;
 
