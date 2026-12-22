@@ -5,13 +5,22 @@ import TopStrip from '../TopStrip.astro';
 import Footer from '../Footer.astro';
 import { areaMaps as rawAreaMaps, thematicMaps as rawThematicMaps } from '../../data/maps';
 import { type MapLang, mapPrefix, mapUI, fmt, localizeMap, localizedBlogUrl, mapHreflangs, MAP_HTML_LANG } from '../../data/mapsI18n';
+import { SEO_YEAR } from '../../lib/categoryConfig';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 
 interface Props { lang: MapLang; }
 const { lang } = Astro.props;
 const t = mapUI(lang);
 const P = mapPrefix(lang);
 const areaMaps = rawAreaMaps.map(m => localizeMap(m, lang));
-const thematicMaps = rawThematicMaps.map(m => localizeMap(m, lang));
+
+// 沒有任何地點的地圖（KML 是空的，也沒有 My Maps 來源）不連過去；補上資料後會自動出現
+const spotCount = (kml: string) =>
+  (readFileSync(join(process.cwd(), 'public', kml), 'utf-8').match(/<Placemark\b/g) ?? []).length;
+const hasSpots = (m: (typeof rawAreaMaps)[number]) => !!m.myMapsId || spotCount(m.kml) > 0;
+const thematicMaps = rawThematicMaps.filter(hasSpots).map(m => localizeMap(m, lang));
+const areasWithMap = areaMaps.filter(hasSpots);
 
 const areaLinkOverrides: Record<string, string> = {
   uluwatu: '/blog/uluwatu-guide/',
@@ -27,6 +36,7 @@ const areaLinkOverrides: Record<string, string> = {
   'nusa-penida': '/blog/nusa-penida-guide/',
   lembongan: '/blog/nusa-lembongan-ceningan-guide/',
   denpasar: '/blog/denpasar-culture-guide/',
+  komodo: '/blog/komodo-island-labuan-bajo-travel/',
 };
 
 const extraThematicLinks = [
@@ -34,12 +44,43 @@ const extraThematicLinks = [
   { href: localizedBlogUrl(lang, '/blog/sanur-work-cafe/'), emoji: '💻', name: t.workCafeSanur, description: t.workCafeSanurDesc },
 ];
 
-// 主題地圖 = 資料檔主題地圖 + 寫死的 Gojek 費用查詢 + 額外連結
-const thematicCount = thematicMaps.length + 1 + extraThematicLinks.length;
-const totalCount = areaMaps.length + thematicCount;
+const GROUPS = [
+  { title: t.grpEssentials, slugs: ['money-changer', 'atm', 'supermarket', 'sim-card', 'motorbike-rental'] },
+  { title: t.grpSafety, slugs: ['hospital', 'tourist-police'] },
+  { title: t.grpStay, slugs: ['seminyak-hotel', 'canggu-hotel', 'ubud-villa'] },
+];
+const grouped = new Set(GROUPS.flatMap(g => g.slugs));
+// 沒列在上面的主題地圖（含以後新增的）都歸到最後一組
+const thematicGroups = [
+  ...GROUPS.map(g => ({ title: g.title, maps: thematicMaps.filter(m => g.slugs.includes(m.slug)) })),
+  { title: t.grpExplore, maps: thematicMaps.filter(m => !grouped.has(m.slug)) },
+];
 
-const title = fmt(t.indexTitle, { total: totalCount });
-const description = fmt(t.indexDesc, { area: areaMaps.length, theme: thematicCount });
+const allMaps = [...areasWithMap, ...thematicMaps];
+const totalSpots = allMaps.reduce((n, m) => n + spotCount(m.kml), 0);
+const vars = {
+  total: allMaps.length, area: areasWithMap.length, theme: thematicMaps.length, year: SEO_YEAR,
+  spots: (Math.floor(totalSpots / 100) * 100).toLocaleString('en-US'),
+};
+const title = fmt(t.indexTitle, vars);
+const description = fmt(t.indexDesc, vars);
+const h1 = fmt(t.indexH1, vars);
+const faqs = t.indexFaqs.flatMap((q, i, all) => (i % 2 ? [] : [{ q, a: all[i + 1] }]));
+
+// 全島總覽圖的標籤：[對齊方向, 垂直位移]。南部很密，西岸標籤往海面放並上下錯開，手機才不會重疊。
+// 科摩多不在峇里島、Nuanu 緊貼長谷，都不放。
+const PIN_POS: Record<string, [string, number]> = {
+  canggu: ['right', -7], seminyak: ['right', 0], kuta: ['right', 7], jimbaran: ['right', 0], uluwatu: ['right', 4],
+  denpasar: ['left', -7], sanur: ['left', 2], 'nusa-dua': ['left', 4], ubud: ['left', 0],
+  kintamani: ['bottom', 0], amed: ['right', 0], lembongan: ['left', -7], 'nusa-penida': ['top', 0],
+};
+const pins = allMaps.filter(m => PIN_POS[m.slug]).map(m => ({
+  name: `${m.emoji} ${m.name.split(/ [/&] /)[0]}`,
+  href: `${P}/map/${m.slug}/`,
+  lngLat: [m.center[1], m.center[0]],
+  anchor: PIN_POS[m.slug][0],
+  dy: PIN_POS[m.slug][1],
+}));
 
 const siteUrl = 'https://gobaligo.id';
 const homeUrl = `${siteUrl}${P}/blog/`;
@@ -48,7 +89,7 @@ const indexSchema = {
   "@graph": [
     {
       "@type": "WebPage",
-      "name": t.indexH1,
+      "name": h1,
       "description": description,
       "url": `${siteUrl}${P}/map/`,
       "inLanguage": MAP_HTML_LANG[lang],
@@ -60,6 +101,20 @@ const indexSchema = {
         { "@type": "ListItem", "position": 1, "name": t.home, "item": lang === 'zh-tw' ? `${siteUrl}/` : homeUrl },
         { "@type": "ListItem", "position": 2, "name": t.mapsHub, "item": `${siteUrl}${P}/map/` }
       ]
+    },
+    {
+      "@type": "ItemList",
+      "name": h1,
+      "numberOfItems": allMaps.length,
+      "itemListElement": allMaps.map((m, i) => ({
+        "@type": "ListItem", "position": i + 1, "name": m.name, "url": `${siteUrl}${P}/map/${m.slug}/`
+      }))
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": faqs.map(f => ({
+        "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a }
+      }))
     }
   ]
 };
@@ -110,13 +165,53 @@ const indexSchema = {
     }
 
     .section-label {
-      font-size: 12px;
-      font-weight: 600;
-      color: #888;
-      letter-spacing: 1px;
-      text-transform: uppercase;
+      font-size: 17px;
+      font-weight: 700;
+      color: #1a1a1a;
+      line-height: 1.4;
       padding: 20px 16px 10px;
     }
+
+    .overview-sub { font-size: 13px; color: #666; padding: 0 16px 10px; margin-top: -4px; }
+
+    #overview-map {
+      height: min(420px, 60vh);
+      margin: 0 16px;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #dfe9ec;
+    }
+
+    #overview-map :global(.map-pin) {
+      background: #fff;
+      color: #14395f;
+      border: 1px solid #14395f;
+      border-radius: 99px;
+      padding: 1px 6px;
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1.3;
+      text-decoration: none;
+      white-space: nowrap;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.25);
+    }
+    #overview-map :global(.map-pin:hover), #overview-map :global(.map-pin:focus-visible) { background: #14395f; color: #fff; z-index: 5; }
+
+    .card-main { display: flex; flex-direction: column; gap: 6px; flex: 1; color: inherit; text-decoration: none; }
+    .open-map {
+      align-self: flex-start;
+      padding: 7px 0 3px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #14395f;
+      text-decoration: none;
+    }
+    .open-map:hover { text-decoration: underline; }
+
+    .map-faq { padding: 0 16px 32px; }
+    .map-faq details { background: #fff; border-radius: 12px; margin-bottom: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.07); }
+    .map-faq summary { cursor: pointer; padding: 13px 16px; font-size: 15px; font-weight: 600; color: #14395f; }
+    .map-faq p { padding: 0 16px 14px; font-size: 14px; line-height: 1.8; color: #444; }
 
     .map-grid {
       display: grid;
@@ -243,12 +338,16 @@ const indexSchema = {
     <img src="https://images.gobaligo.id/images/2026-05/1777980867427-maps2.png" alt={t.heroAlt} width="1512" height="630" />
   </div>
 
-  <!-- 這頁原本整頁沒有任何 <h1>：主題只靠上面那張 hero 圖傳達，搜尋引擎讀不到
-       （2026-11 全站稽核查到 /map/ 與 /atlas/ 都缺 h1）。補一個可見的標題。 -->
+  {/* 這頁原本整頁沒有任何 <h1>：主題只靠上面那張 hero 圖傳達，搜尋引擎讀不到
+       （2026-11 全站稽核查到 /map/ 與 /atlas/ 都缺 h1）。補一個可見的標題。 */}
   <header class="map-intro">
-    <h1>{t.indexH1}</h1>
+    <h1>{h1}</h1>
     <p>{description}</p>
   </header>
+
+  <h2 class="section-label">{t.overviewH2}</h2>
+  <p class="overview-sub">{t.overviewSub}</p>
+  <div id="overview-map" data-pins={JSON.stringify(pins)}></div>
 
   <a href={`${P}/map/favorites/`} class="fav-entry">
     <span class="icon">❤️</span>
@@ -268,48 +367,70 @@ const indexSchema = {
     <span class="arr">›</span>
   </a>
 
-  <div class="section-label">{t.sectionArea}</div>
+  <h2 class="section-label">{t.sectionArea}</h2>
 
   <div class="map-grid">
-    {areaMaps.map(area => (
-      <a href={areaLinkOverrides[area.slug] ? localizedBlogUrl(lang, areaLinkOverrides[area.slug]) : `${P}/map/${area.slug}/`} class="map-card">
-        <span class="emoji">{area.emoji}</span>
-        <span class="name">{area.name}</span>
-        <span class="desc">{area.description}</span>
-      </a>
-    ))}
+    {areaMaps.map(area => {
+      const guide = areaLinkOverrides[area.slug];
+      const mapUrl = `${P}/map/${area.slug}/`;
+      return (
+        <div class="map-card">
+          <a href={guide ? localizedBlogUrl(lang, guide) : mapUrl} class="card-main">
+            <span class="emoji">{area.emoji}</span>
+            <span class="name">{area.name}</span>
+            <span class="desc">{area.description}</span>
+          </a>
+          {guide && hasSpots(area) && <a href={mapUrl} class="open-map" aria-label={`${t.openMap}: ${area.name}`}>🗺️ {t.openMap}</a>}
+        </div>
+      );
+    })}
   </div>
 
-  <div class="section-label">{t.sectionTheme}</div>
-
-  <div class="map-grid map-grid-thematic" style="padding-bottom: 32px;">
-    <a href={`${P}/map/gojek-fare/`} class="map-card map-card-thematic" style="background: linear-gradient(135deg, #f0fff6, #fff); border-color: #00b14f;">
-      <span class="emoji">🚗</span>
-      <div class="text">
-        <div class="name">{t.gojekName}</div>
-        <div class="desc">{t.gojekDesc}</div>
+  {thematicGroups.map((g, gi) => (
+    <>
+      <h2 class="section-label">{g.title}</h2>
+      <div class="map-grid map-grid-thematic">
+        {gi === 0 && (
+          <a href={`${P}/map/gojek-fare/`} class="map-card map-card-thematic">
+            <span class="emoji">🚗</span>
+            <div class="text">
+              <div class="name">{t.gojekName}</div>
+              <div class="desc">{t.gojekDesc}</div>
+            </div>
+            <span class="arrow">›</span>
+          </a>
+        )}
+        {g.maps.map(area => (
+          <a href={`${P}/map/${area.slug}/`} class="map-card map-card-thematic">
+            <span class="emoji">{area.emoji}</span>
+            <div class="text">
+              <div class="name">{area.name}</div>
+              <div class="desc">{area.description}</div>
+            </div>
+            <span class="arrow">›</span>
+          </a>
+        ))}
+        {gi === thematicGroups.length - 1 && extraThematicLinks.map(item => (
+          <a href={item.href} class="map-card map-card-thematic">
+            <span class="emoji">{item.emoji}</span>
+            <div class="text">
+              <div class="name">{item.name}</div>
+              <div class="desc">{item.description}</div>
+            </div>
+            <span class="arrow">›</span>
+          </a>
+        ))}
       </div>
-      <span class="arrow">›</span>
-    </a>
-    {thematicMaps.map(area => (
-      <a href={`${P}/map/${area.slug}/`} class="map-card map-card-thematic">
-        <span class="emoji">{area.emoji}</span>
-        <div class="text">
-          <div class="name">{area.name}</div>
-          <div class="desc">{area.description}</div>
-        </div>
-        <span class="arrow">›</span>
-      </a>
-    ))}
-    {extraThematicLinks.map(item => (
-      <a href={item.href} class="map-card map-card-thematic">
-        <span class="emoji">{item.emoji}</span>
-        <div class="text">
-          <div class="name">{item.name}</div>
-          <div class="desc">{item.description}</div>
-        </div>
-        <span class="arrow">›</span>
-      </a>
+    </>
+  ))}
+
+  <h2 class="section-label">{t.faqH2}</h2>
+  <div class="map-faq">
+    {faqs.map((f, i) => (
+      <details open={i === 0}>
+        <summary>{f.q}</summary>
+        <p>{f.a}</p>
+      </details>
     ))}
   </div>
 
@@ -328,6 +449,42 @@ const indexSchema = {
       const el = document.getElementById('itin-count-index');
       if (el && count > 0) el.textContent = itinCountTpl.replace('{n}', count);
     } catch {}
+  </script>
+  <script is:inline>
+    // 全島總覽圖：捲到附近才載入 MapLibre（800KB），不拖慢首屏；載入失敗就收起，下方卡片仍可用
+    (function () {
+      const el = document.getElementById('overview-map');
+      const add = (tag, attrs) => new Promise((ok, no) => {
+        document.head.appendChild(Object.assign(document.createElement(tag), attrs, { onload: ok, onerror: no }));
+      });
+      async function load() {
+        await Promise.all([
+          add('link', { rel: 'stylesheet', href: '/vendor/maplibre/maplibre-gl.css' }),
+          window.maplibregl || add('script', { src: '/vendor/maplibre/maplibre-gl.js' }),
+        ]);
+        const pins = JSON.parse(el.dataset.pins);
+        const bounds = new maplibregl.LngLatBounds();
+        pins.forEach(p => bounds.extend(p.lngLat));
+        const map = new maplibregl.Map({
+          container: el,
+          style: 'https://tiles.openfreemap.org/styles/liberty',
+          bounds, fitBoundsOptions: { padding: { top: 35, bottom: 45, left: 85, right: 60 } },
+          cooperativeGestures: true,
+          attributionControl: { compact: true },
+        });
+        map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-left');
+        pins.forEach(p => {
+          const a = Object.assign(document.createElement('a'), { className: 'map-pin', href: p.href, textContent: p.name, ariaLabel: p.name });
+          new maplibregl.Marker({ element: a, anchor: p.anchor, offset: [0, p.dy] }).setLngLat(p.lngLat).addTo(map);
+        });
+      }
+      const io = new IntersectionObserver(es => {
+        if (!es.some(e => e.isIntersecting)) return;
+        io.disconnect();
+        load().catch(() => { el.style.display = 'none'; });
+      }, { rootMargin: '200px' });
+      io.observe(el);
+    })();
   </script>
 </body>
 </html>
