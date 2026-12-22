@@ -775,12 +775,27 @@ export function sameKindTaken(s: Spot, usedIds: Iterable<string>): boolean {
   return false;
 }
 
+/** 不排在同一天的景點組（站長 2026-12-22：Alas Harum 梯田樂園裡面就有鞦韆，不再另外排叢林鞦韆） */
+const NOT_SAME_DAY: [RegExp, RegExp][] = [[/Alas Harum/, /^叢林鞦韆$/]];
+export function sameDayClash(s: Spot, dayIds: Iterable<string>): boolean {
+  const pairs = NOT_SAME_DAY.filter(([a, b]) => a.test(s.name) || b.test(s.name));
+  if (!pairs.length) return false;
+  for (const id of dayIds) {
+    const o = spotById[id];
+    if (!o || id === s.id) continue;
+    if (pairs.some(([a, b]) => (a.test(s.name) && b.test(o.name)) || (b.test(s.name) && a.test(o.name)))) return true;
+  }
+  return false;
+}
+
 /** 同名的已經排過（庫塔、沙努爾各有一間「海龜中心」）：一趟只去一次 */
 function usedName(s: Spot, ctx: DayCtx): boolean {
   for (const id of ctx.used) if (id !== s.id && spotById[id]?.name === s.name) return true;
   if (!ctx.input.mustSpotIds?.includes(s.id) && sameKindTaken(s, ctx.used)) return true;
   // 同一個場地（烏布水皇宮的白天參觀、Cafe Lotus、夜間表演）：前幾天去過，就不再排到別天（站長 2026-12-22）
   if (ctx.usedBefore) for (const id of ctx.usedBefore) { const o = spotById[id]; if (o && sameVenue(o, s)) return true; }
+  // 這天已經排了同組的（Alas Harum／叢林鞦韆）
+  if (sameDayClash(s, [...ctx.used].filter((id) => !ctx.usedBefore?.has(id)))) return true;
   return false;
 }
 
@@ -1700,7 +1715,7 @@ export function nearbySpots(
 
   const out: NearbySpot[] = [];
   for (const s of tripPlannerSpots) {
-    if (!s.zone || s.isFullDay || isDayTour(s) || used.has(s.id) || hiddenNearby.has(s.id) || sameKindTaken(s, used) || !suitable(s, input) || closedOn(s, weekdayOf(input, day.dayNumber))) continue;
+    if (!s.zone || s.isFullDay || isDayTour(s) || used.has(s.id) || hiddenNearby.has(s.id) || sameKindTaken(s, used) || sameDayClash(s, day.items.map((i) => i.spotId ?? '')) || !suitable(s, input) || closedOn(s, weekdayOf(input, day.dayNumber))) continue;
     let best: NearbySpot | null = null;
     for (const a of anchors) {
       const m = a.zone === s.zone ? 10 : driveTime(a.zone, s.zone).normal;
@@ -2093,6 +2108,7 @@ export function buildPlanB(day: PlannedDay, allDays: PlannedDay[], input: TripIn
 
 export function placeSpot(day: PlannedDay, near: NearbySpot, allDays: PlannedDay[], input: TripInput): PlannedDay | null {
   if (closedOn(near.spot, weekdayOf(input, day.dayNumber))) return null;
+  if (sameDayClash(near.spot, day.items.map((i) => i.spotId ?? ''))) return null;
   const first = insertSpot(day, near);
   if (isDayTour(near.spot)) return first;
   const base = day.items.filter((i) => i.kind !== 'drive');
