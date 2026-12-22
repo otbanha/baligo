@@ -955,6 +955,11 @@ function routeDay(
       continue;
     }
 
+    // 長輩去京打馬尼（三個景點一整組）：早一小時出發，才不會太晚回飯店（站長 2026-12-22）
+    if (stops === 0 && bundleOf(best.s) && t === ctx.pace.start && t > BUNDLE_EARLY_START && !items.some((i) => i.kind === 'spot')) {
+      t = BUNDLE_EARLY_START;
+      best.start = startTimeFor(best.s, t + legMin(best.s.zone!, best.s)) ?? best.start;
+    }
     pushDrive(best.s.zone!, `前往 ${best.s.name}`, best.s);
     const start = Math.max(t, best.start);
     const end = start + best.s.durationHours * 60;
@@ -1229,6 +1234,8 @@ const isWalkSight = (s: Spot) => walkGroup(s) >= 0 && !isMeal(s) && !s.allowedTi
 
 /** 綁在一起排的景點：下午先去前一個，傍晚接著看後一個（烏魯瓦圖廟 → 火舞，站長 2026-12-19） */
 const PAIRED: Record<string, string> = { ul_kecak: 'ul_temple' };
+/** 京打馬尼一整組那天最晚幾點出發（長輩平常 09:30 才出門） */
+const BUNDLE_EARLY_START = hm(8, 30);
 /** 同一趟一起去的（京打馬尼：松根遊輪＋火山咖啡＋溫泉樂園，排到任何一個，另外兩個也一起排，站長 2026-12-22） */
 const BUNDLES: { together: RegExp[]; ifTime: RegExp[] }[] = [
   { together: [/^火山咖啡$/, /松根遊輪/, /溫泉(水上)?樂園/], ifTime: [] },
@@ -1789,7 +1796,9 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
   const first = stops[0];
   let t = first && (first.kind === 'hotel' || (first.kind === 'flight' && day.type === 'arrival'))
     ? first.start + (first.kind === 'hotel' ? startShift : 0)
-    : first?.kind === 'flight' ? hm(4) : day.type === 'departure' && first && isSouvenir(first) ? hm(2) : pace.start;
+    : first?.kind === 'flight' ? hm(4) : day.type === 'departure' && first && isSouvenir(first) ? hm(2)
+    // 第一站是京打馬尼那一組：早一點出發（長輩 09:30 → 08:30）
+    : first?.kind === 'spot' && first.spotId && bundleOf(spotById[first.spotId]) ? Math.min(pace.start, BUNDLE_EARLY_START) : pace.start;
   let driveTotal = 0;
   const hotelZone = day.hotelRegion ? homeZone(day.hotelRegion) : zone;
 
