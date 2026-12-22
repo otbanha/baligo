@@ -221,6 +221,7 @@ const FAQ: [string, string][] = [
           <button type="button" class="tp3-btn tp3-btn-ghost" data-action="restart">重頭來過</button>
           <button type="button" class="tp3-btn tp3-btn-ghost" data-action="reset-days">重排行程</button>
           <button type="button" class="tp3-btn tp3-btn-ghost" data-action="print">存成 PDF</button>
+          <button type="button" class="tp3-btn tp3-btn-ghost" data-action="ics">加入行事曆</button>
           <button type="button" class="tp3-btn tp3-btn-primary" data-action="share">分享連結</button>
         </div>
       </div>
@@ -1573,6 +1574,68 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     const way = stops.slice(0, -1);
     return `https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=${encodeURIComponent(dest)}${way.length ? `&waypoints=${encodeURIComponent(way.join('|'))}` : ''}`;
   }
+  // ── 行事曆檔（.ics）：每一站一個行程，峇里島時間（UTC+8，沒有夏令時間） ──
+  function icsText(): string {
+    const all = state.days ?? [];
+    const [y, mo, da] = (state.input.startDate ?? '').split('-').map(Number);
+    const stamp = (day: number, min: number) => new Date(Date.UTC(y, mo - 1, da + day - 1, 0, 0) + (min - 480) * 60000)
+      .toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+    const esc2 = (s: string) => s.replace(/\\/g, '\\\\').replace(/\n/g, '\\n').replace(/([,;])/g, '\\$1');
+    // 每行最多 75 bytes（行事曆檔的規定），中文一個字 3 bytes
+    const fold = (line: string) => {
+      const out: string[] = []; let cur = ''; let n = 0;
+      for (const ch of line) {
+        const b = new TextEncoder().encode(ch).length;
+        if (n + b > (out.length ? 74 : 75)) { out.push(cur); cur = ''; n = 0; }
+        cur += ch; n += b;
+      }
+      out.push(cur);
+      return out.join('\r\n ');
+    };
+    const now = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+    const uidBase = `${state.input.startDate}-${Math.random().toString(36).slice(2, 8)}`;
+    const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//gobaligo.id//Trip Planner//ZH', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+      `X-WR-CALNAME:峇里島 ${state.input.days} 天 ${state.input.days - 1} 夜`, 'X-WR-TIMEZONE:Asia/Makassar'];
+    let seq = 0;
+    for (const d of all) {
+      const items = retimeDay(d, all, state.input).items;
+      let drive = '';
+      let first = true;
+      for (const it of items) {
+        if (it.kind === 'drive') { const m = it.end - it.start; if (m > 0) drive = `出發前車程：${it.title}・${formatMinutes(m)}${it.peak ? '（尖峰）' : ''}`; continue; }
+        const spot = it.spotId ? spotById[it.spotId] : undefined;
+        const c = it.spotId ? spotLatLng(it.spotId) : undefined;
+        const zone = it.zone ? ZONES[it.zone]?.label : '';
+        // 有座標就只放座標：Google、Apple 行事曆點地點都能直接導航
+        const loc = c ? `${c.lat},${c.lng}` : zone ? `${zone}, Bali` : 'Bali';
+        const map = c ? `https://www.google.com/maps/search/?api=1&query=${c.lat},${c.lng}` : '';
+        const url = it.blogUrl ? abs(it.blogUrl) : '';
+        const desc = [`D${d.dayNumber} ${currentDayTitle(d)}`, it.note ?? (spot?.notes ? spot.notes.split(/[。！!]/)[0] : ''), drive,
+          url ? `攻略：${url}` : '', map ? `地圖：${map}` : '', shortUrl ? `線上行程（可修改）：${shortUrl}` : ''].filter(Boolean).join('\n');
+        const end = Math.max(it.end, it.start + 15);
+        lines.push('BEGIN:VEVENT', `UID:${uidBase}-${++seq}@gobaligo.id`, `DTSTAMP:${now}`,
+          `DTSTART:${stamp(d.dayNumber, it.start)}`, `DTEND:${stamp(d.dayNumber, end)}`,
+          `SUMMARY:${esc2(it.title)}`, `LOCATION:${esc2(loc)}`, `DESCRIPTION:${esc2(desc)}`);
+        if (c) lines.push(`GEO:${c.lat};${c.lng}`);
+        if (url) lines.push(`URL:${url}`);
+        // 提醒：每天第一站前 1 小時，搭飛機、搭船前 2 小時
+        const alarm = it.kind === 'flight' || it.kind === 'boat' ? 120 : first ? 60 : 0;
+        if (alarm) lines.push('BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${esc2(it.title)}`, `TRIGGER:-PT${alarm}M`, 'END:VALARM');
+        lines.push('END:VEVENT');
+        drive = ''; first = false;
+      }
+    }
+    lines.push('END:VCALENDAR');
+    return lines.map(fold).join('\r\n') + '\r\n';
+  }
+  function downloadIcs() {
+    const blob = new Blob([icsText()], { type: 'text/calendar;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `bali-trip-${state.input.startDate}.ics`;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  }
   function printRows(d: PlannedDay, all: PlannedDay[]): string {
     const r = retimeDay(d, all, state.input);
     return r.items.map((it) => {
@@ -1817,6 +1880,14 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         scrollTo({ top: 0, behavior: 'smooth' });
         toast('已清空，可以重頭來過');
         });
+        break;
+      }
+      case 'ics': {
+        if (!state.input.startDate) {
+          ask('加入行事曆需要出發日期。要回第 1 步填出發日期嗎？', () => { go(1); setTimeout(() => (form.elements.namedItem('startDate') as HTMLInputElement | null)?.focus(), 50); });
+          break;
+        }
+        refreshShortUrl().then(() => { downloadIcs(); toast('已下載行事曆檔，打開它就能加入手機或電腦的行事曆'); });
         break;
       }
       case 'share': {
