@@ -1183,6 +1183,152 @@ const TIPS: Record<Lang, RichStrings> = {
   },
 };
 
+// ── 簽證通關：依主題自動分組（slug 關鍵字，順序即優先序）＋各語言文案 ─────────
+const VISA_GROUP_RULES: { key: string; emoji: string; re: RegExp }[] = [
+  { key: 'start', emoji: '🧭', re: /^(bali-official-visa-guide|bali-entry-requirements|bali-visa-on-arrival-vs-evisa|bali-visa-landing-vs-electronic|bali-30-day-visa-misconceptions|bali-visa-30-60-days|2025-bali-visa-update-faq|indonesia-bali-visa-evoa-faq)$/ },
+  { key: 'airport', emoji: '🛬', re: /autogate|automat|fast-track|immigration-process/i },
+  { key: 'arrival', emoji: '📝', re: /all-indonesia|entry-system|e-customs|customs-health|e-cd|entry-rules|financial-proof|herbal/i },
+  { key: 'evisa', emoji: '💻', re: /evisa|evoa|visa-guide|visa-free|child-visa/i },
+  { key: 'tax', emoji: '🎫', re: /tourism-tax|levy/i },
+  { key: 'checks', emoji: '👮', re: /immigration-checks|patrol/i },
+  { key: 'longstay', emoji: '🏡', re: /nomad|retirement|kitas|long-term|multiple-entry|extension|extent/i },
+  { key: 'news', emoji: '📰', re: /updates|visa-rules|fee-changes|visitor-stats/i },
+];
+const VISA_FEATURED = ['bali-official-visa-guide', 'bali-all-indonesia-arrival-guide', 'bali-visa-on-arrival-vs-evisa', 'bali-evisa-application-guide', 'bali-entry-requirements', '2026-bali-tourism-tax-guide', 'bali-airport-autogate-arrival-guide-2026', 'bali-entry-financial-proof-2026', 'bali-visa-extent-locations', 'bali-digital-nomad-visa-e33g'];
+
+const VISA: Record<Lang, RichStrings> = {
+  'zh-tw': {
+    title: (n) => `峇里島簽證攻略 ${SEO_YEAR}｜落地簽、電子簽 e-VOA、All Indonesia 入境卡、觀光稅、延簽 ${n} 篇 - Go Bali Go`,
+    h1: (n) => `峇里島簽證與入境通關 ${SEO_YEAR}｜${n} 篇申請教學與最新規定`,
+    description: `去峇里島要辦什麼簽證？落地簽 VOA 和電子簽 e-VOA 怎麼選、線上申請教學與填錯怎麼改、All Indonesia 入境卡與海關申報、IDR 150,000 觀光稅、機場自動通關、延簽與長住簽證，${SEO_YEAR} 最新規定整理。`,
+    ogDescription: `落地簽 vs 電子簽、e-VOA 申請教學、All Indonesia 入境卡、觀光稅、自動通關與延簽，峇里島入境 ${SEO_YEAR} 最新整理。`,
+    pillarSlug: 'bali-ultimate-guide-2026',
+    pillarEyebrow: '出發前必讀 · 一篇看完',
+    pillarTitle: '簽證之外，出發前還要準備什麼？',
+    pillarText: `讀「${SEO_YEAR} 峇里島自由行終極指南」→`,
+    pillarDesc: '26 項行前準備、現地實用知識、真實踩雷經驗與省錢技巧全收錄。一篇看完，新手變老手。',
+    introHtml: '入境峇里島要過的關有好幾道：先決定<strong>落地簽（VOA）還是出發前線上辦電子簽（e-VOA）</strong>，再填 <strong>All Indonesia 電子入境卡</strong>（海關申報已整合在裡面），另外要繳 <strong>IDR 150,000 的峇里島觀光稅</strong>。抵達後有些旅客可以走<strong>自動通關（Autogate）</strong>，待超過 30 天要辦<strong>延簽</strong>，想長住或遠距工作則有<strong>數位遊牧與退休簽證</strong>。下面依流程整理申請教學、常見錯誤和最新規定；簽證費用與規定常有變動，請以印尼移民局官網 evisa.imigrasi.go.id 和文章更新日期為準。',
+    relatedTitle: '📚 出發前一起看',
+    relatedItems: [
+      { path: 'blog/category/新手指南/', label: '🔰 峇里島新手指南', desc: '第一次去峇里島從這裡開始' },
+      { path: 'blog/category/旅遊專題/', label: '🧳 行前須知與海關禁帶', desc: '行李、換錢、網卡與安全' },
+      { path: 'trip-planner/', label: '🧭 峇里島行程規劃工具', desc: '依天數與興趣產生行程' },
+      { path: 'bali-budget-calculator/', label: '💰 峇里島預算計算機', desc: '簽證、觀光稅一起算進預算' },
+    ],
+    faqs: [
+      { q: '去峇里島要辦落地簽還是電子簽？', a: '兩種是同一種簽證（B1 觀光落地簽），停留 30 天、可在當地延長一次 30 天。差別在辦理時間：落地簽（VOA）是抵達後在機場櫃台付費辦理，電子簽（e-VOA）是出發前在印尼移民局官網 evisa.imigrasi.go.id 線上申請，抵達時不用排簽證櫃台，持電子簽的旅客也較有機會走自動通關。' },
+      { q: 'All Indonesia 入境卡是什麼？什麼時候填？', a: 'All Indonesia 是印尼的電子入境卡，把入境資料、海關申報和健康聲明整合在同一個表單，抵達前 72 小時內線上填寫，完成後會拿到 QR Code，入境和過海關時出示。' },
+      { q: '峇里島觀光稅要繳多少？怎麼繳？', a: '外國旅客每人每次入境峇里島要繳 IDR 150,000 的觀光稅，可以在出發前透過官方 Love Bali 網站或 App 線上繳費，取得電子證明 QR Code。目前在機場與部分景點會抽查，建議出發前就繳好。' },
+      { q: '在峇里島待超過 30 天怎麼辦？', a: '落地簽和電子簽都可以在當地延長一次，再多 30 天，最多共 60 天，需在簽證到期前線上申請，部分情況要到移民局報到。逾期停留會被罰款，嚴重時會被遣返並列入黑名單。要待更久或在峇里島遠距工作，請看數位遊牧簽證（E33G）與長期居留簽證的專題。' },
+    ],
+    names: { start: '新手先看：簽證怎麼選、常見誤區', airport: '機場入境・自動通關', arrival: '入境卡・海關申報・財力證明', evisa: '電子簽 e-VOA 申請教學與疑難排解', tax: '峇里島觀光稅', checks: '移民局盤查・入境文件', longstay: '延簽・長住・數位遊牧簽證', news: '簽證新聞與規定異動' },
+  },
+  'zh-hk': {
+    title: (n) => `峇里島簽證攻略 ${SEO_YEAR}｜落地簽、電子簽 e-VOA、All Indonesia 入境卡、旅遊稅、續簽 ${n} 篇 - Go Bali Go`,
+    h1: (n) => `峇里島簽證同入境通關 ${SEO_YEAR}｜${n} 篇申請教學同最新規定`,
+    description: `去峇里島要辦咩簽證？落地簽 VOA 同電子簽 e-VOA 點揀、網上申請教學同填錯點改、All Indonesia 入境卡同海關申報、IDR 150,000 旅遊稅、機場自助過關、續簽同長住簽證，${SEO_YEAR} 最新規定整理。`,
+    ogDescription: `落地簽 vs 電子簽、e-VOA 申請教學、All Indonesia 入境卡、旅遊稅、自助過關同續簽，峇里島入境 ${SEO_YEAR} 最新整理。`,
+    pillarSlug: 'bali-ultimate-guide-2026',
+    pillarEyebrow: '出發前必讀 · 一篇睇晒',
+    pillarTitle: '簽證以外，出發前仲要準備咩？',
+    pillarText: `睇「${SEO_YEAR} 峇里島自由行終極指南」→`,
+    pillarDesc: '26 項行前準備、當地實用知識、真實中伏經驗同慳錢技巧全收錄。一篇睇晒，新手變老手。',
+    introHtml: '入境峇里島要過幾關：先決定<strong>落地簽（VOA）定出發前網上辦電子簽（e-VOA）</strong>，再填 <strong>All Indonesia 電子入境卡</strong>（海關申報已經整合喺入面），另外要交 <strong>IDR 150,000 嘅峇里島旅遊稅</strong>。到埗後部分旅客可以行<strong>自助過關（Autogate）</strong>，留多過 30 日要辦<strong>續簽</strong>，想長住或者遙距工作就有<strong>數碼遊牧同退休簽證</strong>。下面按流程整理申請教學、常見錯誤同最新規定；簽證費用同規定成日變，請以印尼移民局官網 evisa.imigrasi.go.id 同文章更新日期為準。',
+    relatedTitle: '📚 出發前一齊睇',
+    relatedItems: [
+      { path: 'blog/category/新手指南/', label: '🔰 峇里島新手指南', desc: '第一次去峇里島由呢度開始' },
+      { path: 'blog/category/旅遊專題/', label: '🧳 行前須知同海關禁帶', desc: '行李、找換、上網同安全' },
+      { path: 'trip-planner/', label: '🧭 峇里島行程規劃工具', desc: '按日數同興趣整行程' },
+      { path: 'bali-budget-calculator/', label: '💰 峇里島預算計算機', desc: '簽證、旅遊稅一齊計埋' },
+    ],
+    faqs: [
+      { q: '去峇里島要辦落地簽定電子簽？', a: '兩種係同一種簽證（B1 旅遊落地簽），逗留 30 日、可以喺當地延長一次 30 日。分別在辦理時間：落地簽（VOA）係到埗後喺機場櫃位俾錢辦，電子簽（e-VOA）係出發前喺印尼移民局官網 evisa.imigrasi.go.id 網上申請，到埗唔使排簽證櫃位，持電子簽嘅旅客亦較有機會行自助過關。' },
+      { q: 'All Indonesia 入境卡係咩？幾時填？', a: 'All Indonesia 係印尼嘅電子入境卡，將入境資料、海關申報同健康聲明整合喺同一份表格，到埗前 72 小時內網上填寫，完成後會攞到 QR Code，入境同過海關時出示。' },
+      { q: '峇里島旅遊稅要俾幾多？點俾？', a: '外國旅客每人每次入境峇里島要交 IDR 150,000 旅遊稅，可以喺出發前經官方 Love Bali 網站或者 App 網上繳費，攞電子證明 QR Code。而家機場同部分景點會抽查，建議出發前就交好。' },
+      { q: '喺峇里島留多過 30 日點算？', a: '落地簽同電子簽都可以喺當地延長一次，再多 30 日，最多共 60 日，要喺簽證到期前網上申請，部分情況要去移民局報到。逾期逗留會罰款，嚴重會被遣返兼列入黑名單。想留耐啲或者喺峇里島遙距工作，請睇數碼遊牧簽證（E33G）同長期居留簽證專題。' },
+    ],
+    names: { start: '新手先睇：簽證點揀、常見誤解', airport: '機場入境・自助過關', arrival: '入境卡・海關申報・財力證明', evisa: '電子簽 e-VOA 申請教學同疑難排解', tax: '峇里島旅遊稅', checks: '移民局盤查・入境文件', longstay: '續簽・長住・數碼遊牧簽證', news: '簽證新聞同規定變動' },
+  },
+  'zh-cn': {
+    title: (n) => `巴厘岛签证攻略 ${SEO_YEAR}｜落地签、电子签 e-VOA、All Indonesia 入境卡、旅游税、续签 ${n} 篇 - Go Bali Go`,
+    h1: (n) => `巴厘岛签证与入境通关 ${SEO_YEAR}｜${n} 篇申请教程与最新规定`,
+    description: `去巴厘岛要办什么签证？落地签 VOA 和电子签 e-VOA 怎么选、在线申请教程与填错怎么改、All Indonesia 入境卡与海关申报、IDR 150,000 旅游税、机场自助通关、续签与长住签证，${SEO_YEAR} 最新规定整理。`,
+    ogDescription: `落地签 vs 电子签、e-VOA 申请教程、All Indonesia 入境卡、旅游税、自助通关与续签，巴厘岛入境 ${SEO_YEAR} 最新整理。`,
+    pillarSlug: 'bali-ultimate-guide-2026',
+    pillarEyebrow: '出发前必读 · 一篇看完',
+    pillarTitle: '签证之外，出发前还要准备什么？',
+    pillarText: `读「${SEO_YEAR} 巴厘岛自由行终极指南」→`,
+    pillarDesc: '26 项行前准备、当地实用知识、真实踩坑经验与省钱技巧全收录。一篇看完，新手变老手。',
+    introHtml: '入境巴厘岛要过好几道关：先决定<strong>落地签（VOA）还是出发前在线办电子签（e-VOA）</strong>，再填 <strong>All Indonesia 电子入境卡</strong>（海关申报已整合在里面），另外要缴 <strong>IDR 150,000 的巴厘岛旅游税</strong>。抵达后部分游客可以走<strong>自助通关（Autogate）</strong>，停留超过 30 天要办<strong>续签</strong>，想长住或远程工作则有<strong>数字游民与退休签证</strong>。下面按流程整理申请教程、常见错误和最新规定；签证费用与规定常有变动，请以印尼移民局官网 evisa.imigrasi.go.id 和文章更新日期为准。',
+    relatedTitle: '📚 出发前一起看',
+    relatedItems: [
+      { path: 'blog/category/新手指南/', label: '🔰 巴厘岛新手指南', desc: '第一次去巴厘岛从这里开始' },
+      { path: 'blog/category/旅遊專題/', label: '🧳 行前须知与海关禁带', desc: '行李、换钱、流量卡与安全' },
+      { path: 'trip-planner/', label: '🧭 巴厘岛行程规划工具', desc: '按天数与兴趣生成行程' },
+      { path: 'bali-budget-calculator/', label: '💰 巴厘岛预算计算器', desc: '签证、旅游税一起算进预算' },
+    ],
+    faqs: [
+      { q: '去巴厘岛办落地签还是电子签？', a: '两种是同一种签证（B1 旅游落地签），停留 30 天、可在当地延长一次 30 天。区别在办理时间：落地签（VOA）是抵达后在机场柜台付费办理，电子签（e-VOA）是出发前在印尼移民局官网 evisa.imigrasi.go.id 在线申请，抵达时不用排签证柜台，持电子签的游客也更有机会走自助通关。' },
+      { q: 'All Indonesia 入境卡是什么？什么时候填？', a: 'All Indonesia 是印尼的电子入境卡，把入境信息、海关申报和健康声明整合在同一个表单，抵达前 72 小时内在线填写，完成后会拿到二维码，入境和过海关时出示。' },
+      { q: '巴厘岛旅游税要交多少？怎么交？', a: '外国游客每人每次入境巴厘岛要交 IDR 150,000 旅游税，可以在出发前通过官方 Love Bali 网站或 App 在线缴费，获取电子凭证二维码。目前机场和部分景点会抽查，建议出发前就交好。' },
+      { q: '在巴厘岛停留超过 30 天怎么办？', a: '落地签和电子签都可以在当地延长一次，再多 30 天，最多共 60 天，需在签证到期前在线申请，部分情况要到移民局报到。逾期停留会被罚款，严重时会被遣返并列入黑名单。要待更久或在巴厘岛远程工作，请看数字游民签证（E33G）与长期居留签证专题。' },
+    ],
+    names: { start: '新手先看：签证怎么选、常见误区', airport: '机场入境・自助通关', arrival: '入境卡・海关申报・资产证明', evisa: '电子签 e-VOA 申请教程与疑难排解', tax: '巴厘岛旅游税', checks: '移民局盘查・入境文件', longstay: '续签・长住・数字游民签证', news: '签证新闻与规定变动' },
+  },
+  en: {
+    title: (n) => `Bali Visa & Entry ${SEO_YEAR}: Visa on Arrival, e-VOA, All Indonesia Arrival Card, Tourist Levy & Extensions - Go Bali Go`,
+    h1: (n) => `Bali Visa & Entry Guide ${SEO_YEAR}: ${n} How-Tos and Latest Rules`,
+    description: `Which visa do you need for Bali? Visa on arrival vs e-VOA, how to apply online and fix mistakes, the All Indonesia arrival card and customs declaration, the IDR 150,000 tourist levy, airport autogates, extensions and long-stay visas — updated for ${SEO_YEAR}.`,
+    ogDescription: `VOA vs e-VOA, how to apply, the All Indonesia arrival card, tourist levy, autogates and visa extensions — Bali entry rules for ${SEO_YEAR}.`,
+    pillarSlug: 'bali-ultimate-guide-2026',
+    pillarEyebrow: 'Before you fly · All in one',
+    pillarTitle: 'Visa sorted? Here’s everything else to prepare',
+    pillarText: `Read "The Ultimate Bali Travel Guide ${SEO_YEAR}" →`,
+    pillarDesc: '26 things to prepare, practical on-the-ground know-how, real mistakes and money-saving tips in one read.',
+    introHtml: 'Getting into Bali takes a few steps: choose between a <strong>visa on arrival (VOA) or an e-VOA applied for online before you fly</strong>, fill in the <strong>All Indonesia electronic arrival card</strong> (the customs declaration is part of it), and pay the <strong>IDR 150,000 Bali tourist levy</strong>. On arrival some travellers can use the <strong>autogates</strong>; staying longer than 30 days means a <strong>visa extension</strong>, and for long stays or remote work there are <strong>digital nomad and retirement visas</strong>. The guides below follow that order, with how-tos, common mistakes and the latest rule changes. Fees and rules change often, so check the official immigration site evisa.imigrasi.go.id and each article’s update date.',
+    relatedTitle: '📚 Read before you go',
+    relatedItems: [
+      { path: `blog/category/${CAT_SLUG_EN['新手指南']}/`, label: '🔰 Bali Beginner’s Guide', desc: 'Start here for your first trip' },
+      { path: `blog/category/${CAT_SLUG_EN['旅遊專題']}/`, label: '🧳 Travel Tips & Customs Rules', desc: 'Luggage, money, SIM cards and safety' },
+      { path: 'trip-planner/', label: '🧭 Bali Trip Planner', desc: 'An itinerary for your days and interests' },
+      { path: 'bali-budget-calculator/', label: '💰 Bali Budget Calculator', desc: 'Include the visa and levy in your budget' },
+    ],
+    faqs: [
+      { q: 'Should I get a visa on arrival or an e-VOA for Bali?', a: 'They are the same visa (B1 visa on arrival): 30 days, extendable once in Bali for another 30. The difference is timing. A VOA is paid for at the airport counter after landing; an e-VOA is applied for online before the trip on the official site evisa.imigrasi.go.id, so you skip the visa counter, and e-VOA holders are more likely to be able to use the autogates.' },
+      { q: 'What is the All Indonesia arrival card and when do I fill it in?', a: 'All Indonesia is Indonesia’s electronic arrival card. It combines arrival details, the customs declaration and the health declaration in one form, filled in online within 72 hours before arrival. You get a QR code to show at immigration and customs.' },
+      { q: 'How much is the Bali tourist levy and how do I pay?', a: 'Foreign visitors pay IDR 150,000 per person per entry to Bali. Pay online before the trip through the official Love Bali website or app to get an e-receipt QR code. Spot checks happen at the airport and some attractions, so pay before you fly.' },
+      { q: 'What if I want to stay in Bali longer than 30 days?', a: 'Both the VOA and e-VOA can be extended once in Indonesia for another 30 days, 60 days in total. Apply online before your visa expires; in some cases you must visit an immigration office. Overstaying means daily fines and, in serious cases, deportation and a blacklist. For longer stays or remote work, see the digital nomad visa (E33G) and long-stay visa guides.' },
+    ],
+    names: { start: 'Start here: which visa, common misconceptions', airport: 'Airport arrival and autogates', arrival: 'Arrival card, customs and proof of funds', evisa: 'e-VOA how-tos and troubleshooting', tax: 'Bali tourist levy', checks: 'Immigration checks and documents', longstay: 'Extensions, long stays and nomad visas', news: 'Visa news and rule changes' },
+  },
+  id: {
+    title: (n) => `Visa & Imigrasi Bali ${SEO_YEAR}: VoA, e-VOA, All Indonesia, Pungutan Wisman & Perpanjangan Visa - Go Bali Go`,
+    h1: (n) => `Visa & Imigrasi Bali ${SEO_YEAR}: ${n} Panduan dan Aturan Terbaru`,
+    description: `Panduan visa dan kedatangan ke Bali: VoA vs e-VOA, cara daftar online dan memperbaiki data yang salah, kartu kedatangan All Indonesia dan deklarasi bea cukai, pungutan wisatawan asing IDR 150.000, autogate bandara, perpanjangan dan visa tinggal lama — aturan terbaru ${SEO_YEAR}.`,
+    ogDescription: `VoA vs e-VOA, All Indonesia, pungutan wisatawan asing, autogate dan perpanjangan visa — aturan masuk Bali ${SEO_YEAR}.`,
+    pillarSlug: 'bali-ultimate-guide-2026',
+    pillarEyebrow: 'Sebelum berangkat · Lengkap dalam satu artikel',
+    pillarTitle: 'Selain visa, apa lagi yang perlu disiapkan?',
+    pillarText: `Baca "Panduan Lengkap Liburan ke Bali ${SEO_YEAR}" →`,
+    pillarDesc: '26 hal yang perlu disiapkan, tips praktis di lapangan, pengalaman salah langkah dan cara hemat dalam satu artikel.',
+    introHtml: 'Untuk wisatawan asing — termasuk teman atau keluarga dari luar negeri yang ikut liburan ke Bali — ada beberapa langkah masuk: memilih <strong>Visa on Arrival (VoA) atau e-VOA yang diajukan online sebelum berangkat</strong>, mengisi <strong>kartu kedatangan elektronik All Indonesia</strong> (deklarasi bea cukai sudah termasuk), dan membayar <strong>pungutan wisatawan asing Bali IDR 150.000</strong>. Di bandara sebagian penumpang bisa memakai <strong>autogate</strong>; tinggal lebih dari 30 hari perlu <strong>perpanjangan visa</strong>, dan untuk tinggal lama atau kerja jarak jauh ada <strong>visa digital nomad dan visa lansia</strong>. Biaya dan aturan sering berubah, jadi cek situs resmi imigrasi evisa.imigrasi.go.id dan tanggal pembaruan tiap artikel.',
+    relatedTitle: '📚 Baca sebelum berangkat',
+    relatedItems: [
+      { path: `blog/category/${CAT_SLUG_ID['新手指南']}/`, label: '🔰 Panduan Pemula Bali', desc: 'Mulai di sini untuk perjalanan pertamamu' },
+      { path: `blog/category/${CAT_SLUG_ID['旅遊專題']}/`, label: '🧳 Tips Wisata & Aturan Bea Cukai', desc: 'Bagasi, uang, SIM card dan keamanan' },
+      { path: 'trip-planner/', label: '🧭 Perencana Itinerary Bali', desc: 'Itinerary sesuai jumlah hari dan minat' },
+      { path: 'bali-budget-calculator/', label: '💰 Kalkulator Budget Bali', desc: 'Perkiraan biaya 5/7/10 hari' },
+    ],
+    faqs: [
+      { q: 'Apakah wisatawan domestik (WNI) wajib bayar pungutan wisatawan asing Bali?', a: 'Tidak. Pungutan IDR 150.000 hanya berlaku untuk wisatawan asing yang masuk ke Bali, dibayar per orang per kedatangan lewat situs atau aplikasi resmi Love Bali. Kalau kamu liburan bersama teman atau keluarga berkewarganegaraan asing, ingatkan mereka untuk membayar sebelum berangkat karena ada pemeriksaan acak di bandara dan beberapa objek wisata.' },
+      { q: 'VoA atau e-VOA, mana yang lebih baik untuk wisatawan asing?', a: 'Keduanya visa yang sama (B1 Visa on Arrival): berlaku 30 hari dan bisa diperpanjang sekali 30 hari di Indonesia. Bedanya waktu pengurusan: VoA dibayar di loket bandara setelah mendarat, sedangkan e-VOA diajukan online sebelum berangkat di evisa.imigrasi.go.id sehingga tidak perlu antre di loket visa.' },
+      { q: 'Apa itu kartu kedatangan All Indonesia?', a: 'All Indonesia adalah kartu kedatangan elektronik yang menggabungkan data kedatangan, deklarasi bea cukai dan deklarasi kesehatan dalam satu formulir. Diisi online paling cepat 72 jam sebelum tiba, lalu QR code-nya ditunjukkan di imigrasi dan bea cukai.' },
+      { q: 'Bagaimana kalau wisatawan asing ingin tinggal lebih dari 30 hari?', a: 'VoA dan e-VOA bisa diperpanjang sekali untuk 30 hari lagi, total 60 hari, dengan pengajuan online sebelum visa habis; dalam beberapa kasus harus datang ke kantor imigrasi. Melebihi izin tinggal dikenai denda harian dan bisa berujung deportasi. Untuk tinggal lebih lama atau bekerja jarak jauh ada visa digital nomad (E33G) dan visa tinggal terbatas.' },
+    ],
+    names: { start: 'Mulai di sini: memilih visa dan salah kaprah umum', airport: 'Kedatangan di bandara dan autogate', arrival: 'Kartu kedatangan, bea cukai dan bukti dana', evisa: 'Panduan e-VOA dan solusi masalah', tax: 'Pungutan wisatawan asing Bali', checks: 'Pemeriksaan imigrasi dan dokumen', longstay: 'Perpanjangan, tinggal lama dan visa digital nomad', news: 'Berita visa dan perubahan aturan' },
+  },
+};
+
 // ── 新手指南：依主題自動分組（slug 關鍵字，順序即優先序）＋各語言文案 ─────────
 const BEGIN_GROUP_RULES: { key: string; emoji: string; re: RegExp }[] = [
   { key: 'start', emoji: '🧭', re: /^(bali-ultimate-guide-2026|first-time-bali-travel-tips|bali-travel-guide-2026|bali-travel-faqs-guide|bali-travel-mistakes-tips)$/ },
@@ -1353,6 +1499,7 @@ export function getCategoryConfig(lang: Lang, cat: string, count: number, allSlu
   if (cat === '美食景點活動') return groupedConfig(FOOD[lang], FOOD_GROUP_RULES, FOOD_FEATURED, count, allSlugs);
   if (cat === '旅遊專題') return groupedConfig(TIPS[lang], TIPS_GROUP_RULES, TIPS_FEATURED, count, allSlugs);
   if (cat === '新手指南') return groupedConfig(BEGIN[lang], BEGIN_GROUP_RULES, BEGIN_FEATURED, count, allSlugs);
+  if (cat === '簽證通關') return groupedConfig(VISA[lang], VISA_GROUP_RULES, VISA_FEATURED, count, allSlugs);
 
   const g = GENERIC[lang];
   return {
