@@ -1,15 +1,7 @@
 ---
-title: >-
-  The Meru Sanur｜Resor Penyembuhan Bintang Lima di Sanur, Suite Tepi Laut & SPA
-  Premium 2027
+title: 'The Meru Sanur 2027: Review Hotel Baru Bintang 5 di Sanur, Suite Tepi Pantai & Harga'
 slug: the-meru-sanur
-description: >-
-  Resor suite bintang lima tercantik di Sanur! The Meru Sanur punya suite dengan
-  pemandangan laut yang megah, kolam renang standar Olimpiade, dan pusat
-  kesehatan kelas dunia. Dibuka akhir 2024, langsung dapat rating 9.1 di Agoda
-  dan menang Penghargaan Wisatawan 2025. Bahas keunggulan lokasi, fasilitas
-  keluarga, dan pengalaman menginap terbaru 2027 — pilihan utama buat relaksasi
-  kelas atas di Sanur.
+description: 'Review The Meru Sanur, resor bintang 5 baru di Sanur yang dibuka akhir 2024: semua kamar suite dengan pemandangan laut, kolam renang besar, pusat wellness, fasilitas keluarga, lokasi dan kisaran harga terbaru.'
 pubDate: 2026-04-17T00:00:00.000Z
 pubHour: 22
 category:

@@ -1,13 +1,7 @@
 ---
-title: >-
-  Uluwatu Accommodation Guide 2027 | 10+ Cliffside Villas & Resorts with
-  Breathtaking Ocean Views
+title: 'Where to Stay in Uluwatu 2027: 10+ Best Cliffside Villas & Resorts (Bvlgari, Alila, Le Cliff)'
 slug: uluwatu-bali-villas-resorts-guide
-description: >-
-  Planning a trip to Uluwatu, Bali? Discover 10+ cliffside villas and luxury
-  resorts with stunning ocean views, including Bvlgari, Alila, Le Cliff,
-  Radisson Blu, Jumeirah, and more—covering every budget so you can find the
-  perfect stay without any guesswork.
+description: 'Where to stay in Uluwatu, Bali: 16 cliffside villas and resorts with ocean views, from Bvlgari, Alila and Jumeirah to Le Cliff and Radisson Blu, with price ranges and location tips.'
 pubDate: 2026-03-08T00:00:00.000Z
 pubHour: null
 category:

@@ -1,15 +1,7 @@
 ---
-title: >-
-  【 Rekomendasi Villa di Seminyak】20+ Villa Kolam Renang Super Privat: Tenang di
-  Tengah Keramaian, Panduan Pilih Kamar Biar Nggak Salah
+title: 'Rekomendasi Villa di Seminyak 2027: 20+ Villa Private Pool Terbaik (Harga & Lokasi)'
 slug: seminyak-private-villas-guide
-description: >-
-  Mau menikmati surga privat yang sempurna di Seminyak? 2027 pilih 20+ Villa
-  kolam renang di Seminyak yang paling hits, lengkap banget! Mulai dari villa
-  bergaya wabi-sabi minimalis yang wajib diincar para influencer, penginapan
-  paket hemat yang jalan kaki ke Eat Street, sampai villa mewah tepi pantai yang
-  cuma beberapa langkah dari pasir putih. Plus tips legalitas dan analisis
-  lokasi biar booking kamar makin mantap sebelum beli tiket pesawat!
+description: 'Cari villa di Seminyak? 25 villa private pool pilihan, dari villa minimalis yang hits di Instagram, villa hemat dekat Eat Street, sampai villa mewah dekat pantai — lengkap dengan lokasi, kisaran harga dan tips memilih villa berizin.'
 pubDate: 2025-08-11T00:00:00.000Z
 pubHour: null
 category:

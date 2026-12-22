@@ -1,15 +1,7 @@
 ---
-title: >-
-  18 Kids Club Resor Keluarga di Bali | Pilihan Terbaik untuk Liburan Keluarga
-  di Kuta, Seminyak, Canggu, Jimbaran, Uluwatu, dan Ubud
+title: '18 Resort Keluarga Terbaik di Bali dengan Kids Club (2027): Kuta, Seminyak, Nusa Dua, Uluwatu & Ubud'
 slug: bali-family-resorts-kids-club
-description: >-
-  Rekomendasi akomodasi keluarga di Bali biar kamu dan keluarga bisa liburan
-  yang nggak terlupakan. Di sini, kamu bisa puas bermain di air laut biru yang
-  jernih atau di kolam renang. Kids club punya tim pengasuh profesional yang
-  siap ngatur aktivitas seru buat si kecil, jadi kamu bisa santai menikmati
-  liburan. Ada juga berbagai kegiatan keluarga dan tema harian yang bikin setiap
-  anggota keluarga nemuin hiburan favoritnya.
+description: 'Rekomendasi hotel keluarga di Bali: 18 resor dengan kids club, kolam anak dan aktivitas keluarga di Kuta, Seminyak, Canggu, Jimbaran, Uluwatu dan Ubud, lengkap dengan kisaran harga dan tips memilih.'
 pubDate: 2024-05-14T00:00:00.000Z
 pubHour: null
 category:

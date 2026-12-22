@@ -1,15 +1,7 @@
 ---
-title: >-
-  18 Bali Resorts with Kids Clubs for Family Vacations | Best Family-Friendly
-  Options in Kuta, Seminyak, Canggu, Jimbaran, Uluwatu, and Ubud
+title: '18 Best Family Resorts in Bali with Kids Clubs (2027): Kuta, Seminyak, Canggu, Jimbaran, Uluwatu & Ubud'
 slug: bali-family-resorts-kids-club
-description: >-
-  Bali family vacation accommodation recommendations for an unforgettable trip
-  with your loved ones. Here, you can fully immerse yourself in the azure waters
-  or splash around in the pool. The kids' clubs offer professional caretaker
-  teams that arrange exclusive activities for children, allowing you to relax
-  and enjoy your holiday. There are also various family activities and themed
-  days, ensuring every family member finds entertainment they love.
+description: 'The best family hotels in Bali: 18 resorts with kids clubs, children’s pools and family activities across Kuta, Seminyak, Canggu, Jimbaran, Uluwatu and Ubud, with price ranges and tips on choosing.'
 pubDate: 2024-05-14T00:00:00.000Z
 pubHour: null
 category:

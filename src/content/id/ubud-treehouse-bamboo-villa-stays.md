@@ -1,13 +1,7 @@
 ---
-title: Eksplorasi 10+ Tree House / Bamboo Villa di Ubud yang Bikin Speechless
+title: 'Villa Unik di Ubud 2027: 10+ Tree House & Bamboo Villa Terbaik (Harga & Lokasi)'
 slug: ubud-treehouse-bamboo-villa-stays
-description: >-
-  Ubud sebagai pusat seni dan budaya paling populer di Bali, selain kerajinan
-  tradisional, pertunjukan tari, dan lain-lain, belakangan ini muncul tren
-  wisata baru – villa pohon / villa bambu. Villa yang dibangun dari sumber daya
-  bambu lokal yang melimpah ini memadukan keindahan alam yang alami dengan
-  desain artistik modern, memberikan pengalaman menginap yang berbeda dari
-  biasanya. Yuk, kita lihat 10+ villa pohon / bambu paling unik di Ubud!
+description: 'Cari penginapan unik di Ubud? 11 tree house dan bamboo villa paling keren di tengah hutan dan sawah Ubud, lengkap dengan lokasi, kisaran harga dan link cek harga di Agoda.'
 pubDate: 2024-04-04T00:00:00.000Z
 pubHour: null
 category:

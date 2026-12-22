@@ -1,15 +1,7 @@
 ---
-title: >-
-  The Meru Sanur | 5-Star Healing Resort in Sanur: All-Suite Ocean Views &
-  Premium SPA 2027
+title: 'The Meru Sanur Review 2027: New 5-Star Beachfront All-Suite Resort in Sanur'
 slug: the-meru-sanur
-description: >-
-  Sanur's most stunning all-suite 5-star resort! The Meru Sanur boasts
-  breathtaking ocean-view suites, an Olympic-sized pool, and a world-class
-  wellness center. Opening in late 2024, it earned an Agoda rating of 9.1 and
-  the 2025 Traveler's Choice Award. Explore its prime location, family-friendly
-  amenities, and the latest 2027 stay experience—the ultimate choice for
-  high-end relaxation in Sanur.
+description: 'Review of The Meru Sanur, a new 5-star resort that opened in late 2024: all-suite ocean views, a large pool, a wellness centre, family facilities, location and latest prices.'
 pubDate: 2026-04-17T00:00:00.000Z
 pubHour: 22
 category:

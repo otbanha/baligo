@@ -1,13 +1,7 @@
 ---
-title: >-
-  AYANA Resort Bali｜Panduan Lengkap Ayana: Perbandingan 4 Zona, 16 Highlight
-  Wajib Tahu, Reservasi Rock Bar Sunset 2027
+title: 'AYANA Resort Bali 2027: Peta Area, Perbandingan Segara, RIMBA & Villas, Harga dan Reservasi Rock Bar'
 slug: ayana-resort-bali-guide
-description: >-
-  Resor paling terkenal di Bali! AYANA Resort Bali punya Segara, RIMBA, Villas,
-  Rock Bar, dan lainnya. Lengkap perbandingan kelebihan dan kekurangan tiap
-  zona, cara reservasi Rock Bar yang katanya paling keren di dunia, biar liburan
-  di Jimbaran nggak zonk dan makin seru!
+description: 'Panduan AYANA Resort Bali di Jimbaran: peta area resor, beda Segara, RIMBA dan AYANA Villas, kisaran harga per malam, 16 hal yang wajib tahu, serta cara reservasi Rock Bar untuk sunset.'
 pubDate: 2026-03-26T00:00:00.000Z
 pubHour: null
 category:
