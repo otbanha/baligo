@@ -34,6 +34,14 @@ const HOTEL_CACHE_FILE = './src/data/hotel-cache.json';
 
 type PostLike = { id: string; body?: string; data: { slug?: string; title: string } };
 
+// 住宿文介紹過的飯店總數（各篇 Agoda hid 去重），標題用；無條件捨去到百位，例：396 → "300+"。
+// shortcut: 只數 Agoda 連結（Trip/Booking 才有的飯店沒算到），所以是保守下限。
+export function hotelsCoveredLabel(allPosts: { body?: string }[]): string {
+  const ids = new Set<string>();
+  for (const p of allPosts) for (const m of (p.body ?? '').matchAll(/agoda\.com[^)'"\s]*[?&]hid=(\d+)/g)) ids.add(m[1]);
+  return ids.size >= 100 ? `${Math.floor(ids.size / 100) * 100}+` : String(ids.size);
+}
+
 export function buildHotelPicks(allPosts: PostLike[]): HotelPicks {
   if (!existsSync(HOTEL_CACHE_FILE)) return { areas: [], snapshot: '' };
   let hotels: Record<string, any> = {};

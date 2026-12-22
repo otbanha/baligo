@@ -10,7 +10,7 @@ import { loadUi } from '../../../lib/accomUi';
 import { pageAreaMap } from '../../../lib/accomAreaPages';
 import { getCollection } from 'astro:content';
 import { catUrlSlug, SEO_YEAR, getCategoryConfig } from '../../../lib/categoryConfig';
-import { buildHotelPicks, agodaUrl, type HotelPicks } from '../../../lib/hotelPicks';
+import { buildHotelPicks, agodaUrl, hotelsCoveredLabel, type HotelPicks } from '../../../lib/hotelPicks';
 
 export async function getStaticPaths() {
   // 為每個真實分類產生獨立 SSR 靜態頁面，讓爬蟲/AI 工具（NotebookLM、Gemini 等）
@@ -82,6 +82,8 @@ const lastUpdatedLabel = lastUpdatedIso.replace(/-/g, '/');
 
 const hotelPicks: HotelPicks = cat === '住宿推薦' ? buildHotelPicks(allPosts) : { areas: [], snapshot: '' };
 const hotelPickCount = hotelPicks.areas.reduce((n, a) => n + a.rows.length, 0);
+// 標題用文章介紹過的飯店總數（例：300+），精選表只有其中評分最高的一小部分
+const hotelsAll = cat === '住宿推薦' ? hotelsCoveredLabel(allPosts) : '';
 
 // 分類設定（可擴展到其他分類）
 const CAT_CONFIG: Record<string, {
@@ -112,8 +114,8 @@ const CAT_CONFIG: Record<string, {
     // 標題數字一律由實際資料算出。原本寫死的「600+」是全站文章總數，不是本分類的量
     // （本分類實際 100+ 篇），對搜尋者是假訊號；而且少了「年份＋間數」這個
     // 第一頁競品共通的標題結構（例：2027 峇里島住宿推薦｜嚴選 10 間…）。
-    title: `${SEO_YEAR} 峇里島住宿推薦｜8 大區域${hotelPickCount > 0 ? ` ${hotelPickCount} 間` : ''}飯店 Villa 精選評比 - Go Bali Go`,
-    h1: `${SEO_YEAR} 峇里島住宿推薦｜8 大區域${hotelPickCount > 0 ? ` ${hotelPickCount} 間` : ''}飯店 Villa．${allPosts.length} 篇實測攻略`,
+    title: `${SEO_YEAR} 峇里島住宿推薦｜8 大區域${hotelsAll ? ` ${hotelsAll} 間` : ''}飯店 Villa 實測評比 - Go Bali Go`,
+    h1: `${SEO_YEAR} 峇里島住宿推薦｜8 大區域${hotelsAll ? ` ${hotelsAll} 間` : ''}飯店 Villa．${allPosts.length} 篇實測攻略`,
     description: `峇里島住哪一區？水明漾、長谷、烏布、烏魯瓦圖、金巴蘭、努沙杜瓦、沙努爾、庫塔 8 大區比較，附${hotelPickCount > 0 ? ` ${hotelPickCount} 間` : ''}人氣飯店 Villa 參考房價與評分、親子蜜月平價推薦與訂房避雷。`,
     ogDescription: `峇里島住哪一區？8 大區域比較＋人氣飯店 Villa 房價評分、親子蜜月平價推薦與訂房避雷，${SEO_YEAR} 最新實測。`,
     pillarSlug: 'bali-accommodation-area-guide',

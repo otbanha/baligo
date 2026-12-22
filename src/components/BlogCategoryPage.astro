@@ -9,7 +9,7 @@ import ChatBot from './ChatBot.astro';
 import AccomBrowse from './AccomBrowse.astro';
 import { buildBrowse, areaAnchor } from '../lib/accomBrowse';
 import { loadUi, areaName } from '../lib/accomUi';
-import { buildHotelPicks, agodaUrl } from '../lib/hotelPicks';
+import { buildHotelPicks, agodaUrl, hotelsCoveredLabel } from '../lib/hotelPicks';
 import { pageAreaMap } from '../lib/accomAreaPages';
 import { getCollection } from 'astro:content';
 import {
@@ -67,7 +67,8 @@ const config = getCategoryConfig(lang, cat, allPosts.length, allSlugs,
 // 住宿推薦：編輯精選飯店表（與繁中頁同一份資料），標題／H1 的 {n} 用精選飯店數
 const hotelPicks = cat === '住宿推薦' && config.picksH ? buildHotelPicks(allPosts) : { areas: [], snapshot: '' };
 const hotelPickCount = hotelPicks.areas.reduce((n, a) => n + a.rows.length, 0);
-const fillN = (s: string) => s.replaceAll('{n}', String(hotelPickCount)).replaceAll('{posts}', String(allPosts.length));
+const hotelsAll = cat === '住宿推薦' ? hotelsCoveredLabel(allPosts) : '';
+const fillN = (s: string) => s.replaceAll('{n}', String(hotelPickCount)).replaceAll('{all}', hotelsAll).replaceAll('{posts}', String(allPosts.length));
 // shortcut: hotel-cache.json 缺檔時 {n} 會變 0；檔案在 repo 裡，真缺了再改回不帶數字的標題
 config.title = fillN(config.title);
 

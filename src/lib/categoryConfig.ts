@@ -146,7 +146,7 @@ export type AreaTable = { caption: string; headers: string[]; rows: AreaRow[] };
 
 export type ResolvedConfig = {
   title: string;
-  h1?: string;            // 有填就取代共用的 ui.h1；可用 {n}（精選飯店數）、{posts}（文章數）
+  h1?: string;            // 有填就取代共用的 ui.h1；可用 {n}（精選飯店數）、{all}（文章介紹過的飯店總數）、{posts}（文章數）
   picksH?: string;        // 住宿推薦：編輯精選飯店表標題，{n}（飯店數）
   picksIntro?: string;
   description: string;
@@ -345,8 +345,8 @@ const ACCOM: Record<Lang, AccomStrings> = {
     ],
   },
   'zh-hk': {
-    title: `${SEO_YEAR} 峇里島住宿推薦｜8 大區域 {n} 間酒店 Villa 精選評比 - Go Bali Go`,
-    h1: `${SEO_YEAR} 峇里島住宿推薦｜8 大區域 {n} 間酒店 Villa．{posts} 篇實測攻略`,
+    title: `${SEO_YEAR} 峇里島住宿推薦｜8 大區域 {all} 間酒店 Villa 實測評比 - Go Bali Go`,
+    h1: `${SEO_YEAR} 峇里島住宿推薦｜8 大區域 {all} 間酒店 Villa．{posts} 篇實測攻略`,
     picksH: "🏨 編輯精選：8 大區域 {n} 間高評分酒店 Villa",
     picksIntro: "每間我哋都寫過評測或深入介紹：㩒酒店名睇文章，或者直接去 Agoda 查你日子嘅即時房價。只收錄評論 200 則以上、按住客評分排序。",
     description: `峇里島住邊區好？水明漾、烏布、長谷、烏魯瓦圖、努沙杜瓦、金巴蘭、沙努爾、庫塔分區精選 100+ 酒店同私人泳池 Villa：親子度假村、蜜月奢華、抵玩高 CP、訂房慳錢貼士一次睇晒，${SEO_YEAR} 最新評測。`,
@@ -379,8 +379,8 @@ const ACCOM: Record<Lang, AccomStrings> = {
     ],
   },
   'zh-cn': {
-    title: `${SEO_YEAR} 巴厘岛住宿推荐｜8 大区域 {n} 间酒店 Villa 精选评比 - Go Bali Go`,
-    h1: `${SEO_YEAR} 巴厘岛住宿推荐｜8 大区域 {n} 间酒店 Villa．{posts} 篇实测攻略`,
+    title: `${SEO_YEAR} 巴厘岛住宿推荐｜8 大区域 {all} 间酒店 Villa 实测评比 - Go Bali Go`,
+    h1: `${SEO_YEAR} 巴厘岛住宿推荐｜8 大区域 {all} 间酒店 Villa．{posts} 篇实测攻略`,
     picksH: "🏨 编辑精选：8 大区域 {n} 间高评分酒店 Villa",
     picksIntro: "每一间我们都写过评测或深度介绍：点酒店名看文章，或直接到 Agoda 查你日期的实时房价。只收录评论 200 则以上，按住客评分排序。",
     description: `巴厘岛住哪一区好？水明漾、乌布、长谷、乌鲁瓦图、努沙杜瓦、金巴兰、沙努尔、库塔分区精选 100+ 酒店与私人泳池 Villa：亲子度假村、蜜月奢华、平价高 CP、订房省钱技巧一次看，${SEO_YEAR} 最新评测。`,
@@ -413,8 +413,8 @@ const ACCOM: Record<Lang, AccomStrings> = {
     ],
   },
   'en': {
-    title: `Where to Stay in Bali ${SEO_YEAR}: 8 Best Areas & {n} Top-Rated Hotels and Villas - Go Bali Go`,
-    h1: `Where to Stay in Bali ${SEO_YEAR}: 8 Areas, {n} Top-Rated Hotels & Villas, {posts} Reviews`,
+    title: `Where to Stay in Bali ${SEO_YEAR}: 8 Best Areas & {all} Hotels and Villas Reviewed - Go Bali Go`,
+    h1: `Where to Stay in Bali ${SEO_YEAR}: 8 Areas, {all} Hotels & Villas, {posts} Guides`,
     picksH: "🏨 Editor's Picks: {n} Top-Rated Hotels & Villas in 8 Areas",
     picksIntro: "We have reviewed or written in depth about every property below. Tap a name to read our review, or check live rates for your dates on Agoda. Only properties with 200+ reviews, sorted by guest rating.",
     description: `Where to stay in Bali? 100+ hand-picked hotels and private pool villas across Seminyak, Ubud, Canggu, Uluwatu, Nusa Dua, Jimbaran, Sanur & Kuta — family resorts, honeymoon luxury, budget value and money-saving booking tips. Updated for ${SEO_YEAR}.`,
@@ -447,8 +447,8 @@ const ACCOM: Record<Lang, AccomStrings> = {
     ],
   },
   'id': {
-    title: `Penginapan di Bali ${SEO_YEAR}: 8 Area Terbaik & {n} Hotel dan Vila Rating Tertinggi - Go Bali Go`,
-    h1: `Penginapan di Bali ${SEO_YEAR}: 8 Area, {n} Hotel & Vila Terbaik, {posts} Ulasan`,
+    title: `Penginapan di Bali ${SEO_YEAR}: 8 Area Terbaik & {all} Hotel dan Vila Diulas - Go Bali Go`,
+    h1: `Penginapan di Bali ${SEO_YEAR}: 8 Area, {all} Hotel & Vila, {posts} Ulasan`,
     picksH: "🏨 Pilihan Editor: {n} Hotel & Vila Rating Tertinggi di 8 Area",
     picksIntro: "Setiap properti di bawah sudah kami ulas. Klik nama untuk membaca ulasan, atau cek harga langsung untuk tanggal Anda di Agoda. Hanya properti dengan 200+ ulasan, diurutkan menurut rating tamu.",
     description: `Menginap di mana saat ke Bali? 100+ hotel pilihan dan vila kolam pribadi di Seminyak, Ubud, Canggu, Uluwatu, Nusa Dua, Jimbaran, Sanur & Kuta — resor keluarga, bulan madu mewah, pilihan hemat, dan tips hemat booking. Diperbarui untuk ${SEO_YEAR}.`,
