@@ -348,7 +348,7 @@ function tanahLotJam(from: ZoneId, to: ZoneId, at: number): number | null {
   return Math.max(t.normal * 2, t.peak);
 }
 
-/** 尖峰車程（有方向：從其他區域進長谷 ×2，見 driveTimeTo） */
+/** 尖峰車程（進出長谷 ×2，見 driveTimeTo） */
 const peakMinutes = (from: ZoneId, to: ZoneId): number => driveTimeTo(from, to).peak;
 
 function drive(from: ZoneId, to: ZoneId, at: number): { minutes: number; peak: boolean } {
@@ -363,7 +363,7 @@ function drive(from: ZoneId, to: ZoneId, at: number): { minutes: number; peak: b
 const SOUVENIR_LEG_PEAK: Record<string, number> = { canggu: 120, seminyak: 90 };
 const SOUVENIR_LEG_CAP: Record<string, number> = { jimbaran: 30 };
 function souvenirLegPeak(from: ZoneId, to: ZoneId): number {
-  const p = driveTime(from, to).peak;
+  const p = driveTimeTo(from, to).peak;
   const fixed = to === SOUVENIR_ZONE ? SOUVENIR_LEG_PEAK[ZONES[from]?.region ?? ''] : undefined;
   if (fixed) return Math.max(fixed, p);
   // 上限：金巴蘭到庫塔頂多 30 分（站長 2026-12-21）
@@ -511,7 +511,7 @@ export function checkStays(input: TripInput, stays: Stay[]): StayWarning[] {
   if (OFFSHORE.has(last)) {
     w.push({ level: 'error', message: '最後一晚不要住離島：快艇常因海況延誤，回程當天容易趕不上飛機。' });
   } else {
-    const toAirport = driveTime(homeZone(last), AIRPORT);
+    const toAirport = driveTimeTo(homeZone(last), AIRPORT);
     if (input.departure === 'am' && toAirport.normal >= 75) {
       w.push({
         level: 'warn',
@@ -1366,7 +1366,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
       const region = lastNight!;
       const hotel = homeZone(region);
       const fly = DEPARTURE_FLY[input.departure];
-      const toAirport = driveTime(hotel, AIRPORT);
+      const toAirport = driveTimeTo(hotel, AIRPORT);
       // 國際線建議起飛前 3 小時到機場；路上用尖峰車程估，保守
       const leaveHotel = fly - 180 - toAirport.peak;
       focus = hotel;
@@ -1845,7 +1845,7 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
       // 回程：起飛前 3 小時到機場，用尖峰車程估；沒事做就在飯店等
       // 剛在庫塔買完伴手禮：行李在車上，直接去機場
       if (!(idx > 0 && isSouvenir(stops[idx - 1]))) goTo(hotelZone, '回飯店拿行李');
-      t = Math.max(t, st.start - driveTime(zone, AIRPORT).peak);
+      t = Math.max(t, st.start - peakMinutes(zone, AIRPORT));
       goTo(AIRPORT, '前往機場', true);
       if (t > st.start) alerts.push({ level: 'error', message: `會晚 ${formatMinutes(t - st.start)} 到機場（國際線建議起飛前 3 小時報到），請刪掉一個景點。` });
       out.push({ ...st, start: Math.max(t, st.start), end: Math.max(t, st.start) + len });
@@ -1870,7 +1870,7 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
     if (isSouvenir(st) && day.type === 'departure' && nextStop?.kind === 'flight') {
       const startZone = zone;
       // 回程日的伴手禮：盡量晚一點去庫塔，買完直接去機場
-      const latest = nextStop.start - driveTime(target, AIRPORT).peak - len;
+      const latest = nextStop.start - peakMinutes(target, AIRPORT) - len;
       const leg = target === zone ? 0 : souvenirLegPeak(zone, target);
       t = Math.max(t, latest - leg);
       goTo(target, target === hotelZone ? '前往伴手禮店' : `前往${ZONES[target].label}買伴手禮`, true, leg || undefined);
