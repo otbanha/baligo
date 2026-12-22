@@ -9,7 +9,7 @@
  *
  * 規則：
  * - normalMinutes：離峰一般車程
- * - peakMinutes：尖峰（上下班、傍晚 16:00–19:00）車程
+ * - peakMinutes：尖峰（上下班、傍晚 16:00–20:00）車程
  * - 跳島區（nusa-penida / lembongan / komodo）非同日道路可達，
  *   以 999 作為 placeholder，note 說明需搭快艇 / 多日專程。
  * - 只寫單向，getTravelTime() 找不到時自動取反向（對稱）。

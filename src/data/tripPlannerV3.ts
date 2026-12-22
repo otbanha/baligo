@@ -333,9 +333,9 @@ function startTimeFor(spot: Spot, arrive: number): number | null {
   return null;
 }
 
-/** 平日 7–9 點、16–19 點出發算尖峰 */
+/** 尖峰時段：早上 07:00–09:30、傍晚 16:00–20:00（站長 2026-12-22 傍晚延長到 20:00） */
 function isPeak(t: number): boolean {
-  return (t >= hm(7) && t < hm(9, 30)) || (t >= hm(16) && t < hm(19));
+  return (t >= hm(7) && t < hm(9, 30)) || (t >= hm(16) && t < hm(20));
 }
 
 /** 海神廟一帶（含座標在那附近的景點） */
