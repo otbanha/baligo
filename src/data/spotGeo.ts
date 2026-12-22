@@ -65,6 +65,10 @@ export function setManualDrive(id: string, drive?: Record<string, number>): void
   if (Object.keys(d).length) manualOf.set(id, d); else manualOf.delete(id);
 }
 
+/** 景點座標（後台填的優先，再來是自動找到的）；給 Google 地圖路線用 */
+export function spotLatLng(id: string): { lat: number; lng: number } | undefined {
+  return adminCoords.get(id) ?? jsonCoords[id];
+}
 export function hasCoords(id: string): boolean {
   return adminCoords.has(id) || id in jsonCoords;
 }
