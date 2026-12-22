@@ -94,7 +94,6 @@ export const SPOT_PREVIEW: Record<string, SpotPreview> = {
   nd_bali_collection: {"title":"Bali Collection 購物中心逛街指南","tag":"購物","image":"https://img.youtube.com/vi/3AqPucmnSLE/hqdefault.jpg"},
   nd_watersport: {"title":"努沙杜瓦水上活動大本營：熱門項目攻略","tag":"水上活動","image":"https://images.gobaligo.id/vocus/vocus_3300dc8a58bc532d7df11537b9bac64b.jpg"},
   nd_devdan: {"title":"Devdan Show 天譚秀：峇里島必看綜藝表演","tag":"表演","image":"https://images.gobaligo.id/vocus/vocus_127a8e6469f56bdbefac0f605a55d6a8.jpg"},
-  nd_turtle_island: {"title":"海龜島+玻璃船+紅樹林一日遊（Klook）","tag":"跳島","image":"https://images.gobaligo.id/vocus/vocus_611e6788ddebd056994bb0196c7c1d41.jpg"},
   nd_spa: {"title":"峇里島全區精華 SPA 推薦（以區域劃分）","tag":"SPA","image":"https://images.gobaligo.id/vocus/vocus_6579b0d7e4eb39f222791c28427fa7fb.jpg"},
   nd_snorkel: {"title":"努沙杜瓦兒童浮潛體驗（Klook）","tag":"浮潛","image":"https://images.gobaligo.id/vocus/vocus_43cf9be1b2c2140efad285e9945bb493.jpg"},
   sa_icon: {"title":"Icon Bali 購物中心逛街攻略","tag":"購物","image":"https://images.gobaligo.id/vocus/vocus_518bf6250894fe40dd8bb2a87de767b5.jpg"},

@@ -174,7 +174,7 @@ export const INTEREST_SPOTS: Record<InterestId, string[]> = {
   yoga: ['cg_puppyyoga', 'ul_puppyyoga', 'cg_holywings', 'u_singing'],
   night: ['se_club', 'k_beerbus', 'ji_rockbar', 'cg_beachclub'],
   kids: ['u_zoo', 'u_marine', 'k_waterbom', 'k_turtle', 'k_trans', 'k_vr', 'se_mookiland', 'se_shooter', 'cg_kids', 'sa_aerox', 'sa_climbing', 'sa_marine', 'sa_turtle', 'su_bird_park', 'su_reptile_park', 'u_mario', 'nd_snorkel'],
-  snorkel: ['nd_snorkel', 'sa_snorkel', 'nd_turtle_island', 'np_snorkel', 'nl_tour'],
+  snorkel: ['nd_snorkel', 'sa_snorkel', 'np_snorkel', 'nl_tour'],
   nature: ['u_terraces', 'u_waterfall', 'u_skywalk', 'u_monkey', 'ul_highway', 'eb_tirta', 'u_coffee'],
   photo: ['u_swing', 'u_terraces', 'eb_lempuyang', 'u_fairy', 'cg_labrisa', 'ul_highway', 'cg_wheel', 'u_junglepool', 'ul_oneeighty', 'cg_nuanu'],
   rafting: ['rafting', 'u_cave_rafting'],
@@ -287,7 +287,15 @@ export function hoursOf(spot: Spot): [number, number] | null {
 }
 
 /** 時間窗（可以開始的時間範圍）再扣掉營業時間：整段停留都要在營業時間內 */
-function clipToHours(spot: Spot, wins: [number, number][]): [number, number][] {
+/** 最晚幾點要到（站長 2026-12-22：烏布天空步道 16:00 前到） */
+const LATEST_START: [RegExp, number][] = [[/烏布天空步道/, hm(16)]];
+const latestStart = (s: Spot) => LATEST_START.find(([re]) => re.test(s.name))?.[1];
+/** 雖然營業到晚上，但盡量排白天：不拿來當傍晚的主行程，手動加入也優先放白天（站長 2026-12-22） */
+const PREFER_DAY = /Holywings/i;
+
+function clipToHours(spot: Spot, wins0: [number, number][]): [number, number][] {
+  const late = latestStart(spot);
+  const wins = late === undefined ? wins0 : wins0.map(([lo, hi]): [number, number] => [lo, Math.min(hi, late)]).filter(([lo, hi]) => lo <= hi);
   const h = hoursOf(spot);
   if (!h) return wins;
   const lastStart = h[1] - Math.min(Math.round(spot.durationHours * 60), h[1] - h[0]);
@@ -295,7 +303,11 @@ function clipToHours(spot: Spot, wins: [number, number][]): [number, number][] {
 }
 
 function windowsOf(spot: Spot): [number, number][] {
-  if (spot.allowedTimes?.length) return clipToHours(spot, spot.allowedTimes.map((t) => SLOT_WINDOW[t]));
+  if (spot.allowedTimes?.length) {
+    // 有最晚抵達時間、又勾了夕陽的（天空步道）：夕陽時段改成下午、最晚那個時間前到
+    const extra: [number, number][] = latestStart(spot) !== undefined && spot.allowedTimes.includes('sunset') && !spot.allowedTimes.includes('afternoon') ? [SLOT_WINDOW.afternoon] : [];
+    return clipToHours(spot, [...spot.allowedTimes.map((t) => SLOT_WINDOW[t]), ...extra]);
+  }
   if (isMeal(spot)) return clipToHours(spot, [SLOT_WINDOW.evening]);
   const day = clipToHours(spot, [SLOT_WINDOW.morning, SLOT_WINDOW.afternoon]);
   // 沒勾時段、但只有傍晚以後才營業（例如夜市）：照營業時間排到傍晚／晚上
@@ -836,6 +848,7 @@ function routeDay(
     : pool
         .filter((s) => (s.allowedTimes?.some((x) => x === 'sunset' || x === 'evening') ?? false) || isMeal(s))
         .filter((s) => eveningWindowOf(s) !== null)
+        .filter((s) => !PREFER_DAY.test(s.name) || !!ctx.input.mustSpotIds?.includes(s.id) && !s.allowedTimes?.some((x) => x === 'morning' || x === 'afternoon'))
         // 傍晚去會太晚回飯店（例：親子住庫塔，海神廟看完夕陽塞車回來 20:30）：白天能去的就留給白天
         .filter((s) => isMeal(s) || lateNight(s, ctx.input) || !s.allowedTimes?.some((x) => x === 'morning' || x === 'afternoon')
           || eveningWindowOf(s)![0] + s.durationHours * 60 + driveTime(s.zone!, endZone).peak <= limit + 30)
@@ -892,6 +905,8 @@ function routeDay(
       const d = legMin(s.zone!, s);
       const start = startTimeFor(s, t + d);
       if (start === null || start - (t + d) > MAX_WAIT) continue;
+      // 盡量白天的（Holywings）：17:00 以後就不排，留到別天白天
+      if (PREFER_DAY.test(s.name) && start >= hm(17)) continue;
       const end = start + s.durationHours * 60;
       // 只為了一個短景點跨區（例：水明漾去庫塔看 30 分鐘的炸彈紀念碑）不划算：車程比停留還久就不排（站長 2026-12-21）
       if (d >= 25 && s.durationHours * 60 < d * 1.5 && !ctx.input.mustSpotIds?.includes(s.id)) continue;
@@ -1196,7 +1211,7 @@ function walkGroup(s?: Spot): number {
 const VENUES: RegExp[] = [/^烏布水皇宮/];
 const sameVenue = (a: Spot, b: Spot) => VENUES.some((re) => re.test(a.name) && re.test(b.name));
 /** 勾了夜生活：夜店、酒吧排在晚上，可以晚回飯店 */
-const lateNight = (s: Spot, input: TripInput) => input.interests.includes('night') && NIGHTLIFE.test(s.name);
+const lateNight = (s: Spot, input: TripInput) => input.interests.includes('night') && NIGHTLIFE.test(s.name) && !PREFER_DAY.test(s.name);
 /** 同組裡白天參觀的（不含用餐、夜間表演） */
 const isWalkSight = (s: Spot) => walkGroup(s) >= 0 && !isMeal(s) && !s.allowedTimes?.every((x) => x === 'evening' || x === 'sunset');
 
@@ -2071,7 +2086,8 @@ export function placeSpot(day: PlannedDay, near: NearbySpot, allDays: PlannedDay
     const placed = r.items.find((i) => i === item || (i.spotId === item.spotId && i.title === item.title));
     if (!placed || !fitsSlot(near.spot, placed.start)) continue;
     if ([...outOfSlot(r.items)].some((id) => id !== near.spot.id && !before.has(id))) continue;
-    const alerts = r.alerts.filter((a) => a.level !== 'info').length;
+    // 盡量白天的（Holywings）：排到 17:00 以後算多一個提醒，有白天的位置就選白天
+    const alerts = r.alerts.filter((a) => a.level !== 'info').length + (PREFER_DAY.test(near.spot.name) && placed.start >= hm(17) ? 1 : 0);
     const dist = Math.abs(pos - firstIdx);
     if (!best || alerts < best.alerts || (alerts === best.alerts && dist < best.dist)) best = { day: cand, alerts, dist, start: placed.start };
   }
