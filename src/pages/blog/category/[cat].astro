@@ -106,45 +106,7 @@ const CAT_CONFIG: Record<string, {
     rows: { area: string; who: string; price: string; vibe: string; href: string; anchor?: string }[];
   };
 }> = {
-  '新手指南': {
-    title: '峇里島新手指南 2026｜25篇必看行前攻略 - Go Bali Go',
-    description: '第一次去峇里島？完整收錄簽證、換匯、住宿、交通、禁忌等25篇深度攻略。新手不踩雷的峇里島自由行寶典，2026最新版資訊一次看。',
-    ogDescription: '第一次去峇里島？完整收錄簽證、換匯、住宿、交通、禁忌等25篇深度攻略。2026最新版資訊。',
-    pillarSlug: 'bali-ultimate-guide-2026',
-    pillarText: `讀「${SEO_YEAR} 峇里島自由行終極指南」→`,
-    pillarDesc: '26 項行前準備、現地實用知識、真實踩雷經驗與省錢技巧全收錄。一篇看完，新手變老手。',
-    introHtml: '第一次去峇里島，你可能會問：簽證怎麼辦？現金帶多少？住哪一區最安全？會不會被詐騙？這裡集結了所有新手最常見的疑問，從出發前 2 個月的準備清單，到抵達後的第一天懶人包。不管你在<strong>水明漾</strong>喝椰子看夕陽、在<strong>烏布</strong>找隱藏瀑布，還是在<strong>長谷</strong>（Canggu）跟衝浪客混在一起，這份<strong>峇里島新手指南</strong>都是你的後盾。',
-    groups: [
-      {
-        emoji: '🛂', name: '簽證與入境',
-        slugs: ['bali-all-indonesia-arrival-guide', 'bali-travel-guide-2026'],
-      },
-      {
-        emoji: '💰', name: '行前準備',
-        slugs: ['first-time-bali-travel-tips', 'bali-travel-insurance-guide', 'bali-currency-exchange-guide', '2026-bali-indoor-activities'],
-      },
-      {
-        emoji: '📱', name: '網路與通訊',
-        slugs: ['bali-sim-card-esim-guide'],
-      },
-      {
-        emoji: '🗺️', name: '行程規劃',
-        slugs: ['2026-bali-trip-planning-guide', 'bali-independent-travel-guide', 'bali-weather-festivals-2026', 'bali-accommodation-area-guide', 'bali-hidden-gems-travel-formula', 'bali-snorkeling-spots', 'bali-top-50-outdoor-activities', 'seminyak-day-trip-guide'],
-      },
-      {
-        emoji: '🚖', name: '交通方式',
-        slugs: ['bali-private-car-hire-guide', 'ubud-airport-transport-tips', 'bali-transport-quiz'],
-      },
-      {
-        emoji: '⚠️', name: '安全與禁忌',
-        slugs: ['bali-travel-mistakes-tips', 'bali-money-exchange-scams', 'bali-motorbike-safety-guide'],
-      },
-      {
-        emoji: '💡', name: '生活技巧',
-        slugs: ['bali-travel-faqs-guide', 'bali-water-filter-tips', 'bali-tipping-guide-driver-spa'],
-      },
-    ],
-  },
+  // 新手指南：與其他語系共用 src/lib/categoryConfig.ts 的 BEGIN（下方注入）
 
   '住宿推薦': {
     // 標題數字一律由實際資料算出。原本寫死的「600+」是全站文章總數，不是本分類的量
@@ -307,7 +269,7 @@ const CAT_CONFIG: Record<string, {
 const postMap = new Map(allPosts.map(p => [p.data.slug || p.id, p]));
 
 // 峇里島分區攻略、家庭親子、美食景點活動、旅遊專題：與其他語系共用 categoryConfig 的設定（依 slug 自動分組）
-if (cat === '峇里島分區攻略' || cat === '家庭親子' || cat === '美食景點活動' || cat === '旅遊專題') {
+if (cat === '峇里島分區攻略' || cat === '家庭親子' || cat === '美食景點活動' || cat === '旅遊專題' || cat === '新手指南') {
   const c = getCategoryConfig('zh-tw', cat, allPosts.length, allPosts.map(p => p.data.slug || p.id));
   CAT_CONFIG[cat] = { ...c, relatedItems: c.relatedItems.map(r => ({ href: encodeURI('/' + r.path), label: r.label, desc: r.desc })) };
 }

@@ -1183,6 +1183,151 @@ const TIPS: Record<Lang, RichStrings> = {
   },
 };
 
+// ── 新手指南：依主題自動分組（slug 關鍵字，順序即優先序）＋各語言文案 ─────────
+const BEGIN_GROUP_RULES: { key: string; emoji: string; re: RegExp }[] = [
+  { key: 'start', emoji: '🧭', re: /^(bali-ultimate-guide-2026|first-time-bali-travel-tips|bali-travel-guide-2026|bali-travel-faqs-guide|bali-travel-mistakes-tips)$/ },
+  { key: 'entry', emoji: '🛂', re: /arrival|visa|insurance|customs/i },
+  { key: 'safety', emoji: '⚠️', re: /scam|safety|water-filter|health/i },
+  { key: 'money', emoji: '💳', re: /currency|exchange|sim-|esim|tipping|expense|budget|qris/i },
+  { key: 'plan', emoji: '🗺️', re: /planning|independent|weather|seas?on|seanson|h2|accommodation|indoor|offline/i },
+  { key: 'transport', emoji: '🚗', re: /car-hire|transport|grab|gojek|driver/i },
+  { key: 'activities', emoji: '🌴', re: /hidden-gems|snorkel|outdoor|day-trip/i },
+];
+const BEGIN_FEATURED = ['bali-ultimate-guide-2026', 'first-time-bali-travel-tips', 'bali-travel-faqs-guide', 'bali-travel-mistakes-tips', 'bali-all-indonesia-arrival-guide', 'bali-currency-exchange-guide', 'bali-sim-card-esim-guide', 'bali-accommodation-area-guide', 'bali-private-car-hire-guide', '2026-bali-trip-planning-guide'];
+
+const BEGIN: Record<Lang, RichStrings> = {
+  'zh-tw': {
+    title: (n) => `峇里島自由行新手指南 ${SEO_YEAR}｜第一次去必看：入境、換錢、網卡、住宿交通 ${n} 篇 - Go Bali Go`,
+    h1: (n) => `峇里島新手指南 ${SEO_YEAR}｜第一次去峇里島必看 ${n} 篇行前攻略`,
+    description: `第一次去峇里島？入境卡與簽證、換錢與小費、SIM 卡 eSIM、住哪一區、包車還是叫車、常見詐騙與踩雷清單，${SEO_YEAR} 新手自由行從出發前到抵達後一次搞懂。`,
+    ogDescription: `第一次去峇里島必看：入境、換錢、網卡、住宿分區、交通與避雷，${SEO_YEAR} 自由行新手指南。`,
+    pillarSlug: 'bali-ultimate-guide-2026',
+    pillarEyebrow: '新手必讀 · 一篇看完',
+    pillarTitle: '第一次去峇里島？從這篇開始',
+    pillarText: `讀「${SEO_YEAR} 峇里島自由行終極指南」→`,
+    pillarDesc: '26 項行前準備、現地實用知識、真實踩雷經驗與省錢技巧全收錄。一篇看完，新手變老手。',
+    introHtml: '第一次去峇里島，最常問的是這幾件事：<strong>入境要填什麼、簽證怎麼辦</strong>，<strong>現金帶多少、去哪換錢</strong>，<strong>買 SIM 卡還是 eSIM</strong>，<strong>住哪一區</strong>最適合，島上沒有方便的大眾運輸要<strong>包車還是叫 Grab／Gojek</strong>，還有哪些<strong>詐騙和踩雷</strong>要先知道。下面依出發前到抵達後的順序整理，先看「新手先看」那幾篇，再依需要往下讀；規定與價格會變動，請以文章更新日期為準。',
+    relatedTitle: '📚 新手好用工具',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 峇里島行程規劃工具', desc: '依天數與興趣產生行程' },
+      { path: 'bali-budget-calculator/', label: '💰 峇里島預算計算機', desc: '估算 5/7/10 天要多少錢' },
+      { path: 'blog/category/簽證通關/', label: '🛂 簽證通關攻略', desc: '落地簽、電子簽與入境流程' },
+      { path: 'blog/category/峇里島分區攻略/', label: '🗺️ 峇里島分區攻略', desc: '各區特色與適合誰' },
+    ],
+    faqs: [
+      { q: '第一次去峇里島要辦簽證嗎？', a: '台灣、香港、馬來西亞等多數旅客可以辦落地簽（VOA），也可以出發前在印尼移民局官網 evisa.imigrasi.go.id 線上申請電子落地簽（e-VOA），抵達時排隊比較快。另外入境前要填 All Indonesia 電子入境卡，海關申報也整合在裡面。' },
+      { q: '第一次去峇里島住哪一區好？', a: '第一次去多半建議兩段式：前半段住水明漾或長谷，逛街、海灘俱樂部、餐廳最方便；後半段住烏布，看梯田、叢林與 SPA。帶小孩或長輩可以考慮努沙杜瓦或沙努爾，沙灘平緩、步調慢；預算有限或只過境一晚可以住庫塔，離機場近。' },
+      { q: '峇里島要玩幾天？', a: '第一次去建議 5～7 天：南部海灘區 2～3 天、烏布 2 天，想加佩尼達島或火山日出再多排 1～2 天。峇里島塞車嚴重，區域之間移動常要 1～2 小時，天數太少會把時間都花在路上。' },
+      { q: '峇里島沒有大眾運輸，要怎麼移動？', a: '短程可以用 Grab 或 Gojek 叫車，價格透明；整天跑景點建議包車，按天計價、司機兼導遊。不建議沒有經驗的人租機車，事故率高，而且沒有國際駕照出事保險通常不賠。' },
+    ],
+    names: { start: '新手先看：終極指南與踩雷清單', entry: '入境・簽證・旅遊保險', safety: '安全・詐騙・健康', money: '換錢・網卡・小費・預算', plan: '行程規劃・天氣・住宿分區', transport: '交通：包車與機場接送', activities: '新手也能玩的景點活動' },
+  },
+  'zh-hk': {
+    title: (n) => `峇里島自由行新手指南 ${SEO_YEAR}｜第一次去必睇：入境、找換、上網、住宿交通 ${n} 篇 - Go Bali Go`,
+    h1: (n) => `峇里島新手指南 ${SEO_YEAR}｜第一次去峇里島必睇 ${n} 篇行前攻略`,
+    description: `第一次去峇里島？入境卡同簽證、找換同貼士、SIM 卡 eSIM、住邊區、包車定叫車、常見騙案同伏位清單，${SEO_YEAR} 新手自由行由出發前到抵達後一次搞掂。`,
+    ogDescription: `第一次去峇里島必睇：入境、找換、上網、住宿分區、交通同避伏，${SEO_YEAR} 自由行新手指南。`,
+    pillarSlug: 'bali-ultimate-guide-2026',
+    pillarEyebrow: '新手必讀 · 一篇睇晒',
+    pillarTitle: '第一次去峇里島？由呢篇開始',
+    pillarText: `睇「${SEO_YEAR} 峇里島自由行終極指南」→`,
+    pillarDesc: '26 項行前準備、當地實用知識、真實中伏經驗同慳錢技巧全收錄。一篇睇晒，新手變老手。',
+    introHtml: '第一次去峇里島，最多人問嘅係呢幾樣：<strong>入境要填咩、簽證點搞</strong>，<strong>現金帶幾多、去邊度找換</strong>，<strong>買 SIM 卡定 eSIM</strong>，<strong>住邊區</strong>最啱，島上冇方便嘅公共交通要<strong>包車定叫 Grab／Gojek</strong>，仲有邊啲<strong>騙案同伏位</strong>要預先知道。下面按出發前到抵達後嘅次序整理，先睇「新手先睇」嗰幾篇，再按需要往下讀；規定同價錢會變，請以文章更新日期為準。',
+    relatedTitle: '📚 新手實用工具',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 峇里島行程規劃工具', desc: '按日數同興趣整行程' },
+      { path: 'bali-budget-calculator/', label: '💰 峇里島預算計算機', desc: '估算 5/7/10 日要幾多錢' },
+      { path: 'blog/category/簽證通關/', label: '🛂 簽證通關攻略', desc: '落地簽、電子簽同入境流程' },
+      { path: 'blog/category/峇里島分區攻略/', label: '🗺️ 峇里島分區攻略', desc: '各區特色同啱邊類人' },
+    ],
+    faqs: [
+      { q: '第一次去峇里島要辦簽證嗎？', a: '香港、台灣、馬來西亞等大部分旅客可以辦落地簽（VOA），亦可以出發前喺印尼移民局官網 evisa.imigrasi.go.id 網上申請電子落地簽（e-VOA），到埗排隊快啲。另外入境前要填 All Indonesia 電子入境卡，海關申報都整合喺入面。' },
+      { q: '第一次去峇里島住邊區好？', a: '第一次去多數建議分兩段：前半段住水明漾或者長谷，行街、海灘俱樂部、餐廳最方便；後半段住烏布，睇梯田、叢林同做 SPA。帶小朋友或者長輩可以考慮努沙杜瓦或者沙努爾，沙灘平緩、節奏慢；預算有限或者只係過境一晚可以住庫塔，近機場。' },
+      { q: '峇里島要玩幾多日？', a: '第一次去建議 5～7 日：南部海灘區 2～3 日、烏布 2 日，想加佩尼達島或者火山日出就再排多 1～2 日。峇里島塞車好嚴重，區與區之間移動成日要 1～2 個鐘，日數太少會將時間都嘥喺路上。' },
+      { q: '峇里島冇公共交通，點樣移動？', a: '短途可以用 Grab 或者 Gojek 叫車，價錢透明；成日跑景點建議包車，按日計、司機兼導遊。唔建議冇經驗嘅人租電單車，意外率高，而且冇國際車牌出事保險通常唔賠。' },
+    ],
+    names: { start: '新手先睇：終極指南同伏位清單', entry: '入境・簽證・旅遊保險', safety: '安全・騙案・健康', money: '找換・上網・貼士・預算', plan: '行程規劃・天氣・住宿分區', transport: '交通：包車同機場接送', activities: '新手都玩得嘅景點活動' },
+  },
+  'zh-cn': {
+    title: (n) => `巴厘岛自由行新手指南 ${SEO_YEAR}｜第一次去必看：入境、换钱、流量卡、住宿交通 ${n} 篇 - Go Bali Go`,
+    h1: (n) => `巴厘岛新手指南 ${SEO_YEAR}｜第一次去巴厘岛必看 ${n} 篇行前攻略`,
+    description: `第一次去巴厘岛？入境卡与签证、换钱与小费、SIM 卡 eSIM、住哪个区、包车还是打车、常见诈骗与避坑清单，${SEO_YEAR} 新手自由行从出发前到抵达后一次搞懂。`,
+    ogDescription: `第一次去巴厘岛必看：入境、换钱、流量卡、住宿分区、交通与避坑，${SEO_YEAR} 自由行新手指南。`,
+    pillarSlug: 'bali-ultimate-guide-2026',
+    pillarEyebrow: '新手必读 · 一篇看完',
+    pillarTitle: '第一次去巴厘岛？从这篇开始',
+    pillarText: `读「${SEO_YEAR} 巴厘岛自由行终极指南」→`,
+    pillarDesc: '26 项行前准备、当地实用知识、真实踩坑经验与省钱技巧全收录。一篇看完，新手变老手。',
+    introHtml: '第一次去巴厘岛，最常问的是这几件事：<strong>入境要填什么、签证怎么办</strong>，<strong>现金带多少、去哪换钱</strong>，<strong>买 SIM 卡还是 eSIM</strong>，<strong>住哪个区</strong>最合适，岛上没有方便的公共交通要<strong>包车还是叫 Grab／Gojek</strong>，还有哪些<strong>诈骗和坑</strong>要先知道。下面按出发前到抵达后的顺序整理，先看「新手先看」那几篇，再按需要往下读；规定与价格会变动，请以文章更新日期为准。',
+    relatedTitle: '📚 新手好用工具',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 巴厘岛行程规划工具', desc: '按天数与兴趣生成行程' },
+      { path: 'bali-budget-calculator/', label: '💰 巴厘岛预算计算器', desc: '估算 5/7/10 天要多少钱' },
+      { path: 'blog/category/簽證通關/', label: '🛂 签证通关攻略', desc: '落地签、电子签与入境流程' },
+      { path: 'blog/category/峇里島分區攻略/', label: '🗺️ 巴厘岛分区攻略', desc: '各区特色与适合谁' },
+    ],
+    faqs: [
+      { q: '第一次去巴厘岛要办签证吗？', a: '中国大陆、港台、马来西亚等多数游客可以办落地签（VOA），也可以出发前在印尼移民局官网 evisa.imigrasi.go.id 在线申请电子落地签（e-VOA），抵达时排队更快。另外入境前要填 All Indonesia 电子入境卡，海关申报也整合在里面。' },
+      { q: '第一次去巴厘岛住哪个区好？', a: '第一次去大多建议分两段：前半段住水明漾或长谷，逛街、海滩俱乐部、餐厅最方便；后半段住乌布，看梯田、丛林和做 SPA。带小孩或老人可以考虑努沙杜瓦或沙努尔，沙滩平缓、节奏慢；预算有限或只过境一晚可以住库塔，离机场近。' },
+      { q: '巴厘岛要玩几天？', a: '第一次去建议 5～7 天：南部海滩区 2～3 天、乌布 2 天，想加佩尼达岛或火山日出再多排 1～2 天。巴厘岛堵车严重，区域之间移动常要 1～2 小时，天数太少会把时间都花在路上。' },
+      { q: '巴厘岛没有公共交通，怎么出行？', a: '短途可以用 Grab 或 Gojek 打车，价格透明；整天跑景点建议包车，按天计价、司机兼导游。不建议没有经验的人租摩托车，事故率高，而且没有国际驾照出事保险通常不赔。' },
+    ],
+    names: { start: '新手先看：终极指南与避坑清单', entry: '入境・签证・旅游保险', safety: '安全・诈骗・健康', money: '换钱・流量卡・小费・预算', plan: '行程规划・天气・住宿分区', transport: '交通：包车与机场接送', activities: '新手也能玩的景点活动' },
+  },
+  en: {
+    title: (n) => `First Time in Bali ${SEO_YEAR}: Beginner's Guide to Arrival, Money, SIM Cards, Where to Stay & Getting Around - Go Bali Go`,
+    h1: (n) => `Bali Beginner's Guide ${SEO_YEAR}: ${n} Must-Reads for Your First Trip`,
+    description: `First trip to Bali? Arrival card and visa, cash and tipping, SIM card vs eSIM, which area to stay in, private driver vs Grab/Gojek, and the scams and mistakes to avoid — a ${SEO_YEAR} beginner's guide from planning to landing.`,
+    ogDescription: `First time in Bali: arrival, money, SIM cards, where to stay, getting around and mistakes to avoid — ${SEO_YEAR} beginner's guide.`,
+    pillarSlug: 'bali-ultimate-guide-2026',
+    pillarEyebrow: 'Start here · All in one',
+    pillarTitle: 'First time in Bali? Start with this guide',
+    pillarText: `Read "The Ultimate Bali Travel Guide ${SEO_YEAR}" →`,
+    pillarDesc: '26 things to prepare, practical on-the-ground know-how, real mistakes and money-saving tips in one read.',
+    introHtml: 'First-timers in Bali usually ask the same things: <strong>what to fill in on arrival and which visa to get</strong>, <strong>how much cash to bring and where to exchange it</strong>, <strong>SIM card or eSIM</strong>, <strong>which area to stay in</strong>, how to get around an island with almost no public transport — <strong>private driver or Grab/Gojek</strong> — and which <strong>scams and mistakes</strong> to know about. The guides below follow the order of your trip, from before you fly to your first days on the island. Start with the "Start here" section; rules and prices change, so check each article’s update date.',
+    relatedTitle: '📚 Handy tools for first-timers',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 Bali Trip Planner', desc: 'An itinerary for your days and interests' },
+      { path: 'bali-budget-calculator/', label: '💰 Bali Budget Calculator', desc: 'Estimate a 5/7/10-day trip' },
+      { path: `blog/category/${CAT_SLUG_EN['簽證通關']}/`, label: '🛂 Visa & Entry Guides', desc: 'Visa on arrival, e-visa and arrival steps' },
+      { path: `blog/category/${CAT_SLUG_EN['峇里島分區攻略']}/`, label: '🗺️ Bali Area Guides', desc: 'What each area is like and who it suits' },
+    ],
+    faqs: [
+      { q: 'Do I need a visa for my first trip to Bali?', a: 'Most visitors can get a visa on arrival (VOA), or apply online before the trip for an e-VOA on the official Indonesian immigration site, evisa.imigrasi.go.id, which makes the arrival queue faster. You also need to fill in the All Indonesia electronic arrival card before landing; the customs declaration is part of it.' },
+      { q: 'Where should I stay on my first trip to Bali?', a: 'A common first-trip plan is to split your stay: Seminyak or Canggu first for shopping, beach clubs and restaurants, then Ubud for rice terraces, jungle and spas. With kids or older travellers, Nusa Dua or Sanur have calm beaches and a slower pace; Kuta is the budget pick and closest to the airport for a one-night stopover.' },
+      { q: 'How many days do I need in Bali?', a: 'For a first trip, 5–7 days works well: 2–3 days in the southern beach areas and 2 in Ubud, plus 1–2 more if you want Nusa Penida or a volcano sunrise. Traffic is heavy and moving between areas often takes 1–2 hours, so a very short trip ends up spent on the road.' },
+      { q: 'How do I get around Bali without public transport?', a: 'Use Grab or Gojek for short rides with upfront prices, and hire a private driver by the day for sightseeing — drivers often double as guides. Renting a scooter is not recommended for inexperienced riders: accidents are common, and without an international driving permit travel insurance usually won’t pay out.' },
+    ],
+    names: { start: 'Start here: ultimate guide and mistakes to avoid', entry: 'Arrival, visa and travel insurance', safety: 'Safety, scams and health', money: 'Money, SIM cards, tipping and budget', plan: 'Trip planning, weather and where to stay', transport: 'Getting around: drivers and airport transfers', activities: 'Easy activities for first-timers' },
+  },
+  id: {
+    title: (n) => `Pertama Kali ke Bali ${SEO_YEAR}: Panduan Pemula — Kedatangan, Uang, SIM Card, Penginapan & Transportasi - Go Bali Go`,
+    h1: (n) => `Panduan Pemula Bali ${SEO_YEAR}: ${n} Artikel Wajib Baca untuk Liburan Pertama`,
+    description: `Pertama kali liburan ke Bali? Kartu kedatangan, tukar uang dan tip, SIM card atau eSIM, menginap di area mana, sewa mobil atau Grab/Gojek, serta penipuan dan kesalahan yang perlu dihindari — panduan pemula ${SEO_YEAR}.`,
+    ogDescription: `Pertama kali ke Bali: kedatangan, uang, SIM card, area menginap, transportasi dan kesalahan yang perlu dihindari — panduan pemula ${SEO_YEAR}.`,
+    pillarSlug: 'bali-ultimate-guide-2026',
+    pillarEyebrow: 'Mulai di sini · Lengkap dalam satu artikel',
+    pillarTitle: 'Pertama kali ke Bali? Mulai dari panduan ini',
+    pillarText: `Baca "Panduan Lengkap Liburan ke Bali ${SEO_YEAR}" →`,
+    pillarDesc: '26 hal yang perlu disiapkan, tips praktis di lapangan, pengalaman salah langkah dan cara hemat dalam satu artikel.',
+    introHtml: 'Yang pertama kali ke Bali biasanya menanyakan hal yang sama: <strong>tukar uang di mana dan berapa tunai yang perlu dibawa</strong>, <strong>SIM card atau eSIM</strong>, <strong>menginap di area mana</strong>, cara berkeliling pulau yang hampir tanpa transportasi umum — <strong>sewa mobil plus sopir atau Grab/Gojek</strong> — serta <strong>penipuan dan kesalahan</strong> yang sering dialami wisatawan. Panduan di bawah disusun mengikuti urutan perjalanan, dari persiapan sampai hari pertama di Bali. Mulai dari bagian "Mulai di sini"; aturan dan harga bisa berubah, jadi cek tanggal pembaruan tiap artikel.',
+    relatedTitle: '📚 Alat bantu untuk pemula',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 Perencana Itinerary Bali', desc: 'Itinerary sesuai jumlah hari dan minat' },
+      { path: 'bali-budget-calculator/', label: '💰 Kalkulator Budget Bali', desc: 'Perkiraan biaya 5/7/10 hari' },
+      { path: `blog/category/${CAT_SLUG_ID['峇里島分區攻略']}/`, label: '🗺️ Panduan Area Bali', desc: 'Karakter tiap area dan cocok untuk siapa' },
+      { path: `blog/category/${CAT_SLUG_ID['住宿推薦']}/`, label: '🏨 Rekomendasi Penginapan', desc: 'Hotel dan villa per area' },
+    ],
+    faqs: [
+      { q: 'Menginap di area mana untuk liburan pertama ke Bali?', a: 'Banyak yang membagi dua: awal di Seminyak atau Canggu untuk belanja, beach club dan restoran, lalu Ubud untuk sawah, hutan dan spa. Bersama anak atau orang tua, Nusa Dua atau Sanur punya pantai yang tenang; Kuta paling hemat dan dekat bandara untuk transit semalam.' },
+      { q: 'Berapa hari ideal liburan ke Bali?', a: 'Untuk pertama kali, 5–7 hari cukup: 2–3 hari di area pantai selatan dan 2 hari di Ubud, tambah 1–2 hari kalau ingin ke Nusa Penida atau sunrise di gunung. Macet di Bali cukup parah dan perpindahan antar-area sering makan 1–2 jam.' },
+      { q: 'Bagaimana cara berkeliling Bali tanpa transportasi umum?', a: 'Untuk jarak dekat pakai Grab atau Gojek dengan harga jelas di aplikasi; untuk keliling objek wisata seharian lebih praktis sewa mobil plus sopir harian. Kalau belum terbiasa naik motor di jalan ramai, sebaiknya jangan sewa motor — kecelakaan sering terjadi.' },
+      { q: 'Penipuan apa yang perlu diwaspadai di Bali?', a: 'Yang paling sering adalah penukaran uang dengan kurs terlalu bagus lalu uangnya dikurangi diam-diam, sopir tanpa argo yang memasang harga tinggi, dan barang dirampas monyet di area wisata. Tukar uang di money changer resmi, hitung ulang di depan kasir, dan simpan barang dengan aman.' },
+    ],
+    names: { start: 'Mulai di sini: panduan lengkap dan kesalahan umum', entry: 'Kedatangan, visa dan asuransi perjalanan', safety: 'Keamanan, penipuan dan kesehatan', money: 'Uang, SIM card, tip dan budget', plan: 'Rencana perjalanan, cuaca dan area menginap', transport: 'Transportasi: sopir dan antar-jemput bandara', activities: 'Aktivitas mudah untuk pemula' },
+  },
+};
+
 /**
  * 取得指定語言＋分類的分類頁設定。
  * - 住宿推薦：富設定（分區＋主題分組、FAQ、精選 schema）
@@ -1207,6 +1352,7 @@ export function getCategoryConfig(lang: Lang, cat: string, count: number, allSlu
   if (cat === '家庭親子') return groupedConfig(FAMILY[lang], FAMILY_GROUP_RULES, FAMILY_FEATURED, count, allSlugs);
   if (cat === '美食景點活動') return groupedConfig(FOOD[lang], FOOD_GROUP_RULES, FOOD_FEATURED, count, allSlugs);
   if (cat === '旅遊專題') return groupedConfig(TIPS[lang], TIPS_GROUP_RULES, TIPS_FEATURED, count, allSlugs);
+  if (cat === '新手指南') return groupedConfig(BEGIN[lang], BEGIN_GROUP_RULES, BEGIN_FEATURED, count, allSlugs);
 
   const g = GENERIC[lang];
   return {
