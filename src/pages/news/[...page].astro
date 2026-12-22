@@ -145,14 +145,16 @@ const archiveMonths = [...new Set(
 )].sort().reverse();
 const monthText = (mo: string) => `${mo.slice(0, 4)} 年 ${Number(mo.slice(5, 7))} 月`;
 
+// 標題放「今日／最新消息」與主題字；描述帶最新一則的日期，搜尋結果一眼看出有在更新
+const latestDate = posts[0]?.pubDate ? posts[0].pubDate.toISOString().slice(0, 10) : '';
 const pageTitle = isFirstPage
-  ? '峇里島新聞 | 每日更新峇里島最新消息 - 小傑印尼'
-  : `峇里島新聞（第 ${page.currentPage} 頁）| 小傑印尼`;
-const pageDescription = '每日整理峇里島最新消息：入境規定、天氣火山示警、交通異動、治安提醒與活動資訊，長住峇里島的台灣人「小傑」親自彙編，非機器轉載。';
+  ? '峇里島新聞｜今日最新消息：入境簽證、天氣火山、交通、治安每日更新 - Go Bali Go'
+  : `峇里島新聞（第 ${page.currentPage} 頁）- Go Bali Go`;
+const pageDescription = `${latestDate ? `最新更新 ${latestDate}。` : ''}每日整理峇里島最新消息：入境與簽證新規、天氣與火山示警、航班與交通異動、治安提醒、景點收費與節慶活動，長住印尼的台灣團隊親自彙編，非機器轉載。`;
 
 const faqs = [
   { q: '峇里島現在安全嗎？', a: '整體而言峇里島治安穩定，觀光區安全性高，但仍建議出發前留意本站最新峇里島新聞中的治安提醒與交通異動公告，避開臨時封路或示警區域，並留意隨身財物防範扒竊。' },
-  { q: '峇里島最新入境規定是什麼？', a: '印尼入境規定（簽證、落地簽費用、免簽名單）會不定期調整，建議以本站「簽證通關」分類與峇里島新聞中的最新公告為準，出發前 1-2 週再次確認，避免資訊過時。' },
+  { q: '峇里島最新入境規定是什麼？', a: '目前入境要辦落地簽或出發前線上申請電子簽（e-VOA），抵達前填 All Indonesia 電子入境卡，並繳 IDR 150,000 的峇里島觀光稅。這些規定會不定期調整，最新消息看「簽證」主題，完整流程請看本站「簽證通關」分類，出發前 1～2 週再確認一次。' },
   { q: '峇里島新聞多久更新一次？', a: '本站峇里島新聞每天追蹤印尼當地新聞來源、政府公告與現地社團，通常在重大消息發生後 24 小時內整理上稿，非機器自動轉載，力求即時且對旅客真正有用。' },
   { q: '峇里島今天天氣如何？火山有活動嗎？', a: '峇里島天氣與周邊火山（如阿貢火山）動態會直接反映在峇里島新聞的每日更新中；即時天氣也可參考本站的峇里島天氣頁面。' },
   { q: '這些新聞從哪裡來、可信嗎？', a: '我們的新聞取材自各大印尼新聞網站；整理彙編由長住印尼的GoBaliGo台灣團隊親自完成，不是自動抓取或機器翻譯內容。' },
@@ -163,6 +165,14 @@ const faqs = [
 <html lang="zh-TW">
 <head>
   <BaseHead title={pageTitle} description={pageDescription} noSuffix={true} />
+  {isFirstPage && [
+    ['x-default', 'https://gobaligo.id/news/'],
+    ['zh-TW', 'https://gobaligo.id/news/'],
+    ['zh-HK', 'https://gobaligo.id/zh-hk/blog/category/%E6%96%B0%E8%81%9E%E5%AD%98%E6%AA%94/'],
+    ['zh-CN', 'https://gobaligo.id/zh-cn/blog/category/%E6%96%B0%E8%81%9E%E5%AD%98%E6%AA%94/'],
+    ['en', 'https://gobaligo.id/en/blog/category/news/'],
+    ['id', 'https://gobaligo.id/id/blog/category/berita/'],
+  ].map(([hl, href]) => <link rel="alternate" hreflang={hl} href={href} />)}
   <link rel="alternate" type="application/rss+xml" title="峇里島新聞 RSS" href="/news/rss.xml" />
   <!-- /news/2/ 之後的分頁與月彙整頁內容高度重疊，留著只是讓 Google 重複爬同一批
        標題。第一頁（最新消息）照常索引，其餘交給 /news/archive/YYYY-MM/。 -->
@@ -256,7 +266,7 @@ const faqs = [
         <span>峇里島新聞</span>
       </nav>
 
-      <h1 class="news-hub-h1">峇里島新聞</h1>
+      <h1 class="news-hub-h1">峇里島新聞｜每日最新消息</h1>
 
       {isFirstPage && (
         <p class="news-hub-intro">

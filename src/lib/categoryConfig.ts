@@ -4,6 +4,7 @@
 // 文章的 category 值一律為繁中（例：住宿推薦），各語言只 overlay 標題/描述，不影響分類比對。
 
 import { CAT_SLUG_EN, CAT_SLUG_ID } from './categorySlugs.mjs';
+import { primaryNewsTopic } from './newsTopics';
 
 export type Lang = 'zh-tw' | 'zh-hk' | 'zh-cn' | 'en' | 'id';
 
@@ -28,6 +29,7 @@ export function lp(lang: Lang, path: string): string {
 
 // 分類頁 canonical（含結尾斜線、cat 編碼）
 export function categoryUrl(lang: Lang, cat: string): string {
+  if (lang === 'zh-tw' && cat === '新聞存檔') return 'https://gobaligo.id/news/'; // 繁中沒有新聞分類頁，用 /news/ 中樞
   return `https://gobaligo.id${lp(lang, `blog/category/${encodeURIComponent(catUrlSlug(lang, cat))}/`)}`;
 }
 
@@ -1183,6 +1185,125 @@ const TIPS: Record<Lang, RichStrings> = {
   },
 };
 
+// ── 新聞存檔（僅 zh-hk / zh-cn / en / id 有靜態分類頁；繁中是 /news/）─────────
+// 依新聞主題分組：用繁中原標題推斷主題（同 /news/category/ 的規則，見 newsTopics.ts），
+// 推薦卡自動指向最新一則（使用者指定）。
+const NEWS_ORDER = ['簽證', '交通', '天氣', '治安', '景點', '活動', '政策'] as const;
+const NEWS_EMOJI: Record<string, string> = { '簽證': '🛂', '交通': '🚗', '天氣': '🌦️', '治安': '🛡️', '景點': '🏝️', '活動': '🎉', '政策': '📜' };
+
+type NewsStrings = Omit<RichStrings, 'pillarSlug'>;
+const NEWS: Record<Lang, NewsStrings> = {
+  'zh-tw': null as unknown as NewsStrings, // 繁中走 /news/，不會用到
+  'zh-hk': {
+    title: (n) => `峇里島新聞 ${SEO_YEAR}｜每日最新消息：入境簽證、天氣火山、交通、治安 ${n} 則 - Go Bali Go`,
+    h1: (n) => `峇里島新聞｜每日最新消息 ${n} 則`,
+    description: `每日整理峇里島最新消息：入境同簽證新規、天氣同火山示警、航班同交通異動、治安提醒、景點收費同節慶活動，由長住印尼嘅團隊彙編，${SEO_YEAR} 持續更新。`,
+    ogDescription: `峇里島每日最新消息：入境簽證、天氣火山、交通、治安、景點同活動，${SEO_YEAR} 持續更新。`,
+    pillarEyebrow: '最新一則 · 每日更新',
+    pillarTitle: '峇里島今日發生咩事？',
+    pillarText: '睇最新一則峇里島新聞 →',
+    pillarDesc: '每日彙整入境、天氣、交通、治安同活動嘅重點消息，出發前同身喺峇里島都用得着。',
+    introHtml: '呢度係<strong>峇里島每日新聞</strong>嘅完整存檔，由長住印尼嘅團隊追蹤當地新聞、政府公告同社群消息整理而成，唔係機器轉載。下面按主題分類：<strong>入境同簽證新規</strong>、<strong>航班同交通異動</strong>、<strong>天氣、海浪同火山示警</strong>、<strong>治安同安全提醒</strong>、<strong>景點收費同開放</strong>、<strong>節慶活動</strong>同<strong>政策法規</strong>，每組由新到舊排列。新聞內容會過時，出發前請以最新一則同官方公告為準。',
+    relatedTitle: '📚 長期有效嘅攻略',
+    relatedItems: [
+      { path: 'blog/category/簽證通關/', label: '🛂 簽證通關攻略', desc: '落地簽、電子簽同入境流程' },
+      { path: 'blog/category/旅遊專題/', label: '🧳 行前須知', desc: '天氣、行李、找換同安全' },
+      { path: 'blog/category/叫車包車/', label: '🚗 交通攻略', desc: '包車、叫車同機場接送' },
+      { path: 'blog/category/新手指南/', label: '🔰 峇里島新手指南', desc: '第一次去峇里島由呢度開始' },
+    ],
+    faqs: [
+      { q: '峇里島新聞幾耐更新一次？', a: '基本上每日更新，重大消息通常喺發生後 24 小時內整理上稿。每篇新聞都會標示日期，同一件事有後續發展會再更新。' },
+      { q: '峇里島而家安唔安全？', a: '整體嚟講峇里島對旅客算安全，主要風險係小偷、找換騙案同交通意外。出發前睇吓「治安」分組嘅最新提醒，避開臨時封路或者示警區域。' },
+      { q: '峇里島入境規定有冇變？', a: '簽證、旅遊稅同入境卡規定不定期調整。最新消息睇「簽證」分組，完整申請流程請睇簽證通關攻略，出發前 1～2 星期再確認一次。' },
+      { q: '新聞內容嚟自邊度？可信嗎？', a: '取材自印尼主要新聞網站、政府同機場公告，由團隊人手整理同翻譯，唔係自動抓取。涉及規定同價錢嘅資訊，請以官方公告為準。' },
+    ],
+    names: { '簽證': '入境・簽證新規', '交通': '航班・交通異動', '天氣': '天氣・海浪・火山示警', '治安': '治安・安全提醒', '景點': '景點收費・開放消息', '活動': '節慶・活動', '政策': '政策・法規・環境' },
+  },
+  'zh-cn': {
+    title: (n) => `巴厘岛新闻 ${SEO_YEAR}｜每日最新消息：入境签证、天气火山、交通、治安 ${n} 则 - Go Bali Go`,
+    h1: (n) => `巴厘岛新闻｜每日最新消息 ${n} 则`,
+    description: `每日整理巴厘岛最新消息：入境与签证新规、天气与火山预警、航班与交通变动、治安提醒、景点收费与节庆活动，由长住印尼的团队汇编，${SEO_YEAR} 持续更新。`,
+    ogDescription: `巴厘岛每日最新消息：入境签证、天气火山、交通、治安、景点与活动，${SEO_YEAR} 持续更新。`,
+    pillarEyebrow: '最新一则 · 每日更新',
+    pillarTitle: '巴厘岛今天发生了什么？',
+    pillarText: '读最新一则巴厘岛新闻 →',
+    pillarDesc: '每日汇总入境、天气、交通、治安和活动的重点消息，出发前和人在巴厘岛都用得上。',
+    introHtml: '这里是<strong>巴厘岛每日新闻</strong>的完整存档，由长住印尼的团队追踪当地新闻、政府公告和社群消息整理而成，不是机器转载。下面按主题分类：<strong>入境与签证新规</strong>、<strong>航班与交通变动</strong>、<strong>天气、海浪与火山预警</strong>、<strong>治安与安全提醒</strong>、<strong>景点收费与开放</strong>、<strong>节庆活动</strong>和<strong>政策法规</strong>，每组从新到旧排列。新闻内容会过时，出发前请以最新一则和官方公告为准。',
+    relatedTitle: '📚 长期有效的攻略',
+    relatedItems: [
+      { path: 'blog/category/簽證通關/', label: '🛂 签证通关攻略', desc: '落地签、电子签与入境流程' },
+      { path: 'blog/category/旅遊專題/', label: '🧳 行前须知', desc: '天气、行李、换钱与安全' },
+      { path: 'blog/category/叫車包車/', label: '🚗 交通攻略', desc: '包车、打车与机场接送' },
+      { path: 'blog/category/新手指南/', label: '🔰 巴厘岛新手指南', desc: '第一次去巴厘岛从这里开始' },
+    ],
+    faqs: [
+      { q: '巴厘岛新闻多久更新一次？', a: '基本上每天更新，重大消息通常在发生后 24 小时内整理上线。每篇新闻都标有日期，同一件事有后续进展会再更新。' },
+      { q: '巴厘岛现在安全吗？', a: '总体来说巴厘岛对游客算安全，主要风险是小偷、换钱诈骗和交通事故。出发前看看「治安」分组的最新提醒，避开临时封路或预警区域。' },
+      { q: '巴厘岛入境规定有变化吗？', a: '签证、旅游税和入境卡规定会不定期调整。最新消息看「签证」分组，完整申请流程请看签证通关攻略，出发前 1～2 周再确认一次。' },
+      { q: '新闻内容来自哪里？可信吗？', a: '取材自印尼主要新闻网站、政府和机场公告，由团队人工整理和翻译，不是自动抓取。涉及规定和价格的信息，请以官方公告为准。' },
+    ],
+    names: { '簽證': '入境・签证新规', '交通': '航班・交通变动', '天氣': '天气・海浪・火山预警', '治安': '治安・安全提醒', '景點': '景点收费・开放消息', '活動': '节庆・活动', '政策': '政策・法规・环境' },
+  },
+  en: {
+    title: (n) => `Bali News ${SEO_YEAR}: Daily Updates on Entry Rules, Weather, Volcanoes, Transport & Safety - Go Bali Go`,
+    h1: (n) => `Bali News: Daily Updates (${n} Stories)`,
+    description: `Daily Bali news for travellers: visa and entry rule changes, weather and volcano alerts, flight and traffic disruptions, safety warnings, attraction fees and festivals — compiled by a team living in Indonesia, updated through ${SEO_YEAR}.`,
+    ogDescription: `Daily Bali news for travellers: entry rules, weather and volcano alerts, transport, safety, attractions and events — ${SEO_YEAR}.`,
+    pillarEyebrow: 'Latest story · Updated daily',
+    pillarTitle: 'What’s happening in Bali today?',
+    pillarText: 'Read the latest Bali news →',
+    pillarDesc: 'A daily round-up of what matters for visitors: entry rules, weather, transport, safety and events.',
+    introHtml: 'This is the full archive of our <strong>daily Bali news</strong>, compiled by a team living in Indonesia from local news outlets, government announcements and community reports — not machine-scraped. Stories are grouped by topic: <strong>visa and entry rule changes</strong>, <strong>flights and transport</strong>, <strong>weather, waves and volcano alerts</strong>, <strong>safety warnings</strong>, <strong>attraction fees and openings</strong>, <strong>festivals and events</strong> and <strong>policy</strong>, newest first in each group. News goes out of date, so check the latest story and official announcements before you travel.',
+    relatedTitle: '📚 Evergreen guides',
+    relatedItems: [
+      { path: `blog/category/${CAT_SLUG_EN['簽證通關']}/`, label: '🛂 Visa & Entry Guides', desc: 'Visa on arrival, e-VOA and arrival steps' },
+      { path: `blog/category/${CAT_SLUG_EN['旅遊專題']}/`, label: '🧳 Bali Travel Tips', desc: 'Weather, luggage, money and safety' },
+      { path: `blog/category/${CAT_SLUG_EN['叫車包車']}/`, label: '🚗 Getting Around Bali', desc: 'Drivers, ride-hailing and airport transfers' },
+      { path: `blog/category/${CAT_SLUG_EN['新手指南']}/`, label: '🔰 Bali Beginner’s Guide', desc: 'Start here for your first trip' },
+    ],
+    faqs: [
+      { q: 'How often is the Bali news updated?', a: 'Usually every day, and major stories are typically covered within 24 hours. Every story is dated, and follow-ups are added when a situation develops.' },
+      { q: 'Is Bali safe right now?', a: 'Overall Bali is safe for visitors; the main risks are petty theft, money-exchange scams and road accidents. Check the latest stories in the “Safety” group before you go and avoid closed roads or alert zones.' },
+      { q: 'Have Bali’s entry rules changed?', a: 'Visa, tourist levy and arrival card rules change from time to time. See the “Visa and entry” group for the latest news and the visa guides for the full process, and check again 1–2 weeks before you fly.' },
+      { q: 'Where does the news come from?', a: 'From major Indonesian news outlets and government and airport announcements, summarised and translated by our team rather than scraped automatically. For rules and prices, official announcements take precedence.' },
+    ],
+    names: { '簽證': 'Visa and entry rules', '交通': 'Flights and transport', '天氣': 'Weather, waves and volcano alerts', '治安': 'Safety and security', '景點': 'Attractions: fees and openings', '活動': 'Festivals and events', '政策': 'Policy, regulations and environment' },
+  },
+  id: {
+    title: (n) => `Berita Bali ${SEO_YEAR}: Info Terbaru Harian — Imigrasi, Cuaca, Gunung, Transportasi & Keamanan - Go Bali Go`,
+    h1: (n) => `Berita Bali Terbaru Harian (${n} Berita)`,
+    description: `Berita Bali harian untuk wisatawan: aturan visa dan kedatangan, peringatan cuaca dan gunung api, gangguan penerbangan dan lalu lintas, info keamanan, tiket objek wisata dan festival — dirangkum tim yang tinggal di Indonesia, diperbarui ${SEO_YEAR}.`,
+    ogDescription: `Berita Bali harian: imigrasi, cuaca dan gunung api, transportasi, keamanan, objek wisata dan acara — ${SEO_YEAR}.`,
+    pillarEyebrow: 'Berita terbaru · Diperbarui setiap hari',
+    pillarTitle: 'Ada apa di Bali hari ini?',
+    pillarText: 'Baca berita Bali terbaru →',
+    pillarDesc: 'Rangkuman harian yang penting untuk wisatawan: aturan masuk, cuaca, transportasi, keamanan dan acara.',
+    introHtml: 'Ini arsip lengkap <strong>berita Bali harian</strong> kami, dirangkum tim yang tinggal di Indonesia dari media lokal, pengumuman pemerintah dan laporan komunitas — bukan hasil salin otomatis. Berita dikelompokkan per topik: <strong>aturan visa dan kedatangan</strong>, <strong>penerbangan dan transportasi</strong>, <strong>cuaca, gelombang dan peringatan gunung api</strong>, <strong>keamanan</strong>, <strong>tiket dan pembukaan objek wisata</strong>, <strong>festival dan acara</strong> serta <strong>kebijakan</strong>, dari yang terbaru. Berita bisa cepat usang, jadi cek berita terbaru dan pengumuman resmi sebelum berangkat.',
+    relatedTitle: '📚 Panduan yang selalu relevan',
+    relatedItems: [
+      { path: `blog/category/${CAT_SLUG_ID['旅遊專題']}/`, label: '🧳 Tips Wisata Bali', desc: 'Cuaca, bagasi, uang dan keamanan' },
+      { path: `blog/category/${CAT_SLUG_ID['叫車包車']}/`, label: '🚗 Transportasi Bali', desc: 'Sewa mobil, ojek online dan antar-jemput bandara' },
+      { path: `blog/category/${CAT_SLUG_ID['新手指南']}/`, label: '🔰 Panduan Pemula Bali', desc: 'Mulai di sini untuk perjalanan pertamamu' },
+      { path: `blog/category/${CAT_SLUG_ID['美食景點活動']}/`, label: '🏝️ Tempat Wisata & Kuliner', desc: 'Objek wisata, restoran dan aktivitas' },
+    ],
+    faqs: [
+      { q: 'Seberapa sering berita Bali diperbarui?', a: 'Umumnya setiap hari, dan berita penting biasanya dirangkum dalam 24 jam. Setiap berita diberi tanggal, dan perkembangan lanjutan ditambahkan bila ada.' },
+      { q: 'Apakah Bali aman saat ini?', a: 'Secara umum Bali aman untuk wisatawan; risiko utamanya pencurian kecil, penipuan penukaran uang dan kecelakaan lalu lintas. Cek berita terbaru di kelompok “Keamanan” sebelum berangkat dan hindari jalan yang ditutup atau zona peringatan.' },
+      { q: 'Apakah cuaca dan gunung api di Bali memengaruhi penerbangan?', a: 'Kadang-kadang. Erupsi gunung api atau cuaca buruk bisa menunda atau membatalkan penerbangan dan penyeberangan kapal. Pantau kelompok “Cuaca” dan cek status dengan maskapai atau operator kapal sebelum berangkat.' },
+      { q: 'Dari mana sumber beritanya?', a: 'Dari media utama Indonesia serta pengumuman pemerintah dan bandara, dirangkum oleh tim kami, bukan diambil otomatis. Untuk aturan dan harga, pengumuman resmi tetap menjadi acuan.' },
+    ],
+    names: { '簽證': 'Visa dan aturan kedatangan', '交通': 'Penerbangan dan transportasi', '天氣': 'Cuaca, gelombang dan gunung api', '治安': 'Keamanan', '景點': 'Objek wisata: tiket dan pembukaan', '活動': 'Festival dan acara', '政策': 'Kebijakan, aturan dan lingkungan' },
+  },
+};
+
+function newsConfig(lang: Lang, count: number, allSlugs: string[], srcPosts: { data: { title: string; newsCategory?: string } }[]): ResolvedConfig {
+  const { names, title, h1, ...s } = NEWS[lang];
+  const by = new Map<string, string[]>(NEWS_ORDER.map(t => [t, []]));
+  allSlugs.forEach((sl, i) => { const t = srcPosts[i] && primaryNewsTopic(srcPosts[i]); if (t) by.get(t)?.push(sl); });
+  const groups = NEWS_ORDER.map(t => ({ emoji: NEWS_EMOJI[t], name: names[t], slugs: by.get(t)! })).filter(g => g.slugs.length > 0);
+  return { ...s, pillarSlug: allSlugs[0] ?? '', title: title(count), h1: h1(count), groups, featuredSlugs: allSlugs.slice(0, 10), isRich: true };
+}
+
 // ── 遊記分享：依旅伴與主題自動分組（slug 關鍵字，順序即優先序）＋各語言文案 ─────────
 const STORY_GROUP_RULES: { key: string; emoji: string; re: RegExp }[] = [
   { key: 'start', emoji: '🧭', re: /^(rc-is-bali-worth-visiting|bali-travel-review-not-cheap|bali-travel-observations-tourists-culture|first-time-bali-trip|bali-8-day-trip-highlights)$/ },
@@ -1769,7 +1890,7 @@ const BEGIN: Record<Lang, RichStrings> = {
  * - 住宿推薦：富設定（分區＋主題分組、FAQ、精選 schema）
  * - 其餘分類：generic（單一「全部文章」分組，文章 slug 由呼叫端帶入）
  */
-export function getCategoryConfig(lang: Lang, cat: string, count: number, allSlugs: string[]): ResolvedConfig {
+export function getCategoryConfig(lang: Lang, cat: string, count: number, allSlugs: string[], srcPosts: { data: { title: string; newsCategory?: string } }[] = []): ResolvedConfig {
   const label = catLabel(lang, cat);
 
   if (cat === '住宿推薦') {
@@ -1792,6 +1913,7 @@ export function getCategoryConfig(lang: Lang, cat: string, count: number, allSlu
   if (cat === '簽證通關') return groupedConfig(VISA[lang], VISA_GROUP_RULES, VISA_FEATURED, count, allSlugs);
   if (cat === '叫車包車') return groupedConfig(TRANSPORT[lang], TRANSPORT_GROUP_RULES, TRANSPORT_FEATURED, count, allSlugs);
   if (cat === '遊記分享') return groupedConfig(STORY[lang], STORY_GROUP_RULES, STORY_FEATURED, count, allSlugs);
+  if (cat === '新聞存檔' && lang !== 'zh-tw') return newsConfig(lang, count, allSlugs, srcPosts);
 
   const g = GENERIC[lang];
   return {

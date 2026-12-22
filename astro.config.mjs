@@ -271,6 +271,17 @@ export default defineConfig({
         if (newsHubMatch) {
           item.priority = 0.9;
           item.changefreq = 'daily';
+          // 首頁與 4 語言的新聞分類頁互為 hreflang（2026-12 起其他語言才有可索引的新聞頁）
+          if (!newsHubMatch[1]) {
+            item.links = [
+              { lang: 'x-default', url: 'https://gobaligo.id/news/' },
+              { lang: 'zh-TW',     url: 'https://gobaligo.id/news/' },
+              { lang: 'zh-HK',     url: `https://gobaligo.id/zh-hk/blog/category/${encodeURIComponent('新聞存檔')}/` },
+              { lang: 'zh-CN',     url: `https://gobaligo.id/zh-cn/blog/category/${encodeURIComponent('新聞存檔')}/` },
+              { lang: 'id',        url: `https://gobaligo.id/id/blog/category/${CAT_SLUG_ID['新聞存檔']}/` },
+              { lang: 'en',        url: `https://gobaligo.id/en/blog/category/${CAT_SLUG_EN['新聞存檔']}/` },
+            ];
+          }
         }
         // 每月新聞彙整：取代每日新聞成為可長期索引的穩定頁面
         const newsArchiveMatch = path.match(/^\/news\/archive\/(\d{4}-\d{2})\/?$/);
@@ -317,9 +328,10 @@ export default defineConfig({
           if (enSlug) {
             const zhUrl = (prefix) =>
               `https://gobaligo.id${prefix}/blog/category/${encodeURIComponent(cat)}/`;
+            const zhTw = cat === '新聞存檔' ? 'https://gobaligo.id/news/' : zhUrl(''); // 繁中無新聞分類頁
             item.links = [
-              { lang: 'x-default', url: zhUrl('') },
-              { lang: 'zh-TW',     url: zhUrl('') },
+              { lang: 'x-default', url: zhTw },
+              { lang: 'zh-TW',     url: zhTw },
               { lang: 'zh-HK',     url: zhUrl('/zh-hk') },
               { lang: 'zh-CN',     url: zhUrl('/zh-cn') },
               { lang: 'id',        url: `https://gobaligo.id/id/blog/category/${idSlug}/` },

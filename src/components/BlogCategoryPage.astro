@@ -47,6 +47,7 @@ const allPosts = (await getCollection('blog'))
     const t: any = langMap.get(p.id);
     return {
       ...p,
+      srcTitle: p.data.title, // 繁中原標題：新聞主題推斷用（規則是中文關鍵字）
       data: {
         ...p.data,
         title: t?.data?.title ?? p.data.title,
@@ -60,7 +61,8 @@ const allPosts = (await getCollection('blog'))
 const postMap = new Map(allPosts.map(p => [p.data.slug || p.id, p]));
 const allSlugs = allPosts.map(p => p.data.slug || p.id);
 
-const config = getCategoryConfig(lang, cat, allPosts.length, allSlugs);
+const config = getCategoryConfig(lang, cat, allPosts.length, allSlugs,
+  allPosts.map(p => ({ data: { title: p.srcTitle, newsCategory: (p.data as any).newsCategory } })));
 
 // 住宿推薦：編輯精選飯店表（與繁中頁同一份資料），標題／H1 的 {n} 用精選飯店數
 const hotelPicks = cat === '住宿推薦' && config.picksH ? buildHotelPicks(allPosts) : { areas: [], snapshot: '' };
@@ -163,7 +165,7 @@ const hreflangs = [
 
 // 語言切換器用：各語言分類頁各自的網址路徑（en 為英文 slug，其餘沿用繁中分類值）
 const basePathMap: Record<string, string> = {
-  blog: `blog/category/${encodeURIComponent(catUrlSlug('zh-tw', cat))}`,
+  blog: cat === '新聞存檔' ? 'news' : `blog/category/${encodeURIComponent(catUrlSlug('zh-tw', cat))}`, // 繁中沒有新聞分類頁
   'zh-hk': `blog/category/${encodeURIComponent(catUrlSlug('zh-hk', cat))}`,
   'zh-cn': `blog/category/${encodeURIComponent(catUrlSlug('zh-cn', cat))}`,
   'en': `blog/category/${encodeURIComponent(catUrlSlug('en', cat))}`,

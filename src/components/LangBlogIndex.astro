@@ -332,7 +332,7 @@ const socialLinks = [
                     </li>
                   ))}
                 </ul>
-                <a href={`${blogBase}/?cat=%E6%96%B0%E8%81%9E%E5%AD%98%E6%AA%94`} class="news-more-link">{T.viewAllNews}</a>
+                <a href={`${blogBase}/category/${lang === 'en' ? 'news' : 'berita'}/`} class="news-more-link">{T.viewAllNews}</a>
               </div>
             ) : (
               <div class="widget-empty">{T.comingSoon}</div>

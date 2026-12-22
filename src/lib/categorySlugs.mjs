@@ -15,6 +15,7 @@ export const CAT_SLUG_EN = {
   '套裝行程': 'package-tours',
   '購物指南': 'shopping',
   '旅遊專題': 'travel-tips',
+  '新聞存檔': 'news', // 繁中沒有此分類頁（用 /news/），其他 4 語言有
 };
 
 // 2026-10 起印尼文分類頁改用印尼文 slug（舊的繁中值網址在 public/_redirects 301 過來）
@@ -30,6 +31,7 @@ export const CAT_SLUG_ID = {
   '套裝行程': 'paket-wisata',
   '購物指南': 'belanja',
   '旅遊專題': 'tips-traveling',
+  '新聞存檔': 'berita',
 };
 
 export const CAT_SLUGS_BY_LANG = { en: CAT_SLUG_EN, id: CAT_SLUG_ID };

@@ -297,7 +297,7 @@ const catBaseUrl   = `${blogBase}/?cat=`;  // 結尾斜線：/en/blog?cat= 會�
 // 2026-11 補上的靜態分類頁，之前只能連 /blog/?cat= 走前端篩選。
 const STATIC_CATEGORY_PAGES = new Set([
   '新手指南', '住宿推薦', '峇里島分區攻略', '簽證通關', '叫車包車', '家庭親子', '遊記分享', '美食景點活動', '套裝行程',
-  '旅遊專題', '購物指南',
+  '旅遊專題', '購物指南', '新聞存檔',
 ]);
 const catPageUrl = (cat: string): string => {
   if (cat === '新聞存檔' && isZhTw) return '/news/';
