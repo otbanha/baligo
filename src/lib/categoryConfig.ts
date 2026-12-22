@@ -1183,6 +1183,150 @@ const TIPS: Record<Lang, RichStrings> = {
   },
 };
 
+// ── 叫車包車：依主題自動分組（slug 關鍵字，順序即優先序）＋各語言文案 ─────────
+const TRANSPORT_GROUP_RULES: { key: string; emoji: string; re: RegExp }[] = [
+  { key: 'start', emoji: '🧭', re: /^(bali-private-car-hire-guide|bali-transportation-guide-car-rental|bali-transport-quiz|bali-airport-transfer-guide)$/ },
+  { key: 'islands', emoji: '🏝️', re: /nusa-penida|lembongan|gili/i },
+  { key: 'driver', emoji: '🚐', re: /driver|charter|chinese-tour-guide|Gede-Arimbawa/i },
+  { key: 'apps', emoji: '📱', re: /gojek|grab|app-/i },
+  { key: 'motorbike', emoji: '🛵', re: /motorbike|scooter/i },
+  { key: 'news', emoji: '📰', re: /tram|lrt|mrt|ring-road|water-taxi|goboat|shuttle|toll/i },
+];
+const TRANSPORT_FEATURED = ['bali-private-car-hire-guide', 'bali-transportation-guide-car-rental', 'bali-private-car-drivers-guide', '2026-03-18-bali-gojek-grab-guide', 'bali-airport-transfer-guide', 'bali-transport-quiz', 'bali-private-driver-comparison', 'bali-chinese-tour-guide', 'bali-motorbike-rental-tips', 'nusa-penida-transport-guide'];
+
+const TRANSPORT: Record<Lang, RichStrings> = {
+  'zh-tw': {
+    title: (n) => `峇里島交通攻略 ${SEO_YEAR}｜包車費用、司機推薦、Grab／Gojek 叫車、機場接送、租機車 ${n} 篇 - Go Bali Go`,
+    h1: (n) => `峇里島叫車包車 ${SEO_YEAR}｜包車司機推薦與交通攻略 ${n} 篇`,
+    description: `峇里島沒有方便的大眾運輸，要包車還是叫車？包車一天多少錢、怎麼找可靠司機、中文司機推薦、Grab 和 Gojek 叫車教學與常見套路、機場接送、佩尼達島交通、租機車風險與國際駕照，${SEO_YEAR} 最新整理。`,
+    ogDescription: `包車費用與司機推薦、Grab／Gojek 叫車教學、機場接送、佩尼達島交通與租機車須知，峇里島交通 ${SEO_YEAR} 完整攻略。`,
+    pillarSlug: 'bali-private-car-hire-guide',
+    pillarEyebrow: '包車必讀 · 費用與常見問題',
+    pillarTitle: '第一次在峇里島包車？先看這篇',
+    pillarText: '讀「峇里島包車攻略：常見問題、費用、預訂方式」→',
+    pillarDesc: '包車一天多少錢、怎麼算時數、怎麼預訂、跟叫車比划不划算，第一次包車要知道的事一次整理。',
+    introHtml: '峇里島幾乎沒有方便的大眾運輸，移動方式主要有三種：<strong>包車</strong>（按天計價、司機兼導遊，適合跑景點）、<strong>Grab／Gojek 叫車</strong>（短程、價格透明），以及<strong>租機車</strong>（便宜但風險高）。下面先幫你判斷什麼時候該包車、什麼時候叫車，再整理<strong>包車司機推薦</strong>與中文司機、<strong>叫車 App 教學與常見套路</strong>、<strong>機場接送</strong>、<strong>佩尼達島交通</strong>和租機車須知，最後是路面電車、水上計程車等交通新聞。價格會隨季節與油價調整，請以文章更新日期為準。',
+    relatedTitle: '📚 規劃移動路線',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 峇里島行程規劃工具', desc: '依區域排行程，少花時間塞車' },
+      { path: 'blog/category/峇里島分區攻略/', label: '🗺️ 峇里島分區攻略', desc: '各區特色與交通距離' },
+      { path: 'blog/category/新手指南/', label: '🔰 峇里島新手指南', desc: '第一次去峇里島從這裡開始' },
+      { path: 'bali-budget-calculator/', label: '💰 峇里島預算計算機', desc: '把包車費用算進預算' },
+    ],
+    faqs: [
+      { q: '峇里島要包車還是叫車？', a: '整天跑景點、帶長輩小孩或要去烏布、北部等遠一點的地方，建議包車，司機會等你、也能順路推薦；只是在同一區短程移動、吃飯逛街，用 Grab 或 Gojek 叫車比較省。部分熱門地區（例如烏布、長谷部分路段）叫車 App 不能上車，要走到指定地點或改搭當地計程車。' },
+      { q: '峇里島包車一天多少錢？', a: '以五人座、約 10 小時計，行情大約 Rp 600,000～800,000，依車型、季節和路線遠近調整；景點門票和餐費通常另計，超時要另外加價。預訂前先跟司機確認含哪些費用、幾點開始算時數。' },
+      { q: '峇里島機場怎麼去飯店？', a: '可以出發前預約接機（包車司機或飯店接送最省事），或在機場的官方計程車櫃台購票，也可以用 Grab／Gojek 在機場指定的上車區叫車。深夜抵達或行李多，建議提前預約接機。' },
+      { q: '在峇里島可以租機車嗎？', a: '可以，但要有含機車類別的國際駕照，沒有的話被警察攔查會被罰款，發生事故保險也通常不賠。峇里島車多路窄、交通混亂，沒有騎車經驗的人不建議租。' },
+    ],
+    names: { start: '新手先看：包車還是叫車？', islands: '佩尼達島交通與包車', driver: '包車司機推薦・中文司機・包車價格', apps: 'Grab／Gojek 叫車教學與避坑', motorbike: '租機車：價格、駕照與安全', news: '交通新聞：電車、新道路、水上交通' },
+  },
+  'zh-hk': {
+    title: (n) => `峇里島交通攻略 ${SEO_YEAR}｜包車費用、司機推薦、Grab／Gojek 叫車、機場接送、租電單車 ${n} 篇 - Go Bali Go`,
+    h1: (n) => `峇里島叫車包車 ${SEO_YEAR}｜包車司機推薦同交通攻略 ${n} 篇`,
+    description: `峇里島冇方便嘅公共交通，包車定叫車好？包車一日幾錢、點搵可靠司機、中文司機推薦、Grab 同 Gojek 叫車教學同常見伎倆、機場接送、佩尼達島交通、租電單車風險同國際車牌，${SEO_YEAR} 最新整理。`,
+    ogDescription: `包車費用同司機推薦、Grab／Gojek 叫車教學、機場接送、佩尼達島交通同租電單車須知，峇里島交通 ${SEO_YEAR} 完整攻略。`,
+    pillarSlug: 'bali-private-car-hire-guide',
+    pillarEyebrow: '包車必讀 · 費用同常見問題',
+    pillarTitle: '第一次喺峇里島包車？先睇呢篇',
+    pillarText: '睇「峇里島包車攻略：常見問題、費用、預訂方式」→',
+    pillarDesc: '包車一日幾錢、點計鐘、點預訂、同叫車比抵唔抵，第一次包車要知嘅嘢一次整理。',
+    introHtml: '峇里島幾乎冇方便嘅公共交通，移動方式主要有三種：<strong>包車</strong>（按日計、司機兼導遊，啱跑景點）、<strong>Grab／Gojek 叫車</strong>（短途、價錢透明），同<strong>租電單車</strong>（平但風險高）。下面先幫你判斷幾時應該包車、幾時叫車，再整理<strong>包車司機推薦</strong>同中文司機、<strong>叫車 App 教學同常見伎倆</strong>、<strong>機場接送</strong>、<strong>佩尼達島交通</strong>同租電單車須知，最後係路面電車、水上的士等交通新聞。價錢會隨季節同油價調整，請以文章更新日期為準。',
+    relatedTitle: '📚 規劃移動路線',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 峇里島行程規劃工具', desc: '按區域排行程，少啲塞車' },
+      { path: 'blog/category/峇里島分區攻略/', label: '🗺️ 峇里島分區攻略', desc: '各區特色同交通距離' },
+      { path: 'blog/category/新手指南/', label: '🔰 峇里島新手指南', desc: '第一次去峇里島由呢度開始' },
+      { path: 'bali-budget-calculator/', label: '💰 峇里島預算計算機', desc: '將包車費用計埋落預算' },
+    ],
+    faqs: [
+      { q: '峇里島包車定叫車好？', a: '成日跑景點、帶長輩小朋友或者要去烏布、北部等遠啲嘅地方，建議包車，司機會等你、亦可以順路推介；只係喺同一區短途移動、食飯行街，用 Grab 或者 Gojek 叫車較慳。部分熱門地區（例如烏布、長谷部分路段）叫車 App 唔可以上車，要行去指定地點或者改搭當地的士。' },
+      { q: '峇里島包車一日幾多錢？', a: '以五人車、大約 10 個鐘計，行情大約 Rp 600,000～800,000，按車款、季節同路線遠近調整；景點門票同餐費通常另計，超時要另外加錢。預訂前先同司機確認包咩費用、幾點開始計鐘。' },
+      { q: '峇里島機場點去酒店？', a: '可以出發前預約接機（包車司機或者酒店接送最方便），或者喺機場官方的士櫃位買票，亦可以用 Grab／Gojek 喺機場指定上車區叫車。深夜到埗或者行李多，建議預早約好接機。' },
+      { q: '喺峇里島可以租電單車嗎？', a: '可以，但要有包電單車類別嘅國際車牌，冇嘅話俾警察截查會罰款，出意外保險通常亦唔賠。峇里島車多路窄、交通混亂，冇揸電單車經驗嘅人唔建議租。' },
+    ],
+    names: { start: '新手先睇：包車定叫車？', islands: '佩尼達島交通同包車', driver: '包車司機推薦・中文司機・包車價錢', apps: 'Grab／Gojek 叫車教學同避伏', motorbike: '租電單車：價錢、車牌同安全', news: '交通新聞：電車、新道路、水上交通' },
+  },
+  'zh-cn': {
+    title: (n) => `巴厘岛交通攻略 ${SEO_YEAR}｜包车费用、司机推荐、Grab／Gojek 打车、机场接送、租摩托车 ${n} 篇 - Go Bali Go`,
+    h1: (n) => `巴厘岛打车包车 ${SEO_YEAR}｜包车司机推荐与交通攻略 ${n} 篇`,
+    description: `巴厘岛没有方便的公共交通，包车还是打车？包车一天多少钱、怎么找靠谱司机、中文司机推荐、Grab 和 Gojek 打车教程与常见套路、机场接送、佩尼达岛交通、租摩托车风险与国际驾照，${SEO_YEAR} 最新整理。`,
+    ogDescription: `包车费用与司机推荐、Grab／Gojek 打车教程、机场接送、佩尼达岛交通与租摩托车须知，巴厘岛交通 ${SEO_YEAR} 完整攻略。`,
+    pillarSlug: 'bali-private-car-hire-guide',
+    pillarEyebrow: '包车必读 · 费用与常见问题',
+    pillarTitle: '第一次在巴厘岛包车？先看这篇',
+    pillarText: '读「巴厘岛包车攻略：常见问题、费用、预订方式」→',
+    pillarDesc: '包车一天多少钱、怎么算时长、怎么预订、跟打车比划不划算，第一次包车要知道的事一次整理。',
+    introHtml: '巴厘岛几乎没有方便的公共交通，出行方式主要有三种：<strong>包车</strong>（按天计价、司机兼导游，适合跑景点）、<strong>Grab／Gojek 打车</strong>（短途、价格透明），以及<strong>租摩托车</strong>（便宜但风险高）。下面先帮你判断什么时候该包车、什么时候打车，再整理<strong>包车司机推荐</strong>与中文司机、<strong>打车 App 教程与常见套路</strong>、<strong>机场接送</strong>、<strong>佩尼达岛交通</strong>和租摩托车须知，最后是有轨电车、水上出租车等交通新闻。价格会随季节与油价调整，请以文章更新日期为准。',
+    relatedTitle: '📚 规划出行路线',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 巴厘岛行程规划工具', desc: '按区域排行程，少花时间堵车' },
+      { path: 'blog/category/峇里島分區攻略/', label: '🗺️ 巴厘岛分区攻略', desc: '各区特色与交通距离' },
+      { path: 'blog/category/新手指南/', label: '🔰 巴厘岛新手指南', desc: '第一次去巴厘岛从这里开始' },
+      { path: 'bali-budget-calculator/', label: '💰 巴厘岛预算计算器', desc: '把包车费用算进预算' },
+    ],
+    faqs: [
+      { q: '巴厘岛包车还是打车？', a: '整天跑景点、带老人小孩或要去乌布、北部等较远的地方，建议包车，司机会等你、也能顺路推荐；只是在同一区短途移动、吃饭逛街，用 Grab 或 Gojek 打车更省。部分热门地区（例如乌布、长谷部分路段）打车 App 不能上车，要走到指定地点或改坐当地出租车。' },
+      { q: '巴厘岛包车一天多少钱？', a: '以五座车、约 10 小时计，行情大约 Rp 600,000～800,000，按车型、季节和路线远近调整；景点门票和餐费通常另算，超时要另外加价。预订前先跟司机确认包含哪些费用、几点开始计时。' },
+      { q: '巴厘岛机场怎么去酒店？', a: '可以出发前预约接机（包车司机或酒店接送最省事），或在机场官方出租车柜台购票，也可以用 Grab／Gojek 在机场指定上车区打车。深夜抵达或行李多，建议提前预约接机。' },
+      { q: '在巴厘岛可以租摩托车吗？', a: '可以，但要有包含摩托车类别的国际驾照，没有的话被警察拦查会被罚款，出事故保险通常也不赔。巴厘岛车多路窄、交通混乱，没有骑车经验的人不建议租。' },
+    ],
+    names: { start: '新手先看：包车还是打车？', islands: '佩尼达岛交通与包车', driver: '包车司机推荐・中文司机・包车价格', apps: 'Grab／Gojek 打车教程与避坑', motorbike: '租摩托车：价格、驾照与安全', news: '交通新闻：电车、新道路、水上交通' },
+  },
+  en: {
+    title: (n) => `Getting Around Bali ${SEO_YEAR}: Private Driver Prices, Grab & Gojek, Airport Transfers & Scooter Rental - Go Bali Go`,
+    h1: (n) => `Bali Transport Guide ${SEO_YEAR}: Private Drivers, Ride-Hailing & ${n} Practical Guides`,
+    description: `Bali has almost no practical public transport — so private driver or Grab/Gojek? Daily driver prices, how to find a reliable driver, ride-hailing how-tos and common tricks, airport transfers, getting around Nusa Penida, and scooter rental risks and licence rules, updated for ${SEO_YEAR}.`,
+    ogDescription: `Private driver prices and recommendations, Grab/Gojek how-tos, airport transfers, Nusa Penida transport and scooter rental — getting around Bali in ${SEO_YEAR}.`,
+    pillarSlug: 'bali-private-car-hire-guide',
+    pillarEyebrow: 'Hiring a driver · Prices and FAQ',
+    pillarTitle: 'Hiring a driver in Bali for the first time? Start here',
+    pillarText: 'Read "Bali Private Car Hire: FAQ, Prices and Booking" →',
+    pillarDesc: 'What a day with a driver costs, how hours are counted, how to book, and when it beats ride-hailing.',
+    introHtml: 'Bali has almost no practical public transport, so there are three main ways to get around: a <strong>private driver</strong> (priced by the day, often doubling as a guide — best for sightseeing), <strong>Grab or Gojek</strong> (short rides with upfront prices) and a <strong>rented scooter</strong> (cheap but risky). The guides below help you decide when to hire a driver and when to ride-hail, then cover <strong>recommended drivers</strong>, <strong>ride-hailing how-tos and common tricks</strong>, <strong>airport transfers</strong>, <strong>getting around Nusa Penida</strong> and scooter rental, followed by transport news such as the planned tram and water taxis. Prices change with the season and fuel costs, so check each article’s update date.',
+    relatedTitle: '📚 Plan your routes',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 Bali Trip Planner', desc: 'Plan by area and spend less time in traffic' },
+      { path: `blog/category/${CAT_SLUG_EN['峇里島分區攻略']}/`, label: '🗺️ Bali Area Guides', desc: 'What each area is like and how far apart they are' },
+      { path: `blog/category/${CAT_SLUG_EN['新手指南']}/`, label: '🔰 Bali Beginner’s Guide', desc: 'Start here for your first trip' },
+      { path: 'bali-budget-calculator/', label: '💰 Bali Budget Calculator', desc: 'Add driver costs to your budget' },
+    ],
+    faqs: [
+      { q: 'Should I hire a private driver or use Grab/Gojek in Bali?', a: 'For a full day of sightseeing, travelling with kids or older relatives, or heading to Ubud and the north, a driver is the easier choice: they wait for you and can suggest stops on the way. For short rides within one area, Grab or Gojek is cheaper. In some busy spots (parts of Ubud and Canggu, for example) ride-hailing pick-ups are not allowed, so you walk to a designated point or take a local taxi.' },
+      { q: 'How much does a private driver cost per day in Bali?', a: 'For a five-seater and about 10 hours, expect roughly Rp 600,000–800,000, depending on the car, season and how far you go. Entrance fees and meals are usually extra, and overtime is charged on top. Before booking, confirm what is included and when the hours start.' },
+      { q: 'How do I get from Bali airport to my hotel?', a: 'Pre-book an airport pick-up (a driver or your hotel is the easiest), buy a ticket at the official airport taxi counter, or order a Grab/Gojek from the designated pick-up area. If you land late at night or have a lot of luggage, book a pick-up in advance.' },
+      { q: 'Can I rent a scooter in Bali?', a: 'Yes, but you need an international driving permit that covers motorcycles. Without one you can be fined at police checks, and travel insurance usually won’t pay out after an accident. Traffic is heavy and roads are narrow, so it is not recommended if you have little riding experience.' },
+    ],
+    names: { start: 'Start here: driver or ride-hailing?', islands: 'Getting around Nusa Penida', driver: 'Recommended drivers and daily prices', apps: 'Grab and Gojek how-tos and tricks to avoid', motorbike: 'Scooter rental: prices, licences and safety', news: 'Transport news: tram, new roads and water taxis' },
+  },
+  id: {
+    title: (n) => `Transportasi Bali ${SEO_YEAR}: Sewa Mobil + Sopir, Grab & Gojek, Antar-Jemput Bandara & Sewa Motor - Go Bali Go`,
+    h1: (n) => `Transportasi Bali ${SEO_YEAR}: Sewa Mobil, Ojek Online & ${n} Panduan Praktis`,
+    description: `Keliling Bali tanpa transportasi umum yang praktis: sewa mobil plus sopir atau Grab/Gojek? Harga sewa mobil harian, cara memilih sopir terpercaya, tips ojek online dan modus yang perlu diwaspadai, antar-jemput bandara, transportasi di Nusa Penida, dan sewa motor — diperbarui ${SEO_YEAR}.`,
+    ogDescription: `Harga sewa mobil plus sopir, tips Grab/Gojek, antar-jemput bandara, transportasi Nusa Penida dan sewa motor — panduan transportasi Bali ${SEO_YEAR}.`,
+    pillarSlug: 'bali-private-car-hire-guide',
+    pillarEyebrow: 'Sewa mobil · Harga dan tanya jawab',
+    pillarTitle: 'Pertama kali sewa mobil plus sopir di Bali? Mulai dari sini',
+    pillarText: 'Baca "Panduan Sewa Mobil di Bali: Harga, Cara Pesan dan Tanya Jawab" →',
+    pillarDesc: 'Berapa biaya sewa mobil sehari, cara menghitung jam, cara memesan, dan kapan lebih hemat dibanding ojek online.',
+    introHtml: 'Bali hampir tidak punya transportasi umum yang praktis untuk wisatawan, jadi pilihannya ada tiga: <strong>sewa mobil plus sopir</strong> (harian, sopir sekaligus pemandu — cocok untuk keliling objek wisata), <strong>Grab atau Gojek</strong> (jarak dekat, harga jelas di aplikasi) dan <strong>sewa motor</strong> (murah tapi berisiko di jalan ramai). Panduan di bawah membantu memilih kapan sewa mobil dan kapan pesan ojek online, lalu membahas <strong>rekomendasi sopir</strong>, <strong>tips ojek online dan modus yang perlu diwaspadai</strong>, <strong>antar-jemput bandara</strong>, <strong>transportasi di Nusa Penida</strong> dan sewa motor, ditutup berita transportasi seperti rencana trem dan water taxi. Harga bisa berubah mengikuti musim dan harga BBM, jadi cek tanggal pembaruan tiap artikel.',
+    relatedTitle: '📚 Rencanakan rute perjalanan',
+    relatedItems: [
+      { path: 'trip-planner/', label: '🧭 Perencana Itinerary Bali', desc: 'Susun rute per area supaya tidak banyak macet' },
+      { path: `blog/category/${CAT_SLUG_ID['峇里島分區攻略']}/`, label: '🗺️ Panduan Area Bali', desc: 'Karakter tiap area dan jarak antar-area' },
+      { path: `blog/category/${CAT_SLUG_ID['新手指南']}/`, label: '🔰 Panduan Pemula Bali', desc: 'Mulai di sini untuk perjalanan pertamamu' },
+      { path: 'bali-budget-calculator/', label: '💰 Kalkulator Budget Bali', desc: 'Masukkan biaya sewa mobil ke budget' },
+    ],
+    faqs: [
+      { q: 'Lebih baik sewa mobil plus sopir atau pakai Grab/Gojek di Bali?', a: 'Untuk keliling objek wisata seharian, liburan bersama anak atau orang tua, atau ke Ubud dan Bali utara, sewa mobil plus sopir lebih praktis karena sopir menunggu dan bisa menyarankan tempat singgah. Untuk jarak dekat di satu area, Grab atau Gojek lebih hemat. Di beberapa titik ramai (misalnya sebagian Ubud dan Canggu) ojek online tidak boleh menjemput, jadi harus jalan ke titik penjemputan atau naik taksi lokal.' },
+      { q: 'Berapa harga sewa mobil plus sopir per hari di Bali?', a: 'Untuk mobil lima kursi sekitar 10 jam, kisarannya sekitar Rp 600.000–800.000, tergantung jenis mobil, musim dan jarak tujuan. Tiket masuk dan makan biasanya di luar harga, dan kelebihan jam dikenakan biaya tambahan. Sebelum memesan, pastikan apa saja yang termasuk dan kapan jam mulai dihitung.' },
+      { q: 'Bagaimana cara dari Bandara Ngurah Rai ke hotel?', a: 'Pesan penjemputan bandara sebelum berangkat (lewat sopir sewaan atau hotel paling praktis), beli tiket di loket taksi resmi bandara, atau pesan Grab/Gojek dari area penjemputan khusus. Kalau tiba larut malam atau bawa banyak bagasi, sebaiknya pesan penjemputan lebih dulu.' },
+      { q: 'Apa yang perlu diperhatikan kalau sewa motor di Bali?', a: 'Bawa SIM C yang masih berlaku, selalu pakai helm, dan periksa kondisi motor serta foto bekas lecet sebelum berangkat. Lalu lintas di area wisata seperti Canggu, Seminyak dan Kuta sangat padat, jadi hindari berkendara malam kalau belum terbiasa.' },
+    ],
+    names: { start: 'Mulai di sini: sewa mobil atau ojek online?', islands: 'Transportasi di Nusa Penida', driver: 'Rekomendasi sopir dan harga sewa harian', apps: 'Tips Grab dan Gojek serta modus yang perlu dihindari', motorbike: 'Sewa motor: harga, SIM dan keamanan', news: 'Berita transportasi: trem, jalan baru dan water taxi' },
+  },
+};
+
 // ── 簽證通關：依主題自動分組（slug 關鍵字，順序即優先序）＋各語言文案 ─────────
 const VISA_GROUP_RULES: { key: string; emoji: string; re: RegExp }[] = [
   { key: 'start', emoji: '🧭', re: /^(bali-official-visa-guide|bali-entry-requirements|bali-visa-on-arrival-vs-evisa|bali-visa-landing-vs-electronic|bali-30-day-visa-misconceptions|bali-visa-30-60-days|2025-bali-visa-update-faq|indonesia-bali-visa-evoa-faq)$/ },
@@ -1500,6 +1644,7 @@ export function getCategoryConfig(lang: Lang, cat: string, count: number, allSlu
   if (cat === '旅遊專題') return groupedConfig(TIPS[lang], TIPS_GROUP_RULES, TIPS_FEATURED, count, allSlugs);
   if (cat === '新手指南') return groupedConfig(BEGIN[lang], BEGIN_GROUP_RULES, BEGIN_FEATURED, count, allSlugs);
   if (cat === '簽證通關') return groupedConfig(VISA[lang], VISA_GROUP_RULES, VISA_FEATURED, count, allSlugs);
+  if (cat === '叫車包車') return groupedConfig(TRANSPORT[lang], TRANSPORT_GROUP_RULES, TRANSPORT_FEATURED, count, allSlugs);
 
   const g = GENERIC[lang];
   return {
