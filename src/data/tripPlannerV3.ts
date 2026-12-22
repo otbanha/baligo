@@ -350,6 +350,18 @@ function tanahLotJam(from: ZoneId, to: ZoneId, at: number): number | null {
 
 /** 尖峰車程（進出長谷 ×2，見 driveTimeTo） */
 const peakMinutes = (from: ZoneId, to: ZoneId): number => driveTimeTo(from, to).peak;
+/**
+ * 保守用尖峰估的路段（例如去機場）：進出長谷 ×2 只在出發時間真的落在尖峰時段時才算，
+ * 清晨 04:40 出發不算（站長 2026-12-22）
+ */
+function peakAt(from: ZoneId, to: ZoneId, departAt: number): number {
+  return isPeak(departAt) ? driveTimeTo(from, to).peak : driveTime(from, to).peak;
+}
+/** 同上，但知道的是最晚抵達時間：倒推出發時間落在尖峰才 ×2 */
+function peakBefore(from: ZoneId, to: ZoneId, arriveBy: number): number {
+  const base = driveTime(from, to).peak, full = driveTimeTo(from, to).peak;
+  return full > base && (isPeak(arriveBy - full) || isPeak(arriveBy - base)) ? full : base;
+}
 
 function drive(from: ZoneId, to: ZoneId, at: number): { minutes: number; peak: boolean } {
   const t = driveTime(from, to);
@@ -1367,8 +1379,9 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
       const hotel = homeZone(region);
       const fly = DEPARTURE_FLY[input.departure];
       const toAirport = driveTimeTo(hotel, AIRPORT);
-      // 國際線建議起飛前 3 小時到機場；路上用尖峰車程估，保守
-      const leaveHotel = fly - 180 - toAirport.peak;
+      // 國際線建議起飛前 3 小時到機場；路上用尖峰車程估，保守（進出長谷 ×2 只在尖峰時段出發才算）
+      const airportMin = peakBefore(hotel, AIRPORT, fly - 180);
+      const leaveHotel = fly - 180 - airportMin;
       focus = hotel;
       let t = paceOf(input.companion).start;
       const SHOP = souvenirMinutes();
@@ -1412,7 +1425,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
       }
       if (!shopped) {
         const start = Math.max(leaveHotel, hm(4));
-        items.push({ kind: 'drive', start, end: start + toAirport.peak, title: '前往機場', peak: true, zone: AIRPORT, note: `車程${formatDrive(toAirport)}，已用尖峰時間估算` });
+        items.push({ kind: 'drive', start, end: start + airportMin, title: '前往機場', peak: true, zone: AIRPORT, note: `車程${formatDrive(toAirport)}，已用尖峰時間估算` });
       }
       items.push({ kind: 'flight', start: fly - 180, end: fly, title: '辦理登機、起飛', note: '國際線建議起飛前 3 小時抵達機場' });
       // 硬限制：重算後趕不上起飛前 3 小時，就從最後一個景點開始拿掉（實測報告 2026-12-19）
@@ -1832,7 +1845,7 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
   const goTo = (to: ZoneId, title: string, forcePeak = false, fixed?: number) => {
     if (to === zone) return;
     const d = drive(zone, to, t);
-    const minutes = fixed ?? (forcePeak ? peakMinutes(zone, to) : d.minutes);
+    const minutes = fixed ?? (forcePeak ? peakAt(zone, to, t) : d.minutes);
     out.push({ kind: 'drive', start: t, end: t + minutes, title, peak: forcePeak || d.peak, zone: to });
     t += minutes;
     driveTotal += minutes;
@@ -1845,8 +1858,11 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
       // 回程：起飛前 3 小時到機場，用尖峰車程估；沒事做就在飯店等
       // 剛在庫塔買完伴手禮：行李在車上，直接去機場
       if (!(idx > 0 && isSouvenir(stops[idx - 1]))) goTo(hotelZone, '回飯店拿行李');
-      t = Math.max(t, st.start - peakMinutes(zone, AIRPORT));
-      goTo(AIRPORT, '前往機場', true);
+      const toAir = peakBefore(zone, AIRPORT, st.start);
+      // 照時間出發就用倒推的車程；已經晚了就看實際出發時間是不是尖峰
+      const onTime = t <= st.start - toAir;
+      t = Math.max(t, st.start - toAir);
+      goTo(AIRPORT, '前往機場', true, zone === AIRPORT ? undefined : onTime ? toAir : undefined);
       if (t > st.start) alerts.push({ level: 'error', message: `會晚 ${formatMinutes(t - st.start)} 到機場（國際線建議起飛前 3 小時報到），請刪掉一個景點。` });
       out.push({ ...st, start: Math.max(t, st.start), end: Math.max(t, st.start) + len });
       t = Math.max(t, st.start) + len;
@@ -1870,7 +1886,7 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
     if (isSouvenir(st) && day.type === 'departure' && nextStop?.kind === 'flight') {
       const startZone = zone;
       // 回程日的伴手禮：盡量晚一點去庫塔，買完直接去機場
-      const latest = nextStop.start - peakMinutes(target, AIRPORT) - len;
+      const latest = nextStop.start - peakBefore(target, AIRPORT, nextStop.start - len) - len;
       const leg = target === zone ? 0 : souvenirLegPeak(zone, target);
       t = Math.max(t, latest - leg);
       goTo(target, target === hotelZone ? '前往伴手禮店' : `前往${ZONES[target].label}買伴手禮`, true, leg || undefined);
