@@ -5,9 +5,8 @@
 // The widget has two jobs: show that the forum is alive (topic list), and give
 // the reader somewhere to go with a question (ask button). The ask button lands
 // on phpBB's login/register wall for guests — that wall IS the signup funnel.
-// limit: how many topics to show. Left unset the API picks its own default
-// (6 site-wide / 5 per-board). The homepage asks for 12 to fill the taller
-// right-hand column.
+// limit: how many topics to show. Left unset it is 6 site-wide / 5 per-board.
+// The homepage asks for 12 to fill the taller right-hand column.
 const { lang = 'zh-tw', forumId, title, cta, limit } = Astro.props;
 
 const i18n: Record<string, { title: string; more: string; loading: string; ask: string; empty: string }> = {
@@ -23,11 +22,8 @@ const ctaLabel = cta || t.more;
 const forumUrl = forumId
   ? `https://community.gobaligo.id/viewforum.php?f=${forumId}`
   : 'https://community.gobaligo.id/';
-const apiParams = new URLSearchParams();
-if (forumId) apiParams.set('f', String(forumId));
-if (limit) apiParams.set('limit', String(limit));
-const apiQuery = apiParams.toString();
-const apiUrl = apiQuery ? `/api/forum-latest?${apiQuery}` : '/api/forum-latest';
+// 靜態 JSON，由 workers/forum-latest 每 30 分鐘產生，不經過 Pages Functions
+const dataUrl = 'https://images.gobaligo.id/data/forum-latest.json';
 
 // Without a board id phpBB's posting.php has nowhere to post, so fall back to
 // the forum index and let the reader pick a board.
@@ -54,7 +50,7 @@ const showAsk = lang !== 'en' && lang !== 'id';
   )}
 </div>
 
-<script define:vars={{ apiUrl }}>
+<script define:vars={{ dataUrl, forumId, limit }}>
 (async () => {
   const list = document.getElementById('flt-list');
   if (!list) return;
@@ -74,10 +70,12 @@ const showAsk = lang !== 'en' && lang !== 'id';
   };
 
   try {
-    const res = await fetch(apiUrl);
+    const res = await fetch(dataUrl);
+    if (!res.ok) { hideWidget(); return; }
     const data = await res.json();
-    if (data.error) { hideWidget(); return; }
-    const topics = data.topics || [];
+    const all = forumId ? data.boards?.[forumId] : data.site;
+    if (!all) { hideWidget(); return; }
+    const topics = all.slice(0, limit ?? (forumId ? 5 : 6));
 
     if (topics.length === 0) { showEmpty(); return; }
 

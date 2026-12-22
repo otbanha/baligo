@@ -1,0 +1,12 @@
+name            = "forum-latest"
+main            = "src/index.js"
+compatibility_date = "2024-09-23"
+workers_dev     = false
+
+# 每 30 分鐘更新一次 https://images.gobaligo.id/data/forum-latest.json
+[triggers]
+crons = ["*/30 * * * *"]
+
+[[r2_buckets]]
+binding = "R2_BUCKET"
+bucket_name = "baligo-image"
