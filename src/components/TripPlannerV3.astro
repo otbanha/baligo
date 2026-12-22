@@ -704,6 +704,11 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   .pp-meta{margin:0 0 2pt;font-size:9pt}
   .pp-sep{margin-left:12pt}
   .pp-legend{margin:5pt 0 0;font-size:8pt;color:#55615F}
+  .pp-head{position:relative;padding-right:118pt;min-height:126pt;box-sizing:border-box}
+  .pp-qr{position:absolute;top:0;right:0;width:108pt;display:flex;flex-direction:column;align-items:center;gap:2pt;text-decoration:none;color:#1A365D;font-size:7pt;line-height:1.3;text-align:center}
+  .pp-qr svg{width:100pt;height:100pt;display:block}
+  .pp-item a,.pp-blist a{color:#1B5E8C;text-decoration:none;border-bottom:.5pt solid #9CC3DB}
+  .pp-map{margin-left:auto;font-size:8pt;font-weight:700;color:#1B5E8C;text-decoration:none;white-space:nowrap}
   .pp-overview{width:100%;border-collapse:collapse;margin:0 0 10pt;font-size:8.5pt}
   .pp-overview th,.pp-overview td{text-align:left;padding:3pt 6pt;border-bottom:.5pt solid #C9D2CE;vertical-align:top}
   .pp-overview th{background:#EEF3EF;font-weight:700}
@@ -755,6 +760,8 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     type TripInput, type Stay, type PlannedDay, type TimelineItem, type InterestId, type NearbySpot,
   } from '../data/tripPlannerV3';
   import { cfImg } from '../lib/cfImage';
+  import { renderSVG } from 'uqr';
+  import { spotLatLng } from '../data/spotGeo';
   import { REGION_HOME_ZONE, ZONES, driveTime, formatMinutes, formatDrive } from '../data/baliZones';
   import type { RegionId, Audience, Spot } from '../data/tripPlannerSpots';
   import { tripPlannerSpots } from '../data/tripPlannerSpots';
@@ -895,6 +902,26 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     const json = JSON.stringify(snapshot());
     const b64 = btoa(unescape(encodeURIComponent(json))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
     return `${location.origin}${location.pathname}#p=${b64}`;
+  }
+  // 短一點的分享連結（壓縮過，給 PDF 的 QR code 用；舊的 #p= 連結照樣能開）
+  const b64url = (u8: Uint8Array) => btoa(String.fromCharCode(...u8)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  async function zip(text: string, mode: 'c' | 'd'): Promise<Uint8Array> {
+    const data = mode === 'c' ? new TextEncoder().encode(text) : Uint8Array.from(atob(text.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
+    const s = new Blob([data]).stream().pipeThrough(mode === 'c' ? new CompressionStream('deflate-raw') : new DecompressionStream('deflate-raw'));
+    return new Uint8Array(await new Response(s).arrayBuffer());
+  }
+  let shortUrl = '';
+  async function refreshShortUrl(): Promise<string> {
+    try {
+      if (typeof CompressionStream === 'undefined') throw new Error();
+      shortUrl = `${location.origin}${location.pathname}#z=${b64url(await zip(JSON.stringify(snapshot()), 'c'))}`;
+    } catch { shortUrl = shareUrl(); }
+    return shortUrl;
+  }
+  async function fromHashAsync(): Promise<any> {
+    const z = location.hash.match(/#z=([\w-]+)/);
+    if (z) { try { return JSON.parse(new TextDecoder().decode(await zip(z[1], 'd'))); } catch { return null; } }
+    return fromHash();
   }
   function fromHash(): any {
     const m = location.hash.match(/#p=([\w-]+)/);
@@ -1533,6 +1560,19 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     return { html, drive: r.totalDriveMinutes };
   }
   // ── 存成 PDF：另外產生一份精簡的列印版，每天左右兩欄（正常行程／Plan B） ──
+  const abs = (u: string) => (/^https?:/.test(u) ? u : `https://gobaligo.id${u.startsWith('/') ? '' : '/'}${u}`);
+  /** Google 地圖當天路線：從現在位置（飯店）出發，依序經過當天的景點（最多 10 站） */
+  function mapsRoute(d: PlannedDay, all: PlannedDay[]): string {
+    const stops = retimeDay(d, all, state.input).items.filter((i) => i.kind === 'spot' && i.spotId && spotById[i.spotId]?.zone)
+      .map((i) => { const c = spotLatLng(i.spotId!); return c ? `${c.lat},${c.lng}` : ''; })
+      // 沒有座標的（例：「夕陽海景餐廳」這種泛指的）不放進路線，免得 Google 找錯地方
+      .filter(Boolean)
+      .filter((v, k, a) => a.indexOf(v) === k).slice(0, 10);
+    if (!stops.length) return '';
+    const dest = stops[stops.length - 1];
+    const way = stops.slice(0, -1);
+    return `https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=${encodeURIComponent(dest)}${way.length ? `&waypoints=${encodeURIComponent(way.join('|'))}` : ''}`;
+  }
   function printRows(d: PlannedDay, all: PlannedDay[]): string {
     const r = retimeDay(d, all, state.input);
     return r.items.map((it) => {
@@ -1545,7 +1585,8 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       const meta = it.kind === 'spot' && it.zone ? `${ZONES[it.zone].label}・停留 ${formatMinutes(it.end - it.start)}${mealRoleOf(it) ? `・這一站就是${mealRoleOf(it)}` : ''}` : it.kind === 'meal' && it.zone ? ZONES[it.zone]?.label ?? '' : '';
       const sn = spot?.notes ? spot.notes.split(/[。！!]/)[0] : '';
       const note = it.note ?? (sn.length > 46 ? sn.slice(0, 45) + '…' : sn);
-      return `<li class="pp-item pp-${it.kind}"><time>${formatClock(it.start)}${it.end > it.start ? `–${formatClock(it.end)}` : ''}</time><span><b>${esc(it.title)}</b>${meta ? `<small>${esc(meta)}</small>` : ''}${note && note !== meta ? `<small>${esc(note)}</small>` : ''}</span></li>`;
+      const url = it.blogUrl ? abs(it.blogUrl) : '';
+      return `<li class="pp-item pp-${it.kind}"><time>${formatClock(it.start)}${it.end > it.start ? `–${formatClock(it.end)}` : ''}</time><span><b>${url ? `<a href="${esc(url)}">${esc(it.title)}</a>` : esc(it.title)}</b>${meta ? `<small>${esc(meta)}</small>` : ''}${note && note !== meta ? `<small>${esc(note)}</small>` : ''}</span></li>`;
     }).join('');
   }
   function buildPrint() {
@@ -1563,11 +1604,11 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       const bNote = island || tour ? '一日遊、離島日照原定行程；遇到大雨請先和業者確認是否照常出發。' : '這一帶目前沒有適合的躲太陽/雨天景點。';
       const alerts = r.alerts.filter((a) => a.level !== 'info');
       return `<section class="pp-day">
-        <div class="pp-day-h"><b>D${d.dayNumber}</b><span class="pp-date">${esc(d.dateLabel ?? '')}</span><span class="pp-title">${esc(currentDayTitle(d))}</span><small>坐車 ${formatMinutes(r.totalDriveMinutes)}${d.hotelRegion ? `・今晚住${esc(label(d.hotelRegion))}` : ''}</small></div>
+        <div class="pp-day-h"><b>D${d.dayNumber}</b><span class="pp-date">${esc(d.dateLabel ?? '')}</span><span class="pp-title">${esc(currentDayTitle(d))}</span><small>坐車 ${formatMinutes(r.totalDriveMinutes)}${d.hotelRegion ? `・今晚住${esc(label(d.hotelRegion))}` : ''}</small>${mapsRoute(d, all) ? `<a class="pp-map" href="${esc(mapsRoute(d, all))}">📍 Google 地圖路線</a>` : ''}</div>
         ${alerts.map((a) => `<p class="pp-alert">${esc(a.message)}</p>`).join('')}
         <div class="pp-cols">
           <div class="pp-col"><h3>☀️ 正常行程</h3><ol>${printRows(d, all)}</ol></div>
-          <div class="pp-col pp-b"><h3>☔ Plan B：躲太陽/雨天</h3>${!island && !tour && B.length ? `<ul class="pp-blist">${B.map((n) => `<li>${esc(n.spot.name)}</li>`).join('')}</ul>` : `<p class="pp-none">${bNote}</p>`}</div>
+          <div class="pp-col pp-b"><h3>☔ Plan B：躲太陽/雨天</h3>${!island && !tour && B.length ? `<ul class="pp-blist">${B.map((n) => `<li>${n.spot.blogUrl ? `<a href="${esc(abs(n.spot.blogUrl))}">${esc(n.spot.name)}</a>` : esc(n.spot.name)}</li>`).join('')}</ul>` : `<p class="pp-none">${bNote}</p>`}</div>
         </div>
       </section>`;
     }).join('');
@@ -1582,6 +1623,8 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         <p class="pp-meta">${esc(recapTrip())}</p>
         <p class="pp-meta"><b>住宿</b>：${esc(recapStays())}<b class="pp-sep">坐車合計</b>${formatMinutes(total)}</p>
         <p class="pp-legend">每天左欄是正常行程，右欄 Plan B 是太熱或下雨時可以直接換的室內行程。車程以各區地標估算（例如烏布皇宮），尖峰時段已加計，實際依飯店位置與路況。</p>
+        <p class="pp-legend">藍色景點名稱可以點開攻略；每天的「Google 地圖路線」會從你所在的位置（飯店）帶你依序走完當天景點。</p>
+        ${shortUrl ? `<a class="pp-qr" href="${esc(shortUrl)}">${renderSVG(shortUrl, { ecc: 'L', border: 2 })}<span>掃描或點這裡<br>打開線上行程，可以繼續修改</span></a>` : ''}
       </header>
       <table class="pp-overview"><thead><tr><th>天</th><th>日期</th><th>行程</th><th>今晚住</th></tr></thead><tbody>
         ${all.map((d) => `<tr><td>D${d.dayNumber}</td><td>${esc(d.dateLabel ?? '')}</td><td>${esc(currentDayTitle(d))}</td><td>${d.hotelRegion ? esc(label(d.hotelRegion)) : '—'}</td></tr>`).join('')}
@@ -1615,6 +1658,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     })();
     renderMust();
     save();
+    refreshShortUrl();
   }
 
   const VILLA_URL = '/blog/bali-group-villa-stay/';
@@ -1758,7 +1802,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         $('#tp3-step2').scrollIntoView({ behavior: 'smooth', block: 'start' });
         toast('已清空逐日行程，選好住宿後按「排出逐日行程」');
       }); break;
-      case 'print': buildPrint(); window.print(); break;
+      case 'print': refreshShortUrl().then(() => { buildPrint(); window.print(); }); break;
       case 'restart': {
         ask('重頭來過會清掉目前的旅行資料、住宿區域和行程，確定嗎？', () => {
         try { localStorage.removeItem(STORE_KEY); } catch { /* ignore */ }
@@ -1933,7 +1977,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     const wd = weekdayOf(state.input, di + 1);
     return closedOn(s, wd) ? `星期${'日一二三四五六'[wd!]}公休` : `只適合${slotText(s)}`;
   }
-  loadExtraSpots().finally(() => {
+  loadExtraSpots().finally(async () => {
     addExtraChips();
     // 後台改過名稱的內建景點：第 1 步的選項也跟著改
     form.querySelectorAll<HTMLInputElement>('input[name=must]').forEach((el) => {
@@ -1945,7 +1989,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         if ((s.blogUrl ?? '') !== PREVIEW[s.id].url) { PREVIEW[s.id].url = s.blogUrl ?? ''; PREVIEW[s.id].image = ''; }
       }
     });
-    const shared = fromHash();
+    const shared = await fromHashAsync();
     if (shared) { restore(shared); history.replaceState(null, '', location.pathname); }
     else { try { restore(JSON.parse(localStorage.getItem(STORE_KEY) ?? 'null')); } catch { /* ignore */ } }
     go(state.step);
