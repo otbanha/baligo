@@ -766,9 +766,19 @@ function eveningValue(s: Spot, input: TripInput): number {
   return interestScore(s, input) + (daytimeOk ? 0 : 1.5) + (lateNight(s, input) ? 2 : 0);
 }
 
+/** 同性質的景點，一趟旅程只排一個（站長 2026-12-22：Alas Harum 梯田樂園／烏布梯田；各個秘境沙灘） */
+const ONE_PER_TRIP: RegExp[] = [/Alas Harum|^烏布梯田$/, /秘境沙灘/];
+export function sameKindTaken(s: Spot, usedIds: Iterable<string>): boolean {
+  const re = ONE_PER_TRIP.find((x) => x.test(s.name));
+  if (!re) return false;
+  for (const id of usedIds) if (id !== s.id && spotById[id] && re.test(spotById[id].name)) return true;
+  return false;
+}
+
 /** 同名的已經排過（庫塔、沙努爾各有一間「海龜中心」）：一趟只去一次 */
 function usedName(s: Spot, ctx: DayCtx): boolean {
   for (const id of ctx.used) if (id !== s.id && spotById[id]?.name === s.name) return true;
+  if (!ctx.input.mustSpotIds?.includes(s.id) && sameKindTaken(s, ctx.used)) return true;
   // 同一個場地（烏布水皇宮的白天參觀、Cafe Lotus、夜間表演）：前幾天去過，就不再排到別天（站長 2026-12-22）
   if (ctx.usedBefore) for (const id of ctx.usedBefore) { const o = spotById[id]; if (o && sameVenue(o, s)) return true; }
   return false;
@@ -982,7 +992,9 @@ function routeDay(
         t = e;
       }
     }
-    // 綁在一起的（松根遊輪＋火山咖啡，有時間再去溫泉樂園）：接著排，整組算一站
+    // 綁在一起的（火山咖啡＋松根遊輪＋溫泉樂園）：接著排，整組算一站
+    // 京打馬尼來回遠，三個排完已經傍晚：那天晚上改在飯店附近簡單吃，不再排表演或夕陽餐廳（勾成必去的除外）
+    if (g < 0 && bundleOf(best.s) && eveningPick && !ctx.input.mustSpotIds?.includes(eveningPick.id)) eveningPick = undefined;
     for (const m of g >= 0 ? [] : bundleMates(best.s)) {
       if (ctx.used.has(m.id) || !suitable(m, ctx.input) || closedOn(m, ctx.weekday)) continue;
       const d = legMin(m.zone!, m);
@@ -997,7 +1009,7 @@ function routeDay(
       }
       const e = st + m.durationHours * 60;
       const next = pre ? pre.zone! : eveningPick ? eveningPick.zone! : endZone;
-      if (e + driveTime(m.zone!, next).normal > (eveningPick ? (showDinner ? eveningStart - showDinner : eveningStart + 15) - preMinutes - companionMinutes(eveningPick) : limit)) continue;
+      if (e + driveTime(m.zone!, next).normal > (eveningPick ? (showDinner ? eveningStart - showDinner : eveningStart + 15) - preMinutes - companionMinutes(eveningPick) : limit + 60)) continue;
       if (driveTotal + d + driveTime(m.zone!, endZone).normal > driveCap + 30) continue;
       pushDrive(m.zone!, `前往 ${m.name}`, m);
       const s2 = Math.max(t, st);
@@ -1217,9 +1229,9 @@ const isWalkSight = (s: Spot) => walkGroup(s) >= 0 && !isMeal(s) && !s.allowedTi
 
 /** 綁在一起排的景點：下午先去前一個，傍晚接著看後一個（烏魯瓦圖廟 → 火舞，站長 2026-12-19） */
 const PAIRED: Record<string, string> = { ul_kecak: 'ul_temple' };
-/** 同一趟一起去的（京打馬尼：松根遊輪＋火山咖啡，有時間再加溫泉樂園，站長 2026-12-21） */
+/** 同一趟一起去的（京打馬尼：松根遊輪＋火山咖啡＋溫泉樂園，排到任何一個，另外兩個也一起排，站長 2026-12-22） */
 const BUNDLES: { together: RegExp[]; ifTime: RegExp[] }[] = [
-  { together: [/松根遊輪/, /^火山咖啡$/], ifTime: [/溫泉(水上)?樂園/] },
+  { together: [/^火山咖啡$/, /松根遊輪/, /溫泉(水上)?樂園/], ifTime: [] },
 ];
 function bundleOf(s?: Spot) {
   return s ? BUNDLES.find((b) => [...b.together, ...b.ifTime].some((re) => re.test(s.name))) : undefined;
@@ -1229,7 +1241,10 @@ function bundleMates(s: Spot): Spot[] {
   const b = bundleOf(s);
   if (!b) return [];
   const find = (re: RegExp) => tripPlannerSpots.find((x) => x !== s && re.test(x.name) && !!x.zone);
-  return [...b.together, ...b.ifTime].filter((re) => !re.test(s.name)).map(find).filter((x): x is Spot => !!x);
+  // 先去比較早關門的（溫泉樂園 18:00 關，火山咖啡沒有關門時間）：才排得完一整組
+  const lastStart = (x: Spot) => Math.max(...windowsOf(x).map(([, hi]) => hi), 0);
+  const together = b.together.filter((re) => !re.test(s.name)).map(find).filter((x): x is Spot => !!x).sort((x, y) => lastStart(x) - lastStart(y));
+  return [...together, ...b.ifTime.map(find).filter((x): x is Spot => !!x)];
 }
 /** 排到 A 就順便排 B，算步行（金巴蘭夕陽海鮮餐廳 → 海灘烤玉米，站長 2026-12-21） */
 const COMPANIONS: [RegExp, RegExp][] = [[/^夕陽海鮮餐廳$/, /^金巴蘭海灘烤玉米$/]];
@@ -1669,7 +1684,7 @@ export function nearbySpots(
 
   const out: NearbySpot[] = [];
   for (const s of tripPlannerSpots) {
-    if (!s.zone || s.isFullDay || isDayTour(s) || used.has(s.id) || hiddenNearby.has(s.id) || !suitable(s, input) || closedOn(s, weekdayOf(input, day.dayNumber))) continue;
+    if (!s.zone || s.isFullDay || isDayTour(s) || used.has(s.id) || hiddenNearby.has(s.id) || sameKindTaken(s, used) || !suitable(s, input) || closedOn(s, weekdayOf(input, day.dayNumber))) continue;
     let best: NearbySpot | null = null;
     for (const a of anchors) {
       const m = a.zone === s.zone ? 10 : driveTime(a.zone, s.zone).normal;
