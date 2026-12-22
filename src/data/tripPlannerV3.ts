@@ -1919,7 +1919,7 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
     const nextZone = stops.slice(idx + 1).find((x) => x.zone)?.zone;
     const mealAt = st.kind === 'meal' && st.title === '午餐' && idx > 0 && stops[idx - 1].kind === 'hotel' && !stops[idx - 1].title.startsWith('入住') && nextZone ? nextZone : zone;
     const target = st.kind === 'meal' ? ((st.note === SHOW_DINNER_NOTE || st.note === '在飯店附近吃') && st.zone ? st.zone : mealAt) : st.zone ?? (st.kind === 'hotel' ? hotelZone : zone);
-    const label = st.kind === 'hotel' ? (st.title.startsWith('入住') ? `前往${st.title.slice(2)}` : '回飯店') : st.kind === 'meal' ? `前往${ZONES[target].label}吃${st.title === "午餐" ? "午餐" : "晚餐"}` : `前往 ${st.title}`;
+    const label = st.kind === 'hotel' ? (st.title.startsWith('入住') ? `前往${st.title.slice(2)}` : /^到(.+飯店)寄放行李/.test(st.title) ? `前往${st.title.match(/^到(.+飯店)/)![1]}` : '回飯店') : st.kind === 'meal' ? `前往${ZONES[target].label}吃${st.title === "午餐" ? "午餐" : "晚餐"}` : `前往 ${st.title}`;
     const spotDef = st.spotId ? spotById[st.spotId] : undefined;
     const nextStop = stops[idx + 1];
     if (isSouvenir(st) && day.type === 'departure' && nextStop?.kind === 'flight') {
