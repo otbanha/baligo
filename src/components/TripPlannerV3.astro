@@ -448,10 +448,10 @@ const FAQ: [string, string][] = [
 
 /* 步驟 3：工具列 */
 .tp3-toolbar{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:12px;align-items:center;margin-bottom:16px}
-.tp3-toolbar-btns{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
-.tp3-toolbar .tp3-btn-ghost{border-color:transparent;color:var(--blue);padding:0 10px;font-weight:600}
-.tp3-toolbar .tp3-btn-ghost:hover{background:var(--ground)}
-.tp3-toolbar .tp3-btn-primary{margin-left:6px}
+/* 站長 2026-12-22：上方五個都做成看得出來的按鈕 */
+.tp3-toolbar-btns{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-end}
+.tp3-toolbar .tp3-btn-ghost{background:#fff;border-color:var(--blue);color:var(--blue);padding:0 16px}
+.tp3-toolbar .tp3-btn-ghost:hover{background:var(--blue-l)}
 .tp3-days{display:flex;flex-direction:column;gap:20px}
 
 /* 每天一張卡：日型用標籤顏色區分 */
@@ -519,6 +519,13 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{border-c
 .tp3-stop-main div{display:flex;flex-wrap:wrap;gap:0 16px}
 .tp3-stop-main a{display:inline-flex;align-items:center;min-height:36px;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px;color:var(--blue)!important}
 .tp3-stop-main a[href*='klook']{color:#8A2A15!important}
+.tp3-slot-btn{display:inline-flex;align-items:center;gap:4px;min-height:40px;margin-top:6px;padding:0 14px;border-radius:999px;border:1px solid var(--green);background:#fff;color:var(--green-d);font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.tp3-slot-btn[aria-expanded='true']{background:var(--green);color:#fff}
+.tp3-stop-main .tp3-slot{display:block;margin-top:8px;padding:10px 12px;border-radius:10px;background:#F3F8F4;border:1px solid #D5E6DA}
+.tp3-slot p{margin:0 0 8px;font-size:13px;color:var(--muted);line-height:1.5}
+.tp3-stop-main .tp3-slot-opts{display:flex;flex-wrap:wrap;gap:8px}
+.tp3-slot-opts button{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--green);background:#fff;color:var(--green-d);font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.tp3-slot-opts button[aria-pressed='true']{background:var(--green);color:#fff;border-color:var(--green);cursor:default;opacity:1}
 .tp3-stop-ctrl{display:none;gap:6px;align-items:center;flex-wrap:wrap;margin-top:8px}
 .tp3-day.editing .tp3-stop-ctrl{display:flex}
 .tp3-day.editing .tp3-stop.edit{background:var(--ground);border-radius:10px;padding:10px 10px;margin:2px 0}
@@ -799,7 +806,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
 <script>
   import {
     REGION_INFO, INTEREST_SPOTS, accommodationArticle, checkStays, suggestStays, buildItinerary,
-    retimeDay, weekdayOf, closedOn, nearbySpots, nearbyFullCount, rainyPlans, NEARBY_MINUTES, isDayTour, canHostDayTour, currentDayTitle, placeSpot, slotText, isEditable, formatClock, buildPlanB, normalizeMeals, mealRoleOf, spotById, registerExtraSpots, isMealSpot, initSpotGeo,
+    retimeDay, weekdayOf, closedOn, nearbySpots, nearbyFullCount, rainyPlans, NEARBY_MINUTES, isDayTour, canHostDayTour, currentDayTitle, placeSpot, slotOptions, slotText, isEditable, formatClock, buildPlanB, normalizeMeals, mealRoleOf, spotById, registerExtraSpots, isMealSpot, initSpotGeo,
     addDayFor, switchStayFor, nearestStayRegion,
     SOUVENIR_ID, SOUVENIR_ZONE, souvenirItem,
     type TripInput, type Stay, type PlannedDay, type TimelineItem, type InterestId, type NearbySpot,
@@ -833,6 +840,10 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     /** 換區日的「新增附近景點」看哪一邊：出發前（舊區）或抵達後（新區） */
     nearSide: 'from' | 'to';
     editDays: Set<number>;
+    /** 從「新增附近景點」加進來的景點（`天|景點id`）：卡片上有「調整時段」 */
+    added: Set<string>;
+    /** 正在選時段的景點（`天|景點id`），沒有就空字串 */
+    slotOpen: string;
     /** Plan B：每天排好的躲太陽/雨天版本（站長 2026-12-20） */
     planB: (PlannedDay | null)[];
     /** 產生 Plan B 時正常行程的樣子；正常行程改了、Plan B 沒被手動改過，就重排 */
@@ -854,6 +865,8 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     nearOpen: -1,
     nearSide: 'to',
     editDays: new Set<number>(),
+    added: new Set<string>(),
+    slotOpen: '',
     planB: [],
     planBSig: [],
     planBEdited: new Set<number>(),
@@ -1076,6 +1089,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     }
     state.days = null;
     state.nearOpen = -1;
+    state.added.clear(); state.slotOpen = '';
     go(3);
     $('#tp3-step3').scrollIntoView({ behavior: 'smooth', block: 'start' });
     toast('已依新的資料重新生成行程');
@@ -1553,10 +1567,17 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         const tour = isDayTour(it.spotId ? spotById[it.spotId] : undefined);
         const moveOpts = all.map((x, j) => (j === di || x.items.some((i) => i.kind === 'boat') || (tour && !canHostDayTour(x, it.spotId ? spotById[it.spotId] : undefined)) ? '' : `<option value="${j}">移到 D${x.dayNumber}</option>`)).join('');
         const isTour = it.kind === 'spot' && isDayTour(spot);
+        const slotKey = `${di}|${it.spotId}`;
+        const canSlot = !planB && !island && !isTour && it.kind === 'spot' && !!it.spotId && state.added.has(slotKey);
+        const slotOpts = canSlot && state.slotOpen === slotKey ? slotOptions(d, it.spotId!, all, state.input) : [];
+        const slotBtn = canSlot ? `<button type="button" class="tp3-slot-btn" data-action="slot-toggle" data-d="${di}" data-spot="${esc(it.spotId!)}" aria-expanded="${state.slotOpen === slotKey}" aria-controls="tp3-slot-${di}-${esc(it.spotId!)}">🕘 調整時段</button>` : '';
+        const slotPanel = canSlot && state.slotOpen === slotKey ? `<div class="tp3-slot" id="tp3-slot-${di}-${esc(it.spotId!)}">${slotOpts.length > 1
+          ? `<p>選一個時段，其他行程的時間和車程會自動重算：</p><div class="tp3-slot-opts">${slotOpts.map((o, j) => `<button type="button" data-action="slot-pick" data-d="${di}" data-spot="${esc(it.spotId!)}" data-j="${j}" aria-pressed="${o.current}"${o.current ? ' disabled' : ''}>${formatClock(o.start)}–${formatClock(o.end)}${o.current ? '（目前）' : ''}</button>`).join('')}</div>`
+          : `<p>這天沒有其他排得進去的時段（要符合${spot ? esc(slotText(spot)) : '營業時間'}、不影響其他景點）。可以先刪掉別的景點，或移到別天。</p>`}</div>` : '';
         rows.push(`<li><div class="tp3-stop k-${it.kind}${edit ? ' edit' : ''}${isTour ? ' tour' : ''}">
           <span class="tp3-dot" aria-hidden="true">${itemIcon(it)}</span>
           <span class="tp3-stop-time">${formatClock(it.start)}<i>–${formatClock(it.end)}</i></span>
-          <div class="tp3-stop-main"><b>${esc(it.title)}</b>${meta ? `<small>${esc(meta)}</small>` : ''}${it.kind === 'spot' && it.zone && it.note ? `<small class="tp3-stop-note">${esc(it.note)}</small>` : ''}${links ? `<div>${links}</div>` : ''}</div>
+          <div class="tp3-stop-main"><b>${esc(it.title)}</b>${meta ? `<small>${esc(meta)}</small>` : ''}${it.kind === 'spot' && it.zone && it.note ? `<small class="tp3-stop-note">${esc(it.note)}</small>` : ''}${links ? `<div>${links}</div>` : ''}${slotBtn}${slotPanel}</div>
           ${edit && planB ? `<div class="tp3-stop-ctrl"><button type="button" class="tp3-icon" data-action="planb-del" data-d="${di}" data-k="${k}" aria-label="從 Plan B 刪除${esc(it.title)}">✕</button></div>` : edit ? `<div class="tp3-stop-ctrl">
             ${it.kind === 'meal' ? '' : `<button type="button" class="tp3-icon" data-action="item-up" data-d="${di}" data-k="${k}" aria-label="${esc(it.title)}往前" ${moveIdx.indexOf(k) <= 0 ? 'disabled' : ''}>↑</button>
             <button type="button" class="tp3-icon" data-action="item-down" data-d="${di}" data-k="${k}" aria-label="${esc(it.title)}往後" ${moveIdx.indexOf(k) === moveIdx.length - 1 ? 'disabled' : ''}>↓</button>`}
@@ -1939,7 +1960,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         toast('已取消修改，回到原本的行程');
         break;
       case 'reset-days': ask('重排會清掉目前的逐日行程，回到第 2 步重新選住宿區域，確定嗎？', () => {
-        state.days = null; state.built = null; state.nearOpen = -1; resetPlanB(); state.editDays.clear();
+        state.days = null; state.built = null; state.nearOpen = -1; resetPlanB(); state.editDays.clear(); state.added.clear(); state.slotOpen = '';
         go(2); save();
         $('#tp3-step2').scrollIntoView({ behavior: 'smooth', block: 'start' });
         toast('已清空逐日行程，選好住宿後按「排出逐日行程」');
@@ -2052,6 +2073,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         if (!placed) { toast(`這天排不進 ${n.spot.name}（${whyNot(n.spot, d)}），可以先刪掉別的景點`); break; }
         editDay(from, (st) => { const k = st.findIndex((x) => x.spotId === n.spot.id); if (k >= 0) st.splice(k, 1); });
         state.days![d] = placed;
+        state.added.delete(`${from}|${n.spot.id}`); state.added.add(`${d}|${n.spot.id}`);
         toast(`已把 ${n.spot.name} 從 D${state.days![from].dayNumber} 移到 D${state.days![d].dayNumber}`);
         state.nearOpen = -1;
         renderStep3();
@@ -2067,13 +2089,31 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         renderStep3();
         break;
       }
+      case 'slot-toggle': {
+        const key = `${d}|${el.dataset.spot}`;
+        state.slotOpen = state.slotOpen === key ? '' : key;
+        renderStep3();
+        root.querySelector<HTMLElement>(`#tp3-day-${d} [data-action="slot-toggle"][data-spot="${el.dataset.spot}"]`)?.focus();
+        break;
+      }
+      case 'slot-pick': {
+        const id = el.dataset.spot!;
+        const o = slotOptions(state.days![d], id, state.days!, state.input)[Number(el.dataset.j)];
+        if (!o || o.current) break;
+        state.days![d] = o.day;
+        state.slotOpen = '';
+        toast(`已把 ${spotById[id]?.name ?? '景點'} 改到 ${formatClock(o.start)}–${formatClock(o.end)}`);
+        renderStep3();
+        root.querySelector<HTMLElement>(`#tp3-day-${d} [data-action="slot-toggle"][data-spot="${id}"]`)?.focus();
+        break;
+      }
       case 'near-add': {
         const day0 = state.days![d];
         const list: NearbySpot[] = nearbySpots(day0, state.days!, state.input, undefined, day0.type === 'move' && day0.fromRegion ? state.nearSide : undefined);
         const n = list[Number(el.dataset.j)];
         if (n) {
           const placed = placeSpot(state.days![d], n, state.days!, state.input);
-          if (placed) { state.days![d] = placed; toast(`已加入 ${n.spot.name}`); }
+          if (placed) { state.days![d] = placed; state.added.add(`${d}|${n.spot.id}`); toast(`已加入 ${n.spot.name}，可以按「調整時段」換時間`); }
           else { toast(`這天排不進 ${n.spot.name}（${whyNot(n.spot, d)}），可以先刪掉別的景點`); break; }
         }
         state.nearOpen = -1;

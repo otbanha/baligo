@@ -2135,6 +2135,51 @@ export function placeSpot(day: PlannedDay, near: NearbySpot, allDays: PlannedDay
   return attachCompanions(best.day, allDays, input);
 }
 
+/** 「調整時段」的一個選項：這個景點改排在這個位置後的整天行程與它的時間 */
+export interface SlotOption { day: PlannedDay; start: number; end: number; current: boolean }
+
+/**
+ * 新增的景點可以改排的時段（站長 2026-12-22）：和 placeSpot 同一套規則——
+ * 落在景點適合的時段、不把別的景點擠出它們的時段、警告不比現在多；時間差不到 15 分鐘的只留一個
+ */
+export function slotOptions(day: PlannedDay, spotId: string, allDays: PlannedDay[], input: TripInput): SlotOption[] {
+  const spot = spotById[spotId];
+  const base = day.items.filter((i) => i.kind !== 'drive');
+  const it = base.find((i) => i.kind === 'spot' && i.spotId === spotId);
+  if (!spot || !it || isDayTour(spot) || day.items.some((i) => i.kind === 'boat')) return [];
+  const rest = base.filter((x) => x !== it);
+  const flightIdx = rest.findIndex((i) => i.kind === 'flight' && day.type === 'departure');
+  const lastOk = flightIdx >= 0 ? flightIdx : rest.length;
+  const firstOk = Math.min(lastOk, Math.max(0, rest.findIndex((i) => i.kind !== 'hotel' && i.kind !== 'flight')));
+  const arrivalHotel = day.type === 'arrival' ? rest.findIndex((i) => i.kind === 'hotel') : -1;
+  const outOfSlot = (items: TimelineItem[]) => new Set(items.filter((i) => i.kind === 'spot' && i.spotId && i.spotId !== spotId && spotById[i.spotId] && !fitsSlot(spotById[i.spotId], i.start)).map((i) => i.spotId!));
+  const evalDay = (d: PlannedDay) => {
+    const nd = normalizeMeals(d, allDays, input);
+    const r = retimeDay(nd, allDays, input);
+    const at = r.items.find((i) => i.kind === 'spot' && i.spotId === spotId);
+    return { nd, r, at };
+  };
+  const now = evalDay(day);
+  if (!now.at) return [];
+  const nowAlerts = now.r.alerts.filter((a) => a.level !== 'info').length;
+  const nowOut = outOfSlot(now.r.items);
+  const out: SlotOption[] = [{ day, start: now.at.start, end: now.at.end, current: true }];
+  for (let pos = firstOk; pos <= lastOk; pos++) {
+    if (arrivalHotel >= 0 && pos <= arrivalHotel) continue;
+    const items = [...rest];
+    items.splice(pos, 0, it);
+    const { nd, r, at } = evalDay({ ...day, items });
+    // 和已有選項差不到 15 分鐘的不另外列（只是前後挪一點）
+    if (!at || !fitsSlot(spot, at.start) || out.some((o) => Math.abs(o.start - at.start) < 15)) continue;
+    if (r.alerts.filter((a) => a.level !== 'info').length > nowAlerts) continue;
+    if ([...outOfSlot(r.items)].some((id) => !nowOut.has(id))) continue;
+    // 畫面每次都會再理順一次午晚餐：理順後時間會變的位置不列（不然按了跟顯示的不一樣）
+    if (evalDay(nd).at?.start !== at.start) continue;
+    out.push({ day: nd, start: at.start, end: at.end, current: false });
+  }
+  return out.sort((a, b) => a.start - b.start);
+}
+
 /** 用餐景點落在這段時間就算午餐 */
 const LUNCH_COVER: [number, number] = [hm(11), hm(14, 30)];
 /** 午餐希望開始的時段 */
