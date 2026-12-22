@@ -71,6 +71,8 @@ const hotelsAll = cat === '住宿推薦' ? hotelsCoveredLabel(allPosts) : '';
 const fillN = (s: string) => s.replaceAll('{n}', String(hotelPickCount)).replaceAll('{all}', hotelsAll).replaceAll('{posts}', String(allPosts.length));
 // shortcut: hotel-cache.json 缺檔時 {n} 會變 0；檔案在 repo 裡，真缺了再改回不帶數字的標題
 config.title = fillN(config.title);
+config.description = fillN(config.description);
+config.ogDescription = fillN(config.ogDescription);
 
 // 區域比較表的「全部文章」連結文字、以及依預算／區域區塊，都來自翻譯流程（accomUi）；沒譯文就不顯示
 const accomUi = loadUi(lang);

@@ -124,7 +124,7 @@ Agoda 查价
 
 水明漾 Seminyak
 
-坎古 Canggu
+长谷 Canggu
 
 塞塞 Seseh
 
