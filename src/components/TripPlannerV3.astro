@@ -642,6 +642,10 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
 .tp3-accom-day .tp3-topics a{border-color:#fff}
 .tp3-day-foot{padding:8px 12px 14px}
 .tp3-near{background:var(--ground);border:0}
+.tp3-near-tabs{display:flex;gap:6px;margin:0 0 8px;flex-wrap:wrap}
+.tp3-near-tab{font:inherit;font-size:.88rem;padding:5px 12px;border-radius:99px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.tp3-near-tab[aria-selected="true"]{background:var(--green);border-color:var(--green);color:#fff;font-weight:700}
+.tp3-near-tab:focus-visible{outline:2px solid var(--green-d);outline-offset:2px}
 .tp3-near-row{border-bottom-color:#DCE2DD}
 /* 右欄：包車卡用淡黃塊 */
 .tp3-dark{background:var(--sun-l);border-color:var(--sun-l)}
@@ -786,6 +790,8 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     stays: Stay[];
     days: PlannedDay[] | null;
     nearOpen: number;
+    /** 換區日的「新增附近景點」看哪一邊：出發前（舊區）或抵達後（新區） */
+    nearSide: 'from' | 'to';
     editDays: Set<number>;
     /** Plan B：每天排好的躲太陽/雨天版本（站長 2026-12-20） */
     planB: (PlannedDay | null)[];
@@ -806,6 +812,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     stays: [],
     days: null,
     nearOpen: -1,
+    nearSide: 'to',
     editDays: new Set<number>(),
     planB: [],
     planBSig: [],
@@ -1518,11 +1525,16 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     const planBList = planBOf(d, all);
     let near = '';
     if (state.nearOpen === di) {
-      const list = nearbySpots(d, all, state.input);
+      const isMove = d.type === 'move' && !!d.fromRegion && !!d.hotelRegion;
+      const side = isMove ? state.nearSide : undefined;
+      const nearR = side === 'from' ? d.fromRegion : hotelR;
+      const list = nearbySpots(d, all, state.input, undefined, side);
       const nearCandidates = nearbyFullCount;
-      const elsewhere = nearbyElsewhere(di, all);
-      near = `<div class="tp3-near" id="tp3-near-${di}">
-        <p class="tp3-muted" style="margin:0 0 4px">列出離這天行程${hotelR && ZONES[REGION_HOME_ZONE[hotelR]!]?.landmark ? `（含${esc(ZONES[REGION_HOME_ZONE[hotelR]!].landmark)}）` : ''}<b>${NEARBY_MINUTES} 分鐘車程內</b>、還沒排進去的景點，由近到遠${list.length ? `，共 ${list.length} 個` : ''}。</p>
+      const sideTabs = isMove ? `<div class="tp3-near-tabs" role="tablist">${(['from', 'to'] as const).map((sd) => `<button type="button" role="tab" class="tp3-near-tab" data-action="near-side" data-side="${sd}" data-d="${di}" aria-selected="${state.nearSide === sd}">${esc(label(sd === 'from' ? d.fromRegion! : d.hotelRegion!))}（${sd === 'from' ? '出發前' : '抵達後'}）</button>`).join('')}</div>
+        <p class="tp3-muted" style="margin:0 0 6px">${state.nearSide === 'from' ? `排在${esc(label(d.fromRegion!))}退房後、出發去${esc(label(d.hotelRegion!))}之前` : `排在抵達${esc(label(d.hotelRegion!))}之後`}。</p>` : '';
+      const elsewhere = isMove && state.nearSide === 'from' ? [] : nearbyElsewhere(di, all);
+      near = `<div class="tp3-near" id="tp3-near-${di}">${sideTabs}
+        <p class="tp3-muted" style="margin:0 0 4px">列出離這天行程${nearR && ZONES[REGION_HOME_ZONE[nearR]!]?.landmark ? `（含${esc(ZONES[REGION_HOME_ZONE[nearR]!].landmark)}）` : ''}<b>${NEARBY_MINUTES} 分鐘車程內</b>、還沒排進去的景點，由近到遠${list.length ? `，共 ${list.length} 個` : ''}。</p>
         ${list.length ? list.map((n, j) => `<div class="tp3-near-row"><em>${n.minutes} 分</em><div><b>${esc(n.spot.name)}${PREVIEW[n.spot.id] ? `<button type="button" class="tp3-i tp3-i-near" data-preview="${esc(n.spot.id)}" aria-label="${esc(n.spot.name)}介紹" aria-haspopup="dialog">ⓘ</button>` : ''}</b><small>${n.spot.name.includes(n.fromTitle) ? `就在${esc(n.fromTitle)}` : `離${esc(n.fromTitle)} ${n.minutes} 分`}・停留約 ${formatMinutes(n.spot.durationHours * 60)}${n.spot.openTime ? `・營業 ${n.spot.openTime}–${n.spot.closeTime}` : ''}</small>${n.spot.blogUrl ? `<a class="tp3-near-guide" href="${esc(n.spot.blogUrl)}">看攻略</a>` : ''}</div><button type="button" data-action="near-add" data-d="${di}" data-j="${j}">新增</button></div>`).join('') : nearCandidates ? '<p>今天已經排滿了，先刪掉一個景點，這裡就會列出排得進去的。</p>' : elsewhere.length ? '' : '<p>附近沒有還沒排進去的景點了。</p>'}
         ${elsewhere.length ? `<p class="tp3-muted tp3-near-sub"><b>已排在其他天的景點</b>：按「移到這天」會從原本那天拿掉，排到這天。</p>
         ${elsewhere.map(({ n, from, fit }, j) => `<div class="tp3-near-row"><em>${n.minutes} 分</em><div><b>${esc(n.spot.name)}${PREVIEW[n.spot.id] ? `<button type="button" class="tp3-i tp3-i-near" data-preview="${esc(n.spot.id)}" aria-label="${esc(n.spot.name)}介紹" aria-haspopup="dialog">ⓘ</button>` : ''}</b><span class="tp3-near-from">目前在 D${all[from].dayNumber}</span><small>${n.spot.name.includes(n.fromTitle) ? `就在${esc(n.fromTitle)}` : `離${esc(n.fromTitle)} ${n.minutes} 分`}・停留約 ${formatMinutes(n.spot.durationHours * 60)}${n.spot.openTime ? `・營業 ${n.spot.openTime}–${n.spot.closeTime}` : ''}</small>${fit ? '' : `<small class="tp3-near-full">這天排不下（只適合${esc(slotText(n.spot))}），先刪掉別的景點才排得進來</small>`}${n.spot.blogUrl ? `<a class="tp3-near-guide" href="${esc(n.spot.blogUrl)}">看攻略</a>` : ''}</div>${fit ? `<button type="button" data-action="near-move" data-d="${di}" data-j="${j}">移到這天</button>` : ''}</div>`).join('')}` : ''}
@@ -1566,7 +1578,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       ${island ? `<div class="tp3-day-foot"><p class="tp3-muted" style="margin:0">離島日依快艇時間安排，不能加景點。</p>${d.hotelRegion && ISLAND_FOOD[d.hotelRegion] ? `<div class="tp3-topics" style="margin-top:8px"><a href="${esc(ISLAND_FOOD[d.hotelRegion]![1])}">${esc(ISLAND_FOOD[d.hotelRegion]![0])}</a></div>` : ''}</div>` : `<div class="tp3-day-foot">
         <div class="tp3-foot2">
           <div class="tp3-foot-a">
-            <button type="button" class="tp3-add" data-action="near-toggle" data-d="${di}" aria-expanded="${state.nearOpen === di}" aria-controls="tp3-near-${di}">新增${hotelR ? esc(label(hotelR)) : ''}附近景點</button>
+            <button type="button" class="tp3-add" data-action="near-toggle" data-d="${di}" aria-expanded="${state.nearOpen === di}" aria-controls="tp3-near-${di}">新增${d.type === 'move' && d.fromRegion && d.hotelRegion ? `${esc(label(d.fromRegion))}或${esc(label(d.hotelRegion))}` : hotelR ? esc(label(hotelR)) : ''}附近景點</button>
             ${near}
           </div>
         </div>
@@ -1975,7 +1987,8 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       }
       case 'day-edit': { if (state.editDays.has(d)) state.editDays.delete(d); else state.editDays.add(d); renderStep3(); root.querySelector<HTMLElement>(`#tp3-day-${d} [data-action="day-edit"]`)?.focus(); break; }
       case 'plan-tab': { if (el.dataset.b === '1') state.showB.add(d); else state.showB.delete(d); renderStep3(); root.querySelector<HTMLElement>(`#tp3-day-${d} [data-action="plan-tab"][data-b="${el.dataset.b}"]`)?.focus(); break; }
-      case 'near-toggle': state.nearOpen = state.nearOpen === d ? -1 : d; renderStep3(); root.querySelector<HTMLElement>(`#tp3-day-${d} [data-action="near-toggle"]`)?.focus(); break;
+      case 'near-side': state.nearSide = el.dataset.side === 'from' ? 'from' : 'to'; renderStep3(); root.querySelector<HTMLElement>(`#tp3-day-${d} [data-action="near-side"][data-side="${state.nearSide}"]`)?.focus(); break;
+      case 'near-toggle': state.nearOpen = state.nearOpen === d ? -1 : d; state.nearSide = 'to'; renderStep3(); root.querySelector<HTMLElement>(`#tp3-day-${d} [data-action="near-toggle"]`)?.focus(); break;
       case 'near-move': {
         const item = nearbyElsewhere(d, state.days!)[Number(el.dataset.j)];
         if (!item || !item.fit) break;
@@ -2002,7 +2015,8 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         break;
       }
       case 'near-add': {
-        const list: NearbySpot[] = nearbySpots(state.days![d], state.days!, state.input);
+        const day0 = state.days![d];
+        const list: NearbySpot[] = nearbySpots(day0, state.days!, state.input, undefined, day0.type === 'move' && day0.fromRegion ? state.nearSide : undefined);
         const n = list[Number(el.dataset.j)];
         if (n) {
           const placed = placeSpot(state.days![d], n, state.days!, state.input);

@@ -1548,6 +1548,26 @@ export interface NearbySpot {
   minutes: number;
   /** 最近的是哪一站（飯店以該區地標顯示，例如「烏布皇宮」） */
   fromTitle: string;
+  /** 換區日：排在出發前（舊區）還是抵達後（新區） */
+  side?: MoveSide;
+}
+export type MoveSide = 'from' | 'to';
+
+/**
+ * 換區日哪些位置算「出發前」、哪些算「抵達後」（站長 2026-12-22）：
+ * 出發前＝退房之後、第一個新區行程（新區景點或入住）之前；抵達後＝最後一個舊區景點之後。
+ * 回傳 base（不含車程）裡可以插入的位置範圍 [lo, hi]。
+ */
+export function moveSideRange(day: PlannedDay, side: MoveSide): [number, number] | null {
+  if (day.type !== 'move' || !day.fromRegion) return null;
+  const base = day.items.filter((i) => i.kind !== 'drive');
+  const regionOf = (i: TimelineItem) => (i.spotId ? spotById[i.spotId]?.region : undefined);
+  const checkout = base.findIndex((i) => i.kind === 'hotel');
+  const lo0 = checkout >= 0 ? checkout + 1 : 0;
+  const firstTo = base.findIndex((i, k) => k >= lo0 && ((i.kind === 'hotel' && k !== checkout) || (i.kind === 'spot' && regionOf(i) && regionOf(i) !== day.fromRegion)));
+  let lastFrom = checkout;
+  base.forEach((i, k) => { if (i.kind === 'spot' && regionOf(i) === day.fromRegion) lastFrom = Math.max(lastFrom, k); });
+  return side === 'from' ? [lo0, firstTo >= 0 ? firstTo : base.length] : [lastFrom + 1, base.length];
 }
 
 /**
@@ -1611,17 +1631,25 @@ export function nearbySpots(
   allDays: PlannedDay[],
   input: TripInput,
   maxMinutes = NEARBY_MINUTES,
+  side?: MoveSide,
 ): NearbySpot[] {
   if (day.type === 'island') return [];
   const used = new Set(allDays.flatMap((d) => d.items.map((i) => i.spotId).filter(Boolean) as string[]));
   const anchors: { zone: ZoneId; title: string }[] = [];
-  const hotelRegion = day.type === 'departure' ? allDays[day.dayNumber - 2]?.hotelRegion : day.hotelRegion;
+  const moveSide = day.type === 'move' && day.fromRegion ? side ?? 'to' : undefined;
+  const hotelRegion = moveSide === 'from' ? day.fromRegion : day.type === 'departure' ? allDays[day.dayNumber - 2]?.hotelRegion : day.hotelRegion;
   if (hotelRegion && REGION_HOME_ZONE[hotelRegion]) {
     anchors.push({ zone: REGION_HOME_ZONE[hotelRegion]!, title: ZONES[REGION_HOME_ZONE[hotelRegion]!].landmark ?? `${REGION_INFO[hotelRegion].label}飯店` });
     // 不知道旅客住哪間飯店：以該區地標（例如烏布皇宮）計
   }
   if (day.type !== 'departure') {
-    for (const it of day.items) if (it.kind === 'spot' && it.zone) anchors.push({ zone: it.zone, title: it.title });
+    for (const it of day.items) {
+      if (it.kind !== 'spot' || !it.zone) continue;
+      // 換區日：只拿同一邊（舊區或新區）的景點當起點
+      const rg = it.spotId ? spotById[it.spotId]?.region : undefined;
+      if (moveSide && rg && (moveSide === 'from') !== (rg === day.fromRegion)) continue;
+      anchors.push({ zone: it.zone, title: it.title });
+    }
   }
 
   const out: NearbySpot[] = [];
@@ -1632,7 +1660,7 @@ export function nearbySpots(
       const m = a.zone === s.zone ? 10 : driveTime(a.zone, s.zone).normal;
       if (m <= maxMinutes && (!best || m < best.minutes)) best = { spot: s, minutes: m, fromTitle: a.title };
     }
-    if (best) out.push(best);
+    if (best) out.push(moveSide ? { ...best, side: moveSide } : best);
   }
   out.sort((a, b) => a.minutes - b.minutes || interestScore(b.spot, input) - interestScore(a.spot, input));
   // 各區都有的「SPA按摩」之類同名項目，只留最近的一個
@@ -2026,8 +2054,10 @@ export function placeSpot(day: PlannedDay, near: NearbySpot, allDays: PlannedDay
   const flightIdx = base.findIndex((i) => i.kind === 'flight' && day.type === 'departure');
   const lastOk = flightIdx >= 0 ? flightIdx : base.length;
   const firstOk = Math.max(0, base.findIndex((i) => i.kind !== 'hotel' && i.kind !== 'flight'));
+  const range = near.side ? moveSideRange(day, near.side) : null;
   const positions = [firstIdx, ...Array.from({ length: lastOk - Math.min(firstOk, lastOk) + 1 }, (_, k) => Math.min(firstOk, lastOk) + k)]
-    .filter((v, i, a) => a.indexOf(v) === i);
+    .filter((v, i, a) => a.indexOf(v) === i)
+    .filter((v) => !range || (v >= range[0] && v <= range[1]));
   // 原本就不在時段內的景點不算；新加的景點不能把別的景點擠出它們的時段
   const outOfSlot = (items: TimelineItem[]) => new Set(items.filter((i) => i.kind === 'spot' && i.spotId && spotById[i.spotId] && !fitsSlot(spotById[i.spotId], i.start)).map((i) => i.spotId!));
   const before = outOfSlot(retimeDay(day, allDays, input).items);
