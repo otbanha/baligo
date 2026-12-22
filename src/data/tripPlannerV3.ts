@@ -229,6 +229,8 @@ const GENERIC_SPA = new Set(['k_spa', 'se_spa', 'cg_spa', 'ji_spa', 'ul_spa', 'n
  * 分數高於一般興趣、低於使用者自己勾的必去景點；附近有排到那一帶就會優先放進去。
  */
 const FEATURED = new Set(['nd_lobster', 'ji_annspa']);
+/** 自動排行程時要盡量排進去的（站長 2026-12-22：兩家都要九成以上的行程有）：排完還沒有，就找一天補進去 */
+const ALWAYS_TRY = ['ji_annspa', 'nd_lobster'];
 /** 權重調低：可以手動加，自動排很少排到 */
 const LOW_PRIORITY = /炸彈紀念碑/;
 /** 完全不自動排：勾成必去或自己從「新增附近景點」加才會有（炸彈紀念碑，站長 2026-12-21） */
@@ -1611,7 +1613,44 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
     days[days.length - 2] = { ...prev, notes: [...(prev.notes ?? []), '明天是上午的班機，伴手禮今天先買，或到機場再買。'] };
   }
   days.forEach((d, k) => { const x = attachCompanions(d, days, input); if (x !== d) { const rr = retimeDay(x, days, input); days[k] = { ...x, items: rr.items, totalDriveMinutes: rr.totalDriveMinutes }; } });
+  for (const id of ALWAYS_TRY) fillAlwaysTry(days, id, input);
   return days;
+}
+
+/** ALWAYS_TRY 的店家還沒排到：找一天補進去（離那天住的飯店近的先試，警告不能變多） */
+function fillAlwaysTry(days: PlannedDay[], id: string, input: TripInput): void {
+  const spot = spotById[id];
+  if (!spot?.zone || hiddenNearby.has(id) || !suitable(spot, input)) return;
+  if (days.some((d) => d.items.some((i) => i.spotId === id))) return;
+  const bad = (d: PlannedDay) => retimeDay(d, days, input).alerts.filter((a) => a.level !== 'info').length;
+  const endOf = (d: PlannedDay) => { const r = retimeDay(d, days, input); return { end: r.items[r.items.length - 1]?.end ?? 0, drive: r.totalDriveMinutes }; };
+  // 補進去不能讓那天太累：回飯店晚於 21:30（而且比原本晚）、或坐車多超過 2.5 小時都不要
+  const ok = (before: PlannedDay, after: PlannedDay) => {
+    if (bad(after) > bad(before)) return false;
+    const a = endOf(before), b = endOf(after);
+    return !(b.end > hm(21, 30) && b.end > a.end) && b.drive - a.drive <= 150 && b.drive <= 270;
+  };
+  const rank = (d: PlannedDay) => (d.type === 'arrival' || d.type === 'departure' ? 1000 : 0);
+  const order = days.map((d, k) => ({ d, k }))
+    .filter(({ d }) => d.hotelRegion && !d.items.some((i) => i.kind === 'boat' || (i.kind === 'spot' && isDayTour(i.spotId ? spotById[i.spotId] : undefined))))
+    .sort((a, b) => rank(a.d) + driveTime(homeZone(a.d.hotelRegion!), spot.zone!).normal - rank(b.d) - driveTime(homeZone(b.d.hotelRegion!), spot.zone!).normal);
+  const put = (k: number, placed: PlannedDay) => { const rr = retimeDay(placed, days, input); days[k] = { ...placed, items: rr.items, totalDriveMinutes: rr.totalDriveMinutes }; };
+  const near = { spot, minutes: 0, fromTitle: '' };
+  for (const { d, k } of order) {
+    const placed = placeSpot(d, near, days, input);
+    if (placed && ok(d, placed)) { put(k, placed); return; }
+  }
+  // 每天都排滿了：拿掉一個一般景點讓位（不動必去、一日遊、伴手禮、另一家 ALWAYS_TRY），近的那天先試
+  const keep = new Set([...(input.mustSpotIds ?? []), ...ALWAYS_TRY]);
+  for (const { d, k } of order) {
+    const stops = d.items.filter((i) => i.kind !== 'drive');
+    const removable = stops.filter((i) => i.kind === 'spot' && i.spotId && !keep.has(i.spotId) && !isSouvenir(i) && !isDayTour(spotById[i.spotId]));
+    for (const rm of removable) {
+      const without = { ...d, items: stops.filter((x) => x !== rm) };
+      const placed = placeSpot(without, near, days, input);
+      if (placed && ok(d, placed)) { put(k, placed); return; }
+    }
+  }
 }
 
 // ── 步驟 4：每天「新增景點」只列附近的 ────────────────────────────
