@@ -138,6 +138,16 @@ const i18n: Record<string, Record<ItemId, { full: string; mobile: string }> & { 
 const normalizedLang = (lang in i18n) ? lang : 'zh-tw';
 const t = i18n[normalizedLang];
 
+// 手機版展開／收合按鈕文字（桌面版不顯示）
+const toggleLabels: Record<string, [string, string]> = {
+  'zh-tw': ['全部功能', '收合'],
+  'zh-cn': ['全部功能', '收起'],
+  'zh-hk': ['全部功能', '收起'],
+  'en': ['All features', 'Close'],
+  'id': ['Semua fitur', 'Tutup'],
+};
+const [moreLabel, lessLabel] = toggleLabels[normalizedLang];
+
 function localizedUrl(url: string, l: string): string {
   if (l === 'zh-tw' || !(l in i18n)) return url;
   return `/${l}${url}`;
@@ -175,7 +185,10 @@ const row2Rendered = renderRow(row2);
 const row3Rendered = renderRow(row3);
 ---
 
-<nav class="top-strip" aria-label={t.navLabel}>
+<nav class="top-strip" id="top-strip" aria-label={t.navLabel}>
+  <button type="button" class="strip-toggle" aria-expanded="false" aria-controls="top-strip">
+    <span class="label-more">{moreLabel}</span><span class="label-less">{lessLabel}</span>
+  </button>
   <div class="strip-row">
     {row1Rendered.map(({ item, href, active, showNew }) => (
       <a
@@ -238,23 +251,9 @@ const row3Rendered = renderRow(row3);
   z-index: 40;
 }
 
-/* 手機版每列功能圖示會橫向捲動，右側加淡出提示讓使用者知道可以滑動 */
-.top-strip::after {
-  content: '';
+/* 手機版按鈕：桌面版不顯示 */
+.top-strip .strip-toggle {
   display: none;
-  position: absolute;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  width: 28px;
-  background: linear-gradient(90deg, rgba(18, 40, 73, 0) 0%, #122849 85%);
-  pointer-events: none;
-}
-
-@media (max-width: 640px) {
-  .top-strip::after {
-    display: block;
-  }
 }
 
 .top-strip .strip-row {
@@ -313,9 +312,15 @@ const row3Rendered = renderRow(row3);
   display: none;
 }
 
+/* 手機版：預設只露出第一列（可橫向滑動），其餘功能收在「全部功能」面板裡 */
 @media (max-width: 640px) {
   .top-strip .strip-row {
     justify-content: flex-start;
+    min-height: 40px;
+  }
+  .top-strip .strip-row--2,
+  .top-strip .strip-row--3 {
+    display: none;
   }
   .top-strip .strip-item {
     padding: 8px 11px;
@@ -327,6 +332,92 @@ const row3Rendered = renderRow(row3);
   .top-strip .strip-label-mobile {
     display: inline;
   }
+
+  .top-strip .strip-toggle {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 2;
+    height: 40px;
+    padding: 0 12px 0 22px;
+    border: 0;
+    background: linear-gradient(90deg, rgba(18, 40, 73, 0) 0%, #122849 35%);
+    color: #f5b942;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  .top-strip .strip-toggle::after {
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: translateY(-2px) rotate(45deg);
+    transition: transform 0.2s;
+  }
+  .top-strip .strip-toggle:focus-visible {
+    outline: 2px solid #f5b942;
+    outline-offset: -2px;
+  }
+  .top-strip .label-less { display: none; }
+
+  /* 展開：所有功能排成 4×4 格子，按鈕移到頂部一條收合列 */
+  .top-strip.is-open {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding-top: 40px;
+    max-height: calc(100dvh - 104px);
+    overflow-y: auto;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+  }
+  .top-strip.is-open .strip-row,
+  .top-strip.is-open .strip-row--2,
+  .top-strip.is-open .strip-row--3 {
+    display: contents;
+  }
+  .top-strip.is-open .strip-item {
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+    min-height: 64px;
+    padding: 10px 4px;
+    font-size: 12px;
+    line-height: 1.2;
+    text-align: center;
+    white-space: normal;
+    border-bottom: 0;
+    box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.08), inset -1px 0 0 rgba(255, 255, 255, 0.08);
+  }
+  .top-strip.is-open .strip-item > span:first-child {
+    font-size: 20px;
+    line-height: 1;
+  }
+  .top-strip.is-open .strip-item.active {
+    background: rgba(245, 185, 66, 0.14);
+    box-shadow: inset 0 -2px 0 #f5b942;
+  }
+  .top-strip.is-open .strip-badge {
+    position: absolute;
+    top: 4px;
+    right: 4px;
+  }
+  .top-strip.is-open .strip-toggle {
+    left: 0;
+    width: auto;
+    justify-content: flex-end;
+    background: #122849;
+  }
+  .top-strip.is-open .strip-toggle::after {
+    transform: translateY(2px) rotate(-135deg);
+  }
+  .top-strip.is-open .label-more { display: none; }
+  .top-strip.is-open .label-less { display: inline; }
 }
 
 /* ── Live recording dot ── */
@@ -351,3 +442,13 @@ const row3Rendered = renderRow(row3);
   50%       { opacity: 0.2; box-shadow: 0 0 2px 0px rgba(255,59,59,0.2); }
 }
 </style>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.top-strip .strip-toggle').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const nav = btn.closest('.top-strip');
+      const open = nav?.classList.toggle('is-open') ?? false;
+      btn.setAttribute('aria-expanded', String(open));
+    });
+  });
+</script>
