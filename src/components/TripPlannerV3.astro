@@ -1020,11 +1020,15 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     }
   }
 
-  function toast(msg: string) {
+  let toastTimer = 0;
+  /** ms：顯示多久，預設 2.2 秒 */
+  function toast(msg: string, ms = 2200) {
     const t = $('#tp3-toast');
     t.textContent = msg;
     t.classList.add('show');
-    setTimeout(() => t.classList.remove('show'), 2200);
+    // 前一則還沒收起來就換新的：重新計時，不會被前一則的計時提早收掉
+    clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(() => t.classList.remove('show'), ms);
   }
 
   /** 頁內確認視窗（取代原生 confirm()：不會卡住頁面，手機 App 內建瀏覽器也能用） */
@@ -1987,7 +1991,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
           ask('加入行事曆需要出發日期。要回第 1 步填出發日期嗎？', () => { go(1); setTimeout(() => (form.elements.namedItem('startDate') as HTMLInputElement | null)?.focus(), 50); });
           break;
         }
-        refreshShortUrl().then(() => { downloadIcs(); toast('已下載行事曆檔，打開它就能加入手機或電腦的行事曆'); });
+        refreshShortUrl().then(() => { downloadIcs(); toast('已下載行事曆檔，打開它就能加入手機或電腦的行事曆', 2200 * 4); });
         break;
       }
       case 'share': {
