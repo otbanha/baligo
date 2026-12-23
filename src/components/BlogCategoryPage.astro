@@ -13,7 +13,7 @@ import { buildHotelPicks, agodaUrl, hotelsCoveredLabel } from '../lib/hotelPicks
 import { pageAreaMap } from '../lib/accomAreaPages';
 import { getCollection } from 'astro:content';
 import {
-  type Lang, LANG_META, HREFLANG_LANGS, lp, categoryUrl, catLabel, catUrlSlug, UI, getCategoryConfig,
+  type Lang, LANG_META, HREFLANG_LANGS, lp, categoryUrl, categoryPathMap, catLabel, UI, getCategoryConfig,
 } from '../lib/categoryConfig';
 
 interface Props { lang: Lang; cat: string; }
@@ -43,6 +43,8 @@ const langMap = new Map(translated.map((p: any) => [p.id, p]));
 const allPosts = (await getCollection('blog'))
   .filter(isPublished)
   .filter(p => getCategories(p.data.category).includes(cat))
+  // 剛發布、還沒翻譯的新聞先不列，否則外語頁最上面會是中文標題
+  .filter(p => cat !== '新聞存檔' || langMap.has(p.id))
   .map(p => {
     const t: any = langMap.get(p.id);
     return {
@@ -68,7 +70,8 @@ const config = getCategoryConfig(lang, cat, allPosts.length, allSlugs,
 const hotelPicks = cat === '住宿推薦' && config.picksH ? buildHotelPicks(allPosts) : { areas: [], snapshot: '' };
 const hotelPickCount = hotelPicks.areas.reduce((n, a) => n + a.rows.length, 0);
 const hotelsAll = cat === '住宿推薦' ? hotelsCoveredLabel(allPosts) : '';
-const fillN = (s: string) => s.replaceAll('{n}', String(hotelPickCount)).replaceAll('{all}', hotelsAll).replaceAll('{posts}', String(allPosts.length));
+const fillN = (s: string) => s.replaceAll('{n}', String(hotelPickCount)).replaceAll('{all}', hotelsAll).replaceAll('{posts}', String(allPosts.length))
+  .replaceAll('{date}', allPosts[0] ? new Date(allPosts[0].data.pubDate).toISOString().slice(0, 10) : '');
 // shortcut: hotel-cache.json 缺檔時 {n} 會變 0；檔案在 repo 裡，真缺了再改回不帶數字的標題
 config.title = fillN(config.title);
 config.description = fillN(config.description);
@@ -166,14 +169,7 @@ const hreflangs = [
   ...HREFLANG_LANGS.map(l => ({ hreflang: LANG_META[l].hreflang, href: categoryUrl(l, cat) })),
 ];
 
-// 語言切換器用：各語言分類頁各自的網址路徑（en 為英文 slug，其餘沿用繁中分類值）
-const basePathMap: Record<string, string> = {
-  blog: cat === '新聞存檔' ? 'news' : `blog/category/${encodeURIComponent(catUrlSlug('zh-tw', cat))}`, // 繁中沒有新聞分類頁
-  'zh-hk': `blog/category/${encodeURIComponent(catUrlSlug('zh-hk', cat))}`,
-  'zh-cn': `blog/category/${encodeURIComponent(catUrlSlug('zh-cn', cat))}`,
-  'en': `blog/category/${encodeURIComponent(catUrlSlug('en', cat))}`,
-  'id': `blog/category/${encodeURIComponent(catUrlSlug('id', cat))}`,
-};
+const basePathMap = categoryPathMap(cat);
 ---
 
 <!doctype html>

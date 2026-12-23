@@ -6,6 +6,7 @@ import Footer from '../../../components/Footer.astro';
 import ChatBot from '../../../components/ChatBot.astro';
 import { getCollection } from 'astro:content';
 import { newsTopicsOf, type NewsTopic } from '../../../lib/newsTopics';
+import { categoryPathMap } from '../../../lib/categoryConfig';
 import { cfImg } from '../../../lib/cfImage';
 
 const NEWS_CATEGORIES = ['政策', '交通', '天氣', '景點', '簽證', '治安', '活動'];
@@ -175,7 +176,7 @@ const breadcrumbSchema = {
   <script type="application/ld+json" set:html={JSON.stringify(itemListSchema)} />
 </head>
 <body>
-  <Header basePath={`news/category/${encodeURIComponent(category)}`} hideLangSwitcher={true} />
+  <Header basePathMap={categoryPathMap('新聞存檔')} />
   <TopStrip lang="zh-tw" />
 
   <div class="news-cat-layout">

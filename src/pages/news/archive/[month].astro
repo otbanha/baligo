@@ -16,6 +16,7 @@ import Header from '../../../components/Header.astro';
 import TopStrip from '../../../components/TopStrip.astro';
 import Footer from '../../../components/Footer.astro';
 import { getCollection } from 'astro:content';
+import { categoryPathMap } from '../../../lib/categoryConfig';
 import { primaryNewsTopic } from '../../../lib/newsTopics';
 
 export async function getStaticPaths() {
@@ -144,7 +145,7 @@ const schemas = [
   {schemas.map(s => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
 </head>
 <body>
-  <Header lang="zh-tw" slug="news" hideLangSwitcher={true} />
+  <Header basePathMap={categoryPathMap('新聞存檔')} />
   <TopStrip lang={'zh-tw'} />
 
   <main class="na-main">

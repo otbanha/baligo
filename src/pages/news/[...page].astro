@@ -6,6 +6,7 @@ import Footer from '../../components/Footer.astro';
 import ChatBot from '../../components/ChatBot.astro';
 import { getCollection } from 'astro:content';
 import { newsTopicsOf, primaryNewsTopic, type NewsTopic } from '../../lib/newsTopics';
+import { categoryPathMap } from '../../lib/categoryConfig';
 import type { GetStaticPathsOptions } from 'astro';
 
 function extractFirstImage(body: string): string {
@@ -232,7 +233,7 @@ const faqs = [
   <meta property="og:locale" content="zh_TW" />
 </head>
 <body>
-  <Header basePath="news" hideLangSwitcher={true} />
+  <Header basePathMap={categoryPathMap('新聞存檔')} />
   <TopStrip lang="zh-tw" />
 
   <div class="news-hub-layout">

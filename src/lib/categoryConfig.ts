@@ -33,6 +33,15 @@ export function categoryUrl(lang: Lang, cat: string): string {
   return `https://gobaligo.id${lp(lang, `blog/category/${encodeURIComponent(catUrlSlug(lang, cat))}/`)}`;
 }
 
+// 語言切換器用：各語言分類頁的路徑（不含語言前綴；繁中的 key 是 'blog'）
+export function categoryPathMap(cat: string): Record<string, string> {
+  const path = (l: Lang) => `blog/category/${encodeURIComponent(catUrlSlug(l, cat))}`;
+  return {
+    blog: cat === '新聞存檔' ? 'news' : path('zh-tw'), // 繁中沒有新聞分類頁
+    'zh-hk': path('zh-hk'), 'zh-cn': path('zh-cn'), en: path('en'), id: path('id'),
+  };
+}
+
 // 分類頁網址用的 slug（依語言）；en / id 用各自語言的 slug，其餘語言沿用繁中分類值原文。
 export function catUrlSlug(lang: Lang, cat: string): string {
   if (lang === 'en') return (CAT_SLUG_EN as Record<string, string>)[cat] ?? cat;
@@ -1197,7 +1206,7 @@ const NEWS: Record<Lang, NewsStrings> = {
   'zh-hk': {
     title: (n) => `峇里島新聞 ${SEO_YEAR}｜每日最新消息：入境簽證、天氣火山、交通、治安 ${n} 則 - Go Bali Go`,
     h1: (n) => `峇里島新聞｜每日最新消息 ${n} 則`,
-    description: `每日整理峇里島最新消息：入境同簽證新規、天氣同火山示警、航班同交通異動、治安提醒、景點收費同節慶活動，由長住印尼嘅團隊彙編，${SEO_YEAR} 持續更新。`,
+    description: `最新更新 {date}。每日整理峇里島最新消息：入境同簽證新規、天氣同火山示警、航班同交通異動、治安提醒、景點收費同節慶活動，由長住印尼嘅團隊彙編，${SEO_YEAR} 持續更新。`,
     ogDescription: `峇里島每日最新消息：入境簽證、天氣火山、交通、治安、景點同活動，${SEO_YEAR} 持續更新。`,
     pillarEyebrow: '最新一則 · 每日更新',
     pillarTitle: '峇里島今日發生咩事？',
@@ -1217,12 +1226,12 @@ const NEWS: Record<Lang, NewsStrings> = {
       { q: '峇里島入境規定有冇變？', a: '簽證、旅遊稅同入境卡規定不定期調整。最新消息睇「簽證」分組，完整申請流程請睇簽證通關攻略，出發前 1～2 星期再確認一次。' },
       { q: '新聞內容嚟自邊度？可信嗎？', a: '取材自印尼主要新聞網站、政府同機場公告，由團隊人手整理同翻譯，唔係自動抓取。涉及規定同價錢嘅資訊，請以官方公告為準。' },
     ],
-    names: { '簽證': '入境・簽證新規', '交通': '航班・交通異動', '天氣': '天氣・海浪・火山示警', '治安': '治安・安全提醒', '景點': '景點收費・開放消息', '活動': '節慶・活動', '政策': '政策・法規・環境' },
+    names: { latest: '最新消息', '簽證': '入境・簽證新規', '交通': '航班・交通異動', '天氣': '天氣・海浪・火山示警', '治安': '治安・安全提醒', '景點': '景點收費・開放消息', '活動': '節慶・活動', '政策': '政策・法規・環境' },
   },
   'zh-cn': {
     title: (n) => `巴厘岛新闻 ${SEO_YEAR}｜每日最新消息：入境签证、天气火山、交通、治安 ${n} 则 - Go Bali Go`,
     h1: (n) => `巴厘岛新闻｜每日最新消息 ${n} 则`,
-    description: `每日整理巴厘岛最新消息：入境与签证新规、天气与火山预警、航班与交通变动、治安提醒、景点收费与节庆活动，由长住印尼的团队汇编，${SEO_YEAR} 持续更新。`,
+    description: `最新更新 {date}。每日整理巴厘岛最新消息：入境与签证新规、天气与火山预警、航班与交通变动、治安提醒、景点收费与节庆活动，由长住印尼的团队汇编，${SEO_YEAR} 持续更新。`,
     ogDescription: `巴厘岛每日最新消息：入境签证、天气火山、交通、治安、景点与活动，${SEO_YEAR} 持续更新。`,
     pillarEyebrow: '最新一则 · 每日更新',
     pillarTitle: '巴厘岛今天发生了什么？',
@@ -1242,12 +1251,12 @@ const NEWS: Record<Lang, NewsStrings> = {
       { q: '巴厘岛入境规定有变化吗？', a: '签证、旅游税和入境卡规定会不定期调整。最新消息看「签证」分组，完整申请流程请看签证通关攻略，出发前 1～2 周再确认一次。' },
       { q: '新闻内容来自哪里？可信吗？', a: '取材自印尼主要新闻网站、政府和机场公告，由团队人工整理和翻译，不是自动抓取。涉及规定和价格的信息，请以官方公告为准。' },
     ],
-    names: { '簽證': '入境・签证新规', '交通': '航班・交通变动', '天氣': '天气・海浪・火山预警', '治安': '治安・安全提醒', '景點': '景点收费・开放消息', '活動': '节庆・活动', '政策': '政策・法规・环境' },
+    names: { latest: '最新消息', '簽證': '入境・签证新规', '交通': '航班・交通变动', '天氣': '天气・海浪・火山预警', '治安': '治安・安全提醒', '景點': '景点收费・开放消息', '活動': '节庆・活动', '政策': '政策・法规・环境' },
   },
   en: {
-    title: (n) => `Bali News ${SEO_YEAR}: Daily Updates on Entry Rules, Weather, Volcanoes, Transport & Safety - Go Bali Go`,
-    h1: (n) => `Bali News: Daily Updates (${n} Stories)`,
-    description: `Daily Bali news for travellers: visa and entry rule changes, weather and volcano alerts, flight and traffic disruptions, safety warnings, attraction fees and festivals — compiled by a team living in Indonesia, updated through ${SEO_YEAR}.`,
+    title: (n) => `Bali News Today: Latest Updates for Tourists on Entry Rules, Weather, Volcanoes & Safety - Go Bali Go`,
+    h1: (n) => `Bali News Today: Latest Updates for Travellers (${n} Stories)`,
+    description: `Updated {date}. Today’s Bali news for travellers: visa and entry rules, weather and volcano alerts, flights and ferries, safety warnings, attraction fees and festivals, compiled by a team living in Indonesia.`,
     ogDescription: `Daily Bali news for travellers: entry rules, weather and volcano alerts, transport, safety, attractions and events — ${SEO_YEAR}.`,
     pillarEyebrow: 'Latest story · Updated daily',
     pillarTitle: 'What’s happening in Bali today?',
@@ -1267,12 +1276,12 @@ const NEWS: Record<Lang, NewsStrings> = {
       { q: 'Have Bali’s entry rules changed?', a: 'Visa, tourist levy and arrival card rules change from time to time. See the “Visa and entry” group for the latest news and the visa guides for the full process, and check again 1–2 weeks before you fly.' },
       { q: 'Where does the news come from?', a: 'From major Indonesian news outlets and government and airport announcements, summarised and translated by our team rather than scraped automatically. For rules and prices, official announcements take precedence.' },
     ],
-    names: { '簽證': 'Visa and entry rules', '交通': 'Flights and transport', '天氣': 'Weather, waves and volcano alerts', '治安': 'Safety and security', '景點': 'Attractions: fees and openings', '活動': 'Festivals and events', '政策': 'Policy, regulations and environment' },
+    names: { latest: 'Latest Bali news', '簽證': 'Visa and entry rules', '交通': 'Flights and transport', '天氣': 'Weather, waves and volcano alerts', '治安': 'Safety and security', '景點': 'Attractions: fees and openings', '活動': 'Festivals and events', '政策': 'Policy, regulations and environment' },
   },
   id: {
-    title: (n) => `Berita Bali ${SEO_YEAR}: Info Terbaru Harian — Imigrasi, Cuaca, Gunung, Transportasi & Keamanan - Go Bali Go`,
-    h1: (n) => `Berita Bali Terbaru Harian (${n} Berita)`,
-    description: `Berita Bali harian untuk wisatawan: aturan visa dan kedatangan, peringatan cuaca dan gunung api, gangguan penerbangan dan lalu lintas, info keamanan, tiket objek wisata dan festival — dirangkum tim yang tinggal di Indonesia, diperbarui ${SEO_YEAR}.`,
+    title: (n) => `Berita Bali Hari Ini: Info Terkini Cuaca, Penyeberangan, Lalu Lintas, Wisata & Keamanan - Go Bali Go`,
+    h1: (n) => `Berita Bali Hari Ini: Info Terkini untuk Wisatawan (${n} Berita)`,
+    description: `Diperbarui {date}. Berita Bali terkini untuk wisatawan: prakiraan cuaca, gunung api, penerbangan dan feri, lalu lintas, keamanan, tiket objek wisata dan festival, dirangkum tim yang tinggal di Indonesia.`,
     ogDescription: `Berita Bali harian: imigrasi, cuaca dan gunung api, transportasi, keamanan, objek wisata dan acara — ${SEO_YEAR}.`,
     pillarEyebrow: 'Berita terbaru · Diperbarui setiap hari',
     pillarTitle: 'Ada apa di Bali hari ini?',
@@ -1292,7 +1301,7 @@ const NEWS: Record<Lang, NewsStrings> = {
       { q: 'Apakah cuaca dan gunung api di Bali memengaruhi penerbangan?', a: 'Kadang-kadang. Erupsi gunung api atau cuaca buruk bisa menunda atau membatalkan penerbangan dan penyeberangan kapal. Pantau kelompok “Cuaca” dan cek status dengan maskapai atau operator kapal sebelum berangkat.' },
       { q: 'Dari mana sumber beritanya?', a: 'Dari media utama Indonesia serta pengumuman pemerintah dan bandara, dirangkum oleh tim kami, bukan diambil otomatis. Untuk aturan dan harga, pengumuman resmi tetap menjadi acuan.' },
     ],
-    names: { '簽證': 'Visa dan aturan kedatangan', '交通': 'Penerbangan dan transportasi', '天氣': 'Cuaca, gelombang dan gunung api', '治安': 'Keamanan', '景點': 'Objek wisata: tiket dan pembukaan', '活動': 'Festival dan acara', '政策': 'Kebijakan, aturan dan lingkungan' },
+    names: { latest: 'Berita Bali terkini', '簽證': 'Visa dan aturan kedatangan', '交通': 'Penerbangan dan transportasi', '天氣': 'Cuaca, gelombang dan gunung api', '治安': 'Keamanan', '景點': 'Objek wisata: tiket dan pembukaan', '活動': 'Festival dan acara', '政策': 'Kebijakan, aturan dan lingkungan' },
   },
 };
 
@@ -1301,6 +1310,8 @@ function newsConfig(lang: Lang, count: number, allSlugs: string[], srcPosts: { d
   const by = new Map<string, string[]>(NEWS_ORDER.map(t => [t, []]));
   allSlugs.forEach((sl, i) => { const t = srcPosts[i] && primaryNewsTopic(srcPosts[i]); if (t) by.get(t)?.push(sl); });
   const groups = NEWS_ORDER.map(t => ({ emoji: NEWS_EMOJI[t], name: names[t], slugs: by.get(t)! })).filter(g => g.slugs.length > 0);
+  // 主題分組第一組可能好幾個月沒新消息，最前面先放最新 10 則
+  groups.unshift({ emoji: '🆕', name: names.latest, slugs: allSlugs.slice(0, 10) });
   return { ...s, pillarSlug: allSlugs[0] ?? '', title: title(count), h1: h1(count), groups, featuredSlugs: allSlugs.slice(0, 10), isRich: true };
 }
 
