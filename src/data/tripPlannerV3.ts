@@ -166,7 +166,7 @@ export const INTEREST_LABEL: Record<InterestId, string> = {
 
 export const INTEREST_SPOTS: Record<InterestId, string[]> = {
   beach: ['k_azul', 'se_sunset', 'cg_beachclub', 'ji_beachclub', 'ul_beach', 'ul_beachclub', 'se_horse', 'cg_horse', 'ji_camel', 'sa_cycling', 'ji_seafood'],
-  surf: ['k_surf', 'se_surf', 'cg_surf', 'ul_surf'],
+  surf: ['k_surf', 'x_mxkjkur2', 'cg_surf', 'ul_surf'],
   culture: ['u_palace', 'u_tirta', 'u_penglipuran', 'cg_tanah', 'ul_temple', 'ul_kecak', 'ji_gwk', 'eb_lempuyang', 'eb_tirta', 'u_market', 'nd_devdan', 'u_varuna'],
   spa: ['u_spa', 'k_spa', 'se_spa', 'cg_spa', 'cg_spa2', 'ji_annspa', 'ji_spa', 'ul_spa', 'nd_spa', 'sa_spa', 'sa_spa2', 'u_singing'],
   food: ['su_food', 'k_food', 'se_food', 'se_eatstreet', 'cg_food', 'ul_food', 'ji_seafood', 'nd_buffet', 'nd_lobster', 'sa_food', 'ji_hightea', 'cg_labrisa', 'u_fairy'],
@@ -176,10 +176,10 @@ export const INTEREST_SPOTS: Record<InterestId, string[]> = {
   kids: ['u_zoo', 'u_marine', 'k_waterbom', 'k_turtle', 'k_trans', 'k_vr', 'se_mookiland', 'se_shooter', 'cg_kids', 'sa_aerox', 'sa_climbing', 'sa_marine', 'sa_turtle', 'su_bird_park', 'su_reptile_park', 'u_mario', 'nd_snorkel'],
   snorkel: ['nd_snorkel', 'sa_snorkel', 'np_snorkel', 'nl_tour'],
   nature: ['u_terraces', 'u_waterfall', 'u_skywalk', 'u_monkey', 'ul_highway', 'eb_tirta', 'u_coffee'],
-  photo: ['u_swing', 'u_terraces', 'eb_lempuyang', 'u_fairy', 'cg_labrisa', 'ul_highway', 'cg_wheel', 'u_junglepool', 'ul_oneeighty', 'cg_nuanu'],
+  photo: ['u_swing', 'u_terraces', 'eb_lempuyang', 'u_fairy', 'cg_labrisa', 'ul_highway', 'cg_wheel', 'u_junglepool', 'ul_oneeighty', 'x_mxub7j1n'],
   rafting: ['rafting', 'u_cave_rafting'],
-  atv: ['atv', 'cg_atv'],
-  beachclub: ['cg_beachclub', 'ji_beachclub', 'ul_beachclub', 'ul_oneeighty', 'k_azul', 'se_sugarsand'],
+  atv: ['atv', 'x_mxu9d602'],
+  beachclub: ['cg_beachclub', 'ji_beachclub', 'ul_beachclub', 'ul_oneeighty', 'k_azul', 'x_mxr8ztni'],
   volcano: ['u_jeep', 'volcano', 'u_sunsetjeep', 'u_coffee'],
 };
 
@@ -215,7 +215,7 @@ const souvenirMinutes = () => Math.round((spotById[SOUVENIR_ID].durationHours ||
 const isSouvenirName = (name: string) => name.includes('伴手禮');
 
 /** 本身就是一餐的景點（排了就不再另外排晚餐） */
-const MEAL_SPOTS = new Set(['cg_labrisa', 'se_sunset', 'ji_hightea', 'se_sugarsand']);
+const MEAL_SPOTS = new Set(['cg_labrisa', 'se_sunset', 'ji_hightea', 'x_mxr8ztni']);
 const isMeal = (s: Spot) => (s.meal ?? (MEAL_SPOTS.has(s.id) || /food|eatstreet|buffet|lobster|seafood|kidsrest/.test(s.id))) || /用餐|餐廳/.test(s.name);
 /** 給後台頁面：這個景點目前算不算「用餐」 */
 export const isMealSpot = isMeal;
@@ -787,8 +787,8 @@ function eveningValue(s: Spot, input: TripInput): number {
   return interestScore(s, input) + (daytimeOk ? 0 : 1.5) + (lateNight(s, input) ? 2 : 0);
 }
 
-/** 同性質的景點，一趟旅程只排一個（站長 2026-12-22：Alas Harum 梯田樂園／烏布梯田；各個秘境沙灘） */
-const ONE_PER_TRIP: RegExp[] = [/Alas Harum|^烏布梯田$/, /秘境沙灘/];
+/** 同性質的景點，一趟旅程只排一個（站長 2026-12-22：Alas Harum 梯田樂園／烏布梯田；各個秘境沙灘；2026-12-23：兩區都列的 Mookiland、海洋公園、出海釣魚） */
+const ONE_PER_TRIP: RegExp[] = [/Alas Harum|^烏布梯田$/, /秘境沙灘/, /Mookiland/i, /Bali Exotic Marine Park/i, /^出海釣魚$/];
 export function sameKindTaken(s: Spot, usedIds: Iterable<string>): boolean {
   const re = ONE_PER_TRIP.find((x) => x.test(s.name));
   if (!re) return false;
