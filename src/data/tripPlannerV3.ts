@@ -19,7 +19,7 @@ import { AREA_PILLARS } from './accommodationPillars';
 import { ZONES, REGION_HOME_ZONE, driveTime, driveTimeTo, formatDrive, formatMinutes, type ZoneId } from './baliZones';
 import { applySpotGeo, setManualDrive, setAdminCoords, hasCoords } from './spotGeo';
 import { itemTitle, setNameResolvers, type ItemKey, type ItemArgs } from './tripPlannerV3Text';
-import { L, lazyFields, lazyRecord } from '../i18n/tp3';
+import { L, getLang, lazyFields, lazyRecord } from '../i18n/tp3';
 export type { ItemKey, ItemArgs } from './tripPlannerV3Text';
 
 // ── 型別 ────────────────────────────────────────────────────────────
@@ -150,12 +150,22 @@ const sameItem = (a: TimelineItem, b: TimelineItem) => (a.spotId ? b.spotId === 
 /** 景點名稱、備註的翻譯（英文、印尼文頁面註冊；繁中不用）。排程邏輯一律用 spotById 的繁中名稱 */
 let spotText: Record<string, { name?: string; notes?: string }> = {};
 export function registerSpotText(m: Record<string, { name?: string; notes?: string }>): void { spotText = m; }
+/** 本站文章在目前語言的標題（slug → 標題；繁中不用） */
+let articleTitles: Record<string, string> = {};
+export function registerArticleTitles(m: Record<string, string>): void { articleTitles = m; }
+/** 文章標題：有翻譯就用翻譯，沒有就用繁中（經過 L） */
+export const articleTitle = (url: string, zh: string): string => {
+  const slug = url.match(/\/blog\/([^/#?]+)/)?.[1];
+  return (slug && articleTitles[decodeURIComponent(slug)]) || L(zh);
+};
 /** 景點顯示名稱 */
 export const spotLabel = (id: string | undefined, fallback = ''): string => (id ? spotText[id]?.name ?? spotById[id]?.name : undefined) ?? fallback;
 /** 行程項目顯示名稱：景點用翻譯，其他就是 title */
 export const itemLabel = (it: TimelineItem): string => (it.spotId && spotText[it.spotId]?.name) || it.title;
-/** 景點備註：是後台填的那段就換成翻譯 */
-export const itemNote = (it: TimelineItem): string | undefined => (it.note && it.spotId && spotById[it.spotId]?.notes === it.note ? spotText[it.spotId]?.notes ?? it.note : it.note);
+/** 景點的後台備註（依語言；英文、印尼文沒翻譯就不顯示，不顯示中文） */
+export const spotNotes = (id: string | undefined): string | undefined => (!id ? undefined : getLang() === 'zh-tw' ? spotById[id]?.notes : spotText[id]?.notes);
+/** 行程項目的備註：是後台填的那段就換成翻譯 */
+export const itemNote = (it: TimelineItem): string | undefined => (it.note && it.spotId && spotById[it.spotId]?.notes === it.note ? spotNotes(it.spotId) : it.note);
 /** 小區名稱（依語言） */
 export const zoneLabel = (z: ZoneId | string): string => L(ZONES[z as ZoneId]?.label ?? String(z));
 setNameResolvers({
@@ -191,8 +201,8 @@ const EXTRA_ACCOMMODATION: Partial<Record<RegionId, AccommodationLink>> = {
 /** 某住宿區的站內住宿攻略（只連本站文章，不連 Agoda） */
 export function accommodationArticle(region: RegionId): AccommodationLink {
   const pillar = AREA_PILLARS.find((p) => p.match.test(region) || p.match.test(REGION_LABEL_ZH[region]));
-  if (pillar) return { title: `${pillar.keyword}｜${pillar.blurb}`, url: `/blog/${pillar.slug}/` };
-  return EXTRA_ACCOMMODATION[region] ?? { title: '峇里島住宿區域怎麼選', url: '/blog/bali-accommodation-area-guide/' };
+  const link = pillar ? { title: `${pillar.keyword}｜${pillar.blurb}`, url: `/blog/${pillar.slug}/` } : EXTRA_ACCOMMODATION[region] ?? { title: '峇里島住宿區域怎麼選', url: '/blog/bali-accommodation-area-guide/' };
+  return { ...link, title: articleTitle(link.url, link.title) };
 }
 
 // ── 興趣 → 景點 ─────────────────────────────────────────────────────
@@ -551,7 +561,7 @@ export function checkStays(input: TripInput, stays: Stay[]): StayWarning[] {
     if (gentle && input.arrival === 'pm' && toFirst.normal >= 75) {
       w.push({
         level: 'warn',
-        message: L('下午抵達後還要開{drive}到{region}，帶{elderly}會很累、第一天也玩不到。可以第一晚先住庫塔、金巴蘭或沙努爾，隔天再過去。', { drive: formatDrive(toFirst), region: REGION_INFO[first].label, elderly: input.companion === 'elderly' ? '長輩' : '小孩' }),
+        message: L('下午抵達後還要開{drive}到{region}，帶{elderly}會很累、第一天也玩不到。可以第一晚先住庫塔、金巴蘭或沙努爾，隔天再過去。', { drive: formatDrive(toFirst), region: REGION_INFO[first].label, elderly: input.companion === 'elderly' ? L('長輩') : L('小孩') }),
       });
     }
     if (input.arrival === 'eve' && toFirst.normal >= 75) {
@@ -2183,7 +2193,7 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
       const open = hoursOf(nextDef)?.[0];
       if (open !== undefined && open >= hm(19) && start + len + WALK_MINUTES > open) useLen = Math.max(60, open - WALK_MINUTES - start);
     }
-    out.push({ ...st, zone: st.kind === 'meal' ? target : st.zone ?? target, start, end: start + useLen, ...(trimNote ? { note: trimNote } : {}), ...(sunsetSeat ? { note: start > SUNSET_SEAT_BY ? L('夕陽位熱門，建議 16:30 前入座；這天到得比較晚，先訂位') : L('夕陽位熱門，建議 16:30 前入座') } : {}), ...(spot && OPEN_RUSH[spot.id] !== undefined ? { note: L('建議 {time} 一開門就去排隊{hm}', { time: formatClock(OPEN_RUSH[spot.id]), hm: start + useLen >= hm(13, 30) && start <= hm(12) ? '；午餐在園區內吃' : '' }) } : {}) });
+    out.push({ ...st, zone: st.kind === 'meal' ? target : st.zone ?? target, start, end: start + useLen, ...(trimNote ? { note: trimNote } : {}), ...(sunsetSeat ? { note: start > SUNSET_SEAT_BY ? L('夕陽位熱門，建議 16:30 前入座；這天到得比較晚，先訂位') : L('夕陽位熱門，建議 16:30 前入座') } : {}), ...(spot && OPEN_RUSH[spot.id] !== undefined ? { note: (start + useLen >= hm(13, 30) && start <= hm(12) ? L('建議 {time} 一開門就去排隊；午餐在園區內吃', { time: formatClock(OPEN_RUSH[spot.id]) }) : L('建議 {time} 一開門就去排隊', { time: formatClock(OPEN_RUSH[spot.id]) })) } : {}) });
     t = start + useLen;
   });
 

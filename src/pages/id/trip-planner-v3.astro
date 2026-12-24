@@ -1,0 +1,23 @@
+---
+// Perencana liburan V3 (pratinjau bahasa Indonesia): noindex sampai disetujui pemilik situs; teks dari src/i18n/tp3.id.ts
+import BaseHead from '../../components/BaseHead.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import TripPlannerV3 from '../../components/TripPlannerV3.astro';
+---
+
+<!doctype html>
+<html lang="id">
+<head>
+  <BaseHead
+    title="Perencana Liburan Bali: rencana harian gratis lengkap dengan waktu perjalanan"
+    description="Masukkan jumlah hari, teman perjalanan, dan tempat incaran, pilih area menginap di Ubud, Seminyak, Kuta, dan lainnya, lalu dapatkan rencana Bali untuk setiap hari lengkap dengan waktu perjalanan jam sibuk, tempat terdekat, Plan B saat hujan, dan tautan untuk dibagikan."
+  />
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <Header lang="id" basePath="trip-planner" />
+  <TripPlannerV3 lang="id" />
+  <Footer lang="id" />
+</body>
+</html>

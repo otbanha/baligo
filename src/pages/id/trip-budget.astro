@@ -1,0 +1,23 @@
+---
+// Catatan pengeluaran Bali (pratinjau bahasa Indonesia): noindex sampai disetujui; teks dari src/i18n/tp3.id.ts
+import BaseHead from '../../components/BaseHead.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import TripBudget from '../../components/TripBudget.astro';
+---
+
+<!doctype html>
+<html lang="id">
+<head>
+  <BaseHead
+    title="Catatan Pengeluaran Liburan Bali: biaya di muka dan di tempat dicatat terpisah"
+    description="Ubah rencana liburan Bali jadi buku catatan pengeluaran. Biaya yang sudah dibayar dan yang dibayar di tempat dicatat terpisah, otomatis dikonversi ke rupiah, bisa dicatat tanpa internet, dan disinkronkan dengan teman perjalanan."
+  />
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <Header lang="id" hideLangSwitcher />
+  <TripBudget lang="id" />
+  <Footer lang="id" />
+</body>
+</html>

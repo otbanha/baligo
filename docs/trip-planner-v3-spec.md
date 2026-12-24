@@ -79,6 +79,14 @@
 - 不放 Agoda 連結。
 - 出現在「當晚入住新區域」的那一天。
 
+## 多語系（2026-12-24）
+- 頁面：繁中 `/trip-planner-v3/`、英文 `/en/trip-planner-v3/`、印尼文 `/id/trip-planner-v3/`；記帳 `/trip-budget/`、`/en/trip-budget/`、`/id/trip-budget/`。都還是 noindex、不進 sitemap。
+- 文字一律寫 `L('繁中原文', { 參數 })`（瀏覽器）或 `t('…')`（Astro 伺服器端）；繁中直接顯示原文，英文、印尼文查 `src/i18n/tp3.en.ts`、`tp3.id.ts`，查不到就顯示繁中。
+- 排程判斷不看文字：行程項目用 `key`（`src/data/tripPlannerV3Text.ts`）、景點用 id；景點的繁中名稱仍是排程規則比對的依據，翻譯只在顯示時用（`spotLabel`、`itemLabel`）。
+- 新增文字後跑 `npx tsx scripts/check-tp3-i18n.ts`，列出還沒翻的；後台新增景點後，在 `tp3.en.ts`／`tp3.id.ts` 的 `SPOTS` 補名稱（沒補就顯示繁中名稱；沒翻譯的景點備註在英文、印尼文頁面不顯示）。
+- 文章連結：英文、印尼文頁面的 `/blog/x/` 有翻譯版才換成 `/en/blog/x/`，標題用翻譯版；清單由 `node scripts/gen-tp3-articles.mjs [後台景點 JSON]` 產生 `src/i18n/tp3Articles.ts`，新增攻略連結後重跑。
+- 分享短網址：英文、印尼文頁面產生的 `/t/xxxx?l=en` 會打開同一種語言的頁面。
+
 ## 進度
 
 - 預覽頁 `/trip-planner-v3/`（`src/pages/trip-planner-v3.astro`＋`src/components/TripPlannerV3.astro`）：noindex、不進 sitemap，舊的 `/trip-planner/` 不動。

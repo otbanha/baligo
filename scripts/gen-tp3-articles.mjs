@@ -1,0 +1,45 @@
+/**
+ * 產生 src/i18n/tp3Articles.ts：行程規劃 V3 用到的本站文章，在英文、印尼文的標題。
+ * 有這篇翻譯，英文／印尼文頁面的連結才會換成 /en/blog/…、/id/blog/…，標題也用翻譯版。
+ *
+ * 用法：node scripts/gen-tp3-articles.mjs [後台景點 JSON 檔]
+ *   後台景點：curl -s "https://gobaligo.id/api/trip-planner-spots" > /tmp/spots.json
+ *   新增景點或改了攻略連結後重跑一次。
+ */
+import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import yaml from 'js-yaml';
+
+const SOURCES = [
+  'src/components/TripPlannerV3.astro', 'src/data/tripPlannerV3.ts', 'src/data/tripPlannerSpots.ts',
+  'src/data/accommodationGuides.ts', 'src/data/accommodationPillars.ts', 'src/components/TripBudget.astro',
+];
+const slugs = new Set();
+const add = (text) => { for (const m of text.matchAll(/\/blog\/([^/'"#?\s)`]+)/g)) slugs.add(decodeURIComponent(m[1])); };
+for (const f of SOURCES) { try { add(readFileSync(f, 'utf8')); } catch { /* 沒有這個檔 */ } }
+// accommodationPillars 只存 slug
+try { for (const m of readFileSync('src/data/accommodationPillars.ts', 'utf8').matchAll(/slug: '([^']+)'/g)) slugs.add(m[1]); } catch { /* */ }
+try { for (const m of readFileSync('src/data/accommodationGuides.ts', 'utf8').matchAll(/slug: '([^']+)'/g)) slugs.add(m[1]); } catch { /* */ }
+if (process.argv[2]) add(readFileSync(process.argv[2], 'utf8'));
+
+function titles(dir) {
+  const out = {};
+  for (const f of readdirSync(dir)) {
+    if (!/\.mdx?$/.test(f)) continue;
+    const raw = readFileSync(join(dir, f), 'utf8');
+    const m = raw.match(/^---\n([\s\S]*?)\n---/);
+    if (!m) continue;
+    let fm;
+    try { fm = yaml.load(m[1]); } catch { continue; }
+    const slug = fm?.slug ?? f.replace(/\.mdx?$/, '');
+    if (slugs.has(slug) && fm?.title) out[slug] = String(fm.title).replace(/\s+/g, ' ').trim();
+  }
+  return out;
+}
+
+const data = { en: titles('src/content/en'), id: titles('src/content/id') };
+const body = `/** 由 scripts/gen-tp3-articles.mjs 產生，不要手改。行程規劃 V3 用到的文章在英文、印尼文的標題（slug → 標題） */
+export const TP3_ARTICLES: { en: Record<string, string>; id: Record<string, string> } = ${JSON.stringify(data, null, 1)};
+`;
+writeFileSync('src/i18n/tp3Articles.ts', body);
+console.log(`slugs ${slugs.size}; en ${Object.keys(data.en).length}; id ${Object.keys(data.id).length}`);

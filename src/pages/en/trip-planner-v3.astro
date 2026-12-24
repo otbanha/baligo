@@ -1,0 +1,23 @@
+---
+// Trip planner V3 (English preview): noindex until the site owner approves; text comes from src/i18n/tp3.en.ts
+import BaseHead from '../../components/BaseHead.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import TripPlannerV3 from '../../components/TripPlannerV3.astro';
+---
+
+<!doctype html>
+<html lang="en">
+<head>
+  <BaseHead
+    title="Bali Trip Planner: free day-by-day itinerary with drive times"
+    description="Enter your days, who you're travelling with and the spots you want, choose where to stay in Ubud, Seminyak, Kuta and more, and get a Bali plan for every day with rush-hour drive times, nearby spots, a rainy-day Plan B and a link to share."
+  />
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <Header lang="en" basePath="trip-planner" />
+  <TripPlannerV3 lang="en" />
+  <Footer lang="en" />
+</body>
+</html>

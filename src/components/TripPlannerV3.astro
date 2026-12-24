@@ -21,7 +21,7 @@ const t = (src: string, vars?: Record<string, string | number | undefined>) => L
 /** 景點顯示名稱 */
 const spotLabel = (id: string, zh: string) => pack?.SPOTS[id]?.name ?? zh;
 /** 只有英文、印尼文頁面才放對照表給瀏覽器 */
-const i18nJson = pack ? JSON.stringify({ table: pack.TABLE, spots: pack.SPOTS }).replace(/</g, '\\u003c') : '';
+const i18nJson = pack ? JSON.stringify({ table: pack.TABLE, spots: pack.SPOTS, articles: pack.ARTICLES }).replace(/</g, '\\u003c') : '';
 
 const companions = [
   ['couple', t('情侶・蜜月')], ['family', t('親子')], ['friends', t('朋友')],
@@ -45,13 +45,15 @@ const spotGroups = Object.keys(GROUP_TITLE).map((r) => ({
   title: GROUP_TITLE[r],
   spots: tripPlannerSpots.filter((s) => s.region === r),
 })).filter((g) => g.spots.length);
+/** 文章網址的 slug */
+const slugOf = (u?: string) => decodeURIComponent(u?.match(/\/blog\/([^/#?]+)/)?.[1] ?? '');
 const spotName = (id: string) => spotLabel(id, tripPlannerSpots.find((s) => s.id === id)?.name ?? id);
 const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) => [s.id, {
   name: spotLabel(s.id, s.name),
-  title: (SPOT_PREVIEW[s.id]?.title && pack?.ARTICLES[(s.blogUrl ?? '').replace(/^.*\/blog\/([^/#?]+).*$/, '$1')]) ?? (pack ? spotLabel(s.id, s.name) : SPOT_PREVIEW[s.id]?.title ?? s.name),
+  title: (SPOT_PREVIEW[s.id]?.title && pack?.ARTICLES[slugOf(s.blogUrl)]) || (pack ? spotLabel(s.id, s.name) : SPOT_PREVIEW[s.id]?.title ?? s.name),
   tag: SPOT_PREVIEW[s.id]?.tag ? t(SPOT_PREVIEW[s.id]!.tag) : t(REGION_INFO[s.region].label),
   image: SPOT_PREVIEW[s.id]?.image ?? '',
-  url: blogHref(s.blogUrl, lang) ?? '',
+  url: (pack && pack.ARTICLES[slugOf(s.blogUrl)] ? blogHref(s.blogUrl, lang) : s.blogUrl) ?? '',
 }])));
 // 常見問題：頁面上顯示，也輸出成 FAQPage 結構化資料
 const FAQ: [string, string][] = [
@@ -114,7 +116,7 @@ const FAQ: [string, string][] = [
             <li><img src="/images/trip-planner/qs-friends-s.webp" alt="" width="400" height="300" decoding="async" loading="lazy" /><span class="tp3-qs-n" aria-hidden="true">2</span><h3>{t('住哪幾區')}</h3><p set:html={t('點<b>「新增」</b>加入區域。不會選，按<b>「幫我建議」</b>。')}></p></li>
             <li><img src="/images/trip-planner/qs-couple-s.webp" alt="" width="400" height="300" decoding="async" loading="lazy" /><span class="tp3-qs-n" aria-hidden="true">3</span><h3>{t('每天都排好了')}</h3><p set:html={t('車程、用餐都算好，附雨天 Plan B。可以<b>存成 PDF</b>、<b>加入行事曆</b>。')}></p></li>
             <li><img src="/images/trip-planner/qs-family-s.webp" alt="" width="400" height="300" decoding="async" loading="lazy" /><span class="tp3-qs-n" aria-hidden="true">4</span><h3>{t('不喜歡就改')}</h3><p set:html={t('按那一天的<b>「調整」</b>，刪掉、換順序或移到別天。')}></p></li>
-            <li><img src="/images/trip-planner/qs-budget-s.webp" alt="" width="400" height="300" decoding="async" loading="lazy" /><span class="tp3-qs-n" aria-hidden="true">5</span><h3>{t('記帳')}</h3><p set:html={t('根據你的行程開好帳本，按<b>「開始記帳」</b>。事先付、當場付分開記。')}></p><a class="tp3-qs-link" href="/trip-budget/">{t('已經有行程了？直接開空白帳本 →')}</a></li>
+            <li><img src="/images/trip-planner/qs-budget-s.webp" alt="" width="400" height="300" decoding="async" loading="lazy" /><span class="tp3-qs-n" aria-hidden="true">5</span><h3>{t('記帳')}</h3><p set:html={t('根據你的行程開好帳本，按<b>「開始記帳」</b>。事先付、當場付分開記。')}></p><a class="tp3-qs-link" href={`${lang === 'zh-tw' ? '' : `/${lang}`}/trip-budget/`}>{t('已經有行程了？直接開空白帳本 →')}</a></li>
         </ol>
       </section>
       <fieldset>
@@ -350,8 +352,8 @@ const FAQ: [string, string][] = [
 .tp3-todo{background:#fff;border:1px solid var(--line);border-left:4px solid var(--green);border-radius:14px;margin:0 0 16px;padding:0}
 .tp3-todo>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;padding:14px 18px;font-weight:700;color:var(--ink)}
 .tp3-todo>summary::-webkit-details-marker{display:none}
-.tp3-todo>summary::after{content:'展開';margin-left:auto;font-size:.82rem;font-weight:500;color:var(--green)}
-.tp3-todo[open]>summary::after{content:'收起'}
+.tp3-todo>summary::after{content:attr(data-more);margin-left:auto;font-size:.82rem;font-weight:500;color:var(--green)}
+.tp3-todo[open]>summary::after{content:attr(data-less)}
 .tp3-todo-count{font-size:.82rem;font-weight:500;color:#5b6b64}
 .tp3-todo-meter{flex:0 0 72px;height:6px;border-radius:3px;background:#E3EBE6;overflow:hidden}
 .tp3-todo-meter i{display:block;height:100%;background:var(--green);transition:width .2s}
@@ -864,7 +866,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
 <script>
   import {
     REGION_INFO, INTEREST_SPOTS, accommodationArticle, checkStays, suggestStays, buildItinerary,
-    spotLabel, itemLabel, zoneLabel, registerSpotText,
+    spotLabel, itemLabel, itemNote, spotNotes, zoneLabel, registerSpotText, registerArticleTitles, articleTitle,
     retimeDay, weekdayOf, closedOn, nearbySpots, nearbyFullCount, rainyPlans, NEARBY_MINUTES, isDayTour, canHostDayTour, currentDayTitle, placeSpot, buildTodos, slotOptions, sameDayClash, slotText, isEditable, formatClock, buildPlanB, normalizeMeals, mealRoleOf, spotById, registerExtraSpots, isMealSpot, initSpotGeo,
     addDayFor, switchStayFor, nearestStayRegion,
     SOUVENIR_ID, SOUVENIR_ZONE, souvenirItem,
@@ -881,20 +883,31 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   import { tripPlannerSpots } from '../data/tripPlannerSpots';
   import { ACCOMMODATION_GUIDES, COMPANION_GUIDES, guideUrl } from '../data/accommodationGuides';
 
+  const STORE_KEY = 'gobaligo.tripPlannerV3';
+  const root = document.getElementById('tp3')!;
+  // 站長 2026-12-05：規劃工具裡所有連結一律開新分頁，行程不會因為點連結而跑掉
   // ── 語言：伺服器只在英文、印尼文頁面放那一種語言的對照表（繁中頁面沒有） ──
   const LANG = (document.getElementById('tp3')?.dataset.lang ?? 'zh-tw') as Lang;
+  /** 這個語言有翻譯的本站文章（slug → 標題） */
+  let ARTICLES: Record<string, string> = {};
   try {
     const raw = document.getElementById('tp3-i18n')?.textContent;
-    if (raw) { const d = JSON.parse(raw); registerTable(LANG, d.table ?? {}); registerSpotText(d.spots ?? {}); }
+    if (raw) { const d = JSON.parse(raw); registerTable(LANG, d.table ?? {}); registerSpotText(d.spots ?? {}); ARTICLES = d.articles ?? {}; registerArticleTitles(ARTICLES); }
   } catch { /* 沒有對照表就顯示繁中 */ }
   setLang(LANG);
   /** 附近景點「離哪一站」：景點用翻譯名稱 */
   const fromLabel = (n: NearbySpot) => (n.fromId ? spotLabel(n.fromId, n.fromTitle) : L(n.fromTitle));
-  const STORE_KEY = 'gobaligo.tripPlannerV3';
-  const root = document.getElementById('tp3')!;
-  // 站長 2026-12-05：規劃工具裡所有連結一律開新分頁，行程不會因為點連結而跑掉
+  /** /blog/x/ → /en/blog/x/（這篇有翻譯時） */
+  const localHref = (u: string): string => {
+    if (LANG === 'zh-tw') return u;
+    const m = u.match(/^(?:https:\/\/gobaligo\.id)?\/blog\/([^/#?]+)(.*)$/);
+    return m && ARTICLES[decodeURIComponent(m[1])] ? `/${LANG}/blog/${m[1]}${m[2].replace(/#.*$/, '')}` : u;
+  };
   const newTab = (scope: ParentNode) => scope.querySelectorAll<HTMLAnchorElement>('a[href]').forEach((a) => {
     if (a.getAttribute('href')!.startsWith('#')) return;
+    // 英文、印尼文頁面：本站文章連到同一篇的翻譯版（有翻譯的才換）
+    const loc = localHref(a.getAttribute('href')!);
+    if (loc !== a.getAttribute('href')) a.setAttribute('href', loc);
     a.target = '_blank';
     if (!/\bnoopener\b/.test(a.rel)) a.rel = `${a.rel} noopener`.trim();
   });
@@ -1064,7 +1077,9 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       const timer = setTimeout(() => ctl.abort(), 4000);
       const res = await fetch('/api/trip-share', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ z }), signal: ctl.signal });
       clearTimeout(timer);
-      const { url } = await res.json();
+      const { url: raw } = await res.json();
+      // 英文、印尼文頁面：短網址打開時回到同一種語言
+      const url = raw && LANG !== 'zh-tw' ? `${raw}?l=${LANG}` : raw;
       if (res.ok && typeof url === 'string' && url.startsWith('https://gobaligo.id/t/')) { shortCache.set(z, url); shortUrl = url; }
     } catch { /* 用壓縮過的長連結 */ }
     return shortUrl;
@@ -1181,7 +1196,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     const key = parts.map((x) => x[0]).join('');
     if (key === leadKey) return; // 同一段文字不重播
     leadKey = key;
-    lead.innerHTML = parts.map(([s, hot], i) => `<span style="--i:${i}">${hot ? `<mark>${esc(s)}</mark>` : esc(s)}</span>`).join('');
+    lead.innerHTML = parts.map(([s, hot], i) => `<span style="--i:${i}">${hot ? `<mark>${esc(s)}</mark>` : esc(s)}</span>`).join(LANG === 'zh-tw' ? '' : ' '); // 英文、印尼文：片段之間要空格
     lead.classList.remove('tp3-lead-in');
     void lead.offsetWidth; // 重新觸發動畫
     lead.classList.add('tp3-lead-in');
@@ -1488,7 +1503,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
              <button type="button" class="tp3-btn tp3-btn-ghost" data-action="more-night" data-region="${r}" aria-label="${L('{region}多住一晚', { region: esc(info.label) })}">${L('＋ 多住一晚')}</button>`
           : `<button type="button" class="tp3-btn tp3-btn-primary" data-action="add-region" data-region="${r}">${L('新增')}</button>`}
         <details class="tp3-region-more"><summary>${L('{region}住宿推薦', { region: esc(info.label) })}</summary>
-        <div class="tp3-topics">${(topics.length ? topics.map((g) => ({ tag: g.tag, url: guideUrl(g) })) : [{ tag: L('住宿攻略'), url: acc.url }]).map((g) => `<a href="${esc(g.url)}">${esc(g.tag)}</a>`).join('')}</div></details>
+        <div class="tp3-topics">${(topics.length ? topics.map((g) => ({ tag: L(g.tag), url: guideUrl(g) })) : [{ tag: L('住宿攻略'), url: acc.url }]).map((g) => `<a href="${esc(g.url)}">${esc(g.tag)}</a>`).join('')}</div></details>
       </article>`;
     }).join('');
 
@@ -1610,7 +1625,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       let prevEnd: number | null = null;
       // 每天開頭寫清楚從哪裡出發：不知道使用者住哪間飯店，以住宿區地標估算
       const startRegion = d.type === 'arrival' ? undefined : all[di - 1]?.hotelRegion;
-      const startLm = startRegion ? ZONES[REGION_HOME_ZONE[startRegion]!]?.landmark : undefined;
+      const startLm = startRegion && ZONES[REGION_HOME_ZONE[startRegion]!]?.landmark ? L(ZONES[REGION_HOME_ZONE[startRegion]!].landmark!) : undefined;
       if (startRegion && startLm) rows.push(`<li class="tp3-gap tp3-start">${L('📍 從{region}飯店出發。車程以', { region: esc(label(startRegion)) })}<b>${esc(startLm)}</b>${L('估算，實際依你的飯店位置')}</li>`);
       for (const it of r.items) {
         if (it.kind === 'drive') {
@@ -1621,7 +1636,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
             rows.push(`<li class="tp3-gap">${L('{time} 自由時間 {t}：{checkoutCar}', { time: formatClock(prevEnd), t: formatMinutes(it.start - prevEnd), checkoutCar: d.type === 'departure' ? (d.items.some((x) => x.kind === 'hotel' && x.key === 'checkoutCar') ? L('找間咖啡店坐坐、自由逛逛') : L('回飯店休息、整理行李')) : L('可回飯店休息或自由逛逛') })}</li>`);
           }
           // 不知道使用者住哪間飯店：從飯店出發、回飯店的車程都以住宿區地標估算，寫清楚
-          const lmOf = (rg?: RegionId) => (rg ? ZONES[REGION_HOME_ZONE[rg]!]?.landmark : undefined);
+          const lmOf = (rg?: RegionId) => (rg && ZONES[REGION_HOME_ZONE[rg]!]?.landmark ? L(ZONES[REGION_HOME_ZONE[rg]!].landmark!) : undefined);
           const toLm = it.key === 'backHotel' ? lmOf(d.hotelRegion ?? all[di - 1]?.hotelRegion) : undefined;
           const lmNote = toLm ? L('估算到{toLm}，實際依你的飯店位置', { toLm }) : '';
           rows.push(`<li class="tp3-drive${m >= 60 ? ' long' : ''}"><time>${formatClock(it.start)}</time><span>${esc(itemLabel(it))}・<b>${formatMinutes(m)}</b></span>${it.peak ? L('<span class="tp3-peak">尖峰</span>') : ''}${lmNote ? `<small class="tp3-lm">📍 ${esc(lmNote)}</small>` : ''}</li>`);
@@ -1637,11 +1652,11 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         const k = src ? src.k : -1;
         const edit = !island && isEditable(it);
         const spot = it.spotId ? spotById[it.spotId] : undefined;
-        const meta = it.kind === 'spot' && it.zone ? L('{region}・停留 {t}{mealRoleOf}', { region: zoneLabel(it.zone), t: formatMinutes(it.end - it.start), mealRoleOf: mealRoleOf(it) ? L('・這一站就是{mealRoleOf}', { mealRoleOf: mealWord(mealRoleOf(it)!) }) : '' }) : it.note ?? (it.zone ? ZONES[it.zone].label : '');
+        const meta = it.kind === 'spot' && it.zone ? L('{region}・停留 {t}{mealRoleOf}', { region: zoneLabel(it.zone), t: formatMinutes(it.end - it.start), mealRoleOf: mealRoleOf(it) ? L('・這一站就是{mealRoleOf}', { mealRoleOf: mealWord(mealRoleOf(it)!) }) : '' }) : itemNote(it) ?? (it.zone ? zoneLabel(it.zone) : '');
         const foodZone = it.kind === 'meal' && it.zone ? ZONES[it.zone]?.label : '';
         const links = [
           it.blogUrl ? `<a class="tp3-guide" href="${esc(it.blogUrl)}"${it.spotId && PREVIEW[it.spotId] ? ` data-hover-preview="${esc(it.spotId)}"` : ''}>${L('看攻略')}</a>` : '',
-          foodZone && FOOD_GUIDE[foodZone] ? `<a class="tp3-guide" href="${esc(FOOD_GUIDE[foodZone])}" aria-label="${L('看攻略：{foodZone}美食', { foodZone: esc(foodZone) })}">${L('看攻略')}</a>` : '',
+          foodZone && FOOD_GUIDE[foodZone] ? `<a class="tp3-guide" href="${esc(FOOD_GUIDE[foodZone])}" aria-label="${L('看攻略：{foodZone}美食', { foodZone: esc(L(foodZone)) })}">${L('看攻略')}</a>` : '',
           spot?.klookKeyword ? `<a href="https://www.klook.com/zh-TW/search/result/?query=${encodeURIComponent(spot.klookKeyword)}" rel="nofollow sponsored noopener" target="_blank">${L('Klook 票券')}</a>` : '',
         ].join('');
         const tour = isDayTour(it.spotId ? spotById[it.spotId] : undefined);
@@ -1657,7 +1672,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         rows.push(`<li><div class="tp3-stop k-${it.kind}${edit ? ' edit' : ''}${isTour ? ' tour' : ''}">
           <span class="tp3-dot" aria-hidden="true">${itemIcon(it)}</span>
           <span class="tp3-stop-time">${formatClock(it.start)}<i>–${formatClock(it.end)}</i></span>
-          <div class="tp3-stop-main"><b>${esc(itemLabel(it))}</b>${meta ? `<small>${esc(meta)}</small>` : ''}${it.kind === 'spot' && it.zone && it.note ? `<small class="tp3-stop-note">${esc(it.note)}</small>` : ''}${links ? `<div>${links}</div>` : ''}${slotBtn}${slotPanel}</div>
+          <div class="tp3-stop-main"><b>${esc(itemLabel(it))}</b>${meta ? `<small>${esc(meta)}</small>` : ''}${it.kind === 'spot' && it.zone && itemNote(it) ? `<small class="tp3-stop-note">${esc(itemNote(it)!)}</small>` : ''}${links ? `<div>${links}</div>` : ''}${slotBtn}${slotPanel}</div>
           ${edit && planB ? `<div class="tp3-stop-ctrl"><button type="button" class="tp3-icon" data-action="planb-del" data-d="${di}" data-k="${k}" aria-label="${L('從 Plan B 刪除{title}', { title: esc(itemLabel(it)) })}">✕</button></div>` : edit ? `<div class="tp3-stop-ctrl">
             ${it.kind === 'meal' ? '' : `<button type="button" class="tp3-icon" data-action="item-up" data-d="${di}" data-k="${k}" aria-label="${L('{title}往前', { title: esc(itemLabel(it)) })}" ${moveIdx.indexOf(k) <= 0 ? 'disabled' : ''}>↑</button>
             <button type="button" class="tp3-icon" data-action="item-down" data-d="${di}" data-k="${k}" aria-label="${L('{title}往後', { title: esc(itemLabel(it)) })}" ${moveIdx.indexOf(k) === moveIdx.length - 1 ? 'disabled' : ''}>↓</button>`}
@@ -1689,7 +1704,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         <p class="tp3-muted" style="margin:0 0 6px">${state.nearSide === 'from' ? L('排在{region}退房後、出發去{region2}之前', { region: esc(label(d.fromRegion!)), region2: esc(label(d.hotelRegion!)) }) : L('排在抵達{region}之後', { region: esc(label(d.hotelRegion!)) })}。</p>` : '';
       const elsewhere = isMove && state.nearSide === 'from' ? [] : nearbyElsewhere(di, all);
       near = `<div class="tp3-near" id="tp3-near-${di}">${sideTabs}
-        <p class="tp3-muted" style="margin:0 0 4px">${L('列出離這天行程{landmark}', { landmark: nearR && ZONES[REGION_HOME_ZONE[nearR]!]?.landmark ? L('（含{landmark}）', { landmark: esc(ZONES[REGION_HOME_ZONE[nearR]!].landmark) }) : '' })}<b>${L('{NEARBY_MINUTES} 分鐘車程內', { NEARBY_MINUTES })}</b>${L('、還沒排進去的景點，由近到遠{list}。', { list: list.length ? L('，共 {list} 個', { list: list.length }) : '' })}</p>
+        <p class="tp3-muted" style="margin:0 0 4px">${L('列出離這天行程{landmark}', { landmark: nearR && ZONES[REGION_HOME_ZONE[nearR]!]?.landmark ? L('（含{landmark}）', { landmark: esc(L(ZONES[REGION_HOME_ZONE[nearR]!].landmark!)) }) : '' })}<b>${L('{NEARBY_MINUTES} 分鐘車程內', { NEARBY_MINUTES })}</b>${L('、還沒排進去的景點，由近到遠{list}。', { list: list.length ? L('，共 {list} 個', { list: list.length }) : '' })}</p>
         ${list.length ? list.map((n, j) => `<div class="tp3-near-row"><em>${L('{minutes} 分', { minutes: n.minutes })}</em><div><b>${esc(spotLabel(n.spot.id, n.spot.name))}${PREVIEW[n.spot.id] ? `<button type="button" class="tp3-i tp3-i-near" data-preview="${esc(n.spot.id)}" aria-label="${L('{name}介紹', { name: esc(spotLabel(n.spot.id, n.spot.name)) })}" aria-haspopup="dialog">ⓘ</button>` : ''}</b><small>${L('{minutes}・停留約 {t}{closeTime}', { minutes: spotLabel(n.spot.id, n.spot.name).includes(n.fromTitle) ? L('就在{fromTitle}', { fromTitle: esc(fromLabel(n)) }) : L('離{fromTitle} {minutes} 分', { fromTitle: esc(fromLabel(n)), minutes: n.minutes }), t: formatMinutes(n.spot.durationHours * 60), closeTime: n.spot.openTime ? L('・營業 {openTime}–{closeTime}', { openTime: n.spot.openTime, closeTime: n.spot.closeTime }) : '' })}</small>${n.spot.blogUrl ? `<a class="tp3-near-guide" href="${esc(n.spot.blogUrl)}">${L('看攻略')}</a>` : ''}</div><button type="button" data-action="near-add" data-d="${di}" data-j="${j}">${L('新增')}</button></div>`).join('') : nearCandidates ? L('<p>今天已經排滿了，先刪掉一個景點，這裡就會列出排得進去的。</p>') : elsewhere.length ? '' : L('<p>附近沒有還沒排進去的景點了。</p>')}
         ${elsewhere.length ? `<p class="tp3-muted tp3-near-sub"><b>${L('已排在其他天的景點')}</b>${L('：按「移到這天」會從原本那天拿掉，排到這天。')}</p>
         ${elsewhere.map(({ n, from, fit }, j) => `<div class="tp3-near-row"><em>${L('{minutes} 分', { minutes: n.minutes })}</em><div><b>${esc(spotLabel(n.spot.id, n.spot.name))}${PREVIEW[n.spot.id] ? `<button type="button" class="tp3-i tp3-i-near" data-preview="${esc(n.spot.id)}" aria-label="${L('{name}介紹', { name: esc(spotLabel(n.spot.id, n.spot.name)) })}" aria-haspopup="dialog">ⓘ</button>` : ''}</b><span class="tp3-near-from">${L('目前在 D{day}', { day: all[from].dayNumber })}</span><small>${L('{minutes}・停留約 {t}{closeTime}', { minutes: spotLabel(n.spot.id, n.spot.name).includes(n.fromTitle) ? L('就在{fromTitle}', { fromTitle: esc(fromLabel(n)) }) : L('離{fromTitle} {minutes} 分', { fromTitle: esc(fromLabel(n)), minutes: n.minutes }), t: formatMinutes(n.spot.durationHours * 60), closeTime: n.spot.openTime ? L('・營業 {openTime}–{closeTime}', { openTime: n.spot.openTime, closeTime: n.spot.closeTime }) : '' })}</small>${fit ? '' : `<small class="tp3-near-full">${L('這天排不下（只適合{slots}），先刪掉別的景點才排得進來', { slots: esc(slotText(n.spot)) })}</small>`}${n.spot.blogUrl ? `<a class="tp3-near-guide" href="${esc(n.spot.blogUrl)}">${L('看攻略')}</a>` : ''}</div>${fit ? `<button type="button" data-action="near-move" data-d="${di}" data-j="${j}">${L('移到這天')}</button>` : ''}</div>`).join('')}` : ''}
@@ -1742,7 +1757,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     return { html, drive: r.totalDriveMinutes };
   }
   // ── 存成 PDF：另外產生一份精簡的列印版，每天左右兩欄（正常行程／Plan B） ──
-  const abs = (u: string) => (/^https?:/.test(u) ? u : `https://gobaligo.id${u.startsWith('/') ? '' : '/'}${u}`);
+  const abs = (u: string) => { const v = localHref(u); return /^https?:/.test(v) ? v : `https://gobaligo.id${v.startsWith('/') ? '' : '/'}${v}`; };
   /** Google 地圖當天路線：從現在位置（飯店）出發，依序經過當天的景點（最多 10 站） */
   function mapsRoute(d: PlannedDay, all: PlannedDay[]): string {
     const stops = retimeDay(d, all, state.input).items.filter((i) => i.kind === 'spot' && i.spotId && spotById[i.spotId]?.zone)
@@ -1786,12 +1801,12 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         if (it.kind === 'drive') { const m = it.end - it.start; if (m > 0) drive = L('出發前車程：{title}・{t}{peak}', { title: itemLabel(it), t: formatMinutes(m), peak: it.peak ? L('（尖峰）') : '' }); continue; }
         const spot = it.spotId ? spotById[it.spotId] : undefined;
         const c = it.spotId ? spotLatLng(it.spotId) : undefined;
-        const zone = it.zone ? ZONES[it.zone]?.label : '';
+        const zone = it.zone ? zoneLabel(it.zone) : '';
         // 有座標就只放座標：Google、Apple 行事曆點地點都能直接導航
         const loc = c ? `${c.lat},${c.lng}` : zone ? `${zone}, Bali` : 'Bali';
         const map = c ? `https://www.google.com/maps/search/?api=1&query=${c.lat},${c.lng}` : '';
         const url = it.blogUrl ? abs(it.blogUrl) : '';
-        const desc = [`D${d.dayNumber} ${currentDayTitle(d)}`, it.note ?? (spot?.notes ? spot.notes.split(/[。！!]/)[0] : ''), drive,
+        const desc = [`D${d.dayNumber} ${currentDayTitle(d)}`, itemNote(it) ?? (spotNotes(spot?.id) ? spotNotes(spot?.id)!.split(/[。！!]/)[0] : ''), drive,
           url ? L('攻略：{url}', { url }) : '', map ? L('地圖：{v}', { v: map }) : '', L('線上行程（可修改）：{linkNow}', { linkNow: linkNow() })].filter(Boolean).join('\n');
         const end = Math.max(it.end, it.start + 15);
         lines.push('BEGIN:VEVENT', `UID:${uidBase}-${++seq}@gobaligo.id`, `DTSTAMP:${now}`,
@@ -1826,9 +1841,9 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         return `<li class="pp-drive">↓ ${esc(itemLabel(it))}・${formatMinutes(m)}${it.peak ? L('（尖峰）') : ''}</li>`;
       }
       const spot = it.spotId ? spotById[it.spotId] : undefined;
-      const meta = it.kind === 'spot' && it.zone ? L('{region}・停留 {t}{mealRoleOf}', { region: zoneLabel(it.zone), t: formatMinutes(it.end - it.start), mealRoleOf: mealRoleOf(it) ? L('・這一站就是{mealRoleOf}', { mealRoleOf: mealWord(mealRoleOf(it)!) }) : '' }) : it.kind === 'meal' && it.zone ? ZONES[it.zone]?.label ?? '' : '';
-      const sn = spot?.notes ? spot.notes.split(/[。！!]/)[0] : '';
-      const note = it.note ?? (sn.length > 46 ? sn.slice(0, 45) + '…' : sn);
+      const meta = it.kind === 'spot' && it.zone ? L('{region}・停留 {t}{mealRoleOf}', { region: zoneLabel(it.zone), t: formatMinutes(it.end - it.start), mealRoleOf: mealRoleOf(it) ? L('・這一站就是{mealRoleOf}', { mealRoleOf: mealWord(mealRoleOf(it)!) }) : '' }) : it.kind === 'meal' && it.zone ? zoneLabel(it.zone) : '';
+      const sn = spotNotes(spot?.id) ? spotNotes(spot?.id)!.split(/[。！!]/)[0] : '';
+      const note = itemNote(it) ?? (sn.length > 46 ? sn.slice(0, 45) + '…' : sn);
       const url = it.blogUrl ? abs(it.blogUrl) : '';
       return `<li class="pp-item pp-${it.kind}"><time>${formatClock(it.start)}${it.end > it.start ? `–${formatClock(it.end)}` : ''}</time><span><b>${url ? `<a href="${esc(url)}">${esc(itemLabel(it))}</a>` : esc(itemLabel(it))}</b>${meta ? `<small>${esc(meta)}</small>` : ''}${note && note !== meta ? `<small>${esc(note)}</small>` : ''}</span></li>`;
     }).join('');
@@ -1844,7 +1859,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     const n = keys.filter((k) => done.has(k)).length;
     let closed = false; try { closed = localStorage.getItem(TODO_CLOSED) === '1'; } catch { /* ignore */ }
     host.innerHTML = `<details class="tp3-todo"${closed ? '' : ' open'}>
-      <summary>${L('行前 to do')} <span class="tp3-todo-count">${L('{v} / {keys} 項完成', { v: n, keys: keys.length })}</span><span class="tp3-todo-meter" aria-hidden="true"><i style="width:${keys.length ? Math.round((n / keys.length) * 100) : 0}%"></i></span></summary>
+      <summary data-more="${L('展開')}" data-less="${L('收起')}">${L('行前 to do')} <span class="tp3-todo-count">${L('{v} / {keys} 項完成', { v: n, keys: keys.length })}</span><span class="tp3-todo-meter" aria-hidden="true"><i style="width:${keys.length ? Math.round((n / keys.length) * 100) : 0}%"></i></span></summary>
       <div class="tp3-todo-body">${groups.map((g) => `<div class="tp3-todo-group${g.warn ? ' is-warn' : ''}"><h4>${esc(g.title)}</h4><ul>${g.items.map((i) => { const id = `tp3-todo-${i.key.replace(/[^\w-]/g, '_')}`; return `<li><input type="checkbox" id="${id}" data-todo="${esc(i.key)}"${done.has(i.key) ? ' checked' : ''}><div><label for="${id}">${esc(i.text)}${i.days ? `<span class="tp3-todo-d">${esc(i.days)}</span>` : ''}</label>${i.url ? `<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.linkText ?? L('看說明'))}</a>` : ''}</div></li>`; }).join('')}</ul></div>`).join('')}</div>
     </details>`;
     const det = host.querySelector('details')!;
@@ -1909,7 +1924,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       <footer class="pp-end">
         <a class="pp-end-brand" href="${home}">${mark}<span><b>${L('Go Bali Go 峇里島旅遊攻略')}</b><small>${L('住宿、交通、景點、簽證，出發前看這裡')}</small></span></a>
         <p class="pp-end-cta">${L('回首頁看更多峇里島攻略')}<a href="${home}">gobaligo.id</a></p>
-        <p class="pp-end-meta">${L('這份行程由 gobaligo.id 峇里島行程規劃工具產生（{getFullYear}/{getMonth}/{getDate}）。想修改行程，到', { getFullYear: today.getFullYear(), getMonth: today.getMonth() + 1, getDate: today.getDate() })} <a href="${home}trip-planner-v3/">gobaligo.id/trip-planner-v3</a> ${L('重新排。')}</p>
+        <p class="pp-end-meta">${L('這份行程由 gobaligo.id 峇里島行程規劃工具產生（{getFullYear}/{getMonth}/{getDate}）。想修改行程，到', { getFullYear: today.getFullYear(), getMonth: today.getMonth() + 1, getDate: today.getDate() })} <a href="${home}${LANG === 'zh-tw' ? '' : LANG + '/'}trip-planner-v3/">gobaligo.id/${LANG === 'zh-tw' ? '' : LANG + '/'}trip-planner-v3</a> ${L('重新排。')}</p>
       </footer>
     </td></tr></tbody></table>`;
   }
@@ -1927,11 +1942,11 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     const regions = [...new Set(state.stays.map((s) => s.region))];
     $('#tp3-accom').innerHTML = regions.map((r) => {
       const guides = ACCOMMODATION_GUIDES[r];
-      const list = guides?.length ? guides.map((g) => ({ tag: g.tag, title: g.title, url: guideUrl(g) })) : [{ tag: L('住宿'), ...accommodationArticle(r) }];
+      const list = guides?.length ? guides.map((g) => ({ tag: L(g.tag), title: articleTitle(guideUrl(g), g.title), url: guideUrl(g) })) : [{ tag: L('住宿'), ...accommodationArticle(r) }];
       return `<div class="tp3-accom-group"><h4>${esc(label(r))}</h4>${list.map((g) => `<a class="tp3-accom-link" href="${esc(g.url)}"><em>${esc(g.tag)}</em><span>${esc(g.title)}</span></a>`).join('')}</div>`;
     }).join('') + (() => {
       const extra = COMPANION_GUIDES[state.input.companion] ?? [];
-      return `<div class="tp3-accom-group"><h4>${L('其他')}</h4>${extra.map((g) => `<a class="tp3-accom-link" href="${guideUrl(g)}"><em>${esc(g.tag)}</em><span>${esc(g.title)}</span></a>`).join('')}<a class="tp3-accom-link" href="/blog/bali-accommodation-area-guide/"><em>${L('總覽')}</em><span>${L('峇里島住宿區域怎麼選')}</span></a></div>`;
+      return `<div class="tp3-accom-group"><h4>${L('其他')}</h4>${extra.map((g) => `<a class="tp3-accom-link" href="${guideUrl(g)}"><em>${esc(L(g.tag))}</em><span>${esc(articleTitle(guideUrl(g), g.title))}</span></a>`).join('')}<a class="tp3-accom-link" href="/blog/bali-accommodation-area-guide/"><em>${L('總覽')}</em><span>${L('峇里島住宿區域怎麼選')}</span></a></div>`;
     })();
     renderMust();
     save();
@@ -1941,7 +1956,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   const VILLA_URL = '/blog/bali-group-villa-stay/';
   function topicLinks(r: RegionId): string {
     const g = ACCOMMODATION_GUIDES[r] ?? [];
-    const list = g.length ? g.map((x) => ({ tag: x.tag, title: x.title, url: guideUrl(x) })) : [{ tag: L('住宿推薦'), ...accommodationArticle(r) }];
+    const list = g.length ? g.map((x) => ({ tag: L(x.tag), title: articleTitle(guideUrl(x), x.title), url: guideUrl(x) })) : [{ tag: L('住宿推薦'), ...accommodationArticle(r) }];
     // 親子、朋友、帶長輩、團體：多人一起住，每一區都加「包棟 Villa」（站長 2026-12-21）
     if (['family', 'friends', 'elderly', 'group'].includes(state.input.companion) && !list.some((x) => x.url.includes(VILLA_URL)))
       list.push({ tag: L('包棟 Villa'), title: L('峇里島包棟 Villa 推薦'), url: VILLA_URL });
@@ -2112,9 +2127,10 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
           regionLabel: (r) => label(r as RegionId),
           stayUrl: (r) => accommodationArticle(r as RegionId).url,
           catOf: (id) => (id === SOUVENIR_ID ? 'shop' : spotById[id] && isMealSpot(spotById[id]) ? 'food' : 'fun'),
+          itemTitle: itemLabel,
         });
         try { localStorage.setItem('gobaligo.tripBudget.plan', JSON.stringify(plan)); } catch { toast(L('這個瀏覽器不讓網頁存資料，請先關掉無痕模式')); break; }
-        window.open('/trip-budget/', '_blank', 'noopener');
+        window.open(`${LANG === 'zh-tw' ? '' : `/${LANG}`}/trip-budget/`, '_blank', 'noopener');
         break;
       }
       case 'share': {
@@ -2304,7 +2320,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     const wd = weekdayOf(state.input, di + 1);
     const clash = state.days?.[di] && sameDayClash(s, state.days[di].items.map((i) => i.spotId ?? ''));
     if (clash) return /Alas Harum/.test(s.name) ? L('這天已經有叢林鞦韆，梯田樂園裡面就有鞦韆') : L('這天已經有 Alas Harum 梯田樂園，裡面就有鞦韆');
-    return closedOn(s, wd) ? L('星期{wd}公休', { wd: L('日一二三四五六')[wd!] }) : L('只適合{slots}', { slots: slotText(s) });
+    return closedOn(s, wd) ? L('星期{wd}公休', { wd: L(['日', '一', '二', '三', '四', '五', '六'][wd!]) }) : L('只適合{slots}', { slots: slotText(s) });
   }
   loadExtraSpots().finally(async () => {
     addExtraChips();

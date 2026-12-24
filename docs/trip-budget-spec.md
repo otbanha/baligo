@@ -31,4 +31,4 @@
 
 ## 轉正式時要做
 1. 拿掉 `trip-budget.astro` 的 noindex 與 `astro.config.mjs` 的 sitemap 排除。
-2. 需要的話做其他語言版（目前只有繁中）。
+2. 英文 `/en/trip-budget/`、印尼文 `/id/trip-budget/` 已做（文字在 `src/i18n/tp3.en.ts`、`tp3.id.ts`，和行程規劃 V3 共用）；轉正式時一起拿掉 noindex。離線（sw.js）目前只涵蓋繁中 `/trip-budget/`。

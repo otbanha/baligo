@@ -11,6 +11,8 @@ export type Cat = 'stay' | 'fun' | 'food' | 'move' | 'shop' | 'prep' | 'other';
 /** pre = 事先已付款；spot = 當場付款 */
 export type When = 'pre' | 'spot';
 
+import { L, lazyFields, lazyRecord } from '../i18n/tp3';
+
 export const CURRENCY: Record<Cur, { name: string; sym: string; dp: number }> = {
   TWD: { name: '新台幣', sym: 'NT$', dp: 0 },
   CNY: { name: '人民幣', sym: '¥', dp: 2 },
@@ -22,12 +24,14 @@ export const CURRENCY: Record<Cur, { name: string; sym: string; dp: number }> = 
   USD: { name: '美元', sym: 'US$', dp: 2 },
   IDR: { name: '印尼盾', sym: 'Rp', dp: 0 },
 };
+// 貨幣名稱依頁面語言顯示
+for (const c of Object.values(CURRENCY)) lazyFields(c, ['name']);
 /** 開始時可以選的「自己的貨幣」（印尼盾另外一個選項） */
 export const HOME_CURRENCIES = (Object.keys(CURRENCY) as Cur[]).filter((c) => c !== 'IDR');
 
-export const CATEGORY: Record<Cat, string> = {
+export const CATEGORY: Record<Cat, string> = lazyRecord({
   stay: '住宿', fun: '門票活動', food: '餐飲', move: '交通', shop: '購物', prep: '行前準備', other: '其他',
-};
+});
 
 export interface Pay {
   id: string; amt: number; cur: Cur; when: When; by: string; date: string;
@@ -68,11 +72,11 @@ export interface Plan { v: 1; start?: string; days: string[]; items: PlanItem[] 
 
 interface DayLike {
   type: string; hotelRegion?: string; accommodation?: { url: string };
-  items: { kind: string; title: string; spotId?: string; blogUrl?: string }[];
+  items: { kind: string; title: string; key?: string; spotId?: string; blogUrl?: string }[];
 }
 export function itineraryToPlan(
   days: DayLike[],
-  opt: { start?: string; dayTitle: (i: number) => string; regionLabel: (r: string) => string; catOf: (spotId: string) => Cat; stayUrl: (r: string) => string | undefined },
+  opt: { start?: string; dayTitle: (i: number) => string; regionLabel: (r: string) => string; catOf: (spotId: string) => Cat; stayUrl: (r: string) => string | undefined; itemTitle?: (x: DayLike['items'][number]) => string },
 ): Plan {
   const items: PlanItem[] = [];
   const seen = new Map<string, number>();
@@ -87,16 +91,16 @@ export function itineraryToPlan(
     if (d.hotelRegion && d.hotelRegion !== days[i - 1]?.hotelRegion) {
       let nights = 1;
       while (days[i + nights]?.hotelRegion === d.hotelRegion) nights++;
-      add({ id: `h:${d.hotelRegion}`, day, cat: 'stay', title: `${opt.regionLabel(d.hotelRegion)}住宿 ${nights} 晚`, url: d.accommodation?.url ?? opt.stayUrl(d.hotelRegion), plan: 'pre' });
+      add({ id: `h:${d.hotelRegion}`, day, cat: 'stay', title: L('{hotelRegion}住宿 {nights} 晚', { hotelRegion: opt.regionLabel(d.hotelRegion), nights }), url: d.accommodation?.url ?? opt.stayUrl(d.hotelRegion), plan: 'pre' });
     }
     // 車程不逐段記，每天固定一筆：包車本來就以天計價（行程編輯過後 items 不一定還有車程段，不能拿它判斷）
-    add({ id: `d:${day}`, day, cat: 'move', title: '交通（包車、叫車）', plan: 'spot' });
-    if (d.items.some((x) => x.kind === 'boat')) add({ id: `b:${day}`, day, cat: 'move', title: '船票', plan: 'pre' });
+    add({ id: `d:${day}`, day, cat: 'move', title: L('交通（包車、叫車）'), plan: 'spot' });
+    if (d.items.some((x) => x.kind === 'boat')) add({ id: `b:${day}`, day, cat: 'move', title: L('船票'), plan: 'pre' });
     for (const x of d.items) {
       if (x.kind === 'spot') {
         const cat = x.spotId ? opt.catOf(x.spotId) : 'fun';
-        add({ id: `s:${x.spotId ?? x.title}`, day, cat, title: x.title, url: x.blogUrl, plan: 'spot' });
-      } else if (x.kind === 'meal') add({ id: `m:${day}:${x.title}`, day, cat: 'food', title: x.title, plan: 'spot' });
+        add({ id: `s:${x.spotId ?? x.title}`, day, cat, title: opt.itemTitle?.(x) ?? x.title, url: x.blogUrl, plan: 'spot' });
+      } else if (x.kind === 'meal') add({ id: `m:${day}:${x.key === 'dinner' ? '晚餐' : x.key === 'lunch' ? '午餐' : x.title}`, day, cat: 'food', title: x.title, plan: 'spot' }); // id 不分語言
     }
   });
   return { v: 1, start: opt.start, days: days.map((_, i) => opt.dayTitle(i)), items };
@@ -113,11 +117,11 @@ const blank = (p: PlanItem, sort: number, home: Cur, now: number): Item => ({
 
 export function newBook(o: { home: Cur; rate: number; rateDate: string; name?: string; start?: string; dayCount?: number; plan?: Plan | null }, now = Date.now()): Book {
   const prep: [string, string][] = o.home === 'IDR'
-    ? [['x:flight', '機票、船票']]
-    : [['x:flight', '機票'], ['x:visa', '簽證、觀光稅'], ['x:sim', '網卡'], ['x:insure', '旅遊保險']];
+    ? [['x:flight', L('機票、船票')]]
+    : [['x:flight', L('機票')], ['x:visa', L('簽證、觀光稅')], ['x:sim', L('網卡')], ['x:insure', L('旅遊保險')]];
   const items = prep.map(([id, title], i) => ({ ...blank({ id, day: 0, cat: 'prep', title, plan: 'pre' }, i, o.home, now) }));
   const book: Book = {
-    v: 1, id: uid(), name: o.name || '峇里島旅行', home: o.home, rate: o.home === 'IDR' ? 1 : o.rate, rateDate: o.rateDate,
+    v: 1, id: uid(), name: o.name || L('峇里島旅行'), home: o.home, rate: o.home === 'IDR' ? 1 : o.rate, rateDate: o.rateDate,
     start: o.start || undefined, days: Array.from({ length: o.dayCount ?? 5 }, () => ''), items, upd: now,
   };
   return o.plan ? applyPlan(book, o.plan, now) : book;
@@ -242,10 +246,10 @@ export function cleanBook(x: any): Book | null {
   if (!(rate > 0)) return null;
   const okCur = (c: unknown): Cur => (c === home ? home : 'IDR');
   return {
-    v: 1, id: str(x.id, 40) || uid(), name: str(x.name, 60) || '峇里島旅行', home, rate, rateDate: str(x.rateDate, 20),
+    v: 1, id: str(x.id, 40) || uid(), name: str(x.name, 60) || L('峇里島旅行'), home, rate, rateDate: str(x.rateDate, 20),
     start: isDate(x.start) ? x.start : undefined, days: x.days.slice(0, 60).map((d: unknown) => str(d, 80)), upd: num(x.upd),
     items: x.items.slice(0, 1000).filter((i: any) => i && typeof i.id === 'string').map((i: any): Item => ({
-      id: str(i.id, 80), day: Math.max(0, Math.floor(num(i.day))), cat: Object.hasOwn(CATEGORY, i.cat) ? i.cat : 'other', title: str(i.title, 80) || '未命名',
+      id: str(i.id, 80), day: Math.max(0, Math.floor(num(i.day))), cat: Object.hasOwn(CATEGORY, i.cat) ? i.cat : 'other', title: str(i.title, 80) || L('未命名'),
       url: safeUrl(i.url), sort: num(i.sort), plan: i.plan === 'pre' ? 'pre' : 'spot', est: typeof i.est === 'number' && i.est > 0 ? i.est : null, estCur: okCur(i.estCur),
       done: !!i.done, src: i.src === 'plan' ? 'plan' : 'own', gone: !!i.gone, del: !!i.del, upd: num(i.upd),
       pays: (Array.isArray(i.pays) ? i.pays : []).slice(0, 200).filter((p: any) => p && typeof p.id === 'string' && num(p.amt) > 0).map((p: any): Pay => ({
@@ -287,17 +291,17 @@ export function toCsv(b: Book): string {
   };
   const round = (n: number, c: Cur) => (CURRENCY[c].dp ? Math.round(n * 100) / 100 : Math.round(n));
   const two = b.home !== 'IDR';
-  const rows: (string | number)[][] = [['日程', '類別', '項目', '狀態', '付款方式', '付款日期', '誰付的', '金額', '幣別', ...(two ? [`折合${CURRENCY[b.home].name}`, '匯率'] : [])]];
-  const dayName = (i: Item) => (i.gone || i.day > b.days.length ? '已不在行程裡' : i.day === 0 ? '出發前' : `D${i.day}`);
+  const rows: (string | number)[][] = [[L('日程'), L('類別'), L('項目'), L('狀態'), L('付款方式'), L('付款日期'), L('誰付的'), L('金額'), L('幣別'), ...(two ? [L('折合{name}', { name: CURRENCY[b.home].name }), L('匯率')] : [])]];
+  const dayName = (i: Item) => (i.gone || i.day > b.days.length ? L('已不在行程裡') : i.day === 0 ? L('出發前') : `D${i.day}`);
   const list = b.items.filter((i) => !i.del).sort((x, y) => x.day - y.day || x.sort - y.sort);
   for (const i of list) {
     for (const p of livePays(i)) {
-      rows.push([dayName(i), CATEGORY[i.cat], i.title, '已付', p.when === 'pre' ? '事先已付' : '當場付', p.date, p.by, p.amt, p.cur, ...(two ? [round(toHome(p.amt, p.cur, b.home, p.r), b.home), round(p.r * 100, 'IDR') / 100] : [])]);
+      rows.push([dayName(i), CATEGORY[i.cat], i.title, L('已付'), p.when === 'pre' ? L('事先已付') : L('當場付'), p.date, p.by, p.amt, p.cur, ...(two ? [round(toHome(p.amt, p.cur, b.home, p.r), b.home), round(p.r * 100, 'IDR') / 100] : [])]);
     }
     const rest = restHome(b, i);
     if (rest > 0) {
       const amt = i.estCur === 'IDR' ? toIdr(rest, b.home, b.rate) : rest;
-      rows.push([dayName(i), CATEGORY[i.cat], i.title, '預估未付', i.plan === 'pre' ? '事先付' : '當場付', '', '', round(amt, i.estCur), i.estCur, ...(two ? [round(rest, b.home), round(b.rate * 100, 'IDR') / 100] : [])]);
+      rows.push([dayName(i), CATEGORY[i.cat], i.title, L('預估未付'), i.plan === 'pre' ? L('事先付') : L('當場付'), '', '', round(amt, i.estCur), i.estCur, ...(two ? [round(rest, b.home), round(b.rate * 100, 'IDR') / 100] : [])]);
     }
   }
   return '\uFEFF' + rows.map((r) => r.map(cell).join(',')).join('\r\n');

@@ -2,14 +2,26 @@
 /**
  * 旅遊記帳：畫面與操作。計算與資料格式在 src/lib/tripBudget.ts，同步 API 在 functions/api/trip-budget.js。
  * 規格：docs/trip-budget-spec.md
+ * 多語系：文字經過 L()／t()（src/i18n/tp3.ts），對照表和行程規劃 V3 共用 src/i18n/tp3.en.ts、tp3.id.ts。
  */
+import { Lx, type Lang } from '../i18n/tp3';
+import * as EN from '../i18n/tp3.en';
+import * as ID from '../i18n/tp3.id';
+
+interface Props { lang?: Lang }
+const { lang = 'zh-tw' } = Astro.props;
+const pack = lang === 'en' ? EN : lang === 'id' ? ID : null;
+const t = (src: string) => Lx(lang, src);
+/** 只有英文、印尼文頁面才放對照表給瀏覽器 */
+const i18nJson = pack ? JSON.stringify({ table: pack.TABLE, articles: pack.ARTICLES }).replace(/</g, '\\u003c') : '';
 ---
 
-<div class="tb" id="tb">
-  <div class="tb-wrap" id="tb-app"><h1 class="tb-h1">峇里島旅遊記帳</h1><noscript><p>記帳需要開啟瀏覽器的 JavaScript。</p></noscript></div>
+<div class="tb" id="tb" data-lang={lang}>
+  <div class="tb-wrap" id="tb-app"><h1 class="tb-h1">{t('峇里島旅遊記帳')}</h1><noscript><p>{t('記帳需要開啟瀏覽器的 JavaScript。')}</p></noscript></div>
   <dialog class="tb-sheet" id="tb-sheet" aria-labelledby="tb-sheet-title"></dialog>
   <div class="tb-toast" id="tb-toast" role="status" aria-live="polite"></div>
 </div>
+{i18nJson && <script type="application/json" id="tb-i18n" set:html={i18nJson}></script>}
 
 <style is:global>
 /* 沿用行程規劃 V3 的色系；藍＝事先已付，綠＝當場付，黃＝還要付 */
@@ -162,7 +174,25 @@
     type Book, type Cat, type Cur, type Item, type Pay, type Plan, type When,
   } from '../lib/tripBudget';
   import { renderSVG } from 'uqr';
+  import { L, setLang, registerTable, type Lang } from '../i18n/tp3';
 
+  // ── 語言：英文、印尼文頁面由伺服器放那一種語言的對照表 ──
+  const LANG = (document.getElementById('tb')?.dataset.lang ?? 'zh-tw') as Lang;
+  /** 這個語言有翻譯的本站文章（slug → 標題） */
+  let ARTICLES: Record<string, string> = {};
+  try {
+    const raw = document.getElementById('tb-i18n')?.textContent;
+    if (raw) { const d = JSON.parse(raw); registerTable(LANG, d.table ?? {}); ARTICLES = d.articles ?? {}; }
+  } catch { /* 沒有對照表就顯示繁中 */ }
+  setLang(LANG);
+  /** 這個語言的頁面路徑前綴（繁中沒有） */
+  const PREFIX = LANG === 'zh-tw' ? '' : `/${LANG}`;
+  /** /blog/x/ → /en/blog/x/（這篇有翻譯時） */
+  const localHref = (u: string): string => {
+    if (LANG === 'zh-tw') return u;
+    const m = u.match(/^(?:https:\/\/gobaligo\.id)?\/blog\/([^/#?]+)(.*)$/);
+    return m && ARTICLES[decodeURIComponent(m[1])] ? `/${LANG}/blog/${m[1]}${m[2].replace(/#.*$/, '')}` : u;
+  };
   const STORE = 'gobaligo.tripBudget';
   /** 行程規劃 V3 按「開始記帳」時寫入，這裡讀完就刪 */
   const PLAN = 'gobaligo.tripBudget.plan';
@@ -195,7 +225,7 @@
   }
   let store = readStore();
   function writeStore() {
-    try { localStorage.setItem(STORE, JSON.stringify(store)); } catch { toast('這個瀏覽器不讓網頁存資料，請先關掉無痕模式'); }
+    try { localStorage.setItem(STORE, JSON.stringify(store)); } catch { toast(L('這個瀏覽器不讓網頁存資料，請先關掉無痕模式')); }
   }
   const cur = () => store.books[store.active] as Entry | undefined;
 
@@ -247,7 +277,7 @@
       if (!now) return;
       if (res.status === 404) {
         now.code = undefined; now.rev = 0; now.dirty = false; writeStore(); render();
-        toast('雲端的帳本已經被刪除，這台裝置上的還在');
+        toast(L('雲端的帳本已經被刪除，這台裝置上的還在'));
         return;
       }
       if (!res.ok && res.status !== 409) throw new Error(String(res.status));
@@ -266,28 +296,28 @@
     scheduleSync(3000);
   }
   function setSync(s: SyncState) { syncState = s; const el = document.getElementById('tb-sync-text'); if (el) el.textContent = syncText(); }
-  const syncText = () => (syncState === 'busy' ? '同步中…' : syncState === 'offline' ? '沒有網路，連線後自動同步' : syncState === 'error' ? '暫時連不上，稍後自動再試' : '已同步');
+  const syncText = () => (syncState === 'busy' ? L('同步中…') : syncState === 'offline' ? L('沒有網路，連線後自動同步') : syncState === 'error' ? L('暫時連不上，稍後自動再試') : L('已同步'));
   const showCode = (c: string) => c.replace(/(.{4})(?=.)/g, '$1-');
-  const syncUrl = (c: string) => `${location.origin}/trip-budget/#c=${c}`;
+  const syncUrl = (c: string) => `${location.origin}${PREFIX}/trip-budget/#c=${c}`;
 
   async function joinCode(raw: string): Promise<string | null> {
     const code = raw.toUpperCase().replace(/[^A-Z0-9]/g, '');
-    if (code.length !== 12) return '代碼是 12 個英文字母和數字';
+    if (code.length !== 12) return L('代碼是 12 個英文字母和數字');
     const have = Object.values(store.books).find((e) => e.code === code);
     if (have) { store.active = have.book.id; writeStore(); render(); void sync(); return null; }
     let res: Response;
-    try { res = await call('GET', code); } catch { return '連不上網路，請稍後再試'; }
-    if (res.status === 404) return '找不到這個代碼，請再核對一次';
-    if (!res.ok) return '暫時連不上，請稍後再試';
+    try { res = await call('GET', code); } catch { return L('連不上網路，請稍後再試'); }
+    if (res.status === 404) return L('找不到這個代碼，請再核對一次');
+    if (!res.ok) return L('暫時連不上，請稍後再試');
     const out = await res.json();
     const book = cleanBook(out.data);
-    if (!book) return '這本帳的資料讀不出來';
+    if (!book) return L('這本帳的資料讀不出來');
     const same = store.books[book.id];
     store.books[book.id] = { book: same ? mergeBooks(same.book, book) : book, code, rev: out.rev, dirty: !!same };
     store.active = book.id;
     plan = null;
     writeStore(); render(); void sync();
-    toast('已打開同步的帳本');
+    toast(L('已打開同步的帳本'));
     return null;
   }
 
@@ -306,33 +336,33 @@
   const setup = { home: guessHome() as Cur, rate: '', rateTouched: false, start: '', days: 5, name: '' };
   function guessHome(): Cur {
     const l = (navigator.language || '').toLowerCase();
-    return /sg$/.test(l) ? 'SGD' : /my$/.test(l) ? 'MYR' : /au$/.test(l) ? 'AUD' : /hk$|mo$/.test(l) ? 'HKD' : /^zh.*(cn|hans)/.test(l) ? 'CNY' : /^ja/.test(l) ? 'JPY' : /^(id|in)\b/.test(l) ? 'IDR' : 'TWD';
+    return /sg$/.test(l) ? 'SGD' : /my$/.test(l) ? 'MYR' : /au$/.test(l) ? 'AUD' : /hk$|mo$/.test(l) ? 'HKD' : /^zh.*(cn|hans)/.test(l) ? 'CNY' : /^ja/.test(l) ? 'JPY' : /^(id|in)\b/.test(l) ? 'IDR' : LANG === 'id' ? 'IDR' : LANG === 'en' ? 'USD' : 'TWD'; // 英文頁沒線索時用美元、印尼文頁用印尼盾
   }
   function renderSetup() {
     const c = setup.home;
     app.innerHTML = `
-      <h1 class="tb-h1">峇里島旅遊記帳</h1>
-      <p class="tb-muted" style="margin:6px 0 24px;font-size:15px">${plan ? `會帶入你排好的 ${plan.days.length} 天行程，每個項目填上金額就好。` : '事先付的、當場付的分開記，自動換算印尼盾。沒有網路也能記。'}</p>
+      <h1 class="tb-h1">${L('峇里島旅遊記帳')}</h1>
+      <p class="tb-muted" style="margin:6px 0 24px;font-size:15px">${plan ? L('會帶入你排好的 {days} 天行程，每個項目填上金額就好。', { days: plan.days.length }) : L('事先付的、當場付的分開記，自動換算印尼盾。沒有網路也能記。')}</p>
       <form class="tb-form" id="tb-setup" novalidate>
-        <fieldset><legend>你平常用哪種錢？</legend>
+        <fieldset><legend>${L('你平常用哪種錢？')}</legend>
           <div class="tb-cur">${HOME_CURRENCIES.map((k) => `<label class="tb-pick"><input type="radio" name="home" value="${k}" ${k === c ? 'checked' : ''}><span>${CURRENCY[k].name}<small>${k}</small></span></label>`).join('')}</div>
-          <label class="tb-pick all"><input type="radio" name="home" value="IDR" ${c === 'IDR' ? 'checked' : ''}><span>只用印尼盾，不用換算<small>IDR</small></span></label>
+          <label class="tb-pick all"><input type="radio" name="home" value="IDR" ${c === 'IDR' ? 'checked' : ''}><span>${L('只用印尼盾，不用換算')}<small>IDR</small></span></label>
         </fieldset>
         <div id="tb-setup-rate" ${c === 'IDR' ? 'hidden' : ''}>
-          <label class="tb-label" for="tb-rate">1 <span id="tb-rate-cur">${CURRENCY[c].name}</span>等於多少印尼盾？</label>
+          <label class="tb-label" for="tb-rate">1 <span id="tb-rate-cur">${CURRENCY[c].name}</span>${L('等於多少印尼盾？')}</label>
           <input type="text" inputmode="decimal" id="tb-rate" autocomplete="off" value="${esc(setup.rate)}" aria-describedby="tb-rate-note tb-rate-err">
           <p class="tb-muted" id="tb-rate-note" style="margin-top:6px"></p>
           <p class="tb-err" id="tb-rate-err"></p>
         </div>
         ${plan ? '' : `<div class="tb-two">
-          <div><label class="tb-label" for="tb-start">出發日期（選填）</label><input type="date" id="tb-start" value="${setup.start}"></div>
-          <div><label class="tb-label" for="tb-days">去幾天</label><select id="tb-days">${Array.from({ length: 30 }, (_, i) => `<option ${i + 1 === setup.days ? 'selected' : ''}>${i + 1}</option>`).join('')}</select></div>
+          <div><label class="tb-label" for="tb-start">${L('出發日期（選填）')}</label><input type="date" id="tb-start" value="${setup.start}"></div>
+          <div><label class="tb-label" for="tb-days">${L('去幾天')}</label><select id="tb-days">${Array.from({ length: 30 }, (_, i) => `<option ${i + 1 === setup.days ? 'selected' : ''}>${i + 1}</option>`).join('')}</select></div>
         </div>`}
-        <button class="tb-btn main wide" type="submit">開始記帳</button>
+        <button class="tb-btn main wide" type="submit">${L('開始記帳')}</button>
         <div style="display:flex;flex-wrap:wrap;gap:0 24px;margin-top:-10px">
-          <button type="button" class="tb-link" data-act="join">輸入同步代碼</button>
-          ${plan ? '' : '<a class="tb-link" href="/trip-planner-v3/">先排行程，再帶進來</a>'}
-          ${cur() ? '<button type="button" class="tb-link" data-act="setup-cancel">取消</button>' : ''}
+          <button type="button" class="tb-link" data-act="join">${L('輸入同步代碼')}</button>
+          ${plan ? '' : `<a class="tb-link" href="${PREFIX}/trip-planner-v3/">${L('先排行程，再帶進來')}</a>`}
+          ${cur() ? L('<button type="button" class="tb-link" data-act="setup-cancel">取消</button>') : ''}
         </div>
       </form>`;
     void fillRate();
@@ -341,22 +371,22 @@
     const note = () => document.getElementById('tb-rate-note');
     const input = () => document.getElementById('tb-rate') as HTMLInputElement | null;
     if (!note()) return;
-    if (!rates) note()!.textContent = '正在查今天的匯率…';
+    if (!rates) note()!.textContent = L('正在查今天的匯率…');
     await loadRates();
     if (!note()) return;
     const r = rates?.rates[setup.home];
     if (r && !setup.rateTouched) { setup.rate = rateText(r); input()!.value = setup.rate; }
-    note()!.textContent = r ? `${rates!.date} 的市場參考匯率。可以改成你實際換到的匯率。` : '查不到匯率，請自己填，之後可以改。';
+    note()!.textContent = r ? L('{date} 的市場參考匯率。可以改成你實際換到的匯率。', { date: rates!.date }) : L('查不到匯率，請自己填，之後可以改。');
   }
 
   // ── 主畫面 ────────────────────────────────────────────────────────
   let filter: 'all' | When | 'rest' = 'all';
-  const dayName = (b: Book, n: number) => (n === 0 ? '出發前' : `D${n}`);
+  const dayName = (b: Book, n: number) => (n === 0 ? L('出發前') : `D${n}`);
   function dateText(b: Book, n: number) {
     const d = dayDate(b, n);
     if (!d) return '';
     const [y, m, day] = d.split('-').map(Number);
-    return `${m}/${day}（${'日一二三四五六'[new Date(y, m - 1, day).getDay()]}）`;
+    return L('{m}/{d}（{w}）', { m, d: day, w: L(['日', '一', '二', '三', '四', '五', '六'][new Date(y, m - 1, day).getDay()]) });
   }
   const inTrip = (b: Book, i: Item) => !i.gone && i.day <= b.days.length;
   function passes(b: Book, i: Item) {
@@ -380,14 +410,14 @@
     } else if (i.est !== null) {
       const sub = b.home !== 'IDR' && i.estCur === 'IDR' ? fmt(toIdr(rest, b.home, b.rate), 'IDR') : '';
       amount = `<span class="a est tb-num">${fmt(rest, b.home)}${sub ? `<small>${sub}</small>` : ''}</span>`;
-    } else amount = '<span class="a none">填金額</span>';
+    } else amount = L('<span class="a none">填金額</span>');
     const tags = [
-      pays.some((p) => p.when === 'pre') ? '<span class="tb-tag pre">事先已付</span>' : '',
-      pays.some((p) => p.when === 'spot') ? '<span class="tb-tag spot">當場付</span>' : '',
-      rest > 0 ? `<span class="tb-tag rest">${pays.length ? `還要付 ${fmt(rest, b.home)}` : i.plan === 'pre' ? '預估・事先付' : '預估・當場付'}</span>` : '',
+      pays.some((p) => p.when === 'pre') ? L('<span class="tb-tag pre">事先已付</span>') : '',
+      pays.some((p) => p.when === 'spot') ? L('<span class="tb-tag spot">當場付</span>') : '',
+      rest > 0 ? `<span class="tb-tag rest">${pays.length ? L('還要付 {home}', { home: fmt(rest, b.home) }) : i.plan === 'pre' ? L('預估・事先付') : L('預估・當場付')}</span>` : '',
     ].join('');
     const by = [...new Set(pays.map((p) => p.by).filter(Boolean))].join('、');
-    const link = !hasData(i) && i.url && (i.cat === 'stay' || i.cat === 'fun') ? `<a href="${esc(i.url)}" target="_blank" rel="noopener" aria-label="${esc(i.title)}攻略">看攻略</a>` : '';
+    const link = !hasData(i) && i.url && (i.cat === 'stay' || i.cat === 'fun') ? `<a href="${esc(localHref(i.url))}" target="_blank" rel="noopener" aria-label="${L('{title}攻略', { title: esc(i.title) })}">${L('看攻略')}</a>` : '';
     return `<div class="tb-row"><button type="button" data-act="open" data-id="${esc(i.id)}"><span class="cat">${CATEGORY[i.cat]}</span><span class="t">${esc(i.title)}${tags || by ? `<span class="s">${tags}${esc(by)}</span>` : ''}</span>${amount}</button>${link}</div>`;
   }
   function renderBook(e: Entry) {
@@ -403,31 +433,31 @@
       const list = items.filter((i) => passes(b, i));
       if (!list.length && (filter !== 'all' || n === null)) return '';
       const sum = list.reduce((s, i) => s + shown(b, i), 0);
-      return `<section class="tb-day"><div class="tb-day-h ${n !== null && n === today ? 'today' : ''}">${head}<span class="sum tb-num">${sum ? fmt(sum, b.home) : ''}</span></div>${list.map((i) => rowHtml(b, i)).join('') || '<p class="tb-empty">這天還沒有項目</p>'}</section>`;
+      return `<section class="tb-day"><div class="tb-day-h ${n !== null && n === today ? 'today' : ''}">${head}<span class="sum tb-num">${sum ? fmt(sum, b.home) : ''}</span></div>${list.map((i) => rowHtml(b, i)).join('') || L('<p class="tb-empty">這天還沒有項目</p>')}</section>`;
     };
     const first = dateText(b, 1), last = dateText(b, b.days.length);
     const sections = [
-      section('<span class="d off">出發前</span><h2>機票、證件、保險</h2>', live.filter((i) => i.day === 0 && inTrip(b, i)), 0),
-      ...b.days.map((title, k) => section(`<span class="d">D${k + 1}</span><h2>${dateText(b, k + 1) ? `<small>${dateText(b, k + 1)}</small>` : ''}${k + 1 === today ? '今天　' : ''}${esc(title)}</h2>`, live.filter((i) => i.day === k + 1 && inTrip(b, i)), k + 1)),
-      section('<span class="d off">其他</span><h2>已不在行程裡的帳</h2>', live.filter((i) => !inTrip(b, i)), null),
+      section(L('<span class="d off">出發前</span><h2>機票、證件、保險</h2>'), live.filter((i) => i.day === 0 && inTrip(b, i)), 0),
+      ...b.days.map((title, k) => section(`<span class="d">D${k + 1}</span><h2>${dateText(b, k + 1) ? `<small>${dateText(b, k + 1)}</small>` : ''}${k + 1 === today ? L('今天　') : ''}${esc(title)}</h2>`, live.filter((i) => i.day === k + 1 && inTrip(b, i)), k + 1)),
+      section(L('<span class="d off">其他</span><h2>已不在行程裡的帳</h2>'), live.filter((i) => !inTrip(b, i)), null),
     ].join('');
     app.innerHTML = `
-      <div class="tb-top"><div><h1 class="tb-h1">${esc(b.name)}</h1><p class="tb-muted">${first ? `${first} – ${last}` : `${b.days.length} 天`}${two ? `・<span class="tb-num">1 ${b.home} = Rp ${b.rate.toLocaleString('en-US', { maximumFractionDigits: 2 })}</span>` : ''}</p></div>
-        <div class="tb-top-btns">${e.code ? `<button type="button" class="tb-btn" data-act="sync-open" id="tb-sync-text">${syncText()}</button>` : ''}<button type="button" class="tb-btn" data-act="settings">設定</button></div></div>
-      ${e.code ? '' : '<button type="button" class="tb-sync" data-act="sync-open"><span>帳只存在這台裝置。開啟同步，換手機也看得到。</span><b>開啟同步</b></button>'}
-      <div class="tb-total"><p class="tb-muted">已經花了</p><p class="big tb-num">${fmt(t.paid, b.home)}</p>
-        <p class="tb-muted tb-num">${two ? `約 ${fmt(t.paidIdr, 'IDR')}` : ''}${two && rest ? '・' : ''}${rest ? `加上預估共 ${fmt(t.all, b.home)}` : ''}</p>
+      <div class="tb-top"><div><h1 class="tb-h1">${esc(b.name)}</h1><p class="tb-muted">${first ? `${first} – ${last}` : L('{days} 天', { days: b.days.length })}${two ? `・<span class="tb-num">1 ${b.home} = Rp ${b.rate.toLocaleString('en-US', { maximumFractionDigits: 2 })}</span>` : ''}</p></div>
+        <div class="tb-top-btns">${e.code ? `<button type="button" class="tb-btn" data-act="sync-open" id="tb-sync-text">${syncText()}</button>` : ''}<button type="button" class="tb-btn" data-act="settings">${L('設定')}</button></div></div>
+      ${e.code ? '' : L('<button type="button" class="tb-sync" data-act="sync-open"><span>帳只存在這台裝置。開啟同步，換手機也看得到。</span><b>開啟同步</b></button>')}
+      <div class="tb-total"><p class="tb-muted">${L('已經花了')}</p><p class="big tb-num">${fmt(t.paid, b.home)}</p>
+        <p class="tb-muted tb-num">${two ? L('約 {IDR}', { IDR: fmt(t.paidIdr, 'IDR') }) : ''}${two && rest ? '・' : ''}${rest ? L('加上預估共 {home}', { home: fmt(t.all, b.home) }) : ''}</p>
         <div class="tb-bar" aria-hidden="true">${(['pre', 'spot'] as const).map((k) => (t[k] ? `<i class="${k}" style="width:${pct(t[k])}%"></i>` : '')).join('')}${rest ? `<i class="rest" style="width:${pct(rest)}%"></i>` : ''}</div></div>
-      <div class="tb-tiles">${tile('pre', '事先已付款', t.pre)}${tile('spot', '當場付款', t.spot)}${tile('rest', '還要付', rest)}</div>
-      ${t.restSpot > 0 ? `<p class="tb-cash">到當地還要付約 <b class="tb-num">${fmt(t.restSpotIdr, 'IDR')}</b>${two ? `（${fmt(t.restSpot, b.home)}）` : ''}，換錢可以抓這個數。</p>` : ''}
-      ${filter !== 'all' ? `<div class="tb-filter"><b>只看${{ pre: '事先已付款', spot: '當場付款', rest: '還要付的' }[filter]}</b><button type="button" class="tb-link" data-act="filter" data-k="all">看全部</button></div>` : ''}
-      ${sections || '<p class="tb-empty">這裡還沒有帳。</p>'}
-      <div class="tb-fab"><button type="button" class="tb-btn main" data-act="new">＋ 記一筆</button></div>`;
+      <div class="tb-tiles">${tile('pre', L('事先已付款'), t.pre)}${tile('spot', L('當場付款'), t.spot)}${tile('rest', L('還要付'), rest)}</div>
+      ${t.restSpot > 0 ? `<p class="tb-cash">${L('到當地還要付約')} <b class="tb-num">${fmt(t.restSpotIdr, 'IDR')}</b>${L('{home}，換錢可以抓這個數。', { home: two ? L('（{x}）', { x: fmt(t.restSpot, b.home) }) : '' })}</p>` : ''}
+      ${filter !== 'all' ? `<div class="tb-filter"><b>${L('只看{rest}', { rest: { pre: L('事先已付款'), spot: L('當場付款'), rest: L('還要付的') }[filter] })}</b><button type="button" class="tb-link" data-act="filter" data-k="all">${L('看全部')}</button></div>` : ''}
+      ${sections || L('<p class="tb-empty">這裡還沒有帳。</p>')}
+      <div class="tb-fab"><button type="button" class="tb-btn main" data-act="new">${L('＋ 記一筆')}</button></div>`;
   }
   function renderPlanChoice(e: Entry) {
-    app.innerHTML = `<h1 class="tb-h1">要把行程帶進哪本帳？</h1>
-      <p class="tb-muted" style="margin:6px 0 22px;font-size:15px">你剛從行程規劃帶來 ${plan!.days.length} 天的行程。更新行程時，已經記過的帳都會留著。</p>
-      <div style="display:grid;gap:10px"><button type="button" class="tb-btn main wide" data-act="plan-update">更新「${esc(e.book.name)}」的行程</button><button type="button" class="tb-btn wide" data-act="plan-new">開一本新的帳</button><button type="button" class="tb-link" data-act="plan-skip">先不要帶入</button></div>`;
+    app.innerHTML = `<h1 class="tb-h1">${L('要把行程帶進哪本帳？')}</h1>
+      <p class="tb-muted" style="margin:6px 0 22px;font-size:15px">${L('你剛從行程規劃帶來 {days} 天的行程。更新行程時，已經記過的帳都會留著。', { days: plan!.days.length })}</p>
+      <div style="display:grid;gap:10px"><button type="button" class="tb-btn main wide" data-act="plan-update">${L('更新「{name}」的行程', { name: esc(e.book.name) })}</button><button type="button" class="tb-btn wide" data-act="plan-new">${L('開一本新的帳')}</button><button type="button" class="tb-link" data-act="plan-skip">${L('先不要帶入')}</button></div>`;
   }
   function render() {
     const e = cur();
@@ -440,14 +470,14 @@
   }
 
   // ── 彈出表單 ──────────────────────────────────────────────────────
-  const head = (title: string, sub = '') => `<div class="tb-sheet-h"><div><h2 class="tb-h2" id="tb-sheet-title" tabindex="-1" autofocus>${title}</h2>${sub ? `<p class="tb-muted">${sub}</p>` : ''}</div><button type="button" class="tb-x" data-act="close" aria-label="關閉">✕</button></div>`;
+  const head = (title: string, sub = '') => `<div class="tb-sheet-h"><div><h2 class="tb-h2" id="tb-sheet-title" tabindex="-1" autofocus>${title}</h2>${sub ? `<p class="tb-muted">${sub}</p>` : ''}</div><button type="button" class="tb-x" data-act="close" aria-label="${L('關閉')}">✕</button></div>`;
   function openSheet(html: string) { sheet.innerHTML = html; if (!sheet.open) sheet.showModal(); sheet.scrollTop = 0; }
   const closeSheet = () => { if (sheet.open) sheet.close(); };
-  const curSeg = (name: string, b: Book, value: Cur) => (b.home === 'IDR' ? `<input type="hidden" name="${name}" value="IDR">` : `<div class="tb-seg" role="radiogroup" aria-label="幣別">${(['IDR', b.home] as Cur[]).map((c) => `<label><input type="radio" name="${name}" value="${c}" ${c === value ? 'checked' : ''}><span>${c}</span></label>`).join('')}</div>`);
+  const curSeg = (name: string, b: Book, value: Cur) => (b.home === 'IDR' ? `<input type="hidden" name="${name}" value="IDR">` : `<div class="tb-seg" role="radiogroup" aria-label="${L('幣別')}">${(['IDR', b.home] as Cur[]).map((c) => `<label><input type="radio" name="${name}" value="${c}" ${c === value ? 'checked' : ''}><span>${c}</span></label>`).join('')}</div>`);
   const whenSeg = (name: string, value: When, labels: [string, string], aria: string) => `<div class="tb-seg when" role="radiogroup" aria-label="${aria}"><label><input type="radio" name="${name}" value="pre" ${value === 'pre' ? 'checked' : ''}><span>${labels[0]}</span></label><label><input type="radio" name="${name}" value="spot" ${value === 'spot' ? 'checked' : ''}><span>${labels[1]}</span></label></div>`;
   const amountField = (name: string, label: string, b: Book, value: number | null, c: Cur) => `<div><label class="tb-label" for="tb-${name}">${label}</label>
       <div class="tb-amt" ${b.home === 'IDR' ? 'style="grid-template-columns:1fr"' : ''}><input type="text" inputmode="decimal" autocomplete="off" id="tb-${name}" name="${name}" value="${value === null ? '' : value.toLocaleString('en-US', { maximumFractionDigits: 2 })}" aria-describedby="tb-${name}-hint tb-${name}-err">${curSeg(`${name}Cur`, b, c)}</div>
-      <div class="tb-hint"><span id="tb-${name}-hint" class="tb-num"></span><button type="button" class="tb-k" data-act="k" data-for="${name}">補上 000</button></div><p class="tb-err" id="tb-${name}-err"></p></div>`;
+      <div class="tb-hint"><span id="tb-${name}-hint" class="tb-num"></span><button type="button" class="tb-k" data-act="k" data-for="${name}">${L('補上 000')}</button></div><p class="tb-err" id="tb-${name}-err"></p></div>`;
 
   interface Editing { id: string | null; payId: string | null }
   let editing: Editing = { id: null, payId: null };
@@ -466,26 +496,26 @@
     const when = pay?.when ?? defaultWhen(b, i);
     const dayOpts = [0, ...b.days.map((_, k) => k + 1)].map((n) => `<option value="${n}" ${n === day ? 'selected' : ''}>${dayName(b, n)}${dateText(b, n) ? ` ${dateText(b, n)}` : ''}</option>`).join('');
     const payForm = `
-        ${amountField('pay', pay ? '修改這筆付款' : '付了多少？', b, pay?.amt ?? null, pay?.cur ?? (when === 'pre' ? b.home : 'IDR'))}
-        ${whenSeg('when', when, ['事先已付款', '當場付款'], '付款方式')}
-        <div class="tb-two"><div><label class="tb-label" for="tb-by">誰付的</label><input type="text" id="tb-by" name="by" maxlength="20" autocomplete="off" placeholder="可以不填" value="${esc(pay ? pay.by : store.me)}"></div>
-          <div><label class="tb-label" for="tb-date">付款日期</label><input type="date" id="tb-date" name="date" value="${esc(pay?.date || localDate())}"></div></div>
+        ${amountField('pay', pay ? L('修改這筆付款') : L('付了多少？'), b, pay?.amt ?? null, pay?.cur ?? (when === 'pre' ? b.home : 'IDR'))}
+        ${whenSeg('when', when, [L('事先已付款'), L('當場付款')], L('付款方式'))}
+        <div class="tb-two"><div><label class="tb-label" for="tb-by">${L('誰付的')}</label><input type="text" id="tb-by" name="by" maxlength="20" autocomplete="off" placeholder="${L('可以不填')}" value="${esc(pay ? pay.by : store.me)}"></div>
+          <div><label class="tb-label" for="tb-date">${L('付款日期')}</label><input type="date" id="tb-date" name="date" value="${esc(pay?.date || localDate())}"></div></div>
         ${names.length ? `<div class="tb-chips" style="margin-top:-4px">${names.map((n) => `<button type="button" class="tb-chip" data-act="by" data-n="${esc(n)}">${esc(n)}</button>`).join('')}</div>` : ''}`;
     openSheet(`<form id="tb-item" novalidate>
-      ${head(i ? esc(i.title) : '記一筆', i ? `${dayName(b, i.day)}・${CATEGORY[i.cat]}` : '')}
-      ${own ? `<div><label class="tb-label" for="tb-title">項目</label><input type="text" id="tb-title" name="title" maxlength="80" autocomplete="off" placeholder="例如：椰子水、小費" value="${esc(i?.title ?? '')}"></div>
-        <div class="tb-two"><div><label class="tb-label" for="tb-day">哪一天</label><select id="tb-day" name="day">${dayOpts}</select></div>
-        <div><label class="tb-label" for="tb-cat">類別</label><select id="tb-cat" name="cat">${(Object.keys(CATEGORY) as Cat[]).map((c) => `<option value="${c}" ${c === (i?.cat ?? 'food') ? 'selected' : ''}>${CATEGORY[c]}</option>`).join('')}</select></div></div>` : ''}
-      <section class="tb-block"><h3 class="tb-h2">實際付款</h3>
-        ${pays.length ? `<ul class="tb-pays">${pays.map((p) => `<li class="${p.id === payId ? 'on' : ''}"><span><b class="tb-num">${fmt(p.amt, p.cur)}</b> <span class="tb-tag ${p.when}">${p.when === 'pre' ? '事先已付' : '當場付'}</span><small>${[p.date, p.by].filter(Boolean).map(esc).join('・')}</small></span><button type="button" data-act="pay-edit" data-p="${esc(p.id)}">修改</button><button type="button" data-act="pay-del" data-p="${esc(p.id)}" style="color:var(--red)">刪除</button></li>`).join('')}</ul>` : ''}
-        ${pays.length && !pay ? `<details><summary class="tb-link">＋ 再記一筆付款（尾款、加購）</summary><div style="display:grid;gap:12px;margin-top:8px">${payForm}</div></details>` : payForm}
+      ${head(i ? esc(i.title) : L('記一筆'), i ? `${dayName(b, i.day)}・${CATEGORY[i.cat]}` : '')}
+      ${own ? `<div><label class="tb-label" for="tb-title">${L('項目')}</label><input type="text" id="tb-title" name="title" maxlength="80" autocomplete="off" placeholder="${L('例如：椰子水、小費')}" value="${esc(i?.title ?? '')}"></div>
+        <div class="tb-two"><div><label class="tb-label" for="tb-day">${L('哪一天')}</label><select id="tb-day" name="day">${dayOpts}</select></div>
+        <div><label class="tb-label" for="tb-cat">${L('類別')}</label><select id="tb-cat" name="cat">${(Object.keys(CATEGORY) as Cat[]).map((c) => `<option value="${c}" ${c === (i?.cat ?? 'food') ? 'selected' : ''}>${CATEGORY[c]}</option>`).join('')}</select></div></div>` : ''}
+      <section class="tb-block"><h3 class="tb-h2">${L('實際付款')}</h3>
+        ${pays.length ? `<ul class="tb-pays">${pays.map((p) => `<li class="${p.id === payId ? 'on' : ''}"><span><b class="tb-num">${fmt(p.amt, p.cur)}</b> <span class="tb-tag ${p.when}">${p.when === 'pre' ? L('事先已付') : L('當場付')}</span><small>${[p.date, p.by].filter(Boolean).map(esc).join('・')}</small></span><button type="button" data-act="pay-edit" data-p="${esc(p.id)}">${L('修改')}</button><button type="button" data-act="pay-del" data-p="${esc(p.id)}" style="color:var(--red)">${L('刪除')}</button></li>`).join('')}</ul>` : ''}
+        ${pays.length && !pay ? `<details><summary class="tb-link">${L('＋ 再記一筆付款（尾款、加購）')}</summary><div style="display:grid;gap:12px;margin-top:8px">${payForm}</div></details>` : payForm}
       </section>
-      <section class="tb-block"><details ${i?.est != null ? 'open' : ''}><summary class="tb-link">預估金額（還沒付也能先填）</summary><div style="display:grid;gap:12px;margin-top:8px">
-        ${amountField('est', '預估多少？', b, i?.est ?? null, i?.estCur ?? 'IDR')}
-        ${whenSeg('plan', i?.plan ?? 'spot', ['打算事先付', '打算當場付'], '打算什麼時候付')}</div></details>
-        <label class="tb-check" id="tb-done-row"><input type="checkbox" name="done" ${!pays.length || i?.done ? 'checked' : ''}>已經付清，沒有尾款</label>
+      <section class="tb-block"><details ${i?.est != null ? 'open' : ''}><summary class="tb-link">${L('預估金額（還沒付也能先填）')}</summary><div style="display:grid;gap:12px;margin-top:8px">
+        ${amountField('est', L('預估多少？'), b, i?.est ?? null, i?.estCur ?? 'IDR')}
+        ${whenSeg('plan', i?.plan ?? 'spot', [L('打算事先付'), L('打算當場付')], L('打算什麼時候付'))}</div></details>
+        <label class="tb-check" id="tb-done-row"><input type="checkbox" name="done" ${!pays.length || i?.done ? 'checked' : ''}>${L('已經付清，沒有尾款')}</label>
       </section>
-      <div class="tb-foot">${i ? '<button type="button" class="tb-btn danger" data-act="item-del">移除</button>' : ''}<button type="submit" class="tb-btn main">儲存</button></div>
+      <div class="tb-foot">${i ? L('<button type="button" class="tb-btn danger" data-act="item-del">移除</button>') : ''}<button type="submit" class="tb-btn main">${L('儲存')}</button></div>
     </form>`);
     syncItemForm();
   }
@@ -521,15 +551,15 @@
       const raw = val(f, n).trim();
       if (!raw) return null;
       const amt = parseAmount(raw, val(f, `${n}Cur`) as Cur);
-      if (amt === null) { fieldError(f, n, '看不懂這個金額，請只填數字，例如 350,000'); return undefined; }
+      if (amt === null) { fieldError(f, n, L('看不懂這個金額，請只填數字，例如 350,000')); return undefined; }
       return amt;
     };
     const pay = read('pay');
     if (pay === undefined) return;
     const est = read('est');
     if (est === undefined) return;
-    if (pay === null && editing.payId) return fieldError(f, 'pay', '請填金額；要拿掉這筆，請按上面的「刪除」');
-    if (pay === null && est === null && !old) return fieldError(f, 'pay', '請填金額');
+    if (pay === null && editing.payId) return fieldError(f, 'pay', L('請填金額；要拿掉這筆，請按上面的「刪除」'));
+    if (pay === null && est === null && !old) return fieldError(f, 'pay', L('請填金額'));
     const now = Date.now();
     const cat = (f.querySelector('[name=cat]') ? val(f, 'cat') : old!.cat) as Cat;
     const base: Item = old ?? { id: `o:${uid()}`, day: 1, cat, title: '', sort: 1000 + b.items.length, plan: 'spot', est: null, estCur: 'IDR', done: false, pays: [], src: 'own', upd: now };
@@ -549,36 +579,36 @@
     };
     commit((bk) => ({ ...bk, items: old ? bk.items.map((i) => (i.id === old.id ? next(i) : i)) : [...bk.items, next(base)] }));
     closeSheet();
-    toast(entry ? `已記下 ${fmt(entry.amt, entry.cur)}` : '已儲存');
+    toast(entry ? L('已記下 {cur}', { cur: fmt(entry.amt, entry.cur) }) : L('已儲存'));
     void navigator.storage?.persist?.();
   }
 
   function openSync() {
     const e = cur()!;
     if (!e.code) {
-      openSheet(`<div class="in">${head('開啟同步')}<p>會產生一組代碼。在另一台手機或電腦輸入代碼，就能打開同一本帳，旅伴也可以一起記。</p><p class="tb-muted">不用註冊。拿到代碼的人都能看、也能改這本帳，請只給一起旅行的人。帳會存在 gobaligo.id 的伺服器，兩年沒有更新就自動刪除，你也可以隨時刪除。</p><p class="tb-err" id="tb-sync-err"></p><button type="button" class="tb-btn main wide" data-act="sync-on">開啟同步</button><button type="button" class="tb-link" data-act="join">我已經有代碼</button></div>`);
+      openSheet(`<div class="in">${head(L('開啟同步'))}<p>${L('會產生一組代碼。在另一台手機或電腦輸入代碼，就能打開同一本帳，旅伴也可以一起記。')}</p><p class="tb-muted">${L('不用註冊。拿到代碼的人都能看、也能改這本帳，請只給一起旅行的人。帳會存在 gobaligo.id 的伺服器，兩年沒有更新就自動刪除，你也可以隨時刪除。')}</p><p class="tb-err" id="tb-sync-err"></p><button type="button" class="tb-btn main wide" data-act="sync-on">${L('開啟同步')}</button><button type="button" class="tb-link" data-act="join">${L('我已經有代碼')}</button></div>`);
       return;
     }
-    openSheet(`<div class="in">${head('同步代碼', '在另一台裝置掃 QR code，或輸入代碼')}<div class="tb-qr">${renderSVG(syncUrl(e.code), { border: 1 })}</div><p class="tb-code">${showCode(e.code)}</p>
-      <button type="button" class="tb-btn main wide" data-act="sync-copy">複製連結</button>
-      <p class="tb-muted">拿到代碼的人都能看、也能改。把代碼存起來，換手機時用得到。</p>
-      <div class="tb-block"><button type="button" class="tb-btn" data-act="sync-off">這台裝置停止同步</button><button type="button" class="tb-btn danger" data-act="sync-wipe">刪除雲端上的帳本</button><p class="tb-muted">兩個動作都會保留這台裝置上的帳。</p></div></div>`);
+    openSheet(`<div class="in">${head(L('同步代碼'), L('在另一台裝置掃 QR code，或輸入代碼'))}<div class="tb-qr">${renderSVG(syncUrl(e.code), { border: 1 })}</div><p class="tb-code">${showCode(e.code)}</p>
+      <button type="button" class="tb-btn main wide" data-act="sync-copy">${L('複製連結')}</button>
+      <p class="tb-muted">${L('拿到代碼的人都能看、也能改。把代碼存起來，換手機時用得到。')}</p>
+      <div class="tb-block"><button type="button" class="tb-btn" data-act="sync-off">${L('這台裝置停止同步')}</button><button type="button" class="tb-btn danger" data-act="sync-wipe">${L('刪除雲端上的帳本')}</button><p class="tb-muted">${L('兩個動作都會保留這台裝置上的帳。')}</p></div></div>`);
   }
   function openJoin() {
-    openSheet(`<form id="tb-join" novalidate>${head('輸入同步代碼')}<div><label class="tb-label" for="tb-code">12 碼代碼</label><input type="text" id="tb-code" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" placeholder="XXXX-XXXX-XXXX"><p class="tb-err" id="tb-code-err" style="margin-top:6px"></p></div><button type="submit" class="tb-btn main wide">打開帳本</button></form>`);
+    openSheet(`<form id="tb-join" novalidate>${head(L('輸入同步代碼'))}<div><label class="tb-label" for="tb-code">${L('12 碼代碼')}</label><input type="text" id="tb-code" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" placeholder="XXXX-XXXX-XXXX"><p class="tb-err" id="tb-code-err" style="margin-top:6px"></p></div><button type="submit" class="tb-btn main wide">${L('打開帳本')}</button></form>`);
   }
   function openSettings() {
     const e = cur()!, b = e.book;
     const list = Object.values(store.books);
     const locked = b.items.some((i) => !i.del && hasData(i));
-    openSheet(`<form id="tb-settings" novalidate>${head('設定')}
-      <div><label class="tb-label" for="tb-name">帳本名稱</label><input type="text" id="tb-name" name="name" maxlength="60" value="${esc(b.name)}"></div>
-      <div class="tb-two"><div><label class="tb-label" for="tb-sdate">出發日期</label><input type="date" id="tb-sdate" name="start" value="${esc(b.start ?? '')}"></div><div><label class="tb-label" for="tb-sdays">天數</label><select id="tb-sdays" name="days">${Array.from({ length: Math.max(30, b.days.length) }, (_, k) => `<option ${k + 1 === b.days.length ? 'selected' : ''}>${k + 1}</option>`).join('')}</select></div></div>
-      ${b.home === 'IDR' ? '' : `<div><label class="tb-label" for="tb-srate">1 ${CURRENCY[b.home].name}等於多少印尼盾？</label><input type="text" inputmode="decimal" id="tb-srate" name="rate" value="${rateText(b.rate)}"><p class="tb-err" id="tb-srate-err"></p><p class="tb-muted" style="margin-top:6px">只影響之後記的帳和預估，已經付的照當時的匯率。</p><button type="button" class="tb-link" data-act="rate-today">用今天的參考匯率</button></div>`}
-      <button type="submit" class="tb-btn main wide">儲存設定</button>
-      <div class="tb-block"><button type="button" class="tb-btn" data-act="csv">匯出 Excel 可開的 CSV</button></div>
-      <div class="tb-block"><h3 class="tb-h2">所有帳本</h3><ul class="tb-books">${list.map((x) => `<li><span>${x.book.id === b.id ? `<b>${esc(x.book.name)}</b>（使用中）` : esc(x.book.name)} <small class="tb-muted">${x.book.home}</small></span>${x.book.id === b.id ? '' : `<button type="button" class="tb-link" data-act="book-open" data-b="${esc(x.book.id)}">打開</button>`}<button type="button" class="tb-link" style="color:var(--red)" data-act="book-del" data-b="${esc(x.book.id)}">刪除</button></li>`).join('')}</ul>
-        <button type="button" class="tb-btn" data-act="book-new">開一本新的帳</button><p class="tb-muted">${locked ? '貨幣在開帳本時選定。要換貨幣，請開一本新的。' : '選錯貨幣？還沒記帳，直接開一本新的就好。'}</p></div></form>`);
+    openSheet(`<form id="tb-settings" novalidate>${head(L('設定'))}
+      <div><label class="tb-label" for="tb-name">${L('帳本名稱')}</label><input type="text" id="tb-name" name="name" maxlength="60" value="${esc(b.name)}"></div>
+      <div class="tb-two"><div><label class="tb-label" for="tb-sdate">${L('出發日期')}</label><input type="date" id="tb-sdate" name="start" value="${esc(b.start ?? '')}"></div><div><label class="tb-label" for="tb-sdays">${L('天數')}</label><select id="tb-sdays" name="days">${Array.from({ length: Math.max(30, b.days.length) }, (_, k) => `<option ${k + 1 === b.days.length ? 'selected' : ''}>${k + 1}</option>`).join('')}</select></div></div>
+      ${b.home === 'IDR' ? '' : `<div><label class="tb-label" for="tb-srate">${L('1 {name}等於多少印尼盾？', { name: CURRENCY[b.home].name })}</label><input type="text" inputmode="decimal" id="tb-srate" name="rate" value="${rateText(b.rate)}"><p class="tb-err" id="tb-srate-err"></p><p class="tb-muted" style="margin-top:6px">${L('只影響之後記的帳和預估，已經付的照當時的匯率。')}</p><button type="button" class="tb-link" data-act="rate-today">${L('用今天的參考匯率')}</button></div>`}
+      <button type="submit" class="tb-btn main wide">${L('儲存設定')}</button>
+      <div class="tb-block"><button type="button" class="tb-btn" data-act="csv">${L('匯出 Excel 可開的 CSV')}</button></div>
+      <div class="tb-block"><h3 class="tb-h2">${L('所有帳本')}</h3><ul class="tb-books">${list.map((x) => `<li><span>${x.book.id === b.id ? `<b>${esc(x.book.name)}</b>${L('（使用中）')}` : esc(x.book.name)} <small class="tb-muted">${x.book.home}</small></span>${x.book.id === b.id ? '' : `<button type="button" class="tb-link" data-act="book-open" data-b="${esc(x.book.id)}">${L('打開')}</button>`}<button type="button" class="tb-link" style="color:var(--red)" data-act="book-del" data-b="${esc(x.book.id)}">${L('刪除')}</button></li>`).join('')}</ul>
+        <button type="button" class="tb-btn" data-act="book-new">${L('開一本新的帳')}</button><p class="tb-muted">${locked ? L('貨幣在開帳本時選定。要換貨幣，請開一本新的。') : L('選錯貨幣？還沒記帳，直接開一本新的就好。')}</p></div></form>`);
   }
 
   // ── 提示 ──────────────────────────────────────────────────────────
@@ -586,7 +616,7 @@
   function toast(msg: string, undo?: () => void) {
     const t = document.getElementById('tb-toast')!;
     t.textContent = msg;
-    if (undo) { const u = document.createElement('button'); u.type = 'button'; u.textContent = '復原'; u.onclick = () => { undo(); t.classList.remove('show'); }; t.append(u); }
+    if (undo) { const u = document.createElement('button'); u.type = 'button'; u.textContent = L('復原'); u.onclick = () => { undo(); t.classList.remove('show'); }; t.append(u); }
     t.classList.add('show');
     clearTimeout(toastTimer);
     toastTimer = window.setTimeout(() => t.classList.remove('show'), undo ? 7000 : 2800);
@@ -617,10 +647,10 @@
       case 'pay-del': {
         const id = editing.id!, pid = el.dataset.p!;
         const flag = (del: boolean) => editItem(id, (i) => ({ ...i, pays: i.pays.map((p) => (p.id === pid ? { ...p, del, upd: Date.now() } : p)) }));
-        flag(true); openItem(id); closeSheet(); toast('已刪除這筆付款', () => flag(false));
+        flag(true); openItem(id); closeSheet(); toast(L('已刪除這筆付款'), () => flag(false));
         break;
       }
-      case 'item-del': { const id = editing.id!; editItem(id, (i) => ({ ...i, del: true })); closeSheet(); toast('已移除', () => editItem(id, (i) => ({ ...i, del: false }))); break; }
+      case 'item-del': { const id = editing.id!; editItem(id, (i) => ({ ...i, del: true })); closeSheet(); toast(L('已移除'), () => editItem(id, (i) => ({ ...i, del: false }))); break; }
       case 'settings': openSettings(); break;
       case 'csv': {
         const a = document.createElement('a');
@@ -629,24 +659,24 @@
         setTimeout(() => URL.revokeObjectURL(a.href), 5000);
         break;
       }
-      case 'rate-today': { const r = (await loadRates())?.rates[e!.book.home]; const inp = document.getElementById('tb-srate') as HTMLInputElement | null; if (inp && r) inp.value = rateText(r); else toast('查不到匯率，請稍後再試'); break; }
+      case 'rate-today': { const r = (await loadRates())?.rates[e!.book.home]; const inp = document.getElementById('tb-srate') as HTMLInputElement | null; if (inp && r) inp.value = rateText(r); else toast(L('查不到匯率，請稍後再試')); break; }
       case 'book-open': store.active = el.dataset.b!; filter = 'all'; writeStore(); closeSheet(); render(); void sync(); break;
       case 'book-del': {
-        if (!confirmTap(el, '確定刪除？')) break;
+        if (!confirmTap(el, L('確定刪除？'))) break;
         delete store.books[el.dataset.b!];
         if (!cur()) store.active = Object.keys(store.books)[0] ?? '';
-        writeStore(); closeSheet(); render(); toast('已從這台裝置刪除');
+        writeStore(); closeSheet(); render(); toast(L('已從這台裝置刪除'));
         break;
       }
       case 'book-new': closeSheet(); screen = 'setup'; render(); scrollTo(0, 0); break;
       case 'setup-cancel': screen = 'book'; dropPlan(); app.innerHTML = ''; render(); break;
-      case 'plan-update': commit((b) => applyPlan(b, plan!)); dropPlan(); screen = 'book'; render(); toast('行程已更新，記過的帳都還在'); break;
+      case 'plan-update': commit((b) => applyPlan(b, plan!)); dropPlan(); screen = 'book'; render(); toast(L('行程已更新，記過的帳都還在')); break;
       case 'plan-new': screen = 'setup'; app.innerHTML = ''; render(); break;
       case 'plan-skip': dropPlan(); screen = 'book'; render(); break;
       case 'join': openJoin(); break;
       case 'sync-open': openSync(); void sync(); break;
       case 'sync-on': {
-        const btn = el as HTMLButtonElement; btn.disabled = true; btn.textContent = '開啟中…';
+        const btn = el as HTMLButtonElement; btn.disabled = true; btn.textContent = L('開啟中…');
         const id = e!.book.id, sent = e!.book;
         try {
           const res = await call('POST', undefined, { data: sent });
@@ -655,14 +685,14 @@
           const now = store.books[id];
           now.code = out.code; now.rev = out.rev; now.dirty = now.book !== sent; syncState = 'idle';
           writeStore(); render(); openSync();
-        } catch { btn.disabled = false; btn.textContent = '開啟同步'; const x = document.getElementById('tb-sync-err'); if (x) x.textContent = navigator.onLine ? '暫時開不了，請稍後再試' : '現在沒有網路，連線後再開'; }
+        } catch { btn.disabled = false; btn.textContent = L('開啟同步'); const x = document.getElementById('tb-sync-err'); if (x) x.textContent = navigator.onLine ? L('暫時開不了，請稍後再試') : L('現在沒有網路，連線後再開'); }
         break;
       }
-      case 'sync-copy': try { await navigator.clipboard.writeText(syncUrl(e!.code!)); el.textContent = '已複製'; } catch { prompt('複製這個連結', syncUrl(e!.code!)); } break;
-      case 'sync-off': if (!confirmTap(el, '確定停止？代碼請先存好')) break; e!.code = undefined; e!.rev = 0; writeStore(); closeSheet(); render(); toast('這台裝置已停止同步'); break;
+      case 'sync-copy': try { await navigator.clipboard.writeText(syncUrl(e!.code!)); el.textContent = L('已複製'); } catch { prompt(L('複製這個連結'), syncUrl(e!.code!)); } break;
+      case 'sync-off': if (!confirmTap(el, L('確定停止？代碼請先存好'))) break; e!.code = undefined; e!.rev = 0; writeStore(); closeSheet(); render(); toast(L('這台裝置已停止同步')); break;
       case 'sync-wipe':
-        if (!confirmTap(el, '確定刪除？其他裝置會停止同步')) break;
-        try { const r = await call('DELETE', e!.code); if (!r.ok) throw 0; e!.code = undefined; e!.rev = 0; writeStore(); closeSheet(); render(); toast('已刪除雲端上的帳本'); } catch { toast('刪除失敗，請確認網路後再試一次'); closeSheet(); }
+        if (!confirmTap(el, L('確定刪除？其他裝置會停止同步'))) break;
+        try { const r = await call('DELETE', e!.code); if (!r.ok) throw 0; e!.code = undefined; e!.rev = 0; writeStore(); closeSheet(); render(); toast(L('已刪除雲端上的帳本')); } catch { toast(L('刪除失敗，請確認網路後再試一次')); closeSheet(); }
         break;
     }
   });
@@ -704,7 +734,7 @@
       else { screen = 'book'; closeSheet(); app.innerHTML = ''; render(); }
     } else if (f.id === 'tb-setup') {
       const rate = setup.home === 'IDR' ? 1 : readRate((document.getElementById('tb-rate') as HTMLInputElement).value);
-      if (!rate) { document.getElementById('tb-rate-err')!.textContent = '請填 1 單位換多少印尼盾'; document.getElementById('tb-rate')!.focus(); return; }
+      if (!rate) { document.getElementById('tb-rate-err')!.textContent = L('請填 1 單位換多少印尼盾'); document.getElementById('tb-rate')!.focus(); return; }
       const start = (document.getElementById('tb-start') as HTMLInputElement | null)?.value;
       const days = Number((document.getElementById('tb-days') as HTMLSelectElement | null)?.value ?? 5);
       const book = newBook({ home: setup.home, rate, rateDate: localDate(), start, dayCount: days, plan });
@@ -713,10 +743,10 @@
     } else if (f.id === 'tb-settings') {
       const b = cur()!.book;
       const rate = b.home === 'IDR' ? 1 : readRate(val(f, 'rate'));
-      if (!rate) { f.querySelector('#tb-srate-err')!.textContent = '請填大於 0 的數字'; return; }
+      if (!rate) { f.querySelector('#tb-srate-err')!.textContent = L('請填大於 0 的數字'); return; }
       const n = Number(val(f, 'days'));
       commit((x) => ({ ...x, name: val(f, 'name').trim() || x.name, start: val(f, 'start') || undefined, days: Array.from({ length: n }, (_, k) => x.days[k] ?? ''), rate, rateDate: rate === x.rate ? x.rateDate : localDate(), upd: Date.now() }));
-      closeSheet(); toast('已儲存');
+      closeSheet(); toast(L('已儲存'));
     }
   });
 
