@@ -1024,6 +1024,11 @@ export const SPOTS: Record<string, { name?: string; notes?: string }> = {
   "x_mxw1qe4q": { name: "Makan siang di Sundara, Four Seasons" },
   "x_mxw2v8bd": { name: "Afternoon tea dan pengalaman kuliner di Tanah Gajah" },
   "x_mxw31qir": { name: "Sarapan terapung, afternoon tea, atau makan malam di Amateras Ubud" },
+  "x_my05skw9": { name: "Sweet Orange Walk Trail" },
+  "x_my0whuf8": { name: "Wisata Kayu Putih Bayan" },
+  "x_my0wo0ai": { name: "The Firefly Garden" },
+  "x_my0wvigl": { name: "The Grand Lagunas, taman hutan Kintamani" },
+  "x_my0x65qz": { name: "UTV off-road berdua" },
 };
 
 /** 本站文章在這個語言的標題（鍵＝文章 slug），由 scripts/gen-tp3-articles.mjs 產生 */
