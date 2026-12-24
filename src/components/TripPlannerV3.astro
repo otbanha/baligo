@@ -974,9 +974,13 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     return new Uint8Array(await new Response(s).arrayBuffer());
   }
   let shortUrl = '';
+  let shortSnap = '';
   const shortCache = new Map<string, string>();
+  /** 印出來／行事曆用的連結：短網址是照現在的行程做的就用它；行程改過了（例如直接按 Ctrl+P）就用一般的分享連結 */
+  const linkNow = () => (shortUrl && shortSnap === JSON.stringify(snapshot()) ? shortUrl : shareUrl());
   /** 分享連結：先壓縮成 #z=，再換成 gobaligo.id/t/xxxxxxxx 短網址；換不到就用壓縮過的長連結 */
   async function refreshShortUrl(): Promise<string> {
+    shortSnap = JSON.stringify(snapshot());
     let z = '';
     try {
       if (typeof CompressionStream === 'undefined') throw new Error();
@@ -1717,7 +1721,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         const map = c ? `https://www.google.com/maps/search/?api=1&query=${c.lat},${c.lng}` : '';
         const url = it.blogUrl ? abs(it.blogUrl) : '';
         const desc = [`D${d.dayNumber} ${currentDayTitle(d)}`, it.note ?? (spot?.notes ? spot.notes.split(/[。！!]/)[0] : ''), drive,
-          url ? `攻略：${url}` : '', map ? `地圖：${map}` : '', shortUrl ? `線上行程（可修改）：${shortUrl}` : ''].filter(Boolean).join('\n');
+          url ? `攻略：${url}` : '', map ? `地圖：${map}` : '', `線上行程（可修改）：${linkNow()}`].filter(Boolean).join('\n');
         const end = Math.max(it.end, it.start + 15);
         lines.push('BEGIN:VEVENT', `UID:${uidBase}-${++seq}@gobaligo.id`, `DTSTAMP:${now}`,
           `DTSTART:${stamp(d.dayNumber, it.start)}`, `DTEND:${stamp(d.dayNumber, end)}`,
@@ -1793,7 +1797,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         <p class="pp-meta"><b>住宿</b>：${esc(recapStays())}<b class="pp-sep">坐車合計</b>${formatMinutes(total)}</p>
         <p class="pp-legend">每天左欄是正常行程，右欄 Plan B 是太熱或下雨時可以直接換的室內行程。車程以各區地標估算（例如烏布皇宮），尖峰時段已加計，實際依飯店位置與路況。</p>
         <p class="pp-legend">藍色景點名稱可以點開攻略；每天的「Google 地圖路線」會從你所在的位置（飯店）帶你依序走完當天景點。</p>
-        ${shortUrl ? `<a class="pp-qr" href="${esc(shortUrl)}">${renderSVG(shortUrl, { ecc: 'L', border: 2 })}<span>掃描或點這裡<br>打開線上行程，可以繼續修改</span></a>` : ''}
+        ${(() => { const qr = linkNow(); return `<a class="pp-qr" href="${esc(qr)}">${renderSVG(qr, { ecc: 'L', border: 2 })}<span>掃描或點這裡<br>打開線上行程，可以繼續修改</span></a>`; })()}
       </header>
       <table class="pp-overview"><thead><tr><th>天</th><th>日期</th><th>行程</th><th>今晚住</th></tr></thead><tbody>
         ${all.map((d) => `<tr><td>D${d.dayNumber}</td><td>${esc(d.dateLabel ?? '')}</td><td>${esc(currentDayTitle(d))}</td><td>${d.hotelRegion ? esc(label(d.hotelRegion)) : '—'}</td></tr>`).join('')}
@@ -1827,7 +1831,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     })();
     renderMust();
     save();
-    refreshShortUrl();
+    // 短網址只在按「分享連結」「存成 PDF」「加入行事曆」時才產生：每改一次就產生會用掉 Cloudflare KV 的寫入額度
   }
 
   const VILLA_URL = '/blog/bali-group-villa-stay/';
