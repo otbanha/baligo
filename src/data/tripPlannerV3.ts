@@ -1809,6 +1809,8 @@ export interface NearbySpot {
   minutes: number;
   /** 最近的是哪一站（飯店以該區地標顯示，例如「烏布皇宮」） */
   fromTitle: string;
+  /** 最近的那一站是景點的話：它的 id（插入位置看這個，不看名稱） */
+  fromId?: string;
   /** 換區日：排在出發前（舊區）還是抵達後（新區） */
   side?: MoveSide;
 }
@@ -1896,7 +1898,7 @@ export function nearbySpots(
 ): NearbySpot[] {
   if (day.type === 'island') return [];
   const used = new Set(allDays.flatMap((d) => d.items.map((i) => i.spotId).filter(Boolean) as string[]));
-  const anchors: { zone: ZoneId; title: string }[] = [];
+  const anchors: { zone: ZoneId; title: string; id?: string }[] = [];
   const moveSide = day.type === 'move' && day.fromRegion ? side ?? 'to' : undefined;
   const hotelRegion = moveSide === 'from' ? day.fromRegion : day.type === 'departure' ? allDays[day.dayNumber - 2]?.hotelRegion : day.hotelRegion;
   if (hotelRegion && REGION_HOME_ZONE[hotelRegion]) {
@@ -1909,7 +1911,7 @@ export function nearbySpots(
       // 換區日：只拿同一邊（舊區或新區）的景點當起點
       const rg = it.spotId ? spotById[it.spotId]?.region : undefined;
       if (moveSide && rg && (moveSide === 'from') !== (rg === day.fromRegion)) continue;
-      anchors.push({ zone: it.zone, title: it.title });
+      anchors.push({ zone: it.zone, title: it.title, id: it.spotId });
     }
   }
 
@@ -1919,7 +1921,7 @@ export function nearbySpots(
     let best: NearbySpot | null = null;
     for (const a of anchors) {
       const m = a.zone === s.zone ? 10 : driveTime(a.zone, s.zone).normal;
-      if (m <= maxMinutes && (!best || m < best.minutes)) best = { spot: s, minutes: m, fromTitle: a.title };
+      if (m <= maxMinutes && (!best || m < best.minutes)) best = { spot: s, minutes: m, fromTitle: a.title, ...(a.id ? { fromId: a.id } : {}) };
     }
     if (best) out.push(moveSide ? { ...best, side: moveSide } : best);
   }
@@ -2239,7 +2241,7 @@ export function insertSpot(day: PlannedDay, near: NearbySpot): PlannedDay {
     return { ...day, items: keep };
   }
   const items = day.items.filter((i) => i.kind !== 'drive');
-  let idx = items.findIndex((i) => i.kind === 'spot' && i.title === near.fromTitle);
+  let idx = items.findIndex((i) => i.kind === 'spot' && (near.fromId ? i.spotId === near.fromId : i.title === near.fromTitle));
   if (idx >= 0) idx += 1;
   else {
     const flight = day.type === 'departure' ? items.findIndex((i) => i.kind === 'flight') : -1;
