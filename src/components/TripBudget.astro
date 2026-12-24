@@ -7,10 +7,12 @@
 import { Lx, type Lang } from '../i18n/tp3';
 import * as EN from '../i18n/tp3.en';
 import * as ID from '../i18n/tp3.id';
+import * as ZHCN from '../i18n/tp3.zh-cn';
+import * as ZHHK from '../i18n/tp3.zh-hk';
 
 interface Props { lang?: Lang }
 const { lang = 'zh-tw' } = Astro.props;
-const pack = lang === 'en' ? EN : lang === 'id' ? ID : null;
+const pack = ({ en: EN, id: ID, 'zh-cn': ZHCN, 'zh-hk': ZHHK } as const)[lang as 'en'] ?? null;
 const t = (src: string) => Lx(lang, src);
 /** 只有英文、印尼文頁面才放對照表給瀏覽器 */
 const i18nJson = pack ? JSON.stringify({ table: pack.TABLE, articles: pack.ARTICLES }).replace(/</g, '\\u003c') : '';
@@ -174,7 +176,8 @@ const i18nJson = pack ? JSON.stringify({ table: pack.TABLE, articles: pack.ARTIC
     type Book, type Cat, type Cur, type Item, type Pay, type Plan, type When,
   } from '../lib/tripBudget';
   import { renderSVG } from 'uqr';
-  import { L, setLang, registerTable, type Lang } from '../i18n/tp3';
+  import { L, setLang, registerTable, registerConverter, type Lang } from '../i18n/tp3';
+  import { VOCAB_CN, VOCAB_HK, applyVocab } from '../i18n/tp3Zh';
 
   // ── 語言：英文、印尼文頁面由伺服器放那一種語言的對照表 ──
   const LANG = (document.getElementById('tb')?.dataset.lang ?? 'zh-tw') as Lang;
@@ -184,6 +187,8 @@ const i18nJson = pack ? JSON.stringify({ table: pack.TABLE, articles: pack.ARTIC
     const raw = document.getElementById('tb-i18n')?.textContent;
     if (raw) { const d = JSON.parse(raw); registerTable(LANG, d.table ?? {}); ARTICLES = d.articles ?? {}; }
   } catch { /* 沒有對照表就顯示繁中 */ }
+  // 簡中、港繁：對照表沒有的（例如自己輸入的項目不會經過這裡）用語表補
+  if (LANG === 'zh-cn' || LANG === 'zh-hk') registerConverter(LANG, (s) => applyVocab(s, LANG === 'zh-cn' ? VOCAB_CN : VOCAB_HK));
   setLang(LANG);
   /** 這個語言的頁面路徑前綴（繁中沒有） */
   const PREFIX = LANG === 'zh-tw' ? '' : `/${LANG}`;
@@ -336,7 +341,7 @@ const i18nJson = pack ? JSON.stringify({ table: pack.TABLE, articles: pack.ARTIC
   const setup = { home: guessHome() as Cur, rate: '', rateTouched: false, start: '', days: 5, name: '' };
   function guessHome(): Cur {
     const l = (navigator.language || '').toLowerCase();
-    return /sg$/.test(l) ? 'SGD' : /my$/.test(l) ? 'MYR' : /au$/.test(l) ? 'AUD' : /hk$|mo$/.test(l) ? 'HKD' : /^zh.*(cn|hans)/.test(l) ? 'CNY' : /^ja/.test(l) ? 'JPY' : /^(id|in)\b/.test(l) ? 'IDR' : LANG === 'id' ? 'IDR' : LANG === 'en' ? 'USD' : 'TWD'; // 英文頁沒線索時用美元、印尼文頁用印尼盾
+    return /sg$/.test(l) ? 'SGD' : /my$/.test(l) ? 'MYR' : /au$/.test(l) ? 'AUD' : /hk$|mo$/.test(l) ? 'HKD' : /^zh.*(cn|hans)/.test(l) ? 'CNY' : /^ja/.test(l) ? 'JPY' : /^(id|in)\b/.test(l) ? 'IDR' : LANG === 'id' ? 'IDR' : LANG === 'en' ? 'USD' : LANG === 'zh-cn' ? 'CNY' : LANG === 'zh-hk' ? 'HKD' : 'TWD'; // 英文頁沒線索時用美元、印尼文頁用印尼盾
   }
   function renderSetup() {
     const c = setup.home;

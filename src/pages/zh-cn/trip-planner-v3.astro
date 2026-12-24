@@ -1,0 +1,23 @@
+---
+// 行程規劃 V3 簡中預覽頁（noindex）：文字由 src/i18n/tp3.zh-cn.ts 自動轉換
+import BaseHead from '../../components/BaseHead.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import TripPlannerV3 from '../../components/TripPlannerV3.astro';
+---
+
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <BaseHead
+    title="巴厘岛行程规划工具：免费排出含车程的每日行程"
+    description="输入天数、同行者和想去的景点，选好住乌布、水明漾、库塔等哪几区，自动排出巴厘岛每日行程，每段车程含高峰时间，可加入附近景点、雨天备案，分享给旅伴。"
+  />
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <Header lang="zh-cn" basePath="trip-planner" />
+  <TripPlannerV3 lang="zh-cn" />
+  <Footer lang="zh-cn" />
+</body>
+</html>

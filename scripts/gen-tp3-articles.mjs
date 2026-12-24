@@ -9,6 +9,7 @@
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import yaml from 'js-yaml';
+import * as OpenCC from 'opencc-js';
 
 const SOURCES = [
   'src/components/TripPlannerV3.astro', 'src/data/tripPlannerV3.ts', 'src/data/tripPlannerSpots.ts',
@@ -38,9 +39,12 @@ function titles(dir) {
   return out;
 }
 
-const data = { en: titles('src/content/en'), id: titles('src/content/id') };
+// 簡中文章標題偶爾殘留繁體或「峇里」：和 localize-zh-cn.mjs 一樣轉一次
+const toCn = OpenCC.Converter({ from: 'tw', to: 'cn' });
+const cnTitles = Object.fromEntries(Object.entries(titles('src/content/zh-cn')).map(([k, v]) => [k, toCn(v.split('峇里').join('巴厘'))]));
+const data = { en: titles('src/content/en'), id: titles('src/content/id'), 'zh-cn': cnTitles, 'zh-hk': titles('src/content/zh-hk') };
 const body = `/** 由 scripts/gen-tp3-articles.mjs 產生，不要手改。行程規劃 V3 用到的文章在英文、印尼文的標題（slug → 標題） */
-export const TP3_ARTICLES: { en: Record<string, string>; id: Record<string, string> } = ${JSON.stringify(data, null, 1)};
+export const TP3_ARTICLES: Record<'en' | 'id' | 'zh-cn' | 'zh-hk', Record<string, string>> = ${JSON.stringify(data, null, 1)};
 `;
 writeFileSync('src/i18n/tp3Articles.ts', body);
-console.log(`slugs ${slugs.size}; en ${Object.keys(data.en).length}; id ${Object.keys(data.id).length}`);
+console.log(`slugs ${slugs.size}; ` + Object.entries(data).map(([k, v]) => `${k} ${Object.keys(v).length}`).join('; '));

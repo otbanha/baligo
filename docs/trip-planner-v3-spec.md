@@ -81,7 +81,7 @@
 
 ## 多語系（2026-12-24）
 - 排程規則各語言相同（Ann Spa、龍蝦先生一樣優先排；站長 2026-12-24）。
-- 頁面：繁中 `/trip-planner-v3/`、英文 `/en/trip-planner-v3/`、印尼文 `/id/trip-planner-v3/`；記帳 `/trip-budget/`、`/en/trip-budget/`、`/id/trip-budget/`。都還是 noindex、不進 sitemap。
+- 頁面：繁中 `/trip-planner-v3/`、簡中 `/zh-cn/…`、港繁 `/zh-hk/…`、英文 `/en/…`、印尼文 `/id/…`；記帳 `/trip-budget/` 一樣五種。都還是 noindex、不進 sitemap。
 - 文字一律寫 `L('繁中原文', { 參數 })`（瀏覽器）或 `t('…')`（Astro 伺服器端）；繁中直接顯示原文，英文、印尼文查 `src/i18n/tp3.en.ts`、`tp3.id.ts`，查不到就顯示繁中。
 - 排程判斷不看文字：行程項目用 `key`（`src/data/tripPlannerV3Text.ts`）、景點用 id；景點的繁中名稱仍是排程規則比對的依據，翻譯只在顯示時用（`spotLabel`、`itemLabel`）。
 - 新增文字後跑 `npx tsx scripts/check-tp3-i18n.ts`，列出還沒翻的。
@@ -91,7 +91,13 @@
   - 後台改了繁中備註，翻譯不會自動更新，記得一起改。
   - 檢查缺哪些：`curl -s "https://gobaligo.id/api/trip-planner-spots" > /tmp/spots.json && npx tsx scripts/check-tp3-i18n.ts --spots /tmp/spots.json`
 - 文章連結：英文、印尼文頁面的 `/blog/x/` 有翻譯版才換成 `/en/blog/x/`，標題用翻譯版；清單由 `node scripts/gen-tp3-articles.mjs [後台景點 JSON]` 產生 `src/i18n/tp3Articles.ts`，新增攻略連結後重跑。
-- 分享短網址：英文、印尼文頁面產生的 `/t/xxxx?l=en` 會打開同一種語言的頁面。
+- 分享短網址：非繁中頁面產生的 `/t/xxxx?l=en` 會打開同一種語言的頁面。
+- 簡中、港繁不用手動維護（2026-12-24）：
+  - `npx tsx scripts/gen-tp3-zh.ts` 從繁中原文自動產生 `src/i18n/tp3.zh-cn.ts`、`tp3.zh-hk.ts`（OpenCC＋`src/i18n/tp3Zh.ts` 的用語表：長谷→坎古、飯店→酒店，簡中另有峇里→巴厘、資料→数据等）。改了繁中文字後重跑；`check-tp3-i18n.ts` 會提醒是不是最新。
+  - 後台景點的名稱、備註在瀏覽器即時轉換：簡中載入 `opencc-js/t2cn`（約 108KB，只有簡中頁會載），港繁只套用語表。
+  - 港繁是書面港式中文＋香港用語，不是網站港版文章的廣東話口語。
+  - 想改某個詞的轉法：在 `tp3Zh.ts` 的 `VOCAB_CN`／`VOCAB_HK` 加一行，再重跑產生器。
+  - 記帳預設貨幣：簡中人民幣、港繁港幣。
 
 ## 進度
 

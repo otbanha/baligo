@@ -9,8 +9,10 @@
  *   `npx tsx scripts/check-tp3-i18n.ts` 會列出還沒翻的。
  */
 
-export type Lang = 'zh-tw' | 'en' | 'id';
-export const LANGS: Lang[] = ['zh-tw', 'en', 'id'];
+export type Lang = 'zh-tw' | 'zh-cn' | 'zh-hk' | 'en' | 'id';
+export const LANGS: Lang[] = ['zh-tw', 'zh-cn', 'zh-hk', 'en', 'id'];
+/** 中文（繁中、簡中、港繁）：字和字之間不用空格 */
+export const isZh = (lang: Lang) => lang.startsWith('zh');
 
 export type Table = Record<string, string>;
 const tables: Partial<Record<Lang, Table>> = {};
@@ -24,9 +26,21 @@ function fill(text: string, vars?: Record<string, string | number | undefined>):
   return vars ? text.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? String(vars[k] ?? "") : m)) : text;
 }
 
+/** 對照表沒有的文字：簡中、港繁可以用轉換器當場轉（瀏覽器載入 opencc 後註冊） */
+const converters: Partial<Record<Lang, (s: string) => string>> = {};
+const memo = new Map<string, string>();
+export function registerConverter(lang: Lang, fn: (s: string) => string): void { converters[lang] = fn; memo.clear(); }
+
 /** 指定語言翻譯（伺服器端用） */
 export function Lx(lang: Lang, src: string, vars?: Record<string, string | number | undefined>): string {
-  return fill(lang === 'zh-tw' ? src : tables[lang]?.[src] ?? src, vars);
+  if (lang === 'zh-tw') return fill(src, vars);
+  let text = tables[lang]?.[src];
+  if (text === undefined && converters[lang]) {
+    const k = lang + '\u0000' + src;
+    text = memo.get(k);
+    if (text === undefined) { text = converters[lang]!(src); memo.set(k, text); }
+  }
+  return fill(text ?? src, vars);
 }
 
 /** 目前語言翻譯（瀏覽器端用） */

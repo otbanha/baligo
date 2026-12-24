@@ -10,10 +10,12 @@ import { SPOT_PREVIEW } from '../data/tripPlannerSpotPreview';
 import { Lx, blogHref, registerTable, type Lang } from '../i18n/tp3';
 import * as EN from '../i18n/tp3.en';
 import * as ID from '../i18n/tp3.id';
+import * as ZHCN from '../i18n/tp3.zh-cn';
+import * as ZHHK from '../i18n/tp3.zh-hk';
 
 interface Props { lang?: Lang }
 const { lang = 'zh-tw' } = Astro.props;
-const PACK = { en: EN, id: ID } as const;
+const PACK = { en: EN, id: ID, 'zh-cn': ZHCN, 'zh-hk': ZHHK } as const;
 const pack = lang === 'zh-tw' ? null : PACK[lang];
 if (pack) registerTable(lang, pack.TABLE);
 /** 伺服器端翻譯（不用全域語言） */
@@ -873,7 +875,8 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     type TripInput, type Stay, type PlannedDay, type TimelineItem, type InterestId, type NearbySpot,
   } from '../data/tripPlannerV3';
   import { mealWord } from '../data/tripPlannerV3Text';
-  import { L, setLang, registerTable, type Lang } from '../i18n/tp3';
+  import { L, setLang, registerTable, registerConverter, isZh, type Lang } from '../i18n/tp3';
+  import { VOCAB_CN, VOCAB_HK, applyVocab } from '../i18n/tp3Zh';
   import { cfImg } from '../lib/cfImage';
   import { itineraryToPlan } from '../lib/tripBudget';
   import { renderSVG } from 'uqr';
@@ -1196,7 +1199,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     const key = parts.map((x) => x[0]).join('');
     if (key === leadKey) return; // 同一段文字不重播
     leadKey = key;
-    lead.innerHTML = parts.map(([s, hot], i) => `<span style="--i:${i}">${hot ? `<mark>${esc(s)}</mark>` : esc(s)}</span>`).join(LANG === 'zh-tw' ? '' : ' '); // 英文、印尼文：片段之間要空格
+    lead.innerHTML = parts.map(([s, hot], i) => `<span style="--i:${i}">${hot ? `<mark>${esc(s)}</mark>` : esc(s)}</span>`).join(isZh(LANG) ? '' : ' '); // 英文、印尼文：片段之間要空格
     lead.classList.remove('tp3-lead-in');
     void lead.offsetWidth; // 重新觸發動畫
     lead.classList.add('tp3-lead-in');
@@ -2312,7 +2315,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       group.querySelector('.tp3-chips')!.appendChild(chip);
       const n = group.querySelector('[data-group-n]');
       if (n) n.textContent = String(group.querySelectorAll('input[name=must]').length);
-      PREVIEW[s.id] = { name: spotLabel(s.id, s.name), title: LANG === 'zh-tw' ? (s.notes ? `${s.name}：${s.notes}` : s.name) : spotLabel(s.id, s.name), tag: REGION_INFO[s.region].label, image: '', url: s.blogUrl ?? '' };
+      PREVIEW[s.id] = { name: spotLabel(s.id, s.name), title: isZh(LANG) ? (spotNotes(s.id) ? `${spotLabel(s.id, s.name)}：${spotNotes(s.id)}` : spotLabel(s.id, s.name)) : spotLabel(s.id, s.name), tag: REGION_INFO[s.region].label, image: '', url: s.blogUrl ?? '' };
     }
   }
   /** 排不進的原因：公休或時段不合 */
@@ -2322,7 +2325,18 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     if (clash) return /Alas Harum/.test(s.name) ? L('這天已經有叢林鞦韆，梯田樂園裡面就有鞦韆') : L('這天已經有 Alas Harum 梯田樂園，裡面就有鞦韆');
     return closedOn(s, wd) ? L('星期{wd}公休', { wd: L(['日', '一', '二', '三', '四', '五', '六'][wd!]) }) : L('只適合{slots}', { slots: slotText(s) });
   }
-  loadExtraSpots().finally(async () => {
+  /** 簡中、港繁：後台景點的名稱、備註在頁面上轉（簡中載入 opencc-js/t2cn；港繁只套用語表） */
+  async function zhSpotText() {
+    if (LANG !== 'zh-cn' && LANG !== 'zh-hk') return;
+    let conv: (s: string) => string = (s) => applyVocab(s, LANG === 'zh-cn' ? VOCAB_CN : VOCAB_HK);
+    if (LANG === 'zh-cn') {
+      try { const O = await import('opencc-js/t2cn'); const c = O.Converter({ from: 'tw', to: 'cn' }); conv = (s) => c(applyVocab(s, VOCAB_CN)); } catch { /* 載不到就只套用語表 */ }
+    }
+    registerConverter(LANG, conv);
+    const all = [...tripPlannerSpots, ...(spotById[SOUVENIR_ID] ? [spotById[SOUVENIR_ID]] : [])];
+    registerSpotText(Object.fromEntries(all.map((s) => [s.id, { name: conv(s.name), ...(s.notes ? { notes: conv(s.notes) } : {}) }])));
+  }
+  loadExtraSpots().then(() => zhSpotText().catch(() => { /* 轉不了就顯示繁中 */ })).finally(async () => {
     addExtraChips();
     // 後台改過名稱的內建景點：第 1 步的選項也跟著改
     form.querySelectorAll<HTMLInputElement>('input[name=must]').forEach((el) => {
@@ -2330,7 +2344,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       const span = el.nextElementSibling;
       if (s && span && !el.hasAttribute('data-label-fixed') && span.textContent !== spotLabel(s.id, s.name)) span.textContent = spotLabel(s.id, s.name);
       if (s && PREVIEW[s.id]) {
-        PREVIEW[s.id].name = s.name;
+        PREVIEW[s.id].name = spotLabel(s.id, s.name);
         if ((s.blogUrl ?? '') !== PREVIEW[s.id].url) { PREVIEW[s.id].url = s.blogUrl ?? ''; PREVIEW[s.id].image = ''; }
       }
     });

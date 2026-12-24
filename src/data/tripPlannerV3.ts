@@ -19,7 +19,7 @@ import { AREA_PILLARS } from './accommodationPillars';
 import { ZONES, REGION_HOME_ZONE, driveTime, driveTimeTo, formatDrive, formatMinutes, type ZoneId } from './baliZones';
 import { applySpotGeo, setManualDrive, setAdminCoords, hasCoords } from './spotGeo';
 import { itemTitle, setNameResolvers, type ItemKey, type ItemArgs } from './tripPlannerV3Text';
-import { L, getLang, lazyFields, lazyRecord } from '../i18n/tp3';
+import { L, getLang, isZh, lazyFields, lazyRecord } from '../i18n/tp3';
 export type { ItemKey, ItemArgs } from './tripPlannerV3Text';
 
 // ── 型別 ────────────────────────────────────────────────────────────
@@ -163,7 +163,7 @@ export const spotLabel = (id: string | undefined, fallback = ''): string => (id 
 /** 行程項目顯示名稱：景點用翻譯，其他就是 title */
 export const itemLabel = (it: TimelineItem): string => (it.spotId && spotText[it.spotId]?.name) || it.title;
 /** 景點的後台備註（依語言；英文、印尼文沒翻譯就不顯示，不顯示中文） */
-export const spotNotes = (id: string | undefined): string | undefined => (!id ? undefined : getLang() === 'zh-tw' ? spotById[id]?.notes : spotText[id]?.notes);
+export const spotNotes = (id: string | undefined): string | undefined => (!id ? undefined : getLang() === 'zh-tw' ? spotById[id]?.notes : spotText[id]?.notes ?? (isZh(getLang()) ? spotById[id]?.notes : undefined));
 /** 行程項目的備註：是後台填的那段就換成翻譯 */
 export const itemNote = (it: TimelineItem): string | undefined => (it.note && it.spotId && spotById[it.spotId]?.notes === it.note ? spotNotes(it.spotId) : it.note);
 /** 小區名稱（依語言） */

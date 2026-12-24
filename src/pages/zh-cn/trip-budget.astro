@@ -1,0 +1,23 @@
+---
+// 旅遊記帳簡中預覽頁（noindex）
+import BaseHead from '../../components/BaseHead.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import TripBudget from '../../components/TripBudget.astro';
+---
+
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <BaseHead
+    title="巴厘岛旅游记账：事先付、当场付分开记"
+    description="把排好的巴厘岛行程直接变成账本，事先已付款和当场付款分开记，自动换算印尼盾，没网络也能记，可和旅伴同步。"
+  />
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <Header lang="zh-cn" hideLangSwitcher />
+  <TripBudget lang="zh-cn" />
+  <Footer lang="zh-cn" />
+</body>
+</html>

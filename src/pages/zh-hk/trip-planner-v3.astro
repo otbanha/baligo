@@ -1,0 +1,23 @@
+---
+// 行程規劃 V3 港繁預覽頁（noindex）：文字由 src/i18n/tp3.zh-hk.ts 自動轉換
+import BaseHead from '../../components/BaseHead.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import TripPlannerV3 from '../../components/TripPlannerV3.astro';
+---
+
+<!doctype html>
+<html lang="zh-HK">
+<head>
+  <BaseHead
+    title="峇里島行程規劃工具：免費排出含車程嘅每日行程"
+    description="輸入天數、同行者同想去嘅景點，揀好住烏布、水明漾、庫塔等邊幾區，自動排出峇里島每日行程，每段車程計埋繁忙時間，可以加入附近景點、雨天備案，分享畀旅伴。"
+  />
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <Header lang="zh-hk" basePath="trip-planner" />
+  <TripPlannerV3 lang="zh-hk" />
+  <Footer lang="zh-hk" />
+</body>
+</html>

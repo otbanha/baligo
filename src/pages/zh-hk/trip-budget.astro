@@ -1,0 +1,23 @@
+---
+// 旅遊記帳港繁預覽頁（noindex）
+import BaseHead from '../../components/BaseHead.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import TripBudget from '../../components/TripBudget.astro';
+---
+
+<!doctype html>
+<html lang="zh-HK">
+<head>
+  <BaseHead
+    title="峇里島旅遊記帳：事先付、當場付分開記"
+    description="將排好嘅峇里島行程直接變成帳本，事先已付款同當場付款分開記，自動換算印尼盾，冇網絡都記得，可以同旅伴同步。"
+  />
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body>
+  <Header lang="zh-hk" hideLangSwitcher />
+  <TripBudget lang="zh-hk" />
+  <Footer lang="zh-hk" />
+</body>
+</html>

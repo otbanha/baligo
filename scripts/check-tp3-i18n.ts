@@ -6,6 +6,7 @@
  *         列出後台景點還沒有英文／印尼文名稱或備註的（JSON 用 curl -s "https://gobaligo.id/api/trip-planner-spots" > /tmp/spots.json 取得）
  */
 import { readFileSync } from 'node:fs';
+import { execSync } from 'node:child_process';
 import * as EN from '../src/i18n/tp3.en';
 import * as ID from '../src/i18n/tp3.id';
 
@@ -85,5 +86,8 @@ if (process.argv.includes('--json')) {
     for (const k of miss.slice(0, 40)) console.log('  -', k);
     if (miss.length > 40) console.log(`  …還有 ${miss.length - 40} 條`);
   }
-  process.exit(bad ? 1 : 0);
+  // 簡中、港繁是自動轉的：檢查對照表是不是最新
+  let zhStale = false;
+  try { execSync('npx tsx scripts/gen-tp3-zh.ts --check', { stdio: 'inherit' }); } catch { zhStale = true; }
+  process.exit(bad || zhStale ? 1 : 0);
 }
