@@ -879,7 +879,7 @@ export const SPOTS: Record<string, { name?: string; notes?: string }> = {
   "nd_buffet": { name: "Prasmanan bintang lima" }, // 五星餐廳吃到飽
   "nd_lobster": { name: "Seafood Mr Lobster", notes: "Untuk jam makan malam ramai atau rombongan, reservasi lebih awal lewat WhatsApp atau LINE; bisa juga tanya menu rahasia, ruang privat ber-AC, serta layanan jemput atau antar makanan di sekitar Nusa Dua dan semenanjung selatan" }, // 龍蝦先生海鮮大餐
   "nd_bali_collection": { name: "Belanja di Bali Collection", notes: "Mal semi terbuka dengan taman, panas dan lembap di jalur luar ruangan pada siang hari; beberapa restoran dan toko bisa antre di jam ramai" }, // Bali Collection 購物
-  "nd_watersport": { name: "Pusat olahraga air", notes: "Pesan online agar tidak kena harga mahal di lokasi" }, // 水上活動大本營
+  "nd_watersport": { name: "Tanjung Benoa Watersport", notes: "Pesan online agar tidak kena harga mahal di lokasi" }, // 水上活動大本營
   "nd_devdan": { name: "Devdan Show", notes: "Pesan kursi lebih awal di tanggal ramai atau saat rombongan agar mendapat pandangan lebih baik" }, // Devdan Show 天譚秀
   "nd_spa": { name: "Spa dan pijat" }, // SPA按摩
   "nd_snorkel": { name: "Snorkeling (anak)" }, // （兒童）浮潛

@@ -879,7 +879,7 @@ export const SPOTS: Record<string, { name?: string; notes?: string }> = {
   "nd_buffet": { name: "Five-star buffet" }, // 五星餐廳吃到飽
   "nd_lobster": { name: "Mr Lobster seafood feast", notes: "For peak dinner times or groups, book ahead on WhatsApp or LINE; you can also ask about the hidden menu, air-conditioned private rooms, and pick-up or delivery around Nusa Dua and the southern peninsula" }, // 龍蝦先生海鮮大餐
   "nd_bali_collection": { name: "Shopping at Bali Collection", notes: "A semi-open mall with garden courtyards, sunny and humid in the outdoor walkways by day; some restaurants and shops may have queues at peak times" }, // Bali Collection 購物
-  "nd_watersport": { name: "Water sports centre", notes: "Book online so you don't get overcharged on site" }, // 水上活動大本營
+  "nd_watersport": { name: "Tanjung Benoa Watersport", notes: "Book online so you don't get overcharged on site" }, // 水上活動大本營
   "nd_devdan": { name: "Devdan Show", notes: "Book seats ahead on busy dates or with a group to get a better view" }, // Devdan Show 天譚秀
   "nd_spa": { name: "Spa and massage" }, // SPA按摩
   "nd_snorkel": { name: "Snorkelling (kids)" }, // （兒童）浮潛
