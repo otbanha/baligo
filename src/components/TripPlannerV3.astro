@@ -88,13 +88,14 @@ const FAQ: [string, string][] = [
     <div id="tp3-recap" class="tp3-recap" aria-live="polite"></div>
     <!-- 步驟 1 -->
     <form id="tp3-step1" class="tp3-card tp3-form" data-step="1" novalidate>
+      <img class="tp3-step1-hero" src="/images/trip-planner/hero-v3-960.webp" srcset="/images/trip-planner/hero-v3-640.webp 640w, /images/trip-planner/hero-v3-960.webp 960w, /images/trip-planner/hero-v3-1493.webp 1493w" sizes="(max-width: 760px) calc(100vw - 32px), 720px" width="1493" height="640" alt="峇里島行程規劃：智慧排程、彈性調整、雨天 Plan B、旅遊記帳" decoding="async" fetchpriority="high" />
       <section class="tp3-qs" aria-labelledby="tp3-qs-title">
         <div class="tp3-qs-head">
           <h2 id="tp3-qs-title">快速上手</h2>
           <button type="button" class="tp3-qs-toggle" data-qs="toggle" aria-expanded="true" aria-controls="tp3-qs-body">收起</button>
         </div>
         <ol class="tp3-qs-steps" id="tp3-qs-body">
-            <li><img src="/images/trip-planner/qs-multigen-s.webp" alt="" width="400" height="300" decoding="async" fetchpriority="high" /><span class="tp3-qs-n" aria-hidden="true">1</span><h3>跟誰去、去幾天</h3><p>選同行的人、日期和天數。懶得挑景點，按<b>「一鍵建議排程」</b>。</p></li>
+            <li><img src="/images/trip-planner/qs-multigen-s.webp" alt="" width="400" height="300" decoding="async" /><span class="tp3-qs-n" aria-hidden="true">1</span><h3>跟誰去、去幾天</h3><p>選同行的人、日期和天數。懶得挑景點，按<b>「一鍵建議排程」</b>。</p></li>
             <li><img src="/images/trip-planner/qs-friends-s.webp" alt="" width="400" height="300" decoding="async" loading="lazy" /><span class="tp3-qs-n" aria-hidden="true">2</span><h3>住哪幾區</h3><p>點<b>「新增」</b>加入區域。不會選，按<b>「幫我建議」</b>。</p></li>
             <li><img src="/images/trip-planner/qs-couple-s.webp" alt="" width="400" height="300" decoding="async" loading="lazy" /><span class="tp3-qs-n" aria-hidden="true">3</span><h3>每天都排好了</h3><p>車程、用餐都算好，附雨天 Plan B。可以<b>存成 PDF</b>、<b>加入行事曆</b>。</p></li>
             <li><img src="/images/trip-planner/qs-family-s.webp" alt="" width="400" height="300" decoding="async" loading="lazy" /><span class="tp3-qs-n" aria-hidden="true">4</span><h3>不喜歡就改</h3><p>按那一天的<b>「調整」</b>，刪掉、換順序或移到別天。</p></li>
@@ -687,6 +688,8 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
 .tp3-day-foot{padding:8px 12px 14px}
 .tp3-near{background:var(--ground);border:0}
 /* 快速上手：四個步驟一次看完，用一條虛線「路線」串起來（站長 2026-12-22） */
+.tp3-step1-hero{display:block;width:100%;height:auto;aspect-ratio:1493/640;border-radius:14px;margin:0 0 16px;object-fit:cover}
+@media print{.tp3-step1-hero{display:none}}
 .tp3-qs{margin:0 0 18px;background:#F6EFDF;border-radius:16px;padding:14px 16px 16px;color:#3A3226}
 .tp3-qs-head{display:flex;align-items:center;justify-content:space-between;margin:0 0 10px}
 .tp3-qs-head h2{margin:0;font-size:1.02rem;color:#2E2A22}
