@@ -19,6 +19,7 @@ import { AREA_PILLARS } from './accommodationPillars';
 import { ZONES, REGION_HOME_ZONE, driveTime, driveTimeTo, formatDrive, formatMinutes, type ZoneId } from './baliZones';
 import { applySpotGeo, setManualDrive, setAdminCoords, hasCoords } from './spotGeo';
 import { itemTitle, setNameResolvers, type ItemKey, type ItemArgs } from './tripPlannerV3Text';
+import { L, lazyFields, lazyRecord } from '../i18n/tp3';
 export type { ItemKey, ItemArgs } from './tripPlannerV3Text';
 
 // ── 型別 ────────────────────────────────────────────────────────────
@@ -63,7 +64,7 @@ export interface TimelineItem {
   key?: ItemKey;
   args?: ItemArgs;
   /** 備註的種類（排程邏輯會用到的那幾種） */
-  noteKey?: 'showDinner' | 'nearHotel';
+  noteKey?: 'showDinner' | 'nearHotel' | 'checkinEarly';
   spotId?: string;
   zone?: ZoneId;
   blogUrl?: string;
@@ -105,6 +106,8 @@ export interface StayWarning {
   url?: string;
   /** 住幾區、換幾次飯店這類建議：只在使用者按「幫我建議」後顯示，自己選時不顯示（站長 2026-12-20） */
   advice?: boolean;
+  /** 排程邏輯要認的提醒種類（不要比對 message 文字） */
+  code?: 'lateAirport';
 }
 
 // ── 區域資料（步驟 2 選區卡片用） ───────────────────────────────────
@@ -132,6 +135,9 @@ export const REGION_INFO: Record<RegionId, RegionInfo> = {
   lembongan:     { id: 'lembongan', label: '藍夢島/金銀島', blurb: '浮潛、黃橋、悠閒小島，需搭快艇', goodFor: '浮潛、想遠離人潮', stayable: true },
   komodo:        { id: 'komodo', label: '科摩多島', blurb: '需另外搭機到 Labuan Bajo', goodFor: '另外安排 3 天以上', stayable: false },
 };
+/** 區域的繁中名稱（比對文章用；畫面顯示用 REGION_INFO[r].label，會依語言翻譯） */
+const REGION_LABEL_ZH = Object.fromEntries(Object.values(REGION_INFO).map((r) => [r.id, r.label])) as Record<RegionId, string>;
+for (const r of Object.values(REGION_INFO)) lazyFields(r, ['label', 'blurb', 'goodFor']);
 
 /** 非景點項目：代碼＋參數＋文字（判斷看 key，畫面看 title） */
 const T = (key: ItemKey, args?: ItemArgs) => ({ key, ...(args ? { args } : {}), title: itemTitle(key, args) });
@@ -141,10 +147,21 @@ export const isDinner = (i: TimelineItem) => i.kind === 'meal' && i.key === 'din
 const isCheckin = (i: TimelineItem) => i.kind === 'hotel' && i.key === 'checkin';
 /** 同一個項目：景點看 id，其他看種類＋代碼 */
 const sameItem = (a: TimelineItem, b: TimelineItem) => (a.spotId ? b.spotId === a.spotId : b.kind === a.kind && b.key === a.key && b.title === a.title);
+/** 景點名稱、備註的翻譯（英文、印尼文頁面註冊；繁中不用）。排程邏輯一律用 spotById 的繁中名稱 */
+let spotText: Record<string, { name?: string; notes?: string }> = {};
+export function registerSpotText(m: Record<string, { name?: string; notes?: string }>): void { spotText = m; }
+/** 景點顯示名稱 */
+export const spotLabel = (id: string | undefined, fallback = ''): string => (id ? spotText[id]?.name ?? spotById[id]?.name : undefined) ?? fallback;
+/** 行程項目顯示名稱：景點用翻譯，其他就是 title */
+export const itemLabel = (it: TimelineItem): string => (it.spotId && spotText[it.spotId]?.name) || it.title;
+/** 景點備註：是後台填的那段就換成翻譯 */
+export const itemNote = (it: TimelineItem): string | undefined => (it.note && it.spotId && spotById[it.spotId]?.notes === it.note ? spotText[it.spotId]?.notes ?? it.note : it.note);
+/** 小區名稱（依語言） */
+export const zoneLabel = (z: ZoneId | string): string => L(ZONES[z as ZoneId]?.label ?? String(z));
 setNameResolvers({
   region: (id) => REGION_INFO[id as RegionId]?.label ?? id,
-  zone: (id) => ZONES[id as ZoneId]?.label ?? id,
-  spot: (id) => spotById[id]?.name,
+  zone: (id) => zoneLabel(id),
+  spot: (id) => spotLabel(id) || undefined,
 });
 
 const OFFSHORE: Set<RegionId> = new Set(['nusa-penida', 'lembongan', 'komodo']);
@@ -173,18 +190,18 @@ const EXTRA_ACCOMMODATION: Partial<Record<RegionId, AccommodationLink>> = {
 
 /** 某住宿區的站內住宿攻略（只連本站文章，不連 Agoda） */
 export function accommodationArticle(region: RegionId): AccommodationLink {
-  const pillar = AREA_PILLARS.find((p) => p.match.test(region) || p.match.test(REGION_INFO[region].label));
+  const pillar = AREA_PILLARS.find((p) => p.match.test(region) || p.match.test(REGION_LABEL_ZH[region]));
   if (pillar) return { title: `${pillar.keyword}｜${pillar.blurb}`, url: `/blog/${pillar.slug}/` };
   return EXTRA_ACCOMMODATION[region] ?? { title: '峇里島住宿區域怎麼選', url: '/blog/bali-accommodation-area-guide/' };
 }
 
 // ── 興趣 → 景點 ─────────────────────────────────────────────────────
 
-export const INTEREST_LABEL: Record<InterestId, string> = {
+export const INTEREST_LABEL: Record<InterestId, string> = lazyRecord({
   beach: '海灘放鬆', surf: '衝浪', culture: '文化寺廟', spa: 'SPA 按摩', food: '美食探索', shop: '購物',
   yoga: '瑜伽靈修', night: '夜生活', kids: '親子活動', snorkel: '浮潛潛水', nature: '自然健行',
   photo: '網美打卡', rafting: '泛舟', atv: 'ATV 越野', beachclub: '海灘俱樂部', volcano: '火山健行',
-};
+});
 
 export const INTEREST_SPOTS: Record<InterestId, string[]> = {
   beach: ['k_azul', 'se_sunset', 'cg_beachclub', 'ji_beachclub', 'ul_beach', 'ul_beachclub', 'se_horse', 'cg_horse', 'ji_camel', 'sa_cycling', 'ji_seafood'],
@@ -226,7 +243,7 @@ export function souvenirItem(zone: ZoneId, start: number): TimelineItem {
   const s = spotById[SOUVENIR_ID];
   return {
     kind: 'spot', start, end: start + souvenirMinutes(), title: s.name, spotId: SOUVENIR_ID, zone, blogUrl: s.blogUrl || SOUVENIR_URL,
-    note: s.notes || (zone === SOUVENIR_ZONE ? '庫塔：Krisna 伴手禮店、Beachwalk、超市' : '超市、Krisna 伴手禮店或飯店附近商店'),
+    note: s.notes || (zone === SOUVENIR_ZONE ? L('庫塔：Krisna 伴手禮店、Beachwalk、超市') : L('超市、Krisna 伴手禮店或飯店附近商店')),
   };
 }
 const souvenirMinutes = () => Math.round((spotById[SOUVENIR_ID].durationHours || SOUVENIR_MINUTES / 60) * 60);
@@ -457,13 +474,13 @@ function homeZone(region: RegionId): ZoneId {
 function transfer(from: RegionId, to: RegionId): { minutes: number; text: string } {
   if (BOAT[to] && !OFFSHORE.has(from)) {
     const d = driveTime(homeZone(from), 'sanur').normal;
-    return { minutes: d + BOAT[to]!.minutes + 30, text: `開車到沙努爾碼頭 ${formatMinutes(d)}＋快艇 ${BOAT[to]!.minutes} 分` };
+    return { minutes: d + BOAT[to]!.minutes + 30, text: L('開車到沙努爾碼頭 {t}＋快艇 {minutes} 分', { t: formatMinutes(d), minutes: BOAT[to]!.minutes }) };
   }
   if (BOAT[from] && !OFFSHORE.has(to)) {
     const d = driveTime('sanur', homeZone(to)).normal;
-    return { minutes: d + BOAT[from]!.minutes + 30, text: `快艇 ${BOAT[from]!.minutes} 分＋沙努爾碼頭開車 ${formatMinutes(d)}` };
+    return { minutes: d + BOAT[from]!.minutes + 30, text: L('快艇 {minutes} 分＋沙努爾碼頭開車 {t}', { minutes: BOAT[from]!.minutes, t: formatMinutes(d) }) };
   }
-  if (OFFSHORE.has(from) || OFFSHORE.has(to)) return { minutes: 999, text: '需搭船或飛機' };
+  if (OFFSHORE.has(from) || OFFSHORE.has(to)) return { minutes: 999, text: L('需搭船或飛機') };
   const t = driveTime(homeZone(from), homeZone(to));
   return { minutes: t.normal, text: formatDrive(t) };
 }
@@ -472,14 +489,14 @@ export function checkStays(input: TripInput, stays: Stay[]): StayWarning[] {
   const w: StayWarning[] = [];
   const nights = input.days - 1;
   const total = stays.reduce((n, s) => n + s.nights, 0);
-  if (stays.length === 0) return [{ level: 'error', message: '至少選一個住宿區域。' }];
+  if (stays.length === 0) return [{ level: 'error', message: L('至少選一個住宿區域。') }];
   if (total !== nights) {
-    w.push({ level: 'error', message: `${input.days} 天要住 ${nights} 晚，目前排了 ${total} 晚。` });
+    w.push({ level: 'error', message: L('{days} 天要住 {nights} 晚，目前排了 {total} 晚。', { days: input.days, nights, total }) });
   }
 
   for (const s of stays) {
     if (s.region === 'komodo') {
-      w.push({ level: 'error', message: '科摩多島要另外搭飛機到 Labuan Bajo，建議另外排 3 天以上，不放在峇里島行程裡。' });
+      w.push({ level: 'error', message: L('科摩多島要另外搭飛機到 Labuan Bajo，建議另外排 3 天以上，不放在峇里島行程裡。') });
     }
   }
 
@@ -489,14 +506,14 @@ export function checkStays(input: TripInput, stays: Stay[]): StayWarning[] {
     w.push({
       level: 'warn',
       advice: true,
-      message: `${input.days} 天建議最多換 ${maxChanges} 次飯店，目前換 ${changes} 次。每換一次大約會用掉半天在退房、搬行李和坐車。`,
+      message: L('{days} 天建議最多換 {maxChanges} 次飯店，目前換 {changes} 次。每換一次大約會用掉半天在退房、搬行李和坐車。', { days: input.days, maxChanges, changes }),
     });
   }
 
   stays.forEach((s, i) => {
     const middle = i > 0 && i < stays.length - 1;
     if (s.nights === 1 && middle && !OFFSHORE.has(s.region) && !isIslandStopover(input, s)) {
-      w.push({ level: 'warn', advice: true, message: `${REGION_INFO[s.region].label}只住 1 晚就換，等於隔天一早又要退房，實際能玩的時間只有半天。` });
+      w.push({ level: 'warn', advice: true, message: L('{region}只住 1 晚就換，等於隔天一早又要退房，實際能玩的時間只有半天。', { region: REGION_INFO[s.region].label }) });
     }
   });
 
@@ -510,10 +527,10 @@ export function checkStays(input: TripInput, stays: Stay[]): StayWarning[] {
       w.push({
         level: 'info',
         advice: true,
-        message: `${REGION_INFO[a].label}和${REGION_INFO[b].label}只差 ${t.text}，可以不用換飯店，住一區、另一區當天來回就好。`,
+        message: L('{region}和{region2}只差 {text}，可以不用換飯店，住一區、另一區當天來回就好。', { region: REGION_INFO[a].label, region2: REGION_INFO[b].label, text: t.text }),
       });
     } else if (t.minutes >= 140 && t.minutes < 999) {
-      w.push({ level: 'warn', message: `${REGION_INFO[a].label} → ${REGION_INFO[b].label} 車程${t.text}，換區那天幾乎都在車上。` });
+      w.push({ level: 'warn', message: L('{region} → {region2} 車程{text}，換區那天幾乎都在車上。', { region: REGION_INFO[a].label, region2: REGION_INFO[b].label, text: t.text }) });
     }
   }
 
@@ -522,7 +539,7 @@ export function checkStays(input: TripInput, stays: Stay[]): StayWarning[] {
     if (r !== 'nusa-penida' && r !== 'lembongan') continue;
     w.push({
       level: 'info',
-      message: `${REGION_INFO[r].label}不一定要住：參加離島一日團（含飯店接送、來回快艇、島上包車），從南部各區當天來回就能玩到主要景點，不用拖行李搭船，也不怕快艇延誤影響換飯店。想在島上看日出日落、慢慢玩再住。`,
+      message: L('{region}不一定要住：參加離島一日團（含飯店接送、來回快艇、島上包車），從南部各區當天來回就能玩到主要景點，不用拖行李搭船，也不怕快艇延誤影響換飯店。想在島上看日出日落、慢慢玩再住。', { region: REGION_INFO[r].label }),
       url: spotById[r === 'lembongan' ? 'nl_tour' : 'np_tour']?.blogUrl,
     });
   }
@@ -534,28 +551,28 @@ export function checkStays(input: TripInput, stays: Stay[]): StayWarning[] {
     if (gentle && input.arrival === 'pm' && toFirst.normal >= 75) {
       w.push({
         level: 'warn',
-        message: `下午抵達後還要開${formatDrive(toFirst)}到${REGION_INFO[first].label}，帶${input.companion === 'elderly' ? '長輩' : '小孩'}會很累、第一天也玩不到。可以第一晚先住庫塔、金巴蘭或沙努爾，隔天再過去。`,
+        message: L('下午抵達後還要開{drive}到{region}，帶{elderly}會很累、第一天也玩不到。可以第一晚先住庫塔、金巴蘭或沙努爾，隔天再過去。', { drive: formatDrive(toFirst), region: REGION_INFO[first].label, elderly: input.companion === 'elderly' ? '長輩' : '小孩' }),
       });
     }
     if (input.arrival === 'eve' && toFirst.normal >= 75) {
       w.push({
         level: 'warn',
-        message: `晚上抵達後還要開${formatDrive(toFirst)}到${REGION_INFO[first].label}，到飯店會很晚。可以考慮第一晚先住庫塔或金巴蘭。`,
+        message: L('晚上抵達後還要開{drive}到{region}，到飯店會很晚。可以考慮第一晚先住庫塔或金巴蘭。', { drive: formatDrive(toFirst), region: REGION_INFO[first].label }),
       });
     }
   } else {
-    w.push({ level: 'error', message: '第一晚不能住離島，抵達當天來不及搭快艇。' });
+    w.push({ level: 'error', message: L('第一晚不能住離島，抵達當天來不及搭快艇。') });
   }
 
   const last = stays[stays.length - 1].region;
   if (OFFSHORE.has(last)) {
-    w.push({ level: 'error', message: '最後一晚不要住離島：快艇常因海況延誤，回程當天容易趕不上飛機。' });
+    w.push({ level: 'error', message: L('最後一晚不要住離島：快艇常因海況延誤，回程當天容易趕不上飛機。') });
   } else {
     const toAirport = driveTimeTo(homeZone(last), AIRPORT);
     if (input.departure === 'am' && toAirport.normal >= 75) {
       w.push({
         level: 'warn',
-        message: `回程是上午的航班，從${REGION_INFO[last].label}到機場要${formatDrive(toAirport)}，得清晨出發。最後一晚建議住離機場近的區域。`,
+        message: L('回程是上午的航班，從{region}到機場要{drive}，得清晨出發。最後一晚建議住離機場近的區域。', { region: REGION_INFO[last].label, drive: formatDrive(toAirport) }),
       });
     }
   }
@@ -1034,7 +1051,7 @@ function routeDay(
     // 動物園、水上樂園這種一待好幾小時、跨過中午的：午餐在園區裡吃
     if (!hadLunch && start <= hm(12) && end >= hm(13, 30)) {
       hadLunch = true;
-      items[items.length - 1].note = '午餐在園區內吃';
+      items[items.length - 1].note = L('午餐在園區內吃');
     }
     t = end;
     // 走路就到的同一組：接著排（整組算一站）
@@ -1164,7 +1181,7 @@ function routeDay(
           // 先到表演附近再吃，免得吃完塞車趕不上開演
           pushDrive(eveningPick.zone!, T('toArea', { zone: eveningPick.zone! }));
           const s2 = Math.max(t, ms);
-          items.push({ kind: 'meal', start: s2, end: s2 + 75, ...T('dinner'), zone, note: SHOW_DINNER_NOTE, noteKey: 'showDinner' });
+          items.push({ kind: 'meal', start: s2, end: s2 + 75, ...T('dinner'), zone, note: L(SHOW_DINNER_NOTE), noteKey: 'showDinner' });
           t = s2 + 75;
         }
       }
@@ -1182,7 +1199,7 @@ function routeDay(
     } else if (t <= hm(20, 30)) {
       // 傍晚主角排不進（例如晚上才入住）：還是要吃晚餐，在附近吃
       const s = Math.max(t, ctx.pace.dinner);
-      items.push({ kind: 'meal', start: s, end: s + 75, ...T('dinner'), zone, note: zone === opts.hotelZone ? '在飯店附近吃' : '在附近吃', ...(zone === opts.hotelZone ? { noteKey: 'nearHotel' as const } : {}) });
+      items.push({ kind: 'meal', start: s, end: s + 75, ...T('dinner'), zone, note: zone === opts.hotelZone ? L('在飯店附近吃') : L('在附近吃'), ...(zone === opts.hotelZone ? { noteKey: 'nearHotel' as const } : {}) });
       t = s + 75;
     }
   } else if (!opts.skipDinner && t <= hm(20, 30)) {
@@ -1190,7 +1207,7 @@ function routeDay(
     const farBundle = items.some((i) => i.kind === 'spot' && i.spotId && bundleOf(spotById[i.spotId])) && zone !== opts.hotelZone
       && t + driveTime(zone, opts.hotelZone).normal <= hm(19, 30) && t < hm(17, 30);
     if (farBundle) pushDrive(opts.hotelZone, T('backNearHotel'));
-    items.push({ kind: 'meal', start: Math.max(t, ctx.pace.dinner), end: Math.max(t, ctx.pace.dinner) + 75, ...T('dinner'), zone, ...(farBundle ? { note: '在飯店附近吃', noteKey: 'nearHotel' as const } : {}) });
+    items.push({ kind: 'meal', start: Math.max(t, ctx.pace.dinner), end: Math.max(t, ctx.pace.dinner) + 75, ...T('dinner'), zone, ...(farBundle ? { note: L('在飯店附近吃'), noteKey: 'nearHotel' as const } : {}) });
     t = Math.max(t, ctx.pace.dinner) + 75;
   }
 
@@ -1271,7 +1288,7 @@ function anchorDayRoute(ctx: DayCtx, a: Spot, hotel: ZoneId, away: Set<RegionId>
     ctx.used.add(dinner.id);
     t = ds + stayMin(dinner, ctx.input);
   } else {
-    items.push({ kind: 'meal', start: ds, end: ds + 90, ...T('dinner'), zone: dz, note: '在努沙杜瓦的五星飯店吃晚餐' });
+    items.push({ kind: 'meal', start: ds, end: ds + 90, ...T('dinner'), zone: dz, note: L('在努沙杜瓦的五星飯店吃晚餐') });
     t = ds + 90;
   }
   return { items, zone, t, drive: driveTotal };
@@ -1332,7 +1349,7 @@ function dateLabel(start: string | undefined, offset: number): string | undefine
   const d = new Date(`${start}T00:00:00`);
   if (Number.isNaN(d.getTime())) return undefined;
   d.setDate(d.getDate() + offset);
-  return `${d.getMonth() + 1}/${d.getDate()}（${WEEKDAY[d.getDay()]}）`;
+  return L('{m}/{d}（{w}）', { m: d.getMonth() + 1, d: d.getDate(), w: L(WEEKDAY[d.getDay()]) });
 }
 
 const ARRIVAL_LAND: Record<FlightTime, number> = { am: hm(10, 30), pm: hm(15), eve: hm(20) };
@@ -1351,11 +1368,11 @@ function backToHotel(items: TimelineItem[], from: ZoneId, hotel: ZoneId, t: numb
 function dayTitle(items: TimelineItem[], fallback: string): string {
   // 地名只用大區（label）；同一區就補上前兩個景點名
   const spots = items.filter((i) => i.kind === 'spot' && i.zone);
-  const areas = [...new Set(spots.map((i) => ZONES[i.zone!].label))].slice(0, 2);
+  const areas = [...new Set(spots.map((i) => zoneLabel(i.zone!)))].slice(0, 2);
   if (!areas.length) return fallback;
-  if (areas.length > 1) return areas.join('＋');
-  const names = spots.map((i) => i.title).slice(0, 2).join('、');
-  return `${areas[0]}：${names}`;
+  if (areas.length > 1) return areas.join(L('＋'));
+  const names = spots.map(itemLabel).slice(0, 2).join(L('、'));
+  return L('{area}：{names}', { area: areas[0], names });
 }
 
 /**
@@ -1365,7 +1382,7 @@ function dayTitle(items: TimelineItem[], fallback: string): string {
 export function currentDayTitle(day: PlannedDay): string {
   if (day.type === 'move' && day.hotelRegion) {
     const t = day.items.find((i) => i.kind === 'spot' && isDayTour(i.spotId ? spotById[i.spotId] : undefined));
-    if (t) return `${t.title}・晚上入住${REGION_INFO[day.hotelRegion].label}`;
+    if (t) return L('{name}・晚上入住{region}', { name: itemLabel(t), region: REGION_INFO[day.hotelRegion].label });
   }
   if (day.type !== 'normal') return day.title;
   const tour = day.items.find((i) => i.kind === 'spot' && isDayTour(i.spotId ? spotById[i.spotId] : undefined));
@@ -1479,12 +1496,12 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
       type = 'arrival';
       const hotel = homeZone(tonight);
       const land = ARRIVAL_LAND[input.arrival];
-      items.push({ kind: 'flight', start: land, end: land + 60, ...T('arrive'), note: '入境、領行李、換錢與 SIM 卡約 1 小時' });
+      items.push({ kind: 'flight', start: land, end: land + 60, ...T('arrive'), note: L('入境、領行李、換錢與 SIM 卡約 1 小時') });
       let t = land + 60;
       const d = drive(AIRPORT, hotel, t);
       items.push({ kind: 'drive', start: t, end: t + d.minutes, ...T('toHotel', { region: tonight }), peak: d.peak, zone: hotel });
       t += d.minutes;
-      items.push({ kind: 'hotel', start: t, end: t + 45, ...T('checkin', { region: tonight }), zone: hotel, note: CHECKIN_NOTE });
+      items.push({ kind: 'hotel', start: t, end: t + 45, ...T('checkin', { region: tonight }), zone: hotel, note: L(CHECKIN_NOTE), noteKey: 'checkinEarly' });
       t += 45;
       focus = hotel;
       if (t < hm(20)) {
@@ -1492,9 +1509,9 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
         items.push(...r.items);
         if (r.items.some((x) => x.kind === 'drive')) backToHotel(items, r.zone, hotel, r.t, tonight);
       } else {
-        notes.push('晚上才到，今天就好好休息。');
+        notes.push(L('晚上才到，今天就好好休息。'));
       }
-      title = `抵達日・${REGION_INFO[tonight].label}`;
+      title = L('抵達日・{region}', { region: REGION_INFO[tonight].label });
     } else if (i === input.days - 1) {
       // ── 回程日 ──
       type = 'departure';
@@ -1514,13 +1531,13 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
       const shopStart = fly - 180 - shopToAirport - SHOP;
       const leaveForShop = shopStart - toShop;
       const goShop = () => {
-        if (toShop) items.push({ kind: 'drive', start: leaveForShop, end: shopStart, ...T(items.some((i) => i.kind === 'hotel') ? 'toShopKuta' : 'checkoutToShopKuta'), peak: true, zone: SOUVENIR_ZONE, note: '行李放車上，買完直接去機場' });
+        if (toShop) items.push({ kind: 'drive', start: leaveForShop, end: shopStart, ...T(items.some((i) => i.kind === 'hotel') ? 'toShopKuta' : 'checkoutToShopKuta'), peak: true, zone: SOUVENIR_ZONE, note: L('行李放車上，買完直接去機場') });
         items.push(souvenirItem(SOUVENIR_ZONE, shopStart));
-        items.push({ kind: 'drive', start: shopStart + SHOP, end: shopStart + SHOP + shopToAirport, ...T('toAirport'), peak: true, zone: AIRPORT, note: `車程${formatDrive(driveTime(SOUVENIR_ZONE, AIRPORT))}，已用尖峰時間估算` });
+        items.push({ kind: 'drive', start: shopStart + SHOP, end: shopStart + SHOP + shopToAirport, ...T('toAirport'), peak: true, zone: AIRPORT, note: L('車程{drive}，已用尖峰時間估算', { drive: formatDrive(driveTime(SOUVENIR_ZONE, AIRPORT)) }) });
       };
       let shopped = false;
       if (leaveForShop - t >= 150) {
-        items.push({ kind: 'hotel', start: t - 30, end: t, ...T('checkoutCar'), zone: hotel, note: '包車的話行李整天放車上，最後在庫塔買完伴手禮直接去機場' });
+        items.push({ kind: 'hotel', start: t - 30, end: t, ...T('checkoutCar'), zone: hotel, note: L('包車的話行李整天放車上，最後在庫塔買完伴手禮直接去機場') });
         // 還有指定景點沒排、在飯店 60 分內：回程日也去（之後趕不上飛機會自動拿掉）
         const mustNear = (input.mustSpotIds ?? []).some((id) => !ctx.used.has(id) && spotById[id]?.zone && driveTime(hotel, spotById[id].zone!).normal <= 60);
         const r = routeDay(ctx, {
@@ -1541,21 +1558,21 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
         // 伴手禮一律排在回程日、去機場前的最後一站（站長 2026-12-12）
         goShop();
         shopped = true;
-        notes.push('時間只夠在去機場的路上，到庫塔買個伴手禮。');
+        notes.push(L('時間只夠在去機場的路上，到庫塔買個伴手禮。'));
       } else {
         // 上午的班機：直接去機場，不排伴手禮（站長 2026-12-13）
-        notes.push('上午的班機，今天直接前往機場；伴手禮可以在機場買。');
+        notes.push(L('上午的班機，今天直接前往機場；伴手禮可以在機場買。'));
       }
       if (!shopped) {
         const start = Math.max(leaveHotel, hm(4));
-        items.push({ kind: 'drive', start, end: start + airportMin, ...T('toAirport'), peak: true, zone: AIRPORT, note: `車程${formatDrive(toAirport)}，已用尖峰時間估算` });
+        items.push({ kind: 'drive', start, end: start + airportMin, ...T('toAirport'), peak: true, zone: AIRPORT, note: L('車程{drive}，已用尖峰時間估算', { drive: formatDrive(toAirport) }) });
       }
-      items.push({ kind: 'flight', start: fly - 180, end: fly, ...T('flightOut'), note: '國際線建議起飛前 3 小時抵達機場' });
+      items.push({ kind: 'flight', start: fly - 180, end: fly, ...T('flightOut'), note: L('國際線建議起飛前 3 小時抵達機場') });
       // 硬限制：重算後趕不上起飛前 3 小時，就從最後一個景點開始拿掉（實測報告 2026-12-19）
       for (let trimmed = false; ;) {
         const probe: PlannedDay = { dayNumber, type, title: '', focusZone: hotel, items, totalDriveMinutes: 0, notes: [] };
         const r = retimeDay(probe, [...days, probe], input);
-        const late = r.alerts.some((a) => a.level === 'error' && a.message.includes('到機場'));
+        const late = r.alerts.some((a) => a.code === 'lateAirport');
         const k = items.map((x) => x.kind === 'spot' && !isSouvenir(x)).lastIndexOf(true);
         if (!late || k < 0) {
           if (trimmed) items.splice(0, items.length, ...r.items);
@@ -1565,7 +1582,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
         items.splice(k, 1);
         trimmed = true;
       }
-      title = `回程日・${REGION_INFO[region].label}出發`;
+      title = L('回程日・{region}出發', { region: REGION_INFO[region].label });
     } else if (OFFSHORE.has(tonight) || (lastNight && OFFSHORE.has(lastNight) && lastNight === tonight)) {
       // ── 離島 ──
       type = 'island';
@@ -1575,7 +1592,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
         const d = drive(homeZone(lastNight!), 'sanur', t);
         items.push({ kind: 'drive', start: t, end: t + d.minutes, ...T('checkoutToPier'), peak: d.peak });
         t += d.minutes + (portEarly(tonight) ? PORT_EARLY_MIN : 20);
-        items.push({ kind: 'boat', start: t, end: t + (boat?.minutes ?? 45), title: boat?.label ?? '搭快艇', note: portEarly(tonight) ? `${PORT_NOTE}。海況不好會延誤，快艇票建議買有接駁的套票` : '海況不好會延誤，快艇票建議買有接駁的套票', portEarly: portEarly(tonight) });
+        items.push({ kind: 'boat', start: t, end: t + (boat?.minutes ?? 45), title: boat ? L(boat.label) : L('搭快艇'), note: portEarly(tonight) ? L('{port}。海況不好會延誤，快艇票建議買有接駁的套票', { port: L(PORT_NOTE) }) : L('海況不好會延誤，快艇票建議買有接駁的套票'), portEarly: portEarly(tonight) });
         t += (boat?.minutes ?? 45);
       } else {
         t = hm(8, 30);
@@ -1583,9 +1600,9 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
       const onIsland = tripPlannerSpots.filter((s) => s.region === tonight && !ctx.used.has(s.id));
       // 使用者自己選了住離島，同行者標籤不合也要排；長輩則提醒行程較累
       const spot = onIsland.find((s) => suitable(s, input)) ?? onIsland[0];
-      if (spot && !suitable(spot, input)) notes.push('離島道路顛簸、景點多要走階梯，長輩與小小孩請斟酌體力，可改為在飯店與海灘放鬆。');
+      if (spot && !suitable(spot, input)) notes.push(L('離島道路顛簸、景點多要走階梯，長輩與小小孩請斟酌體力，可改為在飯店與海灘放鬆。'));
       if (spot) {
-        items.push({ kind: 'spot', start: t + 15, end: t + 15 + Math.min(spot.durationHours, 7) * 60, title: spot.name, spotId: spot.id, blogUrl: spot.blogUrl, note: isIslandTour(spot) ? '住在島上：島上包車或浮潛行程可以請飯店代訂' : spot.notes });
+        items.push({ kind: 'spot', start: t + 15, end: t + 15 + Math.min(spot.durationHours, 7) * 60, title: spot.name, spotId: spot.id, blogUrl: spot.blogUrl, note: isIslandTour(spot) ? L('住在島上：島上包車或浮潛行程可以請飯店代訂') : spot.notes });
         ctx.used.add(spot.id);
       }
       focus = 'sanur';
@@ -1599,7 +1616,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
         let from: ZoneId = homeZone(lastNight);
         if (OFFSHORE.has(lastNight)) {
           const boat = BOAT[lastNight];
-          if (portEarly(lastNight)) items.push({ kind: 'hotel', start: t - PORT_EARLY_MIN, end: t, ...T('checkoutPort'), zone: 'sanur', note: PORT_NOTE });
+          if (portEarly(lastNight)) items.push({ kind: 'hotel', start: t - PORT_EARLY_MIN, end: t, ...T('checkoutPort'), zone: 'sanur', note: L(PORT_NOTE) });
           items.push({ kind: 'boat', start: t, end: t + (boat?.minutes ?? 45), ...T(portEarly(lastNight) ? 'boatBack' : 'checkoutBoatBack') });
           t += (boat?.minutes ?? 45) + 20;
           from = 'sanur';
@@ -1655,7 +1672,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
           from = enRoute.zone!;
         }
         const d2 = drive(from, hotel, t);
-        items.push({ kind: 'drive', start: t, end: t + d2.minutes, ...T('toHotel', { region: tonight }), peak: d2.peak, zone: hotel, note: `換區車程${formatDrive(driveTimeTo(from, hotel))}` });
+        items.push({ kind: 'drive', start: t, end: t + d2.minutes, ...T('toHotel', { region: tonight }), peak: d2.peak, zone: hotel, note: L('換區車程{drive}', { drive: formatDrive(driveTimeTo(from, hotel)) }) });
         t += d2.minutes;
         items.push({ kind: 'hotel', start: t, end: t + 45, ...T('checkin', { region: tonight }), zone: hotel });
         t += 45;
@@ -1667,7 +1684,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
         items.push(...r.items);
         if (r.items.some((x) => x.kind === 'drive')) backToHotel(items, r.zone, hotel, r.t, tonight);
         focus = hotel;
-        title = `換區・${REGION_INFO[lastNight].label} → ${REGION_INFO[tonight].label}`;
+        title = L('換區・{region} → {region2}', { region: REGION_INFO[lastNight].label, region2: REGION_INFO[tonight].label });
       } else {
         // ── 一般日 ──
         const away = new Set(nightRegion.filter((x) => x !== tonight));
@@ -1682,8 +1699,8 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
           const back = DAY_TOUR_END + driveTime('sanur', hotel).normal;
           const s = Math.max(back + 30, hm(18, 30));
           items.push({ kind: 'hotel', start: back, end: s - 15, ...T('restBack'), zone: hotel });
-          items.push({ kind: 'meal', start: s, end: s + 75, ...T('dinner'), zone: hotel, note: '一日遊回來，在飯店附近吃' });
-          title = island.name;
+          items.push({ kind: 'meal', start: s, end: s + 75, ...T('dinner'), zone: hotel, note: L('一日遊回來，在飯店附近吃') });
+          title = spotLabel(island.id, island.name);
         } else {
         focus = pickFocusZone(ctx, hotel, away);
         const reach = driveTime(hotel, focus).normal;
@@ -1697,9 +1714,9 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
         items.push(...r.items);
         backToHotel(items, r.zone, hotel, r.t, tonight);
         if (focus !== hotel && reach >= 60) {
-          const firstThere = items.find((i) => i.kind === 'spot' && i.zone === focus)?.title;
-          const where = firstThere ?? ZONES[focus].label;
-          notes.push(`今天是一日遊：從飯店到${where}單程${formatDrive(driveTime(hotel, focus))}，建議包車。`);
+          const firstItem = items.find((i) => i.kind === 'spot' && i.zone === focus);
+          const where = firstItem ? itemLabel(firstItem) : zoneLabel(focus);
+          notes.push(L('今天是一日遊：從飯店到{where}單程{drive}，建議包車。', { where, drive: formatDrive(driveTime(hotel, focus)) }));
         }
         title = dayTitle(items, REGION_INFO[tonight].label);
         }
@@ -1707,7 +1724,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
     }
 
     const totalDriveMinutes = sumDrive(items);
-    if (totalDriveMinutes >= 180) notes.push(`今天坐車合計約 ${formatMinutes(totalDriveMinutes)}。`);
+    if (totalDriveMinutes >= 180) notes.push(L('今天坐車合計約 {t}。', { t: formatMinutes(totalDriveMinutes) }));
 
     days.push({
       dayNumber,
@@ -1735,7 +1752,7 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
   }
   // 上午的班機：回程日不排伴手禮，前一天先提醒
   if (last && prev && input.departure === 'am') {
-    days[days.length - 2] = { ...prev, notes: [...(prev.notes ?? []), '明天是上午的班機，伴手禮今天先買，或到機場再買。'] };
+    days[days.length - 2] = { ...prev, notes: [...(prev.notes ?? []), L('明天是上午的班機，伴手禮今天先買，或到機場再買。')] };
   }
   days.forEach((d, k) => { const x = attachCompanions(d, days, input); if (x !== d) { const rr = retimeDay(x, days, input); days[k] = { ...x, items: rr.items, totalDriveMinutes: rr.totalDriveMinutes }; } });
   for (const id of ALWAYS_TRY) fillAlwaysTry(days, id, input);
@@ -1831,7 +1848,7 @@ export function rainyPlans(day: PlannedDay, allDays: PlannedDay[], input: TripIn
   const here = new Set(day.items.map((i) => i.spotId).filter(Boolean));
   // 距離以「當天行程裡最近的一站或住宿區地標」計（實測報告 2026-12-19：不要拿當天沒去的 GWK 當基準）
   const anchors = [
-    { zone: home, title: ZONES[home].landmark ?? `${REGION_INFO[region].label}飯店` },
+    { zone: home, title: ZONES[home].landmark ?? L('{region}飯店', { region: REGION_INFO[region].label }) },
     ...(day.type === 'departure' ? [] : day.items.filter((i) => i.kind === 'spot' && i.zone && !isSouvenir(i)).map((i) => ({ zone: i.zone!, title: i.title }))),
   ];
   const span = daySpan(day, allDays, input);
@@ -1883,7 +1900,7 @@ export function nearbySpots(
   const moveSide = day.type === 'move' && day.fromRegion ? side ?? 'to' : undefined;
   const hotelRegion = moveSide === 'from' ? day.fromRegion : day.type === 'departure' ? allDays[day.dayNumber - 2]?.hotelRegion : day.hotelRegion;
   if (hotelRegion && REGION_HOME_ZONE[hotelRegion]) {
-    anchors.push({ zone: REGION_HOME_ZONE[hotelRegion]!, title: ZONES[REGION_HOME_ZONE[hotelRegion]!].landmark ?? `${REGION_INFO[hotelRegion].label}飯店` });
+    anchors.push({ zone: REGION_HOME_ZONE[hotelRegion]!, title: ZONES[REGION_HOME_ZONE[hotelRegion]!].landmark ?? L('{region}飯店', { region: REGION_INFO[hotelRegion].label }) });
     // 不知道旅客住哪間飯店：以該區地標（例如烏布皇宮）計
   }
   if (day.type !== 'departure') {
@@ -2031,7 +2048,7 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
       const onTime = t <= st.start - toAir;
       t = Math.max(t, st.start - toAir);
       goTo(AIRPORT, T('toAirport'), true, zone === AIRPORT ? undefined : onTime ? toAir : undefined);
-      if (t > st.start) alerts.push({ level: 'error', message: `會晚 ${formatMinutes(t - st.start)} 到機場（國際線建議起飛前 3 小時報到），請刪掉一個景點。` });
+      if (t > st.start) alerts.push({ level: 'error', code: 'lateAirport', message: L('會晚 {t} 到機場（國際線建議起飛前 3 小時報到），請刪掉一個景點。', { t: formatMinutes(t - st.start) }) });
       out.push({ ...st, start: Math.max(t, st.start), end: Math.max(t, st.start) + len });
       t = Math.max(t, st.start) + len;
       return;
@@ -2051,7 +2068,7 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
     const label: Lbl = st.kind === 'hotel'
       ? ((st.key === 'checkin' || st.key === 'luggage') && st.args?.region ? T('toHotel', { region: st.args.region }) : T('backHotelAny'))
       : st.kind === 'meal' ? T('toMeal', { zone: target, meal: isLunch(st) ? 'lunch' : 'dinner' })
-      : st.spotId ? T('toSpot', { spot: st.spotId }) : T('toSpot', { name: st.title });
+      : st.spotId ? T('toSpot', { spot: st.spotId }) : T('toSpot', { name: itemLabel(st) });
     const spotDef = st.spotId ? spotById[st.spotId] : undefined;
     const nextStop = stops[idx + 1];
     if (isSouvenir(st) && day.type === 'departure' && nextStop?.kind === 'flight') {
@@ -2064,7 +2081,7 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
       const start = Math.max(t, Math.min(latest, t));
       // 從烏布（或更遠）出發：路上塞車很難說，到了庫塔再看時間夠不夠
       const far = startZone !== target && peakMinutes(startZone, target) >= peakMinutes(homeZone('ubud'), target) - 5;
-      const farNote = '建議到達庫塔區後，再詢問司機有沒有時間';
+      const farNote = L('建議到達庫塔區後，再詢問司機有沒有時間');
       out.push({ ...st, zone: target, start, end: start + len, note: far ? `${farNote}。${st.note ?? ''}` : st.note });
       t = start + len;
       return;
@@ -2082,10 +2099,10 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
       // 一日遊前沒有其他景點：準時 09:00 開始（佩尼達 08:00 前到碼頭），需要的話提早出門
       t = out.some((o) => o.kind !== 'drive') ? Math.max(t, lead) : lead;
       goTo(target, spotDef!.zone ? label : T('toPierMeet'));
-      if (early && t > DAY_TOUR_START - early) alerts.push({ level: 'error', message: `${st.title}要在 ${formatClock(DAY_TOUR_START - early)} 前到沙努爾碼頭報到（提早 1 小時），現在 ${formatClock(t)} 才到。` });
-      if (t > DAY_TOUR_START) alerts.push({ level: 'error', message: `${st.title}是 09:00–16:00 的一日遊，前面排了其他行程會趕不上，請把它排在空的一天。` });
+      if (early && t > DAY_TOUR_START - early) alerts.push({ level: 'error', message: L('{name}要在 {time} 前到沙努爾碼頭報到（提早 1 小時），現在 {time2} 才到。', { name: itemLabel(st), time: formatClock(DAY_TOUR_START - early), time2: formatClock(t) }) });
+      if (t > DAY_TOUR_START) alerts.push({ level: 'error', message: L('{name}是 09:00–16:00 的一日遊，前面排了其他行程會趕不上，請把它排在空的一天。', { name: itemLabel(st) }) });
       const start = Math.max(t, DAY_TOUR_START);
-      out.push({ ...st, zone: target, start, end: start + (DAY_TOUR_END - DAY_TOUR_START), portEarly: !!early, note: early ? `${formatClock(DAY_TOUR_START - early)} 前到沙努爾碼頭報到，${formatClock(DAY_TOUR_START)} 開船。${st.note ?? ''}` : st.note });
+      out.push({ ...st, zone: target, start, end: start + (DAY_TOUR_END - DAY_TOUR_START), portEarly: !!early, note: early ? L('{time} 前到沙努爾碼頭報到，{time2} 開船。{note}', { time: formatClock(DAY_TOUR_START - early), time2: formatClock(DAY_TOUR_START), note: st.note ?? '' }) : st.note });
       t = start + (DAY_TOUR_END - DAY_TOUR_START);
       return;
     }
@@ -2118,7 +2135,7 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
     const spot = st.spotId ? spotById[st.spotId] : undefined;
     if (spot) {
       const wd = weekdayOf(input, day.dayNumber);
-      if (closedOn(spot, wd)) alerts.push({ level: 'error', message: `${st.title}星期${'日一二三四五六'[wd!]}公休，這天去不了，請移到別天或刪掉。` });
+      if (closedOn(spot, wd)) alerts.push({ level: 'error', message: L('{name}星期{wd}公休，這天去不了，請移到別天或刪掉。', { name: itemLabel(st), wd: L(WEEKDAY[wd!]) }) });
       const s = startTimeFor(spot, t);
       const lastStart = Math.max(...windowsOf(spot).map((w) => w[1]));
       const h = hoursOf(spot);
@@ -2135,8 +2152,8 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
       }
       // 只差一點就關門（例：烏布市場 15:40 到、17:00 關門）：停留縮短到關門，不用整站刪掉
       else if (h && s === null && h[1] > h[0] && t >= h[0] && h[1] - t >= Math.min(len, Math.max(45, len * 0.6))) closeTrim = h[1] - t;
-      else if (h && (s === null || s - t > 150)) alerts.push({ level: 'warn', message: `${st.title}營業時間 ${spot.openTime}–${spot.closeTime}，現在 ${formatClock(t)} 到、停留到 ${formatClock(t + len)}，不在營業時間內，請調整或刪掉。` });
-      else if (s === null && t > lastStart + 30) alerts.push({ level: 'warn', message: `${st.title}只適合${slotText(spot)}，現在 ${formatClock(t)} 才到，請往前移或刪掉。` });
+      else if (h && (s === null || s - t > 150)) alerts.push({ level: 'warn', message: L('{name}營業時間 {openTime}–{closeTime}，現在 {time} 到、停留到 {time2}，不在營業時間內，請調整或刪掉。', { name: itemLabel(st), openTime: spot.openTime, closeTime: spot.closeTime, time: formatClock(t), time2: formatClock(t + len) }) });
+      else if (s === null && t > lastStart + 30) alerts.push({ level: 'warn', message: L('{name}只適合{slots}，現在 {time} 才到，請往前移或刪掉。', { name: itemLabel(st), slots: slotText(spot), time: formatClock(t) }) });
     } else if (isLunch(st)) {
       start = Math.max(t, hm(11, 30));
     } else if (isDinner(st)) {
@@ -2151,32 +2168,32 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
     }
     // 飯店多半 15:00 才能入住（站長 2026-12-20）：太早到就改成寄放行李，繼續玩
     if (isCheckin(st) && start < CHECK_IN_TIME) {
-      out.push({ ...st, zone: st.zone ?? target, start, end: start + 20, ...T('luggage', st.args), note: `飯店多半 15:00 後才能入住，先寄放行李再出門；晚上回來再辦入住` });
+      out.push({ ...st, zone: st.zone ?? target, start, end: start + 20, ...T('luggage', st.args), note: L('飯店多半 15:00 後才能入住，先寄放行李再出門；晚上回來再辦入住') });
       t = start + 20;
       return;
     }
     // 表演前同一組的餐廳：吃短一點（至少 60 分），走過去剛好趕上開演
     if (st.minStart !== undefined && start < st.minStart) start = st.minStart;
     let useLen = closeTrim !== undefined && start === t ? Math.min(len, closeTrim) : len;
-    const trimNote = useLen < len && closeTrim !== undefined ? `${spot!.closeTime} 關門，停留縮短為 ${formatMinutes(useLen)}` : undefined;
+    const trimNote = useLen < len && closeTrim !== undefined ? L('{closeTime} 關門，停留縮短為 {t}', { closeTime: spot!.closeTime, t: formatMinutes(useLen) }) : undefined;
     const nextDef = stops[idx + 1]?.spotId ? spotById[stops[idx + 1].spotId!] : undefined;
     if (spot && isMeal(spot) && nextDef && walkGroup(nextDef) >= 0 && walkGroup(nextDef) === walkGroup(spot)) {
       const open = hoursOf(nextDef)?.[0];
       if (open !== undefined && open >= hm(19) && start + len + WALK_MINUTES > open) useLen = Math.max(60, open - WALK_MINUTES - start);
     }
-    out.push({ ...st, zone: st.kind === 'meal' ? target : st.zone ?? target, start, end: start + useLen, ...(trimNote ? { note: trimNote } : {}), ...(sunsetSeat ? { note: start > SUNSET_SEAT_BY ? '夕陽位熱門，建議 16:30 前入座；這天到得比較晚，先訂位' : '夕陽位熱門，建議 16:30 前入座' } : {}), ...(spot && OPEN_RUSH[spot.id] !== undefined ? { note: `建議 ${formatClock(OPEN_RUSH[spot.id])} 一開門就去排隊${start + useLen >= hm(13, 30) && start <= hm(12) ? '；午餐在園區內吃' : ''}` } : {}) });
+    out.push({ ...st, zone: st.kind === 'meal' ? target : st.zone ?? target, start, end: start + useLen, ...(trimNote ? { note: trimNote } : {}), ...(sunsetSeat ? { note: start > SUNSET_SEAT_BY ? L('夕陽位熱門，建議 16:30 前入座；這天到得比較晚，先訂位') : L('夕陽位熱門，建議 16:30 前入座') } : {}), ...(spot && OPEN_RUSH[spot.id] !== undefined ? { note: L('建議 {time} 一開門就去排隊{hm}', { time: formatClock(OPEN_RUSH[spot.id]), hm: start + useLen >= hm(13, 30) && start <= hm(12) ? '；午餐在園區內吃' : '' }) } : {}) });
     t = start + useLen;
   });
 
   if (day.type !== 'departure' && day.hotelRegion) {
     goTo(hotelZone, T('backHotel', { region: day.hotelRegion }));
     const night = stops.some((x) => x.spotId && spotById[x.spotId] && lateNight(spotById[x.spotId], input));
-    if (day.type !== 'arrival' && !night && t > pace.end + 60) alerts.push({ level: 'warn', message: `今天 ${formatClock(t)} 才回到飯店，比較累，建議刪掉一個景點。` });
+    if (day.type !== 'arrival' && !night && t > pace.end + 60) alerts.push({ level: 'warn', message: L('今天 {time} 才回到飯店，比較累，建議刪掉一個景點。', { time: formatClock(t) }) });
   }
-  if (driveTotal >= 180) alerts.push({ level: 'info', message: `今天坐車合計約 ${formatMinutes(driveTotal)}，建議包車。` });
+  if (driveTotal >= 180) alerts.push({ level: 'info', message: L('今天坐車合計約 {t}，建議包車。', { t: formatMinutes(driveTotal) }) });
   const endTime = day.type === 'departure' ? (stops.find((s) => s.kind === 'flight')?.start ?? t) : t;
   // 15:00 以後才入住：不用再提醒「15:00 後才能進房」（站長 2026-12-22）
-  const items = out.map((i) => (isCheckin(i) && i.note === CHECKIN_NOTE && i.start >= CHECK_IN_TIME ? { ...i, note: undefined } : i));
+  const items = out.map((i) => (isCheckin(i) && i.noteKey === 'checkinEarly' && i.start >= CHECK_IN_TIME ? { ...i, note: undefined, noteKey: undefined } : i));
   return { items, totalDriveMinutes: driveTotal, endTime, alerts };
 }
 
@@ -2199,11 +2216,11 @@ export function canHostDayTour(day: PlannedDay, spot?: Spot): boolean {
   if (day.type === 'normal') return true;
   return day.type === 'move' && day.fromRegion === 'sanur' && isIslandTour(spot);
 }
-const EARLY_CHECKOUT = { start: hm(8, 15), end: hm(8, 45), note: '一早退房，行李寄放飯店或放包車上，從沙努爾碼頭出發' };
+const EARLY_CHECKOUT = () => ({ start: hm(8, 15), end: hm(8, 45), note: L('一早退房，行李寄放飯店或放包車上，從沙努爾碼頭出發') });
 /** 離島一日遊那天從沙努爾退房：佩尼達要提早 1 小時到碼頭，退房也跟著提早 */
 const earlyCheckout = (s?: Spot) => (s && portEarly(s.region)
-  ? { start: hm(7, 15), end: hm(7, 45), note: `一早退房，行李寄放飯店或放包車上。${PORT_NOTE}` }
-  : EARLY_CHECKOUT);
+  ? { start: hm(7, 15), end: hm(7, 45), note: L('一早退房，行李寄放飯店或放包車上。{port}', { port: L(PORT_NOTE) }) }
+  : EARLY_CHECKOUT());
 
 /** 加入附近景點：插在最近那一站後面；離飯店最近就排在當天最後（回程日排在去機場前） */
 export function insertSpot(day: PlannedDay, near: NearbySpot): PlannedDay {
@@ -2560,9 +2577,9 @@ export function normalizeMeals(day: PlannedDay, allDays: PlannedDay[], input: Tr
 
 /** 「沙灘騎馬只適合下午、夕陽」這類說明 */
 export function slotText(spot: Spot): string {
-  const L: Record<SlotTime, string> = { sunrise: '日出', morning: '上午', afternoon: '下午', sunset: '夕陽', evening: '晚上' };
-  const slots = spot.allowedTimes?.length ? spot.allowedTimes.map((x) => L[x]).join('、') : '上午、下午';
-  return hoursOf(spot) ? `${slots}，營業 ${spot.openTime}–${spot.closeTime}` : slots;
+  const W: Record<SlotTime, string> = { sunrise: L('日出'), morning: L('上午'), afternoon: L('下午'), sunset: L('夕陽'), evening: L('晚上') };
+  const slots = spot.allowedTimes?.length ? spot.allowedTimes.map((x) => W[x]).join(L('、')) : L('上午、下午');
+  return hoursOf(spot) ? L('{slots}，營業 {openTime}–{closeTime}', { slots, openTime: spot.openTime, closeTime: spot.closeTime }) : slots;
 }
 
 // ── 後台手動新增的景點（Atlas → 附近景點，/api/trip-planner-spots） ────
@@ -2712,46 +2729,46 @@ export function buildTodos(days: PlannedDay[], input: TripInput): TodoGroup[] {
   // 住宿
   const stays: { region: RegionId; nights: number }[] = [];
   for (const d of days) if (d.hotelRegion) { const last = stays.at(-1); if (last && last.region === d.hotelRegion) last.nights++; else stays.push({ region: d.hotelRegion, nights: 1 }); }
-  if (stays.length) book.push({ key: 'hotel', text: `訂飯店：${stays.map((s) => `${REGION_INFO[s.region].label} ${s.nights} 晚`).join('、')}`, url: '/blog/bali-accommodation-area-guide/', linkText: '住宿區域怎麼選' });
+  if (stays.length) book.push({ key: 'hotel', text: L('訂飯店：{list}', { list: stays.map((s) => L('{region} {nights} 晚', { region: REGION_INFO[s.region].label, nights: s.nights })).join(L('、')) }), url: '/blog/bali-accommodation-area-guide/', linkText: L('住宿區域怎麼選') });
   // 離島船票
   const boatDays = days.filter((d) => d.type === 'island' || d.items.some((i) => i.kind === 'boat')).map((d) => d.dayNumber);
-  if (boatDays.length) book.push({ key: 'boat', text: '訂快艇船票，當天提早 1 小時到港口', days: dayList(boatDays) });
+  if (boatDays.length) book.push({ key: 'boat', text: L('訂快艇船票，當天提早 1 小時到港口'), days: dayList(boatDays) });
   // 一日遊
-  for (const { s, days: ds } of spots.filter((x) => isDayTour(x.s))) book.push({ key: `tour:${s.id}`, text: `預約一日遊：${s.name}`, days: dayList(ds), url: s.blogUrl, linkText: /klook/i.test(s.blogUrl ?? '') ? '訂票' : '攻略' });
+  for (const { s, days: ds } of spots.filter((x) => isDayTour(x.s))) book.push({ key: `tour:${s.id}`, text: L('預約一日遊：{name}', { name: spotLabel(s.id, s.name) }), days: dayList(ds), url: s.blogUrl, linkText: /klook/i.test(s.blogUrl ?? '') ? L('訂票') : L('攻略') });
   // 要先買票的（有 Klook 連結）
-  for (const { s, days: ds } of spots.filter((x) => !isDayTour(x.s) && !isMeal(x.s) && /klook/i.test(x.s.blogUrl ?? ''))) book.push({ key: `ticket:${s.id}`, text: `先買票：${s.name}`, days: dayList(ds), url: s.blogUrl, linkText: '訂票' });
+  for (const { s, days: ds } of spots.filter((x) => !isDayTour(x.s) && !isMeal(x.s) && /klook/i.test(x.s.blogUrl ?? ''))) book.push({ key: `ticket:${s.id}`, text: L('先買票：{name}', { name: spotLabel(s.id, s.name) }), days: dayList(ds), url: s.blogUrl, linkText: L('訂票') });
   // 要訂位的餐廳（有實際地點的用餐景點、夕陽餐廳）
-  for (const { s, days: ds } of spots.filter((x) => isMeal(x.s) && !isDayTour(x.s) && (isSunsetMeal(x.s) || (hasCoords(x.s.id) && RESTAURANT.test(x.s.name))))) book.push({ key: `table:${s.id}`, text: `先訂位：${s.name}${isSunsetMeal(s) ? '（夕陽位熱門）' : ''}`, days: dayList(ds), url: s.blogUrl, linkText: /klook/i.test(s.blogUrl ?? '') ? '訂位' : '攻略' });
+  for (const { s, days: ds } of spots.filter((x) => isMeal(x.s) && !isDayTour(x.s) && (isSunsetMeal(x.s) || (hasCoords(x.s.id) && RESTAURANT.test(x.s.name))))) book.push({ key: `table:${s.id}`, text: (isSunsetMeal(s) ? L('先訂位：{name}（夕陽位熱門）', { name: spotLabel(s.id, s.name) }) : L('先訂位：{name}', { name: spotLabel(s.id, s.name) })), days: dayList(ds), url: s.blogUrl, linkText: /klook/i.test(s.blogUrl ?? '') ? L('訂位') : L('攻略') });
   // 包車：每天都有車程
   // 分享連結打開時還沒算車程（沒有 drive），所以有兩天以上就提醒
-  if (days.length > 1) book.push({ key: 'car', text: '約包車司機（每天的車程都以包車估算）', url: '/blog/bali-private-car-hire-guide/', linkText: '包車攻略' });
+  if (days.length > 1) book.push({ key: 'car', text: L('約包車司機（每天的車程都以包車估算）'), url: '/blog/bali-private-car-hire-guide/', linkText: L('包車攻略') });
 
-  docs.push({ key: 'passport', text: '確認護照效期還有 6 個月以上' });
-  docs.push({ key: 'visa', text: '申請電子落地簽 e-VOA（或到機場辦落地簽）', url: '/blog/bali-visa-on-arrival-vs-evisa/', linkText: '簽證攻略' });
-  docs.push({ key: 'levy', text: '線上繳峇里島觀光稅（Love Bali）', url: '/blog/2026-bali-tourism-tax-guide/', linkText: '繳費教學' });
-  docs.push({ key: 'arrival', text: '線上填入境卡（All Indonesia）', url: '/blog/bali-all-indonesia-arrival-guide/', linkText: '填寫教學' });
-  docs.push({ key: 'sim', text: '準備網卡或 eSIM', url: '/blog/bali-sim-card-esim-guide/', linkText: '網卡比較' });
-  docs.push({ key: 'cash', text: '換一些印尼盾現金（小店、小費用）', url: '/blog/bali-currency-exchange-guide/', linkText: '換匯攻略' });
+  docs.push({ key: 'passport', text: L('確認護照效期還有 6 個月以上') });
+  docs.push({ key: 'visa', text: L('申請電子落地簽 e-VOA（或到機場辦落地簽）'), url: '/blog/bali-visa-on-arrival-vs-evisa/', linkText: L('簽證攻略') });
+  docs.push({ key: 'levy', text: L('線上繳峇里島觀光稅（Love Bali）'), url: '/blog/2026-bali-tourism-tax-guide/', linkText: L('繳費教學') });
+  docs.push({ key: 'arrival', text: L('線上填入境卡（All Indonesia）'), url: '/blog/bali-all-indonesia-arrival-guide/', linkText: L('填寫教學') });
+  docs.push({ key: 'sim', text: L('準備網卡或 eSIM'), url: '/blog/bali-sim-card-esim-guide/', linkText: L('網卡比較') });
+  docs.push({ key: 'cash', text: L('換一些印尼盾現金（小店、小費用）'), url: '/blog/bali-currency-exchange-guide/', linkText: L('換匯攻略') });
 
   const has = (re: RegExp) => spots.filter((x) => re.test(x.s.name) || (re.test(x.s.zone ?? '')));
   const temple = has(/廟|寺|聖泉|Pura|Temple/i);
-  if (temple.length) pack.push({ key: 'sarong', text: '進寺廟要穿過膝的長褲或裙子，可以帶紗龍', days: dayList(temple.flatMap((x) => x.days)) });
+  if (temple.length) pack.push({ key: 'sarong', text: L('進寺廟要穿過膝的長褲或裙子，可以帶紗龍'), days: dayList(temple.flatMap((x) => x.days)) });
   const cold = has(/kintamani|京打馬尼|火山|日出|巴杜爾/i);
-  if (cold.length) pack.push({ key: 'jacket', text: '山上早晚冷，帶一件薄外套', days: dayList(cold.flatMap((x) => x.days)) });
+  if (cold.length) pack.push({ key: 'jacket', text: L('山上早晚冷，帶一件薄外套'), days: dayList(cold.flatMap((x) => x.days)) });
   const water = has(/水上樂園|Waterbom|浮潛|潛水|泳池|溫泉|衝浪|泛舟|Rafting|Tubing|Holywings|海灘俱樂部|Beach Club/i);
-  if (water.length || boatDays.length) pack.push({ key: 'swim', text: '泳衣、毛巾、替換衣物', days: dayList([...water.flatMap((x) => x.days), ...boatDays]) });
-  pack.push({ key: 'sun', text: '防曬、防蚊液、轉接頭（兩孔圓形插座）' });
+  if (water.length || boatDays.length) pack.push({ key: 'swim', text: L('泳衣、毛巾、替換衣物'), days: dayList([...water.flatMap((x) => x.days), ...boatDays]) });
+  pack.push({ key: 'sun', text: L('防曬、防蚊液、轉接頭（兩孔圓形插座）') });
 
   // 寧靜日
   if (input.startDate) {
     const start = new Date(input.startDate + 'T00:00:00');
     const end = new Date(start); end.setDate(end.getDate() + input.days - 1);
-    for (const n of NYEPI) { const t = new Date(n.day + 'T00:00:00'); if (t >= start && t <= end) warn.push({ key: `nyepi:${n.day}`, text: `行程碰到寧靜日（${n.label}）：全島不能出門、機場關閉，那天請留在飯店`, days: `D${Math.round((t.getTime() - start.getTime()) / 864e5) + 1}`, url: '/blog/Nyepi-ogoh-ogoh-2027/', linkText: '寧靜日攻略' }); }
+    for (const n of NYEPI) { const t = new Date(n.day + 'T00:00:00'); if (t >= start && t <= end) warn.push({ key: `nyepi:${n.day}`, text: L('行程碰到寧靜日（{date}）：全島不能出門、機場關閉，那天請留在飯店', { date: L(n.label) }), days: `D${Math.round((t.getTime() - start.getTime()) / 864e5) + 1}`, url: '/blog/Nyepi-ogoh-ogoh-2027/', linkText: L('寧靜日攻略') }); }
   }
   return [
-    ...(warn.length ? [{ title: '⚠️ 要特別注意', items: warn, warn: true }] : []),
-    { title: '出發前 1 個月：預訂', items: book },
-    { title: '出發前 1 週：證件與準備', items: docs },
-    { title: '打包', items: pack },
+    ...(warn.length ? [{ title: L('⚠️ 要特別注意'), items: warn, warn: true }] : []),
+    { title: L('出發前 1 個月：預訂'), items: book },
+    { title: L('出發前 1 週：證件與準備'), items: docs },
+    { title: L('打包'), items: pack },
   ].filter((g) => g.items.length);
 }

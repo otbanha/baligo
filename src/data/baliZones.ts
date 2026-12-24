@@ -19,6 +19,7 @@
  * 跳島（佩尼達/藍夢/科摩多）不走公路，不在這裡算，交給行程演算法當整天行程處理。
  */
 
+import { L } from '../i18n/tp3';
 import type { RegionId } from './tripPlannerSpots';
 
 export type ZoneId =
@@ -273,13 +274,13 @@ export const SAME_ZONE_MINUTES = SAME_ZONE_MIN;
 
 /** 105 → 「1 小時 45 分」 */
 export function formatMinutes(m: number): string {
-  if (m < 60) return `${m} 分`;
+  if (m < 60) return L('{m} 分', { m });
   const h = Math.floor(m / 60);
   const r = m % 60;
-  return r ? `${h} 小時 ${r} 分` : `${h} 小時`;
+  return r ? L('{h} 小時 {r} 分', { h, r }) : L('{h} 小時', { h });
 }
 
 /** 「約 1 小時 45 分（尖峰 2 小時 30 分）」 */
 export function formatDrive(t: DriveTime): string {
-  return `約 ${formatMinutes(t.normal)}（尖峰 ${formatMinutes(t.peak)}）`;
+  return L('約 {normal}（尖峰 {peak}）', { normal: formatMinutes(t.normal), peak: formatMinutes(t.peak) });
 }
