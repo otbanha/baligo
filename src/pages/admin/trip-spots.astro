@@ -69,7 +69,6 @@ const builtIn = tripPlannerSpots.map((s) => ({
     .tag.miss { background: #fef3c7; color: #92400e; }
     .en-box { margin-top: .9rem; padding: .7rem .8rem .8rem; border: 1px dashed #cbd5e1; border-radius: 8px; background: #f8fafc; }
     .en-head { display: flex; align-items: center; justify-content: space-between; gap: .6rem; flex-wrap: wrap; font-size: .8rem; font-weight: 600; color: #555; }
-    .en-auto { padding: .35rem .7rem; font-size: .82rem; }
     .en-hint { margin: .45rem 0 0; }
     .en-hint.bad { color: #c53030; }
     .en-hint.ok { color: #276749; }
@@ -204,7 +203,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
         <label class="f" for="f-notes">備註（選填，顯示在景點下方）</label>
         <input type="text" id="f-notes" maxlength="200" />
         <div class="en-box">
-          <div class="en-head"><span>英文（英文、印尼文頁面共用；簡中、港繁會自動轉，不用填）</span><button type="button" class="btn btn-gray en-auto" id="f-en-auto">🤖 自動翻譯</button></div>
+          <div class="en-head"><span>英文（英文、印尼文頁面共用；簡中、港繁會自動轉，不用填）</span></div>
           <label class="f" for="f-name-en">英文名稱</label>
           <input type="text" id="f-name-en" maxlength="100" placeholder="例：Tanjung Benoa Watersport" />
           <label class="f" for="f-notes-en">英文備註</label>
@@ -651,31 +650,6 @@ const builtIn = tripPlannerSpots.map((s) => ({
     renderList(); renderBuiltIn();
     st.textContent = `✅ 已套用 ${ok} 個景點${missing.length ? `；找不到 ${missing.length} 個：${missing.join('、')}` : ''}。檢查後請按「儲存全部」。`;
     st.style.color = missing.length ? '#b45309' : '#276749';
-  });
-
-  // 自動翻譯：用 Workers AI 把中文名稱、備註翻成英文，填進表單讓站長檢查
-  $('f-en-auto').addEventListener('click', async () => {
-    const name = $('f-name').value.trim(), notes = $('f-notes').value.trim();
-    const st = $('f-en-status');
-    if (!name) { alert('請先填景點名稱'); return; }
-    if (($('f-name-en').value.trim() || $('f-notes-en').value.trim()) && !confirm('英文欄位已經有內容，要換成自動翻譯的結果嗎？')) return;
-    const btn = $('f-en-auto');
-    btn.disabled = true;
-    st.className = 'hint en-hint';
-    st.textContent = '翻譯中…（約 3–10 秒）';
-    try {
-      const res = await fetch('/api/trip-spot-translate', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Admin-Token': token }, body: JSON.stringify({ name, notes }) });
-      const j = await res.json().catch(() => ({}));
-      if (!res.ok) throw new Error(j.error || `錯誤 ${res.status}`);
-      $('f-name-en').value = j.nameEn || '';
-      $('f-notes-en').value = j.notesEn || '';
-      st.className = 'hint en-hint ok';
-      st.textContent = '✅ 已填入。檢查一下，再按下面的「加入清單」或「更新」，最後按上方「儲存全部」。';
-    } catch (e) {
-      st.className = 'hint en-hint bad';
-      st.textContent = `❌ ${(e as Error).message || '網路錯誤'}`;
-    }
-    btn.disabled = false;
   });
 
   $('save-btn').addEventListener('click', async () => {
