@@ -85,10 +85,13 @@
 - 文字一律寫 `L('繁中原文', { 參數 })`（瀏覽器）或 `t('…')`（Astro 伺服器端）；繁中直接顯示原文，英文、印尼文查 `src/i18n/tp3.en.ts`、`tp3.id.ts`，查不到就顯示繁中。
 - 排程判斷不看文字：行程項目用 `key`（`src/data/tripPlannerV3Text.ts`）、景點用 id；景點的繁中名稱仍是排程規則比對的依據，翻譯只在顯示時用（`spotLabel`、`itemLabel`）。
 - 新增文字後跑 `npx tsx scripts/check-tp3-i18n.ts`，列出還沒翻的。
-- 景點名稱、備註的翻譯由站長手動維護（站長 2026-12-24）：在 `src/i18n/tp3.en.ts`、`tp3.id.ts` 的 `SPOTS` 裡，每個景點一行 `"景點 id": { name: "英文名", notes: "英文備註" },`。
-  - 景點 id 在後台 Atlas「📍 附近景點」每個景點名稱旁的灰色小字（例如 `x_my0wo0ai`）；翻譯檔每行後面有繁中名稱註解，可以直接搜尋中文名。
-  - 沒補名稱：英文、印尼文頁面顯示繁中名稱；沒補備註：那個語言不顯示備註（不會出現中文）。
-  - 後台改了繁中備註，翻譯不會自動更新，記得一起改。
+- 景點名稱、備註的英文由站長在後台維護（站長 2026-12-24）：Atlas「📍 附近景點」編輯景點時，表單下方有「英文名稱」「英文備註」，英文、印尼文頁面共用；簡中、港繁自動轉，不用填。
+  - 表單會先帶入目前的翻譯（程式內建的 `src/i18n/tp3.en.ts`）。跟內建一樣就不另存；改了才存進後台（`nameEn`、`notesEn`），之後以後台為準，英文、印尼文頁都用它。
+  - 「🤖 自動翻譯」：用 Workers AI（`functions/api/trip-spot-translate.js`，需要登入後台）把中文名稱、備註翻成英文填進表單，檢查後按「加入清單／更新」，再按「儲存全部」。模型依序試 Llama 3.3 70B、Llama 3.1 8B。
+  - 清單上標「缺英文」「缺英文備註」的景點，英文、印尼文頁面會顯示中文名稱、不顯示備註。
+  - 程式內建的印尼文翻譯（`tp3.id.ts`）在後台沒填英文時才會用；後台填了英文，印尼文頁也顯示那個英文。
+  - 改了中文名稱或備註，英文不會自動更新，記得一起改。
+  - 匯入修改也接受 `nameEn`、`notesEn`。
   - 檢查缺哪些：`curl -s "https://gobaligo.id/api/trip-planner-spots" > /tmp/spots.json && npx tsx scripts/check-tp3-i18n.ts --spots /tmp/spots.json`
 - 文章連結：英文、印尼文頁面的 `/blog/x/` 有翻譯版才換成 `/en/blog/x/`，標題用翻譯版；清單由 `node scripts/gen-tp3-articles.mjs [後台景點 JSON]` 產生 `src/i18n/tp3Articles.ts`，新增攻略連結後重跑。
 - 分享短網址：非繁中頁面產生的 `/t/xxxx?l=en` 會打開同一種語言的頁面。

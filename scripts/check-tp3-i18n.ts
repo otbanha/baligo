@@ -64,13 +64,21 @@ const spotsArg = process.argv.indexOf('--spots');
 if (spotsArg > 0) {
   const { registerExtraSpots } = await import('../src/data/tripPlannerV3');
   const { tripPlannerSpots } = await import('../src/data/tripPlannerSpots');
-  registerExtraSpots(JSON.parse(readFileSync(process.argv[spotsArg + 1], 'utf8')));
+  const raw = JSON.parse(readFileSync(process.argv[spotsArg + 1], 'utf8'));
+  registerExtraSpots(raw);
+  // 後台填的英文（英文、印尼文共用，優先於翻譯檔）
+  const admin: Record<string, { name?: string; notes?: string }> = {};
+  for (const [id, o] of [...(raw.spots ?? []).map((x: { id: string }) => [x.id, x]), ...Object.entries(raw.overrides ?? {})] as [string, { nameEn?: string; notesEn?: string }][]) {
+    if (o.nameEn || o.notesEn) admin[id] = { name: o.nameEn, notes: o.notesEn };
+  }
   let miss = 0;
   for (const [lang, S] of [['en', EN.SPOTS], ['id', ID.SPOTS]] as const) {
-    const rows = tripPlannerSpots.filter((x) => !S[x.id]?.name || (x.notes && !S[x.id]?.notes));
+    const name = (id: string) => admin[id]?.name || S[id]?.name;
+    const notes = (id: string) => admin[id]?.notes || S[id]?.notes;
+    const rows = tripPlannerSpots.filter((x) => !name(x.id) || (x.notes && !notes(x.id)));
     miss += rows.length;
-    console.log(`${lang}: ${rows.length} 個景點要補`);
-    for (const x of rows) console.log(`  ${x.id}  ${x.name}${!S[x.id]?.name ? '（缺名稱）' : ''}${x.notes && !S[x.id]?.notes ? `（缺備註：${x.notes.slice(0, 30)}…）` : ''}`);
+    console.log(`${lang}: ${rows.length} 個景點要補（後台「附近景點」填英文名稱、英文備註）`);
+    for (const x of rows) console.log(`  ${x.id}  ${x.name}${!name(x.id) ? '（缺名稱）' : ''}${x.notes && !notes(x.id) ? `（缺備註：${x.notes.slice(0, 30)}…）` : ''}`);
   }
   process.exit(miss ? 1 : 0);
 }

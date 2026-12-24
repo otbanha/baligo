@@ -48,6 +48,12 @@ function cleanCoords(o, name) {
 }
 
 const str = (v, max) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
+// 英文名稱、備註（選填；英文、印尼文頁面用，沒填就用程式內建翻譯）
+function cleanEn(o) {
+  const nameEn = str(o.nameEn, 100);
+  const notesEn = str(o.notesEn, 300);
+  return { ...(nameEn ? { nameEn } : {}), ...(notesEn ? { notesEn } : {}) };
+}
 
 function clean(body) {
   if (!body || typeof body !== 'object' || !Array.isArray(body.spots)) throw new Error('spots 必須是陣列');
@@ -70,6 +76,7 @@ function clean(body) {
       audience: audience.length ? audience : [...AUDIENCE],
       blogUrl,
       notes: str(s.notes, 200),
+      ...cleanEn(s),
       drive: cleanDrive(s.drive),
       ...cleanCoords(s, name),
       ...cleanHours(s, name),
@@ -102,6 +109,7 @@ function clean(body) {
       audience: audience.length ? audience : [...AUDIENCE],
       blogUrl,
       notes: str(o.notes, 200),
+      ...cleanEn(o),
       drive: o.zone ? cleanDrive(o.drive) : {},
       ...cleanCoords(o, name),
       ...cleanHours(o, name),

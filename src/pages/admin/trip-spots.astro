@@ -4,6 +4,7 @@ export const prerender = true;
 import { tripPlannerSpots } from '../../data/tripPlannerSpots';
 import { ZONES } from '../../data/baliZones';
 import { REGION_INFO, isMealSpot, isFeatured } from '../../data/tripPlannerV3';
+import { SPOTS as EN_SPOTS } from '../../i18n/tp3.en';
 
 const regions = Object.values(REGION_INFO).filter((r) => r.id !== 'komodo').map((r) => ({ id: r.id, label: r.label }));
 const landmarks = Object.values(ZONES).filter((z) => z.landmark).map((z) => ({ zone: z.id, label: z.label, landmark: z.landmark }));
@@ -66,6 +67,12 @@ const builtIn = tripPlannerSpots.map((s) => ({
     .coord-info.bad { color: #b42318; }
     .item-name .tag { border-radius: 4px; padding: 0 .35rem; font-size: .72rem; margin-left: .3rem; font-weight: 500; }
     .tag.miss { background: #fef3c7; color: #92400e; }
+    .en-box { margin-top: .9rem; padding: .7rem .8rem .8rem; border: 1px dashed #cbd5e1; border-radius: 8px; background: #f8fafc; }
+    .en-head { display: flex; align-items: center; justify-content: space-between; gap: .6rem; flex-wrap: wrap; font-size: .8rem; font-weight: 600; color: #555; }
+    .en-auto { padding: .35rem .7rem; font-size: .82rem; }
+    .en-hint { margin: .45rem 0 0; }
+    .en-hint.bad { color: #c53030; }
+    .en-hint.ok { color: #276749; }
     .bi .tag.ok, .tag.ok { background: #dcfce7; color: #166534; }
     .drive summary { cursor: pointer; font-size: .8rem; font-weight: 600; color: #2d6a4f; margin-top: .6rem; }
     .drive-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .35rem .6rem; }
@@ -196,6 +203,14 @@ const builtIn = tripPlannerSpots.map((s) => ({
         <input type="text" id="f-url" placeholder="/blog/xxx/" />
         <label class="f" for="f-notes">備註（選填，顯示在景點下方）</label>
         <input type="text" id="f-notes" maxlength="200" />
+        <div class="en-box">
+          <div class="en-head"><span>英文（英文、印尼文頁面共用；簡中、港繁會自動轉，不用填）</span><button type="button" class="btn btn-gray en-auto" id="f-en-auto">🤖 自動翻譯</button></div>
+          <label class="f" for="f-name-en">英文名稱</label>
+          <input type="text" id="f-name-en" maxlength="100" placeholder="例：Tanjung Benoa Watersport" />
+          <label class="f" for="f-notes-en">英文備註</label>
+          <input type="text" id="f-notes-en" maxlength="300" />
+          <p class="hint en-hint" id="f-en-status">沒填：英文、印尼文頁面顯示中文名稱，備註不顯示。改了中文名稱或備註，記得英文也一起改。</p>
+        </div>
         <div class="row-btns">
           <button class="btn btn-green" id="f-submit">＋ 加入清單</button>
           <button class="btn btn-gray" id="f-cancel" hidden>取消編輯</button>
@@ -206,7 +221,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
   </div>
 </div>
 
-<script id="seed" type="application/json" set:html={JSON.stringify({ regions, zones, builtIn, landmarks })}></script>
+<script id="seed" type="application/json" set:html={JSON.stringify({ regions, zones, builtIn, landmarks, enSpots: EN_SPOTS })}></script>
 <script>
   import { driveTime, REGION_HOME_ZONE, ZONES, type ZoneId } from '../../data/baliZones';
   import AUTO_COORDS from '../../data/spotCoords.json';
@@ -215,13 +230,13 @@ const builtIn = tripPlannerSpots.map((s) => ({
   const REGIONS: { id: string; label: string }[] = seed.regions;
   const LANDMARKS: { zone: string; label: string; landmark: string }[] = seed.landmarks;
   const ZONE_LIST: { id: string; label: string }[] = seed.zones;
-  interface BuiltIn { id: string; name: string; region: string; zone: string; durationHours: number; allowedTimes: string[]; audience: string[]; blogUrl: string; notes: string; openTime?: string; closeTime?: string; closedDays?: number[]; rainy?: boolean; meal?: boolean; fullDay: boolean; drive?: Record<string, number> }
+  interface BuiltIn { id: string; name: string; region: string; zone: string; durationHours: number; allowedTimes: string[]; audience: string[]; blogUrl: string; notes: string; openTime?: string; closeTime?: string; closedDays?: number[]; rainy?: boolean; meal?: boolean; fullDay: boolean; drive?: Record<string, number>; nameEn?: string; notesEn?: string }
   const BUILT_IN: BuiltIn[] = seed.builtIn;
   const regionLabel = (id: string) => REGIONS.find((r) => r.id === id)?.label ?? id;
   const zoneLabel = (id: string) => ZONE_LIST.find((z) => z.id === id)?.label ?? id;
   const TIME_LABEL: Record<string, string> = { sunrise: '日出', morning: '上午', afternoon: '下午', sunset: '夕陽', evening: '晚上' };
 
-  interface Extra { id: string; name: string; region: string; zone: string; durationHours: number; allowedTimes: string[]; audience: string[]; blogUrl: string; notes: string; openTime?: string; closeTime?: string; closedDays?: number[]; rainy?: boolean; meal?: boolean; featured?: boolean; enabled: boolean; drive?: Record<string, number>; lat?: number; lng?: number }
+  interface Extra { id: string; name: string; region: string; zone: string; durationHours: number; allowedTimes: string[]; audience: string[]; blogUrl: string; notes: string; openTime?: string; closeTime?: string; closedDays?: number[]; rainy?: boolean; meal?: boolean; featured?: boolean; enabled: boolean; drive?: Record<string, number>; lat?: number; lng?: number; nameEn?: string; notesEn?: string }
   let token = '';
   type Override = Omit<Extra, 'id' | 'enabled'>;
   let data: { spots: Extra[]; hidden: string[]; overrides: Record<string, Override> } = { spots: [], hidden: [], overrides: {} };
@@ -231,6 +246,29 @@ const builtIn = tripPlannerSpots.map((s) => ({
   const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
   const esc = (s: unknown) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
   const markDirty = () => { $('dirty').hidden = false; };
+
+  // ── 英文名稱、備註（英文、印尼文頁面共用）：表單先帶入目前的翻譯；跟程式內建翻譯一樣就不另存 ──
+  const EN_DEFAULT: Record<string, { name?: string; notes?: string }> = seed.enSpots ?? {};
+  const EN_HINT = '沒填：英文、印尼文頁面顯示中文名稱，備註不顯示。改了中文名稱或備註，記得英文也一起改。';
+  // 後台新增的「…伴手禮」景點會取代內建的伴手禮採買（souvenir），用它的翻譯
+  const enKey = (id: string, name = '') => (!EN_DEFAULT[id] && name.includes('伴手禮') ? 'souvenir' : id);
+  function setEnForm(id: string, s: { name?: string; nameEn?: string; notesEn?: string }) {
+    const k = enKey(id, s.name);
+    $('f-name-en').value = s.nameEn || EN_DEFAULT[k]?.name || '';
+    $('f-notes-en').value = s.notesEn || EN_DEFAULT[k]?.notes || '';
+    const st = $('f-en-status'); st.className = 'hint en-hint'; st.textContent = EN_HINT;
+  }
+  function readEn(id: string): { nameEn?: string; notesEn?: string } {
+    const n = $('f-name-en').value.trim(), t = $('f-notes-en').value.trim();
+    const d = EN_DEFAULT[enKey(id, $('f-name').value.trim())] ?? {};
+    return { ...(n && n !== d.name ? { nameEn: n } : {}), ...(t && t !== d.notes ? { notesEn: t } : {}) };
+  }
+  const enTag = (id: string, s: { name?: string; nameEn?: string; notesEn?: string; notes?: string; enabled?: boolean }) => {
+    if (s.enabled === false) return '';
+    const k = enKey(id, s.name);
+    const name = s.nameEn || EN_DEFAULT[k]?.name, notes = s.notesEn || EN_DEFAULT[k]?.notes;
+    return !name ? '<span class="tag miss">缺英文</span>' : s.notes && !notes ? '<span class="tag miss">缺英文備註</span>' : '';
+  };
 
   // ── 座標：貼 Google 地圖連結或「緯度, 經度」 ──
   type LatLng = { lat: number; lng: number };
@@ -370,7 +408,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
     el.innerHTML = groups.map((g) => `<details class="group" data-fold-key="x:${g.r.id}"${openGroups.has('x:' + g.r.id) || (editing >= 0 && data.spots[editing]?.region === g.r.id) ? ' open' : ''}><summary>${esc(g.r.label)}<span class="cnt">${g.items.length} 個</span></summary><div class="group-body">${g.items.map(({ s, i }) => `
       <div class="item${s.enabled === false ? ' off' : ''}">
         <div class="item-body">
-          <div class="item-name">${esc(s.name)}${coordTag(s.id, s)} <small class="sid" title="景點 id（翻譯檔 src/i18n/tp3.en.ts、tp3.id.ts 用）">${esc(s.id)}</small></div>
+          <div class="item-name">${esc(s.name)}${coordTag(s.id, s)}${enTag(s.id, s)} <small class="sid" title="景點 id">${esc(s.id)}</small></div>
           <div class="item-meta">${esc(zoneLabel(s.zone))}${s.drive && Object.keys(s.drive).length ? '・手動車程' : ''}・停留 ${s.durationHours} 小時${s.openTime ? `・營業 ${s.openTime}–${s.closeTime}` : ''}${s.closedDays?.length ? `・星期${s.closedDays.map((d) => '日一二三四五六'[d]).join('、')}公休` : ''}${s.rainy ? '・🔆☔ 躲太陽/雨天備案' : ''}${s.meal ? '・🍽 用餐' : ''}${s.featured ? '・⭐ 優先推薦' : ''}${s.allowedTimes?.length ? '・' + s.allowedTimes.map((t) => TIME_LABEL[t]).join('/') : ''}${s.blogUrl ? '・' + esc(s.blogUrl) : ''}</div>
         </div>
         <button class="btn-icon" data-act="toggle" data-i="${i}">${s.enabled === false ? '啟用' : '停用'}</button>
@@ -399,7 +437,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
       if (!items.length) return '';
       const open = openGroups.has('bi:' + r.id) || !!q || items.some((s) => s.id === editingBuiltIn);
       return `<details class="group" data-fold-key="bi:${r.id}"${open ? ' open' : ''}><summary>${esc(r.label)}<span class="cnt">${items.length} 個</span></summary><div class="group-body">${items.map((s) => `<div class="bi${editingBuiltIn === s.id ? ' editing' : ''}">
-        <span class="bi-name">${esc(s.name)}${data.overrides[s.id] ? '<span class="tag">已修改</span>' : ''}${coordTag(s.id, s)} <small class="sid" title="景點 id（翻譯檔 src/i18n/tp3.en.ts、tp3.id.ts 用）">${esc(s.id)}</small><br><small>${s.zone ? esc(zoneLabel(s.zone)) : '跳島／外島'}${s.drive && Object.keys(s.drive).length ? '・手動車程' : ''}・停留 ${s.durationHours} 小時${s.openTime ? `・營業 ${s.openTime}–${s.closeTime}` : ''}${s.closedDays?.length ? `・星期${s.closedDays.map((d) => '日一二三四五六'[d]).join('、')}公休` : ''}${s.rainy ? '・🔆☔ 躲太陽/雨天備案' : ''}${s.meal ? '・🍽 用餐' : ''}${s.featured ? '・⭐ 優先推薦' : ''}${s.blogUrl ? '・' + esc(s.blogUrl) : ''}</small></span>
+        <span class="bi-name">${esc(s.name)}${data.overrides[s.id] ? '<span class="tag">已修改</span>' : ''}${coordTag(s.id, s)}${enTag(s.id, s)} <small class="sid" title="景點 id">${esc(s.id)}</small><br><small>${s.zone ? esc(zoneLabel(s.zone)) : '跳島／外島'}${s.drive && Object.keys(s.drive).length ? '・手動車程' : ''}・停留 ${s.durationHours} 小時${s.openTime ? `・營業 ${s.openTime}–${s.closeTime}` : ''}${s.closedDays?.length ? `・星期${s.closedDays.map((d) => '日一二三四五六'[d]).join('、')}公休` : ''}${s.rainy ? '・🔆☔ 躲太陽/雨天備案' : ''}${s.meal ? '・🍽 用餐' : ''}${s.featured ? '・⭐ 優先推薦' : ''}${s.blogUrl ? '・' + esc(s.blogUrl) : ''}</small></span>
         ${s.zone && !s.fullDay ? `<label><input type="checkbox" data-hide="${s.id}" ${hidden.has(s.id) ? 'checked' : ''}/>隱藏</label>` : ''}
         <button class="btn-icon" data-bi="edit" data-id="${s.id}">編輯</button>
         ${data.overrides[s.id] ? `<button class="btn-icon del" data-bi="reset" data-id="${s.id}">還原</button>` : ''}
@@ -455,7 +493,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
   const checked = (box: string) => [...document.querySelectorAll<HTMLInputElement>(`#${box} input:checked`)].map((x) => x.value);
   const setChecked = (box: string, vals: string[]) => document.querySelectorAll<HTMLInputElement>(`#${box} input`).forEach((x) => { x.checked = vals.includes(x.value); });
 
-  function fillForm(s: { name: string; region: string; zone: string; durationHours: number; allowedTimes?: string[]; audience?: string[]; blogUrl?: string; notes?: string; openTime?: string; closeTime?: string; closedDays?: number[]; rainy?: boolean; meal?: boolean; featured?: boolean; drive?: Record<string, number>; lat?: number; lng?: number }, id = '') {
+  function fillForm(s: { name: string; region: string; zone: string; durationHours: number; allowedTimes?: string[]; audience?: string[]; blogUrl?: string; notes?: string; openTime?: string; closeTime?: string; closedDays?: number[]; rainy?: boolean; meal?: boolean; featured?: boolean; drive?: Record<string, number>; lat?: number; lng?: number; nameEn?: string; notesEn?: string }, id = '') {
     setCoordForm(hasLatLng(s) ? { lat: s.lat!, lng: s.lng! } : null, id);
     $('f-name').value = s.name;
     $('f-region').value = s.region;
@@ -465,6 +503,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
     setChecked('f-aud', s.audience?.length === 6 ? [] : s.audience ?? []);
     $('f-url').value = s.blogUrl ?? '';
     $('f-notes').value = s.notes ?? '';
+    setEnForm(id, s);
     $('f-open').value = s.openTime ?? '';
     $('f-close').value = s.closeTime ?? '';
     setChecked('f-closed', (s.closedDays ?? []).map(String));
@@ -501,6 +540,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
     setChecked('f-aud', s.audience?.length === 6 ? [] : s.audience ?? []);
     $('f-url').value = s.blogUrl ?? '';
     $('f-notes').value = s.notes ?? '';
+    setEnForm(s.id, s);
     $('f-open').value = s.openTime ?? '';
     $('f-close').value = s.closeTime ?? '';
     setChecked('f-closed', (s.closedDays ?? []).map(String));
@@ -525,6 +565,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
     $('form-title').textContent = '新增景點';
     setCoordForm(null, '');
     ['f-name', 'f-url', 'f-notes', 'f-open', 'f-close'].forEach((id) => { $(id).value = ''; });
+    setEnForm('', {});
     $('f-hours').value = '1.5';
     setChecked('f-times', []);
     setChecked('f-aud', []);
@@ -555,6 +596,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
         blogUrl: url, notes: $('f-notes').value.trim(), openTime, closeTime, closedDays: checked('f-closed').map(Number), rainy: ($('f-rainy') as HTMLInputElement).checked, meal: ($('f-meal') as HTMLInputElement).checked, featured: ($('f-featured') as HTMLInputElement).checked,
         drive: $('f-zone').value ? readDrive() : {},
         ...coordOut,
+        ...readEn(id),
       };
       markDirty();
       resetForm();
@@ -562,14 +604,16 @@ const builtIn = tripPlannerSpots.map((s) => ({
       return;
     }
     if (!$('f-zone').value) { alert('新增的景點請選實際位置'); return; }
+    const spotId = editing >= 0 ? data.spots[editing].id : 'x_' + Date.now().toString(36);
     const spot: Extra = {
-      id: editing >= 0 ? data.spots[editing].id : 'x_' + Date.now().toString(36),
+      id: spotId,
       name, region: $('f-region').value, zone: $('f-zone').value,
       durationHours: Number($('f-hours').value) || 1.5,
       allowedTimes: checked('f-times'), audience: checked('f-aud'),
       blogUrl: url, notes: $('f-notes').value.trim(), openTime, closeTime, closedDays: checked('f-closed').map(Number), rainy: ($('f-rainy') as HTMLInputElement).checked, meal: ($('f-meal') as HTMLInputElement).checked, featured: ($('f-featured') as HTMLInputElement).checked,
       drive: readDrive(),
       ...coordOut,
+      ...readEn(spotId),
       enabled: editing >= 0 ? data.spots[editing].enabled : true,
     };
     if (editing >= 0) data.spots[editing] = spot; else data.spots.push(spot);
@@ -579,7 +623,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
   });
 
   // 匯入修改：[{ id, set: { 欄位: 值 } }]，內建景點沒改過的會先用原本的設定建一筆修改
-  const IMPORT_KEYS = new Set(['name', 'durationHours', 'rainy', 'meal', 'featured', 'lat', 'lng']);
+  const IMPORT_KEYS = new Set(['name', 'durationHours', 'rainy', 'meal', 'featured', 'lat', 'lng', 'nameEn', 'notesEn']);
   $('import-btn').addEventListener('click', () => {
     const st = $('import-status');
     let list: { id: string; set: Record<string, unknown> }[];
@@ -607,6 +651,31 @@ const builtIn = tripPlannerSpots.map((s) => ({
     renderList(); renderBuiltIn();
     st.textContent = `✅ 已套用 ${ok} 個景點${missing.length ? `；找不到 ${missing.length} 個：${missing.join('、')}` : ''}。檢查後請按「儲存全部」。`;
     st.style.color = missing.length ? '#b45309' : '#276749';
+  });
+
+  // 自動翻譯：用 Workers AI 把中文名稱、備註翻成英文，填進表單讓站長檢查
+  $('f-en-auto').addEventListener('click', async () => {
+    const name = $('f-name').value.trim(), notes = $('f-notes').value.trim();
+    const st = $('f-en-status');
+    if (!name) { alert('請先填景點名稱'); return; }
+    if (($('f-name-en').value.trim() || $('f-notes-en').value.trim()) && !confirm('英文欄位已經有內容，要換成自動翻譯的結果嗎？')) return;
+    const btn = $('f-en-auto');
+    btn.disabled = true;
+    st.className = 'hint en-hint';
+    st.textContent = '翻譯中…（約 3–10 秒）';
+    try {
+      const res = await fetch('/api/trip-spot-translate', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Admin-Token': token }, body: JSON.stringify({ name, notes }) });
+      const j = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(j.error || `錯誤 ${res.status}`);
+      $('f-name-en').value = j.nameEn || '';
+      $('f-notes-en').value = j.notesEn || '';
+      st.className = 'hint en-hint ok';
+      st.textContent = '✅ 已填入。檢查一下，再按下面的「加入清單」或「更新」，最後按上方「儲存全部」。';
+    } catch (e) {
+      st.className = 'hint en-hint bad';
+      st.textContent = `❌ ${(e as Error).message || '網路錯誤'}`;
+    }
+    btn.disabled = false;
   });
 
   $('save-btn').addEventListener('click', async () => {

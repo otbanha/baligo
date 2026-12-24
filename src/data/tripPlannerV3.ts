@@ -150,6 +150,12 @@ const sameItem = (a: TimelineItem, b: TimelineItem) => (a.spotId ? b.spotId === 
 /** 景點名稱、備註的翻譯（英文、印尼文頁面註冊；繁中不用）。排程邏輯一律用 spotById 的繁中名稱 */
 let spotText: Record<string, { name?: string; notes?: string }> = {};
 export function registerSpotText(m: Record<string, { name?: string; notes?: string }>): void { spotText = m; }
+/** 後台填的英文名稱、備註（英文、印尼文頁面共用，優先於程式內建翻譯；站長 2026-12-24） */
+let adminEnText: Record<string, { name?: string; notes?: string }> = {};
+const adminEn = (id: string): { name?: string; notes?: string } | undefined => {
+  const l = getLang();
+  return l === 'en' || l === 'id' ? adminEnText[id] : undefined;
+};
 /** 本站文章在目前語言的標題（slug → 標題；繁中不用） */
 let articleTitles: Record<string, string> = {};
 export function registerArticleTitles(m: Record<string, string>): void { articleTitles = m; }
@@ -159,11 +165,11 @@ export const articleTitle = (url: string, zh: string): string => {
   return (slug && articleTitles[decodeURIComponent(slug)]) || L(zh);
 };
 /** 景點顯示名稱 */
-export const spotLabel = (id: string | undefined, fallback = ''): string => (id ? spotText[id]?.name ?? spotById[id]?.name : undefined) ?? fallback;
+export const spotLabel = (id: string | undefined, fallback = ''): string => (id ? adminEn(id)?.name ?? spotText[id]?.name ?? spotById[id]?.name : undefined) ?? fallback;
 /** 行程項目顯示名稱：景點用翻譯，其他就是 title */
-export const itemLabel = (it: TimelineItem): string => (it.spotId && spotText[it.spotId]?.name) || it.title;
+export const itemLabel = (it: TimelineItem): string => (it.spotId && (adminEn(it.spotId)?.name || spotText[it.spotId]?.name)) || it.title;
 /** 景點的後台備註（依語言；英文、印尼文沒翻譯就不顯示，不顯示中文） */
-export const spotNotes = (id: string | undefined): string | undefined => (!id ? undefined : getLang() === 'zh-tw' ? spotById[id]?.notes : spotText[id]?.notes ?? (isZh(getLang()) ? spotById[id]?.notes : undefined));
+export const spotNotes = (id: string | undefined): string | undefined => (!id ? undefined : getLang() === 'zh-tw' ? spotById[id]?.notes : adminEn(id)?.notes ?? spotText[id]?.notes ?? (isZh(getLang()) ? spotById[id]?.notes : undefined));
 /** 行程項目的備註：是後台填的那段就換成翻譯 */
 export const itemNote = (it: TimelineItem): string | undefined => (it.note && it.spotId && spotById[it.spotId]?.notes === it.note ? spotNotes(it.spotId) : it.note);
 /** 小區名稱（依語言） */
@@ -2606,6 +2612,9 @@ export interface ExtraSpot {
   audience?: Audience[];
   blogUrl?: string;
   notes?: string;
+  /** 後台填的英文名稱、備註（英文、印尼文頁面用） */
+  nameEn?: string;
+  notesEn?: string;
   openTime?: string;
   closeTime?: string;
   closedDays?: number[];
@@ -2635,6 +2644,8 @@ export interface SpotOverride {
   audience?: Audience[];
   blogUrl?: string;
   notes?: string;
+  nameEn?: string;
+  notesEn?: string;
   openTime?: string;
   closeTime?: string;
   closedDays?: number[];
@@ -2657,11 +2668,15 @@ export function initSpotGeo(): void {
 
 export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[]; overrides?: Record<string, SpotOverride> }): void {
   for (const h of data.hidden ?? []) hiddenNearby.add(h);
+  const setEn = (id: string, o: { nameEn?: string; notesEn?: string }) => {
+    if (o.nameEn || o.notesEn) adminEnText[id] = { ...(o.nameEn ? { name: o.nameEn } : {}), ...(o.notesEn ? { notes: o.notesEn } : {}) };
+  };
   // 內建景點的修改：直接改景點庫裡那一筆（tripPlannerSpots 與 spotById 是同一個物件）
   for (const [id, o] of Object.entries(data.overrides ?? {})) {
     const s = spotById[id];
     if (!s || id === SOUVENIR_ID || !o?.name || !REGION_INFO[o.region]) continue;
     if (o.zone && !ZONES[o.zone]) continue;
+    setEn(id, o);
     s.name = o.name;
     s.region = o.region;
     s.zone = o.zone || undefined;
@@ -2687,6 +2702,7 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
       if (x.durationHours) s.durationHours = Math.min(3, Math.max(0.5, x.durationHours));
       s.blogUrl = x.blogUrl || SOUVENIR_URL;
       s.notes = x.notes || undefined;
+      setEn(SOUVENIR_ID, x);
       continue;
     }
     if (x.enabled === false || !x.name || !ZONES[x.zone] || !REGION_INFO[x.region] || spotById[x.id]) continue;
@@ -2705,6 +2721,7 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
     };
     setManualDrive(spot.id, hasDrive(x.drive) ? x.drive : undefined);
     setAdminCoords(spot.id, x.lat, x.lng);
+    setEn(spot.id, x);
     tripPlannerSpots.push(spot);
     spotById[spot.id] = spot;
   }
