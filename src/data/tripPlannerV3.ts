@@ -17,7 +17,7 @@ import type { Audience, RegionId, SlotTime, Spot } from './tripPlannerSpots';
 import { tripPlannerSpots, spotById } from './tripPlannerSpots';
 import { AREA_PILLARS } from './accommodationPillars';
 import { ZONES, REGION_HOME_ZONE, driveTime, driveTimeTo, formatDrive, formatMinutes, type ZoneId } from './baliZones';
-import { applySpotGeo, setManualDrive, setAdminCoords, hasCoords } from './spotGeo';
+import { applySpotGeo, setManualDrive, setAdminCoords, hasCoords, baseZoneOf } from './spotGeo';
 import { itemTitle, setNameResolvers, type ItemKey, type ItemArgs } from './tripPlannerV3Text';
 import { L, getLang, isZh, lazyFields, lazyRecord } from '../i18n/tp3';
 export type { ItemKey, ItemArgs } from './tripPlannerV3Text';
@@ -1818,13 +1818,13 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
 }
 
 // ── 午餐、晚餐優先排真的餐廳（站長 2026-12-24）─────────────────────
-// 泛用的「午餐／晚餐」和「庫塔美食」這類沒有地點的一餐：換成後台有座標、離上一站 30 分鐘內的餐廳。
-// 找不到符合的（太遠、沒開、會讓那天太晚或多出警告）就維持原本的。
+// 泛用的「午餐／晚餐」和「庫塔美食」這類沒有地點的一餐：換成後台有座標、離上一站 25 分鐘內的餐廳（2026-12-24 由 30 改 25）。
+// 找不到符合的（太遠、沒開、會讓那天太晚或多出警告）：用泛用的「午餐／晚餐」格子，「XX 美食」也換成泛用格子。
 /** 沒有單一地點的「XX 美食」 */
 const GENERIC_FOOD = /美食(推薦|\/咖啡廳)?$/;
 /** 後台勾了「用餐」但其實是活動（樂園、購物、泳池、課程、海灘俱樂部…）：不拿來當一餐 */
 const NOT_RESTAURANT = /動物園|Safari|水族|仙女園|泳池|Pool|Farm House|Bird Park|樂園|Park|Playground|GWK|神鷹|購物|Collection|Outlet|Mall|遊樂場|攀岩|Climb|高爾夫|課|Class|Cruise|郵輪|下午茶|Beach Club|海灘俱樂部|Dayclub|Kids Club|Cat Cafe|Social|Creative City|Fest|美食/i;
-export const REAL_MEAL_MINUTES = 30;
+export const REAL_MEAL_MINUTES = 25;
 /** 名稱寫明是餐廳的，就算也有「下午茶」「Pool」這類字也算 */
 const RESTAURANT_WORD = /Restaurant|Resto\b|Kitchen|餐廳|料理|Cuisine|Grill/i;
 const isRestaurant = (s: Spot) => isMeal(s) && !!s.zone && hasCoords(s.id) && !s.isFullDay && !isDayTour(s) && !isSunsetMeal(s)
@@ -1852,7 +1852,7 @@ function preferRealMeals(days: PlannedDay[], input: TripInput): void {
     const base = view(day);
     const baseEnd = base.items[base.items.length - 1]?.end ?? 0;
     let cur = day;
-    for (let guard = 0; guard < 4; guard++) {
+    for (let guard = 0; guard < 8; guard++) {
       const stops = cur.items.filter((i) => i.kind !== 'drive');
       const before = view(cur);
       let changed = false;
@@ -1886,6 +1886,16 @@ function preferRealMeals(days: PlannedDay[], input: TripInput): void {
           used.add(s.id);
           changed = true;
           break;
+        }
+        // 25 分鐘內沒有餐廳：「XX 美食」改成泛用的午餐／晚餐格子（區域照原本那一區，畫面上會連到那一區的美食攻略）
+        if (!changed && it.kind === 'spot' && it.spotId) {
+          const sp = spotById[it.spotId];
+          const zone = (sp && baseZoneOf(sp)) ?? it.zone;
+          const meal: TimelineItem = { kind: 'meal', start: it.start, end: it.start + (role === 'lunch' ? 60 : 75), ...T(role), zone };
+          const next = { ...cur, items: stops.map((x) => (x === it ? meal : x)) };
+          const rr = retimeDay(next, days, input);
+          const stored = { ...next, items: rr.items, totalDriveMinutes: rr.totalDriveMinutes };
+          if (bad(view(stored)) <= bad(base)) { cur = stored; changed = true; }
         }
       }
       if (!changed) break;
