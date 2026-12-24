@@ -2648,3 +2648,71 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
   applySpotGeo(tripPlannerSpots);
 }
 const SUNSET_ONLY = /火舞|kecak/i;
+
+// ───────── 行前 to do（站長 2026-12-24）：照排好的行程產生，在瀏覽器裡算，不呼叫 AI 也不連伺服器 ─────────
+export interface TodoItem { key: string; text: string; days?: string; url?: string; linkText?: string }
+export interface TodoGroup { title: string; items: TodoItem[] }
+
+/** 寧靜日（全島停擺 24 小時）：日期每年不同，有公告的才列 */
+const NYEPI: { day: string; label: string }[] = [{ day: '2027-03-08', label: '2027 年 3 月 8 日 06:00 到 3 月 9 日 06:00' }];
+
+/** 看名稱是餐廳（要訂位）；景點只是勾了「用餐」的（例：GWK 園區內可吃）不算 */
+const RESTAURANT = /餐|晚宴|下午茶|吃到飽|自助|龍蝦|海鮮|Cafe|Café|Restaurant|Grill|Kitchen|Bistro|Dining|Lotus|Titi Batu|Wahaha/i;
+
+export function buildTodos(days: PlannedDay[], input: TripInput): TodoGroup[] {
+  const book: TodoItem[] = [], docs: TodoItem[] = [], pack: TodoItem[] = [], warn: TodoItem[] = [];
+  const dayList = (ns: number[]) => [...new Set(ns)].map((n) => `D${n}`).join('、');
+  // 景點 → 第幾天
+  const seen = new Map<string, { s: Spot; days: number[] }>();
+  for (const d of days) for (const i of d.items) {
+    if (i.kind !== 'spot' || !i.spotId || isSouvenir(i)) continue;
+    const s = spotById[i.spotId]; if (!s) continue;
+    const e = seen.get(s.id) ?? { s, days: [] }; e.days.push(d.dayNumber); seen.set(s.id, e);
+  }
+  const spots = [...seen.values()];
+  // 住宿
+  const stays: { region: RegionId; nights: number }[] = [];
+  for (const d of days) if (d.hotelRegion) { const last = stays.at(-1); if (last && last.region === d.hotelRegion) last.nights++; else stays.push({ region: d.hotelRegion, nights: 1 }); }
+  if (stays.length) book.push({ key: 'hotel', text: `訂飯店：${stays.map((s) => `${REGION_INFO[s.region].label} ${s.nights} 晚`).join('、')}`, url: '/blog/bali-accommodation-area-guide/', linkText: '住宿區域怎麼選' });
+  // 離島船票
+  const boatDays = days.filter((d) => d.type === 'island' || d.items.some((i) => i.kind === 'boat')).map((d) => d.dayNumber);
+  if (boatDays.length) book.push({ key: 'boat', text: '訂快艇船票，當天提早 1 小時到港口', days: dayList(boatDays) });
+  // 一日遊
+  for (const { s, days: ds } of spots.filter((x) => isDayTour(x.s))) book.push({ key: `tour:${s.id}`, text: `預約一日遊：${s.name}`, days: dayList(ds), url: s.blogUrl, linkText: /klook/i.test(s.blogUrl ?? '') ? '訂票' : '攻略' });
+  // 要先買票的（有 Klook 連結）
+  for (const { s, days: ds } of spots.filter((x) => !isDayTour(x.s) && !isMeal(x.s) && /klook/i.test(x.s.blogUrl ?? ''))) book.push({ key: `ticket:${s.id}`, text: `先買票：${s.name}`, days: dayList(ds), url: s.blogUrl, linkText: '訂票' });
+  // 要訂位的餐廳（有實際地點的用餐景點、夕陽餐廳）
+  for (const { s, days: ds } of spots.filter((x) => isMeal(x.s) && !isDayTour(x.s) && (isSunsetMeal(x.s) || (hasCoords(x.s.id) && RESTAURANT.test(x.s.name))))) book.push({ key: `table:${s.id}`, text: `先訂位：${s.name}${isSunsetMeal(s) ? '（夕陽位熱門）' : ''}`, days: dayList(ds), url: s.blogUrl, linkText: /klook/i.test(s.blogUrl ?? '') ? '訂位' : '攻略' });
+  // 包車：每天都有車程
+  // 分享連結打開時還沒算車程（沒有 drive），所以有兩天以上就提醒
+  if (days.length > 1) book.push({ key: 'car', text: '約包車司機（每天的車程都以包車估算）', url: '/blog/bali-private-car-hire-guide/', linkText: '包車攻略' });
+
+  docs.push({ key: 'passport', text: '確認護照效期還有 6 個月以上' });
+  docs.push({ key: 'visa', text: '申請電子落地簽 e-VOA（或到機場辦落地簽）', url: '/blog/bali-visa-on-arrival-vs-evisa/', linkText: '簽證攻略' });
+  docs.push({ key: 'levy', text: '線上繳峇里島觀光稅（Love Bali）', url: '/blog/2026-bali-tourism-tax-guide/', linkText: '繳費教學' });
+  docs.push({ key: 'arrival', text: '線上填入境卡（All Indonesia）', url: '/blog/bali-all-indonesia-arrival-guide/', linkText: '填寫教學' });
+  docs.push({ key: 'sim', text: '準備網卡或 eSIM', url: '/blog/bali-sim-card-esim-guide/', linkText: '網卡比較' });
+  docs.push({ key: 'cash', text: '換一些印尼盾現金（小店、小費用）', url: '/blog/bali-currency-exchange-guide/', linkText: '換匯攻略' });
+
+  const has = (re: RegExp) => spots.filter((x) => re.test(x.s.name) || (re.test(x.s.zone ?? '')));
+  const temple = has(/廟|寺|聖泉|Pura|Temple/i);
+  if (temple.length) pack.push({ key: 'sarong', text: '進寺廟要穿過膝的長褲或裙子，可以帶紗龍', days: dayList(temple.flatMap((x) => x.days)) });
+  const cold = has(/kintamani|京打馬尼|火山|日出|巴杜爾/i);
+  if (cold.length) pack.push({ key: 'jacket', text: '山上早晚冷，帶一件薄外套', days: dayList(cold.flatMap((x) => x.days)) });
+  const water = has(/水上樂園|Waterbom|浮潛|潛水|泳池|溫泉|衝浪|泛舟|Rafting|Tubing|Holywings|海灘俱樂部|Beach Club/i);
+  if (water.length || boatDays.length) pack.push({ key: 'swim', text: '泳衣、毛巾、替換衣物', days: dayList([...water.flatMap((x) => x.days), ...boatDays]) });
+  pack.push({ key: 'sun', text: '防曬、防蚊液、轉接頭（兩孔圓形插座）' });
+
+  // 寧靜日
+  if (input.startDate) {
+    const start = new Date(input.startDate + 'T00:00:00');
+    const end = new Date(start); end.setDate(end.getDate() + input.days - 1);
+    for (const n of NYEPI) { const t = new Date(n.day + 'T00:00:00'); if (t >= start && t <= end) warn.push({ key: `nyepi:${n.day}`, text: `行程碰到寧靜日（${n.label}）：全島不能出門、機場關閉，那天請留在飯店`, days: `D${Math.round((t.getTime() - start.getTime()) / 864e5) + 1}`, url: '/blog/Nyepi-ogoh-ogoh-2027/', linkText: '寧靜日攻略' }); }
+  }
+  return [
+    ...(warn.length ? [{ title: '⚠️ 要特別注意', items: warn }] : []),
+    { title: '出發前 1 個月：預訂', items: book },
+    { title: '出發前 1 週：證件與準備', items: docs },
+    { title: '打包', items: pack },
+  ].filter((g) => g.items.length);
+}

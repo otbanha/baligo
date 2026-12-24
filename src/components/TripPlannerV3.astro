@@ -237,6 +237,7 @@ const FAQ: [string, string][] = [
           <button type="button" class="tp3-btn tp3-btn-primary" data-action="share">分享連結</button>
         </div>
       </div>
+      <div id="tp3-todo"></div>
       <div id="tp3-must"></div>
       <div class="tp3-grid">
         <div id="tp3-days-list" class="tp3-days"></div>
@@ -327,6 +328,26 @@ const FAQ: [string, string][] = [
 
 /* 共用元件 */
 .tp3-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.tp3-todo{background:#fff;border:1px solid var(--line);border-left:4px solid var(--green);border-radius:14px;margin:0 0 16px;padding:0}
+.tp3-todo>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;padding:14px 18px;font-weight:700;color:var(--ink)}
+.tp3-todo>summary::-webkit-details-marker{display:none}
+.tp3-todo>summary::after{content:'展開';margin-left:auto;font-size:.82rem;font-weight:500;color:var(--green)}
+.tp3-todo[open]>summary::after{content:'收起'}
+.tp3-todo-count{font-size:.82rem;font-weight:500;color:#5b6b64}
+.tp3-todo-meter{flex:0 0 72px;height:6px;border-radius:3px;background:#E3EBE6;overflow:hidden}
+.tp3-todo-meter i{display:block;height:100%;background:var(--green);transition:width .2s}
+.tp3-todo-body{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:4px 24px;padding:0 18px 16px}
+.tp3-todo-group h4{margin:10px 0 6px;font-size:.86rem;color:var(--green-d)}
+.tp3-todo-group.is-warn h4{color:#B45309}
+.tp3-todo-group ul{list-style:none;margin:0;padding:0}
+.tp3-todo-group li{margin:0 0 6px;display:grid;grid-template-columns:16px 1fr;gap:8px;align-items:start;font-size:.9rem;line-height:1.45}
+.tp3-todo-group label{cursor:pointer}
+.tp3-todo-group input{margin:3px 0 0;accent-color:var(--green);width:16px;height:16px}
+.tp3-todo-group input:checked+div label{color:#8A968F;text-decoration:line-through}
+.tp3-todo-group .tp3-todo-d{color:#5b6b64;font-size:.8rem;margin-left:4px;white-space:nowrap}
+.tp3-todo-group a{font-size:.8rem;margin-left:6px;color:var(--green);white-space:nowrap}
+.tp3-todo-group.is-warn label{color:#92400E}
+.tp3-todo-group input:focus-visible{outline:2px solid var(--green);outline-offset:2px}
 .tp3-h2{font-weight:800;font-size:22px;margin:0 0 8px}
 .tp3-h3{font-weight:700;font-size:16px;margin:0 0 6px}
 .tp3-muted{color:var(--muted);font-size:14px;line-height:1.65;margin:0 0 12px}
@@ -763,6 +784,18 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   .pp-qr svg{width:100pt;height:100pt;display:block}
   .pp-item a,.pp-blist a{color:#1B5E8C;text-decoration:none;border-bottom:.5pt solid #9CC3DB}
   .pp-map{margin-left:auto;font-size:8pt;font-weight:700;color:#1B5E8C;text-decoration:none;white-space:nowrap}
+  .pp-todo{border:.75pt solid #24674B;border-radius:6pt;padding:6pt 9pt 4pt;margin:0 0 10pt;break-inside:avoid}
+  .pp-todo h3{margin:0 0 3pt;font-size:10pt;color:#24674B}
+  .pp-todo-cols{columns:2;column-gap:14pt;font-size:8pt;line-height:1.4}
+  .pp-todo-g{break-inside:avoid;margin:0 0 4pt}
+  .pp-todo-g h4{margin:0 0 1pt;font-size:8pt;color:#1B4D38}
+  .pp-todo-g.is-warn h4,.pp-todo-g.is-warn li{color:#92400E}
+  .pp-todo-g ul{list-style:none;margin:0;padding:0}
+  .pp-todo-g li{padding-left:11pt;text-indent:-11pt}
+  .pp-todo-g li::before{content:'☐ '}
+  .pp-todo-g li.done::before{content:'☑ '}
+  .pp-todo-g em{font-style:normal;color:#5b6b64}
+  .pp-todo-g a{color:#24674B}
   .pp-overview{width:100%;border-collapse:collapse;margin:0 0 10pt;font-size:8.5pt}
   .pp-overview th,.pp-overview td{text-align:left;padding:3pt 6pt;border-bottom:.5pt solid #C9D2CE;vertical-align:top}
   .pp-overview th{background:#EEF3EF;font-weight:700}
@@ -808,7 +841,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
 <script>
   import {
     REGION_INFO, INTEREST_SPOTS, accommodationArticle, checkStays, suggestStays, buildItinerary,
-    retimeDay, weekdayOf, closedOn, nearbySpots, nearbyFullCount, rainyPlans, NEARBY_MINUTES, isDayTour, canHostDayTour, currentDayTitle, placeSpot, slotOptions, sameDayClash, slotText, isEditable, formatClock, buildPlanB, normalizeMeals, mealRoleOf, spotById, registerExtraSpots, isMealSpot, initSpotGeo,
+    retimeDay, weekdayOf, closedOn, nearbySpots, nearbyFullCount, rainyPlans, NEARBY_MINUTES, isDayTour, canHostDayTour, currentDayTitle, placeSpot, buildTodos, slotOptions, sameDayClash, slotText, isEditable, formatClock, buildPlanB, normalizeMeals, mealRoleOf, spotById, registerExtraSpots, isMealSpot, initSpotGeo,
     addDayFor, switchStayFor, nearestStayRegion,
     SOUVENIR_ID, SOUVENIR_ZONE, souvenirItem,
     type TripInput, type Stay, type PlannedDay, type TimelineItem, type InterestId, type NearbySpot,
@@ -1762,6 +1795,37 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       return `<li class="pp-item pp-${it.kind}"><time>${formatClock(it.start)}${it.end > it.start ? `–${formatClock(it.end)}` : ''}</time><span><b>${url ? `<a href="${esc(url)}">${esc(it.title)}</a>` : esc(it.title)}</b>${meta ? `<small>${esc(meta)}</small>` : ''}${note && note !== meta ? `<small>${esc(note)}</small>` : ''}</span></li>`;
     }).join('');
   }
+  // ── 行前 to do：照現在的行程算（第 3 步改了就跟著變），勾選存在這台裝置的瀏覽器 ──
+  const TODO_DONE = 'tp3-todo-done', TODO_CLOSED = 'tp3-todo-closed';
+  const todoDone = (): Set<string> => { try { return new Set(JSON.parse(localStorage.getItem(TODO_DONE) || '[]')); } catch { return new Set(); } };
+  function renderTodo(all: PlannedDay[]) {
+    const host = $('#tp3-todo');
+    const groups = buildTodos(all, state.input);
+    const done = todoDone();
+    const keys = groups.flatMap((g) => g.items.map((i) => i.key));
+    const n = keys.filter((k) => done.has(k)).length;
+    let closed = false; try { closed = localStorage.getItem(TODO_CLOSED) === '1'; } catch { /* ignore */ }
+    host.innerHTML = `<details class="tp3-todo"${closed ? '' : ' open'}>
+      <summary>行前 to do <span class="tp3-todo-count">${n} / ${keys.length} 項完成</span><span class="tp3-todo-meter" aria-hidden="true"><i style="width:${keys.length ? Math.round((n / keys.length) * 100) : 0}%"></i></span></summary>
+      <div class="tp3-todo-body">${groups.map((g) => `<div class="tp3-todo-group${g.title.startsWith('⚠️') ? ' is-warn' : ''}"><h4>${esc(g.title)}</h4><ul>${g.items.map((i) => { const id = `tp3-todo-${i.key.replace(/[^\w-]/g, '_')}`; return `<li><input type="checkbox" id="${id}" data-todo="${esc(i.key)}"${done.has(i.key) ? ' checked' : ''}><div><label for="${id}">${esc(i.text)}${i.days ? `<span class="tp3-todo-d">${esc(i.days)}</span>` : ''}</label>${i.url ? `<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.linkText ?? '看說明')}</a>` : ''}</div></li>`; }).join('')}</ul></div>`).join('')}</div>
+    </details>`;
+    const det = host.querySelector('details')!;
+    det.addEventListener('toggle', () => { try { localStorage.setItem(TODO_CLOSED, det.open ? '0' : '1'); } catch { /* ignore */ } });
+    host.querySelectorAll<HTMLInputElement>('input[data-todo]').forEach((cb) => cb.addEventListener('change', () => {
+      const d = todoDone(); if (cb.checked) d.add(cb.dataset.todo!); else d.delete(cb.dataset.todo!);
+      try { localStorage.setItem(TODO_DONE, JSON.stringify([...d])); } catch { /* ignore */ }
+      const m = keys.filter((k) => d.has(k)).length;
+      host.querySelector('.tp3-todo-count')!.textContent = `${m} / ${keys.length} 項完成`;
+      (host.querySelector('.tp3-todo-meter i') as HTMLElement).style.width = `${keys.length ? Math.round((m / keys.length) * 100) : 0}%`;
+    }));
+  }
+  function printTodo(all: PlannedDay[]): string {
+    const groups = buildTodos(all, state.input);
+    if (!groups.length) return '';
+    const done = todoDone();
+    return `<section class="pp-todo"><h3>行前 to do</h3><div class="pp-todo-cols">${groups.map((g) => `<div class="pp-todo-g${g.title.startsWith('⚠️') ? ' is-warn' : ''}"><h4>${esc(g.title)}</h4><ul>${g.items.map((i) => `<li${done.has(i.key) ? ' class="done"' : ''}>${i.url ? `<a href="${esc(abs(i.url))}">${esc(i.text)}</a>` : esc(i.text)}${i.days ? ` <em>${esc(i.days)}</em>` : ''}</li>`).join('')}</ul></div>`).join('')}</div></section>`;
+  }
+
   function buildPrint() {
     const all = state.days;
     const host = $('#tp3-print');
@@ -1799,6 +1863,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         <p class="pp-legend">藍色景點名稱可以點開攻略；每天的「Google 地圖路線」會從你所在的位置（飯店）帶你依序走完當天景點。</p>
         ${(() => { const qr = linkNow(); return `<a class="pp-qr" href="${esc(qr)}">${renderSVG(qr, { ecc: 'L', border: 2 })}<span>掃描或點這裡<br>打開線上行程，可以繼續修改</span></a>`; })()}
       </header>
+      ${printTodo(all)}
       <table class="pp-overview"><thead><tr><th>天</th><th>日期</th><th>行程</th><th>今晚住</th></tr></thead><tbody>
         ${all.map((d) => `<tr><td>D${d.dayNumber}</td><td>${esc(d.dateLabel ?? '')}</td><td>${esc(currentDayTitle(d))}</td><td>${d.hotelRegion ? esc(label(d.hotelRegion)) : '—'}</td></tr>`).join('')}
       </tbody></table>
@@ -1820,6 +1885,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     let total = 0;
     $('#tp3-days-list').innerHTML = all.map((d, di) => { const x = renderDay(d, di, all); total += x.drive; return x.html; }).join('');
     $('#tp3-trip-drive').textContent = `這份行程坐車合計 ${formatMinutes(total)}`;
+    renderTodo(all);
     const regions = [...new Set(state.stays.map((s) => s.region))];
     $('#tp3-accom').innerHTML = regions.map((r) => {
       const guides = ACCOMMODATION_GUIDES[r];
