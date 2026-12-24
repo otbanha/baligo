@@ -98,7 +98,7 @@ const FAQ: [string, string][] = [
             <li><img src="/images/trip-planner/qs-friends-s.webp" alt="" width="400" height="300" decoding="async" loading="lazy" /><span class="tp3-qs-n" aria-hidden="true">2</span><h3>住哪幾區</h3><p>點<b>「新增」</b>加入區域。不會選，按<b>「幫我建議」</b>。</p></li>
             <li><img src="/images/trip-planner/qs-couple-s.webp" alt="" width="400" height="300" decoding="async" loading="lazy" /><span class="tp3-qs-n" aria-hidden="true">3</span><h3>每天都排好了</h3><p>車程、用餐都算好，附雨天 Plan B。可以<b>存成 PDF</b>、<b>加入行事曆</b>。</p></li>
             <li><img src="/images/trip-planner/qs-family-s.webp" alt="" width="400" height="300" decoding="async" loading="lazy" /><span class="tp3-qs-n" aria-hidden="true">4</span><h3>不喜歡就改</h3><p>按那一天的<b>「調整」</b>，刪掉、換順序或移到別天。</p></li>
-            <li><img src="/images/trip-planner/qs-budget-s.webp" alt="" width="400" height="300" decoding="async" loading="lazy" /><span class="tp3-qs-n" aria-hidden="true">5</span><h3>記帳</h3><p>根據你的行程開好帳本，按<b>「開始記帳」</b>。事先付、當場付分開記。</p></li>
+            <li><img src="/images/trip-planner/qs-budget-s.webp" alt="" width="400" height="300" decoding="async" loading="lazy" /><span class="tp3-qs-n" aria-hidden="true">5</span><h3>記帳</h3><p>根據你的行程開好帳本，按<b>「開始記帳」</b>。事先付、當場付分開記。</p><a class="tp3-qs-link" href="/trip-budget/">已經有行程了？直接開空白帳本 →</a></li>
         </ol>
       </section>
       <fieldset>
@@ -702,6 +702,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
 .tp3-qs-steps h3{margin:0 0 3px;font-size:.98rem;line-height:1.35;color:#2E2A22}
 .tp3-qs-steps p{margin:0;font-size:.86rem;line-height:1.65}
 .tp3-qs-steps b{color:var(--green-d);font-weight:700}
+.tp3-qs-link{justify-self:start;align-self:start;display:inline-flex;align-items:center;min-height:44px;font-size:.86rem;font-weight:700;color:var(--green-d);text-decoration:underline;text-underline-offset:3px}
 .tp3-qs-toggle:focus-visible{outline:2px solid var(--green);outline-offset:2px}
 @media (max-width:760px){
   .tp3-qs{padding:12px 12px 14px}
@@ -710,6 +711,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   .tp3-qs-steps img{grid-row:1 / span 2;width:76px;height:76px;aspect-ratio:1;border-radius:50%}
   .tp3-qs-n{position:absolute;left:0;top:25px;margin:0}
   .tp3-qs-steps h3{align-self:end;margin-top:4px}
+  .tp3-qs-link{grid-column:2}
   .tp3-qs-steps li:not(:last-child)::after{left:12px;right:auto;top:51px;bottom:-37px;border-top:0;border-left:2px dashed #C9B48E}
 }
 @media print{.tp3-qs{display:none}}
