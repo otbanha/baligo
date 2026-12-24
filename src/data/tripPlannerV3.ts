@@ -881,8 +881,8 @@ function eveningValue(s: Spot, input: TripInput): number {
   return interestScore(s, input) + (daytimeOk ? 0 : 1.5) + (lateNight(s, input) ? 2 : 0);
 }
 
-/** 同性質的景點，一趟旅程只排一個（站長 2026-12-22：Alas Harum 梯田樂園／烏布梯田；各個秘境沙灘；2026-12-23：兩區都列的 Mookiland、海洋公園、出海釣魚） */
-const ONE_PER_TRIP: RegExp[] = [/Alas Harum|^烏布梯田$/, /秘境沙灘/, /Mookiland/i, /Bali Exotic Marine Park/i, /^出海釣魚$/];
+/** 同性質的景點，一趟旅程只排一個（站長 2026-12-22：Alas Harum 梯田樂園／烏布梯田；各個秘境沙灘；2026-12-23：兩區都列的 Mookiland、海洋公園、出海釣魚；2026-12-24：金巴蘭、水明漾兩家 Wahaha 豬肋排） */
+const ONE_PER_TRIP: RegExp[] = [/Alas Harum|^烏布梯田$/, /秘境沙灘/, /Mookiland/i, /Bali Exotic Marine Park/i, /^出海釣魚$/, /Wahaha/i];
 export function sameKindTaken(s: Spot, usedIds: Iterable<string>): boolean {
   const re = ONE_PER_TRIP.find((x) => x.test(s.name));
   if (!re) return false;
@@ -1812,8 +1812,86 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
   }
   days.forEach((d, k) => { const x = attachCompanions(d, days, input); if (x !== d) { const rr = retimeDay(x, days, input); days[k] = { ...x, items: rr.items, totalDriveMinutes: rr.totalDriveMinutes }; } });
   for (const id of ALWAYS_TRY) fillAlwaysTry(days, id, input);
+  preferRealMeals(days, input);
   applyNyepi(days, input);
   return days;
+}
+
+// ── 午餐、晚餐優先排真的餐廳（站長 2026-12-24）─────────────────────
+// 泛用的「午餐／晚餐」和「庫塔美食」這類沒有地點的一餐：換成後台有座標、離上一站 30 分鐘內的餐廳。
+// 找不到符合的（太遠、沒開、會讓那天太晚或多出警告）就維持原本的。
+/** 沒有單一地點的「XX 美食」 */
+const GENERIC_FOOD = /美食(推薦|\/咖啡廳)?$/;
+/** 後台勾了「用餐」但其實是活動（樂園、購物、泳池、課程、海灘俱樂部…）：不拿來當一餐 */
+const NOT_RESTAURANT = /動物園|Safari|水族|仙女園|泳池|Pool|Farm House|Bird Park|樂園|Park|Playground|GWK|神鷹|購物|Collection|Outlet|Mall|遊樂場|攀岩|Climb|高爾夫|課|Class|Cruise|郵輪|下午茶|Beach Club|海灘俱樂部|Dayclub|Kids Club|Cat Cafe|Social|Creative City|Fest|美食/i;
+export const REAL_MEAL_MINUTES = 30;
+/** 名稱寫明是餐廳的，就算也有「下午茶」「Pool」這類字也算 */
+const RESTAURANT_WORD = /Restaurant|Resto\b|Kitchen|餐廳|料理|Cuisine|Grill/i;
+const isRestaurant = (s: Spot) => isMeal(s) && !!s.zone && hasCoords(s.id) && !s.isFullDay && !isDayTour(s) && !isSunsetMeal(s)
+  && s.durationHours <= 2.5 && (RESTAURANT_WORD.test(s.name) || !NOT_RESTAURANT.test(s.name)) && !/Cat Cafe|美食/i.test(s.name) && s.id !== SOUVENIR_ID;
+/** 可以換成餐廳的一餐：泛用午餐、晚餐（看表演的晚餐、努沙杜瓦五星晚餐這種有特別安排的不動），或「XX 美食」 */
+function genericMealRole(it: TimelineItem, input: TripInput): 'lunch' | 'dinner' | null {
+  if (it.kind === 'meal' && (it.key === 'lunch' || it.key === 'dinner')) {
+    if (it.noteKey === 'showDinner' || (it.note && it.noteKey !== 'nearHotel' && it.note !== L('在附近吃') && it.note !== L('一日遊回來，在飯店附近吃'))) return null;
+    return it.key;
+  }
+  const s = it.kind === 'spot' && it.spotId ? spotById[it.spotId] : undefined;
+  if (s && isMeal(s) && GENERIC_FOOD.test(s.name) && !input.mustSpotIds?.includes(s.id)) return mealRoleOf(it);
+  return null;
+}
+function preferRealMeals(days: PlannedDay[], input: TripInput): void {
+  const restaurants = tripPlannerSpots.filter((s) => isRestaurant(s) && !hiddenNearby.has(s.id) && suitable(s, input));
+  if (!restaurants.length) return;
+  const used = new Set(days.flatMap((d) => d.items.map((i) => i.spotId).filter(Boolean) as string[]));
+  const bad = (r: RetimeResult) => r.alerts.filter((a) => a.level !== 'info').length;
+  days.forEach((day, k) => {
+    if (day.type === 'island' || day.items.some((i) => i.kind === 'boat')) return;
+    const weekday = weekdayOf(input, day.dayNumber);
+    // 畫面上會再理順一次午晚餐（normalizeMeals），用理順後的結果比較，才不會換了之後別的景點被擠到關門後
+    const view = (d: PlannedDay) => retimeDay(normalizeMeals(d, days, input), days, input);
+    const base = view(day);
+    const baseEnd = base.items[base.items.length - 1]?.end ?? 0;
+    let cur = day;
+    for (let guard = 0; guard < 4; guard++) {
+      const stops = cur.items.filter((i) => i.kind !== 'drive');
+      const before = view(cur);
+      let changed = false;
+      for (let j = 0; j < stops.length && !changed; j++) {
+        const it = stops[j];
+        const role = genericMealRole(it, input);
+        if (!role) continue;
+        // 上一站在哪（第一站就從飯店算）
+        const prevZone = stops.slice(0, j).reverse().find((x) => x.zone && x.kind !== 'flight')?.zone
+          ?? (day.type === 'departure' ? (days[k - 1]?.hotelRegion ? homeZone(days[k - 1].hotelRegion!) : undefined) : day.hotelRegion ? homeZone(day.hotelRegion) : undefined);
+        if (!prevZone) continue;
+        const dayIds = stops.map((x) => x.spotId ?? '');
+        const cands = restaurants
+          .filter((s) => !used.has(s.id) && !closedOn(s, weekday) && !sameKindTaken(s, used) && !sameDayClash(s, dayIds))
+          .map((s) => ({ s, m: driveTime(prevZone, s.zone!).normal }))
+          .filter((c) => c.m <= REAL_MEAL_MINUTES)
+          .sort((a, b) => Number(isFeatured(b.s)) - Number(isFeatured(a.s)) || a.m - b.m || interestScore(b.s, input) - interestScore(a.s, input) || a.s.id.localeCompare(b.s.id));
+        for (const { s } of cands.slice(0, 8)) {
+          const spotIt: TimelineItem = { kind: 'spot', start: it.start, end: it.start + stayMin(s, input), title: s.name, spotId: s.id, zone: s.zone, blogUrl: s.blogUrl };
+          const next = { ...cur, items: stops.map((x) => (x === it ? spotIt : x)) };
+          const rr = retimeDay(next, days, input);
+          const stored = { ...next, items: rr.items, totalDriveMinutes: rr.totalDriveMinutes };
+          const r = view(stored);
+          const placed = r.items.find((x) => x.spotId === s.id);
+          if (!placed || mealRoleOf(placed) !== role || !windowsOf(s).some(([lo, hi]) => placed.start >= lo && placed.start <= hi)) continue;
+          const end = r.items[r.items.length - 1]?.end ?? 0;
+          // 不能讓那天太累：警告不能變多、回飯店不晚於 21:30（或不比原本晚）、來回多的車程不超過 75 分、全天坐車不超過 4.5 小時、晚餐不晚於 19:30
+          if (bad(r) > bad(base) || (end > hm(21, 30) && end > baseEnd) || r.totalDriveMinutes - before.totalDriveMinutes > 75
+            || (r.totalDriveMinutes > 270 && r.totalDriveMinutes > before.totalDriveMinutes) || mealPenalty(r.items) - mealPenalty(before.items) > 300) continue;
+          cur = stored;
+          used.add(s.id);
+          changed = true;
+          break;
+        }
+      }
+      if (!changed) break;
+    }
+    if (cur !== day) days[k] = cur;
+  });
 }
 
 /** 寧靜日的固定行程：整天在飯店，午晚餐在飯店吃 */

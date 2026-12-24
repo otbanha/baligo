@@ -1033,7 +1033,7 @@ export const SPOTS: Record<string, { name?: string; notes?: string }> = {
   "x_mxvde90w": { name: "Titi Batu Ubud Club", notes: "Tempat ramah keluarga dengan beragam aktivitas luar ruangan" }, // Titi Batu Ubud Club
   "x_mxveqen3": { name: "Ubud Puppy Yoga", notes: "Kelas yoga yang menghangatkan hati dikelilingi anak anjing yang lucu dan aktif!" }, // Ubud Puppy Yoga 小狗瑜珈
   "x_mxveuuye": { name: "Hidden Mini Zoo Bali", notes: "Hampir 4.000 ulasan Google dengan bintang 4,8: apa yang membuat pengunjung begitu menyukai kebun binatang mini ini?" }, // Hidden Mini Zoo Bali 迷你動物園
-  "x_mxvf2krj": { name: "Makan malam romantis berdua di kapal", notes: "Pesta untuk indra yang memadukan keindahan alam, hidangan istimewa, dan suasana romantis" }, // 浪漫雙人船上用餐
+  "x_mxvf2krj": { name: "Makan romantis berdua di atas perahu", notes: "Pesta untuk indra yang memadukan keindahan alam, hidangan istimewa, dan suasana romantis" }, // 浪漫雙人船上用餐
   "x_mxvf7tbl": { name: "Sesi foto pasangan atau keluarga", notes: "Fotografer profesional mengabadikan liburan Bali-mu menjadi kenangan sempurna" }, // 情侶/家庭旅拍紀念
   "x_mxw0bdx0": { name: "Afternoon tea di Selasar Deli, Kempinski" }, // 凱賓斯基下午茶 Selasar Deli
   "x_mxw14tot": { name: "Afternoon tea di Alila Villas Uluwatu" }, // Alila Villas Uluwatu 下午茶
