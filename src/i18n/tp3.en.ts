@@ -788,6 +788,23 @@ export const TABLE: Table = {
   "餐飲": "Food and drink",
   "交通": "Transport",
   "行前準備": "Pre-trip",
+  "出發日碰到寧靜日（{date}）：機場關閉，飛機不能降落，請改出發日期。": "Your arrival day falls on Nyepi ({date}): the airport is closed and no flights can land. Please change your start date.",
+  "回程日碰到寧靜日（{date}）：機場關閉，飛機不能起飛，請改回程日期。": "Your departure day falls on Nyepi ({date}): the airport is closed and no flights can take off. Please change your return date.",
+  "第 {n} 天寧靜日不能開車換飯店：請調整住宿，讓前一區多住一晚或少住一晚。": "Day {n} is Nyepi, so you can't drive to a new hotel that day. Adjust your stays so the first area has one night more or one night fewer.",
+  "第 {n} 天是寧靜日（{date}）：全島停擺，那天會排成整天留在飯店。": "Day {n} is Nyepi ({date}): the whole island shuts down, so that day is planned as a full day at your hotel.",
+  "寧靜日・整天留在飯店": "Nyepi: a full day at the hotel",
+  "06:00 起 24 小時全島不能出門，飯店可以照常使用，晚上要拉上窗簾、不開大燈": "From 06:00, nobody may go outside for 24 hours. Hotel facilities stay open; at night keep the curtains closed and the lights low.",
+  "在飯店裡吃（寧靜日飯店會供餐）": "Eat at the hotel (hotels serve meals on Nyepi)",
+  "寧靜日（Nyepi）全島停擺：機場關閉、不能上街，也不能開車，請提前把要買的東西買好。": "Nyepi shuts the whole island down: the airport is closed and nobody may go out or drive. Buy anything you need beforehand.",
+  "今晚是寧靜日前夕，各村有 Ogoh-ogoh 遊行，值得一看；部分道路管制，車程可能變長。明天整天不能出門，要買的東西今天先買好。": "Tonight is the eve of Nyepi, with Ogoh-ogoh parades in every village, well worth seeing. Some roads are closed, so drives may take longer. Tomorrow you can't go out at all, so buy what you need today.",
+  "寧靜日：整天留在飯店": "Nyepi: stay at the hotel all day",
+  "<p class=\"tp3-plan-note\">寧靜日整天留在飯店，不用 Plan B。</p>": "<p class=\"tp3-plan-note\">Nyepi is a full day at the hotel, so no Plan B is needed.</p>",
+  "寧靜日全島不能出門，這天不能加景點。": "Nobody may go out on Nyepi, so you can't add places to this day.",
+  "2028 年 3 月 26 日 06:00 到 3 月 27 日 06:00": "06:00 on 26 March 2028 to 06:00 on 27 March 2028",
+  "2029 年 3 月 15 日 06:00 到 3 月 16 日 06:00": "06:00 on 15 March 2029 to 06:00 on 16 March 2029",
+  "2030 年 3 月 5 日 06:00 到 3 月 6 日 06:00": "06:00 on 5 March 2030 to 06:00 on 6 March 2030",
+  "2031 年 3 月 24 日 06:00 到 3 月 25 日 06:00": "06:00 on 24 March 2031 to 06:00 on 25 March 2031",
+  "2032 年 3 月 12 日 06:00 到 3 月 13 日 06:00": "06:00 on 12 March 2032 to 06:00 on 13 March 2032",
 };
 
 /** 景點名稱、備註（鍵＝景點 id，行尾註解是繁中名稱，方便搜尋）。站長手動維護：後台新增景點後補一行；沒翻譯的備註在這個語言不顯示 */

@@ -593,6 +593,18 @@ export function checkStays(input: TripInput, stays: Stay[]): StayWarning[] {
     }
   }
 
+  // 寧靜日：機場關閉、不能開車（站長 2026-12-24）
+  const ny = nyepiDayNumber(input);
+  if (ny) {
+    const date = NYEPI_LABEL(input);
+    if (ny === 1) w.push({ level: 'error', message: L('出發日碰到寧靜日（{date}）：機場關閉，飛機不能降落，請改出發日期。', { date }), url: NYEPI_URL });
+    else if (ny === input.days) w.push({ level: 'error', message: L('回程日碰到寧靜日（{date}）：機場關閉，飛機不能起飛，請改回程日期。', { date }), url: NYEPI_URL });
+    else {
+      let acc = 0;
+      for (const s of stays.slice(0, -1)) { acc += s.nights; if (acc + 1 === ny) w.push({ level: 'error', message: L('第 {n} 天寧靜日不能開車換飯店：請調整住宿，讓前一區多住一晚或少住一晚。', { n: ny }), url: NYEPI_URL }); }
+      w.push({ level: 'info', message: L('第 {n} 天是寧靜日（{date}）：全島停擺，那天會排成整天留在飯店。', { n: ny, date }), url: NYEPI_URL });
+    }
+  }
   return w;
 }
 
@@ -638,7 +650,21 @@ function regionScores(input: TripInput): Map<RegionId, number> {
  * 幫我建議：勾了離島一日遊（佩尼達、藍夢島），又沒排離島住宿 → 一日遊前一晚住沙努爾（碼頭在沙努爾）。
  * 沙努爾那晚放在最後一區之前（只有一區就放第一晚），隔天早上從碼頭出發，回來再去下一區。
  */
+/** 幫我建議的住宿：換區那天碰到寧靜日（不能開車），前後挪一晚 */
 export function suggestStays(input: TripInput): Stay[] {
+  const st = suggestStaysRaw(input).map((s) => ({ ...s }));
+  const ny = nyepiDayNumber(input);
+  if (!ny) return st;
+  let acc = 0;
+  for (let i = 0; i < st.length - 1; i++) {
+    acc += st[i].nights;
+    if (acc + 1 !== ny) continue;
+    if (st[i + 1].nights > 1) { st[i].nights++; st[i + 1].nights--; } else if (st[i].nights > 1) { st[i].nights--; st[i + 1].nights++; }
+    break;
+  }
+  return st;
+}
+function suggestStaysRaw(input: TripInput): Stay[] {
   const base = suggestStaysBase(input);
   const nights = base.reduce((n, s) => n + s.nights, 0);
   if (!wantsIslandTour(input) || nights < 2 || base.some((s) => s.region === 'sanur')) return base;
@@ -793,6 +819,19 @@ interface DayCtx {
 }
 
 /** 第 n 天（1 起算）是星期幾：沒填出發日回 undefined */
+/** 第幾天（1 起算）是寧靜日：全島停擺、機場關閉 24 小時（站長 2026-12-24） */
+export function nyepiDayNumber(input: TripInput): number | undefined {
+  if (!input.startDate) return undefined;
+  const start = new Date(`${input.startDate}T00:00:00`);
+  if (Number.isNaN(start.getTime())) return undefined;
+  for (const n of NYEPI) {
+    const k = Math.round((new Date(`${n.day}T00:00:00`).getTime() - start.getTime()) / 864e5) + 1;
+    if (k >= 1 && k <= input.days) return k;
+  }
+  return undefined;
+}
+export const isNyepiDay = (day: PlannedDay) => day.items.some((i) => i.key === 'nyepi');
+
 export function weekdayOf(input: TripInput, dayNumber: number): number | undefined {
   if (!input.startDate) return undefined;
   const d = new Date(`${input.startDate}T00:00:00`);
@@ -1396,6 +1435,7 @@ function dayTitle(items: TimelineItem[], fallback: string): string {
  * 一般日依現在的景點重算；排了一日遊就用一日遊的名稱；抵達、換區、回程、離島日維持原標題。
  */
 export function currentDayTitle(day: PlannedDay): string {
+  if (isNyepiDay(day)) return L('寧靜日・整天留在飯店');
   if (day.type === 'move' && day.hotelRegion) {
     const t = day.items.find((i) => i.kind === 'spot' && isDayTour(i.spotId ? spotById[i.spotId] : undefined));
     if (t) return L('{name}・晚上入住{region}', { name: itemLabel(t), region: REGION_INFO[day.hotelRegion].label });
@@ -1772,7 +1812,33 @@ export function buildItinerary(input: TripInput, stays: Stay[]): PlannedDay[] {
   }
   days.forEach((d, k) => { const x = attachCompanions(d, days, input); if (x !== d) { const rr = retimeDay(x, days, input); days[k] = { ...x, items: rr.items, totalDriveMinutes: rr.totalDriveMinutes }; } });
   for (const id of ALWAYS_TRY) fillAlwaysTry(days, id, input);
+  applyNyepi(days, input);
   return days;
+}
+
+/** 寧靜日的固定行程：整天在飯店，午晚餐在飯店吃 */
+function nyepiItems(z: ZoneId): TimelineItem[] {
+  return [
+    { kind: 'hotel', start: hm(8), end: hm(12), ...T('nyepi'), zone: z, note: L('06:00 起 24 小時全島不能出門，飯店可以照常使用，晚上要拉上窗簾、不開大燈') },
+    { kind: 'meal', start: hm(12), end: hm(13), ...T('lunch'), zone: z, note: L('在飯店裡吃（寧靜日飯店會供餐）') },
+    { kind: 'hotel', start: hm(13), end: hm(18, 30), ...T('nyepi'), zone: z },
+    { kind: 'meal', start: hm(18, 30), end: hm(19, 45), ...T('dinner'), zone: z, note: L('在飯店裡吃（寧靜日飯店會供餐）') },
+  ];
+}
+
+/** 寧靜日那天整天留在飯店（飯店會供餐）；前一晚有 Ogoh-ogoh 遊行。換區、抵達、回程碰到寧靜日在第 2 步就會警告 */
+function applyNyepi(days: PlannedDay[], input: TripInput) {
+  const n = nyepiDayNumber(input);
+  if (!n) return;
+  const k = n - 1, d = days[k];
+  if (!d) return;
+  if ((d.type === 'normal' || d.type === 'island') && d.hotelRegion) {
+    const z = homeZone(d.hotelRegion);
+    const items = nyepiItems(z);
+    days[k] = { ...d, type: 'normal', title: L('寧靜日・整天留在飯店'), focusZone: z, items, totalDriveMinutes: 0, notes: [...d.notes, L('寧靜日（Nyepi）全島停擺：機場關閉、不能上街，也不能開車，請提前把要買的東西買好。')] };
+  }
+  const prev = days[k - 1];
+  if (prev && prev.type !== 'departure') days[k - 1] = { ...prev, notes: [...prev.notes, L('今晚是寧靜日前夕，各村有 Ogoh-ogoh 遊行，值得一看；部分道路管制，車程可能變長。明天整天不能出門，要買的東西今天先買好。')] };
 }
 
 /** ALWAYS_TRY 的店家還沒排到：找一天補進去（離那天住的飯店近的先試，警告不能變多） */
@@ -1912,7 +1978,7 @@ export function nearbySpots(
   maxMinutes = NEARBY_MINUTES,
   side?: MoveSide,
 ): NearbySpot[] {
-  if (day.type === 'island') return [];
+  if (day.type === 'island' || isNyepiDay(day)) return [];
   const used = new Set(allDays.flatMap((d) => d.items.map((i) => i.spotId).filter(Boolean) as string[]));
   const anchors: { zone: ZoneId; title: string; id?: string }[] = [];
   const moveSide = day.type === 'move' && day.fromRegion ? side ?? 'to' : undefined;
@@ -2003,6 +2069,7 @@ const CHECKIN_NOTE = '多數飯店 15:00 後才能進房，可先寄放行李';
 const LATEST_CHECKOUT = hm(11);
 
 export function retimeDay(day: PlannedDay, allDays: PlannedDay[], input: TripInput): RetimeResult {
+  if (isNyepiDay(day)) return { items: nyepiItems(day.focusZone), totalDriveMinutes: 0, endTime: hm(19, 45), alerts: [] };
   const r = retimeCore(day, allDays, input, 0);
   // 換區日退房後到下一個行程（景點、午餐、入住）之間空太久：晚一點退房，最晚 11:00（站長 2026-12-21）
   const co = r.items[0];
@@ -2739,7 +2806,17 @@ export interface TodoItem { key: string; text: string; days?: string; url?: stri
 export interface TodoGroup { title: string; items: TodoItem[]; warn?: boolean }
 
 /** 寧靜日（全島停擺 24 小時）：日期每年不同，有公告的才列 */
-const NYEPI: { day: string; label: string }[] = [{ day: '2027-03-08', label: '2027 年 3 月 8 日 06:00 到 3 月 9 日 06:00' }];
+const NYEPI: { day: string; label: string }[] = [
+  { day: '2027-03-08', label: '2027 年 3 月 8 日 06:00 到 3 月 9 日 06:00' },
+  { day: '2028-03-26', label: '2028 年 3 月 26 日 06:00 到 3 月 27 日 06:00' },
+  { day: '2029-03-15', label: '2029 年 3 月 15 日 06:00 到 3 月 16 日 06:00' },
+  { day: '2030-03-05', label: '2030 年 3 月 5 日 06:00 到 3 月 6 日 06:00' },
+  { day: '2031-03-24', label: '2031 年 3 月 24 日 06:00 到 3 月 25 日 06:00' },
+  { day: '2032-03-12', label: '2032 年 3 月 12 日 06:00 到 3 月 13 日 06:00' },
+];
+const NYEPI_URL = '/blog/Nyepi-ogoh-ogoh-2027/';
+/** 行程碰到的寧靜日日期文字 */
+const NYEPI_LABEL = (input: TripInput) => { const k = nyepiDayNumber(input); if (!k) return ''; const d = new Date(`${input.startDate}T00:00:00`); d.setDate(d.getDate() + k - 1); const day = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; return L(NYEPI.find((n) => n.day === day)?.label ?? ''); };
 
 /** 看名稱是餐廳（要訂位）；景點只是勾了「用餐」的（例：GWK 園區內可吃）不算 */
 const RESTAURANT = /餐|晚宴|下午茶|吃到飽|自助|龍蝦|海鮮|Cafe|Café|Restaurant|Grill|Kitchen|Bistro|Dining|Lotus|Titi Batu|Wahaha/i;
@@ -2792,7 +2869,7 @@ export function buildTodos(days: PlannedDay[], input: TripInput): TodoGroup[] {
   if (input.startDate) {
     const start = new Date(input.startDate + 'T00:00:00');
     const end = new Date(start); end.setDate(end.getDate() + input.days - 1);
-    for (const n of NYEPI) { const t = new Date(n.day + 'T00:00:00'); if (t >= start && t <= end) warn.push({ key: `nyepi:${n.day}`, text: L('行程碰到寧靜日（{date}）：全島不能出門、機場關閉，那天請留在飯店', { date: L(n.label) }), days: `D${Math.round((t.getTime() - start.getTime()) / 864e5) + 1}`, url: '/blog/Nyepi-ogoh-ogoh-2027/', linkText: L('寧靜日攻略') }); }
+    for (const n of NYEPI) { const t = new Date(n.day + 'T00:00:00'); if (t >= start && t <= end) warn.push({ key: `nyepi:${n.day}`, text: L('行程碰到寧靜日（{date}）：全島不能出門、機場關閉，那天請留在飯店', { date: L(n.label) }), days: `D${Math.round((t.getTime() - start.getTime()) / 864e5) + 1}`, url: NYEPI_URL, linkText: L('寧靜日攻略') }); }
   }
   return [
     ...(warn.length ? [{ title: L('⚠️ 要特別注意'), items: warn, warn: true }] : []),
