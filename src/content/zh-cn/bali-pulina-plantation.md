@@ -3,6 +3,8 @@ title: Bali Pulina Plantation 巴厘岛咖啡庄园推荐一日游
 slug: bali-pulina-plantation
 description: 乌布北边的 Bali Pulina 咖啡园，可以逛农园、品尝咖啡，再到丛林水池 Telaga Injin 享用漂浮早餐。附价格、时间与行程安排。
 pubDate: 2026-12-29T00:00:00.000Z
+updatedDate: 2026-12-24T00:00:00.000Z
+contentUpdatedAt: '2026-12-24T09:20:08+08:00'
 pubHour: 20
 category:
   - 套裝行程
@@ -22,12 +24,12 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: 0b991ee7929e1aaa0c42fae2afdaf556
+_srcHash: 6267dddbe688141ad098024e20c0f7b8
 ---
 
 ## 乌布 Bali Pulina：喝咖啡、看山谷，再泡进丛林水池
 
-乌布往北，过了德哥拉朗梯田，就是 Bali Pulina。这座咖啡园从市中心开车约 20 分钟，可以逛农园、品咖啡，藏在下方的水池还能吃漂浮早餐。排进德哥拉朗的行程里，刚好顺路。
+乌布往北，过了德格拉朗梯田，就是 Bali Pulina。这座咖啡园从市中心开车约 20 分钟，可以逛农园、品咖啡，藏在下方的水池还能吃漂浮早餐。排进德格拉朗的行程里，刚刚好顺路。
 
 ### 先逛农园，认识一杯咖啡怎么来
 
@@ -95,7 +97,7 @@ https://www.instagram.com/reel/C2JsFrFsEL8/?utm_source=ig_web_copy_link&knvt=MzR
 
 也可以戴上斗笠摆拍
 
-门口停车空间充足，汽车和摩托车都停得下，包车或自己骑车来都方便。整趟建议预留2到3小时，不用赶。
+门口停车空间充足，汽车和摩托车都停得下，包车或自己骑车来都方便。整趟建议抓2到3小时，不用赶。
 
 ### 行程怎么排
 
@@ -109,9 +111,13 @@ https://www.youtube.com/watch?v=oJIcyzeRet4
 
 ## Trip.com 一日游推荐
 
-- 巴厘岛乌布象窟+乌布皇宫+梯田+咖啡园经典一日游｜含门票接送（5.5 小时，普通话，USD 46 起）
-- 私人日游：彭里普兰村与巴厘岛普利纳咖啡种植园（6 小时，英文，USD 58 起）
-- 乌布一日游：德格拉朗梯田+坦根农瀑布+Pulina咖啡庄园（10 小时，普通话，USD 46 起）
-- 乌布一日游：德格拉朗梯田+坦根农瀑布+Pulina咖啡庄园（8.5 小时，普通话，USD 53 起）
+- [巴厘岛乌布象窟+乌布皇宫+梯田+咖啡园经典一日游｜含门票接送](https://hk.trip.com/things-to-do/detail/120145295?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D22577781)
+（5.5 小时，可选英文/中文司机）
+- [私人日游：彭里普兰村与巴厘岛普利纳咖啡种植园](https://hk.trip.com/things-to-do/detail/101204199?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D22577781)
+（6 小时，英文司机）
+- [乌布一日游：德格拉朗梯田+Tegenungan瀑布+Pulina咖啡庄园](https://hk.trip.com/things-to-do/detail/103059600?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D22577781)
+（8.5 小时，标配中文司机）
+- [Pulina咖啡庄园+火山观景台+Gembleng瀑布一日游](https://hk.trip.com/things-to-do/detail/108456784?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D22577781)
+（12.5小时，英文司机）
 
 {{block:ubud}}
