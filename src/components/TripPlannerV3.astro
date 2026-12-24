@@ -853,6 +853,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     SOUVENIR_ID, SOUVENIR_ZONE, souvenirItem,
     type TripInput, type Stay, type PlannedDay, type TimelineItem, type InterestId, type NearbySpot,
   } from '../data/tripPlannerV3';
+  import { mealWord } from '../data/tripPlannerV3Text';
   import { cfImg } from '../lib/cfImage';
   import { itineraryToPlan } from '../lib/tripBudget';
   import { renderSVG } from 'uqr';
@@ -926,8 +927,9 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       const fixed = base[di].items.filter((i) => i.kind !== 'drive' && !isEditable(i));
       return d.items.filter((i) => i.kind !== 'drive').map((i) => {
         if (i.kind === 'spot' && i.spotId) return 's' + i.spotId;
-        if (i.kind === 'meal') return 'm' + i.title;
-        const k = fixed.findIndex((f) => f.kind === i.kind && f.title === i.title);
+        // 分享連結格式：餐點一直存「m午餐」「m晚餐」（舊連結也是這樣），和畫面語言無關
+        if (i.kind === 'meal') return 'm' + (i.key === 'lunch' ? '午餐' : '晚餐');
+        const k = fixed.findIndex((f) => f.kind === i.kind && f.key === i.key && f.title === i.title);
         return 'x' + Math.max(0, k);
       });
     });
@@ -941,7 +943,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       for (const tk of tokens) {
         const kind = tk[0], v = tk.slice(1);
         if (kind === 'x' && fixed[+v]) items.push(fixed[+v]);
-        else if (kind === 'm') items.push({ kind: 'meal', start: 0, end: v === '晚餐' ? 75 : 60, title: v });
+        else if (kind === 'm') { const key = v === '晚餐' ? 'dinner' : 'lunch'; items.push({ kind: 'meal', start: 0, end: key === 'dinner' ? 75 : 60, key, title: mealWord(key) }); }
         else if (kind === 's' && v === SOUVENIR_ID) {
           // 回程日在庫塔買；排到前一天的就在飯店附近
           const zone = d.type === 'departure' ? SOUVENIR_ZONE : d.hotelRegion ? REGION_HOME_ZONE[d.hotelRegion] : undefined;
@@ -953,7 +955,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       }
       // 固定項目（航班、飯店）一定要在
       // 「飯店休息」不是必要項目：排程規則改了、分享連結裡沒有它也照樣打開
-      if (fixed.some((f) => !items.includes(f) && !(f.kind === 'hotel' && f.title.includes('休息')))) return d;
+      if (fixed.some((f) => !items.includes(f) && !(f.kind === 'hotel' && (f.key === 'rest' || f.key === 'restBack')))) return d;
       return { ...d, items };
     });
   }
@@ -1587,13 +1589,13 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         if (it.kind === 'drive') {
           const m = it.end - it.start;
           // 同一區走 15 分以內：不另外列一行，時間接在下一站前面就好
-          if (it.title === '同區移動' && m <= 15) continue;
+          if (it.key === 'sameZone' && m <= 15) continue;
           if (prevEnd !== null && it.start - prevEnd >= 45) {
-            rows.push(`<li class="tp3-gap">${formatClock(prevEnd)} 自由時間 ${formatMinutes(it.start - prevEnd)}：${d.type === 'departure' ? (d.items.some((x) => x.kind === 'hotel' && x.title.includes('車上')) ? '找間咖啡店坐坐、自由逛逛' : '回飯店休息、整理行李') : '可回飯店休息或自由逛逛'}</li>`);
+            rows.push(`<li class="tp3-gap">${formatClock(prevEnd)} 自由時間 ${formatMinutes(it.start - prevEnd)}：${d.type === 'departure' ? (d.items.some((x) => x.kind === 'hotel' && x.key === 'checkoutCar') ? '找間咖啡店坐坐、自由逛逛' : '回飯店休息、整理行李') : '可回飯店休息或自由逛逛'}</li>`);
           }
           // 不知道使用者住哪間飯店：從飯店出發、回飯店的車程都以住宿區地標估算，寫清楚
           const lmOf = (rg?: RegionId) => (rg ? ZONES[REGION_HOME_ZONE[rg]!]?.landmark : undefined);
-          const toLm = /^回.+飯店$/.test(it.title) ? lmOf(d.hotelRegion ?? all[di - 1]?.hotelRegion) : undefined;
+          const toLm = it.key === 'backHotel' ? lmOf(d.hotelRegion ?? all[di - 1]?.hotelRegion) : undefined;
           const lmNote = toLm ? `估算到${toLm}，實際依你的飯店位置` : '';
           rows.push(`<li class="tp3-drive${m >= 60 ? ' long' : ''}"><time>${formatClock(it.start)}</time><span>${esc(it.title)}・<b>${formatMinutes(m)}</b></span>${it.peak ? '<span class="tp3-peak">尖峰</span>' : ''}${lmNote ? `<small class="tp3-lm">📍 ${esc(lmNote)}</small>` : ''}</li>`);
           prevEnd = it.end;
@@ -1608,7 +1610,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         const k = src ? src.k : -1;
         const edit = !island && isEditable(it);
         const spot = it.spotId ? spotById[it.spotId] : undefined;
-        const meta = it.kind === 'spot' && it.zone ? `${ZONES[it.zone].label}・停留 ${formatMinutes(it.end - it.start)}${mealRoleOf(it) ? `・這一站就是${mealRoleOf(it)}` : ''}` : it.note ?? (it.zone ? ZONES[it.zone].label : '');
+        const meta = it.kind === 'spot' && it.zone ? `${ZONES[it.zone].label}・停留 ${formatMinutes(it.end - it.start)}${mealRoleOf(it) ? `・這一站就是${mealWord(mealRoleOf(it)!)}` : ''}` : it.note ?? (it.zone ? ZONES[it.zone].label : '');
         const foodZone = it.kind === 'meal' && it.zone ? ZONES[it.zone]?.label : '';
         const links = [
           it.blogUrl ? `<a class="tp3-guide" href="${esc(it.blogUrl)}"${it.spotId && PREVIEW[it.spotId] ? ` data-hover-preview="${esc(it.spotId)}"` : ''}>看攻略</a>` : '',
@@ -1792,11 +1794,11 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     return r.items.map((it) => {
       if (it.kind === 'drive') {
         const m = it.end - it.start;
-        if (it.title === '同區移動' && m <= 15) return '';
+        if (it.key === 'sameZone' && m <= 15) return '';
         return `<li class="pp-drive">↓ ${esc(it.title)}・${formatMinutes(m)}${it.peak ? '（尖峰）' : ''}</li>`;
       }
       const spot = it.spotId ? spotById[it.spotId] : undefined;
-      const meta = it.kind === 'spot' && it.zone ? `${ZONES[it.zone].label}・停留 ${formatMinutes(it.end - it.start)}${mealRoleOf(it) ? `・這一站就是${mealRoleOf(it)}` : ''}` : it.kind === 'meal' && it.zone ? ZONES[it.zone]?.label ?? '' : '';
+      const meta = it.kind === 'spot' && it.zone ? `${ZONES[it.zone].label}・停留 ${formatMinutes(it.end - it.start)}${mealRoleOf(it) ? `・這一站就是${mealWord(mealRoleOf(it)!)}` : ''}` : it.kind === 'meal' && it.zone ? ZONES[it.zone]?.label ?? '' : '';
       const sn = spot?.notes ? spot.notes.split(/[。！!]/)[0] : '';
       const note = it.note ?? (sn.length > 46 ? sn.slice(0, 45) + '…' : sn);
       const url = it.blogUrl ? abs(it.blogUrl) : '';
@@ -1815,7 +1817,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     let closed = false; try { closed = localStorage.getItem(TODO_CLOSED) === '1'; } catch { /* ignore */ }
     host.innerHTML = `<details class="tp3-todo"${closed ? '' : ' open'}>
       <summary>行前 to do <span class="tp3-todo-count">${n} / ${keys.length} 項完成</span><span class="tp3-todo-meter" aria-hidden="true"><i style="width:${keys.length ? Math.round((n / keys.length) * 100) : 0}%"></i></span></summary>
-      <div class="tp3-todo-body">${groups.map((g) => `<div class="tp3-todo-group${g.title.startsWith('⚠️') ? ' is-warn' : ''}"><h4>${esc(g.title)}</h4><ul>${g.items.map((i) => { const id = `tp3-todo-${i.key.replace(/[^\w-]/g, '_')}`; return `<li><input type="checkbox" id="${id}" data-todo="${esc(i.key)}"${done.has(i.key) ? ' checked' : ''}><div><label for="${id}">${esc(i.text)}${i.days ? `<span class="tp3-todo-d">${esc(i.days)}</span>` : ''}</label>${i.url ? `<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.linkText ?? '看說明')}</a>` : ''}</div></li>`; }).join('')}</ul></div>`).join('')}</div>
+      <div class="tp3-todo-body">${groups.map((g) => `<div class="tp3-todo-group${g.warn ? ' is-warn' : ''}"><h4>${esc(g.title)}</h4><ul>${g.items.map((i) => { const id = `tp3-todo-${i.key.replace(/[^\w-]/g, '_')}`; return `<li><input type="checkbox" id="${id}" data-todo="${esc(i.key)}"${done.has(i.key) ? ' checked' : ''}><div><label for="${id}">${esc(i.text)}${i.days ? `<span class="tp3-todo-d">${esc(i.days)}</span>` : ''}</label>${i.url ? `<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.linkText ?? '看說明')}</a>` : ''}</div></li>`; }).join('')}</ul></div>`).join('')}</div>
     </details>`;
     const det = host.querySelector('details')!;
     det.addEventListener('toggle', () => { try { localStorage.setItem(TODO_CLOSED, det.open ? '0' : '1'); } catch { /* ignore */ } });
@@ -1831,7 +1833,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     const groups = buildTodos(all, state.input);
     if (!groups.length) return '';
     const done = todoDone();
-    return `<section class="pp-todo"><h3>行前 to do</h3><div class="pp-todo-cols">${groups.map((g) => `<div class="pp-todo-g${g.title.startsWith('⚠️') ? ' is-warn' : ''}"><h4>${esc(g.title)}</h4><ul>${g.items.map((i) => `<li${done.has(i.key) ? ' class="done"' : ''}>${i.url ? `<a href="${esc(abs(i.url))}">${esc(i.text)}</a>` : esc(i.text)}${i.days ? ` <em>${esc(i.days)}</em>` : ''}</li>`).join('')}</ul></div>`).join('')}</div></section>`;
+    return `<section class="pp-todo"><h3>行前 to do</h3><div class="pp-todo-cols">${groups.map((g) => `<div class="pp-todo-g${g.warn ? ' is-warn' : ''}"><h4>${esc(g.title)}</h4><ul>${g.items.map((i) => `<li${done.has(i.key) ? ' class="done"' : ''}>${i.url ? `<a href="${esc(abs(i.url))}">${esc(i.text)}</a>` : esc(i.text)}${i.days ? ` <em>${esc(i.days)}</em>` : ''}</li>`).join('')}</ul></div>`).join('')}</div></section>`;
   }
 
   function buildPrint() {
