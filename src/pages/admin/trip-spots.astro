@@ -290,10 +290,12 @@ const builtIn = tripPlannerSpots.map((s) => ({
   function showCoordInfo(msg?: string, bad = false) {
     const el = $('f-coord-info');
     el.classList.toggle('bad', bad);
-    if (msg) { el.innerHTML = msg; return; }
     const auto = coordAutoId ? AUTO[coordAutoId] : undefined;
+    // 內建座標只放在 placeholder：儲存時不寫進資料庫，預先算好的車程照用
+    $('f-coord').placeholder = auto ? `${fmt(auto)}（內建座標）` : '例：https://maps.app.goo.gl/…　或　-8.50690, 115.26250';
+    if (msg) { el.innerHTML = msg; return; }
     el.innerHTML = coordState ? `✓ ${fmt(coordState)}・${mapLink(coordState)}`
-      : auto ? `目前用自動找到的座標 ${fmt(auto)}（OpenStreetMap）・${mapLink(auto)}。位置不對就貼上正確的。`
+      : auto ? `目前用內建座標 ${fmt(auto)}・${mapLink(auto)}。位置不對就貼上正確的。`
       : '還沒有座標：車程照上面選的實際位置那一區算。';
   }
   async function readCoordInput() {
@@ -325,7 +327,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
   // 內建景點裡自動找不到座標的（其他內建景點用所在小區就夠準，或是「想吃 XX 美食」這類沒有單一地點的）
   const NEED_COORDS = new Set(['u_farmhouse', 'cg_wheel', 'sa_marine', 'sa_sira']);
   const coordTag = (id: string, s: { lat?: number; lng?: number; zone?: string }) =>
-    !s.zone ? '' : hasLatLng(s) ? '<span class="tag ok">📍 座標</span>' : AUTO[id] || !(id.startsWith('x_') || NEED_COORDS.has(id)) ? '' : '<span class="tag miss">缺座標</span>';
+    !s.zone ? '' : hasLatLng(s) ? '<span class="tag ok">📍 座標</span>' : AUTO[id] ? '<span class="tag ok">📍 座標（內建）</span>' : !(id.startsWith('x_') || NEED_COORDS.has(id)) ? '' : '<span class="tag miss">缺座標</span>';
 
   // ── 登入（與其他後台共用 sl-token） ──
   async function verify(t: string) {
