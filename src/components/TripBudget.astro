@@ -1,0 +1,754 @@
+---
+/**
+ * 旅遊記帳：畫面與操作。計算與資料格式在 src/lib/tripBudget.ts，同步 API 在 functions/api/trip-budget.js。
+ * 規格：docs/trip-budget-spec.md
+ */
+---
+
+<div class="tb" id="tb">
+  <div class="tb-wrap" id="tb-app"><h1 class="tb-h1">峇里島旅遊記帳</h1><noscript><p>記帳需要開啟瀏覽器的 JavaScript。</p></noscript></div>
+  <dialog class="tb-sheet" id="tb-sheet" aria-labelledby="tb-sheet-title"></dialog>
+  <div class="tb-toast" id="tb-toast" role="status" aria-live="polite"></div>
+</div>
+
+<style is:global>
+/* 沿用行程規劃 V3 的色系；藍＝事先已付，綠＝當場付，黃＝還要付 */
+.tb{--ink:#1D2B2A;--muted:#55635F;--ground:#F4F6F3;--line:#DFE5E0;--edge:#8A968F;--green:#24674B;--green-d:#1A4F39;--green-l:#E6F0EA;--blue:#1B6D8C;--blue-l:#E5F0F5;--sun:#F6D365;--sun-l:#FFF6D6;--red:#A3321B;--sans:"PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;font-family:var(--sans);font-size:16px;line-height:1.6;color:var(--ink);background:#fff;min-height:70vh}
+.tb *{box-sizing:border-box}
+.tb [hidden]{display:none!important}
+.tb p{margin:0}
+.tb b,.tb strong{color:inherit}
+.tb a{color:var(--blue)}
+.tb-wrap{max-width:720px;margin:0 auto;padding:20px 16px 120px}
+.tb h1,.tb h2,.tb h3{font-family:var(--sans)!important;color:var(--ink);margin:0;line-height:1.35}
+.tb .tb-h1{font-size:26px;font-weight:800}
+.tb .tb-h2{font-size:18px;font-weight:700}
+.tb-muted{color:var(--muted);font-size:14px}
+.tb-num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tb :is(button,a,input,select,summary,[tabindex]):focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.tb-sheet h2:focus{outline:none}
+.tb-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:0 18px;border-radius:10px;border:1.5px solid var(--line);background:#fff;color:var(--ink);font:700 15px/1.2 var(--sans);cursor:pointer;text-decoration:none;white-space:nowrap}
+.tb-btn:hover{border-color:var(--edge);background:var(--ground)}
+.tb-btn.main{background:var(--green);border-color:var(--green);color:#fff}
+.tb-btn.main:hover{background:var(--green-d)}
+.tb-btn.wide{width:100%}
+.tb-btn.danger{color:var(--red)}
+.tb-link{all:unset;box-sizing:border-box;cursor:pointer;color:var(--blue);font-weight:700;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.tb-link:hover{text-decoration:underline}
+
+/* 表單 */
+.tb-form{display:grid;gap:22px}
+.tb fieldset{border:0;margin:0;padding:0;min-width:0}
+.tb legend,.tb-label{display:block;font-weight:700;font-size:15px;margin:0 0 8px;padding:0}
+.tb :is(input[type=text],input[type=date],select){width:100%;min-height:46px;border:1px solid var(--edge);border-radius:10px;background:#fff;color:var(--ink);font:16px var(--sans);padding:0 12px;min-width:0;margin:0}
+.tb input[aria-invalid=true]{border-color:var(--red);box-shadow:0 0 0 1px var(--red)}
+.tb-err{color:var(--red);font-size:14px;font-weight:700}
+.tb-err:empty{display:none}
+.tb-cur{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:8px}
+.tb-pick{position:relative;display:block}
+.tb-pick input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.tb-pick span{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:50px;padding:6px 14px;border:1.5px solid var(--line);border-radius:10px;font-size:15px}
+.tb-pick small{color:var(--muted);font-size:13px}
+.tb-pick:hover span{border-color:var(--edge)}
+.tb-pick input:checked+span{border-color:var(--green);background:var(--green-l);color:var(--green-d);font-weight:700}
+.tb-pick input:focus-visible+span{outline:3px solid var(--blue);outline-offset:2px}
+.tb-pick.all{margin-top:8px}
+.tb-seg{display:flex;border:1px solid var(--edge);border-radius:10px;overflow:hidden;background:#fff}
+.tb-seg label{position:relative;flex:1 1 0;min-width:0}
+.tb-seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.tb-seg span{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 10px;font-size:15px;white-space:nowrap}
+.tb-seg label+label span{border-left:1px solid var(--line)}
+.tb-seg input:checked+span{background:var(--ink);color:#fff;font-weight:700}
+.tb-seg.when input[value=pre]:checked+span{background:var(--blue)}
+.tb-seg.when input[value=spot]:checked+span{background:var(--green)}
+.tb-seg input:focus-visible+span{outline:3px solid var(--blue);outline-offset:-3px}
+.tb-amt{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.tb-amt .tb-seg{min-width:128px}
+.tb-amt input[type=text]{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums}
+.tb-hint{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:36px;font-size:14px;color:var(--muted)}
+.tb-k{all:unset;cursor:pointer;color:var(--blue);font-weight:700;padding:8px 4px}
+.tb-two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tb-check{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer;font-size:15px}
+.tb-check input{width:20px;height:20px;accent-color:var(--green);margin:0;flex:none}
+.tb-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.tb-chip{all:unset;box-sizing:border-box;cursor:pointer;border:1px solid var(--line);border-radius:999px;padding:0 14px;min-height:36px;display:inline-flex;align-items:center;font-size:14px}
+.tb-chip:hover{border-color:var(--edge)}
+
+/* 帳本：總覽 */
+.tb-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:14px}
+.tb-top>div:first-child{min-width:0}
+.tb-top-btns{display:flex;gap:8px;flex:none}
+.tb-top-btns .tb-btn{min-height:44px;padding:0 14px}
+.tb-sync{all:unset;box-sizing:border-box;cursor:pointer;display:flex;width:100%;align-items:center;gap:10px;font-size:14px;padding:10px 14px;border-radius:10px;background:var(--sun-l);margin-bottom:14px}
+.tb-sync b{margin-left:auto;color:var(--blue);white-space:nowrap}
+.tb-total{padding:4px 0 14px}
+.tb-total .big{font-size:36px;font-weight:800;line-height:1.2}
+.tb-bar{display:flex;height:12px;border-radius:6px;overflow:hidden;background:var(--line);margin:12px 0 0;gap:2px}
+.tb-bar i{display:block;min-width:0}
+.tb-bar .pre,.tb-tile.pre::before{background:var(--blue)}
+.tb-bar .spot,.tb-tile.spot::before{background:var(--green)}
+.tb-bar .rest,.tb-tile.rest::before{background:var(--sun)}
+.tb-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.tb-tile{all:unset;box-sizing:border-box;cursor:pointer;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;display:grid;gap:2px;position:relative;font-size:13px;color:var(--muted)}
+.tb-tile::before{content:'';width:18px;height:5px;border-radius:3px;margin-bottom:4px}
+.tb-tile b{font-size:17px;color:var(--ink);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.3}
+.tb-tile:hover{border-color:var(--edge)}
+.tb-tile[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.tb .tb-cash{margin-top:10px;font-size:14px;background:var(--sun-l);border-radius:10px;padding:10px 14px}
+.tb-filter{display:flex;justify-content:space-between;align-items:center;margin-top:16px;font-size:15px}
+
+/* 逐日清單 */
+.tb-day{margin-top:26px}
+.tb-day-h{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.tb-day-h .d{font-weight:800;font-size:15px;background:var(--green);color:#fff;border-radius:7px;padding:3px 9px}
+.tb-day-h .d.off{background:var(--muted)}
+.tb-day-h.today .d{background:var(--sun);color:var(--ink)}
+.tb .tb-day-h h2{font-size:15px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tb-day-h small{font-weight:400;color:var(--muted);margin-right:6px;font-size:13px}
+.tb-day-h .sum{font-weight:700;font-size:15px}
+.tb-row{display:flex;align-items:stretch;border-bottom:1px solid var(--line)}
+.tb-row>button{all:unset;box-sizing:border-box;cursor:pointer;flex:1 1 auto;min-width:0;display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:10px;align-items:center;min-height:58px;padding:8px 2px}
+.tb-row>button:hover{background:var(--ground)}
+.tb-row .cat{font-size:13px;color:var(--muted)}
+.tb-row .t{line-height:1.4;overflow-wrap:anywhere}
+.tb-row .s{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.tb-row .a{text-align:right;font-weight:700;line-height:1.35}
+.tb-row .a small{display:block;font-weight:400;font-size:13px;color:var(--muted)}
+.tb-row .a.none{color:var(--blue);font-size:14px}
+.tb-row .a.est{font-weight:400}
+.tb-row>a{display:flex;align-items:center;padding:0 0 0 14px;font-size:14px;font-weight:700;flex:none}
+.tb-tag{display:inline-block;font-size:12px;font-weight:700;border-radius:5px;padding:0 6px;margin-right:6px;line-height:1.6}
+.tb-tag.pre{background:var(--blue-l);color:#14546C}
+.tb-tag.spot{background:var(--green-l);color:var(--green-d)}
+.tb-tag.rest{background:var(--sun-l);color:#5A3B00}
+.tb-empty{padding:18px 2px;color:var(--muted);font-size:15px}
+.tb-fab{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;justify-content:center;padding:10px 16px calc(12px + env(safe-area-inset-bottom));pointer-events:none;background:linear-gradient(to top,#fff 55%,rgba(255,255,255,0))}
+.tb-fab .tb-btn{pointer-events:auto;width:100%;max-width:420px;min-height:52px;font-size:17px;box-shadow:0 4px 16px rgba(29,43,42,.22)}
+
+/* 彈出的表單：手機從下方滑出，桌機置中 */
+.tb-sheet{border:0;padding:0;margin:auto auto 0;width:100%;max-width:560px;max-height:92dvh;border-radius:18px 18px 0 0;color:var(--ink);background:#fff;font-family:var(--sans)}
+.tb-sheet::backdrop{background:rgba(20,32,30,.5)}
+.tb-sheet form,.tb-sheet .in{display:grid;gap:18px;padding:18px 18px calc(18px + env(safe-area-inset-bottom))}
+.tb-sheet-h{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.tb-x{all:unset;box-sizing:border-box;cursor:pointer;width:44px;height:44px;margin:-8px -8px 0 0;display:grid;place-items:center;font-size:18px;flex:none;border-radius:10px}
+.tb-x:hover{background:var(--ground)}
+.tb-block{border-top:1px solid var(--line);padding-top:16px;display:grid;gap:12px}
+.tb-pays{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.tb-pays li{display:flex;align-items:center;gap:4px;background:var(--ground);border-radius:10px;padding:4px 6px 4px 12px;font-size:15px}
+.tb-pays li.on{box-shadow:inset 0 0 0 2px var(--ink)}
+.tb-pays li>span{flex:1 1 auto;min-width:0}
+.tb-pays small{display:block;color:var(--muted);font-size:13px}
+.tb-pays button{all:unset;box-sizing:border-box;cursor:pointer;min-height:44px;padding:0 9px;display:inline-flex;align-items:center;color:var(--blue);font-size:14px;font-weight:700}
+.tb-foot{position:sticky;bottom:0;background:#fff;display:flex;gap:10px;padding:10px 0 2px}
+.tb-foot .main{flex:1}
+.tb-code{font:700 24px/1.4 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.06em;text-align:center;background:var(--ground);border-radius:10px;padding:12px}
+.tb-qr{width:190px;margin:0 auto}
+.tb-qr svg{display:block;width:100%;height:auto}
+.tb-books{list-style:none;margin:0;padding:0}
+.tb-books li{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);min-height:52px;font-size:15px}
+.tb-books li>span{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
+.tb-toast{position:fixed;left:50%;bottom:92px;transform:translate(-50%,12px);opacity:0;pointer-events:none;background:var(--ink);color:#fff;border-radius:10px;padding:10px 16px;font-size:15px;z-index:60;transition:opacity .2s,transform .2s;display:flex;gap:14px;align-items:center;max-width:calc(100vw - 32px);width:max-content}
+.tb-toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.tb-toast button{all:unset;cursor:pointer;color:var(--sun);font-weight:700;padding:6px 2px;white-space:nowrap}
+@media (min-width:640px){.tb-sheet{margin:auto;border-radius:18px}.tb-sheet form,.tb-sheet .in{padding:24px}.tb-wrap{padding-top:32px}}
+@media (max-width:420px){.tb-row>button{grid-template-columns:50px minmax(0,1fr) auto;gap:8px}.tb-row .cat{font-size:12px}.tb-tile{padding:9px}.tb-tile b{font-size:15px}.tb-total .big{font-size:32px}}
+@media (prefers-reduced-motion:reduce){.tb-toast{transition:none}}
+</style>
+
+<script>
+  import {
+    CATEGORY, CURRENCY, HOME_CURRENCIES, applyPlan, cleanBook, cleanPlan, dayDate, fmt, hasData, livePays, localDate, mergeBooks, newBook,
+    paidHome, parseAmount, restHome, toCsv, toHome, toIdr, todayN, totals, uid,
+    type Book, type Cat, type Cur, type Item, type Pay, type Plan, type When,
+  } from '../lib/tripBudget';
+  import { renderSVG } from 'uqr';
+
+  const STORE = 'gobaligo.tripBudget';
+  /** 行程規劃 V3 按「開始記帳」時寫入，這裡讀完就刪 */
+  const PLAN = 'gobaligo.tripBudget.plan';
+  const API = '/api/trip-budget';
+
+  /** code／rev／dirty 只屬於這台裝置，不會同步出去 */
+  interface Entry { book: Book; code?: string; rev?: number; dirty?: boolean }
+  interface Store { active: string; books: Record<string, Entry>; me: string }
+
+  const root = document.getElementById('tb')!;
+  const app = document.getElementById('tb-app')!;
+  const sheet = document.getElementById('tb-sheet') as HTMLDialogElement;
+  const esc = (s: unknown) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+  const nextFrame = () => new Promise((r) => setTimeout(r, 0));
+
+  // ── 儲存 ──────────────────────────────────────────────────────────
+  function readStore(): Store {
+    const out: Store = { active: '', books: {}, me: '' };
+    try {
+      const x = JSON.parse(localStorage.getItem(STORE) ?? 'null');
+      if (!x || typeof x.books !== 'object') return out;
+      for (const e of Object.values<any>(x.books)) {
+        const book = cleanBook(e?.book);
+        if (book) out.books[book.id] = { book, code: typeof e.code === 'string' ? e.code : undefined, rev: Number(e.rev) || 0, dirty: !!e.dirty };
+      }
+      out.active = out.books[x.active] ? x.active : Object.keys(out.books)[0] ?? '';
+      out.me = typeof x.me === 'string' ? x.me.slice(0, 20) : '';
+    } catch { /* 無痕模式或資料壞了 */ }
+    return out;
+  }
+  let store = readStore();
+  function writeStore() {
+    try { localStorage.setItem(STORE, JSON.stringify(store)); } catch { toast('這個瀏覽器不讓網頁存資料，請先關掉無痕模式'); }
+  }
+  const cur = () => store.books[store.active] as Entry | undefined;
+
+  /** 改帳本唯一的入口：先併入其他分頁剛存的內容，再存檔、重畫、排同步 */
+  function commit(change: (b: Book) => Book) {
+    const e = cur();
+    if (!e) return;
+    const other = readStore().books[e.book.id];
+    if (other) { e.book = mergeBooks(e.book, other.book); e.code = other.code; e.rev = other.rev; }
+    e.book = change(e.book);
+    e.dirty = true;
+    writeStore();
+    render();
+    if (e.code) scheduleSync(1500);
+  }
+  const editItem = (id: string, f: (i: Item) => Item) => commit((b) => ({ ...b, items: b.items.map((i) => (i.id === id ? { ...f(i), upd: Date.now() } : i)) }));
+
+  // ── 同步 ──────────────────────────────────────────────────────────
+  type SyncState = 'idle' | 'busy' | 'offline' | 'error';
+  let syncState: SyncState = 'idle';
+  let syncTimer = 0;
+  let syncing: Promise<void> | null = null;
+  function scheduleSync(ms: number) { clearTimeout(syncTimer); syncTimer = window.setTimeout(() => void sync(), ms); }
+  const call = (method: string, code: string | undefined, body?: unknown, rev?: number) => fetch(API + (rev ? `?rev=${rev}` : ''), {
+    method, headers: { ...(code ? { 'X-Trip-Code': code } : {}), ...(body ? { 'Content-Type': 'application/json' } : {}) }, body: body ? JSON.stringify(body) : undefined, signal: AbortSignal.timeout(15000),
+  });
+  function sync(): Promise<void> {
+    if (syncing) return syncing.then(() => { if (Object.values(store.books).some((e) => e.code && e.dirty) && syncState === 'idle') scheduleSync(300); });
+    const run = async () => {
+      const list = Object.values(store.books).filter((e) => e.code && (e.dirty || e === cur()));
+      if (!list.length) return;
+      setSync('busy');
+      try {
+        for (const e of list) await syncOne(e.book.id);
+        setSync('idle');
+      } catch { setSync(navigator.onLine ? 'error' : 'offline'); }
+    };
+    syncing = run().finally(() => { syncing = null; });
+    return syncing;
+  }
+  /** 每次 await 之後都重新從 store 取：等待期間使用者可能又記了一筆 */
+  async function syncOne(id: string) {
+    for (let k = 0; k < 6; k++) {
+      const e = store.books[id];
+      if (!e?.code) return;
+      const sent = e.dirty ? e.book : null;
+      const res = sent ? await call('PUT', e.code, { rev: e.rev, data: sent }) : await call('GET', e.code, undefined, e.rev);
+      const now = store.books[id];
+      if (!now) return;
+      if (res.status === 404) {
+        now.code = undefined; now.rev = 0; now.dirty = false; writeStore(); render();
+        toast('雲端的帳本已經被刪除，這台裝置上的還在');
+        return;
+      }
+      if (!res.ok && res.status !== 409) throw new Error(String(res.status));
+      const out = await res.json();
+      const latest = store.books[id];
+      if (!latest) return;
+      const remote = out.data ? cleanBook(out.data) : null;
+      if (out.data && !remote) throw new Error('bad data');
+      if (remote) latest.book = mergeBooks(latest.book, { ...remote, id });
+      latest.rev = out.rev;
+      if (res.ok && sent && latest.book === sent) latest.dirty = false;
+      writeStore();
+      if (remote) render();
+      if (!latest.dirty) return;
+    }
+    scheduleSync(3000);
+  }
+  function setSync(s: SyncState) { syncState = s; const el = document.getElementById('tb-sync-text'); if (el) el.textContent = syncText(); }
+  const syncText = () => (syncState === 'busy' ? '同步中…' : syncState === 'offline' ? '沒有網路，連線後自動同步' : syncState === 'error' ? '暫時連不上，稍後自動再試' : '已同步');
+  const showCode = (c: string) => c.replace(/(.{4})(?=.)/g, '$1-');
+  const syncUrl = (c: string) => `${location.origin}/trip-budget/#c=${c}`;
+
+  async function joinCode(raw: string): Promise<string | null> {
+    const code = raw.toUpperCase().replace(/[^A-Z0-9]/g, '');
+    if (code.length !== 12) return '代碼是 12 個英文字母和數字';
+    const have = Object.values(store.books).find((e) => e.code === code);
+    if (have) { store.active = have.book.id; writeStore(); render(); void sync(); return null; }
+    let res: Response;
+    try { res = await call('GET', code); } catch { return '連不上網路，請稍後再試'; }
+    if (res.status === 404) return '找不到這個代碼，請再核對一次';
+    if (!res.ok) return '暫時連不上，請稍後再試';
+    const out = await res.json();
+    const book = cleanBook(out.data);
+    if (!book) return '這本帳的資料讀不出來';
+    const same = store.books[book.id];
+    store.books[book.id] = { book: same ? mergeBooks(same.book, book) : book, code, rev: out.rev, dirty: !!same };
+    store.active = book.id;
+    plan = null;
+    writeStore(); render(); void sync();
+    toast('已打開同步的帳本');
+    return null;
+  }
+
+  // ── 匯率 ──────────────────────────────────────────────────────────
+  let rates: { date: string; rates: Partial<Record<Cur, number>> } | null = null;
+  const loadRates = async () => {
+    if (rates) return rates;
+    try { const r = await fetch('/api/trip-budget-rate', { signal: AbortSignal.timeout(8000) }); if (r.ok) rates = await r.json(); } catch { /* 沒網路就請使用者自己填 */ }
+    return rates;
+  };
+  const rateText = (n: number) => String(Number(n.toFixed(2)));
+
+  // ── 開帳本 ────────────────────────────────────────────────────────
+  let plan: Plan | null = null;
+  let screen: 'book' | 'setup' | 'plan' = 'book';
+  const setup = { home: guessHome() as Cur, rate: '', rateTouched: false, start: '', days: 5, name: '' };
+  function guessHome(): Cur {
+    const l = (navigator.language || '').toLowerCase();
+    return /sg$/.test(l) ? 'SGD' : /my$/.test(l) ? 'MYR' : /au$/.test(l) ? 'AUD' : /hk$|mo$/.test(l) ? 'HKD' : /^zh.*(cn|hans)/.test(l) ? 'CNY' : /^ja/.test(l) ? 'JPY' : /^(id|in)\b/.test(l) ? 'IDR' : 'TWD';
+  }
+  function renderSetup() {
+    const c = setup.home;
+    app.innerHTML = `
+      <h1 class="tb-h1">峇里島旅遊記帳</h1>
+      <p class="tb-muted" style="margin:6px 0 24px;font-size:15px">${plan ? `會帶入你排好的 ${plan.days.length} 天行程，每個項目填上金額就好。` : '事先付的、當場付的分開記，自動換算印尼盾。沒有網路也能記。'}</p>
+      <form class="tb-form" id="tb-setup" novalidate>
+        <fieldset><legend>你平常用哪種錢？</legend>
+          <div class="tb-cur">${HOME_CURRENCIES.map((k) => `<label class="tb-pick"><input type="radio" name="home" value="${k}" ${k === c ? 'checked' : ''}><span>${CURRENCY[k].name}<small>${k}</small></span></label>`).join('')}</div>
+          <label class="tb-pick all"><input type="radio" name="home" value="IDR" ${c === 'IDR' ? 'checked' : ''}><span>只用印尼盾，不用換算<small>IDR</small></span></label>
+        </fieldset>
+        <div id="tb-setup-rate" ${c === 'IDR' ? 'hidden' : ''}>
+          <label class="tb-label" for="tb-rate">1 <span id="tb-rate-cur">${CURRENCY[c].name}</span>等於多少印尼盾？</label>
+          <input type="text" inputmode="decimal" id="tb-rate" autocomplete="off" value="${esc(setup.rate)}" aria-describedby="tb-rate-note tb-rate-err">
+          <p class="tb-muted" id="tb-rate-note" style="margin-top:6px"></p>
+          <p class="tb-err" id="tb-rate-err"></p>
+        </div>
+        ${plan ? '' : `<div class="tb-two">
+          <div><label class="tb-label" for="tb-start">出發日期（選填）</label><input type="date" id="tb-start" value="${setup.start}"></div>
+          <div><label class="tb-label" for="tb-days">去幾天</label><select id="tb-days">${Array.from({ length: 30 }, (_, i) => `<option ${i + 1 === setup.days ? 'selected' : ''}>${i + 1}</option>`).join('')}</select></div>
+        </div>`}
+        <button class="tb-btn main wide" type="submit">開始記帳</button>
+        <div style="display:flex;flex-wrap:wrap;gap:0 24px;margin-top:-10px">
+          <button type="button" class="tb-link" data-act="join">輸入同步代碼</button>
+          ${plan ? '' : '<a class="tb-link" href="/trip-planner-v3/">先排行程，再帶進來</a>'}
+          ${cur() ? '<button type="button" class="tb-link" data-act="setup-cancel">取消</button>' : ''}
+        </div>
+      </form>`;
+    void fillRate();
+  }
+  async function fillRate() {
+    const note = () => document.getElementById('tb-rate-note');
+    const input = () => document.getElementById('tb-rate') as HTMLInputElement | null;
+    if (!note()) return;
+    if (!rates) note()!.textContent = '正在查今天的匯率…';
+    await loadRates();
+    if (!note()) return;
+    const r = rates?.rates[setup.home];
+    if (r && !setup.rateTouched) { setup.rate = rateText(r); input()!.value = setup.rate; }
+    note()!.textContent = r ? `${rates!.date} 的市場參考匯率。可以改成你實際換到的匯率。` : '查不到匯率，請自己填，之後可以改。';
+  }
+
+  // ── 主畫面 ────────────────────────────────────────────────────────
+  let filter: 'all' | When | 'rest' = 'all';
+  const dayName = (b: Book, n: number) => (n === 0 ? '出發前' : `D${n}`);
+  function dateText(b: Book, n: number) {
+    const d = dayDate(b, n);
+    if (!d) return '';
+    const [y, m, day] = d.split('-').map(Number);
+    return `${m}/${day}（${'日一二三四五六'[new Date(y, m - 1, day).getDay()]}）`;
+  }
+  const inTrip = (b: Book, i: Item) => !i.gone && i.day <= b.days.length;
+  function passes(b: Book, i: Item) {
+    if (filter === 'all') return true;
+    if (filter === 'rest') return restHome(b, i) > 0;
+    return livePays(i).some((p) => p.when === filter);
+  }
+  /** 篩選「事先／當場」時，只加那一種 */
+  function shown(b: Book, i: Item) {
+    if (filter === 'rest') return restHome(b, i);
+    return livePays(i).filter((p) => filter === 'all' || p.when === filter).reduce((s, p) => s + toHome(p.amt, p.cur, b.home, p.r), 0);
+  }
+  function rowHtml(b: Book, i: Item) {
+    const pays = livePays(i);
+    const rest = restHome(b, i);
+    let amount: string;
+    if (pays.length && filter !== 'rest') {
+      const list = pays.filter((p) => filter === 'all' || p.when === filter);
+      const allIdr = b.home !== 'IDR' && list.every((p) => p.cur === 'IDR');
+      amount = `<span class="a tb-num">${fmt(shown(b, i), b.home)}${allIdr ? `<small>${fmt(list.reduce((s, p) => s + p.amt, 0), 'IDR')}</small>` : ''}</span>`;
+    } else if (i.est !== null) {
+      const sub = b.home !== 'IDR' && i.estCur === 'IDR' ? fmt(toIdr(rest, b.home, b.rate), 'IDR') : '';
+      amount = `<span class="a est tb-num">${fmt(rest, b.home)}${sub ? `<small>${sub}</small>` : ''}</span>`;
+    } else amount = '<span class="a none">填金額</span>';
+    const tags = [
+      pays.some((p) => p.when === 'pre') ? '<span class="tb-tag pre">事先已付</span>' : '',
+      pays.some((p) => p.when === 'spot') ? '<span class="tb-tag spot">當場付</span>' : '',
+      rest > 0 ? `<span class="tb-tag rest">${pays.length ? `還要付 ${fmt(rest, b.home)}` : i.plan === 'pre' ? '預估・事先付' : '預估・當場付'}</span>` : '',
+    ].join('');
+    const by = [...new Set(pays.map((p) => p.by).filter(Boolean))].join('、');
+    const link = !hasData(i) && i.url && (i.cat === 'stay' || i.cat === 'fun') ? `<a href="${esc(i.url)}" target="_blank" rel="noopener" aria-label="${esc(i.title)}攻略">看攻略</a>` : '';
+    return `<div class="tb-row"><button type="button" data-act="open" data-id="${esc(i.id)}"><span class="cat">${CATEGORY[i.cat]}</span><span class="t">${esc(i.title)}${tags || by ? `<span class="s">${tags}${esc(by)}</span>` : ''}</span>${amount}</button>${link}</div>`;
+  }
+  function renderBook(e: Entry) {
+    const b = e.book;
+    const t = totals(b);
+    const rest = t.restPre + t.restSpot;
+    const two = b.home !== 'IDR';
+    const live = b.items.filter((i) => !i.del).sort((x, y) => x.day - y.day || x.sort - y.sort);
+    const today = todayN(b);
+    const pct = (n: number) => (t.all ? (n / t.all) * 100 : 0);
+    const tile = (k: 'pre' | 'spot' | 'rest', label: string, n: number) => `<button type="button" class="tb-tile ${k}" data-act="filter" data-k="${k}" aria-pressed="${filter === k}">${label}<b>${fmt(n, b.home)}</b></button>`;
+    const section = (head: string, items: Item[], n: number | null) => {
+      const list = items.filter((i) => passes(b, i));
+      if (!list.length && (filter !== 'all' || n === null)) return '';
+      const sum = list.reduce((s, i) => s + shown(b, i), 0);
+      return `<section class="tb-day"><div class="tb-day-h ${n !== null && n === today ? 'today' : ''}">${head}<span class="sum tb-num">${sum ? fmt(sum, b.home) : ''}</span></div>${list.map((i) => rowHtml(b, i)).join('') || '<p class="tb-empty">這天還沒有項目</p>'}</section>`;
+    };
+    const first = dateText(b, 1), last = dateText(b, b.days.length);
+    const sections = [
+      section('<span class="d off">出發前</span><h2>機票、證件、保險</h2>', live.filter((i) => i.day === 0 && inTrip(b, i)), 0),
+      ...b.days.map((title, k) => section(`<span class="d">D${k + 1}</span><h2>${dateText(b, k + 1) ? `<small>${dateText(b, k + 1)}</small>` : ''}${k + 1 === today ? '今天　' : ''}${esc(title)}</h2>`, live.filter((i) => i.day === k + 1 && inTrip(b, i)), k + 1)),
+      section('<span class="d off">其他</span><h2>已不在行程裡的帳</h2>', live.filter((i) => !inTrip(b, i)), null),
+    ].join('');
+    app.innerHTML = `
+      <div class="tb-top"><div><h1 class="tb-h1">${esc(b.name)}</h1><p class="tb-muted">${first ? `${first} – ${last}` : `${b.days.length} 天`}${two ? `・<span class="tb-num">1 ${b.home} = Rp ${b.rate.toLocaleString('en-US', { maximumFractionDigits: 2 })}</span>` : ''}</p></div>
+        <div class="tb-top-btns">${e.code ? `<button type="button" class="tb-btn" data-act="sync-open" id="tb-sync-text">${syncText()}</button>` : ''}<button type="button" class="tb-btn" data-act="settings">設定</button></div></div>
+      ${e.code ? '' : '<button type="button" class="tb-sync" data-act="sync-open"><span>帳只存在這台裝置。開啟同步，換手機也看得到。</span><b>開啟同步</b></button>'}
+      <div class="tb-total"><p class="tb-muted">已經花了</p><p class="big tb-num">${fmt(t.paid, b.home)}</p>
+        <p class="tb-muted tb-num">${two ? `約 ${fmt(t.paidIdr, 'IDR')}` : ''}${two && rest ? '・' : ''}${rest ? `加上預估共 ${fmt(t.all, b.home)}` : ''}</p>
+        <div class="tb-bar" aria-hidden="true">${(['pre', 'spot'] as const).map((k) => (t[k] ? `<i class="${k}" style="width:${pct(t[k])}%"></i>` : '')).join('')}${rest ? `<i class="rest" style="width:${pct(rest)}%"></i>` : ''}</div></div>
+      <div class="tb-tiles">${tile('pre', '事先已付款', t.pre)}${tile('spot', '當場付款', t.spot)}${tile('rest', '還要付', rest)}</div>
+      ${t.restSpot > 0 ? `<p class="tb-cash">到當地還要付約 <b class="tb-num">${fmt(t.restSpotIdr, 'IDR')}</b>${two ? `（${fmt(t.restSpot, b.home)}）` : ''}，換錢可以抓這個數。</p>` : ''}
+      ${filter !== 'all' ? `<div class="tb-filter"><b>只看${{ pre: '事先已付款', spot: '當場付款', rest: '還要付的' }[filter]}</b><button type="button" class="tb-link" data-act="filter" data-k="all">看全部</button></div>` : ''}
+      ${sections || '<p class="tb-empty">這裡還沒有帳。</p>'}
+      <div class="tb-fab"><button type="button" class="tb-btn main" data-act="new">＋ 記一筆</button></div>`;
+  }
+  function renderPlanChoice(e: Entry) {
+    app.innerHTML = `<h1 class="tb-h1">要把行程帶進哪本帳？</h1>
+      <p class="tb-muted" style="margin:6px 0 22px;font-size:15px">你剛從行程規劃帶來 ${plan!.days.length} 天的行程。更新行程時，已經記過的帳都會留著。</p>
+      <div style="display:grid;gap:10px"><button type="button" class="tb-btn main wide" data-act="plan-update">更新「${esc(e.book.name)}」的行程</button><button type="button" class="tb-btn wide" data-act="plan-new">開一本新的帳</button><button type="button" class="tb-link" data-act="plan-skip">先不要帶入</button></div>`;
+  }
+  function render() {
+    const e = cur();
+    const keep = document.activeElement instanceof HTMLElement && app.contains(document.activeElement) ? document.activeElement.dataset : null;
+    // 正在填開帳本的表單時，背景同步不能把它重畫掉
+    if (screen === 'setup' || !e) { if (!document.getElementById('tb-setup')) renderSetup(); return; }
+    if (screen === 'plan' && plan) { renderPlanChoice(e); return; }
+    renderBook(e);
+    if (keep?.act) [...app.querySelectorAll<HTMLElement>(`[data-act="${keep.act}"]`)].find((x) => x.dataset.id === keep.id && x.dataset.k === keep.k)?.focus({ preventScroll: true });
+  }
+
+  // ── 彈出表單 ──────────────────────────────────────────────────────
+  const head = (title: string, sub = '') => `<div class="tb-sheet-h"><div><h2 class="tb-h2" id="tb-sheet-title" tabindex="-1" autofocus>${title}</h2>${sub ? `<p class="tb-muted">${sub}</p>` : ''}</div><button type="button" class="tb-x" data-act="close" aria-label="關閉">✕</button></div>`;
+  function openSheet(html: string) { sheet.innerHTML = html; if (!sheet.open) sheet.showModal(); sheet.scrollTop = 0; }
+  const closeSheet = () => { if (sheet.open) sheet.close(); };
+  const curSeg = (name: string, b: Book, value: Cur) => (b.home === 'IDR' ? `<input type="hidden" name="${name}" value="IDR">` : `<div class="tb-seg" role="radiogroup" aria-label="幣別">${(['IDR', b.home] as Cur[]).map((c) => `<label><input type="radio" name="${name}" value="${c}" ${c === value ? 'checked' : ''}><span>${c}</span></label>`).join('')}</div>`);
+  const whenSeg = (name: string, value: When, labels: [string, string], aria: string) => `<div class="tb-seg when" role="radiogroup" aria-label="${aria}"><label><input type="radio" name="${name}" value="pre" ${value === 'pre' ? 'checked' : ''}><span>${labels[0]}</span></label><label><input type="radio" name="${name}" value="spot" ${value === 'spot' ? 'checked' : ''}><span>${labels[1]}</span></label></div>`;
+  const amountField = (name: string, label: string, b: Book, value: number | null, c: Cur) => `<div><label class="tb-label" for="tb-${name}">${label}</label>
+      <div class="tb-amt" ${b.home === 'IDR' ? 'style="grid-template-columns:1fr"' : ''}><input type="text" inputmode="decimal" autocomplete="off" id="tb-${name}" name="${name}" value="${value === null ? '' : value.toLocaleString('en-US', { maximumFractionDigits: 2 })}" aria-describedby="tb-${name}-hint tb-${name}-err">${curSeg(`${name}Cur`, b, c)}</div>
+      <div class="tb-hint"><span id="tb-${name}-hint" class="tb-num"></span><button type="button" class="tb-k" data-act="k" data-for="${name}">補上 000</button></div><p class="tb-err" id="tb-${name}-err"></p></div>`;
+
+  interface Editing { id: string | null; payId: string | null }
+  let editing: Editing = { id: null, payId: null };
+  const defaultWhen = (b: Book, i: Item | null): When => (todayN(b) ? 'spot' : i ? i.plan : 'spot');
+
+  function openItem(id: string | null, payId: string | null = null) {
+    const b = cur()!.book;
+    const i = id ? b.items.find((x) => x.id === id) ?? null : null;
+    if (id && !i) return;
+    editing = { id, payId };
+    const pays = i ? livePays(i) : [];
+    const pay = pays.find((p) => p.id === payId) ?? null;
+    const own = !i || i.src === 'own';
+    const day = i?.day ?? todayN(b) ?? 1;
+    const names = [...new Set(b.items.flatMap((x) => livePays(x).map((p) => p.by)).filter(Boolean))].slice(0, 8);
+    const when = pay?.when ?? defaultWhen(b, i);
+    const dayOpts = [0, ...b.days.map((_, k) => k + 1)].map((n) => `<option value="${n}" ${n === day ? 'selected' : ''}>${dayName(b, n)}${dateText(b, n) ? ` ${dateText(b, n)}` : ''}</option>`).join('');
+    const payForm = `
+        ${amountField('pay', pay ? '修改這筆付款' : '付了多少？', b, pay?.amt ?? null, pay?.cur ?? (when === 'pre' ? b.home : 'IDR'))}
+        ${whenSeg('when', when, ['事先已付款', '當場付款'], '付款方式')}
+        <div class="tb-two"><div><label class="tb-label" for="tb-by">誰付的</label><input type="text" id="tb-by" name="by" maxlength="20" autocomplete="off" placeholder="可以不填" value="${esc(pay ? pay.by : store.me)}"></div>
+          <div><label class="tb-label" for="tb-date">付款日期</label><input type="date" id="tb-date" name="date" value="${esc(pay?.date || localDate())}"></div></div>
+        ${names.length ? `<div class="tb-chips" style="margin-top:-4px">${names.map((n) => `<button type="button" class="tb-chip" data-act="by" data-n="${esc(n)}">${esc(n)}</button>`).join('')}</div>` : ''}`;
+    openSheet(`<form id="tb-item" novalidate>
+      ${head(i ? esc(i.title) : '記一筆', i ? `${dayName(b, i.day)}・${CATEGORY[i.cat]}` : '')}
+      ${own ? `<div><label class="tb-label" for="tb-title">項目</label><input type="text" id="tb-title" name="title" maxlength="80" autocomplete="off" placeholder="例如：椰子水、小費" value="${esc(i?.title ?? '')}"></div>
+        <div class="tb-two"><div><label class="tb-label" for="tb-day">哪一天</label><select id="tb-day" name="day">${dayOpts}</select></div>
+        <div><label class="tb-label" for="tb-cat">類別</label><select id="tb-cat" name="cat">${(Object.keys(CATEGORY) as Cat[]).map((c) => `<option value="${c}" ${c === (i?.cat ?? 'food') ? 'selected' : ''}>${CATEGORY[c]}</option>`).join('')}</select></div></div>` : ''}
+      <section class="tb-block"><h3 class="tb-h2">實際付款</h3>
+        ${pays.length ? `<ul class="tb-pays">${pays.map((p) => `<li class="${p.id === payId ? 'on' : ''}"><span><b class="tb-num">${fmt(p.amt, p.cur)}</b> <span class="tb-tag ${p.when}">${p.when === 'pre' ? '事先已付' : '當場付'}</span><small>${[p.date, p.by].filter(Boolean).map(esc).join('・')}</small></span><button type="button" data-act="pay-edit" data-p="${esc(p.id)}">修改</button><button type="button" data-act="pay-del" data-p="${esc(p.id)}" style="color:var(--red)">刪除</button></li>`).join('')}</ul>` : ''}
+        ${pays.length && !pay ? `<details><summary class="tb-link">＋ 再記一筆付款（尾款、加購）</summary><div style="display:grid;gap:12px;margin-top:8px">${payForm}</div></details>` : payForm}
+      </section>
+      <section class="tb-block"><details ${i?.est != null ? 'open' : ''}><summary class="tb-link">預估金額（還沒付也能先填）</summary><div style="display:grid;gap:12px;margin-top:8px">
+        ${amountField('est', '預估多少？', b, i?.est ?? null, i?.estCur ?? 'IDR')}
+        ${whenSeg('plan', i?.plan ?? 'spot', ['打算事先付', '打算當場付'], '打算什麼時候付')}</div></details>
+        <label class="tb-check" id="tb-done-row"><input type="checkbox" name="done" ${!pays.length || i?.done ? 'checked' : ''}>已經付清，沒有尾款</label>
+      </section>
+      <div class="tb-foot">${i ? '<button type="button" class="tb-btn danger" data-act="item-del">移除</button>' : ''}<button type="submit" class="tb-btn main">儲存</button></div>
+    </form>`);
+    syncItemForm();
+  }
+  const itemForm = () => document.getElementById('tb-item') as HTMLFormElement | null;
+  const val = (f: HTMLFormElement, n: string) => String(new FormData(f).get(n) ?? '');
+  /** 換算提示、「補上 000」只給印尼盾、「付清」只在有預估又有付款時出現 */
+  function syncItemForm() {
+    const f = itemForm();
+    if (!f) return;
+    const b = cur()!.book;
+    for (const n of ['pay', 'est']) {
+      const c = val(f, `${n}Cur`) as Cur;
+      const amt = parseAmount(val(f, n), c);
+      f.querySelector(`#tb-${n}-hint`)!.textContent = amt === null ? '' : b.home === 'IDR' ? fmt(amt, 'IDR') : c === 'IDR' ? `${fmt(amt, 'IDR')} ≈ ${fmt(toHome(amt, 'IDR', b.home, b.rate), b.home)}` : `${fmt(amt, c)} ≈ ${fmt(toIdr(amt, c, b.rate), 'IDR')}`;
+      f.querySelector<HTMLElement>(`[data-for="${n}"]`)!.hidden = c !== 'IDR';
+    }
+    const i = b.items.find((x) => x.id === editing.id);
+    f.querySelector<HTMLElement>('#tb-done-row')!.hidden = !(val(f, 'est').trim() && (val(f, 'pay').trim() || (i && livePays(i).length)));
+  }
+  function fieldError(f: HTMLElement, id: string, msg: string) {
+    const el = f.querySelector<HTMLInputElement>(`#tb-${id}`)!;
+    el.setAttribute('aria-invalid', 'true');
+    el.closest('details')?.setAttribute('open', '');
+    f.querySelector(`#tb-${id}-err`)!.textContent = msg;
+    el.focus();
+  }
+  function saveItem(f: HTMLFormElement) {
+    const b = cur()!.book;
+    f.querySelectorAll('[aria-invalid]').forEach((x) => x.removeAttribute('aria-invalid'));
+    f.querySelectorAll('.tb-err').forEach((x) => { x.textContent = ''; });
+    const old = b.items.find((x) => x.id === editing.id) ?? null;
+    const read = (n: 'pay' | 'est'): number | null | undefined => {
+      const raw = val(f, n).trim();
+      if (!raw) return null;
+      const amt = parseAmount(raw, val(f, `${n}Cur`) as Cur);
+      if (amt === null) { fieldError(f, n, '看不懂這個金額，請只填數字，例如 350,000'); return undefined; }
+      return amt;
+    };
+    const pay = read('pay');
+    if (pay === undefined) return;
+    const est = read('est');
+    if (est === undefined) return;
+    if (pay === null && editing.payId) return fieldError(f, 'pay', '請填金額；要拿掉這筆，請按上面的「刪除」');
+    if (pay === null && est === null && !old) return fieldError(f, 'pay', '請填金額');
+    const now = Date.now();
+    const cat = (f.querySelector('[name=cat]') ? val(f, 'cat') : old!.cat) as Cat;
+    const base: Item = old ?? { id: `o:${uid()}`, day: 1, cat, title: '', sort: 1000 + b.items.length, plan: 'spot', est: null, estCur: 'IDR', done: false, pays: [], src: 'own', upd: now };
+    const own = base.src === 'own';
+    let entry: Pay | null = null;
+    if (pay !== null) {
+      const before = editing.payId ? base.pays.find((p) => p.id === editing.payId) : undefined;
+      entry = { id: before?.id ?? uid(), amt: pay, cur: val(f, 'payCur') as Cur, when: val(f, 'when') as When, by: val(f, 'by').trim(), date: val(f, 'date') || localDate(), r: before?.r ?? b.rate, upd: now };
+      store.me = entry.by;
+    }
+    const next = (i: Item): Item => {
+      const pays = entry ? [...i.pays.filter((p) => p.id !== entry!.id), entry] : i.pays;
+      return {
+        ...i, ...(own ? { title: val(f, 'title').trim() || CATEGORY[cat], cat, day: Number(val(f, 'day')) } : {}),
+        est, estCur: val(f, 'estCur') as Cur, plan: val(f, 'plan') as When, done: pays.some((p) => !p.del) && !!new FormData(f).get('done'), pays, upd: now,
+      };
+    };
+    commit((bk) => ({ ...bk, items: old ? bk.items.map((i) => (i.id === old.id ? next(i) : i)) : [...bk.items, next(base)] }));
+    closeSheet();
+    toast(entry ? `已記下 ${fmt(entry.amt, entry.cur)}` : '已儲存');
+    void navigator.storage?.persist?.();
+  }
+
+  function openSync() {
+    const e = cur()!;
+    if (!e.code) {
+      openSheet(`<div class="in">${head('開啟同步')}<p>會產生一組代碼。在另一台手機或電腦輸入代碼，就能打開同一本帳，旅伴也可以一起記。</p><p class="tb-muted">不用註冊。拿到代碼的人都能看、也能改這本帳，請只給一起旅行的人。帳會存在 gobaligo.id 的伺服器，兩年沒有更新就自動刪除，你也可以隨時刪除。</p><p class="tb-err" id="tb-sync-err"></p><button type="button" class="tb-btn main wide" data-act="sync-on">開啟同步</button><button type="button" class="tb-link" data-act="join">我已經有代碼</button></div>`);
+      return;
+    }
+    openSheet(`<div class="in">${head('同步代碼', '在另一台裝置掃 QR code，或輸入代碼')}<div class="tb-qr">${renderSVG(syncUrl(e.code), { border: 1 })}</div><p class="tb-code">${showCode(e.code)}</p>
+      <button type="button" class="tb-btn main wide" data-act="sync-copy">複製連結</button>
+      <p class="tb-muted">拿到代碼的人都能看、也能改。把代碼存起來，換手機時用得到。</p>
+      <div class="tb-block"><button type="button" class="tb-btn" data-act="sync-off">這台裝置停止同步</button><button type="button" class="tb-btn danger" data-act="sync-wipe">刪除雲端上的帳本</button><p class="tb-muted">兩個動作都會保留這台裝置上的帳。</p></div></div>`);
+  }
+  function openJoin() {
+    openSheet(`<form id="tb-join" novalidate>${head('輸入同步代碼')}<div><label class="tb-label" for="tb-code">12 碼代碼</label><input type="text" id="tb-code" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" placeholder="XXXX-XXXX-XXXX"><p class="tb-err" id="tb-code-err" style="margin-top:6px"></p></div><button type="submit" class="tb-btn main wide">打開帳本</button></form>`);
+  }
+  function openSettings() {
+    const e = cur()!, b = e.book;
+    const list = Object.values(store.books);
+    const locked = b.items.some((i) => !i.del && hasData(i));
+    openSheet(`<form id="tb-settings" novalidate>${head('設定')}
+      <div><label class="tb-label" for="tb-name">帳本名稱</label><input type="text" id="tb-name" name="name" maxlength="60" value="${esc(b.name)}"></div>
+      <div class="tb-two"><div><label class="tb-label" for="tb-sdate">出發日期</label><input type="date" id="tb-sdate" name="start" value="${esc(b.start ?? '')}"></div><div><label class="tb-label" for="tb-sdays">天數</label><select id="tb-sdays" name="days">${Array.from({ length: Math.max(30, b.days.length) }, (_, k) => `<option ${k + 1 === b.days.length ? 'selected' : ''}>${k + 1}</option>`).join('')}</select></div></div>
+      ${b.home === 'IDR' ? '' : `<div><label class="tb-label" for="tb-srate">1 ${CURRENCY[b.home].name}等於多少印尼盾？</label><input type="text" inputmode="decimal" id="tb-srate" name="rate" value="${rateText(b.rate)}"><p class="tb-err" id="tb-srate-err"></p><p class="tb-muted" style="margin-top:6px">只影響之後記的帳和預估，已經付的照當時的匯率。</p><button type="button" class="tb-link" data-act="rate-today">用今天的參考匯率</button></div>`}
+      <button type="submit" class="tb-btn main wide">儲存設定</button>
+      <div class="tb-block"><button type="button" class="tb-btn" data-act="csv">匯出 Excel 可開的 CSV</button></div>
+      <div class="tb-block"><h3 class="tb-h2">所有帳本</h3><ul class="tb-books">${list.map((x) => `<li><span>${x.book.id === b.id ? `<b>${esc(x.book.name)}</b>（使用中）` : esc(x.book.name)} <small class="tb-muted">${x.book.home}</small></span>${x.book.id === b.id ? '' : `<button type="button" class="tb-link" data-act="book-open" data-b="${esc(x.book.id)}">打開</button>`}<button type="button" class="tb-link" style="color:var(--red)" data-act="book-del" data-b="${esc(x.book.id)}">刪除</button></li>`).join('')}</ul>
+        <button type="button" class="tb-btn" data-act="book-new">開一本新的帳</button><p class="tb-muted">${locked ? '貨幣在開帳本時選定。要換貨幣，請開一本新的。' : '選錯貨幣？還沒記帳，直接開一本新的就好。'}</p></div></form>`);
+  }
+
+  // ── 提示 ──────────────────────────────────────────────────────────
+  let toastTimer = 0;
+  function toast(msg: string, undo?: () => void) {
+    const t = document.getElementById('tb-toast')!;
+    t.textContent = msg;
+    if (undo) { const u = document.createElement('button'); u.type = 'button'; u.textContent = '復原'; u.onclick = () => { undo(); t.classList.remove('show'); }; t.append(u); }
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(() => t.classList.remove('show'), undo ? 7000 : 2800);
+  }
+  /** 第一次按改成「確定…？」，再按一次才執行 */
+  function confirmTap(el: HTMLElement, text: string): boolean {
+    if (el.dataset.sure) return true;
+    const old = el.textContent;
+    el.dataset.sure = '1'; el.textContent = text;
+    setTimeout(() => { delete el.dataset.sure; if (el.isConnected) el.textContent = old; }, 4000);
+    return false;
+  }
+
+  // ── 操作 ──────────────────────────────────────────────────────────
+  root.addEventListener('click', async (ev) => {
+    const el = (ev.target as HTMLElement).closest<HTMLElement>('[data-act]');
+    if (!el) { if (ev.target === sheet) closeSheet(); return; }
+    const act = el.dataset.act!;
+    const e = cur();
+    switch (act) {
+      case 'close': closeSheet(); break;
+      case 'open': openItem(el.dataset.id!); break;
+      case 'new': openItem(null); break;
+      case 'filter': filter = filter === el.dataset.k ? 'all' : (el.dataset.k as typeof filter); render(); break;
+      case 'k': { const inp = itemForm()!.querySelector<HTMLInputElement>(`#tb-${el.dataset.for}`)!; if (inp.value.trim()) { const n = parseAmount(inp.value, 'IDR'); inp.value = n && n < 1e9 ? (n * 1000).toLocaleString('en-US') : inp.value; } inp.focus(); syncItemForm(); break; }
+      case 'by': itemForm()!.querySelector<HTMLInputElement>('#tb-by')!.value = el.dataset.n!; break;
+      case 'pay-edit': openItem(editing.id, el.dataset.p!); break;
+      case 'pay-del': {
+        const id = editing.id!, pid = el.dataset.p!;
+        const flag = (del: boolean) => editItem(id, (i) => ({ ...i, pays: i.pays.map((p) => (p.id === pid ? { ...p, del, upd: Date.now() } : p)) }));
+        flag(true); openItem(id); closeSheet(); toast('已刪除這筆付款', () => flag(false));
+        break;
+      }
+      case 'item-del': { const id = editing.id!; editItem(id, (i) => ({ ...i, del: true })); closeSheet(); toast('已移除', () => editItem(id, (i) => ({ ...i, del: false }))); break; }
+      case 'settings': openSettings(); break;
+      case 'csv': {
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(new Blob([toCsv(e!.book)], { type: 'text/csv;charset=utf-8' }));
+        a.download = `${e!.book.name.replace(/[\\/:*?"<>|]/g, '')}.csv`; a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+        break;
+      }
+      case 'rate-today': { const r = (await loadRates())?.rates[e!.book.home]; const inp = document.getElementById('tb-srate') as HTMLInputElement | null; if (inp && r) inp.value = rateText(r); else toast('查不到匯率，請稍後再試'); break; }
+      case 'book-open': store.active = el.dataset.b!; filter = 'all'; writeStore(); closeSheet(); render(); void sync(); break;
+      case 'book-del': {
+        if (!confirmTap(el, '確定刪除？')) break;
+        delete store.books[el.dataset.b!];
+        if (!cur()) store.active = Object.keys(store.books)[0] ?? '';
+        writeStore(); closeSheet(); render(); toast('已從這台裝置刪除');
+        break;
+      }
+      case 'book-new': closeSheet(); screen = 'setup'; render(); scrollTo(0, 0); break;
+      case 'setup-cancel': screen = 'book'; dropPlan(); app.innerHTML = ''; render(); break;
+      case 'plan-update': commit((b) => applyPlan(b, plan!)); dropPlan(); screen = 'book'; render(); toast('行程已更新，記過的帳都還在'); break;
+      case 'plan-new': screen = 'setup'; app.innerHTML = ''; render(); break;
+      case 'plan-skip': dropPlan(); screen = 'book'; render(); break;
+      case 'join': openJoin(); break;
+      case 'sync-open': openSync(); void sync(); break;
+      case 'sync-on': {
+        const btn = el as HTMLButtonElement; btn.disabled = true; btn.textContent = '開啟中…';
+        const id = e!.book.id, sent = e!.book;
+        try {
+          const res = await call('POST', undefined, { data: sent });
+          if (!res.ok) throw new Error(String(res.status));
+          const out = await res.json();
+          const now = store.books[id];
+          now.code = out.code; now.rev = out.rev; now.dirty = now.book !== sent; syncState = 'idle';
+          writeStore(); render(); openSync();
+        } catch { btn.disabled = false; btn.textContent = '開啟同步'; const x = document.getElementById('tb-sync-err'); if (x) x.textContent = navigator.onLine ? '暫時開不了，請稍後再試' : '現在沒有網路，連線後再開'; }
+        break;
+      }
+      case 'sync-copy': try { await navigator.clipboard.writeText(syncUrl(e!.code!)); el.textContent = '已複製'; } catch { prompt('複製這個連結', syncUrl(e!.code!)); } break;
+      case 'sync-off': if (!confirmTap(el, '確定停止？代碼請先存好')) break; e!.code = undefined; e!.rev = 0; writeStore(); closeSheet(); render(); toast('這台裝置已停止同步'); break;
+      case 'sync-wipe':
+        if (!confirmTap(el, '確定刪除？其他裝置會停止同步')) break;
+        try { const r = await call('DELETE', e!.code); if (!r.ok) throw 0; e!.code = undefined; e!.rev = 0; writeStore(); closeSheet(); render(); toast('已刪除雲端上的帳本'); } catch { toast('刪除失敗，請確認網路後再試一次'); closeSheet(); }
+        break;
+    }
+  });
+  function dropPlan() { plan = null; try { localStorage.removeItem(PLAN); } catch { /* ignore */ } }
+
+  root.addEventListener('input', (ev) => {
+    const t = ev.target as HTMLInputElement;
+    if (t.id === 'tb-rate') { setup.rate = t.value; setup.rateTouched = true; }
+    if (t.form?.id === 'tb-item') syncItemForm();
+  });
+  root.addEventListener('change', (ev) => {
+    const t = ev.target as HTMLInputElement;
+    if (t.name === 'home') {
+      setup.home = t.value as Cur; setup.rateTouched = false; setup.rate = '';
+      document.getElementById('tb-setup-rate')!.hidden = setup.home === 'IDR';
+      document.getElementById('tb-rate-cur')!.textContent = CURRENCY[setup.home].name;
+      (document.getElementById('tb-rate') as HTMLInputElement).value = '';
+      void fillRate();
+    }
+    // 還沒填金額時，事先付預設用自己的貨幣，當場付預設用印尼盾
+    if (t.name === 'when' || t.name === 'plan') {
+      const f = itemForm()!, n = t.name === 'when' ? 'pay' : 'est', home = cur()!.book.home;
+      if (home !== 'IDR' && !val(f, n).trim()) f.querySelector<HTMLInputElement>(`[name=${n}Cur][value=${t.value === 'pre' ? home : 'IDR'}]`)!.checked = true;
+      syncItemForm();
+    }
+    // 金額離開欄位後補上千分位
+    if (t.name === 'pay' || t.name === 'est') { const c = val(t.form!, `${t.name}Cur`) as Cur; const n = parseAmount(t.value, c); if (n !== null) t.value = n.toLocaleString('en-US', { maximumFractionDigits: 2 }); syncItemForm(); }
+  });
+  const readRate = (raw: string) => { const n = Number(raw.normalize('NFKC').replace(/[,\s]/g, '')); return n > 0 && n < 1e6 ? n : null; };
+  root.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const f = ev.target as HTMLFormElement;
+    if (f.id === 'tb-item') saveItem(f);
+    else if (f.id === 'tb-join') {
+      const btn = f.querySelector<HTMLButtonElement>('[type=submit]')!; btn.disabled = true;
+      const err = await joinCode(val(f, 'code'));
+      btn.disabled = false;
+      if (err) f.querySelector('#tb-code-err')!.textContent = err;
+      else { screen = 'book'; closeSheet(); app.innerHTML = ''; render(); }
+    } else if (f.id === 'tb-setup') {
+      const rate = setup.home === 'IDR' ? 1 : readRate((document.getElementById('tb-rate') as HTMLInputElement).value);
+      if (!rate) { document.getElementById('tb-rate-err')!.textContent = '請填 1 單位換多少印尼盾'; document.getElementById('tb-rate')!.focus(); return; }
+      const start = (document.getElementById('tb-start') as HTMLInputElement | null)?.value;
+      const days = Number((document.getElementById('tb-days') as HTMLSelectElement | null)?.value ?? 5);
+      const book = newBook({ home: setup.home, rate, rateDate: localDate(), start, dayCount: days, plan });
+      store.books[book.id] = { book }; store.active = book.id; screen = 'book'; filter = 'all';
+      dropPlan(); writeStore(); render(); scrollTo(0, 0);
+    } else if (f.id === 'tb-settings') {
+      const b = cur()!.book;
+      const rate = b.home === 'IDR' ? 1 : readRate(val(f, 'rate'));
+      if (!rate) { f.querySelector('#tb-srate-err')!.textContent = '請填大於 0 的數字'; return; }
+      const n = Number(val(f, 'days'));
+      commit((x) => ({ ...x, name: val(f, 'name').trim() || x.name, start: val(f, 'start') || undefined, days: Array.from({ length: n }, (_, k) => x.days[k] ?? ''), rate, rateDate: rate === x.rate ? x.rateDate : localDate(), upd: Date.now() }));
+      closeSheet(); toast('已儲存');
+    }
+  });
+
+  // ── 其他分頁改了、回到畫面、恢復連線 ─────────────────────────────
+  addEventListener('storage', (ev) => { if (ev.key === STORE) { const a = store.active; store = readStore(); if (store.books[a]) store.active = a; render(); } if (ev.key === PLAN && ev.newValue) checkPlan(); });
+  addEventListener('online', () => scheduleSync(300));
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') void sync(); });
+  setInterval(() => { if (document.visibilityState === 'visible' && cur()?.code) void sync(); }, 60_000);
+  function checkPlan() {
+    try { plan = cleanPlan(JSON.parse(localStorage.getItem(PLAN) ?? 'null')); } catch { plan = null; }
+    if (plan) { screen = cur() ? 'plan' : 'setup'; app.innerHTML = ''; }
+    render();
+  }
+  async function checkHash() {
+    const m = location.hash.match(/#c=([A-Za-z0-9-]+)/);
+    if (!m) return;
+    // 代碼不要留在網址列（截圖、分享頁面時會外流）
+    history.replaceState(null, '', location.pathname);
+    const err = await joinCode(m[1]);
+    if (err) toast(err); else { screen = 'book'; app.innerHTML = ''; render(); }
+  }
+  addEventListener('hashchange', () => void checkHash());
+  checkPlan();
+  void checkHash().then(() => sync());
+
+  // 離線可用
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('/trip-budget/sw.js', { scope: '/trip-budget/' }).then(async () => {
+      const reg = await navigator.serviceWorker.ready;
+      if (document.readyState !== 'complete') await new Promise((r) => addEventListener('load', r, { once: true }));
+      await nextFrame();
+      reg.active?.postMessage({ assets: performance.getEntriesByType('resource').map((x) => x.name).filter((u) => u.startsWith(`${location.origin}/`) && !u.includes('/api/')) });
+    }).catch(() => { /* 不支援就只是不能離線 */ });
+  }
+</script>

@@ -1,0 +1,14 @@
+{
+  "name": "峇里島旅遊記帳",
+  "short_name": "峇里島記帳",
+  "lang": "zh-Hant",
+  "start_url": "/trip-budget/",
+  "scope": "/trip-budget/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#24674B",
+  "icons": [
+    { "src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

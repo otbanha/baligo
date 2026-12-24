@@ -234,6 +234,7 @@ const FAQ: [string, string][] = [
           <button type="button" class="tp3-btn tp3-btn-ghost" data-action="reset-days">重排行程</button>
           <button type="button" class="tp3-btn tp3-btn-ghost" data-action="print">存成 PDF</button>
           <button type="button" class="tp3-btn tp3-btn-ghost" data-action="ics">加入行事曆</button>
+          <button type="button" class="tp3-btn tp3-btn-ghost" data-action="budget">開始記帳</button>
           <button type="button" class="tp3-btn tp3-btn-primary" data-action="share">分享連結</button>
         </div>
       </div>
@@ -847,6 +848,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     type TripInput, type Stay, type PlannedDay, type TimelineItem, type InterestId, type NearbySpot,
   } from '../data/tripPlannerV3';
   import { cfImg } from '../lib/cfImage';
+  import { itineraryToPlan } from '../lib/tripBudget';
   import { renderSVG } from 'uqr';
   import { spotLatLng } from '../data/spotGeo';
   import { REGION_HOME_ZONE, ZONES, driveTime, driveTimeTo, formatMinutes, formatDrive } from '../data/baliZones';
@@ -2064,6 +2066,19 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
           break;
         }
         refreshShortUrl().then(() => { downloadIcs(); toast('已下載行事曆檔，打開它就能加入手機或電腦的行事曆', 2200 * 4); });
+        break;
+      }
+      case 'budget': {
+        // 帶到旅遊記帳（/trip-budget/，規格：docs/trip-budget-spec.md）
+        const plan = itineraryToPlan(state.days!, {
+          start: (state.built?.input ?? state.input).startDate,
+          dayTitle: (i) => currentDayTitle(state.days![i]),
+          regionLabel: (r) => label(r as RegionId),
+          stayUrl: (r) => accommodationArticle(r as RegionId).url,
+          catOf: (id) => (id === SOUVENIR_ID ? 'shop' : spotById[id] && isMealSpot(spotById[id]) ? 'food' : 'fun'),
+        });
+        try { localStorage.setItem('gobaligo.tripBudget.plan', JSON.stringify(plan)); } catch { toast('這個瀏覽器不讓網頁存資料，請先關掉無痕模式'); break; }
+        window.open('/trip-budget/', '_blank', 'noopener');
         break;
       }
       case 'share': {

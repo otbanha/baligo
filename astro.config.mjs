@@ -163,6 +163,8 @@ export default defineConfig({
           !/\/map\/(favorites|itinerary)\/$/.test(page) &&
           // 行程規劃 V3 預覽頁（noindex），確認後才取代 /trip-planner/
           !page.includes('/trip-planner-v3') &&
+          // 旅遊記帳：預覽中（noindex）
+          !page.includes('/trip-budget') &&
           !page.endsWith('/news-sitemap.xml') &&
           !page.endsWith('/news/rss.xml') &&
           // /news/2/ 以後的分頁已 noindex，交給 /news/archive/YYYY-MM/
