@@ -877,7 +877,7 @@ export const SPOTS: Record<string, { name?: string; notes?: string }> = {
   "ul_kidsrest": { name: "Family-friendly restaurant" }, // 親子餐廳
   "ul_puppyyoga": { name: "Puppy Yoga" }, // Puppy Yoga
   "nd_buffet": { name: "Five-star buffet" }, // 五星餐廳吃到飽
-  "nd_lobster": { name: "Mr Lobster seafood feast", notes: "For peak dinner times or groups, book ahead on WhatsApp or LINE; you can also ask about the hidden menu, air-conditioned private rooms, and pick-up or delivery around Nusa Dua and the southern peninsula" }, // 龍蝦先生海鮮大餐
+  "nd_lobster": { name: "Mr Lobster seafood", notes: "For peak dinner times or groups, book ahead on WhatsApp or LINE; you can also ask about the hidden menu, air-conditioned private rooms, and pick-up or delivery around Nusa Dua and the southern peninsula" }, // 龍蝦先生海鮮大餐
   "nd_bali_collection": { name: "Shopping at Bali Collection", notes: "A semi-open mall with garden courtyards, sunny and humid in the outdoor walkways by day; some restaurants and shops may have queues at peak times" }, // Bali Collection 購物
   "nd_watersport": { name: "Tanjung Benoa Watersport", notes: "Book online so you don't get overcharged on site" }, // 水上活動大本營
   "nd_devdan": { name: "Devdan Show", notes: "Book seats ahead on busy dates or with a group to get a better view" }, // Devdan Show 天譚秀
@@ -908,7 +908,7 @@ export const SPOTS: Record<string, { name?: string; notes?: string }> = {
   "x_mxjyhk03": { name: "Chinese temple", notes: "The lanes are narrow, so cars may drop you at the corner to walk in; allow extra time." }, // 中式廟宇
   "x_mxjymhbv": { name: "5GX Bali", notes: "The strong acceleration and G-forces aren't suitable for pregnant women, people with heart conditions or high blood pressure, epilepsy, serious neck or back problems or recent surgery; think carefully if you fear heights or get dizzy, and don't eat a big meal before riding" }, // 5GX Bali
   "x_mxjyqxgf": { name: "Bali Ice Skating Arena", notes: "The rink is cold and damp: wear trousers, long socks and warm layers (bring thick socks or a light jacket) to avoid chills and sore ankles. Beginners and families should mind other skaters and the risk of falls." }, // Bali Ice Skating Arena 室內溜冰
-  "x_mxjyvl57": { name: "KOKOLOKO: six world cities indoors in Kuta", notes: "Weekends are busy, so entry is usually in 2-hour slots; you can pay to extend according to the venue's rules" }, // KOKOLOKO：在庫塔室內環遊 6 大城市
+  "x_mxjyvl57": { name: "KOKOLOKO: around the world in this indoor playground", notes: "Weekends are busy, so entry is usually in 2-hour slots; you can pay to extend according to the venue's rules" }, // KOKOLOKO：在庫塔室內環遊 6 大城市
   "x_mxjz9rjb": { name: "Clubbing at Sky Garden", notes: "Jl. Legian is still busy with people and traffic late at night" }, // 夜店狂歡 Sky Garden
   "x_mxk01bim": { name: "Pet Nirvana pet café", notes: "Raccoons and other animals may have set rest times every 3 hours, so respect their breaks and visit other areas; always follow staff instructions, and people with animal allergies shouldn't enter the interaction areas." }, // Pet Nirvana 寵物天堂與毛小孩療癒互動
   "x_mxk06igk": { name: "Clubbing", notes: "Opening hours vary from club to club" }, // 夜店狂歡
