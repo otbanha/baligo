@@ -54,6 +54,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
     .item.off { opacity: .5; }
     .item-body { flex: 1; min-width: 0; overflow-wrap: anywhere; }
     .item-name { font-size: .9rem; font-weight: 600; }
+    .sid { font-size: .7rem; font-weight: 400; color: #8a8f98; font-family: ui-monospace, monospace; user-select: all; }
     .item-meta { font-size: .75rem; color: #777; margin-top: .15rem; }
     .btn-icon { background: #fff; border: 1px solid #ddd; border-radius: 5px; padding: .25rem .55rem; font-size: .8rem; cursor: pointer; color: #555; font-family: inherit; }
     .btn-icon:hover { background: #f0f0f0; }
@@ -369,7 +370,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
     el.innerHTML = groups.map((g) => `<details class="group" data-fold-key="x:${g.r.id}"${openGroups.has('x:' + g.r.id) || (editing >= 0 && data.spots[editing]?.region === g.r.id) ? ' open' : ''}><summary>${esc(g.r.label)}<span class="cnt">${g.items.length} 個</span></summary><div class="group-body">${g.items.map(({ s, i }) => `
       <div class="item${s.enabled === false ? ' off' : ''}">
         <div class="item-body">
-          <div class="item-name">${esc(s.name)}${coordTag(s.id, s)}</div>
+          <div class="item-name">${esc(s.name)}${coordTag(s.id, s)} <small class="sid" title="景點 id（翻譯檔 src/i18n/tp3.en.ts、tp3.id.ts 用）">${esc(s.id)}</small></div>
           <div class="item-meta">${esc(zoneLabel(s.zone))}${s.drive && Object.keys(s.drive).length ? '・手動車程' : ''}・停留 ${s.durationHours} 小時${s.openTime ? `・營業 ${s.openTime}–${s.closeTime}` : ''}${s.closedDays?.length ? `・星期${s.closedDays.map((d) => '日一二三四五六'[d]).join('、')}公休` : ''}${s.rainy ? '・🔆☔ 躲太陽/雨天備案' : ''}${s.meal ? '・🍽 用餐' : ''}${s.featured ? '・⭐ 優先推薦' : ''}${s.allowedTimes?.length ? '・' + s.allowedTimes.map((t) => TIME_LABEL[t]).join('/') : ''}${s.blogUrl ? '・' + esc(s.blogUrl) : ''}</div>
         </div>
         <button class="btn-icon" data-act="toggle" data-i="${i}">${s.enabled === false ? '啟用' : '停用'}</button>
@@ -398,7 +399,7 @@ const builtIn = tripPlannerSpots.map((s) => ({
       if (!items.length) return '';
       const open = openGroups.has('bi:' + r.id) || !!q || items.some((s) => s.id === editingBuiltIn);
       return `<details class="group" data-fold-key="bi:${r.id}"${open ? ' open' : ''}><summary>${esc(r.label)}<span class="cnt">${items.length} 個</span></summary><div class="group-body">${items.map((s) => `<div class="bi${editingBuiltIn === s.id ? ' editing' : ''}">
-        <span class="bi-name">${esc(s.name)}${data.overrides[s.id] ? '<span class="tag">已修改</span>' : ''}${coordTag(s.id, s)}<br><small>${s.zone ? esc(zoneLabel(s.zone)) : '跳島／外島'}${s.drive && Object.keys(s.drive).length ? '・手動車程' : ''}・停留 ${s.durationHours} 小時${s.openTime ? `・營業 ${s.openTime}–${s.closeTime}` : ''}${s.closedDays?.length ? `・星期${s.closedDays.map((d) => '日一二三四五六'[d]).join('、')}公休` : ''}${s.rainy ? '・🔆☔ 躲太陽/雨天備案' : ''}${s.meal ? '・🍽 用餐' : ''}${s.featured ? '・⭐ 優先推薦' : ''}${s.blogUrl ? '・' + esc(s.blogUrl) : ''}</small></span>
+        <span class="bi-name">${esc(s.name)}${data.overrides[s.id] ? '<span class="tag">已修改</span>' : ''}${coordTag(s.id, s)} <small class="sid" title="景點 id（翻譯檔 src/i18n/tp3.en.ts、tp3.id.ts 用）">${esc(s.id)}</small><br><small>${s.zone ? esc(zoneLabel(s.zone)) : '跳島／外島'}${s.drive && Object.keys(s.drive).length ? '・手動車程' : ''}・停留 ${s.durationHours} 小時${s.openTime ? `・營業 ${s.openTime}–${s.closeTime}` : ''}${s.closedDays?.length ? `・星期${s.closedDays.map((d) => '日一二三四五六'[d]).join('、')}公休` : ''}${s.rainy ? '・🔆☔ 躲太陽/雨天備案' : ''}${s.meal ? '・🍽 用餐' : ''}${s.featured ? '・⭐ 優先推薦' : ''}${s.blogUrl ? '・' + esc(s.blogUrl) : ''}</small></span>
         ${s.zone && !s.fullDay ? `<label><input type="checkbox" data-hide="${s.id}" ${hidden.has(s.id) ? 'checked' : ''}/>隱藏</label>` : ''}
         <button class="btn-icon" data-bi="edit" data-id="${s.id}">編輯</button>
         ${data.overrides[s.id] ? `<button class="btn-icon del" data-bi="reset" data-id="${s.id}">還原</button>` : ''}

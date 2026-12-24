@@ -31,7 +31,8 @@ function titles(dir) {
     if (!m) continue;
     let fm;
     try { fm = yaml.load(m[1]); } catch { continue; }
-    const slug = fm?.slug ?? f.replace(/\.mdx?$/, '');
+    // slug 空白時網站用檔名（小寫）當網址，例如 Ann-Spa-Jimbaran.md → /en/blog/ann-spa-jimbaran/
+    const slug = fm?.slug || f.replace(/\.mdx?$/, '').toLowerCase();
     if (slugs.has(slug) && fm?.title) out[slug] = String(fm.title).replace(/\s+/g, ' ').trim();
   }
   return out;

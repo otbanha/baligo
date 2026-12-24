@@ -790,245 +790,245 @@ export const TABLE: Table = {
   "行前準備": "Pre-trip",
 };
 
-/** 景點名稱、備註（鍵＝景點 id）。後台新增景點後補在這裡；沒翻譯的備註在這個語言不顯示 */
+/** 景點名稱、備註（鍵＝景點 id，行尾註解是繁中名稱，方便搜尋）。站長手動維護：後台新增景點後補一行；沒翻譯的備註在這個語言不顯示 */
 export const SPOTS: Record<string, { name?: string; notes?: string }> = {
-  "souvenir": { name: "Souvenir shopping" },
-  "u_palace": { name: "Ubud Palace" },
-  "u_market": { name: "Ubud Market" },
-  "u_tirta": { name: "Tirta Empul Temple" },
-  "u_monkey": { name: "Sacred Monkey Forest" },
-  "u_terraces": { name: "Ubud Rice Terraces" },
-  "u_skywalk": { name: "Ubud Skywalk" },
-  "u_coffee": { name: "Volcano-view coffee" },
-  "u_zoo": { name: "Bali Safari Park (Taman Safari)" },
-  "u_marine": { name: "Marine Safari" },
-  "u_varuna": { name: "Varuna aquarium theatre" },
-  "u_waterfall": { name: "Kanto Lampo Waterfall" },
-  "u_fairy": { name: "Taman Dedari" },
-  "u_junglepool": { name: "Wanna Jungle Pool & Bar, Ubud" },
-  "u_jeep": { name: "Sunrise volcano jeep" },
-  "u_sunsetjeep": { name: "Sunset jeep" },
-  "u_singing": { name: "Sound bowl healing" },
-  "u_swing": { name: "Jungle swing" },
-  "u_mario": { name: "Jungle go-kart" },
-  "su_food": { name: "Ubud food" },
-  "u_spa": { name: "Ubud spa" },
-  "u_penglipuran": { name: "Penglipuran traditional village" },
-  "u_farmhouse": { name: "Bali Farm House" },
-  "u_cave_rafting": { name: "River tubing through caves" },
-  "su_bird_park": { name: "Bali Bird Park" },
-  "su_reptile_park": { name: "Bali Reptile Park" },
-  "rafting": { name: "Rafting" },
-  "atv": { name: "ATV" },
-  "k_surf": { name: "Surf lesson on Kuta Beach" },
-  "k_waterbom": { name: "Waterbom water park" },
-  "k_beachwalk": { name: "Beachwalk mall" },
-  "k_turtle": { name: "Turtle conservation centre" },
-  "k_beerbus": { name: "Kuta beer bus" },
-  "k_food": { name: "Kuta food" },
-  "k_spa": { name: "Spa and massage" },
-  "k_trans": { name: "Trans Studio Bali" },
-  "k_vr": { name: "Zone Out VR park" },
-  "k_azul": { name: "Azul Beach Club afternoon tea" },
-  "se_daytour": { name: "Seminyak day tour" },
-  "se_food": { name: "Seminyak food" },
-  "se_club": { name: "Seminyak's top 5 clubs" },
-  "se_spa": { name: "Spa and massage" },
-  "se_shooter": { name: "Shooter Bali" },
-  "se_mookiland": { name: "Mookiland Park" },
-  "se_horse": { name: "Horse riding on the beach" },
-  "se_eatstreet": { name: "Eat Street" },
-  "se_sunset": { name: "Sunset sea-view restaurant" },
-  "cg_tanah": { name: "Tanah Lot Temple" },
-  "cg_labrisa": { name: "La Brisa restaurant" },
-  "cg_horse": { name: "Horse riding on the beach" },
-  "cg_surf": { name: "Surfing in Canggu" },
-  "cg_spa": { name: "Spa and massage" },
-  "cg_beachclub": { name: "Beach club" },
-  "cg_market": { name: "Shopping and weekend markets" },
-  "cg_wheel": { name: "The Wheel ferris wheel" },
-  "cg_kids": { name: "Mookiland Park for kids" },
-  "cg_food": { name: "Food and cafés" },
-  "cg_spa2": { name: "Spa treatment" },
-  "cg_puppyyoga": { name: "Puppy Yoga" },
-  "cg_holywings": { name: "Holywings Wellness Club" },
-  "ji_gwk": { name: "GWK Cultural Park" },
-  "ji_rockbar": { name: "Rock Bar (book ahead)" },
-  "ji_seafood": { name: "Sunset seafood restaurant" },
-  "ji_shopping": { name: "Shopping at Samasta Lifestyle Village" },
-  "ji_annspa": { name: "ANN SPA (five-star reviews, Taiwanese owner)" },
-  "ji_spa": { name: "Other spas and massage" },
-  "ji_samasta": { name: "Wahaha pork ribs" },
-  "ji_gokart": { name: "Go-kart" },
-  "ji_beachclub": { name: "Azure Beach Club & Restaurant Jimbaran" },
-  "ji_camel": { name: "Horse or camel ride on the beach" },
-  "ji_hightea": { name: "Luxury afternoon tea" },
-  "ul_temple": { name: "Uluwatu Temple" },
-  "ul_kecak": { name: "Kecak fire dance" },
-  "ul_oneeighty": { name: "Oneeighty cliff pool" },
-  "ul_highway": { name: "Blue cliff road (Tanah Barak Cliff)" },
-  "ul_beach": { name: "Hidden beaches" },
-  "ul_paraglide": { name: "Paragliding" },
-  "ul_vw": { name: "VW convertible tour" },
-  "ul_surf": { name: "Surf lessons" },
-  "ul_spa": { name: "Spa and massage" },
-  "ul_beachclub": { name: "Beach club" },
-  "ul_food": { name: "Food picks" },
-  "ul_kidsrest": { name: "Family-friendly restaurant" },
-  "ul_puppyyoga": { name: "Puppy Yoga" },
-  "nd_buffet": { name: "Five-star buffet" },
-  "nd_lobster": { name: "Mr Lobster seafood feast" },
-  "nd_bali_collection": { name: "Shopping at Bali Collection" },
-  "nd_watersport": { name: "Water sports centre" },
-  "nd_devdan": { name: "Devdan Show" },
-  "nd_spa": { name: "Spa and massage" },
-  "nd_snorkel": { name: "Snorkelling (kids)" },
-  "sa_icon": { name: "Icon Bali Mall" },
-  "sa_cycling": { name: "Sanur village e-bike tour" },
-  "sa_turtle": { name: "Turtle conservation centre" },
-  "sa_fishing": { name: "Sea fishing trip" },
-  "sa_aerox": { name: "AeroXSpace indoor playground" },
-  "sa_climbing": { name: "Clip'n'Climb climbing" },
-  "sa_spa": { name: "Spa and massage" },
-  "sa_snorkel": { name: "Offshore snorkelling" },
-  "sa_marine": { name: "Bali Exotic Marine Park" },
-  "sa_biggarden": { name: "Big Garden Corner" },
-  "sa_food": { name: "Sanur food" },
-  "sa_spa2": { name: "Sanur spa" },
-  "sa_sira": { name: "Sira Village Outlet" },
-  "np_snorkel": { name: "Nusa Penida snorkelling day trip" },
-  "np_tour": { name: "Nusa Penida sightseeing day trip" },
-  "nl_tour": { name: "Nusa Lembongan day trip" },
-  "eb_lempuyang": { name: "Gates of Heaven, Lempuyang" },
-  "eb_tirta": { name: "Tirta Gangga water palace" },
-  "volcano": { name: "Volcano hike" },
-  "ko_tour": { name: "Komodo island hopping" },
-  "x_mxbaabjn": { name: "Boat from Sanur harbour" },
-  "x_mxjyd3ek": { name: "Bali Bombing Memorial (Ground Zero)" },
-  "x_mxjyhk03": { name: "Chinese temple" },
-  "x_mxjymhbv": { name: "5GX Bali" },
-  "x_mxjyqxgf": { name: "Bali Ice Skating Arena" },
-  "x_mxjyvl57": { name: "KOKOLOKO: six world cities indoors in Kuta" },
-  "x_mxjz9rjb": { name: "Clubbing at Sky Garden" },
-  "x_mxk01bim": { name: "Pet Nirvana pet café" },
-  "x_mxk06igk": { name: "Clubbing" },
-  "x_mxk3tgoo": { name: "Cooking class" },
-  "x_mxkil75l": { name: "Art galleries" },
-  "x_mxkj1ord": { name: "Shopping at Seminyak Square / Seminyak Village" },
-  "x_mxkjkur2": { name: "Surfing in Seminyak" },
-  "x_mxkketvz": { name: "Atlas Beach Fest" },
-  "x_mxkki0qd": { name: "Finns Beach Club" },
-  "x_mxkklq25": { name: "Café del Mar beach club" },
-  "x_mxkkqkyz": { name: "Atlas Super Club" },
-  "x_mxkm0354": { name: "Shopping in Canggu" },
-  "x_mxkm7d6o": { name: "Yoga class" },
-  "x_mxkmaz22": { name: "Cooking or craft class" },
-  "x_mxknrstn": { name: "Grilled corn on Jimbaran Beach" },
-  "x_mxoajaef": { name: "Camel ride on the beach" },
-  "x_mxoao3fk": { name: "Wanaku Chinese restaurant" },
-  "x_mxobhj7i": { name: "Suluban Beach (hidden beach)" },
-  "x_mxobkxcz": { name: "Padang Padang Beach (hidden beach)" },
-  "x_mxoboio9": { name: "Green Bowl Beach (hidden beach)" },
-  "x_mxoc4clp": { name: "Balangan Viewpoint" },
-  "x_mxpq99y3": { name: "Manarai Beach House beach club" },
-  "x_mxpqredu": { name: "Golf" },
-  "x_mxpqx7ab": { name: "Piasan Restaurant" },
-  "x_mxpr35r5": { name: "Mulia five-star buffet" },
-  "x_mxpr8eds": { name: "Dining at The Ritz-Carlton" },
-  "x_mxprckd1": { name: "Samabe Cave Dining" },
-  "x_mxpri1vo": { name: "Underwater dining at Koral, Kempinski" },
-  "x_mxprlq5r": { name: "Canna Bali cliff restaurant" },
-  "x_mxprqszo": { name: "Dapur Bali cooking class" },
-  "x_mxprud5y": { name: "Kekeb Cooking Class" },
-  "x_mxpry635": { name: "Canna Beach Club" },
-  "x_mxps1fn1": { name: "Sea fishing trip" },
-  "x_mxps573r": { name: "Swim with dolphins at Bali Exotic Marine Park" },
-  "x_mxps9te2": { name: "Silver jewellery class" },
-  "x_mxq83vbv": { name: "Royal pinisi cruise on Lake Batur" },
-  "x_mxq89fc6": { name: "Hot springs by Lake Batur" },
-  "x_mxq8h3ee": { name: "Tegenungan Waterfall" },
-  "x_mxq8mk2e": { name: "Omma Day Club waterfall views" },
-  "x_mxqbezhn": { name: "Tukad Cepung Waterfall" },
-  "x_mxqbucyt": { name: "Ulun Danu Beratan Temple" },
-  "x_mxqc039m": { name: "Half-day sunset cruise" },
-  "x_mxr60ier": { name: "Hard Rock Cafe" },
-  "x_mxr63b55": { name: "Bene Italian Kitchen" },
-  "x_mxr6akqh": { name: "Bale Udang Mang Engking (lake huts)" },
-  "x_mxr6fq3r": { name: "Bebek Tepi Sawah" },
-  "x_mxr75d96": { name: "Jamie Oliver Kitchen" },
-  "x_mxr79teg": { name: "Temple by Ginger Moon" },
-  "x_mxr7dlwb": { name: "TAKE Authentic Japanese Cuisine" },
-  "x_mxr7mig3": { name: "Jackson Lily's by Ginger Moon" },
-  "x_mxr7rl6u": { name: "Moonlite Kitchen & Bar" },
-  "x_mxr7w22i": { name: "Hinotori All You Can Eat" },
-  "x_mxr8euxa": { name: "Wahaha Pork Ribs" },
-  "x_mxr8iejz": { name: "Naughty Nuri's pork ribs" },
-  "x_mxr8nqob": { name: "Shichirin grill restaurant" },
-  "x_mxr8qtqc": { name: "Seasalt Seminyak" },
-  "x_mxr8urlo": { name: "Blue 9 Beach (B9B) beach restaurant" },
-  "x_mxr8ztni": { name: "SugarSand beachfront pool restaurant" },
-  "x_mxr93nu8": { name: "BKeto Seminyak" },
-  "x_mxr9f2yz": { name: "The Plantation Grill Seminyak" },
-  "x_mxr9jpxx": { name: "Breeze by The Samaya Seminyak" },
-  "x_mxrk4n2m": { name: "Dining at Fork Bali" },
-  "x_mxtvz17w": { name: "Ubud Water Palace" },
-  "x_mxtw2qnm": { name: "Ubud Water Palace evening show" },
-  "x_mxtw6dl2": { name: "Café Lotus, Ubud Water Palace" },
-  "x_mxu41crs": { name: "Shotgun Social Bali" },
-  "x_mxu56ado": { name: "Camel ride on Sanur beach" },
-  "x_mxu5riym": { name: "Byrd House Bali / Kids Club" },
-  "x_mxu5wlbu": { name: "Lamis Resto" },
-  "x_mxu6fc6b": { name: "Cat Cafe & Cat Boarding Sanur" },
-  "x_mxu6iq6j": { name: "Kidz Cafe Sanur" },
-  "x_mxu6nj5y": { name: "Massimo Italian Restaurant" },
-  "x_mxu6uold": { name: "Cheeky Monkeys" },
-  "x_mxu6zq1p": { name: "COSTA Beach Restaurant" },
-  "x_mxu8ydqz": { name: "Cultural dinner at Tugu Canggu" },
-  "x_mxu96lhf": { name: "Horse riding on the beach" },
-  "x_mxu9d602": { name: "Beach ATV" },
-  "x_mxu9naib": { name: "Mai Main Playground" },
-  "x_mxu9tkjr": { name: "Magic Garden" },
-  "x_mxu9z3cq": { name: "Aurora Media Park" },
-  "x_mxua4f36": { name: "Pacha Alpaca" },
-  "x_mxuauhmv": { name: "Luna Beach Club" },
-  "x_mxub7j1n": { name: "Nuanu Creative City" },
-  "x_mxuht5v8": { name: "Evening fire dance at Ubud Palace" },
+  "souvenir": { name: "Souvenir shopping" }, // 伴手禮採買
+  "u_palace": { name: "Ubud Palace", notes: "Free to visit by day; paid traditional Balinese dance shows in the evening" }, // 烏布皇宮
+  "u_market": { name: "Ubud Market" }, // 烏布市場 Ubud Art Market
+  "u_tirta": { name: "Tirta Empul Temple", notes: "A sacred temple with holy purification pools: follow the dress code and etiquette, and watch your step on the wet floor by the pools" }, // 聖泉寺
+  "u_monkey": { name: "Sacred Monkey Forest", notes: "Lots of macaques roam freely. Don't feed, touch or stare at them. Think twice before bringing small children!" }, // 聖猴森林
+  "u_terraces": { name: "Ubud Rice Terraces" }, // 烏布梯田
+  "u_skywalk": { name: "Ubud Skywalk" }, // 烏布天空步道
+  "u_coffee": { name: "Volcano-view coffee", notes: "It's cooler up in the mountains morning and evening; bring a light jacket and keep an eye on your belongings" }, // 火山咖啡
+  "u_zoo": { name: "Bali Safari Park (Taman Safari)", notes: "A big outdoor park with strong sun: wear comfortable shoes and breathable clothes, use sunscreen and drink water" }, // 峇里島野生動物園 Taman Safari
+  "u_marine": { name: "Marine Safari", notes: "A park focused on marine life and experiences; plan half a day" }, // 海洋公園 Marine Safari
+  "u_varuna": { name: "Varuna aquarium theatre", notes: "An underwater-themed theatre show combined with dinner" }, // Varuna 水族劇場
+  "u_waterfall": { name: "Kanto Lampo Waterfall", notes: "The forest paths, steps and rocks around the waterfall and pool can be wet or mossy" }, // Kanto Lampo 瀑布
+  "u_fairy": { name: "Taman Dedari", notes: "At busy times or for meals, check bookings and seating with the venue first" }, // 仙女園 Taman Dedari
+  "u_junglepool": { name: "Wanna Jungle Pool & Bar, Ubud", notes: "A three-level pool bar inside a resort, with winding pools, lounge seating and light meals; good for relaxing by the pool with jungle valley views" }, // 烏布叢林泳池俱樂部 Wanna Jungle Pool & Bar
+  "u_jeep": { name: "Sunrise volcano jeep" }, // 日出火山吉普車
+  "u_sunsetjeep": { name: "Sunset jeep" }, // 日落吉普車
+  "u_singing": { name: "Sound bowl healing", notes: "A singing bowl session that resonates with nature's energy for full body-and-mind relaxation" }, // 頌缽音療
+  "u_swing": { name: "Jungle swing" }, // 叢林鞦韆
+  "u_mario": { name: "Jungle go-kart" }, // 叢林瑪利歐賽車
+  "su_food": { name: "Ubud food" }, // 想吃烏布美食
+  "u_spa": { name: "Ubud spa" }, // 烏布SPA
+  "u_penglipuran": { name: "Penglipuran traditional village" }, // Penglipuran 傳統村落
+  "u_farmhouse": { name: "Bali Farm House", notes: "Looks just like an Alpine farm" }, // Bali Farm House
+  "u_cave_rafting": { name: "River tubing through caves", notes: "Outdoor fun for families and elderly travellers who can manage stairs" }, // River Tubing 洞穴漂流河
+  "su_bird_park": { name: "Bali Bird Park", notes: "Bali Bird Park" }, // Bali Bird Park
+  "su_reptile_park": { name: "Bali Reptile Park", notes: "Bali Reptile Park" }, // Bali Reptile Park
+  "rafting": { name: "Rafting", notes: "White-water rafting" }, // Rafting
+  "atv": { name: "ATV", notes: "Off-road through the jungle" }, // ATV
+  "k_surf": { name: "Surf lesson on Kuta Beach" }, // 庫塔海灘學衝浪
+  "k_waterbom": { name: "Waterbom water park", notes: "Food and some services inside are paid with a waterproof Splash Band you top up; unused credit is refunded when you leave. Rent a locker for valuables." }, // Waterbom 水上樂園
+  "k_beachwalk": { name: "Beachwalk mall", notes: "The road outside is one-way and jams from late afternoon; for Grab or Gojek, use the mall's designated pick-up point and allow extra time." }, // Beachwalk 購物中心
+  "k_turtle": { name: "Turtle conservation centre" }, // 海龜中心
+  "k_beerbus": { name: "Kuta beer bus", notes: "Free-flow drinks and snacks on board; drink responsibly and follow the staff's safety rules" }, // 庫塔啤酒巴士
+  "k_food": { name: "Kuta food" }, // 庫塔美食
+  "k_spa": { name: "Spa and massage", notes: "Popular spas need booking" }, // SPA按摩
+  "k_trans": { name: "Trans Studio Bali", notes: "Live shows run at set times; check the day's showtimes and any rides under maintenance when you arrive." }, // Trans Studio Bali
+  "k_vr": { name: "Zone Out VR park", notes: "Closed for a break 14:00–17:00 on Saturdays; keep this in mind for weekend afternoons" }, // Zone Out VR遊樂場
+  "k_azul": { name: "Azul Beach Club afternoon tea" }, // Azul Beach Club下午茶
+  "se_daytour": { name: "Seminyak day tour", notes: "See all of Seminyak in a day" }, // 水明漾一日遊
+  "se_food": { name: "Seminyak food" }, // 水明漾美食
+  "se_club": { name: "Seminyak's top 5 clubs" }, // 水明漾五大夜店
+  "se_spa": { name: "Spa and massage" }, // SPA按摩
+  "se_shooter": { name: "Shooter Bali", notes: "Quieter and more relaxed right after opening at noon, busier at night and weekends. Jl. Petitenget gets heavy traffic from late afternoon to late night, so allow extra time." }, // Shooter Bali
+  "se_mookiland": { name: "Mookiland Park", notes: "Tickets are usually single entry with no re-entry; children must be with an adult and follow each ride's age and safety rules. Roads between Kerobokan and Seminyak or Canggu jam at rush hour, so allow extra time." }, // Mookiland Park
+  "se_horse": { name: "Horse riding on the beach", notes: "The stables are closed on Sundays; plan around them at weekends" }, // 沙灘騎馬
+  "se_eatstreet": { name: "Eat Street" }, // 美食一條街
+  "se_sunset": { name: "Sunset sea-view restaurant" }, // 夕陽海景餐廳
+  "cg_tanah": { name: "Tanah Lot Temple", notes: "Expect traffic both ways at sunset" }, // 海神廟（Tanah Lot）
+  "cg_labrisa": { name: "La Brisa restaurant", notes: "A lively beach club with pools, beach access and dining" }, // La Brisa 最美餐廳
+  "cg_horse": { name: "Horse riding on the beach", notes: "Install WhatsApp before you go; operators and drivers usually confirm pick-up times and details on WhatsApp the day before" }, // 沙灘騎馬
+  "cg_surf": { name: "Surfing in Canggu", notes: "Check the day's session time and tide with your instructor or surf shop in advance" }, // 長谷衝浪
+  "cg_spa": { name: "Spa and massage", notes: "Book early in high season or on rainy evenings" }, // SPA按摩
+  "cg_beachclub": { name: "Beach club" }, // 海灘俱樂部
+  "cg_market": { name: "Shopping and weekend markets", notes: "Stalls usually start with high prices, and some items are generic wholesale rather than local brands; compare prices and bargain a little for jewellery or clothes" }, // 購物/假日市集
+  "cg_wheel": { name: "The Wheel ferris wheel", notes: "Height and sea winds make a difference; it may close in rain or strong wind" }, // The Wheel 摩天輪
+  "cg_kids": { name: "Mookiland Park for kids", notes: "One of Bali's biggest children's play parks. A new Water Zone opened in 2026 with three areas by age, all included in one ticket" }, // Mookiland Park 親子樂園
+  "cg_food": { name: "Food and cafés" }, // 美食/咖啡廳
+  "cg_spa2": { name: "Spa treatment" }, // 享受SPA
+  "cg_puppyyoga": { name: "Puppy Yoga", notes: "Closed on Wednesdays and open only until 14:00 on Sundays; places are limited, so book online and check the session time" }, // Puppy Yoga
+  "cg_holywings": { name: "Holywings Wellness Club", notes: "For hot classes or the hot-and-cold recovery area, bring a change of clothes, swimwear or a towel, and plenty of water" }, // Holywings Wellness Club
+  "ji_gwk": { name: "GWK Cultural Park", notes: "A huge park with lots of walking in the open and strong sun by day: wear comfortable shoes and breathable clothes and bring sunscreen, a hat, rain gear and water (park shuttles may be available)" }, // 神鷹文化廣場（GWK）
+  "ji_rockbar": { name: "Rock Bar (book ahead)", notes: "At busy times there can be a queue for the resort shuttle or inclinator to the bar; arrive early for sunset and check non-guest access, seating minimum spends and the dress code" }, // 預約 Rock Bar
+  "ji_seafood": { name: "Sunset seafood restaurant", notes: "Arrive early or book for a front-row sea-view table at sunset" }, // 夕陽海鮮餐廳
+  "ji_shopping": { name: "Shopping at Samasta Lifestyle Village", notes: "A semi-open-air mall that's hot and sunny by day and more pleasant in the evening; shelter in shops or covered walkways during afternoon storms" }, // Samasta Lifestyle Village 逛街
+  "ji_annspa": { name: "ANN SPA (five-star reviews, Taiwanese owner)", notes: "Book ahead at busy times to confirm your treatment and time, so you don't wait long or find it fully booked" }, // 台灣老闆娘五星好評 ANN SPA
+  "ji_spa": { name: "Other spas and massage" }, // 其他SPA按摩
+  "ji_samasta": { name: "Wahaha pork ribs", notes: "Bali's best-known pork rib chain. Expect to wait at peak meal times (some visitors waited about 30 minutes); avoid the rush or check seating in advance" }, // Wahaha 豬肋排用餐
+  "ji_gokart": { name: "Go-kart", notes: "Some corners can be slippery and tight bends are challenging; don't overestimate your speed and follow the staff's safety instructions. Wear closed shoes and comfortable clothes, and use sunscreen and drink water" }, // 玩Go Cart
+  "ji_beachclub": { name: "Azure Beach Club & Restaurant Jimbaran", notes: "Book popular beach clubs ahead for sunset or weekends" }, // Azure beach club & restaurant Jimbaran
+  "ji_camel": { name: "Horse or camel ride on the beach", notes: "Open only 08:00–11:00 and 16:00–19:00. Late afternoon brings sea breeze and sunset light; book ahead for busy times or groups and confirm the meeting point" }, // 沙灘騎馬/騎駱駝
+  "ji_hightea": { name: "Luxury afternoon tea", notes: "Afternoon tea venues often have a dress code (for example casual chic, no flip-flops; check the venue's rules)" }, // 超五星下午茶
+  "ul_temple": { name: "Uluwatu Temple", notes: "Lots of wild macaques here, known for grabbing sunglasses, hats, bags and small items. Put your things away, don't carry food or plastic bags, and keep your distance from the monkeys" }, // 烏魯瓦圖廟
+  "ul_kecak": { name: "Kecak fire dance", notes: "The temple entry ticket and the Kecak show ticket are usually sold separately; buying online cuts queueing, and arrive early for good central seats" }, // 震撼火舞（Kecak）
+  "ul_oneeighty": { name: "Oneeighty cliff pool", notes: "Usually needs booking; book even earlier for weekends and busy times" }, // Oneeighty 懸崖泳池
+  "ul_highway": { name: "Blue cliff road (Tanah Barak Cliff)" }, // 藍色/斷崖公路(Tanah Barak Cliff)
+  "ul_beach": { name: "Hidden beaches" }, // 秘境沙灘探索
+  "ul_paraglide": { name: "Paragliding", notes: "Paragliding depends heavily on wind and weather and may be delayed or cancelled in poor conditions" }, // 玩滑翔翼
+  "ul_vw": { name: "VW convertible tour", notes: "Open or semi-open classic cars mean lots of sun and sea wind; wear sunscreen, a hat and sunglasses" }, // VW敞篷車觀光
+  "ul_surf": { name: "Surf lessons" }, // 衝浪課程
+  "ul_spa": { name: "Spa and massage" }, // SPA按摩
+  "ul_beachclub": { name: "Beach club" }, // 海灘俱樂部
+  "ul_food": { name: "Food picks" }, // 美食推薦
+  "ul_kidsrest": { name: "Family-friendly restaurant" }, // 親子餐廳
+  "ul_puppyyoga": { name: "Puppy Yoga" }, // Puppy Yoga
+  "nd_buffet": { name: "Five-star buffet" }, // 五星餐廳吃到飽
+  "nd_lobster": { name: "Mr Lobster seafood feast", notes: "For peak dinner times or groups, book ahead on WhatsApp or LINE; you can also ask about the hidden menu, air-conditioned private rooms, and pick-up or delivery around Nusa Dua and the southern peninsula" }, // 龍蝦先生海鮮大餐
+  "nd_bali_collection": { name: "Shopping at Bali Collection", notes: "A semi-open mall with garden courtyards, sunny and humid in the outdoor walkways by day; some restaurants and shops may have queues at peak times" }, // Bali Collection 購物
+  "nd_watersport": { name: "Water sports centre", notes: "Book online so you don't get overcharged on site" }, // 水上活動大本營
+  "nd_devdan": { name: "Devdan Show", notes: "Book seats ahead on busy dates or with a group to get a better view" }, // Devdan Show 天譚秀
+  "nd_spa": { name: "Spa and massage" }, // SPA按摩
+  "nd_snorkel": { name: "Snorkelling (kids)" }, // （兒童）浮潛
+  "sa_icon": { name: "Icon Bali Mall", notes: "A large mall combining shopping, dining and the seafront promenade" }, // Icon Bali 購物中心
+  "sa_cycling": { name: "Sanur village e-bike tour", notes: "A guided e-bike ride through authentic Balinese villages and a traditional local market" }, // 沙努爾鄉村電動自行車之旅自行車
+  "sa_turtle": { name: "Turtle conservation centre" }, // 海龜中心
+  "sa_fishing": { name: "Sea fishing trip" }, // 出海釣魚
+  "sa_aerox": { name: "AeroXSpace indoor playground", notes: "A huge indoor space-themed playground" }, // AeroXSpace 室內遊樂場
+  "sa_climbing": { name: "Clip'n'Climb climbing", notes: "Indoor climbing and fun challenges for all ages to burn off energy" }, // Clip'n'Climb 攀岩
+  "sa_spa": { name: "Spa and massage" }, // SPA按摩
+  "sa_snorkel": { name: "Offshore snorkelling", notes: "A snorkelling spot 10 minutes by boat from Sanur; 1.5 hours among colourful fish, coral reefs and underwater passages" }, // 離岸浮潛
+  "sa_marine": { name: "Bali Exotic Marine Park", notes: "A marine park near Sanur, known for close-up in-water encounters with dolphins" }, // Bali Exotic Marine Park
+  "sa_biggarden": { name: "Big Garden Corner", notes: "Stone carvings, gardens and photo spots, a playground and a restaurant in one place" }, // Big Garden Corner
+  "sa_food": { name: "Sanur food" }, // 沙努爾美食
+  "sa_spa2": { name: "Sanur spa" }, // 沙努爾SPA
+  "sa_sira": { name: "Sira Village Outlet", notes: "A new premium outlet on Serangan (Turtle Island)" }, // Sira Village Outlet
+  "np_snorkel": { name: "Nusa Penida snorkelling day trip", notes: "Fast boat needed; plan a full day. See our island-hopping guide" }, // 佩尼達浮潛一日遊
+  "np_tour": { name: "Nusa Penida sightseeing day trip", notes: "Join an island day tour (hotel pick-up, return fast boat, island driver), so there's no need to buy boat tickets or find a driver; you can see Angel's Billabong and Kelingking in a day" }, // 佩尼達景點一日遊
+  "nl_tour": { name: "Nusa Lembongan day trip", notes: "Fast boat needed; plan a full day" }, // 藍夢島一日遊
+  "eb_lempuyang": { name: "Gates of Heaven, Lempuyang", notes: "Early start and long queues" }, // 天空之門 Lempuyang
+  "eb_tirta": { name: "Tirta Gangga water palace" }, // 恆河聖泉 Tirta Gangga
+  "volcano": { name: "Volcano hike", notes: "Mount Batur sunrise hike, leaving in the small hours" }, // 火山健行
+  "ko_tour": { name: "Komodo island hopping", notes: "Fly to Labuan Bajo; plan a separate trip of 3 days or more" }, // 科摩多島跳島行程
+  "x_mxbaabjn": { name: "Boat from Sanur harbour" }, // 沙努爾港口搭船
+  "x_mxjyd3ek": { name: "Bali Bombing Memorial (Ground Zero)" }, // 炸彈紀念碑 (Ground Zero)
+  "x_mxjyhk03": { name: "Chinese temple", notes: "The lanes are narrow, so cars may drop you at the corner to walk in; allow extra time." }, // 中式廟宇
+  "x_mxjymhbv": { name: "5GX Bali", notes: "The strong acceleration and G-forces aren't suitable for pregnant women, people with heart conditions or high blood pressure, epilepsy, serious neck or back problems or recent surgery; think carefully if you fear heights or get dizzy, and don't eat a big meal before riding" }, // 5GX Bali
+  "x_mxjyqxgf": { name: "Bali Ice Skating Arena", notes: "The rink is cold and damp: wear trousers, long socks and warm layers (bring thick socks or a light jacket) to avoid chills and sore ankles. Beginners and families should mind other skaters and the risk of falls." }, // Bali Ice Skating Arena 室內溜冰
+  "x_mxjyvl57": { name: "KOKOLOKO: six world cities indoors in Kuta", notes: "Weekends are busy, so entry is usually in 2-hour slots; you can pay to extend according to the venue's rules" }, // KOKOLOKO：在庫塔室內環遊 6 大城市
+  "x_mxjz9rjb": { name: "Clubbing at Sky Garden", notes: "Jl. Legian is still busy with people and traffic late at night" }, // 夜店狂歡 Sky Garden
+  "x_mxk01bim": { name: "Pet Nirvana pet café", notes: "Raccoons and other animals may have set rest times every 3 hours, so respect their breaks and visit other areas; always follow staff instructions, and people with animal allergies shouldn't enter the interaction areas." }, // Pet Nirvana 寵物天堂與毛小孩療癒互動
+  "x_mxk06igk": { name: "Clubbing", notes: "Opening hours vary from club to club" }, // 夜店狂歡
+  "x_mxk3tgoo": { name: "Cooking class" }, // 美食烹飪課
+  "x_mxkil75l": { name: "Art galleries", notes: "Keep a respectful distance from the paintings; if you plan to buy one, check its size and how to carry it home" }, // 逛藝廊
+  "x_mxkj1ord": { name: "Shopping at Seminyak Square / Seminyak Village", notes: "Seminyak's main street is busy and jammed from late afternoon into the evening; allow extra time" }, // 購物 Seminyak Square/Seminyak Village
+  "x_mxkjkur2": { name: "Surfing in Seminyak", notes: "Check the day's session time and tide with your instructor or surf shop in advance" }, // 水明漾衝浪
+  "x_mxkketvz": { name: "Atlas Beach Fest", notes: "Part of the general entry fee can be used for food and drinks; daybeds and VIP areas usually have minimum spends" }, // Atlas Beach Fest
+  "x_mxkki0qd": { name: "Finns Beach Club", notes: "General entry usually has no fixed fee, but daybeds and cabanas have minimum spends that vary by season and time; it's very busy at sunset and peak times" }, // Finns Beach Club
+  "x_mxkklq25": { name: "Café del Mar beach club", notes: "General entry and some poolside areas may have no fee or minimum spend, but poolside daybeds usually do; check and book in advance" }, // Cafe del Mar 海灘俱樂部
+  "x_mxkkqkyz": { name: "Atlas Super Club", notes: "At club times there's a legal minimum entry age (21+ for some events or areas); bring valid ID" }, // Atlas Super Club 夜店
+  "x_mxkm0354": { name: "Shopping in Canggu", notes: "Several well-known shopping spots; tap \"Guide\" for details" }, // 長谷購物
+  "x_mxkm7d6o": { name: "Yoga class", notes: "Mats, props, drinking water and towels are provided. Basic English is enough for the class" }, // 瑜珈課程
+  "x_mxkmaz22": { name: "Cooking or craft class", notes: "Check class times and book in advance" }, // 烹飪課/手工藝課
+  "x_mxknrstn": { name: "Grilled corn on Jimbaran Beach", notes: "Vendors grill and brush on sauce to order, usually sweet, savoury or spicy; check the flavour and price before ordering and bring small rupiah notes for change." }, // 金巴蘭海灘烤玉米
+  "x_mxoajaef": { name: "Camel ride on the beach", notes: "Book busy times and sunset rides online in advance; places are limited" }, // 沙灘騎駱駝
+  "x_mxoao3fk": { name: "Wanaku Chinese restaurant", notes: "Upstairs in Sidewalk Jimbaran mall; after lunch it's easy to continue to AYANA or Uluwatu" }, // Wanaku 中式料理
+  "x_mxobhj7i": { name: "Suluban Beach (hidden beach)", notes: "You walk down many steps and through narrow rock caves and gaps between boulders; at high tide parts of the path or beach can flood. Not suitable for strollers or limited mobility" }, // Suluban Beach秘境沙灘
+  "x_mxobkxcz": { name: "Padang Padang Beach (hidden beach)", notes: "Usually visited by day; the beach shrinks at high tide, so go in daylight and check the tide times" }, // Padang Padang Beach 秘境沙灘
+  "x_mxoboio9": { name: "Green Bowl Beach (hidden beach)", notes: "Lots of steps down the cliff and back up again, which is hard on knees and stamina. Not suitable for strollers or limited mobility; wear sturdy shoes" }, // Green Bowl Beach 秘境沙灘
+  "x_mxoc4clp": { name: "Balangan Viewpoint", notes: "About 30 minutes for photos and views; 1 to 1.5 hours if you stay for sunset or visit the beach or cafés below" }, // Balangan Viewpoint
+  "x_mxpq99y3": { name: "Manarai Beach House beach club", notes: "A seafront spot with a beach club vibe, pool and dining, good for sea breezes, drinks, meals or beach time by day. For specific seating, poolside loungers or peak dining times, book through official channels or by phone" }, // Manarai Beach House 海灘俱樂部
+  "x_mxpqredu": { name: "Golf", notes: "Book VIP or VVIP rooms, lessons or peak times in advance, or confirm available slots on WhatsApp or official channels" }, // 打高爾夫球
+  "x_mxpqx7ab": { name: "Piasan Restaurant", notes: "A stylish modern restaurant in Kayu Manis Nusa Dua serving traditional Italian food; good for lunch, dinner or a meal around the resort area" }, // Piasan Restaurant
+  "x_mxpr35r5": { name: "Mulia five-star buffet", notes: "Often called the best all-you-can-eat buffet in Bali" }, // Mulia 五星自助餐
+  "x_mxpr8eds": { name: "Dining at The Ritz-Carlton", notes: "Three memorable dining experiences: refined afternoon tea, the cliff-top Bejana restaurant and a beach grill" }, // 五星麗思卡爾頓酒店用餐
+  "x_mxprckd1": { name: "Samabe Cave Dining", notes: "Places depend on the resort and need booking in advance" }, // 海灘洞穴晚餐 Samabe Cave Dining
+  "x_mxpri1vo": { name: "Underwater dining at Koral, Kempinski", notes: "Book ahead and check the day's menu and seating times" }, // 凱賓斯基飯店 Koral 海底餐廳用餐
+  "x_mxprlq5r": { name: "Canna Bali cliff restaurant", notes: "A seafront spot combining dining with a beach and resort club atmosphere" }, // Canna Bali的懸崖餐廳
+  "x_mxprqszo": { name: "Dapur Bali cooking class", notes: "A cooking school combining local dishes and culture; good for a half-day experience around Nusa Dua or learning about Balinese food" }, // Dapur Bali 烹飪課程
+  "x_mxprud5y": { name: "Kekeb Cooking Class", notes: "A hands-on cooking school focused on local dishes; good for a half-day cultural experience or learning traditional flavours" }, // Kekeb Cooking Class
+  "x_mxpry635": { name: "Canna Beach Club", notes: "A beach club and dining space for sea views, meals, drinks and relaxing by the beach from day to evening" }, // Canna Beach Club
+  "x_mxps1fn1": { name: "Sea fishing trip", notes: "Fishing charters are half-day or full-day; allow about 4 to 8 hours including boarding, getting to the fishing spots and returning" }, // 出海釣魚
+  "x_mxps573r": { name: "Swim with dolphins at Bali Exotic Marine Park", notes: "For busy times or specific encounters, contact them first to confirm sessions and bookings" }, // Bali Exotic Marine Park 與海豚共舞
+  "x_mxps9te2": { name: "Silver jewellery class", notes: "Workshops run in booked time slots; contact them in advance to confirm available sessions" }, // 銀飾製作課程
+  "x_mxq83vbv": { name: "Royal pinisi cruise on Lake Batur", notes: "Volcanic lake views, a local legend performance and a boat ride in one. Kintamani is high up, with changeable lake winds and sun" }, // 巴杜爾湖皇家松根遊輪體驗
+  "x_mxq89fc6": { name: "Hot springs by Lake Batur", notes: "Hot spring pools, glamping and outdoor activities in a quiet setting with mountain and lake views." }, // 巴杜爾湖畔泡溫泉
+  "x_mxq8h3ee": { name: "Tegenungan Waterfall", notes: "A waterfall surrounded by tropical jungle, reached by steps down and back up. There's a shallow area for paddling below the falls" }, // Tegenungan Waterfall
+  "x_mxq8mk2e": { name: "Omma Day Club waterfall views", notes: "Natural scenery with a day-club pool vibe, good for relaxing, swimming and a meal by day. Elderly visitors can take a lift down to the waterfall" }, // Omma Dayclub賞瀑布
+  "x_mxqbezhn": { name: "Tukad Cepung Waterfall", notes: "A distinctive waterfall reached by a forest path, where water pours through rock clefts and a cave opening, often lit by beams of sunlight" }, // Tukad Cepung 瀑布
+  "x_mxqbucyt": { name: "Ulun Danu Beratan Temple", notes: "Plan it as a separate day route or leave early, with plenty of travel buffer" }, // 水神廟 Ulun Danu Beratan Temple
+  "x_mxqc039m": { name: "Half-day sunset cruise", notes: "A sunset cruise from the afternoon until 20:45 along Bali's coast; a different kind of treat for elderly travellers" }, // 郵輪半日海上行程 Sunset Cruise
+  "x_mxr60ier": { name: "Hard Rock Cafe", notes: "Burgers and American classics in a lively setting; good if you like music-themed venues and a relaxed meal" }, // Hard Rock Cafe
+  "x_mxr63b55": { name: "Bene Italian Kitchen", notes: "Italian food near Kuta Beach; easy to pair with a beach walk, shopping or a relaxed evening" }, // Bene Italian Kitchen
+  "x_mxr6akqh": { name: "Bale Udang Mang Engking (lake huts)", notes: "Indonesian dishes served in huts over fish ponds. Kids can feed the fish" }, // Bale Udang Mang Engking 發呆亭
+  "x_mxr6fq3r": { name: "Bebek Tepi Sawah", notes: "Bali's famous crispy duck rice, on the second floor of Beachwalk Shopping Center" }, // Bebek Tepi Sawah
+  "x_mxr75d96": { name: "Jamie Oliver Kitchen", notes: "British chef Jamie Oliver's Italian restaurant chain in Indonesia" }, // Jamie Oliver Kitchen
+  "x_mxr79teg": { name: "Temple by Ginger Moon", notes: "A restaurant hidden in a magnificent temple garden that blends tradition and modern style; as much a way to experience Balinese culture as a place to eat." }, // Temple by Ginger Moon
+  "x_mxr7dlwb": { name: "TAKE Authentic Japanese Cuisine", notes: "Japanese food, sashimi and seafood in a dining room with bamboo touches" }, // TAKE Authentic Japanese Cuisine
+  "x_mxr7mig3": { name: "Jackson Lily's by Ginger Moon", notes: "International home-style dishes, wine and cocktails in a stylish industrial space. Chef Dean Keddell is known for creative East-meets-West cooking" }, // Jackson Lily's by Ginger Moon
+  "x_mxr7rl6u": { name: "Moonlite Kitchen & Bar", notes: "A rooftop spot with a relaxed vibe, good for sunset, a meal or drinks in Seminyak from afternoon to evening" }, // Moonlite Kitchen & Bar
+  "x_mxr7w22i": { name: "Hinotori All You Can Eat", notes: "90 minutes of unlimited nigiri, sushi rolls and yakitori" }, // Hinotori All You Can Eat
+  "x_mxr8euxa": { name: "Wahaha Pork Ribs", notes: "Barbecue-glazed pork ribs, pork knuckle and grills, on Sunset Road" }, // Wahaha Pork Ribs
+  "x_mxr8iejz": { name: "Naughty Nuri's pork ribs", notes: "Known for pork ribs, cocktails, terrace seating and a low-key interior" }, // Naughty Nuris豬肋排
+  "x_mxr8nqob": { name: "Shichirin grill restaurant", notes: "A refined Japanese restaurant with a wide range of classics, from sushi to grills" }, // Shichirin 燒烤餐廳
+  "x_mxr8qtqc": { name: "Seasalt Seminyak", notes: "Beachfront seafood, plus afternoon tea, sunset dining and Sunday brunch" }, // Seasalt Seminyak
+  "x_mxr8urlo": { name: "Blue 9 Beach (B9B) beach restaurant", notes: "B9B is one of Seminyak Beach's most popular beach bars and restaurants, great for sunsets and music lovers!" }, // Blue 9 Beach（B9B）沙灘餐廳
+  "x_mxr8ztni": { name: "SugarSand beachfront pool restaurant", notes: "Lounge by a breathtaking infinity pool and soak up the Bali sunshine" }, // SugarSand海濱泳池餐廳
+  "x_mxr93nu8": { name: "BKeto Seminyak", notes: "Enjoy great food at BKeto Seminyak, with a Balinese cake-making class or a romantic dinner with loved ones" }, // BKeto Seminyak
+  "x_mxr9f2yz": { name: "The Plantation Grill Seminyak", notes: "The Plantation Grill at the Double Six luxury hotel offers a memorable meal, whether you want a fun sunset dinner or fine dining" }, // The Plantation Grill Seminyak
+  "x_mxr9jpxx": { name: "Breeze by The Samaya Seminyak", notes: "On a charming seafront with sweeping sea views and romantic sunsets; ideal for dates and special celebrations" }, // Breeze by The Samaya Seminyak
+  "x_mxrk4n2m": { name: "Dining at Fork Bali", notes: "A 24-hour wood-fired steakhouse with sunset views" }, // Fork Bali 用餐
+  "x_mxtvz17w": { name: "Ubud Water Palace", notes: "A temple known for its lotus-pond walkway and finely carved Hindu architecture; easy to pair with a walk in central Ubud, the market or afternoon tea" }, // 烏布水皇宮
+  "x_mxtw2qnm": { name: "Ubud Water Palace evening show", notes: "Shows start at 19:30 every night (closed Fridays); tickets about IDR 100,000 at the box office" }, // 烏布水皇宮夜間表演
+  "x_mxtw6dl2": { name: "Café Lotus, Ubud Water Palace", notes: "A good lunch, tea or dinner stop after walking around central Ubud and visiting the water palace" }, // 烏布水皇宮 The Cafe Lotus
+  "x_mxu41crs": { name: "Shotgun Social Bali", notes: "A social space with a restaurant, café, outdoor playground and bar; good for families and relaxed meals" }, // Shotgun Social Bali
+  "x_mxu56ado": { name: "Camel ride on Sanur beach", notes: "Ride along the coast and take exotic photos with the camels. Sunrise and sunset rides available; good for couples, families or anyone after something different" }, // 沙努爾沙灘騎駱駝
+  "x_mxu5riym": { name: "Byrd House Bali / Kids Club", notes: "A dining and leisure spot near the seafront; easy to pair with a beach walk, brunch or dinner" }, // Byrd House Bali/Kids Club
+  "x_mxu5wlbu": { name: "Lamis Resto", notes: "The whole of Lamis Resto is a mid-sized playground, with lots of play equipment and a big lawn for kids to run around" }, // Lamis Resto
+  "x_mxu6fc6b": { name: "Cat Cafe & Cat Boarding Sanur", notes: "A cat café with cat boarding; good for a short break between beach activities or with kids" }, // Cat Cafe & Cat Boarding Sanur
+  "x_mxu6iq6j": { name: "Kidz Cafe Sanur", notes: "Dining plus a play area for kids; good for a meal, a rest or letting children burn off energy during the day" }, // Kidz Cafe Sanur
+  "x_mxu6nj5y": { name: "Massimo Italian Restaurant", notes: "An Italian restaurant famous for queues at its gelato counter, with good-value, tasty food too! Book ahead at busy times" }, // Massimo Italian Restaurant
+  "x_mxu6uold": { name: "Cheeky Monkeys", notes: "More of a learning and childcare centre for young children; if you plan to go, note it's open only on weekday daytimes" }, // Cheeky Monkeys
+  "x_mxu6zq1p": { name: "COSTA Beach Restaurant", notes: "A popular sea-view restaurant serving Mediterranean and Italian food: unbeatable views, wood-fired pizza and handmade pasta, and famous for its very family-friendly play facilities." }, // COSTA Beach Restaurant
+  "x_mxu8ydqz": { name: "Cultural dinner at Tugu Canggu", notes: "Balinese cultural dance performance at Hotel Tugu Bali every Thursday" }, // Tugu Canggu五星飯店文化晚宴
+  "x_mxu96lhf": { name: "Horse riding on the beach", notes: "A one-of-a-kind horse ride along the beach" }, // 沙灘騎馬
+  "x_mxu9d602": { name: "Beach ATV", notes: "The best ATV ride on the beach" }, // 海灘ATV
+  "x_mxu9naib": { name: "Mai Main Playground", notes: "There's a restaurant inside the playground, so parents can eat comfortably while keeping an eye on the kids" }, // Mai Main Playground 親子樂園
+  "x_mxu9tkjr": { name: "Magic Garden", notes: "A family park focused on nature education; kids can explore plants, insects and guided eco-tours during the day" }, // Magic Garden
+  "x_mxu9z3cq": { name: "Aurora Media Park", notes: "A new landmark mixing nature and interactive media in the Nuanu creative district, Tabanan: a 1 km open forest trail with immersive AI-driven light and sound" }, // Aurora Media Park
+  "x_mxua4f36": { name: "Pacha Alpaca", notes: "Kids get close to gentle, cute alpacas and learn about them from guides and staff; an educational nature outing" }, // Pacha Alpaca 羊駝互動
+  "x_mxuauhmv": { name: "Luna Beach Club", notes: "A cliff-edge bar with a glowing infinity pool you can reach by waterslide from the upper pool. At night it becomes a lively nightlife spot with DJs, cocktails and sea breezes, popular for VIP selfies." }, // Luna Beach Club
+  "x_mxub7j1n": { name: "Nuanu Creative City", notes: "Our full guide to dozens of spots in Nuanu Creative City" }, // Nuanu Creative City
+  "x_mxuht5v8": { name: "Evening fire dance at Ubud Palace", notes: "Only one show, on Thursday evenings" }, // 烏布皇宮夜間火舞表演
   "x_mxuhwn1j": { name: "Ubud shopping: 5 art markets" },
-  "x_mxui3hhh": { name: "Alas Harum rice terrace park" },
-  "x_mxuikkje": { name: "Taman Beji Griya Waterfall purification" },
-  "x_mxuishwv": { name: "Cycling tour" },
-  "x_mxv7djp8": { name: "Ubud workshop" },
-  "x_mxv7guh5": { name: "Ubud cooking class" },
-  "x_mxv7kry9": { name: "Yoga retreat" },
-  "x_mxv8wqs4": { name: "D'Tukad River Club" },
-  "x_mxva1475": { name: "Wanna Gangga Pool & Bar" },
-  "x_mxva6yfe": { name: "Cretya Ubud" },
-  "x_mxvatwl9": { name: "Toya Devasya hot spring water park" },
-  "x_mxvb097x": { name: "Besakih Mother Temple" },
-  "x_mxvb5r0k": { name: "Ujung Water Palace" },
-  "x_mxvbb6p6": { name: "Lahangan Sweet photo spot" },
-  "x_mxvbj7g8": { name: "Scuba diving in Tulamben" },
-  "x_mxvbnqd0": { name: "Snorkelling in Amed" },
-  "x_mxvbxpz4": { name: "Sunset Point Amed Bali" },
-  "x_mxvc119r": { name: "Amed food picks" },
-  "x_mxvd2mwk": { name: "Bali Family Hangout" },
-  "x_mxvd9bx8": { name: "Jungle Fish Pool & Restaurant" },
-  "x_mxvde90w": { name: "Titi Batu Ubud Club" },
-  "x_mxveqen3": { name: "Ubud Puppy Yoga" },
-  "x_mxveuuye": { name: "Hidden Mini Zoo Bali" },
-  "x_mxvf2krj": { name: "Romantic dinner cruise for two" },
-  "x_mxvf7tbl": { name: "Couple or family photo shoot" },
-  "x_mxw0bdx0": { name: "Afternoon tea at Selasar Deli, Kempinski" },
-  "x_mxw14tot": { name: "Afternoon tea at Alila Villas Uluwatu" },
-  "x_mxw1djv5": { name: "Afternoon tea at Alila Seminyak" },
-  "x_mxw1qe4q": { name: "Lunch at Four Seasons Resort Sundara" },
-  "x_mxw2v8bd": { name: "Afternoon tea and culinary experience at Tanah Gajah" },
-  "x_mxw31qir": { name: "Amateras Restaurant Ubud floating breakfast, tea or dinner" },
-  "x_my05skw9": { name: "Sweet Orange Walk Trail" },
-  "x_my0whuf8": { name: "Kayu Putih Bayan sacred tree" },
-  "x_my0wo0ai": { name: "The Firefly Garden" },
-  "x_my0wvigl": { name: "The Grand Lagunas, Kintamani forest park" },
-  "x_my0x65qz": { name: "Two-seater UTV off-road ride" },
+  "x_mxui3hhh": { name: "Alas Harum rice terrace park", notes: "Swings and rice terrace photos; a must in Ubud" }, // Alas Harum 梯田樂園
+  "x_mxuikkje": { name: "Taman Beji Griya Waterfall purification", notes: "A sacred waterfall for a spiritual purification experience" }, // Taman Beji Griya Waterfall 淨化儀式
+  "x_mxuishwv": { name: "Cycling tour", notes: "Downhill bike ride from Ubud: volcano, rice terraces and jungle" }, // Cycling Tour
+  "x_mxv7djp8": { name: "Ubud workshop", notes: "Hands-on classes in silver jewellery, batik, pottery and wood carving" }, // Ubud Workshop
+  "x_mxv7guh5": { name: "Ubud cooking class", notes: "Ubud cooking class: market shopping, cooking techniques, hands-on cooking and tasting what you made" }, // Ubud Cooking Class
+  "x_mxv7kry9": { name: "Yoga retreat", notes: "Follow a yoga teacher through stretches and calm breathing; care for both body and mind" }, // Yoga Retreat
+  "x_mxv8wqs4": { name: "D'Tukad River Club", notes: "A day club at the top of a waterfall" }, // D’Tukad River Club
+  "x_mxva1475": { name: "Wanna Gangga Pool & Bar", notes: "A new pool club with great views next to the Tirta Gangga water garden in East Bali" }, // Wanna Gangga Pool & Bar
+  "x_mxva6yfe": { name: "Cretya Ubud", notes: "A luxury day club with distinctive three-tier pools facing lush green rice fields" }, // Cretya Ubud
+  "x_mxvatwl9": { name: "Toya Devasya hot spring water park", notes: "A hot spring water park known for its natural hot springs, slides and lake views" }, // Toya Devasya溫泉水上樂園
+  "x_mxvb097x": { name: "Besakih Mother Temple", notes: "Pura Besakih is Bali's largest and holiest Hindu temple, on the slopes of Mount Agung" }, // Pura Besakih 百沙基母廟
+  "x_mxvb5r0k": { name: "Ujung Water Palace", notes: "An old water palace with lakes and mountain scenery" }, // Ujung Water Palace 烏戎水宮
+  "x_mxvbb6p6": { name: "Lahangan Sweet photo spot", notes: "360-degree views, with Mount Agung's ridges right at eye level" }, // Lahangan Sweet 拍美照
+  "x_mxvbj7g8": { name: "Scuba diving in Tulamben", notes: "Tulamben's USAT Liberty wreck is a world-famous dive site, with moderate depth and great visibility" }, // 土蘭奔水肺潛水
+  "x_mxvbnqd0": { name: "Snorkelling in Amed", notes: "Jemeluk Bay in Amed is a popular snorkelling spot: no boat needed, just walk in from the shore to see coral and tropical fish" }, // Amed 浮潛
+  "x_mxvbxpz4": { name: "Sunset Point Amed Bali", notes: "A superb spot to watch the sun set behind the volcano on the east coast" }, // Sunset Point Amed Bali
+  "x_mxvc119r": { name: "Amed food picks", notes: "10 restaurants in Amed" }, // Amed 美食推薦
+  "x_mxvd2mwk": { name: "Bali Family Hangout", notes: "An open-air playground with everything: an open restaurant, a varied menu, kids' play area, pool and sandpit" }, // Bali Family Hangout 親子同樂
+  "x_mxvd9bx8": { name: "Jungle Fish Pool & Restaurant", notes: "Take Instagram-worthy photos in the iconic infinity pool" }, // Jungle Fish Pool & Restaurant 親子同樂
+  "x_mxvde90w": { name: "Titi Batu Ubud Club", notes: "A family-friendly venue with a range of outdoor activities for families" }, // Titi Batu Ubud Club
+  "x_mxveqen3": { name: "Ubud Puppy Yoga", notes: "A heartwarming yoga class surrounded by playful, adorable puppies!" }, // Ubud Puppy Yoga 小狗瑜珈
+  "x_mxveuuye": { name: "Hidden Mini Zoo Bali", notes: "Nearly 4,000 Google reviews at 4.8 stars: what makes visitors love this mini zoo so much?" }, // Hidden Mini Zoo Bali 迷你動物園
+  "x_mxvf2krj": { name: "Romantic dinner cruise for two", notes: "A feast for the senses blending natural beauty, fine food and romance" }, // 浪漫雙人船上用餐
+  "x_mxvf7tbl": { name: "Couple or family photo shoot", notes: "A professional photographer captures your Bali trip as the perfect memory" }, // 情侶/家庭旅拍紀念
+  "x_mxw0bdx0": { name: "Afternoon tea at Selasar Deli, Kempinski" }, // 凱賓斯基下午茶 Selasar Deli
+  "x_mxw14tot": { name: "Afternoon tea at Alila Villas Uluwatu" }, // Alila Villas Uluwatu 下午茶
+  "x_mxw1djv5": { name: "Afternoon tea at Alila Seminyak" }, // Alila Seminyak 下午茶
+  "x_mxw1qe4q": { name: "Lunch at Four Seasons Resort Sundara" }, // Four Seasons Resort Sundara 餐廳午餐
+  "x_mxw2v8bd": { name: "Afternoon tea and culinary experience at Tanah Gajah" }, // Tanah Gajah 下午茶/文化美食體驗
+  "x_mxw31qir": { name: "Amateras Restaurant Ubud floating breakfast, tea or dinner", notes: "Incredible views" }, // Amateras Restaurant Ubud 漂浮早餐/下午茶/晚餐
+  "x_my05skw9": { name: "Sweet Orange Walk Trail", notes: "A hidden trail a 10-minute walk from Ubud Palace" }, // Sweet Orange Walk Trail
+  "x_my0whuf8": { name: "Kayu Putih Bayan sacred tree" }, // Wisata Kayu Putih Bayan 神木風景區
+  "x_my0wo0ai": { name: "The Firefly Garden", notes: "Best around dinner time near Ubud" }, // The Firefly Garden 螢火蟲花園
+  "x_my0wvigl": { name: "The Grand Lagunas, Kintamani forest park", notes: "It closes early, so if you combine it with the highlands, arrive between morning and around noon and leave time for the drive back down" }, // The Grand Lagunas 金塔瑪尼山林遊樂場
+  "x_my0x65qz": { name: "Two-seater UTV off-road ride", notes: "Especially good for first-time visitors to Ubud or anyone wanting several activities in one go" }, // UTV 雙人越野車
 };
 
 /** 本站文章在這個語言的標題（鍵＝文章 slug），由 scripts/gen-tp3-articles.mjs 產生 */

@@ -2,6 +2,8 @@
  * 行程規劃 V3、旅遊記帳的翻譯檢查：列出程式裡用到、但英文／印尼文對照表還沒翻的文字。
  * 用法：npx tsx scripts/check-tp3-i18n.ts          列出缺的
  *       npx tsx scripts/check-tp3-i18n.ts --json   輸出全部鍵值（JSON）
+ *       npx tsx scripts/check-tp3-i18n.ts --spots /tmp/spots.json
+ *         列出後台景點還沒有英文／印尼文名稱或備註的（JSON 用 curl -s "https://gobaligo.id/api/trip-planner-spots" > /tmp/spots.json 取得）
  */
 import { readFileSync } from 'node:fs';
 import * as EN from '../src/i18n/tp3.en';
@@ -55,6 +57,22 @@ const DATA_KEYS: string[] = (() => {
   return ks;
 })();
 const all = [...new Set([...keys, ...DATA_KEYS])];
+
+// --spots <後台景點 JSON>：列出沒有英文／印尼文名稱、或有備註但沒翻譯的景點（站長手動維護 SPOTS 用）
+const spotsArg = process.argv.indexOf('--spots');
+if (spotsArg > 0) {
+  const { registerExtraSpots } = await import('../src/data/tripPlannerV3');
+  const { tripPlannerSpots } = await import('../src/data/tripPlannerSpots');
+  registerExtraSpots(JSON.parse(readFileSync(process.argv[spotsArg + 1], 'utf8')));
+  let miss = 0;
+  for (const [lang, S] of [['en', EN.SPOTS], ['id', ID.SPOTS]] as const) {
+    const rows = tripPlannerSpots.filter((x) => !S[x.id]?.name || (x.notes && !S[x.id]?.notes));
+    miss += rows.length;
+    console.log(`${lang}: ${rows.length} 個景點要補`);
+    for (const x of rows) console.log(`  ${x.id}  ${x.name}${!S[x.id]?.name ? '（缺名稱）' : ''}${x.notes && !S[x.id]?.notes ? `（缺備註：${x.notes.slice(0, 30)}…）` : ''}`);
+  }
+  process.exit(miss ? 1 : 0);
+}
 
 if (process.argv.includes('--json')) {
   console.log(JSON.stringify(all, null, 1));
