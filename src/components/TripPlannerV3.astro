@@ -869,7 +869,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   import {
     REGION_INFO, INTEREST_SPOTS, accommodationArticle, checkStays, suggestStays, buildItinerary,
     spotLabel, itemLabel, itemNote, spotNotes, zoneLabel, registerSpotText, registerArticleTitles, articleTitle,
-    retimeDay, weekdayOf, closedOn, nearbySpots, nearbyFullCount, rainyPlans, NEARBY_MINUTES, isDayTour, canHostDayTour, currentDayTitle, placeSpot, buildTodos, slotOptions, sameDayClash, slotText, isEditable, formatClock, buildPlanB, normalizeMeals, mealRoleOf, spotById, registerExtraSpots, isMealSpot, initSpotGeo,
+    retimeDay, weekdayOf, closedOn, nearbySpots, nearbyFullCount, rainyPlans, NEARBY_MINUTES, isDayTour, canHostDayTour, currentDayTitle, placeSpot, buildTodos, isNyepiDay, slotOptions, sameDayClash, slotText, isEditable, formatClock, buildPlanB, normalizeMeals, mealRoleOf, spotById, registerExtraSpots, isMealSpot, initSpotGeo,
     addDayFor, switchStayFor, nearestStayRegion,
     SOUVENIR_ID, SOUVENIR_ZONE, souvenirItem,
     type TripInput, type Stay, type PlannedDay, type TimelineItem, type InterestId, type NearbySpot,
@@ -1615,10 +1615,11 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   }
   function renderDay(d: PlannedDay, di: number, all: PlannedDay[]): { html: string; drive: number } {
     const island = d.items.some((i) => i.kind === 'boat');
+    const nyepi = isNyepiDay(d);
     const tl = (d: PlannedDay, planB: boolean) => {
       const r = retimeDay(d, all, state.input);
       const editIdx: number[] = [];
-      d.items.forEach((it, k) => { if (it.kind !== 'drive' && isEditable(it)) editIdx.push(k); });
+      if (!nyepi) d.items.forEach((it, k) => { if (it.kind !== 'drive' && isEditable(it)) editIdx.push(k); });
       // 可以上下移的：泛用的午餐、晚餐會自動排回用餐時間，不給移
       const moveIdx = editIdx.filter((k) => d.items[k].kind !== 'meal');
       // retime 的非車程項目與 d.items 的非車程項目一一對應
@@ -1629,7 +1630,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       // 每天開頭寫清楚從哪裡出發：不知道使用者住哪間飯店，以住宿區地標估算
       const startRegion = d.type === 'arrival' ? undefined : all[di - 1]?.hotelRegion;
       const startLm = startRegion && ZONES[REGION_HOME_ZONE[startRegion]!]?.landmark ? L(ZONES[REGION_HOME_ZONE[startRegion]!].landmark!) : undefined;
-      if (startRegion && startLm) rows.push(`<li class="tp3-gap tp3-start">${L('📍 從{region}飯店出發。車程以', { region: esc(label(startRegion)) })}<b>${esc(startLm)}</b>${L('估算，實際依你的飯店位置')}</li>`);
+      if (!nyepi && startRegion && startLm) rows.push(`<li class="tp3-gap tp3-start">${L('📍 從{region}飯店出發。車程以', { region: esc(label(startRegion)) })}<b>${esc(startLm)}</b>${L('估算，實際依你的飯店位置')}</li>`);
       for (const it of r.items) {
         if (it.kind === 'drive') {
           const m = it.end - it.start;
@@ -1659,11 +1660,11 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         const foodZone = it.kind === 'meal' && it.zone ? ZONES[it.zone]?.label : '';
         const links = [
           it.blogUrl ? `<a class="tp3-guide" href="${esc(it.blogUrl)}"${it.spotId && PREVIEW[it.spotId] ? ` data-hover-preview="${esc(it.spotId)}"` : ''}>${L('看攻略')}</a>` : '',
-          foodZone && FOOD_GUIDE[foodZone] ? `<a class="tp3-guide" href="${esc(FOOD_GUIDE[foodZone])}" aria-label="${L('看攻略：{foodZone}美食', { foodZone: esc(L(foodZone)) })}">${L('看攻略')}</a>` : '',
+          !nyepi && foodZone && FOOD_GUIDE[foodZone] ? `<a class="tp3-guide" href="${esc(FOOD_GUIDE[foodZone])}" aria-label="${L('看攻略：{foodZone}美食', { foodZone: esc(L(foodZone)) })}">${L('看攻略')}</a>` : '',
           spot?.klookKeyword ? `<a href="https://www.klook.com/zh-TW/search/result/?query=${encodeURIComponent(spot.klookKeyword)}" rel="nofollow sponsored noopener" target="_blank">${L('Klook 票券')}</a>` : '',
         ].join('');
         const tour = isDayTour(it.spotId ? spotById[it.spotId] : undefined);
-        const moveOpts = all.map((x, j) => (j === di || x.items.some((i) => i.kind === 'boat') || (tour && !canHostDayTour(x, it.spotId ? spotById[it.spotId] : undefined)) ? '' : `<option value="${j}">${L('移到 D{day}', { day: x.dayNumber })}</option>`)).join('');
+        const moveOpts = all.map((x, j) => (j === di || x.items.some((i) => i.kind === 'boat') || isNyepiDay(x) || (tour && !canHostDayTour(x, it.spotId ? spotById[it.spotId] : undefined)) ? '' : `<option value="${j}">${L('移到 D{day}', { day: x.dayNumber })}</option>`)).join('');
         const isTour = it.kind === 'spot' && isDayTour(spot);
         const slotKey = `${di}|${it.spotId}`;
         const canSlot = !planB && !island && !isTour && it.kind === 'spot' && !!it.spotId && state.added.has(slotKey);
@@ -1742,13 +1743,14 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         </section>
         <section class="tp3-plan tp3-plan-b" aria-label="D${d.dayNumber} Plan B">
           <h4 class="tp3-plan-h">${L('🔆☔ Plan B：躲太陽/雨天')}</h4>
-          ${island || hasTour ? L('<p class="tp3-plan-note">一日遊、離島日照原定行程；遇到大雨請先和業者確認是否照常出發。</p>')
+          ${nyepi ? L('<p class="tp3-plan-note">寧靜日整天留在飯店，不用 Plan B。</p>')
+            : island || hasTour ? L('<p class="tp3-plan-note">一日遊、離島日照原定行程；遇到大雨請先和業者確認是否照常出發。</p>')
             : planBList.length ? `<p class="tp3-plan-note">${L('太熱或下雨時，可以把戶外景點換成這些室內行程，由近到遠：')}</p><ul class="tp3-blist">${planBList.map((n) => `<li><span class="tp3-blist-name">${esc(spotLabel(n.spot.id, n.spot.name))}${PREVIEW[n.spot.id] ? `<button type="button" class="tp3-i tp3-i-near" data-preview="${esc(n.spot.id)}" aria-label="${L('{name}介紹', { name: esc(spotLabel(n.spot.id, n.spot.name)) })}" aria-haspopup="dialog">i</button>` : ''}</span></li>`).join('')}</ul>`
             : L('<p class="tp3-plan-note">這一帶目前沒有適合的躲太陽/雨天景點。</p>')}
         </section>
       </div>
       ${d.accommodation && d.hotelRegion ? `<div class="tp3-accom-day"><span><b>${L('今晚入住{region}', { region: esc(label(d.hotelRegion)) })}</b>${L('・還沒訂飯店？看本站整理的{region}住宿', { region: esc(label(d.hotelRegion)) })}</span>${topicLinks(d.hotelRegion)}</div>` : ''}
-      ${island ? `<div class="tp3-day-foot"><p class="tp3-muted" style="margin:0">${L('離島日依快艇時間安排，不能加景點。')}</p>${d.hotelRegion && ISLAND_FOOD[d.hotelRegion] ? `<div class="tp3-topics" style="margin-top:8px"><a href="${esc(ISLAND_FOOD[d.hotelRegion]![1])}">${esc(ISLAND_FOOD[d.hotelRegion]![0])}</a></div>` : ''}</div>` : `<div class="tp3-day-foot">
+      ${nyepi ? `<div class="tp3-day-foot"><p class="tp3-muted" style="margin:0">${L('寧靜日全島不能出門，這天不能加景點。')}</p></div>` : island ? `<div class="tp3-day-foot"><p class="tp3-muted" style="margin:0">${L('離島日依快艇時間安排，不能加景點。')}</p>${d.hotelRegion && ISLAND_FOOD[d.hotelRegion] ? `<div class="tp3-topics" style="margin-top:8px"><a href="${esc(ISLAND_FOOD[d.hotelRegion]![1])}">${esc(ISLAND_FOOD[d.hotelRegion]![0])}</a></div>` : ''}</div>` : `<div class="tp3-day-foot">
         <div class="tp3-foot2">
           <div class="tp3-foot-a">
             <button type="button" class="tp3-add" data-action="near-toggle" data-d="${di}" aria-expanded="${state.nearOpen === di}" aria-controls="tp3-near-${di}">${L('新增{region}附近景點', { region: d.type === 'move' && d.fromRegion && d.hotelRegion ? L('{region}或{region2}', { region: esc(label(d.fromRegion)), region2: esc(label(d.hotelRegion)) }) : hotelR ? esc(label(hotelR)) : '' })}</button>

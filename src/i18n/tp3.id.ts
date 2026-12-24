@@ -788,6 +788,23 @@ export const TABLE: Table = {
   "餐飲": "Makan dan minum",
   "交通": "Transportasi",
   "行前準備": "Persiapan",
+  "出發日碰到寧靜日（{date}）：機場關閉，飛機不能降落，請改出發日期。": "Hari kedatangan Anda jatuh pada Nyepi ({date}): bandara tutup dan pesawat tidak bisa mendarat. Silakan ganti tanggal berangkat.",
+  "回程日碰到寧靜日（{date}）：機場關閉，飛機不能起飛，請改回程日期。": "Hari kepulangan Anda jatuh pada Nyepi ({date}): bandara tutup dan pesawat tidak bisa terbang. Silakan ganti tanggal pulang.",
+  "第 {n} 天寧靜日不能開車換飯店：請調整住宿，讓前一區多住一晚或少住一晚。": "Hari ke-{n} adalah Nyepi, jadi tidak bisa pindah hotel dengan mobil. Atur ulang menginap agar area pertama satu malam lebih lama atau lebih singkat.",
+  "第 {n} 天是寧靜日（{date}）：全島停擺，那天會排成整天留在飯店。": "Hari ke-{n} adalah Nyepi ({date}): seluruh pulau berhenti beraktivitas, jadi hari itu direncanakan seharian di hotel.",
+  "寧靜日・整天留在飯店": "Nyepi: seharian di hotel",
+  "06:00 起 24 小時全島不能出門，飯店可以照常使用，晚上要拉上窗簾、不開大燈": "Mulai pukul 06.00 selama 24 jam tidak boleh keluar. Fasilitas hotel tetap bisa dipakai; malam hari tutup tirai dan jangan nyalakan lampu terang.",
+  "在飯店裡吃（寧靜日飯店會供餐）": "Makan di hotel (hotel menyediakan makanan saat Nyepi)",
+  "寧靜日（Nyepi）全島停擺：機場關閉、不能上街，也不能開車，請提前把要買的東西買好。": "Saat Nyepi seluruh pulau berhenti: bandara tutup, tidak boleh keluar atau berkendara. Beli semua kebutuhan sebelumnya.",
+  "今晚是寧靜日前夕，各村有 Ogoh-ogoh 遊行，值得一看；部分道路管制，車程可能變長。明天整天不能出門，要買的東西今天先買好。": "Malam ini malam Pengerupukan, ada pawai Ogoh-ogoh di tiap desa yang layak ditonton. Beberapa jalan ditutup, jadi perjalanan bisa lebih lama. Besok seharian tidak boleh keluar, jadi beli kebutuhan hari ini.",
+  "寧靜日：整天留在飯店": "Nyepi: seharian di hotel",
+  "<p class=\"tp3-plan-note\">寧靜日整天留在飯店，不用 Plan B。</p>": "<p class=\"tp3-plan-note\">Saat Nyepi seharian di hotel, jadi tidak perlu Plan B.</p>",
+  "寧靜日全島不能出門，這天不能加景點。": "Saat Nyepi tidak boleh keluar, jadi tidak bisa menambah tempat di hari ini.",
+  "2028 年 3 月 26 日 06:00 到 3 月 27 日 06:00": "26 Maret 2028 pukul 06.00 sampai 27 Maret 2028 pukul 06.00",
+  "2029 年 3 月 15 日 06:00 到 3 月 16 日 06:00": "15 Maret 2029 pukul 06.00 sampai 16 Maret 2029 pukul 06.00",
+  "2030 年 3 月 5 日 06:00 到 3 月 6 日 06:00": "5 Maret 2030 pukul 06.00 sampai 6 Maret 2030 pukul 06.00",
+  "2031 年 3 月 24 日 06:00 到 3 月 25 日 06:00": "24 Maret 2031 pukul 06.00 sampai 25 Maret 2031 pukul 06.00",
+  "2032 年 3 月 12 日 06:00 到 3 月 13 日 06:00": "12 Maret 2032 pukul 06.00 sampai 13 Maret 2032 pukul 06.00",
 };
 
 /** 景點名稱、備註（鍵＝景點 id，行尾註解是繁中名稱，方便搜尋）。站長手動維護：後台新增景點後補一行；沒翻譯的備註在這個語言不顯示 */

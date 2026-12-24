@@ -13,7 +13,7 @@ export type ItemKey =
   // 餐
   | 'lunch' | 'dinner'
   // 機場、飯店
-  | 'arrive' | 'flightOut' | 'checkin' | 'checkout' | 'checkoutCar' | 'checkoutPort' | 'luggage' | 'rest' | 'restBack'
+  | 'arrive' | 'flightOut' | 'checkin' | 'checkout' | 'checkoutCar' | 'checkoutPort' | 'luggage' | 'rest' | 'restBack' | 'nyepi'
   // 快艇
   | 'boatBack' | 'checkoutBoatBack'
   // 車程
@@ -58,6 +58,7 @@ const TEXT: Record<ItemKey, (a?: ItemArgs) => string> = {
   checkoutPort: () => L('退房，到港口報到'),
   luggage: (a) => L('到{region}飯店寄放行李', { region: R(a) }),
   rest: () => L('飯店休息、泳池時間'),
+  nyepi: () => L('寧靜日：整天留在飯店'),
   restBack: () => L('回飯店休息'),
   boatBack: () => L('搭快艇回沙努爾碼頭'),
   checkoutBoatBack: () => L('退房，搭快艇回沙努爾碼頭'),
