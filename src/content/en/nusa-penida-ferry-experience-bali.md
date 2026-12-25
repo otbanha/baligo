@@ -18,7 +18,7 @@ tags:
 heroImage: ''
 originalUrl: 'https://vocus.cc/article/6655eceefd897800015c1b6a'
 lang: en
-_srcHash: 244dfeda3e31f79d9e17282b806f43d5
+_srcHash: 9f7d58b83dcd816c4a68617eb46c0c52
 ---
 **Bottom line first**: The boat ride from Sanur Harbour to Nusa Penida takes about **30-45 minutes**. The port facilities are excellent (with escalators, so your feet stay dry when boarding), but the waves are quite noticeable—**those prone to seasickness should take medication beforehand**. Carry-on luggage is stored on the bow and exposed to the sun, and you'll need to wait for the boatman to unload after disembarking, so remember to bring a sun hat and sunscreen.
 
@@ -64,7 +64,7 @@ Additionally, the island's cuisine is a major highlight. We tried the local seaf
 
 A trip to Nusa Penida is absolutely worth it, and I recommend staying for a night or two instead of just a day trip. This gives you extra time to fully experience this enchanting island. While a day trip is a great way to see the most popular attractions, staying longer allows you to explore and discover hidden gems.
 
-Check this out: [Nusa Penida Hotel Guide: 13 Top-Rated Accommodations from Luxury to Budget](/en/blog/nusa-penida-hotels-guide/)
+Check this out: [Nusa Penida Hotel Guide: 22 Top-Rated Accommodations from Luxury to Budget](/en/blog/nusa-penida-hotels-guide/)
 
 ## Reflections on the Return Journey
 

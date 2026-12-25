@@ -16,7 +16,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_2fb4ffe1c7cebb7f079cde9505277686.jpg'
 originalUrl: 'https://vocus.cc/article/65df201efd89780001994d11'
 lang: zh-hk
-_srcHash: 56247646bf965434431c75d6465bd9ae
+_srcHash: 30e07ef4362c621e81438f0b276adc2a
 ---
 ![2027峇里島景點地圖推薦攻略 ｜500個最新峇里島人氣景點一次蒐全](https://images.gobaligo.id/vocus/vocus_5c80fca50d04d71c9afec378a7f72b96.jpg)
 
@@ -260,7 +260,7 @@ Sanur（沙努爾）係峇里島上一個好啱親子度假嘅地方。呢個海
 
 > [Nusa Penida佩尼達島的士、Gojek/Grab、包車、電單車交通攻略](/zh-hk/blog/nusa-penida-transport-guide/)
 
-> [佩尼達島嘅住宿推薦：13間由奢華到平價嘅Nusa Penida好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
+> [佩尼達島嘅住宿推薦：22間由奢華到平價嘅Nusa Penida好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
 
 ## Nusa Lembongan 藍夢島：峇里島嘅天堂離島
 

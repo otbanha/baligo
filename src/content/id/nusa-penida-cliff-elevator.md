@@ -18,7 +18,7 @@ originalUrl: 'https://vocus.cc/article/6668f9f5fd89780001e844ca'
 category:
   - 美食景點活動
 lang: id
-_srcHash: 5db663de950d3b6986cdd0e272b0d553
+_srcHash: 72fa807f84469e62cf056fc935079755
 ---
 **Kesimpulan dulu**: Proyek lift tebing di Pantai Kelingking, Nusa Penida, diusulkan pada tahun 2023. Rencananya bakal dibangun **lift kaca setinggi 182 meter** yang menghubungkan langsung titik pandang di atas tebing dengan pantai, dilengkapi beberapa platform observasi di sepanjang jalur. Ini adalah proyek wisata yang kontroversial (menyangkut kekhawatiran lingkungan dan masyarakat lokal). Sebaiknya cek update terbaru soal progres konstruksi sebelum ke sana.
 
@@ -144,4 +144,4 @@ Kami punya lima episode tentang Nusa Penida, yuk kenali lebih dalam surga pulau 
 2. [Kuliner dan Laut Biru di Nusa Penida: 9 Pilihan Terbaik](/id/blog/nusa-penida-best-restaurants/)
 3. [Spot Snorkeling di Nusa Penida, Gimana Cara Ikut Snorkeling?](/id/blog/nusa-penida-snorkeling-guide/)
 4. [Panduan Transportasi di Nusa Penida: Taksi, Gojek/Grab, Sewa Mobil, Motor](/id/blog/nusa-penida-transport-guide/)
-5. [Rekomendasi Penginapan di Nusa Penida: 13 Akomodasi dari Mewah hingga Budget](/id/blog/nusa-penida-hotels-guide/)
+5. [Rekomendasi Penginapan di Nusa Penida: 22 Akomodasi dari Mewah hingga Budget](/id/blog/nusa-penida-hotels-guide/)

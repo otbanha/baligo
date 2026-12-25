@@ -18,7 +18,7 @@ tags:
 heroImage: ''
 originalUrl: 'https://vocus.cc/article/6655eceefd897800015c1b6a'
 lang: id
-_srcHash: 244dfeda3e31f79d9e17282b806f43d5
+_srcHash: 9f7d58b83dcd816c4a68617eb46c0c52
 ---
 **Kesimpulan dulu ya**: dari Sanur Harbour naik kapal ke Nusa Penida **waktu tempuh sekitar 30-45 menit**, fasilitas pelabuhan oke banget (ada eskalator, naik kapal nggak bakal basah), tapi ombaknya lumayan goyang, **yang gampang mabuk laut saran minum obat sebelum berangkat**. Koper kabin ditaruh di depan kapal kena panas, turun juga harus nunggu kapten nurunin barang, jangan lupa bawa topi dan sunscreen.
 
@@ -64,7 +64,7 @@ Selain itu, kuliner di pulau ini juga jadi highlight banget. Kami nyobain hidang
 
 Pergi ke Nusa Penida itu benar-benar worth it, dan disarankan untuk menginap satu atau dua malam, bukan ikut day trip. Ini bakal ngasih kamu waktu ekstra buat menikmati pulau yang mempesona ini. Meskipun day trip adalah cara yang oke buat lihat spot wisata paling populer, tapi kalau nginep lebih lama, kamu punya lebih banyak waktu buat eksplor dan nemuin hidden gems.
 
-Bisa cek referensi ini: [Rekomendasi Penginapan di Nusa Penida: 13 Akomodasi dari Mewah sampai Budget yang Rated Bagus](/id/blog/nusa-penida-hotels-guide/)
+Bisa cek referensi ini: [Rekomendasi Penginapan di Nusa Penida: 22 Akomodasi dari Mewah sampai Budget yang Rated Bagus](/id/blog/nusa-penida-hotels-guide/)
 
 ## Perasaan Saat Pulang
 

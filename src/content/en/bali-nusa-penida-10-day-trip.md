@@ -18,7 +18,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_17f936c1700b6ebd49051ca2d830b475.jpg'
 originalUrl: 'https://vocus.cc/article/66a504cbfd89780001e237b8'
 lang: en
-_srcHash: 53661329dda9d6fc4195b2194611973c
+_srcHash: df187bfc533c3c2fec18b08f1b3411c0
 ---
 > Anonymous Post
 
@@ -62,7 +62,7 @@ Left: AMARTA Penida  Center: Angel's Billabong  Right: Broken Beach with Sea Vie
 
 Our itinerary also included an island-hopping trip to Nusa Penida. Although Ketut couldn't personally accompany us, his team still worked closely with local drivers. During these three days of island hopping, they repeatedly confirmed the route and schedule with us—truly thoughtful!
 
-> Read more: [Accommodation Recommendations on Nusa Penida: 13 Highly-Rated Hotels from Luxury to Budget](/en/blog/nusa-penida-hotels-guide/)
+> Read more: [Accommodation Recommendations on Nusa Penida: 22 Highly-Rated Hotels from Luxury to Budget](/en/blog/nusa-penida-hotels-guide/)
 
 ![左：Kelingking Beach→ the origin of iPhone's wallpaper! 中：Tree House Bungalow 右：Diamond beach](https://images.gobaligo.id/vocus/vocus_54c623fcb2a8e1d4cc86bf0e3d31ded8.jpg)
 

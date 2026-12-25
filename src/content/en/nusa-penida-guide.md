@@ -28,7 +28,7 @@ source: ''
 sourceUrl: ''
 update: 2026/05/24
 lang: en
-_srcHash: 0c9e0d2dd42bf089c38c8e6e0c4020a6
+_srcHash: e4d7325f7f99663448e5ad569e1effd1
 ---
 
 When vacationing in Bali, Nusa Penida is an absolute must-visit. Known for its stunning sights and captivating culture, this island offers travelers a wealth of experiences. However, due to its relative remoteness, getting to Nusa Penida requires some thorough research and planning. In this article, we’ll provide you with a travel guide from Bali to Nusa Penida, packed with the latest information to help you plan your trip.
@@ -46,7 +46,7 @@ We have a total of five episodes covering Nusa Penida, so let’s dive deeper in
 1. [Top 9 Best Choices for Food and Blue Skies on Nusa Penida](/en/blog/nusa-penida-best-restaurants/)
 2. [Snorkeling Spots on Nusa Penida: How to Join a Snorkeling Trip?](/en/blog/nusa-penida-snorkeling-guide/)
 3. [Transportation Guide on Nusa Penida: Taxis, Gojek/Grab, Private Drivers, and Scooters](/en/blog/nusa-penida-transport-guide/)
-4. [Accommodation Recommendations on Nusa Penida: 13 Top-Rated Hotels from Luxury to Budget](/en/blog/nusa-penida-hotels-guide/)
+4. [Accommodation Recommendations on Nusa Penida: 22 Top-Rated Hotels from Luxury to Budget](/en/blog/nusa-penida-hotels-guide/)
 
 ## Popular Attractions on Nusa Penida
 

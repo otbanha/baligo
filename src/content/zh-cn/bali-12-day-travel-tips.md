@@ -15,7 +15,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_8c058cb9a43a637b3df5ed450f31ecb2.jpg'
 originalUrl: 'https://vocus.cc/article/66d4538ffd897800012f025a'
 lang: zh-cn
-_srcHash: 0caa752e18ecb078d833c9c36b62d8af
+_srcHash: 43c9ab1411fee81933eed6b0cde9796a
 ---
 
 ### 巴厘岛12天行程规划心得分享
@@ -105,7 +105,7 @@ https://youtu.be/8SW4Je-sJbY
 https://youtu.be/1HgJ8ki8MEs
 
 **延伸阅读：**
-[佩尼达岛的住宿推荐: 13间从奢华到平价的 Nusa Penida 好评住宿](/zh-cn/blog/nusa-penida-hotels-guide/)
+[佩尼达岛的住宿推荐: 22间从奢华到平价的 Nusa Penida 好评住宿](/zh-cn/blog/nusa-penida-hotels-guide/)
 
 总的来说，巴厘岛是一个适合慢步调生活和休息创作的好地方。希望这次的心得分享能对你的巴厘岛旅行有所帮助！🌴
 

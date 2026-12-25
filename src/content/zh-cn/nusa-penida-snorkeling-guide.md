@@ -24,7 +24,7 @@ originalUrl: 'https://vocus.cc/article/654249defd89780001041c87'
 updatedDate: 2026-11-18T00:00:00.000Z
 contentUpdatedAt: '2026-11-18T14:12:30+08:00'
 lang: zh-cn
-_srcHash: bf65a589cd3f783d2d602a52bba3e243
+_srcHash: ea3cd3f401c54e7829e964b2b32bb2f7
 ---
 
 **先讲结论**：巴厘岛本岛适合浮潜的地点（Blue Lagoon、Amed、Tulamben）多在东部偏远地区，车程需 2-3 小时；若想更快抵达优质浮潜点，建议先到 **Sanur 住 1-2 晚，再搭约 30 分钟快艇前往努沙佩尼达岛**，岛上共有四大知名潜点可安排浮潜或水肺潜水行程。
@@ -39,7 +39,7 @@ _srcHash: bf65a589cd3f783d2d602a52bba3e243
 2. [佩尼达岛美食和碧海蓝天：Nusa Penida的Top 9绝佳选择](/zh-cn/blog/nusa-penida-best-restaurants/)
 3. Nusa Penida 努沙佩尼达岛的浮潜点介绍，如何参加浮潜与水上活动？（本篇）
 4. [佩尼达岛出租车、Gojek/Grab、包车、摩托车交通攻略](/zh-cn/blog/nusa-penida-transport-guide/)
-5. [佩尼达岛的住宿推荐: 13间从奢华到平价的 Nusa Penida 好评住宿](/zh-cn/blog/nusa-penida-hotels-guide/)
+5. [佩尼达岛的住宿推荐: 22间从奢华到平价的 Nusa Penida 好评住宿](/zh-cn/blog/nusa-penida-hotels-guide/)
 
 ![努沙佩尼达岛 (Nusa Penida) 如何参加浮潜？一日游船票预约、潜点分布与新手必读指南](https://images.gobaligo.id/vocus/vocus_0efc881cd070bd9b15b0d572fe80b427.jpg)
 

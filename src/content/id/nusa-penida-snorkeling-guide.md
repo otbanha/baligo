@@ -30,7 +30,7 @@ originalUrl: 'https://vocus.cc/article/654249defd89780001041c87'
 updatedDate: 2026-11-18T00:00:00.000Z
 contentUpdatedAt: '2026-11-18T14:12:30+08:00'
 lang: id
-_srcHash: bf65a589cd3f783d2d602a52bba3e243
+_srcHash: ea3cd3f401c54e7829e964b2b32bb2f7
 ---
 
 **Intinya sih**: Spot snorkeling bagus di daratan Bali (Blue Lagoon, Amed, Tulamben) kebanyakan ada di timur yang jauh — perjalanan darat bisa 2-3 jam. Kalau mau lebih cepat sampai ke spot kece, mending **nginep 1-2 malam di Sanur, lalu naik speedboat sekitar 30 menit ke Nusa Penida**. Di sana ada empat spot snorkeling & diving terkenal yang bisa kamu coba.
@@ -45,7 +45,7 @@ Kami punya total lima episode tentang Nusa Penida. Yuk, kenalan lebih dalam sama
 2. [Kuliner & Laut Biru Nusa Penida: 9 Pilihan Terbaik](/id/blog/nusa-penida-best-restaurants/)
 3. Spot Snorkeling Nusa Penida & Cara Ikut Snorkeling dan Aktivitas Air (episode ini)
 4. [Panduan Transportasi Nusa Penida: Taksi, Gojek/Grab, Sewa Mobil, Motor](/id/blog/nusa-penida-transport-guide/)
-5. [Rekomendasi Penginapan Nusa Penida: 13 Akomodasi dari Mewah sampai Budget](/id/blog/nusa-penida-hotels-guide/)
+5. [Rekomendasi Penginapan Nusa Penida: 22 Akomodasi dari Mewah sampai Budget](/id/blog/nusa-penida-hotels-guide/)
 
 ![努沙佩尼達島 (Nusa Penida) 如何參加浮潛？一日遊船票預約、潛點分布與新手必讀指南](https://images.gobaligo.id/vocus/vocus_0efc881cd070bd9b15b0d572fe80b427.jpg)
 

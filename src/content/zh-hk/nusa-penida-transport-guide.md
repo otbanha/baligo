@@ -17,7 +17,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_871007f68aa82d156cf7a63901dd9245.png'
 originalUrl: 'https://vocus.cc/article/65a5e069fd897800010625d0'
 lang: zh-hk
-_srcHash: d13870c5e7e0c1171a796f45f9453eab
+_srcHash: b591145acc9da64bcb0991a502fac869
 ---
 
 [🚗 想預估 Gojek 車資？請撳呢度](/zh-hk/map/gojek-fare/)
@@ -33,7 +33,7 @@ _srcHash: d13870c5e7e0c1171a796f45f9453eab
 1. [【峇里島 - Nusa Penida 佩尼達島全攻略】地圖、搭船、住宿、交通、包車、活動、攝影、景點](/zh-hk/blog/nusa-penida-guide/)
 2. [佩尼達島美食同碧海藍天：Nusa Penida嘅Top 9絕佳選擇](/zh-hk/blog/nusa-penida-best-restaurants/)
 3. [Nusa Penida 努沙佩尼達島嘅浮潛點介紹，點樣參加浮潛？](/zh-hk/blog/nusa-penida-snorkeling-guide/)
-4. [佩尼達島嘅住宿推薦：13間由奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
+4. [佩尼達島嘅住宿推薦：22間由奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
 
 ## Gojek/Grab...呢啲網約車有冇？
 

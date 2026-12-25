@@ -16,7 +16,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_17f936c1700b6ebd49051ca2d830b475.jpg'
 originalUrl: 'https://vocus.cc/article/66a504cbfd89780001e237b8'
 lang: zh-cn
-_srcHash: 53661329dda9d6fc4195b2194611973c
+_srcHash: df187bfc533c3c2fec18b08f1b3411c0
 ---
 > 匿名发布
 
@@ -60,7 +60,7 @@ https://youtu.be/C6zqIkgAAug
 
 我们的行程中还包括了跳岛行程到Nusa Penida。虽然Ketut不能亲自接送，但他的团队仍然和当地的司机保持密切合作，这三天的跳岛行程中，他们一再地帮我们确认景点路线和时间安排，真的是非常贴心！
 
-> 延伸阅读：[佩尼达岛的住宿推荐: 13间从奢华到平价的 Nusa Penida 好评住宿](/zh-cn/blog/nusa-penida-hotels-guide/)
+> 延伸阅读：[佩尼达岛的住宿推荐: 22间从奢华到平价的 Nusa Penida 好评住宿](/zh-cn/blog/nusa-penida-hotels-guide/)
 
 ![左：Kelingking Beach→ the origin of iPhone's wallpaper! 中：Tree House Bungalow 右：Diamond beach](https://images.gobaligo.id/vocus/vocus_54c623fcb2a8e1d4cc86bf0e3d31ded8.jpg)
 

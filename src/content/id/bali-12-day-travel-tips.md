@@ -20,7 +20,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_8c058cb9a43a637b3df5ed450f31ecb2.jpg'
 originalUrl: 'https://vocus.cc/article/66d4538ffd897800012f025a'
 lang: id
-_srcHash: 0caa752e18ecb078d833c9c36b62d8af
+_srcHash: 43c9ab1411fee81933eed6b0cde9796a
 ---
 
 ### Sharing Rencana Perjalanan 12 Hari di Bali
@@ -110,7 +110,7 @@ Kami juga nginep 4 hari di Pulau Penida. Curhat dikit, Airbnb kami ternyata haru
 https://youtu.be/1HgJ8ki8MEs
 
 **Bacaan Lanjutan:**
-[Rekomendasi Penginapan di Pulau Penida: 13 Akomodasi Nusa Penida dari Mewah sampai Budget](/id/blog/nusa-penida-hotels-guide/)
+[Rekomendasi Penginapan di Pulau Penida: 22 Akomodasi Nusa Penida dari Mewah sampai Budget](/id/blog/nusa-penida-hotels-guide/)
 
 Intinya, Bali cocok banget buat yang pengin hidup santai, istirahat, dan berkarya. Semoga sharing pengalaman ini berguna buat liburanmu ke Bali! 🌴
 

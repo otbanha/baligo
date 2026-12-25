@@ -23,7 +23,7 @@ source: ''
 sourceUrl: ''
 update: 2026/05/24
 lang: zh-hk
-_srcHash: 0c9e0d2dd42bf089c38c8e6e0c4020a6
+_srcHash: e4d7325f7f99663448e5ad569e1effd1
 ---
 
 當你去峇里島度假嗰陣，Nusa Penida絕對係唔可以錯過嘅一站。呢個島以佢靚到爆嘅景點同有魅力嘅文化聞名，俾旅客好多豐富嘅體驗。不過，因為佢比較偏僻，去Nusa Penida可能要花啲時間研究同計劃。呢篇文章會同你提供由峇里島去Nusa Penida嘅旅遊指南，仲會俾最新嘅資訊，幫你計劃好行程。
@@ -41,7 +41,7 @@ Nusa Penida 係一個峇里島嘅離岸小島，由峇里島本島搭船大約45
 1. [佩尼達島美食同碧海藍天：Nusa Penida嘅Top 9絕佳選擇](/zh-hk/blog/nusa-penida-best-restaurants/)
 2. [Nusa Penida 努沙佩尼達島嘅浮潛點介紹，點樣參加浮潛？](/zh-hk/blog/nusa-penida-snorkeling-guide/)
 3. [佩尼達島的士、Gojek/Grab、包車、電單車交通攻略](/zh-hk/blog/nusa-penida-transport-guide/)
-4. [佩尼達島嘅住宿推薦: 13間由奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
+4. [佩尼達島嘅住宿推薦: 22間由奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
 
 ## 佩尼達島熱門景點
 

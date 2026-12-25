@@ -27,7 +27,7 @@ Nusa Penida以佢好似天堂一樣嘅沙灘、清澈嘅海水同充滿異國風
 1. [【峇里島 - Nusa Penida 佩尼達島全攻略】地圖、搭船、住宿、交通、包車、活動、攝影、景點](/zh-hk/blog/nusa-penida-guide/)
 2. [Nusa Penida 努沙佩尼達島嘅浮潛點介紹，點樣參加浮潛？](/zh-hk/blog/nusa-penida-snorkeling-guide/)
 3. [佩尼達島的士、Gojek/Grab、包車、摩托車交通攻略](/zh-hk/blog/nusa-penida-transport-guide/)
-4. [佩尼達島嘅住宿推薦: 13間從奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
+4. [佩尼達島嘅住宿推薦: 22間從奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
 
 ## Amok Sunset
 

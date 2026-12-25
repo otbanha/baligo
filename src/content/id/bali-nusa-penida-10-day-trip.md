@@ -18,7 +18,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_17f936c1700b6ebd49051ca2d830b475.jpg'
 originalUrl: 'https://vocus.cc/article/66a504cbfd89780001e237b8'
 lang: id
-_srcHash: 53661329dda9d6fc4195b2194611973c
+_srcHash: df187bfc533c3c2fec18b08f1b3411c0
 ---
 > Anonim
 
@@ -62,7 +62,7 @@ Kiri: AMARTA Penida | Tengah: Angel's Billabong | Kanan: Broken beach with sea v
 
 Rencana perjalanan kami juga termasuk trip antar pulau ke Nusa Penida. Meskipun Ketut nggak bisa antar jemput langsung, timnya tetap kerja sama erat dengan supir lokal. Selama tiga hari trip antar pulau ini, mereka terus-menerus bantu kami cek rute dan jadwal tempat wisata — beneran perhatian banget!
 
-> 延伸閱讀：[Rekomendasi Penginapan di Nusa Penida: 13 Akomodasi dari Mewah hingga Budget, Rating Terbaik](/id/blog/nusa-penida-hotels-guide/)
+> 延伸閱讀：[Rekomendasi Penginapan di Nusa Penida: 22 Akomodasi dari Mewah hingga Budget, Rating Terbaik](/id/blog/nusa-penida-hotels-guide/)
 
 ![左：Kelingking Beach→ the origin of iPhone's wallpaper! 中：Tree House Bungalow 右：Diamond beach](https://images.gobaligo.id/vocus/vocus_54c623fcb2a8e1d4cc86bf0e3d31ded8.jpg)
 

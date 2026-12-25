@@ -16,7 +16,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_2fb4ffe1c7cebb7f079cde9505277686.jpg'
 originalUrl: 'https://vocus.cc/article/65df201efd89780001994d11'
 lang: zh-cn
-_srcHash: 56247646bf965434431c75d6465bd9ae
+_srcHash: 30e07ef4362c621e81438f0b276adc2a
 ---
 ![2027峇里岛景点地图推荐攻略 ｜500个最新峇里岛人气景点一次搜全](https://images.gobaligo.id/vocus/vocus_5c80fca50d04d71c9afec378a7f72b96.jpg)
 
@@ -260,7 +260,7 @@ Sanur（沙努尔）是巴厘岛上的一个理想之地，特别适合亲子度
 
 > [Nusa Penida佩尼达岛出租车、Gojek/Grab、包车、摩托车交通攻略](/zh-cn/blog/nusa-penida-transport-guide/)
 
-> [佩尼达岛的住宿推荐: 13间从奢华到平价的 Nusa Penida 好评住宿](/zh-cn/blog/nusa-penida-hotels-guide/)
+> [佩尼达岛的住宿推荐: 22间从奢华到平价的 Nusa Penida 好评住宿](/zh-cn/blog/nusa-penida-hotels-guide/)
 
 ## Nusa Lembongan 蓝梦岛：巴厘岛的天堂离岛
 

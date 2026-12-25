@@ -32,7 +32,7 @@ originalUrl: 'https://vocus.cc/article/65fd4f9cfd8978000157e5ff'
 source: ''
 sourceUrl: ''
 lang: en
-_srcHash: 18ce64a4660950530232ecb84ac6fe49
+_srcHash: 3941c4f1158d2b9cc81a11feee84f388
 ---
 
 We recently published a post on "[500 Top Attractions in Bali](/en/blog/bali-top-500-attractions/)", and some readers said the number of spots was overwhelming. They asked for a condensed version—ideally, a list of iconic landmarks you can cover in a single Bali trip.
@@ -99,7 +99,7 @@ We've created a five-part guide to Nusa Penida:
 2. [Nusa Penida Food and Blue Skies: Top 9 Best Choices](/en/blog/nusa-penida-best-restaurants/)
 3. [Nusa Penida Snorkeling Spots Guide: How to Join Snorkeling?](/en/blog/nusa-penida-snorkeling-guide/)
 4. [Nusa Penida Taxi, Gojek/Grab, Private Driver, and Scooter Transportation Guide](/en/blog/nusa-penida-transport-guide/)
-5. [Nusa Penida Accommodation Recommendations: 13 Highly-Rated Stays from Luxury to Budget](/en/blog/nusa-penida-hotels-guide/)
+5. [Nusa Penida Accommodation Recommendations: 22 Highly-Rated Stays from Luxury to Budget](/en/blog/nusa-penida-hotels-guide/)
 
 ## Taman Dedari
 

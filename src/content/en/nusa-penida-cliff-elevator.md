@@ -19,7 +19,7 @@ originalUrl: 'https://vocus.cc/article/6668f9f5fd89780001e844ca'
 category:
   - 美食景點活動
 lang: en
-_srcHash: 5db663de950d3b6986cdd0e272b0d553
+_srcHash: 72fa807f84469e62cf056fc935079755
 ---
 **Bottom line**: The Kelingking Beach cliff elevator project on Nusa Penida was proposed in 2023, planning to build a **182-meter glass elevator** directly connecting the cliff-top viewpoint to the beach, with multiple observation platforms along the way. It is a controversial tourism development project (involving environmental and local community concerns). It is recommended to check the latest construction progress before visiting.
 
@@ -145,4 +145,4 @@ We have five episodes introducing Nusa Penida—let's dive deeper into this isla
 2. [Nusa Penida Food and Blue Skies: Top 9 Best Choices on Nusa Penida](/en/blog/nusa-penida-best-restaurants/)
 3. [Nusa Penida Snorkeling Spots Guide: How to Join a Snorkeling Trip?](/en/blog/nusa-penida-snorkeling-guide/)
 4. [Nusa Penida Taxi, Gojek/Grab, Private Car, and Scooter Transportation Guide](/en/blog/nusa-penida-transport-guide/)
-5. [Nusa Penida Accommodation Recommendations: 13 Highly-Rated Stays from Luxury to Budget](/en/blog/nusa-penida-hotels-guide/)
+5. [Nusa Penida Accommodation Recommendations: 22 Highly-Rated Stays from Luxury to Budget](/en/blog/nusa-penida-hotels-guide/)

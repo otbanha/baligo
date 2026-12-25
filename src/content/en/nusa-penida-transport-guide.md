@@ -17,7 +17,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_871007f68aa82d156cf7a63901dd9245.png'
 originalUrl: 'https://vocus.cc/article/65a5e069fd897800010625d0'
 lang: en
-_srcHash: d13870c5e7e0c1171a796f45f9453eab
+_srcHash: b591145acc9da64bcb0991a502fac869
 ---
 [🚗 Want to estimate Gojek fare? Click here](/en/map/gojek-fare/)
 
@@ -32,7 +32,7 @@ We have a total of five episodes about Nusa Penida. Let's dive deeper into this 
 1. [【Bali - Complete Nusa Penida Guide】Maps, Ferries, Accommodation, Transportation, Private Drivers, Activities, Photography, Attractions](/en/blog/nusa-penida-guide/)
 2. [Nusa Penida Food and Blue Skies: Top 9 Best Choices](/en/blog/nusa-penida-best-restaurants/)
 3. [Nusa Penida Snorkeling Guide: How to Join a Snorkeling Trip?](/en/blog/nusa-penida-snorkeling-guide/)
-4. [Nusa Penida Accommodation Recommendations: 13 Highly-Rated Hotels from Luxury to Budget](/en/blog/nusa-penida-hotels-guide/)
+4. [Nusa Penida Accommodation Recommendations: 22 Highly-Rated Hotels from Luxury to Budget](/en/blog/nusa-penida-hotels-guide/)
 
 ## Are ride-hailing apps like Gojek/Grab available?
 

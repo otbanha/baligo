@@ -16,7 +16,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_17f936c1700b6ebd49051ca2d830b475.jpg'
 originalUrl: 'https://vocus.cc/article/66a504cbfd89780001e237b8'
 lang: zh-hk
-_srcHash: 53661329dda9d6fc4195b2194611973c
+_srcHash: df187bfc533c3c2fec18b08f1b3411c0
 ---
 > 匿名發布
 
@@ -60,7 +60,7 @@ https://youtu.be/C6zqIkgAAug
 
 我哋嘅行程仲包括咗跳島去Nusa Penida。雖然Ketut唔可以親自接送，但佢嘅團隊仍然同當地司機保持密切合作，呢三日嘅跳島行程入面，佢哋一再幫我哋確認景點路線同時間安排，真係好貼心！
 
-> 延伸閱讀：[佩尼達島嘅住宿推薦: 13間由奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
+> 延伸閱讀：[佩尼達島嘅住宿推薦: 22間由奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
 
 ![左：Kelingking Beach→ the origin of iPhone's wallpaper! 中：Tree House Bungalow 右：Diamond beach](https://images.gobaligo.id/vocus/vocus_54c623fcb2a8e1d4cc86bf0e3d31ded8.jpg)
 

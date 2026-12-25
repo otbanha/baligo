@@ -23,7 +23,7 @@ source: ''
 sourceUrl: ''
 update: 2026/05/24
 lang: zh-cn
-_srcHash: 0c9e0d2dd42bf089c38c8e6e0c4020a6
+_srcHash: e4d7325f7f99663448e5ad569e1effd1
 ---
 
 当您在巴厘岛度假时，Nusa Penida绝对是不容错过的一站。该岛以其美丽的景点和魅力的文化而闻名，为旅客提供了丰富的体验。但是，由于它的相对偏僻，前往Nusa Penida可能需要进行详细的研究和计划。在本篇文章中，将为您提供从巴厘岛前往Nusa Penida的旅游指南，并提供最新的信息，以帮助您计划您的行程。
@@ -41,7 +41,7 @@ Nusa penida 是一个巴厘岛的离岸小岛，从巴厘岛本岛搭船约45分
 1. [佩尼达岛美食和碧海蓝天：Nusa Penida的Top 9绝佳选择](/zh-cn/blog/nusa-penida-best-restaurants/)
 2. [Nusa Penida 努沙佩尼达岛的浮潜点介绍，如何参加浮潜？](/zh-cn/blog/nusa-penida-snorkeling-guide/)
 3. [佩尼达岛出租车、Gojek/Grab、包车、摩托车交通攻略](/zh-cn/blog/nusa-penida-transport-guide/)
-4. [佩尼达岛的住宿推荐: 13间从奢华到平价的 Nusa Penida 好评住宿](/zh-cn/blog/nusa-penida-hotels-guide/)
+4. [佩尼达岛的住宿推荐: 22间从奢华到平价的 Nusa Penida 好评住宿](/zh-cn/blog/nusa-penida-hotels-guide/)
 
 ## 佩尼达岛热门景点
 

@@ -32,7 +32,7 @@ We have five episodes dedicated to Nusa Penida—dive deeper into this island pa
 1. [Bali - Nusa Penida Complete Guide: Map, Ferry, Accommodation, Transport, Private Driver, Activities, Photography, Attractions](/en/blog/nusa-penida-guide/)
 2. [Nusa Penida Snorkeling Guide: Best Spots and How to Join](/en/blog/nusa-penida-snorkeling-guide/)
 3. [Nusa Penida Transport Guide: Taxi, Gojek/Grab, Private Driver, and Scooter](/en/blog/nusa-penida-transport-guide/)
-4. [Nusa Penida Accommodation Guide: 13 Top-Rated Hotels from Luxury to Budget](/en/blog/nusa-penida-hotels-guide/)
+4. [Nusa Penida Accommodation Guide: 22 Top-Rated Hotels from Luxury to Budget](/en/blog/nusa-penida-hotels-guide/)
 
 ## Amok Sunset
 

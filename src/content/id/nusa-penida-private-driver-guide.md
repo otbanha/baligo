@@ -20,7 +20,7 @@ originalUrl: 'https://vocus.cc/article/685101c0fd89780001e221f4'
 category:
   - 叫車包車
 lang: id
-_srcHash: c5705223149804bb7d4b79e5dd44bac9
+_srcHash: 36f48cdda7c3cfd14044b93775a7914e
 ---
 **Kesimpulan dulu**: Di Nusa Penida **nggak ada taksi, nggak ada Gojek/Grab, juga nggak ada transportasi umum**, jadi hampir semua turis langsung minta **driver sewa dari Bali daratan** buat ngatur semuanya — driver anter kamu ke pelabuhan (misalnya Sanur) naik fast boat, sampai di pulau langsung disambung sama driver lokal partner buat tur satu atau dua hari, selesai nanti driver awal jemput lagi anter balik ke hotel. Nggak perlu repot hubungin driver di pulau sendiri, urusan bahasa dan itinerary diurus sama driver dari Bali.
 
@@ -82,7 +82,7 @@ Kami punya lima seri artikel tentang Nusa Penida, yuk kenali lebih dalam surga p
 2. [Kuliner & Laut Biru di Nusa Penida: 9 Pilihan Terbaik](/id/blog/nusa-penida-best-restaurants/)
 3. [Spot Snorkeling di Nusa Penida & Cara Ikut Snorkeling](/id/blog/nusa-penida-snorkeling-guide/)
 4. [Panduan Transportasi Nusa Penida: Taksi, Gojek/Grab, Private Car, Motor](/id/blog/nusa-penida-transport-guide/)
-5. [13 Rekomendasi Akomodasi Nusa Penida dari Mewah sampai Budget](/id/blog/nusa-penida-hotels-guide/)
+5. [22 Rekomendasi Akomodasi Nusa Penida dari Mewah sampai Budget](/id/blog/nusa-penida-hotels-guide/)
 
 ![佩尼達島完整攻略](https://images.gobaligo.id/vocus/vocus_0cb95fce009e6a0b11e1c5639d83ec4d.jpg)
 
@@ -102,7 +102,7 @@ Tergantung itinerary dan jumlah orang, rata-rata tur sehari sekitar 50–70 USD,
 
 Bisa banget, dan di sana ada beberapa homestay unik dan resort. Saran sih booking jauh-jauh hari biar dapat kamar.
 
-Cek juga: Rekomendasi akomodasi di Nusa Penida: [13 Penginapan Nusa Penida dari Mewah sampai Budget](/id/blog/nusa-penida-hotels-guide/)
+Cek juga: Rekomendasi akomodasi di Nusa Penida: [22 Penginapan Nusa Penida dari Mewah sampai Budget](/id/blog/nusa-penida-hotels-guide/)
 
 ### 4. Apakah supirnya bisa bahasa Mandarin?
 

@@ -20,7 +20,7 @@ originalUrl: 'https://vocus.cc/article/685101c0fd89780001e221f4'
 category:
   - 叫車包車
 lang: en
-_srcHash: c5705223149804bb7d4b79e5dd44bac9
+_srcHash: 36f48cdda7c3cfd14044b93775a7914e
 ---
 **Bottom line**: Nusa Penida has **no taxis, no Gojek/Grab, and no public transport** on the island. So nearly all visitors simply ask their **Bali mainland driver** to arrange everything—the driver takes you to the port (e.g., Sanur) for the speedboat, connects you with a local driver on the island for a one- or two-day tour, and then picks you up afterward to return to your hotel. No need to contact island drivers separately; the mainland driver handles all communication and itinerary coordination.
 
@@ -82,7 +82,7 @@ We've covered Nusa Penida in five episodes—let's dive deeper into this island 
 2. [Nusa Penida Food & Blue Skies: Top 9 Choices on the Island](/en/blog/nusa-penida-best-restaurants/)
 3. [Nusa Penida Snorkeling Spots & How to Join a Snorkeling Trip](/en/blog/nusa-penida-snorkeling-guide/)
 4. [Nusa Penida Taxis, Gojek/Grab, Private Charters, and Scooter Transport Guide](/en/blog/nusa-penida-transport-guide/)
-5. [13 Highly-Rated Nusa Penida Accommodations from Luxury to Budget](/en/blog/nusa-penida-hotels-guide/)
+5. [22 Highly-Rated Nusa Penida Accommodations from Luxury to Budget](/en/blog/nusa-penida-hotels-guide/)
 
 ![佩尼達島完整攻略](https://images.gobaligo.id/vocus/vocus_0cb95fce009e6a0b11e1c5639d83ec4d.jpg)
 
@@ -102,7 +102,7 @@ It depends on the itinerary and group size. On average, a day trip costs around 
 
 Yes, you can! The island has a range of unique guesthouses and resorts, but it's best to book early to secure a room.
 
-Check out: Nusa Penida accommodation recommendations: [13 top-rated stays from luxury to budget](/en/blog/nusa-penida-hotels-guide/)
+Check out: Nusa Penida accommodation recommendations: [22 top-rated stays from luxury to budget](/en/blog/nusa-penida-hotels-guide/)
 
 ### 4. Do the drivers speak Chinese?
 

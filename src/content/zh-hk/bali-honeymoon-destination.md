@@ -16,7 +16,7 @@ originalUrl: 'https://vocus.cc/article/65a3438afd89780001d93651'
 category:
   - 住宿推薦
 lang: zh-hk
-_srcHash: 0753ba8a352b7bf4dfa2dfe2ac2245cc
+_srcHash: 61cf5cd626464b4d58a1dbe52c5b0350
 ---
 
 根據全球最大嘅旅遊指南平台 Tripadvisor 嘅[統計研究顯示](https://tripadvisor.mediaroom.com/2024-01-09-The-Results-Are-In-Tripadvisors-Top-2024-Destinations-According-to-Global-Travelers)，2024年度最佳旅遊目的地涵蓋七大類別，其中包括熱門旅遊目的地、趨勢旅遊目的地、文化旅遊目的地、美食旅遊目的地、自然旅遊目的地，以及今年特別新增嘅兩個次類別——度蜜月旅遊目的地同可持續發展目的地。
@@ -63,4 +63,4 @@ _srcHash: 0753ba8a352b7bf4dfa2dfe2ac2245cc
 - [峇里島親子樂園：十五間有滑水道溜滑梯嘅親子渡假村 TOP 15](/zh-hk/blog/bali-family-resorts-water-slides/)
 - [峇里島家庭親子自由行：沙努爾攻略地圖｜45項吃喝玩樂，仲有SPA同住宿推薦㗎！](/zh-hk/blog/sanur-guide/)
 - [努沙杜瓦、南灣：峇里島豪華度假嘅首選之地40個住宿、美食、活動攻略地圖](/zh-hk/blog/nusa-dua-guide/)
-- [佩尼達島嘅住宿推薦: 13間由奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
+- [佩尼達島嘅住宿推薦: 22間由奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)

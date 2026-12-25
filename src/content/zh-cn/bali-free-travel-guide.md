@@ -16,7 +16,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_1b03fc94b87908a35413404f6f9a61aa.png'
 originalUrl: 'https://vocus.cc/article/65ba3bfefd89780001650f07'
 lang: zh-cn
-_srcHash: 15474c070a282b28c73f83eb57abf2fc
+_srcHash: f481b26c81502a60496328b2437aebd1
 ---
 ![【这样玩居然不塞车！】爽玩峇里岛自由行攻略：交通、住宿、景点、美食、购物、SPA、夜生活，全方位规划](https://images.gobaligo.id/vocus/vocus_86b840290627cc094416ab3efb84a7cf.png)
 
@@ -143,7 +143,7 @@ _srcHash: 15474c070a282b28c73f83eb57abf2fc
 
 > [Nusa Penida佩尼达岛出租车、Gojek/Grab、包车、摩托车交通攻略](/zh-cn/blog/nusa-penida-transport-guide/)
 
-> [佩尼达岛的住宿推荐: 13间从奢华到平价的 Nusa Penida 好评住宿](/zh-cn/blog/nusa-penida-hotels-guide/)
+> [佩尼达岛的住宿推荐: 22间从奢华到平价的 Nusa Penida 好评住宿](/zh-cn/blog/nusa-penida-hotels-guide/)
 
 ## **第五天至第六天：乌布 (Ubud)**
 

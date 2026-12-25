@@ -15,7 +15,7 @@ originalUrl: 'https://vocus.cc/article/685101c0fd89780001e221f4'
 category:
   - 叫車包車
 lang: zh-hk
-_srcHash: c5705223149804bb7d4b79e5dd44bac9
+_srcHash: 36f48cdda7c3cfd14044b93775a7914e
 ---
 **先講結論**：佩尼達島**冇的士、冇 Gojek/Grab、島上都冇公共交通**，所以幾乎所有遊客都直接請**峇里島本島嘅包車司機**代為安排——司機負責送你到港口（例如 Sanur）搭快艇，到島之後對接當地合作司機導覽一日或兩日行程，完咗之後原司機再接送返酒店。唔使自己另外聯絡島上司機，語言溝通、行程整合都由本島司機一手搞掂。
 
@@ -77,7 +77,7 @@ Klook 唔單止提供一日遊同多日行程選項，仲有啲方案係**包含
 2. [佩尼達島美食同碧海藍天：Nusa Penida嘅Top 9絕佳選擇](/zh-hk/blog/nusa-penida-best-restaurants/)
 3. [Nusa Penida 努沙佩尼達島嘅浮潛點介紹，點樣參加浮潛？](/zh-hk/blog/nusa-penida-snorkeling-guide/)
 4. [佩尼達島的士、Gojek/Grab、包車、電單車交通攻略](/zh-hk/blog/nusa-penida-transport-guide/)
-5. [13間由奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
+5. [22間由奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
 
 ![佩尼達島完整攻略](https://images.gobaligo.id/vocus/vocus_0cb95fce009e6a0b11e1c5639d83ec4d.jpg)
 
@@ -97,7 +97,7 @@ Klook 唔單止提供一日遊同多日行程選項，仲有啲方案係**包含
 
 可以，而且島上有啲特色民宿同度假村，建議早啲預訂確保有房。
 
-請參考：佩尼達島嘅住宿推薦：[13間由奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
+請參考：佩尼達島嘅住宿推薦：[22間由奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
 
 ### 4. 司機會唔會講中文？
 

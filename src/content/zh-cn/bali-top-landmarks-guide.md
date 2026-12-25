@@ -26,7 +26,7 @@ originalUrl: 'https://vocus.cc/article/65fd4f9cfd8978000157e5ff'
 source: ''
 sourceUrl: ''
 lang: zh-cn
-_srcHash: 18ce64a4660950530232ecb84ac6fe49
+_srcHash: 3941c4f1158d2b9cc81a11feee84f388
 ---
 
 我们前不久才发了一篇「[巴厘岛500个热门景点](/zh-cn/blog/bali-top-500-attractions/)」，有读者来信说我们这篇介绍的景点数量太惊人，能不能发一篇精华版的？最好能在一趟巴厘岛之旅就能跑遍的精华景点，标志性景点。
@@ -93,7 +93,7 @@ GWK Culture Park是巴厘岛极为少数受到政府支持发展的热门景点�
 2. [佩尼达岛美食和碧海蓝天：Nusa Penida的Top 9绝佳选择](/zh-cn/blog/nusa-penida-best-restaurants/)
 3. [Nusa Penida 努沙佩尼达岛的浮潜点介绍，如何参加浮潜？](/zh-cn/blog/nusa-penida-snorkeling-guide/)
 4. [佩尼达岛出租车、Gojek/Grab、包车、摩托车交通攻略](/zh-cn/blog/nusa-penida-transport-guide/)
-5. [佩尼达岛的住宿推荐: 13间从奢华到平价的 Nusa Penida 好评住宿](/zh-cn/blog/nusa-penida-hotels-guide/)
+5. [佩尼达岛的住宿推荐: 22间从奢华到平价的 Nusa Penida 好评住宿](/zh-cn/blog/nusa-penida-hotels-guide/)
 
 ## Taman Dedari 仙女园
 

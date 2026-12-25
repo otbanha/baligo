@@ -15,7 +15,7 @@ originalUrl: 'https://vocus.cc/article/6668f9f5fd89780001e844ca'
 category:
   - 美食景點活動
 lang: zh-hk
-_srcHash: 5db663de950d3b6986cdd0e272b0d553
+_srcHash: 72fa807f84469e62cf056fc935079755
 ---
 **先講結論**：努沙佩尼達 Kelingking 海灘懸崖電梯項目喺 2023 年提出，計劃起 **182 米高玻璃電梯**直接連接懸崖頂觀景點同海灘，沿途設有多層觀景平台，係一個備受爭議嘅旅遊建設項目（涉及環境同當地社區疑慮），建議去之前先查吓最新工程進度。
 
@@ -141,4 +141,4 @@ PT BNP強調同當地社區嘅合作，仲承諾喺施工過程中會跟足嚴�
 2. [佩尼達島美食同碧海藍天：Nusa Penida嘅Top 9絕佳選擇](/zh-hk/blog/nusa-penida-best-restaurants/)
 3. [Nusa Penida 努沙佩尼達島嘅浮潛點介紹，點樣參加浮潛？](/zh-hk/blog/nusa-penida-snorkeling-guide/)
 4. [佩尼達島的士、Gojek/Grab、包車、電單車交通攻略](/zh-hk/blog/nusa-penida-transport-guide/)
-5. [佩尼達島嘅住宿推薦: 13間由奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
+5. [佩尼達島嘅住宿推薦: 22間由奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)

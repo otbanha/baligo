@@ -27,7 +27,7 @@ source: ''
 sourceUrl: ''
 update: 2026/05/24
 lang: id
-_srcHash: 0c9e0d2dd42bf089c38c8e6e0c4020a6
+_srcHash: e4d7325f7f99663448e5ad569e1effd1
 ---
 
 Saat kamu liburan di Bali, Nusa Penida wajib banget masuk itinerary. Pulau ini terkenal dengan pemandangan indah dan budaya yang memikat, bikin pengalaman liburan makin berkesan. Tapi karena lokasinya agak terpencil, perjalanan ke Nusa Penida butuh riset dan perencanaan yang matang. Di artikel ini, gue bakal kasih panduan lengkap dari Bali ke Nusa Penida, lengkap dengan info terbaru, biar kamu bisa rencanain trip dengan lancar.
@@ -45,7 +45,7 @@ Kami punya total lima episode tentang Nusa Penida, yuk kenali lebih dalam surga 
 1. [Kuliner dan Laut Biru di Nusa Penida: Top 9 Pilihan Terbaik](/id/blog/nusa-penida-best-restaurants/)
 2. [Panduan Snorkeling di Nusa Penida, Cara Ikut Snorkeling?](/id/blog/nusa-penida-snorkeling-guide/)
 3. [Panduan Transportasi di Nusa Penida: Taksi, Gojek/Grab, Sewa Mobil, Motor](/id/blog/nusa-penida-transport-guide/)
-4. [Rekomendasi Akomodasi di Nusa Penida: 13 Penginapan dari Mewah sampai Budget, Rating Bagus](/id/blog/nusa-penida-hotels-guide/)
+4. [Rekomendasi Akomodasi di Nusa Penida: 22 Penginapan dari Mewah sampai Budget, Rating Bagus](/id/blog/nusa-penida-hotels-guide/)
 
 ## Tempat Wisata Populer di Nusa Penida
 

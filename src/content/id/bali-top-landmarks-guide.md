@@ -33,7 +33,7 @@ originalUrl: 'https://vocus.cc/article/65fd4f9cfd8978000157e5ff'
 source: ''
 sourceUrl: ''
 lang: id
-_srcHash: 18ce64a4660950530232ecb84ac6fe49
+_srcHash: 3941c4f1158d2b9cc81a11feee84f388
 ---
 
 Kemarin kita baru aja nge-post artikel '[500 Tempat Hits di Bali](/id/blog/bali-top-500-attractions/)', eh ada pembaca yang bilang daftarnya kebanyakan. Minta yang versi ringkas aja, yang penting landmark ikonik yang bisa dikunjungin dalam satu trip ke Bali.
@@ -100,7 +100,7 @@ Soal Nusa Penida, kita udah bikin lima episode panduan:
 2. [Kuliner dan Laut Biru di Nusa Penida: Top 9 Pilihan Terbaik](/id/blog/nusa-penida-best-restaurants/)
 3. [Spot Snorkeling di Nusa Penida, Gimana Cara Ikut Snorkeling?](/id/blog/nusa-penida-snorkeling-guide/)
 4. [Panduan Transportasi Nusa Penida: Taksi, Gojek/Grab, Sewa Mobil, Motor](/id/blog/nusa-penida-transport-guide/)
-5. [Rekomendasi Penginapan Nusa Penida: 13 Akomodasi dari Mewah sampai Budget, Rating Bagus](/id/blog/nusa-penida-hotels-guide/)
+5. [Rekomendasi Penginapan Nusa Penida: 22 Akomodasi dari Mewah sampai Budget, Rating Bagus](/id/blog/nusa-penida-hotels-guide/)
 
 ## Taman Dedari
 

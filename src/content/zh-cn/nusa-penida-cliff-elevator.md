@@ -15,7 +15,7 @@ originalUrl: 'https://vocus.cc/article/6668f9f5fd89780001e844ca'
 category:
   - 美食景點活動
 lang: zh-cn
-_srcHash: 5db663de950d3b6986cdd0e272b0d553
+_srcHash: 72fa807f84469e62cf056fc935079755
 ---
 **先讲结论**：努沙佩尼达 Kelingking 海滩悬崖电梯项目于 2023 年提出，计划兴建 **182 米高玻璃电梯**直接连接悬崖顶观景点与海滩，沿途设有多层观景平台，是备受争议的旅游建设项目（涉及环境与当地社区疑虑），建议前往前先查询最新工程进度。
 
@@ -141,4 +141,4 @@ PT BNP强调与当地社区的合作，并承诺在施工过程中遵循严格�
 2. [佩尼达岛美食和碧海蓝天：Nusa Penida的Top 9绝佳选择](/zh-cn/blog/nusa-penida-best-restaurants/)
 3. [Nusa Penida 努沙佩尼达岛的浮潜点介绍，如何参加浮潜？](/zh-cn/blog/nusa-penida-snorkeling-guide/)
 4. [佩尼达岛出租车、Gojek/Grab、包车、摩托车交通攻略](/zh-cn/blog/nusa-penida-transport-guide/)
-5. [佩尼达岛的住宿推荐: 13间从奢华到平价的 Nusa Penida 好评住宿](/zh-cn/blog/nusa-penida-hotels-guide/)
+5. [佩尼达岛的住宿推荐: 22间从奢华到平价的 Nusa Penida 好评住宿](/zh-cn/blog/nusa-penida-hotels-guide/)

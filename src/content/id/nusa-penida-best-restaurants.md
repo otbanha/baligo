@@ -30,7 +30,7 @@ Kita punya total lima episode tentang Nusa Penida — yuk kenalan lebih dalam sa
 1. [【Panduan Lengkap Bali - Nusa Penida】Peta, Kapal, Akomodasi, Transportasi, Sewa Mobil, Aktivitas, Fotografi, Tempat Wisata](/id/blog/nusa-penida-guide/)
 2. [Spot Snorkeling di Nusa Penida, Gimana Cara Ikut Snorkeling?](/id/blog/nusa-penida-snorkeling-guide/)
 3. [Panduan Taksi, Gojek/Grab, Sewa Mobil, dan Motor di Nusa Penida](/id/blog/nusa-penida-transport-guide/)
-4. [Rekomendasi Penginapan di Nusa Penida: 13 Akomodasi dari Mewah sampai Budget, Rating Bagus](/id/blog/nusa-penida-hotels-guide/)
+4. [Rekomendasi Penginapan di Nusa Penida: 22 Akomodasi dari Mewah sampai Budget, Rating Bagus](/id/blog/nusa-penida-hotels-guide/)
 
 ## Amok Sunset
 

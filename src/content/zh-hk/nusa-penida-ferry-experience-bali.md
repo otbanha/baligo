@@ -16,7 +16,7 @@ tags:
 heroImage: ''
 originalUrl: 'https://vocus.cc/article/6655eceefd897800015c1b6a'
 lang: zh-hk
-_srcHash: 244dfeda3e31f79d9e17282b806f43d5
+_srcHash: 9f7d58b83dcd816c4a68617eb46c0c52
 ---
 **先講結論**：由沙努爾（Sanur Harbour）搭船去佩尼達島**船程大約30-45分鐘**，港口設施好完善（有扶手電梯，上船唔會整濕對腳），但海浪搖得好勁，**容易暈船嘅話建議提早食藥**。登機箱會放喺船頭曬太陽，落船之後都要等船夫搬行李，記得帶遮陽帽同防曬霜。
 
@@ -62,7 +62,7 @@ Mei Yi Liao提供：沙努爾嘅上船位置，沙努港口設施好完善，上
 
 去佩尼達島絕對值得，建議留返一兩晚，唔好淨係參加一日遊。咁樣會畀你多啲時間去好好體驗呢個迷人嘅島嶼。雖然一日遊係參觀最受歡迎景點嘅好方法，但係留耐啲，你就可以有更多時間去探索同發掘隱藏嘅寶藏。
 
-可以參考吓：[佩尼達島嘅住宿推薦: 13間由奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
+可以參考吓：[佩尼達島嘅住宿推薦: 22間由奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
 
 ## 回程嘅感受
 

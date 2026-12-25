@@ -26,7 +26,7 @@ originalUrl: 'https://vocus.cc/article/65fd4f9cfd8978000157e5ff'
 source: ''
 sourceUrl: ''
 lang: zh-hk
-_srcHash: 18ce64a4660950530232ecb84ac6fe49
+_srcHash: 3941c4f1158d2b9cc81a11feee84f388
 ---
 
 我哋之前先出咗篇「[峇里島500個熱門景點](/zh-hk/blog/bali-top-500-attractions/)」，有讀者話我哋呢篇介紹嘅景點數量太驚人，問可唔可以出篇精華版？最好係一趟峇里島之旅就可以去晒嘅精華景點，標誌性地標。
@@ -93,7 +93,7 @@ GWK Culture Park係峇里島極少數受到政府支持發展嘅熱門景點，�
 2. [佩尼達島美食同碧海藍天：Nusa Penida嘅Top 9絕佳選擇](/zh-hk/blog/nusa-penida-best-restaurants/)
 3. [Nusa Penida 努沙佩尼達島嘅浮潛點介紹，點樣參加浮潛？](/zh-hk/blog/nusa-penida-snorkeling-guide/)
 4. [佩尼達島的士、Gojek/Grab、包車、電單車交通攻略](/zh-hk/blog/nusa-penida-transport-guide/)
-5. [佩尼達島嘅住宿推薦: 13間由奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
+5. [佩尼達島嘅住宿推薦: 22間由奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
 
 ## Taman Dedari 仙女園
 

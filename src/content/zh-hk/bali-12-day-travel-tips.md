@@ -15,7 +15,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_8c058cb9a43a637b3df5ed450f31ecb2.jpg'
 originalUrl: 'https://vocus.cc/article/66d4538ffd897800012f025a'
 lang: zh-hk
-_srcHash: 0caa752e18ecb078d833c9c36b62d8af
+_srcHash: 43c9ab1411fee81933eed6b0cde9796a
 ---
 
 ### 峇里島12日行程規劃心得分享
@@ -105,7 +105,7 @@ https://youtu.be/8SW4Je-sJbY
 https://youtu.be/1HgJ8ki8MEs
 
 **延伸閱讀：**
-[佩尼達島嘅住宿推薦: 13間從奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
+[佩尼達島嘅住宿推薦: 22間從奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
 
 總括嚟講，峇里島係一個適合慢活同休息創作嘅好地方。希望呢次嘅心得分享對你嘅峇里島旅行有幫助！🌴
 

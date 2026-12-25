@@ -20,7 +20,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_8c058cb9a43a637b3df5ed450f31ecb2.jpg'
 originalUrl: 'https://vocus.cc/article/66d4538ffd897800012f025a'
 lang: en
-_srcHash: 0caa752e18ecb078d833c9c36b62d8af
+_srcHash: 43c9ab1411fee81933eed6b0cde9796a
 ---
 
 ### Bali 12-Day Itinerary Planning Insights
@@ -110,7 +110,7 @@ We also stayed 4 days on Nusa Penida. A bit of a complaint here: our Airbnb requ
 https://youtu.be/1HgJ8ki8MEs
 
 **Further Reading:**
-[Accommodation Recommendations on Nusa Penida: 13 Highly-Rated Stays from Luxury to Budget](/en/blog/nusa-penida-hotels-guide/)
+[Accommodation Recommendations on Nusa Penida: 22 Highly-Rated Stays from Luxury to Budget](/en/blog/nusa-penida-hotels-guide/)
 
 Overall, Bali is a great place for slow living, rest, and creative work. Hope these insights help with your Bali trip! 🌴
 

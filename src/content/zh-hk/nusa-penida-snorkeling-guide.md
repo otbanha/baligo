@@ -24,7 +24,7 @@ originalUrl: 'https://vocus.cc/article/654249defd89780001041c87'
 updatedDate: 2026-11-18T00:00:00.000Z
 contentUpdatedAt: '2026-11-18T14:12:30+08:00'
 lang: zh-hk
-_srcHash: bf65a589cd3f783d2d602a52bba3e243
+_srcHash: ea3cd3f401c54e7829e964b2b32bb2f7
 ---
 
 **先講結論**：峇里島本島適合浮潛嘅地方（Blue Lagoon、Amed、Tulamben）多數喺東部偏遠地區，車程要 2-3 個鐘；如果想快啲去到優質浮潛點，建議先去 **Sanur 住 1-2 晚，再搭大約 30 分鐘快艇去努沙佩尼達島**，島上共有四大知名潛點可以安排浮潛或水肺潛水行程。
@@ -39,7 +39,7 @@ _srcHash: bf65a589cd3f783d2d602a52bba3e243
 2. [佩尼達島美食同碧海藍天：Nusa Penida嘅Top 9絕佳選擇](/zh-hk/blog/nusa-penida-best-restaurants/)
 3. Nusa Penida 努沙佩尼達島嘅浮潛點介紹，點樣參加浮潛同水上活動？（呢篇）
 4. [佩尼達島的士、Gojek/Grab、包車、電單車交通攻略](/zh-hk/blog/nusa-penida-transport-guide/)
-5. [佩尼達島嘅住宿推薦: 13間從奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
+5. [佩尼達島嘅住宿推薦: 22間從奢華到平價嘅 Nusa Penida 好評住宿](/zh-hk/blog/nusa-penida-hotels-guide/)
 
 ![努沙佩尼達島 (Nusa Penida) 如何參加浮潛？一日遊船票預約、潛點分布與新手必讀指南](https://images.gobaligo.id/vocus/vocus_0efc881cd070bd9b15b0d572fe80b427.jpg)
 

@@ -20,7 +20,7 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_1b03fc94b87908a35413404f6f9a61aa.png'
 originalUrl: 'https://vocus.cc/article/65ba3bfefd89780001650f07'
 lang: en
-_srcHash: 15474c070a282b28c73f83eb57abf2fc
+_srcHash: f481b26c81502a60496328b2437aebd1
 ---
 ![【這樣玩居然不塞車！】爽玩峇里島自由行攻略：交通、住宿、景點、美食、購物、SPA、夜生活，全方位規劃](https://images.gobaligo.id/vocus/vocus_86b840290627cc094416ab3efb84a7cf.png)
 
