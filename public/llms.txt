@@ -1,6 +1,6 @@
 # Go Bali Go 峇里島旅遊攻略
 
-> 由「Gobaligo編輯部」（YouTube 頻道「小傑印尼」背後的內容團隊）維護的峇里島旅遊內容站，939 篇實地攻略，涵蓋住宿、簽證、交通、包車、分區選擇、景點美食、親子與行程規劃。主語言繁體中文，另有英文 /en/、简体中文 /zh-cn/、粵語 /zh-hk/ 版本，slug 相同。
+> 由「Gobaligo編輯部」（YouTube 頻道「小傑印尼」背後的內容團隊）維護的峇里島旅遊內容站，1089 篇實地攻略，涵蓋住宿、簽證、交通、包車、分區選擇、景點美食、親子與行程規劃。主語言繁體中文，另有英文 /en/、简体中文 /zh-cn/、粵語 /zh-hk/ 版本，slug 相同。
 
 每一個頁面都有 markdown 版本：帶 `Accept: text/markdown` 請求，或在網址後面加 `.md`
 （例如 `https://gobaligo.id/blog/{slug}.md`）。回應會帶 `x-markdown-tokens` 供估算長度。
@@ -10,21 +10,21 @@
 
 ## 新手指南
 
+- [峇里島 SIM 卡 / eSIM 完整指南（2027 最新）｜機場買法、品牌比較、訊號實測](https://gobaligo.id/blog/bali-sim-card-esim-guide/): 峇里島網路怎麼辦？本文比較 Telkomsel、Airalo、Klook eSIM 等主流方案，含機場購買步驟、詐騙警告、各區訊號實測與 APN 設定教學，30 秒找到最適合你的選擇。
 - [峇里島一個月生活費多少？獨旅預算完整解析](https://gobaligo.id/blog/solo-expense-a-month/): 一個人獨旅峇里島住一個月要花多少錢？從住宿、吃飯、交通、健身、共享辦公室到娛樂一次算給你看，US$1,800～2,400能過什麼樣的生活？
 - [峇里島度假到底要不要斷網？連線容易了，但「離線假期」還做得到嗎](https://gobaligo.id/blog/bali-offline-vs-connected-vacation/): 峇里島現在上網比以前方便太多，訂房、叫車、翻譯全靠手機。但也有愈來愈多人想趁度假徹底斷網。本文整理峇里島「連線」與「離線」兩種玩法：上網怎麼選最省事、想斷網又該去哪裡，兩種需求都幫你打包好。
 - [【2026 峇里島自由行】下半年（7-12月）旅遊全攻略：黃金乾季氣候、必看夏秋節慶、防坑避雷與行程規劃](https://gobaligo.id/blog/bali-travel-guide-2026-h2/): 正準備規劃 2026 下半年去諸神之島度假？本文誠實盤點 7 月至 12 月峇里島最新旅遊全攻略！詳解乾季涼爽黃金期與雨季爆烈粉紫夕陽的氣候時差，網羅各大節慶/宗教盛典與年底跨年派對。旺季防塞車與機票省錢心法，看完再出發！
-- [峇里島旺季報到！2026 年想去的旅人，這些事情真的要先搞懂](https://gobaligo.id/blog/2026-bali-peak-seanson-tips/): 2026 峇里島乾季黃金旺季正式報到！今年想去度假的旅人，有些現場實況真的要先搞懂。本文為您打包最新旺季避雷指南：伍拉賴機場入境如何走自動通關（Autogate）秒出關？庫塔與南部觀光區塞車新規與停車防坑；以及熱門烏布度假村、大型超市補貨的全面教戰，別讓排隊毀了您的夢幻假期！
-- [峇里島 SIM 卡 / eSIM 完整指南（2026 最新）｜機場買法、品牌比較、訊號實測](https://gobaligo.id/blog/bali-sim-card-esim-guide/): 峇里島網路怎麼辦？本文比較 Telkomsel、Airalo、Klook eSIM 等主流方案，含機場購買步驟、詐騙警告、各區訊號實測與 APN 設定教學，30 秒找到最適合你的選擇。
-- [【峇里島旅遊保險】台港馬新旅客必看！投保指南、海外醫療與不便險理賠避雷重點整理](https://gobaligo.id/blog/bali-travel-insurance-guide/): 台港馬新出發去峇里島，旅遊保險該怎麼挑？本文為您簡單整理 2026 最新投保指南！詳解最常遇見的「峇里肚/髒水病」海外突發醫療保障、行李與航班延誤理賠標準，以及租機車出車禍是否理賠等關鍵細節。出發前花三分鐘看懂避雷重點，讓您的海島假期安心有保障！
-- [2026峇里島自由行終極指南｜第一次去峇里島必看懶人包](https://gobaligo.id/blog/bali-ultimate-guide-2026/): 第一次去峇里島？這篇完整收錄簽證、換匯、住宿、交通、行程、美食、禁忌等26項新手必知主題。連結30+篇深度攻略，2026最新版資訊一次看，新手不踩雷的峇里島自由行寶典
+- [峇里島旺季報到！2027 年想去的旅人，這些事情真的要先搞懂](https://gobaligo.id/blog/2026-bali-peak-seanson-tips/): 2027 峇里島乾季黃金旺季正式報到！今年想去度假的旅人，有些現場實況真的要先搞懂。本文為您打包最新旺季避雷指南：伍拉賴機場入境如何走自動通關（Autogate）秒出關？庫塔與南部觀光區塞車新規與停車防坑；以及熱門烏布度假村、大型超市補貨的全面教戰，別讓排隊毀了您的夢幻假期！
+- [【峇里島旅遊保險】台港馬新旅客必看！投保指南、海外醫療與不便險理賠避雷重點整理](https://gobaligo.id/blog/bali-travel-insurance-guide/): 台港馬新出發去峇里島，旅遊保險該怎麼挑？本文為您簡單整理 2027 最新投保指南！詳解最常遇見的「峇里肚/髒水病」海外突發醫療保障、行李與航班延誤理賠標準，以及租機車出車禍是否理賠等關鍵細節。出發前花三分鐘看懂避雷重點，讓您的海島假期安心有保障！
+- [2027峇里島自由行終極指南｜第一次去峇里島必看懶人包](https://gobaligo.id/blog/bali-ultimate-guide-2026/): 第一次去峇里島？這篇完整收錄簽證、換匯、住宿、交通、行程、美食、禁忌等26項新手必知主題。連結30+篇深度攻略，2027最新版資訊一次看，新手不踩雷的峇里島自由行寶典
 - [【峇里島交通測驗】包車還是叫車？1 分鐘小測驗幫你選出最省錢、不踩雷的移動方式](https://gobaligo.id/blog/bali-transport-quiz/): 要去峇里島自由行卻卡在交通？這篇互動攻略透過 5 個實戰情境測驗，深度解析「全天包車」與「Grab/Gojek 叫車」的差異。涵蓋烏布山區、金巴蘭夕陽與長谷塞車區等真實路況分析。教您如何根據行程需求挑選神隊友司機，讓您的南洋假期從移動開始就優雅順暢。
 - [峇里島水質行不行？去峇里島要自備濾芯/蓮蓬頭？用礦泉水刷牙？50+網友真實經驗一次看](https://gobaligo.id/blog/bali-water-filter-tips/): 擔心去峇里島腸胃不適或過敏？整理 30 位旅人真實分享：從是否需要自備濾芯蓮蓬頭、用礦泉水刷牙的必要性，到預防 Bali Belly 的飲食禁忌全攻略。本篇教您如何辨識安全水源、挑選衛生飯店，並準備正確常備藥。讓您在享受南洋美景的同時，皮膚與腸胃也能全程安穩。
 - [2026 峇里島旅遊全攻略：3～6 月氣候解析與必看節慶指南](https://gobaligo.id/blog/bali-weather-festivals-2026/): 【2026 峇里島旅遊展望】從雨季尾聲到蔚藍晴空：3～6 月節慶與氣候全攻略 想在 2026 年上半年飛往峇里島嗎？這段期間是這座島嶼最「戲劇化」的時刻。你可能會遇見全島靜止的魔幻瞬間，也可能不小心掉進當地人最怕的塞車地獄。 為了讓你玩得像個老司機，我們結合了氣候數據與在地節慶，整理出這份「
-- [【2026 峇里島住宿指南】五大熱門區域比較：庫塔、水明漾、倉古/長谷、烏布怎麼選？](https://gobaligo.id/blog/bali-accommodation-area-guide/): 計畫峇里島自由行卻不知道住哪區？本篇深入分析庫塔、雷吉安、水明漾、倉古與烏布五大熱門區域。從交通便利度、逛街購物、夜生活到自然景觀全面評比，助你做出明智的住宿選擇，打造最完美的峇里島假期！
-- [2026年峇里島自由行｜行前終極指南：出發前必看 7 大重點！簽證、換匯、住宿、電壓/轉接器...一次搞定](https://gobaligo.id/blog/bali-travel-guide-2026/): 2026 年 Tripadvisor 網友評選第一名的度假勝地——峇里島，你準備好了嗎？🏝️ 無論是想去烏布感受梯田寧靜，還是在長谷體驗衝浪派對，這支影片為你整理了「2026 峇里島行前終極指南」！ 我們幫你把最複雜的入境流程、交通選擇、住宿分區、甚至是最新規定的「旅遊稅」全部講清楚。記得看到最
+- [【2027 峇里島住宿指南】五大熱門區域比較：庫塔、水明漾、倉古/長谷、烏布怎麼選？](https://gobaligo.id/blog/bali-accommodation-area-guide/): 計畫峇里島自由行卻不知道住哪區？本篇深入分析庫塔、雷吉安、水明漾、倉古與烏布五大熱門區域。從交通便利度、逛街購物、夜生活到自然景觀全面評比，助你做出明智的住宿選擇，打造最完美的峇里島假期！
+- [2027年峇里島自由行｜行前終極指南：出發前必看 7 大重點！簽證、換匯、住宿、電壓/轉接器...一次搞定](https://gobaligo.id/blog/bali-travel-guide-2026/): 2026 年 Tripadvisor 網友評選第一名的度假勝地——峇里島，你準備好了嗎？🏝️ 無論是想去烏布感受梯田寧靜，還是在長谷體驗衝浪派對，這支影片為你整理了「2026 峇里島行前終極指南」！ 我們幫你把最複雜的入境流程、交通選擇、住宿分區、甚至是最新規定的「旅遊稅」全部講清楚。記得看到最
 - [峇里島網卡推薦：SIM卡、eSIM 與漫遊方案優缺點完全比較](https://gobaligo.id/blog/bali-sim-card-esim-roaming-guide/): 計畫去峇里島度假？深度解析三種行動上網方式：包含免換卡的 eSIM 預約、機場現場辦理實體 SIM 卡流程，以及電信漫遊隱藏成本。本篇整理 Telkomsel 等在地電信訊號分布、機場換卡避坑指南與資費對比，帶您用最高 CP 值的方式連線神仙之島。
-- [【2026 峇里島景點】別再搜必去清單！解鎖你的專屬行程公式與隱藏版祕境](https://gobaligo.id/blog/bali-hidden-gems-travel-formula/): 峇里島真的有「必去」景點嗎？其實最完美的旅行是沒有必去清單！本篇打破旅遊迷思，教你如何根據個人喜好（如：叢林冒險、海灘放鬆、文化體驗）打造專屬行程。加碼分享在地人才知道的私房景點，拒絕大眾打卡，玩出不一樣的峇里島！
-- [【2026版】印尼峇里島入境使用「All Indonesia」入境卡｜1分鐘搞懂最新流程：下飛機→過海關→領行李全攻略](https://gobaligo.id/blog/bali-all-indonesia-arrival-guide/): 計畫 2026 年前往峇里島？最新電子入境海關申報（ECD）與「All Indonesia」系統全解析。本篇圖解伍拉·賴國際機場 (DPS) 最新通關流程：從下飛機、掃描 QR Code、過海關到領行李。同步更新觀光稅支付與落地簽 (VoA) 辦理秘訣，助您快速入境，開啟完美海島假期。
+- [【2027 峇里島景點】別再搜必去清單！解鎖你的專屬行程公式與隱藏版祕境](https://gobaligo.id/blog/bali-hidden-gems-travel-formula/): 峇里島真的有「必去」景點嗎？其實最完美的旅行是沒有必去清單！本篇打破旅遊迷思，教你如何根據個人喜好（如：叢林冒險、海灘放鬆、文化體驗）打造專屬行程。加碼分享在地人才知道的私房景點，拒絕大眾打卡，玩出不一樣的峇里島！
+- [【2027版】印尼峇里島入境使用「All Indonesia」入境卡｜1分鐘搞懂最新流程：下飛機→過海關→領行李全攻略](https://gobaligo.id/blog/bali-all-indonesia-arrival-guide/): 計畫 2027 年前往峇里島？最新電子入境海關申報（ECD）與「All Indonesia」系統全解析。本篇圖解伍拉·賴國際機場 (DPS) 最新通關流程：從下飛機、掃描 QR Code、過海關到領行李。同步更新觀光稅支付與落地簽 (VoA) 辦理秘訣，助您快速入境，開啟完美海島假期。
 - [峇里島最美浮潛地點大收集：新手友善海洋冒險指南](https://gobaligo.id/blog/bali-snorkeling-spots/): 浮潛是峇里島最受歡迎的水上活動之一。即使你沒有任何潛水經驗，只要會一點游泳、具備基本水中自信，就可以輕鬆享受峇里島繽紛的海底世界。這座熱帶天堂擁有眾多適合初學者的浮潛地點，保證帶來難忘的海洋邂逅。
 - [【旅遊陷阱警示】峇里島常見的換錢詐騙手法與防範指南](https://gobaligo.id/blog/bali-money-exchange-scams/): 隨著每年的旅遊旺季即將展開，來到峇里島的遊客越來越多，而傳說中的換錢詐騙，也總是在這時候蠢蠢欲動 對於經驗豐富的老手來說，這種詐騙可能早已耳熟能詳，但對於首次來到峇里島的旅人，卻仍是陷阱重重的地雷。 傳統詐騙手法，竟然還沒消失？ 雖然現今使用信
 - [【峇里島戶外活動】50 種必玩清單：泛舟、ATV、浮潛、火山日出｜分齡適合度與預訂避坑指南](https://gobaligo.id/blog/bali-top-50-outdoor-activities/): 峇里島戶外活動怎麼選？50 種必玩體驗依六大分類整理：阿勇河泛舟、烏布 ATV 越野、佩尼達島浮潛、巴杜爾火山日出、烏魯瓦圖滑翔傘。附「分齡適合度速查表」教你帶小孩／長輩怎麼挑，加上預訂避坑 9 條、防水防盜裝備建議與常見問題，出發前 5 分鐘看完就能排出不踩雷的行程。
@@ -33,12 +33,13 @@
 
 ## 簽證通關
 
+- [峇里島數位遊牧簽證 E33G 完整解析：年收入門檻、費用、申請步驟一次看](https://gobaligo.id/blog/bali-digital-nomad-visa-e33g/): 想在峇里島邊住邊遠端工作？E33G 遠端工作者簽證可停留最長一年，但門檻不低。整理申請資格、費用、步驟與稅務重點，也比較其他長住選擇。
 - [印尼退休簽證並不難！｜55歲以上長住峇里島怎麼辦？](https://gobaligo.id/blog/indonesia-retirement-kitas-e33f-guide/): 55歲以上想長住峇里島或印尼？一次搞懂 E33F 退休 KITAS 申請資格、財力門檻、所需文件、費用與延期流程，附 KITAP 永久居留銜接說明。
 - [峇里島機場 Autogate 自動通關教學｜入境步驟、使用資格與注意事項](https://gobaligo.id/blog/bali-airport-autogate-guide/): 第一次到峇里島不知道怎麼使用 Autogate？完整整理峇里島機場自動通關使用資格、護照掃描、臉部辨識及操作步驟，教你快速完成入境！
-- [【2026 峇里島機場新制】入境流程大改造：全新動線重組、自動通關（Autogate）免排隊避雷全攻略](https://gobaligo.id/blog/bali-airport-autogate-arrival-guide-2026/): 別再排隊到天荒地老！2026 峇里島機場全面重組國際入境動線，將全面清除中央區域的混亂櫃檯。本文詳解最新「秒過海關」流程：如何利用 e-VOA 走自動通關（Autogate）閘門、提前填妥電子海關申報（e-CD）與旅遊稅，帶您一秒看懂最新的絲滑入境步驟！
-- [【2026 峇里島入境指南】簽證新規避雷：免錢的最貴！避免高額罰款與遣返風險](https://gobaligo.id/blog/bali-official-visa-guide/): 準備去峇里島嗎？小心落入非法簽證陷阱！2026 年印尼入境政策大變動，本文教您如何正確申請官方 e-VOA 電子簽證、避開收費誇張的第三方代辦與詐騙網站。同時詳解最新旅遊稅查驗流程與停留天數陷阱，讓您的峇里島之行安全合法，不花冤枉錢！
+- [【2027 峇里島機場新制】入境流程大改造：全新動線重組、自動通關（Autogate）免排隊避雷全攻略](https://gobaligo.id/blog/bali-airport-autogate-arrival-guide-2026/): 別再排隊到天荒地老！2027 峇里島機場全面重組國際入境動線，將全面清除中央區域的混亂櫃檯。本文詳解最新「秒過海關」流程：如何利用 e-VOA 走自動通關（Autogate）閘門、提前填妥電子海關申報（e-CD）與旅遊稅，帶您一秒看懂最新的絲滑入境步驟！
+- [【2027 峇里島入境指南】簽證新規避雷：免錢的最貴！避免高額罰款與遣返風險](https://gobaligo.id/blog/bali-official-visa-guide/): 準備去峇里島嗎？小心落入非法簽證陷阱！2027 年印尼入境政策大變動，本文教您如何正確申請官方 e-VOA 電子簽證、避開收費誇張的第三方代辦與詐騙網站。同時詳解最新旅遊稅查驗流程與停留天數陷阱，讓您的峇里島之行安全合法，不花冤枉錢！
 - [峇里島延長簽證/延簽懶人包：哪個地區去哪間移民局一次搞清楚](https://gobaligo.id/blog/bali-visa-extent-locations/): 峇里島落地電子簽可延簽一次，最長停留60天。本文整理延簽流程、線上申請步驟，以及坎古、烏布、努沙佩尼達等各地區對應的移民局，讓你不跑錯地方。
-- [峇里島旅遊稅逃不了！「二次關卡」查驗正式啟用：最新繳費流程、逃稅罰則與應變攻略](https://gobaligo.id/blog/bali-levy-check-warning/): 峇里島旅遊稅（Bali Levy）查驗全面升級！官方正式啟動「二次關卡」查驗機制，無論在機場還是熱門景點都可能被要求出示證明。本文詳解 2026 最新旅遊稅繳納流程、查驗地點以及常見問題，提醒旅客務必提前線上繳費，避免在旅途中產生不必要的罰鍰或延誤行程。
+- [峇里島旅遊稅逃不了！「二次關卡」查驗正式啟用：最新繳費流程、逃稅罰則與應變攻略](https://gobaligo.id/blog/bali-levy-check-warning/): 峇里島旅遊稅（Bali Levy）查驗全面升級！官方正式啟動「二次關卡」查驗機制，無論在機場還是熱門景點都可能被要求出示證明。本文詳解 2027 最新旅遊稅繳納流程、查驗地點以及常見問題，提醒旅客務必提前線上繳費，避免在旅途中產生不必要的罰鍰或延誤行程。
 - [【最新假email詐騙】辦完印尼電子簽證後，收到這封信千萬別點！](https://gobaligo.id/blog/indonesia-evoa-scam-alert/): 辦完印尼電子落地簽（e-VOA）後，有旅客收到偽裝成官方的詐騙信件，內含真實姓名與申請編號，要求額外付款。出發前必看，教你一眼辨別真假、避免被騙。
 - [入境峇里島存款證明/財力證明 2026/03起嚴格執行 & 常見問題](https://gobaligo.id/blog/bali-entry-financial-proof-2026/): 2026 年峇里島「高品質旅遊」政策解析：3 月起財力證明與行程查核新制 一句話總結： 這項新政策並非要在海關對所有旅客進行「普查」，而是將移民官的既有查核權力「明文制度化」與「查核方式數位化」。目的是精準篩選優質旅客，同時打擊非法打工。 以下為您拆解政策的實際執行細節，讓您了解自己是否會受
 - [澳洲不再第一？2025 峇里島旅客排名與入境簽證/財力證明懶人包](https://gobaligo.id/blog/2025-bali-visitor-stats/): 每一年，都有人問同樣的問題。 「現在來峇里島的人，跟以前一樣多嗎？」 「哪一國旅客變多？哪一國變少？」 「簽證到底要選哪一種，會不會一不小心選錯？」 其實，答案都藏在數據裡。 從 2025 年最新的直飛旅客統計來看，峇里島的旅遊結構正在慢慢轉變，但有些現象卻意外地穩定——像台灣旅客
@@ -47,153 +48,159 @@
 - [峇里島入境新規：簽證申請+旅遊稅/觀光稅同步繳費制度啟動](https://gobaligo.id/blog/bali-visa-tourism-tax/): 峇里島宣布將旅遊稅/觀光稅納入簽證申請流程，讓遊客更方便繳納同時提升稅收效率。
 - [去峇里島必看！移民警察隨機盤查，入境文件要列印紙本嗎？](https://gobaligo.id/blog/bali-immigration-checks-guide/): 峇里島入境文件（簽證、觀光稅、Arrival Card）官方允許電子版，但因 移民警察現已在各地隨機盤查，強烈建議攜帶紙本備份，避免不必要的麻煩。
 - [峇里島移民局移民巡邏隊強化旅客監管/隨機盤查：被盤查怎麼辦？](https://gobaligo.id/blog/bali-immigration-patrol-tips/): 峇里島加強旅客監管，新簽證制度與移民巡邏隊登場，目標是守護觀光天堂的安全與國際形象
-- [入境印尼/峇里島eVisa簽證、eCD海關、SSHP健康聲明必填 All Indonesia 常見問題 FAQ](https://gobaligo.id/blog/bali-evisa-customs-health-declaration/): 計畫去峇里島度假？2026 最新入境流程必看！深度整理印尼電子簽證 (e-VoA)、必填 All Indonesia 的申請教學與常見問題。本篇解析填寫時機、官網正確連結與資料出錯的補救辦法。由在地旅遊專家帶路，教您如何秒速過關，開啟完美的南洋假期。
-- [【2026版】印尼峇里島入境使用「All Indonesia」入境卡｜1分鐘搞懂最新流程：下飛機→過海關→領行李全攻略](https://gobaligo.id/blog/bali-all-indonesia-arrival-guide/): 計畫 2026 年前往峇里島？最新電子入境海關申報（ECD）與「All Indonesia」系統全解析。本篇圖解伍拉·賴國際機場 (DPS) 最新通關流程：從下飛機、掃描 QR Code、過海關到領行李。同步更新觀光稅支付與落地簽 (VoA) 辦理秘訣，助您快速入境，開啟完美海島假期。
+- [入境印尼/峇里島eVisa簽證、eCD海關、SSHP健康聲明必填 All Indonesia 常見問題 FAQ](https://gobaligo.id/blog/bali-evisa-customs-health-declaration/): 計畫去峇里島度假？2027 最新入境流程必看！深度整理印尼電子簽證 (e-VoA)、必填 All Indonesia 的申請教學與常見問題。本篇解析填寫時機、官網正確連結與資料出錯的補救辦法。由在地旅遊專家帶路，教您如何秒速過關，開啟完美的南洋假期。
+- [【2027版】印尼峇里島入境使用「All Indonesia」入境卡｜1分鐘搞懂最新流程：下飛機→過海關→領行李全攻略](https://gobaligo.id/blog/bali-all-indonesia-arrival-guide/): 計畫 2027 年前往峇里島？最新電子入境海關申報（ECD）與「All Indonesia」系統全解析。本篇圖解伍拉·賴國際機場 (DPS) 最新通關流程：從下飛機、掃描 QR Code、過海關到領行李。同步更新觀光稅支付與落地簽 (VoA) 辦理秘訣，助您快速入境，開啟完美海島假期。
 - [「All Indonesia」系統上線試營運，印尼入境流程全面升級](https://gobaligo.id/blog/indonesia-entry-system-upgrade/): 印尼政府試行「All Indonesia」系統，讓入境旅客能夠事先完成簽證、海關申報、健康申報等程序。
 - [印尼/峇里島旅遊入境必備！簽證、報關、觀光稅與健康聲明一次看懂](https://gobaligo.id/blog/bali-entry-requirements/): 想去峇里島度假，或即將踏上印尼的旅遊旅程？別忘了除了訂好機票和住宿，還有幾份重要的入境文件需要提前準備。這些文件若未事先完成，不僅可能耽誤登機，也可能在入境時面臨困難。 為了讓你順利通關，以下整理出目前最新的四大入境文件，包含申辦時間、有效期限與注意事項，一次看懂、輕鬆準備！
 - [【2025最新】如何填寫峇里島電子海關申報表？電子報關單eCD完整流程教你輕鬆入境](https://gobaligo.id/blog/bali-e-customs-declaration/): 前往峇里島必備！了解如何正確填寫電子海關申報表，避免入境延誤或罰款。圖文教學、常見問題一次搞懂。
-- [印尼移民局釐清峇里島簽證新規：遊客必看更新](https://gobaligo.id/blog/bali-visa-updates-2024/): 印尼移民局釐清新簽證合併規定，針對旅遊、投資與工作簽證簡化流程，外國遊客與數位遊牧者需注意。
 
 ## 住宿推薦
 
+- [【庫塔】峇里島機場附近住宿｜Mercure Bali Kuta Galleria，Mal Bali Galeria 就在旁邊](https://gobaligo.id/blog/mercure-bali-kuta-galleria/): Mercure Bali Kuta Galleria 緊鄰庫塔 Mal Bali Galeria，離機場近，165 間客房、有戶外泳池。抵達首晚、飛科摩多或龍目島前、離境前一晚都好安排。
+- [Kimpton Suntaya Bali Ubud 開箱｜峇里島烏布最新金普頓酒店](https://gobaligo.id/blog/kimpton-suntaya-bali-ubud/): 印尼首間 Kimpton 在烏布開幕！Kimpton Suntaya Bali Ubud 位於 Jalan Bisma，套房與 Villa 附私人泳池，整理位置、設施、客房與首批住客心得。
+- [峇里島親子飯店 The Westin Resort Nusa Dua：全新親子兒童俱樂部](https://gobaligo.id/blog/westin-nusa-dua-family-kids-club/): The Westin Resort Nusa Dua 全新改裝 Westin Family Kids Club，設有學習區、遊戲區與幼兒區，住宿兒童免費使用。整理位置、設施、客房與旅客評價。
+- [World Travel Awards 峇里島拿下 6 項 2026 世界旅遊獎，精品度假村、水上樂園到婚禮目的地都上榜](https://gobaligo.id/blog/wta-2026-bali/): 2026 世界旅遊獎（World Travel Award, 簡稱WTA）亞洲區，印尼拿下 8 項大獎，峇里島佔 6 項，包含精品度假村、家庭別墅、綠色度假村、水上樂園與婚禮目的地。附得獎名單與住宿玩樂連結。
+- [Canggu Berawa 住宿推薦 10 間：海景、泳池別墅、情侶家庭與工作者怎麼選](https://gobaligo.id/blog/best-hotels-berawa-canggu/): 整理 Canggu Berawa 10 間住宿，從海灘旁的度假村、泳池別墅到適合工作者的公寓式套房，依需求分類，並附上交通與訂房的實用提醒。
+- [【峇里島住 villa？就看這一篇】峇里島好評不踩雷villas精選](https://gobaligo.id/blog/bali-villa-recommendations/): 想住進自己的私人泳池？從水明漾、長谷、烏布到樹屋竹屋與全家包棟，一次看懂各區Villa的特色與魅力，找到最適合你的峇里島度假住宿。
+- [Canggu 新住宿｜The Arc House 私人泳池別墅：位置、設施、房型、評價](https://gobaligo.id/blog/the-arc-house-canggu-bali/): 香港Portier Hotels 旗下 The Arc House 首間據點落腳峇里島 Canggu，19 間私人泳池別墅、屋頂泳池、MYKAZA 餐廳與 Mello Spa，一篇看懂位置、設施、住房與開幕初期評價。
+- [Maar Resort Ubud｜2025 新開幕烏布叢林 Villa，稻田私人泳池渡假村](https://gobaligo.id/blog/maar-resort-ubud/): 2025年8月新開幕！Maar Resort & Spa Ubud 位於烏布 Payangan 高地，10間精品Villa含私人泳池與按摩浴缸，設有義大利餐廳 Cantina Classe 與 Svaha Spa。距 Tegallalang 梯田僅10分鐘，位置滿分10/10，是蜜月、療癒旅遊首選。
+- [Villa FEH 峇里島住宿｜25公尺私人泳池三房別墅推薦](https://gobaligo.id/blog/villa-feh/): 峇里島 Villa FEH 位於烏瑪拉斯一帶，擁有25公尺私人泳池、熱帶植栽與現代設計，適合家庭及朋友包棟入住。整理住宿設施、客房特色、住客評價與訂房注意事項。
 - [The Huntley Canggu 古典加州風別墅 - 9.9分評價](https://gobaligo.id/blog/the-huntley-canggu-review/): The Huntley Canggu 位於 Canggu Berawa，以加州中世紀設計聞名。私人泳池、4房選擇、Booking 9.9/10（76評論）。靠近 Finns & Atlas 海灘俱樂部
 - [The Ridge Boutique Villas 峇里島烏布山谷上的隱世五星奢華秘境](https://gobaligo.id/blog/the-ridge-bali/): 峇里島烏布山谷秘境：5間精品villa、私人泳池、Ayung河谷絕景、24小時管家。蜜月度假首選，Booking 9.7分、TripAdvisor 5.0星。
 - [峇里島Sanur新飯店｜éL Hotel & Resort Bali 2026年開幕](https://gobaligo.id/blog/el-hotel-resort-bali-sanur/): 2026年4月Sanur最新開幕的海景飯店！109間房間、直接面臨Karang Beach、獨特水上活動體驗。家庭度假、蜜月旅行、長住者的理想選擇。
 - [烏布竹建築稻田秘境｜Bambootel Sawah View 住宿評價與訂房攻略](https://gobaligo.id/blog/Bambootel-Sawah-View/): Bambootel Sawah View 坐落於 Tampaksiring，全竹建築搭配稻田第一排景觀，Google、Tripadvisor 評分雙雙達到4.9，成人專屬設計提供極致私密感。附私人泳池別墅、精緻早餐與高評價餐廳，是峇里島蜜月與情侶旅遊的夢幻首選。
 - [全球最佳度假村2026｜Travel + Leisure評選：峇里島7家、印尼8家入選世界15強](https://gobaligo.id/blog/world-best-resorts-bali/): Travel + Leisure公布2026全球最佳度假村榜單，印尼共有8家入選，其中7家位於峇里島，包括Capella Ubud、Raffles Bali、The Mulia、Alila Villas Uluwatu等，一次整理世界級奢華度假村名單。
-- [【2026 烏布新住宿】Adiwana Alas Harum 開箱：隱密叢林泳池、德哥拉朗梯田美景與避世度假指南](https://gobaligo.id/blog/Adiwana-Alas-Harum/): Adiwana Alas Harum 坐落於峇里島烏布著名的德哥拉朗梯田旁，提供全心融入熱帶溪谷美學的奢華私人泳池套房與梯田景觀餐廳。飯店完美兼顧深入大自然生態的靜謐私密性與前往烏布市區的交通便利性，是情侶蜜月與慢活度假的療癒首選。
+- [【2027 烏布新住宿】Adiwana Alas Harum 開箱：隱密叢林泳池、德哥拉朗梯田美景與避世度假指南](https://gobaligo.id/blog/Adiwana-Alas-Harum/): Adiwana Alas Harum 坐落於峇里島烏布著名的德哥拉朗梯田旁，提供全心融入熱帶溪谷美學的奢華私人泳池套房與梯田景觀餐廳。飯店完美兼顧深入大自然生態的靜謐私密性與前往烏布市區的交通便利性，是情侶蜜月與慢活度假的療癒首選。
 - [【烏布木屋泳池villa】Moonlit Jungle 開箱：隱密叢林木屋、星光私人泳池與避世蜜月度假指南](https://gobaligo.id/blog/Moonlit-Jungle/): Moonlit Jungle 隱匿於峇里島烏布深邃原始的翠綠溪谷間，是一間主打 100% 隱私的奢華星光私人泳池叢林木屋。別墅完美融合傳統竹造工藝與現代奢華內裝，提供住客免受打擾的完全避世環境，是情侶蜜月與深度放空度假的極致療癒首選。
 - [⭐⭐ 【本站獨家】AYANA Resort Bali 優惠｜峇里島阿雅娜度假村 NT$6,833 起⭐⭐](https://gobaligo.id/blog/Ayana-promo-2026/): 本站獨家推出 AYANA Resort Bali 限時優惠，每晚 NT$6,833 起（含稅），入住阿雅娜度假村享雙人早餐與 Rock Bar 優先預約資格。入住效期至 2027 年 11 月 30 日，房價依入住日期浮動，立即洽詢最新優惠。
-- [【2026 長谷住宿】La Mewali Resort 開箱：首創「現代洞穴風」泳池別墅、環景潟湖與長谷避雷指南](https://gobaligo.id/blog/La-Mewali/): La Mewali Resort & Spa Canggu 獨創融合傳統農法美學的「現代洞穴風」私人泳池別墅，客房擁有獨特岩穴紋理質感，並能直通環繞全島型精品度假村的流線潟湖泳池，是一間成功在熱鬧長谷商圈中為旅客打造靜謐避世感的水感療癒聖地。
-- [【2026 峇里島奢華飯店】Jumeirah Bali 烏魯瓦圖朱美拉開箱：絕美滿者伯夷水上宮殿、全別墅避世奢華指南](https://gobaligo.id/blog/Jumeirah-Bali/): 走進爪哇黃金時代的夢幻水上宮殿！2026 烏魯瓦圖頂級奢華度假村 Jumeirah Bali（峇里島朱美拉）最新開箱。本文詳解：融合滿者伯夷王朝美學的私人別墅、直通 Dreamland 沙灘的特權、絕美印度洋日落海景，以及高淨值旅客蜜月、避世度假與防坑訂房策略。
+- [【2027 長谷住宿】La Mewali Resort 開箱：首創「現代洞穴風」泳池別墅、環景潟湖與長谷避雷指南](https://gobaligo.id/blog/La-Mewali/): La Mewali Resort & Spa Canggu 獨創融合傳統農法美學的「現代洞穴風」私人泳池別墅，客房擁有獨特岩穴紋理質感，並能直通環繞全島型精品度假村的流線潟湖泳池，是一間成功在熱鬧長谷商圈中為旅客打造靜謐避世感的水感療癒聖地。
+- [【2027 峇里島奢華飯店】Jumeirah Bali 烏魯瓦圖朱美拉開箱：絕美滿者伯夷水上宮殿、全別墅避世奢華指南](https://gobaligo.id/blog/Jumeirah-Bali/): 走進爪哇黃金時代的夢幻水上宮殿！2027 烏魯瓦圖頂級奢華度假村 Jumeirah Bali（峇里島朱美拉）最新開箱。本文詳解：融合滿者伯夷王朝美學的私人別墅、直通 Dreamland 沙灘的特權、絕美印度洋日落海景，以及高淨值旅客蜜月、避世度假與防坑訂房策略。
 - [【2026 烏布新飯店】Sanggraloka Ubud 開箱：六月新開幕、叢林有機農場與避世度假別墅指南](https://gobaligo.id/blog/Sanggraloka-Ubud/): 隱入北烏布最純淨的綠色秘境！2026年6月全新開幕的 Sanggraloka Ubud（烏布山格拉洛卡度假村）獨家開箱。本文詳解：完美融合有機農場與傳統蘇巴克農法的避世別墅、產地到餐桌的無毒蔬食美學、山林溪谷景致，以及暑假乾季旺季的合法自保與訂房防坑策略。
-- [Dune Seseh 長谷旁最新秘境美學公寓 極簡野奢](https://gobaligo.id/blog/dune-seseh/): 逃離長谷的喧囂！2026 峇里島最新奢華焦點 Dune Seseh 坐落於寧靜的色色海灘一線。這座融合 Wabi-Sabi 侘寂美學與現代科技的高端海景公寓，下樓走幾步就是黑沙灘，開窗即是稻田與印度洋。本文帶您直擊頂級複式房型、專屬私人泳池與周邊避雷交通指南，開啟您的頂級海島避世假期！
-- [【2026 努沙杜瓦新飯店】Paradisus by Meliá Bali 開箱：亞洲首間奢華全包式度假村、專屬水上樂園與大人限定奢華體驗](https://gobaligo.id/blog/Paradisus-by-Melia-Bali/): 傳奇美利亞華麗變身！2026 年 2 月正式揭幕的 Paradisus by Meliá Bali 坐落於努沙杜瓦精華海灘。這座擁有 492 間客房的巨型度假村主打 Luxury All-Inclusive 全包式概念：包含頂級餐飲、水上樂園、精緻 YHI Spa 以及融入在地文化的 Destination Inclusive® 體驗。本文帶您搶先直擊房型分類與分流避雷指南！
-- [【水明漾villa推薦】Jas Green Villas and Spa - CP值讓人驚喜](https://gobaligo.id/blog/Jas-Green-Villas-and-Spa/): 想住水明漾私人 Villa 又怕預算超支？本文深度開箱 Jas Green Villas and Spa！這間別墅以驚人的 CP 值聞名，每棟別墅都擁有獨立泳池、簡易廚房與半開放式客廳。走路就能到超市與熱鬧街區，生活機能無敵。附上最新房型比較與避雷提醒，是您 2026 年峇里島自由行的省錢首選！
-- [【2026 水明漾住宿推薦】美食控必收！精選 8 間 Eat Street 走路就到、高 CP 值別墅與質感飯店清單](https://gobaligo.id/blog/seminyak-eat-street-hotels-villas/): 住在水明漾最精華地段！本文為美食愛好者嚴選 8 間鄰近 Eat Street (Jalan Kayu Aya) 的優質住宿。從主打超高 CP 值的私人泳池別墅，到鬧中取靜的精品度假村全收錄。出門即是 Sisterfields、Revolver 等熱門餐廳，讓您省下塞車時間，盡情享受峇里島最頂級的美食與購物體驗！
-- [【水明漾住宿推薦】RC Villas & Spa Seminyak 開箱：鬧中取靜的私人泳池別墅，出門即是美食街與潮流選物店](https://gobaligo.id/blog/RC-Villas-Spa-Seminyak/): 想住在水明漾最繁華的核心地段，又渴望私人別墅的寧靜嗎？本文開箱 RC Villas & Spa Seminyak，這間位於美食街（Eat Street）旁的私人泳池 Villa，不僅生活機能無敵，更提供寬敞的起居空間與專業 Spa 服務。是您峇里島自由行、情侶度假或家庭出遊的完美首選！
-- [【2026 烏布新飯店】Alaya Suites Ubud 開箱：隱身綠意的靜謐質感套房，烏布慢活度假的新據點](https://gobaligo.id/blog/alaya-suites-ubud/): 烏布住宿新選擇！Alaya Suites Ubud 正式開幕，延續 Alaya 集團的優雅美學，提供更具私密感的靜謐套房體驗。本文詳細介紹飯店環境、套房特色與周邊景點，帶您領略這座隱身於田園綠意中的質感據點，是您 2026 年峇里島烏布避世度假的理想之選。
-- [麗晶峇里島長谷 Regent Bali Canggu 開箱體驗，IHG 頂級度假村定義海濱美學新高度](https://gobaligo.id/blog/regent-bali-canggu/): 長谷不再只有衝浪與咖啡廳！Regent Bali Canggu 正式營運，為峇里島東海岸帶來極致奢華體驗。本文深入解析 Regent Bali Canggu 的房型設計、無邊際泳池與頂級餐廳，告訴您為何這間 IHG 旗艦度假村是 2026 年必住的奢華清單。立即探索這座結合現代美學與峇里島靈魂的最新地標！
-- [【庫塔住宿推薦】12 間精選飯店懶人包：市區購物、機場過境、高 CP 值住宿全攻略](https://gobaligo.id/blog/best-kuta-hotels-list/): 正在尋找峇里島庫塔（Kuta）住宿？本文整理 12 間精選飯店，包含緊鄰機場的過境首選、步行即可到達 Beachwalk 購物中心的度假村，以及高評價的 CP 值飯店。無論是深夜抵達還是最後採買，這篇懶人包都能幫你快速選出最適合的庫塔飯店，內含訂房建議與交通攻略！
-- [【2026 峇里島住宿】剛開幕就拿獎！直擊印尼最佳新飯店：絕美海灘景觀、永續奢華設計全開箱](https://gobaligo.id/blog/2026-top-hotels-bali/): 誰是 2026 年印尼最強新飯店？開箱剛開幕即榮獲大獎的峇里島海灘度假村。本篇深度解析其奪獎理由、融合自然的建築美學、以及令人驚艷的海景套房體驗。提供 2026 最新房價資訊、餐廳推薦與訂房策略。帶您走在旅遊尖端，優先入住這座獲獎肯定的海島新地標。
 
 ## 峇里島分區攻略
 
+- [佩尼達島一日遊推薦：經典景點、行程時間表、價格一次看](https://gobaligo.id/blog/nusa-penida-day-tour/): 佩尼達島一日遊怎麼選？介紹精靈沙灘、破碎沙灘、天使浴池、鑽石海灘、曼塔灣浮潛等經典景點，附沙努爾搭船流程、行程時間表、景點稅與大約價格（印尼盾）。
+- [海神廟一日遊推薦：經典景點、行程時間表、價格一次看](https://gobaligo.id/blog/tanah-lot-day-tour/): 海神廟一日遊怎麼選？介紹海神廟夕陽、烏倫達努水神廟、加德路易梯田、母神廟與長谷等經典景點，附行程時間表、門票與大約價格（印尼盾）。
+- [峇里島東部一日遊推薦：經典景點、行程時間表、價格一次看](https://gobaligo.id/blog/east-bali-day-tour/): 峇里島東部一日遊怎麼選？介紹連普揚寺天空之門、蒂爾塔岡加與烏戎水皇宮、百沙基母廟、瀑布與海灘等經典景點，附行程時間表、門票與大約價格（印尼盾）。
+- [烏布一日遊推薦：經典景點、行程時間表、印尼盾價格一次看](https://gobaligo.id/blog/ubud-day-tour/): 烏布一日遊怎麼選？介紹德格拉朗梯田、聖猴森林、聖泉寺、瀑布、烏布皇宮與市場等經典景點，附行程時間表、門票與大約價格（印尼盾）。
+- [烏魯瓦圖一日遊推薦：經典景點、行程時間表、價格一次看](https://gobaligo.id/blog/uluwatu-day-tour/): 烏魯瓦圖一日遊怎麼選？介紹烏魯瓦圖寺情人崖、卡恰火舞、懸崖公路、潘達瓦海灘、GWK 神鷹廣場等經典景點，附行程時間表、門票與大約價格（印尼盾）。
+- [科摩多島 Labuan Bajo 預算玩法：4 個 Rp 1,000,000 內就能安排的秘境景點](https://gobaligo.id/blog/komodo-labuan-bajo-budget-4-spots/): 想去 科摩多島／Labuan Bajo 又不想花太多？Padar 島、Kanawa 島、粉紅沙灘、Wae Rebo 傳統村落，門票、船費、住宿一次整理。
+- [峇里島新景點一直開，為什麼我還是回水明漾？](https://gobaligo.id/blog/seminyak-perfect-vacation-guide/): 水明漾（Seminyak）是峇里島最適合度假的區域之一。從海灘飯店與私人別墅、Eat Street 餐廳、海灘俱樂部日落，到 SPA、交通與季節重點，出發前一篇看懂。
+- [峇里島沙努爾 Coworking & Work Cafe 攻略｜10+間適合工作的咖啡廳](https://gobaligo.id/blog/sanur-work-cafe/): 峇里島 Sanur 遠端工作攻略，整理 Sanur Coworking Space 與 Work Cafe，包含 FLOW Workspace、Livit Hub、Genius Cafe、Medin、Blend、Goldmine Coffee 等，找適合工作的咖啡廳。
+- [峇里島水明漾 Coworking & Work Cafe 攻略｜20+間適合工作的咖啡廳](https://gobaligo.id/blog/seminyak-work-cafe/): 峇里島水明漾 Coworking、Work Cafe 推薦，整理水明漾、Petitenget、Batu Belig 一帶適合遠端工作的空間，包含 Wi-Fi、插座、冷氣與工作環境。
+- [峇里島平價10+ Day Club 推薦：不用買昂貴 Day Pass，吃飯也能玩泳池](https://gobaligo.id/blog/day-clubs-bali/): 峇里島平價 Day Club 推薦！整理 Banana Lounge、Folk Pool & Gardens、Delpi Cafe、Jungle Fish 等，不用昂貴 Day Pass，也能吃飯、泡泳池、使用躺椅。
 - [Mount Ijen 伊真火山關閉最新消息｜森林火災延燒，伊真火山暫停開放](https://gobaligo.id/blog/mt-ijen-shut-down/): 伊真火山（Kawah Ijen）因森林火災自2026年9月4日起暫停所有旅遊活動，火勢仍在處理中。整理最新官方消息、關閉原因及近期前往伊真的旅遊提醒。
 - [峇里島路面電車系統2027年動工！機場直通長谷，2028年啟用最新進度](https://gobaligo.id/blog/bali-electric-tram-airport-canggu/): 峇里島將發展路面電車Tram，規劃連接伍拉·賴國際機場、庫塔、雷吉安、水明漾與長谷。了解2027年動工、2028年啟用及最新路線規劃。
 - [峇里島佩尼達島/藍夢島景點稅懶人包｜2026年9月起每個景點都要收費 如何使用數位支付?](https://gobaligo.id/blog/nusa-penida-retribusi-dtw-2026/): 2026年9月1日起，佩尼達島/藍夢島每個觀光景點都要另外收取景點稅，成人2萬5千印尼盾、兒童1萬5千印尼盾。整理收費標準、數位付款方式、Starlink網路布建，出發前必看的最新規定。
 - [烏魯瓦圖交通大升級！南環路、金巴蘭地下道2026年施工](https://gobaligo.id/blog/uluwatu-south-ring-road/): 峇里島南環路12公里海岸線即將完成，金巴蘭地下道解決永恆塞車。2026年6月新交通方案上路，遊客和居民通行時間將大幅縮短。最新進度一覽。
 - [【2026 全球最佳旅遊地】BBC評選20大必去景點：科摩多群島榮譽上榜！粉紅沙灘與科摩多巨蜥 探險人間天堂](https://gobaligo.id/blog/bbc-top-travel-destinations-komodo/): 科摩多群島榮登 BBC 評選 2026 年全球 20 大最佳旅遊地，以世界罕見的浪漫粉紅沙灘與史前瀕危野生科摩多巨蜥生態聞名於世，是熱愛頂級潛水、跳島冒險與大自然探險的自由行旅客一生必去的島嶼天堂。
 - [【峇里島金巴蘭】被低估的峇里島海灘天堂：魔幻落日、平價海鮮燒烤與頂級奢華 Villa](https://gobaligo.id/blog/beach-paradise-jimbaran/): 金巴蘭海灘擁有全峇里島最著名的極致粉紫日落與綿延黃金沙灘，旅客可以在此一邊欣賞印度洋晚霞一邊大啖炭烤海鮮，是個成功兼顧浪漫蜜月氛圍與在地傳統漁村魅力的海灘天堂。
-- [【2026 峇里島景點推薦】Top 20 全島必去景點分區全攻略：交通接駁、行程與防坑自保指南](https://gobaligo.id/blog/bali-top-attractions-guide/): 2026 峇里島自由行最強景點指南！本文嚴選全島最值得去的 20 個經典與隱藏版絕美秘境，橫跨烏布叢林、烏魯瓦圖懸崖海景、東部火山聖廟與離島斷層浮潛。每點附上 Google 真實評論，行程推薦！
+- [【2027 峇里島景點推薦】Top 20 全島必去景點分區全攻略：交通接駁、行程與防坑自保指南](https://gobaligo.id/blog/bali-top-attractions-guide/): 2027 峇里島自由行最強景點指南！本文嚴選全島最值得去的 20 個經典與隱藏版絕美秘境，橫跨烏布叢林、烏魯瓦圖懸崖海景、東部火山聖廟與離島斷層浮潛。每點附上 Google 真實評論，行程推薦！
 - [【2026 峇里島旅遊警訊】垃圾危機爆發？會毀了你的假期嗎？街頭現況直擊與遊客出發前必看避雷須知](https://gobaligo.id/blog/bali-trash-crisis-where-to-stay/): 美麗背後的隱憂！隨著主要垃圾場關閉，峇里島正經臨廢棄物危機。這真的會毀了你的假期嗎？本文直擊當前熱門觀光區（庫塔、水明漾、烏布）的街頭與海灘現況，並提供遊客出發前必看的避雷須知、衛生防護（避免峇里肚）與環保旅遊提案。在危機中做個負責任的旅人，守護諸神之島！
-- [【2026 峇里島超市總攻略】30+ 間大型超市地圖指南：Grand Lucky、Pepito、Bintang 全解析與在地人必買清單](https://gobaligo.id/blog/bali-supermarket-guide-map/): 出發度假第一站！2026 峇里島 30+ 間大型超市完整地圖指南。深度解析高檔進口 Grand Lucky、生活必備 Pepito、平價量販 Bintang 與 Local 最愛的大型超市。附上在地人私藏的零食、泡麵、伴手禮必買清單與防坑指南，讓您一入境就輕鬆補滿 Villa 冰箱！
+- [【2027 峇里島超市總攻略】30+ 間大型超市地圖指南：Grand Lucky、Pepito、Bintang 全解析與在地人必買清單](https://gobaligo.id/blog/bali-supermarket-guide-map/): 出發度假第一站！2027 峇里島 30+ 間大型超市完整地圖指南。深度解析高檔進口 Grand Lucky、生活必備 Pepito、平價量販 Bintang 與 Local 最愛的大型超市。附上在地人私藏的零食、泡麵、伴手禮必買清單與防坑指南，讓您一入境就輕鬆補滿 Villa 冰箱！
 - [【2026 峇里島交通大動脈】告別混亂！庫塔區（Kuta）環境大升級：拓寬人行道、全面取消路邊停車，打造步行者天堂](https://gobaligo.id/blog/2026-kuta-upgrade/): 庫塔要變美了！2026 年峇里島政府啟動庫塔區環境改造計畫，透過拓寬人行道、嚴格取消路邊停車，試圖緩解長年塞車惡夢。本文帶您直擊 Kuta Beach 附近的交通新規範、停車場配套措施，以及這場改造將如何提升您的度假品質。準備重回庫塔懷抱了嗎？先看這篇最新變動！
-- [【精華篇】峇里島好評SPA推薦、到府按摩大集合 用區域劃分更方便查找](https://gobaligo.id/blog/spa/): >-
-- [【金巴蘭海鮮推薦】11 間不踩雷景觀餐廳：看夕陽吃炭烤龍蝦、價格透明、在地人也愛的私藏清單](https://gobaligo.id/blog/jimbaran-seafood-restaurants-list/): 想在金巴蘭海灘享受浪漫的落日海鮮大餐？本文實測 11 間高評價金巴蘭海鮮餐廳，包含可坐在沙灘看夕陽的景觀首選、主打秤重透明不灌水的優質店家，以及遠離觀光熱區的平價在地美味。附上點餐撇步、最新行情價格與交通建議，讓您輕鬆避開觀光陷阱！
-- [峇里島庫塔攻略玩樂指南：從衝浪、購物到 SPA，解鎖 50 個必訪熱點與旅遊秘訣](https://gobaligo.id/blog/kuta-guide/): 庫塔不只是衝浪勝地！本攻略深入介紹庫塔的景點活動、住宿選擇與餐廳推薦。內含 50 個必訪清單與在地避雷建議，教你如何在熱鬧的庫塔精華區玩得像個專業旅人，享受難忘的峇里島假期。
-- [【2026 峇里島住宿指南】五大熱門區域比較：庫塔、水明漾、倉古/長谷、烏布怎麼選？](https://gobaligo.id/blog/bali-accommodation-area-guide/): 計畫峇里島自由行卻不知道住哪區？本篇深入分析庫塔、雷吉安、水明漾、倉古與烏布五大熱門區域。從交通便利度、逛街購物、夜生活到自然景觀全面評比，助你做出明智的住宿選擇，打造最完美的峇里島假期！
-- [峇里島沙努爾/ Sanur 大升級！為什麼現在是衝一波的最佳時機？🌴✨](https://gobaligo.id/blog/sanur-upgrade-guide/): 別再以為沙努爾只是養老區！本篇解析 Sanur 如何從老牌海灘蛻變為現代度假勝地。包含全新 Icon Bali 購物中心、五星級飯店與碼頭升級資訊。如果你渴望寧靜卻又不捨棄生活機能，現在就是衝一波沙努爾的最佳時機！
-- [【2026 長谷攻略】Canggu 旅遊地圖 100 選：網美咖啡廳、衝浪秘境與最潮市集全收錄](https://gobaligo.id/blog/canggu-guide/): 走進峇里島最酷的區域！本篇終極攻略揭示長谷 (Canggu) 100 個必遊地點，包含 Instagram 熱門打卡咖啡廳、連兩年爆紅的 La Brisa 週末市集、世界級衝浪點與隱藏版夕陽酒吧。帶您深入倉古的創意靈魂，體驗最道地的峇里島時髦生活。
-- [烏布美食推薦｜峇里島最強食記：從髒鴨飯、豬肋排到稻田網美咖啡廳](https://gobaligo.id/blog/ubud-food-guide/): 烏布必吃什麼？本篇精選烏布最強美食攻略！包含在地必吃髒鴨飯、超人氣豬肋排、隱藏版稻田咖啡廳與精緻素食餐廳。無論是想看著梯田用餐，還是探索熱鬧市集小吃，這份烏布美食清單讓你的味蕾不踩雷！
-- [【2026 峇里島東部攻略】天空之門、恆河聖泉花園、烏戎水宮：仙境景點拍照與交通全指南](https://gobaligo.id/blog/bali-east-tour-guide/): 想去峇里島最具代表性的天空之門？本篇完整收錄東部三大仙境：連普揚寺 (Lempuyang)、蒂爾塔岡加/恆河聖泉花園 (Tirta Gangga) 與烏戎水宮 (Taman Ujung)。內含最新排隊攻略、拍照技巧、包車建議與行程排法，助你輕鬆拍出震撼視覺的人生大片！
-- [【2026 峇里島水上活動指南】15 種必玩體驗：從初階衝浪、沉船潛水到激流泛舟](https://gobaligo.id/blog/2026-bali-water-activities/): 計畫去峇里島玩水？本篇詳細整理 15 種必玩水上活動，包含衝浪教學、藍夢島浮潛、圖蘭奔沉船潛水與阿勇河泛舟。無論你是尋求刺激的冒險家，還是帶小孩的親子家庭，這份完整指南助你找到最適合的峇里島玩水行程！
-- [【2026 峇里島新地標】Nuanu Creative City 全攻略：LUNA 海灘俱樂部與光影藝術大收集](https://gobaligo.id/blog/nuanu-creative-city-luna-guide/): 探索峇里島最新創意永續之城 Nuanu！本篇詳盡整理 Nuanu Creative City 必訪景點，包含全球矚目的 LUNA Beach Club、沈浸式光影藝術塔與海濱生態公園。帶您走進這座融合科技、藝術與自然的未來之城，體驗峇里島旅遊的新高度。
 
 ## 叫車包車
 
+- [峇里島放棄地下 LRT？機場到長谷改推電動路面電車，最快 2027 年動工](https://gobaligo.id/blog/bali-tram-2027/): 峇里島機場 LRT 到底動工了沒？地下鐵路計畫停滯，政府改推機場到長谷的電動路面電車，目標 2027 年 3 月動工。一篇看懂最新進度與對旅客的影響。
 - [峇里島交通大改善！南環線與長谷新道路正式動工，烏魯瓦圖、金巴蘭可望告別塞車](https://gobaligo.id/blog/bali-south-ring-road/): 峇里島巴東縣正式啟動南環線（JLS）與 Berawa－Umalas 新道路工程，總投資達 2.9 兆印尼盾。未來將改善烏魯瓦圖、金巴蘭、長谷等熱門旅遊區交通，旅客有哪些影響？一次整理。
 - [【2026 峇里島交通公告】7月1日起包車價格調整通知：司機團隊最新報價、計費方式](https://gobaligo.id/blog/bali-car-charter-rates-2026/): 來自峇里島在地司機團隊的官方公告。自 2026 年 7 月 1 日起，全島包車服務服務價格將進行小幅調整。本文完整公開最新車款報價（超值 5 人座、舒適大空間、團體大巴）、超時費用計算、跨區加價細則
 - [【峇里島交通測驗】包車還是叫車？1 分鐘小測驗幫你選出最省錢、不踩雷的移動方式](https://gobaligo.id/blog/bali-transport-quiz/): 要去峇里島自由行卻卡在交通？這篇互動攻略透過 5 個實戰情境測驗，深度解析「全天包車」與「Grab/Gojek 叫車」的差異。涵蓋烏布山區、金巴蘭夕陽與長谷塞車區等真實路況分析。教您如何根據行程需求挑選神隊友司機，讓您的南洋假期從移動開始就優雅順暢。
 - [峇里島交通解藥？機場到長谷「水路計程車（water taxi）」2027年登場，30分鐘直達！](https://gobaligo.id/blog/bali-water-taxi-airport-canggu/): 長谷不再塞到崩潰！2027 年峇里島即將推出「機場－長谷」水路計程車 (Water Taxi) 服務。深度解析航線規劃、預計票價與碼頭位置。本篇帶您搶先預覽如何透過水路避開陸路車潮，從伍拉·賴機場快速直達熱門衝浪聖地，開啟高效率的度假體驗。
 - [便宜治百病？酷航峇里島轉機航班大解析：省下機票錢升級五星 Villa！](https://gobaligo.id/blog/scoot-bali-flight-review/): 正在考慮搭乘酷航 (Scoot) 經新加坡轉機前往峇里島嗎？本文整合網友最新實測心得，解析 TR875、TR866 航班時間與優缺點。雖然紅眼班機與轉機考驗體力，但超高 CP 值讓你省下預算住好飯店！適合預算有限、想順便逛新加坡樟宜機場的旅人參考。
 - [【印尼/峇里島必備APP】Gojek / Grab 叫車圖文教學指南](https://gobaligo.id/blog/2026-03-18-bali-gojek-grab-guide/): Gojek / Grab 的使用方式。在峇里島旅遊，Gojek 和 Grab 是兩款必備的「國民 App」，功能與介面極為相似，就像是 Uber 的兩個不同品牌版本。
-- [峇里島包車司機推薦名單（第二頁）｜社團真實分享](https://gobaligo.id/blog/bali-drivers-recommendations-2/): 峇里島包車司機推薦名單第二頁，每位司機底下的分享連結都能點開查證原始社團貼文。附 2026 包車行情與聯繫時該提供的資訊。
-- [【峇里島租機車攻略】安全風險檢查清單：租車價格、國際駕照規定與警察罰款陷阱全解析](https://gobaligo.id/blog/bali-motorbike-rental-tips/): 想在峇里島騎機車自由行？這份風險清單是您的救命草。深度解析 2026 最新租車行情、必備國際駕照規格與印尼交通規則。特別整理：如何檢查車況避免糾紛、事故處理流程以及遇到路邊攔檢的應對技巧。由在地專家實測，教您在享受海島風情的同時，守護自身安全與錢包。
+- [峇里島包車司機推薦名單（第二頁）｜社團真實分享](https://gobaligo.id/blog/bali-drivers-recommendations-2/): 峇里島包車司機推薦名單第二頁，每位司機底下的分享連結都能點開查證原始社團貼文。附 2027 包車行情與聯繫時該提供的資訊。
+- [【峇里島租機車攻略】安全風險檢查清單：租車價格、國際駕照規定與警察罰款陷阱全解析](https://gobaligo.id/blog/bali-motorbike-rental-tips/): 想在峇里島騎機車自由行？這份風險清單是您的救命草。深度解析 2027 最新租車行情、必備國際駕照規格與印尼交通規則。特別整理：如何檢查車況避免糾紛、事故處理流程以及遇到路邊攔檢的應對技巧。由在地專家實測，教您在享受海島風情的同時，守護自身安全與錢包。
 - [峇里島沙努爾推出全新旅遊接駁巴士試營運](https://gobaligo.id/blog/sanur-tourist-shuttle-launch/): 隨著沙努爾逐步轉型為全球頂尖的醫療與養生旅遊目的地，當地政府也同步推出全新交通方案，讓旅客在度假期間能享受更便捷的移動體驗。8月中旬起，沙努爾地區即將啟動一項全新旅遊接駁巴士的試營運，作為市政府推動智慧交通與綠色觀光的一環。 這項由登巴薩交通局推出的計劃，特別針對沙努爾度假區內部設計，不同於已有的
 - [佩尼達島包車司機怎麼選?｜旅人實用推薦包車與安排方式](https://gobaligo.id/blog/nusa-penida-private-driver-guide/): 大部分人去佩尼達島怎麼找包車司機？本篇帶你了解佩尼達島交通安排與推薦方式，實用又安心！
 - [峇里島包車司機推薦：Gede Arimbawa🌴](https://gobaligo.id/blog/Gede-Arimbawa/): 當你計畫一趟峇里島之旅時，交通安排絕對是成功與否的關鍵！除了大眾交通工具外，選擇一位可靠的包車司機，將讓你的旅程更輕鬆舒適。這篇文章為大家推薦一位峇里島的優良司機 Gede Arimbawa，不僅是專業司機，更像是貼心的導遊與旅伴
 - [新海上計程車路線即將於2025年初在峇里島最熱門的度假村間啟動](https://gobaligo.id/blog/bali-water-taxi-2025/): 峇里島交通壅塞的現狀 峇里島海上計程車 GoBoat
 - [峇里島路上塞車嚴重，那就走海上吧！GoBoat 交通服務](https://gobaligo.id/blog/bali-goboat-transport/): GoBoat 是峇里島上新的一種快速交通方式，主要連接 Canggu 、 Uluwatu 、 Jimbaran 等熱門景點。這項服務的目的是幫助遊客在峇里島南部沿海地區之間更快捷地移動，避免陸路交通的擁擠與延誤。
-- [【2026 峇里島包車推薦】網友評鑑司機名人榜：不踩雷真實點評與預約教學](https://gobaligo.id/blog/bali-private-car-drivers-guide/): 計畫峇里島自由行？本篇整理網友真實好評的峇里島包車司機名人榜，包含中文司機、英文司機與優質包車團隊。深入分析網友點評，教你如何避開地雷、找到專業且準時的好司機，讓你的峇里島行程安全又順暢！
+- [【2027 峇里島包車推薦】網友評鑑司機名人榜：不踩雷真實點評與預約教學](https://gobaligo.id/blog/bali-private-car-drivers-guide/): 計畫峇里島自由行？本篇整理網友真實好評的峇里島包車司機名人榜，包含中文司機、英文司機與優質包車團隊。深入分析網友點評，教你如何避開地雷、找到專業且準時的好司機，讓你的峇里島行程安全又順暢！
 - [峇里島機車事故自救指南：國際駕照規定、保險理賠漏洞與如何安全移動全攻略](https://gobaligo.id/blog/bali-motorbike-safety-guide/): 在峇里島騎機車真的安全嗎？針對近期頻發的年輕遊客事故，整理出最完整的安全防護清單。解析為何「機車駕照」與「IDP 國際駕照」是保險理賠的唯一關鍵。提供專業包車建議與 Gojek/Grab 安全搭乘技巧，教您在享受美景的同時，不因一時疏忽而承擔巨額醫藥費或法律責任。
 - [抵達峇里島：接機的交通選擇及第一天的實用建議](https://gobaligo.id/blog/bali-airport-transfer-guide/): 在您抵達峇里島後，確保旅程的順利開始是非常重要的。本文將介紹幾種從機場前往住宿地的交通選擇，分析它們的優缺點，並比較這些方式適合哪一類型的遊客。此外，還會分享一些抵達峇里島第一天的實用建議，確保您能妥善安排好所有必要事項。 峇里島適用的五種接機方式....
 - [峇里島APP網約車司機的套路：如何避免Grab/Gojek陷阱？](https://gobaligo.id/blog/bali-grab-gojek-scam-tips/): 在峇里島旅行時，使用Grab或Gojek等網約車是許多遊客會選擇的一種短程交通工具。這種網約車透過app叫車，有著明碼實價的優點。然而，遊客有時也會遇到一些不良司機，使旅程變得不愉快。以下是兩個真實的故事，分享一些常見的網約車套路，希望大家能在旅行中多加注意，避免類似的麻煩...
-- [【峇里島交通全攻略】什麼時候該包車？什麼場合用 Gojek/Grab？包車 vs. 叫車優缺點與場景分析](https://gobaligo.id/blog/bali-transportation-guide-car-rental/): 計畫去峇里島自由行，正在糾結交通方式？深度解析 2026 最新交通現況：從機場接送、烏布山區探險到金巴蘭夕陽行程。本篇教您如何根據行程人數、區域路況與停留時間，在「預約包車」與「手機叫車」間做出最佳選擇。由在地專家帶路，避開塞車與拒載陷阱，打造最流暢的交通方案。
+- [【峇里島交通全攻略】什麼時候該包車？什麼場合用 Gojek/Grab？包車 vs. 叫車優缺點與場景分析](https://gobaligo.id/blog/bali-transportation-guide-car-rental/): 計畫去峇里島自由行，正在糾結交通方式？深度解析 2027 最新交通現況：從機場接送、烏布山區探險到金巴蘭夕陽行程。本篇教您如何根據行程人數、區域路況與停留時間，在「預約包車」與「手機叫車」間做出最佳選擇。由在地專家帶路，避開塞車與拒載陷阱，打造最流暢的交通方案。
 - [【峇里島旅遊攻略】短途出行必備！叫車App叫機車，省時省力！](https://gobaligo.id/blog/bali-travel-app-motorcycle-taxi/): 峇里島這片熱帶天堂中，交通方式的選擇成為許多遊客關注的焦點之一。對於想要在峇里島放鬆閒逛的遊客而言，如何選擇最合適的交通方式成為一個重要問題
-- [峇里島包車：Klook峇里島司機vs社團推薦司機，哪個更優？](https://gobaligo.id/blog/bali-private-driver-comparison/): 當您計劃前往峇里島時，選擇一位優質的峇里島包車司機對於您的旅行體驗至關重要。峇里島包車要選擇社團推薦的優質司機，還是便宜的Klook峇里島司機呢？
 
 ## 美食景點活動
 
+- [Ubud Market 烏布藝術市集/烏布市場購物指南｜室內區與戶外區、營業時間、停車與殺價](https://gobaligo.id/blog/ubud-art-market-guide/): 烏布藝術市集重建後有兩層樓的室內區，戶外攤位也還在，就在烏布皇宮對面，免門票。整理室內外分區、營業時間、停車費、交通與殺價做法。
+- [烏布水皇宮（Pura Taman Saraswati）2027 攻略｜門票、拍照方案、開放時間、舞蹈表演一次看](https://gobaligo.id/blog/ubud-water-palace-saraswati-temple-guide/): 烏布水皇宮（Pura Taman Saraswati）2026 最新攻略：門票、拍照方案、開放時間、舞蹈表演，還能在園區一角的 The Cafe Lotus 邊用餐邊賞蓮花池美景。
+- [峇里島水神廟攻略：2027最新門票、搭船遊湖與最佳拍照時間](https://gobaligo.id/blog/pura-ulun-danu-bratan-guide/): 完整解析峇里島水神廟（Pura Ulun Danu Bratan）自由行攻略！收錄2026年7月最新調漲門票價格、最佳晨霧拍攝時段、租船費用、交通包車與避坑指南。
+- [峇里島親子景點 KOKOLOKO：庫塔 Mal Bali Galeria 室內遊樂園攻略](https://gobaligo.id/blog/kokoloko-bali-indoor-playground/): 庫塔室內親子樂園 KOKOLOKO，Traveloka 平日優惠票 150,000 印尼盾，含 1 童 2 大玩 3 小時與兒童餐。整理 6 大主題區、入場規定與評價。
+- [2026–2027 峇里島聖誕跨年攻略：跨年派對、聖誕晚餐、12 月活動總整理](https://gobaligo.id/blog/bali-christmas-new-year-2026-2027-guide/): 2026 峇里島 12 月怎麼玩？整理聖誕市集、音樂會、聖誕大餐、跨年派對與跨年晚餐，依區域列出卡司、票價與時間，再附住宿分區、避雷與交通提醒，一次規劃好。
+- [Berawa Sunset Market 與長谷 Berawa 海灘周邊攻略](https://gobaligo.id/blog/berawa-sunset-market-canggu/): 峇里島長谷新景點 Berawa Sunset Market 開幕，每天下午 3 點起營業，逛藝術品、服飾與美食攤位，再走去 Berawa 海灘看夕陽。附海灘俱樂部、餐廳、交通與住宿整理。
+- [Bambu Indah Day Pass 烏布泉水池一日遊｜竹電梯下到阿勇河邊，泡一整天](https://gobaligo.id/blog/bambu-indah-ubud/): 不住宿也能去 Bambu Indah。搭竹電梯下到阿勇河邊，在叢林樹蔭下泡泉水池、吃河畔餐廳。整理景致、票價和行前須知。
+- [峇里島雨季不怕下雨！五星飯店下午茶推薦，午後陣雨就來場優雅的室內時光](https://gobaligo.id/blog/bali-rainy-season-five-star-afternoon-tea/): 2027 年峇里島雨季比往年晚到，南部預計 12 月中才正式開始，但雨季一來雨勢可能更集中。整理努沙杜瓦、烏魯瓦圖、水明漾、金巴蘭、烏布的五星飯店下午茶與雨天備案。
+- [烏布 Kuber ATV 完整攻略｜Trip.com 訂票方案、真實評價、一日遊怎麼選](https://gobaligo.id/blog/ubud-kuber-bali-adventure-atv-guide/): Kuber Bali Adventure 是烏布人氣 ATV。整理 Trip.com 上的單人、雙人、含接送與一日遊方案、旅客真實評價與穿著建議，幫你選到最適合的玩法。
+- [峇里島水上超跑 Jet Car 體驗｜丹戎貝諾瓦自己握方向盤，水上摩托車、香蕉船任你選](https://gobaligo.id/blog/bali-jet-car-water-sports-tanjung-benoa/): 想在峇里島玩點不一樣的水上活動？丹戎貝諾瓦的水上超跑 Jet Car，讓你自己握方向盤在海面巡航。還有水上摩托車與香蕉船可選，含安全裝備與基本保險，Klook 線上預訂。
+- [烏布超人滑索＋梯田文化之旅｜峇里島最長稻田高空滑索，飛越私人梯田超過癮](https://gobaligo.id/blog/ubud-superman-zipline-rice-terrace-tour/): 想在峇里島體驗不一樣的烏布？超人滑索俯臥飛越私人稻田，加上 6 個拍照點與在地農家文化導覽，一次玩到刺激、美照與文化。
+- [峇里島手作比基尼推薦|Canggu、Uluwatu 三間 DIY 比基尼工作坊](https://gobaligo.id/blog/bali-diy-bikini-workshop/): 想在峇里島親手做一件比基尼?整理 Mer.Made、Salome、Bonjour Bali Atelier 三間 DIY 工作坊,含特色、費用與預約提醒。
+- [峇里島 Penjor Festival 2026｜GWK免費文化節、活動日期與表演時間](https://gobaligo.id/blog/Penjor-Festival-2026/): 峇里島 GWK Penjor Festival 2026 將於11月5日至8日在 Lotus Pond 免費登場！欣賞傳統 Penjor 竹飾、峇里島音樂表演、文化工作坊及在地美食市集，完整活動資訊一次看。
+- [峇里島森林系餐廳推薦｜烏布、長谷、水明漾 5 家療癒花園餐廳](https://gobaligo.id/blog/bali-forest-garden-restaurants/): 厭倦海灘俱樂部與市區車陣？精選烏布、長谷、水明漾共 5 家被綠意包圍的森林與花園餐廳，附營業時間，從稻田景觀咖啡館到室內有機農場一次看。
+- [峇里島 AYANA 餐廳推薦：從懸崖夕陽酒吧、日式鐵板燒、義大利料理，一篇搞懂怎麼吃！](https://gobaligo.id/blog/ayana-bali-restaurants-guide/): 峇里島 AYANA Bali 餐廳怎麼選？介紹 Padi、To’Ge、HONZEN 日式鐵板燒、Sami Sami、Damar Terrace、Rock Bar、Kampoeng Bali 與 KISIK，整理餐飲特色、旅客評價、預算及訂位建議。
+- [Beachwalk Shopping Center: 庫塔區首屈一指的購物中心：逛街、吃飯、看海一次搞定](https://gobaligo.id/blog/Beachwalk-Shopping-Center/): 峇里島庫塔 Beachwalk Shopping Center 購物攻略！整理 Zara、Uniqlo 等品牌、印尼料理與日式餐廳、Candylicious 糖果店、Cocomart 超市、電影院及交通資訊，逛街、吃飯、看庫塔海灘夕陽一次搞定。
 - [峇里島平價10+ Day Club 推薦：不用買昂貴 Day Pass，吃飯也能玩泳池](https://gobaligo.id/blog/day-clubs-bali/): 峇里島平價 Day Club 推薦！整理 Banana Lounge、Folk Pool & Gardens、Delpi Cafe、Jungle Fish 等，不用昂貴 Day Pass，也能吃飯、泡泳池、使用躺椅。
 - [峇里島秘境峽谷貝吉古旺攻略｜Beji Guwang Hidden Canyon Trekking、評價與注意事項](https://gobaligo.id/blog/beji-guwang-hidden-canyon-trekking/): 貝吉古旺峽谷 Beji Guwang Hidden Canyon 攻略，介紹峇里島隱藏峽谷 Trekking、游泳攀岩體驗、網友評價、Klook行程與注意事項
 - [Tropical Temptation Beach Club 峇里島成人專屬派對海灘俱樂部｜日落、泳池、氛圍完整介紹](https://gobaligo.id/blog/tropical-temptation-beach-club-bali/): 位於峇里島南部 Melasti 海灘的 Tropical Temptation 是成人專屬海灘俱樂部，白天享受泳池、海景與美食，日落欣賞絕美夕陽，入夜後化身南部著名的派對式 Beach Club。
 - [峇里島烏布市區秘境：Sweet Orange Walk Trail 稻田步道散步指南、路線](https://gobaligo.id/blog/sweet-orange-walk-trail-ubud/): 想找烏布市區旁的世外桃源嗎？本文為您介紹 Sweet Orange Walk Trail（甜橙步道）稻田健行路線。平坦好走的石板路、絕美夕陽橘紅天空，以及交通與順遊烏布市集的實用攻略，帶您體驗最療癒的峇里島慢活時光。
-- [Taman Beji Griya Waterfall 攻略｜峇里島 Melukat 淨化儀式 Healing Experience](https://gobaligo.id/blog/Beji-Griya-Waterfall/): Taman Beji Griya Waterfall 完整介紹，帶你了解峇里島 Melukat 淨化儀式、瀑布體驗、網友評價、注意事項，以及 Klook Healing Experience 行程。
-- [Alas Harum Guide 烏布梯田樂園、Cretya Ubud、Cretya Sunset 完整指南](https://gobaligo.id/blog/alas-harum/): 最新 Alas Harum 烏布攻略：Klook 套票、高空鞦韆、貓屎咖啡，以及 Cretya Ubud、Cretya Sunset 泳池與日落 Jacuzzi 消費、預訂、交通一次整理。
-- [Hidden Mini Zoo Bali 完整攻略：票價、評論、與 Bali Safari 的差異一次看](https://gobaligo.id/blog/hidden-mini-zoo-bali/): 峇里島 Hidden Mini Zoo Bali 完整攻略！整理最新印尼盾票價、Google 4.8 星真實評論、動物互動體驗，並比較 Bali Safari 差異與適合人群，出發前一次搞懂。
-- [Spiritual Soul Healing Ubud 烏布靈魂療癒體驗評價｜手相、脈輪、Melukat 淨化儀式懶人包](https://gobaligo.id/blog/ubud-spiritual-soul-healing-review/): 烏布 Spiritual Soul Healing 體驗整理：手相解讀、七脈輪平衡、Melukat 聖水淨化方案一次看，附 Klook 4.6 分、22則旅客評價與行前提醒。
-- [烏布探險必玩：UTV/buggy 越野車 + 泛舟/鞦韆完全體驗](https://gobaligo.id/blog/utv-rafting-swing/): 烏布 UTV/buggy 越野車體驗完整評測｜梯田、泛舟、Bali Swing 鞦韆一日行程｜Klook 評分 4.8/5｜UTV vs ATV 差異分析｜行前必知費用、穿著、季節建議
-- [峇里島寵物天堂 Pet Nirvana｜毛小孩互動天地、咖啡館、超高評價](https://gobaligo.id/blog/bali-pet-nirvana/): |-
-- [峇里島熱氣球體驗攻略｜烏布 50 公尺高空俯瞰稻田，價格與注意事項](https://gobaligo.id/blog/ali-hot-air-balloon-ubud/): 峇里島也能搭熱氣球！帶你了解烏布 Tanah Gajah 熱氣球體驗，包括升空高度、日出日落時段、價格、搭乘限制與天氣注意事項。
-- [Zumana Beach Club 庫塔海灘夜店開幕｜Savaya 集團新場館 2026](https://gobaligo.id/blog/Zumana-Beach-Club/): Zumana Beach Club 海灘夜店在庫塔盛大開幕！由亞洲排名第一的 Savaya 集團打造，9月25-26日正式開幕。十米雕塑設計、国际DJ阵容、海灘派對氛圍，峇里島夜生活新地標。
-- [努沙佩尼達景點全面收費！2026海灘、觀景台門票與QRIS支付攻略](https://gobaligo.id/blog/Nusa-Penida-Entry-Fees=Expand/): 2026年8月12日起，努沙佩尼達熱門海灘與觀景台全面收取門票。整理最新票價、收費景點、入島費差異及QRIS支付方式，出發前先看懂！
-- [佩妮達島Kelingking Beach安全嗎？絕美T-Rex懸崖的隱藏風險與注意事項](https://gobaligo.id/blog/kelingking-beach-nusa-penida-safety-tips/): 峇里島佩妮達島Kelingking Beach絕美聞名,但陡峭步道缺乏防護、離岸流暗藏危機。出發前必看的安全提醒與實用建議,讓你安全欣賞這片網美聖地。
-- [烏布 ATV 越野車｜免帶相機！Insta360 租借拍攝第三人稱電影大片（含午餐保險）](https://gobaligo.id/blog/ubud-atv-with-insta-360/): 烏布 ATV 越野車終極體驗！免自備相機，每車標配 Insta360，第三人稱與隱形自拍棒捕捉泥濘叢林、黑暗隧道與梯田全景。含午餐、保險、90 分鐘騎乘、雲端影片下載。一人一車 250cc，出發當電影主角！
-- [榴槤的歷史｜從皇室貢品到水果之王，揭開榴槤千年傳奇｜峇里島榴槤產季](https://gobaligo.id/blog/history-of-durian/): 榴槤為何被稱為水果之王？本文帶你認識榴槤名稱的由來、婆羅洲起源、古代文獻記載、皇室貢品傳說，以及榴槤在印尼與東南亞文化中的重要地位。
-- [峇里島首座 Premium Outlet 開幕！海龜島 Sira Village Grand Outlet Bali 必逛品牌、購物亮點一次看](https://gobaligo.id/blog/sira-village-grand-outlet-bali/): 峇里島第一座 Premium Outlet 正式開幕！Sira Village Grand Outlet Bali 位於 Kura Kura Bali 海龜島經濟特區，集結超過 100 個國際品牌、全年 Outlet 折扣、美食、夕陽海景及即時航班資訊，是峇里島最新必訪購物景點。
-- [峇里島最新打卡熱點！Holywings Wellness Club 開幕，打造海景健身、冰浴、桑拿一站式療癒體驗](https://gobaligo.id/blog/holywings-wellness-club-bali/): 峇里島 Holywings Wellness Club 正式開幕！結合海景健身房、HYROX、Hot Pilates、冰浴、桑拿與 SPA，打造全新 Wellness Travel 體驗。本文整理設施亮點、地點、適合族群與 FAQ。
-- [水明漾夕陽美景餐廳大集合｜8間必訪海景餐廳，在世界級夕陽下享受最浪漫的峇里島時光](https://gobaligo.id/blog/seminyak-sunset-restaurants-guide/): |-
-- [2026 全球50大美食旅遊目的地公布！印尼勇奪全球第7，完整50國排名、印尼10大美食城市一次看](https://gobaligo.id/blog/top-50-culinary-destinations-2026-indonesia/): 《Travel And Tour World》公布 2026 全球50大美食旅遊目的地，印尼勇奪全球第7，超越新加坡、馬來西亞。本文整理完整50國排行榜、印尼10大美食城市、必吃料理，以及中國、台灣等亞洲國家的排名，帶你規劃下一趟美食旅行
 
 ## 家庭親子
 
+- [峇里島帶寶寶去玩：學齡前嬰兒到幼童的行前準備、副食品、接機與旅遊安全懶人包](https://gobaligo.id/blog/bali-travel-with-kids-faq/): 帶學齡前嬰兒到幼童去峇里島要準備什麼？從電子簽證、疫苗、保險、副食品、推車背巾到接機與旅遊安全，一篇整理給爸媽。
+- [峇里島親子樂園 PEEK A BOO REBORN：全天候冷氣室內遊樂場、票價與設施整理](https://gobaligo.id/blog/peek-a-boo-reborn-denpasar/): PEEK A BOO REBORN 是登巴薩的室內冷氣親子遊樂場，每天 10:00 營業到 22:00。整理門票、設施、適合年齡、評價與出發前小提醒。
+- [峇里島親子教育景點推薦｜還在煩惱帶孩子去哪？4 個能學到東西的動物與海龜據點](https://gobaligo.id/blog/bali-kids-education-attractions/): 想帶孩子到峇里島長知識？整理 4 個教育型景點的活動重點、營業時間與參訪小提醒，包括 Bali Safari & Marine Park、Bali Bird Park、Bali Zoo 與海龜島海龜保育中心。
+- [峇里島親子景點 KOKOLOKO：庫塔 Mal Bali Galeria 室內遊樂園攻略](https://gobaligo.id/blog/kokoloko-bali-indoor-playground/): 庫塔室內親子樂園 KOKOLOKO，Traveloka 平日優惠票 150,000 印尼盾，含 1 童 2 大玩 3 小時與兒童餐。整理 6 大主題區、入場規定與評價。
+- [峇里島親子飯店 The Westin Resort Nusa Dua：全新親子兒童俱樂部](https://gobaligo.id/blog/westin-nusa-dua-family-kids-club/): The Westin Resort Nusa Dua 全新改裝 Westin Family Kids Club，設有學習區、遊戲區與幼兒區，住宿兒童免費使用。整理位置、設施、客房與旅客評價。
+- [峇里島親子景點｜登巴薩 Milky Verse 太空遊樂場，Ramayana Bali Mall 雨天也能放電](https://gobaligo.id/blog/bali-milky-verse-denpasar/): Milky Verse 於 2025 年 11 月在登巴薩 Ramayana Bali Mall 開幕，太空主題、約 30 項設施，有 Flying Fox 與 Ninja Warrior，在冷氣商場裡就能讓全家玩得盡興
 - [Hidden Mini Zoo Bali 完整攻略：票價、評論、與 Bali Safari 的差異一次看](https://gobaligo.id/blog/hidden-mini-zoo-bali/): 峇里島 Hidden Mini Zoo Bali 完整攻略！整理最新印尼盾票價、Google 4.8 星真實評論、動物互動體驗，並比較 Bali Safari 差異與適合人群，出發前一次搞懂。
 - [【峇里島慶祝/慶生指南】峇里島客製化蛋糕推薦｜庫塔、水明漾、長谷、烏布、沙努爾蛋糕店全攻略](https://gobaligo.id/blog/bali-custom-cake-guide/): 峇里島慶生、求婚、週年紀念必看！整理庫塔、水明漾、長谷、烏布、沙努爾五大區域的客製化蛋糕店推薦，含外送資訊與預訂時間QA，讓你的峇里島慶祝派對圓滿加分。
 - [峇里島寵物天堂 Pet Nirvana｜毛小孩互動天地、咖啡館、超高評價](https://gobaligo.id/blog/bali-pet-nirvana/): |-
 - [峇里島海豚體驗推薦｜Bali Exotic Marine Park門票、海豚互動、親子攻略](https://gobaligo.id/blog/wks-bali-exotic-marine-park/): 峇里島 Bali Exotic Marine Park 海豚體驗完整攻略！介紹海豚互動方案、親子適合年齡、門票、注意事項與行程安排，還有優惠訂票連結。
 - [峇里島 Safari 夜宿值不值？｜Bali Safari Night Safari、住宿與門票](https://gobaligo.id/blog/bali-safari-stay-experience/): 峇里島 Bali Safari 夜宿完整攻略！住進 Mara River Safari Lodge，體驗 Night Safari、Safari Journey、餵斑馬、看獅子與親子活動，附住宿與門票訂購資訊。
-- [【峇里島親子景點】Bali Farm House 攻略：峇里島山區歐洲莊園、草泥馬互動與門票避雷指南](https://gobaligo.id/blog/Bali-Farm-House/): 不用飛歐洲，在熱帶島嶼也能親近草泥馬！2026 峇里島中北部山區爆紅新景點 Bali Farm House（峇里島農家樂）完全攻略。一文詳解：阿爾卑斯山歐式莊園建築、零距離餵食羊駝與迷你馬、最新門票與園區餐飲抵用券資訊，以及高山防寒與交通包車防坑必看指南！
-- [【峇里島親子景點】Bali Reptile Park 攻略：近距離看科莫多龍、巨蟒親密互動、門票價格與親子避雷指南](https://gobaligo.id/blog/Bali-Reptile-Park/): 不用飛離島！2026 峇里島爬行動物公園（Bali Reptile Park）終極全攻略。一文帶您直擊印尼國寶「科莫多龍」的史前震撼、觸摸溫馴巨蟒與變色龍的零距離互動體驗。完整打包最新門票價格、園區必看餵食秀時間表，是您暑假防曬避暑、親子獵奇探險的頂級私房備案！
-- [【峇里島親子景點】十大親子樂園完全攻略：野生動物園、海豚共舞、水上樂園與全家避雷行程指南](https://gobaligo.id/blog/top-10-kids-attractions-in-bali/): 帶娃出遊不踩雷！2026 最新峇里島十大親子樂園終極指南。誠實拆解：Bali Safari 獅子飯店、BEMP 海豚樂園、亞洲第一 Waterbom 水上樂園、高空樹冠冒險等十大明星景點。附上詳細的分齡適合度、門票防坑套票比較與現場必備裝備，帶全家玩轉最絲滑的島嶼度假！
+- [【峇里島親子景點】Bali Farm House 攻略：峇里島山區歐洲莊園、草泥馬互動與門票避雷指南](https://gobaligo.id/blog/Bali-Farm-House/): 不用飛歐洲，在熱帶島嶼也能親近草泥馬！2027 峇里島中北部山區爆紅新景點 Bali Farm House（峇里島農家樂）完全攻略。一文詳解：阿爾卑斯山歐式莊園建築、零距離餵食羊駝與迷你馬、最新門票與園區餐飲抵用券資訊，以及高山防寒與交通包車防坑必看指南！
+- [【峇里島親子景點】Bali Reptile Park 攻略：近距離看科莫多龍、巨蟒親密互動、門票價格與親子避雷指南](https://gobaligo.id/blog/Bali-Reptile-Park/): 不用飛離島！2027 峇里島爬行動物公園（Bali Reptile Park）終極全攻略。一文帶您直擊印尼國寶「科莫多龍」的史前震撼、觸摸溫馴巨蟒與變色龍的零距離互動體驗。完整打包最新門票價格、園區必看餵食秀時間表，是您暑假防曬避暑、親子獵奇探險的頂級私房備案！
+- [【峇里島親子景點】十大親子樂園完全攻略：野生動物園、海豚共舞、水上樂園與全家避雷行程指南](https://gobaligo.id/blog/top-10-kids-attractions-in-bali/): 帶娃出遊不踩雷！2027 最新峇里島十大親子樂園終極指南。誠實拆解：Bali Safari 獅子飯店、BEMP 海豚樂園、亞洲第一 Waterbom 水上樂園、高空樹冠冒險等十大明星景點。附上詳細的分齡適合度、門票防坑套票比較與現場必備裝備，帶全家玩轉最絲滑的島嶼度假！
 - [【峇里島室內景點】Trans Studio Bali 完全攻略：必玩五大設施、門票優惠與防曬雨天備案行程規劃](https://gobaligo.id/blog/trans-studio-bali/): 熱到爆、下大雨去哪裡？峇里島最強室內主題樂園 Trans Studio Bali 終極攻略！一文打包：獨家室內雲霄飛車、全景i-Fly室內跳傘、世界級魔幻特技秀等必玩設施，並誠實拆解門票套票價格與分流免排隊避雷指南。別讓烈日和暴雨毀了您的假期！
-- [【2026 峇里島親子景點】海豚樂園 Bali Exotic Marine Park 攻略：超近距離互動、下水與海豚共舞、分流避雷與全家行程規劃](https://gobaligo.id/blog/Bali-Exotic-Marine-Park/): 別再凌晨早起衝北部了！2026 峇里島親子遊終極體驗就在 Bali Exotic Marine Park (BEMP)。這座官方認證的海洋保育機構，擁有印尼最大海水潟湖。本文詳解四大互動方案（Discovery 深度下水游泳、Encounter 岸邊零濕身親近），以及兒童年齡規範、專業拍照指南與防坑注意事項，帶全家來一場融合教育與感官的絲滑海島假期！
+- [【2027 峇里島親子景點】海豚樂園 Bali Exotic Marine Park 攻略：超近距離互動、下水與海豚共舞、分流避雷與全家行程規劃](https://gobaligo.id/blog/Bali-Exotic-Marine-Park/): 別再凌晨早起衝北部了！2027 峇里島親子遊終極體驗就在 Bali Exotic Marine Park (BEMP)。這座官方認證的海洋保育機構，擁有印尼最大海水潟湖。本文詳解四大互動方案（Discovery 深度下水游泳、Encounter 岸邊零濕身親近），以及兒童年齡規範、專業拍照指南與防坑注意事項，帶全家來一場融合教育與感官的絲滑海島假期！
 - [【峇里島親子旅遊全攻略】帶嫩嬰、幼童出國不崩潰！副食品準備、保母預約、親子友善住宿與景點推薦](https://gobaligo.id/blog/bali-family-travel-guide-2/): 帶小孩去峇里島度假一點都不難！本文為不同階段的孩子（嬰兒、幼童、學齡兒）量身打造旅遊指南。包含：如何找到專業且細心的峇里島保母、副食品採購與加熱技巧、必備常備藥清單，以及全家都能玩得盡興的親子飯店與主題樂園推薦。讓您的家庭旅行從此只有笑聲，沒有哭聲！
-- [【峇里島住宿推薦】全家出遊不擠房！擁有四人房的 13 間超強親子度假村區域全解析](https://gobaligo.id/blog/bali-family-room-resorts/): 帶小孩去峇里島住哪裡最寬敞？精選 13 間擁有實體「四人房型」的頂級度假村：包含連通房設計、上下舖家庭房與豪華兩臥室 Villa。本篇深度解析努沙杜瓦、沙努爾等適合親子的區域優勢。讓全家人睡得舒心、玩得開心，打造最完美的南洋家庭假期。
-- [【2026 寒暑假峇里島】帶小孩親子長輩攻略：四大區域推薦、乾季天氣與住宿推薦](https://gobaligo.id/blog/family/): 暑假去峇里島，天氣好嗎？帶小孩該住哪區？長輩同行要注意什麼？這篇一次整理七月峇里島乾季天氣、親子最推四大區域（沙努爾／水明漾／烏布 / 努沙杜瓦）、帶長輩出遊重點攻略，以及努沙杜瓦凱賓斯基限時住宿優惠。無論是親子家庭還是三代同堂，都能輕鬆規劃出適合全家的峇里島行程。
+- [【峇里島四人房推薦】全家出遊不擠房！13 間有四人房的親子度假村區域全解析](https://gobaligo.id/blog/bali-family-room-resorts/): 帶小孩去峇里島住哪裡最寬敞？精選 13 間擁有實體「四人房型」的頂級度假村：包含連通房設計、上下舖家庭房與豪華兩臥室 Villa。本篇深度解析努沙杜瓦、沙努爾等適合親子的區域優勢。讓全家人睡得舒心、玩得開心，打造最完美的南洋家庭假期。
+- [【2027 寒暑假峇里島】帶小孩親子長輩攻略：四大區域推薦、乾季天氣與住宿推薦](https://gobaligo.id/blog/family/): 去峇里島，天氣好嗎？帶小孩該住哪區？長輩同行要注意什麼？這篇一次整理峇里島天氣、親子最推四大區域（沙努爾／水明漾／烏布 / 努沙杜瓦）、帶長輩出遊重點攻略，以及努沙杜瓦凱賓斯基限時住宿優惠。無論是親子家庭還是三代同堂，都能輕鬆規劃出適合全家的峇里島行程。
 - [努沙杜瓦 Nusa Dua 暑假｜寒假親子自由行攻略：十大一日遊亮點、兒童友善親子渡假村推薦](https://gobaligo.id/blog/nusa-dua-family-travel/): 帶小孩也能享受優雅假期！整理努沙杜瓦區最適合家庭的十大活動：從觀賞壯闊海潮、體驗傳統海龜保護，海豚樂園到在平坦步道推嬰兒車漫步。提供專業包車建議與防曬避雨對策，解析為何努沙杜瓦是峇里島最適合長輩與小孩的避風港，帶全家人開啟一場最有質感的深度之旅。
-- [【2026 峇里島野生動物園】Bali Safari 全攻略：夜宿獅子飯店、鐵籠餵老虎、門票套票比較與親子避雷行程規劃](https://gobaligo.id/blog/bali-safari-night-experience/): 帶孩子去諸神之島的必排第一站！2026 峇里島野生動物園（Bali Safari）終極全攻略。本文為您拆解：如何選對犀牛（Rhino）、夜間（Night Safari）等繁雜套票？直擊住進 Mara River Safari Lodge 與獅子共進早餐的超真實體驗，附上園區必看動物秀時間表、水上樂園與防坑交通接駁指南！
-- [【峇里島親子8日遊攻略遊記分享】八天玩遍大半個峇里島](https://gobaligo.id/blog/bali-family-8-day-itinerary/): 峇里島親子八天七夜遊記，玩遍金巴蘭、烏魯瓦圖、藍夢島、沙努爾、烏布、巴杜爾日出、海神廟、水明漾...
-- [【烏布親子推薦】Titi Batu Ubud Club 攻略：大人健身按摩、小孩戲水放鬆的一日會館體驗](https://gobaligo.id/blog/titi-batu-ubud-family-club/): 帶小孩玩烏布也能很優雅！深度開箱 Titi Batu Ubud Club：結合半奧運泳池、室內滑板場、健身房與兒童遊戲室的全方位生活空間。本篇分享如何安排一日行程，讓家長享受 SPA 與桑拿的同時，孩子也能在安全環境下盡情玩樂，是烏布最完美的親子避暑方案
-- [【峇里島親子必玩】Waterbom Bali 水上樂園全攻略：全亞洲第一、滑水道分級與購票省錢建議](https://gobaligo.id/blog/waterbom-bali-water-park-guide/): 帶小孩去峇里島絕不能錯過 Waterbom Bali！本篇深度解析這座亞洲最強水上樂園：從刺激的近垂直滑道到悠閒的懶人河與熱帶雨林景觀。內含分齡設施推薦、防水手環儲值教學、儲物櫃租借與防曬小撇步。讓全家人在綠意盎然的熱帶天堂享受最尖叫、最沁涼的暑假時光！
-- [【峇里島必看】Devdan Show 天譚秀全攻略：購票優惠、座位選擇與印尼五大島文化巡禮](https://gobaligo.id/blog/devdan-show-nusa-dua/): 探索峇里島最震撼的舞台劇！Devdan Show 天譚秀結合傳統舞蹈、現代雜技與水火特效。本篇詳解如何預訂最划算門票、挑選黃金視角座位，並帶您預覽從峇里島到蘇門答臘的文化奇幻旅程。是您在努沙杜瓦絕對不能錯過的晚間藝術饗宴。
-- [峇里島洞穴漂流河探險記：Nukuwera River Tubing的親子冒險之旅](https://gobaligo.id/blog/nukuwera-river-tubing-adventure/): 峇里島不僅有迷人的海灘和神廟，更藏著許多令人驚喜的冒險活動。這次我們全家選擇了Nukuwera & Pandawa的洞穴漂流河(River Tubing)體驗，這絕對是我們六天五夜峇里島親子旅行中最難忘的亮點之一。不同於傳統的泛舟活動，洞穴漂流河結合了歷史探索與水上冒險，讓全家大小都能在安全又有趣的
 
-## 旅行技巧
+## 旅遊專題
 
+- [【2027版】農曆新年峇里島家庭旅遊攻略：春節的機票、簽證、交通、景點、注意事項全攻略](https://gobaligo.id/blog/2027-bali-lunar-new-year-guide/): 2027農曆春節去峇里島怎麼安排？台灣春節假期2/4至2/10，整理請假攻略、星宇華航長榮直飛、入境文件、包車交通、雨季備案、親子住宿與過年活動。
+- [中國超車印度成為峇里島第二大客源、台灣遊客年增 7.49%｜2026年遊客數據](https://gobaligo.id/blog/bali-tourist-source-markets-2026/): 2026年1至10月，中國赴峇里島旅客達500,322人次、年增7.3%，超越印度，僅次於澳洲。一次看懂最新客源排名與年底展望。
+- [峇里島行動電源、電子菸怎麼帶？2027 新規定與印尼法規](https://gobaligo.id/blog/bali-3c-baggage-rules-2027/): 去峇里島前先看：行動電源、藍牙耳機、空拍機能不能託運，加上印尼的行動電源、電子菸、加熱菸、手機 IMEI 與空拍機規定。
+- [2027峇里島農曆新年活動整理：除夕大餐、舞獅與分區飯店資訊](https://gobaligo.id/blog/bali-chinese-new-year-2027/): 2027年2月6日農曆新年到峇里島過年，哪裡吃除夕大餐、看舞獅？分區整理已公布的飯店活動、價格時間，以及仍待確認的地點。
+- [2027年印尼國定假日＆峇里島節慶行事曆：寧靜日、Galungan、藝術節日期｜一整年的完全指南](https://gobaligo.id/blog/bali-festival-calendar-2027/): 整理2027年印尼國定假日、連休與峇里島節慶日期：寧靜日3月8日、佳隆節1月13日與8月11日，並標示哪些活動尚未公布。
+- [峇里島放棄地下 LRT？機場到長谷改推電動路面電車，最快 2027 年動工](https://gobaligo.id/blog/bali-tram-2027/): 峇里島機場 LRT 到底動工了沒？地下鐵路計畫停滯，政府改推機場到長谷的電動路面電車，目標 2027 年 3 月動工。一篇看懂最新進度與對旅客的影響。
+- [峇里島帶寶寶去玩：學齡前嬰兒到幼童的行前準備、副食品、接機與旅遊安全懶人包](https://gobaligo.id/blog/bali-travel-with-kids-faq/): 帶學齡前嬰兒到幼童去峇里島要準備什麼？從電子簽證、疫苗、保險、副食品、推車背巾到接機與旅遊安全，一篇整理給爸媽。
+- [峇里島穿搭推薦：20 套女神系造型，海灘、寺廟、跳島照著穿](https://gobaligo.id/blog/bali-goddess-outfits/): 峇里島穿搭看這篇就夠！整理 20 套女神系造型，涵蓋白色亞麻、鉤織、大紅花洋裝、比基尼、寺廟 Kebaya 與跳島探險風，附場景搭配與拍照重點。
+- [Bali 是回來的意思嗎？峇里島名稱由來、梵語「奉獻之島」解析](https://gobaligo.id/blog/bali-name-meaning-origin-myth/): 很多人說 Bali 就是「回來」的意思，是真的嗎？從爪哇語、古印度梵語、Bali Dwipa 到 Sanur 千年古碑，帶你了解峇里島名稱的真正歷史與「奉獻之島」的文化故事。
+- [2026–2027 峇里島聖誕跨年攻略：跨年派對、聖誕晚餐、12 月活動總整理](https://gobaligo.id/blog/bali-christmas-new-year-2026-2027-guide/): 2026 峇里島 12 月怎麼玩？整理聖誕市集、音樂會、聖誕大餐、跨年派對與跨年晚餐，依區域列出卡司、票價與時間，再附住宿分區、避雷與交通提醒，一次規劃好。
+- [2026年12月峇里島活動總整理｜節慶日期、聖誕跨年、雨季攻略](https://gobaligo.id/blog/bali-events-december-2026/): 2026年12月去峇里島必看！整理峇里曆祭儀、聖誕節與跨年假期、Pandawa Beach Festival、學校假期、塞車與雨季提醒，幫你排好年末行程。
+- [【東南亞世界遺產地圖】印尼以 10 處 UNESCO 遺產冠絕東南亞！峇里島與印尼文化之旅全攻略](https://gobaligo.id/blog/indonesia-unesco-world-heritage-sites/): 探索印尼 10 大 UNESCO 世界遺產！印尼榮登東南亞世界遺產數量冠軍。輕鬆規劃婆羅浮屠、普蘭班南、科莫多國家公園與峇里島蘇巴克水利系統的深度文化之旅。
+- [峇里島長谷獨旅好玩嗎？住哪裡、玩什麼、安全要點一次整理](https://gobaligo.id/blog/solo-travel-canggu/): 一個人獨旅去峇里島長谷會無聊或不安全嗎？整理住宿選擇、衝浪瑜珈與一日遊路線、雨季旱季差異和獨旅安全守則，給第一次獨旅的你。
+- [2027怎麼請假最划算？春節、教師節、跨年一次排好，盡情享受峇里島假期！](https://gobaligo.id/blog/2027-leave-plan-bali/): 2027年想出國，先別急著買機票。春節、教師節、年底跨年的請假日期與可休時段全整理好，連跨到2028年的元旦方案也收錄，排好假再飛峇里島。
+- [峇里島雨季延後！南部12月中才來，11月初強降雨別誤會!](https://gobaligo.id/blog/bali-rainy-season-2026-delayed/): 11月初峇里島下起強降雨，但南部雨季預計12月11日到20日才開始。聖嬰現象讓雨季延後，附近期旅遊與防淹水提醒。
+- [峇里島蛇皮果怎麼吃？營養、功效與最好吃的砂糖蛇皮果](https://gobaligo.id/blog/snake-fruit/): 峇里島蛇皮果怎麼吃、營養價值有哪些？一次看懂蛇皮果的熱量、膳食纖維、「記憶之果」由來與美容說法，並推薦甜度高、澀味少的砂糖蛇皮果（Salak Gula Pasir）與產地 Sibetan 村。
+- [印尼火燒山空污爆表，峇里島有霧霾影響嗎？](https://gobaligo.id/blog/indonesia-forest-fire-haze-bali-air-quality/): 印尼加里曼丹火燒山霧霾蔓延新加坡、馬來西亞，峇里島有受影響嗎？整理最新空氣指數、風向與旅客建議，出發前先看這篇。
+- [峇里島 2026–2027 雨季預測｜11 月、12 月會一直下雨嗎？](https://gobaligo.id/blog/bali-rainy-season-forecast-2026-2027/): 峇里島最新雨季預測：大部分地區預計 2026 年 12 月進入雨季，2027 年 2 月可能迎來高峰。了解雨季時間及旅遊注意事項。
+- [峇里島 SIM 卡別亂買！數位遊牧待 1 個月以上必看 IMEI 注意事項](https://gobaligo.id/blog/bali-sim-card-imei-grapari/): 在峇里島待超過 1 個月？路邊買 SIM 卡常遇到價格偏高、30 天後 IMEI 被鎖而斷網的狀況。直接去 Telkomsel GraPARI 官方門市辦理，資費透明又安心，已買卡的人也能續期。
 - [星宇航空台北－峇里島正式首航！每週 5 班直飛，候機室還能先來一堂瑜伽](https://gobaligo.id/blog/starlux-to-bali/): 星宇航空 10/1 正式開航台北－峇里島，每週 5 班直飛，首航班機 JX765 上午 10:10 從桃園起飛。候機室瑜伽、首航紀念禮一次看。
-- [【印尼/峇里島自由行必買】連老外都搶著囤貨！包包裡必備的兩款「小黃包」感冒神藥](https://gobaligo.id/blog/tolak-angin-antangin/): 在峇里島 Indomaret、Alfamart 常見的黃色小包裝，就是 Tolak Angin 與 Antangin。整理成分差異、適合場景、價格參考，以及購買前的小提醒。
-- [峇里島生病、Bali Belly、急診？峇里島到府醫生|Unicare Clinic 24小時出診評價整理](https://gobaligo.id/blog/bali-doctor-on-call-unicare-clinic/): 峇里島半夜拉肚子、被狗咬怎麼辦?Unicare Clinic 提供 24 小時醫生出診,Google 評分 4.9/5。整理服務範圍、真實評論、價格與預訂注意事項。
-- [峇里島居家工藝品去哪買？烏布＆水明漾、長谷 三條在地購物路線](https://gobaligo.id/blog/bali-handicraft-shopping-ubud-seminyak/): 峇里島買居家工藝品不用去景區！分享烏布 Jl. Raya Andong、水明漾 Jl. Gn. Athena、長谷Jl, Raya Canggu兩條在地人才知道的購物路線，編織燈、竹籃、貝殼燈、補夢網通通有，價格親民還能殺價。
-- [印尼/峇里島到處都在用電子支付! 怎麼付款？QRIS、GoPay電子錢包支付攻略｜信用卡也能用](https://gobaligo.id/blog/indonesia-bali-electronic-payment-qris-gopay-guide/): 去峇里島旅遊怎麼付款？完整介紹 QRIS、GoPay 電子支付，教你用信用卡掃碼付款、現金儲值與超商提領，輕鬆搞懂峇里島 Cashless 支付方式。
-- [2027年印尼/峇里島國定假日/假期全攻略：18個國定休假+8天集體假完整規劃表](https://gobaligo.id/blog/2027-indonesia-bali-public-holiday/): 完整列出2027年印尼18天國定假日和8天集體假，幫助你規劃峇里島旅程
-- [遊客注意！2026年9月27日峇里島及周邊島嶼將進入"海洋寧靜日"封鎖狀態！](https://gobaligo.id/blog/nyepi-laut-2026/): 在2026年的9月27日，「海洋靜寂日（Nyepi Laut）」即將到來，這意味著計劃前往峇里島、努沙佩尼達島、金銀島和藍夢島的遊客需要仔細檢查他們的行程，以避免不必要的麻煩。
-- [峇里島10月旅遊攻略：乾季末期天氣穩定，節慶多人少錢少](https://gobaligo.id/blog/october-in-bali/): 十月峇里島受聖嬰現象影響，雨季延遲，是近年天氣最穩定的十月。Ubud文學節、Saraswati節慶、Nusa Dua嘉年華、莫拉魚潛水季尾聲。房價便宜30%、人潮少、天氣好。
-- [峇里島一個月生活費多少？獨旅預算完整解析](https://gobaligo.id/blog/solo-expense-a-month/): 一個人獨旅峇里島住一個月要花多少錢？從住宿、吃飯、交通、健身、共享辦公室到娛樂一次算給你看，US$1,800～2,400能過什麼樣的生活？
-- [峇里島值得去嗎？網友旅遊踩雷原因整理｜交通、消費、景點真實解析](https://gobaligo.id/blog/bali-travel-experience-expectations/): 峇里島真的適合所有人嗎？從交通塞車、旅遊消費、網紅景點落差到旅遊方式，整理第一次去峇里島最容易失望的原因，出發前先了解。
-- [峇里島度假到底要不要斷網？連線容易了，但「離線假期」還做得到嗎](https://gobaligo.id/blog/bali-offline-vs-connected-vacation/): 峇里島現在上網比以前方便太多，訂房、叫車、翻譯全靠手機。但也有愈來愈多人想趁度假徹底斷網。本文整理峇里島「連線」與「離線」兩種玩法：上網怎麼選最省事、想斷網又該去哪裡，兩種需求都幫你打包好。
-- [9月峇里島旅遊攻略｜旺季結束後更好玩？Mola Mola、火山、文化活動一次看](https://gobaligo.id/blog/september-in-bali/): 9月去峇里島適合嗎？7、8月旺季結束後，人潮逐漸下降，乾季天氣仍適合旅遊。帶你了解Mola Mola、巴杜爾火山、稻田景色、滿月儀式與9月特色活動。
-- [峇里島行李清單｜21項自由行必備準備秘訣](https://gobaligo.id/blog/bali-packing-checklist/): 第一次去峇里島自由行不知道帶什麼？整理了21項行李準備秘訣，從護照、防曬到防水包，還有在地購買的省錢技巧。看完這篇再看完整影片，成為巴里島旅行專家。
-- [印尼最佳旅遊時間｜峇里島、科摩多、龍目島、日惹旅遊季節指南](https://gobaligo.id/blog/best-time-to-travel-indonesia/): 印尼什麼時候最適合旅遊？整理峇里島、科摩多、龍目島、日惹、雅加達、民丹島等地的雨季與乾季，掌握各地最佳旅遊月份。
-- [印尼QRIS是什麼？2026峇里島無現金數位支付完全攻略｜台灣/香港人這樣用](https://gobaligo.id/blog/QRIS/): 台灣/香港人到峇里島能直接用手機掃QRIS付款嗎？本文完整說明印尼QRIS付款系統、跨境合作國家最新名單，以及GoPay、DANA、OVO儲值教學與注意事項，讓你輕鬆應付路邊攤到高級餐廳的各種消費場景。
-- [峇里島回台班機延誤趕不上大眾運輸？4 大交通方案 + 費用表](https://gobaligo.id/blog/bali-return-transport/): 從峇里島搭飛機回台常遇深夜或班機延誤？看這篇整理 4 大交通方案：機場接送 $800 起、計程車 $600、客運+機車只要 $120、URiDE 租車平日 $79/小時。含完整費用表、決策表、常見問題 QA，幫你秒選最省錢回家方式。
-- [峇里島「髒水病」真的這麼可怕？50+網友真實經驗談：從地獄拉肚子到全身而退的關鍵是什麼？](https://gobaligo.id/blog/water-of-bali/): 去峇里島怕「髒水病」？冰塊有毒？該不該帶濾芯？本文統整上百則網友第一手回饋，教你如何避開峇里島胃，大人小孩都能健康回家。
-- [去峇里島前一定要看——2026年最新遊客禁令，真的有人因為這被遣返了](https://gobaligo.id/blog/tourists-rules-2026/): 2026年去峇里島前必讀！官方遊客規範從簽證、機車駕照到寺廟禮儀全面升級。遊客稅150,000盧比、沒駕照騎機車被罰、褻瀆聖地直接遣返——已有1,430人因違規被驅逐出境。從穿著到環保，了解這些新規則才能避免麻煩。
-- [【2026 印尼/峇里島必買藥品】Soffell防蚊液、白樹油、蜜蜂油三大居家常備良藥完全指南](https://gobaligo.id/blog/indonesia-three-essential-oils/): 峇里島必買的三大居家常備良藥為印尼國民防蚊液 Soffell、防蚊禦寒的白樹油（Minyak Kayu Putih）與消腫萬用神油蜜蜂油（Minyak Tawon），這三款藥品能有效防禦蚊蟲叮咬並舒緩各類肌膚不適，是海島度假隨身防護與伴手禮的必備首選。
-- [在科摩多國家公園亂丟垃圾 中國遊客遭澳洲遊客斥“可恥”](https://gobaligo.id/blog/komodo-littering/): 在印尼國家公園或自然保護區內亂丟垃圾或破壞生態，將面臨高額罰款、被列入旅遊黑名單甚至移送法辦，建議旅客嚴格遵守「垃圾不落地」原則並尊重在地自然文化以防觸法。
 
 ## 套裝行程
 
+- [佩尼達島一日遊推薦：經典景點、行程時間表、價格一次看](https://gobaligo.id/blog/nusa-penida-day-tour/): 佩尼達島一日遊怎麼選？介紹精靈沙灘、破碎沙灘、天使浴池、鑽石海灘、曼塔灣浮潛等經典景點，附沙努爾搭船流程、行程時間表、景點稅與大約價格（印尼盾）。
+- [海神廟一日遊推薦：經典景點、行程時間表、價格一次看](https://gobaligo.id/blog/tanah-lot-day-tour/): 海神廟一日遊怎麼選？介紹海神廟夕陽、烏倫達努水神廟、加德路易梯田、母神廟與長谷等經典景點，附行程時間表、門票與大約價格（印尼盾）。
+- [峇里島東部一日遊推薦：經典景點、行程時間表、價格一次看](https://gobaligo.id/blog/east-bali-day-tour/): 峇里島東部一日遊怎麼選？介紹連普揚寺天空之門、蒂爾塔岡加與烏戎水皇宮、百沙基母廟、瀑布與海灘等經典景點，附行程時間表、門票與大約價格（印尼盾）。
+- [烏布一日遊推薦：經典景點、行程時間表、印尼盾價格一次看](https://gobaligo.id/blog/ubud-day-tour/): 烏布一日遊怎麼選？介紹德格拉朗梯田、聖猴森林、聖泉寺、瀑布、烏布皇宮與市場等經典景點，附行程時間表、門票與大約價格（印尼盾）。
+- [烏魯瓦圖一日遊推薦：經典景點、行程時間表、價格一次看](https://gobaligo.id/blog/uluwatu-day-tour/): 烏魯瓦圖一日遊怎麼選？介紹烏魯瓦圖寺情人崖、卡恰火舞、懸崖公路、潘達瓦海灘、GWK 神鷹廣場等經典景點，附行程時間表、門票與大約價格（印尼盾）。
+- [Bali Pulina Plantation 峇里島咖啡莊園推薦一日遊](https://gobaligo.id/blog/bali-pulina-plantation/): 烏布北邊的 Bali Pulina 咖啡園，可以走逛農園、品嚐咖啡，再到叢林水池 Telaga Injin 享用漂浮早餐。附價格、時間與行程安排。
+- [峇里島3日精華私人遊：評分 5.0 滿分、128則五星好評，第一次來就玩到東中西三區](https://gobaligo.id/blog/klook-3-days/): Klook 峇里島3日精華私人遊，評分 5.0/5、128則評價，含私人導覽、飯店接送與所有門票，一次收進瀑布、天堂之門、梯田、叢林鞦韆與巴杜爾火山日出。
 - [峇里島唯一穿越鐵橋的 ATV 體驗｜加碼阿勇河泛舟一日遊，含午餐＋飯店接送，一整天沉浸在烏布冒險裡](https://gobaligo.id/blog/atv-iron-bridge-jungle-track/): 挑戰峇里島蘇卡瓦提ATV越野！騎沙灘車征服標誌性鐵橋，穿越叢林、河流、瀑布、稻田與巴龍洞。含60分鐘ATV、導遊、午餐與保險，新手也能玩。
 - [【五星評鑑】峇里島3日精華私人遊推薦｜三天不到USD$100起，免包車免買票超划算](https://gobaligo.id/blog/bali-3-day-private-tour-review/): 峇里島3日精華私人遊，三天不到USD$100，私人包車、飯店接送、含所有門票，不用自己找車、買票、規劃行程。127則評價5.0分，CP值4.9，一次玩遍瀑布、天堂之門、梯田、巴杜爾火山日出。
 - [Poh Gading 瀑布＋聖泉寺＋彭里普蘭村｜峇里島烏布私人一日遊攻略](https://gobaligo.id/blog/Pohgading-tirtaempul-penglipuran-tour/): Poh Gading 瀑布、聖泉寺、彭里普蘭村、德戈拉朗稻田一次走訪！整理峇里島烏布私人一日遊行程、接送地點、費用、包含項目與參加注意事項，第一次來峇里島也能輕鬆安排。
@@ -205,18 +212,18 @@
 - [⭐⭐ 【入住AYANA - 專屬兩人的海島私奔】峇里島 × 佩妮達島浪漫輕奢6日遊｜AYANA渡假村、私人泳池Villa、佩妮達島雙線秘境⭐⭐](https://gobaligo.id/blog/bali-romance-tour/): 想來一趟不用跟團的峇里島雙人旅行？這趟峇里島×佩妮達島浪漫輕奢6日遊，兩人成行、天天出發，入住 AYANA 渡假村、私人泳池 Villa、佩妮達島海景住宿，包含海景 SPA、Rock Bar、佩妮達島雙線秘境、水上活動、Villa BBQ，完成報名再贈送每人 Rp.150,000 峇里島觀光稅。
 - [⭐⭐【2026 峇里島親子遊推薦】六天五夜早鳥 NT$23,833 起：入住野生動物園飯店、私人泳池 Villa 與無購物純玩行程](https://gobaligo.id/blog/bali-family-tour-2026/): 計畫一場不踩雷的峇里島家族旅行？2026-2027 限時早鳥促銷開跑！每人 NT$23,833 起，尊享入住野生動物園飯店與烏布星空 Villa。行程涵蓋水神廟、世界遺產梯田，全程無自費、不進購物站。由在地專家規劃，帶給孩子海洋與動物的震撼，給您最放鬆的療癒假期。
 - [⭐⭐峇里島凱賓斯基 Apurva Kempinski 限時促銷！⭐⭐ NT$10,833 入住五星飯店，含早餐＋下午茶](https://gobaligo.id/blog/apurva-kempinski-bali-deal/): 如果你正在找 峇里島五星飯店優惠，最近出現了一個相當吸引人的促銷方案。 位於努沙杜瓦的頂級度假村The Apurva Kempinski Bali推出限時房價，每晚只需 NT$10,833 起，而且還包含早餐與下午茶。透過本站訂購，再加送峇里島旅遊稅 對於想體驗峇里島奢華度假的旅客來說，這個價格
-- [【峇里島懶人包】不用動腦爽玩：專業定製行程規劃、專屬包車司機與在地秘境全攻略](https://gobaligo.id/blog/bali-custom-tour-planning/): 想去峇里島卻沒時間做功課？專業旅遊團隊為您打造 2026 專屬假期。無論是家族旅遊、浪漫蜜月或員工旅行，我們提供不進購物站、無自費行程的純玩體驗。本篇解析如何透過一對一定製服務，搞定機場接送、熱門餐廳預約與私房景點，讓您真正實現提著行李就出發的夢想。
+- [【峇里島懶人包】不用動腦爽玩：專業定製行程規劃、專屬包車司機與在地秘境全攻略](https://gobaligo.id/blog/bali-custom-tour-planning/): 想去峇里島卻沒時間做功課？專業旅遊團隊為您打造 2027 專屬假期。無論是家族旅遊、浪漫蜜月或員工旅行，我們提供不進購物站、無自費行程的純玩體驗。本篇解析如何透過一對一定製服務，搞定機場接送、熱門餐廳預約與私房景點，讓您真正實現提著行李就出發的夢想。
 - [⭐⭐ 【世界級奇景】峇里島 × 日惹波羅浮屠 × 天堂之光 × 藍色火焰 七日深度遊](https://gobaligo.id/blog/bali-java-seven-day-tour/): 如果你正在尋找一趟真正放鬆、同時充滿世界級奇景的旅程，那麼這趟結合峇里島與爪哇島精華的七日輕奢行程，將會是一次難以忘懷的體驗。 從私人泳池 Villa 的悠閒時光，到火山、瀑布、古文明與自然奇觀，每一天都精彩而不倉促，真正做到無自費、無購物、純玩享受。 💰 優惠
-- [峇里島 ATV 越野車 vs 阿勇河泛舟懶人包：行程排法、必帶物品與新手安全須知](https://gobaligo.id/blog/bali-atv-rafting-comparison/): 不再糾結行程怎麼排！深度解析峇里島烏布區最強冒險組合。整理 ATV 越野車路線（含山洞、瀑布）與阿勇河泛舟（難度分級、適合年齡層）的詳細資訊。提供專業教練挑選建議、防曬防泥準備與包車接送規劃，讓您的 2026 峇里島假期充滿腎上腺素！
-- [峇里島洞穴漂流河探險記：Nukuwera River Tubing的親子冒險之旅](https://gobaligo.id/blog/nukuwera-river-tubing-adventure/): 峇里島不僅有迷人的海灘和神廟，更藏著許多令人驚喜的冒險活動。這次我們全家選擇了Nukuwera & Pandawa的洞穴漂流河(River Tubing)體驗，這絕對是我們六天五夜峇里島親子旅行中最難忘的亮點之一。不同於傳統的泛舟活動，洞穴漂流河結合了歷史探索與水上冒險，讓全家大小都能在安全又有趣的
-- [峇里島專業攝影師/空拍隨行一日遊 - 烏布與瀑布之旅](https://gobaligo.id/blog/ubud-waterfalls-photography-tour/): 來到峇里島度假，我和我的旅伴希望能留下更多美好的回憶。在眾多旅遊選擇中，我們決定預訂一個特別的行程 - 「峇里島專業攝影師隨行一日遊」。這個套餐不僅提供景點導覽，更重要的是有專業攝影師全程跟拍，使用相機和空拍機為我們記錄每個珍貴時刻。對於想要拍出美美照片卻又不想錯過親身體驗的我們來說，這樣的安排再完
-- [峇里島七天六夜自由行遊記｜三個Klook一日遊行程，懶人也能輕鬆玩遍精華景點！](https://gobaligo.id/blog/bali-7-day-klook-itinerary/): 如果你跟我一樣，不是個愛花時間做功課的旅人，但又想把峇里島的美景一次看個夠，那我真心推薦把Klook一日遊排進你的行程裡！這趟七天六夜的峇里島自由行，我們總共安排了三次Klook一日遊（第2天、第4天、第6天），每一次都玩得既輕鬆又精彩～真的是「上車睡覺、下車拍照」的極致體驗，想分享給也想輕鬆玩峇里
-- [【峇里島懶人包】Klook 一日遊行程推薦：0 規劃也能玩遍網美打卡點、文化遺產與熱門活動](https://gobaligo.id/blog/klook-bali-day-tours-guide/): 不想為了排行程煩惱？精選 Klook 平台上最高評價的峇里島一日遊行程！從最夯的東部網美打卡、聖泉寺文化洗禮到刺激的阿勇河泛舟。本篇解析如何挑選適合自己的套裝行程、購票省錢撇步以及上車即出發的無腦玩法。讓您的峇里島假期只有放鬆，沒有壓力！
-- [【峇里島靈療/靈性之旅】當《Eat Pray Love》成為我的真實人生](https://gobaligo.id/blog/eat-pray-love-bali-spiritual-journey/): 清晨五點半，我在烏布民宿的陽台上反覆翻閱著《Eat Pray Love》的峇里島章節。書頁邊緣已經被我摩挲得微微捲起，就像我此刻忐忑的心情。今天，我終於要踏上和女主角Liz（茱莉亞羅伯茲飾演）類似的靈性探尋之旅，只是這一次，鏡頭外的女主角換成了我自己。 Ketut Udi開著他的銀灰色休旅車準
-- [🌋【伊真火山+峇里島】夢幻藍火+賽武瀑布+布羅莫日出｜輕奢五日遊全包](https://gobaligo.id/blog/ijen-bromo-bali-luxury-tour/): 想看火山又不想太辛苦？深度開箱「全包式」輕奢五日行程。解析如何透過 VIP 包車無縫銜接爪哇與峇里島、入住頂級私人 Villa 消除疲勞，並在羅威納 (Lovina) 與野生海豚共游。提供無購物、純玩保證的行程規劃建議，讓您的印尼之行既有冒險的震撼，也有度假的質感。
 
 ## 遊記分享
 
+- [Labuan Bajo 親子一日遊｜科摩多島/科莫多龍、Pink Beach、包船體驗與住宿分享](https://gobaligo.id/blog/labuan-bajo-family-trip-komodo-one-day-tour/): 帶著4歲、5歲幼童從峇里島出發，前往 Labuan Bajo 親子一日遊！分享科莫多龍、Rinca Park、Padar Island、Pink Beach、Kalong Island 包船體驗、Meruorah 飯店住宿、交通與實用注意事項。
+- [峇里島烏布獨旅攻略｜住 Alaya Resort、聖泉寺與秘境稻田步道](https://gobaligo.id/blog/casper-ubud-solo-travel-bali/): YouTuber Casper 第二次峇里島旅行，這次獨自到烏布放空三天，入住 Alaya Resort Ubud，探索聖猴森林、烏布皇宮、Sweet Orange Walk Trail 稻田步道、聖泉寺淨身儀式及峇里島超市伴手禮。
+- [我看見的峇里島｜雞蛋花香、各國旅人與當地人的笑容](https://gobaligo.id/blog/bali-travel-observations-tourists-culture/): 分享我在峇里島遇見的各國旅人，以及基礎建設、塞車、換錢的實際觀察，還有當地人的笑容與小費心意。
+- [峇里島9天自由行｜9人家族包車、烏布烏魯瓦圖Villa、水明漾飯店實測](https://gobaligo.id/blog/bali-9-day-family-trip-driver-villa-seminyak/): 9人家族峇里島9天自由行實錄：中文包車司機阿鍾的貼心服務、烏布與烏魯瓦圖雙Villa住宿心得，加碼水明漾兩間飯店實測與南北區選擇建議。
+- [峇里島十日遊｜連四年重返，美食、購物與包車推薦](https://gobaligo.id/blog/bali-10-day-trip-food-shopping-guide/): 連續第四年造訪峇里島，颱風讓五天變十天。分享烤豬飯、豬肋排、景觀餐廳、購物中心、傳統市集，以及可靠的司機導遊推薦。
+- [獨旅一個人玩峇里島｜海神廟＋烏魯瓦圖一日雙廟，Grab 還是包車？](https://gobaligo.id/blog/bali-solo-travel-tanah-lot-uluwatu-one-day/): 一個人到峇里島旅行，交通怎麼安排最划算？實測水明漾出發前往海神廟、烏魯瓦圖一日雙廟，分享 Grab 車資、Klook 接機、6 小時包車費用，以及火舞秀、猴子注意事項與行程心得。
+- [【獨旅豔遇！？】峇里島烏布＋努沙杜瓦遊記｜火山日出、Alas Harum、Finns 一次玩](https://gobaligo.id/blog/bali-ubud-nusa-dua-uluwatu-travelogue/): 凌晨3點搭吉普車追巴杜爾火山日出，一路玩到烏布梯田、Alas Harum、Cretya Ubud，再到努沙杜瓦 Pandawa 海灘、飛行傘與 Finns。附票價、兌換訣竅與實用小提醒。
 - [去完峇里島我才發現:它根本不是「便宜的東南亞」](https://gobaligo.id/blog/bali-travel-review-not-cheap/): 七天六夜峇里島旅行心得:一餐 NT$1,000～2,000,飯店餐廳水準接近美國城市餐廳,但一離開 Resort 就是塞車與公共建設的落差。聊聊《Eat Pray Love》效應,以及旅客該怎麼消費。
 - [峇里島海豚體驗推薦｜Bali Exotic Marine Park門票、海豚互動、親子攻略](https://gobaligo.id/blog/wks-bali-exotic-marine-park/): 峇里島 Bali Exotic Marine Park 海豚體驗完整攻略！介紹海豚互動方案、親子適合年齡、門票、注意事項與行程安排，還有優惠訂票連結。
 - [峇里島 Safari 夜宿值不值？｜Bali Safari Night Safari、住宿與門票](https://gobaligo.id/blog/bali-safari-stay-experience/): 峇里島 Bali Safari 夜宿完整攻略！住進 Mara River Safari Lodge，體驗 Night Safari、Safari Journey、餵斑馬、看獅子與親子活動，附住宿與門票訂購資訊。
@@ -226,17 +233,10 @@
 - [峇里島五天四夜自由行（下）：水明漾、烏布、美食、Villa、猴子森林完整遊記](https://gobaligo.id/blog/5d4n-bali-jimbaran-seminyak-ubud/): 五天四夜峇里島自由行下集，分享水明漾與烏布行程，包括 Kilo Kitchen、Bintang Supermarket、Seminyak Village、Sangeh Monkey Forest、烏布美食、SPA、Villa住宿及包車司機推薦，完整記錄旅遊心得與花費。
 - [峇里島值得去嗎？17個優點＋6個缺點真實評價，看完再決定！](https://gobaligo.id/blog/rc-is-bali-worth-visiting/): 峇里島值得去嗎？本文分享兩次峇里島自由行經驗，分析住宿價格、交通方式、美食評價、包車費用、按摩體驗與常見缺點，出發前必讀攻略。
 - [峇里島自由行懶人包｜生日療癒旅行這樣玩：海景下午茶、Spa、公益體驗](https://gobaligo.id/blog/ljy-bali-healing-itinerary/): 這趟峇里島自由行沒有熱門打卡景點，只有海景下午茶、Beach Club、Spa、公益參訪與沙努爾慢生活。分享我的生日療癒旅行行程、水明漾與沙努爾住宿、電子簽證、觀光稅與實際旅遊心得。
-- [Le Cliff Bali 開箱評測｜烏魯瓦圖懸崖 Villa 私人泳池體驗 2026 - Go Bali Go](https://gobaligo.id/blog/le-cliff-bali-uluwatu-review/): 烏魯瓦圖懸崖海景頂選！Le Cliff Bali 擁有一望無際的印度洋海景與高私密性私人泳池，是峇里島蜜月與情侶旅行的夢幻住所。真實開箱房型體驗、餐廳與 SPA，帶你了解 Le Cliff Bali 的真實樣貌。
+- [Le Cliff Bali 開箱評測｜烏魯瓦圖懸崖 Villa 私人泳池體驗 2026](https://gobaligo.id/blog/le-cliff-bali-uluwatu-review/): 烏魯瓦圖懸崖海景頂選！Le Cliff Bali 擁有一望無際的印度洋海景與高私密性私人泳池，是峇里島蜜月與情侶旅行的夢幻住所。真實開箱房型體驗、餐廳與 SPA，帶你了解 Le Cliff Bali 的真實樣貌。
 - [峇里島獨旅建議：一個人的天堂，也可以很精彩](https://gobaligo.id/blog/bali-solo-travel-guide/): 想去峇里島獨旅又擔心安全或無聊？本篇給你最完整的 solo travel 建議：烏布與蒼古住宿推薦、一個人交通怎麼解決（Gojek／租機車／包車）、獨食餐廳、青旅交友文化，以及真實安全提醒。不論你是第一次獨旅還是經驗豐富的背包客，這篇都能幫你規劃出一趟安心又自在的峇里島一個人之旅。附6天5夜行程範例，出發前必看！
 - [【峇里島遊記】第一次造訪神仙之島：包車自由行、超大泳池Villa與米其林盛宴的慶生驚喜](https://gobaligo.id/blog/first-time-bali-trip/): 這是我和老婆第一次來到峇里島。對於這趟期待已久的旅程，我們選擇了自由行搭配包車的方式，希望能用最自在的步調探索這座島嶼。沒想到，這頭兩天的行程就給了我們無數驚喜，從溫暖的人情味到令人驚豔的美食，一切都安排得剛剛好。
 - [峇里島家族旅遊全攻略：雨季怎麼玩？包車避開塞車、景點行程與美食實測分享](https://gobaligo.id/blog/bali-family-trip-guide/): 想在雨季前往峇里島家族旅行？本文完整分享 2026 年 7 天 6 夜實測經驗，涵蓋烏布包棟 Villa 住宿、聖泉寺文化洗禮、ATV 越野車刺激體驗，以及如何透過包車規劃避開交通壅塞。包含防蚊、換匯與預防腸胃不適的實用建議，讓您在雨季也能擁抱峇里島的魅力！
-- [【峇里島六日遊記】全家六口重返天堂之島，23年後的重逢之旅](https://gobaligo.id/blog/family-bali-trip-2026/): 取之於社團，我來回饋社團了！ 今年暑假，我們一家六口終於再次踏上峇里島。距離上一次全家一起來，已是23年前的事了。這座被譽為「諸神之島」的度假天堂，依然美麗迷人，只是如今的遊客明顯多了許多，旅遊設施也更加豐富多元。非常感謝社團朋友們的熱心分享與協助，為我們推薦了一位非常棒的導遊 Betty Pin
-- [峇里島六日感官紀行：從烏布靈韻到藍夢澄海，一場信任與驚喜交織的旅程](https://gobaligo.id/blog/6-days-bali-trip/): 以下內容改編自團友廖苡妏分享遊記： 飛機輪胎在努拉萊伊機場跑道輕觸地面的那一刻，為期六日的峇里島冒險正式揭開序幕。這不僅是一趟逃離日常的旅行，更是一場精心編排、充滿人情溫度的感官饗宴。從雨林中心的靈性烏布，到壯麗斷崖的烏魯瓦圖，最後徜徉於藍夢島的透明海水，我們用六天時間，採集了峇里島的多重面貌。本
-- [峇里島旅遊費用? 峇里島旅遊要準備多少現金？](https://gobaligo.id/blog/bali-travel-cash-budget-guide/): 你知道峇里島要用什麼貨幣嗎？峇里島什麼情況下會用到現金？峇里島旅遊的預算如何估算？剩下的當地貨幣要怎麼辦？峇里島旅遊費用? 這一集通通幫您解答！
-- [峇里島八日遊：天堂美景與Bali Belly地獄！狂瀉5公斤的慘痛代價](https://gobaligo.id/blog/bali-eight-day-trip-review/): 這是我們今年第二次造訪峇里島。從10月11日到18日,我們在這座「神之島」度過了難忘的八天七夜。之所以選擇再次前來,是因為深深被峇里島的人文風情、自然景緻與道地美食所吸引。這次旅程,我們分別入住了三間風格各異的飯店,從熱鬧的庫塔海灘區、寧靜的烏布
-- [【峇里島親子8日遊攻略遊記分享】八天玩遍大半個峇里島](https://gobaligo.id/blog/bali-family-8-day-itinerary/): 峇里島親子八天七夜遊記，玩遍金巴蘭、烏魯瓦圖、藍夢島、沙努爾、烏布、巴杜爾日出、海神廟、水明漾...
-- [騎機車遊峇里島：夫妻8天7夜的真實體驗與遊記、心得](https://gobaligo.id/blog/ljs-travel-with-scooter-bali/): 在峇里島租機車是最省錢又自由的交通方式，但同時也存在風險。對於有經驗、熟悉東南亞道路的人來說，機車旅行方便又能避免被抬高交通費，缺點就是曝曬太陽。不過在異國若發生意外，不論是被撞或撞到人，後續醫療費與賠償都可能高得嚇人...
-- [烏布一日深度遊｜貓屎咖啡體驗×絕美梯田打卡×震撼火舞秀｜避雷攻略＆私房路線全分享！](https://gobaligo.id/blog/ubud-coffee-rice-terrace-tour/): 從德格拉朗梯田的晨光，到咖啡莊園裡麝香貓睏倦的哈欠；從暴雨中倉皇躲進的火舞祭典，到烏布市場裡和攤主為了藤編包價格的攻防戰...這24小時的烏布濃縮體驗，會讓你忘記「度假」的陳腔濫調，反而像闖入一部活著的南洋民俗誌
 
 ## 工具與主題頁
 
@@ -247,7 +247,6 @@
 - [https://gobaligo.id/map/](https://gobaligo.id/map/): 峇里島實用地圖：ATM、換錢所、醫院、超市、租機車
 - [https://gobaligo.id/weather/](https://gobaligo.id/weather/): 峇里島天氣：各區即時氣溫與 7 天預報，以及 12 個月降雨機率、降雨天數、平均氣溫與適合旅遊指數對照表
 - [https://gobaligo.id/news/](https://gobaligo.id/news/): 峇里島新聞存檔（簽證、稅費、交通政策變動）
-- [https://gobaligo.id/ask/](https://gobaligo.id/ask/): AI 問答（站內內容檢索，供人使用，非公開 API）
 - [https://gobaligo.id/about/](https://gobaligo.id/about/): 關於站長與網站
 
 ## Optional
