@@ -6,7 +6,7 @@ const RATE_LIMIT_MAX = 5;
 const RATE_LIMIT_TTL = 60; // 每 IP 每分鐘 5 次
 const INPUT_MAX_CHARS = 200;
 const MAX_TOKENS = 800;
-const CACHE_TTL = 86400; // 24h response cache（只快取無對話歷史的單輪問答）
+const CACHE_TTL = 86400; // 24h response cache（只快取無對話歷史的單輪問答；存在 Cloudflare 邊緣快取，不寫 KV，站長 2026-12-25）
 const CACHE_VERSION = 'rag-v2'; // RAG 架構重寫 + 指定主題導流，版本號變更會讓舊快取全部失效
 const DAILY_GLOBAL_MAX = 500; // 每日（UTC）AI 回答呼叫上限（不含 embedding）
 
@@ -66,6 +66,22 @@ async function checkDailyGlobal(db) {
 async function msgCacheKey(msg, lang) {
   const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`${CACHE_VERSION}:${lang}:${msg.toLowerCase().trim()}`));
   return 'qc:' + Array.from(new Uint8Array(buf)).slice(0, 10).map(b => b.toString(16).padStart(2, '0')).join('');
+}
+
+// 回答快取放在 Cloudflare 邊緣快取（Cache API）：免費、不限次數，每個機房各存一份
+const answerCacheUrl = (key) => `https://gobaligo.id/__chat-answer-cache/${key}`;
+async function getCachedAnswer(key) {
+  try {
+    const hit = await caches.default.match(answerCacheUrl(key));
+    return hit ? await hit.text() : null;
+  } catch { return null; }
+}
+async function putCachedAnswer(key, reply) {
+  try {
+    await caches.default.put(answerCacheUrl(key), new Response(reply, {
+      headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': `public, max-age=${CACHE_TTL}` },
+    }));
+  } catch { /* 存不進去就算了 */ }
 }
 
 // 廣東話特有字符（不出現在普通話書寫）
@@ -419,8 +435,8 @@ export async function onRequestPost(context) {
   // ── Response cache（只快取沒有對話歷史的單輪問答，checked before rate limit）──
   const hasHistory = history.length > 0;
   const cacheKey = hasHistory ? null : await msgCacheKey(message, lang);
-  if (cacheKey && env.RATE_LIMIT) {
-    const cached = await env.RATE_LIMIT.get(cacheKey);
+  if (cacheKey) {
+    const cached = await getCachedAnswer(cacheKey);
     if (cached) return Response.json({ reply: cached }, { headers: corsHeaders });
   }
 
@@ -533,9 +549,7 @@ export async function onRequestPost(context) {
     } finally {
       await writer.close();
     }
-    if (cacheKey && env.RATE_LIMIT && fullReply) {
-      await env.RATE_LIMIT.put(cacheKey, fullReply, { expirationTtl: CACHE_TTL });
-    }
+    if (cacheKey && fullReply) await putCachedAnswer(cacheKey, fullReply);
     await logChat(env, message, fullReply, pageLang, matches.length, topScore, ipH);
   })());
 
