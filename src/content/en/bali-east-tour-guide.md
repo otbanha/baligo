@@ -67,7 +67,6 @@ https://youtu.be/zePMt3KSwTo
 
 From the majestic Mount Agung views at the Gate of Heaven to the fairy-tale-like Tirta Gangga Water Palace and the ancient royal ruins of Ujung Water Palace, each place offers unique charm and photo opportunities. Whether you're strolling through gardens or seeking scenic shots, these three spots will satisfy your travel needs. Don't forget to bring your camera to capture these beautiful memories!
 
-![烏戎水宮](https://images.gobaligo.id/vocus/vocus_1b788d4b2052c6e67e9c475e88df1921.jpg)
 
 Don't forget to also visit Amed and Tulamben in the east! Check out the guide [here](/en/blog/amed-tulamben-diving-guide/).
 

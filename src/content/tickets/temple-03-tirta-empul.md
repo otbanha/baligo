@@ -1,7 +1,7 @@
 ---
 name: Tirta Empul
 cat: temple
-idr: 500000
+idr: 75000
 note: 聖泉寺是峇里島必訪景點！包含各種精選一日遊
 note_en: "Holy Spring Temple, a must-visit in Bali! Various selected day tours."
 note_id: "Pura Air Suci, wajib dikunjungi di Bali! Tersedia berbagai day tour pilihan."

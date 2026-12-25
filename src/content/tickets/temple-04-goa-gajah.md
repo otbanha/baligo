@@ -1,7 +1,7 @@
 ---
 name: Goa Gajah
 cat: temple
-idr: 200000
+idr: 75000
 note: 含拜訪象洞的一日遊覽。
 note_en: "Day tour including a visit to the Elephant Cave."
 note_id: "Day tour termasuk kunjungan ke Goa Gajah."

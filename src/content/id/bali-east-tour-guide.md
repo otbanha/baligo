@@ -67,7 +67,6 @@ https://youtu.be/zePMt3KSwTo
 
 Mulai dari pemandangan Gunung Agung yang megah di Pura Lempuyang, keindahan istana air kayak surga di Tirta Gangga, sampai peninggalan kerajaan kuno di Ujung Water Palace — setiap tempat punya vibe dan nilai foto yang unik. Mau jalan-jalan santai, lihat bunga, atau cari spot foto kece, tiga destinasi ini pasti memenuhi kebutuhan liburanmu. Jangan lupa bawa kamera biar momen-momen indah ini jadi kenangan yang abadi.
 
-![烏戎水宮](https://images.gobaligo.id/vocus/vocus_1b788d4b2052c6e67e9c475e88df1921.jpg)
 
 Jangan lupa mampir juga ke Amed dan Tulamben di timur Bali! Panduannya ada di [sini](/id/blog/amed-tulamben-diving-guide/)
 

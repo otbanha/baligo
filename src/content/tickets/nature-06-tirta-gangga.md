@@ -1,7 +1,7 @@
 ---
 name: Tirta Gangga
 cat: nature
-idr: 250000
+idr: 90000
 note: 峇里島東部必訪景點，峇里王室水宮。東部精選一日遊
 note_en: "Must-visit in East Bali — Royal Water Palace. East Bali day tour."
 note_id: "Wajib dikunjungi di Bali Timur — Istana Air Kerajaan. Termasuk day tour Bali Timur."

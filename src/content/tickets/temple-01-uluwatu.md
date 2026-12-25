@@ -1,7 +1,7 @@
 ---
 name: Uluwatu Temple
 cat: temple
-idr: 150000
+idr: 60000
 note: 含 Kecak Fire Dance的各種套餐一日遊·。
 note_en: "Various day tour packages including Kecak Fire Dance."
 note_id: "Berbagai paket day tour termasuk Tari Kecak Api."
