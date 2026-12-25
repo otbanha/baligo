@@ -32,7 +32,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: 12957f30f384597b25de05d950567200
+_srcHash: fab40e51dd384cc8cf1b8699036836b1
 ---
 
 ![峇里島景點門票漲價了！2026 聖猴森林、德哥拉朗梯田與神廟最新價格表：三代同堂家庭必看預算表](https://images.gobaligo.id/images/2026-04/1775747995914-24dd9e26-f35c-4ac7-8699-d9f3e7d1a2a6.jpg)
@@ -49,7 +49,7 @@ Berikut daftar perubahan harga tiket untuk beberapa destinasi yang paling terdam
 
 > **Koreksi (Desember 2026):** Baris Tanah Lot pada tabel di atas belum berlaku. Rencana kenaikan ke Rp 100.000 [ditunda](https://www.nusabali.com/berita/216820/terdampak-geopolitik-global-kenaikan-tiket-tanah-lot-ditunda) pada akhir Maret 2026. Harganya masih **Rp 75.000**; cek pengumuman di loket sebelum berangkat.
 
-> **Catatan khusus:** **Monkey Forest Ubud**: Dulu ada harga weekday dan weekend (100k/120k), sekarang mulai April naik seragam jadi **130,000 IDR**, tanpa beda hari. **Pura Ulun Danu Beratan**: Meski ada rencana kenaikan, berdasarkan info yang dirilis, kenaikan baru berlaku efektif **1 Juli 2026** (dari 75k jadi 100k), jadi pengunjung bulan April belum kena dampak.
+> **Catatan khusus:** **Monkey Forest Ubud**: Dulu ada harga weekday dan weekend (100k/120k), sekarang mulai April naik seragam jadi **130,000 IDR**, tanpa beda hari. **Pura Ulun Danu Beratan**: Kenaikan sudah berlaku sejak **1 Juli 2026**: tiket dewasa WNA naik dari 75k jadi **100k**.
 
 > 💰 **Mau hitung anggaran dulu?** Tiket masuk Monkey Forest, Pura Tanah Lot, plus 40+ destinasi populer lainnya (harga dalam Rupiah) sudah dirangkum di **[Tabel Harga Tiket Masuk Bali](/id/tickets/)** , lengkap dengan tombol perbandingan harga Klook/Trip.com. Harga bisa berubah sesuai kebijakan pengelola, jadi artikel ini tidak ulang angka, semua mengacu ke halaman itu.
 

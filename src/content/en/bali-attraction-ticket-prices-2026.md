@@ -33,7 +33,7 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: 12957f30f384597b25de05d950567200
+_srcHash: fab40e51dd384cc8cf1b8699036836b1
 ---
 
 ![峇里島景點門票漲價了！2026 聖猴森林、德哥拉朗梯田與神廟最新價格表：三代同堂家庭必看預算表](https://images.gobaligo.id/images/2026-04/1775747995914-24dd9e26-f35c-4ac7-8699-d9f3e7d1a2a6.jpg)
@@ -50,7 +50,7 @@ Here’s a breakdown of the price changes for the most affected and beloved spot
 
 > **Correction (December 2026):** The Tanah Lot row in the table above has not taken effect. The planned rise to Rp 100,000 was [postponed](https://www.nusabali.com/berita/216820/terdampak-geopolitik-global-kenaikan-tiket-tanah-lot-ditunda) in late March 2026. The price is still **Rp 75,000**; check the notice at the gate before you go.
 
-> **Important Note:** **Sacred Monkey Forest**: Previously had separate weekday and weekend rates (100k/120k IDR), but starting April, it’s been unified and raised to **130,000 IDR**, regardless of the day. **Ulun Danu Beratan Temple**: Although a price increase is planned, according to current information, it won’t take effect until **July 1, 2026** (from 75k to 100k IDR), so travelers visiting in April won’t be affected yet.
+> **Important Note:** **Sacred Monkey Forest**: Previously had separate weekday and weekend rates (100k/120k IDR), but starting April, it’s been unified and raised to **130,000 IDR**, regardless of the day. **Ulun Danu Beratan Temple**: The increase took effect on **July 1, 2026**: the foreign adult ticket went from 75k to **100k IDR**.
 
 > 💰 **Want to estimate your budget?** Reference ticket prices (in Indonesian Rupiah) for the Sacred Monkey Forest, Tanah Lot, and 40+ other popular attractions are all compiled in the **[Bali Ticket Price List](/en/tickets/)** page, complete with Klook/Trip.com comparison buttons. Prices may change at the operators’ discretion, so this article won’t repeat the figures—always refer to that page.
 
