@@ -1,7 +1,7 @@
 import os, subprocess, json
 
 CF_ACCOUNT_ID = "8539451c59b0447bc90fea01f29d10c8"
-CF_API_TOKEN = "REMOVED_TOKEN/"
+CF_API_TOKEN = os.environ["CLOUDFLARE_API_TOKEN"]
 R2_BUCKET = "baligo-image"
 tmp_dir = "/tmp/baligo_images"
 
