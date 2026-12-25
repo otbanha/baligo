@@ -33,12 +33,12 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: b8d43dbe2e061f1dc6b1a4bdb4740465
+_srcHash: 12957f30f384597b25de05d950567200
 ---
 
 ![峇里島景點門票漲價了！2026 聖猴森林、德哥拉朗梯田與神廟最新價格表：三代同堂家庭必看預算表](https://images.gobaligo.id/images/2026-04/1775747995914-24dd9e26-f35c-4ac7-8699-d9f3e7d1a2a6.jpg)
 
-Attention travelers heading to **Bali**! If you’re planning a trip after April, you may need to adjust your budget slightly. According to the latest official announcements, several popular attractions, including the Ubud Sacred Monkey Forest and Tanah Lot Temple, have officially raised their ticket prices starting **April 1, 2026**, with increases ranging from 20% to 33%.
+Attention travelers heading to **Bali**! If you’re planning a trip after April, you may need to adjust your budget slightly. According to the latest official announcements, several popular attractions, including the Ubud Sacred Monkey Forest, have officially raised their ticket prices starting **April 1, 2026**, with increases ranging from 20% to 33%. Tanah Lot Temple was due to raise its price on the same day, but that increase was postponed (see the note below).
 
 The price hikes are mainly aimed at covering rising maintenance costs and improving visitor services and facilities.
 
@@ -47,6 +47,8 @@ The price hikes are mainly aimed at covering rising maintenance costs and improv
 Here’s a breakdown of the price changes for the most affected and beloved spots among travelers (based on **foreign adult ticket prices**):
 
 ![熱門景點漲價前後對照表](https://images.gobaligo.id/images/2026-04/1775747330058-_2026-04-09_22.08.34.png)
+
+> **Correction (December 2026):** The Tanah Lot row in the table above has not taken effect. The planned rise to Rp 100,000 was [postponed](https://www.nusabali.com/berita/216820/terdampak-geopolitik-global-kenaikan-tiket-tanah-lot-ditunda) in late March 2026. The price is still **Rp 75,000**; check the notice at the gate before you go.
 
 > **Important Note:** **Sacred Monkey Forest**: Previously had separate weekday and weekend rates (100k/120k IDR), but starting April, it’s been unified and raised to **130,000 IDR**, regardless of the day. **Ulun Danu Beratan Temple**: Although a price increase is planned, according to current information, it won’t take effect until **July 1, 2026** (from 75k to 100k IDR), so travelers visiting in April won’t be affected yet.
 
