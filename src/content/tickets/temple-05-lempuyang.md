@@ -2,6 +2,7 @@
 name: Lempuyang Temple
 cat: temple
 idr: 100000
+idr_wni: 50000
 note: 天堂之門拍照，各種精彩套裝
 note_en: "Gates of Heaven photo spot. Various exciting packages."
 note_id: "Spot foto Gerbang Surga. Tersedia berbagai paket menarik."

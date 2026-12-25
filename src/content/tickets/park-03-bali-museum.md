@@ -2,6 +2,7 @@
 name: Bali Museum Tour
 cat: park
 idr: 60000
+idr_wni: 30000
 note: 展示峇里島傳統文物與歷史。
 note_en: "Exhibits traditional Balinese artifacts and history."
 note_id: "Memamerkan artefak dan sejarah tradisional Bali."

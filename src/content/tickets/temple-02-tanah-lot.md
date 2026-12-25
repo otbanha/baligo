@@ -2,6 +2,7 @@
 name: Tanah Lot
 cat: temple
 idr: 75000
+idr_wni: 30000
 note: 峇里島最著名地標之一海神廟，任選一日遊
 note_en: "One of Bali's most iconic landmarks — Sea Temple. Day tour options."
 note_id: "Salah satu ikon Bali yang paling terkenal — Pura Laut. Tersedia pilihan day tour."

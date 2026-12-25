@@ -2,6 +2,7 @@
 name: Kintamani Volcano View
 cat: nature
 idr: 50000
+idr_wni: 25000
 note: 金塔瑪尼咖啡廳，俯瞰 Mount Batur 與火山湖。各種精彩套裝組合
 note_en: "Hilltop café with panoramic views of Mount Batur and the crater lake. Various packages."
 note_id: "Kafe di atas bukit dengan panorama Gunung Batur dan danau kawah. Tersedia berbagai paket."

@@ -108,6 +108,7 @@ const tickets = defineCollection({
     name: z.string(),
     cat: z.enum(['temple', 'nature', 'island', 'park', 'activity', 'adventure', 'course', 'watersports', 'leisure']),
     idr: z.number(),
+    idr_wni: z.number().optional(),
     note: z.string(),
     note_en: z.string().optional(),
     note_zh_cn: z.string().optional(),

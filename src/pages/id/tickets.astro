@@ -16,6 +16,7 @@ const ticketsData = rawTickets
     name: t.data.name,
     cat: t.data.cat,
     idr: t.data.idr,
+    wni: t.data.idr_wni ?? null,
     note: t.data.note_id ?? t.data.note_en ?? t.data.note,
     klook: t.data.klook ?? null,
     agoda: t.data.agoda ?? false,
@@ -146,7 +147,7 @@ const schema = {
     <!-- Disclaimer -->
     <div class="tickets-disclaimer">
       <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:2px"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-      <span>Harga diperbarui per 2026. Harga di lokasi dapat berubah sewaktu-waktu — harap konfirmasi sebelum berkunjung. Halaman ini mengandung tautan afiliasi dari Klook (AID: 116349), Agoda (CID: 1961347), dan Trip.com (Allianceid: 6817581).</span>
+      <span>Harga diperbarui per 2026. "WNI harga" adalah tarif dewasa untuk warga negara Indonesia (bawa KTP), hanya ditampilkan jika tersedia. Harga di lokasi dapat berubah sewaktu-waktu — harap konfirmasi sebelum berkunjung. Halaman ini mengandung tautan afiliasi dari Klook (AID: 116349), Agoda (CID: 1961347), dan Trip.com (Allianceid: 6817581).</span>
     </div>
 
   </main>
@@ -238,9 +239,13 @@ function buildCard(item) {
         <span class="ticket-cat-pill" style="${pill}">${label}</span>
       </div>
       <div class="ticket-price-row">
-        <span class="ticket-price-label">Harga</span>
+        <span class="ticket-price-label">${item.wni ? 'Harga WNA' : 'Harga'}</span>
         <span class="ticket-price">${formatIDR(item.idr)}</span>
       </div>
+      ${item.wni ? `<div class="ticket-price-row">
+        <span class="ticket-price-label">WNI harga</span>
+        <span class="ticket-price">${formatIDR(item.wni)}</span>
+      </div>` : ''}
       <div class="ticket-divider"></div>
       <p class="ticket-note">${item.note}</p>
       ${warnHtml}
