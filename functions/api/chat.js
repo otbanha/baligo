@@ -1,3 +1,5 @@
+import { ipHash } from '../lib/ip-hash.js';
+
 const ALLOWED_ORIGIN = 'https://gobaligo.id';
 
 const RATE_LIMIT_MAX = 5;
@@ -38,14 +40,27 @@ function isSpam(text) {
   return SPAM_PATTERNS.some(re => re.test(text));
 }
 
-async function checkDailyGlobal(kv) {
-  const today = new Date().toISOString().slice(0, 10); // YYYY-MM-DD UTC
-  const key = `daily:${today}`;
-  const current = await kv.get(key);
-  const count = current ? parseInt(current, 10) : 0;
-  if (count >= DAILY_GLOBAL_MAX) return false;
-  await kv.put(key, String(count + 1), { expirationTtl: 86400 });
-  return true;
+// ── 次數限制改數 D1 的 chats 紀錄（站長 2026-12-25：不再每則訊息寫 KV）──────────
+// chats 加一欄 ip_hash（IP 的雜湊，不存原始 IP）；每個 isolate 只檢查一次欄位和索引
+let chatsReady = false;
+async function ensureChatsColumns(db) {
+  if (chatsReady) return;
+  try { await db.prepare('ALTER TABLE chats ADD COLUMN ip_hash TEXT').run(); } catch { /* 欄位已經有了 */ }
+  await db.batch([
+    db.prepare('CREATE INDEX IF NOT EXISTS idx_chats_ip ON chats(ip_hash, created_at)'),
+    db.prepare('CREATE INDEX IF NOT EXISTS idx_chats_created ON chats(created_at)'),
+  ]);
+  chatsReady = true;
+}
+
+/** 今天（UTC）呼叫過 AI 的次數：有檢索到文章片段（hit_chunks > 0）的紀錄才算，跟舊版只數 LLM 呼叫一樣 */
+async function checkDailyGlobal(db) {
+  try {
+    await ensureChatsColumns(db);
+    const start = Date.parse(new Date().toISOString().slice(0, 10) + 'T00:00:00Z');
+    const row = await db.prepare('SELECT COUNT(*) AS n FROM chats WHERE created_at >= ? AND hit_chunks > 0').bind(start).first();
+    return (row?.n ?? 0) < DAILY_GLOBAL_MAX;
+  } catch { return true; } // D1 出問題時不擋使用者
 }
 
 async function msgCacheKey(msg, lang) {
@@ -336,21 +351,22 @@ ${ragContext}`,
   return prompt.replace(/文章片段：\n[\s\S]*$|Article excerpts:\n[\s\S]*$/, '（本次沒有檢索到相關文章片段，若使用者問的內容你不確定，請直接說不確定並建議查詢官方來源。）');
 }
 
-async function checkRateLimit(kv, ip) {
-  const key = `rl:${ip}`;
-  const current = await kv.get(key);
-  const count = current ? parseInt(current, 10) : 0;
-  if (count >= RATE_LIMIT_MAX) return false;
-  await kv.put(key, String(count + 1), { expirationTtl: RATE_LIMIT_TTL });
-  return true;
+/** 這個 IP 最近 RATE_LIMIT_TTL 秒內的提問次數（數 chats 紀錄；回答還在串流、還沒寫進紀錄的不算，可能多放行一兩次） */
+async function checkRateLimit(db, ipH) {
+  try {
+    await ensureChatsColumns(db);
+    const row = await db.prepare('SELECT COUNT(*) AS n FROM chats WHERE ip_hash = ? AND created_at > ?').bind(ipH, Date.now() - RATE_LIMIT_TTL * 1000).first();
+    return (row?.n ?? 0) < RATE_LIMIT_MAX;
+  } catch { return true; }
 }
 
-async function logChat(env, question, answer, lang, hitChunks, topScore) {
+async function logChat(env, question, answer, lang, hitChunks, topScore, ipH) {
   if (!env.DB) return;
   try {
+    await ensureChatsColumns(env.DB);
     await env.DB.prepare(
-      'INSERT INTO chats (question, answer, lang, created_at, hit_chunks, top_score) VALUES (?, ?, ?, ?, ?, ?)'
-    ).bind(question, answer, lang || 'zh-TW', Date.now(), hitChunks || 0, topScore ?? null).run();
+      'INSERT INTO chats (question, answer, lang, created_at, hit_chunks, top_score, ip_hash) VALUES (?, ?, ?, ?, ?, ?, ?)'
+    ).bind(question, answer, lang || 'zh-TW', Date.now(), hitChunks || 0, topScore ?? null, ipH ?? null).run();
   } catch { /* non-critical, silently ignore */ }
 }
 
@@ -408,10 +424,10 @@ export async function onRequestPost(context) {
     if (cached) return Response.json({ reply: cached }, { headers: corsHeaders });
   }
 
-  // ── Rate limit ────────────────────────────────────────────────────────────────
-  if (env.RATE_LIMIT) {
-    const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
-    const allowed = await checkRateLimit(env.RATE_LIMIT, ip);
+  // ── Rate limit（數 D1 的對話紀錄，不寫 KV）─────────────────────────────────────
+  const ipH = await ipHash(request, 'chat');
+  if (env.DB) {
+    const allowed = await checkRateLimit(env.DB, ipH);
     if (!allowed) {
       return Response.json({ error: '您的提問次數已達上限，請稍後再試。' }, { status: 429, headers: corsHeaders });
     }
@@ -435,12 +451,12 @@ export async function onRequestPost(context) {
       ? pins.map(p => p.line).join('\n\n')
       : (NOT_FOUND_REPLY[lang] || NOT_FOUND_REPLY['zh-TW']);
     const reply = body + (COMMUNITY_FOOTER[lang] || COMMUNITY_FOOTER['zh-TW']);
-    context.waitUntil(logChat(env, message, reply, pageLang, 0, null));
+    context.waitUntil(logChat(env, message, reply, pageLang, 0, null, ipH));
     return Response.json({ reply }, { headers: corsHeaders });
   }
 
-  if (env.RATE_LIMIT) {
-    const dailyOk = await checkDailyGlobal(env.RATE_LIMIT);
+  if (env.DB) {
+    const dailyOk = await checkDailyGlobal(env.DB);
     if (!dailyOk) {
       return Response.json({ error: '今日問答次數已達上限，請明天再試。' }, { status: 429, headers: corsHeaders });
     }
@@ -520,7 +536,7 @@ export async function onRequestPost(context) {
     if (cacheKey && env.RATE_LIMIT && fullReply) {
       await env.RATE_LIMIT.put(cacheKey, fullReply, { expirationTtl: CACHE_TTL });
     }
-    await logChat(env, message, fullReply, pageLang, matches.length, topScore);
+    await logChat(env, message, fullReply, pageLang, matches.length, topScore, ipH);
   })());
 
   return new Response(readable, {
