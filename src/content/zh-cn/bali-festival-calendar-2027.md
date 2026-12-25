@@ -1,7 +1,7 @@
 ---
-title: 2027年印尼国定假日＆巴厘岛节庆行事历：安宁日、Galungan、艺术节日期一次看
+title: 2027年印尼国定假日＆巴厘岛节庆行事历：宁静日、Galungan、艺术节日期｜一整年的完全指南
 slug: bali-festival-calendar-2027
-description: 整理2027年印尼国定假日、连休与巴厘岛节庆日期：安宁日3月8日、佳隆节1月13日与8月11日，并标示哪些活动尚未公布。
+description: 整理2027年印尼国定假日、连休与巴厘岛节庆日期：宁静日3月8日、佳隆节1月13日与8月11日，并标示哪些活动尚未公布。
 pubDate: 2026-12-16T00:00:00.000Z
 pubHour: 20
 category:
@@ -26,9 +26,9 @@ private: false
 shuffle_h2: false
 embeds: []
 contentUpdatedAt: '2026-12-17T18:25:28+08:00'
-updatedDate: 2026-12-17T00:00:00.000Z
+updatedDate: 2026-12-25T00:00:00.000Z
 lang: zh-cn
-_srcHash: 09d2c5aa953502652b76a118cb602017
+_srcHash: 47aa79fd50407fd661e029e8ad75b447
 ---
 
 # 2027年印尼国定假日＆巴厘岛节庆一整年完整指南
@@ -192,7 +192,7 @@ https://youtu.be/X5OK9W6Uz1Q?si=mj4BQ5kSecdQxSSF
 
 ### **Bali Spirit Festival (巴厘岛灵性节)** [官网](https://www.balispiritfestival.com/)
 
-- **日期：** 2027年4月22日至25日（官网目前列为初步时程）🟦
+- **日期：** 2027年4月22日至25日（官网目前列为初步日程）🟦
 - **说明：** 结合音乐、健康和瑜伽的节庆，汇集世界级瑜伽导师、国际音乐表演和健康专家，在乌布举行。
 
 ### **Festival Semarapura (塞马拉普拉节)**
@@ -327,11 +327,11 @@ https://youtu.be/hYkf6sjCtqg?si=rRUYtN17Tp571zrF
 ![raw-image](https://images.gobaligo.id/vocus/vocus_d209e48a8c78b2a2d0f4cd43b2017d1e.jpg)
 
 - **日期：** ⏳ 尚未公布（2026年版在7月）
-- **说明：** 彭丽普兰村以保存完好的传统建筑和文化习俗闻名，一年一度的文化节有传统舞蹈和音乐表演、手工艺品展览、当地美食摊位与文化工作坊。（延伸阅读：[穿越时空的 Penglipuran 村庄：体验巴厘岛古老的魅力](/zh-cn/blog/penglipuran-village-bali-experience/)）
+- **说明：** 彭丽普兰村以保存完好的传统建筑和文化习俗闻名，一年一度的文化节有传统舞蹈和音乐表演、手工艺品展览、当地美食摊位与文化工作坊。（延伸阅读：[穿越时空的 Penglipuran 村庄：体验巴厘古老的魅力](/zh-cn/blog/penglipuran-village-bali-experience/)）
 
 ### **Festival Bali Jani (巴厘岛当代艺术节)**
 
-- **日期：** ⏳ 尚未公布（2026年版在艺术节之后）
+- **日期：** ⏳ 尚未公布（2026年版接在艺术节之后）
 - **说明：** 聚焦当代巴厘岛艺术的节庆，呈现新形式与合作。
 
 ### **Bali Kite Festival (巴厘岛风筝节)**
@@ -394,7 +394,7 @@ Ubud Village Jazz Festival（简称UVJF）是亚洲重要的爵士音乐盛事�
 ### **Tanah Lot Art and Food Festival (海神庙艺术与美食节)**
 
 - **日期：** ⏳ 尚未公布（2026年版在8月）
-- **说明：** 在海神庙举办的年度节庆，有传统舞蹈、音乐、Baleganjur游行、椰叶编织游行、当地集市与塔巴南美食。
+- **说明：** 在海神庙举办的年度节庆，有传统舞蹈、音乐、Baleganjur游行、椰叶编织游行、当地市集与塔巴南美食。
 
 ### **Makepung Bupati Cup (县长杯水牛赛)**
 
@@ -576,7 +576,7 @@ Nyepi Laut，巴厘岛三大离岛的「海洋宁静日」，要往返佩尼达�
 ### **Denpasar Festival (登巴萨节)** [**官网**](https://denpasarfestival.id/)
 
 - **日期：** ⏳ 尚未公布（通常在十二月）
-- **说明：** 年终登巴萨主要城市节庆，包含音乐会、集市和文化节目。
+- **说明：** 年终登巴萨主要城市节庆，包含音乐会、市集和文化节目。
 
 ### **Besakih Festival (贝萨基节)**
 

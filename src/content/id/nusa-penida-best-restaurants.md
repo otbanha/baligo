@@ -1,161 +1,255 @@
 ---
+title: >-
+  Kuliner Nusa Penida & Laut Biru: 15 Restoran Terbaik di Nusa Penida (Edisi
+  2027)
 slug: nusa-penida-best-restaurants
-title: 'Makanan Enak dan Langit Biru di Nusa Penida: Top 10 Restoran di Nusa Penida'
 description: >-
-  Top 9 Tempat Chill di Nusa Penida! Kenalin Sembilan Restoran di Nusa Penida
-  yang Punya Kolam Renang Infinity, Pantai, dan Pemandangan Sunset, Cocok Buat
-  Santai Sambil Makan Enak
+  15 Restoran & Beach Club di Nusa Penida dengan Pemandangan Laut, Kolam
+  Infinity, dan Sunset — Termasuk Caspla Submarine, FRANK, dan Tempat Hits
+  Lainnya (Update Desember 2026)
 pubDate: 2023-10-22T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+pubHour: null
 category:
   - 峇里島分區攻略
   - 美食景點活動
-tags: []
-update: 2026/05/24
-heroImage: 'https://images.gobaligo.id/vocus/vocus_a814035ceed00b9d56b048de37f02303.jpg'
+tags:
+  - 佩尼達島美食
+  - 佩尼達島餐廳推薦
+  - 佩尼達島海灘俱樂部
+  - 佩尼達島夕陽餐廳
+  - 佩尼達島無邊際泳池餐廳
+  - 努沙佩尼達美食
+  - Nusa Penida restaurants
+  - best restaurants in Nusa Penida
+  - Nusa Penida beach club
+  - Nusa Penida sunset dinner
+  - Nusa Penida infinity pool restaurant
+  - Nusa Penida food guide
+  - kuliner Nusa Penida
+  - restoran di Nusa Penida
+  - beach club Nusa Penida
+  - tempat sunset Nusa Penida
+  - restoran kolam infinity Nusa Penida
+  - tempat makan di Nusa Penida
+heroImage: 'https://images.gobaligo.id/images/2026-12/1798192298590-index_eat.webp'
+imageAlt: ''
 originalUrl: 'https://vocus.cc/article/65348754fd89780001b2a259'
+updatedDate: 2026-12-25T00:00:00.000Z
+contentUpdatedAt: '2026-12-25T17:33:40+08:00'
+update: 2026/05/24
 lang: id
-_srcHash: 568df6454ec94777d0ca1381809d04c4
+_srcHash: PENDING_RETRY_673a620fcfceb7fbab8be4f4c6324c70
+_translateAttempts: 1
 ---
-![佩尼達島美食和碧海藍天：Nusa Penida的Top 10美食餐廳](https://images.gobaligo.id/vocus/vocus_72f1c56bdf6326c2cfb52375320fb1a9.jpg)
 
-**Kesimpulan Awal**: Restoran terbaik di Nusa Penida adalah **Amok Sunset** (di Gamat Bay, pesisir barat, terkenal dengan pemandangan sunset-nya). Artikel ini pilih 10 restoran bergaya resort yang punya kolam renang infinity, pantai, dan pemandangan sunset — cocok buat santai makan siang di sela-sela trip island hopping.
+![佩尼達島美食和碧海藍天：Nusa Penida的Top 15美食餐廳](https://images.gobaligo.id/vocus/vocus_72f1c56bdf6326c2cfb52375320fb1a9.jpg)
 
-Nusa Penida terkenal banget dengan pantainya yang kayak surga, air laut yang jernih, dan makanan eksotis yang penuh cita rasa. Di destinasi ini, kita bakal ajak kamu eksplor tempat-tempat makan paling kece dan spot santai yang bikin betah.
+**Kesimpulan Awal**: Restoran terbaik di Nusa Penida adalah **Amok Sunset** (di Gamat Bay, pesisir barat, terkenal dengan pemandangan sunset-nya). Artikel ini pilihkan 15 restoran bergaya resort dengan kolam infinity, pantai, dan pemandangan sunset — cocok buat santai di sela-sela island hopping. Kalau mau cari tempat baru, cek dulu 6 nama yang baru masuk daftar per Desember 2026.
 
-Di episode sebelumnya kita udah bahas [panduan wisata Nusa Penida dan sembilan spot alamnya yang indah](/id/blog/nusa-penida-guide/). Nah, di artikel ini kita bakal kenalin sepuluh restoran yang bakal bikin kamu happy dan suasana liburan makin terasa — cocok buat kamu nikmatin waktu liburan. Mau kamu pencinta pantai, foodie, atau yang pengen relaksasi maksimal, Nusa Penida bakal kasih pengalaman yang nggak terlupakan. Yuk, mulai petualangan ini dan temukan keajaiban pulau ini — masuk ke dunia liburan yang penuh keindahan dan kebahagiaan.
+Nusa Penida terkenal banget dengan pantainya yang kayak surga, air laut yang jernih, dan kuliner eksotis. Di sini, kita bakal ajak kamu eksplor tempat makan dan chilling paling kece.
 
-Kita punya total lima episode tentang Nusa Penida — yuk kenalan lebih dalam sama surga pulau ini! Empat episode lainnya ada di sini:
+Sebelumnya kita udah bahas [panduan wisata Nusa Penida dan 9 spot alamnya](/id/blog/nusa-penida-guide/). Nah, di artikel ini kita bakal review 15 restoran yang bakal bikin liburanmu makin seru dan santai. Mau kamu pencinta pantai, foodie, atau yang cari relaksasi maksimal, Nusa Penida bakal kasih pengalaman yang nggak terlupakan. Yuk, mulai petualangan kita dan temukan keindahan pulau ini — siap-siap masuk ke dunia liburan yang penuh kebahagiaan!
 
-1. [【Panduan Lengkap Bali - Nusa Penida】Peta, Kapal, Akomodasi, Transportasi, Sewa Mobil, Aktivitas, Fotografi, Tempat Wisata](/id/blog/nusa-penida-guide/)
-2. [Spot Snorkeling di Nusa Penida, Gimana Cara Ikut Snorkeling?](/id/blog/nusa-penida-snorkeling-guide/)
-3. [Panduan Taksi, Gojek/Grab, Sewa Mobil, dan Motor di Nusa Penida](/id/blog/nusa-penida-transport-guide/)
-4. [Rekomendasi Penginapan di Nusa Penida: 22 Akomodasi dari Mewah sampai Budget, Rating Bagus](/id/blog/nusa-penida-hotels-guide/)
+Kita punya total lima seri artikel tentang Nusa Penida. Biar makin kenal sama surga pulau ini, cek juga empat seri lainnya di sini:
+
+1. [Panduan Lengkap Nusa Penida, Bali: Peta, Kapal, Akomodasi, Transportasi, Sewa Mobil, Aktivitas, Fotografi, & Tempat Wisata](/id/blog/nusa-penida-guide/)
+2. [Spot Snorkeling di Nusa Penida & Cara Ikut Tur Snorkeling](/id/blog/nusa-penida-snorkeling-guide/)
+3. [Panduan Transportasi Nusa Penida: Taksi, Gojek/Grab, Sewa Mobil, & Motor](/id/blog/nusa-penida-transport-guide/)
+4. [Rekomendasi 22 Penginapan di Nusa Penida: Dari Mewah sampai Budget, Semua Rating Bagus](/id/blog/nusa-penida-hotels-guide/)
+
+## Caspla Beach Club (Viral karena Submarine)
+
+![Caspla Beach Club](https://images.gobaligo.id/images/2026-12/nusa-penida-caspla-beach-club.webp)
+
+Caspla Beach Club
+
+Tahun 2026, yang lagi viral di short video soal Nusa Penida adalah 'UFO Submarine' punya Caspla: nggak perlu bisa renang, nggak perlu turun ke air — cukup duduk di kabin ber-AC sambil lihat terumbu karang dan ikan. Harga di website resmi mulai Rp 2.500.000 per orang (sering ada diskon, cek website untuk harga terbaru).
+
+Beach club ini ada di tepi Pantai Buyuk, tepat di samping dermaga pribadinya. Ada kolam renang infinity menghadap laut dan Caspla Bar & Restaurant yang menyajikan seafood bakar, masakan Indonesia dan Barat, serta cocktail tropis.
+
+> Situs resmi Caspla Beach Club: <https://casplabaligroup.com/>
+
+> Peta: lihat di bagian paling bawah "Peta Panduan Nusa Penida"
+
+## FRANK Penida (baru buka 2026)
+
+![FRANK Penida](https://images.gobaligo.id/images/2026-12/nusa-penida-frank-penida.webp)
+
+FRANK Penida
+
+Tempat makan dan minum baru di tepi pantai di Bodong Bay, kawasan Ped — nggak jauh dari Dermaga Buyuk. Dari sini kamu bisa langsung jalan ke pasir, lihat laut, lihat kapal, dan lihat Bali di seberang.
+
+Konsepnya minimalis kayu, menu andalannya ada poached egg with halloumi cheese, falafel bowl, dan lain-lain. Cocktail-nya juga Instagramable banget. Buka setiap hari 08:00–22:00, cocok banget jadi tempat pertama sebelum mulai keliling pulau atau setelah turun dari kapal. Budget sekitar Rp 75.000–175.000 per orang.
+
+> Instagram FRANK Penida: <https://www.instagram.com/frankpenida/>
+
+> Peta: lihat di bagian paling bawah "Peta Panduan Nusa Penida"
+
+## Orca Beach Club
+
+![Orca Beach Club](https://images.gobaligo.id/images/2026-12/nusa-penida-orca-beach-club.webp)
+
+Orca Beach Club
+
+Terletak di pinggir pantai dari Toya Pakeh menuju Ped, yang paling mencolok adalah restoran beratap anyaman bambu tinggi. Di depannya ada kolam renang besar, area rumput, dan kursi santai di pasir.
+
+Cocok buat kamu yang mau ‘satu tempat buat makan, renang, dan berjemur’ tanpa harus jalan jauh. Buka sampai jam 11 malam. Syarat pemakaian kolam renang sebaiknya cek langsung di lokasi.
+
+> Orca Beach Club TikTok: <https://www.tiktok.com/@orcabeachclub>
+
+> Peta: lihat ‘Peta Panduan Nusa Penida’ di bagian paling bawah
+
+## Ciao Bella (Restoran Italia Baru)
+
+![Ciao Bella Nusa Penida](https://images.gobaligo.id/images/2026-12/nusa-penida-ciao-bella.webp)
+
+Ciao Bella Nusa Penida
+
+Restoran Italia baru di Ped, dengan mural warna-warni yang Instagramable banget. Menu andalannya pizza napoletana panggang kayu bakar (adonan difermentasi 48 jam), hidangan panggang arang, dan roti buatan sendiri. Ada juga pasta dan tiramisu.
+
+Ada pengguna TikTok yang bilang pemiliknya orang Italia, dan beberapa bahan dibawa langsung dari Italia. Berbeda dengan tempat lain yang punya pemandangan laut, kalau kamu mau makan malam Italia yang proper, ini pilihan pas. Buka sampai jam 11 malam.
+
+> Situs resmi Ciao Bella Nusa Penida: <https://www.ciaobellanusapenida.org/>
+
+> Peta: lihat 'Peta Panduan Nusa Penida' di bagian paling bawah
+
+## Penida Colada
+
+![Penida Colada Beach Bar](https://images.gobaligo.id/images/2026-12/nusa-penida-penida-colada.webp)
+
+Penida Colada Beach Bar
+
+Restoran hits di tepi Pantai Ped, dengan lebih dari 9.000 ulasan di Google — salah satu yang paling banyak diulas di pulau ini. Konsepnya perpaduan masakan Australia + Indonesia, nggak ada kolam renang, tapi kamu bisa duduk langsung di pinggir pantai.
+
+Jam 4–6 sore ada Happy Hour minuman beralkohol beli 1 gratis 1, setiap malam mulai jam 7 ada musik live, dan dari tangga di depan dek kamu bisa langsung turun snorkeling. Buka setiap hari 08:00–23:00.
+
+> Situs resmi Penida Colada Beach Bar: <https://www.penidacolada.com/>
+
+> Peta: lihat 'Peta Panduan Nusa Penida' di bagian paling bawah
+
+## Khamara Beach Resort (Buka Maret 2026)
+
+![Khamara Beach Resort](https://images.gobaligo.id/images/2026-12/nusa-penida-khamara-beach.webp)
+
+Khamara Beach Resort
+
+Resor tepi pantai yang dibuka pada 1 Maret 2026, berlokasi di Ped. Kolam renangnya langsung menghadap laut, dan kalau cuaca cerah kamu bisa melihat Gunung Agung.
+
+Beach club restoran yang ada di dalam resort ini menyajikan makanan lokal dan internasional, malam harinya ada live music. Karena ini resort, kalau kamu bukan tamu dan mau pakai kolam renang, saran tanya dulu ke pihak hotel.
+
+> Website resmi Khamara Beach Resort: <https://khamarabeachresort.com/>
+
+> Peta: lihat di bagian paling bawah "Peta Panduan Nusa Penida"
 
 ## Amok Sunset
 
-Di Nusa Penida, ada satu restoran yang terkenal banget sama pemandangan sunset-nya yang cantik, namanya Amok Sunset. Restoran ini ada di Gamat Bay, pesisir barat Nusa Penida.
+Di Nusa Penida, ada satu restoran yang terkenal banget sama pemandangan sunset-nya, namanya Amok Sunset. Restoran ini ada di Gamat Bay, pesisir barat Pulau Penida.
 
 ![Amok Sunset](https://images.gobaligo.id/vocus/vocus_d8c7ad5003ba6d2b47576e9bab7931c3.jpg)
 
 Amok Sunset
 
-Arsitektur restonya memadukan atap tradisional Bali 'Bale Bale' dengan bangunan bambu modern, menciptakan suasana yang stylish tapi tetap tradisional. Yang bikin spesial, Amok Sunset punya 'sarang pribadi' di atas pohon, jadi kamu bisa nikmatin pemandangan dan sunset dari ketinggian.
+Sekarang nama lengkap Amok Sunset adalah Amok Sun & Cliff Club.
 
-Menu di Amok Sunset menggabungkan cita rasa tradisional Indonesia dengan makanan Barat, cocok buat semua selera. Yang wajib dicoba, pizza ayam signature mereka, taco Meksiko, chicken strips — semuanya enak banget!
+Arsitektur restoran ini memadukan atap tradisional Bali "Bale Bale" dengan bangunan bambu modern, menciptakan suasana yang stylish tapi tetap tradisional. Yang unik, Amok Sunset juga punya "sarang pribadi" di atas pohon, buat kamu yang mau menikmati pemandangan dan sunset dari ketinggian.
 
-Kalau kamu lagi cari tempat buat ngadem sambil nikmatin pemandangan, kulineran, dan relaksasi, Amok Sunset pilihan yang oke banget.
+Menu di Amok Sunset memadukan cita rasa tradisional Indonesia dengan makanan Barat, cocok buat semua selera. Yang wajib dicoba, pizza ayam signature-nya, taco Meksiko, dan chicken strip-nya enak banget.
 
-> Website resmi Amok Sunset: <https://amoksunset.com/>
+Kalau kamu lagi cari tempat buat menikmati pemandangan, kulineran, dan santai, Amok Sunset pilihan yang worth it.
 
-> Peta: lihat 'Peta Panduan Nusa Penida' di bagian paling bawah
+> Situs resmi Amok Sunset: <https://amoksunset.com/>
 
-## ELEVEN PENIDA BEACH CLUB
-
-ELEVEN PENIDA BEACH CLUB adalah salah satu beach club paling populer di Nusa Penida. Letaknya di pesisir utara Pulau Penida, dengan pemandangan pantai dan laut yang spektakuler.
-
-![ELEVEN PENIDA BEACH CLUB](https://images.gobaligo.id/vocus/vocus_3b5c4c5e2f2b8bd72ce1e9c71e940739.jpg)
-
-ELEVEN PENIDA BEACH CLUB
-
-ELEVEN PENIDA BEACH CLUB punya berbagai fasilitas dan aktivitas, termasuk restoran yang menyajikan aneka masakan dari berbagai daerah — ada masakan Indonesia, Barat, dan seafood; bar, kolam renang besar, kursi berjemur di pasir, dan lain-lain.
-
-Kalau kamu cari liburan pantai yang sempurna di Nusa Penida, ELEVEN PENIDA BEACH CLUB wajib banget masuk list kamu.
-
-> ELEVEN PENIDA BEACH CLUB 官網：
-> <https://www.instagram.com/elevenpenida.beachclub/>
-
-> 地圖：請參考最下面「Nusa Penida攻略地圖」
+> Peta: Lihat bagian paling bawah "Peta Panduan Nusa Penida"
 
 ## AMARTA Penida
 
-AMARTA Penida 餐廳和酒吧位於努沙佩尼達的西北角，是一個隱藏的寶石。它坐落在鬱鬱蔥蔥的綠地中，俯瞰著令人嘆為觀止的海景，是所有 Instagram 愛好者的夢想之地！
+AMARTA Penida Restaurant & Bar terletak di sudut barat laut Nusa Penida, benar-benar hidden gem. Tempatnya ada di tengah rimbunan hijau yang asri, menghadap pemandangan laut yang bikin speechless — surga banget buat para pecinta Instagram!
 
 ![AMARTA Penida](https://images.gobaligo.id/images/2026-03/1774881040205-collage_maker-22-oct-2023-08-39-am-4809_.jpg)
 
 AMARTA Penida
 
-想在Nusa Penida 拍攝「免排隊」的天空之門嗎？AMARTA Penida的特殊地理位置和就是為了拍照而設置的天空之門 Candi Bentar 能夠滿足你的需求喔！
+Mau foto 'Sky Gate' tanpa antre di Nusa Penida? Lokasi spesial AMARTA Penida dan Sky Gate Candi Bentar yang sengaja dibuat untuk foto bakal bikin kamu puas banget!
 
-這家原名 Green Kubu 的海邊餐廳有山坡上的餐廳區，往下走有無邊際泳池。當您在他們的無邊泳池旁安頓下來時，您將欣賞到海灣的全景，美得令人窒息。
+Restoran tepi pantai yang dulu bernama Green Kubu ini punya area makan di lereng bukit, dan kalau turun ke bawah ada kolam renang tanpa batas (infinity pool). Pas kamu sudah nyaman di pinggir kolam renang tanpa batas mereka, kamu bakal disuguhi pemandangan teluk yang super indah, bikin napas terasa tertahan.
 
-這裡的消費不高，用餐者就可以免費使用他們的設施。
+Di sini harganya nggak mahal, pengunjung yang makan bisa gratis pakai fasilitas mereka.
 
 > AMARTA Penida 官網：
 > <https://www.instagram.com/amarta_penida/>
 
-> 地圖：請參考最下面「Nusa Penida攻略地圖」
+> Peta: Lihat ‘Peta Panduan Nusa Penida’ di bagian paling bawah
 
 ## Secret Penida Beach Club
 
-Secret Penida Restaurant & Bar adalah sebuah oasis tropis yang tersembunyi di utara Nusa Penida, menawarkan pengalaman bersantap yang tenang. Restoran ini memiliki pemandangan tepi laut yang megah dan dekorasi anyaman rotan, yang sempurna menangkap esensi suasana pulau tropis.
+Secret Penida Restaurant & Bar adalah sebuah oasis tropis yang tersembunyi di utara Nusa Penida, menawarkan pengalaman bersantap yang tenang. Restoran ini punya pemandangan tepi laut yang spektakuler dan dekorasi anyaman bambu, benar-benar menggambarkan esensi suasana pulau tropis.
 
 ![Secret Penida Beach Club](https://images.gobaligo.id/images/2026-03/1774881079508-collage_maker-22-oct-2023-08-31-am-8951_.jpg)
 
 Secret Penida Restaurant & Bar
 
-Selain suasananya yang tropis, Secret Penida Restaurant & Bar juga menyajikan beberapa makanan terbaik di Nusa Penida, terutama hidangan Barat dan beberapa hidangan lokal. Sangat direkomendasikan Secret burger, burrito, dan smoothie bowls mereka!
+Selain suasananya yang tropis, Secret Penida Restaurant & Bar juga menyajikan beberapa makanan terbaik di Nusa Penida, terutama hidangan Barat dengan sedikit sentuhan lokal. Wajib coba Secret burger, burrito, dan smoothie bowls-nya, deh!
 
-Pada hari Jumat, Sabtu, dan Minggu, ada pertunjukan musik live. Disarankan datang lebih awal untuk memilih tempat duduk yang bagus dan menikmati pemandangan matahari terbenam yang menakjubkan!
+Ada pertunjukan musik live setiap Jumat, Sabtu, dan Minggu. Saran sih, datang lebih awal buat dapet tempat duduk yang oke sambil menikmati pemandangan sunset yang stunning!
 
 https://youtube.com/shorts/pcjhbEpvc18?si=Hg9Be0aD-D1kwRwn
 
-> Situs web resmi Secret Penida Beach Club:
+> Website resmi Secret Penida Beach Club:
 > <https://www.facebook.com/secretpenidacafe/>
 
-> Peta: Lihat 'Peta Panduan Nusa Penida' di bagian paling bawah
+> Peta: Lihat di bagian paling bawah "Peta Panduan Nusa Penida"
 
 ## Adiwana Warnakali Resort - Nusa Penida
 
-Restoran pemenang Tripadvisor Travelers' Choice 2023
+Pemenang Penghargaan Tripadvisor Travelers' Choice 2023
 
 ![Adiwana Warnakali Resort - Nusa Penida](https://images.gobaligo.id/images/2026-03/1774881138169-collage_maker-22-oct-2023-08-26-am-4108_.jpg)
 
-Mengenal Adiwana Warnakali Resort - Nusa Penida
+Review Adiwana Warnakali Resort - Nusa Penida
 
 Adiwana Warnakali Resort adalah resort di atas tebing di Nusa Penida yang menawarkan pemandangan luar biasa, relaksasi maksimal, dan petualangan tanpa batas.
 
-Resort ini berada 20 meter di atas pantai tropis Nusa Penida, dengan pemandangan laut dan pulau tetangga, Nusa Ceningan, yang spektakuler. Setiap kamar tersusun bertingkat menghadap pemandangan indah, cocok banget buat santai dan menikmati keindahan alam.
+Resort ini berada 20 meter di atas pantai tropis Nusa Penida, dengan pemandangan laut dan Pulau Ceningan yang memukau. Setiap kamar tersusun bertingkat dengan pemandangan indah, cocok banget buat santai dan menikmati alam.
 
-Resort punya berbagai fasilitas dan aktivitas buat bikin kamu rileks. Kamu bisa menghabiskan waktu di kolam renang yang menghadap laut, makan di The Warnakali Restaurant — restoran yang terpilih sebagai Tripadvisor Travelers' Choice 2023 — atau eksplorasi lingkungan resort yang cantik. Buat pemula, ada juga [kursus scuba diving](https://affiliate.klook.com/redirect?aid=116349&aff_adid=764738&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F81880-discovery-scuba-fun-dive-dune-penida-nusa-penida-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D6418b5c216) yang bisa dicoba. Resort ini juga punya spa terkenal, Tejas Spa, tempat kamu bisa menikmati berbagai pijat dan perawatan.
+Resort punya berbagai fasilitas dan aktivitas buat bikin kamu rileks. Kamu bisa menghabiskan waktu di kolam renang yang menghadap laut, makan di The Warnakali Restaurant (pemenang Tripadvisor Travelers' Choice 2023), atau eksplorasi lingkungan resort yang cantik. Pemula juga bisa coba [kursus scuba diving](https://affiliate.klook.com/redirect?aid=116349&aff_adid=764738&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F81880-discovery-scuba-fun-dive-dune-penida-nusa-penida-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D6418b5c216) di sini. Ada juga spa terkenal, Tejas Spa, buat berbagai pijat dan perawatan.
 
-Ini bukan resort mewah termahal di Nusa Penida, tapi jelas salah satu yang terbaik! Resort ini berada di tepi pantai, punya suite mewah dengan pemandangan laut yang luas dan sarapan yang melimpah. Pesan kamar [cek di sini](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=12145599) [Booking](https://booking.tpm.li/3tFPqiDE)
+Ini bukan resort mewah termahal di Nusa Penida, tapi salah satu yang terbaik! Resort ini di tepi pantai, punya suite besar dengan pemandangan laut dan sarapan lengkap. Pesan kamar [di sini](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=12145599) [Booking](https://booking.tpm.li/3tFPqiDE)
 
 > Website resmi Adiwana Warnakali Resort:
 > <https://adiwanahotels.com/warnakali-resort-nusa-penida-bali/>
 
 > Peta: lihat di bagian bawah 'Peta Panduan Nusa Penida'
 
-**Mau ke Nusa Penida? Cek paket wisata Klook di bawah ini!**
+**Mau ke Nusa Penida? Cek paket wisata Klook berikut ini!**
 
-- [Tur Sehari Nusa Penida (Berangkat dari Bali)](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739878&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F15758-nusa-penida-full-day-trip-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D7847cab48f)
-- [Tur Instagramable & Snorkeling Nusa Penida](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739878&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F26411-nusa-penida-instagram-private-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D370017bd78)
-- [Tiket Kapal Cepat Nusa Penida](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739878&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F23020-fast-boat-ticket-sanur-nusa-penida-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D39063e7b1d)
-- [Sewa Mobil Pribadi Nusa Penida](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739878&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F23014-nusa-penida-private-car-charter-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dd8cbaa8627)
+- [Tur Sehari Nusa Penida (dari Bali)](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739878&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F15758-nusa-penida-full-day-trip-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D7847cab48f)
+- [Jelajah Spot Instagramable & Diving di Nusa Penida](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739878&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F26411-nusa-penida-instagram-private-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D370017bd78)
+- [Tiket Kapal Cepat ke Nusa Penida](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739878&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F23020-fast-boat-ticket-sanur-nusa-penida-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D39063e7b1d)
+- [Sewa Mobil Pribadi di Nusa Penida](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739878&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F23014-nusa-penida-private-car-charter-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dd8cbaa8627)
 - [Tur Eksplorasi - Berangkat dari Bali (Kumpul di Pelabuhan Sanur)](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739878&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F54289-nusa-penida-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D76e0910049)
 - [Tur Multi-Hari Nusa Penida](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739883&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F50799-2d1n-nusa-penida-tour-include-hotel-island-hopping-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D27403b719a)
-- [Snorkeling Nusa Lembongan & Manta Bay](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739883&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F21684-nusa-lembongan-manta-bay-snorkeling-experience%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Df6a1d671a3)
-- [Pengalaman Snorkeling Nusa Penida](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739887&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F49082-snorkeling-experience-nusa-penida%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dad6a39918d)
-- [Sewa Motor Nusa Penida](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739887&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F26687-nusa-penida-scooter-rental%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D7434f423bc)
-- [Sewa Kapal Pribadi Nusa Penida & Lembongan](https://affiliate.klook.com/redirect?aid=116349&aff_adid=764788&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F92390-private-boat-charter-for-nusa-penida-and-lembongan%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D7668f8e7d8)
+- [Snorkeling di Nusa Lembongan & Manta Bay](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739883&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F21684-nusa-lembongan-manta-bay-snorkeling-experience%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Df6a1d671a3)
+- [Pengalaman Snorkeling di Nusa Penida](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739887&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F49082-snorkeling-experience-nusa-penida%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dad6a39918d)
+- [Sewa Motor di Nusa Penida](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739887&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F26687-nusa-penida-scooter-rental%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D7434f423bc)
+- [Tur Sewa Kapal Pribadi ke Nusa Penida & Nusa Lembongan](https://affiliate.klook.com/redirect?aid=116349&aff_adid=764788&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F92390-private-boat-charter-for-nusa-penida-and-lembongan%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D7668f8e7d8)
 
 ## Cactus Beach Club
 
-Cactus Beach Club (Cactus Beach Club) terletak di sudut timur laut Nusa Penida, sebuah beach club dan restoran yang penuh sinar matahari.
+Cactus Beach Club terletak di ujung timur laut Nusa Penida, sebuah beach club dan restoran yang penuh sinar matahari.
 
 ![Cactus Beach Club](https://images.gobaligo.id/images/2026-03/1774881195801-collage_maker-22-oct-2023-08-21-am-4378_.jpg)
 
 Cactus Beach Club
 
-Cactus Beach Club menyediakan tempat untuk berbagi piring dan minuman bersama teman sambil menikmati pemandangan pulau yang luar biasa indah. Berbaring di kursi berjemur yang nyaman, sambil menikmati minuman segar atau koktail dari bar, dan bersantailah. Dengarkan musik terbaik dari DJ yang manggung, dan rasakan hangatnya sinar matahari.
+Cactus Beach Club adalah tempat yang pas buat kamu dan teman-teman berbagi makanan dan minuman sambil menikmati pemandangan pulau yang super keren. Rebahan di kursi berjemur yang nyaman, sambil menyeruput minuman segar atau koktail dari bar. Dengerin musik keren dari DJ lokal sambil menikmati hangatnya sinar matahari.
 
-Restoran di Cactus Beach Club menyajikan hidangan Mediterania dengan sentuhan Asia yang halus. Menu menawarkan berbagai pilihan, termasuk seafood segar, pasta, dan pizza.
+Restoran di Cactus Beach Club menyajikan hidangan Mediterania dengan sentuhan Asia yang subtle. Menunya banyak pilihan, mulai dari seafood segar, pasta, sampai pizza. Semua worth it buat dicoba!
 
-Cactus Beach Club adalah tempat yang ideal untuk menikmati matahari terbenam. Restoran ini menawarkan pemandangan Samudra Hindia yang spektakuler, dan pemandangan sunset-nya benar-benar memukau. Mereka juga punya area bermain anak dan kolam renang anak.
+Cactus Beach Club adalah spot favorit buat lihat sunset. Restorannya punya pemandangan Samudra Hindia yang spektakuler, bikin momen matahari terbenam jadi luar biasa. Mereka juga punya area bermain anak dan kolam renang khusus anak-anak.
 
-> Situs resmi Cactus Beach Club: <https://www.cactusnusapenida.com/>
+> Website resmi Cactus Beach Club: <https://www.cactusnusapenida.com/>
 
-> Peta: Lihat 'Peta Panduan Nusa Penida' di bagian paling bawah
+> Peta: Cek bagian paling bawah 'Peta Panduan Nusa Penida'
 
 ## **The Chill Penida**
 
@@ -165,31 +259,31 @@ The Chill Penida adalah beach club yang ramah vegetarian dan vegan.
 
 The Chill Penida
 
-Siap-siap buat nikmatin sunbed, cocktail, infinity pool, pasir putih, pemandangan laut luas, angin sepoi-sepoi, ayunan romantis, dan rasain relaksasi total — pure happiness banget!
+Siap-siap buat menikmati kursi berjemur, koktail, kolam renang infinity, pasir putih, pemandangan laut luas, angin sepoi-sepoi, ayunan romantis, dan rasakan relaksasi total. Kebahagiaan banget, sih!
 
-Di The Chill Penida, sambil dengerin deburan ombak yang menenangkan sambil makan enak, rasanya super santai. Ini dia esensi makan di restoran Nusa Penida.
+Di The Chill Penida, sambil dengerin suara ombak yang menenangkan sambil makan enak, itu bener-bener bikin rileks. Inilah inti dari makan di restoran Nusa Penida.
 
-The Chill Penida juga beach club yang menyediakan makanan plant-based vegan. Resto ini punya infinity pool yang menghadap Samudra Hindia, Gunung Agung, Lombok, dan ladang rumput laut serta perahu nelayan lokal. Selain itu, ada juga musik DJ dan pertunjukan live music.
+The Chill Penida juga sebuah beach club yang menyediakan makanan nabati vegan. Restoran ini punya kolam renang tanpa batas yang menghadap Samudra Hindia, Gunung Agung, Lombok, dan ladang rumput laut serta perahu nelayan lokal. Selain itu, restoran ini juga menyediakan musik DJ dan pertunjukan musik live.
 
-> Website resmi The Chill Penida: <https://thechillpenida.com/>
+> Situs resmi The Chill Penida: <https://thechillpenida.com/>
 
-> Peta: lihat di bagian paling bawah "Peta Panduan Nusa Penida"
+> Peta: Lihat 'Peta Panduan Nusa Penida' di bagian paling bawah
 
 ## Acropora Bar & Restaurant
 
-Terletak di teluk yang tersembunyi, dikelilingi hutan hujan tropis yang rimbun
+Terletak di teluk yang terpencil, dikelilingi hutan hujan tropis yang lebat
 
 ![Acropora Bar & Restaurant](https://images.gobaligo.id/images/2026-03/1774881274088-collage_maker-21-oct-2023-10-04-pm-1338_.jpg)
 
 ACROPORA RESTAURANT
 
-Acropora adalah restoran milik Pramana Natura Resort, tempat yang pas buat santai sambil menikmati pemandangan indah. Resto ini punya area makan terbuka dengan pemandangan Samudra Hindia yang spektakuler. Menu Acropora mengusung seafood segar dan hidangan khas Mediterania. Menu andalannya antara lain: lobster bakar, ikan bakar segar, pasta, pizza, dan lainnya.
+Acropora adalah restoran milik resor Pramana Natura, tempat yang pas buat santai dan menikmati pemandangan indah. Restoran ini punya area makan terbuka dengan pemandangan Samudra Hindia yang spektakuler. Menu Acropora mengusung makanan laut segar dan hidangan khas Mediterania. Menu andalannya antara lain: lobster bakar arang, ikan bakar segar, pasta, pizza, dan lainnya.
 
-Kalau kamu cari pengalaman menginap yang sempurna di Nusa Penida, Pramana Natura wajib banget dicoba. Resort mewah ini bakal bawa kamu ke petualangan menginap yang luar biasa, dikelilingi kemewahan. Selain pemandangan laut yang epik, Pramana Natura juga punya fasilitas hotel lengkap yang bikin kamu dimanjakan. Kamu bisa nikmatin berbagai fasilitas seperti kolam renang cantik, Pramana Spa & Wellness buat relaksasi dan kebugaran, Acropora Bar & Restaurant buat santap lezat, dan The Natura Wedding Chapel buat pernikahan impian. Cek harga [di sini](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=37778046)
+Kalau kamu cari pengalaman menginap yang sempurna di Nusa Penida, Pramana Natura wajib banget dicoba. Resor mewah ini bakal bawa kamu petualangan menginap yang luar biasa, dikelilingi kemewahan. Selain pemandangan laut yang menakjubkan, Pramana Natura juga punya fasilitas hotel lengkap yang bikin kamu dimanjakan. Kamu bisa nikmatin berbagai fasilitas seperti kolam renang cantik, Pramana Spa & Wellness buat relaksasi dan kebugaran, Acropora Bar & Restaurant buat makanan lezat, dan The Natura Wedding Chapel buat pernikahan impian. Harga kamar [cek di sini](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=37778046)
 
-> Acropora Bar & Restaurant 官網：<https://pramanapenida.com/>
+> Situs resmi Acropora Bar & Restaurant: <https://pramanapenida.com/>
 
-> 地圖：請參考最下面「Nusa Penida攻略地圖」
+> Peta: lihat 'Peta Panduan Nusa Penida' di bagian paling bawah
 
 ## Singabu Sand Beach
 
@@ -199,45 +293,46 @@ Singabu Sand Beach
 
 Singabu adalah pantai cantik di Nusa Penida, terletak di bagian timur laut pulau. Pantai ini terkenal dengan pasir putihnya, air jernih, dan suasananya yang tenang.
 
-Di pantai ini ada penginapan Singabu Bungalows dan restoran Singabu Sand Beach, yang berada di lokasi strategis Nusa Penida. Tempat ini juga punya area makan terbuka dengan pemandangan pantai dan laut. Restorannya menyajikan berbagai masakan internasional, termasuk Meksiko, internasional, Asia, dan Indonesia.
+Di pantai ini ada penginapan Singabu Bungalows dan restoran Singabu Sand Beach, yang lokasinya strategis di Nusa Penida. Tempat ini juga punya area makan outdoor dengan pemandangan pantai dan laut. Restonya menyajikan berbagai hidangan internasional, termasuk Meksiko, internasional, Asia, dan Indonesia.
 
-Singabu Bungalows [menawarkan akomodasi murah yang berkualitas](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2996823).
+Penginapan Singabu Bungalows [menawarkan akomodasi murah berkualitas](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2996823).
 
-> Singabu Sand Beach 官網：
+> Situs resmi Singabu Sand Beach:
 > <https://www.facebook.com/singabubeachbarandgrill/>
 
-> 地圖：請參考最下面「Nusa Penida攻略地圖」
+> Peta: lihat 'Peta Panduan Nusa Penida' di bagian paling bawah
 
 ## Coco Penida Restaurant & Bar
 
 ![Coco Penida Restaurant & Bar](https://images.gobaligo.id/vocus/vocus_e82770e951d11071ffc259551c6acee0.jpg)
 
-Coco Penida Restaurant & Bar adalah restoran dan bar yang terletak di bagian utara Pulau Nusa Penida. Tempat ini menyajikan berbagai hidangan Meksiko, Amerika, dan Italia, plus aneka koktail, bir, dan minuman lainnya. Suasananya nyaman, stafnya ramah — cocok banget buat santai sambil menikmati makanan enak.
+Coco Penida Restaurant & Bar adalah restoran dan bar yang terletak di bagian utara Pulau Nusa Penida. Tempat ini menyajikan berbagai hidangan Meksiko, Amerika, dan Italia, serta aneka koktail, bir, dan minuman lainnya. Dengan suasana nyaman dan staf yang ramah, tempat ini cocok buat santai sambil menikmati makanan enak.
 
-Rekomendasi dari teman grup, makanannya enak. Stafnya perhatian banget, nanya soal alergi — selama sebulan di Indonesia baru pertama kali ditanya gitu, terasa banget perhatiannya. Semua staf ramah dan murah senyum. Salah satu dari mereka, entah staf atau bos, ibunya orang Taiwan jadi bisa bahasa Mandarin.
+Rekomendasi dari teman grup, makanannya enak banget. Stafnya perhatian banget, nanya soal alergi makanan — selama sebulan di Indonesia baru pertama kali ditanya gitu di restoran, bikin hati hangat. Semua karyawan ramah dan murah senyum. Salah satu dari mereka, entah staf atau pemilik, ibunya orang Taiwan jadi bisa bahasa Mandarin.
 
-> Website resmi Coco Penida Restaurant & Bar:
+> Website resmi coco penida restaurant & bar:
 > <https://www.instagram.com/cocopenida/>
 
-> Peta: lihat 'Peta Panduan Nusa Penida' di bagian paling bawah
+> Peta: lihat di bagian paling bawah "Peta Panduan Nusa Penida"
 
 ***
 
 **Mau ke Nusa Penida? Cek paket wisata Klook di bawah ini!**
 
 - [Tur Sehari Nusa Penida (Berangkat dari Bali)](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739878&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F15758-nusa-penida-full-day-trip-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D7847cab48f)
-- [Tur Instagramable & Snorkeling Nusa Penida](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739878&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F26411-nusa-penida-instagram-private-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D370017bd78)
+- [Wisata Spot Instagramable & Snorkeling Nusa Penida](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739878&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F26411-nusa-penida-instagram-private-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D370017bd78)
 - [Tiket Kapal Cepat Nusa Penida](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739878&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F23020-fast-boat-ticket-sanur-nusa-penida-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D39063e7b1d)
 - [Sewa Mobil Pribadi Nusa Penida](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739878&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F23014-nusa-penida-private-car-charter-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dd8cbaa8627)
-- [Tur Eksplorasi - Berangkat dari Bali (Kumpul di Pelabuhan Sanur)](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739878&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F54289-nusa-penida-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D76e0910049)
+- [Petualangan - Berangkat dari Bali (Kumpul di Pelabuhan Sanur)](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739878&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F54289-nusa-penida-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D76e0910049)
 - [Tur Multi-Hari Nusa Penida](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739883&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F50799-2d1n-nusa-penida-tour-include-hotel-island-hopping-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D27403b719a)
 - [Snorkeling di Nusa Lembongan & Manta Bay](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739883&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F21684-nusa-lembongan-manta-bay-snorkeling-experience%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Df6a1d671a3)
-- [Pengalaman Snorkeling Nusa Penida](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739887&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F49082-snorkeling-experience-nusa-penida%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dad6a39918d)
-- [Sewa Motor Nusa Penida](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739887&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F26687-nusa-penida-scooter-rental%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D7434f423bc)
-- [Tur Sewa Kapal Pribadi Nusa Penida & Lembongan](https://affiliate.klook.com/redirect?aid=116349&aff_adid=764788&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F92390-private-boat-charter-for-nusa-penida-and-lembongan%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D7668f8e7d8)
-- ---
+- [Snorkeling di Nusa Penida](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739887&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F49082-snorkeling-experience-nusa-penida%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dad6a39918d)
+- [Sewa Motor di Nusa Penida](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739887&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F26687-nusa-penida-scooter-rental%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D7434f423bc)
+- [Sewa Kapal Pribadi Nusa Penida & Lembongan](https://affiliate.klook.com/redirect?aid=116349&aff_adid=764788&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F92390-private-boat-charter-for-nusa-penida-and-lembongan%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D7668f8e7d8)
 
-## Peta Panduan Nusa Penida + Lokasi Restoran Ini: ([Klik untuk perbesar](https://www.google.com/maps/d/u/0/edit?mid=1Yf9zObBI_YnR6qMej7AUUiv9Lg_Cwtk&usp=sharing))
+## Peta Panduan Nusa Penida + Lokasi Restoran Ini: ([Klik untuk Perbesar](https://www.google.com/maps/d/u/0/edit?mid=1Yf9zObBI_YnR6qMej7AUUiv9Lg_Cwtk&usp=sharing))
+
+<iframe src="https://www.google.com/maps/d/u/0/embed?mid=1Yf9zObBI_YnR6qMej7AUUiv9Lg_Cwtk&ehbc=2E312F" width="640" height="640"></iframe>
 
 ***
 

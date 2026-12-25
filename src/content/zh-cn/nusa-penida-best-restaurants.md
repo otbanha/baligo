@@ -1,26 +1,48 @@
 ---
+title: 佩尼达岛美食和碧海蓝天：Nusa Penida的Top 15美食餐厅（2027版）
 slug: nusa-penida-best-restaurants
-title: 佩尼达岛美食和碧海蓝天：Nusa Penida的Top 10美食餐厅
-description: Top 9 Chill Places in Nusa Penida! 介绍九家在佩尼达岛拥有无边泳池、沙滩、夕阳美景，可以尽情放松享受的美食餐厅
+description: 佩尼达岛 15 家看海、泡无边泳池、赏夕阳的美食餐厅与海滩俱乐部，含 Caspla 潜水艇、FRANK 等近期话题新店，2026 年 12 月更新
 pubDate: 2023-10-22T00:00:00.000Z
-updatedDate: 2026-07-10T00:00:00.000Z
+pubHour: null
 category:
   - 峇里島分區攻略
   - 美食景點活動
-tags: []
-update: 2026/05/24
-heroImage: 'https://images.gobaligo.id/vocus/vocus_a814035ceed00b9d56b048de37f02303.jpg'
+tags:
+  - 佩尼達島美食
+  - 佩尼達島餐廳推薦
+  - 佩尼達島海灘俱樂部
+  - 佩尼達島夕陽餐廳
+  - 佩尼達島無邊際泳池餐廳
+  - 努沙佩尼達美食
+  - Nusa Penida restaurants
+  - best restaurants in Nusa Penida
+  - Nusa Penida beach club
+  - Nusa Penida sunset dinner
+  - Nusa Penida infinity pool restaurant
+  - Nusa Penida food guide
+  - kuliner Nusa Penida
+  - restoran di Nusa Penida
+  - beach club Nusa Penida
+  - tempat sunset Nusa Penida
+  - restoran kolam infinity Nusa Penida
+  - tempat makan di Nusa Penida
+heroImage: 'https://images.gobaligo.id/images/2026-12/1798192298590-index_eat.webp'
+imageAlt: ''
 originalUrl: 'https://vocus.cc/article/65348754fd89780001b2a259'
+updatedDate: 2026-12-25T00:00:00.000Z
+contentUpdatedAt: '2026-12-25T17:33:40+08:00'
+update: 2026/05/24
 lang: zh-cn
-_srcHash: 568df6454ec94777d0ca1381809d04c4
+_srcHash: 673a620fcfceb7fbab8be4f4c6324c70
 ---
-![佩尼达岛美食和碧海蓝天：Nusa Penida的Top 10美食餐厅](https://images.gobaligo.id/vocus/vocus_72f1c56bdf6326c2cfb52375320fb1a9.jpg)
 
-**先说结论**：佩尼达岛美食餐厅首选 **Amok Sunset**（位于西岸Gamat Bay，以夕阳美景闻名），本文精选10家兼具无边泳池、沙滩与夕阳景观的度假风餐厅，适合安排跳岛行程中的悠闲用餐时光。
+![佩尼達島美食和碧海藍天：Nusa Penida的Top 15美食餐廳](https://images.gobaligo.id/vocus/vocus_72f1c56bdf6326c2cfb52375320fb1a9.jpg)
+
+**先说结论**：佩尼达岛美食餐厅首选 **Amok Sunset**（位于西岸 Gamat Bay，以夕阳美景闻名），本文精选 15 家兼具无边泳池、沙滩与夕阳景观的度假风餐厅，适合安排跳岛行程中的悠闲用餐时光。想追新店，先看前面 6 家 2026 年 12 月新上榜的名单。
 
 Nusa Penida以其宛如天堂一般的沙滩、清澈的海水和充满异国风情的美食而闻名于世。在这个目的地，我们将带您探索最令人着迷的美食、放松地点。
 
-上一集我们介绍了[佩尼达岛的旅游攻略和九个佩尼达岛的自然美景](/zh-cn/blog/nusa-penida-guide/)；在这篇文章中，我们将介绍十家餐厅为你带来无尽的欢乐和度假的氛围，让您在假期中可以尽情享受。无论您是一位海滩爱好者、美食家，还是追求极致的放松，Nusa Penida都将给予您一个难以忘怀的体验。让我们一起开始这场探险，发现这个岛屿的奇妙之处，带您进入一个充满美丽和幸福的度假世界。
+上一集我们介绍了[佩尼达岛的旅游攻略和九个佩尼达岛的自然美景](/zh-cn/blog/nusa-penida-guide/)；在这篇文章中，我们将介绍 15 家餐厅为你带来无尽的欢乐和度假的氛围，让您在假期中可以尽情享受。无论您是一位海滩爱好者、美食家，还是追求极致的放松，Nusa Penida都将给予您一个难以忘怀的体验。让我们一起开始这场探险，发现这个岛屿的奇妙之处，带您进入一个充满美丽和幸福的度假世界。
 
 针对佩尼达岛我们共有五集介绍，一起来更深入认识这个海岛天堂！其他四集这里有传送门：
 
@@ -28,6 +50,90 @@ Nusa Penida以其宛如天堂一般的沙滩、清澈的海水和充满异国风
 2. [Nusa Penida 努沙佩尼达岛的浮潜点介绍，如何参加浮潜？](/zh-cn/blog/nusa-penida-snorkeling-guide/)
 3. [佩尼达岛出租车、Gojek/Grab、包车、摩托车交通攻略](/zh-cn/blog/nusa-penida-transport-guide/)
 4. [佩尼达岛的住宿推荐: 22间从奢华到平价的 Nusa Penida 好评住宿](/zh-cn/blog/nusa-penida-hotels-guide/)
+
+## Caspla Beach Club（潜水艇爆红）
+
+![Caspla Beach Club](https://images.gobaligo.id/images/2026-12/nusa-penida-caspla-beach-club.webp)
+
+Caspla Beach Club
+
+2026 年佩尼达岛在短视频上话题很高的就是 Caspla 的「UFO 潜水艇」：不用会游泳、不用下水，坐在有空调的舱里看珊瑚和鱼群。官网标价每人 Rp 2,500,000 起（常有折扣，以官网为准）。
+
+海滩俱乐部位于 Buyuk 海边，紧邻自家的私人码头，有面海无边泳池和 Caspla Bar & Restaurant，供应烤海鲜、印尼与西式料理、热带调酒。
+
+> Caspla Beach Club 官网：<https://casplabaligroup.com/>
+
+> 地图：请参考最下面「Nusa Penida攻略地图」
+
+## FRANK Penida（2026 新开）
+
+![FRANK Penida](https://images.gobaligo.id/images/2026-12/nusa-penida-frank-penida.webp)
+
+FRANK Penida
+
+Ped 一带 Bodong Bay 的全新海边餐酒馆，离 Buyuk 码头不远，从店里可以直接走到沙滩，看海、看船、看对面的巴厘岛。
+
+走简约木质风，菜色有水波蛋配哈罗米芝士、鹰嘴豆丸子碗（falafel bowl）等，调酒很上镜。每天 08:00–22:00，很适合当作开始环岛前或下船后的第一站。人均约 Rp 75,000–175,000。
+
+> FRANK Penida Instagram：<https://www.instagram.com/frankpenida/>
+
+> 地图：请参考最下面「Nusa Penida攻略地图」
+
+## Orca Beach Club
+
+![Orca Beach Club](https://images.gobaligo.id/images/2026-12/nusa-penida-orca-beach-club.webp)
+
+Orca Beach Club
+
+位于Toya Pakeh往Ped的海岸边，最显眼的是挑高的竹编大屋顶餐厅，前面就是大泳池、草地和沙滩躺椅。
+
+想要「一个地方吃饭、游泳、晒太阳」又不想跑太远的人很适合，营业到晚上11点。泳池使用条件建议到现场先确认。
+
+> Orca Beach Club TikTok：<https://www.tiktok.com/@orcabeachclub>
+
+> 地图：请参考最下面「Nusa Penida攻略地图」
+
+## Ciao Bella（新开意式餐厅）
+
+![Ciao Bella Nusa Penida](https://images.gobaligo.id/images/2026-12/nusa-penida-ciao-bella.webp)
+
+Ciao Bella Nusa Penida
+
+Ped新开的意大利餐厅，整面彩绘壁画很好拍。主打那不勒斯风窑烤披萨（面团发酵48小时）、炭烤料理和手作烘焙，也有意大利面和提拉米苏。
+
+有TikTok网友分享老板是意大利人，部分食材从意大利带来。和清单上其他海景店不同，想吃一顿像样的意式晚餐可以选它，营业到晚上11点。
+
+> Ciao Bella Nusa Penida 官网：<https://www.ciaobellanusapenida.org/>
+
+> 地图：请参考最下面「Nusa Penida攻略地图」
+
+## Penida Colada
+
+![Penida Colada Beach Bar](https://images.gobaligo.id/images/2026-12/nusa-penida-penida-colada.webp)
+
+Penida Colada Beach Bar
+
+Ped 海滩边的人气餐厅，Google 评论超过 9,000 则，是岛上评论数很多的一家。走澳洲＋印尼料理路线，没有泳池，但可以直接坐在海边。
+
+下午 4–6 点有调酒 Happy Hour 买一送一，每晚 7 点起有现场音乐，甲板前方的阶梯下去就能浮潜。每天 08:00–23:00。
+
+> Penida Colada Beach Bar 官网：<https://www.penidacolada.com/>
+
+> 地图：请参考最下面「Nusa Penida攻略地图」
+
+## Khamara Beach Resort（2026 年 3 月开幕）
+
+![Khamara Beach Resort](https://images.gobaligo.id/images/2026-12/nusa-penida-khamara-beach.webp)
+
+Khamara Beach Resort
+
+2026 年 3 月 1 日开幕的海边度假村，位在 Ped。泳池直接面海，天气好可以看到阿贡火山。
+
+附设的海滩俱乐部餐厅供应在地与国际料理，晚上有现场音乐。因为是度假村，非住客想用泳池建议先向店家询问。
+
+> Khamara Beach Resort 官网：<https://khamarabeachresort.com/>
+
+> 地图：请参考最下面「Nusa Penida攻略地图」
 
 ## Amok Sunset
 
@@ -37,32 +143,17 @@ Nusa Penida以其宛如天堂一般的沙滩、清澈的海水和充满异国风
 
 Amok Sunset
 
+Amok Sunset 现在的全名是 Amok Sun & Cliff Club。
+
 餐厅的建筑风格融合了巴厘岛传统的“Bale Bale”屋顶和现代竹子建筑，营造出一种时尚与传统相结合的氛围。特别的是，Amok Sunset还设有在树梢上的「私人小巢」，供客人在树顶上欣赏美景和日落。
 
 Amok Sunset的菜单融合了印尼传统风味和西方美食，满足了各种口味需求。值得一提的是，他们的招牌鸡肉披萨、墨西哥玉米饼、炸鸡条等小吃都非常美味。
 
 如果您正在寻找一个可以欣赏美景、享受美食和放松身心的地方，那么Amok Sunset是一个不错的选择。
 
-> Amok Sunset 官网：<https://amoksunset.com/>
+Amok Sunset 官网：<https://amoksunset.com/>
 
-> 地图：请参考最下面「Nusa Penida攻略地图」
-
-## ELEVEN PENIDA BEACH CLUB
-
-ELEVEN PENIDA BEACH CLUB是Nusa Penida最受欢迎的海滩俱乐部之一。它位于佩尼达岛的北部海岸，拥有壮丽的海滩和海景。
-
-![ELEVEN PENIDA BEACH CLUB](https://images.gobaligo.id/vocus/vocus_3b5c4c5e2f2b8bd72ce1e9c71e940739.jpg)
-
-ELEVEN PENIDA BEACH CLUB
-
-ELEVEN PENIDA BEACH CLUB提供各种设施和活动，包括融合各地美食的餐厅，包括印尼菜、西方菜和海鲜；酒吧、大型游泳池、沙滩上的日光浴床等。
-
-如果您正在寻找在Nusa Penida度过完美的海滩假期，ELEVEN PENIDA BEACH CLUB是您不容错过的选择。
-
-> ELEVEN PENIDA BEACH CLUB 官网：
-> <https://www.instagram.com/elevenpenida.beachclub/>
-
-> 地图：请参考最下面「Nusa Penida攻略地图」
+地图：请参考最下面「Nusa Penida攻略地图」
 
 ## AMARTA Penida
 
@@ -78,10 +169,10 @@ AMARTA Penida
 
 这里的消费不高，用餐者就可以免费使用他们的设施。
 
-> AMARTA Penida 官网：
-> <https://www.instagram.com/amarta_penida/>
+AMARTA Penida 官网：
+<https://www.instagram.com/amarta_penida/>
 
-> 地图：请参考最下面「Nusa Penida攻略地图」
+地图：请参考最下面「Nusa Penida攻略地图」
 
 ## Secret Penida Beach Club
 
@@ -112,9 +203,9 @@ https://youtube.com/shorts/pcjhbEpvc18?si=Hg9Be0aD-D1kwRwn
 
 Adiwana Warnakali Resort 是一家位于努沙佩尼达的悬崖顶度假村，提供无与伦比的美景、极致的放松和无尽的冒险。
 
-度假村坐落在努沙佩尼达热带海滩上方20米处，可欣赏到海洋和邻近岛屿金银岛的壮丽景色。每间客房都层层叠叠，俯瞰着美丽的景色，是放松身心和欣赏自然美景的理想场所。
+度假村坐落在努沙佩尼达热带海滩上方 20 米处，可欣赏到海洋和邻近岛屿金银岛的壮丽景色。每间客房都层层叠叠，俯瞰着美丽的景色，是放松身心和欣赏自然美景的理想场所。
 
-度假村拥有各种设施和活动，帮助客人放松身心。客人可以在面向海洋的游泳池旁度过一天，在获选2023 Tripadvisor Travelers' Choice的餐厅The Warnakali Restaurant用餐或探索度假村美丽的环境。新手也可以在这里体验他们的[水肺潜水课程](https://affiliate.klook.com/redirect?aid=116349&aff_adid=764738&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F81880-discovery-scuba-fun-dive-dune-penida-nusa-penida-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D6418b5c216)。度假村还拥有一家著名的水疗中心——Tejas Spa，客人可以在这里享受各种按摩和护理。
+度假村拥有各种设施和活动，帮助客人放松身心。客人可以在面向海洋的游泳池旁度过一天，在获选2023 Tripadvisor Travelers' Choice的餐厅 The Warnakali Restaurant 用餐或探索度假村美丽的环境。新手也可以在这里体验他们的[水肺潜水课程](https://affiliate.klook.com/redirect?aid=116349&aff_adid=764738&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F81880-discovery-scuba-fun-dive-dune-penida-nusa-penida-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D6418b5c216)。度假村还拥有一家著名的水疗中心——Tejas Spa，客人可以在这里享受各种按摩和护理。
 
 这不是Nusa Penida上最昂贵的豪华度假村，但绝对是最好的之一！这个度假村位于海滨，设有大型海景豪华套房和丰盛的早餐。订房[请参考这里](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=12145599) [Booking](https://booking.tpm.li/3tFPqiDE)
 
@@ -123,7 +214,7 @@ Adiwana Warnakali Resort 是一家位于努沙佩尼达的悬崖顶度假村，�
 
 > 地图：请参考最下面「Nusa Penida攻略地图」
 
-**想去佩尼达岛吗？可以看看下列的Klook旅行套装哦！**
+**想去佩尼达岛吗？可以看看下列的Klook旅行套装喔！**
 
 - [佩尼达岛一日游（巴厘岛出发）](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739878&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F15758-nusa-penida-full-day-trip-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D7847cab48f)
 - [佩尼达岛网红景点打卡 & 潜水之旅](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739878&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F26411-nusa-penida-instagram-private-tour-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D370017bd78)
@@ -174,7 +265,7 @@ The Chill Penida也是一家提供植物性素食的海滩俱乐部。餐厅提�
 
 ## Acropora Bar & Restaurant
 
-坐落在一个僻静的海湾，周围环绕著茂密的热带雨林
+坐落在一个僻静的海湾，周围环绕着茂密的热带雨林
 
 ![Acropora Bar & Restaurant](https://images.gobaligo.id/images/2026-03/1774881274088-collage_maker-21-oct-2023-10-04-pm-1338_.jpg)
 
@@ -209,7 +300,7 @@ Singabu Bungalows旅馆[提供优质的平价住宿](https://www.agoda.com/partn
 
 ![Coco Penida Restaurant & Bar](https://images.gobaligo.id/vocus/vocus_e82770e951d11071ffc259551c6acee0.jpg)
 
-Coco Penida Restaurant & Bar 是一家位于 Nusa Penida 岛北边的餐厅和酒吧。餐厅提供各种墨西哥、美国和意大利美食，以及各种鸡尾酒、啤酒和其他饮料。餐厅拥有舒适的氛围和友好的员工，是放松身心和享受美食的好地方。
+Coco Penida Restaurant & Bar 是一家位于 Nusa Penida 岛上北边的餐厅和酒吧。餐厅提供各种墨西哥、美国和意大利美食，以及各种鸡尾酒、啤酒和其他饮料。餐厅拥有舒适的氛围和友好的员工，是放松身心和享受美食的好地方。
 
 团友推荐，食物好吃，店员很贴心会问对什么过敏，在印尼一个月第一次在餐厅被问，感觉很贴心。所有员工也很热情，笑容满面，其中一个不知是店员还是老板，她妈妈是台湾人，所以会说中文。
 
@@ -232,9 +323,10 @@ Coco Penida Restaurant & Bar 是一家位于 Nusa Penida 岛北边的餐厅和�
 - [Nusa Penida浮潜体验](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739887&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F49082-snorkeling-experience-nusa-penida%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dad6a39918d)
 - [Nusa Penida摩托车出租](https://affiliate.klook.com/redirect?aid=116349&aff_adid=739887&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F26687-nusa-penida-scooter-rental%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D7434f423bc)
 - [佩尼达岛 & 蓝梦岛私人包船游](https://affiliate.klook.com/redirect?aid=116349&aff_adid=764788&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F92390-private-boat-charter-for-nusa-penida-and-lembongan%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D7668f8e7d8)
-- ---
 
 ## Nusa Penida攻略地图+这些餐厅的地图位置：（[点我放大](https://www.google.com/maps/d/u/0/edit?mid=1Yf9zObBI_YnR6qMej7AUUiv9Lg_Cwtk&usp=sharing)）
+
+<iframe src="https://www.google.com/maps/d/u/0/embed?mid=1Yf9zObBI_YnR6qMej7AUUiv9Lg_Cwtk&ehbc=2E312F" width="640" height="640"></iframe>
 
 ***
 
