@@ -58,6 +58,13 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
   image: SPOT_PREVIEW[s.id]?.image ?? '',
   url: (pack && pack.ARTICLES[slugOf(s.blogUrl)] ? blogHref(s.blogUrl, lang) : s.blogUrl) ?? '',
 }])));
+// 公測回饋：每一步都有一條，連到討論區同一串（站長 2026-12-26）；公測結束時拿掉這裡、.tp3-fb、#tp3-thread，以及 workers/forum-latest 的 THREAD
+const THREAD_URL = 'https://community.gobaligo.id/viewtopic.php?t=84';
+const FEEDBACK: Record<1 | 2 | 3, string> = {
+  1: t('填資料時哪裡卡住、哪個選項看不懂？'),
+  2: t('住宿區域好選嗎？車程跟你實際跑過的差多少？'),
+  3: t('這份行程會不會太趕、順序順不順？'),
+};
 // 常見問題：頁面上顯示，也輸出成 FAQPage 結構化資料
 const FAQ: [string, string][] = [
   [
@@ -213,10 +220,20 @@ const FAQ: [string, string][] = [
         <button type="submit" class="tp3-btn tp3-btn-ghost" data-next hidden>{t('下一步：自己選住宿區域')}</button>
       </div>
       <p class="tp3-quick-hint" data-quick-hint>{t('「一鍵建議排程」直接幫你選住宿區域、排好每天行程；想先挑想玩的、想去的景點，按「指定景點」。')}</p>
+      <aside class="tp3-fb">
+        <span class="tp3-fb-icon" aria-hidden="true">💬</span>
+        <p><b>{t('公測中，想聽你的意見')}</b>{FEEDBACK[1]}</p>
+        <a class="tp3-btn tp3-fb-btn" href={THREAD_URL} target="_blank" rel="noopener">{t('到討論區留言')} ↗</a>
+      </aside>
     </form>
 
     <!-- 步驟 2 -->
     <section id="tp3-step2" data-step="2" hidden>
+      <aside class="tp3-fb">
+        <span class="tp3-fb-icon" aria-hidden="true">💬</span>
+        <p><b>{t('公測中，想聽你的意見')}</b>{FEEDBACK[2]}</p>
+        <a class="tp3-btn tp3-fb-btn" href={THREAD_URL} target="_blank" rel="noopener">{t('到討論區留言')} ↗</a>
+      </aside>
       <div class="tp3-grid">
         <div>
           <h2 class="tp3-h2">{t('要住哪幾區？')}</h2>
@@ -260,6 +277,11 @@ const FAQ: [string, string][] = [
           <button type="button" class="tp3-btn tp3-btn-primary" data-action="share">{t('分享連結')}</button>
         </div>
       </div>
+      <aside class="tp3-fb">
+        <span class="tp3-fb-icon" aria-hidden="true">💬</span>
+        <p><b>{t('公測中，想聽你的意見')}</b>{FEEDBACK[3]}</p>
+        <a class="tp3-btn tp3-fb-btn" href={THREAD_URL} target="_blank" rel="noopener">{t('到討論區留言')} ↗</a>
+      </aside>
       <div id="tp3-todo"></div>
       <div id="tp3-must"></div>
       <div class="tp3-grid">
@@ -279,6 +301,16 @@ const FAQ: [string, string][] = [
         </aside>
       </div>
     </section>
+
+    {/* 討論區公測串的最新留言：讀 workers/forum-latest 產生的靜態 JSON，抓不到就不顯示。討論區只有中文，英文、印尼文頁不放 */}
+    {lang.startsWith('zh') && (
+      <section class="tp3-thread" id="tp3-thread" aria-labelledby="tp3-thread-title" hidden>
+        <h2 class="tp3-h2" id="tp3-thread-title">{t('大家的公測回饋')}</h2>
+        <p class="tp3-muted">{t('來自峇里島討論區的最新留言，大約每 30 分鐘更新。')}</p>
+        <ul id="tp3-thread-list"></ul>
+        <a class="tp3-btn tp3-fb-btn" href={THREAD_URL} target="_blank" rel="noopener">{t('看整串討論、留言')} ↗</a>
+      </section>
+    )}
 
     <section class="tp3-faq" aria-labelledby="tp3-faq-title">
       <h2 class="tp3-h2" id="tp3-faq-title">{t('峇里島行程規劃常見問題')}</h2>
@@ -383,6 +415,18 @@ const FAQ: [string, string][] = [
 .tp3-btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
 .tp3-btn-ghost:hover{border-color:var(--edge);background:var(--ground)}
 .tp3-btn-light{background:var(--sun);color:var(--ink)!important}
+.tp3-fb{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:18px 0;padding:14px 16px;background:var(--coral-l);border:2px solid var(--coral);border-radius:14px}
+.tp3-fb-icon{font-size:26px;line-height:1}
+.tp3-fb p{flex:1 1 220px;margin:0;font-size:14px;line-height:1.6}
+.tp3-fb p b{display:block;font-size:15px}
+.tp3 .tp3-fb-btn{background:var(--coral);color:#fff}
+.tp3 .tp3-fb-btn:hover{background:#A3401F}
+@media (max-width:519px){.tp3-fb p{flex-basis:calc(100% - 50px)}.tp3-fb-btn{width:100%}}
+.tp3-thread{margin-top:32px}
+.tp3-thread ul{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.tp3-thread li{margin:0;padding:12px 16px;background:var(--ground);border-left:4px solid var(--coral);border-radius:10px}
+.tp3-thread li a{font-size:13px;color:var(--muted)}
+.tp3-thread li p{margin:4px 0 0;font-size:14px;line-height:1.7;white-space:pre-line;overflow-wrap:anywhere}
 .tp3-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;justify-content:flex-end}
 .tp3-icon{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;font-size:15px;display:inline-flex;align-items:center;justify-content:center}
 .tp3-icon:hover:not(:disabled){border-color:var(--edge);background:var(--ground)}
@@ -2293,6 +2337,20 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     toast(L('已把 {title} 移到 D{day}', { title: itemLabel(it), day: target.dayNumber }));
     renderStep3();
   });
+
+  // ── 討論區公測串的最新留言 ──
+  async function loadThread() {
+    const box = document.getElementById('tp3-thread');
+    if (!box) return;
+    try {
+      const res = await fetch('https://images.gobaligo.id/data/forum-latest.json');
+      const posts: { author: string; date: string; url: string; text: string }[] = res.ok ? (await res.json()).thread ?? [] : [];
+      if (!posts.length) return;
+      $('#tp3-thread-list').innerHTML = posts.slice(0, 3).map((p) => `<li><b>${esc(p.author)}</b> <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.date)}</a><p>${esc(p.text)}</p></li>`).join('');
+      box.hidden = false;
+    } catch { /* 抓不到就不顯示 */ }
+  }
+  loadThread();
 
   // ── 啟動：先載入後台手動新增的景點（Atlas → 附近景點），最多等 2.5 秒 ──
   initSpotGeo();

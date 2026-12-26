@@ -807,6 +807,14 @@ export const TABLE: Table = {
   "2030 年 3 月 5 日 06:00 到 3 月 6 日 06:00": "06:00 on 5 March 2030 to 06:00 on 6 March 2030",
   "2031 年 3 月 24 日 06:00 到 3 月 25 日 06:00": "06:00 on 24 March 2031 to 06:00 on 25 March 2031",
   "2032 年 3 月 12 日 06:00 到 3 月 13 日 06:00": "06:00 on 12 March 2032 to 06:00 on 13 March 2032",
+  "填資料時哪裡卡住、哪個選項看不懂？": "Got stuck on a field, or found an option confusing?",
+  "住宿區域好選嗎？車程跟你實際跑過的差多少？": "Was it easy to pick areas? Do the drive times match what you've experienced?",
+  "這份行程會不會太趕、順序順不順？": "Is this plan too rushed? Does the order make sense?",
+  "公測中，想聽你的意見": "Public beta: tell us what you think",
+  "到討論區留言": "Reply on our forum (in Chinese)",
+  "大家的公測回饋": "Beta feedback",
+  "來自峇里島討論區的最新留言，大約每 30 分鐘更新。": "Latest replies from our Bali forum, updated about every 30 minutes.",
+  "看整串討論、留言": "Read the thread and reply",
 };
 
 /** 景點名稱、備註（鍵＝景點 id，行尾註解是繁中名稱，方便搜尋）。站長手動維護：後台新增景點後補一行；沒翻譯的備註在這個語言不顯示 */
