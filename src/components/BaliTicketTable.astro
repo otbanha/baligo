@@ -21,7 +21,7 @@
 
   <div class="tt-list" id="tt-list"></div>
 
-  <p class="tt-disclaimer">票價更新至 2026 年，現場價格可能調整。Klook / Agoda 為聯盟連結。</p>
+  <p class="tt-disclaimer">票價更新至 2026 年，現場價格可能調整。標示「本地客價」者為印尼本地遊客平日價（資料來源：detikBali，2026 年 12 月），外國遊客票價可能較高。Klook / Agoda 為聯盟連結。</p>
 </section>
 
 <script is:inline>
@@ -69,6 +69,24 @@
     { name:'Ubud Cooking Class', cat:'adventure', idr:400000, note:'含市場採購、3–5 道菜烹飪。約 4–5h。', klook:'https://www.klook.com/zh-TW/search/?query=ubud+cooking+class&aid=116349', agoda:false, warn:null },
     { name:'Uluwatu Paragliding', cat:'adventure', idr:1500000, note:'雙人滑翔傘，俯瞰印度洋，約 15–20 分鐘。', klook:'https://www.klook.com/zh-TW/search/?query=paragliding+uluwatu+bali&aid=116349', agoda:false, warn:null },
     { name:'River Tubing', cat:'adventure', idr:350000, note:'橡皮圈漂流叢林河道，約 2h。含裝備。', klook:'https://www.klook.com/zh-TW/search/?query=river+tubing+bali&aid=116349', agoda:false, warn:null },
+    // 以下為印尼本地遊客平日價（detikBali 2026-12-25）
+    { name:'Pantai Melasti 海灘', cat:'nature', idr:15000, note:'停車另計：機車 3,000、汽車 5,000。', klook:null, agoda:false, warn:'本地客價' },
+    { name:'Pantai Pandawa 海灘', cat:'nature', idr:45000, note:'含 Pandawa、Timbis 海灘與 Tebing Tanah Barak 接駁。', klook:null, agoda:false, warn:'本地客價' },
+    { name:'Kelingking Beach（Nusa Penida）', cat:'island', idr:25000, note:'恐龍灣。不含 Nusa Penida 入島費與船票。', klook:null, agoda:false, warn:'本地客價' },
+    { name:'Bali Bird Park', cat:'activity', idr:140000, note:'成人價，兒童 95,000。促銷價約 66,500–98,000。', klook:null, agoda:false, warn:'本地客價' },
+    { name:'Farm House Bedugul', cat:'activity', idr:175000, note:'成人價，兒童 140,000。', klook:null, agoda:false, warn:'本地客價' },
+    { name:'Kemenuh Butterfly Park', cat:'activity', idr:40000, note:'成人價，兒童 20,000。', klook:null, agoda:false, warn:'本地客價' },
+    { name:'The Bloom Garden', cat:'activity', idr:30000, note:'花園景點。', klook:null, agoda:false, warn:'本地客價' },
+    { name:'Bali Glass Bridge（Gianyar）', cat:'activity', idr:90000, note:'IDR 90,000–150,000。', klook:null, agoda:false, warn:'本地客價' },
+    { name:'AeroXspace', cat:'activity', idr:150000, note:'IDR 150,000–175,000。', klook:null, agoda:false, warn:'本地客價' },
+    { name:'Kebun Raya Bali（Bedugul 植物園）', cat:'nature', idr:25500, note:'峇里島植物園。', klook:null, agoda:false, warn:'本地客價' },
+    { name:'Sekumpul Waterfall', cat:'nature', idr:20000, note:'北部瀑布。', klook:null, agoda:false, warn:'本地客價' },
+    { name:'Suwat Waterfall', cat:'nature', idr:25000, note:'成人價，兒童 15,000。', klook:null, agoda:false, warn:'本地客價' },
+    { name:'Hidden Canyon Beji Guwang', cat:'nature', idr:180000, note:'峽谷健行。', klook:null, agoda:false, warn:'本地客價' },
+    { name:'Penglipuran 傳統村落', cat:'park', idr:25000, note:'成人價，兒童 15,000。', klook:null, agoda:false, warn:'本地客價' },
+    { name:'Taman Werdhi Budaya Art Center', cat:'park', idr:30000, note:'登巴薩藝術中心。成人價，兒童 20,000。', klook:null, agoda:false, warn:'本地客價' },
+    { name:'Bajra Sandhi Museum', cat:'park', idr:30000, note:'成人價，兒童 20,000。', klook:null, agoda:false, warn:'本地客價' },
+    { name:'Goa Lawah Temple', cat:'temple', idr:15000, note:'蝙蝠洞寺。成人價，兒童 10,000。', klook:null, agoda:false, warn:'本地客價' },
   ];
 
   function fmtIdr(n) {
