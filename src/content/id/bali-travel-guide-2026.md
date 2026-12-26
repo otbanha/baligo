@@ -18,23 +18,22 @@ embeds:
     url: 'https://youtu.be/UoGlRyAdyB8'
 lang: id
 _srcHash: a693650b9c3bb9268f56b7a45c308f4c
-_translateIncomplete: true
 ---
-![2026年峇里島自由行｜行前終極指南：出發前必看 7 大重點！簽證、換匯、住宿、電壓/轉接器...一次搞定](https://images.gobaligo.id/vocus/vocus_5ec06768be3729d47ff16e75a3e87684.jpg)
+![Liburan Mandiri ke Bali 2026｜Panduan Utama Sebelum Berangkat: 7 Hal Penting soal Visa, Tukar Uang, Penginapan, Listrik/Adaptor](https://images.gobaligo.id/vocus/vocus_5ec06768be3729d47ff16e75a3e87684.jpg)
 
 **7 Hal Penting Sebelum Berangkat, Langsung ke Intinya**
 
-1. **簽證**：線上辦好 e-VOA 電子落地簽（Rp 500,000，效期 30 天），入境走自動通關最快
-2. **入境**：出發前填好「All Indonesia」線上入境卡（含海關申報與健康聲明）
-3. **旅遊稅**：峇里島外國遊客稅 Rp 150,000，線上先繳可避免現場排隊
-4. **換匯**：帶新版大面額美金，只在授權換匯所（有政府認證標誌）換印尼盾
-5. **住宿分區**：熱鬧購物選庫塔/水明漾、衝浪派對選長谷、梯田文化選烏布、度假村選努沙杜瓦
-6. **交通**：市區用 Grab/Gojek 叫車，跨區一日遊建議包車
-7. **電壓**：230V、歐規雙圓孔插座，記得帶轉接頭
+1. **Visa**: Urus e-VOA (Visa on Arrival elektronik) secara online (Rp 500.000, berlaku 30 hari); saat tiba, lewat autogate paling cepat
+2. **Kedatangan**: Sebelum berangkat, isi kartu kedatangan online "All Indonesia" (termasuk deklarasi bea cukai dan pernyataan kesehatan)
+3. **Pajak wisata**: Pungutan wisatawan asing di Bali Rp 150.000; bayar online lebih dulu supaya nggak perlu antre di lokasi
+4. **Tukar uang**: Bawa dolar AS pecahan besar seri terbaru, dan tukar ke rupiah hanya di money changer resmi (yang punya logo sertifikasi pemerintah)
+5. **Pilih area menginap**: Keramaian dan belanja di Kuta/Seminyak, pesta selancar di Canggu, sawah terasering dan budaya di Ubud, resor di Nusa Dua
+6. **Transportasi**: Di dalam kota pakai Grab/Gojek; untuk tur sehari antar-wilayah, sebaiknya sewa mobil dengan sopir
+7. **Listrik**: 230V dengan stopkontak Eropa dua lubang bulat, jangan lupa bawa adaptor
 
 Video dan link di bawah ini akan membantu kamu menyelesaikannya satu per satu.
 
-2026 年 Tripadvisor 網友評選第一名的度假勝地——**峇里島**，你準備好了嗎？🏝️ 無論是想去烏布感受梯田寧靜，還是在長谷體驗衝浪派對，這支影片為你整理了「2026 峇里島行前終極指南」！
+Destinasi liburan peringkat pertama pilihan pengguna Tripadvisor 2026 — **Bali**, sudah siap? 🏝️ Entah kamu mau ke Ubud menikmati tenangnya sawah terasering, atau mencoba pesta selancar di Canggu, video ini sudah merangkum "Panduan Utama Sebelum ke Bali 2026" buat kamu!
 
 Kami bantu kamu pahamin semua yang ribet soal proses masuk Bali, pilihan transportasi, zonasi akomodasi, bahkan 'pajak wisata' yang baru banget. Jangan lupa tonton sampai akhir, ada juga peta offline super praktis dan daftar barang bawaan yang wajib kamu simak!
 
@@ -89,7 +88,7 @@ Berikut ini tautan berguna yang disebutkan dalam video:
 
 ### Rekomendasi Penginapan
 
-![住宿推薦](https://images.gobaligo.id/vocus/vocus_cb23993cde9c417ee4093fb3bd3de849.jpg)
+![Rekomendasi penginapan](https://images.gobaligo.id/vocus/vocus_cb23993cde9c417ee4093fb3bd3de849.jpg)
 
 Kami merekomendasikan penginapan di Bali yang semuanya berkualitas tanpa komplain, dan sudah diatur berdasarkan zona/kategori dengan detail. Buat kamu yang cari penginapan di Bali, jangan sampai kelewatan! Klik [di sini](/id/blog/?cat=%E4%BD%8F%E5%AE%BF%E6%8E%A8%E8%96%A6)
 
@@ -116,7 +115,7 @@ Kami merekomendasikan penginapan di Bali yang semuanya berkualitas tanpa komplai
 
 ## Rekomendasi Pengalaman Seru
 
-![推薦深度體驗](https://images.gobaligo.id/vocus/vocus_7158202f82112fc1d0f02beb30599cff.jpg)
+![Rekomendasi pengalaman seru](https://images.gobaligo.id/vocus/vocus_7158202f82112fc1d0f02beb30599cff.jpg)
 
 ### Workshop Kreatif di Seminyak/Canggu
 
@@ -146,7 +145,7 @@ Kami merekomendasikan penginapan di Bali yang semuanya berkualitas tanpa komplai
 
 ### Kelas Yoga
 
-![瑜珈課程](https://images.gobaligo.id/vocus/vocus_c2fe019bafedc7eb5860b11c5d97ceea.jpg)
+![Kelas yoga](https://images.gobaligo.id/vocus/vocus_c2fe019bafedc7eb5860b11c5d97ceea.jpg)
 
 - [Pengalaman Yoga di Canggu Yoga Centre](https://affiliate.klook.com/redirect?aid=116349&aff_adid=922464&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F86228-yoga-class-yoga-class-canggu-yoga-centre-pererenan-bali%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3Dc17fc7f020)
 - [Pengalaman Yoga Guan Yin](https://affiliate.klook.com/redirect?aid=116349&aff_adid=772420&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F96815-yoga-experience-guan-yin-yoga-shala-canggu%2F%3Fspm%3DSearchResult.SearchResult_LIST%26clickId%3D296be8316d)
@@ -158,7 +157,7 @@ Kami merekomendasikan penginapan di Bali yang semuanya berkualitas tanpa komplai
 
 ### Aktivitas Outdoor
 
-![戶外活動](https://images.gobaligo.id/vocus/vocus_b9d08056ca87707c17ba42c41712d2da.png)
+![Aktivitas outdoor](https://images.gobaligo.id/vocus/vocus_b9d08056ca87707c17ba42c41712d2da.png)
 
 Bali nggak cuma soal pantai kece dan resort mewah, lho. Ada banyak banget aktivitas outdoor seru yang tersembunyi, siap dieksplorasi sama kamu yang suka petualangan. Mau yang bikin adrenalin naik atau sekadar santai di alam, Bali punya semuanya. Ini dia 6 kategori dengan total 50 aktivitas outdoor paling hits, klik aja [di sini](/id/blog/bali-top-50-outdoor-activities/).
 

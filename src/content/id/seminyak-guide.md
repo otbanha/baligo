@@ -1,5 +1,5 @@
 ---
-title: 【2027 水明漾攻略】100 個必去地點地圖：精品購物、網美咖啡廳與 SPA 全收錄
+title: "【Panduan Seminyak 2027】Peta 100 Tempat Wajib: Belanja Butik, Kafe Estetik, dan SPA"
 slug: seminyak-guide
 description: >-
   Mau liburan ke Seminyak yang paling hits di Bali? Panduan lengkap ini berisi

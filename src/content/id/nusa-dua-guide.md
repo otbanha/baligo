@@ -1,8 +1,5 @@
 ---
-title: >-
-  【Nusa Dua攻略】Panduan Liburan Mandiri Terlengkap Nusa Dua/Tanjung Benoa: 40+
-  Resor Mewah, Tips Anti-Ribet Aktivitas Air, Kuliner Premium & Rencana
-  Perjalanan Anti-Gagal
+title: "【Panduan Nusa Dua】Liburan Mandiri Terlengkap Nusa Dua/Tanjung Benoa: 40+ Resor Mewah, Tips Aktivitas Air, Kuliner, dan Itinerary Anti-Gagal"
 slug: nusa-dua-guide
 description: >-
   Perpaduan Sempurna Kemewahan Ekstrem & Surga Air! Peta Liburan Mandiri Terbaik

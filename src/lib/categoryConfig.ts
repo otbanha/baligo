@@ -149,7 +149,7 @@ export const UI: Record<Lang, UI> = {
 
 export type RelatedItem = { path: string; label: string; desc: string };
 export type Faq = { q: string; a: string };
-export type Group = { emoji: string; name: string; slugs: string[] };
+export type Group = { key?: string; emoji: string; name: string; slugs: string[] };
 export type AreaRow = { area: string; who: string; price: string; vibe: string; path: string; anchor?: string };
 export type AreaTable = { caption: string; headers: string[]; rows: AreaRow[] };
 
@@ -745,7 +745,7 @@ function groupedConfig(strings: RichStrings, rules: { key: string; emoji: string
   const groups = rules.map(r => {
     const slugs = allSlugs.filter(sl => !taken.has(sl) && r.re.test(sl));
     slugs.forEach(sl => taken.add(sl));
-    return { emoji: r.emoji, name: names[r.key], slugs };
+    return { key: r.key, emoji: r.emoji, name: names[r.key], slugs };
   }).filter(g => g.slugs.length > 0);
   return { ...s, title: title(count), h1: h1(count), groups, featuredSlugs: featured.filter(sl => allSlugs.includes(sl)), isRich: true };
 }

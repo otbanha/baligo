@@ -1,5 +1,5 @@
 ---
-title: 【2027最新】峇里島機票怎麼買最便宜？Trip.com 搜尋技巧與省錢攻略
+title: "【Terbaru 2027】Cara Beli Tiket Pesawat ke Bali Paling Murah: Trik Cari di Trip.com dan Tips Hemat"
 slug: ticket
 description: >-
   Lagi siap-siap rencanain liburan ke Bali, tapi kaget sama harga tiket pesawat

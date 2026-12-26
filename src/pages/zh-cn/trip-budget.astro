@@ -1,22 +1,40 @@
 ---
-// 旅遊記帳簡中預覽頁（noindex）
+// 旅遊記帳（2026-12-26 開放收錄、進 sitemap）；從 /trip-planner/ 的「開始記帳」帶入行程
 import BaseHead from '../../components/BaseHead.astro';
 import Header from '../../components/Header.astro';
+import TopStrip from '../../components/TopStrip.astro';
 import Footer from '../../components/Footer.astro';
 import TripBudget from '../../components/TripBudget.astro';
+
+const hreflangs = [
+  { hreflang: 'zh-TW', href: 'https://gobaligo.id/trip-budget/' },
+  { hreflang: 'zh-CN', href: 'https://gobaligo.id/zh-cn/trip-budget/' },
+  { hreflang: 'zh-HK', href: 'https://gobaligo.id/zh-hk/trip-budget/' },
+  { hreflang: 'en',    href: 'https://gobaligo.id/en/trip-budget/' },
+  { hreflang: 'id',    href: 'https://gobaligo.id/id/trip-budget/' },
+  { hreflang: 'x-default', href: 'https://gobaligo.id/trip-budget/' },
+];
 ---
 
 <!doctype html>
 <html lang="zh-CN">
 <head>
   <BaseHead
+    hreflangs={hreflangs}
     title="巴厘岛旅游记账：事先付、当场付分开记"
-    description="把排好的巴厘岛行程直接变成账本，事先已付款和当场付款分开记，自动换算印尼盾，没网络也能记，可和旅伴同步。"
+    description="把排好的巴厘岛行程直接变成账本，事先已付款和当场付款分开记，自动换算印尼盾，可和旅伴同步。"
   />
-  <meta name="robots" content="noindex, nofollow" />
+  <script type="application/ld+json" set:html={JSON.stringify([
+    { '@context': 'https://schema.org', '@type': 'WebApplication', name: '巴厘岛旅游记账', url: 'https://gobaligo.id/zh-cn/trip-budget/', applicationCategory: 'FinanceApplication', operatingSystem: 'Any', inLanguage: 'zh-CN', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: '把排好的巴厘岛行程直接变成账本，事先已付款和当场付款分开记，自动换算印尼盾，可和旅伴同步。', publisher: { '@type': 'Organization', name: 'Go Bali Go', url: 'https://gobaligo.id/' } },
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首页', item: 'https://gobaligo.id/zh-cn/blog/' },
+      { '@type': 'ListItem', position: 2, name: '巴厘岛旅游记账', item: 'https://gobaligo.id/zh-cn/trip-budget/' },
+    ] },
+  ])} />
 </head>
 <body>
-  <Header lang="zh-cn" hideLangSwitcher />
+  <Header lang="zh-cn" basePath="trip-budget" />
+  <TopStrip lang="zh-cn" />
   <TripBudget lang="zh-cn" />
   <Footer lang="zh-cn" />
 </body>

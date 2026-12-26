@@ -136,7 +136,7 @@ const i18nJson = pack ? JSON.stringify({ table: pack.TABLE, articles: pack.ARTIC
 .tb-tag.spot{background:var(--green-l);color:var(--green-d)}
 .tb-tag.rest{background:var(--sun-l);color:#5A3B00}
 .tb-empty{padding:18px 2px;color:var(--muted);font-size:15px}
-.tb-fab{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;justify-content:center;padding:10px 16px calc(12px + env(safe-area-inset-bottom));pointer-events:none;background:linear-gradient(to top,#fff 55%,rgba(255,255,255,0))}
+.tb-fab{position:fixed;left:0;right:0;bottom:var(--mnav-height,0px);z-index:40;display:flex;justify-content:center;padding:10px 16px calc(12px + env(safe-area-inset-bottom));pointer-events:none;background:linear-gradient(to top,#fff 55%,rgba(255,255,255,0))}
 .tb-fab .tb-btn{pointer-events:auto;width:100%;max-width:420px;min-height:52px;font-size:17px;box-shadow:0 4px 16px rgba(29,43,42,.22)}
 
 /* 彈出的表單：手機從下方滑出，桌機置中 */
@@ -161,7 +161,7 @@ const i18nJson = pack ? JSON.stringify({ table: pack.TABLE, articles: pack.ARTIC
 .tb-books{list-style:none;margin:0;padding:0}
 .tb-books li{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);min-height:52px;font-size:15px}
 .tb-books li>span{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
-.tb-toast{position:fixed;left:50%;bottom:92px;transform:translate(-50%,12px);opacity:0;pointer-events:none;background:var(--ink);color:#fff;border-radius:10px;padding:10px 16px;font-size:15px;z-index:60;transition:opacity .2s,transform .2s;display:flex;gap:14px;align-items:center;max-width:calc(100vw - 32px);width:max-content}
+.tb-toast{position:fixed;left:50%;bottom:calc(var(--mnav-height,0px) + 92px);transform:translate(-50%,12px);opacity:0;pointer-events:none;background:var(--ink);color:#fff;border-radius:10px;padding:10px 16px;font-size:15px;z-index:60;transition:opacity .2s,transform .2s;display:flex;gap:14px;align-items:center;max-width:calc(100vw - 32px);width:max-content}
 .tb-toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
 .tb-toast button{all:unset;cursor:pointer;color:var(--sun);font-weight:700;padding:6px 2px;white-space:nowrap}
 @media (min-width:640px){.tb-sheet{margin:auto;border-radius:18px}.tb-sheet form,.tb-sheet .in{padding:24px}.tb-wrap{padding-top:32px}}
@@ -366,7 +366,7 @@ const i18nJson = pack ? JSON.stringify({ table: pack.TABLE, articles: pack.ARTIC
         <button class="tb-btn main wide" type="submit">${L('開始記帳')}</button>
         <div style="display:flex;flex-wrap:wrap;gap:0 24px;margin-top:-10px">
           <button type="button" class="tb-link" data-act="join">${L('輸入同步代碼')}</button>
-          ${plan ? '' : `<a class="tb-link" href="${PREFIX}/trip-planner-v3/">${L('先排行程，再帶進來')}</a>`}
+          ${plan ? '' : `<a class="tb-link" href="${PREFIX}/trip-planner/">${L('先排行程，再帶進來')}</a>`}
           ${cur() ? L('<button type="button" class="tb-link" data-act="setup-cancel">取消</button>') : ''}
         </div>
       </form>`;

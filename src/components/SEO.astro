@@ -283,8 +283,8 @@ if (!suppressFaq && !bodyHasFaqSchema) {
 }
 
 // ── 固定日期節慶 Event ───────────────────────────────────────────────────────
-// 這類節慶在 SERP 上常出現互相矛盾的日期（Nyepi 2027 就有多家寫成 3/8，實為前夜
-// 的 Ogoh-ogoh 遊行），Event schema 是最強的日期消歧訊號。日期以 slug 指定，
+// 這類節慶在 SERP 上常出現互相矛盾的日期（Nyepi 2027 以官方假日 SKB 的 3/8 為準），
+// Event schema 是最強的日期消歧訊號。日期以 slug 指定，
 // 避免誤套到其他文章；時區用峇里島的 WITA (UTC+8)。
 type FestivalEvent = {
   start: string;
@@ -296,9 +296,9 @@ type FestivalEvent = {
 
 const FESTIVAL_EVENTS: Record<string, FestivalEvent> = {
   'Nyepi-ogoh-ogoh-2027': {
-    start: '2027-03-09T06:00:00+08:00',
-    end:   '2027-03-10T06:00:00+08:00',
-    eve:   { start: '2027-03-08T16:00:00+08:00', end: '2027-03-08T23:59:00+08:00' },
+    start: '2027-03-08T06:00:00+08:00',
+    end:   '2027-03-09T06:00:00+08:00',
+    eve:   { start: '2027-03-07T16:00:00+08:00', end: '2027-03-07T23:59:00+08:00' },
     names: {
       'zh-tw': '2027 峇里島靜居日（Nyepi）',
       'zh-hk': '2027 峇里島靜居日（Nyepi）',

@@ -1,7 +1,5 @@
 ---
-title: >-
-  【2027印尼/Bali Wajib Beli】Soffell Anti Nyamuk, Minyak Kayu Putih, Minyak Lebah —
-  Tiga Obat Andalan Rumahan yang Wajib Kamu Punya
+title: "【Wajib Beli di Bali 2027】Soffell Anti Nyamuk, Minyak Kayu Putih, Minyak Tawon — Tiga Obat Andalan Rumahan yang Wajib Kamu Punya"
 slug: indonesia-three-essential-oils
 description: >-
   Tiga obat rumah tangga wajib beli di Bali adalah obat anti nyamuk nasional

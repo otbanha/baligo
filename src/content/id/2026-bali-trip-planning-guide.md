@@ -1,5 +1,5 @@
 ---
-title: 【2026 峇里島自由行】7 步驟輕鬆規劃完美旅程：機票、簽證、區域選擇與包車全攻略
+title: "【Bali Mandiri 2026】7 Langkah Mudah Rencanakan Liburan Sempurna: Tiket, Visa, Pilih Area, dan Sewa Mobil"
 slug: 2026-bali-trip-planning-guide
 description: >-
   Pertama kali ke Bali? Panduan 7 langkah ini bakal bikin kamu dari pemula jadi

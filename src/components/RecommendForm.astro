@@ -69,7 +69,7 @@ const APPS_SCRIPT_URL = import.meta.env.PUBLIC_MAP_FORM_URL || '';
 <style>
   .fab {
     position: fixed;
-    bottom: calc(100px + env(safe-area-inset-bottom, 0px));
+    bottom: calc(100px + var(--mnav-height, env(safe-area-inset-bottom, 0px)));
     right: 16px;
     background: #2d8653;
     color: #fff;

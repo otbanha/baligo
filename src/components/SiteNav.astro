@@ -1,0 +1,276 @@
+---
+// 桌面版主選單（≥901px，五個語言）。手機與平板直向用 MobileNav。選單內容在 data/siteMenus.ts。
+// 由 TopStrip.astro 帶出。
+import { getPostIndex } from '../utils/post-index';
+import { getNav, navState } from '../data/siteMenus';
+import type { Lang } from '../lib/categoryConfig';
+
+interface Props {
+  lang?: Lang;
+  /** 目前文章的分類，用來標示所在的選單 */
+  currentCategories?: string[];
+}
+const { lang = 'zh-tw', currentCategories = [] } = Astro.props;
+const { menus, planner, deal } = getNav(lang);
+const TEXT = {
+  'zh-tw': { nav: '主選單', count: (n: number) => `${n} 篇`, newTab: '另開分頁' },
+  'zh-hk': { nav: '主選單', count: (n: number) => `${n} 篇`, newTab: '另開分頁' },
+  'zh-cn': { nav: '主菜单', count: (n: number) => `${n} 篇`, newTab: '新标签页' },
+  en: { nav: 'Main menu', count: (n: number) => `${n}`, newTab: 'New tab' },
+  id: { nav: 'Menu utama', count: (n: number) => `${n}`, newTab: 'Tab baru' },
+};
+const t = TEXT[lang];
+
+const { categoryCounts } = await getPostIndex('blog');
+
+const { isHere, active } = navState(Astro.url.pathname, currentCategories, menus);
+---
+
+<nav class="site-nav" data-lang={lang} aria-label={t.nav} data-pagefind-ignore>
+  <div class="site-nav-inner">
+    <ul class="site-nav-list">
+      {menus.map(m => (
+        <li class:list={['site-nav-item', { 'is-active': m === active }]}>
+          {m.columns ? (
+            <>
+              <button type="button" class="site-nav-top" aria-expanded="false" aria-controls={`site-nav-${m.id}`}>
+                {m.short}
+                <svg class="site-nav-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 1l4 4 4-4" /></svg>
+              </button>
+              <div class="site-nav-panel" id={`site-nav-${m.id}`} hidden>
+                {m.columns.map((col, ci) => (
+                  <div class="site-nav-col">
+                    <p class="site-nav-col-title" id={`site-nav-${m.id}-${ci}`}>{col.title}</p>
+                    <ul aria-labelledby={`site-nav-${m.id}-${ci}`}>
+                      {col.items.map(i => (
+                        <li>
+                          <a
+                            href={i.href}
+                            aria-current={isHere(i.href) ? 'page' : undefined}
+                            target={i.external ? '_blank' : undefined}
+                            rel={i.external ? 'noopener' : undefined}
+                          >
+                            <span>{i.label}</span>
+                            {i.cat && categoryCounts[i.cat] && <span class="site-nav-count">{t.count(categoryCounts[i.cat])}</span>}
+                            {i.external && <span class="site-nav-count">{t.newTab}</span>}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            </>
+          ) : (
+            <a
+              class="site-nav-top"
+              href={m.href}
+              aria-current={m.href && isHere(m.href) ? 'page' : undefined}
+              target={m.external ? '_blank' : undefined}
+              rel={m.external ? 'noopener' : undefined}
+              aria-label={m.external ? `${m.label} (${t.newTab})` : undefined}
+            >
+              {m.short}
+              {m.external && <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 1h6v6M9 1L1.5 8.5" /></svg>}
+            </a>
+          )}
+        </li>
+      ))}
+    </ul>
+    <div class="site-nav-actions">
+      <a class="site-nav-btn" href={planner.href} aria-current={isHere(planner.href) ? 'page' : undefined}>{planner.short}</a>
+      <a class="site-nav-btn site-nav-btn--deal" href={deal.href} aria-current={isHere(deal.href) ? 'page' : undefined}>{deal.short}</a>
+    </div>
+  </div>
+</nav>
+
+<style is:global>
+.site-nav { display: none; }
+
+@media (min-width: 901px) {
+  /* html 與 body 同時設 overflow-x: hidden 時，body 會變成捲動容器，頁面上所有
+     position: sticky 都會失效。clip 一樣會裁掉水平溢出，但不會產生捲動容器。
+     只在有新選單的頁面套用，其他頁面與手機版維持原樣。 */
+  html:has(.site-nav),
+  html:has(.site-nav) body { overflow-x: clip; }
+
+  /* header 與選單固定在頂部，共 110px：錨點與 scrollIntoView 都要讓出這段 */
+  html:has(.site-nav) {
+    --site-nav-bottom: 110px;
+    --strip-height: 46px;
+    --anchor-gap: 14px;
+    scroll-padding-top: 110px;
+  }
+
+  /* logo 列與選單是同一塊，中間不放金線與陰影，陰影改由選單投在頁面上 */
+  html:has(.site-nav) header:has(~ .site-nav) { border-bottom: 0; box-shadow: none; }
+
+  .site-nav {
+    display: block;
+    position: sticky;
+    /* header 高 64px；少 1px 讓選單塞進 header 底下，瀏覽器縮放時才不會露出細縫 */
+    top: 63px;
+    z-index: 90;
+    background: #122849;
+    box-shadow: 0 2px 14px rgba(18, 40, 73, 0.28);
+    line-height: 1.5;
+  }
+  .site-nav ul { list-style: none; margin: 0; padding: 0; }
+  .site-nav-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    height: 46px;
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+  }
+  .site-nav-list { display: flex; margin-left: -14px !important; }
+  .site-nav-item { position: relative; display: flex; }
+
+  .site-nav-top {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 3px 14px 0;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    background: none;
+    color: #fff;
+    font: inherit;
+    font-size: 15px;
+    white-space: nowrap;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .site-nav-top:hover { background: rgba(255, 255, 255, 0.09); color: #fff; }
+  .site-nav-item.is-active > .site-nav-top { border-bottom-color: #f5b942; font-weight: 600; }
+  .site-nav-top[aria-expanded="true"] { background: #fff; color: #122849; border-bottom-color: #fff; }
+  .site-nav-chevron { transition: transform 0.15s; }
+  .site-nav-top[aria-expanded="true"] .site-nav-chevron { transform: rotate(180deg); }
+
+  .site-nav-panel {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    display: flex;
+    gap: 12px;
+    width: max-content;
+    padding: 16px 14px 18px;
+    background: #fff;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 14px 30px rgba(18, 40, 73, 0.22);
+  }
+  .site-nav-panel[hidden] { display: none; }
+  .site-nav-col { min-width: 190px; }
+  .site-nav-col-title {
+    margin: 0 0 4px;
+    padding: 0 12px;
+    font-size: 13px;
+    color: var(--text-light);
+  }
+  .site-nav-col a {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 7px 12px;
+    border-radius: 6px;
+    font-size: 15px;
+    color: #122849;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .site-nav-col a:hover { background: #eef2f8; color: #122849; }
+  .site-nav-col a[aria-current="page"] { background: #122849; color: #fff; }
+  .site-nav-count { font-size: 13px; color: var(--text-light); font-variant-numeric: tabular-nums; }
+  .site-nav-col a[aria-current="page"] .site-nav-count { color: #d9e1ee; }
+
+  .site-nav-actions { display: flex; align-items: center; gap: 10px; }
+  .site-nav-btn {
+    padding: 3px 14px;
+    border: 1px solid #f5b942;
+    border-radius: 6px;
+    color: #f5b942;
+    font-size: 15px;
+    font-weight: 600;
+    white-space: nowrap;
+    text-decoration: none;
+  }
+  .site-nav-btn:hover { background: rgba(245, 185, 66, 0.16); color: #ffcb5f; }
+  .site-nav-btn--deal { background: #f5b942; color: #2b1c17; }
+  .site-nav-btn--deal:hover { background: #ffcb5f; border-color: #ffcb5f; color: #2b1c17; }
+
+  .site-nav-top:focus-visible { outline: 2px solid #f5b942; outline-offset: -3px; }
+  .site-nav-btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+  .site-nav-col a:focus-visible { outline: 2px solid #1A365D; outline-offset: -2px; }
+}
+
+/* 十個選單在較窄的桌面要收緊 */
+@media (min-width: 901px) and (max-width: 1200px) {
+  .site-nav-top { padding-left: 9px; padding-right: 9px; }
+  .site-nav-list { margin-left: -9px !important; }
+  .site-nav-btn { padding-left: 10px; padding-right: 10px; }
+}
+@media (min-width: 901px) and (max-width: 1040px) {
+  .site-nav-top { padding-left: 7px; padding-right: 7px; gap: 5px; font-size: 14px; }
+  .site-nav-list { margin-left: -7px !important; }
+  .site-nav-btn { padding-left: 8px; padding-right: 8px; font-size: 14px; }
+}
+/* 印尼文字最長，最窄的桌面寬度再收緊 */
+@media (min-width: 901px) and (max-width: 1000px) {
+  .site-nav[data-lang="id"] .site-nav-top { padding-left: 4px; padding-right: 4px; gap: 4px; }
+  .site-nav[data-lang="id"] .site-nav-list { margin-left: -4px !important; }
+}
+@media (min-width: 901px) and (max-width: 940px) {
+  .site-nav[data-lang="id"] .site-nav-top { font-size: 13px; }
+}
+@media print {
+  .site-nav { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-nav-chevron { transition: none; }
+}
+</style>
+
+<script>
+  const nav = document.querySelector<HTMLElement>('.site-nav');
+  if (nav) {
+    const buttons = Array.from(nav.querySelectorAll<HTMLButtonElement>('button.site-nav-top'));
+    const panelOf = (b: HTMLButtonElement) => document.getElementById(b.getAttribute('aria-controls')!)!;
+    const openButton = () => buttons.find(b => b.getAttribute('aria-expanded') === 'true');
+
+    const setOpen = (b: HTMLButtonElement, open: boolean) => {
+      b.setAttribute('aria-expanded', String(open));
+      const panel = panelOf(b);
+      panel.hidden = !open;
+      // 靠右的選單展開後若超出畫面，往左移回來
+      panel.style.translate = '';
+      const over = open ? panel.getBoundingClientRect().right - document.documentElement.clientWidth + 8 : 0;
+      if (over > 0) panel.style.translate = `${-over}px`;
+    };
+    const closeAll = () => buttons.forEach(b => setOpen(b, false));
+
+    buttons.forEach(b => b.addEventListener('click', () => {
+      const willOpen = b.getAttribute('aria-expanded') !== 'true';
+      closeAll();
+      if (willOpen) setOpen(b, true);
+    }));
+
+    document.addEventListener('click', e => {
+      if (!nav.contains(e.target as Node)) closeAll();
+    });
+    nav.addEventListener('focusout', e => {
+      const next = e.relatedTarget as Node | null;
+      if (next && !nav.contains(next)) closeAll();
+    });
+    document.addEventListener('keydown', e => {
+      const b = openButton();
+      if (e.key !== 'Escape' || !b) return;
+      closeAll();
+      b.focus();
+    });
+    // 同頁錨點（例如已在旅遊專題頁）不會換頁，點了也要收起來
+    nav.querySelectorAll('.site-nav-panel a').forEach(a => a.addEventListener('click', closeAll));
+  }
+</script>

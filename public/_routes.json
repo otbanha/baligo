@@ -19,6 +19,10 @@
     "/og-2026.jpg",
     "/webmcp.js",
     "/hero-map.json",
-    "/article-index.json"
+    "/article-index.json",
+    "/article-index-en.json",
+    "/article-index-id.json",
+    "/article-index-zh-cn.json",
+    "/article-index-zh-hk.json"
   ]
 }

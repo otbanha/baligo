@@ -864,6 +864,11 @@ const socialLinks = [
 :global(.promo-cta) { font-size: 13px; font-weight: 700; color: var(--gold); }
 .layout { display: grid; grid-template-columns: 260px 1fr; max-width: 1400px; margin: 0 auto; min-height: calc(100vh - 64px); align-items: start; }
 .sidebar { position: sticky; top: 64px; height: calc(100vh - 64px); overflow-y: auto; background: var(--white); border-right: 1px solid rgba(197,160,89,0.2); padding: 1.5em 1em; }
+/* 桌面版：分類已併入上方主選單，不放側欄 */
+@media (min-width: 901px) {
+  .layout { grid-template-columns: minmax(0, 1fr); max-width: 1140px; }
+  .sidebar { display: none; }
+}
 .sidebar::-webkit-scrollbar { width: 4px; }
 .sidebar::-webkit-scrollbar-thumb { background: rgba(197,160,89,0.3); border-radius: 2px; }
 .sidebar-section { margin-bottom: 1.8em; }

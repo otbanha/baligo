@@ -120,8 +120,22 @@ const tickets = defineCollection({
   }),
 });
 
+// 下載專區 /downloads/（CMS：📥 下載專區）
+const downloads = defineCollection({
+  loader: glob({ base: './src/content/downloads', pattern: '**/*.md' }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string().optional(),
+    url: z.string(),
+    format: z.string().default('PDF'),
+    button: z.preprocess(v => (v === '' || v == null) ? undefined : v, z.string().default('下載')),
+    loginRequired: z.boolean().optional().default(false),
+    order: z.preprocess(v => (v === '' || v == null) ? undefined : v, z.coerce.number().default(100)),
+  }),
+});
+
 export const collections = {
-  blog, blocks, promotions, tickets,
+  blog, blocks, promotions, tickets, downloads,
   'zh-cn': zhcn,
   'zh-hk': zhhk,
   'en': en,

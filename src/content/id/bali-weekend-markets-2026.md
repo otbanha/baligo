@@ -1,8 +1,6 @@
 ---
 slug: bali-weekend-markets-2026
-title: >-
-  【2027年版】Masih Ada yang Berlangsung! Empat Pasar Liburan di Bali: Pengalaman
-  Belanja Paling Lokal Banget
+title: "【2027】Masih Ada yang Berlangsung! Empat Pasar Liburan di Bali: Pengalaman Belanja Paling Lokal Banget"
 description: Pasar Mingguan yang Masih Jalan di 2024
 pubDate: '2024-02-25'
 updatedDate: 2026-12-09T00:00:00.000Z

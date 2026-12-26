@@ -36,3 +36,6 @@ ruflo
 scripts/gsc-snapshots/
 report.md
 .env
+
+# 各語系搜尋索引：build 時產生
+public/article-index-*.json

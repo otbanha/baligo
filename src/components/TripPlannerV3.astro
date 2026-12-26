@@ -27,8 +27,9 @@ const i18nJson = pack ? JSON.stringify({ table: pack.TABLE, spots: pack.SPOTS, a
 
 const companions = [
   ['couple', t('情侶・蜜月')], ['family', t('親子')], ['friends', t('朋友')],
-  ['solo', t('一個人')], ['elderly', t('帶長輩')], ['group', t('團體')],
+  ['solo', t('一個人')], ['elderly', t('帶長輩')],
 ];
+// 「團體」選項拿掉了（站長 2026-12-26：沒什麼意義）；舊的分享連結、存檔裡的 group 當成「朋友」
 const flights = [['am', t('上午')], ['pm', t('下午')], ['eve', t('晚上')]];
 const interests = Object.entries(INTEREST_LABEL).map(([k, v]) => [k, t(v)]);
 
@@ -57,6 +58,13 @@ const previewJson = JSON.stringify(Object.fromEntries(tripPlannerSpots.map((s) =
   image: SPOT_PREVIEW[s.id]?.image ?? '',
   url: (pack && pack.ARTICLES[slugOf(s.blogUrl)] ? blogHref(s.blogUrl, lang) : s.blogUrl) ?? '',
 }])));
+// 公測回饋：每一步都有一條，連到討論區同一串（站長 2026-12-26）；公測結束時拿掉這裡、.tp3-fb、#tp3-thread，以及 workers/forum-latest 的 THREAD
+const THREAD_URL = 'https://community.gobaligo.id/viewtopic.php?t=84';
+const FEEDBACK: Record<1 | 2 | 3, string> = {
+  1: t('填資料時哪裡卡住、哪個選項看不懂？'),
+  2: t('住宿區域好選嗎？車程跟你實際跑過的差多少？'),
+  3: t('這份行程會不會太趕、順序順不順？'),
+};
 // 常見問題：頁面上顯示，也輸出成 FAQPage 結構化資料
 const FAQ: [string, string][] = [
   [
@@ -212,10 +220,20 @@ const FAQ: [string, string][] = [
         <button type="submit" class="tp3-btn tp3-btn-ghost" data-next hidden>{t('下一步：自己選住宿區域')}</button>
       </div>
       <p class="tp3-quick-hint" data-quick-hint>{t('「一鍵建議排程」直接幫你選住宿區域、排好每天行程；想先挑想玩的、想去的景點，按「指定景點」。')}</p>
+      <aside class="tp3-fb">
+        <span class="tp3-fb-icon" aria-hidden="true">💬</span>
+        <p><b>{t('公測中，想聽你的意見')}</b>{FEEDBACK[1]}</p>
+        <a class="tp3-btn tp3-fb-btn" href={THREAD_URL} target="_blank" rel="noopener">{t('到討論區留言')} ↗</a>
+      </aside>
     </form>
 
     <!-- 步驟 2 -->
     <section id="tp3-step2" data-step="2" hidden>
+      <aside class="tp3-fb">
+        <span class="tp3-fb-icon" aria-hidden="true">💬</span>
+        <p><b>{t('公測中，想聽你的意見')}</b>{FEEDBACK[2]}</p>
+        <a class="tp3-btn tp3-fb-btn" href={THREAD_URL} target="_blank" rel="noopener">{t('到討論區留言')} ↗</a>
+      </aside>
       <div class="tp3-grid">
         <div>
           <h2 class="tp3-h2">{t('要住哪幾區？')}</h2>
@@ -259,6 +277,11 @@ const FAQ: [string, string][] = [
           <button type="button" class="tp3-btn tp3-btn-primary" data-action="share">{t('分享連結')}</button>
         </div>
       </div>
+      <aside class="tp3-fb">
+        <span class="tp3-fb-icon" aria-hidden="true">💬</span>
+        <p><b>{t('公測中，想聽你的意見')}</b>{FEEDBACK[3]}</p>
+        <a class="tp3-btn tp3-fb-btn" href={THREAD_URL} target="_blank" rel="noopener">{t('到討論區留言')} ↗</a>
+      </aside>
       <div id="tp3-todo"></div>
       <div id="tp3-must"></div>
       <div class="tp3-grid">
@@ -278,6 +301,16 @@ const FAQ: [string, string][] = [
         </aside>
       </div>
     </section>
+
+    {/* 討論區公測串的最新留言：讀 workers/forum-latest 產生的靜態 JSON，抓不到就不顯示。討論區只有中文，英文、印尼文頁不放 */}
+    {lang.startsWith('zh') && (
+      <section class="tp3-thread" id="tp3-thread" aria-labelledby="tp3-thread-title" hidden>
+        <h2 class="tp3-h2" id="tp3-thread-title">{t('大家的公測回饋')}</h2>
+        <p class="tp3-muted">{t('來自峇里島討論區的最新留言，大約每 30 分鐘更新。')}</p>
+        <ul id="tp3-thread-list"></ul>
+        <a class="tp3-btn tp3-fb-btn" href={THREAD_URL} target="_blank" rel="noopener">{t('看整串討論、留言')} ↗</a>
+      </section>
+    )}
 
     <section class="tp3-faq" aria-labelledby="tp3-faq-title">
       <h2 class="tp3-h2" id="tp3-faq-title">{t('峇里島行程規劃常見問題')}</h2>
@@ -382,6 +415,18 @@ const FAQ: [string, string][] = [
 .tp3-btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
 .tp3-btn-ghost:hover{border-color:var(--edge);background:var(--ground)}
 .tp3-btn-light{background:var(--sun);color:var(--ink)!important}
+.tp3-fb{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:18px 0;padding:14px 16px;background:var(--coral-l);border:2px solid var(--coral);border-radius:14px}
+.tp3-fb-icon{font-size:26px;line-height:1}
+.tp3-fb p{flex:1 1 220px;margin:0;font-size:14px;line-height:1.6}
+.tp3-fb p b{display:block;font-size:15px}
+.tp3 .tp3-fb-btn{background:var(--coral);color:#fff}
+.tp3 .tp3-fb-btn:hover{background:#A3401F}
+@media (max-width:519px){.tp3-fb p{flex-basis:calc(100% - 50px)}.tp3-fb-btn{width:100%}}
+.tp3-thread{margin-top:32px}
+.tp3-thread ul{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.tp3-thread li{margin:0;padding:12px 16px;background:var(--ground);border-left:4px solid var(--coral);border-radius:10px}
+.tp3-thread li a{font-size:13px;color:var(--muted)}
+.tp3-thread li p{margin:4px 0 0;font-size:14px;line-height:1.7;white-space:pre-line;overflow-wrap:anywhere}
 .tp3-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;justify-content:flex-end}
 .tp3-icon{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;font-size:15px;display:inline-flex;align-items:center;justify-content:center}
 .tp3-icon:hover:not(:disabled){border-color:var(--edge);background:var(--ground)}
@@ -453,7 +498,7 @@ const FAQ: [string, string][] = [
 .tp3-grid{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}
 .tp3-grid>:first-child{flex:999 1 560px;min-width:0}
 .tp3-side{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:16px}
-@media (min-width:960px){.tp3-side{position:sticky;top:16px}}
+@media (min-width:960px){.tp3-side{position:sticky;top:calc(var(--site-nav-bottom,0px) + 16px)}}
 .tp3-regions{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
 .tp3-region{--rc:var(--blue);position:relative;display:flex;flex-direction:column;gap:8px;padding:16px;border:1px solid var(--line);transition:border-color .15s,background-color .15s}
 .tp3-region h3{margin:0;font-size:18px;display:flex;align-items:center;gap:8px}
@@ -483,11 +528,11 @@ const FAQ: [string, string][] = [
 .tp3-bar{display:none}
 @media (max-width:959px){
   #tp3-step2{padding-bottom:84px}
-  .tp3-bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(29,43,42,.08)}
+  .tp3-bar{position:fixed;left:0;right:0;bottom:var(--mnav-height,0px);z-index:40;display:flex;align-items:center;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(29,43,42,.08)}
   .tp3-bar-txt{flex:1 1 auto;min-width:0;font-weight:700;font-size:15px;line-height:1.4;color:var(--ink)}
   .tp3-bar-txt.bad{color:var(--red)}
   .tp3-bar .tp3-btn{flex:none;padding:0 16px}
-  .tp3:has(#tp3-step2:not([hidden])) .tp3-toast{bottom:92px}
+  .tp3:has(#tp3-step2:not([hidden])) .tp3-toast{bottom:calc(var(--mnav-height,0px) + 92px)}
 }
 
 /* 步驟 3：工具列 */
@@ -524,7 +569,7 @@ const FAQ: [string, string][] = [
 .tp3-edit-btn{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:2px 8px;width:calc(100% - 24px);min-height:48px;margin:12px 12px 4px;padding:6px 16px;border-radius:12px;border:2px solid var(--green);background:var(--green-l);color:var(--green-d);font:inherit;font-size:16px;font-weight:700;cursor:pointer}
 .tp3-edit-btn small{font-size:13px;font-weight:600;opacity:.85}
 .tp3-edit-btn:hover{background:#D7E9DE}
-.tp3-edit-btn[aria-pressed="true"]{position:sticky;top:8px;z-index:5;background:var(--green);color:#fff;box-shadow:0 4px 12px rgba(29,43,42,.18)}
+.tp3-edit-btn[aria-pressed="true"]{position:sticky;top:calc(var(--site-nav-bottom,0px) + 8px);z-index:5;background:var(--green);color:#fff;box-shadow:0 4px 12px rgba(29,43,42,.18)}
 @media (max-width:519px){.tp3-day-drive{margin-left:58px;text-align:left}.tp3-day-drive b{display:inline;margin-left:4px}}
 .tp3-day .tp3-warn{border-radius:0;margin:0}
 
@@ -628,7 +673,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{border-c
 .tp3-faq details:last-child{border-bottom:1px solid var(--line)}
 .tp3-faq summary{font-weight:600;cursor:pointer;min-height:52px;display:flex;align-items:center}
 .tp3-faq p{margin:0 0 16px;line-height:1.75;color:var(--muted)}
-.tp3-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 20px;border-radius:10px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;max-width:calc(100vw - 32px);text-align:center;z-index:60}
+.tp3-toast{position:fixed;left:50%;bottom:calc(var(--mnav-height,0px) + 24px);transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 20px;border-radius:10px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;max-width:calc(100vw - 32px);text-align:center;z-index:60}
 .tp3-toast.show{opacity:1}
 .tp3-ask{border:0;border-radius:14px;padding:20px;max-width:min(420px,calc(100vw - 32px));box-shadow:0 12px 40px rgba(29,43,42,.25)}
 .tp3-ask::backdrop{background:rgba(29,43,42,.4)}
@@ -1035,6 +1080,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   function restore(data: any) {
     if (!data || data.v !== 3 || !data.input) return;
     state.input = { ...state.input, ...data.input };
+    if ((state.input.companion as string) === 'group') state.input.companion = 'friends';
     state.stays = Array.isArray(data.stays) ? data.stays.filter((s: Stay) => REGION_INFO[s.region]) : [];
     state.step = data.step === 3 && data.seq ? 3 : data.step === 2 ? 2 : 1;
     if (state.step === 3) {
@@ -1934,7 +1980,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
       <footer class="pp-end">
         <a class="pp-end-brand" href="${home}">${mark}<span><b>${L('Go Bali Go 峇里島旅遊攻略')}</b><small>${L('住宿、交通、景點、簽證，出發前看這裡')}</small></span></a>
         <p class="pp-end-cta">${L('回首頁看更多峇里島攻略')}<a href="${home}">gobaligo.id</a></p>
-        <p class="pp-end-meta">${L('這份行程由 gobaligo.id 峇里島行程規劃工具產生（{getFullYear}/{getMonth}/{getDate}）。想修改行程，到', { getFullYear: today.getFullYear(), getMonth: today.getMonth() + 1, getDate: today.getDate() })} <a href="${home}${LANG === 'zh-tw' ? '' : LANG + '/'}trip-planner-v3/">gobaligo.id/${LANG === 'zh-tw' ? '' : LANG + '/'}trip-planner-v3</a> ${L('重新排。')}</p>
+        <p class="pp-end-meta">${L('這份行程由 gobaligo.id 峇里島行程規劃工具產生（{getFullYear}/{getMonth}/{getDate}）。想修改行程，到', { getFullYear: today.getFullYear(), getMonth: today.getMonth() + 1, getDate: today.getDate() })} <a href="${home}${LANG === 'zh-tw' ? '' : LANG + '/'}trip-planner/">gobaligo.id/${LANG === 'zh-tw' ? '' : LANG + '/'}trip-planner</a> ${L('重新排。')}</p>
       </footer>
     </td></tr></tbody></table>`;
   }
@@ -2291,6 +2337,20 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     toast(L('已把 {title} 移到 D{day}', { title: itemLabel(it), day: target.dayNumber }));
     renderStep3();
   });
+
+  // ── 討論區公測串的最新留言 ──
+  async function loadThread() {
+    const box = document.getElementById('tp3-thread');
+    if (!box) return;
+    try {
+      const res = await fetch('https://images.gobaligo.id/data/forum-latest.json');
+      const posts: { author: string; date: string; url: string; text: string }[] = res.ok ? (await res.json()).thread ?? [] : [];
+      if (!posts.length) return;
+      $('#tp3-thread-list').innerHTML = posts.slice(0, 3).map((p) => `<li><b>${esc(p.author)}</b> <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.date)}</a><p>${esc(p.text)}</p></li>`).join('');
+      box.hidden = false;
+    } catch { /* 抓不到就不顯示 */ }
+  }
+  loadThread();
 
   // ── 啟動：先載入後台手動新增的景點（Atlas → 附近景點），最多等 2.5 秒 ──
   initSpotGeo();

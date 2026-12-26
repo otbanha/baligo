@@ -3,15 +3,6 @@
   X-Robots-Tag: noindex, follow
   Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://challenges.cloudflare.com; connect-src 'self' https://*.supabase.co https://challenges.cloudflare.com; img-src 'self' data: blob: https:; frame-src https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; font-src 'self' data: https:;
 
-# /share — allow Meta & YouTube embed widgets (Threads, IG, FB) + Turnstile
-/share
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com https://www.threads.net https://www.instagram.com https://connect.facebook.net; frame-src 'self' https://www.threads.net https://www.instagram.com https://www.facebook.com https://staticxx.facebook.com https://www.youtube.com https://challenges.cloudflare.com; img-src 'self' data: blob: https:; style-src 'self' 'unsafe-inline'; connect-src 'self' https:; font-src 'self' data: https:;
-
-# /share/admin — admin management page, no public indexing
-/share/admin
-  X-Robots-Tag: noindex, nofollow
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; style-src 'self' 'unsafe-inline'; connect-src 'self' https:; font-src 'self' data: https:;
-
 # /admin — Sveltia CMS：config.yml 一定要拿最新版，
 # 否則瀏覽器沿用舊 config 的日期格式，日期欄位又會被存壞
 /admin/*
@@ -36,6 +27,10 @@
 /article-index.json
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
   Access-Control-Allow-Origin: *
+
+# 其他語系的站內搜尋索引
+/article-index-*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
 # Homepage heroImage lookup table — short TTL so new articles show up quickly
 /hero-map.json

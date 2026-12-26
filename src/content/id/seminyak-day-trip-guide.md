@@ -1,6 +1,6 @@
 ---
 slug: seminyak-day-trip-guide
-title: 【2027 水明漾一日遊】峇里島最時髦城鎮攻略：從網美早午餐、精品購物到奢華海景夕陽
+title: "【Seminyak Sehari 2027】Panduan Kawasan Paling Stylish di Bali: Brunch Estetik, Belanja Butik, hingga Sunset Mewah"
 description: >-
   Mau jalan-jalan ke Seminyak, Bali? Ini dia itinerary lengkap dari matahari
   terbit sampai tenggelam! Termasuk daftar beach club wajib coba, peta belanja,

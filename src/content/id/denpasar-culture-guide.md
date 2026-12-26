@@ -1,5 +1,5 @@
 ---
-title: 【2027 登巴薩攻略】走訪全球百大城市：峇里島首府文化、歷史與美食地圖
+title: "【Panduan Denpasar 2027】Masuk 100 Kota Terbaik Dunia: Peta Budaya, Sejarah, dan Kuliner Ibu Kota Bali"
 slug: denpasar-culture-guide
 description: >-
   Jelajahi ibu kota Bali yang masuk daftar 100 Kota Terbaik Global 2025 —

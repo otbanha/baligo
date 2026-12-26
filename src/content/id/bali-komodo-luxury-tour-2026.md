@@ -1,10 +1,7 @@
 ---
-title: ⭐⭐【2027 限量團】5 天征服天堂美景！峇里島＋Komodo 科摩多巨龍：入住輕奢飯店、專屬包車、無購物純玩計畫！⭐⭐
+title: "⭐⭐【Tur Terbatas 2027】5 Hari Jelajah Surga! Bali + Komodo: Hotel Mewah, Sopir Pribadi, Tanpa Agenda Belanja ⭐⭐"
 slug: bali-komodo-luxury-tour-2026
-description: >-
-  2027 最強海島聯動！ 深度開箱「峇里島＋科摩多國家公園」5
-  日輕奢行程。我們承諾：全程無購物、無隱形自費，把時間留給烏魯瓦圖懸崖絕景與史前科摩多龍。行程包含：專屬包車司機接送、私人快艇直達粉紅沙灘、24
-  小時彈性入住精品飯店。針對 2027 科摩多限客令，我們已為您鎖定稀缺入園名額。這不只是一場旅行，更是一場避開人潮、直擊靈魂的南洋冒險！
+description: "Tur 5 hari Bali + Taman Nasional Komodo tanpa agenda belanja dan tanpa biaya tersembunyi: sopir pribadi, speedboat ke Pink Beach, hotel butik, tebing Uluwatu, dan komodo. Kuota masuk Komodo 2027 terbatas."
 pubDate: 2024-11-19T00:00:00.000Z
 pubHour: null
 category:

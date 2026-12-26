@@ -1,0 +1,281 @@
+---
+// 手機版導覽（≤900px，五個語言）：底部固定五格＋選單面板。由 TopStrip.astro 帶出。
+// 選單內容與桌面版共用 data/siteMenus.ts。
+import { getNav, navState, type Item } from '../data/siteMenus';
+import type { Lang } from '../lib/categoryConfig';
+
+interface Props {
+  lang?: Lang;
+  currentCategories?: string[];
+  /** 文章頁有目錄時，第一格改成「目錄」 */
+  hasToc?: boolean;
+}
+const { lang = 'zh-tw', currentCategories = [], hasToc = false } = Astro.props;
+const { menus, planner, deal, home } = getNav(lang);
+const { path, isHere, active } = navState(Astro.url.pathname, currentCategories, menus);
+
+const TEXT = {
+  'zh-tw': { quick: '快速導覽', toc: '目錄', home: '首頁', plan: '行程', deal: '票券', ai: '問 AI', menu: '選單', closeMenu: '關閉選單', tocTitle: '本文目錄', closeToc: '關閉目錄', newTab: '另開分頁', lang: '語言' },
+  'zh-hk': { quick: '快速導覽', toc: '目錄', home: '主頁', plan: '行程', deal: '票券', ai: '問 AI', menu: '選單', closeMenu: '關閉選單', tocTitle: '本文目錄', closeToc: '關閉目錄', newTab: '另開分頁', lang: '語言' },
+  'zh-cn': { quick: '快速导航', toc: '目录', home: '首页', plan: '行程', deal: '票券', ai: '问 AI', menu: '菜单', closeMenu: '关闭菜单', tocTitle: '本文目录', closeToc: '关闭目录', newTab: '新标签页打开', lang: '语言' },
+  en: { quick: 'Quick navigation', toc: 'Contents', home: 'Home', plan: 'Plan', deal: 'Tickets', ai: 'Ask AI', menu: 'Menu', closeMenu: 'Close menu', tocTitle: 'On this page', closeToc: 'Close contents', newTab: 'New tab', lang: 'Language' },
+  id: { quick: 'Navigasi cepat', toc: 'Isi', home: 'Beranda', plan: 'Rencana', deal: 'Tiket', ai: 'Tanya AI', menu: 'Menu', closeMenu: 'Tutup menu', tocTitle: 'Isi halaman ini', closeToc: 'Tutup daftar isi', newTab: 'Tab baru', lang: 'Bahasa' },
+};
+const t = TEXT[lang];
+const ext = (i: { external?: boolean }) => (i.external ? { target: '_blank', rel: 'noopener' } : {});
+const here = (i: Item) => (isHere(i.href) ? 'page' : undefined);
+---
+
+<div class="mnav" data-pagefind-ignore>
+    <nav class="mnav-bar" aria-label={t.quick}>
+      {hasToc ? (
+        <button type="button" data-mnav-open="mnav-toc">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01" /></svg>{t.toc}
+        </button>
+      ) : (
+        <a href={home} aria-current={path === home ? 'page' : undefined}>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z" /></svg>{t.home}
+        </a>
+      )}
+      <a href={planner.href} aria-label={planner.label} aria-current={here(planner)}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.4" /><circle cx="18" cy="6" r="2.4" /><path d="M15.6 6H9.5a3 3 0 0 0 0 6h5a3 3 0 0 1 0 6H8.4" /></svg>{t.plan}
+      </a>
+      <a href={deal.href} class="mnav-deal" aria-label={deal.label} aria-current={here(deal)}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v3.2a1.9 1.9 0 0 0 0 3.6V17H4v-3.2a1.9 1.9 0 0 0 0-3.6zM14 7.5v2M14 11v2M14 14.5v2" /></svg>{t.deal}
+      </a>
+      <a href={`${home}#ask-ai`} data-mnav-ai>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-7l-4.5 4v-4H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zM8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01" /></svg>{t.ai}
+      </a>
+      <button type="button" data-mnav-open="mnav-menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>{t.menu}
+      </button>
+    </nav>
+
+  <dialog class="mnav-sheet" id="mnav-menu" aria-label={t.menu}>
+    <div class="mnav-sheet-head">
+      <strong>{t.menu}</strong>
+      <button type="button" class="mnav-close" data-mnav-close aria-label={t.closeMenu}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></button>
+    </div>
+    <div class="mnav-sheet-body">
+      <ul class="mnav-list">
+        {menus.map(m => (
+          <li class:list={[{ 'is-active': m === active }]}>
+            {m.columns ? (
+              <details name="mnav" open={m === active}>
+                <summary>{m.label}<svg class="mnav-chev" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" /></svg></summary>
+                {m.columns.map(col => (
+                  <div class="mnav-group">
+                    <p>{col.title}</p>
+                    <ul>
+                      {col.items.map(i => <li><a href={i.href} aria-current={here(i)} {...ext(i)}>{i.label}</a></li>)}
+                    </ul>
+                  </div>
+                ))}
+              </details>
+            ) : (
+              <a class="mnav-top" href={m.href} aria-current={m.href && isHere(m.href) ? 'page' : undefined} {...ext(m)}>{m.label}{m.external && <span>{t.newTab}</span>}</a>
+            )}
+          </li>
+        ))}
+        <li><a class="mnav-top mnav-top--deal" href={deal.href} aria-current={here(deal)}>{deal.label}</a></li>
+      </ul>
+      <div class="mnav-lang" id="mnav-lang" hidden><p>{t.lang}</p><div></div></div>
+    </div>
+  </dialog>
+
+  {hasToc && (
+    <dialog class="mnav-sheet" id="mnav-toc" aria-label={t.tocTitle}>
+      <div class="mnav-sheet-head">
+        <strong>{t.tocTitle}</strong>
+        <button type="button" class="mnav-close" data-mnav-close aria-label={t.closeToc}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></button>
+      </div>
+      <div class="mnav-sheet-body"><ul class="mnav-toc-list"></ul></div>
+    </dialog>
+  )}
+</div>
+
+<style is:global>
+.mnav { display: none; }
+
+@media (max-width: 900px) {
+  .mnav { display: block; }
+  .mnav svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* 舊的功能列、分類列、AI 浮動鈕都併進底部列與選單 */
+  html:has(.mnav) .sidebar,
+  html:has(.mnav) .bbc-pills-nav { display: none; }
+  html:has(.mnav-bar) .chat-bubble-btn { display: none; }
+  html:has(.mnav-bar) body { padding-bottom: var(--mnav-height); }
+
+  /* header 兩列：logo、語言、書籤；下面整列是搜尋框。共 108px（--strip-height 是比 64px 多出來的高度） */
+  html:has(.mnav) { --strip-height: 44px; --anchor-gap: 16px; --mnav-height: calc(58px + env(safe-area-inset-bottom, 0px)); }
+  html:has(.mnav) header:has(~ .mnav) nav { flex-wrap: wrap; height: 106px; padding: 0 14px; gap: 0; align-content: flex-start; }
+  html:has(.mnav) header:has(~ .mnav) .brand { display: flex; align-items: center; height: 54px; margin-right: auto; }
+  html:has(.mnav) header:has(~ .mnav) .search-right { order: 9; flex: 0 0 100%; max-width: none; }
+  html:has(.mnav) #search-trigger {
+    height: 44px; padding: 0 14px 0 42px; border: 0; border-radius: 8px;
+    font-size: 16px; color: #5a6472; text-indent: 0;
+    background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23122849' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='6.5'/%3E%3Cpath d='M16 16l4.5 4.5'/%3E%3C/svg%3E") 11px center / 22px no-repeat;
+  }
+  html:has(.mnav) #search-trigger .search-emoji { display: none; }
+  html:has(.mnav) header:has(~ .mnav) .bk-icon { display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; margin: 0 -10px 0 2px; padding: 0; font-size: 20px; }
+  html:has(.mnav) header:has(~ .mnav) .bk-badge { top: 5px; right: 3px; font-size: 11px; }
+  html:has(.mnav) header:has(~ .mnav) .bk-badge[hidden] { display: none; }
+
+  /* 語言鈕：看得出是語言、好按；展開後列完整語言名稱 */
+  html:has(.mnav) header .lang-switcher { order: 0; }
+  html:has(.mnav) header .bk-icon { order: 1; }
+  html:has(.mnav) header .lang-current { min-height: 40px; padding: 0 12px; gap: 6px; border: 1px solid #f5b942; background: none; color: #fff; font-size: 15px; }
+  html:has(.mnav) header .lang-globe { display: inline-flex; width: 19px; height: 19px; font-size: 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f5b942' stroke-width='1.8'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M3 12h18M12 3c3 2.6 4 5.6 4 9s-1 6.4-4 9c-3-2.6-4-5.6-4-9s1-6.4 4-9z'/%3E%3C/svg%3E") center / contain no-repeat; }
+  html:has(.mnav) header .lang-arrow { color: #f5b942; font-size: 12px; }
+  html:has(.mnav) header .lang-menu { min-width: 200px; padding: 6px 0; border: 0; box-shadow: 0 10px 30px rgba(10, 22, 40, 0.35); }
+  html:has(.mnav) header .lang-item { display: flex; align-items: center; min-height: 48px; padding: 0 18px; font-size: 0; color: #122849; }
+  html:has(.mnav) header .lang-item::after { content: attr(title); font-size: 16px; font-weight: 500; }
+  html:has(.mnav) header .lang-item--active { background: #eef2f8; }
+  html:has(.mnav) header .lang-item--active::after { font-weight: 700; }
+
+  .mnav-bar {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    z-index: 150;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+    background: #122849;
+    box-shadow: 0 -2px 14px rgba(18, 40, 73, 0.28);
+  }
+  .mnav-bar > * {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+    height: 56px; padding: 0; border: 0; background: none;
+    color: #fff; font: inherit; font-size: 12px; font-weight: 500; line-height: 1.3; text-decoration: none;
+    cursor: pointer; -webkit-tap-highlight-color: transparent;
+  }
+  .mnav-bar > *:active { background: rgba(255, 255, 255, 0.12); }
+  .mnav-bar > [aria-current="page"] { box-shadow: inset 0 3px 0 #f5b942; }
+  .mnav-bar .mnav-deal { color: #f5b942; }
+
+  .mnav-sheet {
+    position: fixed; inset: auto 0 0 0;
+    width: 100%; max-width: 640px; max-height: min(88dvh, 88vh); margin: 0 auto; padding: 0;
+    border: 0; border-radius: 16px 16px 0 0;
+    background: #fff; color: var(--text);
+    overflow: hidden;
+  }
+  .mnav-sheet[open] { display: flex; flex-direction: column; animation: mnav-up 0.2s ease-out; }
+  .mnav-sheet::backdrop { background: rgba(10, 22, 40, 0.55); }
+  @keyframes mnav-up { from { transform: translateY(40px); opacity: 0; } }
+  .mnav-sheet-head { display: flex; align-items: center; justify-content: space-between; padding: 6px 6px 6px 20px; border-bottom: 1px solid var(--gold-pale); font-size: 18px; color: var(--header-bg); }
+  .mnav-close { display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; padding: 0; border: 0; background: none; color: var(--header-bg); cursor: pointer; }
+  .mnav-sheet-body { overflow-y: auto; overscroll-behavior: contain; padding: 0 20px calc(24px + env(safe-area-inset-bottom, 0px)); }
+  .mnav-sheet ul { list-style: none; margin: 0; padding: 0; }
+  .mnav-list > li { border-bottom: 1px solid var(--gold-pale); }
+  .mnav-list summary,
+  .mnav-top { display: flex; align-items: center; justify-content: space-between; min-height: 52px; font-size: 17px; font-weight: 500; line-height: 1.4; color: #122849; text-decoration: none; cursor: pointer; list-style: none; }
+  .mnav-list summary::-webkit-details-marker { display: none; }
+  .mnav-list .is-active > .mnav-top,
+  .mnav-list .is-active summary { font-weight: 700; box-shadow: inset 4px 0 0 #f5b942; padding-left: 14px; margin-left: -4px; }
+  .mnav-top span { font-size: 13px; font-weight: 400; color: var(--text-light); }
+  .mnav-top--deal { color: #8a5a00; font-weight: 700; }
+  .mnav .mnav-chev { width: 12px; height: 8px; margin-right: 6px; transition: transform 0.15s; }
+  .mnav-list details[open] .mnav-chev { transform: rotate(180deg); }
+  .mnav-sheet a:hover { color: #122849; }
+  .mnav-lang span:hover { color: #fff; }
+  .mnav-group { padding-bottom: 8px; }
+  .mnav-group p, .mnav-lang p { margin: 4px 0 2px; font-size: 13px; color: var(--text-light); }
+  .mnav-group ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 10px; }
+  .mnav-group a { display: flex; align-items: center; min-height: 44px; padding: 6px 0; box-sizing: border-box; font-size: 16px; line-height: 1.35; color: #122849; text-decoration: none; }
+  .mnav-group a[aria-current="page"] { font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+  .mnav-lang { padding-top: 14px; }
+  .mnav-lang div { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+  .mnav-lang a, .mnav-lang span { display: flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid #c9d2e0; border-radius: 8px; font-size: 15px; color: #122849; text-decoration: none; }
+  .mnav-lang span { background: #122849; border-color: #122849; color: #fff; }
+
+  .mnav-toc-list { padding: 8px 0 !important; }
+  .mnav-toc-list a { display: flex; align-items: center; min-height: 46px; padding: 6px 0 6px 14px; border-left: 3px solid var(--gold-pale); font-size: 16px; line-height: 1.45; color: var(--text); text-decoration: none; }
+  .mnav-toc-list .toc-h3 a { padding-left: 32px; font-size: 15px; color: var(--text-light); }
+  .mnav-toc-list a[aria-current] { border-left-color: var(--gold); font-weight: 700; color: var(--header-bg); }
+
+  .mnav :focus-visible { outline: 3px solid #f5b942; outline-offset: -3px; }
+}
+@media print { .mnav { display: none !important; } }
+@media (prefers-reduced-motion: reduce) { .mnav-sheet[open] { animation: none; } .mnav-chev { transition: none; } }
+</style>
+
+<script>
+  const root = document.querySelector<HTMLElement>('.mnav');
+  if (root) {
+    const lock = (on: boolean) => { document.documentElement.style.overflow = on ? 'hidden' : ''; };
+
+    const fillToc = (sheet: HTMLElement) => {
+      const list = sheet.querySelector('.mnav-toc-list')!;
+      list.innerHTML = '';
+      let current: HTMLElement | null = null;
+      // 每次打開都重抄一份：部分文章會在載入後重排 H2
+      document.querySelectorAll<HTMLLIElement>('#toc-list > li').forEach(li => {
+        const a = li.querySelector('a');
+        const text = a?.textContent?.trim();
+        if (!a || !text) return;
+        const item = document.createElement('li');
+        item.className = li.className;
+        const link = document.createElement('a');
+        link.href = a.getAttribute('href')!;
+        link.textContent = text;
+        item.appendChild(link);
+        list.appendChild(item);
+        const h = document.getElementById(decodeURIComponent(a.hash.slice(1)));
+        if (h && h.getBoundingClientRect().top < 120) current = link;
+      });
+      return current as HTMLElement | null;
+    };
+
+    document.querySelectorAll<HTMLElement>('[data-mnav-open]').forEach(btn => btn.addEventListener('click', () => {
+      const sheet = document.getElementById(btn.dataset.mnavOpen!) as HTMLDialogElement;
+      const current = sheet.id === 'mnav-toc' ? fillToc(sheet) : null;
+      sheet.showModal();
+      lock(true);
+      if (current) { current.setAttribute('aria-current', 'location'); current.scrollIntoView({ block: 'center' }); }
+    }));
+
+    root.querySelectorAll<HTMLDialogElement>('dialog').forEach(sheet => {
+      sheet.addEventListener('close', () => lock(false));
+      sheet.addEventListener('click', e => {
+        const t = e.target as Element;
+        // 點背景、關閉鈕或任何連結都收起；連結先解鎖捲動，同頁錨點才跳得過去
+        if (t === sheet || t.closest('[data-mnav-close]') || t.closest('a')) { lock(false); sheet.close(); }
+      });
+    });
+
+    // 語言：沿用 header 語言切換器的連結（含「只列有翻譯的語言」與記住選擇的邏輯）
+    const src = document.querySelectorAll<HTMLElement>('#lang-menu .lang-item');
+    const box = document.querySelector<HTMLElement>('#mnav-lang');
+    if (box && src.length > 1) {
+      src.forEach(el => {
+        const copy = document.createElement(el.tagName === 'A' ? 'a' : 'span');
+        copy.textContent = el.title || el.textContent!.trim();
+        if (el instanceof HTMLAnchorElement) {
+          (copy as HTMLAnchorElement).href = el.href;
+          copy.addEventListener('click', e => { e.preventDefault(); el.click(); });
+        }
+        box.querySelector('div')!.appendChild(copy);
+      });
+      box.hidden = false;
+    }
+
+    // 問 AI：本頁有聊天視窗就直接打開，沒有就到首頁打開
+    const bubble = document.getElementById('chat-bubble-btn');
+    root.querySelector('[data-mnav-ai]')?.addEventListener('click', e => {
+      if (!bubble) return;
+      e.preventDefault();
+      bubble.click();
+    });
+    if (bubble && location.hash === '#ask-ai') {
+      history.replaceState(history.state, '', location.pathname + location.search);
+      bubble.click();
+    }
+
+    // 視窗拉寬到桌面版時收起面板
+    window.matchMedia('(min-width: 901px)').addEventListener('change', e => {
+      if (e.matches) root.querySelectorAll<HTMLDialogElement>('dialog[open]').forEach(d => d.close());
+    });
+  }
+</script>

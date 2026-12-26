@@ -1,8 +1,6 @@
 ---
 slug: bali-all-indonesia-arrival-guide
-title: >-
-  【2027版】Masuk ke Bali, Indonesia pakai Kartu Kedatangan 'All Indonesia'｜Pahami
-  Proses Terbaru dalam 1 Menit: Turun Pesawat → Imigrasi → Ambil Bagasi
+title: "【2027】Masuk ke Bali, Indonesia pakai Kartu Kedatangan 'All Indonesia'｜Pahami Proses Terbaru dalam 1 Menit: Turun Pesawat → Imigrasi → Ambil Bagasi"
 description: >-
   Rencana ke Bali tahun 2027? Simak penjelasan lengkap soal e-CD (Electronic
   Customs Declaration) terbaru dan sistem 'All Indonesia'. Panduan bergambar ini

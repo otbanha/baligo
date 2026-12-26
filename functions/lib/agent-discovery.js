@@ -22,10 +22,6 @@ const CATALOG_APIS = [
     title: '峇里島換匯參考匯率（IDR 對 USD/AUD/SGD/HKD/MYR/CNY/TWD）',
   },
   {
-    anchor: '/api/top-viewed',
-    title: '近 7 天熱門文章排行',
-  },
-  {
     anchor: '/api/hot-articles',
     title: '編輯精選熱門文章',
   },

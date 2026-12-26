@@ -28,10 +28,11 @@ export async function onRequestGet(context) {
   const url = new URL(context.request.url);
   const p = url.searchParams;
 
-  // No trip-planner params → serve the static unfurl tool page
+  // 分享牆已於 2026-12 移除；沒有行程參數的 /share/ 一律回首頁。
+  // 帶參數的是行程規劃工具產生的分享連結，仍在使用，不能刪。
   const TRIP_PARAMS = ['c', 'd', 'i', 'b', 'a', 's'];
   if (!TRIP_PARAMS.some(k => p.has(k))) {
-    return context.next();
+    return Response.redirect(`${url.origin}/blog/`, 301);
   }
 
   const companion = COMPANION_ZH[p.get('c')] || '';

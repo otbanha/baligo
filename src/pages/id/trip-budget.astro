@@ -1,22 +1,40 @@
 ---
-// Catatan pengeluaran Bali (pratinjau bahasa Indonesia): noindex sampai disetujui; teks dari src/i18n/tp3.id.ts
+// 旅遊記帳（2026-12-26 開放收錄、進 sitemap）；從 /trip-planner/ 的「開始記帳」帶入行程
 import BaseHead from '../../components/BaseHead.astro';
 import Header from '../../components/Header.astro';
+import TopStrip from '../../components/TopStrip.astro';
 import Footer from '../../components/Footer.astro';
 import TripBudget from '../../components/TripBudget.astro';
+
+const hreflangs = [
+  { hreflang: 'zh-TW', href: 'https://gobaligo.id/trip-budget/' },
+  { hreflang: 'zh-CN', href: 'https://gobaligo.id/zh-cn/trip-budget/' },
+  { hreflang: 'zh-HK', href: 'https://gobaligo.id/zh-hk/trip-budget/' },
+  { hreflang: 'en',    href: 'https://gobaligo.id/en/trip-budget/' },
+  { hreflang: 'id',    href: 'https://gobaligo.id/id/trip-budget/' },
+  { hreflang: 'x-default', href: 'https://gobaligo.id/trip-budget/' },
+];
 ---
 
 <!doctype html>
 <html lang="id">
 <head>
   <BaseHead
+    hreflangs={hreflangs}
     title="Catatan Pengeluaran Liburan Bali: biaya di muka dan di tempat dicatat terpisah"
-    description="Ubah rencana liburan Bali jadi buku catatan pengeluaran. Biaya yang sudah dibayar dan yang dibayar di tempat dicatat terpisah, otomatis dikonversi ke rupiah, bisa dicatat tanpa internet, dan disinkronkan dengan teman perjalanan."
+    description="Ubah rencana liburan Bali jadi buku catatan pengeluaran. Biaya yang sudah dibayar dan yang dibayar di tempat dicatat terpisah, otomatis dikonversi ke rupiah, dan bisa disinkronkan dengan teman perjalanan."
   />
-  <meta name="robots" content="noindex, nofollow" />
+  <script type="application/ld+json" set:html={JSON.stringify([
+    { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Catatan Pengeluaran Liburan Bali', url: 'https://gobaligo.id/id/trip-budget/', applicationCategory: 'FinanceApplication', operatingSystem: 'Any', inLanguage: 'id', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: 'Ubah rencana liburan Bali jadi buku catatan pengeluaran. Biaya yang sudah dibayar dan yang dibayar di tempat dicatat terpisah, otomatis dikonversi ke rupiah, dan bisa disinkronkan dengan teman perjalanan.', publisher: { '@type': 'Organization', name: 'Go Bali Go', url: 'https://gobaligo.id/' } },
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Beranda', item: 'https://gobaligo.id/id/blog/' },
+      { '@type': 'ListItem', position: 2, name: 'Catatan Pengeluaran Liburan Bali', item: 'https://gobaligo.id/id/trip-budget/' },
+    ] },
+  ])} />
 </head>
 <body>
-  <Header lang="id" hideLangSwitcher />
+  <Header lang="id" basePath="trip-budget" />
+  <TopStrip lang="id" />
   <TripBudget lang="id" />
   <Footer lang="id" />
 </body>

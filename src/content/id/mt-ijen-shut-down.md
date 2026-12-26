@@ -1,5 +1,5 @@
 ---
-title: Mount Ijen 伊真火山關閉最新消息｜森林火災延燒，伊真火山暫停開放
+title: "Info Terbaru Penutupan Kawah Ijen｜Kebakaran Hutan Meluas, Gunung Ijen Ditutup Sementara"
 slug: mt-ijen-shut-down
 description: >-
   Kawah Ijen tutup sementara untuk semua aktivitas wisata sejak 4 September 2026
