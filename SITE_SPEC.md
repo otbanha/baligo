@@ -87,10 +87,9 @@ Article slug 語言中立（所有語言版本共用同一 slug）。
 
 ## 主選單
 
-- 選單內容（繁中，桌面與手機共用）：`src/data/siteMenus.ts`，增減項目改這裡
-- 繁中桌面版（≥901px）：`src/components/SiteNav.astro`，由 `TopStrip.astro` 帶出
+- 選單內容（五個語言、桌面與手機共用）：`src/data/siteMenus.ts`，增減項目改這裡，其他語言的文字在 `LABELS`，桌面版短名稱在 `SHORT`
+- 桌面版（≥901px，五個語言）：`src/components/SiteNav.astro`，由 `TopStrip.astro` 帶出
 - 手機版（≤900px，五個語言）：`src/components/MobileNav.astro`，由 `TopStrip.astro` 帶出；新頁面有 `<Header>` 就要跟著放 `<TopStrip>`，否則底部列會消失
-- 其他語言桌面版：`src/components/TopStrip.astro`；選單文字的翻譯在 `src/data/siteMenus.ts` 的 `LABELS`
 - 下載專區 `/downloads/`：項目在 `src/content/downloads/`，CMS「📥 下載專區」可新增
 
 ---

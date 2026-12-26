@@ -102,7 +102,6 @@ const here = (i: Item) => (isHere(i.href) ? 'page' : undefined);
   .mnav svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
   /* 舊的功能列、分類列、AI 浮動鈕都併進底部列與選單 */
-  .mnav ~ .top-strip,
   html:has(.mnav) .sidebar,
   html:has(.mnav) .bbc-pills-nav { display: none; }
   html:has(.mnav-bar) .chat-bubble-btn { display: none; }

@@ -1,29 +1,40 @@
 ---
-// 桌面版主選單（≥901px，目前只有繁中）。手機與平板直向用 MobileNav。選單內容在 data/siteMenus.ts。
-// 由 TopStrip.astro 帶出，桌面版會自動把 TopStrip 本身藏起來。
+// 桌面版主選單（≥901px，五個語言）。手機與平板直向用 MobileNav。選單內容在 data/siteMenus.ts。
+// 由 TopStrip.astro 帶出。
 import { getPostIndex } from '../utils/post-index';
-import { MENUS, PLANNER, DEAL, navState } from '../data/siteMenus';
+import { getNav, navState } from '../data/siteMenus';
+import type { Lang } from '../lib/categoryConfig';
 
 interface Props {
+  lang?: Lang;
   /** 目前文章的分類，用來標示所在的選單 */
   currentCategories?: string[];
 }
-const { currentCategories = [] } = Astro.props;
+const { lang = 'zh-tw', currentCategories = [] } = Astro.props;
+const { menus, planner, deal } = getNav(lang);
+const TEXT = {
+  'zh-tw': { nav: '主選單', count: (n: number) => `${n} 篇`, newTab: '另開分頁' },
+  'zh-hk': { nav: '主選單', count: (n: number) => `${n} 篇`, newTab: '另開分頁' },
+  'zh-cn': { nav: '主菜单', count: (n: number) => `${n} 篇`, newTab: '新标签页' },
+  en: { nav: 'Main menu', count: (n: number) => `${n}`, newTab: 'New tab' },
+  id: { nav: 'Menu utama', count: (n: number) => `${n}`, newTab: 'Tab baru' },
+};
+const t = TEXT[lang];
 
 const { categoryCounts } = await getPostIndex('blog');
 
-const { isHere, active } = navState(Astro.url.pathname, currentCategories);
+const { isHere, active } = navState(Astro.url.pathname, currentCategories, menus);
 ---
 
-<nav class="site-nav" aria-label="主選單" data-pagefind-ignore>
+<nav class="site-nav" data-lang={lang} aria-label={t.nav} data-pagefind-ignore>
   <div class="site-nav-inner">
     <ul class="site-nav-list">
-      {MENUS.map(m => (
+      {menus.map(m => (
         <li class:list={['site-nav-item', { 'is-active': m === active }]}>
           {m.columns ? (
             <>
               <button type="button" class="site-nav-top" aria-expanded="false" aria-controls={`site-nav-${m.id}`}>
-                {m.label}
+                {m.short}
                 <svg class="site-nav-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 1l4 4 4-4" /></svg>
               </button>
               <div class="site-nav-panel" id={`site-nav-${m.id}`} hidden>
@@ -40,8 +51,8 @@ const { isHere, active } = navState(Astro.url.pathname, currentCategories);
                             rel={i.external ? 'noopener' : undefined}
                           >
                             <span>{i.label}</span>
-                            {i.cat && categoryCounts[i.cat] && <span class="site-nav-count">{categoryCounts[i.cat]} 篇</span>}
-                            {i.external && <span class="site-nav-count">另開視窗</span>}
+                            {i.cat && categoryCounts[i.cat] && <span class="site-nav-count">{t.count(categoryCounts[i.cat])}</span>}
+                            {i.external && <span class="site-nav-count">{t.newTab}</span>}
                           </a>
                         </li>
                       ))}
@@ -57,9 +68,9 @@ const { isHere, active } = navState(Astro.url.pathname, currentCategories);
               aria-current={m.href && isHere(m.href) ? 'page' : undefined}
               target={m.external ? '_blank' : undefined}
               rel={m.external ? 'noopener' : undefined}
-              aria-label={m.external ? `${m.label}（另開分頁）` : undefined}
+              aria-label={m.external ? `${m.label} (${t.newTab})` : undefined}
             >
-              {m.label}
+              {m.short}
               {m.external && <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 1h6v6M9 1L1.5 8.5" /></svg>}
             </a>
           )}
@@ -67,8 +78,8 @@ const { isHere, active } = navState(Astro.url.pathname, currentCategories);
       ))}
     </ul>
     <div class="site-nav-actions">
-      <a class="site-nav-btn" href={PLANNER.href} aria-current={isHere(PLANNER.href) ? 'page' : undefined}>{PLANNER.label}</a>
-      <a class="site-nav-btn site-nav-btn--deal" href={DEAL.href} aria-current={isHere(DEAL.href) ? 'page' : undefined}>{DEAL.label}</a>
+      <a class="site-nav-btn" href={planner.href} aria-current={isHere(planner.href) ? 'page' : undefined}>{planner.short}</a>
+      <a class="site-nav-btn site-nav-btn--deal" href={deal.href} aria-current={isHere(deal.href) ? 'page' : undefined}>{deal.short}</a>
     </div>
   </div>
 </nav>
@@ -90,8 +101,6 @@ const { isHere, active } = navState(Astro.url.pathname, currentCategories);
     --anchor-gap: 14px;
     scroll-padding-top: 110px;
   }
-
-  .site-nav ~ .top-strip { display: none; }
 
   /* logo 列與選單是同一塊，中間不放金線與陰影，陰影改由選單投在頁面上 */
   html:has(.site-nav) header:has(~ .site-nav) { border-bottom: 0; box-shadow: none; }
@@ -202,13 +211,19 @@ const { isHere, active } = navState(Astro.url.pathname, currentCategories);
   .site-nav-top { padding-left: 9px; padding-right: 9px; }
   .site-nav-list { margin-left: -9px !important; }
   .site-nav-btn { padding-left: 10px; padding-right: 10px; }
-  /* 靠右的下拉改靠右展開，避免超出畫面 */
-  #site-nav-onsite { left: auto; right: 0; }
 }
 @media (min-width: 901px) and (max-width: 1040px) {
   .site-nav-top { padding-left: 7px; padding-right: 7px; gap: 5px; font-size: 14px; }
   .site-nav-list { margin-left: -7px !important; }
   .site-nav-btn { padding-left: 8px; padding-right: 8px; font-size: 14px; }
+}
+/* 印尼文字最長，最窄的桌面寬度再收緊 */
+@media (min-width: 901px) and (max-width: 1000px) {
+  .site-nav[data-lang="id"] .site-nav-top { padding-left: 4px; padding-right: 4px; gap: 4px; }
+  .site-nav[data-lang="id"] .site-nav-list { margin-left: -4px !important; }
+}
+@media (min-width: 901px) and (max-width: 940px) {
+  .site-nav[data-lang="id"] .site-nav-top { font-size: 13px; }
 }
 @media print {
   .site-nav { display: none; }
@@ -227,7 +242,12 @@ const { isHere, active } = navState(Astro.url.pathname, currentCategories);
 
     const setOpen = (b: HTMLButtonElement, open: boolean) => {
       b.setAttribute('aria-expanded', String(open));
-      panelOf(b).hidden = !open;
+      const panel = panelOf(b);
+      panel.hidden = !open;
+      // 靠右的選單展開後若超出畫面，往左移回來
+      panel.style.translate = '';
+      const over = open ? panel.getBoundingClientRect().right - document.documentElement.clientWidth + 8 : 0;
+      if (over > 0) panel.style.translate = `${-over}px`;
     };
     const closeAll = () => buttons.forEach(b => setOpen(b, false));
 

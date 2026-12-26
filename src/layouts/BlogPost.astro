@@ -589,10 +589,10 @@ const spaFaqSchema = isSpaGuide ? {
 <body>
   <Header lang={lang ?? 'blog'} slug={slug} availableLangs={[...availLangs]} />
   <TopStrip lang={lang ?? 'zh-tw'} currentCategories={cats} hasToc={showToc} />
-  <div class:list={['layout', { 'layout--toc': isZhTw && showToc, 'layout--solo': isZhTw && !showToc }]}>
+  <div class:list={['layout', { 'layout--toc': showToc, 'layout--solo': !showToc }]}>
 
     <aside class="sidebar" data-pagefind-ignore>
-      {isZhTw && showToc && <div class="side-toc" id="side-toc"></div>}
+      {showToc && <div class="side-toc" id="side-toc"></div>}
       <div class="sidebar-section">
         <h3 class="sidebar-title">{i18n.sidebarTitle}</h3>
         <ul class="category-list">
@@ -736,7 +736,7 @@ const spaFaqSchema = isSpaGuide ? {
               </ol>
             </nav>
           )}
-          {isZhTw && showToc && (
+          {showToc && (
             <script is:inline>
               // 桌面版把目錄搬到左側欄，手機版留在內文。在解析到這裡時就執行，
               // 畫面不會先出現再跳走；同一份目錄搬移，H2 亂數重排也會一起同步。
@@ -1885,7 +1885,7 @@ hr { margin: 1.2em 0 1.8em; }
 .toc-h2 > a:hover,
 .toc-h3 > a:hover { background: rgba(201, 168, 76, 0.15); color: var(--gold); }
 
-/* 桌面版（繁中）：左側欄只放本文目錄，分類移到上方主選單 */
+/* 桌面版：左側欄只放本文目錄，分類移到上方主選單 */
 .side-toc { display: none; }
 @media (min-width: 901px) {
   .layout--toc { grid-template-columns: 250px minmax(0, 780px); justify-content: center; column-gap: 24px; padding-left: 1.5rem; }

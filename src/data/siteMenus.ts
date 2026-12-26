@@ -1,10 +1,10 @@
-// 主選單的單一來源：桌面版 SiteNav.astro（繁中）與手機版 MobileNav.astro（五個語言）共用。
+// 主選單的單一來源：桌面版 SiteNav.astro 與手機版 MobileNav.astro 共用，五個語言都在這裡。
 // 要增減或改名，改 MENUS 一次，全部都會更新；其他語言的文字在下面的 LABELS，沒填的會顯示繁中。
 import { type Lang, catLabel, catUrlSlug } from '../lib/categoryConfig';
 
-export type Item = { label: string; href: string; cat?: string; external?: boolean };
+export type Item = { label: string; short?: string; href: string; cat?: string; external?: boolean };
 export type Column = { title: string; items: Item[] };
-export type Menu = { id: string; label: string; href?: string; external?: boolean; cats?: string[]; columns?: Column[] };
+export type Menu = { id: string; label: string; href?: string; external?: boolean; cats?: string[]; columns?: Column[]; short?: string };
 
 const catHref = (cat: string) => `/blog/category/${encodeURIComponent(cat)}/`;
 const cat = (name: string, label = name): Item => ({ label, href: catHref(name), cat: name });
@@ -133,10 +133,23 @@ const LABELS: Record<string, Tr> = {
   '遊客規定・禮儀': { 'zh-cn': '游客规定・礼仪', en: 'Rules & etiquette', id: 'Aturan & etika' },
   '全部旅遊專題': { 'zh-cn': '全部旅游专题', en: 'All travel tips', id: 'Semua tips traveling' },
 };
+// 桌面版主選單排成一列，英文與印尼文用較短的名稱才放得下（手機版用上面的完整名稱）
+const SHORT: Record<string, Tr> = {
+  '排行程': { en: 'Plan', id: 'Itinerary' },
+  '分區攻略': { en: 'Areas', id: 'Area' },
+  '住宿': { en: 'Stays' },
+  '吃喝玩樂': { en: 'Food & fun', id: 'Kuliner & wisata' },
+  '交通': { en: 'Transport' },
+  '人在峇里島': { en: 'In Bali', id: 'Di Bali' },
+  '討論區': { en: 'Forum', id: 'Forum' },
+  '行程規劃': { id: 'Buat itinerary' },
+  '票券優惠': { en: 'Tickets', id: 'Tiket' },
+};
 // 只有中文內容的項目，英文與印尼文選單不列
 const ZH_ONLY = new Set(['downloads']);
 
 const tr = (lang: Lang, zh: string) => LABELS[zh]?.[lang] ?? zh;
+const trShort = (lang: Lang, zh: string) => SHORT[zh]?.[lang] ?? tr(lang, zh);
 
 /** 把繁中網址換成該語言的網址；分類頁的 slug 依語言不同，下載與站外連結不變 */
 function localHref(lang: Lang, href: string): string {
@@ -159,11 +172,12 @@ export function getNav(lang: Lang = 'zh-tw') {
     menus: MENUS.filter(m => zh || !ZH_ONLY.has(m.id)).map(m => ({
       ...m,
       label: tr(lang, m.label),
+      short: trShort(lang, m.label),
       href: m.href && localHref(lang, m.href),
       columns: m.columns?.map(c => ({ title: tr(lang, c.title), items: c.items.map(i => localItem(lang, i)) })),
     })) as Menu[],
-    planner: localItem(lang, PLANNER),
-    deal: localItem(lang, DEAL),
+    planner: { ...localItem(lang, PLANNER), short: trShort(lang, PLANNER.label) },
+    deal: { ...localItem(lang, DEAL), short: trShort(lang, DEAL.label) },
     home: localHref(lang, '/blog/'),
   };
 }

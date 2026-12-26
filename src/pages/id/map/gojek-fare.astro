@@ -447,7 +447,7 @@ const ldJson = JSON.stringify({
       .left-col .calc-card,
       .left-col .result-card,
       .left-col .notice-box { margin-bottom: 0; }
-      .right-col { position: sticky; top: 16px; }
+      .right-col { position: sticky; top: calc(var(--site-nav-bottom, 0px) + 16px); }
       .right-col .map-card { margin-bottom: 0; }
       #gojek-map { height: 500px; }
       .below-grid {
