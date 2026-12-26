@@ -21,11 +21,11 @@ const homeUrl = lang === 'en' ? '/en/blog/' :
                 lang === 'zh-hk' ? '/zh-hk/blog/' :
                 lang === 'id' ? '/id/blog/' : '/blog/';
 
-const searchPlaceholder = lang === 'en'    ? '🔍 Search articles...' :
-                          lang === 'zh-cn' ? '🔍 搜索文章...' :
-                          lang === 'zh-hk' ? '🔍 搜尋文章...' :
-                          lang === 'id'    ? '🔍 Cari artikel...' :
-                                             '🔍 搜尋文章...';
+const searchPlaceholder = lang === 'en'    ? 'Search articles...' :
+                          lang === 'zh-cn' ? '搜索文章...' :
+                          lang === 'zh-hk' ? '搜尋文章...' :
+                          lang === 'id'    ? 'Cari artikel...' :
+                                             '搜尋文章...';
 
 const closeLabel = lang === 'en' ? 'Close search' : lang === 'id' ? 'Tutup pencarian' : '關閉搜尋';
 const searchLabel = lang === 'en' ? 'Search' : lang === 'id' ? 'Cari' : '搜尋';
@@ -64,7 +64,7 @@ const logoFull = lang === 'en'    ? 'Go Bali Go Smart Bali Guide' :
     <!-- 搜尋觸發器（點擊開啟 Pagefind modal） -->
     <div class="search-right">
       <button type="button" id="search-trigger" class="search-input" aria-label={openSearchLabel}>
-        {searchPlaceholder}
+        <span class="search-emoji">🔍 </span>{searchPlaceholder}
       </button>
     </div>
 

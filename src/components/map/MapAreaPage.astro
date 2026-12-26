@@ -131,7 +131,7 @@ const relatedMapData = (area.relatedMaps ?? [])
 
     /* .map-wrapper 取代原本 body 的 overflow:hidden / height:100dvh */
     .map-wrapper {
-      height: 100dvh;
+      height: calc(100dvh - var(--mnav-height, 0px));
       overflow: hidden;
       position: relative;
       font-family: -apple-system, BlinkMacSystemFont, 'Noto Sans TC', sans-serif;
@@ -606,7 +606,7 @@ const relatedMapData = (area.relatedMaps ?? [])
       if (old) old.remove();
       var t = document.createElement('div');
       t.id = '_gps_toast';
-      t.style.cssText = 'position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,0.78);color:#fff;padding:10px 18px;border-radius:12px;font-size:13px;font-weight:600;z-index:9999;white-space:nowrap;pointer-events:none;transition:opacity 0.3s';
+      t.style.cssText = 'position:fixed;bottom:calc(var(--mnav-height,0px) + 80px);left:50%;transform:translateX(-50%);background:rgba(0,0,0,0.78);color:#fff;padding:10px 18px;border-radius:12px;font-size:13px;font-weight:600;z-index:9999;white-space:nowrap;pointer-events:none;transition:opacity 0.3s';
       t.textContent = msg;
       document.body.appendChild(t);
       setTimeout(function() {

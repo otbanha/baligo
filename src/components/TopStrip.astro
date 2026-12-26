@@ -1,6 +1,7 @@
 ---
 import SiteNav from './SiteNav.astro';
 import MobileNav from './MobileNav.astro';
+import type { Lang } from '../lib/categoryConfig';
 
 interface Props {
   lang?: string;
@@ -192,9 +193,9 @@ const row2Rendered = renderRow(row2);
 const row3Rendered = renderRow(row3);
 ---
 
-{/* 繁中：桌面版 SiteNav、手機版 MobileNav。下面這條功能列只有其他語言會顯示 */}
+{/* 手機版五個語言都用 MobileNav；桌面版繁中用 SiteNav，下面這條功能列只剩其他語言的桌面版會顯示 */}
 {normalizedLang === 'zh-tw' && <SiteNav currentCategories={currentCategories} />}
-{normalizedLang === 'zh-tw' && <MobileNav currentCategories={currentCategories} hasToc={hasToc} />}
+<MobileNav lang={normalizedLang as Lang} currentCategories={currentCategories} hasToc={hasToc} />
 <nav class="top-strip" id="top-strip" aria-label={t.navLabel}>
   <button type="button" class="strip-toggle" aria-expanded="false" aria-controls="top-strip">
     <span class="label-more">{moreLabel}</span><span class="label-less">{lessLabel}</span>

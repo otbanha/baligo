@@ -2,6 +2,7 @@
 // 旅遊記帳（2026-12-26 開放收錄、進 sitemap）；從 /trip-planner/ 的「開始記帳」帶入行程
 import BaseHead from '../../components/BaseHead.astro';
 import Header from '../../components/Header.astro';
+import TopStrip from '../../components/TopStrip.astro';
 import Footer from '../../components/Footer.astro';
 import TripBudget from '../../components/TripBudget.astro';
 
@@ -32,7 +33,8 @@ const hreflangs = [
   ])} />
 </head>
 <body>
-  <Header lang="zh-cn" hideLangSwitcher />
+  <Header lang="zh-cn" basePath="trip-budget" />
+  <TopStrip lang="zh-cn" />
   <TripBudget lang="zh-cn" />
   <Footer lang="zh-cn" />
 </body>

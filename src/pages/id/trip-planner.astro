@@ -2,6 +2,7 @@
 // 峇里島行程規劃工具（V3，2026-12-26 取代舊版；舊的 /trip-planner-v3/ 301 到這裡）
 import BaseHead from '../../components/BaseHead.astro';
 import Header from '../../components/Header.astro';
+import TopStrip from '../../components/TopStrip.astro';
 import Footer from '../../components/Footer.astro';
 import TripPlannerV3 from '../../components/TripPlannerV3.astro';
 
@@ -33,6 +34,7 @@ const hreflangs = [
 </head>
 <body>
   <Header lang="id" basePath="trip-planner" />
+  <TopStrip lang="id" />
   <TripPlannerV3 lang="id" />
   <Footer lang="id" />
 </body>

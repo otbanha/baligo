@@ -454,7 +454,7 @@ const FAQ: [string, string][] = [
 .tp3-grid{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}
 .tp3-grid>:first-child{flex:999 1 560px;min-width:0}
 .tp3-side{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:16px}
-@media (min-width:960px){.tp3-side{position:sticky;top:16px}}
+@media (min-width:960px){.tp3-side{position:sticky;top:calc(var(--site-nav-bottom,0px) + 16px)}}
 .tp3-regions{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
 .tp3-region{--rc:var(--blue);position:relative;display:flex;flex-direction:column;gap:8px;padding:16px;border:1px solid var(--line);transition:border-color .15s,background-color .15s}
 .tp3-region h3{margin:0;font-size:18px;display:flex;align-items:center;gap:8px}
@@ -484,11 +484,11 @@ const FAQ: [string, string][] = [
 .tp3-bar{display:none}
 @media (max-width:959px){
   #tp3-step2{padding-bottom:84px}
-  .tp3-bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(29,43,42,.08)}
+  .tp3-bar{position:fixed;left:0;right:0;bottom:var(--mnav-height,0px);z-index:40;display:flex;align-items:center;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(29,43,42,.08)}
   .tp3-bar-txt{flex:1 1 auto;min-width:0;font-weight:700;font-size:15px;line-height:1.4;color:var(--ink)}
   .tp3-bar-txt.bad{color:var(--red)}
   .tp3-bar .tp3-btn{flex:none;padding:0 16px}
-  .tp3:has(#tp3-step2:not([hidden])) .tp3-toast{bottom:92px}
+  .tp3:has(#tp3-step2:not([hidden])) .tp3-toast{bottom:calc(var(--mnav-height,0px) + 92px)}
 }
 
 /* 步驟 3：工具列 */
@@ -525,7 +525,7 @@ const FAQ: [string, string][] = [
 .tp3-edit-btn{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:2px 8px;width:calc(100% - 24px);min-height:48px;margin:12px 12px 4px;padding:6px 16px;border-radius:12px;border:2px solid var(--green);background:var(--green-l);color:var(--green-d);font:inherit;font-size:16px;font-weight:700;cursor:pointer}
 .tp3-edit-btn small{font-size:13px;font-weight:600;opacity:.85}
 .tp3-edit-btn:hover{background:#D7E9DE}
-.tp3-edit-btn[aria-pressed="true"]{position:sticky;top:8px;z-index:5;background:var(--green);color:#fff;box-shadow:0 4px 12px rgba(29,43,42,.18)}
+.tp3-edit-btn[aria-pressed="true"]{position:sticky;top:calc(var(--site-nav-bottom,0px) + 8px);z-index:5;background:var(--green);color:#fff;box-shadow:0 4px 12px rgba(29,43,42,.18)}
 @media (max-width:519px){.tp3-day-drive{margin-left:58px;text-align:left}.tp3-day-drive b{display:inline;margin-left:4px}}
 .tp3-day .tp3-warn{border-radius:0;margin:0}
 
@@ -629,7 +629,7 @@ li:has(>.tp3-stop.k-flight) .tp3-dot,li:has(>.tp3-stop.k-boat) .tp3-dot{border-c
 .tp3-faq details:last-child{border-bottom:1px solid var(--line)}
 .tp3-faq summary{font-weight:600;cursor:pointer;min-height:52px;display:flex;align-items:center}
 .tp3-faq p{margin:0 0 16px;line-height:1.75;color:var(--muted)}
-.tp3-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 20px;border-radius:10px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;max-width:calc(100vw - 32px);text-align:center;z-index:60}
+.tp3-toast{position:fixed;left:50%;bottom:calc(var(--mnav-height,0px) + 24px);transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 20px;border-radius:10px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;max-width:calc(100vw - 32px);text-align:center;z-index:60}
 .tp3-toast.show{opacity:1}
 .tp3-ask{border:0;border-radius:14px;padding:20px;max-width:min(420px,calc(100vw - 32px));box-shadow:0 12px 40px rgba(29,43,42,.25)}
 .tp3-ask::backdrop{background:rgba(29,43,42,.4)}
