@@ -84,6 +84,7 @@ function clean(body) {
       rainy: s.rainy === true,
       meal: s.meal === true,
       featured: s.featured === true,
+      dayTour: s.dayTour === true,
       enabled: s.enabled !== false,
     };
   });
@@ -117,6 +118,7 @@ function clean(body) {
       rainy: o.rainy === true,
       ...(typeof o.meal === 'boolean' ? { meal: o.meal } : {}),
       ...(typeof o.featured === 'boolean' ? { featured: o.featured } : {}),
+      ...(typeof o.dayTour === 'boolean' ? { dayTour: o.dayTour } : {}),
     };
   }
   const hidden = Array.isArray(body.hidden) ? body.hidden.filter((h) => typeof h === 'string' && /^[a-z0-9_]{1,40}$/.test(h)).slice(0, 300) : [];

@@ -869,7 +869,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   import {
     REGION_INFO, INTEREST_SPOTS, accommodationArticle, checkStays, suggestStays, buildItinerary,
     spotLabel, itemLabel, itemNote, spotNotes, zoneLabel, registerSpotText, registerArticleTitles, articleTitle,
-    retimeDay, weekdayOf, closedOn, nearbySpots, nearbyFullCount, rainyPlans, NEARBY_MINUTES, isDayTour, canHostDayTour, currentDayTitle, placeSpot, buildTodos, isNyepiDay, slotOptions, sameDayClash, slotText, isEditable, formatClock, buildPlanB, normalizeMeals, mealRoleOf, spotById, registerExtraSpots, isMealSpot, initSpotGeo,
+    retimeDay, weekdayOf, closedOn, nearbySpots, nearbyFullCount, rainyPlans, NEARBY_MINUTES, isDayTour, canHostDayTour, currentDayTitle, placeSpot, buildTodos, isNyepiDay, tourWindow, slotOptions, sameDayClash, slotText, isEditable, formatClock, buildPlanB, normalizeMeals, mealRoleOf, spotById, registerExtraSpots, isMealSpot, initSpotGeo,
     addDayFor, switchStayFor, nearestStayRegion,
     SOUVENIR_ID, SOUVENIR_ZONE, souvenirItem,
     type TripInput, type Stay, type PlannedDay, type TimelineItem, type InterestId, type NearbySpot,
@@ -1014,6 +1014,8 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   const planSig = (d: PlannedDay) => d.items.filter((i) => i.kind !== 'drive').map((i) => i.spotId ?? i.title).join('|');
   function resetPlanB() { state.planB = []; state.planBSig = []; state.planBEdited = new Set(); state.rainOpen = -1; state.showB = new Set(); }
   /** 正常行程改了而 Plan B 沒手動改過的天，重新排 Plan B；各天的 Plan B 盡量不重複 */
+  /** 一日遊的開始、結束時間（給文字用） */
+  const tourTimes = (s?: Spot) => { const [a, b] = tourWindow(s); return { from: formatClock(a), to: formatClock(b) }; };
   function planBOf(d: PlannedDay, all: PlannedDay[]) {
     return rainyPlans(d, all, state.input).filter((n) => n.onDay === undefined).slice(0, 10);
   }
@@ -2023,7 +2025,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         // 科摩多要搭飛機，不是一日遊：不給「排進哪天」
         if (s.region === 'komodo') return `<div class="tp3-must-row"><span><b>${esc(spotLabel(s.id, s.name))}</b>${L('・要另外搭機到 Labuan Bajo，建議專程 2 天 1 夜以上')}</span>${s.blogUrl ? `<a href="${esc(s.blogUrl)}">${L('看攻略')}</a>` : ''}</div>`;
         const opts = state.days!.map((d, i) => (d.items.some((x) => x.kind === 'boat') || (tour && !canHostDayTour(d, s)) ? '' : `<option value="${i}" ${i === bd ? 'selected' : ''}>D${d.dayNumber} ${esc(currentDayTitle(d))}</option>`)).join('');
-        return `<div class="tp3-must-row"><span><b>${esc(spotLabel(s.id, s.name))}</b>・${esc(where)}${isDayTour(s) ? L('・一日遊 09:00–16:00，會佔掉那一天') : L('・停留約 {t}{isFullDay}{closeTime}', { t: formatMinutes(s.durationHours * 60), isFullDay: s.isFullDay ? L('（整天行程）') : '', closeTime: s.openTime ? L('・營業 {openTime}–{closeTime}', { openTime: s.openTime, closeTime: s.closeTime }) : '' })}</span>
+        return `<div class="tp3-must-row"><span><b>${esc(spotLabel(s.id, s.name))}</b>・${esc(where)}${isDayTour(s) ? L('・一日遊 {from}–{to}，會佔掉那一天', tourTimes(s)) : L('・停留約 {t}{isFullDay}{closeTime}', { t: formatMinutes(s.durationHours * 60), isFullDay: s.isFullDay ? L('（整天行程）') : '', closeTime: s.openTime ? L('・營業 {openTime}–{closeTime}', { openTime: s.openTime, closeTime: s.closeTime }) : '' })}</span>
           ${opts ? `<select data-must-day="${id}" aria-label="${L('把{name}排在哪一天', { name: esc(spotLabel(s.id, s.name)) })}">${opts}</select>
           <button type="button" class="tp3-btn tp3-btn-primary" data-action="must-add" data-id="${id}">${L('排進去')}</button>` : L('<span class="tp3-muted">沒有完整的一天可以排，可回上一步多住一晚。</span>')}</div>`;
       }).join('')}${mustFixes(missing)}</div>`;
@@ -2198,11 +2200,11 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
           const placed = placeSpot(state.days![di], { spot: spotById[id], minutes: 0, fromTitle: '' }, state.days!, state.input);
           if (!placed) { toast(L('D{di} 排不進 {name}（{di2}），換一天或先刪掉別的景點', { di: di + 1, name: spotLabel(id), di2: whyNot(spotById[id], di) })); return; }
           state.days![di] = placed;
-          toast(tour ? L('D{di} 改成 {name}（09:00–16:00）', { di: di + 1, name: spotLabel(id) }) : L('已把 {name} 排進 D{di}', { name: spotLabel(id), di: di + 1 }));
+          toast(tour ? L('D{di} 改成 {name}（{from}–{to}）', { di: di + 1, name: spotLabel(id), ...tourTimes(spotById[id]) }) : L('已把 {name} 排進 D{di}', { name: spotLabel(id), di: di + 1 }));
           renderStep3();
           root.querySelector(`#tp3-day-${di}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
           };
-          if (tour && state.days![di].items.some((x) => x.kind === 'spot')) ask(L('{name}是 09:00–16:00 的一日遊，D{di} 原本的景點會被拿掉，確定嗎？', { name: spotLabel(id), di: di + 1 }), add);
+          if (tour && state.days![di].items.some((x) => x.kind === 'spot')) ask(L('{name}是 {from}–{to} 的一日遊，D{di} 原本的景點會被拿掉，確定嗎？', { ...tourTimes(spotById[id]), name: spotLabel(id), di: di + 1 }), add);
           else add();
         }
         break;

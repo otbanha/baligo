@@ -2262,7 +2262,8 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
     if (isDayTour(spotDef)) {
       // 一日遊：09:00 開始、16:00 結束；離島的從沙努爾碼頭集合
       const early = portEarly(spotDef!.region) ? PORT_EARLY_MIN : 0;
-      const arriveBy = DAY_TOUR_START - early;
+      const [tStart, tEnd] = tourWindow(spotDef);
+      const arriveBy = tStart - early;
       // 先用尖峰估，再用那個出門時間的實際車程修正，到港口時間剛好
       let lead = arriveBy - (target === zone ? 0 : peakMinutes(zone, target));
       if (target !== zone) {
@@ -2272,11 +2273,11 @@ function retimeCore(day: PlannedDay, allDays: PlannedDay[], input: TripInput, st
       // 一日遊前沒有其他景點：準時 09:00 開始（佩尼達 08:00 前到碼頭），需要的話提早出門
       t = out.some((o) => o.kind !== 'drive') ? Math.max(t, lead) : lead;
       goTo(target, spotDef!.zone ? label : T('toPierMeet'));
-      if (early && t > DAY_TOUR_START - early) alerts.push({ level: 'error', message: L('{name}要在 {time} 前到沙努爾碼頭報到（提早 1 小時），現在 {time2} 才到。', { name: itemLabel(st), time: formatClock(DAY_TOUR_START - early), time2: formatClock(t) }) });
-      if (t > DAY_TOUR_START) alerts.push({ level: 'error', message: L('{name}是 09:00–16:00 的一日遊，前面排了其他行程會趕不上，請把它排在空的一天。', { name: itemLabel(st) }) });
-      const start = Math.max(t, DAY_TOUR_START);
-      out.push({ ...st, zone: target, start, end: start + (DAY_TOUR_END - DAY_TOUR_START), portEarly: !!early, note: early ? L('{time} 前到沙努爾碼頭報到，{time2} 開船。{note}', { time: formatClock(DAY_TOUR_START - early), time2: formatClock(DAY_TOUR_START), note: st.note ?? '' }) : st.note });
-      t = start + (DAY_TOUR_END - DAY_TOUR_START);
+      if (early && t > tStart - early) alerts.push({ level: 'error', message: L('{name}要在 {time} 前到沙努爾碼頭報到（提早 1 小時），現在 {time2} 才到。', { name: itemLabel(st), time: formatClock(tStart - early), time2: formatClock(t) }) });
+      if (t > tStart) alerts.push({ level: 'error', message: L('{name}是 {from}–{to} 的一日遊，前面排了其他行程會趕不上，請把它排在空的一天。', { name: itemLabel(st), from: formatClock(tStart), to: formatClock(tEnd) }) });
+      const start = Math.max(t, tStart);
+      out.push({ ...st, zone: target, start, end: start + (tEnd - tStart), portEarly: !!early, note: early ? L('{time} 前到沙努爾碼頭報到，{time2} 開船。{note}', { time: formatClock(tStart - early), time2: formatClock(tStart), note: st.note ?? '' }) : st.note });
+      t = start + (tEnd - tStart);
       return;
     }
     // 上一個景點（中間只隔一頓飯也算）跟這個同一組：走路過去
@@ -2375,7 +2376,12 @@ export const DAY_TOUR_START = hm(9);
 export const DAY_TOUR_END = hm(16);
 export function isDayTour(s?: Spot): boolean {
   // 科摩多要搭飛機、至少 2 天 1 夜，不是一日遊
-  return !!s && s.region !== 'komodo' && (s.name.includes('一日遊') || (!!s.isFullDay && !s.zone));
+  return !!s && s.region !== 'komodo' && (!!s.dayTour || s.name.includes('一日遊') || (!!s.isFullDay && !s.zone));
+}
+/** 一日遊幾點開始、幾點結束：後台勾「一日遊」又填了營業時間的照營業時間，其他 09:00–16:00（站長 2026-12-26） */
+export function tourWindow(s?: Spot): [number, number] {
+  const h = s?.dayTour && !isIslandTour(s) ? hoursOf(s) : null;
+  return h ? h : [DAY_TOUR_START, DAY_TOUR_END];
 }
 /** 離島一日遊（佩尼達、藍夢島…）：從沙努爾碼頭出發 */
 export function isIslandTour(s?: Spot): boolean {
@@ -2402,12 +2408,11 @@ export function insertSpot(day: PlannedDay, near: NearbySpot): PlannedDay {
   const item: TimelineItem = { kind: 'spot', start: 0, end: s.durationHours * 60, title: s.name, spotId: s.id, zone: s.zone ?? REGION_HOME_ZONE[s.region] ?? 'sanur', blogUrl: s.blogUrl };
   if (isDayTour(s)) {
     // 一日遊佔掉整個白天：拿掉這天其他景點和午餐（含在一日遊裡），只留飯店、晚餐等
-    item.start = DAY_TOUR_START;
-    item.end = DAY_TOUR_END;
+    [item.start, item.end] = tourWindow(s);
     const keep = day.items
       .filter((i) => i.kind !== 'drive' && i.kind !== 'spot' && !(isLunch(i)))
       .map((i) => (day.type === 'move' && i.kind === 'hotel' && !isCheckin(i) ? { ...i, ...earlyCheckout(s) } : i));
-    const at = keep.findIndex((i) => i.kind !== 'hotel' || isCheckin(i) || (day.type !== 'move' && i.start >= DAY_TOUR_START));
+    const at = keep.findIndex((i) => i.kind !== 'hotel' || isCheckin(i) || (day.type !== 'move' && i.start >= item.start));
     keep.splice(at < 0 ? keep.length : at, 0, item);
     return { ...day, items: keep };
   }
@@ -2777,6 +2782,7 @@ export interface ExtraSpot {
   meal?: boolean;
   /** 後台勾「⭐ 優先推薦」 */
   featured?: boolean;
+  dayTour?: boolean;
   enabled?: boolean;
   /** 後台手動填的車程：離各區地標幾分鐘（key 是地標小區 id） */
   drive?: Record<string, number>;
@@ -2808,6 +2814,7 @@ export interface SpotOverride {
   meal?: boolean;
   /** 後台勾「⭐ 優先推薦」 */
   featured?: boolean;
+  dayTour?: boolean;
   drive?: Record<string, number>;
   /** 後台貼的實際座標 */
   lat?: number;
@@ -2849,6 +2856,7 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
     // 內建景點：後台有明確勾或不勾就照後台；沒存過 meal 欄位就維持內建判斷
     if (typeof o.meal === 'boolean') s.meal = o.meal;
     if (typeof o.featured === 'boolean') s.featured = o.featured;
+    if (typeof o.dayTour === 'boolean') s.dayTour = o.dayTour || undefined;
   }
   for (const x of data.spots ?? []) {
     if (x.enabled !== false && x.name && isSouvenirName(x.name)) {
@@ -2873,6 +2881,7 @@ export function registerExtraSpots(data: { spots?: ExtraSpot[]; hidden?: string[
       rainy: !!x.rainy || undefined,
       meal: x.meal === true || undefined,
       featured: x.featured === true || undefined,
+      dayTour: x.dayTour === true || undefined,
     };
     setManualDrive(spot.id, hasDrive(x.drive) ? x.drive : undefined);
     setAdminCoords(spot.id, x.lat, x.lng);
