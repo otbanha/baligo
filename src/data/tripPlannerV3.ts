@@ -1990,7 +1990,11 @@ export interface NearbySpot {
   fromId?: string;
   /** 換區日：排在出發前（舊區）還是抵達後（新區） */
   side?: MoveSide;
+  /** 一日遊：加入後佔掉整個白天（取代這天其他景點），minutes 是從飯店到目的地（離島是沙努爾碼頭） */
+  tour?: boolean;
 }
+/** 一日遊列在「新增附近景點」的範圍：從飯店到目的地單程幾分鐘內（站長 2026-12-26） */
+export const NEARBY_TOUR_MINUTES = 150;
 export type MoveSide = 'from' | 'to';
 
 /**
@@ -2103,6 +2107,20 @@ export function nearbySpots(
     if (best) out.push(moveSide ? { ...best, side: moveSide } : best);
   }
   out.sort((a, b) => a.minutes - b.minutes || interestScore(b.spot, input) - interestScore(a.spot, input));
+  // 一日遊也列進來（排在最後）：這天可以排一日遊、還沒排別的一日遊；加入後會取代這天其他景點（站長 2026-12-26）
+  const hz = hotelRegion ? REGION_HOME_ZONE[hotelRegion] : undefined;
+  if (hz && !day.items.some((i) => i.kind === 'spot' && isDayTour(i.spotId ? spotById[i.spotId] : undefined))) {
+    const tours: NearbySpot[] = [];
+    for (const s of tripPlannerSpots) {
+      if (!isDayTour(s) || used.has(s.id) || hiddenNearby.has(s.id) || sameKindTaken(s, used) || !suitable(s, input) || closedOn(s, weekdayOf(input, day.dayNumber)) || !canHostDayTour(day, s)) continue;
+      const dest = (s.zone ?? (isIslandTour(s) ? 'sanur' : REGION_HOME_ZONE[s.region])) as ZoneId | undefined;
+      if (!dest) continue;
+      const m = dest === hz ? 10 : driveTime(hz, dest).normal;
+      if (m <= NEARBY_TOUR_MINUTES) tours.push({ spot: s, minutes: m, fromTitle: ZONES[hz].landmark ?? L('{region}飯店', { region: REGION_INFO[hotelRegion!].label }), tour: true });
+    }
+    tours.sort((a, b) => a.minutes - b.minutes || interestScore(b.spot, input) - interestScore(a.spot, input));
+    out.push(...tours);
+  }
   // 各區都有的「SPA按摩」之類同名項目，只留最近的一個
   const seen = new Set<string>();
   // 只列排得進去的：加進來時段合（沒勾晚上就不排晚上）、也不會把別的景點擠出時段

@@ -3,6 +3,8 @@ import type { Table } from './tp3';
 import { TP3_ARTICLES } from './tp3Articles';
 
 export const TABLE: Table = {
+  "一日遊・{from}–{to}，加入後會取代這天其他景點（離{fromTitle} {minutes} 分）": "Trip sehari · {from}–{to}; menggantikan tempat lain di hari ini ({minutes} menit dari {fromTitle})",
+  "一日遊列在最後，加入後佔掉整個白天。": "Trip sehari ada di urutan terakhir dan memakai sepanjang hari setelah ditambahkan.",
   "情侶・蜜月": "Pasangan / bulan madu",
   "親子": "Keluarga dengan anak",
   "朋友": "Teman",

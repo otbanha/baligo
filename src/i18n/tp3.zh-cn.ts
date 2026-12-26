@@ -161,6 +161,8 @@ export const TABLE: Table = {
   "{NEARBY_MINUTES} 分鐘車程內": "{NEARBY_MINUTES} 分钟车程内",
   "、還沒排進去的景點，由近到遠{list}。": "、还没排进去的景点，由近到远{list}。",
   "，共 {list} 個": "，共 {list} 个",
+  "一日遊列在最後，加入後佔掉整個白天。": "一日游列在最后，加入后占掉整个白天。",
+  "一日遊・{from}–{to}，加入後會取代這天其他景點（離{fromTitle} {minutes} 分）": "一日游・{from}–{to}，加入后会取代这天其他景点（离{fromTitle} {minutes} 分）",
   "{minutes}・停留約 {t}{closeTime}": "{minutes}・停留约 {t}{closeTime}",
   "離{fromTitle} {minutes} 分": "离{fromTitle} {minutes} 分",
   "・營業 {openTime}–{closeTime}": "・营业 {openTime}–{closeTime}",
