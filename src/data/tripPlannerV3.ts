@@ -1878,6 +1878,8 @@ function preferRealMeals(days: PlannedDay[], input: TripInput): void {
           const r = view(stored);
           const placed = r.items.find((x) => x.spotId === s.id);
           if (!placed || mealRoleOf(placed) !== role || !windowsOf(s).some(([lo, hi]) => placed.start >= lo && placed.start <= hi)) continue;
+          // 真的在吃飯的時間：午餐 11:00–14:00 開始、晚餐 17:00 以後開始
+          if (role === 'lunch' ? placed.start < hm(11) || placed.start > hm(14) : placed.start < hm(17)) continue;
           const end = r.items[r.items.length - 1]?.end ?? 0;
           // 不能讓那天太累：警告不能變多、回飯店不晚於 21:30（或不比原本晚）、來回多的車程不超過 75 分、全天坐車不超過 4.5 小時、晚餐不晚於 19:30
           if (bad(r) > bad(base) || (end > hm(21, 30) && end > baseEnd) || r.totalDriveMinutes - before.totalDriveMinutes > 75
@@ -1936,9 +1938,13 @@ function fillAlwaysTry(days: PlannedDay[], id: string, input: TripInput): void {
   if (days.some((d) => d.items.some((i) => i.spotId === id))) return;
   const bad = (d: PlannedDay) => retimeDay(d, days, input).alerts.filter((a) => a.level !== 'info').length;
   const endOf = (d: PlannedDay) => { const r = retimeDay(d, days, input); return { end: r.items[r.items.length - 1]?.end ?? 0, drive: r.totalDriveMinutes }; };
-  // 補進去不能讓那天太累：回飯店晚於 21:30（而且比原本晚）、或坐車多超過 2.5 小時都不要
+  // 這天原本有的午餐、晚餐（泛用格子或用餐景點）
+  const meals = (d: PlannedDay) => { const r = retimeDay(d, days, input).items; return new Set(r.flatMap((i) => (isLunch(i) ? ['lunch'] : isDinner(i) ? ['dinner'] : mealRoleOf(i) ? [mealRoleOf(i)!] : []))); };
+  // 補進去不能讓那天太累：回飯店晚於 21:30（而且比原本晚）、或坐車多超過 2.5 小時都不要；也不能把那天的午餐或晚餐擠掉
   const ok = (before: PlannedDay, after: PlannedDay) => {
     if (bad(after) > bad(before)) return false;
+    const m0 = meals(before), m1 = meals(after);
+    if ([...m0].some((x) => !m1.has(x))) return false;
     const a = endOf(before), b = endOf(after);
     return !(b.end > hm(21, 30) && b.end > a.end) && b.drive - a.drive <= 150 && b.drive <= 270;
   };
@@ -1946,8 +1952,9 @@ function fillAlwaysTry(days: PlannedDay[], id: string, input: TripInput): void {
   // 只補在本來就在那一帶的日子（住那附近，或當天已經有附近的景點）：不專程跨區
   const inArea = (d: PlannedDay) => driveTime(homeZone(d.hotelRegion!), spot.zone!).normal <= 40
     || d.items.some((i) => i.kind === 'spot' && i.zone && i.spotId !== id && driveTime(i.zone, spot.zone!).normal <= AREA_MIN);
+  // 已經排了另一家（Ann Spa 日）的那天不塞：只有一個完整天時優先 Ann Spa，不在同一天跨區吃龍蝦（站長 2026-12-26）
   const order = days.map((d, k) => ({ d, k }))
-    .filter(({ d }) => d.hotelRegion && inArea(d) && !d.items.some((i) => i.kind === 'boat' || (i.kind === 'spot' && isDayTour(i.spotId ? spotById[i.spotId] : undefined))))
+    .filter(({ d }) => d.hotelRegion && inArea(d) && !d.items.some((i) => i.kind === 'boat' || (i.spotId && i.spotId !== id && ALWAYS_TRY.includes(i.spotId)) || (i.kind === 'spot' && isDayTour(i.spotId ? spotById[i.spotId] : undefined))))
     .sort((a, b) => rank(a.d) + driveTime(homeZone(a.d.hotelRegion!), spot.zone!).normal - rank(b.d) - driveTime(homeZone(b.d.hotelRegion!), spot.zone!).normal);
   const put = (k: number, placed: PlannedDay) => { const rr = retimeDay(placed, days, input); days[k] = { ...placed, items: rr.items, totalDriveMinutes: rr.totalDriveMinutes }; };
   const near = { spot, minutes: 0, fromTitle: '' };
