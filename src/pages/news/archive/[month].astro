@@ -11,6 +11,7 @@
  * 收在一起，成為可長期索引的穩定頁面；每日新聞文章一律 noindex,follow，
  * 權重集中到月彙整與 /news/ hub。
  */
+import { cfImg } from '../../../lib/cfImage';
 import BaseHead from '../../../components/BaseHead.astro';
 import Header from '../../../components/Header.astro';
 import TopStrip from '../../../components/TopStrip.astro';
@@ -180,7 +181,7 @@ const schemas = [
       {posts.map(p => (
         <li class="na-item">
           <a href={`/blog/${p.slug}/`} class="na-link">
-            {p.heroImage && <img class="na-thumb" src={p.heroImage} alt={p.imageAlt} loading="lazy" />}
+            {p.heroImage && <img class="na-thumb" src={cfImg(p.heroImage, 400)} alt={p.imageAlt} width="200" height="125" loading="lazy" />}
             <span class="na-text">
               <span class="na-meta">{p.date}{p.newsCategory && <span class="na-tag">{p.newsCategory}</span>}</span>
               <span class="na-title">{p.title}</span>
@@ -215,20 +216,21 @@ const schemas = [
     .na-month--current { background: var(--ocean, #0f3860); border-color: var(--ocean, #0f3860); color: #fff; font-weight: 600; }
     .na-list { list-style: none; padding: 0; margin: 0; }
     .na-item { border-bottom: 1px solid #eee; }
-    .na-link { display: flex; gap: 12px; padding: 13px 0; text-decoration: none; color: inherit; align-items: flex-start; }
+    .na-link { display: flex; gap: 22px; padding: 16px 0; text-decoration: none; color: inherit; align-items: center; }
     .na-link:hover .na-title { color: var(--ocean, #0f3860); text-decoration: underline; }
-    .na-thumb { width: 104px; height: 74px; object-fit: cover; border-radius: 8px; flex: none; background: #f2f2f2; }
+    .na-thumb { width: 200px; height: 125px; object-fit: cover; border-radius: 8px; flex: none; background: #f2f2f2; }
     .na-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-    .na-meta { font-size: 11px; color: #999; display: flex; align-items: center; gap: 7px; }
-    .na-tag { background: #f0f4f8; color: #44607d; border-radius: 4px; padding: 1px 6px; font-size: 10px; }
-    .na-title { font-size: 15px; font-weight: 600; line-height: 1.5; color: #1a1a1a; }
-    .na-excerpt { font-size: 12.5px; color: #777; line-height: 1.65; }
+    .na-meta { font-size: 14px; color: #6f665f; display: flex; align-items: center; gap: 7px; }
+    .na-tag { background: #f0f4f8; color: #44607d; border-radius: 4px; padding: 1px 7px; font-size: 13px; }
+    .na-title { font-size: 20px; font-weight: 700; line-height: 1.45; color: #1a1a1a; }
+    .na-excerpt { font-size: 16px; color: #5f5550; line-height: 1.6; }
     .na-nav { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; margin-top: 26px; }
     .na-nav-link { font-size: 13px; color: var(--ocean, #0f3860); text-decoration: none; font-weight: 600; }
     .na-nav-link:hover { text-decoration: underline; }
     @media (max-width: 600px) {
-      .na-thumb { width: 84px; height: 60px; }
-      .na-title { font-size: 14px; }
+      .na-link { gap: 14px; align-items: flex-start; }
+      .na-thumb { width: 128px; height: 80px; }
+      .na-title { font-size: 17px; }
       .na-excerpt { display: none; }
     }
   </style>
