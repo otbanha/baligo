@@ -1,7 +1,5 @@
 ---
-title: >-
-  【2026 Canggu攻略】Peta Wisata Canggu 100 Pilihan: Kafe Estetik, Hidden Gem
-  Surfing, dan Pasar Paling Hits
+title: "【Panduan Canggu 2026】Peta Wisata Canggu 100 Pilihan: Kafe Estetik, Hidden Gem Surfing, dan Pasar Paling Hits"
 slug: canggu-guide
 description: >-
   Masuk ke area paling keren di Bali! Panduan ultimate ini mengungkap 100 tempat

@@ -1,9 +1,7 @@
 ---
-title: Labuan Bajo 親子一日遊｜科摩多島/科莫多龍、Pink Beach、包船體驗與住宿分享
+title: "Tur Sehari Keluarga di Labuan Bajo｜Pulau Komodo, Pink Beach, Sewa Kapal, dan Pengalaman Menginap"
 slug: labuan-bajo-family-trip-komodo-one-day-tour
-description: >-
-  帶著4歲、5歲幼童從峇里島出發，前往 Labuan Bajo 親子一日遊！分享科莫多龍、Rinca Park、Padar Island、Pink
-  Beach、Kalong Island 包船體驗、Meruorah 飯店住宿、交通與實用注意事項。
+description: "Berangkat dari Bali bersama anak usia 4 dan 5 tahun untuk tur sehari di Labuan Bajo: komodo, Rinca Park, Pulau Padar, Pink Beach, sewa kapal ke Pulau Kalong, menginap di Meruorah, transportasi, dan tips praktis."
 pubDate: 2027-01-07T00:00:00.000Z
 updatedDate: 2026-12-17T00:00:00.000Z
 contentUpdatedAt: '2026-12-17T22:45:48+08:00'

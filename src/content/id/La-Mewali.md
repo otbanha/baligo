@@ -1,5 +1,5 @@
 ---
-title: 【2027 長谷住宿】La Mewali Resort 開箱：首創「現代洞穴風」泳池別墅、環景潟湖與長谷避雷指南
+title: "【Penginapan Canggu 2027】Review La Mewali Resort: Vila Kolam Renang Bergaya Gua Modern, Laguna Keliling, dan Tips Menginap di Canggu"
 slug: La-Mewali
 description: >-
   La Mewali Resort & Spa Canggu punya konsep unik banget — perpaduan estetika

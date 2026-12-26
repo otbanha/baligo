@@ -1,6 +1,6 @@
 ---
 slug: 2026-bali-lunar-new-year-guide
-title: 【2026版】農曆新年峇里島家庭旅遊攻略：春節的機票、簽證、交通、景點、注意事項全攻略
+title: "【2026】Liburan Keluarga ke Bali saat Imlek: Tiket Pesawat, Visa, Transportasi, Tempat Wisata, dan Hal yang Perlu Diperhatikan"
 description: >-
   Liburan Imlek di Bali ada tipsnya nggak sih? Yang penting sih persiapan
   matang, paham kondisi lalu lintas, dan siap-siap menghadapi musim hujan, biar

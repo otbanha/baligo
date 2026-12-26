@@ -28,6 +28,10 @@
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
   Access-Control-Allow-Origin: *
 
+# 其他語系的站內搜尋索引
+/article-index-*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
 # Homepage heroImage lookup table — short TTL so new articles show up quickly
 /hero-map.json
   Cache-Control: public, max-age=300, stale-while-revalidate=86400

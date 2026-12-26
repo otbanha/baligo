@@ -1,5 +1,5 @@
 ---
-title: '【Nusa Penida攻略五】佩尼達島的住宿推薦: 22間從奢華到平價的 Nusa Penida 好評住宿'
+title: "【Panduan Nusa Penida 5】Rekomendasi Penginapan di Nusa Penida: 22 Pilihan dari Mewah sampai Budget"
 slug: nusa-penida-hotels-guide
 description: >-
   Panduan Penginapan Nusa Penida, 22 Pilihan dari Resor Tepi Pantai, Vila dengan

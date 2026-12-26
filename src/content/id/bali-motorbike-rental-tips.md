@@ -1,7 +1,5 @@
 ---
-title: >-
-  【Bali Sewa Motor攻略】Cek Keamanan: Harga Sewa, Aturan SIM Internasional &
-  Jebakan Tilang Polisi Lengkap
+title: "【Sewa Motor di Bali】Cek Keamanan: Harga Sewa, Aturan SIM Internasional, dan Jebakan Tilang Polisi"
 slug: bali-motorbike-rental-tips
 description: >-
   Mau keliling Bali pakai motor sendiri? Daftar risiko ini wajib kamu baca.

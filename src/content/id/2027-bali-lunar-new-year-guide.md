@@ -1,7 +1,5 @@
 ---
-title: >-
-  【2027版】Liburan Keluarga ke Bali saat Imlek: Panduan Lengkap Tiket Pesawat,
-  Visa, Transportasi, Tempat Wisata, dan Tips Penting
+title: "【2027】Liburan Keluarga ke Bali saat Imlek: Panduan Lengkap Tiket Pesawat, Visa, Transportasi, Tempat Wisata, dan Tips Penting"
 slug: 2027-bali-lunar-new-year-guide
 description: >-
   Gimana cara atur liburan ke Bali pas Imlek 2027? Libur Imlek Taiwan dari 4-10

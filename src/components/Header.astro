@@ -124,6 +124,21 @@ const logoFull = lang === 'en'    ? 'Go Bali Go Smart Bali Guide' :
   var loadingIndex = false;
   var debounceTimer = null;
 
+  var MESSAGES = {
+    'zh-tw': { loading: '載入中…', none: '找不到相關文章' },
+    'zh-hk': { loading: '載入中…', none: '找不到相關文章' },
+    'zh-cn': { loading: '载入中…', none: '找不到相关文章' },
+    en: { loading: 'Loading…', none: 'No articles found' },
+    id: { loading: 'Memuat…', none: 'Artikel tidak ditemukan' },
+  };
+
+  // 繁中頁面沒傳 lang（或傳 'blog'），一律視為 zh-tw
+  function searchLang() {
+    var inp = document.getElementById('fuse-search-input');
+    var lang = inp ? inp.dataset.lang : '';
+    return MESSAGES[lang] ? lang : 'zh-tw';
+  }
+
   // 兩岸用語不同（非單純簡繁轉換），如「巴厘島」(中國) vs「峇里島」(台灣)
   var TERM_PAIRS = [
     ['巴厘', '峇里'],
@@ -147,6 +162,7 @@ const logoFull = lang === 'en'    ? 'Go Bali Go Smart Bali Guide' :
     if (indexLoaded || loadingIndex) return;
     loadingIndex = true;
 
+    var lang = searchLang();
     var s2tScript = document.createElement('script');
     s2tScript.src = 'https://cdn.jsdelivr.net/npm/opencc-js@1.0.5/dist/umd/full.js';
     s2tScript.onload = function () {
@@ -159,12 +175,12 @@ const logoFull = lang === 'en'    ? 'Go Bali Go Smart Bali Guide' :
         console.error('OpenCC load failed', e);
       }
     };
-    document.head.appendChild(s2tScript);
+    if (lang.indexOf('zh') === 0) document.head.appendChild(s2tScript);
 
     var s = document.createElement('script');
     s.src = 'https://cdn.jsdelivr.net/npm/fuse.js@7/dist/fuse.min.js';
     s.onload = function () {
-      fetch('/article-index.json')
+      fetch('/article-index' + (lang === 'zh-tw' ? '' : '-' + lang) + '.json')
         .then(function (r) { return r.json(); })
         .then(function (articles) {
           fuse = new Fuse(articles, {
@@ -180,6 +196,9 @@ const logoFull = lang === 'en'    ? 'Go Bali Go Smart Bali Guide' :
           });
           indexLoaded = true;
           loadingIndex = false;
+          // 索引載完前就打好字的話，補查一次，避免卡在「載入中」
+          var inp = document.getElementById('fuse-search-input');
+          if (inp && inp.value.trim()) renderResults(inp.value.trim());
         })
         .catch(function (e) {
           console.error('Search index load failed', e);
@@ -215,26 +234,18 @@ const logoFull = lang === 'en'    ? 'Go Bali Go Smart Bali Guide' :
   function renderResults(q) {
     var el = document.getElementById('search-results');
     if (!el) return;
-    if (!fuse) { el.innerHTML = '<p class="search-loading">載入中…</p>'; return; }
-    var inp = document.getElementById('fuse-search-input');
-    var lang = inp ? inp.dataset.lang : '';
-    var isZhCn = lang === 'zh-cn';
-    var query = toTw(q);
+    var lang = searchLang();
+    if (!fuse) { el.innerHTML = '<p class="search-loading">' + MESSAGES[lang].loading + '</p>'; return; }
+    // 查詢字串轉成與索引相同的字體（簡繁互通）
+    var query = lang === 'zh-cn' ? toCn(q) : lang.indexOf('zh') === 0 ? toTw(q) : q;
     var results = fuse.search(query, { limit: 8 });
-    if (!results.length) { el.innerHTML = '<p class="search-no-results">找不到相關文章</p>'; return; }
+    if (!results.length) { el.innerHTML = '<p class="search-no-results">' + MESSAGES[lang].none + '</p>'; return; }
     el.innerHTML = results.map(function (r) {
       var item = r.item;
       var title = item.title || '';
       var snippet = item.snippet ? item.snippet.slice(0, 80) : '';
       var tagList = (item.tags || []).filter(function (t) { return typeof t === 'string'; });
       var url = item.url || '';
-      if (isZhCn && t2sConverter) {
-        title = toCn(title);
-        snippet = toCn(snippet);
-        tagList = tagList.map(function (t) { return toCn(t); });
-        if (url.indexOf('/blog/') === 0) url = '/zh-cn' + url;
-      }
-      if (lang === 'id' && url.indexOf('/blog/') === 0) url = '/id' + url;
       var tags = tagList.slice(0, 3).map(function (t) {
         return '<span class="search-result-tag">' + t + '</span>';
       }).join('');

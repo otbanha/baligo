@@ -1,7 +1,5 @@
 ---
-title: >-
-  【2026 住宿 Bali】Baru buka langsung menang award! Review langsung hotel terbaik
-  baru Indonesia: pemandangan pantai cantik, desain mewah berkelanjutan lengkap
+title: "【Hotel Bali 2026】Baru Buka Langsung Menang Award! Review Hotel Terbaik Baru Indonesia: Pemandangan Pantai Cantik dan Desain Mewah Berkelanjutan"
 slug: ''
 description: >-
   Siapa hotel terkuat di Indonesia tahun 2026? Review resort pantai Bali yang
