@@ -1,0 +1,273 @@
+---
+// 繁中手機版導覽（≤900px）：底部固定五格＋選單面板。由 TopStrip.astro 帶出。
+// 選單內容與桌面版共用 data/siteMenus.ts。
+import { MENUS, PLANNER, DEAL, navState, type Item } from '../data/siteMenus';
+
+interface Props {
+  currentCategories?: string[];
+  /** 文章頁有目錄時，第一格改成「目錄」 */
+  hasToc?: boolean;
+}
+const { currentCategories = [], hasToc = false } = Astro.props;
+const { path, isHere, active } = navState(Astro.url.pathname, currentCategories);
+
+// 這些頁面的底部已有自己的按鈕或整頁都是地圖：不放底部列，選單鈕改放在 header
+const hasOwnBottom = path === '/trip-planner/' || (/^\/map\/[^/]+\/$/.test(path) && !/^\/map\/(gojek-fare|favorites|itinerary)\/$/.test(path));
+const ext = (i: { external?: boolean }) => (i.external ? { target: '_blank', rel: 'noopener' } : {});
+const here = (i: Item) => (isHere(i.href) ? 'page' : undefined);
+---
+
+<div class:list={['mnav', { 'mnav--no-bar': hasOwnBottom }]} data-pagefind-ignore>
+  {hasOwnBottom ? (
+    <button type="button" class="mnav-head-btn" data-mnav-open="mnav-menu" aria-label="打開選單">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+    </button>
+  ) : (
+    <nav class="mnav-bar" aria-label="快速導覽">
+      {hasToc ? (
+        <button type="button" data-mnav-open="mnav-toc">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01" /></svg>目錄
+        </button>
+      ) : (
+        <a href="/blog/" aria-current={path === '/blog/' ? 'page' : undefined}>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z" /></svg>首頁
+        </a>
+      )}
+      <a href={PLANNER.href} aria-label={PLANNER.label}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.4" /><circle cx="18" cy="6" r="2.4" /><path d="M15.6 6H9.5a3 3 0 0 0 0 6h5a3 3 0 0 1 0 6H8.4" /></svg>行程
+      </a>
+      <a href={DEAL.href} class="mnav-deal" aria-label={DEAL.label} aria-current={here(DEAL)}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v3.2a1.9 1.9 0 0 0 0 3.6V17H4v-3.2a1.9 1.9 0 0 0 0-3.6zM14 7.5v2M14 11v2M14 14.5v2" /></svg>票券
+      </a>
+      <a href="/blog/#ask-ai" data-mnav-ai>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-7l-4.5 4v-4H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zM8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01" /></svg>問 AI
+      </a>
+      <button type="button" data-mnav-open="mnav-menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>選單
+      </button>
+    </nav>
+  )}
+
+  <dialog class="mnav-sheet" id="mnav-menu" aria-label="選單">
+    <div class="mnav-sheet-head">
+      <strong>選單</strong>
+      <button type="button" class="mnav-close" data-mnav-close aria-label="關閉選單"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></button>
+    </div>
+    <div class="mnav-sheet-body">
+      <ul class="mnav-list">
+        {MENUS.map(m => (
+          <li class:list={[{ 'is-active': m === active }]}>
+            {m.columns ? (
+              <details name="mnav" open={m === active}>
+                <summary>{m.label}<svg class="mnav-chev" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" /></svg></summary>
+                {m.columns.map(col => (
+                  <div class="mnav-group">
+                    <p>{col.title}</p>
+                    <ul>
+                      {col.items.map(i => <li><a href={i.href} aria-current={here(i)} {...ext(i)}>{i.label}</a></li>)}
+                    </ul>
+                  </div>
+                ))}
+              </details>
+            ) : (
+              <a class="mnav-top" href={m.href} aria-current={m.href && isHere(m.href) ? 'page' : undefined} {...ext(m)}>{m.label}{m.external && <span>另開分頁</span>}</a>
+            )}
+          </li>
+        ))}
+        <li><a class="mnav-top mnav-top--deal" href={DEAL.href} aria-current={here(DEAL)}>{DEAL.label}</a></li>
+      </ul>
+      <div class="mnav-lang" id="mnav-lang" hidden><p>語言</p><div></div></div>
+    </div>
+  </dialog>
+
+  {hasToc && (
+    <dialog class="mnav-sheet" id="mnav-toc" aria-label="本文目錄">
+      <div class="mnav-sheet-head">
+        <strong>本文目錄</strong>
+        <button type="button" class="mnav-close" data-mnav-close aria-label="關閉目錄"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></button>
+      </div>
+      <div class="mnav-sheet-body"><ul class="mnav-toc-list"></ul></div>
+    </dialog>
+  )}
+</div>
+
+<style is:global>
+.mnav, .mnav-head-btn { display: none; }
+
+@media (max-width: 900px) {
+  .mnav { display: block; }
+  .mnav svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* 舊的功能列、分類列、AI 浮動鈕都併進底部列與選單 */
+  .mnav ~ .top-strip,
+  html:has(.mnav) .sidebar,
+  html:has(.mnav) .bbc-pills-nav,
+  html:has(.mnav) header .lang-switcher { display: none; }
+  html:has(.mnav-bar) .chat-bubble-btn { display: none; }
+  html:has(.mnav-bar) body { padding-bottom: calc(58px + env(safe-area-inset-bottom, 0px)); }
+
+  /* header 只留一列：logo、搜尋、書籤 */
+  html:has(.mnav) { --strip-height: -8px; --anchor-gap: 16px; }
+  html:has(.mnav) header:has(~ .mnav) nav { height: 56px; padding: 0 6px 0 14px; gap: 0; }
+  html:has(.mnav) header:has(~ .mnav) .brand { margin-right: auto; }
+  html:has(.mnav) header:has(~ .mnav) .search-right { flex: none; max-width: none; }
+  html:has(.mnav) #search-trigger {
+    width: 46px; height: 46px; padding: 0; border: 0; border-radius: 8px; font-size: 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.9' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='6.5'/%3E%3Cpath d='M16 16l4.5 4.5'/%3E%3C/svg%3E") center / 24px no-repeat;
+  }
+  html:has(.mnav) header:has(~ .mnav) .bk-icon { display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; margin: 0; padding: 0; font-size: 20px; }
+  html:has(.mnav) header:has(~ .mnav) .bk-badge { top: 5px; right: 3px; font-size: 11px; }
+  html:has(.mnav) header:has(~ .mnav) .bk-badge[hidden] { display: none; }
+  .mnav-head-btn { display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; padding: 0; border: 0; background: none; color: #fff; cursor: pointer; }
+  .mnav-head-btn svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; }
+
+  .mnav-bar {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    z-index: 150;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+    background: #122849;
+    box-shadow: 0 -2px 14px rgba(18, 40, 73, 0.28);
+  }
+  .mnav-bar > * {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+    height: 56px; padding: 0; border: 0; background: none;
+    color: #fff; font: inherit; font-size: 12px; font-weight: 500; line-height: 1.3; text-decoration: none;
+    cursor: pointer; -webkit-tap-highlight-color: transparent;
+  }
+  .mnav-bar > *:active { background: rgba(255, 255, 255, 0.12); }
+  .mnav-bar > [aria-current="page"] { box-shadow: inset 0 3px 0 #f5b942; }
+  .mnav-bar .mnav-deal { color: #f5b942; }
+
+  .mnav-sheet {
+    position: fixed; inset: auto 0 0 0;
+    width: 100%; max-width: 640px; max-height: min(88dvh, 88vh); margin: 0 auto; padding: 0;
+    border: 0; border-radius: 16px 16px 0 0;
+    background: #fff; color: var(--text);
+    overflow: hidden;
+  }
+  .mnav-sheet[open] { display: flex; flex-direction: column; animation: mnav-up 0.2s ease-out; }
+  .mnav-sheet::backdrop { background: rgba(10, 22, 40, 0.55); }
+  @keyframes mnav-up { from { transform: translateY(40px); opacity: 0; } }
+  .mnav-sheet-head { display: flex; align-items: center; justify-content: space-between; padding: 6px 6px 6px 20px; border-bottom: 1px solid var(--gold-pale); font-size: 18px; color: var(--header-bg); }
+  .mnav-close { display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; padding: 0; border: 0; background: none; color: var(--header-bg); cursor: pointer; }
+  .mnav-sheet-body { overflow-y: auto; overscroll-behavior: contain; padding: 0 20px calc(24px + env(safe-area-inset-bottom, 0px)); }
+  .mnav-sheet ul { list-style: none; margin: 0; padding: 0; }
+  .mnav-list > li { border-bottom: 1px solid var(--gold-pale); }
+  .mnav-list summary,
+  .mnav-top { display: flex; align-items: center; justify-content: space-between; min-height: 52px; font-size: 17px; font-weight: 500; line-height: 1.4; color: #122849; text-decoration: none; cursor: pointer; list-style: none; }
+  .mnav-list summary::-webkit-details-marker { display: none; }
+  .mnav-list .is-active > .mnav-top,
+  .mnav-list .is-active summary { font-weight: 700; box-shadow: inset 4px 0 0 #f5b942; padding-left: 14px; margin-left: -4px; }
+  .mnav-top span { font-size: 13px; font-weight: 400; color: var(--text-light); }
+  .mnav-top--deal { color: #8a5a00; font-weight: 700; }
+  .mnav .mnav-chev { width: 12px; height: 8px; margin-right: 6px; transition: transform 0.15s; }
+  .mnav-list details[open] .mnav-chev { transform: rotate(180deg); }
+  .mnav-sheet a:hover { color: #122849; }
+  .mnav-lang span:hover { color: #fff; }
+  .mnav-group { padding-bottom: 8px; }
+  .mnav-group p, .mnav-lang p { margin: 4px 0 2px; font-size: 13px; color: var(--text-light); }
+  .mnav-group ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 10px; }
+  .mnav-group a { display: flex; align-items: center; min-height: 44px; font-size: 16px; line-height: 1.35; color: #122849; text-decoration: none; }
+  .mnav-group a[aria-current="page"] { font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+  .mnav-lang { padding-top: 14px; }
+  .mnav-lang div { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+  .mnav-lang a, .mnav-lang span { display: flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid #c9d2e0; border-radius: 8px; font-size: 15px; color: #122849; text-decoration: none; }
+  .mnav-lang span { background: #122849; border-color: #122849; color: #fff; }
+
+  .mnav-toc-list { padding: 8px 0 !important; }
+  .mnav-toc-list a { display: flex; align-items: center; min-height: 46px; padding: 6px 0 6px 14px; border-left: 3px solid var(--gold-pale); font-size: 16px; line-height: 1.45; color: var(--text); text-decoration: none; }
+  .mnav-toc-list .toc-h3 a { padding-left: 32px; font-size: 15px; color: var(--text-light); }
+  .mnav-toc-list a[aria-current] { border-left-color: var(--gold); font-weight: 700; color: var(--header-bg); }
+
+  .mnav :focus-visible { outline: 3px solid #f5b942; outline-offset: -3px; }
+}
+@media print { .mnav { display: none !important; } }
+@media (prefers-reduced-motion: reduce) { .mnav-sheet[open] { animation: none; } .mnav-chev { transition: none; } }
+</style>
+
+<script>
+  const root = document.querySelector<HTMLElement>('.mnav');
+  if (root) {
+    // 沒有底部列的頁面：選單鈕移進 header
+    const headBtn = root.querySelector('.mnav-head-btn');
+    const headerNav = document.querySelector('header nav');
+    if (headBtn && headerNav) headerNav.appendChild(headBtn);
+
+    const lock = (on: boolean) => { document.documentElement.style.overflow = on ? 'hidden' : ''; };
+
+    const fillToc = (sheet: HTMLElement) => {
+      const list = sheet.querySelector('.mnav-toc-list')!;
+      list.innerHTML = '';
+      let current: HTMLElement | null = null;
+      // 每次打開都重抄一份：部分文章會在載入後重排 H2
+      document.querySelectorAll<HTMLLIElement>('#toc-list > li').forEach(li => {
+        const a = li.querySelector('a');
+        const text = a?.textContent?.trim();
+        if (!a || !text) return;
+        const item = document.createElement('li');
+        item.className = li.className;
+        const link = document.createElement('a');
+        link.href = a.getAttribute('href')!;
+        link.textContent = text;
+        item.appendChild(link);
+        list.appendChild(item);
+        const h = document.getElementById(decodeURIComponent(a.hash.slice(1)));
+        if (h && h.getBoundingClientRect().top < 120) current = link;
+      });
+      return current as HTMLElement | null;
+    };
+
+    document.querySelectorAll<HTMLElement>('[data-mnav-open]').forEach(btn => btn.addEventListener('click', () => {
+      const sheet = document.getElementById(btn.dataset.mnavOpen!) as HTMLDialogElement;
+      const current = sheet.id === 'mnav-toc' ? fillToc(sheet) : null;
+      sheet.showModal();
+      lock(true);
+      if (current) { current.setAttribute('aria-current', 'location'); current.scrollIntoView({ block: 'center' }); }
+    }));
+
+    root.querySelectorAll<HTMLDialogElement>('dialog').forEach(sheet => {
+      sheet.addEventListener('close', () => lock(false));
+      sheet.addEventListener('click', e => {
+        const t = e.target as Element;
+        // 點背景、關閉鈕或任何連結都收起；連結先解鎖捲動，同頁錨點才跳得過去
+        if (t === sheet || t.closest('[data-mnav-close]') || t.closest('a')) { lock(false); sheet.close(); }
+      });
+    });
+
+    // 語言：沿用 header 語言切換器的連結（含「只列有翻譯的語言」與記住選擇的邏輯）
+    const src = document.querySelectorAll<HTMLElement>('#lang-menu .lang-item');
+    const box = document.querySelector<HTMLElement>('#mnav-lang');
+    if (box && src.length > 1) {
+      src.forEach(el => {
+        const copy = document.createElement(el.tagName === 'A' ? 'a' : 'span');
+        copy.textContent = el.textContent!.trim();
+        if (el instanceof HTMLAnchorElement) {
+          (copy as HTMLAnchorElement).href = el.href;
+          copy.addEventListener('click', e => { e.preventDefault(); el.click(); });
+        }
+        box.querySelector('div')!.appendChild(copy);
+      });
+      box.hidden = false;
+    }
+
+    // 問 AI：本頁有聊天視窗就直接打開，沒有就到首頁打開
+    const bubble = document.getElementById('chat-bubble-btn');
+    root.querySelector('[data-mnav-ai]')?.addEventListener('click', e => {
+      if (!bubble) return;
+      e.preventDefault();
+      bubble.click();
+    });
+    if (bubble && location.hash === '#ask-ai') {
+      history.replaceState(history.state, '', location.pathname + location.search);
+      bubble.click();
+    }
+
+    // 視窗拉寬到桌面版時收起面板
+    window.matchMedia('(min-width: 901px)').addEventListener('change', e => {
+      if (e.matches) root.querySelectorAll<HTMLDialogElement>('dialog[open]').forEach(d => d.close());
+    });
+  }
+</script>

@@ -588,7 +588,7 @@ const spaFaqSchema = isSpaGuide ? {
 
 <body>
   <Header lang={lang ?? 'blog'} slug={slug} availableLangs={[...availLangs]} />
-  <TopStrip lang={lang ?? 'zh-tw'} currentCategories={cats} />
+  <TopStrip lang={lang ?? 'zh-tw'} currentCategories={cats} hasToc={showToc} />
   <div class:list={['layout', { 'layout--toc': isZhTw && showToc, 'layout--solo': isZhTw && !showToc }]}>
 
     <aside class="sidebar" data-pagefind-ignore>
@@ -752,6 +752,13 @@ const spaFaqSchema = isSpaGuide ? {
                   else home.parentNode.insertBefore(toc, home);
                 }
                 place();
+                // 手機版目錄預設收合：底部列的「目錄」隨時可以打開
+                if (!mq.matches) {
+                  var list = document.getElementById('toc-list');
+                  var toggle = toc.querySelector('.toc-toggle');
+                  if (list) list.classList.add('hidden');
+                  if (toggle) { toggle.textContent = toggle.dataset.expand; toggle.setAttribute('aria-expanded', 'false'); }
+                }
                 mq.addEventListener('change', place);
               })();
             </script>
