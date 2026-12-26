@@ -327,12 +327,7 @@
             border: 2px solid var(--secondary-color);
             transition: all 0.3s;
         }
-        
-        .guide-link:hover {
-            background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
-            color: white;
-        }
-        
+                
         /* 頁尾 */
         footer {
             background: linear-gradient(135deg, var(--primary-color), #2d5a8c);
@@ -364,6 +359,21 @@
             transform: scale(1.1);
         }
         
+        /* 章節標題、目錄、清單、表格 */
+        html { scroll-behavior: smooth; }
+        .chapter, .toc { scroll-margin-top: 110px; }
+        .chapter-header h2 { font-size: 2.4rem; margin: 15px 0 10px; padding-left: 0; }
+        .chapter-header h2:before { display: none; }
+        .chapter ul, .chapter ol { padding-left: 1.3em; }
+        .check ul { list-style: none; padding-left: 0; }
+        .chapter a, .toc a { color: #7a5c00; }
+        .table-wrap { overflow-x: auto; margin: 25px 0; }
+        .table-wrap table { margin: 0; min-width: 480px; }
+        .guide-link { display: block; text-align: center; }
+        .guide-link > a { display: block; margin: 6px 0; }
+        .toc ol { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px 24px; margin-top: 20px; }
+        .to-top { display: block; margin-top: 40px; text-align: right; font-size: 0.9rem; }
+
         /* 響應式設計 */
         @media (max-width: 768px) {
             .cover h1 {
@@ -395,12 +405,16 @@
             }
             
             .nav-buttons {
-                gap: 10px;
+                gap: 8px;
             }
+
+            .logo { font-size: 17px; }
+            .chapter-header h2 { font-size: 1.8rem; }
             
             .nav-buttons button {
-                padding: 10px 16px;
-                font-size: 0.9rem;
+                padding: 8px 10px;
+                font-size: 0.85rem;
+                white-space: nowrap;
             }
             
             .social-links {
@@ -429,7 +443,7 @@
                 border: none;
             }
             
-            button {
+            button, .to-top {
                 display: none;
             }
         }
@@ -462,6 +476,21 @@
                 <p>Go Bali Go 峇里島旅遊攻略 | 2026年版</p>
             </div>
         </div>
+
+        <nav class="chapter toc" id="toc" aria-label="目錄">
+            <h2>目錄</h2>
+            <ol>
+                <li><a href="#chapter-0">新手必讀｜行程規劃快速開始</a></li>
+                <li><a href="#chapter-1">第 1 章｜行前60天準備清單</a></li>
+                <li><a href="#chapter-2">第 2 章｜簽證通關一次通</a></li>
+                <li><a href="#chapter-3">第 3 章｜選區攻略</a></li>
+                <li><a href="#chapter-4">第 4 章｜交通完全攻略</a></li>
+                <li><a href="#chapter-5">第 5 章｜住宿推薦速查</a></li>
+                <li><a href="#chapter-6">第 6 章｜吃喝玩樂終極版圖</a></li>
+                <li><a href="#chapter-7">第 7 章｜獨旅建議</a></li>
+                <li><a href="#chapter-8">第 8 章｜應急懶人包</a></li>
+            </ol>
+        </nav>
 
         <!-- 第0章：新手快速開始 -->
         <div class="chapter" id="chapter-0">
@@ -497,6 +526,7 @@
             <div class="tip">
                 <strong>💡 小提示：</strong> 完成行程規劃後，可以搭配本指南閱讀，了解更多詳細資訊，如簽證、交通、住宿等。
             </div>
+            <a class="to-top" href="#toc">↑ 回目錄</a>
         </div>
 
         <!-- 第1章：行前準備 -->
@@ -511,16 +541,18 @@
             
             <h2>📋 行前檢查清單</h2>
             
-            <div class="content-box">
+            <div class="content-box check">
                 <h3>護照 & 簽證</h3>
                 <ul>
                     <li>✓ 確認護照有效期至少 6 個月以上</li>
                     <li>✓ 確認護照簽證頁空白頁至少 1 頁以上</li>
                     <li>✓ 申請 eVOA 電子簽證或預計落地簽</li>
+                    <li>✓ 抵達前 3 天內填寫 <a href="https://gobaligo.id/blog/bali-all-indonesia-arrival-guide/" target="_blank">All Indonesia 入境卡</a></li>
+                    <li>✓ 繳交峇里島遊客稅 Rp 150,000（可先線上繳）</li>
                 </ul>
             </div>
             
-            <div class="content-box">
+            <div class="content-box check">
                 <h3>機票 & 住宿</h3>
                 <ul>
                     <li>✓ 預訂機票（提前 30-40 天）</li>
@@ -529,7 +561,7 @@
                 </ul>
             </div>
             
-            <div class="content-box">
+            <div class="content-box check">
                 <h3>保險 & 金融</h3>
                 <ul>
                     <li>✓ 購買旅遊保險</li>
@@ -538,7 +570,7 @@
                 </ul>
             </div>
             
-            <div class="content-box">
+            <div class="content-box check">
                 <h3>行程 & 打包</h3>
                 <ul>
                     <li>✓ 規劃詳細行程安排</li>
@@ -547,7 +579,7 @@
                 </ul>
             </div>
             
-            <div class="content-box">
+            <div class="content-box check">
                 <h3>出發前最後確認</h3>
                 <ul>
                     <li>✓ 確認航班時間、飯店預訂確認碼、司機聯絡方式</li>
@@ -571,6 +603,7 @@
             
             <h2>🎒 行李打包指南</h2>
             
+            <div class="table-wrap">
             <table>
                 <tr>
                     <th>分類</th>
@@ -608,9 +641,11 @@
                     <td>1 份正本+1 份影本</td>
                 </tr>
             </table>
+            </div>
+            <a class="to-top" href="#toc">↑ 回目錄</a>
         </div>
 
-        <!-- 第2章：簽證通關（修正版） -->
+        <!-- 第2章：簽證通關 -->
         <div class="chapter" id="chapter-2">
             <div class="chapter-header">
                 <div class="chapter-number">第 2 章</div>
@@ -620,12 +655,13 @@
             
             <p>台灣護照進入印尼需要申請簽證。本章將詳細介紹整個簽證流程。</p>
             
-            <h2>📝 簽證方式比較（修正版）</h2>
+            <h2>📝 簽證方式比較</h2>
             
             <div class="warning">
-                <strong>⚠️ 重要更新：</strong> 台灣護照<strong>沒有免簽待遇</strong>。必須申請 eVOA 或 VoA 簽證才能進入印尼。
+                <strong>⚠️ 重要：</strong> 台灣護照<strong>沒有免簽待遇</strong>。必須申請 eVOA 或 VoA 簽證才能進入印尼。
             </div>
             
+            <div class="table-wrap">
             <table>
                 <tr>
                     <th>簽證方式</th>
@@ -658,6 +694,7 @@
                     <td>⭐⭐⭐</td>
                 </tr>
             </table>
+            </div>
             
             <div class="highlight">
                 <strong>💡 新手建議：</strong> 首次去峇里島<strong>建議申請 eVOA 電子簽證</strong>。只需 5 分鐘線上申請，工作日隨辦隨發，確保順利入境，避免機場排隊壓力。
@@ -691,12 +728,13 @@
             
             <div class="content-box">
                 <h3>Q: 在峇里島可以延簽嗎？</h3>
-                <p>A: 可以。若要延簽，需到移民局（Kantor Imigrasi）辦理，費用約 Rp 455,000，可延長 30 天。但通常新手遊客無需延簽。</p>
+                <p>A: 可以。若要延簽，需到移民局（Kantor Imigrasi）辦理，費用 Rp 500,000，可延長 30 天（限一次）。但通常新手遊客無需延簽。</p>
             </div>
             
             <div class="tip">
                 <strong>💡 小提示：</strong> 更多關於簽證通關的常見問題和解答，請參考<a href="https://community.gobaligo.id/viewforum.php?f=3&sid=62812af313f20c335154493bb97bc917" target="_blank">【簽證/入境討論區】</a>，歡迎發問和分享你的經驗！
             </div>
+            <a class="to-top" href="#toc">↑ 回目錄</a>
         </div>
 
         <!-- 第3章：選區攻略 -->
@@ -704,13 +742,14 @@
             <div class="chapter-header">
                 <div class="chapter-number">第 3 章</div>
                 <h2>選區攻略</h2>
-                <div class="chapter-subtitle">新手最難決定</div>
+                <div class="chapter-subtitle">第一次該住哪一區</div>
             </div>
             
             <p>峇里島有許多獨特的區域，每個區域都有不同的氛圍和特色。選對區域能大大提升旅遊體驗！</p>
             
             <h2>🗺️ 主要區域介紹</h2>
             
+            <div class="table-wrap">
             <table>
                 <tr>
                     <th>區域</th>
@@ -755,6 +794,7 @@
                     <td>⭐</td>
                 </tr>
             </table>
+            </div>
             
             <h2>🗺️ 各區域完整攻略</h2>
             
@@ -774,6 +814,7 @@
                 👉 更多住宿推薦，請查看：<br>
                 <a href="https://gobaligo.id/blog/category/%E4%BD%8F%E5%AE%BF%E6%8E%A8%E8%96%A6/" target="_blank">🏨 300+ 精選住宿推薦</a>
             </div>
+            <a class="to-top" href="#toc">↑ 回目錄</a>
         </div>
 
         <!-- 第4章：交通完全攻略 -->
@@ -781,7 +822,7 @@
             <div class="chapter-header">
                 <div class="chapter-number">第 4 章</div>
                 <h2>交通完全攻略</h2>
-                <div class="chapter-subtitle">最容易踩雷</div>
+                <div class="chapter-subtitle">少踩雷、少花冤枉錢</div>
             </div>
             
             <p>峇里島的交通方式多樣化，從包車到Gojek都有不同的優缺點。選擇適合的交通方式能大大降低旅遊成本和壓力。</p>
@@ -846,6 +887,7 @@
                     <li>謹慎使用 Gojek，避免深夜獨自乘坐</li>
                 </ul>
             </div>
+            <a class="to-top" href="#toc">↑ 回目錄</a>
         </div>
 
         <!-- 第5章：住宿推薦 -->
@@ -853,7 +895,7 @@
             <div class="chapter-header">
                 <div class="chapter-number">第 5 章</div>
                 <h2>住宿推薦速查</h2>
-                <div class="chapter-subtitle">最高轉換點</div>
+                <div class="chapter-subtitle">從背包客棧到奢華 Villa</div>
             </div>
             
             <p>我們推薦過 300+ 精選住宿，從背包客棧到五星度假村應有盡有。</p>
@@ -884,6 +926,7 @@
                     <li>選擇有退款政策的住宿以防突發狀況</li>
                 </ul>
             </div>
+            <a class="to-top" href="#toc">↑ 回目錄</a>
         </div>
 
         <!-- 第6章：吃喝玩樂 -->
@@ -891,7 +934,7 @@
             <div class="chapter-header">
                 <div class="chapter-number">第 6 章</div>
                 <h2>吃喝玩樂終極版圖</h2>
-                <div class="chapter-subtitle">最想分享</div>
+                <div class="chapter-subtitle">美食、SPA、戶外活動一次看</div>
             </div>
             
             <p>峇里島擁有豐富的美食、景點和活動。無論你喜歡什麼風格，都能找到符合需求的體驗。</p>
@@ -928,6 +971,7 @@
                     <li>登火山：Rp 300,000-500,000</li>
                 </ul>
             </div>
+            <a class="to-top" href="#toc">↑ 回目錄</a>
         </div>
 
         <!-- 第7章：獨旅建議 -->
@@ -948,6 +992,7 @@
             
             <h2>🧳 各區獨旅友善度評分</h2>
             
+            <div class="table-wrap">
             <table>
                 <tr>
                     <th>區域</th>
@@ -980,18 +1025,20 @@
                     <td>⭐⭐⭐⭐</td>
                 </tr>
             </table>
+            </div>
             
             <h2>🤝 獨旅交友機會</h2>
             
             <div class="content-box">
                 <ul>
                     <li>⭐ <strong>瑜伽課程</strong> - 烏布最多，每堂 Rp 100,000-150,000</li>
-                    <li>⭐ <strong>衝浪課</strong> - 庫塔、長谷，自然會認識其他課程者</li>
+                    <li>⭐ <strong>衝浪課</strong> - 庫塔、長谷，自然會認識其他學員</li>
                     <li>⭐ <strong>烹飪課</strong> - 峇里島傳統食物製作</li>
                     <li>⭐ <strong>語言交換</strong> - 各地咖啡廳常舉辦，免費或便宜</li>
                     <li>⭐ <strong>青年旅館社交活動</strong> - 幾乎每天都有團體活動</li>
                 </ul>
             </div>
+            <a class="to-top" href="#toc">↑ 回目錄</a>
         </div>
 
         <!-- 第8章：應急懶人包 -->
@@ -1008,10 +1055,12 @@
             
             <div class="content-box">
                 <ul>
-                    <li><strong>警察：</strong>110 或 112</li>
+                    <li><strong>緊急總機（警察、消防、救護）：</strong>112</li>
+                    <li><strong>警察：</strong>110</li>
                     <li><strong>救護車：</strong>118</li>
                     <li><strong>旅遊警察：</strong>1554</li>
-                    <li><strong>駐泗水臺北經濟貿易辦事處：</strong>+62-31-9901-4600</li>
+                    <li><strong>駐泗水臺北經濟貿易辦事處（上班時間）：</strong><a href="tel:+623199014600">+62-31-9901-4600</a></li>
+                    <li><strong>下班及假日急難救助專線：</strong><a href="tel:+6282257669680">+62-822-5766-9680</a></li>
                 </ul>
             </div>
             
@@ -1026,7 +1075,7 @@
             
             <div class="content-box">
                 <h3>Q: 遺失護照？</h3>
-                <p>A: 聯絡駐泗水臺北經濟貿易辦事處（電話：+62-31-9901-4600）</p>
+                <p>A: 聯絡駐泗水臺北經濟貿易辦事處（上班時間 +62-31-9901-4600；下班及假日 +62-822-5766-9680，限急難事件）</p>
             </div>
             
             <h2>⚠️ 詐騙防範</h2>
@@ -1056,9 +1105,6 @@
             
             <div class="content-box">
                 <p>了解最新的峇里島資訊可以幫助你做出更好的旅行決定。</p>
-                <ul class="news-list">
-
-                </ul>
                 <p style="margin-top: 20px;">
                     👉 <a href="https://gobaligo.id/news/" target="_blank"><strong>查看全部峇里島新聞</strong></a>
                 </p>
@@ -1074,6 +1120,8 @@
                     </a>
                 </div>
             </div>
+            <a class="to-top" href="#toc">↑ 回目錄</a>
+        </div>
     </main>
 
     <!-- 頁尾 -->
