@@ -2757,22 +2757,26 @@ export function normalizeMeals(day: PlannedDay, allDays: PlannedDay[], input: Tr
   const same = (x: TimelineItem[]) => x.length === orig.length && x.every((v, k) => v === orig[k]);
   if (lunchCovered || (!lunchItem && !spansNoon)) return same(items) ? day : { ...day, items };
   const lunch: TimelineItem = lunchItem ?? { kind: 'meal', start: 0, end: 60, ...T('lunch') };
-  // 午餐放哪一格：開始時間在 11:30–14:00 之間、警告最少、最接近 12:30
+  // 午餐放哪一格：開始時間在 11:30–14:00 之間、警告最少、最接近 12:00（站長 2026-12-26：中午到了就先吃飯，不要先玩再吃）
+  // 泛用午餐可以在前一站附近吃，也可以先開到下一站附近再吃（例：逛完市場 11:10，開到叢林鞦韆附近 11:40 吃飯，再去盪鞦韆）
   const firstOk = Math.max(0, items.findIndex((i) => i.kind !== 'hotel' && i.kind !== 'flight'));
   const arrivalHotel = day.type === 'arrival' ? items.findIndex((i) => i.kind === 'hotel') : -1;
   let best: { items: TimelineItem[]; score: number } | null = null;
   for (let pos = Math.min(firstOk, items.length); pos <= items.length; pos++) {
     if (arrivalHotel >= 0 && pos <= arrivalHotel) continue;
+    const nextZone = lunch.kind === 'meal' && items[pos]?.kind === 'spot' ? items[pos].zone : undefined;
+    for (const z of nextZone && nextZone !== lunch.zone ? [lunch.zone, nextZone] : [lunch.zone]) {
     const cand = [...items];
-    cand.splice(pos, 0, lunch);
+    cand.splice(pos, 0, z === lunch.zone ? lunch : { ...lunch, zone: z });
     const r = retimeDay({ ...day, items: cand }, allDays, input);
     const at = r.items.find((i) => isLunch(i));
     if (!at) continue;
     const off = at.start < LUNCH_OK[0] ? LUNCH_OK[0] - at.start : at.start > LUNCH_OK[1] ? at.start - LUNCH_OK[1] : 0;
     // 同分時選結束得早的（午餐不要排在早上第一站、白白空等到 11:30）
     const dayEnd = Math.max(0, ...r.items.filter((i) => i.kind === 'spot').map((i) => i.end));
-    const score = r.alerts.filter((a) => a.level !== 'info').length * 1000 + off * 10 + Math.abs(at.start - hm(12, 30)) + mealPenalty(r.items) + dayEnd * 0.2;
+    const score = r.alerts.filter((a) => a.level !== 'info').length * 1000 + off * 10 + Math.abs(at.start - hm(12)) + mealPenalty(r.items) + dayEnd * 0.2;
     if (!best || score < best.score) best = { items: cand, score };
+    }
   }
   if (!best) return same(items) ? day : { ...day, items };
   return same(best.items) ? day : { ...day, items: best.items };
