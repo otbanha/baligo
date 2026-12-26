@@ -869,7 +869,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   import {
     REGION_INFO, INTEREST_SPOTS, accommodationArticle, checkStays, suggestStays, buildItinerary,
     spotLabel, itemLabel, itemNote, spotNotes, zoneLabel, registerSpotText, registerArticleTitles, articleTitle,
-    retimeDay, weekdayOf, closedOn, nearbySpots, nearbyFullCount, rainyPlans, NEARBY_MINUTES, isDayTour, canHostDayTour, currentDayTitle, placeSpot, buildTodos, isNyepiDay, tourWindow, slotOptions, sameDayClash, slotText, isEditable, formatClock, buildPlanB, normalizeMeals, mealRoleOf, spotById, registerExtraSpots, isMealSpot, initSpotGeo,
+    retimeDay, weekdayOf, closedOn, nearbySpots, nearbyFullCount, rainyPlans, NEARBY_MINUTES, isDayTour, canHostDayTour, currentDayTitle, placeSpot, buildTodos, isNyepiDay, tourWindow, slotOptions, sameDayClash, slotText, isEditable, formatClock, buildPlanB, normalizeMeals, mealRoleOf, mealRolesOfDay, spotById, registerExtraSpots, isMealSpot, initSpotGeo,
     addDayFor, switchStayFor, nearestStayRegion,
     SOUVENIR_ID, SOUVENIR_ZONE, souvenirItem,
     type TripInput, type Stay, type PlannedDay, type TimelineItem, type InterestId, type NearbySpot,
@@ -1620,6 +1620,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     const nyepi = isNyepiDay(d);
     const tl = (d: PlannedDay, planB: boolean) => {
       const r = retimeDay(d, all, state.input);
+      const dayRoles = mealRolesOfDay(r.items);
       const editIdx: number[] = [];
       if (!nyepi) d.items.forEach((it, k) => { if (it.kind !== 'drive' && isEditable(it)) editIdx.push(k); });
       // 可以上下移的：泛用的午餐、晚餐會自動排回用餐時間，不給移
@@ -1658,7 +1659,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         const k = src ? src.k : -1;
         const edit = !island && isEditable(it);
         const spot = it.spotId ? spotById[it.spotId] : undefined;
-        const meta = it.kind === 'spot' && it.zone ? L('{region}・停留 {t}{mealRoleOf}', { region: zoneLabel(it.zone), t: formatMinutes(it.end - it.start), mealRoleOf: mealRoleOf(it) ? L('・這一站就是{mealRoleOf}', { mealRoleOf: mealWord(mealRoleOf(it)!) }) : '' }) : itemNote(it) ?? (it.zone ? zoneLabel(it.zone) : '');
+        const meta = it.kind === 'spot' && it.zone ? L('{region}・停留 {t}{mealRoleOf}', { region: zoneLabel(it.zone), t: formatMinutes(it.end - it.start), mealRoleOf: dayRoles.get(it) ? L('・這一站就是{mealRoleOf}', { mealRoleOf: mealWord(dayRoles.get(it)!) }) : '' }) : itemNote(it) ?? (it.zone ? zoneLabel(it.zone) : '');
         const foodZone = it.kind === 'meal' && it.zone ? ZONES[it.zone]?.label : '';
         const links = [
           it.blogUrl ? `<a class="tp3-guide" href="${esc(it.blogUrl)}"${it.spotId && PREVIEW[it.spotId] ? ` data-hover-preview="${esc(it.spotId)}"` : ''}>${L('看攻略')}</a>` : '',
@@ -1842,6 +1843,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   }
   function printRows(d: PlannedDay, all: PlannedDay[]): string {
     const r = retimeDay(d, all, state.input);
+    const dayRoles = mealRolesOfDay(r.items);
     return r.items.map((it) => {
       if (it.kind === 'drive') {
         const m = it.end - it.start;
@@ -1849,7 +1851,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         return `<li class="pp-drive">↓ ${esc(itemLabel(it))}・${formatMinutes(m)}${it.peak ? L('（尖峰）') : ''}</li>`;
       }
       const spot = it.spotId ? spotById[it.spotId] : undefined;
-      const meta = it.kind === 'spot' && it.zone ? L('{region}・停留 {t}{mealRoleOf}', { region: zoneLabel(it.zone), t: formatMinutes(it.end - it.start), mealRoleOf: mealRoleOf(it) ? L('・這一站就是{mealRoleOf}', { mealRoleOf: mealWord(mealRoleOf(it)!) }) : '' }) : it.kind === 'meal' && it.zone ? zoneLabel(it.zone) : '';
+      const meta = it.kind === 'spot' && it.zone ? L('{region}・停留 {t}{mealRoleOf}', { region: zoneLabel(it.zone), t: formatMinutes(it.end - it.start), mealRoleOf: dayRoles.get(it) ? L('・這一站就是{mealRoleOf}', { mealRoleOf: mealWord(dayRoles.get(it)!) }) : '' }) : it.kind === 'meal' && it.zone ? zoneLabel(it.zone) : '';
       const sn = spotNotes(spot?.id) ? spotNotes(spot?.id)!.split(/[。！!]/)[0] : '';
       const note = itemNote(it) ?? (sn.length > 46 ? sn.slice(0, 45) + '…' : sn);
       const url = it.blogUrl ? abs(it.blogUrl) : '';
