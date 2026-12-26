@@ -1880,6 +1880,8 @@ function preferRealMeals(days: PlannedDay[], input: TripInput): void {
           if (!placed || mealRoleOf(placed) !== role || !windowsOf(s).some(([lo, hi]) => placed.start >= lo && placed.start <= hi)) continue;
           // 真的在吃飯的時間：午餐 11:00–14:00 開始、晚餐 17:00 以後開始
           if (role === 'lunch' ? placed.start < hm(11) || placed.start > hm(14) : placed.start < hm(17)) continue;
+          // 同一餐不能有兩個（例：換成餐廳後，下午的 Alas Harum 梯田樂園也落在午餐時段）
+          if (r.items.some((x) => x !== placed && (mealRoleOf(x) === role || (role === 'lunch' ? isLunch(x) : isDinner(x))))) continue;
           const end = r.items[r.items.length - 1]?.end ?? 0;
           // 不能讓那天太累：警告不能變多、回飯店不晚於 21:30（或不比原本晚）、來回多的車程不超過 75 分、全天坐車不超過 4.5 小時、晚餐不晚於 19:30
           if (bad(r) > bad(base) || (end > hm(21, 30) && end > baseEnd) || r.totalDriveMinutes - before.totalDriveMinutes > 75
@@ -1939,12 +1941,16 @@ function fillAlwaysTry(days: PlannedDay[], id: string, input: TripInput): void {
   const bad = (d: PlannedDay) => retimeDay(d, days, input).alerts.filter((a) => a.level !== 'info').length;
   const endOf = (d: PlannedDay) => { const r = retimeDay(d, days, input); return { end: r.items[r.items.length - 1]?.end ?? 0, drive: r.totalDriveMinutes }; };
   // 這天原本有的午餐、晚餐（泛用格子或用餐景點）
-  const meals = (d: PlannedDay) => { const r = retimeDay(d, days, input).items; return new Set(r.flatMap((i) => (isLunch(i) ? ['lunch'] : isDinner(i) ? ['dinner'] : mealRoleOf(i) ? [mealRoleOf(i)!] : []))); };
+  const mealList = (d: PlannedDay) => retimeDay(d, days, input).items.flatMap((i) => (isLunch(i) ? ['lunch'] : isDinner(i) ? ['dinner'] : mealRoleOf(i) ? [mealRoleOf(i)!] : []));
+  const meals = (d: PlannedDay) => new Set(mealList(d));
+  const doubled = (d: PlannedDay) => { const l = mealList(d); return l.length - new Set(l).size; };
   // 補進去不能讓那天太累：回飯店晚於 21:30（而且比原本晚）、或坐車多超過 2.5 小時都不要；也不能把那天的午餐或晚餐擠掉
   const ok = (before: PlannedDay, after: PlannedDay) => {
     if (bad(after) > bad(before)) return false;
     const m0 = meals(before), m1 = meals(after);
     if ([...m0].some((x) => !m1.has(x))) return false;
+    // 也不能變成同一餐吃兩次（例：抵達日晚上龍蝦，後面又排 GWK 當晚餐）
+    if (doubled(after) > doubled(before)) return false;
     const a = endOf(before), b = endOf(after);
     return !(b.end > hm(21, 30) && b.end > a.end) && b.drive - a.drive <= 150 && b.drive <= 270;
   };
