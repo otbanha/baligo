@@ -96,7 +96,7 @@
 
 ## 多語系（2026-12-24）
 - 排程規則各語言相同（Ann Spa、龍蝦先生一樣優先排；站長 2026-12-24）。
-- 頁面：繁中 `/trip-planner/`、簡中 `/zh-cn/…`、港繁 `/zh-hk/…`、英文 `/en/…`、印尼文 `/id/…`（2026-12-26 正式取代舊版，開放收錄、進 sitemap；舊的 `/trip-planner-v3/` 在 `public/_redirects` 301 過來）。記帳 `/trip-budget/` 一樣五種，還是 noindex、不進 sitemap。
+- 頁面：繁中 `/trip-planner/`、簡中 `/zh-cn/…`、港繁 `/zh-hk/…`、英文 `/en/…`、印尼文 `/id/…`（2026-12-26 正式取代舊版，開放收錄、進 sitemap；舊的 `/trip-planner-v3/` 在 `public/_redirects` 301 過來）。記帳 `/trip-budget/` 一樣五種，2026-12-26 也開放收錄、進 sitemap。
 - 文字一律寫 `L('繁中原文', { 參數 })`（瀏覽器）或 `t('…')`（Astro 伺服器端）；繁中直接顯示原文，英文、印尼文查 `src/i18n/tp3.en.ts`、`tp3.id.ts`，查不到就顯示繁中。
 - 排程判斷不看文字：行程項目用 `key`（`src/data/tripPlannerV3Text.ts`）、景點用 id；景點的繁中名稱仍是排程規則比對的依據，翻譯只在顯示時用（`spotLabel`、`itemLabel`）。
 - 新增文字後跑 `npx tsx scripts/check-tp3-i18n.ts`，列出還沒翻的。

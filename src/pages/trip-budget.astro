@@ -1,20 +1,36 @@
 ---
-// 旅遊記帳（預覽）：站長確認前 noindex、不進 sitemap；從 /trip-planner/ 的「開始記帳」帶入行程
+// 旅遊記帳（2026-12-26 開放收錄、進 sitemap）；從 /trip-planner/ 的「開始記帳」帶入行程
 import BaseHead from '../components/BaseHead.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import TripBudget from '../components/TripBudget.astro';
+
+const hreflangs = [
+  { hreflang: 'zh-TW', href: 'https://gobaligo.id/trip-budget/' },
+  { hreflang: 'zh-CN', href: 'https://gobaligo.id/zh-cn/trip-budget/' },
+  { hreflang: 'zh-HK', href: 'https://gobaligo.id/zh-hk/trip-budget/' },
+  { hreflang: 'en',    href: 'https://gobaligo.id/en/trip-budget/' },
+  { hreflang: 'id',    href: 'https://gobaligo.id/id/trip-budget/' },
+  { hreflang: 'x-default', href: 'https://gobaligo.id/trip-budget/' },
+];
 ---
 
 <!doctype html>
 <html lang="zh-TW">
 <head>
   <BaseHead
+    hreflangs={hreflangs}
     title="峇里島旅遊記帳：事先付、當場付分開記"
     description="把排好的峇里島行程直接變成帳本，事先已付款和當場付款分開記，自動換算印尼盾，沒網路也能記，可和旅伴同步。"
   />
-  <meta name="robots" content="noindex, nofollow" />
   <link rel="manifest" href="/trip-budget/manifest.webmanifest" />
+  <script type="application/ld+json" set:html={JSON.stringify([
+    { '@context': 'https://schema.org', '@type': 'WebApplication', name: '峇里島旅遊記帳', url: 'https://gobaligo.id/trip-budget/', applicationCategory: 'FinanceApplication', operatingSystem: 'Any', inLanguage: 'zh-TW', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, description: '把排好的峇里島行程直接變成帳本，事先已付款和當場付款分開記，自動換算印尼盾，沒網路也能記，可和旅伴同步。', publisher: { '@type': 'Organization', name: 'Go Bali Go', url: 'https://gobaligo.id/' } },
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: '首頁', item: 'https://gobaligo.id/' },
+      { '@type': 'ListItem', position: 2, name: '峇里島旅遊記帳', item: 'https://gobaligo.id/trip-budget/' },
+    ] },
+  ])} />
 </head>
 <body>
   <Header hideLangSwitcher />

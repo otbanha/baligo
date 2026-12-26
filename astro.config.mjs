@@ -161,8 +161,6 @@ export default defineConfig({
           !page.includes('/index-all') &&
           // 地圖收藏／行程頁是 localStorage 個人頁（noindex）
           !/\/map\/(favorites|itinerary)\/$/.test(page) &&
-          // 旅遊記帳：預覽中（noindex）
-          !page.includes('/trip-budget') &&
           !page.endsWith('/news-sitemap.xml') &&
           !page.endsWith('/news/rss.xml') &&
           // /news/2/ 以後的分頁已 noindex，交給 /news/archive/YYYY-MM/
@@ -355,8 +353,8 @@ export default defineConfig({
           ];
         }
 
-        // hreflang for 5 語言皆有的工具頁（trip-planner / 預算計算機 / 天氣）
-        const toolMatch = path.match(/^(?:\/(en|zh-cn|zh-hk|id))?\/(trip-planner|bali-budget-calculator|weather)\/?$/);
+        // hreflang for 5 語言皆有的工具頁（trip-planner / 旅遊記帳 / 預算計算機 / 天氣）
+        const toolMatch = path.match(/^(?:\/(en|zh-cn|zh-hk|id))?\/(trip-planner|trip-budget|bali-budget-calculator|weather)\/?$/);
         if (toolMatch) {
           const tool = toolMatch[2];
           // /weather/ 是即時資料頁（每 10 分鐘更新）兼天氣主題的 hub，
