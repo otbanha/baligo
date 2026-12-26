@@ -27,8 +27,9 @@ const i18nJson = pack ? JSON.stringify({ table: pack.TABLE, spots: pack.SPOTS, a
 
 const companions = [
   ['couple', t('情侶・蜜月')], ['family', t('親子')], ['friends', t('朋友')],
-  ['solo', t('一個人')], ['elderly', t('帶長輩')], ['group', t('團體')],
+  ['solo', t('一個人')], ['elderly', t('帶長輩')],
 ];
+// 「團體」選項拿掉了（站長 2026-12-26：沒什麼意義）；舊的分享連結、存檔裡的 group 當成「朋友」
 const flights = [['am', t('上午')], ['pm', t('下午')], ['eve', t('晚上')]];
 const interests = Object.entries(INTEREST_LABEL).map(([k, v]) => [k, t(v)]);
 
@@ -1035,6 +1036,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   function restore(data: any) {
     if (!data || data.v !== 3 || !data.input) return;
     state.input = { ...state.input, ...data.input };
+    if ((state.input.companion as string) === 'group') state.input.companion = 'friends';
     state.stays = Array.isArray(data.stays) ? data.stays.filter((s: Stay) => REGION_INFO[s.region]) : [];
     state.step = data.step === 3 && data.seq ? 3 : data.step === 2 ? 2 : 1;
     if (state.step === 3) {
