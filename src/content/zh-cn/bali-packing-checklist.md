@@ -3,8 +3,8 @@ title: 巴厘岛行李清单｜21项自由行必备准备秘诀
 slug: bali-packing-checklist
 description: 第一次去巴厘岛自由行不知道带什么？整理了21项行李准备秘诀，从护照、防晒到防水包，还有在当地购买的省钱技巧。看完这篇再看完整视频，成为巴厘岛旅行专家。
 pubDate: 2026-08-13T00:00:00.000Z
-updatedDate: 2026-11-17T00:00:00.000Z
-contentUpdatedAt: '2026-11-17T20:06:06+08:00'
+updatedDate: 2026-12-26T00:00:00.000Z
+contentUpdatedAt: '2026-12-26T17:26:47+08:00'
 pubHour: 22
 category:
   - 旅遊專題
@@ -30,7 +30,7 @@ originalUrl: ''
 source: ''
 sourceUrl: ''
 lang: zh-cn
-_srcHash: cd4eab7844ee5301ce2da59ec908901c
+_srcHash: 08e6b1cb72dd5186ab7aa678be7f734f
 ---
 
 # 巴厘岛自由行行李清单：出发前必看的21项准备秘诀
@@ -49,19 +49,31 @@ _srcHash: cd4eab7844ee5301ce2da59ec908901c
 
 > [行程规划工具](https://gobaligo.id/zh-cn/trip-planner/)
 
+文件备齐后，也检查一下行李里有没有不能带的东西，印尼海关和转机地的限制不一样。
+
+> [2027 巴厘岛海关禁带物品指南｜台港新马游客必看](https://gobaligo.id/zh-cn/blog/bali-customs-restrictions/)
+
 ## 衣着和防晒的细节
 
-巴厘岛位于赤道附近，热带气候出了名的晒人。防晒霜、帽子、太阳镜一定要带，但其实在当地超市买的也不少，有时候价格还更便宜。
+巴厘岛位于赤道附近，热带气候出了名的晒人。防晒霜、帽子、太阳眼镜一定要带，但其实在当地超市买的选项也不少，有时候价格还更便宜。
 
-衣服方面，轻便舒适是王道。怕冷的人可以带件薄外套，因为有时候晚上或有空调的地方温度会降不少。还有鞋子——这点很多人会低估。巴厘岛的景点上下楼梯多，如果想去海滩、爬山或做水上活动，选择舒适的鞋子真的很关键。
+衣服的部分，轻便舒适是王道。怕冷的人可以带件薄外套，因为有时候晚上或有空调的地方温度会降不少。还有鞋子——这点很多人会低估。巴厘岛的景点上下楼梯多，如果想去海滩、爬山或做水上活动，选择舒适的鞋子真的很关键。
 
 > [巴厘岛要带外套吗？巴厘岛穿搭攻略：旅行中必带的8件衣物](https://gobaligo.id/zh-cn/blog/bali-packing-essentials/)
+
+行程有排寺庙的话，肩膀和膝盖要遮住，带一条薄披肩最方便。
+
+> [巴厘岛穿搭推荐：20 套女神系造型，海滩、寺庙、跳岛照着穿](https://gobaligo.id/zh-cn/blog/bali-goddess-outfits/)
 
 ## 有时候才想到却已经太晚的小东西
 
 个人卫生用品如牙刷、牙膏、洗发精这些基本的要带。但这里要特别提一下——卫生纸。是的，卫生纸一定要自己带。这不是开玩笑，这是实际经验。
 
-电器方面，印尼的插头规格和台湾不同，电压也是220V。带着电器前一定要确认兼容性，转换头可以到当地超市买，但带一条支持220V的多孔延长线会更方便。
+洗漱用品如果超过100ml，建议放托运行李，不要放在随身包里。
+
+> [【2027 出国行李攻略】飞机随身与托运物品规定懒人包](https://gobaligo.id/zh-cn/blog/2026-06-23-111141/)
+
+电器方面，印尼的插头规格和台湾不同，电压也是220V。带电器前一定要确认兼容性，转换头可以到当地超市买，但带一条支持220V的多孔延长线会更方便。
 
 > [巴厘岛旅游电压/插头完全攻略：一次看懂如何准备建议（含万用转换头挑选）](https://gobaligo.id/zh-cn/blog/bali-voltage-adapter-tips/)
 
@@ -69,25 +81,43 @@ _srcHash: cd4eab7844ee5301ce2da59ec908901c
 
 在热带地区，多喝水很重要。虽然便利店和超市的瓶装水很便宜，但带个可补充的水壶会更环保也更经济。
 
-[> 巴厘岛「脏水病」真的这么可怕？50+网友真实经验谈：从地狱拉肚子到全身而退的关键是什么？](https://gobaligo.id/zh-cn/blog/water-of-bali/)
+> [巴厘岛「脏水病」真的这么可怕？50+网友真实经验谈：从地狱拉肚子到全身而退的关键是什么？](https://gobaligo.id/zh-cn/blog/water-of-bali/)
+
+住乌布民宿或小型Villa，可以考虑自备过滤花洒；大饭店多半没问题，但也有例外。
+
+> [巴厘岛水质行不行？去巴厘岛要自备滤芯/花洒？用矿泉水刷牙？](https://gobaligo.id/zh-cn/blog/bali-water-filter-tips/)
 
 防蚊液也要准备好。蚊子不只是会痒，还可能带来登革热，这真的不是小事。当地超市有不少有效又便宜的选择。还有急救包——带点常用的消炎药、创可贴和止痛药，以防万一。
 
-[> 【印尼/巴厘岛必买药品】Soffell防蚊液、白树油、蜜蜂油三大居家常备良药完全指南](https://gobaligo.id/zh-cn/blog/indonesia-three-essential-oils/)
+[> [【印尼/巴厘岛必买药品】Soffell防蚊液、白树油、蜜蜂油三大居家常备良药完全指南](https://gobaligo.id/zh-cn/blog/indonesia-three-essential-oils/)
 
-[> 印尼巴厘岛旅游必备成药/药品有哪些？防蚊液/防晒乳怎么买？](https://gobaligo.id/zh-cn/blog/bali-travel-medicine-checklist/)
+> [印尼巴厘岛旅游必备成药/药品有哪些？防蚊液/防晒乳怎么买？](https://gobaligo.id/zh-cn/blog/bali-travel-medicine-checklist/)
+
+如果有在吃安眠药这类处方药，出发前先查清楚能不能带进印尼，含苯二氮䓬类的安眠药即使有处方也可能违法。确定可以带的药，记得附医师证明或处方，并留在原包装里。
+
+> [携带安眠药/特殊处方药物前往印尼/巴厘岛的重要注意事项](https://gobaligo.id/zh-cn/blog/bali-medication-import-guide/)
 
 ## 为了安全和方便的东西
 
 随身腰包很重要——护照、身份证明文件最好时时刻刻带在身上。防水款式的更佳，因为巴厘岛下雨说来就来，海边活动也机会多。
 
-[> 【巴厘岛户外防水攻略】海边玩水、浮潜、泛舟、玩ATV必备：如何安心保护与防盗你的贵重物品？](https://gobaligo.id/zh-cn/blog/bali-waterproof-safe-guide/)
+> [【巴厘岛户外防水攻略】海边玩水、浮潜、泛舟、玩 ATV 必备：如何安心保护与防盗你的贵重物品？](https://gobaligo.id/zh-cn/blog/bali-waterproof-safe-guide/)
 
-手机电量很关键。充电宝一定要带足够的，连同充电线和转换插头。谷歌地图在巴厘岛有时候会失灵（这是出了名的问题），所以做好事前准备很重要。
+手机电量很关键。充电宝一定要带足够的，连同充电线和转换插头。
 
-[> 在巴厘岛别相信谷歌地图！](https://gobaligo.id/zh-cn/blog/bali-google-maps-warning/)
+充电宝只能放随身行李，不能托运，2027 年起规定又有调整，出发前先看一下自己那颗能不能带。
 
-信用卡的话，Visa或Mastercard在大多数地方都能用。但老实讲，海外刷卡通常会被收取交易费，所以不一定划算——这是个需要事先了解的地方。
+> [巴厘岛充电宝、电子烟怎么带？2027 新规定与印尼法规](https://gobaligo.id/zh-cn/blog/bali-3c-baggage-rules-2027/)
+
+Google 地图在巴厘岛有时候会失灵（这是出了名的问题），所以做好事前准备很重要。
+
+> [在巴厘岛别相信Google地图！](https://gobaligo.id/zh-cn/blog/bali-google-maps-warning/)
+
+查地图、叫车都要用到网络，SIM 卡或 eSIM 最好出发前就先决定。
+
+> [巴厘岛 SIM 卡 / eSIM 完整指南（2027 最新）](https://gobaligo.id/zh-cn/blog/bali-sim-card-esim-guide/)
+
+信用卡的话，Visa 或 Mastercard 在大多数地方都能用。但老实讲，海外刷卡通常会被收取交易费，所以不一定划算——这是个需要事先了解的地方。
 
 > [印尼QRIS是什么？2026巴厘岛无现金支付完全攻略｜台湾/香港人这样用](https://gobaligo.id/zh-cn/blog/QRIS/)
 
@@ -103,15 +133,19 @@ _srcHash: cd4eab7844ee5301ce2da59ec908901c
 
 雨伞或轻便雨衣必备。虽然是热带，但降雨其实挺频繁的，尤其是山区。**购物袋也要带**——这是巴厘岛的限塑政策，很多地方不提供塑料袋，自备购物袋既环保又省钱。
 
+带宝宝同行的话，尿布建议从国内带够，推车和安全座椅可以在当地租。
+
+> [巴厘岛带宝宝去玩：行前准备、辅食、接机与旅游安全懒人包](https://gobaligo.id/zh-cn/blog/bali-travel-with-kids-faq/)
+
 ***
 
 **说了这么多，但细节其实远远不止这些！**
 
 不同季节该注意什么、各种活动的装备差异、当地超市怎么买、换钱的窍门……这些内容光看文字有时候还是会有遗漏或疑问。
 
-[> 【巴厘岛超市总攻略】30+ 间大型超市地图指南：Grand Lucky、Pepito、Bintang 全解析与当地人必买清单](https://gobaligo.id/zh-cn/blog/bali-supermarket-guide-map/)
+> [【巴厘岛超市总攻略】30+ 间大型超市地图指南：Grand Lucky、Pepito、Bintang 全解析与当地人必买清单](https://gobaligo.id/zh-cn/blog/bali-supermarket-guide-map/)
 
-[> 《巴厘岛换汇与金钱管理终极懒人包》印尼/巴厘岛用什么钱？怎么换钱最划算？去哪里换钱最好？换汇推荐](https://gobaligo.id/zh-cn/blog/bali-currency-exchange-guide/)
+> [《巴厘岛换汇与金钱管理终极懒人包》印尼/巴厘岛用什么钱？怎么换钱最划算？去哪里换钱最好？换汇推荐](https://gobaligo.id/zh-cn/blog/bali-currency-exchange-guide/)
 
 **我整理了完整的 21 项行李准备秘诀，还有详细的说明和实际建议，全都在这支影片里。** 如果你即将出发去巴厘岛，或者想更深入了解行李准备的细节，强烈建议看一遍——相信你会有许多「原来如此」的时刻！
 
