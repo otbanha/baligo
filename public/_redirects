@@ -266,3 +266,7 @@
 /zh-hk/blog/lempuyang-temple-sky-gate/ /zh-hk/blog/lempuyang-temple-gate-of-heaven/ 301
 /zh-hk/blog/ubud-villas-pool-guide/ /zh-hk/blog/ubud-villa-pool-guide/ 301
 /id/blog/Seminyak-Square%20Hotel%20and%20Villas/ /id/blog/seminyak-square-hotel-villas/ 301
+
+# 分享牆已移除（2026-12）。/share/ 本身由 functions/share.js 處理：行程分享連結還在用
+/share/admin/ /blog/ 301
+/share/admin /blog/ 301

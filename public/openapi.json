@@ -57,24 +57,6 @@
         }
       }
     },
-    "/api/top-viewed": {
-      "get": {
-        "operationId": "getTopViewed",
-        "summary": "近 7 天熱門文章",
-        "description": "依站內瀏覽數統計的近 7 天前 10 名，結果快取 1 小時。",
-        "tags": ["content"],
-        "responses": {
-          "200": {
-            "description": "排行結果",
-            "content": {
-              "application/json": {
-                "schema": { "$ref": "#/components/schemas/TopViewed" }
-              }
-            }
-          }
-        }
-      }
-    },
     "/api/hot-articles": {
       "get": {
         "operationId": "getHotArticles",
@@ -151,23 +133,6 @@
             "additionalProperties": { "type": "number" }
           },
           "source": { "type": "string" }
-        }
-      },
-      "TopViewed": {
-        "type": "object",
-        "properties": {
-          "items": {
-            "type": "array",
-            "items": {
-              "type": "object",
-              "properties": {
-                "url": { "type": "string" },
-                "title": { "type": "string" },
-                "views": { "type": "integer" }
-              }
-            }
-          },
-          "computedAt": { "type": "string", "format": "date-time" }
         }
       }
     }
