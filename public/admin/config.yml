@@ -237,6 +237,21 @@ collections:
         hint: "Hanya untuk jenis acak, mis. tampilkan 5 dari 20 item"
       - { label: Konten, name: body, widget: markdown }
 
+  - name: downloads
+    label: 📥 下載專區
+    folder: src/content/downloads
+    create: true
+    delete: true
+    slug: "{{year}}-{{month}}-{{day}}-{{hour}}{{minute}}{{second}}"
+    summary: "{{order}}. {{title}}"
+    fields:
+      - { label: 標題, name: title, widget: string }
+      - { label: 說明, name: description, widget: text, required: false }
+      - { label: 連結網址, name: url, widget: string, hint: "檔案、文章或討論區主題的網址" }
+      - { label: 檔案格式, name: format, widget: string, default: PDF, hint: "例如 PDF、Excel、線上閱讀" }
+      - { label: 按鈕文字, name: button, widget: string, default: 下載 }
+      - { label: 需要登入討論區, name: loginRequired, widget: boolean, required: false, default: false, hint: "開啟後會標示「需要登入討論區」" }
+      - { label: 排序, name: order, widget: number, value_type: int, required: false, hint: "數字小的排前面，留空排最後" }
   - name: tickets
     label: 🎟️ 景點門票
     folder: src/content/tickets

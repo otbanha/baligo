@@ -1,8 +1,12 @@
 ---
+import SiteNav from './SiteNav.astro';
+
 interface Props {
   lang?: string;
+  /** 文章頁傳入分類，讓桌面版主選單標示所在位置 */
+  currentCategories?: string[];
 }
-const { lang = 'zh-tw' } = Astro.props;
+const { lang = 'zh-tw', currentCategories } = Astro.props;
 
 const row1 = [
   { id: 'news',      icon: '📰', url: '/news/', noLocalize: true },
@@ -185,6 +189,8 @@ const row2Rendered = renderRow(row2);
 const row3Rendered = renderRow(row3);
 ---
 
+{/* 繁中桌面版（≥901px）改用 SiteNav，下面這條功能列只留給手機與其他語言 */}
+{normalizedLang === 'zh-tw' && <SiteNav currentCategories={currentCategories} />}
 <nav class="top-strip" id="top-strip" aria-label={t.navLabel}>
   <button type="button" class="strip-toggle" aria-expanded="false" aria-controls="top-strip">
     <span class="label-more">{moreLabel}</span><span class="label-less">{lessLabel}</span>

@@ -1,0 +1,349 @@
+---
+// 桌面版主選單（≥901px，目前只有繁中）。手機與平板直向仍用 TopStrip。
+// 由 TopStrip.astro 帶出，桌面版會自動把 TopStrip 本身藏起來。
+import { getPostIndex } from '../utils/post-index';
+
+interface Props {
+  /** 目前文章的分類，用來標示所在的選單 */
+  currentCategories?: string[];
+}
+const { currentCategories = [] } = Astro.props;
+
+type Item = { label: string; href: string; cat?: string; external?: boolean };
+type Column = { title: string; items: Item[] };
+type Menu = { id: string; label: string; href?: string; external?: boolean; cats?: string[]; columns?: Column[] };
+
+const catHref = (cat: string) => `/blog/category/${encodeURIComponent(cat)}/`;
+const cat = (name: string, label = name): Item => ({ label, href: catHref(name), cat: name });
+// 旅遊專題分類頁的分組錨點，id 對應 categoryConfig.ts 的 TIPS_GROUP_RULES key
+const topic = (key: string, label: string): Item => ({ label, href: `${catHref('旅遊專題')}#${key}` });
+
+const MENUS: Menu[] = [
+  {
+    id: 'prepare', label: '行前準備', cats: ['新手指南', '簽證通關', '旅遊專題'],
+    columns: [
+      { title: '直接使用', items: [
+        { label: '機票', href: '/blog/ticket/' },
+        { label: '入境卡（All Indonesia）', href: '/blog/bali-all-indonesia-arrival-guide/' },
+        { label: '換匯攻略', href: '/blog/bali-currency-exchange-guide/' },
+        { label: 'SIM 卡', href: '/blog/bali-sim-card-esim-guide/' },
+        { label: 'QRIS 支付', href: '/blog/indonesia-bali-electronic-payment-qris-gopay-guide/' },
+        { label: '簽證討論區', href: 'https://community.gobaligo.id/viewforum.php?f=3', external: true },
+      ] },
+      { title: '熱門主題', items: [
+        topic('flights', '機票・行李・海關'),
+        topic('money', '換錢・支付・網卡'),
+        topic('weather', '天氣・雨季'),
+        topic('holidays', '假期・節慶'),
+      ] },
+      { title: '文章分類', items: [
+        cat('新手指南'), cat('簽證通關'), cat('旅遊專題', '全部旅遊專題'),
+      ] },
+    ],
+  },
+  {
+    id: 'plan', label: '排行程', cats: ['套裝行程', '遊記分享', '家庭親子'],
+    columns: [
+      { title: '直接使用', items: [
+        { label: '行程規劃', href: '/trip-planner/' },
+        { label: '預算計算', href: '/bali-budget-calculator/' },
+        { label: '攻略地圖', href: '/map/' },
+      ] },
+      { title: '文章分類', items: [cat('套裝行程'), cat('遊記分享'), cat('家庭親子')] },
+    ],
+  },
+  { id: 'area', label: '分區攻略', href: catHref('峇里島分區攻略'), cats: ['峇里島分區攻略'] },
+  { id: 'stay', label: '住宿', href: catHref('住宿推薦'), cats: ['住宿推薦'] },
+  {
+    id: 'explore', label: '吃喝玩樂', cats: ['美食景點活動', '購物指南'],
+    columns: [
+      { title: '直接使用', items: [{ label: 'SPA 推薦', href: '/blog/spa/' }] },
+      { title: '文章分類', items: [cat('美食景點活動'), cat('購物指南')] },
+    ],
+  },
+  {
+    id: 'transport', label: '交通', cats: ['叫車包車'],
+    columns: [
+      { title: '直接使用', items: [
+        { label: '交通選擇', href: '/blog/bali-transport-quiz/' },
+        { label: '車資計算', href: '/map/gojek-fare/' },
+        { label: '司機推薦', href: '/blog/bali-private-car-drivers-guide/' },
+      ] },
+      { title: '文章分類', items: [cat('叫車包車')] },
+    ],
+  },
+  {
+    id: 'onsite', label: '人在峇里島',
+    columns: [
+      { title: '直接使用', items: [
+        { label: '峇里島天氣', href: '/weather/' },
+        { label: '救急資訊', href: '/blog/bali-emergency-guide/' },
+        { label: '急救診所', href: '/blog/bali-doctor-on-call-unicare-clinic/' },
+      ] },
+      { title: '熱門主題', items: [
+        topic('safety', '安全・健康・保險'),
+        topic('rules', '遊客規定・禮儀'),
+      ] },
+    ],
+  },
+  { id: 'news', label: '新聞', href: '/news/', cats: ['新聞存檔'] },
+  { id: 'forum', label: '討論區', href: 'https://community.gobaligo.id/', external: true },
+  { id: 'downloads', label: '下載', href: '/downloads/' },
+];
+// 右側獨立按鈕（行程規劃在「排行程」選單裡也保留一份）
+const PLANNER: Item = { label: '行程規劃', href: '/trip-planner/' };
+const DEAL: Item = { label: '票券優惠', href: '/tickets/' };
+
+const { categoryCounts } = await getPostIndex('blog');
+
+const path = decodeURI(Astro.url.pathname).replace(/\/?$/, '/');
+const isHere = (href: string) => !href.includes('#') && decodeURI(href) === path;
+
+// 先看網址是否就是選單裡的某一頁；不是的話，才用文章分類判斷所在選單
+const byPath = MENUS.find(m =>
+  (m.href && isHere(m.href)) || m.columns?.some(c => c.items.some(i => isHere(i.href))));
+// 子頁（/news/archive/…、/map/ubud/、住宿各區頁）歸到上層那一格
+const under = (href?: string) => !!href && href.startsWith('/') && !href.includes('#') && path.startsWith(decodeURI(href));
+const byParent = MENUS.find(m => under(m.href) || m.columns?.some(c => c.items.some(i => under(i.href))));
+const active = byPath ?? MENUS.find(m => m.cats?.includes(currentCategories[0])) ?? byParent;
+---
+
+<nav class="site-nav" aria-label="主選單" data-pagefind-ignore>
+  <div class="site-nav-inner">
+    <ul class="site-nav-list">
+      {MENUS.map(m => (
+        <li class:list={['site-nav-item', { 'is-active': m === active }]}>
+          {m.columns ? (
+            <>
+              <button type="button" class="site-nav-top" aria-expanded="false" aria-controls={`site-nav-${m.id}`}>
+                {m.label}
+                <svg class="site-nav-chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 1l4 4 4-4" /></svg>
+              </button>
+              <div class="site-nav-panel" id={`site-nav-${m.id}`} hidden>
+                {m.columns.map((col, ci) => (
+                  <div class="site-nav-col">
+                    <p class="site-nav-col-title" id={`site-nav-${m.id}-${ci}`}>{col.title}</p>
+                    <ul aria-labelledby={`site-nav-${m.id}-${ci}`}>
+                      {col.items.map(i => (
+                        <li>
+                          <a
+                            href={i.href}
+                            aria-current={isHere(i.href) ? 'page' : undefined}
+                            target={i.external ? '_blank' : undefined}
+                            rel={i.external ? 'noopener' : undefined}
+                          >
+                            <span>{i.label}</span>
+                            {i.cat && categoryCounts[i.cat] && <span class="site-nav-count">{categoryCounts[i.cat]} 篇</span>}
+                            {i.external && <span class="site-nav-count">另開視窗</span>}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            </>
+          ) : (
+            <a
+              class="site-nav-top"
+              href={m.href}
+              aria-current={m.href && isHere(m.href) ? 'page' : undefined}
+              target={m.external ? '_blank' : undefined}
+              rel={m.external ? 'noopener' : undefined}
+              aria-label={m.external ? `${m.label}（另開分頁）` : undefined}
+            >
+              {m.label}
+              {m.external && <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 1h6v6M9 1L1.5 8.5" /></svg>}
+            </a>
+          )}
+        </li>
+      ))}
+    </ul>
+    <div class="site-nav-actions">
+      <a class="site-nav-btn" href={PLANNER.href} aria-current={isHere(PLANNER.href) ? 'page' : undefined}>{PLANNER.label}</a>
+      <a class="site-nav-btn site-nav-btn--deal" href={DEAL.href} aria-current={isHere(DEAL.href) ? 'page' : undefined}>{DEAL.label}</a>
+    </div>
+  </div>
+</nav>
+
+<style is:global>
+.site-nav { display: none; }
+
+@media (min-width: 901px) {
+  /* html 與 body 同時設 overflow-x: hidden 時，body 會變成捲動容器，頁面上所有
+     position: sticky 都會失效。clip 一樣會裁掉水平溢出，但不會產生捲動容器。
+     只在有新選單的頁面套用，其他頁面與手機版維持原樣。 */
+  html:has(.site-nav),
+  html:has(.site-nav) body { overflow-x: clip; }
+
+  /* header 與選單固定在頂部，共 110px：錨點與 scrollIntoView 都要讓出這段 */
+  html:has(.site-nav) {
+    --site-nav-bottom: 110px;
+    --strip-height: 46px;
+    --anchor-gap: 14px;
+    scroll-padding-top: 110px;
+  }
+
+  .site-nav ~ .top-strip { display: none; }
+
+  /* logo 列與選單是同一塊，中間不放金線與陰影，陰影改由選單投在頁面上 */
+  html:has(.site-nav) header:has(~ .site-nav) { border-bottom: 0; box-shadow: none; }
+
+  .site-nav {
+    display: block;
+    position: sticky;
+    /* header 高 64px；少 1px 讓選單塞進 header 底下，瀏覽器縮放時才不會露出細縫 */
+    top: 63px;
+    z-index: 90;
+    background: #122849;
+    box-shadow: 0 2px 14px rgba(18, 40, 73, 0.28);
+    line-height: 1.5;
+  }
+  .site-nav ul { list-style: none; margin: 0; padding: 0; }
+  .site-nav-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    height: 46px;
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+  }
+  .site-nav-list { display: flex; margin-left: -14px !important; }
+  .site-nav-item { position: relative; display: flex; }
+
+  .site-nav-top {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 3px 14px 0;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    background: none;
+    color: #fff;
+    font: inherit;
+    font-size: 15px;
+    white-space: nowrap;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .site-nav-top:hover { background: rgba(255, 255, 255, 0.09); color: #fff; }
+  .site-nav-item.is-active > .site-nav-top { border-bottom-color: #f5b942; font-weight: 600; }
+  .site-nav-top[aria-expanded="true"] { background: #fff; color: #122849; border-bottom-color: #fff; }
+  .site-nav-chevron { transition: transform 0.15s; }
+  .site-nav-top[aria-expanded="true"] .site-nav-chevron { transform: rotate(180deg); }
+
+  .site-nav-panel {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    display: flex;
+    gap: 12px;
+    width: max-content;
+    padding: 16px 14px 18px;
+    background: #fff;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 14px 30px rgba(18, 40, 73, 0.22);
+  }
+  .site-nav-panel[hidden] { display: none; }
+  .site-nav-col { min-width: 190px; }
+  .site-nav-col-title {
+    margin: 0 0 4px;
+    padding: 0 12px;
+    font-size: 13px;
+    color: var(--text-light);
+  }
+  .site-nav-col a {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 7px 12px;
+    border-radius: 6px;
+    font-size: 15px;
+    color: #122849;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .site-nav-col a:hover { background: #eef2f8; color: #122849; }
+  .site-nav-col a[aria-current="page"] { background: #122849; color: #fff; }
+  .site-nav-count { font-size: 13px; color: var(--text-light); font-variant-numeric: tabular-nums; }
+  .site-nav-col a[aria-current="page"] .site-nav-count { color: #d9e1ee; }
+
+  .site-nav-actions { display: flex; align-items: center; gap: 10px; }
+  .site-nav-btn {
+    padding: 3px 14px;
+    border: 1px solid #f5b942;
+    border-radius: 6px;
+    color: #f5b942;
+    font-size: 15px;
+    font-weight: 600;
+    white-space: nowrap;
+    text-decoration: none;
+  }
+  .site-nav-btn:hover { background: rgba(245, 185, 66, 0.16); color: #ffcb5f; }
+  .site-nav-btn--deal { background: #f5b942; color: #2b1c17; }
+  .site-nav-btn--deal:hover { background: #ffcb5f; border-color: #ffcb5f; color: #2b1c17; }
+
+  .site-nav-top:focus-visible { outline: 2px solid #f5b942; outline-offset: -3px; }
+  .site-nav-btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+  .site-nav-col a:focus-visible { outline: 2px solid #1A365D; outline-offset: -2px; }
+}
+
+/* 十個選單在較窄的桌面要收緊 */
+@media (min-width: 901px) and (max-width: 1200px) {
+  .site-nav-top { padding-left: 9px; padding-right: 9px; }
+  .site-nav-list { margin-left: -9px !important; }
+  .site-nav-btn { padding-left: 10px; padding-right: 10px; }
+  /* 靠右的下拉改靠右展開，避免超出畫面 */
+  #site-nav-onsite { left: auto; right: 0; }
+}
+@media (min-width: 901px) and (max-width: 1040px) {
+  .site-nav-top { padding-left: 7px; padding-right: 7px; gap: 5px; font-size: 14px; }
+  .site-nav-list { margin-left: -7px !important; }
+  .site-nav-btn { padding-left: 8px; padding-right: 8px; font-size: 14px; }
+}
+@media print {
+  .site-nav { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-nav-chevron { transition: none; }
+}
+</style>
+
+<script>
+  const nav = document.querySelector<HTMLElement>('.site-nav');
+  if (nav) {
+    const buttons = Array.from(nav.querySelectorAll<HTMLButtonElement>('button.site-nav-top'));
+    const panelOf = (b: HTMLButtonElement) => document.getElementById(b.getAttribute('aria-controls')!)!;
+    const openButton = () => buttons.find(b => b.getAttribute('aria-expanded') === 'true');
+
+    const setOpen = (b: HTMLButtonElement, open: boolean) => {
+      b.setAttribute('aria-expanded', String(open));
+      panelOf(b).hidden = !open;
+    };
+    const closeAll = () => buttons.forEach(b => setOpen(b, false));
+
+    buttons.forEach(b => b.addEventListener('click', () => {
+      const willOpen = b.getAttribute('aria-expanded') !== 'true';
+      closeAll();
+      if (willOpen) setOpen(b, true);
+    }));
+
+    document.addEventListener('click', e => {
+      if (!nav.contains(e.target as Node)) closeAll();
+    });
+    nav.addEventListener('focusout', e => {
+      const next = e.relatedTarget as Node | null;
+      if (next && !nav.contains(next)) closeAll();
+    });
+    document.addEventListener('keydown', e => {
+      const b = openButton();
+      if (e.key !== 'Escape' || !b) return;
+      closeAll();
+      b.focus();
+    });
+    // 同頁錨點（例如已在旅遊專題頁）不會換頁，點了也要收起來
+    nav.querySelectorAll('.site-nav-panel a').forEach(a => a.addEventListener('click', closeAll));
+  }
+</script>

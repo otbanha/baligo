@@ -453,6 +453,12 @@ const faqs = [
   .news-faq-q { font-weight: 700; cursor: pointer; color: #1a2a3a; font-size: 0.95em; }
   .news-faq-a { margin: 0.6em 0 0; color: #445; font-size: 0.9em; line-height: 1.6; }
 
+  /* 桌面版：分類已併入上方主選單 */
+  @media (min-width: 901px) {
+    .news-hub-layout { grid-template-columns: minmax(0, 860px); justify-content: center; }
+    .sidebar { display: none; }
+  }
+
   @media (max-width: 900px) {
     .news-hub-layout { grid-template-columns: 1fr; gap: 0; padding: 0 0 3em; }
     .news-hub-main { max-width: none; padding: 0 1.2em; }

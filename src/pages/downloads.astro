@@ -1,0 +1,141 @@
+---
+// 下載專區。項目來自 src/content/downloads/，在 CMS 的「📥 下載專區」新增即可，不用改這個檔案。
+import { getCollection } from 'astro:content';
+import { cfImg, cfSrcset } from '../lib/cfImage';
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import TopStrip from '../components/TopStrip.astro';
+import Footer from '../components/Footer.astro';
+import ChatBot from '../components/ChatBot.astro';
+
+const items = (await getCollection('downloads'))
+  .sort((a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title, 'zh-Hant'));
+const HERO = 'https://images.gobaligo.id/images/2026-12/1798288124399-_hero.webp'; // 1280×720
+// 社群分享縮圖：同一張圖裁成 1200×630
+const OG_IMAGE = HERO.replace('.id/', '.id/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=jpeg/');
+const isExternal = (url: string) => /^https?:\/\//.test(url) && !url.startsWith('https://gobaligo.id/');
+---
+
+<!doctype html>
+<html lang="zh-TW">
+  <head>
+    <BaseHead
+      title="峇里島旅遊下載專區｜新手指南、住宿懶人包 - Go Bali Go"
+      description="峇里島自由行資料下載：新手完全指南、住宿區域與飯店類型 PDF 懶人包，出發前先存起來。"
+      image={OG_IMAGE}
+    />
+  </head>
+  <body>
+    <Header basePath="downloads" availableLangs={['zh-tw']} />
+    <TopStrip lang="zh-tw" />
+
+    <main class="dl-page">
+      <div class="dl-hero">
+        <div>
+          <h1>下載</h1>
+          <p class="dl-lead">出發前可以先存起來的峇里島旅遊資料。</p>
+        </div>
+        <img
+          src={cfImg(HERO, 1200)}
+          srcset={cfSrcset(HERO, [480, 800, 1200])}
+          sizes="(max-width: 700px) 100vw, 600px"
+          width="1280"
+          height="720"
+          alt="手繪插畫：掛著雞蛋花降落傘的旅遊小冊子，飄進峇里島沙灘上的藤編箱"
+          fetchpriority="high"
+        />
+      </div>
+
+      <ul class="dl-list">
+        {items.map(({ data }) => {
+          const external = isExternal(data.url);
+          return (
+            <li class="dl-item">
+              <span class="dl-cover" aria-hidden="true">
+                <img src="/android-chrome-192x192.png" alt="" width="40" height="40" />
+              </span>
+              <div class="dl-text">
+                <h2>{data.title}</h2>
+                {data.description && <p class="dl-desc">{data.description}</p>}
+                <p class="dl-meta">
+                  {data.format}{data.loginRequired && <span class="dl-login">需要登入討論區</span>}
+                </p>
+              </div>
+              <a
+                class="dl-btn"
+                href={data.url}
+                target={external ? '_blank' : undefined}
+                rel={external ? 'noopener' : undefined}
+                aria-label={`${data.button}：${data.title}${external ? '（另開分頁）' : ''}`}
+              >{data.button}</a>
+            </li>
+          );
+        })}
+      </ul>
+    </main>
+
+    <ChatBot />
+    <Footer />
+
+    <style>
+      .dl-page { max-width: 980px; padding: 2em 1.2em 4em; }
+      .dl-hero {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 600px);
+        gap: 36px;
+        align-items: center;
+        margin-bottom: 32px;
+      }
+      .dl-hero img { display: block; width: 100%; height: auto; border-radius: 12px; }
+      .dl-page h1 { font-size: 2.6em; line-height: 1.25; color: var(--ocean); margin: 0 0 0.25em; }
+      .dl-lead { margin: 0; color: var(--text-light); text-wrap: balance; }
+      .dl-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--gold-pale); }
+      .dl-item {
+        display: grid;
+        grid-template-columns: 76px minmax(0, 1fr) auto;
+        gap: 24px;
+        align-items: center;
+        padding: 26px 0;
+        border-bottom: 1px solid var(--gold-pale);
+      }
+      .dl-cover {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 102px;
+        background: var(--header-bg);
+        border-left: 7px solid var(--gold);
+        border-radius: 3px 6px 6px 3px;
+      }
+      .dl-cover img { width: 40px; height: 40px; border-radius: 0; }
+      .dl-item h2 { font-size: 1.15em; line-height: 1.45; margin: 0 0 0.3em; color: var(--ocean); }
+      .dl-desc { margin: 0 0 0.45em; font-size: 0.92em; line-height: 1.7; }
+      .dl-meta { margin: 0; font-size: 0.82em; color: var(--text-light); }
+      .dl-login { margin-left: 12px; padding: 2px 9px; border-radius: 4px; background: var(--gold-pale); color: var(--text); }
+      .dl-btn {
+        padding: 9px 18px;
+        border-radius: 6px;
+        background: var(--header-bg);
+        color: #fff;
+        font-size: 0.9em;
+        font-weight: 600;
+        white-space: nowrap;
+        text-decoration: none;
+      }
+      .dl-btn:hover { background: #24497d; color: #fff; }
+      .dl-btn:focus-visible { outline: 3px solid #f5b942; outline-offset: 2px; }
+      @media (max-width: 700px) {
+        .dl-page { padding-top: 1.2em; }
+        .dl-hero { grid-template-columns: minmax(0, 1fr); gap: 18px; margin-bottom: 22px; }
+        .dl-hero img { order: -1; }
+        .dl-page h1 { font-size: 1.9em; }
+      }
+      @media (max-width: 640px) {
+        .dl-item { grid-template-columns: 58px minmax(0, 1fr); gap: 14px 16px; align-items: start; }
+        .dl-cover { height: 78px; }
+        .dl-cover img { width: 30px; height: 30px; }
+        .dl-btn { grid-column: 1 / -1; text-align: center; padding: 12px 18px; }
+      }
+    </style>
+  </body>
+</html>

@@ -106,6 +106,7 @@ const fireBannerUrl = lang === 'en' ? '/en/tickets/' :
       <ul>
         <li><a href={lang === 'en' || lang === 'id' || lang === 'zh-cn' || lang === 'zh-hk' ? catUrl('新聞存檔') : '/news/'}>{newsLabel}</a></li>
         <li><a href={aboutUrl} rel="author">{aboutLabel}</a></li>
+        {L === 'zh-tw' && <li><a href="/downloads/">下載</a></li>}
         {categories.map(c => (
           <li><a href={catUrl(c.slug)}>{getCatName(c.slug)}</a></li>
         ))}

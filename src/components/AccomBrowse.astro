@@ -114,7 +114,7 @@ const meta = (i: BrowseItem, withPrice: boolean) => {
 )}
 
 <style>
-  .cat-jump { margin: 0 0 2.2em; padding: 1.1em 1.3em; background: #fffaf0; border: 1.5px solid rgba(197, 160, 89, 0.4); border-radius: 12px; scroll-margin-top: 80px; }
+  .cat-jump { margin: 0 0 2.2em; padding: 1.1em 1.3em; background: #fffaf0; border: 1.5px solid rgba(197, 160, 89, 0.4); border-radius: 12px; scroll-margin-top: var(--anchor-gap, 80px); }
   .cat-jump-title { font-size: 1.02em; font-weight: 800; color: var(--ocean, #0a3d6b); margin: 0 0 0.7em; }
   .cat-jump-label { font-size: 0.75em; font-weight: 700; letter-spacing: 0.06em; color: #b8860b; margin: 0.6em 0 0.35em; }
   .cat-jump-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.45em; }
@@ -122,7 +122,7 @@ const meta = (i: BrowseItem, withPrice: boolean) => {
   .cat-jump-chips a:hover { background: var(--ocean, #0a3d6b); color: #fff; }
   .cat-jump-chips b { margin-left: 0.25em; color: #b8860b; }
   .cat-jump-chips a:hover b { color: #ffd98a; }
-  .cat-browse-group { scroll-margin-top: 80px; }
+  .cat-browse-group { scroll-margin-top: var(--anchor-gap, 80px); }
   .cat-browse-count { font-weight: 500; color: #888; font-size: 0.9em; }
   .cat-browse-all { margin-left: 0.8em; font-size: 0.8em; font-weight: 700; color: var(--ocean, #0a3d6b); text-decoration: none; }
   .cat-browse-all:hover { text-decoration: underline; }

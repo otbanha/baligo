@@ -274,7 +274,7 @@ const relatedMapData = (area.relatedMaps ?? [])
 
     #gps-btn {
       position: fixed;
-      top: 250px; left: 16px;
+      top: calc(127px + var(--strip-height, 123px)); left: 16px; /* 127 = header 64 + 地圖標題列 52 + 間距 11 */
       height: 44px;
       padding: 0 14px 0 10px;
       background: #fff;

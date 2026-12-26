@@ -588,10 +588,11 @@ const spaFaqSchema = isSpaGuide ? {
 
 <body>
   <Header lang={lang ?? 'blog'} slug={slug} availableLangs={[...availLangs]} />
-  <TopStrip lang={lang ?? 'zh-tw'} />
-  <div class="layout">
+  <TopStrip lang={lang ?? 'zh-tw'} currentCategories={cats} />
+  <div class:list={['layout', { 'layout--toc': isZhTw && showToc, 'layout--solo': isZhTw && !showToc }]}>
 
     <aside class="sidebar" data-pagefind-ignore>
+      {isZhTw && showToc && <div class="side-toc" id="side-toc"></div>}
       <div class="sidebar-section">
         <h3 class="sidebar-title">{i18n.sidebarTitle}</h3>
         <ul class="category-list">
@@ -734,6 +735,26 @@ const spaFaqSchema = isSpaGuide ? {
                 ))}
               </ol>
             </nav>
+          )}
+          {isZhTw && showToc && (
+            <script is:inline>
+              // 桌面版把目錄搬到左側欄，手機版留在內文。在解析到這裡時就執行，
+              // 畫面不會先出現再跳走；同一份目錄搬移，H2 亂數重排也會一起同步。
+              (function () {
+                var toc = document.querySelector('.toc');
+                var side = document.getElementById('side-toc');
+                if (!toc || !side) return;
+                var home = document.createComment('toc');
+                toc.parentNode.insertBefore(home, toc);
+                var mq = window.matchMedia('(min-width: 901px)');
+                function place() {
+                  if (mq.matches) side.appendChild(toc);
+                  else home.parentNode.insertBefore(toc, home);
+                }
+                place();
+                mq.addEventListener('change', place);
+              })();
+            </script>
           )}
 
 
@@ -965,6 +986,40 @@ window.addEventListener('load', () => {
     }, { rootMargin: '0px 0px -60% 0px', threshold: 0 });
 
     headingEls.forEach(el => observer.observe(el));
+
+    // 桌面版側欄目錄：標示目前讀到的段落，並讓它保持在側欄可見範圍內
+    const side = document.getElementById('side-toc');
+    if (side) {
+      let current: HTMLAnchorElement | null = null;
+      let queued = false;
+      const update = () => {
+        queued = false;
+        if (!side.contains(tocList)) return;
+        let next: HTMLAnchorElement | null = null;
+        // 每次重新讀順序：部分文章會在載入後把 H2 亂數重排
+        for (const a of tocList.querySelectorAll('a')) {
+          const h = document.getElementById(decodeURIComponent(a.hash.slice(1)));
+          if (!h) continue;
+          if (h.getBoundingClientRect().top > 160) break;
+          next = a;
+        }
+        if (next === current) return;
+        current?.removeAttribute('aria-current');
+        next?.setAttribute('aria-current', 'location');
+        current = next;
+        if (next) {
+          const box = side.getBoundingClientRect();
+          const r = next.getBoundingClientRect();
+          if (r.top < box.top + 40 || r.bottom > box.bottom - 40) {
+            side.scrollTop += r.top - box.top - box.height / 2;
+          }
+        }
+      };
+      window.addEventListener('scroll', () => {
+        if (!queued) { queued = true; requestAnimationFrame(update); }
+      }, { passive: true });
+      update();
+    }
   }
 </script>
 
@@ -1581,7 +1636,7 @@ main {
 hr { margin: 1.2em 0 1.8em; }
 
 /* 從區域頁、目錄跳到文章某一段時，標題不要被 sticky header 蓋住 */
-.prose :global(:is(h1, h2, h3, h4)[id]) { scroll-margin-top: 84px; }
+.prose :global(:is(h1, h2, h3, h4)[id]) { scroll-margin-top: var(--anchor-gap, 84px); }
 
 .prose :global(h1) {
   font-size: 1.9em; font-weight: 800; color: var(--ocean);
@@ -1822,6 +1877,53 @@ hr { margin: 1.2em 0 1.8em; }
 .toc-h1 > a:hover,
 .toc-h2 > a:hover,
 .toc-h3 > a:hover { background: rgba(201, 168, 76, 0.15); color: var(--gold); }
+
+/* 桌面版（繁中）：左側欄只放本文目錄，分類移到上方主選單 */
+.side-toc { display: none; }
+@media (min-width: 901px) {
+  .layout--toc { grid-template-columns: 250px minmax(0, 780px); justify-content: center; column-gap: 24px; padding-left: 1.5rem; }
+  .layout--solo { grid-template-columns: minmax(0, 780px); justify-content: center; }
+  .layout--solo .sidebar,
+  .layout--toc .sidebar-section { display: none; }
+  .layout--toc .sidebar {
+    top: var(--site-nav-bottom, 110px);
+    height: auto;
+    overflow: visible;
+    padding: 0;
+    background: none;
+    border: 0;
+  }
+  .side-toc {
+    display: block;
+    max-height: calc(100vh - var(--site-nav-bottom, 110px));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 2.2em 0 2em;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(201, 168, 76, 0.4) transparent;
+  }
+  .side-toc .toc { margin: 0; padding: 0; background: none; border: 0; border-radius: 0; font-size: 15px; }
+  .side-toc .toc-toggle { display: none; }
+  .side-toc .toc-title { font-size: 16px; }
+  .side-toc .toc-list,
+  .side-toc .toc-list.hidden { display: block; border-left: 2px solid var(--gold-pale); }
+  .side-toc li { padding: 0; margin: 0; border: 0; }
+  .side-toc li:has(> a:empty) { display: none; }
+  .side-toc li > a {
+    margin-left: -2px;
+    padding: 5px 8px 5px 14px;
+    border-left: 3px solid transparent;
+    border-radius: 0;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.45;
+    color: var(--text);
+  }
+  .side-toc .toc-h3 > a { padding-left: 28px; font-size: 14px; color: var(--text-light); }
+  .side-toc li > a:hover { background: rgba(201, 168, 76, 0.12); color: var(--text); }
+  .side-toc li > a.active { color: var(--text); font-weight: 400; }
+  .side-toc li > a[aria-current] { border-left-color: var(--gold); font-weight: 700; color: var(--header-bg); }
+}
 
 /* TOC active highlight */
 .toc-h1 > a.active,

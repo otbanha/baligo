@@ -90,7 +90,7 @@ const CAT_CONFIG: Record<string, {
   title: string;
   description: string;
   ogDescription: string;
-  groups: { emoji: string; name: string; slugs: string[] }[];
+  groups: { key?: string; emoji: string; name: string; slugs: string[] }[];
   pillarSlug: string;
   pillarText: string;
   pillarDesc: string;
@@ -563,7 +563,7 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
           .filter(Boolean);
         if (groupPosts.length === 0) return null;
         return (
-          <section class="cat-group">
+          <section class="cat-group" id={group.key}>
             <h2 class="cat-group-title">{group.emoji} {group.name}</h2>
             <ul class="cat-group-list">
               {groupPosts.map(p => (
@@ -745,7 +745,7 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
   }
 
   /* Groups */
-  .cat-group { margin-bottom: 2.4em; }
+  .cat-group { margin-bottom: 2.4em; scroll-margin-top: var(--anchor-gap, 24px); }
 
   .cat-group-title {
     font-size: 1.05em;
