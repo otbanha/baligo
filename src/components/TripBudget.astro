@@ -366,7 +366,7 @@ const i18nJson = pack ? JSON.stringify({ table: pack.TABLE, articles: pack.ARTIC
         <button class="tb-btn main wide" type="submit">${L('開始記帳')}</button>
         <div style="display:flex;flex-wrap:wrap;gap:0 24px;margin-top:-10px">
           <button type="button" class="tb-link" data-act="join">${L('輸入同步代碼')}</button>
-          ${plan ? '' : `<a class="tb-link" href="${PREFIX}/trip-planner-v3/">${L('先排行程，再帶進來')}</a>`}
+          ${plan ? '' : `<a class="tb-link" href="${PREFIX}/trip-planner/">${L('先排行程，再帶進來')}</a>`}
           ${cur() ? L('<button type="button" class="tb-link" data-act="setup-cancel">取消</button>') : ''}
         </div>
       </form>`;

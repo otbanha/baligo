@@ -161,8 +161,6 @@ export default defineConfig({
           !page.includes('/index-all') &&
           // 地圖收藏／行程頁是 localStorage 個人頁（noindex）
           !/\/map\/(favorites|itinerary)\/$/.test(page) &&
-          // 行程規劃 V3 預覽頁（noindex），確認後才取代 /trip-planner/
-          !page.includes('/trip-planner-v3') &&
           // 旅遊記帳：預覽中（noindex）
           !page.includes('/trip-budget') &&
           !page.endsWith('/news-sitemap.xml') &&

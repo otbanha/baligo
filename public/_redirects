@@ -1,6 +1,21 @@
 # Root homepage is now src/pages/index.astro (SEO page with JS redirect to /blog)
 
 # =============================================
+# 行程規劃 V3 正式取代舊版（2026-12-26）：預覽網址 /trip-planner-v3/ 併回 /trip-planner/
+# （頁面檔已刪除，靜態檔不會擋住這幾條）
+# =============================================
+/trip-planner-v3/ /trip-planner/ 301
+/trip-planner-v3 /trip-planner/ 301
+/en/trip-planner-v3/ /en/trip-planner/ 301
+/en/trip-planner-v3 /en/trip-planner/ 301
+/id/trip-planner-v3/ /id/trip-planner/ 301
+/id/trip-planner-v3 /id/trip-planner/ 301
+/zh-cn/trip-planner-v3/ /zh-cn/trip-planner/ 301
+/zh-cn/trip-planner-v3 /zh-cn/trip-planner/ 301
+/zh-hk/trip-planner-v3/ /zh-hk/trip-planner/ 301
+/zh-hk/trip-planner-v3 /zh-hk/trip-planner/ 301
+
+# =============================================
 # 住宿推薦中樞頁合併（2026-09）
 # =============================================
 # /bali-hotels/ 和 /blog/category/住宿推薦/ 是同一份資料做出來的兩個中樞頁：
