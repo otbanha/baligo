@@ -1,4 +1,5 @@
 ---
+import { SEO_YEAR } from '../../../lib/categoryConfig';
 import { cfImg } from '../../../lib/cfImage';
 export const prerender = true;
 import BaseHead from '../../../components/BaseHead.astro';
@@ -169,7 +170,7 @@ const socialLinks = [
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <BaseHead title="峇里岛旅游攻略 | Go Bali Go" description="峇里岛旅游最完整的中文攻略网站。签证、交通、住宿、美食、景点、行程规划，1000+ 篇深度文章。" noSuffix={true} />
+  <BaseHead title={`巴厘岛自由行攻略 ${SEO_YEAR}｜签证、酒店、交通、景点行程全指南 | Go Bali Go`} description={`${SEO_YEAR} 巴厘岛自由行攻略：落地签与入境、住哪个区、包车与 Gojek、必去景点与行程安排。1000+ 篇实地整理的中文文章，附天气、地图与行程规划工具。`} noSuffix={true} />
   <script is:inline>
     window.__ORIGINAL_TITLE = document.title;
     window.__ORIGINAL_DESC = document.querySelector('meta[name="description"]')?.content || '';
@@ -468,8 +469,8 @@ const socialLinks = [
         <div class="newbie-related-resources">
           <h2 class="newbie-group-title">📚 新手必看相关工具</h2>
           <ul class="newbie-article-list">
-            <li><a href="/trip-planner/">🗺️ 巴厘岛行程规划工具</a> — 5分钟生成个人化分区推荐</li>
-            <li><a href="/bali-budget-calculator/">💰 巴厘岛预算计算机</a> — 估算 5/7/10 天需要多少预算</li>
+            <li><a href="/zh-cn/trip-planner/">🗺️ 巴厘岛行程规划工具</a> — 5分钟生成个人化分区推荐</li>
+            <li><a href="/zh-cn/bali-budget-calculator/">💰 巴厘岛预算计算机</a> — 估算 5/7/10 天需要多少预算</li>
             <li><a href="/zh-cn/blog/category/%E4%BD%8F%E5%AE%BF%E6%8E%A8%E8%96%A6/">🏨 巴厘岛住宿推荐系列</a> — 全岛最完整住宿精选</li>
             <li><a href="/zh-cn/blog/category/%E5%B3%87%E9%87%8C%E5%B3%B6%E5%88%86%E5%8D%80%E6%94%BB%E7%95%A5/">📍 巴厘岛分区攻略系列</a> — 库塔、水明漾、乌布、长谷、乌鲁瓦图全攻略</li>
           </ul>

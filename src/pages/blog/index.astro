@@ -1,4 +1,5 @@
 ---
+import { SEO_YEAR } from '../../lib/categoryConfig';
 import { cfImg } from '../../lib/cfImage';
 import BaseHead from '../../components/BaseHead.astro';
 import Header from '../../components/Header.astro';
@@ -200,7 +201,7 @@ const socialLinks = [
 <!doctype html>
 <html lang="zh-TW">
 <head>
-  <BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} noSuffix={true} />
+  <BaseHead title={`峇里島自由行攻略 ${SEO_YEAR}｜簽證、住宿、交通、景點行程全指南 | Go Bali Go`} description={`${SEO_YEAR} 峇里島自由行攻略：落地簽與入境、住哪一區、包車與 Gojek、必去景點與行程安排。1000+ 篇實地整理的中文文章，附天氣、地圖與行程規劃工具。`} noSuffix={true} />
   <script is:inline>
     window.__ORIGINAL_TITLE = document.title;
     window.__ORIGINAL_DESC = document.querySelector('meta[name="description"]')?.content || '';

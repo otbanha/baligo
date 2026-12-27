@@ -296,7 +296,7 @@ const FAQ: [string, string][] = [
             <p class="tp3-kicker" id="tp3-trip-drive"></p>
             <h3 class="tp3-h3">{t('一日遊和換區那天，包車最省心')}</h3>
             <p>{t('司機全程等你，行李放車上就能邊走邊玩。')}</p>
-            <a class="tp3-btn tp3-btn-light" href="/blog/bali-private-car-drivers-guide/">{t('閱讀峇里島包車攻略')}</a>
+            <a class="tp3-btn tp3-btn-light" href={`${lang === 'zh-tw' ? '' : '/' + lang}/blog/bali-private-car-drivers-guide/`}>{t('閱讀峇里島包車攻略')}</a>
           </div>
         </aside>
       </div>
