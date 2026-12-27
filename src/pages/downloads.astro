@@ -14,6 +14,16 @@ const HERO = 'https://images.gobaligo.id/images/2026-12/1798288124399-_hero.webp
 // 社群分享縮圖：同一張圖裁成 1200×630
 const OG_IMAGE = HERO.replace('.id/', '.id/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=jpeg/');
 const isExternal = (url: string) => /^https?:\/\//.test(url) && !url.startsWith('https://gobaligo.id/');
+// 尚未上架的指南先指定封面；CMS 填了「封面圖」會優先。
+const COVERS: Record<string, string> = {
+  'bali-solo-travel-guide': '03',
+  'bali-entry-guide-2027': '02',
+  'bali-family-travel-guide': '11',
+  'bali-transport-guide': '04',
+  'bali-packing-guide': '06',
+};
+const coverOf = (id: string, image?: string) =>
+  image || (COVERS[id] && `https://images.gobaligo.id/images/downloads/cover-${COVERS[id]}.webp`);
 ---
 
 <!doctype html>
@@ -47,13 +57,14 @@ const isExternal = (url: string) => /^https?:\/\//.test(url) && !url.startsWith(
       </div>
 
       <ul class="dl-list">
-        {items.map(({ data }) => {
+        {items.map(({ id, data }) => {
           const external = isExternal(data.url);
+          const cover = coverOf(id, data.image);
           return (
             <li class="dl-item">
               <span class="dl-cover" aria-hidden="true">
-                {data.image
-                  ? <img class="dl-thumb" src={data.image} alt="" width="212" height="295" loading="lazy" />
+                {cover
+                  ? <img class="dl-thumb" src={cover} alt="" width="212" height="295" loading="lazy" />
                   : <img src="/android-chrome-192x192.png" alt="" width="40" height="40" />}
               </span>
               <div class="dl-text">
