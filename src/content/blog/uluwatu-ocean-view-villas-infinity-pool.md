@@ -56,7 +56,7 @@ embeds: []
 
 **適合**：想住一次講得出故事的房子，而且預算很寬。
 
-> Private Jet Villa 房價與空房查詢 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=47253114) | [Trip](https://hk.trip.com/hotels/bali-hotel-detail-100981331/private-jet-villa-by-hanging-gardens-air/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
+> Private Jet Villa 房價與空房查詢 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=81400398) | [Trip](https://hk.trip.com/hotels/bali-hotel-detail-100981331/private-jet-villa-by-hanging-gardens-air/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
 
 ## 2. Gravity Eco Boutique Hotel｜白色地中海風，只收大人
 
@@ -112,7 +112,7 @@ Elemen 在 Pecatu 的小丘上，大片玻璃讓室內和泳池幾乎連在一�
 
 **適合**：重視設計感、喜歡安靜的旅客。
 
-> Elemen Uluwatu Villas 房價與空房查詢 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=4949741)
+> Elemen Uluwatu Villas 房價與空房查詢 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=47148256)
 
 ## 7. Uluwatu Surf Villas｜浪點正上方的柚木別墅
 
@@ -220,7 +220,7 @@ Lago Villas 在衝浪氣氛很濃的 Bingin，空間用淺色木頭、白牆和�
 
 **適合**：情侶或住比較多天、想自己弄點吃的人。
 
-> Lago Villas 房價與空房查詢 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=74741273)
+> Lago Villas 房價與空房查詢 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=74741278)
 
 ## 訂房前要確認的事
 
