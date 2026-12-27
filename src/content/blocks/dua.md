@@ -16,4 +16,4 @@ randomCount: 5
 - [努沙杜瓦 Nusa Dua 暑假｜寒假親子自由行攻略：九大一日遊亮點、兒童友善推薦](/blog/2026-04-02-112654/)
 - [獨一無二的峇里島渡假體驗 - 巴里島奢華住宿：凱賓斯基 Apurva Kempinski Bali酒店](/blog/apurva-kempinski-bali-nusa-dua/)
 - [峇里島18家 kids club 親子度假村｜庫塔、水明漾、長谷、金巴蘭、烏魯瓦圖、烏布適合家庭度假的最佳選擇](/blog/bali-family-resorts-kids-club/)
-- [峇里島親子樂園：十五家擁有滑水道溜滑梯的親子渡假村 TOP 15](/blog/bali-family-resorts-water-slides/)
+- [峇里島親子樂園：二十家擁有滑水道溜滑梯的親子渡假村 TOP 20](/blog/bali-family-resorts-water-slides/)
