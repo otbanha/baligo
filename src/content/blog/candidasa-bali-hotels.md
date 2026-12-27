@@ -4,7 +4,8 @@ slug: candidasa-bali-hotels
 description: 2027 版峇里島 Candidasa（甘地達薩）住宿推薦，精選 21 間：Alila Manggis、Candi Beach、Nirwana、Sagara、NEANO Escape 等，附價位、適合族群和施工期間訂房提醒。
 pubDate: 2027-04-30
 pubHour: 20
-updatedDate: 2027-04-30
+updatedDate: 2026-12-27
+contentUpdatedAt: '2026-12-27T19:33:32+08:00'
 category:
   - 住宿推薦
 tags:

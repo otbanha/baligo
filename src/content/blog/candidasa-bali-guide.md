@@ -4,7 +4,8 @@ slug: candidasa-bali-guide
 description: 2027 版峇里島東部 Candidasa（甘地達薩）完整攻略：蓮花潟湖、Blue Lagoon、白沙灘、水皇宮、神廟、古村、潛點、餐廳、夜生活、機場交通、行程安排與海岸工程進度。
 pubDate: 2027-04-30
 pubHour: 20
-updatedDate: 2027-04-30
+updatedDate: 2026-12-27
+contentUpdatedAt: '2026-12-27T19:33:32+08:00'
 category:
   - 美食景點活動
 tags:
