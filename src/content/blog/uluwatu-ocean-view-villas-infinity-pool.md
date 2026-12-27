@@ -4,7 +4,8 @@ slug: uluwatu-ocean-view-villas-infinity-pool
 description: 2027 版烏魯瓦圖 Villa 推薦，精選 16 間海景別墅與無邊際泳池住宿：Alila、The Edge、The Ungasan、飛機別墅 Private Jet Villa、Seascape 等，附適合族群與位置比較。
 pubDate: 2027-01-05
 pubHour: 20
-updatedDate: 2027-01-05
+updatedDate: 2026-12-27
+contentUpdatedAt: '2026-12-27T17:34:30+08:00'
 category:
   - 住宿推薦
 tags:
