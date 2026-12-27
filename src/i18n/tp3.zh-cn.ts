@@ -684,7 +684,7 @@ export const SPOTS: Record<string, { name?: string; notes?: string }> = {
   "nd_buffet": {"name":"五星餐厅吃到饱"},
   "nd_lobster": {"name":"龙虾先生海鲜大餐"},
   "nd_bali_collection": {"name":"Bali Collection 购物"},
-  "nd_watersport": {"name":"水上活动大本营"},
+  "nd_watersport": {"name":"南湾水上活动"},
   "nd_devdan": {"name":"Devdan Show 天谭秀"},
   "nd_snorkel": {"name":"（儿童）浮潜"},
   "sa_icon": {"name":"Icon Bali 购物中心"},
