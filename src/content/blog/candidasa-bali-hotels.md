@@ -5,7 +5,7 @@ description: 2027 版峇里島 Candidasa（甘地達薩）住宿推薦，精選 
 pubDate: 2027-04-30
 pubHour: 20
 updatedDate: 2026-12-27
-contentUpdatedAt: '2026-12-27T19:33:32+08:00'
+contentUpdatedAt: '2026-12-27T20:37:36+08:00'
 category:
   - 住宿推薦
 tags:
