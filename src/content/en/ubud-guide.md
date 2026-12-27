@@ -641,7 +641,7 @@ Experience the best of Ubud in a single day! This Klook-rated 4.8/5 UTV off-road
 
 ### Bali Pulina Coffee Plantation: Sip Coffee, Gaze at the Valley, Soak in a Jungle Pool (👉🏼 Map: [Popular Attractions Around Ubud](/en/map/ubud/))
 
-![](https://images.gobaligo.id/cdn-cgi/image/width=800,quality=75,format=auto,fit=scale-down/images/2026-12/1798042234172-index.webp)
+![](https://images.gobaligo.id/images/2026-12/1798042234172-index.webp)
 
 About a 20-minute drive north from central Ubud, past the Tegallalang Rice Terraces, you'll find Bali Pulina. Upon entering, a staff member guides you through the grounds, introducing spices, fruit trees, and coffee plants, showing the process from harvesting and roasting to grinding coffee beans, and also explaining Indonesia's famous civet coffee. Admission and the tour are free.
 

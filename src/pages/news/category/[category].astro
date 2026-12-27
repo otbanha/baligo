@@ -7,7 +7,6 @@ import ChatBot from '../../../components/ChatBot.astro';
 import { getCollection } from 'astro:content';
 import { newsTopicsOf, type NewsTopic } from '../../../lib/newsTopics';
 import { categoryPathMap } from '../../../lib/categoryConfig';
-import { cfImg } from '../../../lib/cfImage';
 
 const NEWS_CATEGORIES = ['政策', '交通', '天氣', '景點', '簽證', '治安', '活動'];
 
@@ -207,7 +206,7 @@ const breadcrumbSchema = {
           <li class="news-cat-item">
             <a href={`/blog/${p.slug}/`} class="news-cat-link">
               {p.heroImage && (
-                <img class="news-cat-thumb" src={cfImg(p.heroImage, 400)} alt={p.imageAlt} width="200" height="125" loading="lazy" decoding="async" />
+                <img class="news-cat-thumb" src={p.heroImage} alt={p.imageAlt} width="200" height="125" loading="lazy" decoding="async" />
               )}
               <div class="news-cat-text">
                 <span class="news-cat-date">{p.pubDate.toISOString().split('T')[0]}</span>

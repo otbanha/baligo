@@ -160,7 +160,7 @@ https://youtube.com/shorts/3PmPpoHI_6c?si=o0timan17GNjS2Qx
 
 - Tegallalang Rice Terraces: About a 20-minute scooter ride north.
 
-![](https://images.gobaligo.id/cdn-cgi/image/width=800,quality=75,format=auto,fit=scale-down/images/2026-09/1790137213963-alas_harum.jpg)
+![](https://images.gobaligo.id/images/2026-09/1790137213963-alas_harum.jpg)
 
 > [Complete Guide to Alas Harum Ubud Rice Terrace Park, Cretya Ubud, and Cretya Sunset](https://gobaligo.id/en/blog/alas-harum/)
 

@@ -10,7 +10,6 @@ import AccomBrowse from './AccomBrowse.astro';
 import { buildBrowse, areaAnchor } from '../lib/accomBrowse';
 import { loadUi, areaName } from '../lib/accomUi';
 import { buildHotelPicks, agodaUrl, hotelsCoveredLabel } from '../lib/hotelPicks';
-import { cfImg, cfSrcset } from '../lib/cfImage';
 import { pageAreaMap } from '../lib/accomAreaPages';
 import { getCollection } from 'astro:content';
 import {
@@ -311,9 +310,7 @@ const basePathMap = categoryPathMap(cat);
                     {p.data.heroImage && (
                       <img
                         class="cat-article-thumb"
-                        src={cfImg(p.data.heroImage, 400)}
-                        srcset={cfSrcset(p.data.heroImage, [280, 400])}
-                        sizes="(max-width: 600px) 128px, 200px"
+                        src={p.data.heroImage}
                         width="200"
                         height="125"
                         alt=""
@@ -340,9 +337,7 @@ const basePathMap = categoryPathMap(cat);
                         {p.data.heroImage && (
                           <img
                             class="cat-article-thumb"
-                            src={cfImg(p.data.heroImage, 400)}
-                            srcset={cfSrcset(p.data.heroImage, [280, 400])}
-                            sizes="(max-width: 600px) 128px, 200px"
+                            src={p.data.heroImage}
                             width="200"
                             height="125"
                             alt=""

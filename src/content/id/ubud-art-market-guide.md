@@ -160,7 +160,7 @@ https://youtube.com/shorts/3PmPpoHI_6c?si=o0timan17GNjS2Qx
 
 - Terasering Tegallalang: naik motor ke utara sekitar 20 menit.
 
-![](https://images.gobaligo.id/cdn-cgi/image/width=800,quality=75,format=auto,fit=scale-down/images/2026-09/1790137213963-alas_harum.jpg)
+![](https://images.gobaligo.id/images/2026-09/1790137213963-alas_harum.jpg)
 
 [Panduan Lengkap Alas Harum: Taman Terasering Ubud, Cretya Ubud, Cretya Sunset](https://gobaligo.id/id/blog/alas-harum/)
 

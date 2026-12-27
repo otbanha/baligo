@@ -1,6 +1,5 @@
 ---
 import BaseHead from '../../../components/BaseHead.astro';
-import { cfImg, cfSrcset } from '../../../lib/cfImage';
 import Header from '../../../components/Header.astro';
 import TopStrip from '../../../components/TopStrip.astro';
 import Footer from '../../../components/Footer.astro';
@@ -576,9 +575,7 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
                     {p.data.heroImage && (
                       <img
                         class="cat-article-thumb"
-                        src={cfImg(p.data.heroImage, 400)}
-                        srcset={cfSrcset(p.data.heroImage, [280, 400])}
-                        sizes="(max-width: 600px) 128px, 200px"
+                        src={p.data.heroImage}
                         width="200"
                         height="125"
                         alt=""
@@ -605,9 +602,7 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
                         {p.data.heroImage && (
                           <img
                             class="cat-article-thumb"
-                            src={cfImg(p.data.heroImage, 400)}
-                            srcset={cfSrcset(p.data.heroImage, [280, 400])}
-                            sizes="(max-width: 600px) 128px, 200px"
+                            src={p.data.heroImage}
                             width="200"
                             height="125"
                             alt=""

@@ -154,7 +154,7 @@ https://youtube.com/shorts/3PmPpoHI_6c?si=o0timan17GNjS2Qx
 
 - 德哥拉朗梯田：骑摩托车往北约 20 分钟。
 
-![](https://images.gobaligo.id/cdn-cgi/image/width=800,quality=75,format=auto,fit=scale-down/images/2026-09/1790137213963-alas_harum.jpg)
+![](https://images.gobaligo.id/images/2026-09/1790137213963-alas_harum.jpg)
 
 > [Alas Harum Guide 乌布梯田乐园、Cretya Ubud、Cretya Sunset 完整指南](https://gobaligo.id/zh-cn/blog/alas-harum/)
 

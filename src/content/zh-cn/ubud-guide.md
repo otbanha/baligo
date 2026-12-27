@@ -638,7 +638,7 @@ https://youtu.be/_Lvp9cIVYz8
 
 ### Bali Pulina 咖啡园｜喝咖啡、看山谷、泡丛林水池（👉🏼地图：[乌布周边热门景点](/zh-cn/map/ubud/)）
 
-![](https://images.gobaligo.id/cdn-cgi/image/width=800,quality=75,format=auto,fit=scale-down/images/2026-12/1798042234172-index.webp)
+![](https://images.gobaligo.id/images/2026-12/1798042234172-index.webp)
 
 从乌布市中心往北开车约 20 分钟，过了德哥拉朗梯田，就是 Bali Pulina。进园后有工作人员带路，沿途认识香料、果树和咖啡树，看咖啡豆从采摘、烘焙到研磨的过程，也会介绍印尼有名的麝香猫咖啡。入园和导览都免费。
 

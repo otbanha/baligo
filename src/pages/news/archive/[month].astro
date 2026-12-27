@@ -11,7 +11,6 @@
  * 收在一起，成為可長期索引的穩定頁面；每日新聞文章一律 noindex,follow，
  * 權重集中到月彙整與 /news/ hub。
  */
-import { cfImg } from '../../../lib/cfImage';
 import BaseHead from '../../../components/BaseHead.astro';
 import Header from '../../../components/Header.astro';
 import TopStrip from '../../../components/TopStrip.astro';
@@ -181,7 +180,7 @@ const schemas = [
       {posts.map(p => (
         <li class="na-item">
           <a href={`/blog/${p.slug}/`} class="na-link">
-            {p.heroImage && <img class="na-thumb" src={cfImg(p.heroImage, 400)} alt={p.imageAlt} width="200" height="125" loading="lazy" />}
+            {p.heroImage && <img class="na-thumb" src={p.heroImage} alt={p.imageAlt} width="200" height="125" loading="lazy" />}
             <span class="na-text">
               <span class="na-meta">{p.date}{p.newsCategory && <span class="na-tag">{p.newsCategory}</span>}</span>
               <span class="na-title">{p.title}</span>

@@ -644,7 +644,7 @@ Dalam satu hari, kamu bisa nikmatin inti dari Ubud! Pengalaman UTV (mobil off-ro
 
 ### Bali Pulina Coffee Plantation — Ngopi, Lihat Lembah, Berendam di Kolam Hutan (👉🏼 Peta: [Tempat Hits Sekitar Ubud](/id/map/ubud/))
 
-![](https://images.gobaligo.id/cdn-cgi/image/width=800,quality=75,format=auto,fit=scale-down/images/2026-12/1798042234172-index.webp)
+![](https://images.gobaligo.id/images/2026-12/1798042234172-index.webp)
 
 Dari pusat Ubud naik mobil sekitar 20 menit ke utara, lewat sawah terasering Tegallalang, sampailah di Bali Pulina. Begitu masuk, ada staf yang memandu, sambil jalan kamu bakal kenalan sama rempah-rempah, pohon buah, dan pohon kopi, lihat proses kopi dari panen, roasting sampai grinding, plus dikenalin sama kopi luwak yang terkenal di Indonesia. Masuk dan tur gratis, lho!
 

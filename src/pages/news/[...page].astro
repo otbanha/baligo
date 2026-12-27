@@ -4,7 +4,6 @@ import Header from '../../components/Header.astro';
 import TopStrip from '../../components/TopStrip.astro';
 import Footer from '../../components/Footer.astro';
 import ChatBot from '../../components/ChatBot.astro';
-import { cfImg } from '../../lib/cfImage';
 import { getCollection } from 'astro:content';
 import { newsTopicsOf, primaryNewsTopic, type NewsTopic } from '../../lib/newsTopics';
 import { categoryPathMap } from '../../lib/categoryConfig';
@@ -300,7 +299,7 @@ const faqs = [
           <li class="news-hub-item">
             <a href={`/blog/${p.slug}/`} class="news-hub-link">
               {p.heroImage && (
-                <img class="news-hub-thumb" src={cfImg(p.heroImage, 400)} alt={p.imageAlt} width="200" height="125" loading="lazy" />
+                <img class="news-hub-thumb" src={p.heroImage} alt={p.imageAlt} width="200" height="125" loading="lazy" />
               )}
               <div class="news-hub-text">
                 <span class="news-hub-date">{p.pubDate.toISOString().split('T')[0]}{p.newsCategory && <span class="news-hub-cat-tag">{p.newsCategory}</span>}</span>

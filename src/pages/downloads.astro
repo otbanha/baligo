@@ -1,7 +1,6 @@
 ---
 // 下載專區。項目來自 src/content/downloads/，在 CMS 的「📥 下載專區」新增即可，不用改這個檔案。
 import { getCollection } from 'astro:content';
-import { cfImg, cfSrcset } from '../lib/cfImage';
 import BaseHead from '../components/BaseHead.astro';
 import Header from '../components/Header.astro';
 import TopStrip from '../components/TopStrip.astro';
@@ -11,8 +10,7 @@ import ChatBot from '../components/ChatBot.astro';
 const items = (await getCollection('downloads'))
   .sort((a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title, 'zh-Hant'));
 const HERO = 'https://images.gobaligo.id/images/2026-12/1798288124399-_hero.webp'; // 1280×720
-// 社群分享縮圖：同一張圖裁成 1200×630
-const OG_IMAGE = `https://wsrv.nl/?url=${encodeURIComponent(HERO)}&w=1200&h=630&fit=cover&q=85&output=jpg`;
+const OG_IMAGE = HERO;
 const isExternal = (url: string) => /^https?:\/\//.test(url) && !url.startsWith('https://gobaligo.id/');
 // 尚未上架的指南先指定封面；CMS 填了「封面圖」會優先。
 const COVERS: Record<string, string> = {
@@ -46,9 +44,7 @@ const coverOf = (id: string, image?: string) =>
           <p class="dl-lead">出發前可以先存起來的峇里島旅遊資料。</p>
         </div>
         <img
-          src={cfImg(HERO, 1200)}
-          srcset={cfSrcset(HERO, [480, 800, 1200])}
-          sizes="(max-width: 700px) 100vw, 600px"
+          src={HERO}
           width="1280"
           height="720"
           alt="手繪插畫：掛著雞蛋花降落傘的旅遊小冊子，飄進峇里島沙灘上的藤編箱"

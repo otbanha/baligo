@@ -7,7 +7,7 @@ _srcHash: a6ea5f2c763dbf50e296edb126026818
 ---
 ## 乌鲁瓦图吃喝玩乐推荐
 
-![烏魯瓦圖吃喝玩樂推薦](https://images.gobaligo.id/cdn-cgi/image/width=800,quality=75,format=auto,fit=scale-down/images/2026-08/1786689701402-uluwatu.jpg)
+![烏魯瓦圖吃喝玩樂推薦](https://images.gobaligo.id/images/2026-08/1786689701402-uluwatu.jpg)
 
 乌鲁瓦图是巴厘岛南部最受欢迎的地区之一，以壮丽的悬崖景观、迷人的海滩和绝佳的冲浪点闻名。这里充满热带度假的浪漫氛围，是享受日落美景与放松时光的完美选择。如果你也想住在乌鲁瓦图，可以参考下列我们精心整理的吃喝玩乐介绍，让你的旅程更加丰富有趣：[【乌鲁瓦图攻略】乌鲁瓦图景点 吃喝玩乐推荐](/zh-cn/blog/uluwatu-guide/)
 

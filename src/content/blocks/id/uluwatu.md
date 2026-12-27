@@ -8,7 +8,7 @@ _srcHash: a6ea5f2c763dbf50e296edb126026818
 
 ## Rekomendasi Kuliner & Wisata di Uluwatu
 
-![烏魯瓦圖吃喝玩樂推薦](https://images.gobaligo.id/cdn-cgi/image/width=800,quality=75,format=auto,fit=scale-down/images/2026-08/1786689701402-uluwatu.jpg)
+![烏魯瓦圖吃喝玩樂推薦](https://images.gobaligo.id/images/2026-08/1786689701402-uluwatu.jpg)
 
 Uluwatu adalah salah satu kawasan paling populer di selatan Bali, terkenal dengan tebing-tebing dramatis, pantai yang memesona, dan spot surfing yang kece abis. Suasana tropisnya romantis banget, cocok buat kamu yang pengin menikmati sunset dan melepas penat. Kalau kamu juga berencana nginep di Uluwatu, cek aja rekomendasi lengkap kami soal tempat makan, main, dan seru-seruan biar liburanmu makin asyik: [【Panduan Uluwatu】Destinasi & Rekomendasi Wisata Uluwatu](/id/blog/uluwatu-guide/)
 

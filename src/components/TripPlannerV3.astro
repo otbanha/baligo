@@ -928,7 +928,6 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   import { mealWord } from '../data/tripPlannerV3Text';
   import { L, setLang, registerTable, registerConverter, isZh, type Lang } from '../i18n/tp3';
   import { VOCAB_CN, VOCAB_HK, applyVocab } from '../i18n/tp3Zh';
-  import { cfImg } from '../lib/cfImage';
   import { itineraryToPlan } from '../lib/tripBudget';
   import { renderSVG } from 'uqr';
   import { spotLatLng } from '../data/spotGeo';
@@ -1386,7 +1385,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         info.image = src;
         if (popFor === btn && !pop.hidden) {
           const im = $<HTMLImageElement>('#tp3-pop-img');
-          im.src = cfImg(src, 480) ?? src; im.alt = info.name;
+          im.src = src; im.alt = info.name;
           pop.classList.remove('noimg');
         }
       });
@@ -1398,8 +1397,8 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     btn.setAttribute('aria-expanded', 'true');
     const img = $<HTMLImageElement>('#tp3-pop-img');
     pop.classList.toggle('noimg', !info.image);
-    // 介紹框 240px 寬：用 480 寬（2 倍螢幕）WebP/AVIF，不載原圖
-    if (info.image) { img.src = cfImg(info.image, 480) ?? info.image; img.alt = info.name; }
+    // 介紹框圖片
+    if (info.image) { img.src = info.image; img.alt = info.name; }
     $('#tp3-pop-tag').textContent = info.tag;
     $('#tp3-pop-title').textContent = info.title;
     const link = $<HTMLAnchorElement>('#tp3-pop-link');
