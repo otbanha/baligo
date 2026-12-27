@@ -5,5 +5,6 @@ url: /ebook/峇里島新手完全指南
 format: 線上閱讀，可列印
 button: 打開指南
 loginRequired: false
+image: https://images.gobaligo.id/images/downloads/cover-05.webp
 order: 1
 ---

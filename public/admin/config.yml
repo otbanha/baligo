@@ -249,6 +249,7 @@ collections:
       - { label: 說明, name: description, widget: text, required: false }
       - { label: 連結網址, name: url, widget: string, hint: "檔案、文章或討論區主題的網址" }
       - { label: 檔案格式, name: format, widget: string, default: PDF, hint: "例如 PDF、Excel、線上閱讀" }
+      - { label: 封面圖, name: image, widget: image, required: false, hint: "直式圖（約 3:4），不填則顯示預設封面。備用圖在 images.gobaligo.id/images/downloads/cover-01～12.webp" }
       - { label: 按鈕文字, name: button, widget: string, default: 下載 }
       - { label: 需要登入討論區, name: loginRequired, widget: boolean, required: false, default: false, hint: "開啟後會標示「需要登入討論區」" }
       - { label: 排序, name: order, widget: number, value_type: int, required: false, hint: "數字小的排前面，留空排最後" }

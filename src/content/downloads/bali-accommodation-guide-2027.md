@@ -5,5 +5,6 @@ url: https://community.gobaligo.id/viewtopic.php?t=25
 format: PDF
 button: 到討論區下載
 loginRequired: true
+image: https://images.gobaligo.id/images/downloads/cover-12.webp
 order: 2
 ---

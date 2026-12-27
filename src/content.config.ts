@@ -130,6 +130,7 @@ const downloads = defineCollection({
     format: z.string().default('PDF'),
     button: z.preprocess(v => (v === '' || v == null) ? undefined : v, z.string().default('下載')),
     loginRequired: z.boolean().optional().default(false),
+    image: z.string().optional(),
     order: z.preprocess(v => (v === '' || v == null) ? undefined : v, z.coerce.number().default(100)),
   }),
 });
