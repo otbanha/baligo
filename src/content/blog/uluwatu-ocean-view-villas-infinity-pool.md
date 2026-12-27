@@ -4,8 +4,6 @@ slug: uluwatu-ocean-view-villas-infinity-pool
 description: 2027 版烏魯瓦圖 Villa 推薦，精選 16 間海景別墅與無邊際泳池住宿：Alila、The Edge、The Ungasan、飛機別墅 Private Jet Villa、Seascape 等，附適合族群與位置比較。
 pubDate: 2027-01-05
 pubHour: 20
-updatedDate: 2026-12-27
-contentUpdatedAt: '2026-12-27T17:41:42+08:00'
 category:
   - 住宿推薦
 tags:
@@ -15,10 +13,13 @@ tags:
   - 無邊際泳池
   - 峇里島住宿
   - Uluwatu
+heroImage: https://images.gobaligo.id/images/2026-12/1798368238262-_.webp
 imageAlt: 烏魯瓦圖懸崖海景別墅與無邊際泳池
 private: false
 shuffle_h2: false
 embeds: []
+contentUpdatedAt: 2026-12-27T17:41:42+08:00
+updatedDate: 2026-12-27
 ---
 
 **先講結論**：想要懸崖無邊際泳池和完整服務，看 Alila、The Edge、The Ungasan；一群人包棟，看 Suluban Cliff、The Luxe Bali、Surga；情侶想住得有設計感又不想花太多，看 Bingin 和 Pecatu 的小別墅，像 Lago、Elemen、Jellyfish。
