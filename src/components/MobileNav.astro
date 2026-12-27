@@ -1,5 +1,5 @@
 ---
-// 手機版導覽（≤900px，五個語言）：底部固定五格＋選單面板。由 TopStrip.astro 帶出。
+// 手機版導覽（≤900px，五個語言）：底部固定列（五格，文章頁多一格目錄）＋選單面板。由 TopStrip.astro 帶出。
 // 選單內容與桌面版共用 data/siteMenus.ts。
 import { getNav, navState, type Item } from '../data/siteMenus';
 import type { Lang } from '../lib/categoryConfig';
@@ -7,7 +7,7 @@ import type { Lang } from '../lib/categoryConfig';
 interface Props {
   lang?: Lang;
   currentCategories?: string[];
-  /** 文章頁有目錄時，第一格改成「目錄」 */
+  /** 文章頁有目錄時，「首頁」旁邊多一格「目錄」 */
   hasToc?: boolean;
 }
 const { lang = 'zh-tw', currentCategories = [], hasToc = false } = Astro.props;
@@ -28,14 +28,13 @@ const here = (i: Item) => (isHere(i.href) ? 'page' : undefined);
 
 <div class="mnav" data-pagefind-ignore>
     <nav class="mnav-bar" aria-label={t.quick}>
-      {hasToc ? (
+      <a href={home} aria-current={path === home ? 'page' : undefined}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z" /></svg>{t.home}
+      </a>
+      {hasToc && (
         <button type="button" data-mnav-open="mnav-toc">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01" /></svg>{t.toc}
         </button>
-      ) : (
-        <a href={home} aria-current={path === home ? 'page' : undefined}>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z" /></svg>{t.home}
-        </a>
       )}
       <a href={planner.href} aria-label={planner.label} aria-current={here(planner)}>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.4" /><circle cx="18" cy="6" r="2.4" /><path d="M15.6 6H9.5a3 3 0 0 0 0 6h5a3 3 0 0 1 0 6H8.4" /></svg>{t.plan}
@@ -97,6 +96,17 @@ const here = (i: Item) => (isHere(i.href) ? 'page' : undefined);
 <style is:global>
 .mnav { display: none; }
 
+/* Travelpayouts Drive 的底部廣告卡（≤480px 才會用這種版型）會貼齊畫面底部、蓋住底部列。
+   把它的容器定位在底部列上方；transform 讓卡片改以容器為基準，不必碰廣告本身。 */
+@media (max-width: 480px) {
+  html:has(.mnav-bar) tp-tooltip-container {
+    position: fixed; left: 0; right: 0; bottom: var(--mnav-height); height: 0;
+    transform: translateZ(0);
+    z-index: 140;
+  }
+  /* 行程規劃第 2 步還有一條「排出逐日行程」，再往上讓 */
+  html:has(.mnav-bar):has(#tp3-step2:not([hidden])) tp-tooltip-container { bottom: calc(var(--mnav-height) + 66px); }
+}
 @media (max-width: 900px) {
   .mnav { display: block; }
   .mnav svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
@@ -139,7 +149,7 @@ const here = (i: Item) => (isHere(i.href) ? 'page' : undefined);
     left: 0; right: 0; bottom: 0;
     z-index: 150;
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); /* 五格；文章頁多「目錄」共六格 */
     padding-bottom: env(safe-area-inset-bottom, 0px);
     background: #122849;
     box-shadow: 0 -2px 14px rgba(18, 40, 73, 0.28);

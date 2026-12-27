@@ -9,7 +9,7 @@ interface Props {
   lang?: string;
   /** 文章頁傳入分類，讓主選單標示所在位置 */
   currentCategories?: string[];
-  /** 文章頁有目錄時，手機版底部列第一格改成「目錄」 */
+  /** 文章頁有目錄時，手機版底部列多一格「目錄」 */
   hasToc?: boolean;
 }
 const { lang = 'zh-tw', currentCategories, hasToc } = Astro.props;
