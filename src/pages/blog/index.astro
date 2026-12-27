@@ -1,4 +1,5 @@
 ---
+import { thumb } from '../../lib/thumb';
 import { SEO_YEAR } from '../../lib/categoryConfig';
 import BaseHead from '../../components/BaseHead.astro';
 import Header from '../../components/Header.astro';
@@ -387,7 +388,7 @@ const socialLinks = [
               {accomCards.map((a, i) => (
                 <a href="#" id={`accom-link${i ? `-${i + 1}` : ''}`} class="accom-card">
                   <div class="accom-image">
-                    <img id={`accom-img${i ? `-${i + 1}` : ''}`} src={a.heroImage} alt="" loading="lazy" />
+                    <img id={`accom-img${i ? `-${i + 1}` : ''}`} src={thumb(a.heroImage)} alt="" loading="lazy" />
                   </div>
                   <div class="accom-body">
                     <p id={`accom-title${i ? `-${i + 1}` : ''}`}>{a.title}</p>
@@ -743,7 +744,7 @@ const socialLinks = [
         const img = document.getElementById('accom-img' + suffix);
         const title = document.getElementById('accom-title' + suffix);
         if (link) link.href = `${blogBase}/${item.slug}/`;
-        if (img) { img.src = item.heroImage; img.alt = item.title; }
+        if (img) { img.src = thumb(item.heroImage); img.alt = item.title; }
         if (title) title.textContent = item.title;
       };
       ['', '-2', '-3', '-4'].forEach((suffix, i) => fillAccom(suffix, picks[i]));
@@ -834,7 +835,7 @@ const socialLinks = [
           if (img) {
             img.removeAttribute('loading'); // Safari: remove lazy attr before setting src
             img.alt = shuffled[i].title;
-            img.src = shuffled[i].heroImage;
+            img.src = thumb(shuffled[i].heroImage);
           }
           card.style.display = 'flex';
         } else {
@@ -864,7 +865,7 @@ const socialLinks = [
         const catList = post.category || [];
         const badgeCat = catList[0] || '';
         const imgHtml = post.heroImage
-          ? `<img src="${escapeHtml(post.heroImage)}" alt="${escapeHtml(post.title)}" loading="lazy" />`
+          ? `<img src="${escapeHtml(thumb(post.heroImage))}" alt="${escapeHtml(post.title)}" loading="lazy" />`
           : `<div class="card-image-placeholder"><img src="/apple-touch-icon.png" alt="Go Bali Go" /></div>`;
         const badgeHtml = badgeCat ? `<span class="category-badge">${escapeHtml(badgeCat)}</span>` : '';
         return `<a href="${blogBase}/${escapeHtml(post.slug)}/" class="card fade-in">
@@ -1850,7 +1851,7 @@ window.addEventListener('load', () => {
         <p class="promo-title">${promo.title}</p>
         <span class="promo-cta">查看優惠 →</span>
       </div>
-      ${promo.coverImage ? `<div class="promo-image"><img src="${promo.coverImage}" alt="${promo.title}" loading="lazy" /></div>` : ''}
+      ${promo.coverImage ? `<div class="promo-image"><img src="${thumb(promo.coverImage)}" alt="${promo.title}" loading="lazy" /></div>` : ''}
     </a>
   `;
 });

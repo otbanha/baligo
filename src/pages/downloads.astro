@@ -1,4 +1,5 @@
 ---
+import { thumb } from '../lib/thumb';
 // 下載專區。項目來自 src/content/downloads/，在 CMS 的「📥 下載專區」新增即可，不用改這個檔案。
 import { getCollection } from 'astro:content';
 import BaseHead from '../components/BaseHead.astro';
@@ -60,7 +61,7 @@ const coverOf = (id: string, image?: string) =>
             <li class="dl-item">
               <span class="dl-cover" aria-hidden="true">
                 {cover
-                  ? <img class="dl-thumb" src={cover} alt="" width="212" height="295" loading="lazy" />
+                  ? <img class="dl-thumb" src={thumb(cover)} alt="" width="212" height="295" loading="lazy" />
                   : <img src="/android-chrome-192x192.png" alt="" width="40" height="40" />}
               </span>
               <div class="dl-text">

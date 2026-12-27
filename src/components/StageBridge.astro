@@ -1,4 +1,5 @@
 ---
+import { thumb } from '../lib/thumb';
 /**
  * StageBridge — 文章底部的「下一步該看什麼」導流卡片。
  *
@@ -125,7 +126,7 @@ const heading = STAGE_HEADING[stage];
         >
           <div class="stage-bridge__thumb">
             {card.image
-              ? <img src={card.image} alt="" loading="lazy" />
+              ? <img src={thumb(card.image)} alt="" loading="lazy" />
               : <span class="stage-bridge__thumb-ph">🏝️</span>}
           </div>
           <div class="stage-bridge__body">

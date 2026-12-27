@@ -917,6 +917,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
 </style>
 
 <script>
+  import { thumb } from '../lib/thumb';
   import {
     REGION_INFO, INTEREST_SPOTS, accommodationArticle, checkStays, suggestStays, buildItinerary,
     spotLabel, itemLabel, itemNote, spotNotes, zoneLabel, registerSpotText, registerArticleTitles, articleTitle,
@@ -1385,7 +1386,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         info.image = src;
         if (popFor === btn && !pop.hidden) {
           const im = $<HTMLImageElement>('#tp3-pop-img');
-          im.src = src; im.alt = info.name;
+          im.src = thumb(src); im.alt = info.name;
           pop.classList.remove('noimg');
         }
       });
@@ -1398,7 +1399,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
     const img = $<HTMLImageElement>('#tp3-pop-img');
     pop.classList.toggle('noimg', !info.image);
     // 介紹框圖片
-    if (info.image) { img.src = info.image; img.alt = info.name; }
+    if (info.image) { img.src = thumb(info.image); img.alt = info.name; }
     $('#tp3-pop-tag').textContent = info.tag;
     $('#tp3-pop-title').textContent = info.title;
     const link = $<HTMLAnchorElement>('#tp3-pop-link');

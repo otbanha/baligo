@@ -1,4 +1,5 @@
 ---
+import { thumb } from '../../../lib/thumb';
 import BaseHead from '../../../components/BaseHead.astro';
 import Header from '../../../components/Header.astro';
 import TopStrip from '../../../components/TopStrip.astro';
@@ -206,7 +207,7 @@ const breadcrumbSchema = {
           <li class="news-cat-item">
             <a href={`/blog/${p.slug}/`} class="news-cat-link">
               {p.heroImage && (
-                <img class="news-cat-thumb" src={p.heroImage} alt={p.imageAlt} width="200" height="125" loading="lazy" decoding="async" />
+                <img class="news-cat-thumb" src={thumb(p.heroImage)} alt={p.imageAlt} width="200" height="125" loading="lazy" decoding="async" />
               )}
               <div class="news-cat-text">
                 <span class="news-cat-date">{p.pubDate.toISOString().split('T')[0]}</span>

@@ -115,6 +115,15 @@ const fontsHref = fontsPath.startsWith('/zh-cn/')
 <link rel="alternate" type="application/rss+xml" title={siteName} href={new URL('rss.xml', Astro.site)} />
 <meta name="generator" content={Astro.generator} />
 
+<!-- 列表縮圖：thumb() 供 client script 使用（規則同 src/lib/thumb.ts）；縮圖還沒產生時退回 R2 原圖 -->
+<script is:inline>
+  window.thumb = (src) => src?.startsWith('https://images.gobaligo.id/') ? '/thumbs/' + src.slice(27) + '.webp' : src;
+  document.addEventListener('error', (e) => {
+    const m = e.target.tagName === 'IMG' && (e.target.getAttribute('src') || '').match(/^\/thumbs\/(?:lg\/)?(.+)\.webp$/);
+    if (m) e.target.src = 'https://images.gobaligo.id/' + m[1];
+  }, true);
+</script>
+
 <!-- Preconnect to image CDN (R2) to reduce first-image latency -->
 <link rel="preconnect" href="https://images.gobaligo.id" />
 

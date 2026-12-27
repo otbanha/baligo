@@ -4303,7 +4303,7 @@ const SPOT_IMAGES = {
     const img = SPOT_IMAGES[key] || '';
     pop.classList.toggle('no-img', !img);
     const displayTitle = btn.dataset.label || info.title;
-    if (img) { popImg.src = img; popImg.alt = displayTitle; }
+    if (img) { popImg.src = thumb(img); popImg.alt = displayTitle; }
     popTag.textContent = (SPOT_TAG_MAP && SPOT_TAG_MAP[info.tag]) || info.tag;
     popTitle.textContent = displayTitle;
     popLink.href = langUrl(info.url);

@@ -1,4 +1,5 @@
 ---
+import { thumb } from '../lib/thumb';
 /**
  * 住宿推薦「單一區域」獨立頁（所有語言共用）。
  * 內容：評分最高的飯店表 + 該區全部住宿文章清單 + 其他區域入口。資料來自飯店快取，靜態輸出。
@@ -220,7 +221,7 @@ const breadcrumbSchema = {
           {areaPosts.map(({ item, post }) => (
             <li>
               <a class="art" href={`${blogBase}/${item.slug}/`}>
-                {post.image && <img src={post.image} alt={post.title} loading="lazy" />}
+                {post.image && <img src={thumb(post.image)} alt={post.title} loading="lazy" />}
                 <span class="art-text">
                   <span class="art-title">{post.title}</span>
                   {post.description && <span class="art-desc">{post.description}</span>}

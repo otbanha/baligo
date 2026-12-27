@@ -1,4 +1,5 @@
 ---
+import { thumb } from '../lib/thumb';
 // 多語言部落格「分類頁」共用版型（en / zh-cn / zh-hk / id）
 // 繁中（zh-tw）維護在 src/pages/blog/category/[cat].astro，本元件提供其餘語言。
 import BaseHead from './BaseHead.astro';
@@ -311,7 +312,7 @@ const basePathMap = categoryPathMap(cat);
                     {p.data.heroImage && (
                       <img
                         class="cat-article-thumb"
-                        src={p.data.heroImage}
+                        src={thumb(p.data.heroImage)}
                         width="200"
                         height="125"
                         alt=""
@@ -338,7 +339,7 @@ const basePathMap = categoryPathMap(cat);
                         {p.data.heroImage && (
                           <img
                             class="cat-article-thumb"
-                            src={p.data.heroImage}
+                            src={thumb(p.data.heroImage)}
                             width="200"
                             height="125"
                             alt=""

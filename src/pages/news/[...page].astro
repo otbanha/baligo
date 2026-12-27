@@ -1,4 +1,5 @@
 ---
+import { thumb } from '../../lib/thumb';
 import BaseHead from '../../components/BaseHead.astro';
 import Header from '../../components/Header.astro';
 import TopStrip from '../../components/TopStrip.astro';
@@ -299,7 +300,7 @@ const faqs = [
           <li class="news-hub-item">
             <a href={`/blog/${p.slug}/`} class="news-hub-link">
               {p.heroImage && (
-                <img class="news-hub-thumb" src={p.heroImage} alt={p.imageAlt} width="200" height="125" loading="lazy" />
+                <img class="news-hub-thumb" src={thumb(p.heroImage)} alt={p.imageAlt} width="200" height="125" loading="lazy" />
               )}
               <div class="news-hub-text">
                 <span class="news-hub-date">{p.pubDate.toISOString().split('T')[0]}{p.newsCategory && <span class="news-hub-cat-tag">{p.newsCategory}</span>}</span>

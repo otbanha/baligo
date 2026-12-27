@@ -1,4 +1,5 @@
 ---
+import { thumb } from '../lib/thumb';
 // en / id 部落格首頁共用版型（/en/blog/、/id/blog/）。兩語言只有文案不同，文案在 src/lib/blogIndexCopy.ts。
 // 原本兩份頁面各自複製一份，連分頁 bug（filteredCards）都一起複製；改成共用避免再分岔。
 import BaseHead from './BaseHead.astro';
@@ -286,7 +287,7 @@ const socialLinks = [
               {accomCards.map((a, i) => (
                 <a href="#" id={`accom-link${i ? `-${i + 1}` : ''}`} class="accom-card">
                   <div class="accom-image">
-                    <img id={`accom-img${i ? `-${i + 1}` : ''}`} src={a.heroImage} alt={a.title} loading="lazy" />
+                    <img id={`accom-img${i ? `-${i + 1}` : ''}`} src={thumb(a.heroImage)} alt={a.title} loading="lazy" />
                   </div>
                   <div class="accom-body">
                     <p id={`accom-title${i ? `-${i + 1}` : ''}`}>{a.title}</p>
@@ -410,7 +411,7 @@ const socialLinks = [
             <a href={`${blogBase}/${post.slug}/`} class="card">
               <div class="card-image">
                 {post.heroImage
-                  ? <img src={post.heroImage} alt={post.title} loading="lazy" />
+                  ? <img src={thumb(post.heroImage)} alt={post.title} loading="lazy" />
                   : <div class="card-image-placeholder"><img src="/apple-touch-icon.png" alt="Go Bali Go" /></div>}
                 {badgeCat && <span class="category-badge">{CAT_LABEL[badgeCat] ?? badgeCat}</span>}
               </div>
@@ -533,7 +534,7 @@ const socialLinks = [
         const img = document.getElementById('accom-img' + suffix);
         const title = document.getElementById('accom-title' + suffix);
         if (link) link.href = `${blogBase}/${item.slug}/`;
-        if (img) { img.src = item.heroImage; img.alt = item.title; }
+        if (img) { img.src = thumb(item.heroImage); img.alt = item.title; }
         if (title) title.textContent = item.title;
       };
       ['', '-2', '-3', '-4'].forEach((suffix, i) => fillAccom(suffix, picks[i]));
@@ -590,7 +591,7 @@ const socialLinks = [
           card.href = `${blogBase}/${shuffled[i].id}/`;
           card.querySelector('h3').textContent = shuffled[i].title;
           const img = card.querySelector('img');
-          if (img) { img.src = shuffled[i].heroImage; img.alt = shuffled[i].title; }
+          if (img) { img.src = thumb(shuffled[i].heroImage); img.alt = shuffled[i].title; }
           card.style.display = 'flex';
         } else { card.style.display = 'none'; }
       });
@@ -616,7 +617,7 @@ const socialLinks = [
         const badgeCat = catList[0] || '';
         const badgeLabel = CAT_LABEL[badgeCat] ?? badgeCat;
         const imgHtml = post.heroImage
-          ? `<img src="${escapeHtml(post.heroImage)}" alt="${escapeHtml(post.title)}" loading="lazy" />`
+          ? `<img src="${escapeHtml(thumb(post.heroImage))}" alt="${escapeHtml(post.title)}" loading="lazy" />`
           : `<div class="card-image-placeholder"><img src="/apple-touch-icon.png" alt="Go Bali Go" /></div>`;
         const badgeHtml = badgeCat ? `<span class="category-badge">${escapeHtml(badgeLabel)}</span>` : '';
         return `<a href="${blogBase}/${escapeHtml(post.slug)}/" class="card fade-in">
@@ -938,7 +939,7 @@ window.addEventListener('load', () => {
         <p class="promo-title">${promo.title}</p>
         <span class="promo-cta">${promoCta}</span>
       </div>
-      ${promo.coverImage ? `<div class="promo-image"><img src="${promo.coverImage}" alt="${promo.title}" loading="lazy" /></div>` : ''}
+      ${promo.coverImage ? `<div class="promo-image"><img src="${thumb(promo.coverImage)}" alt="${promo.title}" loading="lazy" /></div>` : ''}
     </a>
   `;
 });

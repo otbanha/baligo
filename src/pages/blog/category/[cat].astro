@@ -1,4 +1,5 @@
 ---
+import { thumb } from '../../../lib/thumb';
 import BaseHead from '../../../components/BaseHead.astro';
 import Header from '../../../components/Header.astro';
 import TopStrip from '../../../components/TopStrip.astro';
@@ -575,7 +576,7 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
                     {p.data.heroImage && (
                       <img
                         class="cat-article-thumb"
-                        src={p.data.heroImage}
+                        src={thumb(p.data.heroImage)}
                         width="200"
                         height="125"
                         alt=""
@@ -602,7 +603,7 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
                         {p.data.heroImage && (
                           <img
                             class="cat-article-thumb"
-                            src={p.data.heroImage}
+                            src={thumb(p.data.heroImage)}
                             width="200"
                             height="125"
                             alt=""

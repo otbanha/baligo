@@ -47,6 +47,10 @@
 /images/*
   Cache-Control: public, max-age=86400
 
+# 列表縮圖（檔名對應 R2 上傳檔名，內容不變）
+/thumbs/*
+  Cache-Control: public, max-age=2592000
+
 # Favicon & icons — cache a week
 /favicon*
   Cache-Control: public, max-age=604800
