@@ -20,8 +20,8 @@ imageAlt: Candidasa Guide
 private: false
 shuffle_h2: false
 embeds: []
-contentUpdatedAt: 2026-12-27T20:37:36+08:00
-updatedDate: 2026-12-27
+contentUpdatedAt: '2026-12-28T00:40:16+08:00'
+updatedDate: 2026-12-28
 ---
 
 **先講結論**：Candidasa 是拿來當「東部基地」的地方。鎮本身小而安靜，好玩的在周邊：往西是 Padang Bai 的 Blue Lagoon，往東是白沙灘和水皇宮，往北可以上天空之門、百沙基母廟和 Amed。住 2 到 3 晚剛好。**2027 年去之前要知道海岸工程還沒完工**，[進度看這段](#海岸工程進度)。
