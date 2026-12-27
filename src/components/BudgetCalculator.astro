@@ -1,0 +1,417 @@
+---
+// 旅費預算計算器整頁（五個語言共用）；計算在 src/lib/budgetCalc.ts，文案在 src/i18n/budgetCalc.ts
+import BaseHead from './BaseHead.astro';
+import Header from './Header.astro';
+import TopStrip from './TopStrip.astro';
+import Footer from './Footer.astro';
+import type { Lang } from '../i18n/tp3';
+import { BUDGET_COPY } from '../i18n/budgetCalc';
+import { ACTIVITIES, ATTRACTIONS, CLUB, DEFAULT_RATE, LIMITS, MEALS, SPA, VEHICLES, itemCost, type Item, type Kind, type Meal, type Range, type Transport } from '../lib/budgetCalc';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = BUDGET_COPY[lang];
+const prefix = lang === 'zh-tw' ? '' : `/${lang}`;
+const url = `https://gobaligo.id${prefix}/bali-budget-calculator/`;
+const href = (link?: string) => (!link || link.startsWith('http') ? link : `${prefix}/blog/${link}/`);
+// 繁中沿用短網址；其他語言直接連到該語言的文章
+const carGuide = prefix ? href('bali-private-car-hire-guide') : '/go/bali-car-charter-guide';
+const actGuide = prefix ? href('bali-top-50-outdoor-activities') : '/go/bali-activities';
+
+const START = { days: 5, people: 2, vanDays: 3 };
+const usd = (r: Range) => (r[0] === r[1] ? `$${r[0]}` : `$${r[0]}${c.dash}$${r[1]}`);
+const price = (x: Item) => {
+  const r = itemCost(x, START.people, DEFAULT_RATE);
+  return r[1] === 0 ? c.free : usd([+r[0].toFixed(1), +r[1].toFixed(1)]);
+};
+const note = (x: Item) => (x.note && !x.name[c.name].includes(x.note) ? x.note : '');
+const steppers = {
+  days: { label: c.days, value: START.days, min: LIMITS.days[0], max: LIMITS.days[1], unit: c.dayUnit },
+  people: { label: c.people, value: START.people, min: LIMITS.people[0], max: LIMITS.people[1], unit: c.pplUnit },
+  vanDays: { label: c.vanDays, value: START.vanDays, min: 1, max: START.days, unit: c.dayUnit },
+  spa: { label: c.spa, sub: `${usd(SPA)} ${c.perTime}`, value: 0, min: LIMITS.times[0], max: LIMITS.times[1], unit: c.timesUnit },
+  club: { label: c.club, sub: `${usd(CLUB)} ${c.perTime}`, value: 0, min: LIMITS.times[0], max: LIMITS.times[1], unit: c.timesUnit },
+};
+const groups: { id: string; title: string; note: string; keys: (keyof typeof steppers)[]; items: Item[] }[] = [
+  { id: 'tickets', title: c.tickets, note: c.ticketsNote, keys: [], items: ATTRACTIONS },
+  { id: 'activities', title: c.activities, note: c.activitiesNote, keys: ['spa', 'club'], items: ACTIVITIES },
+];
+const jsonLd = [
+  {
+    '@context': 'https://schema.org', '@type': 'WebApplication', name: c.title, description: c.description, url,
+    image: 'https://gobaligo.id/images/budget-calculator/hero-1728.webp',
+    applicationCategory: 'TravelApplication', operatingSystem: 'Any', inLanguage: c.htmlLang,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    provider: { '@type': 'Organization', name: 'Go Bali Go', url: 'https://gobaligo.id/' },
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: c.home, item: `https://gobaligo.id${prefix}/` },
+      { '@type': 'ListItem', position: 2, name: c.h1, item: url },
+    ],
+  },
+];
+---
+
+<!doctype html>
+<html lang={c.htmlLang}>
+<head>
+  <BaseHead title={c.title} description={c.description} image="https://gobaligo.id/images/budget-calculator/hero-1728.webp" />
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+</head>
+<body>
+  <Header lang={lang} basePath="bali-budget-calculator" />
+  <TopStrip lang={lang} />
+
+  <main class="bc" id="bc" data-lang={lang}>
+    <img class="bc-hero" src="/images/budget-calculator/hero-1080.webp"
+      srcset="/images/budget-calculator/hero-640.webp 640w, /images/budget-calculator/hero-1080.webp 1080w, /images/budget-calculator/hero-1728.webp 1728w"
+      sizes="(max-width: 1112px) 100vw, 1080px" width="1728" height="576" alt={c.heroAlt} decoding="async" fetchpriority="high" />
+    <header class="bc-intro">
+      <h1>{c.h1}</h1>
+      <p>{c.lead}</p>
+    </header>
+
+    <div class="bc-cols">
+      <form class="bc-form" id="bc-form" autocomplete="off">
+        <fieldset>
+          <legend>{c.basics}</legend>
+          <div class="bc-pair">
+            {(['days', 'people'] as const).map((k) => { const s = steppers[k]; return (
+              <div class="bc-step">
+                <label for={`bc-${k}`}>{s.label}</label>
+                <div class="bc-stepper"><button type="button" data-step="-1" data-for={k} aria-label={`${c.less} ${s.label}`}>−</button><input type="number" inputmode="numeric" id={`bc-${k}`} name={k} value={s.value} min={s.min} max={s.max} /><span>{s.unit}</span><button type="button" data-step="1" data-for={k} aria-label={`${c.more} ${s.label}`}>+</button></div>
+              </div>
+            ); })}
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>{c.transport}</legend>
+          <div class="bc-opts">
+            {(Object.keys(VEHICLES) as Transport[]).map((k) => (
+              <label class="bc-opt"><input type="radio" name="transport" value={k} checked={k === 'van5'} /><span><b>{c.t[k]}</b><small>{c.tNote[k]}</small></span></label>
+            ))}
+          </div>
+          <div class="bc-step" id="bc-van">
+            <label for="bc-vanDays">{c.vanDays}</label>
+            <div class="bc-stepper"><button type="button" data-step="-1" data-for="vanDays" aria-label={`${c.less} ${c.vanDays}`}>−</button><input type="number" inputmode="numeric" id="bc-vanDays" name="vanDays" value={START.vanDays} min="1" max={START.days} /><span>{c.dayUnit}</span><button type="button" data-step="1" data-for="vanDays" aria-label={`${c.more} ${c.vanDays}`}>+</button></div>
+          </div>
+        </fieldset>
+
+        {groups.map((g) => (
+          <fieldset>
+            <legend>{g.title}</legend>
+            <p class="bc-note">{g.note}{g.id === 'tickets' && <span id="bc-rate"> {c.rate(DEFAULT_RATE.toLocaleString('en-US'))}</span>}</p>
+            <div class="bc-items">
+              {g.items.map((x) => (
+                <label class="bc-item">
+                  <input type="checkbox" name="picked" value={x.id} data-url={href(x.link)} />
+                  <span class="n">{x.name[c.name]}{note(x) && <small lang="en">{note(x)}</small>}</span>
+                  <span class="p" data-price={x.id}>{price(x)}</span>
+                </label>
+              ))}
+            </div>
+            {g.keys.map((k) => { const s = steppers[k] as typeof steppers.spa; return (
+              <div class="bc-step">
+                <label for={`bc-${k}`}>{s.label}<small>{s.sub}</small></label>
+                <div class="bc-stepper"><button type="button" data-step="-1" data-for={k} aria-label={`${c.less} ${s.label}`}>−</button><input type="number" inputmode="numeric" id={`bc-${k}`} name={k} value={s.value} min={s.min} max={s.max} /><span>{s.unit}</span><button type="button" data-step="1" data-for={k} aria-label={`${c.more} ${s.label}`}>+</button></div>
+              </div>
+            ); })}
+          </fieldset>
+        ))}
+
+        <fieldset>
+          <legend>{c.food}</legend>
+          <p class="bc-note">{c.foodNote}</p>
+          <div class="bc-opts three">
+            {(Object.keys(MEALS) as Meal[]).map((k) => (
+              <label class="bc-opt"><input type="radio" name="meal" value={k} checked={k === 'balanced'} /><span><b>{c.m[k]}</b><small>{usd(MEALS[k])}{c.perDay}</small></span></label>
+            ))}
+          </div>
+        </fieldset>
+      </form>
+
+      <!-- 估算結果：做成計算機的樣子，跟主圖呼應 -->
+      <aside class="bc-calc" id="bc-result" aria-label={c.totalLabel}>
+        <p class="bc-print">{c.site}　gobaligo.id{prefix}/bali-budget-calculator/</p>
+        <div class="bc-screen">
+          <p class="l"><span>{c.totalLabel}</span><span id="bc-trip"></span></p>
+          <p class="big"><output id="bc-total" aria-live="polite">—</output> <small>USD</small></p>
+        </div>
+        <div class="bc-bar" id="bc-bar" aria-hidden="true">{(Object.keys(c.kind) as Kind[]).map((k) => <i data-k={k}></i>)}</div>
+        <dl class="bc-rows">
+          {(Object.keys(c.kind) as Kind[]).map((k) => (
+            <div data-k={k}><dt>{c.kind[k]}</dt><dd class="a">—</dd><dd class="f"></dd></div>
+          ))}
+        </dl>
+        <p class="bc-excl">{c.excl}</p>
+        <div class="bc-btns">
+          <button type="button" class="main" id="bc-pdf">{c.pdf}</button>
+          <button type="button" id="bc-reset">{c.reset}</button>
+        </div>
+      </aside>
+    </div>
+
+    <section class="bc-guides">
+      <h2>{c.guides}</h2>
+      <ul>
+        <li><a href={carGuide}>{c.carGuide}</a></li>
+        <li><a href={actGuide}>{c.actGuide}</a></li>
+      </ul>
+      <ul id="bc-picked-guides"></ul>
+    </section>
+
+    <a class="bc-float" id="bc-float" href="#bc-result"><span>{c.totalLabel}</span><b id="bc-float-total"></b><em>{c.see}</em></a>
+  </main>
+
+  <Footer lang={lang} />
+</body>
+</html>
+
+<style is:global>
+/* 沿用行程規劃、記帳的色系；分類色取自主圖 */
+.bc{--ink:#1D2B2A;--muted:#55635F;--ground:#F4F6F3;--line:#DFE5E0;--edge:#8A968F;--green:#24674B;--green-d:#1A4F39;--green-l:#E6F0EA;--blue:#1B6D8C;--navy:#1A365D;--screen:#D3E6E0;
+  --k-transport:#1B6D8C;--k-tickets:#2F8F6B;--k-activities:#E0654F;--k-food:#EDB53C;--k-tips:#8A7BA8;
+  max-width:1112px;padding:16px 16px 64px;color:var(--ink);font-size:16px;line-height:1.6}
+.bc *{box-sizing:border-box}
+.bc [hidden]{display:none!important}
+.bc p,.bc dl,.bc dd,.bc ul{margin:0;padding:0}
+.bc h1,.bc h2{font-family:inherit!important;color:var(--ink);font-weight:800;margin:0;line-height:1.3}
+.bc b{color:inherit}
+.bc small{font-size:14px;color:var(--muted)}
+.bc :is(button,a):focus-visible,.bc .bc-stepper:focus-within,.bc .bc-opt input:focus-visible+span,.bc .bc-item:has(:focus-visible){outline:3px solid var(--blue);outline-offset:2px}
+.bc-hero{display:block;width:100%;height:auto;aspect-ratio:3/1;border-radius:14px}
+.bc-intro{padding:24px 0 8px}
+.bc-intro h1{font-size:clamp(26px,3.4vw,38px)}
+.bc .bc-intro p{margin-top:8px;color:var(--muted);max-width:44em;font-size:17px}
+
+.bc-cols{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+.bc fieldset{border:0;margin:0;padding:28px 0;min-width:0;border-bottom:1px solid var(--line)}
+.bc fieldset:last-child{border-bottom:0}
+.bc legend{float:left;width:100%;font-size:20px;font-weight:800;line-height:1.3;padding:0;margin-bottom:14px}
+.bc legend+*{clear:both}
+.bc .bc-note{color:var(--muted);font-size:14px;margin:-8px 0 14px}
+
+.bc-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.bc-step{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.bc-pair .bc-step{flex-direction:column;align-items:stretch;gap:6px}
+fieldset>.bc-step{margin-top:16px}
+fieldset>.bc-step+.bc-step{margin-top:12px}
+.bc-step label{font-weight:700;font-size:16px;line-height:1.4}
+.bc-step label small{display:block;font-weight:400}
+.bc-stepper{display:flex;align-items:center;flex:none;min-height:48px;border:1px solid var(--edge);border-radius:10px;background:#fff;overflow:hidden}
+.bc-stepper button{all:unset;box-sizing:border-box;width:46px;height:48px;text-align:center;font-size:22px;line-height:46px;color:var(--navy);cursor:pointer;flex:none}
+.bc-stepper button:hover{background:var(--ground)}
+.bc-stepper button:disabled{color:#B9C2BC;cursor:default;background:none}
+.bc-stepper input{all:unset;box-sizing:border-box;flex:1 1 0;width:40px;min-width:0;text-align:right;font-size:18px;font-weight:800;font-variant-numeric:tabular-nums;-moz-appearance:textfield;appearance:textfield}
+.bc-stepper input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.bc-stepper span{flex:1 1 0;padding-left:6px;font-size:15px;color:var(--muted);white-space:nowrap}
+
+.bc-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.bc-opt{position:relative;display:block}
+.bc-opt input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.bc-opt span{display:block;height:100%;padding:11px 14px;border:1.5px solid var(--line);border-radius:10px;line-height:1.4}
+.bc-opt b,.bc-opt small{display:block}
+.bc-opt b{font-size:16px}
+.bc-opt:hover span{border-color:var(--edge)}
+.bc-opt input:checked+span{border-color:var(--navy);background:#EEF2F8;box-shadow:inset 0 0 0 .5px var(--navy)}
+
+.bc-items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+.bc-item{display:flex;align-items:center;gap:10px;min-height:52px;padding:6px 0;border-top:1px solid var(--line);cursor:pointer;line-height:1.35}
+.bc-item:nth-child(-n+2){border-top:0}
+.bc-item input{width:20px;height:20px;margin:0;flex:none;accent-color:var(--navy);cursor:pointer}
+.bc-item .n{flex:1;min-width:0}
+.bc-item .n small{display:block;font-size:13px}
+.bc-item .p{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bc-item:hover .n,.bc-item:has(:checked) .n{color:var(--navy)}
+.bc-item:has(:checked) :is(.n,.p){font-weight:700;color:var(--navy)}
+
+.bc-calc{align-self:start;border:10px solid var(--navy);border-radius:20px;background:#fff;overflow:hidden;scroll-margin-top:120px}
+.bc-screen{background:var(--screen);padding:14px 18px 12px;border-bottom:10px solid var(--navy)}
+.bc-screen .l{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:#33504A}
+.bc-screen .big{font-size:clamp(30px,3.1vw,38px);font-weight:800;line-height:1.25;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bc-screen .big small{font-size:14px;font-weight:700;color:#33504A}
+.bc-bar{display:flex;gap:2px;height:12px;margin:18px 18px 6px;border-radius:6px;overflow:hidden;background:var(--line)}
+.bc-bar i{flex:0 1 0;min-width:0;transition:flex-grow .25s}
+.bc-bar [data-k=transport],.bc-rows [data-k=transport] dt::before{background:var(--k-transport)}
+.bc-bar [data-k=tickets],.bc-rows [data-k=tickets] dt::before{background:var(--k-tickets)}
+.bc-bar [data-k=activities],.bc-rows [data-k=activities] dt::before{background:var(--k-activities)}
+.bc-bar [data-k=food],.bc-rows [data-k=food] dt::before{background:var(--k-food)}
+.bc-bar [data-k=tips],.bc-rows [data-k=tips] dt::before{background:var(--k-tips)}
+.bc .bc-rows{padding:0 18px}
+.bc-rows>div{display:grid;grid-template-columns:1fr auto;gap:0 12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.bc-rows dt{display:flex;align-items:center;gap:8px;font-weight:700}
+.bc-rows dt::before{content:"";width:10px;height:10px;border-radius:3px;flex:none}
+.bc-rows .a{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bc-rows .off .a{font-weight:400;color:var(--muted)}
+.bc .bc-rows .f{grid-column:1/-1;padding-left:18px;font-size:14px;line-height:1.5;color:var(--muted)}
+.bc-rows .f:empty{display:none}
+.bc .bc-excl{padding:12px 18px 0;font-size:14px;line-height:1.5;color:var(--muted)}
+.bc-btns{display:flex;gap:8px;padding:14px 18px 18px}
+.bc-btns button{flex:1;min-height:46px;padding:0 12px;border-radius:10px;border:1.5px solid var(--line);background:#fff;color:var(--ink);font-family:inherit;font-size:15px;font-weight:700;line-height:1.2;cursor:pointer}
+.bc-btns button:hover{border-color:var(--edge);background:var(--ground)}
+.bc-btns .main{background:var(--navy);border-color:var(--navy);color:#fff}
+.bc-btns .main:hover{background:#122849;border-color:#122849}
+
+.bc-guides{padding-top:36px}
+.bc-guides h2{font-size:20px;margin-bottom:8px}
+.bc-guides ul{list-style:none;columns:2;column-gap:28px}
+.bc-guides li{break-inside:avoid;margin:0}
+.bc-guides a{display:inline-block;padding:8px 0;color:var(--blue);font-weight:700;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.bc-guides a:hover{color:var(--navy)}
+.bc-print,.bc-float{display:none}
+
+@media (min-width:960px){
+  .bc-cols{grid-template-columns:minmax(0,1fr) 372px;gap:48px}
+  .bc-calc{position:sticky;top:122px;max-height:calc(100vh - 134px);overflow-y:auto}
+  .bc-opts{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:959px){
+  .bc-float{position:fixed;left:0;right:0;bottom:var(--mnav-height,0px);z-index:40;display:flex;align-items:center;gap:10px;padding:10px 16px;background:var(--navy);color:#fff;font-size:14px;line-height:1.3;transition:transform .2s,visibility .2s}
+  .bc a.bc-float:hover{color:#fff}
+  .bc-float b{font-size:20px;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .bc-float em{margin-left:auto;font-style:normal;font-weight:700;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
+  .bc-float.off{transform:translateY(110%);visibility:hidden}
+}
+@media (max-width:600px){
+  .bc{padding-top:0}
+  .bc-hero{width:calc(100% + 32px);max-width:none;margin:0 -16px;border-radius:0}
+  .bc-intro{padding-top:18px}
+  .bc .bc-intro p{font-size:16px}
+  .bc-stepper button{width:42px}
+  .bc-stepper span{flex:1 0 auto}
+  .bc-items{column-gap:16px}
+  .bc-item{align-items:flex-start;flex-wrap:wrap;padding:10px 0;gap:0 8px;align-content:flex-start}
+  .bc-item .n{flex:1 1 calc(100% - 28px);font-size:15px}
+  .bc-item .p{padding-left:28px}
+  .bc-opts.three{grid-template-columns:minmax(0,1fr)}
+  .bc-opts.three span{display:flex;justify-content:space-between;align-items:center}
+  .bc-guides ul{columns:1}
+}
+@media (prefers-reduced-motion:reduce){.bc *{transition:none!important}}
+@media print{
+  body>*:not(#bc),.bc-hero,.bc-intro p,.bc-form,.bc-btns,.bc-float{display:none!important}
+  html,body{background:#fff!important}
+  .bc{padding:0;max-width:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .bc-cols{display:block}
+  .bc-calc{position:static;max-height:none;margin-top:12px}
+  .bc .bc-print{display:block;padding:8px 18px;font-size:13px;color:#fff;background:var(--navy)}
+  .bc .bc-excl{padding-bottom:16px}
+}
+</style>
+
+<script>
+  import { BUDGET_COPY } from '../i18n/budgetCalc';
+  import type { Lang } from '../i18n/tp3';
+  import { ACTIVITIES, ATTRACTIONS, CLUB, DEFAULT_RATE, MEALS, SPA, TIPS_PER_DAY, VEHICLES, estimate, itemCost, type Kind, type Meal, type Range, type Transport } from '../lib/budgetCalc';
+
+  const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
+  const root = $('bc');
+  const c = BUDGET_COPY[root.dataset.lang as Lang];
+  const form = $<HTMLFormElement>('bc-form');
+  const items = [...ATTRACTIONS, ...ACTIVITIES];
+  let rate = DEFAULT_RATE;
+
+  const range = (r: Range, dp = 0) => {
+    const [a, b] = r.map((n) => `$${(+n.toFixed(dp)).toLocaleString('en-US')}`);
+    return a === b ? a : `${a}${c.dash}${b}`;
+  };
+  const field = (name: string) => form.elements.namedItem(name) as HTMLInputElement;
+  /** 打字途中的空白或超出範圍的數字，先用範圍內的值計算，離開欄位時才寫回 */
+  const num = (name: string) => {
+    const el = field(name);
+    return Math.min(+el.max, Math.max(+el.min, Math.round(+el.value) || 0));
+  };
+
+  function render() {
+    const data = new FormData(form);
+    const transport = data.get('transport') as Transport;
+    const meal = data.get('meal') as Meal;
+    const picked = new Set(data.getAll('picked') as string[]);
+    const days = num('days'), people = num('people');
+    field('vanDays').max = String(days);
+    const vanDays = num('vanDays'), spa = num('spa'), club = num('club');
+    const { parts, total, vehicles, rideDays } = estimate({ days, people, transport, vanDays, meal, picked, spa, club, rate });
+
+    $('bc-van').hidden = !VEHICLES[transport].byDay;
+    form.querySelectorAll<HTMLButtonElement>('[data-step]').forEach((b) => {
+      const el = field(b.dataset.for!), v = num(b.dataset.for!);
+      b.disabled = b.dataset.step === '1' ? v >= +el.max : v <= +el.min;
+    });
+    items.forEach((x) => {
+      const r = itemCost(x, people, rate);
+      root.querySelector(`[data-price="${x.id}"]`)!.textContent = r[1] === 0 ? c.free : range(r, 1);
+    });
+
+    const names = (list: typeof items) => list.filter((x) => picked.has(x.id)).map((x) => x.name[c.name]);
+    const v = VEHICLES[transport];
+    const formula: Record<Kind, string> = {
+      transport: [`$${v.price}`, c.fDays(rideDays), ...(vehicles > 1 ? [c.fVehicles(vehicles)] : [])].join(' × ') + (people > 1 ? ` ÷ ${c.fPeople(people)}` : ''),
+      tickets: names(ATTRACTIONS).join(c.sep),
+      activities: [...names(ACTIVITIES), ...(spa ? [c.fTimes(c.spa, spa)] : []), ...(club ? [c.fTimes(c.club, club)] : [])].join(c.sep),
+      food: `${range(MEALS[meal])} × ${c.fDays(days - 1)}`,
+      tips: `$${TIPS_PER_DAY} × ${c.fDays(days)}`,
+    };
+    for (const k of Object.keys(parts) as Kind[]) {
+      const row = root.querySelector<HTMLElement>(`.bc-rows [data-k=${k}]`)!;
+      row.classList.toggle('off', !formula[k]);
+      row.querySelector('.a')!.textContent = formula[k] ? range(parts[k]) : c.none;
+      row.querySelector('.f')!.textContent = formula[k];
+      const seg = root.querySelector<HTMLElement>(`.bc-bar [data-k=${k}]`)!;
+      seg.style.flexGrow = String(parts[k][1]);
+      seg.hidden = !parts[k][1];
+    }
+    $('bc-total').textContent = $('bc-float-total').textContent = range(total);
+    $('bc-trip').textContent = `${c.fDays(days)}${c.sep}${c.fPeople(people)}`;
+
+    $('bc-picked-guides').replaceChildren(...[...form.querySelectorAll<HTMLInputElement>('[data-url]:checked')].map((el) => {
+      const a = document.createElement('a');
+      a.href = el.dataset.url!;
+      a.textContent = items.find((x) => x.id === el.value)!.name[c.name];
+      if (el.dataset.url!.startsWith('http')) { a.target = '_blank'; a.rel = 'sponsored noopener'; }
+      const li = document.createElement('li');
+      li.append(a);
+      return li;
+    }));
+  }
+
+  form.addEventListener('submit', (e) => e.preventDefault());
+  form.addEventListener('input', render);
+  form.addEventListener('change', (e) => {
+    const el = e.target as HTMLInputElement;
+    if (el.type === 'number') el.value = String(num(el.name));
+    render(); // 會更新包車天數的上限
+    field('vanDays').value = String(num('vanDays'));
+  });
+  form.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-step]');
+    if (!b) return;
+    const el = field(b.dataset.for!);
+    el.value = String(num(el.name) + Number(b.dataset.step));
+    el.dispatchEvent(new Event('change', { bubbles: true }));
+  });
+  $('bc-reset').addEventListener('click', () => { form.reset(); render(); });
+  $('bc-pdf').addEventListener('click', () => window.print());
+  new IntersectionObserver(([e]) => $('bc-float').classList.toggle('off', e.isIntersecting)).observe($('bc-result'));
+
+  /** 一天只抓一次匯率；抓不到就用預設值 */
+  async function loadRate() {
+    const key = `bbc_idr_${new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10)}`;
+    let r = 0;
+    try { r = Number(localStorage.getItem(key)); } catch { /* 瀏覽器擋住儲存空間 */ }
+    if (!(r > 0)) {
+      r = Number((await (await fetch('/api/exchange-rate')).json()).rates?.USD);
+      if (!(r > 0)) return;
+      try {
+        Object.keys(localStorage).filter((k) => k.startsWith('bbc_idr_')).forEach((k) => localStorage.removeItem(k));
+        localStorage.setItem(key, String(r));
+      } catch { /* 同上 */ }
+    }
+    rate = r;
+    $('bc-rate').textContent = ` ${c.rate(r.toLocaleString('en-US'))}`;
+    render();
+  }
+  render();
+  loadRate().catch((e) => console.warn('exchange rate unavailable, using default', e));
+</script>
