@@ -9,8 +9,10 @@ import AccomRows from './AccomRows.astro';
 
 // part="nav"：頁面上方的區域／預算快速選單；part="lists"：完整分組清單
 // ui：該語言的介面文字（翻譯流程產生）；還沒翻譯好（null）就整個不顯示
-interface Props { items: BrowseItem[]; ui: Ui | null; blogBase: string; checked?: string; part?: 'nav' | 'lists'; areaPages?: Record<string, string>; more?: { open: (n: number) => string; close: string }; }
-const { items: allItems, ui, blogBase, checked, part = 'lists', areaPages = {}, more } = Astro.props;
+interface Props { items: BrowseItem[]; ui: Ui | null; blogBase: string; checked?: string; part?: 'nav' | 'lists'; areaPages?: Record<string, string>; more?: { open: (n: number) => string; close: string }; islands: string; }
+const { items: allItems, ui, blogBase, checked, part = 'lists', areaPages = {}, more, islands } = Astro.props;
+// 藍夢與佩尼達併成一組「離島」；名稱只用在本頁分組，飯店速覽仍顯示各島名
+const label = (a: string) => (a === 'Nusa Lembongan' ? islands : areaLabel(ui, a));
 const items = ui ? allItems : [];
 const t = ui ? browseText(ui) : (null as never);
 
@@ -25,8 +27,9 @@ const areaMap = new Map<string, BrowseItem[]>();
 const multi: BrowseItem[] = [];
 for (const i of items) {
   if (!i.area) { multi.push(i); continue; }
-  if (!areaMap.has(i.area)) areaMap.set(i.area, []);
-  areaMap.get(i.area)!.push(i);
+  const a = i.area === 'Nusa Penida' ? 'Nusa Lembongan' : i.area;
+  if (!areaMap.has(a)) areaMap.set(a, []);
+  areaMap.get(a)!.push(i);
 }
 const byArea = [...areaMap.entries()]
   .sort((x, y) => y[1].length - x[1].length)
@@ -49,7 +52,7 @@ const rows = (list: BrowseItem[], withPrice: (i: BrowseItem) => boolean) =>
     <p class="cat-jump-label">{t.navArea}</p>
     <ul class="cat-jump-chips">
       {byArea.map(g => (
-        <li><a href={areaPages[g.area] ?? `#${areaAnchor(g.area)}`}>{areaLabel(ui, g.area)} <b>{g.items.length}</b></a></li>
+        <li><a href={areaPages[g.area] ?? `#${areaAnchor(g.area)}`}>{label(g.area)} <b>{g.items.length}</b></a></li>
       ))}
       {multi.length > 0 && <li><a href="#area-multi">{t.multiArea} <b>{multi.length}</b></a></li>}
     </ul>
@@ -81,7 +84,7 @@ const rows = (list: BrowseItem[], withPrice: (i: BrowseItem) => boolean) =>
       <p class="cat-browse-intro">{t.areaIntro}</p>
       {byArea.map(g => (
         <div class="cat-browse-group" id={areaAnchor(g.area)}>
-          <h3 class="cat-browse-h3">{areaLabel(ui, g.area)} <span class="cat-browse-count">· {t.articles(g.items.length)}</span> {areaPages[g.area] && <a class="cat-browse-all" href={areaPages[g.area]}>{t.seeAll(g.items.length)}</a>}<a class="cat-browse-top" href="#by-area-nav">{t.backToNav}</a></h3>
+          <h3 class="cat-browse-h3">{label(g.area)} <span class="cat-browse-count">· {t.articles(g.items.length)}</span> {areaPages[g.area] && <a class="cat-browse-all" href={areaPages[g.area]}>{t.seeAll(g.items.length)}</a>}<a class="cat-browse-top" href="#by-area-nav">{t.backToNav}</a></h3>
           <AccomRows rows={rows(g.items, i => i.priceMid != null)} more={more!} />
         </div>
       ))}

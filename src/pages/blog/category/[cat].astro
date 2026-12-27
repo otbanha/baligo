@@ -463,7 +463,7 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
       </div>
 
       <!-- 區域比較表（住宿推薦專屬：獨特內容＋長尾關鍵字） -->
-      <AccomBrowse items={browse.items} ui={accomUi} blogBase="/blog" checked={browse.checked} areaPages={areaPages} part="nav" />
+      <AccomBrowse items={browse.items} ui={accomUi} blogBase="/blog" islands="離島 Nusa Lembongan/Penida" checked={browse.checked} areaPages={areaPages} part="nav" />
 
       {config.areaTable && (
         <section class="cat-area-table-wrap">
@@ -492,7 +492,7 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
         </section>
       )}
 
-      <AccomBrowse items={browse.items} ui={accomUi} blogBase="/blog" checked={browse.checked} areaPages={areaPages} part="lists" more={{ open: n => `看全部 ${n} 篇`, close: '收起' }} />
+      <AccomBrowse items={browse.items} ui={accomUi} blogBase="/blog" islands="離島 Nusa Lembongan/Penida" checked={browse.checked} areaPages={areaPages} part="lists" more={{ open: n => `看全部 ${n} 篇`, close: '收起' }} />
 
       <!-- 編輯精選飯店（住宿推薦專屬）：把站上已有的 Agoda 快照與住宿評測接起來，
            讓這頁本身就點得出具名飯店，而不只是一份文章標題清單 -->

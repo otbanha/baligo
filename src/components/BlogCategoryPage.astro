@@ -105,6 +105,7 @@ const moreText = ({
 } as const)[lang];
 
 const blogBase = lp(lang, 'blog');
+const islands = `${({ 'zh-tw': '離島', 'zh-hk': '離島', 'zh-cn': '离岛', en: 'Islands:', id: 'Pulau' } as const)[lang]} Nusa Lembongan/Penida`;
 const homeUrl = lp(lang, 'blog/');
 const canonicalUrl = categoryUrl(lang, cat);
 
@@ -224,7 +225,7 @@ const basePathMap = categoryPathMap(cat);
         <p set:html={config.introHtml} />
       </div>
 
-      <AccomBrowse items={browse.items} ui={accomUi} blogBase={blogBase} checked={browse.checked} areaPages={areaPages} part="nav" />
+      <AccomBrowse items={browse.items} ui={accomUi} blogBase={blogBase} islands={islands} checked={browse.checked} areaPages={areaPages} part="nav" />
 
       {config.areaTable && (
         <section class="cat-area-table-wrap">
@@ -253,7 +254,7 @@ const basePathMap = categoryPathMap(cat);
         </section>
       )}
 
-      <AccomBrowse items={browse.items} ui={accomUi} blogBase={blogBase} checked={browse.checked} areaPages={areaPages} part="lists" more={moreText} />
+      <AccomBrowse items={browse.items} ui={accomUi} blogBase={blogBase} islands={islands} checked={browse.checked} areaPages={areaPages} part="lists" more={moreText} />
 
       {hotelPicks.areas.length > 0 && accomUi && (
         <section class="cat-hotel-picks">
