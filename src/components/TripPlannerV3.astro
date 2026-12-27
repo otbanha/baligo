@@ -98,7 +98,7 @@ const FAQ: [string, string][] = [
   ];
 ---
 
-<div class="tp3" id="tp3" data-lang={lang}>
+<div class="tp3" id="tp3" data-lang={lang} data-cur-step="1">
   <section class="tp3-hero">
     <div class="tp3-wrap">
       <ol class="tp3-steps" aria-label={t('步驟')}>
@@ -440,7 +440,9 @@ const FAQ: [string, string][] = [
 .tp3-warn a{font-weight:700;color:inherit;text-decoration:underline;white-space:nowrap}
 
 /* 步驟 1：表單（單欄、無外框） */
-#tp3-step1{max-width:720px}
+#tp3-step1{max-width:720px;margin-inline:auto}
+/* 步驟 1 置中：標題、說明跟表單同寬（站長 2026-12-27） */
+.tp3[data-cur-step="1"] .tp3-h1,.tp3[data-cur-step="1"] .tp3-lead{max-width:720px;margin-inline:auto}
 #tp3-step1.tp3-card{border:0;padding:0;background:transparent;border-radius:0}
 .tp3-form{display:flex;flex-direction:column;gap:28px}
 .tp3 fieldset{border:0;padding:0;margin:0;min-width:0}
@@ -1254,6 +1256,7 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
   }
   function go(step: 1 | 2 | 3) {
     state.step = step;
+    root.dataset.curStep = String(step);
     root.querySelectorAll<HTMLElement>('[data-step]').forEach((el) => { el.hidden = el.dataset.step !== String(step); });
     root.querySelectorAll<HTMLElement>('[data-step-tab]').forEach((el) => {
       const n = Number(el.dataset.stepTab);
