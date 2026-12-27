@@ -3,6 +3,7 @@ import type { Table } from './tp3';
 import { TP3_ARTICLES } from './tp3Articles';
 
 export const TABLE: Table = {
+  "出發前 1 個月：預訂與確認": "1 month before: book and check",
   "－ 少住一晚": "− One night less",
   "取消加入": "Remove",
   "已取消加入{region}": "{region} removed",

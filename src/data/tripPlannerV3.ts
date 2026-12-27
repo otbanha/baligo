@@ -2973,6 +2973,8 @@ export function buildTodos(days: PlannedDay[], input: TripInput): TodoGroup[] {
     const e = seen.get(s.id) ?? { s, days: [] }; e.days.push(d.dayNumber); seen.set(s.id, e);
   }
   const spots = [...seen.values()];
+  // 護照效期：要換發得提早，放在 1 個月前（站長 2026-12-27）
+  book.push({ key: 'passport', text: L('確認護照效期還有 6 個月以上') });
   // 住宿
   const stays: { region: RegionId; nights: number }[] = [];
   for (const d of days) if (d.hotelRegion) { const last = stays.at(-1); if (last && last.region === d.hotelRegion) last.nights++; else stays.push({ region: d.hotelRegion, nights: 1 }); }
@@ -2990,7 +2992,6 @@ export function buildTodos(days: PlannedDay[], input: TripInput): TodoGroup[] {
   // 分享連結打開時還沒算車程（沒有 drive），所以有兩天以上就提醒
   if (days.length > 1) book.push({ key: 'car', text: L('約包車司機（每天的車程都以包車估算）'), url: '/blog/bali-private-car-hire-guide/', linkText: L('包車攻略') });
 
-  docs.push({ key: 'passport', text: L('確認護照效期還有 6 個月以上') });
   docs.push({ key: 'visa', text: L('申請電子落地簽 e-VOA（或到機場辦落地簽）'), url: '/blog/bali-visa-on-arrival-vs-evisa/', linkText: L('簽證攻略') });
   docs.push({ key: 'levy', text: L('線上繳峇里島觀光稅（Love Bali）'), url: '/blog/2026-bali-tourism-tax-guide/', linkText: L('繳費教學') });
   docs.push({ key: 'arrival', text: L('線上填入境卡（All Indonesia）'), url: '/blog/bali-all-indonesia-arrival-guide/', linkText: L('填寫教學') });
@@ -3014,7 +3015,7 @@ export function buildTodos(days: PlannedDay[], input: TripInput): TodoGroup[] {
   }
   return [
     ...(warn.length ? [{ title: L('⚠️ 要特別注意'), items: warn, warn: true }] : []),
-    { title: L('出發前 1 個月：預訂'), items: book },
+    { title: L('出發前 1 個月：預訂與確認'), items: book },
     { title: L('出發前 1 週：證件與準備'), items: docs },
     { title: L('打包'), items: pack },
   ].filter((g) => g.items.length);
