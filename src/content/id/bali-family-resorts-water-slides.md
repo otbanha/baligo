@@ -1,13 +1,15 @@
 ---
+title: >-
+  Bali Taman Hiburan Keluarga: TOP 20 Resor Keluarga dengan Seluncuran Air dan
+  Perosotan
 slug: bali-family-resorts-water-slides
-title: TOP 15 Resor Keluarga dengan Seluncuran Air di Bali
 description: >-
-  Bali adalah destinasi liburan keluarga yang ideal. Selain pantai berpasir dan
-  beragam aktivitas, ada banyak resor yang bikin anak-anak kegirangan!
-  Resor-resor ini terkenal dengan seluncuran airnya yang bikin takjub, bikin
-  momen keluarga di Bali jadi tak terlupakan.
+  Bali adalah destinasi ideal untuk liburan keluarga. Selain pantai berpasir dan
+  berbagai aktivitas, ada banyak resor yang bikin anak-anak kegirangan!
+  Resor-resor ini terkenal dengan seluncuran airnya yang spektakuler, bikin
+  keluarga bisa menghabiskan waktu liburan yang tak terlupakan di Bali.
 pubDate: 2024-01-16T00:00:00.000Z
-updatedDate: 2026-07-21T00:00:00.000Z
+pubHour: null
 category:
   - 住宿推薦
   - 家庭親子
@@ -22,31 +24,37 @@ tags:
   - 巴厘岛亲子酒店推荐
   - 巴厘岛带水上乐园酒店
   - Bali family friendly resorts
-update: 2026/05/24
-heroImage: 'https://images.gobaligo.id/vocus/vocus_76e38d210548a0325c57cff7d30479ce.png'
+heroImage: 'https://images.gobaligo.id/images/2026-12/1798337174002-_.webp'
+imageAlt: ''
 originalUrl: 'https://vocus.cc/article/65a51edbfd89780001ffc7b2'
+updatedDate: 2026-12-27T00:00:00.000Z
+contentUpdatedAt: '2026-12-27T10:16:42+08:00'
+update: 2026/05/24
 lang: id
-_srcHash: 8cad192acd7e49254957c03a7c20dc29
+_srcHash: 318dc9239e7f7534381e1d06bb6cf522
 ---
-**Kesimpulan Awal**: Artikel ini pilihkan **15 resor keluarga dengan seluncuran air** di Bali, tersebar di area populer seperti Kuta/Legian yang ramah anak. Cocok buat keluarga yang pengin 'main air' dan 'nginep nyaman' tanpa perlu repot ke water park tambahan — anak-anak tetap puas main.
 
-Keluargamu punya anak yang doyan banget main air kayak berang-berang? Atau si kecil yang suka bermain di kolam renang? Atau petualang cilik yang wajib ada seluncuran air?
+**Kesimpulan Awal**: Artikel ini memilih **20 resor keluarga dengan seluncuran air/perosotan di Bali**, tersebar di Kuta/Legian, Seminyak, Nusa Dua/Tanjung Benoa, Jimbaran, Sanur, dan Ubud. Cocok untuk keluarga yang bawa anak dan ingin memenuhi kebutuhan 'main air' dan 'nginap nyaman' tanpa perlu repot ke water park tambahan biar anak-anak puas.
 
-Bali adalah destinasi liburan keluarga yang ideal. Selain pantai berpasir dan beragam aktivitas, ada banyak resor yang bikin anak-anak kegirangan! Resor-resor ini terkenal dengan seluncuran airnya yang bikin takjub, bikin momen keluarga di Bali jadi tak terlupakan.
+Kamu punya anak kecil yang doyan banget main air? Atau si kecil yang suka bermain di kolam renang? Atau petualang cilik yang wajib ada seluncuran air?
 
-![峇里島親子樂園：十五家擁有滑水道溜滑梯的親子渡假村 TOP 15](https://images.gobaligo.id/vocus/vocus_f40dc94298e72b6732786f482784040e.png)
+Bali adalah destinasi ideal untuk taman hiburan keluarga. Selain pantai berpasir dan berbagai aktivitas, ada banyak resor yang bikin anak-anak kegirangan! Resor-resor ini terkenal dengan seluncuran airnya yang spektakuler, bikin keluarga bisa menghabiskan waktu liburan yang tak terlupakan di Bali.
 
-Artikel ini bakal ngenalin kamu ke 15 resor dengan seluncuran air paling oke buat liburan keluarga di Bali. Tempat-tempat ini nggak cuma nyediain akomodasi ramah anak, tapi juga punya water park seru yang bikin tawa anak-anak dan orang tua pecah selama liburan.
+![峇里島親子樂園：二十家擁有滑水道溜滑梯的親子渡假村 TOP 20](https://images.gobaligo.id/vocus/vocus_f40dc94298e72b6732786f482784040e.png)
+
+Artikel ini akan memperkenalkan dua puluh resor dengan seluncuran air terbaik di Bali untuk liburan keluarga. Tempat-tempat ini tidak hanya menyediakan akomodasi ramah keluarga, tapi juga menciptakan taman air penuh tawa, biar anak-anak dan orang dewasa sama-sama menikmati serunya liburan.
+
+> Seluncuran air mungkin tutup sementara karena perawatan, dan sering ada batasan usia atau tinggi badan. Kalau anak-anak memang incar seluncuran air, pastikan konfirmasi dulu ke hotel sebelum booking.
 
 ## Kuta/Legian
 
-（Baca juga: [Panduan Wisata Kuta: 50 Tempat Wajib Kunjung, Kehidupan Malam, Kuliner, & Rekomendasi SPA](/id/blog/kuta-guide/)）
+（Baca Juga: [Panduan Wisata Kuta: 50 Tempat Wajib Dikunjungi, Kehidupan Malam yang Ramai, Kuliner, Rekomendasi SPA Lengkap](/id/blog/kuta-guide/)）
 
 ### **Hard Rock Hotel Bali**
 
 ![Hard Rock Hotel Bali](https://images.gobaligo.id/vocus/vocus_deea0cd79c4dc237312aa957560a52db.jpg)
 
-Ini pilihan klasik di area Kuta, punya water park bertema dan Kids Club yang disukai anak-anak, bikin si kecil betah main. Area kolam renangnya dilengkapi seluncuran air, air terjun besar, dan fasilitas air seru lainnya.
+Ini pilihan klasik di area Kuta, punya waterpark bertema dan Kids Club yang disukai anak-anak, biar si kecil bisa bermain sepuasnya. Area kolam renangnya dilengkapi seluncuran air, air terjun besar, dan berbagai fasilitas air seru lainnya.
 
 [Link Booking Hard Rock Hotel Bali](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=8650) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-982026/hard-rock-hotel-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/QP8x1KGB)
 
@@ -54,7 +62,7 @@ Ini pilihan klasik di area Kuta, punya water park bertema dan Kids Club yang dis
 
 ![Padma Resort Legian](https://images.gobaligo.id/vocus/vocus_4a9e5155fb4a0550b8d717a16896c0b1.jpg)
 
-Resor bintang lima di Legian ini punya water park ramah anak dan kolam renang yang luas. Buat keluarga, tempat ini surga banget buat liburan.
+Resor bintang lima di Legian ini punya area waterpark ramah anak dan kolam renang yang luas. Buat keluarga, tempat ini benar-benar surga liburan yang pas banget.
 
 [Link Booking Padma Resort Legian](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=45526) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-987222/padma-resort-legian/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/uvaiVUgR)
 
@@ -62,13 +70,23 @@ Resor bintang lima di Legian ini punya water park ramah anak dan kolam renang ya
 
 ![Bali Mandira Beach Resort](https://images.gobaligo.id/vocus/vocus_37799cdd2dd17680c1f49c0de7e07085.jpg)
 
-Resor di Legian ini punya lokasi pantai yang kece abis, lengkap dengan water park seru dan pilihan kolam renang yang variatif. Dijamin keluarga kamu bisa bersantai dan happy-happy aja.
+Resor di Legian ini punya lokasi pantai yang kece banget, dengan waterpark yang memikat dan pilihan kolam renang beragam, bikin keluarga kamu bisa menikmati waktu santai dan menyenangkan.
 
 [Link Booking Bali Mandira Beach Resort](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=45560) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-981654/mandira-beach-resort-and-spa-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/X8M89mcs)
 
+### **Bali Dynasty Resort**
+
+![Bali Dynasty Resort](https://images.gobaligo.id/images/2026-03/1774526253671-472073559.jpg)
+
+![Bali Dynasty Resort](https://images.gobaligo.id/images/2026-03/1774526253274-472073484.jpg)
+
+Terletak di Tuban, selatan Kuta, jalan kaki aja udah sampai ke area Waterbom Bali. Kolam anak-anak punya seluncuran air sepanjang 56 meter, plus seluncuran kecil, ember air raksasa yang tumpah, dan semprotan air—cocok buat anak-anak segala usia. Hotel ini juga punya Kupu Kupu Kids Club.
+
+[Link Booking Bali Dynasty Resort](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=10327) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685113/bali-dynasty-resort/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/cdzHLKA9)
+
 ## Seminyak
 
-（Baca juga: [60+ Rekomendasi Tempat Makan, Nongkrong & Main di Seminyak](/id/blog/seminyak-guide/)）
+（Baca juga: [60+ Rekomendasi Tempat Makan & Main di Seminyak](/id/blog/seminyak-guide/)）
 
 ### **FuramaXclusive Ocean Beach Seminyak**
 
@@ -84,87 +102,113 @@ Terletak di antara Seminyak dan Legian, resort bintang empat ini punya water par
 
 ![Grand Mirage Resort & Thalasso Bali](https://images.gobaligo.id/vocus/vocus_8532eeaf77d07f59c7e199b127cb6d61.jpg)
 
-Resort all-inclusive yang tenang di kawasan Benoa ini punya water park seru dan berbagai aktivitas menyenangkan — dijamin bikin si kecil betah.
+Ini resort all-inclusive yang tenang di kawasan Benoa, punya water park seru dan banyak aktivitas menarik — dijamin si kecil bakal happy banget.
 
-[Link Booking Grand Mirage Resort & Thalasso Bali](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=161923) [Booking](https://booking.tpm.li/rqksma1E)
+[Link Booking Grand Mirage Resort & Thalasso Bali](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=10335) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-7529731/grand-mirage-resort-and-thalasso-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/rqksma1E)
 
 ### **Hilton Bali Resort**
 
 ![Hilton Bali Resort](https://images.gobaligo.id/vocus/vocus_ec87a751b049af7eb5fb3000f0148d77.png)
 
-Resort bintang lima Hilton dengan kolam renang di tepi pantai, water park anak-anak, dan seluncuran air yang bikin nagih — pengalaman maksimal buat keluarga.
+Resor bintang lima Hilton dengan kolam renang tepi pantai, area bermain air anak-anak, dan seluncuran air sepanjang 30 meter — bikin liburan keluarga kamu makin maksimal.
 
-[Link Booking Hilton Bali Resort](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2484) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-982024/hilton-bali-resort/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/oG2USzo0)
+[Link booking Hilton Bali Resort](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2484) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-982024/hilton-bali-resort/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/oG2USzo0)
 
 ### **Grand Hyatt Bali**
 
 ![Grand Hyatt Bali](https://images.gobaligo.id/vocus/vocus_c1b7b7fa062317db2fdb4c3d4520180d.jpg)
 
-Resor mewah di Nusa Dua ini punya beberapa kolam renang, termasuk water park seru yang bikin anak-anak betah main air.
+Resor mewah di Nusa Dua ini punya beberapa kolam renang, termasuk taman air yang seru banget buat anak-anak main sepuasnya.
 
-[Link booking Grand Hyatt Bali](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=10334)
+[Link booking Grand Hyatt Bali](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=10334) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-982020/grand-hyatt-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/3jgcJuPr)
 
 ### **The Apurva Kempinski Bali**
 
 ![The Apurva Kempinski Bali](https://images.gobaligo.id/vocus/vocus_741f811c3881e8ac75e8e3941fa8a179.jpg)
 
-Resor bergaya Indonesia yang mewah ini punya seluncuran air bertingkat dan kolam utama yang bikin kagum — cocok banget buat liburan keluarga.
+Resor mewah bergaya Indonesia ini punya kolam anak dengan seluncuran air (buka setiap jam 8 pagi sampai 8 malam), plus kolam utama yang bikin takjub — cocok banget buat liburan keluarga.
 
-[Link booking The Apurva Kempinski Bali](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=5941544)
+[Link booking The Apurva Kempinski Bali](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=5941544) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-25195229/the-apurva-kempinski-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/QGYx9LPu)
 
 ### **The Westin Resort, Nusa Dua**
 
 ![The Westin Resort, Nusa Dua](https://images.gobaligo.id/vocus/vocus_9d587ffca074a227125e9a4f9308aac3.jpg)
 
-Resor di Nusa Dua ini punya kids club, seluncuran air, dan kolam renang luas — dijamin keluarga kamu nggak bakal bosen.
+Resor di Nusa Dua ini punya kids club, waterslide sepanjang 12 meter (cocok buat anak 4–12 tahun), dan kolam renang yang luas — dijamin keluarga kamu bakal betah banget main di sini.
 
-[Link booking The Westin Resort, Nusa Dua](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=104013)
+[Link Booking The Westin Resort, Nusa Dua](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=104013) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-992162/the-westin-resort-nusa-dua-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/FusIoeNm)
 
 ### **Holiday Inn Resort Bali Nusa Dua**
 
 ![Holiday Inn Resort Bali Nusa Dua](https://images.gobaligo.id/vocus/vocus_ff6c8a22e88ccf6084d4ba4121478000.jpg)
 
-Resor ramah keluarga di kawasan Tanjung Benoa ini punya lima kolam renang, termasuk water park warna-warni dan seluncuran air yang bikin momen seru bareng si kecil.
+Resor ramah keluarga di Tanjung Benoa ini punya lima kolam renang, termasuk water park dan waterslide warna-warni buat anak-anak — dijamin bikin momen liburan kamu dan si kecil jadi tak terlupakan.
 
-[Link Booking Holiday Inn Resort Bali Nusa Dua](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=884471)
+[Link Booking Holiday Inn Resort Bali Nusa Dua](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=884471) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-2144683/holiday-inn-resort-bali-nusa-dua-by-ihg/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/ZQyploPZ)
+
+### **Paradisus by Meliá Bali**
+
+![Paradisus by Meliá Bali](https://images.gobaligo.id/images/2026-05/1779332041253-850645752.jpg)
+
+![Paradisus by Meliá Bali](https://images.gobaligo.id/images/2026-05/1779332032685-850725743.jpg)
+
+Dulu namanya Meliá Bali, sekarang dibuka lagi Februari 2026 sebagai resor all-inclusive. Water park Aquazone di dalamnya punya empat waterslide, plus kolam renang anak di sampingnya — ini yang paling baru di daftar ini. Info lebih lengkap soal tipe kamar dan restoran bisa cek di [ulasan Paradisus by Meliá Bali](/id/blog/Paradisus-by-Melia-Bali/).
+
+[Link Booking Paradisus by Meliá Bali](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=10347) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-987211/paradisus-by-meli-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/squT1Nf0)
+
+### **Mulia Resort**
+
+![Mulia Resort](https://images.gobaligo.id/images/2026-04/1775128751709-splash-pool-for-children.jpg)
+
+Splash Pool khusus anak-anak punya waterslide, ember tumpah, dan semprotan air — buka dari jam 7 pagi sampai 7 malam buat anak usia 3–12 tahun, wajib ditemani orang tua. Ada juga kids club. Baca selengkapnya: [Review Mulia Resort](/id/blog/mulia-resort-bali-luxury/).
+
+[Link Booking Mulia Resort](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=6532982) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-987213/mulia-resort/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/4WETQION)
+
+### **The Ritz-Carlton Bali**
+
+![The Ritz-Carlton Bali](https://images.gobaligo.id/images/2026-03/1774508566769-433346589.jpg)
+
+Kids club Ritz Kids di The Ritz-Carlton punya kolam renang sendiri lengkap dengan seluncuran kecil, cocok banget buat anak-anak yang masih kecil. Ritz Kids gratis, buka setiap hari jam 9 pagi sampai jam 6 sore, aktivitasnya untuk usia 4 sampai 12 tahun. Kalau anaknya lebih kecil, harus ditemani orang tua.
+
+[Link Booking The Ritz-Carlton Bali](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=782765) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-1716859/the-ritz-carlton-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/TZi2V2VD)
 
 ## Jimbaran
 
-（Baca juga: [28 Tempat Wisata Seru di Jimbaran yang Wajib Kamu Kunjungi](/id/blog/jimbaran-guide/)）
+（Baca juga: [Panduan Lengkap 28 Tempat Wisata Seru di Jimbaran](/id/blog/jimbaran-guide/)）
 
 ### **AYANA Resort, Bali**
 
 ![AYANA Resort, Bali](https://images.gobaligo.id/vocus/vocus_5adf4aacc4cca8b902ecb041966b40c7.jpg)
 
-AYANA Resort yang terletak di tebing Jimbaran ini adalah resort mewah di kawasan AYANA, dengan pemandangan Samudra Hindia yang bikin speechless. Resort ini punya 14 kolam renang berbeda yang tersebar di empat resort terpisah tapi saling terhubung. Ini adalah salah satu resort paling populer di Bali, cek juga [panduan lengkap menginap di Ayana](/id/blog/ayana-resort-bali-guide/) yang sudah kami buat. Kolam anak-anak dilengkapi dua seluncuran air, bikin si kecil serasa petualang di hutan tropis.
+AYANA Resort yang terletak di tebing Jimbaran ini adalah resort mewah di kawasan AYANA, dengan pemandangan Samudra Hindia yang bikin speechless. Resort ini punya 14 kolam renang berbeda yang tersebar di 4 resort yang terpisah tapi saling terhubung. Ini salah satu resort paling populer di Bali, cek [panduan lengkap Ayana](/id/blog/ayana-resort-bali-guide/) yang udah kita bahas. Kolam anak-anaknya dilengkapi dua seluncuran air, bikin anak-anak serasa petualang di hutan tropis.
 
-[Link Booking AYANA Resort](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=6504)
+[Link Booking AYANA Resort](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=6504) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-711373/ayana-resort-and-spa-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/e67qwSXY)
 
 ### **RIMBA Jimbaran BALI by AYANA**
 
 ![RIMBA Jimbaran BALI by AYANA](https://images.gobaligo.id/vocus/vocus_3c38aa29ff9f3f91747039a95dcc12d3.jpg)
 
-RIMBA adalah resort yang lebih terjangkau dan modern di kawasan AYANA ESTATE, dengan instalasi seni yang keren, interior kekinian, dan pemandangan Samudra Hindia yang epik. Area anak-anak punya seluncuran air meliuk dua lantai, plus ada pool bar dan kursi malem yang tenggelam — makin nikmat sambil minum es dingin.
+RIMBA adalah resort di kompleks AYANA ESTATE yang harganya lebih ramah di kantong dan desainnya modern banget. Ada banyak instalasi seni, interior kekinian, plus pemandangan Samudra Hindia yang epik. Area anak-anak punya seluncuran air dua lantai yang meliuk-liuk, dekat juga ada pool bar dan sunken loungers — makin asyik sambil ngopi atau minum dingin.
 
-[Link Booking RIMBA by AYANA Bali](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=489045)
+[Link booking RIMBA by AYANA Bali](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=489045) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-987799/rimba-jimbaran-bali-by-ayana/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/5Tw3lsbE)
 
 ### **Movenpick Resort and Spa Jimbaran**
 
 ![Movenpick Resort and Spa Jimbaran](https://images.gobaligo.id/vocus/vocus_b5efe1510f084d914feca6bba6128a01.jpg)
 
-Resor bintang lima di Jimbaran ini punya water park anak-anak yang seru banget, bikin si kecil betah main seharian. Kolam renang utamanya melingkari seluruh bangunan, kamu bisa berenang puas, plus ada juga hot tub yang menggelembung. 
+Resort bintang lima di Jimbaran ini punya water park anak-anak yang seru banget — si kecil bisa puas main di sana. Kolam renang utamanya melingkari seluruh bangunan, kamu bisa berenang keliling, plus ada hot tub yang bergelembung buat relaksasi.
 
 [Link booking Movenpick Resort and Spa Jimbaran](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1615522) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-6373265/movenpick-resort-and-spa-jimbaran-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/JMjDzQtC)
 
 ## Sanur
 
-(Baca juga: [Panduan Wisata Sanur](/id/blog/sanur-travel-map/))
+（Baca juga: [Peta Panduan Sanur](/id/blog/sanur-travel-map/)）
 
 ### Prama Sanur Beach Bali
 
 ![Prama Sanur Beach Bali](https://images.gobaligo.id/vocus/vocus_6d8c6de0de7c326d7b96fc760283790a.jpg)
 
-Terletak di tepi pantai Sanur, Prama Sanur Beach Hotel punya banyak aktivitas ramah anak, termasuk Splash Zone yang super seru. Water park besar ini dilengkapi seluncuran air dan berbagai fasilitas air, dijamin keluarga kamu nggak bakal jauh dari keseruan.
+Terletak langsung di pinggir pantai Sanur, Prama Sanur Beach Hotel punya banyak aktivitas ramah anak, termasuk Splash Zone yang super seru. Water park besar ini dilengkapi seluncuran air dan berbagai fasilitas air lainnya — dijamin keluarga kamu nggak akan jauh dari keseruan.
 
 [Link booking Prama Sanur Beach Bali](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=5354) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-987821/prama-sanur-beach-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/cUm4BxmR)
 
@@ -172,7 +216,7 @@ Terletak di tepi pantai Sanur, Prama Sanur Beach Hotel punya banyak aktivitas ra
 
 ![Prime Plaza Suites Sanur](https://images.gobaligo.id/vocus/vocus_7f99a7e16cd34990a45592b944746edc.jpg)
 
-Prime Plaza Suites Sanur adalah salah satu destinasi liburan keluarga favorit di Bali. Area water park anak-anaknya punya seluncuran air setinggi 30 meter yang seru dan kolam dangkal, bener-bener surga buat anak-anak. Selain itu, resor ini juga menyediakan kids club gratis, di mana anak-anak bisa bermain di playground outdoor, area permainan indoor, dan zona PS4.
+Prime Plaza Suites Sanur adalah salah satu destinasi liburan keluarga favorit di Bali. Area water park anak-anaknya dilengkapi seluncuran air sepanjang 30 meter yang seru dan kolam dangkal, bener-bener surga buat anak-anak. Selain itu, resort ini juga punya kids club gratis, di mana anak-anak bisa bermain di playground outdoor, area bermain indoor, dan zona PS4.
 
 [Link booking Prime Plaza Suites Sanur](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=196589) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685038/prime-plaza-suites-sanur-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/S4NVNfoQ)
 
@@ -180,21 +224,33 @@ Prime Plaza Suites Sanur adalah salah satu destinasi liburan keluarga favorit di
 
 ![烏布 Ubud](https://images.gobaligo.id/vocus/vocus_3b5571bf2988db848cdf0c08b20164cb.png)
 
-（Baca juga: [Panduan Lengkap Aktivitas Liburan Keluarga di Ubud: 55 Kegiatan Seru Bareng Anak!](/id/blog/ubud-with-kids-guide/)）
+（Baca juga: [Panduan Lengkap Aktivitas Liburan Keluarga di Ubud: 55 Kegiatan Seru buat Anak-anak!](/id/blog/ubud-with-kids-guide/)）
 
-Hotel dan resort di kawasan Ubud, Bali, memang nggak punya water slide, tapi tetap banyak pilihan kece buat liburan keluarga. Ini dia sepuluh hotel/resort ramah keluarga yang jadi favorit di ulasan Tripadvisor. Langsung klik aja link-nya buat cek sendiri:
+Hotel atau resort di Ubud jarang banget yang punya seluncuran air. Sejauh ini yang kami temukan cuma satu ini:
+
+### **Soulshine Bali**
+
+![Soulshine Bali](https://images.gobaligo.id/images/2026-03/1774540171895-409156505.jpg)
+
+Terletak di Mas, selatan Ubud, di samping kolam renang utama ada seluncuran air yang langsung nyemplung ke kolam. Dikelilingi pohon kelapa dan sawah. Suasananya santai dengan nuansa musik dan yoga. Seluncurannya langsung ke kolam utama, jadi lebih cocok buat anak besar yang udah bisa berenang. Kalau nggak nginep, kamu juga bisa beli day pass untuk akses kolam.
+
+[Link booking Soulshine Bali](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2978867) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-9203399/soulshine-resort-ubud/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/djqgcgo8)
+
+### Akomodasi Keluarga Lain di Ubud (Tanpa Seluncuran Air)
+
+Kalau waterpark bukan prioritas utama, Ubud tetap punya banyak tempat asyik buat liburan keluarga. Ini dia 10 hotel/resort ramah keluarga yang jadi favorit di ulasan Tripadvisor — tinggal klik link-nya aja ya:
 
 1. [Pramana Watu Kurung](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=4350990) [Booking](https://booking.tpm.li/s5gszWgA) — Ada aktivitas dan games khusus keluarga, bikin momen seru bareng orang tersayang.
-2. [The Udaya Resorts & Spa](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1636392) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-6640884/the-udaya-resorts-and-spa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/cF2UPvoh) — Punya suite keluarga dan segudang aktivitas seru, bikin liburan di Bali makin asyik.
-3. [Adiwana Resort Jembawan](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1617762) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-6274017/adiwana-resort-jembawan/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/T3dzFTH6) — Fasilitas dan aktivitas keluarga lengkap, ajak seluruh anggota keluarga eksplorasi budaya Ubud.
-4. [Maya Ubud Resort & Spa](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=7534) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685363/maya-ubud-resort-and-spa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/jDDWgLu7) — Pilihan akomodasi ramah keluarga plus aktivitas seru, bikin kamu rileks dan nikmatin liburan.
-5. [Arkamara Dijiwa Ubud](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=31637580) [Booking](https://booking.tpm.li/EB1LKLZD) — Kamar keluarga luas dan nyaman, ditambah aktivitas yang bikin suasana keluarga makin hangat.
-6. [Korurua Dijiwa Ubud](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2801744) [Booking](https://booking.tpm.li/YigptWrF) — Tipe kamar keluarga dan aneka aktivitas seru, bikin interaksi keluarga makin kompak.
-7. [Adiwana Monkey Forest](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=6420143) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-26440062/adiwana-monkey-forest/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/NPg5sMeT) — Lokasinya dekat Monkey Forest, anak-anak bisa dekat dengan alam dan nikmatin nuansa khas Ubud.
+2. [The Udaya Resorts & Spa](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1636392) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-6640884/the-udaya-resorts-and-spa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/cF2UPvoh) — Punya suite keluarga dan banyak kegiatan seru, bikin kamu dan anak-anak betah di Bali.
+3. [Adiwana Resort Jembawan](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1617762) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-6274017/adiwana-resort-jembawan/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/T3dzFTH6) — Fasilitas dan aktivitas keluarga lengkap, ajak seluruh keluarga eksplor budaya Ubud.
+4. [Maya Ubud Resort & Spa](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=7534) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685363/maya-ubud-resort-and-spa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/jDDWgLu7) — Pilihan akomodasi ramah keluarga plus aktivitas seru, bikin liburan makin santai.
+5. [Arkamara Dijiwa Ubud](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=31637580) [Booking](https://booking.tpm.li/EB1LKLZD) — Kamar keluarga luas dan nyaman, ada kegiatan seru yang bikin suasana makin hangat.
+6. [Korurua Dijiwa Ubud](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=2801744) [Booking](https://booking.tpm.li/YigptWrF) — Tipe kamar keluarga dan aneka aktivitas menarik, bikin quality time makin berkesan.
+7. [Adiwana Monkey Forest](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=6420143) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-26440062/adiwana-monkey-forest/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/NPg5sMeT) — Dekat Monkey Forest, anak-anak bisa dekat dengan alam dan nikmati nuansa khas Ubud.
 8. [The Sankara Suite & Villas By Pramana](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=5930860) — Fasilitas dan aktivitas ramah keluarga, bikin momen mewah bareng orang tersayang.
-9. [Dwaraka The Royal Villas](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1030641) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-3913616/dwaraka-the-royal-villas/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/48vW2DzN) — Gaya unik dan aktivitas keluarga, bikin pengalaman liburan keluarga makin menyenangkan.
-10. [Komaneka at Bisma](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=161671) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685366/komaneka-at-bisma-ubud/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/pYNjTiX0) — Akomodasi keluarga yang nyaman dan beragam aktivitas, bikin kamu betah di Ubud.
+9. [Dwaraka The Royal Villas](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=1030641) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-3913616/dwaraka-the-royal-villas/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/48vW2DzN) — Gaya unik dan aktivitas keluarga, bikin liburan makin asyik.
+10. [Komaneka at Bisma](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=161671) [Trip](https://hk.trip.com/hotels/bali-hotel-detail-685366/komaneka-at-bisma-ubud/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707) [Booking](https://booking.tpm.li/pYNjTiX0) — Akomodasi keluarga nyaman dan beragam aktivitas, bikin waktu di Ubud makin berkesan.
 
-Resort mana pun yang kamu pilih, di surga liburan ini pasti bisa ciptakan momen keluarga penuh tawa dan kenangan indah. Keajaiban Bali ada di banyaknya cara untuk bikin liburan keluarga jadi tak terlupakan, penuh cerita yang bakal dikenang sepanjang masa. Langkahkan kaki di pulau dengan sinar matahari, pasir putih, dan angin sepoi-sepoi ini, jelajahi bersama orang tersayang, dan rasakan puncak keseruan keluarga. Semoga kamu punya waktu yang indah dan nggak terlupakan di Bali!
+Resort mana pun yang kamu pilih, dijamin bakal bikin liburan keluarga penuh tawa dan kenangan manis. Keajaiban Bali itu ada di banyaknya cara untuk bikin momen keluarga jadi tak terlupakan — bawa pulang cerita seru yang bakal dikenang selamanya. Di pulau dengan sinar matahari, pasir putih, dan angin sepoi ini, ajak orang tersayang buat eksplorasi dan rasakan serunya quality time. Semoga liburanmu di Bali penuh kebahagiaan dan momen yang nggak terlupakan!
 
 {{block:住宿}}
