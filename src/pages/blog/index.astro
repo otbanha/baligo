@@ -671,8 +671,8 @@ const socialLinks = [
 </body>
 
 <script is:inline define:vars={{ featuredData, postsUrl, youtubeVideos, accommodations, accommodationPins, top5Posts, blogBase }}>
-  // 卡片縮圖走 CF Image Transformations，規則同 src/lib/cfImage.ts
-  const cfImg = (s, w) => s && s.startsWith('https://images.gobaligo.id/') && !s.includes('/cdn-cgi/') ? 'https://images.gobaligo.id/cdn-cgi/image/width=' + w + ',quality=75,format=auto,fit=scale-down/' + s.slice(27) : s;
+  // 卡片縮圖走 wsrv.nl，規則同 src/lib/cfImage.ts
+  const cfImg = (s, w) => s && s.startsWith('https://images.gobaligo.id/') && !s.includes('/cdn-cgi/') ? 'https://wsrv.nl/?url=' + encodeURIComponent(s) + '&w=' + w + '&q=75&we&output=webp&n=-1' : s;
   window.addEventListener('DOMContentLoaded', () => {
     // 文章清單另外載入；篩選、搜尋、分頁等 JSON 到了再執行
     let allPostsData = [];
