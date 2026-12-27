@@ -330,7 +330,7 @@ Candidasa 正在做大規模海岸保護工程，官方名稱是 Bali Beach Cons
 
 ### Candidasa 有沙灘嗎？
 
-鎮上只有小塊沙灣。去 Virgin Beach、Bias Tugel 或 Blue Lagoon。
+有，但別期待渡假村門口就是長沙灘。海邊飯店很多是直接蓋在海堤上，看得到海、下不了沙灘；有些門口有一小塊沙灣，常常退潮才露出來。Sengkidu、Mendira 那一段有部分飯店前面是沙灘，不過海岸工程期間有些暫時封閉。想要正經的沙灘，去 Virgin Beach、Bias Tugel 或 Blue Lagoon。訂房前直接問飯店「現在門口走得到沙灘嗎」。
 
 ### 適合帶小孩嗎？
 
