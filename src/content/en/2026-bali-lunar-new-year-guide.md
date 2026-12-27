@@ -20,8 +20,10 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_1cd864d35a9c59653bd10f1073ea58ac.png'
 originalUrl: 'https://vocus.cc/article/65a211a1fd89780001cfcd58'
 lang: en
-_srcHash: 791c075abde39aaa48611ca605ab3965
+_srcHash: 11d81064b08391e2460eceaa23f07e23
 ---
+> 📢 **The 2027 edition is out**: This is the 2026 version. Travelling in 2027? Read the [2027 Bali Chinese New Year family travel guide](/en/blog/2027-bali-lunar-new-year-guide/).
+
 Chinese New Year is a peak travel season in Bali, attracting tourists from around the world, especially from East Asian countries where it is the only long holiday of the year.
 
 ![【2026版】農曆新年峇里島家庭旅遊攻略：春節的機票、簽證、交通、景點、注意事項全攻略](https://images.gobaligo.id/vocus/vocus_aedb411b6e226d4dabf13a829b7b4a0e.png)

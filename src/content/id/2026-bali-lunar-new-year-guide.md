@@ -17,9 +17,11 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_1cd864d35a9c59653bd10f1073ea58ac.png'
 originalUrl: 'https://vocus.cc/article/65a211a1fd89780001cfcd58'
 lang: id
-_srcHash: 791c075abde39aaa48611ca605ab3965
+_srcHash: 11d81064b08391e2460eceaa23f07e23
 _translateIncomplete: true
 ---
+> 📢 **Edisi 2027 sudah terbit**: Ini versi 2026. Untuk berangkat 2027, baca [Panduan liburan keluarga Imlek 2027 di Bali](/id/blog/2027-bali-lunar-new-year-guide/).
+
 Tahun Baru Imlek adalah musim liburan paling ramai di Bali, setiap tahunnya menarik wisatawan dari seluruh dunia untuk berlibur, terutama di kawasan Asia Timur, negara-negara yang menjadikan Tahun Baru Imlek sebagai satu-satunya liburan panjang dalam setahun.
 
 ![【2026版】農曆新年峇里島家庭旅遊攻略：春節的機票、簽證、交通、景點、注意事項全攻略](https://images.gobaligo.id/vocus/vocus_aedb411b6e226d4dabf13a829b7b4a0e.png)

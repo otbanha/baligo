@@ -14,8 +14,10 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_1cd864d35a9c59653bd10f1073ea58ac.png'
 originalUrl: 'https://vocus.cc/article/65a211a1fd89780001cfcd58'
 lang: zh-cn
-_srcHash: 791c075abde39aaa48611ca605ab3965
+_srcHash: 11d81064b08391e2460eceaa23f07e23
 ---
+
+> 📢 **2027 年版已发布**：本文为 2026 版，2027 年过年出发请看[【2027版】农历新年巴厘岛家庭旅游攻略](/zh-cn/blog/2027-bali-lunar-new-year-guide/)。
 
 农历新年是巴厘岛的热门旅游旺季，每年都会吸引来自世界各地的游客前来度假，尤其是在东亚这一带，将农历新年当作一年之中唯一长假的的国家。
 

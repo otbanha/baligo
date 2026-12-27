@@ -14,8 +14,10 @@ tags:
 heroImage: 'https://images.gobaligo.id/vocus/vocus_1cd864d35a9c59653bd10f1073ea58ac.png'
 originalUrl: 'https://vocus.cc/article/65a211a1fd89780001cfcd58'
 lang: zh-hk
-_srcHash: 791c075abde39aaa48611ca605ab3965
+_srcHash: 11d81064b08391e2460eceaa23f07e23
 ---
+
+> 📢 **2027 年版已經出咗**：本文係 2026 版，2027 年過年出發請睇[【2027版】農曆新年峇里島家庭旅遊攻略](/zh-hk/blog/2027-bali-lunar-new-year-guide/)。
 
 農曆新年係峇里島嘅熱門旅遊旺季，每年都會吸引世界各地嘅遊客嚟度假，尤其係東亞呢一帶，將農曆新年當做一年之中唯一長假嘅國家。
 

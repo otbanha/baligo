@@ -16,9 +16,11 @@ originalUrl: 'https://vocus.cc/article/698202dcfd89780001016bf7'
 category:
   - 美食景點活動
 lang: zh-cn
-_srcHash: f201bb0c989651e02b75c7a80aa3e31a
+_srcHash: da8c86e453e29a3836d2ae1cd4f02cd8
 _translateIncomplete: true
 ---
+
+> 📢 **2027 年版已发布**：本文为 2026 年的活动信息，2027 年过年请看[2027巴厘岛农历新年活动整理：除夕大餐、舞狮与分区酒店信息](/zh-cn/blog/bali-chinese-new-year-2027/)。
 
 2026 年是农历「火马年」，**巴厘岛**的农历新年（印尼称 Imlek）庆祝活动非常丰富，主要集中在 **2 月 16 日（除夕）**与 **2 月 17 日（大年初一）**，部分庆典甚至持续到 3 月初的元宵节。
 

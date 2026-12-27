@@ -16,8 +16,10 @@ originalUrl: 'https://vocus.cc/article/698202dcfd89780001016bf7'
 category:
   - 美食景點活動
 lang: zh-hk
-_srcHash: f201bb0c989651e02b75c7a80aa3e31a
+_srcHash: da8c86e453e29a3836d2ae1cd4f02cd8
 ---
+
+> 📢 **2027 年版已經出咗**：本文係 2026 年嘅活動資訊，2027 年過年請睇[2027峇里島農曆新年活動整理：除夕大餐、舞獅同分區酒店資訊](/zh-hk/blog/bali-chinese-new-year-2027/)。
 
 2026 年係農曆「火馬年」，**峇里島**嘅農曆新年（印尼叫 Imlek）慶祝活動好豐富，主要集中喺 **2 月 16 日（年三十）**同 **2 月 17 日（年初一）**，部分慶典甚至會持續到 3 月初嘅元宵節。
 

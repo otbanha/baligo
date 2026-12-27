@@ -16,8 +16,10 @@ originalUrl: 'https://vocus.cc/article/698202dcfd89780001016bf7'
 category:
   - 美食景點活動
 lang: en
-_srcHash: f201bb0c989651e02b75c7a80aa3e31a
+_srcHash: da8c86e453e29a3836d2ae1cd4f02cd8
 ---
+> 📢 **The 2027 edition is out**: This article covers 2026. For 2027, read [Bali Chinese New Year 2027: dinners, lion dances and hotels by area](/en/blog/bali-chinese-new-year-2027/).
+
 2026 is the Lunar 'Fire Horse Year,' and **Bali**'s Chinese New Year (locally called Imlek) celebrations are vibrant, centering on **February 16 (New Year's Eve)** and **February 17 (New Year's Day)**, with some festivities extending into early March for the Lantern Festival.
 
 Here's your guide to **Bali's Chinese New Year events**:
