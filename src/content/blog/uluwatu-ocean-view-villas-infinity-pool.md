@@ -5,7 +5,7 @@ description: 2027 版烏魯瓦圖 Villa 推薦，精選 16 間海景別墅與無
 pubDate: 2027-01-05
 pubHour: 20
 updatedDate: 2026-12-27
-contentUpdatedAt: '2026-12-27T17:34:30+08:00'
+contentUpdatedAt: '2026-12-27T17:41:42+08:00'
 category:
   - 住宿推薦
 tags:
