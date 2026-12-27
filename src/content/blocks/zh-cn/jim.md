@@ -3,7 +3,7 @@ title: jim
 type: normal
 randomCount: 5
 lang: zh-cn
-_srcHash: 703be3cb406da990249661e61800ed6c
+_srcHash: 1a135b9bce5f3e3e91a7930912f587b8
 ---
 ## 更多金巴兰吃喝玩乐介绍
 
@@ -16,5 +16,5 @@ _srcHash: 703be3cb406da990249661e61800ed6c
 - [巴厘岛住宿推荐：10+ 无敌海景金巴兰住宿篇](/zh-cn/blog/jimbaran-beachfront-hotels-guide/)
 - [【2026 巴厘岛 AYANA 全攻略】Rock Bar 预约密技](/zh-cn/blog/ayana-resort-bali-guide/)
 - [巴厘岛18家 kids club 亲子度假村｜库塔、水明漾、坎古、金巴兰、乌鲁瓦图、乌布适合家庭度假的最佳选择](/zh-cn/blog/bali-family-resorts-kids-club/)
-- [巴厘岛亲子乐园：十五家拥有滑水道溜滑梯的亲子度假村](/zh-cn/blog/bali-family-resorts-water-slides/)
+- [巴厘岛亲子乐园：二十家拥有滑水道溜滑梯的亲子度假村](/zh-cn/blog/bali-family-resorts-water-slides/)
 - [巴厘岛团体自由行旅游：金巴兰包栋villa 三房/四房/五房/六房以上的家庭别墅住宿推荐](/zh-cn/blog/bali-group-villa-stay/)
