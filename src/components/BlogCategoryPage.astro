@@ -253,7 +253,7 @@ const basePathMap = categoryPathMap(cat);
         </section>
       )}
 
-      <AccomBrowse items={browse.items} ui={accomUi} blogBase={blogBase} checked={browse.checked} areaPages={areaPages} part="lists" />
+      <AccomBrowse items={browse.items} ui={accomUi} blogBase={blogBase} checked={browse.checked} areaPages={areaPages} part="lists" more={moreText} />
 
       {hotelPicks.areas.length > 0 && accomUi && (
         <section class="cat-hotel-picks">
@@ -427,13 +427,14 @@ const basePathMap = categoryPathMap(cat);
   .pillar-card-cta { display: inline-block; background: #1a6b4a; color: #fff; font-size: 0.88em; font-weight: 700; padding: 0.5em 1.1em; border-radius: 8px; text-decoration: none; transition: background 0.2s; }
   .pillar-card-cta:hover { background: #155c3e; text-decoration: none; }
 
-  .cat-intro { margin-bottom: 2em; font-size: 0.97em; line-height: 1.78; color: #3a4a5a; }
+  .cat-intro { margin-bottom: 3em; font-size: 1.02em; line-height: 2; color: #3a4a5a; }
+  .cat-intro p { margin: 0 0 1.2em; }
 
   /* 區域比較表 */
-  .cat-area-table-wrap { margin-bottom: 2.6em; }
+  .cat-area-table-wrap { margin-bottom: 4.5em; }
   .cat-area-table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 10px; border: 1px solid rgba(10,61,107,0.12); }
   .cat-area-table { width: 100%; min-width: 620px; border-collapse: collapse; font-size: 0.88em; background: #fff; }
-  .cat-area-table th, .cat-area-table td { padding: 0.7em 0.85em; text-align: left; border-bottom: 1px solid rgba(10,61,107,0.09); vertical-align: middle; }
+  .cat-area-table th, .cat-area-table td { padding: 1em 0.85em; text-align: left; border-bottom: 1px solid rgba(10,61,107,0.09); vertical-align: middle; }
   .cat-area-table thead th { background: var(--ocean, #0a3d6b); color: #fff; font-weight: 600; white-space: nowrap; }
   .cat-area-table tbody tr:last-child th, .cat-area-table tbody tr:last-child td { border-bottom: none; }
   .cat-area-table tbody tr:nth-child(even) { background: rgba(10,61,107,0.025); }
@@ -443,7 +444,7 @@ const basePathMap = categoryPathMap(cat);
   .cat-area-table .area-link:hover { text-decoration: underline; }
   .cat-area-table .area-link-all { display: block; margin-top: 0.3em; font-weight: 500; color: #b8860b; }
 
-  .cat-group { margin-bottom: 2.4em; scroll-margin-top: var(--anchor-gap, 24px); }
+  .cat-group { margin-bottom: 4.5em; scroll-margin-top: var(--anchor-gap, 24px); }
 
   .cat-group-title {
     font-size: 1.35em;
@@ -521,7 +522,7 @@ const basePathMap = categoryPathMap(cat);
   .cat-resource-item { padding: 0.55em 0.3em; }
 
   /* FAQ */
-  .cat-faq { margin: 2.4em 0; }
+  .cat-faq { margin: 4.5em 0; }
   .cat-faq-list { display: flex; flex-direction: column; gap: 0.6em; }
   .cat-faq-item { border: 1px solid rgba(197, 160, 89, 0.25); border-radius: 10px; background: #fff; padding: 0 1em; transition: box-shadow 0.2s; }
   .cat-faq-item[open] { box-shadow: 0 2px 12px rgba(10, 22, 40, 0.06); }
@@ -558,14 +559,14 @@ const basePathMap = categoryPathMap(cat);
     .cat-article-desc { display: none; }
   }
   /* 住宿推薦：編輯精選飯店表（同繁中 [cat].astro） */
-  .cat-hotel-picks { margin-bottom: 2.6em; }
+  .cat-hotel-picks { margin-bottom: 4.5em; }
   .cat-hotel-intro {
     font-size: 0.88em;
     color: #4a5a6a;
     line-height: 1.7;
     margin: 0 0 1.2em;
   }
-  .cat-hotel-area { margin-bottom: 1.4em; }
+  .cat-hotel-area { margin-bottom: 2.8em; }
   .cat-hotel-area-title {
     font-size: 0.97em;
     font-weight: 700;

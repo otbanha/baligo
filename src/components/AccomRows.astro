@@ -1,0 +1,33 @@
+---
+// 住宿推薦分組清單：每組先顯示 5 篇，其餘收在 <details>（連結仍在 HTML 裡，爬蟲讀得到）
+interface Props { rows: { href: string; title: string; meta: string }[]; more: { open: (n: number) => string; close: string }; }
+const { rows, more } = Astro.props;
+const shown = rows.length > 7 ? rows.slice(0, 5) : rows;
+const rest = rows.slice(shown.length);
+---
+
+<ul class="rows">
+  {shown.map(r => <li><a href={r.href}>{r.title}</a><span>{r.meta}</span></li>)}
+</ul>
+{rest.length > 0 && (
+  <details>
+    <summary><span class="open">{more.open(rows.length)}</span><span class="close">{more.close}</span></summary>
+    <ul class="rows">
+      {rest.map(r => <li><a href={r.href}>{r.title}</a><span>{r.meta}</span></li>)}
+    </ul>
+  </details>
+)}
+
+<style>
+  .rows { list-style: none; margin: 0; padding: 0; }
+  .rows li { padding: 0.95em 0; border-bottom: 1px solid rgba(197, 160, 89, 0.25); }
+  .rows a { display: block; color: var(--ocean, #0a3d6b); font-size: 1rem; font-weight: 600; line-height: 1.6; text-decoration: none; }
+  .rows a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .rows span { display: block; margin-top: 0.3em; font-size: 0.85rem; color: #6b6b6b; }
+  summary { margin-top: 0.9em; padding: 0.7em 1em; border: 1px solid var(--header-bg); border-radius: 8px; color: var(--header-bg); font-weight: 600; text-align: center; cursor: pointer; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary:hover { background: #eef2f8; }
+  summary:focus-visible { outline: 3px solid #f5b942; outline-offset: 2px; }
+  .close, details[open] .open { display: none; }
+  details[open] .close { display: inline; }
+</style>

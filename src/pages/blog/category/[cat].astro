@@ -123,7 +123,7 @@ const CAT_CONFIG: Record<string, {
     pillarTitle: '不知道住哪一區？先看這篇分區比較',
     pillarText: '讀「峇里島五大住宿區域比較」→',
     pillarDesc: '庫塔、水明漾、長谷、烏布、努沙杜瓦——一篇看懂每區優缺點、適合誰、價位與交通。選對區域，是訂房不踩雷的第一步。',
-    introHtml: `峇里島這麼大，第一次來最常卡關的就是「到底要住哪一區」。<strong>水明漾（Seminyak）</strong>時尚好逛、<strong>長谷（Canggu）</strong>衝浪文青、<strong>烏布（Ubud）</strong>森林療癒、<strong>烏魯瓦圖（Uluwatu）</strong>懸崖海景，<strong>努沙杜瓦／金巴蘭</strong>適合親子與蜜月，<strong>庫塔</strong>則最方便購物與機場過境。這一頁先用一張表把 8 大區的<strong>價位、適合誰、氛圍</strong>攤開來比，接著逐區列出我們實際寫過評測的<strong>人氣飯店與 Villa</strong>（含參考房價與房客評分），最後是依分區與主題整理的 ${allPosts.length} 篇<strong>峇里島住宿推薦</strong>——從一晚不到 30 美元的高 CP 值飯店，到懸崖無邊際泳池的頂奢<strong>私人泳池 Villa</strong>，幫你一次鎖定最適合的<strong>峇里島飯店</strong>與度假村。`,
+    introHtml: `峇里島這麼大，第一次來最常卡關的就是「到底要住哪一區」。<strong>水明漾（Seminyak）</strong>時尚好逛、<strong>長谷（Canggu）</strong>衝浪文青、<strong>烏布（Ubud）</strong>森林療癒、<strong>烏魯瓦圖（Uluwatu）</strong>懸崖海景，<strong>努沙杜瓦／金巴蘭</strong>適合親子與蜜月，<strong>庫塔</strong>則最方便購物與機場過境。</p><p>這一頁先用一張表把 8 大區的<strong>價位、適合誰、氛圍</strong>攤開來比，接著逐區列出我們實際寫過評測的<strong>人氣飯店與 Villa</strong>（含參考房價與房客評分），最後是依分區與主題整理的 ${allPosts.length} 篇<strong>峇里島住宿推薦</strong>——從一晚不到 30 美元的高 CP 值飯店，到懸崖無邊際泳池的頂奢<strong>私人泳池 Villa</strong>，幫你一次鎖定最適合的<strong>峇里島飯店</strong>與度假村。`,
     areaTable: {
       caption: '峇里島 8 大住宿區域比較——住哪一區最適合你？',
       headers: ['區域', '適合誰', '每晚價位', '氛圍・交通', '看住宿'],
@@ -492,7 +492,7 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
         </section>
       )}
 
-      <AccomBrowse items={browse.items} ui={accomUi} blogBase="/blog" checked={browse.checked} areaPages={areaPages} part="lists" />
+      <AccomBrowse items={browse.items} ui={accomUi} blogBase="/blog" checked={browse.checked} areaPages={areaPages} part="lists" more={{ open: n => `看全部 ${n} 篇`, close: '收起' }} />
 
       <!-- 編輯精選飯店（住宿推薦專屬）：把站上已有的 Agoda 快照與住宿評測接起來，
            讓這頁本身就點得出具名飯店，而不只是一份文章標題清單 -->
@@ -712,18 +712,14 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
   .pillar-card-cta:hover { background: #155c3e; text-decoration: none; }
 
   /* Intro */
-  .cat-intro {
-    margin-bottom: 2em;
-    font-size: 0.97em;
-    line-height: 1.78;
-    color: #3a4a5a;
-  }
+  .cat-intro { margin-bottom: 3em; font-size: 1.02em; line-height: 2; color: #3a4a5a; }
+  .cat-intro p { margin: 0 0 1.2em; }
 
   /* 區域比較表 */
-  .cat-area-table-wrap { margin-bottom: 2.6em; }
+  .cat-area-table-wrap { margin-bottom: 4.5em; }
   .cat-area-table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 10px; border: 1px solid rgba(10,61,107,0.12); }
   .cat-area-table { width: 100%; min-width: 620px; border-collapse: collapse; font-size: 0.88em; background: #fff; }
-  .cat-area-table th, .cat-area-table td { padding: 0.7em 0.85em; text-align: left; border-bottom: 1px solid rgba(10,61,107,0.09); vertical-align: middle; }
+  .cat-area-table th, .cat-area-table td { padding: 1em 0.85em; text-align: left; border-bottom: 1px solid rgba(10,61,107,0.09); vertical-align: middle; }
   .cat-area-table thead th { background: var(--ocean, #0a3d6b); color: #fff; font-weight: 600; white-space: nowrap; }
   .cat-area-table tbody tr:last-child th, .cat-area-table tbody tr:last-child td { border-bottom: none; }
   .cat-area-table tbody tr:nth-child(even) { background: rgba(10,61,107,0.025); }
@@ -742,14 +738,14 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
   .cat-updated-sep { margin: 0 0.5em; }
 
   /* 編輯精選飯店 */
-  .cat-hotel-picks { margin-bottom: 2.6em; }
+  .cat-hotel-picks { margin-bottom: 4.5em; }
   .cat-hotel-intro {
     font-size: 0.88em;
     color: #4a5a6a;
     line-height: 1.7;
     margin: 0 0 1.2em;
   }
-  .cat-hotel-area { margin-bottom: 1.4em; }
+  .cat-hotel-area { margin-bottom: 2.8em; }
   .cat-hotel-area-title {
     font-size: 0.97em;
     font-weight: 700;
@@ -784,7 +780,7 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
   }
 
   /* Groups */
-  .cat-group { margin-bottom: 2.4em; scroll-margin-top: var(--anchor-gap, 24px); }
+  .cat-group { margin-bottom: 4.5em; scroll-margin-top: var(--anchor-gap, 24px); }
 
   .cat-group-title {
     font-size: 1.35em;
@@ -873,7 +869,7 @@ const faqSchema = config.faqs && config.faqs.length > 0 ? {
   .cat-resource-item { padding: 0.55em 0.3em; }
 
   /* FAQ */
-  .cat-faq { margin: 2.4em 0; }
+  .cat-faq { margin: 4.5em 0; }
   .cat-faq-list { display: flex; flex-direction: column; gap: 0.6em; }
   .cat-faq-item {
     border: 1px solid rgba(197, 160, 89, 0.25);

@@ -5,11 +5,12 @@
  */
 import { BUDGET_BANDS, browseText, areaLabel, areaAnchor, bandOf, type BrowseItem } from '../lib/accomBrowse';
 import type { Ui } from '../lib/accomUi';
+import AccomRows from './AccomRows.astro';
 
 // part="nav"：頁面上方的區域／預算快速選單；part="lists"：完整分組清單
 // ui：該語言的介面文字（翻譯流程產生）；還沒翻譯好（null）就整個不顯示
-interface Props { items: BrowseItem[]; ui: Ui | null; blogBase: string; checked?: string; part?: 'nav' | 'lists'; areaPages?: Record<string, string>; }
-const { items: allItems, ui, blogBase, checked, part = 'lists', areaPages = {} } = Astro.props;
+interface Props { items: BrowseItem[]; ui: Ui | null; blogBase: string; checked?: string; part?: 'nav' | 'lists'; areaPages?: Record<string, string>; more?: { open: (n: number) => string; close: string }; }
+const { items: allItems, ui, blogBase, checked, part = 'lists', areaPages = {}, more } = Astro.props;
 const items = ui ? allItems : [];
 const t = ui ? browseText(ui) : (null as never);
 
@@ -38,6 +39,8 @@ const meta = (i: BrowseItem, withPrice: boolean) => {
   if (i.rating != null) parts.push(`${t.rating} ${i.rating.toFixed(1)}`);
   return parts.join(' · ');
 };
+const rows = (list: BrowseItem[], withPrice: (i: BrowseItem) => boolean) =>
+  list.map(i => ({ href: `${blogBase}/${i.slug}/`, title: i.title, meta: meta(i, withPrice(i)) }));
 ---
 
 {items.length > 0 && part === 'nav' && (
@@ -67,14 +70,7 @@ const meta = (i: BrowseItem, withPrice: boolean) => {
       {byBand.map(g => (
         <div class="cat-browse-group" id={`budget-${g.key}`}>
           <h3 class="cat-browse-h3">{t.bands[g.key]} <span class="cat-browse-count">· {t.articles(g.items.length)}</span></h3>
-          <ul class="cat-browse-list">
-            {g.items.map(i => (
-              <li>
-                <a href={`${blogBase}/${i.slug}/`}>{i.title}</a>
-                <span class="cat-browse-meta">{meta(i, true)}</span>
-              </li>
-            ))}
-          </ul>
+          <AccomRows rows={rows(g.items, () => true)} more={more!} />
         </div>
       ))}
       {checked && <p class="cat-browse-note">{t.note(checked)}</p>}
@@ -86,27 +82,13 @@ const meta = (i: BrowseItem, withPrice: boolean) => {
       {byArea.map(g => (
         <div class="cat-browse-group" id={areaAnchor(g.area)}>
           <h3 class="cat-browse-h3">{areaLabel(ui, g.area)} <span class="cat-browse-count">· {t.articles(g.items.length)}</span> {areaPages[g.area] && <a class="cat-browse-all" href={areaPages[g.area]}>{t.seeAll(g.items.length)}</a>}<a class="cat-browse-top" href="#by-area-nav">{t.backToNav}</a></h3>
-          <ul class="cat-browse-list">
-            {g.items.map(i => (
-              <li>
-                <a href={`${blogBase}/${i.slug}/`}>{i.title}</a>
-                <span class="cat-browse-meta">{meta(i, i.priceMid != null)}</span>
-              </li>
-            ))}
-          </ul>
+          <AccomRows rows={rows(g.items, i => i.priceMid != null)} more={more!} />
         </div>
       ))}
       {multi.length > 0 && (
         <div class="cat-browse-group" id="area-multi">
           <h3 class="cat-browse-h3">{t.multiArea} <span class="cat-browse-count">· {t.articles(multi.length)}</span> <a class="cat-browse-top" href="#by-area-nav">{t.backToNav}</a></h3>
-          <ul class="cat-browse-list">
-            {multi.map(i => (
-              <li>
-                <a href={`${blogBase}/${i.slug}/`}>{i.title}</a>
-                <span class="cat-browse-meta">{meta(i, i.priceMid != null)}</span>
-              </li>
-            ))}
-          </ul>
+          <AccomRows rows={rows(multi, i => i.priceMid != null)} more={more!} />
         </div>
       )}
     </section>
@@ -114,32 +96,23 @@ const meta = (i: BrowseItem, withPrice: boolean) => {
 )}
 
 <style>
-  .cat-jump { margin: 0 0 2.2em; padding: 1.1em 1.3em; background: #fffaf0; border: 1.5px solid rgba(197, 160, 89, 0.4); border-radius: 12px; scroll-margin-top: var(--anchor-gap, 80px); }
+  .cat-jump { margin: 0 0 4.5em; padding: 1.4em 1.5em 1.6em; background: #fffaf0; border: 1.5px solid rgba(197, 160, 89, 0.4); border-radius: 12px; scroll-margin-top: var(--anchor-gap, 80px); }
   .cat-jump-title { font-size: 1.02em; font-weight: 800; color: var(--ocean, #0a3d6b); margin: 0 0 0.7em; }
-  .cat-jump-label { font-size: 0.75em; font-weight: 700; letter-spacing: 0.06em; color: #b8860b; margin: 0.6em 0 0.35em; }
-  .cat-jump-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.45em; }
+  .cat-jump-label { font-size: 0.75em; font-weight: 700; letter-spacing: 0.06em; color: #b8860b; margin: 1.4em 0 0.6em; }
+  .cat-jump-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.7em; }
   .cat-jump-chips a { display: inline-block; padding: 0.4em 0.85em; border-radius: 999px; background: #fff; border: 1px solid rgba(10,61,107,0.22); color: var(--ocean, #0a3d6b); font-size: 0.85em; font-weight: 600; text-decoration: none; }
   .cat-jump-chips a:hover { background: var(--ocean, #0a3d6b); color: #fff; }
   .cat-jump-chips b { margin-left: 0.25em; color: #b8860b; }
   .cat-jump-chips a:hover b { color: #ffd98a; }
   .cat-browse-group { scroll-margin-top: var(--anchor-gap, 80px); }
   .cat-browse-count { font-weight: 500; color: #888; font-size: 0.9em; }
-  .cat-browse-all { margin-left: 0.8em; font-size: 0.8em; font-weight: 700; color: var(--ocean, #0a3d6b); text-decoration: none; }
+  .cat-browse-all { font-size: 0.8em; font-weight: 700; color: var(--ocean, #0a3d6b); text-decoration: none; }
   .cat-browse-all:hover { text-decoration: underline; }
-  .cat-browse-top { margin-left: 0.8em; font-size: 0.8em; font-weight: 500; color: #888; text-decoration: none; }
+  .cat-browse-top { margin-left: auto; white-space: nowrap; font-size: 0.8em; font-weight: 500; color: #888; text-decoration: none; }
   .cat-browse-top:hover { text-decoration: underline; }
-  .cat-browse { margin-bottom: 2.4em; }
-  .cat-browse-intro { font-size: 0.85em; color: #666; line-height: 1.6; margin: 0 0 1em; }
-  .cat-browse-group { margin-bottom: 1.2em; }
-  .cat-browse-h3 { font-size: 0.95em; font-weight: 700; color: #b8860b; margin: 0 0 0.4em; }
-  .cat-browse-list { list-style: none; margin: 0; padding: 0; }
-  .cat-browse-list li {
-    display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
-    gap: 0.2em 0.8em; padding: 0.5em 0.4em; border-bottom: 1px solid rgba(197, 160, 89, 0.12);
-  }
-  .cat-browse-list a { color: var(--ocean, #0a3d6b); font-size: 0.92em; font-weight: 600; text-decoration: none; line-height: 1.4; }
-  .cat-browse-list a:hover { text-decoration: underline; }
-  .cat-browse-meta { font-size: 0.78em; color: #777; white-space: nowrap; }
+  .cat-browse { margin-bottom: 4.5em; }
+  .cat-browse-intro { font-size: 0.9em; color: #666; line-height: 1.8; margin: 0.8em 0 2em; }
+  .cat-browse-group { margin-bottom: 3em; }
+  .cat-browse-h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3em 0.8em; font-size: 1.15rem; font-weight: 700; color: #8a6508; margin: 0; padding-bottom: 0.5em; border-bottom: 2px solid rgba(197, 160, 89, 0.5); }
   .cat-browse-note { font-size: 0.78em; color: #888; margin: 0.6em 0 0; }
-  @media (max-width: 600px) { .cat-browse-meta { white-space: normal; } }
 </style>

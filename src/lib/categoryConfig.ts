@@ -336,7 +336,7 @@ const ACCOM: Record<Lang, AccomStrings> = {
     pillarTitle: '不知道住哪一區？先看這篇分區比較',
     pillarText: '讀「峇里島五大住宿區域比較」→',
     pillarDesc: '庫塔、水明漾、長谷、烏布、努沙杜瓦——一篇看懂每區優缺點、適合誰、價位與交通。選對區域，是訂房不踩雷的第一步。',
-    introHtml: '峇里島這麼大，第一次來最常卡關的就是「到底要住哪一區」。<strong>水明漾（Seminyak）</strong>時尚好逛、<strong>長谷（Canggu）</strong>衝浪文青、<strong>烏布（Ubud）</strong>森林療癒、<strong>烏魯瓦圖（Uluwatu）</strong>懸崖海景，<strong>努沙杜瓦／金巴蘭</strong>適合親子與蜜月，<strong>庫塔</strong>則最方便購物與機場過境。這裡依「分區」與「主題」整理了 100+ 篇<strong>峇里島住宿推薦</strong>，從一晚不到 30 美元的高 CP 值飯店，到懸崖無邊際泳池的頂奢<strong>私人泳池 Villa</strong>，幫你快速鎖定最適合的<strong>峇里島飯店</strong>與度假村。',
+    introHtml: '峇里島這麼大，第一次來最常卡關的就是「到底要住哪一區」。<strong>水明漾（Seminyak）</strong>時尚好逛、<strong>長谷（Canggu）</strong>衝浪文青、<strong>烏布（Ubud）</strong>森林療癒、<strong>烏魯瓦圖（Uluwatu）</strong>懸崖海景，<strong>努沙杜瓦／金巴蘭</strong>適合親子與蜜月，<strong>庫塔</strong>則最方便購物與機場過境。</p><p>這裡依「分區」與「主題」整理了 100+ 篇<strong>峇里島住宿推薦</strong>，從一晚不到 30 美元的高 CP 值飯店，到懸崖無邊際泳池的頂奢<strong>私人泳池 Villa</strong>，幫你快速鎖定最適合的<strong>峇里島飯店</strong>與度假村。',
     relatedTitle: '📚 訂房前必看工具與攻略',
     relatedItems: [
       { path: 'blog/bali-accommodation-area-guide/', label: '🗺️ 峇里島五大住宿區域比較', desc: '庫塔、水明漾、長谷、烏布、努沙杜瓦怎麼選' },
@@ -365,7 +365,7 @@ const ACCOM: Record<Lang, AccomStrings> = {
     pillarTitle: '唔知住邊區好？先睇呢篇分區比較',
     pillarText: '睇「峇里島五大住宿區域比較」→',
     pillarDesc: '庫塔、水明漾、長谷、烏布、努沙杜瓦——一篇睇晒每區優缺點、啱邊個、價位同交通。揀啱區域，係訂房唔中伏嘅第一步。',
-    introHtml: '峇里島咁大，第一次嚟最常諗唔掂嘅就係「到底住邊區」。<strong>水明漾（Seminyak）</strong>時尚好行、<strong>長谷（Canggu）</strong>衝浪文青、<strong>烏布（Ubud）</strong>森林療癒、<strong>烏魯瓦圖（Uluwatu）</strong>懸崖海景，<strong>努沙杜瓦／金巴蘭</strong>啱親子同蜜月，<strong>庫塔</strong>就最方便購物同機場過境。呢度按「分區」同「主題」整理咗 100+ 篇<strong>峇里島住宿推薦</strong>，由一晚唔使 30 美元嘅抵玩酒店，到懸崖無邊際泳池嘅頂級<strong>私人泳池 Villa</strong>，幫你快速鎖定最啱嘅<strong>峇里島酒店</strong>同度假村。',
+    introHtml: '峇里島咁大，第一次嚟最常諗唔掂嘅就係「到底住邊區」。<strong>水明漾（Seminyak）</strong>時尚好行、<strong>長谷（Canggu）</strong>衝浪文青、<strong>烏布（Ubud）</strong>森林療癒、<strong>烏魯瓦圖（Uluwatu）</strong>懸崖海景，<strong>努沙杜瓦／金巴蘭</strong>啱親子同蜜月，<strong>庫塔</strong>就最方便購物同機場過境。</p><p>呢度按「分區」同「主題」整理咗 100+ 篇<strong>峇里島住宿推薦</strong>，由一晚唔使 30 美元嘅抵玩酒店，到懸崖無邊際泳池嘅頂級<strong>私人泳池 Villa</strong>，幫你快速鎖定最啱嘅<strong>峇里島酒店</strong>同度假村。',
     relatedTitle: '📚 訂房前必睇工具同攻略',
     relatedItems: [
       { path: 'blog/bali-accommodation-area-guide/', label: '🗺️ 峇里島五大住宿區域比較', desc: '庫塔、水明漾、長谷、烏布、努沙杜瓦點揀' },
@@ -399,7 +399,7 @@ const ACCOM: Record<Lang, AccomStrings> = {
     pillarTitle: '不知道住哪一区？先看这篇分区比较',
     pillarText: '读「巴厘岛五大住宿区域比较」→',
     pillarDesc: '库塔、水明漾、长谷、乌布、努沙杜瓦——一篇看懂每区优缺点、适合谁、价位与交通。选对区域，是订房不踩雷的第一步。',
-    introHtml: '巴厘岛这么大，第一次来最常卡关的就是「到底要住哪一区」。<strong>水明漾（Seminyak）</strong>时尚好逛、<strong>长谷（Canggu）</strong>冲浪文青、<strong>乌布（Ubud）</strong>森林疗愈、<strong>乌鲁瓦图（Uluwatu）</strong>悬崖海景，<strong>努沙杜瓦／金巴兰</strong>适合亲子与蜜月，<strong>库塔</strong>则最方便购物与机场过境。这里依「分区」与「主题」整理了 100+ 篇<strong>巴厘岛住宿推荐</strong>，从一晚不到 30 美元的高 CP 值酒店，到悬崖无边际泳池的顶奢<strong>私人泳池 Villa</strong>，帮你快速锁定最适合的<strong>巴厘岛酒店</strong>与度假村。',
+    introHtml: '巴厘岛这么大，第一次来最常卡关的就是「到底要住哪一区」。<strong>水明漾（Seminyak）</strong>时尚好逛、<strong>长谷（Canggu）</strong>冲浪文青、<strong>乌布（Ubud）</strong>森林疗愈、<strong>乌鲁瓦图（Uluwatu）</strong>悬崖海景，<strong>努沙杜瓦／金巴兰</strong>适合亲子与蜜月，<strong>库塔</strong>则最方便购物与机场过境。</p><p>这里依「分区」与「主题」整理了 100+ 篇<strong>巴厘岛住宿推荐</strong>，从一晚不到 30 美元的高 CP 值酒店，到悬崖无边际泳池的顶奢<strong>私人泳池 Villa</strong>，帮你快速锁定最适合的<strong>巴厘岛酒店</strong>与度假村。',
     relatedTitle: '📚 订房前必看工具与攻略',
     relatedItems: [
       { path: 'blog/bali-accommodation-area-guide/', label: '🗺️ 巴厘岛五大住宿区域比较', desc: '库塔、水明漾、长谷、乌布、努沙杜瓦怎么选' },
@@ -433,7 +433,7 @@ const ACCOM: Record<Lang, AccomStrings> = {
     pillarTitle: 'Not sure which area to stay in? Start with this comparison',
     pillarText: 'Read "Bali’s 5 Best Areas to Stay Compared" →',
     pillarDesc: 'Kuta, Seminyak, Canggu, Ubud, Nusa Dua — understand each area’s pros, cons, who it suits, price and transport. Choosing the right area is step one to booking without regret.',
-    introHtml: 'Bali is big, and the question that trips up most first-timers is simply "which area should I stay in?" <strong>Seminyak</strong> is stylish and walkable, <strong>Canggu</strong> is surf-and-cafe cool, <strong>Ubud</strong> is jungle and wellness, <strong>Uluwatu</strong> has the clifftop ocean views, <strong>Nusa Dua and Jimbaran</strong> suit families and honeymooners, and <strong>Kuta</strong> is the most convenient for shopping and airport stopovers. Below we’ve organised 100+ <strong>Bali accommodation</strong> guides by <strong>area</strong> and by <strong>theme</strong> — from value hotels under US$30 a night to clifftop infinity-pool <strong>private villas</strong> — to help you quickly find the right <strong>Bali hotel</strong> or resort.',
+    introHtml: 'Bali is big, and the question that trips up most first-timers is simply "which area should I stay in?" <strong>Seminyak</strong> is stylish and walkable, <strong>Canggu</strong> is surf-and-cafe cool, <strong>Ubud</strong> is jungle and wellness, <strong>Uluwatu</strong> has the clifftop ocean views, <strong>Nusa Dua and Jimbaran</strong> suit families and honeymooners, and <strong>Kuta</strong> is the most convenient for shopping and airport stopovers. </p><p>Below we’ve organised 100+ <strong>Bali accommodation</strong> guides by <strong>area</strong> and by <strong>theme</strong> — from value hotels under US$30 a night to clifftop infinity-pool <strong>private villas</strong> — to help you quickly find the right <strong>Bali hotel</strong> or resort.',
     relatedTitle: '📚 Tools & guides to read before you book',
     relatedItems: [
       { path: 'blog/bali-accommodation-area-guide/', label: '🗺️ Bali’s 5 Best Areas Compared', desc: 'Kuta, Seminyak, Canggu, Ubud, Nusa Dua — how to choose' },
@@ -467,7 +467,7 @@ const ACCOM: Record<Lang, AccomStrings> = {
     pillarTitle: 'Bingung pilih area? Mulai dari perbandingan ini',
     pillarText: 'Baca "Perbandingan 5 Area Terbaik untuk Menginap di Bali" →',
     pillarDesc: 'Kuta, Seminyak, Canggu, Ubud, Nusa Dua — pahami kelebihan, kekurangan, cocok untuk siapa, harga, dan transportasi tiap area. Memilih area yang tepat adalah langkah pertama booking tanpa menyesal.',
-    introHtml: 'Bali itu luas, dan yang paling sering membingungkan pemula adalah "harus menginap di area mana?" <strong>Seminyak</strong> stylish dan mudah dijelajahi, <strong>Canggu</strong> bernuansa surfing dan kafe, <strong>Ubud</strong> hutan dan wellness, <strong>Uluwatu</strong> punya pemandangan laut dari tebing, <strong>Nusa Dua dan Jimbaran</strong> cocok untuk keluarga dan bulan madu, sedangkan <strong>Kuta</strong> paling praktis untuk belanja dan transit bandara. Di bawah ini kami menyusun 100+ panduan <strong>akomodasi Bali</strong> berdasarkan <strong>area</strong> dan <strong>tema</strong> — dari hotel hemat di bawah US$30 per malam hingga <strong>vila kolam pribadi</strong> dengan infinity pool di tebing — agar kamu cepat menemukan <strong>hotel Bali</strong> atau resor yang tepat.',
+    introHtml: 'Bali itu luas, dan yang paling sering membingungkan pemula adalah "harus menginap di area mana?" <strong>Seminyak</strong> stylish dan mudah dijelajahi, <strong>Canggu</strong> bernuansa surfing dan kafe, <strong>Ubud</strong> hutan dan wellness, <strong>Uluwatu</strong> punya pemandangan laut dari tebing, <strong>Nusa Dua dan Jimbaran</strong> cocok untuk keluarga dan bulan madu, sedangkan <strong>Kuta</strong> paling praktis untuk belanja dan transit bandara. </p><p>Di bawah ini kami menyusun 100+ panduan <strong>akomodasi Bali</strong> berdasarkan <strong>area</strong> dan <strong>tema</strong> — dari hotel hemat di bawah US$30 per malam hingga <strong>vila kolam pribadi</strong> dengan infinity pool di tebing — agar kamu cepat menemukan <strong>hotel Bali</strong> atau resor yang tepat.',
     relatedTitle: '📚 Alat & panduan untuk dibaca sebelum booking',
     relatedItems: [
       { path: 'blog/bali-accommodation-area-guide/', label: '🗺️ 5 Area Terbaik Bali Dibandingkan', desc: 'Kuta, Seminyak, Canggu, Ubud, Nusa Dua — cara memilih' },
