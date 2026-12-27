@@ -1,5 +1,6 @@
 ---
 import { thumb } from '../lib/thumb';
+import bodyImages from '../data/body-images.json';
 import type { CollectionEntry } from 'astro:content';
 import BaseHead from '../components/BaseHead.astro';
 import SEO from '../components/SEO.astro';
@@ -75,6 +76,11 @@ const ogImage = (typeof heroImage === 'string' && heroImage) ? heroImage : extra
 
 // 文章頁一律「hero 圖 → 標題」：封面若就是內文第一張圖，把內文那張移掉，改在最上方顯示
 let bodyHtml = await Astro.slots.render('default');
+// 大圖改載 R2 上的 1000px WebP（scripts/generate-body-images.mjs 產生）；不在清單內的維持原圖
+const R2 = 'https://images.gobaligo.id/';
+const resized = new Set<string>(bodyImages);
+const bodyImg = (src: string) =>
+  src.startsWith(R2) && resized.has(src.slice(R2.length)) ? `${R2}w1000/${src.slice(R2.length)}.webp` : src;
 let showHero = !!heroImage;
 // 寬高來自 scripts/fetch-hero-dimensions.mjs；讓瀏覽器先保留圖的位置，避免圖載入後把標題往下推（CLS）
 const heroWH = (heroImage && (heroDims as Record<string, [number, number]>)[heroImage]) || undefined;
@@ -97,6 +103,7 @@ if (heroImage && heroImage === extractFirstImage(body)) {
     showHero = false; // 其他情況維持原樣，避免同一張圖出現兩次
   }
 }
+bodyHtml = bodyHtml.replace(/(<img\b[^>]*?\ssrc=")([^"]+)/g, (_, pre, src) => pre + bodyImg(src));
 
 // 英文版 Travelpayouts 廣告插在內文約 2/3 處：優先放在最接近 2/3 的 H2 前，沒有 H2 就放在 2/3 之後第一段結尾
 if (lang === 'en') {
@@ -533,7 +540,7 @@ const spaFaqSchema = isSpaGuide ? {
 
   <!-- LCP preload: fetch hero image early to reduce Largest Contentful Paint -->
   {ogImage && ogImage !== 'https://gobaligo.id/og-default.jpg' && (
-    <link rel="preload" as="image" href={ogImage} fetchpriority="high" />
+    <link rel="preload" as="image" href={bodyImg(ogImage)} fetchpriority="high" />
   )}
 
   <!-- 繁體中文文章：設定 session 標記，防止 /blog/ 首頁偵測瀏覽器語言後把使用者跳轉到其他語系 -->
@@ -634,7 +641,7 @@ const spaFaqSchema = isSpaGuide ? {
         <div class="prose">
           {showHero && (
             <div class="hero-image">
-              <img src={heroImage} width={heroWH?.[0]} height={heroWH?.[1]} alt={title} loading="eager" fetchpriority="high" />
+              <img src={bodyImg(heroImage!)} width={heroWH?.[0]} height={heroWH?.[1]} alt={title} loading="eager" fetchpriority="high" />
             </div>
           )}
 
@@ -1030,7 +1037,8 @@ window.addEventListener('load', () => {
   // 圖片燈箱 + 浮水印包裝 + 連續圖片自動輪播
   (function () {
     // ── 燈箱 ──────────────────────────────────────────────
-    function openLightbox(src: string, alt: string) {
+    function openLightbox(shown: string, alt: string) {
+      const src = shown.replace(/\/w1000\/(.+)\.webp$/, '/$1'); // 放大看用原圖
       const overlay = document.createElement('div');
       overlay.className = 'lb-overlay';
       overlay.innerHTML = `
@@ -1408,7 +1416,7 @@ window.addEventListener('load', () => {
         const btn = document.createElement('button');
         btn.className = 'qr-dl-btn';
         btn.textContent = '⬇️ 儲存 QR 圖到相簿';
-        btn.dataset.src = img.src;
+        btn.dataset.src = img.src.replace(/\/w1000\/(.+)\.webp$/, '/$1'); // 存原圖
         btn.dataset.name = safeName;
 
         const toast = document.createElement('span');
