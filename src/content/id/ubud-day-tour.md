@@ -109,7 +109,7 @@ Banyak paket wisata yang mampir satu tempat ini — lihat tanaman rempah dan pro
 
 ### Campuhan Ridge Walk
 
-![清晨的坎布漢山脊步道](https://images.gobaligo.id/vocus/vocus_ca019e5698041f7f563b3908fefb07b6.jpg)
+![清晨的詹普漢天空步道](https://images.gobaligo.id/vocus/vocus_ca019e5698041f7f563b3908fefb07b6.jpg)
 
 Jalan punggung bukit yang bisa ditempuh jalan kaki dari istana Ubud. Dua sisinya lembah dan padang rumput. Hampir nggak ada tempat teduh, paling enak jalan pagi atau sore, bolak-balik lewat jalur yang sama. Cara jalaninnya lihat [panduan Campuhan Ridge Walk](/id/blog/ubud-campuhan-ridge-walk/).
 

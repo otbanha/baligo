@@ -47,7 +47,7 @@ Klook 和 Trip.com 上的乌布行程，大多是从下面这些景点挑 4 到 
 | Kanto Lampo 瀑布 | 约 Rp 20,000 | 45–60 分钟 |
 | 象窟 Goa Gajah | 约 Rp 50,000–75,000 | 45 分钟 |
 | 乌布皇宫＋传统市场 | 免费 | 1 小时 |
-| 坎布汉山脊步道 | 免费 | 1 小时 |
+| 詹普汉天空步道 | 免费 | 1 小时 |
 | 咖啡园 | 多半免费入场，品尝另计 | 30 分钟 |
 
 门票会调整，以现场公告为准。更多景点的参考价看[巴厘岛门票总表](/zh-cn/tickets/)。
@@ -104,11 +104,11 @@ Klook 和 Trip.com 上的乌布行程，大多是从下面这些景点挑 4 到 
 
 很多行程会顺路停一站，看香料植物和炒豆，再端出一盘咖啡和茶让你试喝。麝香猫咖啡另外收费，推销力道各家不同，不想买喝试饮就好。想先了解行情看[麝香猫咖啡体验](/zh-cn/blog/bali-luwak-coffee-experience/)。
 
-### 坎布汉山脊步道 Campuhan Ridge Walk
+### 詹普汉天空步道 Campuhan Ridge Walk
 
-![清晨的坎布漢山脊步道](https://images.gobaligo.id/vocus/vocus_ca019e5698041f7f563b3908fefb07b6.jpg)
+![清晨的詹普漢天空步道](https://images.gobaligo.id/vocus/vocus_ca019e5698041f7f563b3908fefb07b6.jpg)
 
-从皇宫走路就能到的山脊步道，两侧是河谷和草坡。几乎没有遮荫，清晨或傍晚走最舒服，原路折返。走法看[坎布汉步道介绍](/zh-cn/blog/ubud-campuhan-ridge-walk/)。
+从皇宫走路就能到的山脊步道，两侧是河谷和草坡。几乎没有遮荫，清晨或傍晚走最舒服，原路折返。走法看[詹普汉天空步道介绍](/zh-cn/blog/ubud-campuhan-ridge-walk/)。
 
 https://youtube.com/shorts/3PmPpoHI_6c
 

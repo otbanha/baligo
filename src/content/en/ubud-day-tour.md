@@ -112,7 +112,7 @@ Many tours make a stop along the way to see spice plants and coffee roasting, th
 
 ### Campuhan Ridge Walk
 
-![清晨的坎布漢山脊步道](https://images.gobaligo.id/vocus/vocus_ca019e5698041f7f563b3908fefb07b6.jpg)
+![清晨的詹普漢天空步道](https://images.gobaligo.id/vocus/vocus_ca019e5698041f7f563b3908fefb07b6.jpg)
 
 A ridge walk accessible on foot from the palace, flanked by river valleys and grassy slopes. There’s almost no shade, so early morning or late afternoon is best; it’s an out-and-back route. For details, see the [Campuhan Ridge Walk guide](/en/blog/ubud-campuhan-ridge-walk/).
 
