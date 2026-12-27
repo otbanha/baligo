@@ -6,7 +6,7 @@ import type { CarouselPost } from '../components/LatestPostsCarousel.astro';
 const NEWS_CATEGORIES = ['新聞存檔', '新闻存档'];
 
 // 整個輪播都不放的過期文章
-const EXCLUDE_FROM_CAROUSEL = ['2026-bali-lunar-new-year-guide'];
+const EXCLUDE_FROM_CAROUSEL = ['2026-bali-lunar-new-year-guide', '2026-bali-lunar-new-year'];
 
 // 不放進「最新更新」的文章（填 slug 或檔名）：經常小幅修改、不適合當作更新曝光的頁面。
 // 仍可出現在「最新上線」。
