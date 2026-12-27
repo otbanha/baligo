@@ -1,26 +1,27 @@
 ---
 title: 峇里島 Candidasa 攻略：40 公里內的吃喝玩樂、交通與海岸工程進度
 slug: candidasa-bali-guide
-description: 2027 版峇里島東部 Candidasa（甘地達薩）完整攻略：蓮花潟湖、Blue Lagoon、白沙灘、水皇宮、神廟、古村、潛點、餐廳、夜生活、機場交通、行程安排與海岸工程進度。
+description: 2027 版峇里島東部 Candidasa（展地達薩/甘地達薩）完整攻略：蓮花潟湖、Blue Lagoon、白沙灘、水皇宮、神廟、古村、潛點、餐廳、夜生活、機場交通、行程安排與海岸工程進度。
 pubDate: 2027-04-30
 pubHour: 20
-updatedDate: 2026-12-27
-contentUpdatedAt: '2026-12-27T20:37:36+08:00'
 category:
-  - 美食景點活動
+  - 峇里島分區攻略
 tags:
   - Candidasa
+  - 展地達薩
   - 甘地達薩
   - 峇里島東部
   - Karangasem
   - Blue Lagoon
   - Virgin Beach
   - Tirta Gangga
-heroImage: https://images.gobaligo.id/images/2027-04/candidasa-guide-lagoon.webp
-imageAlt: Candidasa 蓮花潟湖的椰林倒影
+heroImage: https://images.gobaligo.id/images/2026-12/1798389516890-index.webp
+imageAlt: Candidasa Guide
 private: false
 shuffle_h2: false
 embeds: []
+contentUpdatedAt: 2026-12-27T20:37:36+08:00
+updatedDate: 2026-12-27
 ---
 
 **先講結論**：Candidasa 是拿來當「東部基地」的地方。鎮本身小而安靜，好玩的在周邊：往西是 Padang Bai 的 Blue Lagoon，往東是白沙灘和水皇宮，往北可以上天空之門、百沙基母廟和 Amed。住 2 到 3 晚剛好。**2027 年去之前要知道海岸工程還沒完工**，[進度看這段](#海岸工程進度)。
@@ -31,7 +32,7 @@ embeds: []
 
 ![Candidasa 潟湖與海邊](https://images.gobaligo.id/images/2027-04/candidasa-guide-lagoon.webp)
 
-Candidasa（也寫作 Candi Dasa，中文常叫甘地達薩）在峇里島東部的 Karangasem 縣，西邊是搭船去龍目島和 Gili 的 Padang Bai，往北通到 Amed。天氣好的時候看得到海對面龍目島的林賈尼火山。
+Candidasa（也寫作 Candi Dasa，中文常叫展地達薩/甘地達薩）在峇里島東部的 Karangasem 縣，西邊是搭船去龍目島和 Gili 的 Padang Bai，往北通到 Amed。天氣好的時候看得到海對面龍目島的林賈尼火山。
 
 它原本是個漁村，舊名 Teluk Kehen、Cilidasa；現在的名字常被解釋為 candi（寺廟）加 dasa（十）。觀光從 1970 年代開始，問題也從那時候開始：當地開採珊瑚礁燒石灰蓋房子，沒了礁盤擋浪，沙灘在 1970 到 80 年代被掏掉大半，後來才用突堤和海堤撐住。所以現在鎮上看到的是海堤、防波堤和幾塊小沙灣。
 
@@ -44,6 +45,8 @@ Candidasa（也寫作 Candi Dasa，中文常叫甘地達薩）在峇里島東部
 ## 怎麼去 Candidasa
 
 從伍拉·賴機場約 60 到 65 公里，車程 1.5 到 2 小時。
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1798387274944-candidasa_location.webp)
 
 | 出發地 | 距離（約） | 車程（約） |
 | --- | --- | --- |
@@ -89,9 +92,13 @@ Blue Lagoon 是 Padang Bai 港口旁的小海灣，從 Candidasa 開車約 30 �
 - **注意**：附近有猴子，包包和食物別亂放。浪大或退潮時聽當地人的建議，穿鞋子下水比較不會踩到礁石。
 - **順路**：同一天可以接 Bias Tugel 沙灘和 Goa Lawah 蝙蝠寺。
 
+https://youtu.be/bFViWCLcHAQ?si=QZvRBYafvmzHgN2y
+
 藍夢島旁的 Nusa Ceningan 也有一個 Blue Lagoon，那是看懸崖海水的景點，跟這裡是兩回事。
 
 ### Bias Tugel 小白沙灣
+
+https://www.instagram.com/reel/DYD0nU4SPK5/?utm_source=ig_web_copy_link&bqrl=NTc4MTIwNjQ2YQ==
 
 從 Padang Bai 走一段約 80 階的小徑下去。沙白、有 Warung，兩張躺椅一天約 Rp 100,000。大船離港時浪會變大，不太會游泳的人別勉強。
 
@@ -122,7 +129,9 @@ Candidasa 外海屬於 Amuk Bay，潛點很集中：
 
 ## 鎮上與周邊景點
 
-### 蓮花潟湖 Candidasa Lagoon
+### 蓮花潟湖 Candidasa Lotus Lagoon
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1798387465096-candidasa-lotus-lagoon.webp)
 
 在主街旁，免費。繞一圈 5 到 10 分鐘，蓮花早上開得比較好。沒什麼照明，白天或傍晚去。對面的寺廟供奉抱著一群孩子的 Hariti 女神，當地夫妻會來求子，從寺廟高處往下看潟湖角度很好。
 
@@ -136,7 +145,7 @@ Candidasa 外海屬於 Amuk Bay，潛點很集中：
 
 ### Taman Ujung 水皇宮
 
-![Taman Ujung 水皇宮的水池與庭園](https://images.gobaligo.id/images/2027-04/candidasa-guide-ujung.webp)
+https://youtu.be/zePMt3KSwTo?si=nR79jA5yBX47PZ5e
 
 車程約 20 分鐘。Karangasem 末代國王蓋的行宮，請荷蘭建築師參與，歐式拱廊混峇里雕刻，三個大水池用長橋連起來，背後看得到山、前面看得到海。
 
@@ -146,7 +155,7 @@ Candidasa 外海屬於 Amuk Bay，潛點很集中：
 
 ### Tirta Gangga 水皇宮
 
-![Tirta Gangga 的踏石水池與噴泉塔](https://images.gobaligo.id/images/2027-04/candidasa-guide-gangga.webp)
+https://youtu.be/ysUVgnICbg0?si=W39SaYnISY8Mg4JG
 
 車程約 30 到 60 分鐘。名字取自恆河，1946 年由同一位國王建造，佔地一公頃多。1963 年阿貢火山噴發毀掉大部分建築，後來重建。
 
@@ -154,9 +163,13 @@ Candidasa 外海屬於 Amuk Bay，潛點很集中：
 
 ### Puri Agung Karangasem 王宮
 
+![raw-image](https://images.gobaligo.id/images/2026-12/1798388738246-puri_agung_karangasem.webp)
+
 在縣城 Amlapura，距 Candidasa 約 20 分鐘。王室宮殿群混合峇里、歐洲和中國風格，走路就能看完，很適合接在 Taman Ujung 後面。
 
 ### Sang Hyang Ambu 大門與 Bukit Cinta
+
+![raw-image](https://images.gobaligo.id/images/2026-12/1798388859739-sang_hyang_ambu_bukit_cinta.webp)
 
 沿海公路上看得到一組很高的石門和長階梯。走到第一個觀景點就很漂亮，再往上到 Gumang 神廟的路很長。有猴子，沙龍要先講好價錢。想看日出配阿貢火山，可以找 Bukit Cinta 觀景點。
 
@@ -340,10 +353,4 @@ Candidasa 正在做大規模海岸保護工程，官方名稱是 Bali Beach Cons
 
 2 到 3 晚。房型和價位看[Candidasa 住宿推薦](/blog/candidasa-bali-hotels/)。還在比較區域，看[峇里島住宿區域比較](/blog/bali-accommodation-area-guide/)。
 
----
-
-照片來源（已拼接裁切，Wikimedia Commons）：
-
-[Candidasa Lagoon 200507-3](https://commons.wikimedia.org/wiki/File:Candidasa_Lagoon_200507-3.jpg) （CC BY-SA 3.0）、[Prauwen aan de kust te Candi Dasa op Bali met op de voorgrond een vijver met lotusbloemen, KITLV 177819](https://commons.wikimedia.org/wiki/File:Prauwen_aan_de_kust_te_Candi_Dasa_op_Bali_met_op_de_voorgrond_een_vijver_met_lotusbloemen,_KITLV_177819.tiff) Steijlen, Fridus.（CC BY 4.0）、[Candidasa Lagoon 200507-4](https://commons.wikimedia.org/wiki/File:Candidasa_Lagoon_200507-4.jpg) （CC BY-SA 3.0）、[Lempuyang 4](https://commons.wikimedia.org/wiki/File:Lempuyang_4.jpg) Slleong（CC0）、[Goa Lawah Bali53](https://commons.wikimedia.org/wiki/File:Goa_Lawah_Bali53.jpg) Arabsalam（CC BY-SA 4.0）、[Goa Lawah Temple (17058392895)](https://commons.wikimedia.org/wiki/File:Goa_Lawah_Temple_%2817058392895%29.jpg) Jorge Láscar from Melbourne, Australia（CC BY 2.0）、[Nasi campur as art, Ubud, Indonesia](https://commons.wikimedia.org/wiki/File:Nasi_campur_as_art,_Ubud,_Indonesia.jpg) Vyacheslav Argenberg（CC BY 4.0）、[Nasi campur, Ubud, Indonesia](https://commons.wikimedia.org/wiki/File:Nasi_campur,_Ubud,_Indonesia.jpg) Vyacheslav Argenberg（CC BY 4.0）、[Nasi Campur Bali](https://commons.wikimedia.org/wiki/File:Nasi_Campur_Bali.jpg) Gunawan Kartapranata（CC BY-SA 4.0）、[Padangbai aerial 2026 02](https://commons.wikimedia.org/wiki/File:Padangbai_aerial_2026_02.jpg) FBilula（CC BY 4.0）、[Padangbai 2016-02-18](https://commons.wikimedia.org/wiki/File:Padangbai_2016-02-18.jpg) Alexey Komarov（CC BY-SA 4.0）、[Padangbai harbour 2017-08-14 (2)](https://commons.wikimedia.org/wiki/File:Padangbai_harbour_2017-08-14_%282%29.jpg) Magul（CC BY-SA 4.0）、[Unexpected Encounter (219429781)](https://commons.wikimedia.org/wiki/File:Unexpected_Encounter_%28219429781%29.jpeg) 
-Tilonaut（CC BY 3.0）、[A Cuttle To Cuddle (219429777)](https://commons.wikimedia.org/wiki/File:A_Cuttle_To_Cuddle_%28219429777%29.jpeg) 
-Tilonaut（CC BY 3.0）、[The bay at dawn - Padangbai](https://commons.wikimedia.org/wiki/File:The_bay_at_dawn_-_Padangbai.jpg) Jorge Láscar（CC BY 2.0）、[Rejang Ala Tenganan](https://commons.wikimedia.org/wiki/File:Rejang_Ala_Tenganan.jpg) Kresnanta（CC BY-SA 4.0）、[Teganan 200507-1](https://commons.wikimedia.org/wiki/File:Teganan_200507-1.jpg) （CC BY-SA 3.0）、[Geringsing Gadis Tenganan](https://commons.wikimedia.org/wiki/File:Geringsing_Gadis_Tenganan.jpg) Kresnanta（CC BY-SA 4.0）、[Kertha Gosa Pavilion of Klungkung Palace, Bali, Indonesia](https://commons.wikimedia.org/wiki/File:Kertha_Gosa_Pavilion_of_Klungkung_Palace,_Bali,_Indonesia.jpg) Ray in Manila（CC BY 2.0）、[ID-bali-klungkung-kertha-gosa-decke-2](https://commons.wikimedia.org/wiki/File:ID-bali-klungkung-kertha-gosa-decke-2.jpg) Balou46（CC BY-SA 4.0）、[ID-bali-klungkung-kertha-gosa-decke-1](https://commons.wikimedia.org/wiki/File:ID-bali-klungkung-kertha-gosa-decke-1.jpg) Balou46（CC BY-SA 4.0）、[Ujung Water Palace - Main Building](https://commons.wikimedia.org/wiki/File:Ujung_Water_Palace_-_Main_Building.JPG) Yogwi21（CC BY-SA 3.0）、[Full View of Ujung Water Palace - 2015.02 - panoramio](https://commons.wikimedia.org/wiki/File:Full_View_of_Ujung_Water_Palace_-_2015.02_-_panoramio.jpg) rheins（CC BY 3.0）、[Ujung Water Palace - 2015.02 - panoramio (1)](https://commons.wikimedia.org/wiki/File:Ujung_Water_Palace_-_2015.02_-_panoramio_%281%29.jpg) rheins（CC BY 3.0）、[Taman Tirta Gangga (6337600320)](https://commons.wikimedia.org/wiki/File:Taman_Tirta_Gangga_%286337600320%29.jpg) David Stanley from Nanaimo, Canada（CC BY 2.0）、[Tirta Gangga](https://commons.wikimedia.org/wiki/File:Tirta_Gangga.jpg) S A B R I N A B A L I（CC BY-SA 4.0）、[Tirta Gangga water palace, Bali, Indonesia](https://commons.wikimedia.org/wiki/File:Tirta_Gangga_water_palace,_Bali,_Indonesia.JPG) Bair175（CC BY-SA 3.0）、[Besakih Bali Indonesia Pura-Besakih-03](https://commons.wikimedia.org/wiki/File:Besakih_Bali_Indonesia_Pura-Besakih-03.jpg) CEphoto, Uwe Aranas（CC BY-SA 3.0）、[Besakih Bali Indonesia Pura-Besakih-02](https://commons.wikimedia.org/wiki/File:Besakih_Bali_Indonesia_Pura-Besakih-02.jpg) CEphoto, Uwe Aranas（CC BY-SA 3.0）、[Besakih Bali Indonesia Pura-Besakih-01](https://commons.wikimedia.org/wiki/File:Besakih_Bali_Indonesia_Pura-Besakih-01.jpg) CEphoto, Uwe Aranas（CC BY-SA 3.0）、[Amed Beach during sunset](https://commons.wikimedia.org/wiki/File:Amed_Beach_during_sunset.JPG) User: (WT-shared) Whatsinaname at  wts wikivoyage（Public domain）、[Bali-amed-village-fishing-beach-boats](https://commons.wikimedia.org/wiki/File:Bali-amed-village-fishing-beach-boats.jpg) Marklchaves（CC BY-SA 4.0）、[Amed Beach - panoramio (1)](https://commons.wikimedia.org/wiki/File:Amed_Beach_-_panoramio_%281%29.jpg) Alexey Komarov（CC BY 3.0）、[Jasri 2](https://commons.wikimedia.org/wiki/File:Jasri_2.jpg) Slleong（CC0）、[Jasri 5](https://commons.wikimedia.org/wiki/File:Jasri_5.jpg) Slleong（CC0）、[Jasri 1](https://commons.wikimedia.org/wiki/File:Jasri_1.jpg) Slleong（CC0）、[036 Side Shrines, Pura Silayukti, Bali, photograph by Anandajoti Bhikkhu](https://commons.wikimedia.org/wiki/File:036_Side_Shrines,_Pura_Silayukti,_Bali,_photograph_by_Anandajoti_Bhikkhu.jpg) Anandajoti（CC BY-SA 4.0）、[035 Tree and Umbrella, Pura Silayukti, Bali, photograph by Anandajoti Bhikkhu](https://commons.wikimedia.org/wiki/File:035_Tree_and_Umbrella,_Pura_Silayukti,_Bali,_photograph_by_Anandajoti_Bhikkhu.jpg) Anandajoti（CC BY-SA 4.0）、[033 Makaras, Pura Silayukti, Bali, photograph by Anandajoti Bhikkhu](https://commons.wikimedia.org/wiki/File:033_Makaras,_Pura_Silayukti,_Bali,_photograph_by_Anandajoti_Bhikkhu.jpg) Anandajoti（CC BY-SA 4.0）、[Mount Agung June 2025](https://commons.wikimedia.org/wiki/File:Mount_Agung_June_2025.jpg) Suhaasps3（CC0）、[RICE TERRACE OF SIDEMEN EAST BALI](https://commons.wikimedia.org/wiki/File:RICE_TERRACE_OF_SIDEMEN_EAST_BALI.jpg) Adimelali Bali（CC BY-SA 3.0）、[Mount Lempuyang, Volcanic landform, Bali, Indonesia](https://commons.wikimedia.org/wiki/File:Mount_Lempuyang,_Volcanic_landform,_Bali,_Indonesia.jpg) Vyacheslav Argenberg（CC BY 4.0）、[Goa Lawah Temple （17056365032）](https://commons.wikimedia.org/wiki/File:Goa_Lawah_Temple_%2817056365032%29.jpg) Jorge Láscar from Melbourne, Australia（CC BY 2.0）
+{{block:攻略}}
