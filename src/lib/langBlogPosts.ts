@@ -34,8 +34,9 @@ export type LangPostData = {
   category: string[];
 };
 
-export async function getLangBlogPosts(lang: IndexLang, now = new Date()) {
-  const langPosts = await getCollection(lang);
+// 中文三個首頁的 posts.json 也用這裡；繁中沒有翻譯集合
+export async function getLangBlogPosts(lang: IndexLang | 'zh-tw' | 'zh-hk' | 'zh-cn', now = new Date()) {
+  const langPosts = lang === 'zh-tw' ? [] : await getCollection(lang);
   const langMap = new Map(langPosts.map(p => [p.data.slug || p.id, p]));
   const isPublished = (p: any) => p.data.pubDate && !p.data.private && getPublishTime(p) <= now;
 

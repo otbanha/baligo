@@ -84,16 +84,7 @@ const categoryCounts = categories.reduce((acc, cat) => {
   return acc;
 }, {} as Record<string, number>);
 
-const allPostsData = allPosts
-  .filter(p => true /* include 新聞存檔 */)
-  .map(p => ({
-    id: p.id,
-    slug: p.data.slug || p.id,
-    title: p.data.title,
-    description: p.data.description || '',
-    heroImage: p.data.heroImage || '',
-    category: getCategories(p.data.category),
-  }));
+const postsUrl = `${blogBase}/posts.json`;
 
 // 首頁輪播燈箱：前 3 則最新上線、後 7 則最新更新（不含新聞存檔），見 src/lib/carouselPosts.ts
 const carouselPosts = pickCarouselPosts(allPosts);
@@ -488,10 +479,19 @@ const socialLinks = [
   <Footer lang="zh-hk" />
 </body>
 
-<script is:inline define:vars={{ featuredData, allPostsData, youtubeVideos, accommodations, accommodationPins, top5Posts, blogBase }}>
+<script is:inline define:vars={{ featuredData, postsUrl, youtubeVideos, accommodations, accommodationPins, top5Posts, blogBase }}>
   // 卡片縮圖走 CF Image Transformations，規則同 src/lib/cfImage.ts
   const cfImg = (s, w) => s && s.startsWith('https://images.gobaligo.id/') && !s.includes('/cdn-cgi/') ? 'https://images.gobaligo.id/cdn-cgi/image/width=' + w + ',quality=75,format=auto,fit=scale-down/' + s.slice(27) : s;
   window.addEventListener('DOMContentLoaded', () => {
+    // 文章清單另外載入；篩選、搜尋、分頁等 JSON 到了再執行
+    let allPostsData = [];
+    let postsLoaded = false;
+    let postsFailed = false;
+    const postsReady = fetch(postsUrl)
+      .then(r => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+      .then(d => { allPostsData = Array.isArray(d) ? d : []; })
+      .catch(() => { postsFailed = true; })
+      .then(() => { postsLoaded = true; });
     const sidebarToggle = document.getElementById('sidebar-toggle');
     const sidebarInner = document.getElementById('sidebar-inner');
     if (sidebarToggle && sidebarInner) {
@@ -510,7 +510,7 @@ const socialLinks = [
       if (Array.isArray(data.hotArticles) && data.hotArticles.length > 0) {
         const section = document.getElementById('top5-section');
         const list = document.getElementById('top5-list');
-        if (section && list) {
+        if (section && list) postsReady.then(() => {
           const findPost = id => allPostsData.find(p => p.id === id || p.slug === id);
           const shuffled = data.hotArticles.slice().sort(() => Math.random() - 0.5).slice(0, 6);
           list.innerHTML = shuffled.map((item) => {
@@ -520,12 +520,12 @@ const socialLinks = [
             return `<li class="top5-item"><a href="${blogBase}/${slug}/"><span style="display:inline-block;width:20px;height:20px;flex-shrink:0;background-image:url('/favicon-32x32.png');background-size:cover;background-repeat:no-repeat;border-radius:4px"></span><span class="top5-title">${localTitle}</span></a></li>`;
           }).join('');
           section.style.display = '';
-        }
+        });
       }
 
       if (data.featured && typeof data.featured === 'object' && Object.keys(data.featured).length > 0) {
         dynamicFeatured = data.featured;
-        if (currentCat && currentCat !== 'all') updateFeatured(currentCat);
+        if (currentCat && currentCat !== 'all') postsReady.then(() => updateFeatured(currentCat));
       }
     }).catch(() => {}).finally(() => {
       const randomVideo = activeVideos[Math.floor(Math.random() * activeVideos.length)];
@@ -626,6 +626,8 @@ const socialLinks = [
     }
 
     function renderCards() {
+      if (!postsLoaded) { postsReady.then(() => renderCards()); return; }
+      if (postsFailed) { document.getElementById('posts-grid').textContent = '文章清單載入失敗，請重新整理頁面。'; return; }
       const grid = document.getElementById('posts-grid');
       const start = (currentPage - 1) * POSTS_PER_PAGE;
       const end = start + POSTS_PER_PAGE;
@@ -749,16 +751,19 @@ const socialLinks = [
         }
       }
 
-      const qLower = q ? q.toLowerCase() : '';
-      filteredPosts = allPostsData.filter(post => {
-        const catList = post.category || [];
-        if (catList.includes('新聞存檔') && cat !== '新聞存檔') return false;
-        if (cat !== 'all' && !catList.includes(cat)) return false;
-        if (qLower) return post.title.toLowerCase().includes(qLower);
-        return true;
+      postsReady.then(() => {
+        if (currentCat !== cat || currentQ !== q) return; // 已被之後的篩選取代
+        const qLower = q ? q.toLowerCase() : '';
+        filteredPosts = allPostsData.filter(post => {
+          const catList = post.category || [];
+          if (catList.includes('新聞存檔') && cat !== '新聞存檔') return false;
+          if (cat !== 'all' && !catList.includes(cat)) return false;
+          if (qLower) return post.title.toLowerCase().includes(qLower);
+          return true;
+        });
+        updateFeatured(cat);
+        renderCards();
       });
-      updateFeatured(cat);
-      renderCards();
     }
 
     function filterCategory(cat) {
