@@ -512,6 +512,10 @@ const FAQ: [string, string][] = [
 .tp3-region .tp3-btn{align-self:stretch;margin-top:auto}
 .tp3-region.on{border:2px solid var(--green);background:#FAFCFA;padding:15px}
 .tp3-added{margin:4px 0 0!important;font-size:15px;font-weight:700;color:var(--green-d)}
+.tp3-region-ctrl{display:flex;gap:8px;margin-top:auto}
+.tp3-region-ctrl .tp3-btn{flex:1;margin-top:0;padding-left:8px;padding-right:8px}
+.tp3-region-undo{align-self:center;background:none;border:0;padding:6px 8px;min-height:36px;font:inherit;font-size:14px;color:var(--muted);text-decoration:underline;cursor:pointer}
+.tp3-region-undo:hover{color:#B42318}
 .tp3-region.on .tp3-btn{margin-top:0}
 .tp3-region-more{font-size:13px;border-top:1px solid var(--line);padding-top:4px}
 .tp3-region-more summary{min-height:40px;display:flex;align-items:center;cursor:pointer;color:var(--blue);font-weight:600}
@@ -1554,7 +1558,11 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         ${m.length ? `<div class="meta"><b>${L('符合你的興趣')}</b></div><ul>${m.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>` : ''}
         ${used.has(r)
           ? `<p class="tp3-added">${L('✓ 已加入，住 {nights} 晚', { nights: state.stays.filter((s) => s.region === r).reduce((n, s) => n + s.nights, 0) })}</p>
-             <button type="button" class="tp3-btn tp3-btn-ghost" data-action="more-night" data-region="${r}" aria-label="${L('{region}多住一晚', { region: esc(info.label) })}">${L('＋ 多住一晚')}</button>`
+             <div class="tp3-region-ctrl">
+               <button type="button" class="tp3-btn tp3-btn-ghost" data-action="less-night" data-region="${r}" aria-label="${L('{region}少住一晚', { region: esc(info.label) })}">${L('－ 少住一晚')}</button>
+               <button type="button" class="tp3-btn tp3-btn-ghost" data-action="more-night" data-region="${r}" aria-label="${L('{region}多住一晚', { region: esc(info.label) })}">${L('＋ 多住一晚')}</button>
+             </div>
+             <button type="button" class="tp3-region-undo" data-action="remove-region" data-region="${r}" aria-label="${L('移除{region}', { region: esc(info.label) })}">${L('取消加入')}</button>`
           : `<button type="button" class="tp3-btn tp3-btn-primary" data-action="add-region" data-region="${r}">${L('新增')}</button>`}
         <details class="tp3-region-more"><summary>${L('{region}住宿推薦', { region: esc(info.label) })}</summary>
         <div class="tp3-topics">${(topics.length ? topics.map((g) => ({ tag: L(g.tag), url: guideUrl(g) })) : [{ tag: L('住宿攻略'), url: acc.url }]).map((g) => `<a href="${esc(g.url)}">${esc(g.tag)}</a>`).join('')}</div></details>
@@ -2120,6 +2128,24 @@ li:has(>.tp3-stop.k-hotel) .tp3-dot{border-color:var(--slate);background:var(--s
         if (idx >= 0) state.stays[idx].nights += 1;
         state.aiNote = undefined;
         renderStep2();
+        break;
+      }
+      case 'less-night': {
+        // 已加入的區：少住一晚；只剩一晚就整段拿掉（等於取消加入）
+        const r = el.dataset.region as RegionId;
+        const idx = state.stays.map((s) => s.region).lastIndexOf(r);
+        if (idx >= 0) { if (state.stays[idx].nights > 1) state.stays[idx].nights -= 1; else state.stays.splice(idx, 1); }
+        state.aiNote = undefined;
+        renderStep2();
+        break;
+      }
+      case 'remove-region': {
+        // 取消加入：這一區的住宿全部拿掉（站長 2026-12-27）
+        const r = el.dataset.region as RegionId;
+        state.stays = state.stays.filter((s) => s.region !== r);
+        state.aiNote = undefined;
+        renderStep2();
+        toast(L('已取消加入{region}', { region: label(r) }));
         break;
       }
       case 'add-region': {
