@@ -41,7 +41,8 @@ export function bandOf(price: number): BandKey {
 
 /** One post → summary, or null when none of its Agoda hotels is in the cache. */
 export function summarize(slug: string, title: string, body: string): BrowseItem | null {
-  const hotels: HotelEntry[] = hotelsFor(hotelIdsFromBody(body));
+  const ids = hotelIdsFromBody(body);
+  const hotels: HotelEntry[] = hotelsFor(ids);
   if (hotels.length === 0) return null;
 
   const areaCount = new Map<string, number>();
@@ -60,7 +61,8 @@ export function summarize(slug: string, title: string, body: string): BrowseItem
   const ratings = hotels.map(h => h.rating).filter((r): r is number => typeof r === 'number' && r > 0);
 
   return {
-    slug, title, hotels: hotels.length, area,
+    // 間數算內文全部連結；快取缺的飯店（查詢日無房）只是沒有價格／評分
+    slug, title, hotels: ids.length, area,
     priceMid: prices.length ? median(prices) : null,
     priceMin: prices.length ? Math.min(...prices) : null,
     priceMax: prices.length ? Math.max(...prices) : null,
