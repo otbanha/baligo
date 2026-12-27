@@ -56,6 +56,8 @@ embeds: []
 
 **適合**：想住一次講得出故事的房子，而且預算很寬。
 
+> Private Jet Villa 房價與空房查詢 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=47253114) | [Trip](https://hk.trip.com/hotels/bali-hotel-detail-100981331/private-jet-villa-by-hanging-gardens-air/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
+
 ## 2. Gravity Eco Boutique Hotel｜白色地中海風，只收大人
 
 ![Gravity Eco Boutique Hotel 泳池、房間與景觀](https://images.gobaligo.id/images/2027-01/uluwatu-villa-gravity.webp)
@@ -65,6 +67,8 @@ Gravity 的白色建築和茅草屋頂散在熱帶花園裡，地中海味道混
 它是 adults only，帶小孩的家庭要選別間。
 
 **適合**：情侶、想慢慢睡到自然醒的旅客。
+
+> Gravity Eco Boutique Hotel 房價與空房查詢 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=95853316) | [Trip](https://hk.trip.com/hotels/bali-hotel-detail-7602022/gravity/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
 
 ## 3. The Luxe Bali｜有私人電影院的 Padang Padang 懸崖別墅
 
@@ -76,6 +80,8 @@ The Luxe Bali 在 Padang Padang 海灘上方，室內用了大理石和柚木，
 
 **適合**：想包一整棟、晚上不太想出門的家庭或團體。
 
+> The Luxe Bali 房價與空房查詢 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=38667593)
+
 ## 4. The Young Villas｜白牆、拱窗、大泳池的網美風
 
 ![The Young Villas 泳池、房間與景觀](https://images.gobaligo.id/images/2027-01/uluwatu-villa-young-v2.webp)
@@ -86,6 +92,8 @@ The Young Villas 走明亮路線：白牆、黑框落地窗、下沉式沙發，
 
 **適合**：情侶、閨蜜、小團體。
 
+> The Young Villas 房價與空房查詢 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=47466308) | [Trip](https://hk.trip.com/hotels/bali-hotel-detail-134809082/the-young-villas-uluwatu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
+
 ## 5. Jellyfish Villas｜磚牆與竹屋頂的熱帶小別墅
 
 ![Jellyfish Villas 泳池、房間與景觀](https://images.gobaligo.id/images/2027-01/uluwatu-villa-jellyfish.webp)
@@ -93,6 +101,8 @@ The Young Villas 走明亮路線：白牆、黑框落地窗、下沉式沙發，
 Jellyfish Villas 在 Pecatu 的巷子裡，鏤空磚牆、竹天花板和木門很有熱帶手作感。多數別墅有私人泳池和完整廚房，走路可以到 Bingin 一帶的海灘和咖啡店。
 
 **適合**：想要有個性、又能自己開伙的情侶或小團體。
+
+> Jellyfish Villas 房價與空房查詢 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=34640753) | [Trip](https://hk.trip.com/hotels/bali-hotel-detail-101240059/jellyfish-villas-bingin-beach/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
 
 ## 6. Elemen Uluwatu Villas｜黑色系現代設計泳池別墅
 
@@ -122,6 +132,8 @@ Surga 位在 Ungasan 的懸崖邊，是整棟出租型的大別墅。長形無�
 
 **適合**：人數多、想整棟包下來看海的團體。訂房前記得確認房數和最低入住晚數。
 
+> The Surga Villa Estate 房價與空房查詢 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=281389) | [Trip](https://hk.trip.com/hotels/bali-hotel-detail-1734992/sinaran-surga-resort-bali/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
+
 ## 9. Origin Uluwatu｜帳篷屋頂配私人泳池
 
 ![Origin Uluwatu 泳池、房間與景觀](https://images.gobaligo.id/images/2027-01/uluwatu-villa-origin.webp)
@@ -129,6 +141,8 @@ Surga 位在 Ungasan 的懸崖邊，是整棟出租型的大別墅。長形無�
 Origin 藏在 Pecatu 比較安靜的地段，最特別的是帳篷式屋頂的別墅，推開就是私人泳池和草地，大樹很多。房型有 1 到 3 房，部分共用公共泳池，下訂前要看清楚有沒有私泳。
 
 **適合**：想住得像露營、但不想放棄泳池和床的情侶與親子。
+
+> Origin Uluwatu 房價與空房查詢 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=7411692) | [Trip](https://hk.trip.com/hotels/bali-hotel-detail-41627737/origin-uluwatu/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
 
 ## 10. Stone Villas Uluwatu｜看海草坪出名的婚禮別墅
 
@@ -184,6 +198,8 @@ Grand Cabana 房型約 120 平方公尺，分三層：一樓客廳、中間浴�
 
 **適合**：兩個家庭或 6 到 8 位朋友同行。
 
+> Suluban Cliff Villa 房價與空房查詢 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=28165729) | [Trip](https://hk.trip.com/hotels/bali-hotel-detail-1744553/suluban-cliff-bali-villa/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
+
 ## 15. The Ungasan Clifftop Resort｜整棟包下來的懸崖莊園
 
 ![The Ungasan Clifftop Resort 泳池、房間與景觀](https://images.gobaligo.id/images/2027-01/uluwatu-villa-ungasan.webp)
@@ -203,6 +219,8 @@ The Ungasan 在武吉半島最南端一帶，懸崖下面就是白沙灘。別�
 Lago Villas 在衝浪氣氛很濃的 Bingin，空間用淺色木頭、白牆和藤編，採光很好。房型附私人泳池或戲水池，有廚房和客廳，走一小段路到 Bingin 海灘和附近咖啡店。
 
 **適合**：情侶或住比較多天、想自己弄點吃的人。
+
+> Lago Villas 房價與空房查詢 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=74741273)
 
 ## 訂房前要確認的事
 
