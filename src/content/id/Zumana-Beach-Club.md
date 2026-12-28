@@ -1,13 +1,7 @@
 ---
-title: >-
-  Zumana Beach Club Kuta Beach Club Resmi Dibuka｜Savaya Group Buka Tempat Baru
-  di 2026
+title: "Zumana Beach Club Kuta Bali: Jam Buka, Dress Code & Reservasi"
 slug: Zumana-Beach-Club
-description: >-
-  Zumana Beach Club, klub pantai di Kuta, resmi dibuka! Dibangun oleh Savaya
-  Group yang menduduki peringkat pertama di Asia, grand opening pada 25-26
-  September. Desain patung setinggi sepuluh meter, lineup DJ internasional,
-  suasana pesta pantai—ini landmark baru kehidupan malam Bali.
+description: "Panduan Zumana Beach Club di Pantai Kuta dari Savaya Group: jam buka, batas usia 21+, dress code smart casual, barang yang dilarang, dan cara reservasi meja."
 pubDate: 2026-08-24T00:00:00.000Z
 pubHour: 22
 category:

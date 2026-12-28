@@ -1,7 +1,5 @@
 ---
-title: >-
-  2027 Bali Nyepi Day Panduan Lengkap: Dari Pesta Ogoh-ogoh hingga 24 Jam Hening
-  + Rekomendasi Resor
+title: "Nyepi 2027 Tanggal Berapa? 8 Maret, Ogoh-Ogoh 7 Maret di Bali"
 slug: Nyepi-ogoh-ogoh-2027
 description: >-
   Nyepi 2027 jatuh pada Senin, 8 Maret, pukul 06.00 hingga 06.00 tanggal 9

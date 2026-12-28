@@ -1,13 +1,7 @@
 ---
-title: >-
-  Complete Guide to Finns Beach Club in Bali: Free Entry, How to Book Sunbeds,
-  Sunset & Party Tips
+title: "Finns Beach Club Bali 2027: Entry Fee (Free) & How to Book a Bed"
 slug: finns-beach-club-bali-guide
-description: >-
-  Located on Berawa Beach in Canggu, Finns Beach Club boasts a 170-meter
-  beachfront. It offers free entry and is open daily from 11:00 AM to midnight.
-  This guide covers sunbed booking, VIP differences, transportation, payment,
-  and the 16+ age policy.
+description: "Finns Beach Club in Canggu has free entry and no minimum spend. Open daily 11 AM to midnight, ages 16+. How to book a sunbed, VIP differences and how to get there."
 pubDate: 2024-09-13T00:00:00.000Z
 pubHour: null
 category:

@@ -1,13 +1,7 @@
 ---
-title: >-
-  Panduan Lengkap ICON BALI Mall Sanur Bali｜Kuliner, Belanja Brand, Pemandangan
-  Laut & Pasar Terapung
+title: "ICON Bali Mall Sanur: Daftar Toko & Restoran, Jam Buka, Lokasi"
 slug: icon-bali-shopping-mall-sanur
-description: >-
-  Panduan Lengkap ICON BALI Sanur Bali! Review brand belanja, Pasar Terapung
-  Jaje Bali, restoran dengan pemandangan laut, masakan Jepang, kopi & dessert,
-  serta rute ke pantai. Dapatkan alamat, jam operasional, dan info transportasi
-  untuk rencana jalan-jalan dan kuliner di Sanur.
+description: "ICON Bali di Pantai Sanur, buka 10:00–22:00 (tiap toko bisa beda). Toko brand, restoran tepi laut, sushi, kopi, Pasar Terapung Jaje Bali, dan cara ke sana."
 pubDate: 2024-06-08T00:00:00.000Z
 pubHour: null
 category:

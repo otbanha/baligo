@@ -1,13 +1,7 @@
 ---
-title: >-
-  Bali Finns Beach Club Panduan Lengkap: Gratis Masuk, Cara Pesan Bed, Sunset &
-  Party Lengkap
+title: "Finns Beach Club Bali 2027: Harga Tiket Masuk (Gratis) & Cara Pesan Bed"
 slug: finns-beach-club-bali-guide
-description: >-
-  Finns Beach Club terletak di Berawa Beach, Canggu, dengan 170 meter garis
-  pantai, gratis masuk, buka setiap hari dari jam 11:00 sampai tengah malam.
-  Lengkap dengan info pemesanan bed, perbedaan VIP, transportasi, pembayaran,
-  dan aturan masuk usia 16+.
+description: "Tiket masuk Finns Beach Club di Canggu gratis, tanpa minimum belanja. Buka setiap hari 11:00 sampai tengah malam, usia 16+. Cara pesan bed, beda VIP, dan transportasi."
 pubDate: 2024-09-13T00:00:00.000Z
 pubHour: null
 category:

@@ -1,12 +1,7 @@
 ---
-title: >-
-  Destinasi Wisata Keluarga di Bali｜Milky Verse Taman Bermain Luar Angkasa di
-  Denpasar, Tempat Seru di Ramayana Bali Mall Saat Hujan
+title: "Milky Verse Bali (Denpasar): Harga Tiket, Wahana & Lokasi"
 slug: bali-milky-verse-denpasar
-description: >-
-  Milky Verse dibuka pada November 2025 di Ramayana Bali Mall, Denpasar. Bertema
-  luar angkasa, ada sekitar 30 wahana, termasuk Flying Fox dan Ninja Warrior. Di
-  mal ber-AC, seluruh keluarga bisa bersenang-senang.
+description: "Milky Verse di Ramayana Bali Mall, Denpasar: taman bermain indoor bertema luar angkasa, sekitar 30 wahana. Harga saat pembukaan Rp 90.000 per 2 jam. Tips sebelum datang."
 pubDate: 2026-11-23T00:00:00.000Z
 updatedDate: 2026-11-27T00:00:00.000Z
 contentUpdatedAt: '2026-11-27T13:48:22+08:00'

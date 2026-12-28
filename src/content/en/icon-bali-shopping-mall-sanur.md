@@ -1,13 +1,7 @@
 ---
-title: >-
-  Sanur ICON BALI Shopping Mall Guide: Food, Brand Shopping, Sea Views &
-  Floating Market
+title: "ICON Bali Mall Sanur: Shops, Restaurants, Opening Hours & Location"
 slug: icon-bali-shopping-mall-sanur
-description: >-
-  Complete Guide to Sanur ICON BALI: Explore shopping brands, Jaje Bali Floating
-  Market, seaside restaurants, Japanese cuisine, coffee & desserts, and beach
-  routes. Get the address, opening hours, and transport info to plan your
-  shopping and food trip in Sanur.
+description: "ICON Bali sits on Sanur Beach, generally open 10:00–22:00 (tenants vary). Brand stores, seaside restaurants, sushi, coffee, the Jaje Bali Floating Market and how to get there."
 pubDate: 2024-06-08T00:00:00.000Z
 pubHour: null
 category:

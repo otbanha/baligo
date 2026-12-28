@@ -1,14 +1,7 @@
 ---
-title: >-
-  【Rekomendasi Seafood Jimbaran】20 Restoran Seafood Anti Gagal: Nonton Sunset
-  Sambil Makan Lobster Bakar, Harga Transparan, Favorit Lokal
+title: "Seafood Jimbaran 2027: 20 Pilihan Makan Romantis Tepi Pantai"
 slug: jimbaran-seafood-restaurants-list
-description: >-
-  Bingung milih restoran seafood di Jimbaran? Udah dirangkum 20 restoran seafood
-  plus paketnya: 11 restoran dengan pemandangan pantai dan resort, ditambah 6
-  paket dinner seafood dari Klook dan 3 dari Trip.com yang bisa dipesen
-  langsung. Lengkap dengan tips pesan dan harga biar kamu bisa dinner seafood
-  sambil lihat sunset.
+description: "Rekomendasi seafood di Pantai Jimbaran untuk makan sambil lihat sunset: restoran tepi pantai dan resort, paket dinner yang bisa dipesan online, plus tips harga."
 pubDate: 2026-05-02T00:00:00.000Z
 pubHour: 10
 category:
