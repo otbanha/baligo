@@ -42,21 +42,39 @@ export const GET: APIRoute = async () => {
     })
     .sort((a, b) => getPublishTime(b).valueOf() - getPublishTime(a).valueOf());
 
-  const urls = recentNews.map(p => {
-    const slug = p.data.slug || p.id;
-    const loc = `https://gobaligo.id/blog/${slug}/`;
-    const pubDate = getPublishTime(p).toISOString();
-    return `  <url>
-    <loc>${escapeXml(loc)}</loc>
+  // 翻譯版一併推給 Google News；還沒翻好的語言不列（那些頁面是 noindex 的繁中複製頁）。
+  // Google News 的語言碼沒有 zh-hk，繁體一律用 zh-tw。
+  const editions = [
+    { col: 'zh-hk', lang: 'zh-tw' },
+    { col: 'zh-cn', lang: 'zh-cn' },
+    { col: 'en', lang: 'en' },
+    { col: 'id', lang: 'id' },
+  ] as const;
+  const translations = await Promise.all(editions.map(async e =>
+    new Map((await getCollection(e.col)).map((p: any) => [p.data.slug || p.id, p.data.title]))));
+
+  const entry = (path: string, language: string, date: string, title: string) => `  <url>
+    <loc>${escapeXml(`https://gobaligo.id${path}`)}</loc>
     <news:news>
       <news:publication>
         <news:name>Go Bali Go 峇里島旅遊攻略</news:name>
-        <news:language>zh-tw</news:language>
+        <news:language>${language}</news:language>
       </news:publication>
-      <news:publication_date>${pubDate}</news:publication_date>
-      <news:title>${escapeXml(p.data.title)}</news:title>
+      <news:publication_date>${date}</news:publication_date>
+      <news:title>${escapeXml(title)}</news:title>
     </news:news>
   </url>`;
+
+  const urls = recentNews.flatMap(p => {
+    const slug = p.data.slug || p.id;
+    const date = getPublishTime(p).toISOString();
+    return [
+      entry(`/blog/${slug}/`, 'zh-tw', date, p.data.title),
+      ...editions.flatMap((e, i) => {
+        const title = translations[i].get(slug);
+        return title ? [entry(`/${e.col}/blog/${slug}/`, e.lang, date, String(title))] : [];
+      }),
+    ];
   }).join('\n');
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
