@@ -24,7 +24,8 @@ private: false
 shuffle_h2: false
 embeds: []
 originalUrl: ''
-updatedDate: 2026-07-10
+updatedDate: 2026-12-28
+contentUpdatedAt: '2026-12-28T11:26:19+08:00'
 ---
 
 說到峇里島，大家腦中浮現的，應該就是湛藍的海水、翠綠的梯田，還有充滿異國風情的廟宇吧？不過，這個「眾神之島」的交通狀況，可是出了名的……有個性。道路不大、車流不小，摩托車更是穿梭自如。
