@@ -34,7 +34,7 @@ _srcHash: d7e5ff7e39139f8c7fd87a2dc4f32356
 
 ## Candidasa 係咩地方
 
-![Candidasa 潟湖與海邊](https://images.gobaligo.id/images/2027-04/candidasa-guide-lagoon.webp)
+![raw-image](https://images.gobaligo.id/images/2026-12/1798387274944-candidasa_location.webp)
 
 Candidasa（亦寫做 Candi Dasa，中文成日叫展地達薩/甘地達薩）喺峇里島東部嘅 Karangasem 縣，西邊係搭船去龍目島同 Gili 嘅 Padang Bai，向北通到 Amed。天氣好嘅時候睇到海對面龍目島嘅林賈尼火山。
 
@@ -45,7 +45,6 @@ Candidasa（亦寫做 Candi Dasa，中文成日叫展地達薩/甘地達薩）�
 **適合**：想放慢腳步嘅情侶、潛水客、帶長輩、要跑東部景點又唔想日日由南部搭車嘅人。
 
 **唔適合**：要長沙灘、衝浪、夜店、大型商場嘅人。
-
 ## 點樣去 Candidasa
 
 由伍拉·賴機場大約 60 到 65 公里，車程 1.5 到 2 個鐘。

@@ -34,7 +34,7 @@ _srcHash: d7e5ff7e39139f8c7fd87a2dc4f32356
 
 ## Candidasa 是什么样的地方
 
-![Candidasa 潟湖與海邊](https://images.gobaligo.id/images/2027-04/candidasa-guide-lagoon.webp)
+![raw-image](https://images.gobaligo.id/images/2026-12/1798387274944-candidasa_location.webp)
 
 Candidasa（也写作 Candi Dasa，中文常叫展地达萨/甘地达萨）在巴厘岛东部的 Karangasem 县，西边是搭船去龙目岛和 Gili 的 Padang Bai，往北通到 Amed。天气好的时候看得到海对面龙目岛的林贾尼火山。
 
@@ -45,7 +45,6 @@ Candidasa（也写作 Candi Dasa，中文常叫展地达萨/甘地达萨）在�
 **适合**：想放慢步调的情侣、潜水客、带长辈、要跑东部景点又不想天天从南部拉车的人。
 
 **不适合**：要长沙滩、冲浪、夜店、大型商场的人。
-
 ## 怎么去 Candidasa
 
 从伍拉·赖机场约 60 到 65 公里，车程 1.5 到 2 小时。
