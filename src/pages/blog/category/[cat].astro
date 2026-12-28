@@ -302,7 +302,7 @@ const config = CAT_CONFIG[cat] ?? {
 
 // 住宿推薦：依預算／區域自動分組（資料來自飯店快取）
 const browse = cat === '住宿推薦'
-  ? buildBrowse(allPosts.map(p => ({ slug: p.data.slug || p.id, title: p.data.title, body: p.body ?? '' })))
+  ? buildBrowse(allPosts.map(p => ({ slug: p.data.slug || p.id, title: p.data.title, body: p.body ?? '', image: p.data.heroImage })))
   : { items: [], checked: undefined as string | undefined };
 
 const accomUi = loadUi('zh-tw');

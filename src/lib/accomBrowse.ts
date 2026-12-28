@@ -13,6 +13,7 @@ import { fmt, areaName, type Ui } from './accomUi';
 export type BrowseItem = {
   slug: string;
   title: string;
+  image?: string;
   hotels: number;
   area: string | null;        // 主要區域（英文名）；跨區域為 null
   priceMid: number | null;    // 新鮮價格的中位數（USD）
@@ -40,7 +41,7 @@ export function bandOf(price: number): BandKey {
 }
 
 /** One post → summary, or null when none of its Agoda hotels is in the cache. */
-export function summarize(slug: string, title: string, body: string): BrowseItem | null {
+export function summarize(slug: string, title: string, body: string, image?: string): BrowseItem | null {
   const ids = hotelIdsFromBody(body);
   const hotels: HotelEntry[] = hotelsFor(ids);
   if (hotels.length === 0) return null;
@@ -62,7 +63,7 @@ export function summarize(slug: string, title: string, body: string): BrowseItem
 
   return {
     // 間數算內文全部連結；快取缺的飯店（查詢日無房）只是沒有價格／評分
-    slug, title, hotels: ids.length, area,
+    slug, title, image, hotels: ids.length, area,
     priceMid: prices.length ? median(prices) : null,
     priceMin: prices.length ? Math.min(...prices) : null,
     priceMax: prices.length ? Math.max(...prices) : null,
@@ -103,11 +104,11 @@ export function browseText(ui: Ui): BrowseText {
 }
 
 /** Summaries for a list of posts plus the newest price-check date among their fresh prices. */
-export function buildBrowse(posts: { slug: string; title: string; body: string }[]): { items: BrowseItem[]; checked?: string } {
+export function buildBrowse(posts: { slug: string; title: string; body: string; image?: string }[]): { items: BrowseItem[]; checked?: string } {
   const items: BrowseItem[] = [];
   let newest = 0;
   for (const p of posts) {
-    const s = summarize(p.slug, p.title, p.body ?? '');
+    const s = summarize(p.slug, p.title, p.body ?? '', p.image);
     if (!s) continue;
     items.push(s);
     for (const h of hotelsFor(hotelIdsFromBody(p.body ?? ''))) {

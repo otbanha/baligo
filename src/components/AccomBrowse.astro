@@ -43,7 +43,7 @@ const meta = (i: BrowseItem, withPrice: boolean) => {
   return parts.join(' · ');
 };
 const rows = (list: BrowseItem[], withPrice: (i: BrowseItem) => boolean) =>
-  list.map(i => ({ href: `${blogBase}/${i.slug}/`, title: i.title, meta: meta(i, withPrice(i)) }));
+  list.map(i => ({ href: `${blogBase}/${i.slug}/`, title: i.title, image: i.image, meta: meta(i, withPrice(i)) }));
 ---
 
 {items.length > 0 && part === 'nav' && (

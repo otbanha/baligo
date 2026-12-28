@@ -84,7 +84,7 @@ const areaTableAllLabel = accomUi?.["br.allInArea"] ?? "";
 
 // 住宿推薦：依預算／區域自動分組（資料來自飯店快取）；ItemList 也涵蓋這些全部文章
 const browse = cat === '住宿推薦'
-  ? buildBrowse(allPosts.map(p => ({ slug: p.data.slug || p.id, title: p.data.title, body: p.body ?? '' })))
+  ? buildBrowse(allPosts.map(p => ({ slug: p.data.slug || p.id, title: p.data.title, body: p.body ?? '', image: p.data.heroImage })))
   : { items: [], checked: undefined as string | undefined };
 const areaPages = pageAreaMap(lang, browse.items);
 const areaPageByAnchor: Record<string, string> = Object.fromEntries(Object.entries(areaPages).map(([a, u]) => [areaAnchor(a), u]));
