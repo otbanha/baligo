@@ -27,6 +27,8 @@ permissions:
 jobs:
   report:
     runs-on: ubuntu-latest
+    env:
+      REPORT_PASSWORD: ${{ secrets.GSC_REPORT_PASSWORD }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -37,6 +39,14 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
+
+      # 公開 repo 的 artifact，任何登入 GitHub 的人都能下載，所以沒有密碼就不產生報告
+      - name: 確認加密密碼已設定
+        run: |
+          if [ -z "$REPORT_PASSWORD" ]; then
+            echo "::error::請先在 Settings → Secrets and variables → Actions 新增 GSC_REPORT_PASSWORD"
+            exit 1
+          fi
 
       - name: 產生報告
         id: report
@@ -53,15 +63,25 @@ jobs:
           # 把查詢字詞與排名印出來等於公開自己的 SEO 數據。
           node scripts/gsc-weather-report.mjs $ARGS --out=report.md
 
-      # 快照不 commit 回 repo：這是公開 repo，查詢字詞與排名屬於不該外流的競爭資訊。
-      # 改成上傳 artifact，只有能登入這個 repo 的人下載得到。
-      - name: 上傳快照與報告（artifact）
+      # 快照不 commit 回 repo：查詢字詞與排名屬於不該外流的競爭資訊。
+      # artifact 也不是私密的，所以上傳前一律用密碼加密（報告失敗時同樣要加密）。
+      - name: 加密快照與報告
+        id: encrypt
         if: always()
+        run: |
+          if [ -z "$REPORT_PASSWORD" ]; then exit 0; fi
+          FILES=""
+          for f in report.md scripts/gsc-snapshots; do
+            if [ -e "$f" ]; then FILES="$FILES $f"; fi
+          done
+          if [ -z "$FILES" ]; then exit 0; fi
+          7z a -p"$REPORT_PASSWORD" -mhe=on gsc-weather.7z $FILES > /dev/null
+          echo "ready=true" >> "$GITHUB_OUTPUT"
+
+      - name: 上傳加密報告（artifact）
+        if: always() && steps.encrypt.outputs.ready == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: gsc-weather-${{ github.run_number }}
-          path: |
-            report.md
-            scripts/gsc-snapshots/
-          if-no-files-found: warn
+          path: gsc-weather.7z
           retention-days: 90

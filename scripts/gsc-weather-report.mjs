@@ -74,7 +74,7 @@ const LIST_SITES = hasFlag('list-sites');
 // --out：把報告寫進檔案而不是 stdout。
 // 在公開 repo 的 GitHub Actions 上跑時一定要用這個 —— 公開 repo 的 Actions
 // 執行頁面（含 job summary）任何人都看得到，報告直接印到 log 等於把查詢字詞、
-// 曝光與排名公開。改寫進檔案再上傳 artifact，下載才需要權限。
+// 曝光與排名公開。改寫進檔案、加密後再上傳 artifact（公開 repo 的 artifact 任何登入者都能下載）。
 const _lines = [];
 if (OUT_FILE) {
   console.log = (...a) => _lines.push(a.join(' '));
