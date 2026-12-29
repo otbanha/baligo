@@ -61,14 +61,16 @@ html {
 }
 
 /* 英文 / 印尼文 */
+/* 只放大文章內文；多一個 html 讓它蓋過 BlogPost 的 .prose 字級（含手機版） */
+html:lang(en) .prose, html:lang(id) .prose { font-size: 19px; }
 :lang(en) body, :lang(id) body {
-  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-family: 'Atkinson Hyperlegible Next', 'Segoe UI', system-ui, -apple-system, sans-serif;
 }
 :lang(en) h1, :lang(en) h2, :lang(en) h3,
 :lang(en) h4, :lang(en) h5, :lang(en) h6,
 :lang(id) h1, :lang(id) h2, :lang(id) h3,
 :lang(id) h4, :lang(id) h5, :lang(id) h6 {
-  font-family: 'Playfair Display', 'Inter', serif;
+  font-family: 'Playfair Display', 'Atkinson Hyperlegible Next', serif;
 }
 
 body {
