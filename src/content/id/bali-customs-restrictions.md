@@ -1,19 +1,19 @@
 ---
 title: >-
-  2027 Bali Panduan Barang Terlarang Bea Cukai｜Wajib Baca untuk Turis Taiwan,
-  Hong Kong, Singapura & Malaysia ⚠️ Denda Maksimal Rp 100 Juta
+  2027 Bali Panduan Barang Terlarang di Bea Cukai｜Wajib Tahu untuk Turis Taiwan,
+  Hong Kong, Singapura, Malaysia ⚠️ Denda Maksimal Rp 100 Juta
 slug: bali-customs-restrictions
 description: >-
   Langkah pertama liburan, jangan sampai kena denda ratusan juta di bea cukai!
   Aturan terbaru 2027 di bandara dan Bandara Ngurah Rai (DPS) soal barang
   terlarang masuk dan keluar sudah diperbarui. Semua dirangkum: aturan baru
-  bagasi untuk earphone Bluetooth dan power bank, larangan bawa penghangat
-  tangan dan catokan rambut nirkabel di kabin, aturan mudah kena pelanggaran
-  saat masuk/keluar berbagai negara, serta panduan oleh-oleh emas Indonesia
-  (daging/biji-bijian/bahan segar) yang pasti disita saat pulang—biar kamu nggak
-  kena tipu.
+  bagasi untuk earphone Bluetooth dan power bank, batasan bawa penghangat tangan
+  dan curling iron tanpa kabel di pesawat, aturan mudah salah saat masuk/keluar
+  negara, serta panduan oleh-oleh emas Indonesia (daging/biji-bijian/bahan
+  segar) yang pasti disita saat pulang—biar kamu nggak kena tipu.
 pubDate: 2026-06-18T00:00:00.000Z
-updatedDate: 2026-12-09T00:00:00.000Z
+updatedDate: 2026-12-28T00:00:00.000Z
+contentUpdatedAt: '2026-12-28T21:58:11+08:00'
 pubHour: 15
 category:
   - 旅遊專題
@@ -35,285 +35,280 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: id
-_srcHash: 7a6a2bfd27e341606e567a8bb896022b
+_srcHash: 2f99e31de65909a9b22b45fe21881de0
 ---
-**Kesimpulan dulu**: Tiga hal paling gampang kena masalah di bea cukai Bali—① **Saat masuk**, semua daging dan produk hewani (ham, abon, mi instan berisi daging) dilarang total, pelanggar bisa kena denda maksimal Rp 100 juta; ② Barang berisi baterai lithium seperti earphone Bluetooth, power bank, penghangat tangan **hanya boleh di bagasi atau kabin dengan batasan tertentu**, cek dulu aturan maskapai sebelum naik; ③ **Saat pulang** bawa oleh-oleh ke Taiwan, produk daging, bahan segar, dan beberapa biji-bijian juga bakal disita. Berikut rangkuman lengkap berdasarkan kewarganegaraan dan jenis barang.
+**Kesimpulan dulu**: Tiga hal paling gampang kena masalah di bea cukai Bali—① **Saat masuk** semua produk daging dan hewan (ham, abon, mi instan berisi daging) dilarang total, pelanggar bisa kena denda sampai ratusan juta; ② Earphone Bluetooth, power bank, penghangat tangan, dan barang berisi baterai lithium **hanya boleh di bagasi atau dibawa terbatas di kabin**, cek dulu aturan maskapai sebelum terbang; ③ **Saat pulang** bawa oleh-oleh ke Taiwan, produk daging, bahan segar, dan beberapa biji-bijian juga bakal disita. Berikut rangkuman lengkap berdasarkan kewarganegaraan dan jenis barang.
 
-Rencana liburan ke Bali? Dari mana pun kamu berasal—Taiwan, Hong Kong, Singapura, atau Malaysia—bawa barang ke Indonesia dari negara asal, atau bawa oleh-oleh dari Bali pulang ke negara masing-masing, wajib perhatikan aturan bea cukai. Tahun ini aturan berubah lagi, sedikit saja salah langkah bisa kena sita atau denda. Biar kami bantu rangkum **panduan lengkap masuk & keluar Bali**, plus hal-hal yang perlu diperhatikan saat pulang ke negara masing-masing.
+Rencana terbang liburan ke Bali? Dari mana pun kamu berasal—Taiwan, Hong Kong, Singapura, atau Malaysia—bawa barang dari sana ke Indonesia, atau bawa oleh-oleh dari Bali pulang ke negara asal, harus perhatikan aturan bea cukai. Tahun ini aturan berubah lagi, sedikit saja salah bisa kena sita atau denda. Biar kami bantu rangkum **panduan masuk dan keluar Bali** serta hal-hal yang perlu diperhatikan saat pulang.
 
 ***
 
 ## 🇮🇩 Aturan Penting Bea Cukai Bali / Indonesia (Berlaku untuk Semua Turis)
 
-### Barang Terlarang Saat Masuk ke Indonesia
+### Barang Dilarang Saat Masuk Indonesia
 
-#### ❌ Daging dan Produk Hewani (Pengawasan Ketat)
+#### ❌ Produk Daging dan Hewan (Pengawasan Ketat)
 
-Produk daging dari Taiwan, Hong Kong, Singapura, Malaysia semuanya dilarang masuk ke Indonesia. Ini kebijakan karantina bersama negara-negara Asia Tenggara.
+Produk daging dari Taiwan, Hong Kong, Singapura, Malaysia semuanya dilarang masuk Indonesia. Ini kebijakan pencegahan penyakit bersama di Asia Tenggara.
 
-**Dilarang membawa:**
+**Dilarang dibawa:**
 
 - Daging segar atau beku
-- Daging olahan (ham, sosis, daging asap, dendeng, dll.)
+- Produk olahan daging (ham, sosis, daging asap, dendeng, dll.)
 - Makanan yang mengandung turunan hewani (produk yang mengandung lemak babi, kulit telur dadar yang mengandung daging, biskuit kulit babi, dll.)
 
-**Kenapa?** Indonesia sangat serius dalam pencegahan penyakit hewan, dan melarang keras impor daging dari luar untuk mencegah penyebaran penyakit.
+**Kenapa?** Indonesia sangat menjaga keamanan pertanian dan melarang keras impor daging dari luar untuk mencegah penyebaran penyakit.
 
-#### ❌ Rokok Elektrik (Vape)
+#### ⚠️ Rokok Elektrik (Vape): Boleh dibawa ke Indonesia, tapi dilarang di Taiwan
 
-Tidak peduli apakah negara asalmu mengizinkan vape atau tidak, membawanya ke Indonesia itu ilegal:
+Penumpang dewasa bisa membawa vape dalam jumlah terbatas ke Indonesia, tapi Taiwan melarangnya — jangan bawa sisanya balik ke Taiwan. Wisatawan dari Hong Kong, Singapura, dan Malaysia juga wajib cek aturan negara masing-masing.
 
-- Taiwan: Melarang total rokok elektrik
-- Hong Kong: Pengawasan ketat
-- Singapura: Melarang impor dan penjualan
-- Malaysia: Melarang penjualan
-
-Jadi dari mana pun asalnya, **jangan bawa vape ke Indonesia**, dan jangan berpikir untuk membawanya pulang.
+Untuk batas jumlah dan aturan tiap jenis barang, cek [Cara Bawa Power Bank & Vape ke Bali](/id/blog/bali-3c-baggage-rules-2027/)
 
 #### ❌ Tanaman dan Produk Pertanian
 
 - Buah dan sayur segar biasanya dilarang masuk ke Bali
-- Beberapa produk kering punya aturan impor tertentu
+- Beberapa produk kering punya batasan impor
 - Pakan hewan dan biji-bijian dilarang
 
 **Oleh-oleh khas Bali yang aman dibawa pulang:**
 
 - ✓ Kopi (bungkus rapat, ya)
-- ✓ Rempah & bumbu kering (misalnya vanili, kayu manis, dll.)
-- ✓ Bubuk kakao (pastikan komposisinya jelas dan jumlah wajar)
+- ✓ Rempah & herbal kering (misal vanili, kayu manis, dll)
+- ✓ Bubuk kakao (cek komposisi, jumlah wajar)
 - ✓ Kacang-kacangan (secukupnya, kemasan utuh)
 
-**Saran:** Tanya dulu ke penjual apakah barang ini boleh dibawa ke negara asal, atau cek label komposisinya.
+**Tips:** Tanya dulu ke penjual apakah barang ini boleh dibawa ke negara kamu, atau cek label komposisinya.
 
-#### ⚠️ Aturan Pelaporan Uang Tunai
+#### ⚠️ Aturan deklarasi uang tunai
 
 Saat masuk/keluar Indonesia, perhatikan:
 
-- Bawa uang tunai lebih dari **USD 10.000** wajib dilaporkan
-- Mata uang lokal juga dihitung (NTD, HKD, SGD, MYR semuanya dihitung)
+- Bawa uang tunai setara **USD 10.000** atau lebih wajib lapor
+- Nilai mata uang lokal juga dianggap setara (NTD, HKD, SGD, MYR semuanya dianggap)
 - Bea Cukai Indonesia kadang melakukan pemeriksaan acak
-- Kalau ketahuan nggak lapor, bisa disita atau kena denda
+- Kalau ketahuan tidak dilaporkan, barang bisa disita atau kena denda
 
 ***
 
 ### Barang yang Dilarang Dibawa Saat Pulang dari Bali
 
-#### ❌ Ampul Kaca Kosmetik (Bakal dicegat bea cukai negara mana pun)
+#### ❌ Ampul Kaca Kosmetik (Semua Bea Cukai Negara Akan Menahan)
 
 **Banyak banget yang kena jebakan barang ini!**
 
-Ampul kaca adalah wadah yang harus dipatahkan lehernya untuk dibuka, biasa dipakai di dunia medis sebagai kemasan obat suntik.
+Ampul kaca adalah wadah yang perlu dipatahkan lehernya untuk dibuka, biasa dipakai sebagai kemasan obat suntik di dunia medis.
 
-**Masalah:** Bea Cukai di berbagai negara bisa menyita ampul kaca karena tampilannya mirip obat suntik medis.
+**Masalahnya:** Bea Cukai di berbagai negara bisa menganggapnya sebagai obat suntik medis karena bentuknya, lalu menahannya.
 
-**Perhatian khusus wisatawan Taiwan:** Kalau mau bawa sedikit untuk dipakai sendiri, wajib:
+**Perhatian khusus buat turis Taiwan:** Kalau mau bawa sedikit untuk pemakaian sendiri, harus:
 
-1. **Sebelum masuk** ajukan izin impor ke TFDA (Badan Pengawas Obat dan Makanan Taiwan)
-2. **Saat masuk** lapor di konter jalur merah
-3. Siapkan dokumen izin untuk lolos bea cukai
+1. **Sebelum masuk** ajukan izin impor ke Badan Pengawas Obat dan Makanan (BPOM Taiwan)
+2. **Saat masuk** lewati jalur merah (red lane) untuk deklarasi
+3. Siapkan dokumen izin untuk melewati bea cukai
 
-**Peringatan penting:** Kalau ketahuan nggak lapor di Taiwan, **denda maksimal bisa Rp 50 juta**!
+**Peringatan penting:** Kalau ketahuan nggak lapor di Taiwan, **denda maksimal bisa Rp 50 juta!**
 
-_Catatan:_ Kalau izin telat diajukan dan belum terbit saat masuk, ampul bakal ditahan dulu. Asal dokumen dilengkapi dalam 1 bulan, bisa diambil lagi.
+_Catatan tambahan:_ Kalau kamu telat ngurus izin dan pas masuk belum terbit, ampul bakal ditahan dulu. Asal dokumen lengkap dalam 1 bulan, bisa diambil lagi.
 
-**Wisatawan Hong Kong:** Hong Kong mengizinkan bawa kosmetik dalam jumlah tertentu, tapi saran cek dulu aturan bea cukai Hong Kong.
+**Wisatawan Hong Kong:** Hong Kong mengizinkan bawa kosmetik dalam jumlah tertentu, tapi saran sih cek dulu aturan bea cukai Hong Kong.
 
-**Wisatawan Singapura & Malaysia:** Juga wajib perhatikan soal laporan ampul kaca. Saran cek aturan bea cukai masing-masing negara.
+**Wisatawan Singapura & Malaysia:** Sama, harus perhatiin soal deklarasi ampul kaca. Mending cek aturan bea cukai masing-masing.
 
-#### ❌ Obat Terlarang
+#### ❌ Obat-obatan Terlarang
 
 Tergantung aturan setempat, beberapa obat masuk daftar terlarang:
 
-**Taiwan:** Obat pelangsing seperti 'Meng Jian Le' termasuk obat resep terlarang, perlu izin impor TFDA dan wajib lapor.
+**Taiwan:** Obat pelangsing kayak 'Meng Jian Le' termasuk obat resep terlarang, perlu izin impor dari BPOM dan wajib lapor.
 
-**Hong Kong, Singapura, Malaysia:** Masing-masing punya daftar obat terlarang yang berbeda. Sebaiknya cek aturan bea cukai setempat sebelum bawa obat apa pun.
+**Hong Kong, Singapura, Malaysia:** Masing-masing punya daftar obat terlarang yang beda. Saran: sebelum bawa obat apa pun, cek dulu aturan bea cukai setempat.
 
-**Saran umum:** Punya resep dokter + lapor aktif = risiko ketahuan jauh lebih kecil.
+**Saran umum:** Punya resep dokter + lapor aktif = risiko kena tilang jauh lebih kecil.
 
 ***
 
-## ✈️ Aturan Larangan Penerbangan Internasional Saat Naik Pesawat (Berlaku untuk Turis Taiwan, Hong Kong, Singapura, Malaysia)
+## ✈️ Aturan Larangan Bawaan Penerbangan Internasional (Berlaku untuk Turis Taiwan, Hong Kong, Singapura, Malaysia)
 
-Dari mana pun kamu terbang ke Bali, ini aturan umum yang berlaku di semua penerbangan.
+Aturan ini berlaku untuk semua penerbangan, dari mana pun kamu terbang ke Bali.
 
-### ❌ Barang Elektronik yang Dilarang Keras di Bagasi Terdaftar
+### ❌ Barang Elektronik yang Dilarang Keras di Bagasi
 
 #### Earphone Bluetooth (Paling Sering Terlewat!)
 
-Banyak yang pikir 'earphone kecil, masukin koper aja nggak apa-apa', tapi **salah besar**!
+Banyak yang mikir, 'earphone kecil, masukin koper aja, nggak apa-apa,' tapi **salah besar**!
 
 **Kenapa nggak boleh?**
 
 - Earphone Bluetooth punya baterai lithium di dalamnya
-- Meski kotak cas-nya ditutup, itu cuma mode standby, belum benar-benar mati
-- Tidak memenuhi aturan bagasi untuk perangkat elektronik portabel pribadi
-- Kalau baterai lithium di koper bermasalah, nggak ada yang bakal tahu → **sangat berbahaya**
+- Meski case-nya ditutup, itu cuma mode standby, bukan bener-bener mati
+- Nggak memenuhi aturan bagasi untuk barang elektronik portabel pribadi
+- Kalau baterai lithium di koper bermasalah, nggak ada yang bakal tahu → **BAHASA BANGET**
 
-**Kesimpulan: earphone Bluetooth cuma boleh dibawa ke kabin, jangan pernah dimasukkan ke bagasi!**
+**Kesimpulan: Bluetooth earphone cuma boleh dibawa kabin, jangan sekali-kali dimasukkan bagasi!**
 
 #### Power Bank
 
-Aturan power bank juga ketat:
+Aturan power bank juga ketat banget:
 
-- **Wajib dibawa ke kabin** (dilarang keras masuk bagasi)
+- **Wajib dibawa kabin** (dilarang keras masuk bagasi)
 - **Nggak boleh dipakai selama penerbangan**
 - **Nggak boleh ngecas power bank**
 - **Cuma boleh ditaruh di depan kursi** (nggak boleh di bagasi atas)
-- Perhatikan kapasitas watt dan batas jumlah maksimal
+- Perhatikan kapasitas watt dan batas jumlah
 
-_Alasannya:_ Akhir-akhir ini sering terjadi kasus power bank meledak dan terbakar di dalam kabin pesawat, sehingga maskapai di berbagai negara menerapkan aturan ketat.
+_Alasannya:_ Akhir-akhir ini sering terjadi insiden power bank meledak dan terbakar di kabin, makanya maskapai di berbagai negara nerapin aturan ketat.
 
-> [Apakah power bank / charger portable dan kipas USB / kipas leher boleh dibawa ke pesawat? Rangkuman aturan terbaru 2025](/id/blog/airplane-power-bank-fan-rules-2025/)
+[> [Power Bank / Power Charger & USB Fan / Neck Fan Bisa Dibawa ke Pesawat? Rangkuman Aturan Terbaru 2025](/id/blog/airplane-power-bank-fan-rules-2025/)
 
-#### ❌ Semprotan Pengaman
+#### ❌ Semprotan Anti-Pelecehan
 
 Meskipun legal di beberapa daerah, **sama sekali dilarang dibawa ke pesawat**!
 
 - Kaleng semprot bertekanan tinggi
 - Mengandung zat iritasi atau mudah terbakar
-- Tidak boleh di bagasi kabin maupun bagasi tercatat
+- Tidak boleh di bagasi kabin maupun bagasi terdaftar
 
 ***
 
-## 🛂 Sekedar info tambahan: transit atau singgah di Jepang, Korea, Thailand
+## 🛂 Ngomong-ngomong: Transit atau Mampir di Jepang, Korea, Thailand
 
-Kalau kamu dari Taiwan, Hong Kong, Singapura, atau Malaysia ke Bali dan transit atau singgah sebentar di negara-negara ini, perhatikan juga aturan berikut.
+Kalau kamu dari Taiwan, Hong Kong, Singapura, Malaysia ke Bali dan transit atau mampir sebentar di negara-negara ini, peraturan berikut juga perlu diperhatikan.
 
-### Jepang (tempat transit yang umum)
+### Jepang (Tempat transit yang umum)
 
-#### ⚠️ Catok / Sisir Pengeriting Rambut Isi Ulang (Barang Paling Sering Disita di Bandara!)
+#### ⚠️ Catok Rambut Isi Ulang / Sisir Poni (Barang Paling Sering Disita di Bandara!)
 
-Banyak turis Asia paling suka beli produk ini pas belanja di Jepang, tapi justru paling sering disita di bandara.
+Banyak turis Asia suka banget beli produk ini pas belanja di Jepang, tapi paling sering disita di bandara.
 
-**Aturan yang Dilarang:**
+**Aturan Larangan:**
 
 - Baterai lithium internal
-- Alat styling rambut dengan baterai yang tidak bisa dilepas
-- Tidak boleh dibawa di kabin maupun bagasi
+- Alat styling pemanas dengan baterai yang nggak bisa dilepas
+- Nggak boleh dibawa di kabin maupun bagasi
 
-**Pengecualian:** Kalau baterainya bisa dilepas, atau produk yang pakai colokan, nggak masalah.
+**Pengecualian:** Kalau baterainya bisa dilepas, atau produk model colokan, nggak masalah.
 
-**Alternatif:** Beli catok yang pakai colokan, atau tunggu pulang baru beli.
+**Alternatif:** Beli catok rambut model colokan, atau tunggu pulang baru beli.
 
-#### ⚠️ Semprotan Anti Nyamuk Kincho (Sering Dibeli Pas Musim Panas)
+#### ⚠️ Obat Nyamuk Sembur King Bird (Sering Dibeli di Musim Panas)
 
-Semprotan anti nyamuk yang umum di Jepang, banyak orang beli beberapa botol. Tapi:
+Obat nyamuk yang umum di Jepang, banyak orang beli beberapa botol. Tapi:
 
-**Alasan Dilarang:**
+**Alasan dilarang:**
 
 - Kaleng bertekanan + bahan mudah terbakar (insektisida)
-- Dilarang keras dibawa ke pesawat
-- Akan disita baik di kabin maupun bagasi
+- Dilarang keras dibawa ke dalam pesawat
+- Baik dibawa kabin maupun bagasi terdaftar, pasti disita
 
 ***
 
-### Korea (jika transit)
+### Korea (kalau transit)
 
-#### ⚠️ Kantong Pemanas (Peraturan Baru 2026)
+#### ⚠️ Hangat-pak (peraturan baru 2026)
 
-Korea baru-baru ini menerapkan peraturan baru, banyak turis Asia yang kena masalah:
+Korea baru-baru ini menerapkan aturan baru, banyak turis Asia yang kena jebak:
 
-**Aturan Baru:**
+**Aturan baru:**
 
-- Dilarang total di bagasi
-- Hanya boleh dibawa sedikit di kabin
-- 3 bandara utama Korea (Incheon, Busan, Jeju) sudah menerapkan aturan ini
+- Dilarang total untuk bagasi terdaftar
+- Cuma boleh dibawa kabin dalam jumlah sedikit
+- 3 bandara utama Korea (Incheon, Busan, Jeju) udah nerapin ini semua
 
-**Kesalahan umum:** Banyak yang mengira 'kalau koper muat ya aman aja', pas scan bagasi malah diminta buka dan diperiksa, akhirnya telat keluar dan tetap disuruh buang.
+**Kesalahan umum:** Banyak yang kira 'koper muat aja aman', pas discan malah disuruh buka, telat imigrasi, ujung-ujungnya disuruh buang.
 
-**Saran:** Kalau mau bawa penghangat tangan (kairo) pulang, taruh di kabin aja, jumlahnya jangan kebanyakan.
+**Saran:** Mau bawa penghangat tangan pulang? Taruh di kabin, jangan kebanyakan.
 
 #### ⚠️ Obat Pereda Nyeri EVE (Laris di Jepang tapi Dilarang di Korea)
 
-Obat 'EVE' dari Jepang memang populer di Asia, tapi **sama sekali nggak boleh dibawa masuk Korea!**
+Obat 'EVE' dari Jepang emang populer di Asia, tapi **sama sekali nggak boleh dibawa masuk Korea!**
 
-**Alasannya:** Kandungan EVE punya zat yang dikategorikan sebagai obat antipsikotik di Korea, berisiko bikin ketergantungan dan adiksi.
+**Alasannya:** Kandungan EVE ada zat yang dikategorikan sebagai obat antipsikotik di Korea, risiko kecanduan dan ketergantungan.
 
-**Kesimpulan:** Boleh di bagasi maupun kabin, tetap nggak bisa lolos meskipun sudah dilaporkan.
+**Kesimpulan:** Koper bagasi maupun kabin nggak boleh, meskipun dilaporin bea cukai tetap nggak lolos.
 
 #### ⚠️ Catokan Rambut Isi Ulang (Sama Kayak Aturan Jepang)
 
-Korea punya aturan yang sama kayak Jepang:
+Korea dan Jepang sama-sama melarang:
 
-- Kalau baterai nggak bisa dilepas, nggak boleh dibawa.
-- Dilarang di bagasi kabin dan bagasi terdaftar
+- Baterai yang tidak bisa dilepas = nggak boleh dibawa
+- Dilarang baik di bagasi kabin maupun bagasi terdaftar
 
-#### ⚠️ Daging dan Produk Hewani
+#### ⚠️ Daging dan produk hewani
 
 Bea Cukai Korea sangat ketat soal daging:
 
 - Daging murni dilarang
-- Kalau ada bahan hewani dan kemasannya kelihatan belum disterilkan, kemungkinan besar bakal ditolak
-- Beberapa waktu lalu ada turis yang bawa kulit lumpia beku berisi lemak babi, malah disita dan kena denda
+- Kalau ada bahan hewani di dalamnya, dan kemasannya kelihatan belum disterilkan, kemungkinan besar bakal ditolak
+- Beberapa waktu lalu ada turis yang bawa kulit lumpia beku berisi lemak babi, langsung disita dan kena denda
 
-**Ceklist:** Waktu beli makanan, baca baik-baik komposisinya.
+**Ceklist:** Waktu beli makanan, wajib baca komposisi dengan teliti.
 
 ***
 
 ### Thailand (kalau transit atau belanja)
 
-#### ⚠️ Kerupuk Kulit Babi Goreng (jebakan camilan umum)
+#### ⚠️ Kerupuk Kulit Babi (Jebakan Camilan Umum)
 
-Camilan umum di Thailand, tapi **jangan dibawa pulang**!
+Camilan umum di Thailand, tapi **jangan pernah dibawa pulang**!
 
-**Kenapa?** Meskipun namanya 'biskuit', sebenarnya ini adalah kulit babi yang termasuk produk daging. Semua negara melarang impor barang semacam ini.
+**Kenapa?** Meskipun namanya 'kerupuk', ini sebenarnya adalah kulit babi asli, termasuk produk daging. Dilarang diimpor di mana pun.
 
-**Larangan tambahan:** Semua jenis daging atau sosis ham olahan juga dilarang.
+**Larangan tambahan:** Daging apa pun atau sosis olahan juga dilarang.
 
-#### ⚠️ Aturan Deklarasi Uang Tunai
+#### ⚠️ Aturan Pelaporan Uang Tunai
 
-Bea Cukai Thailand bisa melakukan pemeriksaan uang tunai secara acak untuk memastikan kamu tidak bekerja ilegal atau tinggal melebihi izin.
+Bea Cukai Thailand bisa memeriksa uang tunai secara acak, untuk memastikan kamu tidak bekerja ilegal atau tinggal melebihi izin.
 
-**Saran bawaan:**
+**Saran bawa:**
 
-- Perorangan: minimal 20.000 Baht Thailand
-- Keluarga: 40.000 Baht Thailand
-- Bisa juga dalam bentuk USD yang setara
+- Perorangan: minimal 20.000 Baht Thailand (sekitar USD$645)
+- Keluarga: 40.000 Baht Thailand (sekitar USD$1.290)
+- Uang dolar AS dengan nilai setara juga boleh
 
-_Meskipun kontroversial dan belum tentu kena, lebih baik siap-siap aja biar aman._
+_Meskipun sempat menuai kontroversi dan belum tentu kamu akan mengalaminya, saran sih tetap siap-siap aja biar lebih aman._
 
 ***
 
-## 📋 Tips Anti Meledak untuk Oleh-oleh Tepung
+## 📋 Tips Anti-Meledak untuk Oleh-Oleh Bubuk
 
-Bubuk matcha, bubuk kakao, bubuk kopi, dan produk bubuk lainnya yang ditaruh di koper bisa meledak karena tekanan udara tinggi di pesawat, benturan, dan tekanan. Pas dibuka di tempat tujuan, bakal jadi bencana banget.
+Bubuk matcha, bubuk cokelat, bubuk kopi, dan produk bubuk lainnya yang disimpan di koper bisa meledak karena tekanan udara di ketinggian, benturan, dan tekanan. Pas dibuka di darat, isi koper bisa berantakan banget.
 
 **Cara melindungi:**
 
-- Bungkus dengan plastik atau kantong ziplock beberapa lapis
+- Bungkus beberapa lapis pakai kantong plastik atau kantong klip
 - Hindari bubuk bocor keluar
-- Kopi dan bubuk kakao khas Bali wajib diperhatikan ekstra
+- Kopi dan bubuk cokelat dari Bali wajib ekstra hati-hati
 
 ***
 
-## 💡 Daftar periksa sebelum berangkat buat traveler Taiwan, Hong Kong, Singapura, Malaysia
+## 💡 Daftar Cek Sebelum Berangkat buat Traveler Taiwan, Hong Kong, Singapura, & Malaysia
 
-### Sebelum packing
+### Sebelum Packing
 
-- [ ] Cek label bahan makanan (terutama daging dan produk hewani)
+- [ ] Cek semua label bahan makanan (terutama daging dan produk hewani)
 - [ ] Barang elektronik: pastikan baterai bisa dilepas atau built-in
 - [ ] Kosmetik: ampul kaca perlu cek aturan deklarasi setempat
-- [ ] Siapkan earphone Bluetooth dan power bank di tas jinjing
-- [ ] Obat-obatan yang dibawa pulang: cek aturan bea cukai setempat soal obat jenis ini
+- [ ] Earphone Bluetooth dan power bank siapkan di tas tangan
+- [ ] Obat-obatan yang dibawa pulang: cek aturan bea cukai setempat soal obat ini
 
 ### Sebelum ke Bandara
 
-- [ ] Lepas stiker bagasi lama dari koper (biar nggak nyasar ke penerbangan lain)
-- [ ] Cek aturan bea cukai terbaru (misal: Hong Kong, Singapura, Malaysia, dll)
-- [ ] Pastikan aturan bea cukai terbaru di negara transit (Jepang, Korea, Thailand)
+- [ ] Sobek stiker bagasi lama di koper (biar nggak nyasar ke penerbangan lain)
+- [ ] Cek aturan terbaru bea cukai setempat (misal Bea Cukai Hong Kong, Bea Cukai Singapura, Bea Cukai Malaysia, dll)
+- [ ] Pastikan aturan bea cukai terbaru di tempat transit (Jepang, Korea, Thailand)
 - [ ] Siapkan dokumen deklarasi (kalau ada barang khusus)
 
-### Catatan Khusus Wisatawan Taiwan
+### Perhatian Khusus untuk Wisatawan Taiwan
 
-- ✓ Ampul dan obat-obatan terbatas wajib dilaporkan ke Badan Pengawas Obat dan Makanan
-- ✓ Kena denda 100 juta jauh lebih rugi daripada barangnya disita
+- ✓ Wajib deklarasi ampul dan obat-obatan terlarang ke BPOM
+- ✓ Kena denda 100 juta itu lebih rugi daripada barangnya dibuang
 
-### Buat Semua Wisatawan
+### Berlaku untuk Semua Wisatawan
 
-- ✓ Kalau ragu, lebih baik lapor daripada ketahuan
+- ✓ Kalau ragu, lebih baik deklarasi daripada ketahuan
 - ✓ Aturan bea cukai berubah tiap tahun, cek lagi sebelum berangkat
-- ✓ Situs maskapai juga punya aturan, pastikan sebelum terbang
-- ✓ Aturan bea cukai beda tiap negara, wajib cek aturan setempat
+- ✓ Situs maskapai juga punya aturan, pastikan sebelumnya
+- ✓ Aturan bea cukai beda di tiap negara, wajib cek aturan lokal
 
 ***
 
@@ -321,8 +316,8 @@ Bubuk matcha, bubuk kakao, bubuk kopi, dan produk bubuk lainnya yang ditaruh di 
 
 ### Wisatawan Taiwan
 
-- Bea Cukai Taiwan: https://web.customs.gov.tw/
-- Badan Pengawas Obat dan Makanan (obat, makanan): https://www.fda.gov.tw/
+- Bea Cukai Taiwan (Customs Bureau): https://web.customs.gov.tw/
+- Badan Pengawas Obat dan Makanan (untuk obat & makanan): https://www.fda.gov.tw/
 
 ### Wisatawan Hong Kong
 
@@ -330,24 +325,24 @@ Bubuk matcha, bubuk kakao, bubuk kopi, dan produk bubuk lainnya yang ditaruh di 
 
 ### Wisatawan Singapura
 
-- Bea Cukai Singapura Singapore Customs: https://www.customs.gov.sg/
+- Bea Cukai Singapura (Singapore Customs): https://www.customs.gov.sg/
 
 ### Wisatawan Malaysia
 
-- Bea Cukai Malaysia Royal Malaysian Customs: https://www.customs.gov.my/
+- Bea Cukai Malaysia (Royal Malaysian Customs): https://www.customs.gov.my/
 
 ### Seputar Indonesia (Bali)
 
-- Aturan bea cukai Indonesia: disarankan konfirmasi ke agen travel atau maskapai sebelum berangkat
+- Aturan bea cukai Indonesia: saran terbaik, konfirmasi langsung ke travel agent atau maskapai sebelum berangkat
 
 ***
 
-## **Kesimpulan**
+## Kesimpulan
 
-Dari mana pun kamu berasal — Taiwan, Hong Kong, Singapura, atau Malaysia — Bali tetap jadi surga liburan yang dekat banget. Tapi aturan bea cukai itu rumit dan sering berubah, dan tiap negara punya ketentuan sendiri. Patuh sama aturan, selain melindungi kamu dari denda, juga bentuk respect terhadap keselamatan penerbangan.
+Dari mana pun kamu berasal — Taiwan, Hong Kong, Singapura, atau Malaysia — Bali tetap jadi surga liburan yang dekat banget. Tapi aturan bea cukai itu rumit dan sering berubah, plus tiap negara punya ketentuan sendiri. Patuh sama aturan, selain melindungi kamu dari denda, juga bentuk respect terhadap keselamatan penerbangan.
 
-**Semoga perjalananmu lancar dan menyenangkan! ✈️ 🇮🇩**
+**Semoga liburanmu menyenangkan dan lancar melewati pemeriksaan! ✈️ 🇮🇩**
 
-Mau info lengkap soal traveling ke Bali? Pantengin terus website dan sosial media kami!
+Mau info lengkap soal panduan traveling ke Bali? Pantengin terus website dan sosial media kita ya!
 
 {{block:klook}}

@@ -24,7 +24,7 @@ shuffle_h2: false
 embeds: []
 lang: zh-cn
 _srcHash: PENDING_RETRY_b6fbf980b5089386abb243ad3b934f8f
-_translateAttempts: 1
+_translateAttempts: 2
 ---
 
 **先说结论**：要度假村享受，看 Alila Manggis、Candi Beach、Nirwana；两人安静住，看 Sagara、Lotus Bungalows；预算紧张，看 Puri Pandan、Rama Shinta、Ganesh Lodge。
@@ -67,7 +67,7 @@ _translateAttempts: 1
 
 | 级别 | 每晚约 | 大概是什么 |
 | --- | --- | --- |
-| 平价 | Rp 150,000–350,000 | 家庭经营的平房、十间左右的小旅馆 |
+| 平价 | Rp 150,000–350,000 | 家庭经营的平房、十间上下的小旅馆 |
 | 中价 | Rp 400,000–1,200,000 | 有泳池餐厅的精品旅馆和度假村 |
 | 高价 | Rp 1,200,000 以上 | 大型度假村、私人泳池 Villa |
 
@@ -134,11 +134,11 @@ _translateAttempts: 1
 
 > Ramayana Candidasa Beach Resort 房价与空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=10357) | [Trip](https://hk.trip.com/hotels/bali-hotel-detail-987786/ramayana-candidasa-beach-resort/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
 
-### 4. Nirwana Beach and Resort｜新整修的泳池别墅与海景泳池
+### 4. Nirwana Beach and Resort｜新装修的泳池别墅与海景泳池
 
 ![Nirwana Beach and Resort 泳池、房間與景觀](https://images.gobaligo.id/images/2027-04/candidasa-hotel-nirwana.webp)
 
-房型有海景房和单卧、双卧私人泳池别墅，公区是木构加茅草屋顶，2024 年整修过。海边不适合下水，游泳以泳池为主。
+房型有海景房和单卧、双卧私人泳池别墅，公区是木构加茅草屋顶，2024 年装修过。海边不适合下水，游泳以泳池为主。
 
 - **房型**：Grand Premier 园景/海景房、单卧与双卧的泳池 Villa
 - **设施与服务**：泳池、Spa、健身房、浮潜潜水、海边餐厅，提供接驳与机场接送（多半另计）
@@ -233,7 +233,7 @@ _translateAttempts: 1
 主街海侧的小型旅宿，黑沙海岸边有无边际泳池。房型很多，也有附私人泳池的双卧别墅。
 
 - **房型**：园景 Deluxe、海景 King Suite、Serenity Suite、带私人泳池的双卧 Villa
-- **设施与服务**：海边无边泳池、餐厅酒吧、Spa、单车租借、浮潜潜水、接送服务
+- **设施与服务**：海边无边泳池、餐厅酒吧、Spa、单车租赁、浮潜潜水、接送服务
 - **订前留意**：露天淋浴是特色。不同网站列的房间数和设施有出入，订前确认
 
 **适合**：情侣、想要私人泳池又控制预算的人。
@@ -274,7 +274,7 @@ _translateAttempts: 1
 
 东端 Puri Bagus 路上的小旅馆，部分房间推开门就是海。有泳池和瑜伽课，装修偏传统旧款。
 
-- **房型**：单卧平房、海景别墅、海景公寓、家庭房
+- **房型**：单卧平房、海景 Villa、海景公寓、家庭房
 - **设施与服务**：泳池、餐厅、瑜伽与冥想课、桑拿、接送服务
 - **订前留意**：约 20 间房。早餐偏简单
 
@@ -286,9 +286,9 @@ _translateAttempts: 1
 
 ![Puri Pandan 泳池、房間與景觀](https://images.gobaligo.id/images/2027-04/candidasa-hotel-puripandan.webp)
 
-10 间简单平房配花园小径，餐厅直接看海。设备很基本，热水、空调要看房型，订前确认。
+10 间简单平房配花园小径，餐厅直接看海。设备很基本，热水、冷气要看房型，订前确认。
 
-- **房型**：风扇房与空调房，双人或两张单人床
+- **房型**：风扇房与冷气房，双人或两张单人床
 - **设施与服务**：海边餐厅（印尼、中式、西式）、单车租借、机场接送（另计）
 - **预订前留意**：1985 年开业、2012 年装修。前台不是 24 小时
 
@@ -302,7 +302,7 @@ _translateAttempts: 1
 
 在 Jalan Puri Bagus，岩石造景泳池藏在椰林里，房间明亮，附设餐厅在当地口碑不错。
 
-- **房型**：Standard、Superior、带露台双床房、Family Suite
+- **房型**：Standard、Superior、附露台双床房、Family Suite
 - **设施与服务**：花园泳池、海边泳池、餐厅、Spa、单车
 - **预订前留意**：没有固定机场接送服务的说法，抵达方式先和旅馆确认
 
@@ -350,7 +350,7 @@ _translateAttempts: 1
 
 - **房型**：Superior 海景露台房、Deluxe 海景房、海景木屋、家庭房
 - **设施与服务**：两座户外泳池、Spa、瑜伽、浮潜潜水、池畔酒吧、接送服务
-- **预订前留意**：约16到20间房。通过酒店订车有住客觉得偏贵
+- **预订前留意**：约 16 到 20 间房。通过酒店订车有住客觉得偏贵
 
 **适合**：想要海景第一排的情侣。
 
@@ -360,9 +360,9 @@ _translateAttempts: 1
 
 ![Orlowsky Discovery Candidasa 泳池、房間與景觀](https://images.gobaligo.id/images/2027-04/candidasa-hotel-discovery.webp)
 
-有Cottage，也有两到三卧的私人泳池别墅。海边没有沙滩，有木栈平台看海。
+有 Cottage，也有两到三卧的私人泳池别墅。海边没有沙滩，有木栈平台看海。
 
-- **房型**：Deluxe Cottage、两卧与三卧的私人泳池Villa（部分带厨房）
+- **房型**：Deluxe Cottage、两卧与三卧的私人泳池 Villa（部分附厨房）
 - **设施与服务**：户外泳池、Spa、阿育吠陀疗程、料理课、餐厅酒吧
 - **预订前留意**：宠物不可。早餐多半另外收费
 
@@ -392,7 +392,7 @@ _translateAttempts: 1
 
 - **房型**：整栋四卧（大床与双床组合）
 - **设施与服务**：私人泳池、私人海滩区、厨房与厨师服务、网球场、接送
-- **预订前留意**：由 Elite Havens 管理，适合 6 到 8 人分摊
+- **订前留意**：由 Elite Havens 管理，适合 6 到 8 人分摊
 
 **适合**：家族、多组朋友。
 
@@ -402,7 +402,7 @@ _translateAttempts: 1
 
 ### 带小孩住哪里？
 
-看有儿童泳池或儿童俱乐部的：Ramayana、Bali Palms Resort、Puri Bagus、Bali Seascape、Ashyana。堤外海浪大，海边要有大人看。
+看有儿童泳池或儿童俱乐部的：Ramayana、Bali Palms Resort、Puri Bagus、Bali Seascape、Ashyana。堤外海浪大，海边要有大人顾。
 
 ### 要潜水住哪里？
 
@@ -418,7 +418,7 @@ Lotus Bungalows 馆内就有潜水中心，其他多数旅馆可以代订。
 
 ### 住海边能直接下海吗？
 
-要看哪一间。很多海边度假村是盖在海堤上，看得到海但没有沙滩；有些门口有小沙湾，常常退潮才露出来。「Beach Resort」这个店名或订房网的「私人海滩」标示都不保证现在下得去，海岸工程期间有些海滩暂时封闭。游泳以饭店泳池为主，要沙滩去 Virgin Beach，订房前直接问饭店门口的现状。
+要看哪一间。很多海边度假村是盖在海堤上，看得到海但没有沙滩；有些门口有小沙湾，常常退潮才露出来。「Beach Resort」这个店名或订房网的「私人海滩」标示都不保证现在下得去，海岸工程期间有些海滩暂时封闭。游泳以饭店泳池为主，要沙滩去 Virgin Beach，订房前直接问饭店门口的现况。
 
 ### 施工期间还值得住吗？
 

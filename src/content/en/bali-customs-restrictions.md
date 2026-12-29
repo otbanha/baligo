@@ -1,19 +1,19 @@
 ---
 title: >-
   2027 Bali Customs Prohibited Items Guide | Must-Read for Travelers from
-  Taiwan, Hong Kong, Singapore, and Malaysia ⚠️ Fines Up to USD$32,258
+  Taiwan, Hong Kong, Singapore & Malaysia ⚠️ Up to USD$32,258 Fine
 slug: bali-customs-restrictions
 description: >-
-  Before you set off on vacation, don’t get hit with a massive fine at customs!
-  The latest 2027 regulations for Ngurah Rai Airport (DPS) have updated the list
-  of prohibited items for entry and departure. This guide covers everything: new
-  rules for checked baggage with Bluetooth earphones and power banks, carry-on
-  restrictions for hand warmers and cordless curling wands, common pitfalls for
-  travelers entering and leaving different countries, and the must-know guide to
-  avoiding confiscation of Indonesian souvenirs (meat, seeds, fresh produce) on
-  your return trip.
+  Don't let customs fines ruin your vacation! The latest 2027 updates for Ngurah
+  Rai Airport (DPS) entry and exit prohibited items are here. This guide covers
+  everything: new rules for Bluetooth earphones and power banks in checked
+  luggage, hand warmers and wireless curling irons banned from carry-on, common
+  pitfalls for travelers from different countries, and Indonesian souvenirs
+  (meat, seeds, fresh produce) that will be confiscated on your return trip. A
+  self-protection guide to avoid trouble.
 pubDate: 2026-06-18T00:00:00.000Z
-updatedDate: 2026-12-09T00:00:00.000Z
+updatedDate: 2026-12-28T00:00:00.000Z
+contentUpdatedAt: '2026-12-28T21:58:11+08:00'
 pubHour: 15
 category:
   - 旅遊專題
@@ -35,64 +35,60 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: en
-_srcHash: 7a6a2bfd27e341606e567a8bb896022b
+_srcHash: PENDING_RETRY_2f99e31de65909a9b22b45fe21881de0
+_translateAttempts: 1
 ---
-**Bottom Line**: The three most common customs traps in Bali—① **Upon arrival**, any meat or animal products (ham, jerky, instant noodles with meat) are strictly prohibited, with fines up to USD$32,258; ② Items with lithium batteries like Bluetooth earphones, power banks, and hand warmers **can only be checked or carried on with limits**, so check your airline’s rules before boarding; ③ **On your return** to Taiwan, meat products, fresh produce, and certain seeds will be confiscated. Here’s a full breakdown by nationality and item type.
+**Bottom line**: The three most common customs pitfalls in Bali: ① **Entry** – any meat or animal products (ham, jerky, instant noodles with meat) are strictly banned, with fines up to USD$32,258; ② Bluetooth earphones, power banks, hand warmers, and other lithium battery items **can only be checked in or carried on with limits** – check your airline's rules before flying; ③ **Returning** with souvenirs to Taiwan – meat products, fresh produce, and certain seeds will be confiscated. Below is a complete breakdown by nationality and item type.
 
-Planning a trip to Bali? Whether you’re from Taiwan, Hong Kong, Singapore, or Malaysia, you need to be aware of customs regulations when bringing luggage into Indonesia or taking souvenirs back from Bali. Rules have changed this year, and a small mistake could lead to confiscation or even fines. Let us help you organize everything you need to know about **entering and leaving Bali**, as well as what to watch out for when returning home.
+Planning a trip to Bali? Whether you're from Taiwan, Hong Kong, Singapore, or Malaysia, you need to know customs rules when bringing luggage into Indonesia or taking souvenirs back from Bali. Regulations have changed this year, and one slip-up could mean confiscation or fines. Let us help you organize everything you need to know about **Bali entry and exit rules**, plus what to watch out for when returning home.
 
 ***
 
-## 🇮🇩 Key Customs Regulations for Bali / Indonesia (Applicable to All Travelers)
+## 🇮🇩 Key Bali/Indonesia Customs Rules (Applicable to All Travelers)
 
 ### Prohibited Items When Entering Indonesia
 
 #### ❌ Meat and Animal Products (Strictly Controlled)
 
-Meat products from Taiwan, Hong Kong, Singapore, and Malaysia are banned from entry into Indonesia. This is a common disease prevention policy across Southeast Asian customs.
+Meat products from Taiwan, Hong Kong, Singapore, and Malaysia are banned from entering Indonesia. This is a common Southeast Asian customs policy to prevent disease.
 
-**Prohibited Items:**
+**Prohibited items include:**
 
 - Fresh or frozen meat
-- Processed meats (ham, sausages, cured meats, jerky, etc.)
-- Foods containing animal derivatives (products with lard, egg crepe wrappers with meat ingredients, gelatin-based cookies, etc.)
+- Processed meat products (ham, sausage, cured meat, jerky, etc.)
+- Foods containing animal derivatives (products with lard, egg pancake wrappers with meat ingredients, gelatin-based cookies, etc.)
 
-**Why?** Indonesia places a high priority on agricultural quarantine and strictly prohibits the import of foreign meat products to prevent the spread of diseases.
+**Why?** Indonesia prioritizes agricultural quarantine and strictly prohibits the import of foreign meats to prevent the spread of diseases.
 
-#### ❌ E-cigarettes
+#### ⚠️ E-cigarettes: Allowed in Indonesia, but not in Taiwan
 
-Regardless of whether e-cigarettes are legal in your home country, bringing them into Indonesia is illegal:
+Adult travelers can bring a limited quantity of e-cigarettes into Indonesia, but Taiwan bans them, so don't bring any back. Travelers from Hong Kong, Singapore, and Malaysia should also check their own country's regulations first.
 
-- Taiwan: E-cigarettes are completely banned
-- Hong Kong: Strictly regulated
-- Singapore: Import and sale are prohibited
-- Malaysia: Sale is prohibited
-
-So, **do not bring e-cigarettes into Indonesia** from anywhere, and don't even think about taking them back home.
+For quantity limits and details on various items, see [How to Bring Power Banks and E-cigarettes to Bali?](/en/blog/bali-3c-baggage-rules-2027/)
 
 #### ❌ Plants and Agricultural Products
 
 - Fresh fruits and vegetables are generally prohibited from entering Bali
 - Certain dried products have import restrictions
-- Animal feed and seeds are banned
+- Animal feed and seeds are prohibited
 
-**Balinese specialties you can bring home:**
+**Balinese souvenirs you can bring home:**
 
 - ✓ Coffee (must be well-sealed)
-- ✓ Dried herbs & spices (such as vanilla, cinnamon, etc.)
+- ✓ Dried herbs & spices (e.g., vanilla, cinnamon)
 - ✓ Cocoa powder (check ingredients and reasonable quantity)
 - ✓ Nuts (moderate amount, intact packaging)
 
-**Tip:** Ask the shop if the item can be taken back to your home country before purchasing, or check the ingredient label first.
+**Tip:** Ask the shop if the item can be brought back to your country, or check the ingredient label first.
 
 #### ⚠️ Cash Declaration Rules
 
-When entering or leaving Indonesia, note:
+When entering or leaving Indonesia:
 
-- Cash equivalent to **USD 10,000** or more must be declared
-- Local currency equivalents also count (including TWD, HKD, SGD, MYR)
-- Indonesian customs may conduct random checks
-- Failure to declare can result in confiscation or fines
+- Cash or equivalent exceeding **USD 10,000** must be declared
+- Local currency equivalents also count (NTD, HKD, SGD, MYR all count)
+- Indonesian customs sometimes conducts random inspections
+- If not declared and discovered, items may be confiscated or fined
 
 ***
 
@@ -100,41 +96,41 @@ When entering or leaving Indonesia, note:
 
 #### ❌ Glass Ampoules of Skincare and Cosmetics (Intercepted by customs worldwide)
 
-**A common pitfall for many travelers!**
+**A super common item that gets people in trouble!**
 
-Glass ampoules are containers that require snapping off the neck to open, commonly used in medical settings for injectable medication packaging.
+A glass ampoule is a container that requires snapping off the neck to open, commonly used for medical injection packaging.
 
-**Issue:** Customs in various countries may confiscate these items because they resemble medical injectable medications.
+**The issue:** Customs worldwide may mistake them for medical injectable drugs based on appearance and confiscate them.
 
-**Special Note for Taiwanese Travelers:** To bring a small quantity for personal use, you must:
+**Special note for Taiwanese travelers:** If you want to bring a small amount for personal use, you must:
 
-1. **Before entering Taiwan**, apply for an import permit from the Taiwan Food and Drug Administration (TFDA)
-2. **Upon arrival**, go through the red channel declaration counter
-3. Prepare the permit documents to clear customs
+1. **入境前** 向食藥署申請輸入許可
+2. **入境時** 走紅線申報櫃台
+3. 準備好許可文件通過海關
 
-**Important Warning:** If caught without declaring in Taiwan, you could face a **maximum fine of NT$1,000,000 (approximately USD$32,258)**!
+2. **Upon Entry:** Use the Red Declaration Channel at customs.
 
-_Additional Note:_ If you apply late and haven't received the permit by the time you enter Taiwan, the ampoules will be held temporarily. You can retrieve them as long as you submit the required documents within one month.
+3. **Prepare the permit documents to clear customs.**
 
-**For Hong Kong Travelers:** Hong Kong allows bringing back a certain quantity of cosmetics, but it's advisable to check Hong Kong customs regulations in advance.
+**Important Warning:** If caught without declaring in Taiwan, you could face a **maximum fine of NT$1,000,000 (approximately USD$32,258)!**
 
-**For Singapore and Malaysia Travelers:** Similarly, be mindful of declaration requirements for glass ampoules. It's recommended to check your respective customs regulations beforehand.
+_Note:_ If you apply late and haven't received the permit by the time you enter, the ampoules will be held temporarily. You can retrieve them as long as you submit the required documents within one month.
+
+**Hong Kong Travelers:** Hong Kong allows bringing back a certain amount of cosmetics, but it's advisable to check Hong Kong customs regulations in advance.
+
+**Singapore and Malaysia Travelers:** Similarly, be mindful of declaring glass ampoules. It's recommended to check your respective customs regulations beforehand.
 
 #### ❌ Controlled Medications
 
 Depending on local regulations, certain medications are classified as controlled substances:
 
-**Taiwan:** Weight-loss drugs like 'Meng Jian Le' are classified as controlled prescription medications. You need an import permit from the TFDA and must declare them proactively.
-
-**Hong Kong, Singapore, Malaysia:** Each has its own list of controlled medications. It's recommended to check local customs regulations before bringing any medication back.
-
-**General Advice:** Having a prescription + proactively declaring it = significantly reduces the risk of being caught.
+**Taiwan:** Weight-loss drugs like 'Mengjianle' are controlled prescription medications and require an import permit from the TFDA, along with proactive declaration.
 
 ***
 
-## ✈️ International Airline Prohibited Items for Flights (Applicable to Travelers from Taiwan, Hong Kong, Singapore, and Malaysia)
+## ✈️ International Airline Prohibited Items When Flying (Applicable to Travelers from Taiwan, Hong Kong, Singapore, and Malaysia)
 
-Regardless of which region you're flying from to Bali, these are common rules for all flights.
+Regardless of where you're flying to Bali from, these are common rules for all flights.
 
 ### ❌ Electronic Items Strictly Prohibited in Checked Luggage
 
@@ -145,143 +141,143 @@ Many people think, 'Just a tiny earbud, it's fine to toss it in my luggage,' but
 **Why not?**
 
 - Bluetooth earphones contain lithium batteries
-- Even with the charging case closed, they're in standby mode, not truly turned off
-- Does not comply with checked baggage regulations for personal portable electronic devices
+- Even with the charging case closed, they're in standby mode, not truly powered off
+- They don't meet the regulations for personal portable electronic devices in checked luggage
 - If a lithium battery malfunctions in checked luggage, no one will notice → **extremely dangerous**
 
-**Conclusion: Bluetooth earphones must be carried onboard and absolutely cannot be checked in!**
+**Conclusion: Bluetooth earphones must be carried on board only; absolutely no checked luggage!**
 
 #### Power Banks
 
-Power bank regulations are equally strict:
+Power banks are subject to equally strict regulations:
 
-- **Must be carried onboard** (absolutely prohibited in checked baggage)
+- **Must be carried on board** (absolutely prohibited in checked luggage)
 - **Cannot be used during the flight**
-- **Cannot be charged during the flight**
-- **Must be placed in the seat pocket** (not in overhead bins)
+- **Cannot be recharged during the flight**
+- **Must be placed in front of your seat** (not in overhead bins)
 - Pay attention to wattage limits and quantity caps
 
-_Reason:_ In recent years, there have been frequent incidents of power banks exploding or catching fire in aircraft cabins, leading airlines worldwide to impose strict restrictions.
+_Reason:_ In recent years, power bank explosions and fires have frequently occurred in aircraft cabins, prompting airlines worldwide to impose strict restrictions.
 
-> [Can power banks, portable USB fans, or neck fans be brought on a plane? 2025 latest regulations roundup](/en/blog/airplane-power-bank-fan-rules-2025/)
+[Can power banks, portable USB fans, and neck fans be taken on a plane? 2025 latest rules summary](/en/blog/airplane-power-bank-fan-rules-2025/)
 
 #### ❌ Pepper Spray
 
-Although legal in some regions, it is **strictly prohibited on airplanes**!
+Although legal in some areas, it is **strictly prohibited on airplanes**!
 
-- High-pressure canisters
+- High-pressure spray cans
 - Contains irritants or flammable substances
 - Not allowed in checked or carry-on luggage
 
 ***
 
-## 🛂 By the way: Transiting through Japan, South Korea, or Thailand
+## 🛂 By the Way: Transiting or Stopping in Japan, South Korea, or Thailand
 
-If you're traveling from Taiwan, Hong Kong, Singapore, or Malaysia to Bali with a layover, or stopping briefly in these countries with your luggage, keep these rules in mind.
+If you're traveling from Taiwan, Hong Kong, Singapore, or Malaysia to Bali with a layover, or briefly stopping in these countries with your luggage, keep these rules in mind.
 
-### Japan (Common transit point)
+### Japan (Common Transit Point)
 
-#### ⚠️ Rechargeable Curling Irons / Bang Combs (Most Confiscated Items at Airports!)
+#### ⚠️ Rechargeable Curling Irons / Forehead Hair Brushes (The Most Confiscated Items at Airports!)
 
-Many Asian travelers love buying these products while shopping in Japan, but they are the most frequently confiscated items at airports.
+Many Asian travelers love buying these products while shopping in Japan, but they end up being confiscated the most at airports.
 
-**Prohibited Items:**
+**Prohibited Rules:**
 
-- Built-in lithium batteries
+- Built-in lithium battery
 - Heat styling tools with non-removable batteries
 - Not allowed in carry-on or checked luggage
 
-**Exception:** If the battery can be removed or it's a plug-in model, there's no issue.
+**Exception:** If the battery can be removed, or it's a plug-in model, there's no issue.
 
-**Alternative:** Buy a plug-in curling iron or wait until you get home.
+**Alternative:** Buy a plug-in curling iron, or wait until you get home to purchase one.
 
-#### ⚠️ Kincho Mosquito Repellent (Commonly Bought in Summer)
+#### ⚠️ Kincho Insect Repellent (Commonly Bought in Summer)
 
-A popular mosquito repellent in Japan, many people buy several bottles. However:
+This popular Japanese mosquito repellent is often bought in bulk. However:
 
-**Reason for Prohibition:**
+**Prohibited Reason:**
 
 - Pressurized can + flammable ingredients (insecticide)
-- Strictly prohibited from being carried on board
+- Strictly prohibited from being carried onboard
 - Will be confiscated whether in carry-on or checked luggage
 
 ***
 
 ### South Korea (if transiting)
 
-#### ⚠️ Hand Warmers (New 2026 Regulation)
+#### ⚠️ Hand Warmers (New Rule in 2026)
 
-South Korea recently implemented a new rule that many Asian travelers have fallen afoul of:
+South Korea recently implemented a new regulation that many Asian travelers have fallen afoul of:
 
-**New Regulation:**
+**New Rule:**
 
 - Completely banned from checked luggage
-- Only a small quantity allowed in carry-on
-- This rule is already enforced at Korea's three major airports (Incheon, Busan, and Jeju).
+- Only small quantities allowed in carry-on luggage
+- Already enforced at Korea's 3 major airports (Incheon, Busan, Jeju)
 
-**Common Mistake:** Many people assume 'if it fits in my suitcase, it's fine,' only to have their luggage flagged during scanning, requiring them to open it for inspection, delaying departure, and ultimately being forced to discard the items.
+**Common Mistake:** Many people assume 'if it fits in my suitcase, it's fine,' only to have their luggage flagged for inspection during scanning, causing departure delays and ultimately being forced to discard the items.
 
-**Advice:** If you want to bring hand warmers home, pack them in your carry-on luggage and keep the quantity small.
+**Recommendation:** If you want to bring hand warmers home, keep them in your carry-on and limit the quantity.
 
 #### ⚠️ EVE Pain Relievers (Popular in Japan but Banned in Korea)
 
-Japan's 'EVE' pain relievers are widely popular across Asia, but they are strictly prohibited from being brought into Korea.
+Japan's 'EVE' pain relievers are widely popular across Asia, but they are **strictly prohibited from entering Korea**!
 
 **Reason:** EVE contains ingredients classified as antipsychotic drugs in Korea, posing risks of addiction and dependency.
 
-**Conclusion:** They are not allowed in either checked or carry-on luggage, and even declaring them won't get them through customs.
+**Conclusion:** Neither checked nor carry-on luggage is allowed, and even declaration won't get them through customs.
 
-#### ⚠️ Rechargeable Curling Irons (Same Rules as Japan)
+#### ⚠️ Rechargeable Hair Curling Irons (Same Rule as Japan)
 
-Korea has the same ban as Japan:
+Korea bans the same items as Japan:
 
-- If the battery is non-removable, it cannot be brought.
-- Prohibited in both checked and carry-on luggage
+- If the battery is non-removable, it cannot be brought in.
+- Both checked baggage and carry-on are prohibited.
 
 #### ⚠️ Meat and Animal Products
 
-South Korean customs strictly regulate meat imports:
+Korean customs strictly regulates meat products:
 
-- Pure meat is banned
-- Any product containing animal-derived ingredients with packaging that appears unsterilized is also likely to be rejected
-- Recently, a tourist had frozen egg pancake wrappers containing lard confiscated and was fined
+- Pure meat is prohibited.
+- Any item containing animal-derived ingredients with packaging that appears unsterilized is also likely to be rejected.
+- Recently, a tourist had frozen egg pancake wrappers containing lard confiscated and was fined.
 
-**Checklist:** Always read ingredient labels carefully when buying food.
+**Checklist:** Always carefully read ingredient labels when purchasing food.
 
 ***
 
 ### Thailand (if transiting or shopping)
 
-#### ⚠️ Fried Pork Rind Crackers (common snack trap)
+#### ⚠️ Dried Pork Skin Crackers (A Common Snack Trap)
 
-A common Thai snack, but **absolutely cannot be brought home**!
+A common snack in Thailand, but **absolutely cannot be brought home!**
 
-**Why?** Despite being called "cookies," these are actually made from pork skin and classified as meat products. They are banned from import in any region.
+**Why?** Despite being called 'crackers,' these are actually dried pork skin, which counts as a meat product. They are banned from import in any region.
 
-**Extended Prohibited Items:** Any meat or processed ham and sausages are also banned.
+**Extended Bans:** Any meat or processed ham and sausages are prohibited.
 
 #### ⚠️ Cash Declaration Rules
 
-Thai customs may randomly check your cash to ensure you're not working illegally or overstaying your visa.
+Thai customs may randomly check your cash to ensure you're not working illegally or overstaying.
 
 **Recommended to carry:**
 
-- Individuals: at least 20,000 Thai Baht
-- Families: 40,000 Thai Baht
+- Individual: At least 20,000 Thai Baht
+- Family: 40,000 Thai Baht
 - Equivalent in USD is also acceptable
 
-_While this is controversial and not always enforced, it's safer to be prepared._
+_While it's controversial and not guaranteed to happen, it's still safer to be prepared._
 
 ***
 
-## 📋 Tips for Preventing Powdered Souvenir Explosions
+## 📋 Tips for Preventing Powder Souvenirs from Exploding
 
-Powdered products like matcha powder, cocoa powder, and coffee grounds packed in luggage can explode due to high air pressure, impact, and compression. Opening your suitcase after landing can be a real disaster.
+Powdered products like matcha, cocoa, and coffee powder in your luggage can explode due to high altitude, impact, and pressure changes. It's a real disaster when you open your suitcase after landing.
 
-**Protection Tips:**
+**Protection methods:**
 
-- Wrap them in several layers of plastic bags or zip-lock bags
-- Prevent powder leakage
+- Wrap them in multiple layers of plastic bags or ziplock bags
+- Prevent powder from leaking out
 - Pay special attention to Bali coffee and cocoa powder
 
 ***
@@ -290,30 +286,30 @@ Powdered products like matcha powder, cocoa powder, and coffee grounds packed in
 
 ### Before Packing
 
-- [ ] Check all food ingredient labels (especially for meat and animal products)
+- [ ] Check all food ingredient labels (especially meat and animal products)
 - [ ] Electronics: Confirm whether batteries are removable or built-in
-- [ ] Cosmetics: Glass ampoules require checking local declaration regulations
-- [ ] Pack Bluetooth earphones and power bank in carry-on luggage
-- [ ] Medications to bring back: Check local customs regulations for such medications in advance
+- [ ] Cosmetics: Check local declaration regulations for glass ampoules
+- [ ] Place Bluetooth earphones and power banks in carry-on luggage
+- [ ] Medications being brought back: Confirm local customs regulations for such items in advance
 
-### Before the Airport
+### Before Heading to the Airport
 
 - [ ] Remove old baggage tags from your suitcase (to avoid it being sent to another flight)
 - [ ] Check the latest local customs regulations (e.g., Hong Kong Customs, Singapore Customs, Malaysia Customs, etc.)
 - [ ] Confirm the latest customs regulations for transit points (Japan, South Korea, Thailand)
-- [ ] Prepare declaration documents (if carrying special items)
+- [ ] Prepare customs declaration documents (if carrying special items)
 
-### Special Notes for Taiwanese Travelers
+### Special Notes for Travelers from Taiwan
 
 - ✓ Ampoules and controlled medications must be declared to the Food and Drug Administration
-- ✓ Being fined NT$1 million (approx. USD$32,258) for violations is far worse than discarding items
+- ✓ A fine of USD$32,258 for violations is far worse than just discarding the items
 
 ### For All Travelers
 
-- ✓ When in doubt, declare proactively rather than risk being caught
-- ✓ Customs regulations change every year, so double-check before departure
+- ✓ When in doubt, proactively declare rather than risk being caught
+- ✓ Customs regulations change every year—double-check before departure
 - ✓ Airline websites also have their own rules, so confirm in advance
-- ✓ Customs rules vary by destination, so be sure to check local regulations
+- ✓ Customs rules vary by destination—be sure to check local regulations
 
 ***
 
@@ -334,20 +330,20 @@ Powdered products like matcha powder, cocoa powder, and coffee grounds packed in
 
 ### For Travelers from Malaysia
 
-- Malaysia Customs (Royal Malaysian Customs): https://www.customs.gov.my/
+- Royal Malaysian Customs: https://www.customs.gov.my/
 
-### For Travelers from Indonesia (Bali)
+### Indonesia (Bali) Related
 
-- Indonesia Customs Regulations: It is recommended to check with local travel agencies or airlines before departure.
+- Indonesia Customs Regulations: It is recommended to confirm with local travel agencies or airlines before departure.
 
 ***
 
-## **Summary**
+## Summary
 
-Whether you're from Taiwan, Hong Kong, Singapore, or Malaysia, Bali is a nearby tropical paradise. However, customs regulations are complex and constantly changing, with different rules for each region. Following the rules not only protects you from fines but also shows respect for flight safety.
+Whether you're from Taiwan, Hong Kong, Singapore, or Malaysia, Bali is a nearby tropical paradise. However, customs regulations are complex and constantly updated, with variations across different regions. Following the rules not only protects you from fines but also shows respect for flight safety.
 
 **Wishing you a pleasant journey and a smooth customs clearance! ✈️ 🇮🇩**
 
-For more Bali travel tips, keep following our website and social channels!
+For more Bali travel guides, stay tuned to our website and social channels!
 
 {{block:klook}}

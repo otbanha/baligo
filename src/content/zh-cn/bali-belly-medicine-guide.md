@@ -16,11 +16,11 @@ tags:
   - 峇里島拉肚子
 heroImage: 'https://images.gobaligo.id/vocus/vocus_eef45058d1c6971ff4946e72428f3b65.png'
 imageAlt: ''
-contentUpdatedAt: '2026-12-13T18:42:41+08:00'
+contentUpdatedAt: '2026-12-28T10:24:14+08:00'
 originalUrl: 'https://vocus.cc/article/69523427fd89780001caa652'
-updatedDate: 2026-12-13T00:00:00.000Z
+updatedDate: 2026-12-28T00:00:00.000Z
 lang: zh-cn
-_srcHash: 5cb64879262ce455fab65e172ed2be7d
+_srcHash: 01a7e67ccd0d3220c9cb51ecbaf2b8dd
 ---
 
 ![Bali Belly 峇里島腹瀉/腸胃炎/髒水病如何自救?Bali Belly 紓解成藥攻略](https://images.gobaligo.id/vocus/vocus_4d4eba54aefdb7fa2355dfd2cba7bd0b.png)
@@ -39,6 +39,8 @@ _srcHash: 5cb64879262ce455fab65e172ed2be7d
 - **什么时候要看医生**：血便、持续高烧、严重脱水（尿量明显变少、站起来头晕），或症状超过 3 天没有改善。
 
 以下整理巴厘岛当地药店实际买得到的药品，以及怎么跟药师沟通。
+
+想看其他旅人实际中招与没中的经验：[巴厘岛脏水病 50+ 网友经验](/zh-cn/blog/water-of-bali/)；担心水质、要不要带滤芯：[巴厘岛水质与滤芯莲蓬头](/zh-cn/blog/bali-water-filter-tips/)。
 
 ## Bali Belly 预防胜于治疗
 
@@ -70,13 +72,13 @@ https://youtu.be/GivvqCXp11A
 
 ![Norit 碳錠](https://medias.watsons.co.id/publishing/WTCID-10461-front-zoom.jpg?version=1728540848)
 
-它在印尼当地非常普遍，许多旅客或当地人遇到巴厘岛肚子痛、腹泻（俗称 Bali Belly）时，常会到药局或超商买它来应急。
+它在印尼当地非常普遍，许多旅客或当地人遇到巴厘岛肚子痛、腹泻（俗称 Bali Belly）时，常会到药店或超市买它来应急。
 
 **关于 Norit 的特点与作用**
 
 · 成分与原理：每颗药锭主要含有 125 毫克的活性碳（Arang Aktif），能够吸附肠胃道中的毒素与细菌，借此减少腹泻频率，并能结合肠胃道中的气体来缓解胀气。
 
-· 购买方便：在印尼当地的各大药局、连锁药妆店或便利商店都能轻松买到，一般常见为一管 40 颗装。
+· 购买方便：在印尼当地的各大药店、连锁药妆店或便利店都能轻松买到，一般常见为一管 40 颗装。
 
 **使用时的注意事项**
 
@@ -84,7 +86,7 @@ https://youtu.be/GivvqCXp11A
 
 · 注意服药间隔：由于活性碳的吸附能力很强，如果同时有服用其他药物，建议至少隔开 2 小时再吃，以免把其他药效也一起吸附掉而影响疗效。
 
-· 正常的生理现象：服用 Norit 期间，舌头和粪便可能会变黑，这是活性碳的物理特性，停药后就会自然消失，不用过度惊慌。
+· 正常的生理现象：服用 Norit 期间，舌头和粪便可能会变黑，这是活性炭的物理特性，停药后就会自然消失，不用过度惊慌。
 
 ### 4. 止泻药 (抗蠕动剂) – 应急使用
 
@@ -92,7 +94,7 @@ https://youtu.be/GivvqCXp11A
 
 · 作用：强效控制腹泻频率，仅供短期应急（如长途交通）。
 
-· 当地常见品牌：Loperamide (通用名，与Imodium成分相同), Diapet, Lodia。
+· 当地常见品牌：Loperamide (通用名，与Imodium成分相同), Lodia。（常见的 Diapet 是草药配方，不是 Loperamide。）
 
 · 关键提示：禁用于发烧或便中有血者，否则可能加重感染。儿童使用前务必咨询医生。
 
@@ -110,7 +112,7 @@ https://youtu.be/GivvqCXp11A
 
 ![6. 腸胃解痙](https://images.gobaligo.id/vocus/vocus_f1999375de63a55c0537c176c31bd193.jpg)
 
-·Scopma Plu (hyoscine）→ 直接放松肠胃平滑肌, 减缓绞痛
+·Scopma Plus (hyoscine）→ 直接放松肠胃平滑肌, 减缓绞痛。服用前看成分：若含 Paracetamol，不要再和 Panadol 等退烧药一起吃，避免过量。
 
 ### 7. 益生菌 (辅助)
 
@@ -130,7 +132,7 @@ https://youtu.be/GivvqCXp11A
 
 · 发烧超过 38.5°C。
 
-· 腹泻或呕吐物中 带血。
+· 腹泻或呕吐物中带血。
 
 · 严重腹痛。
 
@@ -150,11 +152,11 @@ https://youtu.be/GivvqCXp11A
 
 · **沟通备用词句：如果语言不通，可以尝试向药剂师出示以下短句：**
 
-> ·“Oralit untuk diare.” (口服补液盐用于腹泻。)
+·“Oralit untuk diare.” (口服补液盐用于腹泻。)
 
-> · "Entrostop(轻度止泻)/Loperamide(应急止泻) untuk diare." (买止泻药)
+· "Entrostop(轻度止泻)/Loperamide(应急止泻) untuk diare." (买止泻药)
 
-> ·“Parasetamol untuk demam.” (扑热息痛用于发烧。)
+·“Parasetamol untuk demam.” (扑热息痛用于发烧。)
 
 **记住: 处理Bali Belly的原则是：补水优先、对症用药、警惕危险信号、及时就医。**
 
@@ -182,8 +184,8 @@ https://youtu.be/GivvqCXp11A
 #### 在印尼／巴厘岛当地怎么买最有效？
 
 1. **直接买 Oralit（印尼国民 ORS 电解质粉）**
-到任何一家 **Kimia Farma、Guardian、Watsons** 或街边药店（Apotek）直接说 **「Oralit」** 店员就懂，一包非常便宜。依照包装说明用**瓶装饮用水**冲泡（通常是 1 包配 200 ml，不要擅自泡太浓或太淡），小口慢慢喝。
+到任何一家 **Kimia Farma、Guardian、Watsons** 或街边药局（Apotek）直接说 **「Oralit」** 店员就懂，一包非常便宜。依照包装说明用**瓶装饮用水**冲泡（通常是 1 包配 200 ml，不要擅自泡太浓或太淡），小口慢慢喝。
 2. **手边只有宝矿力时怎么办？**
-半夜叫不到药店、手边只有宝矿力应急的话，建议**用瓶装水 1：1 稀释**后小口啜饮，先降低糖分浓度与渗透压，等天亮或叫外卖（Gojek / Grab 的药店专区）再换成 Oralit。
+半夜叫不到药局、手边只有宝矿力应急的话，建议**用瓶装水 1：1 稀释**后小口啜饮，先降低糖分浓度与渗透压，等天亮或叫外卖（Gojek / Grab 的药局专区）再换成 Oralit。
 3. **避开常见地雷**
 不要用可乐、果汁或一般高糖运动饮料替代；椰子水虽然有钾，但钠含量比宝矿力更低，同样不能取代 ORS。
