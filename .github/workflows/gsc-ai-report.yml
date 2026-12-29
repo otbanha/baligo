@@ -1,0 +1,46 @@
+name: GSC AI 搜尋成效報告（每月）
+
+on:
+  schedule:
+    # 每月 5 日 UTC 01:17（台北 09:17）；GSC 資料落後 2–3 天，此時上個月已完整
+    - cron: '17 1 5 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    env:
+      REPORT_PASSWORD: ${{ secrets.GSC_REPORT_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      # 公開 repo 的 artifact，任何登入 GitHub 的人都能下載，所以沒有密碼就不產生報告
+      - name: 確認加密密碼已設定
+        run: |
+          if [ -z "$REPORT_PASSWORD" ]; then
+            echo "::error::請先在 Settings → Secrets and variables → Actions 新增 GSC_REPORT_PASSWORD"
+            exit 1
+          fi
+
+      - name: 產生報告
+        env:
+          GOOGLE_INDEXING_CREDENTIALS: ${{ secrets.GOOGLE_INDEXING_CREDENTIALS }}
+          GSC_SITE_URL: ${{ vars.GSC_SITE_URL }}
+        run: node scripts/gsc-ai-report.mjs
+
+      - name: 加密
+        run: 7z a -p"$REPORT_PASSWORD" -mhe=on gsc-ai-report.7z gsc-ai-report/ > /dev/null
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gsc-ai-report-${{ github.run_number }}
+          path: gsc-ai-report.7z
+          if-no-files-found: error
+          retention-days: 90
