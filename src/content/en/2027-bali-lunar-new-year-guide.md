@@ -1,14 +1,7 @@
 ---
-title: >-
-  【2027 Edition】Chinese New Year Bali Family Travel Guide: Spring Festival
-  Flights, Visas, Transportation, Attractions, and Essential Tips
+title: "[2027] Bali Lunar New Year Guide: Holiday Itinerary, Transport, Hotels, Lion Dance, Reunion Dinner & Family Travel"
 slug: 2027-bali-lunar-new-year-guide
-description: >-
-  How to plan a trip to Bali during the 2027 Chinese New Year? Taiwan's Spring
-  Festival holiday runs from February 4 to February 10. This guide covers leave
-  strategies, direct flights with Starlux, China Airlines, and EVA Air, entry
-  documents, private car transportation, rainy season backup plans,
-  family-friendly accommodations, and festive activities.
+description: "Planning Lunar New Year 2027 in Bali? A 6-day, 3-area itinerary with private car costs, where to stay, rainy season backups, lion dances and reunion dinners."
 pubDate: 2026-12-23T00:00:00.000Z
 pubHour: 20
 category:
