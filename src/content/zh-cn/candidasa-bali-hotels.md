@@ -23,8 +23,8 @@ private: false
 shuffle_h2: false
 embeds: []
 lang: zh-cn
-_srcHash: PENDING_RETRY_b6fbf980b5089386abb243ad3b934f8f
-_translateAttempts: 2
+_srcHash: b6fbf980b5089386abb243ad3b934f8f
+_translateIncomplete: true
 ---
 
 **先说结论**：要度假村享受，看 Alila Manggis、Candi Beach、Nirwana；两人安静住，看 Sagara、Lotus Bungalows；预算紧张，看 Puri Pandan、Rama Shinta、Ganesh Lodge。
@@ -113,8 +113,8 @@ _translateAttempts: 2
 在 Sengkidu 的 Mendira 海滩边，花园很大。房型从一般客房到附私人泳池的别墅都有，馆内有 Spa 和多座泳池。2024 年整修过。有住客提到海边施工、不能靠近，订前先问。
 
 - **房型**：Garden Room、Deluxe Ocean Room、Deluxe Ocean Bungalow、两卧套房、带私人泳池的Luxury Villa
-- **设施与服务**：三座户外泳池、Spa、健身房、单车、海景餐厅Ocean Terrace和意大利料理，浮潜潜水可代订
-- **订前留意**：房间数超过120间，是这一带最大型的度假村之一。离镇上要叫车
+- **设施与服务**：三座户外泳池、Spa、健身房、自行车、海景餐厅Ocean Terrace和意大利料理，浮潜潜水可代订
+- **订前留意**：房间数超过120间，是这一带最大型的度假村之一。离镇上要打车
 
 **适合**：家庭、想要私人泳池别墅的情侣。
 
@@ -127,18 +127,18 @@ _translateAttempts: 2
 在Sengkidu主街旁，约77间房，泳池面海，有花园小屋也有套房。离镇中心约1公里。
 
 - **房型**：Deluxe Room、Garden Cottage、Ocean Facing Cottage、Junior Suite、Family Room、单卧套房
-- **设施与服务**：泳池、Spa、健身房、儿童俱乐部、迷你高尔夫、单车、面海餐厅，部分房型含下午茶和胶囊咖啡机
-- **订前留意**：有海边烛光晚餐可以订。1990年开业、2011年整修
+- **设施与服务**：泳池、Spa、健身房、儿童俱乐部、迷你高尔夫、自行车、面海餐厅，部分房型含下午茶和胶囊咖啡机
+- **订前留意**：有海边烛光晚餐可以订。1990年开业、2011年装修
 
 **适合**：情侣和家庭。
 
 > Ramayana Candidasa Beach Resort 房价与空房查询 [Agoda](https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1961347&hid=10357) | [Trip](https://hk.trip.com/hotels/bali-hotel-detail-987786/ramayana-candidasa-beach-resort/?Allianceid=6817581&SID=311634184&trip_sub1=&trip_sub3=D18793707)
 
-### 4. Nirwana Beach and Resort｜新装修的泳池别墅与海景泳池
+### 4. Nirwana Beach and Resort｜新整修的泳池别墅与海景泳池
 
 ![Nirwana Beach and Resort 泳池、房間與景觀](https://images.gobaligo.id/images/2027-04/candidasa-hotel-nirwana.webp)
 
-房型有海景房和单卧、双卧私人泳池别墅，公区是木构加茅草屋顶，2024 年装修过。海边不适合下水，游泳以泳池为主。
+房型有海景房和单卧、双卧私人泳池别墅，公区是木构加茅草屋顶，2024 年整修过。海边不适合下水，游泳以泳池为主。
 
 - **房型**：Grand Premier 园景/海景房、单卧与双卧的泳池 Villa
 - **设施与服务**：泳池、Spa、健身房、浮潜潜水、海边餐厅，提供接驳与机场接送（多半另计）
@@ -230,10 +230,10 @@ _translateAttempts: 2
 
 ![Bali Santi Bungalows 泳池、房間與景觀](https://images.gobaligo.id/images/2027-04/candidasa-hotel-santi.webp)
 
-主街海侧的小型旅宿，黑沙海岸边有无边际泳池。房型很多，也有附私人泳池的双卧别墅。
+主街海侧的小型旅宿，黑沙海岸边有无边泳池。房型很多，也有附私人泳池的双卧别墅。
 
-- **房型**：园景 Deluxe、海景 King Suite、Serenity Suite、带私人泳池的双卧 Villa
-- **设施与服务**：海边无边泳池、餐厅酒吧、Spa、单车租赁、浮潜潜水、接送服务
+- **房型**：园景 Deluxe、海景 King Suite、Serenity Suite、附私人泳池的双卧 Villa
+- **设施与服务**：海边无边泳池、餐厅酒吧、Spa、单车租借、浮潜潜水、接送服务
 - **订前留意**：露天淋浴是特色。不同网站列的房间数和设施有出入，订前确认
 
 **适合**：情侣、想要私人泳池又控制预算的人。
@@ -244,7 +244,7 @@ _translateAttempts: 2
 
 ![Ashyana Candidasa Beach Resort 泳池、房間與景觀](https://images.gobaligo.id/images/2027-04/candidasa-hotel-ashyana.webp)
 
-约 19 间房，餐厅和泳池都贴着海。浴室偏小、泳池有点年头，房价相对好入手。
+约 19 间房，餐厅和泳池都贴着海。浴室偏小、泳池有点年纪，房价相对好入手。
 
 - **房型**：Harmony 园景房、Superior 海景房、Premium Sea View、家庭房
 - **设施与服务**：泳池（含儿童池）、面海餐厅、Spa、浮潜、私人海滩区
@@ -258,7 +258,7 @@ _translateAttempts: 2
 
 ![Puri Bagus Candidasa 泳池、房間與景觀](https://images.gobaligo.id/images/2027-04/candidasa-hotel-puribagus.webp)
 
-48 间房，位于 Candidasa 东端，有面海泳池、Spa、瑜伽和料理课。建筑有年头，半露天浴室偶尔有虫。
+48 间房，位在 Candidasa 东端，有面海泳池、Spa、瑜伽和料理课。建筑有年纪，半露天浴室偶尔有虫。
 
 - **房型**：园景房、部分海景房、海景 Deluxe、海滩第一排 Villa
 - **设施与服务**：泳池（含儿童池）、Spa、瑜伽、料理课、钓鱼和在地行程、单车
@@ -392,7 +392,7 @@ _translateAttempts: 2
 
 - **房型**：整栋四卧（大床与双床组合）
 - **设施与服务**：私人泳池、私人海滩区、厨房与厨师服务、网球场、接送
-- **订前留意**：由 Elite Havens 管理，适合 6 到 8 人分摊
+- **预订前留意**：由 Elite Havens 管理，适合 6 到 8 人分摊
 
 **适合**：家族、多组朋友。
 
@@ -402,7 +402,7 @@ _translateAttempts: 2
 
 ### 带小孩住哪里？
 
-看有儿童泳池或儿童俱乐部的：Ramayana、Bali Palms Resort、Puri Bagus、Bali Seascape、Ashyana。堤外海浪大，海边要有大人顾。
+看有儿童泳池或儿童俱乐部的：Ramayana、Bali Palms Resort、Puri Bagus、Bali Seascape、Ashyana。堤外海浪大，海边要有大人看护。
 
 ### 要潜水住哪里？
 
