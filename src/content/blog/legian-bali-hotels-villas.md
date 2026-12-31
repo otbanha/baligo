@@ -18,7 +18,7 @@ imageAlt: 峇里島 Legian 海灘邊的度假村泳池
 private: false
 shuffle_h2: false
 embeds: []
-updatedDate: 2027-01-12
+updatedDate: 2026-12-31
 ---
 
 **先講結論**：要靠海，看 Bandha、Mandira、Legian Beach Hotel、Pullman、Stones；要私人泳池，看 Alaya Dedaun 和 Seminyak Sanctuary；預算抓緊一點，看 Chaya、Ossotel。
