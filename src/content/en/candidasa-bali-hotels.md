@@ -403,6 +403,13 @@ Located by the sea in Sengkidu, this entire four-bedroom villa features a large 
 
 ## Frequently Asked Questions
 
+![Bali Palms Resort 泳池、房間與景觀](https://images.gobaligo.id/images/2027-04/candidasa-hotel-palms.webp)
+![Bali Seascape Beach Club 泳池、房間與景觀](https://images.gobaligo.id/images/2027-04/candidasa-hotel-seascape.webp)
+![Sea Breeze Candidasa 泳池、房間與景觀](https://images.gobaligo.id/images/2027-04/candidasa-hotel-seabreeze.webp)
+![Orlowsky Discovery Candidasa 泳池、房間與景觀](https://images.gobaligo.id/images/2027-04/candidasa-hotel-discovery.webp)
+![Bali Secrets Oceanfront Villas 泳池、房間與景觀](https://images.gobaligo.id/images/2027-04/candidasa-hotel-secrets.webp)
+![Villa Tirta Nila by Elite Havens 泳池、房間與景觀](https://images.gobaligo.id/images/2027-04/candidasa-hotel-tirtanila.webp)
+
 ### Where to stay with kids?
 
 Look for hotels with kids' pools or kids' clubs: Ramayana, Bali Palms Resort, Puri Bagus, Bali Seascape, Ashyana. The waves can be strong along the shore, so always supervise children at the beach.
