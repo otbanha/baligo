@@ -4,7 +4,6 @@ slug: legian-bali-hotels-villas
 description: 2027 版峇里島 Legian 住宿推薦，精選 20 間海濱度假村、設計飯店與私人泳池別墅：Bandha、Pullman、Stones、Mandira、Alaya Dedaun 等，附適合族群比較。
 pubDate: 2027-01-12
 pubHour: 20
-updatedDate: 2027-01-12
 category:
   - 住宿推薦
 tags:
@@ -14,10 +13,12 @@ tags:
   - 峇里島住宿
   - 海灘度假村
   - 泳池別墅
+heroImage: https://images.gobaligo.id/images/2026-12/1798686835526-16114.webp
 imageAlt: 峇里島 Legian 海灘邊的度假村泳池
 private: false
 shuffle_h2: false
 embeds: []
+updatedDate: 2027-01-12
 ---
 
 **先講結論**：要靠海，看 Bandha、Mandira、Legian Beach Hotel、Pullman、Stones；要私人泳池，看 Alaya Dedaun 和 Seminyak Sanctuary；預算抓緊一點，看 Chaya、Ossotel。
