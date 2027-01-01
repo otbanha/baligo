@@ -3,6 +3,265 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
     <name>峇里島租機車據點 by gobaligo</name>
-    <description>資料來源：OpenStreetMap © OpenStreetMap contributors | 最後更新：2026-07-01 | 總計 0 間</description>
+    <description>資料來源：OpenStreetMap © OpenStreetMap contributors | 最後更新：2027-01-01 | 總計 34 間</description>
+    <Folder>
+      <name>Kuta / Legian / Seminyak</name>
+      <Placemark>
+        <name>Bali Scooter Bike Rental</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/4348279689" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.1763417,-8.7069281,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bali Bike Rental</name>
+        <description><![CDATA[🛵 機車出租<br>🕐 Mo-Su 09:00-18:00<br>🌐 <a href="https://balibikerental.com/" target="_blank" rel="noopener">https://balibikerental.com/</a><br><a href="https://www.openstreetmap.org/node/4513444590" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.1648341,-8.6776571,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Obie Motorcycle Rental</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/6785113285" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.1752229,-8.7560639,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sewa Bike rental</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/7041294994" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.1661826,-8.7370871,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bali Rental Bike</name>
+        <description><![CDATA[🛵 機車出租<br>🕐 Mo-Su 08:00-20:00<br>🌐 <a href="https://balirentalbike.com/" target="_blank" rel="noopener">https://balirentalbike.com/</a><br><a href="https://www.openstreetmap.org/node/8788500335" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.1569518,-8.6530907,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>64 Bike Rental</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/9960848731" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.1655698,-8.6892253,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Kings Indah Rent Car &amp; Motor Bike</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/9975094827" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.1706826,-8.6971276,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>未命名租車店</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/12035854011" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.1636519,-8.6860044,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Scooter Rent</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/12987389501" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.1520191,-8.6729733,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lovarindo Rentals</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/12987399401" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.1563687,-8.6739808,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>GM</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/13892781002" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.1661775,-8.7393438,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Motofiet - Sewa Motor Bali</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/13995070501" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.190095,-8.676284,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Motorcycle Rental Bali by RedGecko Bikes</name>
+        <description><![CDATA[🛵 機車出租<br>🕐 Mo-Sa 09:00-18:00<br>🌐 <a href="https://t.me/RedGeckoBikes_catalog" target="_blank" rel="noopener">https://t.me/RedGeckoBikes_catalog</a><br><a href="https://www.openstreetmap.org/node/14161748779" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.1819676,-8.7001061,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Iron Rent</name>
+        <description><![CDATA[🛵 機車出租<br>🕐 Mo-Su 09:00-20:00<br>📞 +62 812-2885-3301<br>🌐 <a href="https://ironbike.id/" target="_blank" rel="noopener">https://ironbike.id/</a><br><a href="https://www.openstreetmap.org/node/14292011092" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.1631992,-8.6594557,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Leassy Bali Motorbike Rental</name>
+        <description><![CDATA[🛵 機車出租<br>🕐 Mo-Su 08:00-18:00<br>📞 +62 887-0306-2086<br>🌐 <a href="https://leassy.com/" target="_blank" rel="noopener">https://leassy.com/</a><br><a href="https://www.openstreetmap.org/node/14457184735" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.1888375,-8.6912901,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Canggu / Berawa</name>
+      <Placemark>
+        <name>Lionk Motor Bike Rental</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/5940070985" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.132979,-8.6464561,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Maria Motor Bike Rent</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/10703314205" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.1321467,-8.6535024,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Monis Rent</name>
+        <description><![CDATA[🛵 機車出租<br>📞 +62 82247982062<br>🌐 <a href="https://www.monis.rent/" target="_blank" rel="noopener">https://www.monis.rent/</a><br><a href="https://www.openstreetmap.org/node/13981956201" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.164147,-8.629561,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Erebora Motorbike Rental - Free Delivery</name>
+        <description><![CDATA[🛵 機車出租<br>🕐 Mo-Su,PH 09:00-20:45<br>📞 +62 822 2753 9084<br>🌐 <a href="https://erebora.org/" target="_blank" rel="noopener">https://erebora.org/</a><br><a href="https://www.openstreetmap.org/node/14525332846" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.1526538,-8.6343239,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Ubud</name>
+      <Placemark>
+        <name>Ubud Scooter Rental</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/5801338003" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.2655016,-8.5049838,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Motobike rent 150</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/12993773403" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.265582,-8.505288,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Motorbike Rent</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/12993787501" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.266582,-8.499979,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Dewa Scooter Rental - Ubud</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/13457516101" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.2666838,-8.5045326,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Simple - Bikes and Scooters Rental Ubud</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/way/1442274858" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.2652021,-8.4674156,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Uluwatu / Bukit</name>
+      <Placemark>
+        <name>Bikago</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/11710792967" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.1666985,-8.7834148,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Billy</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/11763290599" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.0970239,-8.8191663,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>K&amp;K Rent Bike Bali</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/13954822301" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.1563908,-8.7977198,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Nusa Penida</name>
+      <Placemark>
+        <name>Warun SiSih Pasih. Restaurant and bike (scooter) rental</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/6413905486" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.4874697,-8.6821056,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rent Motorbike</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/13003537601" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.5515593,-8.6739549,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Doel Rental Scooter &amp; Snorkeling Nusa Penida</name>
+        <description><![CDATA[🛵 機車出租<br>🕐 24/7<br><a href="https://www.openstreetmap.org/node/13918566712" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.4896337,-8.6785003,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Karangasem (East Bali)</name>
+      <Placemark>
+        <name>Made Tourist Service &amp; Scooter Rental</name>
+        <description><![CDATA[🛵 機車出租<br><a href="https://www.openstreetmap.org/node/11061682002" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.5095837,-8.5305015,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Lainnya (Bali)</name>
+      <Placemark>
+        <name>Aisy Bali Motorcycle Rental</name>
+        <description><![CDATA[🛵 機車出租<br>📞 +62817 4788 7874<br>🌐 <a href="http://balirentalmotor.blogspot.com/" target="_blank" rel="noopener">http://balirentalmotor.blogspot.com/</a><br><a href="https://www.openstreetmap.org/node/3250520047" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.2131762,-8.6119269,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ubud Motorbike Rental</name>
+        <description><![CDATA[🛵 機車出租<br>🕐 Mo-Su 09:00-17:00<br>🌐 <a href="https://www.ubudmotorbikerental.com/" target="_blank" rel="noopener">https://www.ubudmotorbikerental.com/</a><br><a href="https://www.openstreetmap.org/node/14252472722" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.3070881,-8.3898123,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>DEWA Bike Rent</name>
+        <description><![CDATA[🛵 機車出租<br>🕐 Mo-Sa 08:00-20:00<br><a href="https://www.openstreetmap.org/way/593940234" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.1679068,-8.6154569,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
   </Document>
 </kml>
