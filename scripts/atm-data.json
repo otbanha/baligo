@@ -1595,16 +1595,6 @@
   },
   {
     "type": "node",
-    "id": 3539055182,
-    "lat": -8.5086867,
-    "lon": 115.5670541,
-    "tags": {
-      "amenity": "atm",
-      "name": "Danamon"
-    }
-  },
-  {
-    "type": "node",
     "id": 3671675997,
     "lat": -8.6729063,
     "lon": 115.2262034,
@@ -2353,8 +2343,8 @@
   {
     "type": "node",
     "id": 3916639978,
-    "lat": -8.6827011,
-    "lon": 115.2593989,
+    "lat": -8.6827482,
+    "lon": 115.2594083,
     "tags": {
       "amenity": "atm",
       "check_date": "2023-04-09",
@@ -6703,6 +6693,17 @@
       "name": "BNI ATM Gallery Surya Mart",
       "operator": "BNI",
       "operator:wikidata": "Q2882611"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14444985890,
+    "lat": -8.6949888,
+    "lon": 115.2636749,
+    "tags": {
+      "amenity": "atm",
+      "description": "MUFG Group\nNo fees",
+      "name": "Danamon"
     }
   }
 ]

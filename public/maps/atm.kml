@@ -3,7 +3,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
     <name>峇里島 ATM 提款機 by gobaligo</name>
-    <description>資料來源：OpenStreetMap © OpenStreetMap contributors | 最後更新：2026-12-02 | 總計 526 台</description>
+    <description>資料來源：OpenStreetMap © OpenStreetMap contributors | 最後更新：2027-01-01 | 總計 526 台</description>
     <Folder>
       <name>BCA</name>
       <Placemark>
@@ -2581,13 +2581,6 @@
       </Placemark>
       <Placemark>
         <name>Danamon</name>
-        <description><![CDATA[📍 Karangasem (East Bali)<br><a href="https://www.openstreetmap.org/node/3539055182" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
-        <Point>
-          <coordinates>115.5670541,-8.5086867,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Danamon</name>
         <description><![CDATA[📍 Denpasar<br>🗺️ Jalan Bypass Gatot Subroto<br><a href="https://www.openstreetmap.org/node/3846419317" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
           <coordinates>115.2178822,-8.6359816,0</coordinates>
@@ -2675,6 +2668,13 @@
         <description><![CDATA[📍 Seminyak / Legian<br><a href="https://www.openstreetmap.org/node/11893301235" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
           <coordinates>115.176851,-8.7008558,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Danamon</name>
+        <description><![CDATA[📍 Denpasar<br><a href="https://www.openstreetmap.org/node/14444985890" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.2636749,-8.6949888,0</coordinates>
         </Point>
       </Placemark>
     </Folder>
@@ -2778,7 +2778,7 @@
         <name>BII Maybank</name>
         <description><![CDATA[📍 Denpasar<br><a href="https://www.openstreetmap.org/node/3916639978" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
-          <coordinates>115.2593989,-8.6827011,0</coordinates>
+          <coordinates>115.2594083,-8.6827482,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
