@@ -3,7 +3,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
     <name>峇里島超市地圖 by gobaligo</name>
-    <description>資料來源：OpenStreetMap © OpenStreetMap contributors | 最後更新：2026-07-01 | 總計 99 間</description>
+    <description>資料來源：OpenStreetMap © OpenStreetMap contributors | 最後更新：2027-01-01 | 總計 99 間</description>
     <Folder>
       <name>Pepito</name>
       <Placemark>
@@ -70,8 +70,8 @@
         </Point>
       </Placemark>
       <Placemark>
-        <name>PEPITO express</name>
-        <description><![CDATA[📍 Nusa Dua / Jimbaran<br><a href="https://www.openstreetmap.org/node/4464274791" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <name>Pepito Express Siligita</name>
+        <description><![CDATA[📍 Nusa Dua / Jimbaran<br>🗺️ Jalan Siligita<br>🌐 <a href="https://pepitosupermarket.com" target="_blank" rel="noopener">https://pepitosupermarket.com</a><br><a href="https://www.openstreetmap.org/node/4464274791" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
           <coordinates>115.2175995,-8.7999397,0</coordinates>
         </Point>
@@ -81,6 +81,13 @@
         <description><![CDATA[📍 Ubud<br><a href="https://www.openstreetmap.org/node/4700346824" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
           <coordinates>115.2436676,-8.5329939,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Pepito Market</name>
+        <description><![CDATA[📍 Denpasar<br>⏰ Mo-Su 07:00-23:00<br><a href="https://www.openstreetmap.org/node/5427996523" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.2593928,-8.7066234,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
@@ -102,13 +109,6 @@
         <description><![CDATA[📍 Singaraja (North Bali)<br><a href="https://www.openstreetmap.org/node/5877761385" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
           <coordinates>115.0214874,-8.1643684,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Pepito Market</name>
-        <description><![CDATA[📍 Canggu<br><a href="https://www.openstreetmap.org/node/6008991085" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
-        <Point>
-          <coordinates>115.1287332,-8.6279269,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
@@ -147,6 +147,13 @@
         </Point>
       </Placemark>
       <Placemark>
+        <name>Pepito Supermarket</name>
+        <description><![CDATA[📍 Canggu<br>🗺️ Jalan Raya Canggu<br>🌐 <a href="https://pepitosupermarket.co.id" target="_blank" rel="noopener">https://pepitosupermarket.co.id</a><br><a href="https://www.openstreetmap.org/node/13999293303" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.115462,-8.615623,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
         <name>Pepito Market Uluwatu</name>
         <description><![CDATA[📍 Nusa Dua / Jimbaran<br>🗺️ Jalan Raya Uluwatu<br>📞 +62 361 703071<br><a href="https://www.openstreetmap.org/way/304203602" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
@@ -165,6 +172,13 @@
         <description><![CDATA[📍 Denpasar<br>🗺️ Jalan Bypass Gatot Subroto<br><a href="https://www.openstreetmap.org/way/445056653" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
           <coordinates>115.2331282,-8.636145,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Pepito Express Sawangan</name>
+        <description><![CDATA[📍 Nusa Dua / Jimbaran<br>🗺️ Jalan Nusa Dua Selatan<br>🌐 <a href="http://pepitosupermarket.com" target="_blank" rel="noopener">http://pepitosupermarket.com</a><br><a href="https://www.openstreetmap.org/way/513032648" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.2242246,-8.8112008,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
@@ -192,13 +206,6 @@
     <Folder>
       <name>Grand Lucky</name>
       <Placemark>
-        <name>Grand Lucky Supermarket</name>
-        <description><![CDATA[📍 Seminyak / Legian<br>🗺️ Sunset Road<br>📞 +62 36-1762308<br><a href="https://www.openstreetmap.org/node/4260296585" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
-        <Point>
-          <coordinates>115.1836398,-8.7072045,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
         <name>GrandLucky Supermarket</name>
         <description><![CDATA[📍 Denpasar<br>🗺️ Jalan Bypass Ngurah Rai<br>⏰ Mo-Su 08:00-22:00<br><a href="https://www.openstreetmap.org/node/11736271969" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
@@ -214,9 +221,9 @@
       </Placemark>
       <Placemark>
         <name>Grand Lucky Supermarket</name>
-        <description><![CDATA[📍 Seminyak / Legian<br><a href="https://www.openstreetmap.org/way/435643212" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <description><![CDATA[📍 Seminyak / Legian<br>⏰ 08:00-22:00<br><a href="https://www.openstreetmap.org/way/1566323590" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
-          <coordinates>115.183992,-8.7070194,0</coordinates>
+          <coordinates>115.1841211,-8.7098668,0</coordinates>
         </Point>
       </Placemark>
     </Folder>
@@ -370,17 +377,17 @@
         </Point>
       </Placemark>
       <Placemark>
-        <name>Coco Supermarket</name>
-        <description><![CDATA[📍 Denpasar<br>🗺️ Jalan Bypass Gatot Subroto<br>⏰ Mo-Fr 10:00-22:00; Sa-Su 10:00-23:00<br><a href="https://www.openstreetmap.org/node/12995413545" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <name>COCO MARKET;Coco Supermarket</name>
+        <description><![CDATA[📍 Tabanan<br><a href="https://www.openstreetmap.org/node/7116179785" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
-          <coordinates>115.2319534,-8.6342179,0</coordinates>
+          <coordinates>115.1076027,-8.6062305,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
         <name>Coco Supermarket</name>
-        <description><![CDATA[📍 Tabanan<br><a href="https://www.openstreetmap.org/node/13305666754" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <description><![CDATA[📍 Denpasar<br>🗺️ Jalan Bypass Gatot Subroto<br>⏰ Mo-Fr 10:00-22:00; Sa-Su 10:00-23:00<br><a href="https://www.openstreetmap.org/node/12995413545" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
-          <coordinates>115.1076027,-8.6062305,0</coordinates>
+          <coordinates>115.2319534,-8.6342179,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
@@ -480,7 +487,7 @@
         <name>Delta Dewata</name>
         <description><![CDATA[📍 Ubud<br>🗺️ Jalan Raya Andong<br>⏰ Mo-Su 08:00-22:00<br><a href="https://www.openstreetmap.org/way/204788415" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
-          <coordinates>115.2710852,-8.5078523,0</coordinates>
+          <coordinates>115.2710946,-8.5078205,0</coordinates>
         </Point>
       </Placemark>
     </Folder>
@@ -545,20 +552,6 @@
     </Folder>
     <Folder>
       <name>Popular</name>
-      <Placemark>
-        <name>Popular Market</name>
-        <description><![CDATA[📍 Denpasar<br><a href="https://www.openstreetmap.org/node/5409736126" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
-        <Point>
-          <coordinates>115.25963,-8.7063213,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Popular Market</name>
-        <description><![CDATA[📍 Denpasar<br><a href="https://www.openstreetmap.org/node/5427996523" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
-        <Point>
-          <coordinates>115.2592607,-8.7065677,0</coordinates>
-        </Point>
-      </Placemark>
       <Placemark>
         <name>Popular</name>
         <description><![CDATA[📍 Canggu<br><a href="https://www.openstreetmap.org/node/5664247921" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
@@ -676,21 +669,21 @@
       </Placemark>
       <Placemark>
         <name>Soputan Fresh</name>
-        <description><![CDATA[📍 Seminyak / Legian<br>🗺️ Jalan Gunung Soputan<br>⏰ Mo-Su 7:00-22:00<br><a href="https://www.openstreetmap.org/way/414514991" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <description><![CDATA[📍 Seminyak / Legian<br>🗺️ Jalan Gunung Soputan<br>⏰ Mo-Su 07:00-22:00<br><a href="https://www.openstreetmap.org/way/414514991" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
           <coordinates>115.1862925,-8.6877659,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
         <name>Soputan Fresh</name>
-        <description><![CDATA[📍 Seminyak / Legian<br>🗺️ Jalan Gunung Soputan<br>⏰ Mo-Su 7:00-22:00<br><a href="https://www.openstreetmap.org/way/414514992" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <description><![CDATA[📍 Seminyak / Legian<br>🗺️ Jalan Gunung Soputan<br>⏰ Mo-Su 07:00-22:00<br><a href="https://www.openstreetmap.org/way/414514992" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
           <coordinates>115.1864913,-8.6876615,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
         <name>Soputan Fresh</name>
-        <description><![CDATA[📍 Seminyak / Legian<br>🗺️ Jalan Gunung Soputan<br>⏰ Mo-Su 7:00-22:00<br><a href="https://www.openstreetmap.org/way/414514993" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <description><![CDATA[📍 Seminyak / Legian<br>🗺️ Jalan Gunung Soputan<br>⏰ Mo-Su 07:00-22:00<br><a href="https://www.openstreetmap.org/way/414514993" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
           <coordinates>115.1862495,-8.6882124,0</coordinates>
         </Point>
@@ -707,6 +700,13 @@
         <description><![CDATA[📍 Denpasar<br>🗺️ Jalan Bypass Ngurah Rai<br><a href="https://www.openstreetmap.org/way/416070790" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
           <coordinates>115.197751,-8.7199767,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Karya Sari Swalayan</name>
+        <description><![CDATA[📍 Denpasar<br>🗺️ Jalan Raya Sesetan<br>⏰ Mo-Su 07:00-22:00<br><a href="https://www.openstreetmap.org/way/416442990" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.2155317,-8.6847397,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
@@ -739,7 +739,7 @@
       </Placemark>
       <Placemark>
         <name>Soputan Fresh</name>
-        <description><![CDATA[📍 Lainnya (Bali)<br>🗺️ Jalan Gunung Soputan<br>⏰ Mo-Su 7:00-22:00<br><a href="https://www.openstreetmap.org/way/1446517846" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <description><![CDATA[📍 Lainnya (Bali)<br>🗺️ Jalan Gunung Soputan<br>⏰ Mo-Su 07:00-22:00<br><a href="https://www.openstreetmap.org/way/1446517846" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
           <coordinates>115.1820723,-8.6792122,0</coordinates>
         </Point>

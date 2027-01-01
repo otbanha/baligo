@@ -175,22 +175,6 @@
   },
   {
     "type": "node",
-    "id": 4260296585,
-    "lat": -8.7072045,
-    "lon": 115.1836398,
-    "tags": {
-      "addr:city": "Kuta, Kabupaten Badung, Bali, Indonesia",
-      "addr:housenumber": "9",
-      "addr:postcode": "80361",
-      "addr:street": "Sunset Road",
-      "name": "Grand Lucky Supermarket",
-      "phone": "+62 36-1762308",
-      "shop": "supermarket",
-      "wheelchair": "yes"
-    }
-  },
-  {
-    "type": "node",
     "id": 4410814235,
     "lat": -8.6885171,
     "lon": 115.1705856,
@@ -314,8 +298,11 @@
     "lat": -8.7999397,
     "lon": 115.2175995,
     "tags": {
-      "name": "PEPITO express",
-      "shop": "supermarket"
+      "addr:housenumber": "8A",
+      "addr:street": "Jalan Siligita",
+      "name": "Pepito Express Siligita",
+      "shop": "supermarket",
+      "website": "https://pepitosupermarket.com"
     }
   },
   {
@@ -405,16 +392,6 @@
   },
   {
     "type": "node",
-    "id": 5409736126,
-    "lat": -8.7063213,
-    "lon": 115.25963,
-    "tags": {
-      "name": "Popular Market",
-      "shop": "supermarket"
-    }
-  },
-  {
-    "type": "node",
     "id": 5417895729,
     "lat": -8.6309864,
     "lon": 115.2598866,
@@ -426,10 +403,13 @@
   {
     "type": "node",
     "id": 5427996523,
-    "lat": -8.7065677,
-    "lon": 115.2592607,
+    "lat": -8.7066234,
+    "lon": 115.2593928,
     "tags": {
-      "name": "Popular Market",
+      "check_date": "2026-07-05",
+      "check_date:opening_hours": "2026-07-05",
+      "name": "Pepito Market",
+      "opening_hours": "Mo-Su 07:00-23:00",
       "payment:credit_cards": "yes",
       "payment:debit_cards": "yes",
       "shop": "supermarket"
@@ -502,16 +482,6 @@
     "lon": 115.1390601,
     "tags": {
       "name": "Frestive",
-      "shop": "supermarket"
-    }
-  },
-  {
-    "type": "node",
-    "id": 6008991085,
-    "lat": -8.6279269,
-    "lon": 115.1287332,
-    "tags": {
-      "name": "Pepito Market",
       "shop": "supermarket"
     }
   },
@@ -647,6 +617,17 @@
   },
   {
     "type": "node",
+    "id": 7116179785,
+    "lat": -8.6062305,
+    "lon": 115.1076027,
+    "tags": {
+      "name": "COCO MARKET;Coco Supermarket",
+      "name:ko": "코코마켓",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
     "id": 7130959585,
     "lat": -8.820269,
     "lon": 115.149786,
@@ -771,22 +752,29 @@
   },
   {
     "type": "node",
-    "id": 13305666754,
-    "lat": -8.6062305,
-    "lon": 115.1076027,
-    "tags": {
-      "name": "Coco Supermarket",
-      "shop": "supermarket"
-    }
-  },
-  {
-    "type": "node",
     "id": 13717807412,
     "lat": -8.6326899,
     "lon": 115.1756644,
     "tags": {
       "name": "Pepito",
       "shop": "supermarket"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13999293303,
+    "lat": -8.615623,
+    "lon": 115.115462,
+    "tags": {
+      "addr:city": "Tabanan",
+      "addr:district": "Kediri",
+      "addr:postcode": "82121",
+      "addr:province": "Bali",
+      "addr:street": "Jalan Raya Canggu",
+      "addr:subdistrict": "Buwit",
+      "name": "Pepito Supermarket",
+      "shop": "supermarket",
+      "website": "https://pepitosupermarket.co.id"
     }
   },
   {
@@ -812,8 +800,8 @@
     "type": "way",
     "id": 204788415,
     "center": {
-      "lat": -8.5078523,
-      "lon": 115.2710852
+      "lat": -8.5078205,
+      "lon": 115.2710946
     },
     "tags": {
       "addr:city": "Ubud",
@@ -824,8 +812,8 @@
       "opening_hours": "Mo-Su 08:00-22:00",
       "shop": "supermarket"
     },
-    "lat": -8.5078523,
-    "lon": 115.2710852
+    "lat": -8.5078205,
+    "lon": 115.2710946
   },
   {
     "type": "way",
@@ -1049,7 +1037,7 @@
       "building": "retail",
       "landuse": "retail",
       "name": "Soputan Fresh",
-      "opening_hours": "Mo-Su 7:00-22:00",
+      "opening_hours": "Mo-Su 07:00-22:00",
       "shop": "supermarket"
     },
     "lat": -8.6877659,
@@ -1068,7 +1056,7 @@
       "building": "retail",
       "landuse": "retail",
       "name": "Soputan Fresh",
-      "opening_hours": "Mo-Su 7:00-22:00",
+      "opening_hours": "Mo-Su 07:00-22:00",
       "shop": "supermarket"
     },
     "lat": -8.6876615,
@@ -1087,7 +1075,7 @@
       "building": "retail",
       "landuse": "retail",
       "name": "Soputan Fresh",
-      "opening_hours": "Mo-Su 7:00-22:00",
+      "opening_hours": "Mo-Su 07:00-22:00",
       "shop": "supermarket"
     },
     "lat": -8.6882124,
@@ -1131,6 +1119,27 @@
   },
   {
     "type": "way",
+    "id": 416442990,
+    "center": {
+      "lat": -8.6847397,
+      "lon": 115.2155317
+    },
+    "tags": {
+      "addr:city": "Denpasar",
+      "addr:housenumber": "No. 342",
+      "addr:street": "Jalan Raya Sesetan",
+      "building": "yes",
+      "check_date": "2026-11-22",
+      "check_date:opening_hours": "2026-11-22",
+      "name": "Karya Sari Swalayan",
+      "opening_hours": "Mo-Su 07:00-22:00",
+      "shop": "supermarket"
+    },
+    "lat": -8.6847397,
+    "lon": 115.2155317
+  },
+  {
+    "type": "way",
     "id": 420213085,
     "center": {
       "lat": -8.6732187,
@@ -1163,22 +1172,6 @@
     },
     "lat": -8.6734346,
     "lon": 115.1651361
-  },
-  {
-    "type": "way",
-    "id": 435643212,
-    "center": {
-      "lat": -8.7070194,
-      "lon": 115.183992
-    },
-    "tags": {
-      "building": "yes",
-      "name": "Grand Lucky Supermarket",
-      "shop": "supermarket",
-      "wheelchair": "yes"
-    },
-    "lat": -8.7070194,
-    "lon": 115.183992
   },
   {
     "type": "way",
@@ -1217,6 +1210,23 @@
     },
     "lat": -8.8063261,
     "lon": 115.2014401
+  },
+  {
+    "type": "way",
+    "id": 513032648,
+    "center": {
+      "lat": -8.8112008,
+      "lon": 115.2242246
+    },
+    "tags": {
+      "addr:street": "Jalan Nusa Dua Selatan",
+      "building": "yes",
+      "name": "Pepito Express Sawangan",
+      "shop": "supermarket",
+      "website": "http://pepitosupermarket.com"
+    },
+    "lat": -8.8112008,
+    "lon": 115.2242246
   },
   {
     "type": "way",
@@ -1389,10 +1399,26 @@
       "landuse": "retail",
       "leisure": "garden",
       "name": "Soputan Fresh",
-      "opening_hours": "Mo-Su 7:00-22:00",
+      "opening_hours": "Mo-Su 07:00-22:00",
       "shop": "supermarket"
     },
     "lat": -8.6792122,
     "lon": 115.1820723
+  },
+  {
+    "type": "way",
+    "id": 1566323590,
+    "center": {
+      "lat": -8.7098668,
+      "lon": 115.1841211
+    },
+    "tags": {
+      "building": "yes",
+      "name": "Grand Lucky Supermarket",
+      "opening_hours": "08:00-22:00",
+      "shop": "supermarket"
+    },
+    "lat": -8.7098668,
+    "lon": 115.1841211
   }
 ]
