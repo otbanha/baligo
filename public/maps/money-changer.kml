@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
     <name>峇里島印尼央行授權換匯所 by gobaligo</name>
-    <description>資料來源：moneychangerbali.com | 最後更新：2026-07-15 | 實際授權狀態以印尼央行公告為準</description>
+    <description>資料來源：moneychangerbali.com | 最後更新：2027-01-01 | 實際授權狀態以印尼央行公告為準</description>
     <Folder>
       <name>Kuta</name>
       <Placemark>
@@ -779,17 +779,17 @@
         </Point>
       </Placemark>
       <Placemark>
-        <name>Pt Cili Bali Lestari</name>
-        <description><![CDATA[📍 Bvlgari Resort Bali, Jl. Goa Lempeh, Br. Dinas Kangin Uluwatu<br>🪪 Izin: 18/60/Dpr/Srt/B<br>[CABANG]<br><a href="https://moneychangerbali.com/" target="_blank">Lihat di moneychangerbali.com</a>]]></description>
-        <Point>
-          <coordinates>115.1252,-8.8412,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
         <name>Pt Jineng Sari Valuta Utama</name>
         <description><![CDATA[📍 Jl. Raya Uluwatu I, Lingkungan Teba<br>🪪 Izin: 19/2287/Dpr/Srt/B<br>[CABANG]<br><a href="https://moneychangerbali.com/" target="_blank">Lihat di moneychangerbali.com</a>]]></description>
         <Point>
           <coordinates>115.2635,-8.6912,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Pt Cili Bali Lestari</name>
+        <description><![CDATA[📍 Bvlgari Resort Bali, Jl. Goa Lempeh, Br. Dinas Kangin Uluwatu<br>🪪 Izin: 18/60/Dpr/Srt/B<br>[CABANG]<br><a href="https://moneychangerbali.com/" target="_blank">Lihat di moneychangerbali.com</a>]]></description>
+        <Point>
+          <coordinates>115.1252,-8.8412,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
@@ -1853,13 +1853,6 @@
         </Point>
       </Placemark>
       <Placemark>
-        <name>Pt Wahana Khrisna Dana</name>
-        <description><![CDATA[📍 The Magani Hotel & Spa, Jl. Melasti Legian Kelod<br>🪪 Izin: 17/343/DKSP/PISP/Dpr<br>[CABANG]<br><a href="https://moneychangerbali.com/" target="_blank">Lihat di moneychangerbali.com</a>]]></description>
-        <Point>
-          <coordinates>116.2825,-8.8912,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
         <name>Pt Surya Sastra Perkasa</name>
         <description><![CDATA[📍 Jalan Raya Legian No. 57 Kuta, Lingkungan Pengabetan Kuta, Kel. Kuta, Kec. Kuta, Kab. Badung<br>🪪 Izin: 25/891a/Dpr/Srt/B<br>[CABANG]<br><a href="https://moneychangerbali.com/" target="_blank">Lihat di moneychangerbali.com</a>]]></description>
         <Point>
@@ -1920,13 +1913,6 @@
         <description><![CDATA[📍 Jl. Camplung Tanduk No.103SP, Dyana Pura (Courtyard By Marriott Bali Seminyak Hotel)<br>🪪 Izin: 18/2457/Dpr/Srt/B<br>[CABANG]<br><a href="https://moneychangerbali.com/" target="_blank">Lihat di moneychangerbali.com</a>]]></description>
         <Point>
           <coordinates>115.1612,-8.6925,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Pt Pradnyana Artha Mandiri</name>
-        <description><![CDATA[📍 The Hotel Jayakarta Bali, Jl. Werkudara<br>🪪 Izin: 17/431/DKSP/PISP/Dpr<br>[CABANG]<br><a href="https://moneychangerbali.com/" target="_blank">Lihat di moneychangerbali.com</a>]]></description>
-        <Point>
-          <coordinates>115.1712,-8.7185,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
@@ -2045,10 +2031,10 @@
     <Folder>
       <name>Kerobokan / Canggu</name>
       <Placemark>
-        <name>Pt Bali Asri Valuta</name>
-        <description><![CDATA[📍 Jalan Labuan Sait, Banjar Kauh<br>🪪 Izin: 24/1433/Dpr/Srt/B<br>[CABANG]<br><a href="https://moneychangerbali.com/" target="_blank">Lihat di moneychangerbali.com</a>]]></description>
+        <name>Pt Citra Dewata Indragraha</name>
+        <description><![CDATA[📍 Jl. Raya Sudamala Dusun Blanjong<br>🪪 Izin: 20/438/Dpr/Srt/B<br>[CABANG]<br><a href="https://moneychangerbali.com/" target="_blank">Lihat di moneychangerbali.com</a>]]></description>
         <Point>
-          <coordinates>115.122855,-8.824741,0</coordinates>
+          <coordinates>115.1352,-8.6552,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
@@ -2066,10 +2052,10 @@
         </Point>
       </Placemark>
       <Placemark>
-        <name>Pt Citra Dewata Indragraha</name>
-        <description><![CDATA[📍 Jl. Raya Sudamala Dusun Blanjong<br>🪪 Izin: 20/438/Dpr/Srt/B<br>[CABANG]<br><a href="https://moneychangerbali.com/" target="_blank">Lihat di moneychangerbali.com</a>]]></description>
+        <name>Pt Bali Asri Valuta</name>
+        <description><![CDATA[📍 Jalan Labuan Sait, Banjar Kauh<br>🪪 Izin: 24/1433/Dpr/Srt/B<br>[CABANG]<br><a href="https://moneychangerbali.com/" target="_blank">Lihat di moneychangerbali.com</a>]]></description>
         <Point>
-          <coordinates>115.1352,-8.6552,0</coordinates>
+          <coordinates>115.122855,-8.824741,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
@@ -2084,6 +2070,13 @@
         <description><![CDATA[📍 Jl. Batu Belig<br>🪪 Izin: 24/136A/Dpr/Srt/B<br>[CABANG]<br><a href="https://moneychangerbali.com/" target="_blank">Lihat di moneychangerbali.com</a>]]></description>
         <Point>
           <coordinates>115.272597,-8.500187,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Pt Amandana Trijaya Makmur</name>
+        <description><![CDATA[📍 Jl Pantai Batu Bolong No. 25 A<br>🪪 Izin: 27/537/Dpr/Srt/B<br>[CABANG]<br><a href="https://moneychangerbali.com/" target="_blank">Lihat di moneychangerbali.com</a>]]></description>
+        <Point>
+          <coordinates>115.140445,-8.646794,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
@@ -2112,13 +2105,6 @@
         <description><![CDATA[📍 Jl Petitenget No 19<br>🪪 Izin: 24/915/Dpr/Srt/B<br>[CABANG]<br><a href="https://moneychangerbali.com/" target="_blank">Lihat di moneychangerbali.com</a>]]></description>
         <Point>
           <coordinates>115.149725,-8.673006,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Pt Amandana Trijaya Makmur</name>
-        <description><![CDATA[📍 Jl Pantai Batu Bolong No. 25 A<br>🪪 Izin: 27/537/Dpr/Srt/B<br>[CABANG]<br><a href="https://moneychangerbali.com/" target="_blank">Lihat di moneychangerbali.com</a>]]></description>
-        <Point>
-          <coordinates>115.140445,-8.646794,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
@@ -3080,13 +3066,6 @@
     <Folder>
       <name>Denpasar</name>
       <Placemark>
-        <name>Pt Dunia Vallas</name>
-        <description><![CDATA[📍 Jl. Ratna No.46<br>🪪 Izin: 23/1176B/Dpr/Srt/B<br>[PUSAT]<br><a href="https://moneychangerbali.com/" target="_blank">Lihat di moneychangerbali.com</a>]]></description>
-        <Point>
-          <coordinates>115.227114,-8.646076,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
         <name>Pt Sukma Bali Artha</name>
         <description><![CDATA[📍 Jl. Matahari Terbit, Desa Adat Sanur Kaja<br>🪪 Izin: 27/1418/Dpr/Srt/B<br>[CABANG]<br><a href="https://moneychangerbali.com/" target="_blank">Lihat di moneychangerbali.com</a>]]></description>
         <Point>
@@ -3105,6 +3084,13 @@
         <description><![CDATA[📍 Jl. Danau Poso No. 98<br>🪪 Izin: 20/2822/Dpr/Srt/B<br>[CABANG]<br><a href="https://moneychangerbali.com/" target="_blank">Lihat di moneychangerbali.com</a>]]></description>
         <Point>
           <coordinates>115.25827,-8.705015,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Pt Dunia Vallas</name>
+        <description><![CDATA[📍 Jl. Ratna No.46<br>🪪 Izin: 23/1176B/Dpr/Srt/B<br>[PUSAT]<br><a href="https://moneychangerbali.com/" target="_blank">Lihat di moneychangerbali.com</a>]]></description>
+        <Point>
+          <coordinates>115.227114,-8.646076,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
