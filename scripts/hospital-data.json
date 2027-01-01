@@ -1369,6 +1369,16 @@
     }
   },
   {
+    "type": "node",
+    "id": 14506067901,
+    "lat": -8.3285525,
+    "lon": 115.3638682,
+    "tags": {
+      "amenity": "clinic",
+      "name": "UPTD Puskesmas Bangli Utara"
+    }
+  },
+  {
     "type": "way",
     "id": 37374977,
     "center": {
@@ -3601,26 +3611,30 @@
     "type": "way",
     "id": 560876120,
     "center": {
-      "lat": -8.6753315,
-      "lon": 115.2591831
+      "lat": -8.6753382,
+      "lon": 115.2591704
     },
     "nodes": [
       5408948706,
       5408948704,
+      14443953478,
+      14443953479,
       5408948701,
-      5408948703,
-      5408948702,
+      14443953477,
       5408948705,
+      14443953480,
       5408948706
     ],
     "tags": {
       "amenity": "clinic",
       "building": "yes",
       "healthcare": "clinic",
-      "name": "Sos Medika"
+      "name": "Sos Medika",
+      "roof:colour": "white",
+      "roof:material": "roof_tiles"
     },
-    "lat": -8.6753315,
-    "lon": 115.2591831
+    "lat": -8.6753382,
+    "lon": 115.2591704
   },
   {
     "type": "way",

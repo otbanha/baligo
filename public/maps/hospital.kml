@@ -3,7 +3,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
     <name>峇里島醫院 / 診所 by gobaligo</name>
-    <description>資料來源：OpenStreetMap © OpenStreetMap contributors | 最後更新：2026-12-02 | 總計 220 筆</description>
+    <description>資料來源：OpenStreetMap © OpenStreetMap contributors | 最後更新：2027-01-01 | 總計 221 筆</description>
     <Folder>
       <name>國際醫院</name>
       <Placemark>
@@ -115,7 +115,7 @@
         <name>Sos Medika</name>
         <description><![CDATA[📍 Denpasar<br><a href="https://www.openstreetmap.org/way/560876120" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
-          <coordinates>115.2591831,-8.6753315,0</coordinates>
+          <coordinates>115.2591704,-8.6753382,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
@@ -1171,6 +1171,13 @@
         <description><![CDATA[📍 Singaraja (North Bali)<br>🗺️ Jalan Patimura<br><a href="https://www.openstreetmap.org/node/14414489684" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
         <Point>
           <coordinates>115.0862624,-8.1049352,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>UPTD Puskesmas Bangli Utara</name>
+        <description><![CDATA[📍 Lainnya (Bali)<br><a href="https://www.openstreetmap.org/node/14506067901" target="_blank" rel="noopener">OpenStreetMap</a>]]></description>
+        <Point>
+          <coordinates>115.3638682,-8.3285525,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
